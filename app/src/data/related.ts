@@ -280,7 +280,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'new/09-one-god-three-persons', reason: { zh: '相关一课 · 三位一体', en: 'Related lesson · The Trinity' } },
     { id: 'deeper/15-the-reformation', reason: { zh: '接着读 · 宗教改革', en: 'Next · The Reformation' } },
     { id: 'deeper/75-the-person-of-christ', reason: { zh: '读深一点 · 耶稣是谁：真神，也是真人', en: "Going deeper · Truly God and truly human" } },
-    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '接着读 · 使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁', en: "Next · The generation after the apostles" } },
+    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '接着读 · 使徒之后的早期教父：革利免、伊格纳修、坡旅甲和游斯丁', en: "Next · Early Christian writers after the apostles" } },
   ],
   'deeper/15-the-reformation': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 称义和成圣', en: 'Going deeper · Justification and sanctification' } },
@@ -1365,7 +1365,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'seeking/35-other-gospels': [
     { id: 'seeking/10-four-gospels', reason: { zh: '背景 · 为什么有四本福音书？它们说法不一样怎么办？', en: "Background · Why four Gospels, and what about the differences?" } },
     { id: 'deeper/29-scripture-inspiration-and-canon', reason: { zh: '读深一点 · 圣经的默示、权威和正典：各传统怎样看', en: "Going deeper · Inspiration, authority, and canon: how the traditions see Scripture" } },
-    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '相关一课 · 使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁', en: "Related lesson · The generation after the apostles" } },
+    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '相关一课 · 使徒之后的早期教父：革利免、伊格纳修、坡旅甲和游斯丁', en: "Related lesson · Early Christian writers after the apostles" } },
     { id: 'seeking/40-did-constantine-choose-the-bible', reason: { zh: '接着想 · 新约的书卷是君士坦丁定的吗？', en: "Thinking further · Did Constantine decide which books are in the New Testament?" } },
   ],
   'deeper/129-the-bride-thread': [
@@ -2169,7 +2169,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/167-irenaeus': [
     { id: 'deeper/66-early-christians-under-rome', reason: { zh: '接着读 · 罗马帝国里的早期基督徒：逼迫、殉道和爱邻舍', en: "Next · Early Christians in the Roman Empire: persecution, martyrdom, and love of neighbour" } },
-    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '背景 · 使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁', en: "Background · The generation after the apostles: Clement, Ignatius, Polycarp, and Justin" } },
+    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '背景 · 使徒之后的早期教父：革利免、伊格纳修、坡旅甲和游斯丁', en: "Background · Early Christian writers after the apostles: Clement, Ignatius, Polycarp, and Justin" } },
     { id: 'seeking/10-four-gospels', reason: { zh: '相关问题 · 为什么有四本福音书？它们说法不一样怎么办？', en: "Related question · Why are there four Gospels? Why four Gospels, and what about the differences?" } },
     { id: 'deeper/18-understanding-the-atonement', reason: { zh: '读深一点 · 十字架成就了什么？教会历史上的几种理解', en: "Going deeper · What did the cross accomplish? Views from church history" } },
   ],
@@ -2438,7 +2438,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '背景 · 耶稣的降生：圣诞节在纪念什么？', en: "Background · The birth of Jesus: what does Christmas remember?" } },
     { id: 'seeking/42-the-virgin-birth', reason: { zh: '相关问题 · 童女怀孕：圣经怎样说，学者怎样争论？', en: "Related question · The virgin birth: what Scripture says and what scholars debate" } },
     { id: 'deeper/138-the-herods', reason: { zh: '背景 · 新约里的几个希律', en: "Background · The Herods of the New Testament" } },
-    { id: 'curious/98-simeon-and-anna', reason: { zh: '接着读 · 西面和亚拿：在圣殿里等候的两位老人', en: "Next · Simeon and Anna: two old people waiting in the temple" } },
+    { id: 'curious/98-simeon-and-anna', reason: { zh: '接着读 · 西面和亚拿：等候的两个人', en: "Next · Simeon and Anna: two people who waited" } },
   ],
   'curious/98-simeon-and-anna': [
     { id: 'curious/37-john-the-baptist', reason: { zh: '接着读 · 施洗约翰：为耶稣预备道路的人', en: "Next · John the Baptist: the one who prepared the way for Jesus" } },
@@ -2666,7 +2666,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'new/89-growing-old': [
     { id: 'new/58-honouring-parents', reason: { zh: '相关一课 · 孝敬父母：成年以后怎样尊敬和照顾父母', en: "Related lesson · Honouring parents: respecting and caring for them as an adult" } },
-    { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：在圣殿里等候的两位老人', en: "Related lesson · Simeon and Anna: two old people waiting in the temple" } },
+    { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：等候的两个人', en: "Related lesson · Simeon and Anna: two people who waited" } },
     { id: 'new/91-caregiving', reason: { zh: '接着读 · 照顾家人的时候：担当重担，也让别人帮你担', en: "Next · When you are caring for family: bearing burdens, and letting others help" } },
   ],
   'new/90-out-of-work': [
@@ -3007,7 +3007,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'deeper/251-the-temple-in-jesus-day': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线：神要与人同住', en: "Going deeper · The temple thread: God wants to live among his people" } },
     { id: 'curious/48-the-return', reason: { zh: '背景 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "Background · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
-    { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：在圣殿里等候的两位老人', en: "Related lesson · Simeon and Anna: two old people waiting in the temple" } },
+    { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：等候的两个人', en: "Related lesson · Simeon and Anna: two people who waited" } },
     { id: 'deeper/382-priests-and-levites', reason: { zh: '接着读 · 祭司和利未人：会幕和圣殿里的服事', en: "Next · Priests and Levites: serving in the tabernacle and the temple" } },
   ],
   'new/96-when-guilt-lingers': [
@@ -3019,7 +3019,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/252-perpetua-and-felicity': [
     { id: 'deeper/145-athanasius', reason: { zh: '接着读 · 亚他那修：五次被流放的主教', en: "Next · Athanasius: the bishop exiled five times" } },
-    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '背景 · 使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁', en: "Background · The generation after the apostles: Clement, Ignatius, Polycarp, and Justin" } },
+    { id: 'deeper/120-the-apostolic-fathers', reason: { zh: '背景 · 使徒之后的早期教父：革利免、伊格纳修、坡旅甲和游斯丁', en: "Background · Early Christian writers after the apostles: Clement, Ignatius, Polycarp, and Justin" } },
     { id: 'deeper/104-augustine', reason: { zh: '相关一课 · 奥古斯丁：《忏悔录》和《上帝之城》', en: "Related lesson · Augustine: the Confessions and the City of God" } },
   ],
   'seeking/60-why-did-god-choose-israel': [
@@ -3457,7 +3457,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'deeper/183-hudson-taylor', reason: { zh: '相关一课 · 戴德生：穿中国衣服的宣教士和中国内地会', en: "Related lesson · Hudson Taylor: the missionary in Chinese dress and the China Inland Mission" } },
     { id: 'deeper/34-the-church-in-china-1807-1949', reason: { zh: '背景 · 中国教会的一段历史：1807–1949', en: "Background · A chapter in the history of the church in China: 1807–1949" } },
     { id: 'deeper/249-when-leaders-are-tired', reason: { zh: '相关一课 · 带领的人也会累：休息、界限和求助', en: "Related lesson · Leaders get tired too: rest, limits, and asking for help" } },
-    { id: 'deeper/377-william-soothill', reason: { zh: '接着读 · 苏慧廉：在温州学方言、译圣经的宣教士', en: "Next · William Soothill: the missionary who learned the Wenzhou dialect and translated the Bible" } },
+    { id: 'deeper/377-william-soothill', reason: { zh: '接着读 · 苏慧廉：在温州学方言、译新约的宣教士', en: "Next · William Soothill: the missionary who learned the Wenzhou dialect and translated the New Testament" } },
   ],
   'deeper/296-psalm-62': [
     { id: 'new/54-silence-and-solitude', reason: { zh: '动手做 · 安静和独处：在神面前静下来', en: "Try it · Silence and solitude: becoming still before God" } },
@@ -3495,7 +3495,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/37-john-the-baptist', reason: { zh: '背景 · 施洗约翰：为耶稣预备道路的人', en: "Background · John the Baptist: the one who prepared the way for Jesus" } },
     { id: 'deeper/178-the-yoke-thread', reason: { zh: '读深一点 · 轭的主线：从“折断你们所负的轭”到“我的轭是容易的”', en: "Going deeper · The yoke thread: from “I have broken the bars of your yoke” to “my yoke is easy”" } },
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关一课 · 有疑惑、受试探的时候', en: "Related lesson · When doubts and temptations come" } },
-    { id: 'deeper/415-matthew-13', reason: { zh: '接着读 · 读马太福音 13 章：撒种的比喻和天国的七个比喻', en: "Next · Reading Matthew 13: the parable of the sower and seven parables of the kingdom" } },
+    { id: 'deeper/415-matthew-13', reason: { zh: '接着读 · 读马太福音 13 章：撒种的比喻和天国的另外六个比喻', en: "Next · Reading Matthew 13: the parable of the sower and six more parables of the kingdom" } },
   ],
   'curious/138-sayings-from-the-cross': [
     { id: 'curious/12-why-the-cross', reason: { zh: '接着读 · 耶稣为什么死在十字架上？', en: "Next · Why did Jesus die on a cross?" } },
@@ -3857,7 +3857,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'curious/147-the-synagogue-at-nazareth': [
     { id: 'deeper/110-the-synagogue', reason: { zh: '背景 · 会堂：耶稣和保罗讲道的地方', en: "Background · The synagogue: where Jesus and Paul taught" } },
     { id: 'curious/133-the-widow-of-zarephath', reason: { zh: '相关一课 · 撒勒法的寡妇：一把面和一点油', en: "Related lesson · The widow of Zarephath: a handful of meal and a little oil" } },
-    { id: 'curious/151-a-day-in-capernaum', reason: { zh: '接着读 · 迦百农的一天：打鱼的人、会堂、彼得的岳母和清早的祷告', en: "Next · A day in Capernaum: fishermen, the synagogue, Peter's mother-in-law, and prayer before dawn" } },
+    { id: 'curious/151-a-day-in-capernaum', reason: { zh: '接着读 · 迦百农的一天：会堂、彼得的岳母和清早的祷告', en: "Next · A day in Capernaum: the synagogue, Peter's mother-in-law, and prayer before dawn" } },
   ],
   'deeper/333-genesis-1': [
     { id: 'deeper/267-genesis-3', reason: { zh: '接着读 · 读创世记 3 章：蛇、果子和“你在哪里？”', en: "Next · Reading Genesis 3: the serpent, the fruit, and “Where are you?”" } },
@@ -4330,7 +4330,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/387-luke-2': [
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '相关一课 · 耶稣的降生：圣诞节在纪念什么？', en: "Related lesson · The birth of Jesus: what does Christmas remember?" } },
-    { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：在圣殿里等候的两位老人', en: "Related lesson · Simeon and Anna: two old people waiting in the temple" } },
+    { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：等候的两个人', en: "Related lesson · Simeon and Anna: two people who waited" } },
     { id: 'deeper/517-luke-5', reason: { zh: '接着读 · 读路加福音 5 章：把船开到水深之处，我来召罪人悔改', en: "Next · Reading Luke 5: put out into the deep; calling sinners to repentance" } },
   ],
   'deeper/388-john-10': [
@@ -4982,7 +4982,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'deeper/474-mark-1': [
     { id: 'deeper/25-guide-mark', reason: { zh: '背景 · 逐卷导读：马可福音和“对观福音”', en: "Background · Book guide: Mark and the Synoptic Gospels" } },
     { id: 'new/21-mark-1-who-is-this', reason: { zh: '相关一课 · 马可福音（一）：这到底是谁？（1:1–8:26）', en: "Related lesson · Mark (1): Who then is this? (1:1–8:26)" } },
-    { id: 'curious/151-a-day-in-capernaum', reason: { zh: '相关一课 · 迦百农的一天：打鱼的人、会堂、彼得的岳母和清早的祷告', en: "Related lesson · A day in Capernaum: fishermen, the synagogue, Peter's mother-in-law, and prayer before dawn" } },
+    { id: 'curious/151-a-day-in-capernaum', reason: { zh: '相关一课 · 迦百农的一天：会堂、彼得的岳母和清早的祷告', en: "Related lesson · A day in Capernaum: the synagogue, Peter's mother-in-law, and prayer before dawn" } },
     { id: 'seeking/30-what-is-repentance', reason: { zh: '相关问题 · “悔改”是什么意思？', en: "Related question · What does “repent” mean?" } },
     { id: 'curious/49-temptation-in-the-wilderness', reason: { zh: '相关一课 · 旷野四十天：耶稣受试探', en: "Related lesson · Forty days in the wilderness: the temptation of Jesus" } },
     { id: 'deeper/521-mark-10', reason: { zh: '接着读 · 读马可福音 10 章：小孩子、富有的人和人子来服事人', en: "Next · Reading Mark 10: little children, a rich man, and the Son of Man who came to serve" } },
@@ -5366,7 +5366,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'deeper/543-judges-6-7', reason: { zh: '接着读 · 读士师记 6–7 章：大能的勇士啊，耶和华与你同在', en: "Next · Reading Judges 6–7: the Lord is with you, mighty man of valor" } },
   ],
   'deeper/535-1-kings-18': [
-    { id: 'deeper/508-1-kings-19', reason: { zh: '接着读 · 读列王纪上 19 章：罗腾树下和何烈山上', en: "Next · Reading 1 Kings 19: under the broom tree and on Mount Horeb" } },
+    { id: 'deeper/508-1-kings-19', reason: { zh: '接着读 · 读列王纪上 19 章：罗腾树下和何烈山上', en: "Next · Reading 1 Kings 19: under the juniper tree and on Mount Horeb" } },
     { id: 'curious/31-elijah', reason: { zh: '背景 · 以利亚：迦密山上的火和微小的声音', en: "Background · Elijah: fire on Mount Carmel and a still small voice" } },
     { id: 'deeper/174-the-fire-thread', reason: { zh: '读深一点 · 火的主线：从烧着的荆棘到“舌头如火焰”', en: "Going deeper · The fire thread: from the burning bush to “tongues like fire”" } },
   ],

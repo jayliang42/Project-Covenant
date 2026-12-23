@@ -32,7 +32,7 @@ check:
       - { zh: "把全本圣经翻译成拉丁文", en: "Translating the Bible into Latin" }
       - { zh: "基督的神性，以及复活节的日期", en: "Christ's divinity and the date of Easter" }
     answer: 2
-    explain: { zh: "主后 325 年的尼西亚会议主要回应亚流（又译阿里乌）关于基督不是永恒的神的说法，也讨论了统一复活节日期等事。会议没有讨论新约正典有哪些书卷；正典是在几个世纪里逐渐被教会公认的。", en: "The Council of Nicaea in 325 mainly answered Arius' teaching that Christ was not eternally God, and also dealt with a common date for Easter. It did not decide the New Testament canon, which churches recognized gradually over centuries." }
+    explain: { zh: "主后 325 年的尼西亚会议主要回应阿里乌（又译阿里乌）关于基督不是永恒的神的说法，也讨论了统一复活节日期等事。会议没有讨论新约正典有哪些书卷；正典是在几个世纪里逐渐被教会公认的。", en: "The Council of Nicaea in 325 mainly answered Arius' teaching that Christ was not eternally God, and also dealt with a common date for Easter. It did not decide the New Testament canon, which churches recognized gradually over centuries." }
   - q: { zh: "现存最早恰好列出今天新约 27 卷的书目，是谁写的？", en: "Who wrote the earliest known list naming exactly the 27 books of today's New Testament?" }
     options:
       - { zh: "亚他那修，在 367 年的复活节书信里", en: "Athanasius, in his Easter letter of 367" }
@@ -61,7 +61,7 @@ sources:
     kind: primary
     supports: { zh: "第 8 节说福音书不能多于四卷，也不能少于四卷", en: "Section 8 says there can be neither more nor fewer than four Gospels" }
   - label: { zh: "新约与正典（Arthur G. Patzia，The Bible and Interpretation，2011）", en: "The New Testament and Canon (Arthur G. Patzia, The Bible and Interpretation, 2011)" }
-    url: "https://bibleinterp.arizona.edu/node/3164"
+    url: "https://bibleinterp.arizona.edu/articles/pat358005"
     kind: reference
     supports: { zh: "四福音作为一组到 2 世纪末已被接受；保罗书信到 3 世纪中叶有相当一致的看法", en: "The four Gospels were accepted as a set by the end of the second century; views on Paul's letters were fairly uniform by the middle of the third" }
   - label: { zh: "圣经文学：新约（Dale C. Allison Jr.，《宗教百科全书》，2005 年）", en: "Biblical Literature: New Testament (Dale C. Allison Jr., Encyclopedia of Religion, 2005)" }
@@ -83,7 +83,7 @@ sources:
 
 ## 尼西亚会议讨论了什么 | What Nicaea discussed
 
-325 年 5 月到 7 月，君士坦丁皇帝召集各地的主教在尼西亚开会。会议主要处理的是基督的神性问题，也就是关于亚流（又译阿里乌）的争论；会议还定下统一庆祝复活节的日期，并写成了尼西亚信经的第一部分。<br>
+325 年 5 月到 7 月，君士坦丁皇帝召集各地的主教在尼西亚开会。会议主要处理的是基督的神性问题，也就是关于阿里乌（又译阿里乌）的争论；会议还定下统一庆祝复活节的日期，并写成了尼西亚信经的第一部分。<br>
 From May to July 325 the emperor Constantine summoned bishops to a council at Nicaea. It dealt mainly with the deity of Christ, the controversy over Arius; it also set a uniform date for celebrating Easter and produced the first part of the Nicene Creed.
 
 现存的资料里，没有会议讨论圣经正典的记录。君士坦丁也没有在会上下令抄写圣经。331 年，他才为君士坦丁堡的教会订制了五十部圣经。他写给优西比乌的信里，没有列出里面有哪些书卷。<br>

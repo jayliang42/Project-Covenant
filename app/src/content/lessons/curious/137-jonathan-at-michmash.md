@@ -54,7 +54,7 @@ check:
 扫罗作王以后，非利士人聚集大军，“有车三万辆，马兵六千，步兵像海边的沙那样多”，在密抹安营（撒上 13:5）。“以色列百姓见自己危急窘迫，就藏在山洞、丛林、石穴、隐密处，和坑中”（撒上 13:6）。<br>
 After Saul became king, the Philistines gathered a huge army, “thirty thousand chariots, and six thousand horsemen, and people as the sand which is on the seashore in multitude,” and camped at Michmash (1 Samuel 13:5). “When the men of Israel saw that they were in trouble ... the people hid themselves in caves, in thickets, in rocks, in tombs, and in pits” (1 Samuel 13:6).
 
-更糟的是，“以色列全地没有一个铁匠；因为非利士人说，恐怕希伯来人制造刀枪”。到了打仗的时候，“跟随扫罗和约拿单的人没有一个手里有刀有枪的，惟独扫罗和他儿子约拿单有”（撒上 13:19、22）。“撒母耳和扫罗：以色列要立王”一课讲了扫罗作王的开始。<br>
+更糟的是，“以色列全地没有一个铁匠；因为非利士人说，恐怕希伯来人制造刀枪”。到了打仗的时候，“跟随扫罗和约拿单的人没有一个手里有刀有枪的，惟独扫罗和他儿子约拿单有”（撒上 13:19、22）。“撒母耳和扫罗：以色列要一个王”一课讲了扫罗作王的开始。<br>
 Worse still, “there was no blacksmith found throughout all the land of Israel,” because the Philistines feared the Hebrews would make swords or spears. On the day of battle, “neither sword nor spear was found in the hand of any of the people who were with Saul and Jonathan; but Saul and Jonathan his son had them” (1 Samuel 13:19, 22). The lesson on Samuel and Saul tells how Saul's reign began.
 
 ## “不在乎人多人少” | “By many or by few”
@@ -70,13 +70,13 @@ He said, “It may be”: he could not be certain what God would do; still he tr
 “拿兵器的对他说”：“随你的心意行吧。你可以上去，我必跟随你，与你同心。”（撒上 14:7）。这个少年人的名字没有留下，他的忠心却记在圣经里。<br>
 “His armor bearer said to him,” “Do all that is in your heart. Turn and, behold, I am with you according to your heart” (1 Samuel 14:7). This young man's name is lost to us; his loyalty is written in Scripture.
 
-约拿单定了一个记号：如果非利士人叫他们上去，就表示耶和华已把他们交在他们手里（撒上 14:9-10）。防兵果然说：“你们上到这里来。”两人就手脚并用爬上山崖（撒上 14:12-13）。<br>
-Jonathan set a sign: if the Philistines called them to come up, it would mean Yahweh had given the enemy into their hands (1 Samuel 14:9-10). The garrison did call them up, and the two climbed the cliff on hands and feet (1 Samuel 14:12-13).
+约拿单定了一个记号：如果非利士人叫他们上去，就表示耶和华已把他们交在他们手里（撒上 14:9-10）。防兵果然说：“你们上到这里来。”两人就手脚并用爬上山崖，在那里杀了大约二十人（撒上 14:12-14）。<br>
+Jonathan set a sign: if the Philistines called them to come up, it would mean Yahweh had given the enemy into their hands (1 Samuel 14:9-10). The garrison did call them up, and the two climbed the cliff on hands and feet and killed about twenty men there (1 Samuel 14:12-14).
 
 ## 神使敌营战兢 | God shakes the camp
 
-“于是在营中、在田野、在众民内都有战兢，防兵和掠兵也都战兢，地也震动”（撒上 14:15）。非利士人自相击杀，躲藏的以色列人也出来追赶。“那日，耶和华使以色列人得胜”（撒上 14:23）。得胜的是耶和华，两个年轻人只是先迈出了一步。<br>
-“There was a trembling in the camp, in the field, and among all the people; the garrison, and the raiders, also trembled; and the earth quaked” (1 Samuel 14:15). The Philistines turned on one another, and the Israelites who had been hiding came out to pursue them. “So Yahweh saved Israel that day” (1 Samuel 14:23). It was Yahweh who saved; the two young men had only taken the first step.
+“于是在营中、在田野、在众民内都有战兢，防兵和掠兵也都战兢，地也震动”（撒上 14:15）。非利士人自相击杀，躲藏的以色列人也出来追赶。“那日，耶和华使以色列人得胜”（撒上 14:23）。得胜的是耶和华，约拿单和拿兵器的人先走了出去。<br>
+“There was a trembling in the camp, in the field, and among all the people; the garrison, and the raiders, also trembled; and the earth quaked” (1 Samuel 14:15). The Philistines turned on one another, and the Israelites who had been hiding came out to pursue them. “So Yahweh saved Israel that day” (1 Samuel 14:23). It was Yahweh who saved; Jonathan and his armor bearer had gone out first.
 
 后来，百姓也说约拿单“今日与神一同做事”（撒上 14:45）。<br>
 Later the people said of Jonathan that “he has worked with God today” (1 Samuel 14:45).

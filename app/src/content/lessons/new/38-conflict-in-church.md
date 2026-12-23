@@ -3,8 +3,8 @@ title:
   zh: "教会里有矛盾的时候"
   en: "When there is conflict in the church"
 summary:
-  zh: "连保罗和巴拿巴也曾起争论而分开。耶稣在马太福音 18 章教的步骤：先私下谈，再请人帮忙；遇到伤害和虐待时先顾安全。"
-  en: "Even Paul and Barnabas quarrelled and parted. The steps Jesus taught in Matthew 18: talk privately first, then ask for help; when there is harm or abuse, safety comes first."
+  zh: "连保罗和巴拿巴也曾起争论而分开。耶稣在马太福音 18 章教的步骤：先私下谈，再请人帮忙，还不行就告诉教会；遇到伤害和虐待时先顾安全。"
+  en: "Even Paul and Barnabas quarrelled and parted. The steps Jesus taught in Matthew 18: talk privately first, then ask for help, then tell the church; when there is harm or abuse, safety comes first."
 unit: church
 order: 18
 minutes: 7
@@ -35,11 +35,11 @@ check:
     explain: { zh: "见马太福音 18:15。如果对方不听，再带一两个人同去（太 18:16）。", en: "See Matthew 18:15. If they will not listen, take one or two others along (Matthew 18:16)." }
   - q: { zh: "如果有人在教会里受到虐待或人身威胁，应该怎样做？", en: "If someone in the church is being abused or physically threatened, what should be done?" }
     options:
-      - { zh: "先顾安全，联系紧急服务，告诉负责的人", en: "Get safe, call emergency services, tell leaders" }
+      - { zh: "先顾安全，联系紧急服务并求助", en: "Get safe, contact emergency services, get help" }
       - { zh: "只要求受害的人私下和对方和好", en: "Ask the victim to reconcile privately" }
       - { zh: "不告诉任何人，自己默默忍下去", en: "Tell no one and endure it" }
     answer: 0
-    explain: { zh: "马太福音 18 章的步骤是为一般的得罪和误会准备的。遇到虐待和危险，先保护人的安全。", en: "The steps in Matthew 18 are meant for ordinary offences and misunderstandings. Where there is abuse or danger, protecting people comes first." }
+    explain: { zh: "马太福音 18 章的步骤是为一般的得罪和误会准备的。遇到虐待和危险，先保护人的安全。如果伤害人的就是牧者或带领的人，就告诉教会以外可信任的人。", en: "The steps in Matthew 18 are meant for ordinary offences and misunderstandings. Where there is abuse or danger, protecting people comes first. If a pastor or leader is the one causing harm, tell someone you trust outside the church." }
   - q: { zh: "保罗和巴拿巴为马可起了争论以后，保罗和马可的关系后来怎样？", en: "After Paul and Barnabas argued over Mark, what later happened between Paul and Mark?" }
     options:
       - { zh: "后来修复了", en: "It was mended" }
@@ -62,12 +62,17 @@ Paul's relationship with Mark was later restored. Near the end of his life Paul 
 耶稣说：“倘若你的弟兄得罪你，你就去，趁着只有他和你在一处的时候，指出他的错来。他若听你，你便得了你的弟兄；他若不听，你就另外带一两个人同去”（太 18:15-16）。<br>
 Jesus said, “If your brother sins against you, go, show him his fault between you and him alone. If he listens to you, you have gained back your brother. But if he doesn't listen, take one or two more with you” (Matthew 18:15-16).
 
+这些步骤是为一般的得罪和误会准备的。如果有人虐待或威胁你，那不是你的错，不要单独去见他。请先看下面“伤害和虐待：先顾安全”一节。<br>
+These steps are for ordinary offences and misunderstandings. If someone is abusing or threatening you, it is not your fault, and you should not go to them alone. Read the section “Harm and abuse: safety first” below before anything else.
+
 - **先私下谈。** 不要先告诉别人，也不要在群组或网上说。很多误会面对面说开就解决了。<br>
   **Talk privately first.** Don't tell others first, and don't raise it in a group chat or online. Many misunderstandings clear up once they are talked through face to face.
 - **目的是“得了你的弟兄”。** 去谈是为了和好，谁赢谁输并不重要。<br>
   **The goal is to “gain back your brother.”** You go to be reconciled; winning the argument is beside the point.
 - **需要时请一两个人帮忙。** 如果私下谈不通，可以请一两位双方都信任、成熟的弟兄姊妹或牧者一起谈。<br>
   **Ask one or two others to help if needed.** If talking privately does not work, ask one or two mature believers or a pastor whom both sides trust to join the conversation.
+- **还是谈不通，就告诉教会。** 耶稣说：“若是不听他们，就告诉教会”（太 18:17）。<br>
+  **If that does not work either, tell the church.** Jesus said, “If he refuses to listen to them, tell it to the assembly” (Matthew 18:17).
 
 耶稣也提醒：如果想起别人对你有意见，就要主动去和好。“先去同弟兄和好，然后来献礼物”（太 5:24）。和好不一定要等对方先来。<br>
 Jesus also said that if you remember someone has something against you, you should take the first step: “First be reconciled to your brother, and then come and offer your gift” (Matthew 5:24). Reconciliation need not wait for the other person to come first.
@@ -88,8 +93,8 @@ Some small things can simply be borne: “bearing with one another, and forgivin
 
 ## 伤害和虐待：先顾安全 | Harm and abuse: safety first
 
-马太福音 18 章的步骤，是为一般的得罪和误会准备的。如果有人受到虐待、人身威胁，或者有人可能伤害自己或别人，情况就不同了。这时要先顾安全，及时联系当地的紧急服务和有关部门，并告诉教会负责的牧者。不要要求受害的人单独去面对伤害他的人。保罗说：“若是能行，总要尽力与众人和睦”（罗 12:18）。有时候，为了安全，和睦需要保持距离。<br>
-The steps in Matthew 18 are meant for ordinary offences and misunderstandings. Things are different when someone is being abused or physically threatened, or when someone may harm themselves or others. Then safety comes first: contact local emergency services and the relevant authorities promptly, and tell the responsible pastor. Do not ask a person who has been harmed to face the one who harmed them alone. Paul says, “If it is possible, as much as it is up to you, be at peace with all men” (Romans 12:18). Sometimes, for the sake of safety, peace requires keeping one's distance.
+马太福音 18 章的步骤，是为一般的得罪和误会准备的。如果有人受到虐待、人身威胁，或者有人可能伤害自己或别人，情况就不同了。这时要先顾安全，及时联系当地的紧急服务和有关部门，并告诉教会负责的牧者。如果伤害人的就是牧者或带领的人，请告诉教会以外可信任的人。不要要求受害的人单独去面对伤害他的人。保罗说：“若是能行，总要尽力与众人和睦”（罗 12:18）。有时候，为了安全，和睦需要保持距离。<br>
+The steps in Matthew 18 are meant for ordinary offences and misunderstandings. Things are different when someone is being abused or physically threatened, or when someone may harm themselves or others. Then safety comes first: contact local emergency services and the relevant authorities promptly, and tell the responsible pastor. If the pastor or a leader is the one causing harm, tell someone you trust outside the church instead. Do not ask a person who has been harmed to face the one who harmed them alone. Paul says, “If it is possible, as much as it is up to you, be at peace with all men” (Romans 12:18). Sometimes, for the sake of safety, peace requires keeping one's distance.
 
 ## 竭力保守合一 | Working to keep unity
 

@@ -46,7 +46,7 @@ check:
       - { zh: "勇敢刚强，一点也不怕", en: "Bold and strong, not afraid at all" }
       - { zh: "很得意，觉得自己很成功", en: "Proud of his success" }
     answer: 0
-    explain: { zh: "这一课说，主对保罗说“不要怕”，可见他当时心里害怕。保罗后来写信给哥林多教会，回想那段日子：“我在你们那里，又软弱，又惧怕又甚战兢”（林前 2:3）。", en: "The lesson says the Lord told Paul not to be afraid, which shows he was afraid. Paul later wrote to the Corinthian church that he had been with them in weakness and fear and much trembling (1 Corinthians 2:3)." }
+    explain: { zh: "这一课说，主对保罗说“不要怕”，他当时可能心里害怕。保罗后来写信给哥林多教会，回想那段日子：“我在你们那里，又软弱，又惧怕又甚战兢”（林前 2:3）。", en: "The lesson says that the Lord's “Don't be afraid” suggests that Paul was afraid. Paul later wrote to the Corinthian church that he had been with them in weakness and fear and much trembling (1 Corinthians 2:3)." }
 ---
 
 ## 做帐棚的人 | Tentmakers
@@ -70,11 +70,11 @@ He moved into the house of a God-fearing man next door to the synagogue. “Cris
 “夜间，主在异象中对保罗说”：“不要怕，只管讲，不要闭口，有我与你同在，必没有人下手害你，因为在这城里我有许多的百姓。”（徒 18:9-10）。<br>
 “The Lord said to Paul in the night by a vision,” “Don’t be afraid, but speak and don’t be silent; for I am with you, and no one will attack you to harm you, for I have many people in this city” (Acts 18:9-10).
 
-主对保罗说“不要怕”，可见他当时心里害怕。保罗后来写信给哥林多教会，回想那段日子：“我在你们那里，又软弱，又惧怕又甚战兢”（林前 2:3）。他说，他在他们中间“不知道别的，只知道耶稣基督并他钉十字架”（林前 2:2）。<br>
+主对保罗说“不要怕”，他当时可能心里害怕。保罗后来写信给哥林多教会，回想那段日子：“我在你们那里，又软弱，又惧怕又甚战兢”（林前 2:3）。他说，他在他们中间“不知道别的，只知道耶稣基督并他钉十字架”（林前 2:2）。<br>
 The Lord's “Don’t be afraid” suggests that Paul was afraid at the time. Later, writing to the church in Corinth, Paul recalled those days: “I was with you in weakness, in fear, and in much trembling” (1 Corinthians 2:3). He said he had resolved “not to know anything among you except Jesus Christ and him crucified” (1 Corinthians 2:2).
 
-主说“在这城里我有许多的百姓”，那时这些人大多还没有信。“保罗在那里住了一年零六个月，将神的道教训他们”（徒 18:11）。<br>
-When the Lord said, “I have many people in this city,” most of them had not yet believed. “He lived there a year and six months, teaching the word of God among them” (Acts 18:11).
+主说“在这城里我有许多的百姓”。许多读者认为，这里也包括那时还没有信的人。“保罗在那里住了一年零六个月，将神的道教训他们”（徒 18:11）。<br>
+The Lord said, “I have many people in this city.” Many readers think that this includes people who had not yet believed. “He lived there a year and six months, teaching the word of God among them” (Acts 18:11).
 
 ## 迦流不肯审问 | Gallio refuses to judge
 

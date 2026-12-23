@@ -62,10 +62,10 @@ sources:
     url: "https://dss-syriacpatriarchate.org/second-agreed-statement-1990/?lang=en"
     kind: primary
     supports: { zh: "两个教会家族都定罪欧迪奇的主张；东方正统教会沿用区利罗的“一个本性”说法", en: "Both families condemn the Eutychian heresy; the Oriental Orthodox keep Cyril's “one nature” wording" }
-  - label: { zh: "圣公会与东方正统教会关于基督论的共同声明，2014 年", en: "Anglican–Oriental Orthodox Agreed Statement on Christology, 2014" }
-    url: "https://www.anglicancommunion.org/media/103502/Anglican-Oriental-Orthodox-Agreed-Statement-on-Christology-Cairo-2014.pdf"
+  - label: { zh: "圣公会与东方正统教会关于基督论的共同声明，2014 年（全文刊于 Koinonia 第 64 期，PDF）", en: "Anglican–Oriental Orthodox Agreed Statement on Christology, 2014 (full text in Koinonia 64, PDF)" }
+    url: "https://www.aeca.org.uk/publications/Koinonia_64.pdf"
     kind: primary
-    supports: { zh: "“一性论”这个称呼有误导，也冒犯人", en: "The label “monophysite” is misleading and offensive" }
+    supports: { zh: "第 7 段：“一性论”这个称呼有误导，也冒犯人", en: "Paragraph 7: the label “monophysite” is misleading and offensive" }
   - label: { zh: "教宗保禄六世和科普特教宗谢努达三世共同宣言，1973 年", en: "Common Declaration of Pope Paul VI and Pope Shenouda III, 1973" }
     url: "https://www.vatican.va/content/paul-vi/en/speeches/1973/may/documents/hf_p-vi_spe_19730510_dichiarazione-comune.html"
     kind: primary

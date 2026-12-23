@@ -52,7 +52,7 @@ check:
 ## 第一条带应许的诫命 | The first commandment with a promise
 
 “当孝敬父母，使你的日子在耶和华你神所赐你的地上得以长久”（出 20:12）。保罗说：“要孝敬父母，使你得福，在世长寿。这是第一条带应许的诫命”（弗 6:2-3）。箴言说：“你要听从生你的父亲；你母亲老了，也不可藐视她”（箴 23:22）。律法也说：“在白发的人面前，你要站起来；也要尊敬老人”（利 19:32）。<br>
-“Honor your father and your mother, that your days may be long in the land which Yahweh your God gives you” (Exodus 20:12). Paul says, “‘Honor your father and mother,’ which is the first commandment with a promise” (Ephesians 6:2). Proverbs says, “Listen to your father who gave you life, and don't despise your mother when she is old” (Proverbs 23:22). The law also says, “You shall rise up before the gray head and honor the face of the elderly” (Leviticus 19:32).
+“Honor your father and your mother, that your days may be long in the land which Yahweh your God gives you” (Exodus 20:12). Paul says, “‘Honor your father and mother,’ which is the first commandment with a promise: ‘that it may be well with you, and you may live long on the earth’” (Ephesians 6:2-3). Proverbs says, “Listen to your father who gave you life, and don't despise your mother when she is old” (Proverbs 23:22). The law also says, “You shall rise up before the gray head and honor the face of the elderly” (Leviticus 19:32).
 
 小时候，孝敬父母常常表现为听从（西 3:20）。长大以后，孝敬父母更多表现为尊重、感恩、关心和照顾。<br>
 In childhood, honouring parents often takes the form of obedience (Colossians 3:20). In adulthood it is expressed more through respect, gratitude, concern, and care.

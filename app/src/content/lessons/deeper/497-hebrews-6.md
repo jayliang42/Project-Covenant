@@ -35,7 +35,28 @@ study:
     - { zh: "第 10 节说神不会忘记你们为他名所显的爱心。你有哪些服事，觉得没有人看见？", en: "Verse 10 says God will not forget the love you showed for his name. What service of yours feels unseen?" }
 hard:
   q: { zh: "4–6 节说离弃道理的人“不能叫他们重新懊悔了”。这是说信徒可能失去救恩、而且再也回不来吗？", en: "Verses 4–6 say those who fall away cannot be renewed to repentance. Does this mean believers can lose salvation and never return?" }
-  a: { zh: "这是希伯来书里讨论最多的经文。有的传统认为，这里描写的是真信徒，他们有可能离弃，而这样的离弃是公开、彻底地弃绝基督，“把神的儿子重钉十字架”（6 节）。有的传统认为，这些人有过许多属灵的经历，却没有得救，就像只长荆棘的地（8 节）。也有人认为这是一个假设的警告，用来唤醒读者。各种读法都同意：作者在第 9 节说他对读者“深信”更好的事；为自己是否离弃了神而忧虑的人，正说明他还没有离弃。如果你为这个问题不安，和一位可信任的牧者谈谈会有帮助。", en: "This is the most discussed passage in Hebrews. Some traditions hold that it describes true believers who can fall away, and that such falling away is open, complete rejection of Christ, crucifying the Son of God again (verse 6). Others hold that these people had many spiritual experiences without being saved, like ground that bears only thorns (verse 8). Others take it as a hypothetical warning meant to wake readers up. All readings note verse 9: the writer is confident of better things for his readers; and a person anxious about having fallen away shows by that anxiety that they have not. If this question troubles you, talking with a trusted pastor can help." }
+  a: { zh: "教会对这段经文的读法不同，先看它说的是谁。约翰·卫斯理认为，这里描写的是真信徒，他们有可能公开弃绝基督；天主教也教导，人有可能失去信心。改革宗的读法是，这些人在教会里有过许多经历，却没有真的信；真有信心的人会坚持到底。也有人像十九世纪的阿尔伯特·巴恩斯那样，认为作者假设了一种情况来警告信徒，真信徒不会落到这一步。对“不能”也有不同的理解：有人认为是永远不能；有人认为，只是在人继续弃绝基督的时候不能，人若回转，仍然可以悔改。作者自己在第 9 节说，他对读者“深信”更好的事。如果你为自己是否离弃了神而不安，请留意这段经文说的是公开羞辱基督的人（6 节），没有说忧虑的人已经离弃了神。和一位可信任的牧者谈谈也会有帮助。", en: "Churches read this passage in different ways, and the first question is who is being described. John Wesley held that these are true believers, who can openly renounce Christ; the Catholic Church also teaches that faith can be lost. The Reformed reading is that these people had many experiences within the church without real faith, and that those who have real faith persevere to the end. Others, such as Albert Barnes in the nineteenth century, think the writer supposes a case in order to warn believers, and that true believers never come to it. “Impossible” is also understood in different ways: some take it as permanent; others hold that it applies only while a person goes on rejecting Christ, and that a person who turns back can still repent. The writer himself says in verse 9 that he is “persuaded of better things” for his readers. If you are troubled about whether you have fallen away, notice that the passage speaks of people who put Christ to open shame (verse 6), and does not say that a worried person has fallen away. Talking with a trusted pastor can also help." }
+sources:
+  - label: { zh: "约翰·卫斯理：讲道第 86 篇《对后退之人的呼召》（西北拿撒勒大学卫斯理中心，英文）", en: "John Wesley, Sermon 86, A Call to Backsliders (Wesley Center, Northwest Nazarene University)" }
+    url: "https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/sermon-86-a-call-to-backsliders/"
+    kind: primary
+    supports: { zh: "第 6 章描写的是已经称义的人；他们的罪是公开弃绝基督；感到不安的人并没有这样弃绝", en: "Chapter 6 describes people who had been justified; their sin was openly renouncing Christ; those who are troubled have not renounced him in this way" }
+  - label: { zh: "《天主教教理》第 162 条（梵蒂冈，英文）", en: "Catechism of the Catholic Church 162 (Vatican)" }
+    url: "https://www.vatican.va/archive/ENG0015/__PX.HTM"
+    kind: primary
+    supports: { zh: "人有可能失去信心这份恩赐", en: "The gift of faith can be lost" }
+  - label: { zh: "离弃信仰的危险（Ligonier 事工，英文）", en: "The Threat of Apostasy (Ligonier Ministries)" }
+    url: "https://learn.ligonier.org/devotionals/the-threat-of-apostasy"
+    kind: reference
+    supports: { zh: "改革宗的读法：第 4–5 节也可以用来描写只在口头上承认信仰的人；真有信心的人会坚持到底", en: "The Reformed reading: verses 4–5 can also be true of people who only profess faith; those who have faith will persevere" }
+  - label: { zh: "阿尔伯特·巴恩斯：希伯来书 6:6 注释（CCEL，英文）", en: "Albert Barnes, Notes on Hebrews 6:6 (CCEL)" }
+    url: "https://ccel.org/ccel/barnes/ntnotes/ntnotes.xxii.vi.vi.html"
+    kind: primary
+    supports: { zh: "这里是假设一种情况，警告是要拦住信徒；巴恩斯不认为真信徒会最终离弃", en: "The verse supposes a case, and the warning serves to keep believers from it; Barnes does not think a true Christian ever finally falls away" }
+  - label: { zh: "Robert Picirilli：《希伯来书 6:4–6 与离弃信仰的可能》（英文 PDF）", en: "Robert E. Picirilli, Hebrews 6:4-6 and the Possibility of Apostasy (PDF)" }
+    url: "https://evangelicalarminians.org/wp-content/uploads/2024/01/Picirilli.-Hebrews-6.4-6-and-the-Possibility-of-Apostasy.pdf"
+    kind: reference
+    supports: { zh: "对“不能”的两种理解：Shank 认为只在人继续弃绝基督时不能，Picirilli 认为是最终的不能", en: "Two views of “impossible”: Shank takes it to hold only while people go on rejecting Christ, and Picirilli takes it as final" }
 check:
   - q: { zh: "作者劝读者对道理的开端怎样（1 节）？", en: "What does the author urge about the first principles (verse 1)?" }
     options:

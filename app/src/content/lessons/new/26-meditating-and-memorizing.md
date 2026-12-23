@@ -59,6 +59,14 @@ further:
 sources:
   - label: { zh: "古代的“圣言诵读”（lectio divina）介绍（Logos）", en: "Ascending the Ladder: A Guide to the Ancient Practice of Lectio Divina (Logos)" }
     url: "https://www.logos.com/grow/lectio-divina-guide/"
+  - label: { zh: "希伯来文词典条目 hagah（Strong 1897，附 Brown-Driver-Briggs 词典，Bible Hub）", en: "Hebrew lexicon entry hagah (Strong's 1897, with Brown-Driver-Briggs, Bible Hub)" }
+    url: "https://biblehub.com/hebrew/1897.htm"
+    kind: reference
+    supports: { zh: "这个词有低声发声和思想的意思；约书亚记 1:8 和诗篇 1:2 都用它", en: "The word can mean to murmur and to ponder; it is used in Joshua 1:8 and Psalm 1:2" }
+  - label: { zh: "惠特尼《默想并用圣经祷告》（Credo Magazine，2024）", en: "Donald Whitney, Meditating and Praying the Bible (Credo Magazine, 2024)" }
+    url: "https://credomag.com/2024/03/meditating-and-praying-the-bible/"
+    kind: reference
+    supports: { zh: "圣言诵读过去主要由天主教作者讲授，近几十年越来越多的新教徒感兴趣", en: "Lectio divina was taught mainly by Catholic writers; a growing number of Protestants have taken an interest in recent decades" }
 ---
 
 ## 读过就忘 | Read and forgotten
@@ -68,11 +76,11 @@ Many people know this experience: in the morning they read a chapter of the Bibl
 
 ## 什么是默想 | What meditation is
 
-圣经里的“默想”，原文有低声念诵、反复思想的意思。默想要把注意力集中在神的话上，这和把头脑放空的冥想不同。约书亚记说：“这律法书不可离开你的口，总要昼夜思想，好使你谨守遵行”（书 1:8）。默想的目的是遵行。<br>
-The Hebrew word for “meditate” carries the sense of murmuring and turning something over in the mind. It means fixing attention on God's word, which differs from meditation that empties the mind. Joshua says, “This book of the law shall not depart from your mouth, but you shall meditate on it day and night, that you may observe to do according to all that is written in it” (Joshua 1:8). The aim of meditation is obedience.
+圣经里的“默想”，原文有低声念诵、反复思想的意思。默想要把注意力集中在神的话上，这和把头脑放空的冥想不同。在约书亚记里，神对约书亚说：“这律法书不可离开你的口，总要昼夜思想，好使你谨守遵行”（书 1:8）。默想的目的是遵行。<br>
+The Hebrew word for “meditate” carries the sense of murmuring and turning something over in the mind. It means fixing attention on God's word, which differs from meditation that empties the mind. In the book of Joshua, God says to Joshua, “This book of the law shall not depart from your mouth, but you shall meditate on it day and night, that you may observe to do according to all that is written in it” (Joshua 1:8). The aim of meditation is obedience.
 
-教会历史上有一种默想经文的方法，叫“圣言诵读”（lectio divina）。12 世纪的修士圭戈二世（Guigo II）把它分成四步：读、默想、祷告、安息在神的爱里。今天天主教、圣公会和不少新教徒都在用类似的方法。下面是一个简化的做法：<br>
-In church history there is a method of meditating on Scripture called lectio divina (“divine reading”). In the twelfth century the monk Guigo II described it in four steps: reading, meditation, prayer, and resting in God's love. Catholics, Anglicans, and many Protestants use similar methods today. Here is a simplified version:
+教会历史上有一种默想经文的方法，叫“圣言诵读”（lectio divina）。12 世纪的修士圭戈二世（Guigo II）把它分成四步：读、默想、祷告、安息在神的爱里。过去讲授这种方法的主要是天主教作者。近几十年，越来越多的新教徒也对它感兴趣。下面是一个简化的做法：<br>
+In church history there is a method of meditating on Scripture called lectio divina (“divine reading”). In the twelfth century the monk Guigo II described it in four steps: reading, meditation, prayer, and resting in God's love. In the past it was mostly Catholic writers who taught this method. In recent decades a growing number of Protestants have also taken an interest in it. Here is a simplified version:
 
 1. **选一小段**：两三节就够了，例如诗篇 23:1-3。<br>
    **Choose a short passage**: Two or three verses are enough, such as Psalm 23:1-3.

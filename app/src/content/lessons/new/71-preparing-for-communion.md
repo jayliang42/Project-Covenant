@@ -47,6 +47,15 @@ check:
       - { zh: "需要，要先做够了好事", en: "Yes; first do enough good works" }
     answer: 0
     explain: { zh: "这一课说，省察的目的，是让人带着悔改和感恩来领受。没有人需要等到自己够好了才能来。圣餐记念的，是耶稣为罪人舍身流血。", en: "The lesson says self-examination helps people come with repentance and thanks. No one needs to wait until they are good enough. Communion remembers Jesus giving his body and blood for sinners." }
+sources:
+  - label: { zh: "同到主桌前（苏格兰教会）", en: "Together at the Table (Church of Scotland)" }
+    url: "https://churchofscotland.org.uk/__data/assets/pdf_file/0010/62992/Together-at-the-Table-booklet.pdf"
+    kind: primary
+    supports: { zh: "2000 年第 5 号法案：主的桌子向爱主、受了洗的人开放；圣餐多半每季举行一次", en: "Act V (2000): the Lord's Table is open to any baptised person who loves the Lord; communion is most often held quarterly" }
+  - label: { zh: "循道公会里的圣餐（英国循道公会，2003）", en: "Holy Communion in the Methodist Church (The Methodist Church in Britain, 2003)" }
+    url: "https://media.methodist.org.uk/media/documents/conf-holy-communion-in-methodist-church-2003_kUR6Svk.pdf"
+    kind: primary
+    supports: { zh: "第 80 段：邀请“所有爱主耶稣基督的人”来领；第 22、93 段：有的地方每月或每周举行", en: "Paragraph 80: the custom of inviting “all those who love the Lord Jesus Christ”; paragraphs 22 and 93: monthly and weekly celebrations in some places" }
 ---
 
 ## 保罗针对的问题 | The problem Paul was addressing
@@ -67,8 +76,8 @@ The purpose of examining ourselves is to come with repentance and thanksgiving. 
 
 ## 先去和好 | Be reconciled first
 
-耶稣说：“你在祭坛上献礼物的时候，若想起弟兄向你怀怨，就把礼物留在坛前，先去同弟兄和好，然后来献礼物”（太 5:23-24）。如果你和某个人有矛盾，可以在领圣餐前后找机会去和好，至少在心里向神表明愿意和好。<br>
-Jesus said, “If therefore you are offering your gift at the altar, and there remember that your brother has anything against you, leave your gift there before the altar, and go your way. First be reconciled to your brother, and then come and offer your gift” (Matthew 5:23-24). If you are in conflict with someone, look for a chance to make peace around the time of communion, or at least tell God you are willing to be reconciled.
+耶稣说：“你在祭坛上献礼物的时候，若想起弟兄向你怀怨，就把礼物留在坛前，先去同弟兄和好，然后来献礼物”（太 5:23-24）。如果你和某个人有矛盾，可以在领圣餐前后找机会去和好，至少在心里向神表明愿意和好。如果对方虐待或威胁过你，这句话没有要求你回去找他。那不是你的错，你的安全在先，你仍然可以来领圣餐。<br>
+Jesus said, “If therefore you are offering your gift at the altar, and there remember that your brother has anything against you, leave your gift there before the altar, and go your way. First be reconciled to your brother, and then come and offer your gift” (Matthew 5:23-24). If you are in conflict with someone, look for a chance to make peace around the time of communion, or at least tell God you are willing to be reconciled. If the person has abused or threatened you, this does not ask you to go back to them. It is not your fault, your safety comes first, and you may still come to communion.
 
 ## 一个简单的预备 | A simple way to prepare
 
@@ -83,5 +92,5 @@ Jesus said, “If therefore you are offering your gift at the altar, and there r
 
 ## 第一次领圣餐 | Taking communion for the first time
 
-各教会对谁可以领圣餐、多久领一次，有不同的做法。有的教会请受了洗的信徒领受，也有的有不同的安排。第一次领以前，可以先问牧师或带领的人。“洗礼、圣餐与教会生活”和“洗礼和圣餐：各传统的理解”两课有更多介绍。<br>
-Churches differ on who may take communion and how often. Some invite baptised believers to receive, and others have different arrangements. Before taking it for the first time, ask your pastor or a leader. The lessons on baptism, communion, and church life and on baptism and the Lord's Supper across the traditions offer more.
+各教会对谁可以领圣餐、多久领一次，有不同的做法。有的教会请受了洗的信徒领受，也有的教会邀请所有爱主耶稣的人来领。第一次领以前，可以先问牧师或带领的人。“洗礼、圣餐与教会生活”和“洗礼和圣餐：各传统的理解”两课有更多介绍。<br>
+Churches differ on who may take communion and how often. Some invite baptised believers to receive, and others invite all who love the Lord Jesus. Before taking it for the first time, ask your pastor or a leader. The lessons on baptism, communion, and church life and on baptism and the Lord's Supper across the traditions offer more.

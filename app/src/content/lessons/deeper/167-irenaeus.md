@@ -45,6 +45,14 @@ sources:
     url: "https://ccel.org/ccel/schaff/anf01.ix.i.html"
     kind: primary
     supports: { zh: "《驳异端》的原书名意思是驳斥并推翻冒名的知识", en: "The full title, a refutation and overthrow of knowledge falsely so called" }
+  - label: { zh: "爱任纽《驳异端》第 2 卷第 22 章（New Advent）", en: "Irenaeus, Against Heresies 2.22 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/0103222.htm"
+    kind: primary
+    supports: { zh: "他用三个逾越节反驳“只传道一年”的说法，又说耶稣年过四十，将近五十", en: "He uses three Passovers against the one-year claim, and says Jesus was past forty and near fifty" }
+  - label: { zh: "优西比乌《教会史》第 5 卷（New Advent）", en: "Eusebius, Church History, Book 5 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/250105.htm"
+    kind: primary
+    supports: { zh: "第 3 至 5 章：监里的信徒请爱任纽带信给罗马主教；波提努死后，爱任纽接任主教", en: "Chapters 3 to 5: believers in prison asked Irenaeus to carry a letter to the bishop of Rome; he succeeded Pothinus" }
   - label: { zh: "里昂的爱任纽（维基百科）", en: "Irenaeus (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Irenaeus"
   - label: { zh: "同归于一的救赎观（维基百科）", en: "Recapitulation theory of atonement (Wikipedia)" }
@@ -58,8 +66,8 @@ sources:
 爱任纽生于小亚细亚的士每拿，就是今天土耳其的伊兹密尔。他出生的年份不能确定，大约在公元 155 年以前，有学者认为是 130 到 140 年代。他在基督徒家庭里长大，年轻时是士每拿主教坡旅甲的学生。坡旅甲据说受教于使徒约翰。启示录里也有写给士每拿教会的信（启 2:8-11）。<br>
 Irenaeus was born in Smyrna in Asia Minor, today's İzmir in Turkey. His birth year is uncertain, probably before AD 155, and some scholars place it in the 130s or 140s. He grew up in a Christian family and as a young man was a student of Polycarp, bishop of Smyrna. Polycarp was said to have been taught by the apostle John. Revelation also contains a letter to the church in Smyrna (Revelation 2:8-11).
 
-后来爱任纽到了高卢的里昂，在那里作长老。177 年，罗马皇帝马可·奥勒留在位的时候，里昂的基督徒遭到逼迫。那一年教会派爱任纽带信到罗马，交给罗马主教埃琉特里乌，逼迫发生时他不在城里。里昂的主教波提努殉道以后，爱任纽成为里昂的第二任主教。<br>
-Later Irenaeus went to Lyon in Gaul and served there as a presbyter. In 177, under the emperor Marcus Aurelius, the Christians of Lyon were persecuted. That year the church sent Irenaeus to Rome with a letter for Eleutherius, the bishop of Rome, so he was away when the persecution broke out. After Pothinus, bishop of Lyon, was martyred, Irenaeus became the second bishop of Lyon.
+后来爱任纽到了高卢的里昂，在那里作长老。177 年，罗马皇帝马可·奥勒留在位的时候，里昂的基督徒遭到逼迫。那一年逼迫已经开始，关在监里的信徒请爱任纽带信到罗马，交给罗马主教埃琉特里乌，所以有一段时间他不在城里。里昂的主教波提努殉道以后，爱任纽成为里昂的第二任主教。<br>
+Later Irenaeus went to Lyon in Gaul and served there as a presbyter. In 177, under the emperor Marcus Aurelius, the Christians of Lyon were persecuted. That year, when the persecution had already begun, believers in prison asked Irenaeus to carry a letter to Eleutherius, the bishop of Rome, so he was away from the city for a time. After Pothinus, bishop of Lyon, was martyred, Irenaeus became the second bishop of Lyon.
 
 ## 《驳异端》 | Against Heresies
 
@@ -102,8 +110,8 @@ Around 190, Victor, bishop of Rome, wanted to excommunicate churches in Asia Min
 
 - **他对诺斯底派的描写准不准？** 有学者批评他把对手写得太负面。1945 年在拿戈玛第发现的文献让人能直接读到一些诺斯底派的作品。许多学者认为他的描述大体准确，只是诺斯底派的思想比一个统一的体系更多样。<br>
   **Was his account of the Gnostics accurate?** Some scholars criticise him for portraying his opponents too negatively. Texts found at Nag Hammadi in 1945 let readers study some Gnostic works directly. Many scholars judge his account to be fairly accurate, while noting that Gnostic beliefs were more varied than a single system.
-- **一些少有人接受的看法**：他认为耶稣活到四十多岁，传道也超过一年。这个看法后来很少人接受。<br>
-  **Some views few accepted**: he argued that Jesus lived into his forties and taught for more than a year. Few later writers followed him on this.
+- **一个少有人接受的看法**：有些诺斯底派说耶稣只传道一年，他用约翰福音里的三个逾越节反驳他们。他又认为耶稣活到四十多岁，将近五十岁。关于年龄的这个看法，后来很少人接受。<br>
+  **A view few accepted**: some Gnostics said Jesus preached for only one year, and he answered them with the three Passovers in John. He also held that Jesus lived past forty and was close to fifty. Few later writers followed him on the age.
 
-“使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁”一课介绍爱任纽的老师坡旅甲，“十字架成就了什么？教会历史上的几种理解”一课介绍各种救赎观。<br>
-The lesson on the generation after the apostles introduces Polycarp, Irenaeus's teacher, and the lesson on what the cross accomplished surveys different views of the atonement.
+“使徒之后的早期教父：革利免、伊格纳修、坡旅甲和游斯丁”一课介绍爱任纽的老师坡旅甲，“十字架成就了什么？教会历史上的几种理解”一课介绍各种救赎观。<br>
+The lesson on early writers after the apostles introduces Polycarp, Irenaeus's teacher, and the lesson on what the cross accomplished surveys different views of the atonement.

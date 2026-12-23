@@ -63,11 +63,11 @@ The first thing Genesis calls holy is a day: “On the seventh day God finished 
 
 ## 两个理由：创造和拯救 | Two reasons: creation and rescue
 
-第四条诫命在圣经里出现两次，理由不一样。出埃及记说：“因为六日之内，耶和华造天、地、海，和其中的万物，第七日便安息”（出 20:11）。申命记说：“你也要记念你在埃及地作过奴仆”（申 5:15）。<br>
-The fourth commandment appears twice in Scripture, with different reasons. Exodus says, “For in six days Yahweh made heaven and earth, the sea, and all that is in them, and rested the seventh day” (Exodus 20:11). Deuteronomy says, “You shall remember that you were a servant in the land of Egypt” (Deuteronomy 5:15).
+安息日的诫命在圣经里出现两次，理由不一样。出埃及记说：“因为六日之内，耶和华造天、地、海，和其中的万物，第七日便安息”（出 20:11）。申命记说：“你也要记念你在埃及地作过奴仆”（申 5:15）。<br>
+The Sabbath commandment appears twice in Scripture, with different reasons. Exodus says, “For in six days Yahweh made heaven and earth, the sea, and all that is in them, and rested the seventh day” (Exodus 20:11). Deuteronomy says, “You shall remember that you were a servant in the land of Egypt” (Deuteronomy 5:15).
 
-在埃及做奴隶的人，没有一天可以停下来。神把他们领出来以后，吩咐他们每周休息一天，连他们的儿女、仆婢、牲畜和寄居的人也要休息，“使你的仆婢可以和你一样安息”（申 5:14）。安息日提醒他们：你们已经不再是奴隶了。“十诫：神给蒙救之民的十句话”一课讲到整套诫命。<br>
-Slaves in Egypt never had a day off. After God brought them out, he commanded a weekly day of rest, including their children, servants, animals, and the foreigners among them, “that your male servant and your female servant may rest as well as you” (Deuteronomy 5:14). The Sabbath reminded them that they were no longer slaves. The lesson on the Ten Commandments covers all ten.
+以色列人在埃及作奴隶，被逼着做苦工（出 1:13-14）。神把他们领出来以后，吩咐他们每周休息一天，连他们的儿女、仆婢、牲畜和寄居的人也要休息，“使你的仆婢可以和你一样安息”（申 5:14）。安息日提醒他们：你们已经不再是奴隶了。“十诫：神给蒙救之民的十句话”一课讲到整套诫命。<br>
+In Egypt the Israelites were slaves, forced into hard labour (Exodus 1:13-14). After God brought them out, he commanded a weekly day of rest, including their children, servants, animals, and the foreigners among them, “that your male servant and your female servant may rest as well as you” (Deuteronomy 5:14). The Sabbath reminded them that they were no longer slaves. The lesson on the Ten Commandments covers all ten.
 
 ## 耶稣和安息日 | Jesus and the Sabbath
 
@@ -79,8 +79,8 @@ Jesus himself invites people to rest: “Come to me, all you who labor and are h
 
 ## 基督徒怎样守安息日？ | How do Christians keep the Sabbath?
 
-早期的信徒在“七日的第一日”聚会擘饼（徒 20:7），耶稣正是在七日的第一日复活的。启示录称这一天为“主日”（启 1:10）。对于旧约的安息日和主日有什么关系，基督徒有几种看法：<br>
-Early believers gathered “on the first day of the week” to break bread (Acts 20:7), the day of the week on which Jesus rose. Revelation calls it “the Lord's day” (Revelation 1:10). Christians hold several views on how the Old Testament Sabbath relates to the Lord's day:
+早期的信徒在“七日的第一日”聚会擘饼（徒 20:7），耶稣正是在七日的第一日复活的。启示录提到“主日”（启 1:10），没有说明是哪一天，许多基督徒认为就是指这一天。对于旧约的安息日和主日有什么关系，基督徒有几种看法：<br>
+Early believers gathered “on the first day of the week” to break bread (Acts 20:7), the day of the week on which Jesus rose. Revelation mentions “the Lord's day” (Revelation 1:10) without saying which day it is; many Christians understand it to be this day. Christians hold several views on how the Old Testament Sabbath relates to the Lord's day:
 
 - 很多长老会、浸信会等传统的教会认为，主日就是基督徒的安息日。1646 年的《威斯敏斯特信条》说，这一天应当整天停下自己的工作，用来敬拜，以及做必要的事和怜悯人的事。<br>
   Many churches in Presbyterian, Baptist, and similar traditions hold that the Lord's day is the Christian Sabbath. The Westminster Confession of 1646 says the whole day should be a rest from one's own work, given to worship and to duties of necessity and mercy.
@@ -99,6 +99,9 @@ The psalm says, “It is vain for you to rise up early, to stay up late, eating 
 
 先知以利亚筋疲力尽，求神取他的性命。神先让他睡觉，“有一个天使拍他，说：起来吃吧！”（王上 19:5）。他吃了又睡，然后才继续上路。神照顾他的身体，然后才对他说话。<br>
 The prophet Elijah was exhausted and asked God to take his life. God first let him sleep: “an angel touched him, and said to him, ‘Arise and eat!’” (1 Kings 19:5). He ate and slept again, and only then went on. God cared for his body before speaking to him.
+
+如果你像以利亚那样不想活下去，或者有伤害自己的念头，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。<br>
+If, like Elijah, you do not want to go on living, or you have thoughts of harming yourself, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room.
 
 如果你长期睡不好、一直很累，或者常常觉得撑不下去，除了调整作息，也请和信任的人谈一谈，并寻求医生或专业人员的帮助。<br>
 If you have long struggled to sleep, feel tired all the time, or often feel you cannot go on, along with changing your routine please talk with someone you trust and seek help from a doctor or other professional.

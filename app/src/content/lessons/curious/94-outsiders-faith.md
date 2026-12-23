@@ -47,6 +47,15 @@ check:
       - { zh: "都是犹太会堂的领袖", en: "Both were synagogue leaders" }
     answer: 0
     explain: { zh: "这一课说，这两个人都谦卑：一个说“我不敢当”，一个说“狗也吃碎渣儿”。他们也都相信耶稣能够，也愿意帮助。", en: "The lesson says both were humble: one said he was not worthy to have Jesus under his roof, the other that even dogs eat the crumbs. Both also believed Jesus was able and willing to help." }
+sources:
+  - label: { zh: "马太福音 15:26 注释（IVP 新约注释，Bible Gateway）", en: "Jesus' Mission Is Specifically for Israel, on Matthew 15:26 (IVP New Testament Commentary, Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/ivp-nt/Jesus-Mission-Is-Specifically-Israel"
+    kind: reference
+    supports: { zh: "耶稣可能在试验她；“狗”大概指家里养的狗，意思是以色列优先；这句话仍然不是好听的话", en: "Jesus may have been testing her; the dogs are probably household pets, and the point is Israel's priority; the image is still no compliment" }
+  - label: { zh: "小狗和贬低的话：耶稣侮辱了叙利非尼基妇人吗？（《新约研究》，剑桥大学出版社，2024 年，摘要）", en: "Puppies and Pejoratives: Did Jesus Insult the Syrophoenician Woman (Mark 7.24-30)? (New Testament Studies, Cambridge University Press, 2024, abstract)" }
+    url: "https://www.cambridge.org/core/product/5B14CABF535C8077FB1DB5E6A2EB763D/core-reader"
+    kind: reference
+    supports: { zh: "讲马可福音里同一件事：有人认为这句话是侮辱；作者认为是指小狗，讲的是先后次序", en: "On Mark's account of the same event: some see the saying as abusive; the author argues it means puppies and concerns the order of events" }
 ---
 
 ## 罗马百夫长 | A Roman centurion
@@ -65,8 +74,11 @@ When Jesus heard it, he marveled, and said to those who followed, “Most certai
 耶稣退到泰尔、西顿一带。“有一个迦南妇人，从那地方出来”，喊着说：“主啊，大卫的子孙，可怜我！我女儿被鬼附得甚苦”（太 15:21-22）。“耶稣却一言不答。”门徒说：“这妇人在我们后头喊叫，请打发她走吧。”耶稣说：“我奉差遣不过是到以色列家迷失的羊那里去”（太 15:23-24）。<br>
 Jesus withdrew to the region of Tyre and Sidon. “Behold, a Canaanite woman came out from those borders,” and cried, “Have mercy on me, Lord, you son of David! My daughter is severely possessed by a demon!” (Matthew 15:21-22). “But he answered her not a word.” The disciples said, “Send her away; for she cries after us.” Jesus said, “I wasn't sent to anyone but the lost sheep of the house of Israel” (Matthew 15:23-24).
 
-她没有走开。那妇人来拜他，说：“主啊，帮助我！”耶稣说：“不好拿儿女的饼丢给狗吃。”妇人说：“主啊，不错；但是狗也吃牠主人桌子上掉下来的碎渣儿”（太 15:25-27）。她不争辩自己的身份，只求一点恩典。<br>
-She did not leave. She came and worshiped him, saying, “Lord, help me.” Jesus answered, “It is not appropriate to take the children's bread and throw it to the dogs.” She said, “Yes, Lord, but even the dogs eat the crumbs which fall from their masters' table” (Matthew 15:25-27). She did not argue about her standing; she asked only for a little grace.
+她没有走开。那妇人来拜他，说：“主啊，帮助我！”耶稣说：“不好拿儿女的饼丢给狗吃。”妇人说：“主啊，不错；但是狗也吃牠主人桌子上掉下来的碎渣儿”（太 15:25-27）。她接着耶稣的话再求。<br>
+She did not leave. She came and worshiped him, saying, “Lord, help me.” Jesus answered, “It is not appropriate to take the children's bread and throw it to the dogs.” She said, “Yes, Lord, but even the dogs eat the crumbs which fall from their masters' table” (Matthew 15:25-27). She took up Jesus' words and asked again.
+
+“狗”这句话今天听起来很刺耳，读者有不同的理解。有人觉得这句话侮辱了她。有人认为耶稣可能在试验她的信心。也有人认为，这里说的是家里养的小狗，意思是以色列人先得，外族人后得。马太没有解释耶稣为什么这样说。故事的结尾是耶稣称赞她，医治了她的女儿。所以这个故事不能用来轻看外族人。<br>
+The saying about dogs sounds harsh today, and readers understand it in different ways. Some feel that it insults her. Some think Jesus may have been testing her faith. Others think it speaks of small dogs kept in the home, and means that Israel comes first and other nations after. Matthew does not explain why Jesus said it. The story ends with Jesus praising her and healing her daughter, so it cannot be used to look down on foreigners.
 
 耶稣说：“妇人，你的信心是大的！照你所要的，给你成全了吧。”从那时候，她女儿就好了（太 15:28）。<br>
 Jesus answered her, “Woman, great is your faith! Be it done to you even as you desire.” And her daughter was healed from that hour (Matthew 15:28).
@@ -78,6 +90,9 @@ In Matthew, Jesus goes first to the lost sheep of Israel, yet the faith of these
 
 这两个人都谦卑：一个说“我不敢当”，一个说“狗也吃碎渣儿”。他们也都相信耶稣能够，也愿意帮助。<br>
 Both were humble: one said, “I'm not worthy,” and the other spoke of crumbs for the dogs. Both trusted that Jesus was able and willing to help.
+
+这两个故事里的病人都好了。今天有的人祷告了，病却没有好，或者一直带着残疾生活。这不表示他们的信心太小。<br>
+In both stories the sick person was healed. Today some people pray and are not healed, or they live with a disability. This does not mean that their faith is too small.
 
 “耶稣的神迹：这些故事想说明什么？”一课讲耶稣的神迹，“耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏”一课讲恒切的祷告。<br>
 The lesson on the miracles of Jesus discusses his signs, and the lesson on three parables about prayer explains persistent prayer.

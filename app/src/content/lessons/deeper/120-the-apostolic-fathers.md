@@ -1,7 +1,7 @@
 ---
 title:
-  zh: "使徒之后的第一代：革利免、伊格纳修、坡旅甲和游斯丁"
-  en: "The generation after the apostles: Clement, Ignatius, Polycarp, and Justin"
+  zh: "使徒之后的早期教父：革利免、伊格纳修、坡旅甲和游斯丁"
+  en: "Early Christian writers after the apostles: Clement, Ignatius, Polycarp, and Justin"
 summary:
   zh: "使徒去世以后，罗马的革利免、伊格纳修、坡旅甲和游斯丁留下了书信和记录。从他们的文字看早期教会的生活。"
   en: "After the apostles, Clement of Rome, Ignatius, Polycarp and Justin left letters and writings. What they reveal about early church life."
@@ -49,6 +49,14 @@ sources:
     url: "https://www.newadvent.org/fathers/1010.htm"
     kind: primary
     supports: { zh: "罗马教会写给哥林多教会的信，传统上认为是革利免写的", en: "The letter from the church at Rome to the church at Corinth, traditionally ascribed to Clement" }
+  - label: { zh: "使徒后教父（《天主教百科全书》）", en: "The Apostolic Fathers (Catholic Encyclopedia)" }
+    url: "https://www.newadvent.org/cathen/01637a.htm"
+    kind: reference
+    supports: { zh: "使徒后教父有哪些人；他们的著作早于 2 世纪的护教书", en: "Who the Apostolic Fathers are; their writings come before the second-century apologies" }
+  - label: { zh: "殉道者游斯丁（《天主教百科全书》）", en: "St. Justin Martyr (Catholic Encyclopedia)" }
+    url: "https://www.newadvent.org/cathen/08580c.htm"
+    kind: reference
+    supports: { zh: "游斯丁是护教士，约生于 100 年，约 165 年在罗马殉道", en: "Justin was an apologist, born about 100 and martyred at Rome about 165" }
   - label: { zh: "使徒后教父（维基百科）", en: "Apostolic Fathers (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Apostolic_Fathers"
   - label: { zh: "伊格纳修（维基百科）", en: "Ignatius of Antioch (Wikipedia)" }
@@ -87,8 +95,8 @@ According to the Martyrdom of Polycarp, a Roman official demanded that he offer 
 
 ## 护教士游斯丁 | Justin the apologist
 
-游斯丁生在撒马利亚的一个希腊家庭，年轻时遍访斯多亚派、柏拉图派等哲学家，后来一位老人劝他读先知的书，他就归信了，把基督教称为“真正的哲学”。大约主后 155 年，他写了《第一护教书》，呈给罗马皇帝安东尼·庇护，为基督徒辩护，请求停止逼迫。<br>
-Justin was born to a Greek family in Samaria. As a young man he studied with Stoic, Platonist, and other philosophers, until an old man persuaded him to read the prophets, and he became a Christian, calling the faith the “true philosophy.” Around AD 155 he wrote his First Apology to the emperor Antoninus Pius, defending Christians and urging an end to persecution.
+游斯丁的年代稍晚，通常算作护教士，不列在使徒后教父里。他生在撒马利亚的一个希腊家庭，年轻时遍访斯多亚派、柏拉图派等哲学家，后来一位老人劝他读先知的书，他就归信了，把基督教称为“真正的哲学”。大约主后 155 年，他写了《第一护教书》，呈给罗马皇帝安东尼·庇护，为基督徒辩护，请求停止逼迫。<br>
+Justin came a little later and is usually counted among the apologists, not the Apostolic Fathers. He was born to a Greek family in Samaria. As a young man he studied with Stoic, Platonist, and other philosophers, until an old man persuaded him to read the prophets, and he became a Christian, calling the faith the “true philosophy.” Around AD 155 he wrote his First Apology to the emperor Antoninus Pius, defending Christians and urging an end to persecution.
 
 在这本书里，他描写了罗马信徒的主日聚会：大家聚在一起，诵读“使徒的回忆录或先知的书”，然后主领的人讲解、劝勉，大家一起祷告，分享饼和酒，又收集捐献，帮助孤儿寡妇。这和今天很多教会的主日聚会很相似。“为什么每周聚会：主日崇拜里有什么”一课讲到今天的主日崇拜。游斯丁大约在 165 年于罗马殉道。<br>
 In this work he describes Sunday worship among Christians in Rome: they gathered and read “the memoirs of the apostles or the writings of the prophets,” then the one presiding instructed and exhorted them, they prayed together, shared bread and wine, and collected gifts for orphans and widows. This is much like Sunday worship in many churches today. The lesson on why we gather every week describes Sunday worship today. Justin was martyred in Rome around AD 165.

@@ -39,7 +39,12 @@ check:
       - { zh: "你们受圣灵", en: "Receive the Holy Spirit" }
       - { zh: "愿你们平安", en: "Peace be to you" }
     answer: 1
-    explain: { zh: "复活的耶稣向门徒吹一口气，说：“你们受圣灵”（约 20:22）。这和创世记 2:7 神把生气吹进亚当鼻孔里相呼应，新的创造开始了。“愿你们平安”是他稍早对门徒的问安（20:19, 21）。", en: "The risen Jesus breathed on the disciples and said, “Receive the Holy Spirit!” (John 20:22), echoing God breathing life into Adam in Genesis 2:7: a new creation begins. “Peace be to you” was his greeting just before (20:19, 21)." }
+    explain: { zh: "复活的耶稣向门徒吹一口气，说：“你们受圣灵”（约 20:22）。许多读者在这里想起创世记 2:7，看作新的创造；约翰没有明说。“愿你们平安”是他稍早对门徒的问安（20:19, 21）。", en: "The risen Jesus breathed on the disciples and said, “Receive the Holy Spirit!” (John 20:22). Many readers are reminded of Genesis 2:7 and see a new creation here; John does not say so. “Peace be to you” was his greeting just before (20:19, 21)." }
+sources:
+  - label: { zh: "屈梭多模《约翰福音讲道集》第 86 篇（New Advent）", en: "John Chrysostom, Homily 86 on the Gospel of John (New Advent)" }
+    url: "https://www.newadvent.org/fathers/240186.htm"
+    kind: primary
+    supports: { zh: "有人认为耶稣吹气是预备门徒领受圣灵；屈梭多模认为，说他们那时已得了一些属灵的能力也不算错", en: "Some thought Jesus breathed on the disciples to prepare them to receive the Spirit; Chrysostom thought it not wrong to say they already received some spiritual power" }
 ---
 
 ## 生气吹进鼻孔 | The breath of life
@@ -47,8 +52,8 @@ check:
 “耶和华神用地上的尘土造人，将生气吹在他鼻孔里，他就成了有灵的活人”（创 2:7）。人由尘土造成，又因神的气息而活。“尘土的主线：从“你本是尘土”到“属天的形状””一课讲了尘土这一面。<br>
 “Yahweh God formed man from the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul” (Genesis 2:7). Humans are made of dust, and live by the breath of God. The dust thread lesson explores the dust side of this.
 
-约伯说：“神的灵造我；全能者的气使我得生”（伯 33:4）。保罗在雅典说，神“自己倒将生命、气息、万物，赐给万人”（徒 17:25）。<br>
-Job says, “The Spirit of God has made me, and the breath of the Almighty gives me life” (Job 33:4). In Athens Paul said that God “himself gives to all life and breath, and all things” (Acts 17:25).
+约伯记里，以利户对约伯说：“神的灵造我；全能者的气使我得生”（伯 33:4）。保罗在雅典说，神“自己倒将生命、气息、万物，赐给万人”（徒 17:25）。<br>
+In the book of Job, Elihu tells Job, “The Spirit of God has made me, and the breath of the Almighty gives me life” (Job 33:4). In Athens Paul said that God “himself gives to all life and breath, and all things” (Acts 17:25).
 
 ## 收回气息，发出灵 | Breath withdrawn, Spirit sent
 
@@ -67,16 +72,16 @@ Jesus told Nicodemus, “The wind blows where it wants to, and you hear its soun
 
 ## “你们受圣灵” | “Receive the Holy Spirit”
 
-复活的耶稣向门徒显现，“说了这话，就向他们吹一口气，说”：“你们受圣灵！”（约 20:22）。起初神向亚当吹气，使他成为活人；现在复活的主向门徒吹气，赐下圣灵。<br>
-The risen Jesus appeared to his disciples, and “When he had said this, he breathed on them, and said to them,” “Receive the Holy Spirit!” (John 20:22). In the beginning God breathed into Adam and he became a living being; now the risen Lord breathed on his disciples and gave the Holy Spirit.
+复活的耶稣向门徒显现，“说了这话，就向他们吹一口气，说”：“你们受圣灵！”（约 20:22）。许多读者在这里想起神向亚当吹气，使他成为活人；约翰没有明说这个联系。<br>
+The risen Jesus appeared to his disciples, and “When he had said this, he breathed on them, and said to them,” “Receive the Holy Spirit!” (John 20:22). Many readers are reminded here of God breathing into Adam so that he became a living soul; John does not state this link.
 
-五旬节那天，“忽然，从天上有响声下来，好像一阵大风吹过，充满了他们所坐的屋子”（徒 2:2）。圣灵降临，教会就此开始。“圣灵：从创造到五旬节”一课讲圣经里的圣灵。<br>
-On the day of Pentecost, “Suddenly there came from the sky a sound like the rushing of a mighty wind, and it filled all the house where they were sitting” (Acts 2:2). The Spirit came, and the church began. The lesson on the Holy Spirit from creation to Pentecost discusses the Spirit in Scripture.
+五旬节那天，“忽然，从天上有响声下来，好像一阵大风吹过，充满了他们所坐的屋子”（徒 2:2）。门徒“就都被圣灵充满”（徒 2:4）。约翰福音 20 章的吹气和五旬节是什么关系，基督徒的解释不一样。古代教父屈梭多模提到，有人认为耶稣吹气是预备门徒领受圣灵；他自己认为，说门徒那时已经得了一些属灵的能力，也不算错。“圣灵：从创造到五旬节”一课讲圣经里的圣灵。<br>
+On the day of Pentecost, “Suddenly there came from the sky a sound like the rushing of a mighty wind, and it filled all the house where they were sitting” (Acts 2:2). The disciples “were all filled with the Holy Spirit” (Acts 2:4). Christians explain in different ways how the breath in John 20 relates to Pentecost. The church father John Chrysostom reports that some thought Jesus breathed on the disciples to prepare them to receive the Spirit; he himself thought it not wrong to say that they already received some spiritual power then. The lesson on the Holy Spirit from creation to Pentecost discusses the Spirit in Scripture.
 
 ## 神所默示的 | God-breathed
 
 保罗说：“圣经都是神所默示的”（提后 3:16）。英文 WEB 译本把“默示”译作 God-breathed，就是“神所吹出的气”。<br>
 Paul says, “Every Scripture is God-breathed” (2 Timothy 3:16). Where the Chinese Union Version says “inspired by God,” the WEB uses “God-breathed.”
 
-诗篇的最后一句是：“凡有气息的都要赞美耶和华！”（诗 150:6）。神赐的每一口气，都可以用来赞美他。<br>
+诗篇的最后一节说：“凡有气息的都要赞美耶和华！”（诗 150:6）。神赐的每一口气，都可以用来赞美他。<br>
 The last verse of the Psalms is: “Let everything that has breath praise Yah!” (Psalm 150:6). Every breath God gives can be used to praise him.

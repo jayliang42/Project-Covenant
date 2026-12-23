@@ -61,8 +61,8 @@ His first daughter, Mary, was born in 1650, and it soon became clear that she wa
 
 ## 十二年的监狱 | Twelve years in prison
 
-1660 年，班扬在讲道的时候被捕。他不肯答应停止讲道，结果在贝德福德的监狱里一直关到 1672 年 5 月。《罪魁蒙恩记》就是他在狱中出版的。保罗在罗马坐监时写道：“我所遭遇的事更是叫福音兴旺”（腓 1:12）。<br>
-In 1660 Bunyan was arrested while preaching. He refused to agree to stop preaching, and he was held in the Bedford gaol until May 1672. Grace Abounding was published while he was still in prison. Writing from imprisonment in Rome, Paul said, “the things which happened to me have turned out rather to the progress of the Good News” (Philippians 1:12).
+1660 年，班扬在讲道的时候被捕。他不肯答应停止讲道，结果在贝德福德的监狱里一直关到 1672 年 5 月。《罪魁蒙恩记》就是他在狱中出版的。保罗在监禁中写道：“我所遭遇的事更是叫福音兴旺”（腓 1:12）。<br>
+In 1660 Bunyan was arrested while preaching. He refused to agree to stop preaching, and he was held in the Bedford gaol until May 1672. Grace Abounding was published while he was still in prison. Writing from prison, Paul said, “the things which happened to me have turned out rather to the progress of the Good News” (Philippians 1:12).
 
 ## 《天路历程》 | The Pilgrim's Progress
 

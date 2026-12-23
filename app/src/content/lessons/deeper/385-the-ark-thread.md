@@ -11,6 +11,15 @@ minutes: 8
 status: published
 review: checked
 art: royal-scepter
+sources:
+  - label: { zh: "《马加比二书》第 2 章（美国天主教主教团，NABRE 英译）", en: "2 Maccabees 2 (NABRE, United States Conference of Catholic Bishops)" }
+    url: "https://bible.usccb.org/bible/2maccabees/2"
+    kind: primary
+    supports: { zh: "4-8 节：耶利米把约柜藏在山洞里，封住洞口", en: "Verses 4-8: Jeremiah puts the ark in a cave and seals the entrance" }
+  - label: { zh: "圣经正典（美国正教会，OCA）", en: "Canon of Scripture (Orthodox Church in America)" }
+    url: "https://www.oca.org/questions/scripture/canon-of-scripture"
+    kind: reference
+    supports: { zh: "东正教会把《马加比书》列入旧约正典", en: "The Orthodox Church accepts the books of Maccabees as part of the Old Testament" }
 scripture:
   - ref: 出埃及记 25:21-22
     refEn: Exodus 25:21-22
@@ -59,10 +68,10 @@ In Eli's time, after a defeat, Israel carried the ark onto the battlefield as if
 
 ## 大卫把约柜抬进耶路撒冷 | David brings the ark to Jerusalem
 
-大卫想把约柜运到耶路撒冷，第一次却出了事：乌撒伸手扶住约柜，被神击杀（撒下 6:6-7）。按照律法，约柜本应由利未人用杠抬着（民 4:15），这件事提醒人神的圣洁不可轻忽。后来约柜被抬进城，“大卫穿着细麻布的以弗得，在耶和华面前极力跳舞”（撒下 6:14）。诗篇也唱：“耶和华啊，求你兴起，和你有能力的约柜同入安息之所！”（诗 132:8）。“读撒母耳记下 7 章：你要为我建殿吗？我要为你建立家室”一课讲了接下来的事。<br>
-David set out to bring the ark to Jerusalem, but the first attempt went wrong: Uzzah reached out to steady the ark and God struck him (2 Samuel 6:6-7). According to the law, the ark was to be carried on poles by Levites (Numbers 4:15); this event reminded the people not to treat God's holiness lightly. Later, when the ark was brought into the city, “David danced before Yahweh with all his might” (2 Samuel 6:14). A psalm sings, “Arise, Yahweh, into your resting place, you, and the ark of your strength” (Psalm 132:8). The lesson on 2 Samuel 7 tells what happened next.
+大卫想把约柜运到耶路撒冷，第一次却出了事：乌撒伸手扶住约柜，被神击杀（撒下 6:6-7）。按照律法，约柜本应由利未人用杠抬着，不可触摸（民 4:6、15），这件事提醒人神的圣洁不可轻忽。后来约柜被抬进城，“大卫穿着细麻布的以弗得，在耶和华面前极力跳舞”（撒下 6:14）。诗篇也唱：“耶和华啊，求你兴起，和你有能力的约柜同入安息之所！”（诗 132:8）。“读撒母耳记下 7 章：你要为我建殿吗？我要为你建立家室”一课讲了接下来的事。<br>
+David set out to bring the ark to Jerusalem, but the first attempt went wrong: Uzzah reached out to steady the ark and God struck him (2 Samuel 6:6-7). According to the law, the ark was to be carried on poles by Levites, who were not to touch it (Numbers 4:6, 15); this event reminded the people not to treat God's holiness lightly. Later, when the ark was brought into the city, “David danced before Yahweh with all his might” (2 Samuel 6:14). A psalm sings, “Arise, Yahweh, into your resting place, you, and the ark of your strength” (Psalm 132:8). The lesson on 2 Samuel 7 tells what happened next.
 
 ## 至圣所、不再提说和天上的殿 | The Most Holy Place, forgotten, and the heavenly temple
 
-所罗门建成圣殿，“祭司将耶和华的约柜抬进内殿，就是至圣所，放在两个基路伯的翅膀底下。”（王上 8:6）。圣经没有记载约柜后来的下落。耶利米预言，将来“人必不再提说耶和华的约柜，不追想，不记念，不觉缺少，也不再制造。”（耶 3:16）。新约说，耶稣是我们的大祭司，用自己的血进入圣所（来 9:12）；神的同在借着基督临到人。启示录又看见：“神天上的殿开了，在他殿中现出他的约柜。”（启 11:19）。约柜所代表的，就是神与他的子民同在，最后在新天新地完全实现：“看哪，神的帐幕在人间”（启 21:3）。“读启示录 21–22 章：看哪，神的帐幕在人间”一课读了这个结局。<br>
-When Solomon finished the temple, “The priests brought in the ark of Yahweh’s covenant to its place, into the inner sanctuary of the house, to the most holy place, even under the cherubim’s wings” (1 Kings 8:6). Scripture does not record what later became of the ark. Jeremiah foretold that one day “they will no longer say, ‘the ark of Yahweh’s covenant!’ It will not come to mind,” and no one would miss it or make another (Jeremiah 3:16). The New Testament says Jesus is our high priest who entered the holy place with his own blood (Hebrews 9:12); God's presence comes to people through Christ. Revelation then sees: “God’s temple that is in heaven was opened, and the ark of the Lord’s covenant was seen in his temple” (Revelation 11:19). What the ark stood for, God dwelling with his people, is fully fulfilled in the new creation: “Behold, God’s dwelling is with people” (Revelation 21:3). The lesson on Revelation 21–22 reads this ending.
+所罗门建成圣殿，“祭司将耶和华的约柜抬进内殿，就是至圣所，放在两个基路伯的翅膀底下。”（王上 8:6）。新教圣经没有记载约柜后来的下落。天主教和东正教圣经里还有《马加比二书》，其中第 2 章说，耶利米把约柜藏在一个山洞里。在《耶利米书》里，这位先知预言，将来“人必不再提说耶和华的约柜，不追想，不记念，不觉缺少，也不再制造。”（耶 3:16）。新约说，耶稣是我们的大祭司，用自己的血进入圣所（来 9:12）；神的同在借着基督临到人。启示录又看见：“神天上的殿开了，在他殿中现出他的约柜。”（启 11:19）。约柜所代表的，就是神与他的子民同在，最后在新天新地完全实现：“看哪，神的帐幕在人间”（启 21:3）。“读启示录 21–22 章：看哪，神的帐幕在人间”一课读了这个结局。<br>
+When Solomon finished the temple, “The priests brought in the ark of Yahweh’s covenant to its place, into the inner sanctuary of the house, to the most holy place, even under the cherubim’s wings” (1 Kings 8:6). The Protestant Bible does not record what later became of the ark. Catholic and Orthodox Bibles also contain 2 Maccabees, where chapter 2 says that Jeremiah hid the ark in a cave. In the book of Jeremiah, the prophet foretold that one day “they will no longer say, ‘the ark of Yahweh’s covenant!’ It will not come to mind,” and no one would miss it or make another (Jeremiah 3:16). The New Testament says Jesus is our high priest who entered the holy place with his own blood (Hebrews 9:12); God's presence comes to people through Christ. Revelation then sees: “God’s temple that is in heaven was opened, and the ark of the Lord’s covenant was seen in his temple” (Revelation 11:19). What the ark stood for, God dwelling with his people, is fully fulfilled in the new creation: “Behold, God’s dwelling is with people” (Revelation 21:3). The lesson on Revelation 21–22 reads this ending.

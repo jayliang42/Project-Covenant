@@ -53,33 +53,43 @@ further:
     path: Bible_Timeline/Miracles_of_Jesus_Bilingual.md
     why: { zh: "列出每个神迹在哪几卷福音书里出现。", en: "Shows which Gospels record each miracle." }
 sources:
-  - label: { zh: "对观福音问题（大英百科）", en: "The Synoptic problem (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/biblical-literature/The-Synoptic-problem"
+  - label: { zh: "《对观福音问题》（马克·古德克尔著，2001 年，互联网档案馆全文）", en: "Mark Goodacre, The Synoptic Problem: A Way Through the Maze (2001, full text, Internet Archive)" }
+    url: "https://archive.org/stream/synopticproblemw00good/synopticproblemw00good_djvu.txt"
+    kind: reference
+    supports: { zh: "三卷书有书面关系的共识；两源说、法勒假说和格里斯巴赫假说；教会历史上大多认为马太最早", en: "The consensus that the three are related in writing; the two-source, Farrer and Griesbach views; Matthew held to be first for most of Christian history" }
+  - label: { zh: "对观福音（Alan Taylor Farnes，杨百翰大学 Religious Studies Center）", en: "The Synoptic Gospels (Alan Taylor Farnes, BYU Religious Studies Center)" }
+    url: "https://rsc.byu.edu/sites/default/files/pub_content/pdf/17%20The%20Synoptic%20Gospels.pdf"
+    kind: reference
+    supports: { zh: "马可福音只有约 7% 的内容是独有的，其余约 93% 也出现在马太或路加福音里", en: "Only about 7 percent of Mark is unique; about 93 percent also appears in Matthew or Luke" }
+  - label: { zh: "奥古斯丁《论四福音的和谐》卷一第 2 章（New Advent）", en: "Augustine, Harmony of the Gospels, Book I, chapter 2 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/1602102.htm"
+    kind: primary
+    supports: { zh: "写作次序是马太、马可、路加、约翰；马可跟着马太，像是他的缩写者", en: "The order Matthew, Mark, Luke, John; Mark follows Matthew and looks like his epitomizer" }
   - label: { zh: "帕皮亚残篇（Early Christian Writings）", en: "Papias fragments (Early Christian Writings)" }
     url: "https://earlychristianwritings.com/papias.html"
 ---
 
 ## 三卷相似的福音书 | Three similar Gospels
 
-马太、马可、路加三卷福音书常被称为“对观福音”，因为它们可以并排对照着读。马可福音大约九成的内容也出现在马太福音里，一半以上出现在路加福音里，很多地方连用词都相同。约翰福音的结构和内容和这三卷很不一样。<br>
-Matthew, Mark, and Luke are often called the Synoptic Gospels because they can be set side by side and read together. About nine-tenths of Mark's content also appears in Matthew, and more than half in Luke, often in the same words. John differs a great deal from these three in structure and content.
+马太、马可、路加三卷福音书常被称为“对观福音”，因为它们可以并排对照着读。马可福音九成以上的内容也出现在马太福音或路加福音里，很多地方连用词都相同。约翰福音的结构和内容和这三卷很不一样。<br>
+Matthew, Mark, and Luke are often called the Synoptic Gospels because they can be set side by side and read together. More than nine-tenths of Mark's content also appears in Matthew or Luke, often in the same words. John differs a great deal from these three in structure and content.
 
 三卷书这样相像，又各有不同，它们之间是什么关系？这个问题叫“对观福音问题”。<br>
 Since the three are so alike and yet each different, how are they related? This question is called the Synoptic problem.
 
 ## 几种看法 | The main views
 
-- **奥古斯丁的次序**：5 世纪的奥古斯丁认为马太最早，马可是马太的简写，路加在后。这种看法在教会里流行了一千多年。<br>
-  **Augustine's order**: In the 5th century Augustine held that Matthew came first, Mark abridged Matthew, and Luke came after. This view prevailed in the church for more than a thousand years.
+- **奥古斯丁的次序**：奥古斯丁在 400 年前后写道，马太最早，马可跟着马太、像是他的缩写，路加在后。教会历史上大部分时间里，人们都认为马太最早。<br>
+  **Augustine's order**: Around 400 Augustine wrote that Matthew came first, that Mark followed Matthew and looks like his abridger, and that Luke came after. For most of Christian history people held that Matthew was the first.
 - **格里斯巴赫假说（1789 年）**：马太最早，路加用了马太，马可综合了马太和路加。今天仍有少数学者支持。<br>
   **The Griesbach hypothesis (1789)**: Matthew was first, Luke used Matthew, and Mark combined the two. A minority of scholars still support it.
-- **两源说**：19 世纪的德国学者注意到，马太和路加在叙事次序上总是跟着马可走。由此提出：马可最早写成；马太和路加都用了马可，又各自用了一份已经失传的耶稣语录，学者称它为“Q”。大英百科称它是“普遍接受的解答”，今天大多数注释书以此为基础。<br>
-  **The two-source hypothesis**: 19th-century German scholars noticed that Matthew and Luke follow Mark's order of events. They proposed that Mark was written first, and that Matthew and Luke each used Mark and also a lost collection of Jesus' sayings, which scholars call “Q.” Britannica calls it the generally accepted solution, and most commentaries today build on it.
+- **两源说**：马可最早写成；马太和路加都用了马可，又各自用了一份已经失传的耶稣语录，学者称它为“Q”。支持的人指出，马太和路加的叙事次序常常和马可一致。这种看法到 20 世纪初已经站稳，今天大多数新约学者接受它。<br>
+  **The two-source hypothesis**: Mark was written first. Matthew and Luke each used Mark and also a lost collection of Jesus' sayings, which scholars call “Q.” Supporters point out that Matthew and Luke often agree with Mark's order of events. The view was well established by the start of the 20th century, and most New Testament scholars today accept it.
 - **法勒假说**：同意马可最早，但认为不需要假设 Q 存在，路加直接用了马太。近几十年也有一些学者支持这种看法。<br>
   **The Farrer hypothesis**: It agrees that Mark came first but holds that there is no need to posit Q, because Luke used Matthew directly. In recent decades some scholars have come to support it.
 
-无论哪一种看法，大多数学者都同意三卷书之间有书面上的关系。他们认为，单凭各自记住的口传，写不出这么多相同的字句。持守圣经权威的学者也在这几种看法之间各有选择。这个问题讨论的是神怎样使用人写成福音书，不涉及福音书是否可靠。路加自己就说，他参考了“好些人”写下的记载（路 1:1-3）。<br>
-Whichever view is taken, most scholars agree that the three are related in writing. They hold that oral tradition remembered separately could not produce so much identical wording. Scholars who hold to the authority of Scripture take different positions among these views. The question concerns how God used human writers to produce the Gospels and does not bear on whether the Gospels are reliable. Luke himself says he drew on accounts that “many” had written (Luke 1:1-3).
+无论哪一种看法，大多数学者都同意三卷书之间有书面上的关系。他们认为，单凭各自记住的口传，写不出这么多相同的字句。持守圣经权威的学者也在这几种看法之间各有选择。这个问题讨论的是神怎样使用人写成福音书，不涉及福音书是否可靠。路加自己说，在他以前已经有“好些人”写下记载，他也把这些事从头详细考察过（路 1:1-3）。<br>
+Whichever view is taken, most scholars agree that the three are related in writing. They hold that oral tradition remembered separately could not produce so much identical wording. Scholars who hold to the authority of Scripture take different positions among these views. The question concerns how God used human writers to produce the Gospels and does not bear on whether the Gospels are reliable. Luke himself says that “many” had written accounts before him and that he had traced everything accurately from the first (Luke 1:1-3).
 
 ## 这对读经有什么用 | How this helps in reading
 
@@ -96,5 +106,5 @@ Mark's telling is often blunter, and the disciples' weakness shows more plainly.
 
 ## 马可福音的重点 | Mark's emphases
 
-“刚开始信”路径里的四课已经按段落读过马可福音，这里只列出它的几个重点：开头就宣告耶稣是“神的儿子”（可 1:1）；前半部分不断问“这到底是谁”；8:29 彼得的认信是转折点；后半部分走向十字架，钥节是“人子来……要服事人，并且要舍命作多人的赎价”（可 10:45）；第一个亲口说出“这人真是神的儿子”的，是十字架下的罗马百夫长。<br>
-The four lessons in the New Believer path read Mark section by section, so here are only its main emphases. It opens by announcing Jesus as “the Son of God” (Mark 1:1). Its first half keeps asking, “Who then is this?” Peter's confession at 8:29 is the turning point. Its second half moves toward the cross, with the key verse, “the Son of Man also came not to be served, but to serve, and to give his life as a ransom for many” (Mark 10:45). The first person to say aloud, “Truly this man was the Son of God,” is the Roman centurion at the cross.
+“刚开始信”路径里的四课已经按段落读过马可福音，这里只列出它的几个重点：开头就宣告耶稣是“神的儿子”（可 1:1）；前半部分不断问“这到底是谁”；8:29 彼得的认信是转折点；后半部分走向十字架，钥节是“人子来……要服事人，并且要舍命作多人的赎价”（可 10:45）；第一个亲口说出“这人真是神的儿子”的人，是十字架下的罗马百夫长（可 15:39）；在他以前，污鬼已经这样喊过（可 3:11）。<br>
+The four lessons in the New Believer path read Mark section by section, so here are only its main emphases. It opens by announcing Jesus as “the Son of God” (Mark 1:1). Its first half keeps asking, “Who then is this?” Peter's confession at 8:29 is the turning point. Its second half moves toward the cross, with the key verse, “the Son of Man also came not to be served, but to serve, and to give his life as a ransom for many” (Mark 10:45). The first person to say aloud, “Truly this man was the Son of God,” is the Roman centurion at the cross (Mark 15:39); unclean spirits had already called Jesus the Son of God (Mark 3:11).

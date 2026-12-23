@@ -44,7 +44,7 @@ check:
       - { zh: "列出祭司的二十四个班次和次序", en: "Listing the twenty-four priestly courses in order" }
       - { zh: "禁止外族人越过栏杆，违者自负死罪", en: "Forbidding foreigners past the barrier on pain of death" }
     answer: 2
-    explain: { zh: "1871 年发现的希腊文石碑警告外族人不可越过圣所四围的栏杆，违者“自负死罪”。约瑟夫也记载过这样的警告。保罗在以弗所书 2:14 说基督拆毁了中间隔断的墙，很多人认为和这道栏杆有关。", en: "The Greek inscription found in 1871 warned foreigners not to pass the barrier around the sanctuary, on pain of death. Josephus mentions such warnings. Many link Paul's words in Ephesians 2:14 about Christ breaking down the dividing wall to this barrier." }
+    explain: { zh: "1871 年发现的希腊文石碑警告外族人不可越过圣所四围的栏杆，违者“自负死罪”。约瑟夫也记载过这样的警告。保罗在以弗所书 2:14 说基督拆毁了中间隔断的墙，有些读者认为和这道栏杆有关，经文没有说明。", en: "The Greek inscription found in 1871 warned foreigners not to pass the barrier around the sanctuary, on pain of death. Josephus mentions such warnings. Some readers link Paul's words in Ephesians 2:14 about Christ breaking down the dividing wall to this barrier; the text does not say so." }
 ---
 
 ## 希律重建的圣殿 | The temple Herod rebuilt
@@ -80,7 +80,7 @@ The tablet helps us read Acts 21, where people cried out that Paul had “brough
   When Jesus was twelve, his parents found him “in the temple, sitting in the middle of the teachers, both listening to them, and asking them questions” (Luke 2:46).
 - 耶稣洁净圣殿时说：“经上不是记着说：我的殿必称为万国祷告的殿吗？你们倒使它成为贼窝了”（可 11:17）。<br>
   When Jesus cleared the temple he said, “Isn’t it written, ‘My house will be called a house of prayer for all the nations?’ But you have made it a den of robbers!” (Mark 11:17).
-- 门徒称赞圣殿的石头和建筑，耶稣说：“将来在这里没有一块石头留在石头上，不被拆毁了”（可 13:2）。据《犹太百科全书》，主后 70 年提多围攻耶路撒冷时，圣殿被火焚毁。<br>
+- 有一个门徒称赞圣殿的石头和建筑，耶稣说：“将来在这里没有一块石头留在石头上，不被拆毁了”（可 13:2）。据《犹太百科全书》，主后 70 年提多围攻耶路撒冷时，圣殿被火焚毁。<br>
   When a disciple admired the stones and buildings, Jesus said, “There will not be left here one stone on another, which will not be thrown down” (Mark 13:2). According to the Jewish Encyclopedia, the temple was destroyed by fire in AD 70, when Titus besieged Jerusalem.
 
 ## 以他的身体为殿 | The temple of his body
@@ -88,5 +88,5 @@ The tablet helps us read Acts 21, where people cried out that Paul had “brough
 耶稣说：“你们拆毁这殿，我三日内要再建立起来。”约翰解释说：“但耶稣这话是以他的身体为殿”（约 2:19-21）。圣经从帐幕到圣殿，再到耶稣自己，一直在讲神要与人同住。<br>
 Jesus said, “Destroy this temple, and in three days I will raise it up.” John explains, “But he spoke of the temple of his body” (John 2:19-21). From the tabernacle to the temple, and then to Jesus himself, Scripture keeps telling of God's desire to dwell with people.
 
-“圣殿主线：神要与人同住”一课把这条线从头读到尾，“会堂：耶稣和保罗讲道的地方”一课讲各地的会堂，“西面和亚拿：在圣殿里等候的两位老人”一课讲发生在圣殿里的一段故事。<br>
+“圣殿主线：神要与人同住”一课把这条线从头读到尾，“会堂：耶稣和保罗讲道的地方”一课讲各地的会堂，“西面和亚拿：等候的两个人”一课讲发生在圣殿里的一段故事。<br>
 The lesson on the temple thread traces this theme from beginning to end, the lesson on the synagogue describes local synagogues, and the lesson on Simeon and Anna tells a story set in the temple.

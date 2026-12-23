@@ -56,10 +56,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/I_am_(biblical_term)"
 ---
 
-## 七个日常的画面 | Seven everyday pictures
+## 七个画面 | Seven pictures
 
-约翰福音记载耶稣七次用“我是”加上一个画面来介绍自己。这些画面都是当时的人每天看得见、摸得着的东西：饼、灯光、羊圈的门、牧羊人、葡萄树。约翰说他写这本书，是“要叫你们信耶稣是基督，是神的儿子，并且叫你们信了他，就可以因他的名得生命”（约 20:31）。<br>
-John's Gospel records seven times that Jesus introduced himself with “I am” plus a picture. Each picture was something people of the time saw and handled every day: bread, light, a sheepfold door, a shepherd, a vine. John says he wrote “that you may believe that Jesus is the Christ, the Son of God, and that believing you may have life in his name” (John 20:31).
+约翰福音记载耶稣七次用“我是”加上一个画面来介绍自己。这些画面大多是当时的人常见的东西：饼、灯光、羊圈的门、牧羊人、葡萄树。约翰说他写这本书，是“要叫你们信耶稣是基督，是神的儿子，并且叫你们信了他，就可以因他的名得生命”（约 20:31）。<br>
+John's Gospel records seven times that Jesus introduced himself with “I am” plus a picture. Most of the pictures were things people of the time often saw: bread, light, a sheepfold door, a shepherd, a vine. John says he wrote “that you may believe that Jesus is the Christ, the Son of God, and that believing you may have life in his name” (John 20:31).
 
 ## 生命的粮 | The bread of life
 

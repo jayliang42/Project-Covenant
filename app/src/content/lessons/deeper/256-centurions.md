@@ -3,8 +3,8 @@ title:
   zh: "百夫长：新约里的罗马军官"
   en: "Centurions: Roman officers in the New Testament"
 summary:
-  zh: "为仆人求耶稣的、在十字架下认信的、第一位领受福音的外邦人哥尼流，以及押送保罗的犹流：新约里的罗马百夫长。"
-  en: "The centurion who asked Jesus to heal his servant, the one at the cross, Cornelius the first Gentile convert, and Julius who escorted Paul: Roman centurions in the New Testament."
+  zh: "为仆人求耶稣的、在十字架下认信的、领受福音的外邦人哥尼流，以及押送保罗的犹流：新约里的罗马百夫长。"
+  en: "The centurion who asked Jesus to heal his servant, the one at the cross, Cornelius the Gentile convert, and Julius who escorted Paul: Roman centurions in the New Testament."
 unit: background-people
 order: 7
 minutes: 6
@@ -12,8 +12,26 @@ status: published
 review: checked
 art: royal-scepter
 sources:
-  - label: { zh: "世界历史百科：Officers of the Roman Army（英文）", en: "World History Encyclopedia: Officers of the Roman Army" }
-    url: "https://www.worldhistory.org/article/1711/officers-of-the-roman-army/"
+  - label: { zh: "David Hoyt，《早期帝国军团的战术编制》（麦克马斯特大学硕士论文，1999）", en: "David Hoyt, Tactical Organisation of the Early Imperial Legion (MA thesis, McMaster University, 1999)" }
+    url: "https://macsphere.mcmaster.ca/bitstream/11375/11673/1/fulltext.pdf"
+    kind: reference
+    supports: { zh: "一个百人队八十人，分成十个八人小组", en: "A century of eighty men, divided into ten squads of eight" }
+  - label: { zh: "罗马帝国的军团：编制、职级和士兵（Roman Britain）", en: "Imperial Roman Legion: Organisation, Ranks and Soldiers (Roman Britain)" }
+    url: "https://www.roman-britain.co.uk/military/the-structure-and-soldiers-of-the-roman-army/structure-and-ranks-of-a-legion/"
+    kind: reference
+    supports: { zh: "十个大队，九个各有六个百人队，第一大队有五个较大的百人队，一般算作五十九位百夫长", en: "Ten cohorts, nine with six centuries each and the first with five larger ones; by the usual count, fifty-nine centurions" }
+  - label: { zh: "罗马百夫长：职级、晋升、装备和经历（Roman Britain）", en: "Roman Centurions: Ranks, Promotion, Equipment and Careers (Roman Britain)" }
+    url: "https://www.roman-britain.co.uk/military/centurions-in-ceasars-army"
+    kind: reference
+    supports: { zh: "百夫长负责纪律；葡萄藤短杖是职权的标志，也和体罚有关", en: "Centurions maintained discipline; the vine staff was an emblem of their authority and was associated with corporal punishment" }
+  - label: { zh: "James Robert Summerly，《军团百夫长研究》（杜伦大学博士论文）", en: "James Robert Summerly, Studies in the Legionary Centurionate (PhD thesis, Durham University)" }
+    url: "https://etheses.durham.ac.uk/id/eprint/1503/1/1503_v1.pdf"
+    kind: reference
+    supports: { zh: "多数百夫长很可能从军团士兵升上来，也有人直接受任命", en: "Most centurions probably came from the ranks of the legions; others were directly commissioned" }
+  - label: { zh: "塔西佗《编年史》1.23（英译，维基文库）", en: "Tacitus, Annals 1.23 (English translation, Wikisource)" }
+    url: "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_1"
+    kind: primary
+    supports: { zh: "百夫长卢基利乌斯在士兵背上打断短杖，又大声叫人再拿一根", en: "The centurion Lucilius broke his vine stick on a soldier's back and called loudly for another" }
 scripture:
   - ref: 路加福音 7:6-7
     refEn: Luke 7:6-7
@@ -29,29 +47,29 @@ reflect:
   - { zh: "迦百农的百夫长说：“只要你说一句话。”你在哪件事上需要这样信靠耶稣的话？", en: "The centurion in Capernaum said, “say the word.” Where do you need to trust Jesus' word like this?" }
   - { zh: "这些百夫长都在罗马的权力体系里，却有人敬畏神、善待别人。你的工作环境里，可以怎样活出信仰？", en: "These centurions were part of Rome's system of power, yet some of them feared God and treated others kindly. How can you live out your faith where you work?" }
 check:
-  - q: { zh: "按世界历史百科的介绍，一个百人队通常有多少人？", en: "According to the World History Encyclopedia, how many men were in a century?" }
+  - q: { zh: "罗马军团里的一个百人队通常有多少人？", en: "How many men were usually in a century of a Roman legion?" }
     options:
       - { zh: "八十人", en: "Eighty" }
       - { zh: "一百人", en: "One hundred" }
       - { zh: "六十人", en: "Sixty" }
     answer: 0
     explain: { zh: "名字叫“百人队”，实际上罗马军团里的一个百人队通常是八十人，由一位百夫长带领。新约里有好几位百夫长被正面描写，例如迦百农的百夫长和哥尼流。", en: "Despite the name, a Roman century usually had eighty men under a centurion. The New Testament portrays several centurions favorably, such as the one at Capernaum and Cornelius." }
-  - q: { zh: "哪一位百夫长是使徒行传里第一位领受福音、受洗的外邦人？", en: "Which centurion in Acts was the first Gentile to receive the gospel and be baptised?" }
+  - q: { zh: "使徒行传 10 章里，哪一位百夫长和家人领受福音、受了洗？", en: "In Acts 10, which centurion received the gospel and was baptised with his household?" }
     options:
       - { zh: "哥尼流", en: "Cornelius" }
       - { zh: "犹流", en: "Julius" }
       - { zh: "彼拉多", en: "Pilate" }
     answer: 0
-    explain: { zh: "见使徒行传 10 章。彼拉多是巡抚，不是百夫长。", en: "See Acts 10. Pilate was a governor, and no centurion." }
+    explain: { zh: "哥尼流的事记在使徒行传 10 章。犹流是押送保罗去罗马的百夫长（徒 27:1）。彼拉多是巡抚，不是百夫长。", en: "Acts 10 tells of Cornelius. Julius was the centurion who escorted Paul to Rome (Acts 27:1). Pilate was a governor and not a centurion." }
 ---
 
 ## 罗马军队里的百夫长 | The centurion in the Roman army
 
-据世界历史百科的介绍，罗马军团里的一个“百人队”通常有八十人，分成十个八人小组；六个百人队组成一个大队。一个军团有五十九位百夫长。地位最高的百夫长率领第一大队。<br>
-According to the World History Encyclopedia, a “century” in a Roman legion usually had eighty men, divided into ten squads of eight, and six centuries made up a cohort. A legion had fifty-nine centurions. The highest-ranking centurion led the first cohort.
+第一世纪罗马军团里的一个“百人队”通常有八十人，分成十个八人小组。一个军团有十个大队。按第一世纪后期常见的编制，九个大队各有六个百人队，第一大队有五个较大的百人队，所以一般算作五十九位百夫长。地位最高的百夫长率领第一大队的第一个百人队。<br>
+In the first century a “century” in a Roman legion usually had eighty men, divided into ten squads of eight. A legion had ten cohorts. In the usual model of the later first century, nine cohorts had six centuries each and the first had five larger ones, so a legion is usually counted as having fifty-nine centurions. The highest-ranking centurion led the first century of the first cohort.
 
-百夫长带领自己的百人队作战，也负责纪律。管纪律的百夫长手里拿着葡萄藤做的短杖，士兵犯了小错也可能挨打。大多数百夫长是从士兵一级一级升上来的，而且要识字。他们有时也担任训练官或在行省做管理工作。<br>
-A centurion led his century in battle and was responsible for discipline. The centurion in charge of discipline carried a vine cane and might beat a soldier for even a minor offence. Most centurions rose through the ranks, and they had to be literate. Some also served as training officers or as administrators in the provinces.
+百夫长带领自己的百人队作战，也负责纪律。他手里拿着葡萄藤做的短杖，这是他职位的标志，也用来责打士兵。罗马史学家塔西佗提到一位叫卢基利乌斯的百夫长，他在士兵背上打断一根短杖，就大声叫人再拿一根来。多数百夫长很可能是从士兵升上来的，也有人直接受任命作百夫长。<br>
+A centurion led his century in battle and was responsible for discipline. He carried a vine stick, which was the badge of his rank and was also used to beat soldiers. The Roman historian Tacitus mentions a centurion named Lucilius who, when he broke one cane over a soldier's back, would shout for another. Most centurions probably rose from the ranks, and others were appointed directly to the post.
 
 ## 迦百农的百夫长 | The centurion in Capernaum
 

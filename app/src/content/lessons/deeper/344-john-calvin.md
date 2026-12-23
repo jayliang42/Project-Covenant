@@ -12,8 +12,18 @@ status: published
 review: checked
 art: lamp-light
 sources:
-  - label: { zh: "加尔文简介（大英百科全书）", en: "John Calvin summary (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/summary/John-Calvin"
+  - label: { zh: "塞尔维特争议（加尔文大学米特中心，英文）", en: "The Servetus Controversy (Meeter Center, Calvin University)" }
+    url: "https://calvin.edu/sites/default/files/migrated/centers-institutes-meeter-center-files-resources-page-TheServetusControversy.pdf"
+    supports: { zh: "日内瓦市议会 1553 年 10 月 26 日判塞尔维特死刑", en: "The Geneva council's death sentence of 26 October 1553" }
+  - label: { zh: "沙夫《基督教会史》卷八：对塞尔维特的判决（CCEL，英文）", en: "Schaff, History of the Christian Church VIII: the sentence on Servetus (CCEL)" }
+    url: "https://ccel.org/ccel/schaff/hcc8.iv.xvi.xix.html"
+    supports: { zh: "议会判他和他的书一同烧毁", en: "The council's sentence that he be burned with his book" }
+  - label: { zh: "日内瓦《教会法规》（1541，俄勒冈大学，英译）", en: "Geneva's Ecclesiastical Ordinances (1541, University of Oregon, in English)" }
+    url: "https://pages.uoregon.edu/sshoemak/323/texts/Calvin%20-%20Ecclesiastical%20Ordinances.htm"
+    kind: primary
+  - label: { zh: "加尔文出版《基督教要义》第一版（EBSCO，英文）", en: "John Calvin Publishes the First Edition of the Institutes (EBSCO Research Starters)" }
+    url: "https://ebsco.com/research-starters/history/john-calvin-publishes-first-edition-institutes-christian-religion"
+    supports: { zh: "1536 年在巴塞尔出版", en: "Published in Basel in 1536" }
   - label: { zh: "加尔文其人（加尔文大学）", en: "The man behind the name (Calvin University)" }
     url: "https://www.calvin.edu/about/history/john-calvin.html"
   - label: { zh: "加尔文年表（World History Encyclopedia）", en: "John Calvin timeline (World History Encyclopedia)" }
@@ -33,31 +43,31 @@ reflect:
   - { zh: "加尔文一生花了很多时间讲解和注释圣经。你可以怎样让圣经更多地塑造你的生活？", en: "Calvin spent much of his life expounding Scripture and writing commentaries. How could you let Scripture shape your life more?" }
   - { zh: "塞尔维特的事提醒我们，敬虔的人也会犯严重的错。这会怎样影响你对待和你意见不同的人？", en: "The Servetus affair reminds us that devout people can commit grave wrongs. How might this shape the way you treat people who disagree with you?" }
 check:
-  - q: { zh: "加尔文的《基督教要义》第一版在哪一年、在哪里写成？", en: "When and where was the first edition of Calvin's Institutes written?" }
+  - q: { zh: "加尔文的《基督教要义》第一版在哪一年、在哪里出版？", en: "When and where was the first edition of Calvin's Institutes published?" }
     options:
       - { zh: "1536 年，在瑞士巴塞尔", en: "1536, in Basel, Switzerland" }
       - { zh: "1517 年，在德国维登堡", en: "1517, in Wittenberg, Germany" }
       - { zh: "1559 年，在法国巴黎", en: "1559, in Paris, France" }
     answer: 0
-    explain: { zh: "加尔文 1536 年在瑞士巴塞尔写成《基督教要义》第一版，后来一生多次修订扩充。1517 年维登堡是路德张贴九十五条论纲的时间和地点。", en: "Calvin wrote the first edition of the Institutes in Basel, Switzerland, in 1536 and revised and expanded it throughout his life. Wittenberg in 1517 is where Luther posted his Ninety-five Theses." }
+    explain: { zh: "《基督教要义》第一版 1536 年在瑞士巴塞尔出版，加尔文后来一生多次修订扩充。1517 年维登堡是路德发表《九十五条论纲》的时间和地点。", en: "The first edition of the Institutes was published in Basel, Switzerland, in 1536, and Calvin revised and expanded it throughout his life. Wittenberg in 1517 is where Luther issued his Ninety-five Theses." }
   - q: { zh: "1553 年塞尔维特在日内瓦发生了什么事？", en: "What happened to Michael Servetus in Geneva in 1553?" }
     options:
       - { zh: "与加尔文和好，成了日内瓦的同工", en: "Reconciled with Calvin and joined his work" }
       - { zh: "经过辩论被宣告无罪，释放回国", en: "Acquitted after debate and sent home" }
       - { zh: "被定为异端烧死，加尔文推动了定罪", en: "Condemned and burned; Calvin pressed for it" }
     answer: 2
-    explain: { zh: "1553 年塞尔维特在日内瓦被捕。加尔文认定他是异端，推动对他定罪，塞尔维特和他的书一同被烧死。本课认为这是加尔文和当时日内瓦的严重过错，用刑罚和死亡对付不同的信仰，与耶稣的教导相违背。", en: "In 1553 Servetus was arrested in Geneva. Calvin judged him a heretic and pressed for his condemnation, and he was burned with his books. The lesson calls this a grave wrong by Calvin and the Geneva of his day: using death against differing beliefs contradicts Jesus' teaching." }
+    explain: { zh: "1553 年塞尔维特在日内瓦被捕。加尔文认定他是异端，推动对他定罪。日内瓦市议会判他死刑，他被烧死，他的书也一同烧毁。本课认为这是加尔文和当时日内瓦的严重过错，用刑罚和死亡对付不同的信仰，与耶稣的教导相违背。", en: "In 1553 Servetus was arrested in Geneva. Calvin judged him a heretic and pressed for his condemnation. The city council sentenced him to death, and he was burned with his books. The lesson calls this a grave wrong by Calvin and the Geneva of his day: using death against differing beliefs contradicts Jesus' teaching." }
 ---
 
 ## 学法律的年轻人 | A young student of law
 
-加尔文 1509 年生于法国北部的努瓦永，在天主教家庭长大。他十四岁去巴黎读书，后来在奥尔良学法律。大约 1533 年，他经历了归信；他后来在《诗篇注释》的序言里讲到这件事。他加入了一个强调“靠恩典得救，不靠行为”的改革运动。<br>
-Calvin was born in 1509 in Noyon in northern France and raised in a Catholic family. At fourteen he went to Paris to study, and later studied law at Orléans. Around 1533 he experienced a conversion, which he later described in the preface to his commentary on the Psalms. He joined a reform movement that stressed salvation by grace rather than by works.
+加尔文 1509 年生于法国北部的努瓦永，在天主教家庭长大。他十四岁去巴黎读书，后来在奥尔良学法律。大约 1533 年，他经历了归信；他后来在《诗篇注释》的序言里讲到这件事。他离开天主教会，加入了宗教改革的运动。<br>
+Calvin was born in 1509 in Noyon in northern France and raised in a Catholic family. At fourteen he went to Paris to study, and later studied law at Orléans. Around 1533 he experienced a conversion, which he later described in the preface to his commentary on the Psalms. He left the Catholic Church and joined the Reformation movement.
 
 ## 《基督教要义》 | The Institutes
 
-1536 年，加尔文在瑞士的巴塞尔写成《基督教要义》第一版，很快就广为流传。他一生多次修订、扩充这本书。同一年，他路过日内瓦，被人劝说留下来讲道、教学。“宗教改革：回到圣经，回到恩典”一课和“马丁·路德：雷雨中的誓言、“义人必因信得生”和德文圣经”一课讲了改革的背景。<br>
-In 1536 Calvin wrote the first edition of the Institutes of the Christian Religion in Basel, Switzerland; it quickly became widely read. He revised and expanded it many times over his life. That same year, passing through Geneva, he was persuaded to stay and preach and teach. The lessons on the Reformation and on Martin Luther give the background to the reform.
+1536 年，加尔文的《基督教要义》第一版在瑞士的巴塞尔出版，很快就广为流传。他一生多次修订、扩充这本书。同一年，他路过日内瓦，被人劝说留下来讲道、教学。“宗教改革：回到圣经，回到恩典”一课和“马丁·路德：雷雨中的誓言、“义人必因信得生”和德文圣经”一课讲了改革的背景。<br>
+In 1536 the first edition of Calvin's Institutes of the Christian Religion was published in Basel, Switzerland; it quickly became widely read. He revised and expanded it many times over his life. That same year, passing through Geneva, he was persuaded to stay and preach and teach. The lessons on the Reformation and on Martin Luther give the background to the reform.
 
 ## 被驱逐，又被请回 | Expelled and invited back
 
@@ -71,8 +81,8 @@ Calvin spent his life preaching and lecturing, wrote many volumes of biblical co
 
 ## 塞尔维特事件 | The Servetus affair
 
-1553 年，西班牙人塞尔维特在日内瓦被捕。加尔文认定他是异端，并推动对他定罪；塞尔维特和他的书一同被烧死。今天回看，这是加尔文和当时日内瓦的严重过错。用刑罚和死亡来对付不同的信仰，和耶稣的教导相违背：耶稣责备想叫火从天上降下来烧灭撒马利亚人的门徒（路 9:54-55）。<br>
-In 1553 Michael Servetus, a Spaniard, was arrested in Geneva. Calvin judged him a heretic and pressed for his condemnation; Servetus was burned along with his books. Looking back, it was a grave wrong by Calvin and the Geneva of his day. Using punishment and death against differing beliefs contradicts the teaching of Jesus, who rebuked his disciples when they wanted to call down fire from heaven on a Samaritan village (Luke 9:54-55).
+1553 年，西班牙人塞尔维特在日内瓦被捕。加尔文认定他是异端，并推动对他定罪。日内瓦市议会判他死刑，他被烧死，他的书也一同烧毁。今天回看，这是加尔文和当时日内瓦的严重过错。用刑罚和死亡来对付不同的信仰，和耶稣的教导相违背：耶稣责备想叫火从天上降下来烧灭撒马利亚人的门徒（路 9:54-55）。<br>
+In 1553 Michael Servetus, a Spaniard, was arrested in Geneva. Calvin judged him a heretic and pressed for his condemnation. The city council sentenced him to death, and he was burned along with his books. Looking back, it was a grave wrong by Calvin and the Geneva of his day. Using punishment and death against differing beliefs contradicts the teaching of Jesus, who rebuked his disciples when they wanted to call down fire from heaven on a Samaritan village (Luke 9:54-55).
 
 ## 怎样看待前人 | How to view those before us
 

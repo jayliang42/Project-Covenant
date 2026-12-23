@@ -37,7 +37,7 @@ check:
       - { zh: "只在圣殿里献祭的时候谈论", en: "Only at temple sacrifices" }
       - { zh: "只在每年的三个节期里谈论", en: "Only at the three yearly feasts" }
     answer: 0
-    explain: { zh: "也就是在日常生活的各种时候。信仰的传承主要发生在家里，在平常的日子里。", en: "That is, in all the ordinary moments of life. Faith is passed on mainly at home, on ordinary days." }
+    explain: { zh: "也就是在日常生活的各种时候。信仰也在家里、在平常的日子里传下去。", en: "That is, in all the ordinary moments of life. Faith is also passed on at home, on ordinary days." }
   - q: { zh: "提摩太的信心最早是从谁那里来的？", en: "From whom did Timothy's faith first come?" }
     options:
       - { zh: "他的希腊人父亲和祖父", en: "His Greek father and his grandfather" }
@@ -66,7 +66,7 @@ sources:
 摩西对以色列人说，神的话“要殷勤教训你的儿女。无论你坐在家里，行在路上，躺下，起来，都要谈论”（申 6:7）。诗人说：“我们不将这些事向他们的子孙隐瞒，要将耶和华的美德……述说给后代听”（诗 78:4）。<br>
 Moses told Israel to teach God's words “diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up” (Deuteronomy 6:7). The psalmist says, “We will not hide them from their children, telling to the generation to come the praises of Yahweh” (Psalm 78:4).
 
-新约里，提摩太的信心“是先在你外祖母罗以和你母亲友妮基心里的”（提后 1:5），他“是从小明白圣经”（提后 3:15）。保罗没有提到提摩太的父亲是否信主；使徒行传说他父亲是希腊人（徒 16:1）。一个不完整的家庭，也可以把信仰传下去。<br>
+新约里，提摩太的信心“是先在你外祖母罗以和你母亲友妮基心里的”（提后 1:5），他“是从小明白圣经”（提后 3:15）。保罗没有提到提摩太的父亲是否信主；使徒行传说他父亲是希腊人（徒 16:1）。家里不是人人都信主，也可以把信仰传下去。<br>
 In the New Testament, Timothy's faith “lived first in your grandmother Lois, and your mother Eunice” (2 Timothy 1:5), and he had known the Scriptures “from infancy” (2 Timothy 3:15). Paul does not say whether Timothy's father believed; Acts says his father was Greek (Acts 16:1). A family that is not entirely Christian can still pass on faith.
 
 ## 历史上的家庭敬拜 | Family worship in history
@@ -89,5 +89,5 @@ Catholic families have long prayed together, for example saying grace before mea
 
 ## 如果家里只有你信主 | If you are the only believer at home
 
-很多信徒的家人还没有信主。这时候不要勉强家人参加，也不要用读经来讲给某个人听。可以自己安静地读经祷告；在饭前简短谢饭；在家人愿意的时候，邀请他们一起听一段经文或一首诗歌。彼得说，有不信的丈夫，“他们虽然不听道，也可以因妻子的品行被感化过来”（彼前 3:1）。在家里，生活本身常常比话语更有分量。<br>
-Many believers have family members who do not yet believe. In that case, do not pressure them to join in, and do not use Bible reading to preach at someone. You can read and pray quietly on your own, say a short grace before meals, and invite your family to hear a passage or a song when they are willing. Peter says that husbands who do not obey the word “may be won by the behavior of their wives without a word” (1 Peter 3:1). At home, how we live often speaks louder than what we say.
+很多信徒的家人还没有信主。这时候不要勉强家人参加，也不要用读经来讲给某个人听。可以自己安静地读经祷告；在饭前简短谢饭；在家人愿意的时候，邀请他们一起听一段经文或一首诗歌。彼得说，有不信的丈夫，“他们虽然不听道，也可以因妻子的品行被感化过来”（彼前 3:1）。彼得说的是一个盼望，配偶不信，不是你的错。这节经文也不是叫人忍受伤害。如果家里有人伤害或威胁你，请先到安全的地方，并向可信任的人和有关部门求助；如果现在有危险，请马上联系当地的紧急服务。平时在家里，生活本身常常比话语更有分量。<br>
+Many believers have family members who do not yet believe. In that case, do not pressure them to join in, and do not use Bible reading to preach at someone. You can read and pray quietly on your own, say a short grace before meals, and invite your family to hear a passage or a song when they are willing. Peter says that husbands who do not obey the word “may be won by the behavior of their wives without a word” (1 Peter 3:1). Peter is speaking of a hope, and a spouse's unbelief is not your fault. Nor does this verse ask anyone to put up with harm. If someone at home hurts or threatens you, get to safety first and seek help from people you trust and from the authorities; if you are in danger now, contact your local emergency services right away. In everyday life at home, how we live often speaks louder than what we say.

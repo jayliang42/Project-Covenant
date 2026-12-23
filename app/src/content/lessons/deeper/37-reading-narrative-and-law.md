@@ -57,12 +57,24 @@ sources:
     url: "https://bpc.org/wcf-ch-19"
   - label: { zh: "Justin Taylor：关于律法的三分法（引 D. A. Carson）", en: "Justin Taylor, On the Tripartite Division of the Law (citing D. A. Carson)" }
     url: "https://thegospelcoalition.org/blogs/justin-taylor/on-the-tripartite-division-of-the-law"
+  - label: { zh: "《协同书》：协同信条详解第五条，律法和福音", en: "Book of Concord: Formula of Concord, Solid Declaration, Article V, Law and Gospel" }
+    url: "https://bookofconcord.org/solid-declaration/law-and-gospel/"
+    kind: primary
+    supports: { zh: "信义宗：律法显明罪，把人引到基督面前；福音宣告赦免", en: "Lutheran: the law shows sin and leads to Christ; the gospel announces forgiveness" }
+  - label: { zh: "《协同书》：协同信条详解第六条，律法的第三种用处", en: "Book of Concord: Formula of Concord, Solid Declaration, Article VI, The Third Use of the Law" }
+    url: "https://bookofconcord.org/solid-declaration/third-use-of-the-law/"
+    kind: primary
+    supports: { zh: "信义宗：律法也指引信徒的生活", en: "Lutheran: the law also guides the life of believers" }
+  - label: { zh: "书评：Wells 和 Zaspel《新约神学》（Thomas Schreiner，美南浸信会神学院）", en: "Review of Wells and Zaspel, New Covenant Theology (Thomas Schreiner, Southern Baptist Theological Seminary)" }
+    url: "https://cdn.sbts.edu/documents/tschreiner/review_WellsZaspel.pdf"
+    kind: reference
+    supports: { zh: "新约神学对摩西之约、基督的律法、十诫和安息日的看法", en: "New Covenant Theology on the Mosaic covenant, the law of Christ, the Ten Commandments, and the Sabbath" }
 ---
 
 ## 叙事：记事多，评论少 | Narrative: much reporting, little comment
 
-从创世记到以斯帖记，旧约有大量叙事。叙事的作者很少停下来说“这是对的”或“这是错的”。亚伯拉罕两次说妻子是妹妹，雅各骗父亲的祝福，士师耶弗他许愿献女儿，经文都只是记下来。<br>
-From Genesis to Esther, the Old Testament holds a great deal of narrative. Its writers seldom stop to say “this was right” or “this was wrong.” Abraham twice calls his wife his sister, Jacob tricks his father out of a blessing, and the judge Jephthah vows his daughter. The text simply records these events.
+从创世记到以斯帖记，旧约有大量叙事。叙事的作者很少停下来说“这是对的”或“这是错的”。亚伯拉罕两次说妻子是妹妹，雅各骗父亲的祝福，士师耶弗他轻率许愿，结果赔上了女儿，经文都只是记下来。<br>
+From Genesis to Esther, the Old Testament holds a great deal of narrative. Its writers seldom stop to say “this was right” or “this was wrong.” Abraham twice calls his wife his sister, Jacob tricks his father out of a blessing, and the judge Jephthah makes a rash vow that costs him his daughter. The text simply records these events.
 
 所以读叙事，不能把每件事都当作榜样。可以问几个问题：<br>
 So in reading narrative, not every event can be taken as an example. Ask a few questions:
@@ -78,22 +90,22 @@ So in reading narrative, not every event can be taken as an example. Ask a few q
 
 ## 律法：写给谁，今天怎样用 | Law: to whom, and how to use it today
 
-出埃及记后半部、利未记、民数记和申命记有大量律法。这些律法是神在西奈山和以色列人立约时颁布的，有十诫，也有关于献祭、洁净、节期、土地、奴仆和刑罚的条文。<br>
-The second half of Exodus, Leviticus, Numbers, and Deuteronomy contain much law. God gave these laws when he made his covenant with Israel at Sinai. They include the Ten Commandments and rules on sacrifice, purity, feasts, land, servants, and penalties.
+出埃及记后半部、利未记、民数记和申命记有大量律法。这些律法是神在西奈山和以色列人前往应许之地的路上颁布的，有十诫，也有关于献祭、洁净、节期、土地、奴仆和刑罚的条文。<br>
+The second half of Exodus, Leviticus, Numbers, and Deuteronomy contain much law. God gave these laws to Israel at Sinai and on the way to the promised land. They include the Ten Commandments and rules on sacrifice, purity, feasts, land, servants, and penalties.
 
-耶稣说：“莫想我来要废掉律法和先知。我来不是要废掉，乃是要成全”（太 5:17）。保罗说：“爱人的就完全了律法”（罗 13:8）。可是新约也说，信徒不必守割礼和饮食的条例（徒 15 章；可 7:19）。哪些条文今天仍然适用，哪些已经在基督里成全？各传统的回答不同。<br>
-Jesus said, “Don't think that I came to destroy the law or the prophets. I didn't come to destroy, but to fulfill” (Matthew 5:17). Paul said, “he who loves his neighbor has fulfilled the law” (Romans 13:8). Yet the New Testament also says believers need not keep circumcision or the food laws (Acts 15; Mark 7:19). Which provisions still apply today, and which have been fulfilled in Christ? The traditions answer differently.
+耶稣说：“莫想我来要废掉律法和先知。我来不是要废掉，乃是要成全”（太 5:17）。保罗说：“爱人的就完全了律法”（罗 13:8）。可是新约也说，外邦信徒不必受割礼（徒 15 章），马可又说各样的食物都是洁净的（可 7:19）。哪些条文今天仍然适用，哪些已经在基督里成全？各传统的回答不同。<br>
+Jesus said, “Don't think that I came to destroy the law or the prophets. I didn't come to destroy, but to fulfill” (Matthew 5:17). Paul said, “he who loves his neighbor has fulfilled the law” (Romans 13:8). Yet the New Testament also says Gentile believers need not be circumcised (Acts 15), and Mark says that Jesus made all foods clean (Mark 7:19). Which provisions still apply today, and which have been fulfilled in Christ? The traditions answer differently.
 
 ## 几种看法 | Several views
 
 - **三分法**：把律法分成道德律、礼仪律、民事律。这个分法早在俄利根、耶柔米那里就有，阿奎那把它发展成系统。《威斯敏斯德信条》第 19 章说，礼仪律在新约之下已经废止；民事律随以色列国家一同终止，只有其中的“普遍公义”（general equity）原则仍有约束力；道德律永远约束所有人。改革宗和许多福音派教会采用这个分法。<br>
   **The threefold division**: The law is divided into moral, ceremonial, and civil (judicial) law. The distinction goes back to Origen and Jerome, and Aquinas developed it into a system. Chapter 19 of the Westminster Confession says the ceremonial laws are abrogated under the New Testament; the judicial laws expired with the nation of Israel, except where their “general equity” applies; and the moral law binds everyone forever. Reformed and many evangelical churches use this division.
-- **对三分法的批评**：D. A. Carson 等学者认为，这个分法是后人加在经文上的框架，保罗自己没有这样分。例如安息日在十诫里，通常算作道德律，新约却没有重申它，保罗还把守日子看作各人可以自己决定的事（罗 14:5；西 2:16-17）。他们主张先看新约实际怎样处理每一条，再归类。<br>
-  **Criticism of the threefold division**: Scholars such as D. A. Carson argue that the division is a framework later readers placed on the text, and that Paul himself does not divide the law this way. The Sabbath, for example, is among the Ten Commandments and is usually classed as moral law, yet the New Testament does not restate it, and Paul treats the observance of days as a matter for each person to decide (Romans 14:5; Colossians 2:16-17). They propose first observing how the New Testament actually handles each law, and only then classifying it.
+- **对三分法的批评**：D. A. Carson 认为，用三分法来决定基督徒要守哪些律法，等于先定下一个框架，再假定保罗也用这个框架。他主张先看保罗实际怎样处理旧约的律法，然后才把其中一些称为“道德律”。Justin Taylor 举安息日为例：它在十诫里，通常算作道德律，新约却没有重申它，保罗似乎也把守日子看作次要的事（罗 14:5；西 2:16-17）。<br>
+  **Criticism of the threefold division**: D. A. Carson argues that using the division to decide which laws Christians must keep sets up a framework in advance and assumes that Paul used it too. He proposes first observing how Paul actually handles the old covenant laws, and only then calling some of them “moral.” Justin Taylor gives the Sabbath as an example: it is among the Ten Commandments and is usually classed as moral law, yet the New Testament does not restate it, and Paul seems to treat the observance of days as a lesser matter (Romans 14:5; Colossians 2:16-17).
 - **信义宗**：常用“律法和福音”的区分来读。律法显明人的罪，把人引到基督面前；福音宣告白白的赦免。律法在信徒生活中也有指引的作用。<br>
   **Lutheran**: Lutherans often read through the distinction between law and gospel. The law shows people their sin and drives them to Christ; the gospel announces free forgiveness. The law also guides believers in daily life.
-- **新约神学（New Covenant Theology）和一些浸信会学者**：认为整套摩西律法作为一个约已经在基督里成全，基督徒现在活在“基督的律法”之下（林前 9:21；加 6:2）。旧约的诫命，凡在新约重申的，基督徒就遵守。<br>
-  **New Covenant Theology and some Baptist scholars**: They hold that the law of Moses as a whole covenant has been fulfilled in Christ, and that Christians now live under “the law of Christ” (1 Corinthians 9:21; Galatians 6:2). Christians keep the Old Testament commands that the New Testament restates.
+- **新约神学（New Covenant Theology）**：Tom Wells 和 Fred Zaspel 等人认为，摩西之约已经在基督里成全并且结束，基督徒现在活在“基督的律法”之下（林前 9:21；加 6:2）。他们认为十诫中有九条仍然有效，因为这九条也属于基督的律法。安息日是例外。<br>
+  **New Covenant Theology**: Writers such as Tom Wells and Fred Zaspel hold that the Mosaic covenant has been fulfilled in Christ and has ended, and that Christians now live under “the law of Christ” (1 Corinthians 9:21; Galatians 6:2). They hold that nine of the Ten Commandments still apply, because those nine also belong to the law of Christ. The Sabbath is the exception.
 
 ## 一个实际的读法 | A practical way to read
 

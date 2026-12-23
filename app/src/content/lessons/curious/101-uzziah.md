@@ -78,12 +78,12 @@ Uzziah's error was to approach God on his own terms, crossing the limits God had
 
 ## 关于疾病 | A note about illness
 
-历代志说，这次的大痲疯是神对乌西雅的惩罚。这不表示一个人生病，就是因为犯了罪。门徒问耶稣，一个人生来瞎眼是谁犯了罪，耶稣回答：“也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来”（约 9:3）。<br>
+历代志说，这次的大痲疯是神对乌西雅的惩罚。这不表示一个人生病，就是因为犯了罪。门徒问耶稣，一个人生来瞎眼是谁犯了罪，耶稣回答：“也不是这人犯了罪，也不是他父母犯了罪”（约 9:3）。<br>
 Chronicles presents this leprosy as God's judgment on Uzziah. That does not mean a person who falls ill must have sinned. When the disciples asked Jesus who had sinned that a man was born blind, he answered, “This man didn't sin, nor did his parents” (John 9:3).
 
 ## 王死的那年 | The year the king died
 
-乌西雅作王很久，他的死对百姓是一件大事。就在那一年，年轻的以赛亚看见了另一位王：“当乌西雅王崩的那年，我见主坐在高高的宝座上。他的衣裳垂下，遮满圣殿”（赛 6:1）。地上的王会骄傲，会生病，会死去。神仍然坐在宝座上。<br>
+乌西雅作王很久，他的死对百姓是一件大事。就在那一年，以赛亚看见了另一位王：“当乌西雅王崩的那年，我见主坐在高高的宝座上。他的衣裳垂下，遮满圣殿”（赛 6:1）。地上的王会骄傲，会生病，会死去。神仍然坐在宝座上。<br>
 Uzziah had reigned a long time, and his death was a great event for the people. In that very year Isaiah saw another King: “In the year that king Uzziah died, I saw the Lord sitting on a throne, high and lifted up; and his train filled the temple” (Isaiah 6:1). Earthly kings grow proud, fall ill, and die. God remains on his throne.
 
 “神阻挡骄傲的人，赐恩给谦卑的人。所以，你们要自卑，服在神大能的手下，到了时候，他必叫你们升高”（彼前 5:5-6）。<br>

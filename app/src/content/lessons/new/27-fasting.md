@@ -53,12 +53,16 @@ check:
     answer: 0
     explain: { zh: "这一课说，禁食的目的不是向神证明自己，也不是赚取什么。以赛亚书 58 章说，神喜悦的禁食是“把你的饼分给饥饿的人，将飘流的穷人接到你家中”（赛 58:7）。", en: "The lesson says fasting is not for proving ourselves to God or earning anything. Isaiah 58 says the fast God delights in includes sharing bread with the hungry and bringing the homeless poor into your house (Isaiah 58:7)." }
 sources:
-  - label: { zh: "四旬期的禁食和守斋（美国天主教主教团）", en: "Catholic Information on Lenten Fast and Abstinence (USCCB)" }
-    url: "https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/lent/catholic-information-on-lenten-fast-and-abstinence"
+  - label: { zh: "四旬期的禁食和守斋（堪萨斯城-圣约瑟夫教区转载美国天主教主教团的说明，2020）", en: "Lenten Fast & Abstinence (Diocese of Kansas City–St. Joseph, reproducing the USCCB text, 2020)" }
+    url: "https://kcsjcatholic.org/2020/02/lenten-fast-abstinence/"
+    kind: primary
+    supports: { zh: "拉丁礼天主教徒禁食和不吃肉的日子、年龄和餐数", en: "The days, ages, and meals for fasting and abstinence among Latin Catholics" }
   - label: { zh: "东正教的禁食节期（美国东正教会）", en: "Fasting and Fast-Free Seasons of the Church (Orthodox Church in America)" }
     url: "https://www.oca.org/liturgics/outlines/fasting-fast-free-seasons-of-the-church"
-  - label: { zh: "《十二使徒遗训》第 8 章", en: "The Didache, chapter 8" }
-    url: "https://bc.edu/content/dam/files/research_sites/cjl/sites/partners/cbaa_seminar/didache.htm"
+  - label: { zh: "《十二使徒遗训》第 8 章（Riddle 英译，New Advent）", en: "The Didache, chapter 8 (Riddle translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/0714.htm"
+    kind: primary
+    supports: { zh: "第 8 章：不要在一周的第二日和第五日禁食，要在第四日和预备日（星期五）禁食", en: "Chapter 8: fast on the fourth day and the Preparation (Friday), not on the second and fifth days" }
 ---
 
 ## 圣经里的禁食 | Fasting in the Bible
@@ -81,22 +85,22 @@ Fasting is not meant to prove anything to God or to earn anything. Isaiah 58 say
 
 ## 各传统的做法 | How the traditions practise it
 
-- **早期教会**：约 1 世纪末、2 世纪初写成的《十二使徒遗训》说，不要像假冒为善的人那样在星期一和星期四禁食，而要在星期三和星期五禁食。<br>
-  **The early church**: The Didache, written around the end of the first or beginning of the second century, says not to fast with the hypocrites on Mondays and Thursdays, but on Wednesdays and Fridays.
+- **早期教会**：《十二使徒遗训》是很早的基督徒手册。它说，不要像假冒为善的人那样在星期一和星期四禁食，而要在星期三和星期五禁食。<br>
+  **The early church**: The Didache, a very early Christian handbook, says not to fast with the hypocrites on Mondays and Thursdays, but on Wednesdays and Fridays.
 - **东正教**：一年中大部分的星期三和星期五是禁食日，另有四个禁食节期：大斋期、使徒斋、圣母安息斋和圣诞斋。严格的禁食日不吃肉、蛋、奶制品、鱼，也不用酒和油。<br>
   **Orthodox**: Most Wednesdays and Fridays of the year are fast days, and there are four fasting seasons: Great Lent, the Apostles' Fast, the Dormition Fast, and the Nativity Fast. On strict fast days there is no meat, eggs, dairy, fish, wine, or oil.
-- **天主教**：在美国，拉丁礼天主教徒在圣灰星期三和耶稣受难日要禁食（18 到 59 岁），这两天只吃一顿正餐，另外两顿小餐加起来不超过一顿正餐；14 岁以上的人在这两天和四旬期的每个星期五不吃肉。<br>
+- **天主教**：在美国，拉丁礼天主教徒在圣灰星期三和耶稣受难日要禁食（18 到 59 岁），这两天只吃一顿正餐，另外两顿小餐加起来不到一顿正餐；14 岁以上的人在这两天和四旬期的每个星期五不吃肉。<br>
   **Catholic**: In the United States, Latin Catholics aged 18 to 59 fast on Ash Wednesday and Good Friday: one full meal, plus two smaller meals that together do not equal a full meal. Those aged 14 and over abstain from meat on those days and on all Fridays of Lent.
 - **新教**：多数新教教会没有规定的禁食日，由信徒自己或教会在特别的时候决定禁食，例如为某件事一同禁食祷告。也有一些新教教会在四旬期鼓励信徒禁食或放下某样东西。<br>
   **Protestant**: Most Protestant churches have no required fast days. Believers or churches decide to fast at particular times, for example fasting and praying together about a specific need. Some Protestant churches encourage fasting or giving something up during Lent.
 
 ## 怎样开始，要注意什么 | How to start, and cautions
 
+- **先想到身体**。如果你正在经历或曾有饮食失调（例如厌食或暴食），请不要做不吃东西的禁食，选择别的方式。怀孕或哺乳期的人、有糖尿病等疾病或在服药的人，以及青少年，没有先问过医生，也不要这样禁食。别的方式有很多，例如一段时间不用手机、不看娱乐节目，把时间用来祷告。禁食时要照常喝水。觉得头晕或不舒服，就停下来吃东西。<br>
+  **Think of your body first.** If you have or have had an eating disorder (such as anorexia or binge eating), please do not fast from food; choose another form. People who are pregnant or breastfeeding, who have conditions such as diabetes or take medication, and teenagers should not fast from food without first asking a doctor. There are many other forms, such as setting aside the phone or entertainment for a time and using that time to pray. Keep drinking water while you fast, and stop and eat if you feel faint or unwell.
 - **从短的开始**，比如不吃一顿饭，把吃饭的时间用来读经和祷告。<br>
   **Start small**, such as skipping one meal and using that time to read Scripture and pray.
 - **定一个祷告的重点**，知道自己为什么禁食。<br>
   **Choose a focus for prayer**, so you know why you are fasting.
 - **不要张扬**，也不要用禁食来衡量自己或别人的属灵程度。<br>
   **Don't make a show of it**, and don't use fasting to measure your own or anyone else's spirituality.
-- **照顾身体**。怀孕或哺乳期的人、有糖尿病等疾病或在服药的人、曾有饮食方面困难的人，以及青少年，不适合不吃东西的禁食，先问医生。这些人可以选择别的方式，例如一段时间不用手机、不看娱乐节目，把时间用来祷告。<br>
-  **Take care of your body.** People who are pregnant or breastfeeding, who have conditions such as diabetes or take medication, who have had difficulties with eating, and teenagers should not fast from food without first asking a doctor. They can choose another form, such as setting aside the phone or entertainment for a time and using that time to pray.

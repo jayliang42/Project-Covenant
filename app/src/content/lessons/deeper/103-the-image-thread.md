@@ -89,8 +89,8 @@ The New Testament says that Christ “is the image of God” (2 Corinthians 4:4)
 
 ## 变成主的形状 | Transformed into his image
 
-神预定信徒要“效法他儿子的模样”（罗 8:29）。信徒“穿上了新人。这新人在知识上渐渐更新，正如造他主的形像”（西 3:10）。保罗说，我们“好像从镜子里返照，就变成主的形状，荣上加荣，如同从主的灵变成的”（林后 3:18）。这是一个过程，现在已经开始，将来才完成：“我们既有属土的形状，将来也必有属天的形状”（林前 15:49）；“主若显现，我们必要像他，因为必得见他的真体”（约壹 3:2）。<br>
-God predestined believers “to be conformed to the image of his Son” (Romans 8:29). Believers “have put on the new man, who is being renewed in knowledge after the image of his Creator” (Colossians 3:10). Paul says we are “seeing the glory of the Lord as in a mirror” and “are transformed into the same image from glory to glory, even as from the Lord, the Spirit” (2 Corinthians 3:18). This is a process that has begun now and will be completed later: “As we have borne the image of those made of dust, let's also bear the image of the heavenly” (1 Corinthians 15:49); “when he is revealed, we will be like him; for we will see him just as he is” (1 John 3:2).
+神预定信徒要“效法他儿子的模样”（罗 8:29）。信徒“穿上了新人。这新人在知识上渐渐更新，正如造他主的形像”（西 3:10）。保罗说，我们“好像从镜子里返照，就变成主的形状，荣上加荣，如同从主的灵变成的”（林后 3:18）。这是一个过程，现在已经开始，将来才完成：“主若显现，我们必要像他，因为必得见他的真体”（约壹 3:2）。<br>
+God predestined believers “to be conformed to the image of his Son” (Romans 8:29). Believers “have put on the new man, who is being renewed in knowledge after the image of his Creator” (Colossians 3:10). Paul says we are “seeing the glory of the Lord as in a mirror” and “are transformed into the same image from glory to glory, even as from the Lord, the Spirit” (2 Corinthians 3:18). This is a process that has begun now and will be completed later: “when he is revealed, we will be like him; for we will see him just as he is” (1 John 3:2).
 
 ## 这对今天的意义 | What it means today
 

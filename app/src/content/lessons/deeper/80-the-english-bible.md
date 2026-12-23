@@ -3,8 +3,8 @@ title:
   zh: "英文圣经的故事：从威克里夫到钦定本"
   en: "The story of the English Bible: from Wycliffe to the King James Version"
 summary:
-  zh: "手抄的威克里夫圣经、为译经被处死的丁道尔、流亡者编的日内瓦圣经，到沿用几百年的钦定本。英文圣经的故事。"
-  en: "The hand-copied Wycliffe Bible, Tyndale executed for translating, the Geneva Bible made by exiles, and the long-lived King James Version. The story of the English Bible."
+  zh: "手抄的威克里夫圣经、以异端罪被处死的译经者丁道尔、流亡者编的日内瓦圣经，到沿用几百年的钦定本。英文圣经的故事。"
+  en: "The hand-copied Wycliffe Bible, Tyndale, the translator executed for heresy, the Geneva Bible made by exiles, and the long-lived King James Version. The story of the English Bible."
 unit: history-reformation
 order: 11
 minutes: 8
@@ -28,7 +28,7 @@ scripture:
       zh: "草必枯干，花必凋残，惟有我们神的话必永远立定。"
       en: "The grass withers, the flower fades; but the word of our God stands forever.”"
 reflect:
-  - { zh: "丁道尔为了让普通人能读圣经而付上生命。你手上的这本圣经，是多少人付出代价才传下来的？", en: "Tyndale gave his life so that ordinary people could read the Bible. How many people paid a price to pass on the Bible you hold?" }
+  - { zh: "丁道尔为了让普通人能读圣经，离开祖国去翻译，直到被捕。你手上的这本圣经，是多少人付出代价才传下来的？", en: "Tyndale left his country to translate the Bible for ordinary people, and worked at it until his arrest. How many people paid a price to pass on the Bible you hold?" }
   - { zh: "五旬节时，人们用自己的“乡谈”听见神的作为。用母语读圣经，和用第二语言读，对你有什么不同？", en: "At Pentecost people heard God's works in their own native languages. How is reading the Bible in your mother tongue different from reading it in a second language?" }
 check:
   - q: { zh: "丁道尔的英文新约和威克里夫圣经最大的不同是什么？", en: "What was the main difference between Tyndale's New Testament and the Wycliffe Bible?" }
@@ -58,23 +58,32 @@ sources:
     url: "https://en.wikipedia.org/wiki/Geneva_Bible"
   - label: { zh: "钦定本（维基百科）", en: "King James Version (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/King_James_Version"
+  - label: { zh: "丁道尔之死（Crossway）", en: "This Day in History: The Death of William Tyndale (Crossway)" }
+    url: "https://www.crossway.org/articles/this-day-in-history-the-death-of-william-tyndale/"
+    supports: { zh: "他因信义宗的观点被定为异端", en: "He was condemned as a heretic for Lutheran views" }
+  - label: { zh: "《中文圣经翻译简史》（余仕扬，韩国圣经公会期刊）", en: "A Brief History of Bible Translation into Chinese (Suee Yan Yu, Korean Bible Society journal)" }
+    url: "https://www.bskorea.or.kr/data/pdf/19-08%20%5B%EC%9E%90%EB%A3%8C%5D%20A%20Brief%20History%20of%20Bible%20Translation%20into%20Chinese%20(Suee%20Yan%20Yu)%20doi.pdf"
+    supports: { zh: "和合本以英文《修订本》为蓝本，1919 年出版", en: "The Union Version was modelled on the English Revised Version and printed in 1919" }
+  - label: { zh: "和合本（维基百科）", en: "Chinese Union Version (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Chinese_Union_Version"
+    supports: { zh: "以英文《修订本》为基础，再用原文核对", en: "Based on the English Revised Version and checked against the original languages" }
 ---
 
 ## 威克里夫圣经：手抄的英文圣经 | The Wycliffe Bible: a hand-copied English Bible
 
-14 世纪的英格兰，教会使用的圣经是拉丁文的武加大译本，大多数人读不懂。大约在 1382 到 1395 年间，和牛津学者威克里夫有关的一群人把整本圣经从拉丁文译成英文。那时还没有印刷术，全靠手抄。现存的威克里夫派抄本有二百五十多份，其中完整的圣经约二十部。<br>
-In fourteenth-century England the church's Bible was the Latin Vulgate, which most people could not read. Between about 1382 and 1395, a group connected with the Oxford scholar John Wycliffe translated the whole Bible from Latin into English. Printing did not yet exist, so every copy was made by hand. More than 250 Wycliffite manuscripts survive, about 20 of them complete Bibles.
+14 世纪的英格兰，教会使用的圣经是拉丁文的武加大译本，大多数人读不懂。大约在 1382 到 1395 年间，和牛津学者威克里夫有关的一群人把整本圣经从拉丁文译成英文。那时欧洲还没有印书的技术，全靠手抄。现存的威克里夫派抄本有二百五十多份，其中完整的圣经约二十部。<br>
+In fourteenth-century England the church's Bible was the Latin Vulgate, which most people could not read. Between about 1382 and 1395, a group connected with the Oxford scholar John Wycliffe translated the whole Bible from Latin into English. Book printing had not yet come to Europe, so every copy was made by hand. More than 250 Wycliffite manuscripts survive, about 20 of them complete Bibles.
 
 1407 到 1409 年间，坎特伯雷大主教阿伦德尔颁布规定，没有主教批准，不准制作新的圣经译本。<br>
 Between 1407 and 1409, Archbishop Arundel of Canterbury issued rules forbidding new translations of Scripture without a bishop's approval.
 
-## 丁道尔：为翻译圣经而死 | Tyndale: put to death for translating the Bible
+## 丁道尔：被处死的译经者 | Tyndale: a translator put to death
 
 一百多年后，丁道尔（William Tyndale）决心把圣经从希腊文和希伯来文直接译成英文。他在英格兰得不到许可，就到欧洲大陆工作。1526 年，第一部完整的英文印刷本新约在德国沃尔姆斯印出，很快又在安特卫普加印，偷运进英格兰。他接着翻译旧约。<br>
 More than a century later, William Tyndale set out to translate the Bible directly from Greek and Hebrew into English. Unable to get permission in England, he worked on the Continent. In 1526 the first complete printed English New Testament came off the press at Worms in Germany; more copies were soon printed in Antwerp and smuggled into England. He went on to translate the Old Testament.
 
-1535 年，丁道尔在安特卫普被捕，关在布鲁塞尔附近的维尔沃德。1536 年，他被勒死后焚尸。据后来的记载，他最后的话是：“主啊，求你开英格兰国王的眼睛！”学者估计，后来钦定本新约的用词有 55% 到 83% 来自丁道尔，旧约前半部也有约 76%。<br>
-In 1535 Tyndale was arrested in Antwerp and held at Vilvoorde near Brussels. In 1536 he was strangled and his body burned. According to later accounts, his last words were, “Lord! Open the King of England's eyes.” Scholars estimate that 55% to 83% of the wording of the King James New Testament comes from Tyndale, and about 76% of the first half of the Old Testament.
+1535 年，丁道尔在安特卫普被捕，关在布鲁塞尔附近的维尔沃德。1536 年，他以信义宗异端的罪名被定罪，勒死后焚尸。据后来的记载，他最后的话是：“主啊，求你开英格兰国王的眼睛！”学者估计，后来钦定本新约的用词有 55% 到 83% 来自丁道尔，旧约前半部也有约 76%。<br>
+In 1535 Tyndale was arrested in Antwerp and held at Vilvoorde near Brussels. In 1536 he was condemned for Lutheran heresy, strangled, and his body burned. According to later accounts, his last words were, “Lord! Open the King of England's eyes.” Scholars estimate that 55% to 83% of the wording of the King James New Testament comes from Tyndale, and about 76% of the first half of the Old Testament.
 
 ## 日内瓦圣经：流亡者的译本 | The Geneva Bible: a translation by exiles
 
@@ -86,8 +95,8 @@ In the mid-sixteenth century some English Protestants fled persecution to Geneva
 詹姆士一世不喜欢日内瓦圣经的注释。1604 年，他在汉普顿宫会议上同意重新翻译。四十七位学者分成六组工作，以《主教圣经》为基础修订，旧约参照希伯来文的马所拉文本，新约用当时通行的希腊文本（后来称为“公认经文”）。1611 年，钦定本出版。<br>
 James I disliked the notes of the Geneva Bible. At the Hampton Court Conference in 1604 he agreed to a new translation. Forty-seven scholars in six companies revised the Bishops' Bible, consulting the Hebrew Masoretic Text for the Old Testament and using the Greek text then in use (later called the Textus Receptus) for the New Testament. The King James Version was published in 1611.
 
-钦定本在 18 世纪后期成为英语世界最通行的圣经，至今已经连续使用了四百多年。近几十年才逐渐被现代译本超过。<br>
-The King James Version became the dominant English Bible in the late eighteenth century and has remained in continuous use for more than four hundred years. Only in recent decades has it gradually been overtaken by modern translations.
+到 18 世纪上半叶，钦定本已成为英语新教教会最通行的圣经，至今已经连续使用了四百多年。近几十年才逐渐被现代译本超过。<br>
+By the first half of the eighteenth century the King James Version was the dominant English Bible in Protestant churches, and it has remained in continuous use for more than four hundred years. Only in recent decades has it gradually been overtaken by modern translations.
 
 ## 和中文圣经的关系 | The link with the Chinese Bible
 

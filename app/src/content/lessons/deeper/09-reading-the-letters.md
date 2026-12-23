@@ -52,12 +52,20 @@ sources:
     url: "https://www.logos.com/grow/a-summary-of-the-new-perspective-on-paul/"
   - label: { zh: "谁写了希伯来书（Logos）", en: "Who Wrote Hebrews? (Logos)" }
     url: "https://www.logos.com/grow/who-wrote-hebrews/"
+  - label: { zh: "新约时代年表（Fortress Press）", en: "Timeline of the New Testament period (Fortress Press)" }
+    url: "https://ms.fortresspress.com/downloads/0800662660Timeline.pdf"
+    kind: reference
+    supports: { zh: "“次序、年代和作者”：帖撒罗尼迦前书约主后 50 年，最早的福音书约 70 年", en: "“Order, dates, and authors”: 1 Thessalonians about AD 50, the earliest Gospel about 70" }
+  - label: { zh: "帖撒罗尼迦前书（Early Christian Writings）", en: "1 Thessalonians (Early Christian Writings)" }
+    url: "https://earlychristianwritings.com/1thessalonians.html"
+    kind: reference
+    supports: { zh: "“次序、年代和作者”：通常定在主后 50 或 51 年", en: "“Order, dates, and authors”: usually dated to AD 50 or 51" }
 ---
 
 ## 古代书信的格式 | The form of an ancient letter
 
-新约有 21 卷书信：保罗写的 13 封，还有希伯来书、雅各书、彼得前后书、约翰一二三书和犹大书。它们大多照着当时希腊罗马书信的格式写：<br>
-The New Testament has 21 letters: 13 by Paul, plus Hebrews, James, 1 and 2 Peter, 1, 2, and 3 John, and Jude. Most follow the pattern of Greco-Roman letters of the time:
+新约有 21 卷书信：署名保罗的 13 封，还有希伯来书、雅各书、彼得前后书、约翰一二三书和犹大书。它们大多照着当时希腊罗马书信的格式写：<br>
+The New Testament has 21 letters: 13 bearing Paul's name, plus Hebrews, James, 1 and 2 Peter, 1, 2, and 3 John, and Jude. Most follow the pattern of Greco-Roman letters of the time:
 
 1. **开头**：写信人、收信人、问安。例如“写信给在哥林多神的教会”（林前 1:2）。<br>
    **Opening**: sender, recipients, greeting. For example, “to the assembly of God which is at Corinth” (1 Corinthians 1:2).
@@ -70,6 +78,9 @@ The New Testament has 21 letters: 13 by Paul, plus Hebrews, James, 1 and 2 Peter
 
 保罗有时请人代笔。《罗马书》16:22 有一句：“我这代笔写信的德提，在主里面问你们安。”<br>
 Paul sometimes used a scribe. Romans 16:22 reads, “I, Tertius, who write the letter, greet you in the Lord.”
+
+这些信会在教会里念给大家听，也会转给别的教会念（西 4:16）。<br>
+The letters were read aloud to the church and passed on to other churches (Colossians 4:16).
 
 ## 只听到一半的对话 | Hearing half a conversation
 
@@ -88,8 +99,8 @@ So when you read a letter, start with these questions:
 
 ## 次序、年代和作者 | Order, dates, and authors
 
-新约里保罗书信的排列，大致是按篇幅由长到短，不是按写作的先后。帖撒罗尼迦前书常被认为是保罗最早的书信之一，大约写于主后 50 年左右，比四福音书还早。读的时候，可以对照使徒行传，看看每封信写在保罗一生的哪个阶段。<br>
-Paul's letters in the New Testament are arranged roughly from longest to shortest, not in the order they were written. 1 Thessalonians is often considered one of Paul's earliest letters, written around AD 50, earlier than the Gospels. As you read, compare Acts to see where each letter falls in Paul's life.
+新约里保罗书信的排列，大致是按篇幅由长到短，不是按写作的先后。帖撒罗尼迦前书常被认为是保罗最早的书信之一，大约写于主后 50 年，很可能比四福音书还早。读的时候，可以对照使徒行传，看看每封信写在保罗一生的哪个阶段。<br>
+Paul's letters in the New Testament are arranged roughly from longest to shortest, not in the order they were written. 1 Thessalonians is often considered one of Paul's earliest letters, written around AD 50, probably earlier than the Gospels. As you read, compare Acts to see where each letter falls in Paul's life.
 
 署名保罗的 13 封信里，学者普遍认为有 7 封出自保罗本人，其余 6 封的作者有争论（见“保罗”一课）。希伯来书没有署名，早期教会就不知道作者是谁：有人认为是保罗，特土良提出巴拿巴，路德提出亚波罗，还有人提出路加或百基拉。3 世纪的俄利根说：“谁写了这封信，只有神知道。”<br>
 Of the 13 letters bearing Paul's name, scholars widely accept 7 as Paul's own, and the authorship of the other 6 is debated (see the lesson on Paul). Hebrews is anonymous, and the early church did not know who wrote it: some held it was Paul, Tertullian suggested Barnabas, Luther proposed Apollos, and others have suggested Luke or Priscilla. In the third century Origen said, “But who wrote the epistle, truly only God knows.”
@@ -106,8 +117,8 @@ In recent decades scholars have debated how to read Paul, especially Romans and 
 - 赖特（N. T. Wright）认为，“称义”主要是宣告谁属于神的百姓：凡信耶稣的人，都是亚伯拉罕家里完全的成员。<br>
   N. T. Wright held that justification is chiefly about declaring who belongs to God's people: all who have faith in Jesus are full members of Abraham's family.
 
-很多持守改教传统的学者回应说，保罗确实也反对人靠自己的行为在神面前称义（例如罗 4:4-5），宗教改革对“因信称义”的理解并没有误读保罗。这场讨论至今仍在继续。“称义和成圣”一课介绍了各传统对称义的看法。<br>
-Many scholars holding the Reformation tradition reply that Paul does also oppose being justified before God by one's own works (for example Romans 4:4-5), and that the Reformers did not misread Paul on justification by faith. The debate continues. The lesson on justification and sanctification introduces the traditions' views.
+也有学者不同意，例如韦斯特霍姆（Stephen Westerholm）。他根据罗马书 4:1-5 指出，保罗也把信心和人自己的努力分开来讲。这场讨论至今仍在继续。“称义和成圣”一课介绍了各传统对称义的看法。<br>
+Some scholars disagree, such as Stephen Westerholm. He argues from Romans 4:1-5 that Paul also sets faith apart from human effort in general. The debate continues. The lesson on justification and sanctification introduces the traditions' views.
 
 ## 应用到今天 | Applying the letters today
 

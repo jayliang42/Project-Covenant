@@ -22,7 +22,7 @@ scripture:
     text:
       zh: "弟兄们，我不是以为自己已经得着了；我只有一件事，就是忘记背后，努力面前的，向着标竿直跑，要得神在基督耶稣里从上面召我来得的奖赏。"
       en: "Brothers, I don’t regard myself as yet having taken hold, but one thing I do: forgetting the things which are behind, and stretching forward to the things which are before, I press on toward the goal for the prize of the high calling of God in Christ Jesus."
-before: { zh: "第 3 章的语气突然变了，保罗警告有人要求外邦信徒受割礼。他用自己的经历回答：他有一切可以靠的资格。全章有三段：1–11 节从前的“益处”和现在的“有损”，12–16 节向着标竿直跑，17–21 节我们是天上的国民。读的时候留意“得着”这个词。", en: "The tone of chapter 3 changes suddenly as Paul warns against those requiring Gentile believers to be circumcised. He answers from his own story: he had every credential to rely on. There are three parts: former gain and present loss in verses 1–11, pressing toward the goal in verses 12–16, and citizenship in heaven in verses 17–21. Watch the words “gain” and “lay hold.”" }
+before: { zh: "第 3 章的语气突然变了，保罗警告他们防备“妄自行割的”，这些人很可能要求外邦信徒受割礼。他用自己的经历回答：他有一切可以靠的资格。全章有三段：1–11 节从前的“益处”和现在的“有损”，12–16 节向着标竿直跑，17–21 节我们是天上的国民。读的时候留意“得着”这个词。", en: "The tone of chapter 3 changes suddenly as Paul warns against “the false circumcision,” people who probably wanted Gentile believers circumcised. He answers from his own story: he had every credential to rely on. There are three parts: former gain and present loss in verses 1–11, pressing toward the goal in verses 12–16, and citizenship in heaven in verses 17–21. Watch the words “gain” and “lay hold.”" }
 study:
   observe:
     - { zh: "5–6 节保罗列出哪些可以夸口的资格？哪些是生来就有的，哪些是自己做到的？", en: "Which credentials does Paul list in verses 5–6? Which were his by birth, and which by his own effort?" }
@@ -32,10 +32,10 @@ study:
     - { zh: "保罗说“这不是说我已经得着了”（12 节），又说“我们到了什么地步，就当照着什么地步行”（16 节）。这两句怎样平衡？", en: "Paul says he has not yet laid hold (verse 12), and also “to the extent that we have already attained, let’s walk by the same rule” (verse 16). How do the two balance?" }
   apply:
     - { zh: "你心里有哪些“资格”，是你暗暗靠着在神面前站立的？", en: "What credentials do you quietly rely on to stand before God?" }
-    - { zh: "“忘记背后”：有没有一件过去的事，失败或成功，还在拉住你？", en: "“Forgetting the things which are behind”: is there something in your past, failure or success, still holding you back?" }
+    - { zh: "“忘记背后”：有没有一件你自己做过的事，失败或成功，还在拉住你？（如果是别人伤害了你，这一题不是叫你忘记，也不是叫你独自面对；你可以告诉一位你信任的人。）", en: "“Forgetting the things which are behind”: is there something you yourself did, failure or success, still holding you back? (If someone harmed you, this question does not ask you to forget it or to face it alone; you can tell someone you trust.)" }
 hard:
   q: { zh: "保罗说要“效法我”（17 节），这不是太骄傲吗？", en: "Paul says, “be imitators together of me” (verse 17). Isn't that proud?" }
-  a: { zh: "在古代，学生跟着老师学，看老师怎样生活，这是常见的教导方式。保罗在同一章说“这不是说我已经得着了，已经完全了”（12 节），所以他请人效法的是一个还在奔跑的人；他请他们留意“照我们榜样行的人”（17 节），把别的信徒也包括进来。他在别处说得更清楚：“你们该效法我，像我效法基督一样”（林前 11:1）。", en: "In the ancient world students learned by following a teacher and watching how he lived, and this was an ordinary way of teaching. In this chapter Paul says he has not yet obtained and is not yet perfect (verse 12), so what he asks them to imitate is someone still running; he also points to others who walk by the same example (verse 17). Elsewhere he puts it more plainly: imitate me as I imitate Christ (1 Corinthians 11:1)." }
+  a: { zh: "保罗在同一章说“这不是说我已经得着了，已经完全了”（12 节），所以他请人效法的是一个还在奔跑的人；他请他们留意“照我们榜样行的人”（17 节），把别的信徒也包括进来。他在别处说得更清楚：“你们该效法我，像我效法基督一样”（林前 11:1）。", en: "In this chapter Paul says he has not yet obtained and is not yet perfect (verse 12), so what he asks them to imitate is someone still running; he also points to others who walk by the same example (verse 17). Elsewhere he puts it more plainly: imitate me as I imitate Christ (1 Corinthians 11:1)." }
 check:
   - q: { zh: "保罗先前以为有益的事，现在怎样看（7–8 节）？", en: "How does Paul now regard what he once counted as gain (verses 7–8)?" }
     options:
@@ -69,8 +69,8 @@ check:
 
 ## 可以靠肉体的事（1–6 节） | Grounds for confidence in the flesh (verses 1–6)
 
-保罗警告他们防备那些人，他称他们为妄自行割的（2 节）。这些人和加拉太书里的一样，要外邦信徒受割礼。保罗说，真受割礼的是这样的人：以神的灵敬拜，在基督耶稣里夸口，不靠着肉体（3 节）。“靠肉体”就是拿人自己的出身、身份和成就在神面前作倚靠。然后他说，若论这些，他比谁都有资格。他列了七样：第八天受割礼，以色列族，便雅悯支派，希伯来人所生的希伯来人；就律法说是法利赛人，就热心说是逼迫教会的，就律法上的义说是无可指摘的（5–6 节）。前四样是生来就有的，后三样是他自己挣来的。<br>
-Paul warns them to beware of certain people, whom he calls the false circumcision (verse 2). Like those in Galatians, they want Gentile believers circumcised. Paul says the true circumcision are those who worship God in the Spirit, rejoice in Christ Jesus, and have no confidence in the flesh (verse 3). To have “confidence in the flesh” is to lean before God on one's own origin, standing and achievements. Then he says that on that score he is better qualified than anyone. He lists seven things: circumcised the eighth day, of the stock of Israel, of the tribe of Benjamin, a Hebrew of Hebrews; concerning the law a Pharisee, concerning zeal persecuting the assembly, concerning the righteousness which is in the law found blameless (verses 5–6). The first four came by birth, and the last three he earned.
+保罗警告他们防备那些人，他称他们为妄自行割的（2 节）。这些人很可能和加拉太书里的一样，要外邦信徒受割礼。保罗说，真受割礼的是这样的人：以神的灵敬拜，在基督耶稣里夸口，不靠着肉体（3 节）。“靠肉体”就是拿人自己的出身、身份和成就在神面前作倚靠。然后他说，若论这些，他比谁都有资格。他列了七样：第八天受割礼，以色列族，便雅悯支派，希伯来人所生的希伯来人；就律法说是法利赛人，就热心说是逼迫教会的，就律法上的义说是无可指摘的（5–6 节）。前四样是生来就有的，后三样是他自己挣来的。<br>
+Paul warns them to beware of certain people, whom he calls the false circumcision (verse 2). Probably, like those in Galatians, they wanted Gentile believers circumcised. Paul says the true circumcision are those who worship God in the Spirit, rejoice in Christ Jesus, and have no confidence in the flesh (verse 3). To have “confidence in the flesh” is to lean before God on one's own origin, standing and achievements. Then he says that on that score he is better qualified than anyone. He lists seven things: circumcised the eighth day, of the stock of Israel, of the tribe of Benjamin, a Hebrew of Hebrews; concerning the law a Pharisee, concerning zeal persecuting the assembly, concerning the righteousness which is in the law found blameless (verses 5–6). The first four came by birth, and the last three he earned.
 
 ## 看作有损的（7–11 节） | Counted as loss (verses 7–11)
 
@@ -79,8 +79,8 @@ Verse 7 is a reversal in the accounts: the things that were gain to him he has c
 
 ## 向着标竿直跑（12–16 节） | Pressing toward the goal (verses 12–16)
 
-保罗马上说明，他不是已经得着了，也不是已经完全了（12 节）。他竭力追求，根据是基督耶稣先得着了他。他只有一件事：忘记背后，努力面前的，向着标竿直跑，要得神在基督耶稣里从上面召他来得的奖赏（13–14 节）。“忘记背后”包括前面那七样可夸的，也包括他逼迫教会的过去。成熟的人应当这样想（15 节）。到了什么地步，就当照着什么地步行（16 节）。<br>
-Paul adds at once that he has not already obtained and is not already made perfect (verse 12). He presses on, and the ground is that Christ Jesus first took hold of him. He does one thing: forgetting the things behind and stretching forward to the things ahead, he presses on toward the goal for the prize of the high calling of God in Christ Jesus (verses 13–14). “The things behind” include the seven grounds for boasting above and also his past as a persecutor of the church. Those who are mature should think this way (verse 15). To whatever point they have attained, by that they are to walk (verse 16).
+保罗马上说明，他不是已经得着了，也不是已经完全了（12 节）。他竭力追求，根据是基督耶稣先得着了他。他只有一件事：忘记背后，努力面前的，向着标竿直跑，要得神在基督耶稣里从上面召他来得的奖赏（13–14 节）。保罗没有说明“背后”指什么，可能包括前面那七样可夸的，也包括他逼迫教会的过去。他说的是自己的经历。受过伤害的人不必当作事情没有发生。成熟的人应当这样想（15 节）。到了什么地步，就当照着什么地步行（16 节）。<br>
+Paul adds at once that he has not already obtained and is not already made perfect (verse 12). He presses on, and the ground is that Christ Jesus first took hold of him. He does one thing: forgetting the things behind and stretching forward to the things ahead, he presses on toward the goal for the prize of the high calling of God in Christ Jesus (verses 13–14). Paul does not say what “the things behind” are; they may include the seven grounds for boasting above and his past as a persecutor of the church. He is speaking of his own story. A person who was harmed does not have to act as if it never happened. Those who are mature should think this way (verse 15). To whatever point they have attained, by that they are to walk (verse 16).
 
 ## 天上的国民（17–21 节） | Citizens of heaven (verses 17–21)
 

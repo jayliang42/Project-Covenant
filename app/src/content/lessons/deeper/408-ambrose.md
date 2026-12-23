@@ -16,8 +16,21 @@ sources:
     url: "https://www.gutenberg.org/cache/epub/3296/pg3296.html"
     kind: primary
     supports: { zh: "奥古斯丁在《忏悔录》第 5–6 卷讲他在米兰听安波罗修讲道", en: "Augustine's account in Confessions 5–6 of hearing Ambrose preach in Milan" }
-  - label: { zh: "安波罗修（大英百科全书）", en: "St. Ambrose (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/biography/Saint-Ambrose"
+  - label: { zh: "安波罗修（《天主教百科全书》，New Advent）", en: "St. Ambrose (Catholic Encyclopedia, New Advent)" }
+    url: "https://www.newadvent.org/cathen/01383c.htm"
+    kind: reference
+    supports: { zh: "他被选为主教时还没有受洗，受洗八天以后祝圣；狄奥多西公开悔罪", en: "He was chosen bishop while unbaptized and consecrated eight days after baptism; Theodosius did public penance" }
+  - label: { zh: "安波罗修（Encyclopedia.com）", en: "St. Ambrose (Encyclopedia.com)" }
+    url: "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ambrose-st"
+    kind: reference
+    supports: { zh: "约 339 年生于特里尔；385 到 386 年拒绝交出教堂；两首拉丁文诗歌是他写的", en: "Born at Trier about 339; refused to hand over churches in 385–386; wrote the two Latin hymns" }
+  - label: { zh: "希波的奥古斯丁（《天主教百科全书》，New Advent）", en: "St. Augustine of Hippo (Catholic Encyclopedia, New Advent)" }
+    url: "https://www.newadvent.org/cathen/02084a.htm"
+    kind: reference
+    supports: { zh: "387 年复活节受洗，同年秋天离开米兰，388 年回非洲", en: "Baptized at Easter 387, left Milan that autumn, and returned to Africa in 388" }
+  - label: { zh: "安波罗修（维基百科）", en: "Ambrose (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Ambrose"
+    supports: { zh: "学者对他父亲的身份看法不一", en: "Scholars disagree about who his father was" }
 scripture:
   - ref: 歌罗西书 3:16
     refEn: Colossians 3:16
@@ -39,20 +52,20 @@ check:
       - { zh: "他已经作了二十年神父", en: "He had been a priest for twenty years" }
       - { zh: "他是从罗马派来的宣教士", en: "He was a missionary sent from Rome" }
     answer: 0
-    explain: { zh: "根据大英百科全书，他在八天之内从没有受洗的平信徒成了主教。", en: "According to Britannica, he went from unbaptized layman to bishop in eight days." }
+    explain: { zh: "他被选上的时候还没有受洗。他先受洗，过了八天就作了主教。", en: "He was still unbaptized when he was chosen. He was then baptized, and eight days later he was consecrated bishop." }
   - q: { zh: "390 年帖撒罗尼迦屠杀以后，安波罗修要求皇帝做什么？", en: "After the massacre in Thessalonica in 390, what did Ambrose require of the emperor?" }
     options:
       - { zh: "公开悔罪", en: "Public penance" }
       - { zh: "建一座大教堂", en: "Build a cathedral" }
       - { zh: "离开米兰", en: "Leave Milan" }
     answer: 0
-    explain: { zh: "根据大英百科全书，安波罗修要求狄奥多西公开悔罪。", en: "According to Britannica, Ambrose imposed public penance on Theodosius." }
+    explain: { zh: "安波罗修写信劝狄奥多西悔改，要求他公开悔罪，皇帝照做了。", en: "Ambrose wrote urging Theodosius to repent and required public penance of him, and the emperor did it." }
 ---
 
 ## 从地方长官到主教 | From governor to bishop
 
-安波罗修大约在 339 年生于今天德国的特里尔，父亲是罗马帝国高卢地区的长官。大约 370 年，他成为意大利北部一个行省的长官，驻在米兰。374 年，米兰的百姓拥立他作主教。那时他还没有受洗，八天之内就从平信徒成了主教。保罗写过“初入教的不可作监督”（提前 3:6）；安波罗修的情况很特别，他是在百姓的拥立下仓促上任的。“耶柔米：把圣经译成拉丁文的人”一课讲了同时代的另一位教父。<br>
-Ambrose was born around 339 in what is now Trier in Germany; his father was the Roman prefect of Gaul. Around 370 he became governor of a province in northern Italy, based in Milan. In 374 the people of Milan acclaimed him as their bishop. He was not yet baptized, and within eight days he went from layman to bishop. Paul had written that an overseer should be “not a new convert” (1 Timothy 3:6); Ambrose's case was unusual, since he took office in haste at the people's acclamation. The lesson on Jerome tells of another church father of the same period.
+安波罗修大约在 339 年生于今天德国的特里尔，传统上认为，他父亲是罗马帝国高卢地区的长官。大约 370 年，他成为意大利北部一个行省的长官，驻在米兰。374 年，米兰的百姓拥立他作主教。那时他还没有受洗；他受洗以后，过了八天就作了主教。保罗写过“初入教的不可作监督”（提前 3:6）；安波罗修的情况很特别，他是在百姓的拥立下仓促上任的。“耶柔米：把圣经译成拉丁文的人”一课讲了同时代的另一位教父。<br>
+Ambrose was born around 339 in what is now Trier in Germany; his father is traditionally said to have been the Roman prefect of Gaul. Around 370 he became governor of a province in northern Italy, based in Milan. In 374 the people of Milan acclaimed him as their bishop. He was not yet baptized; eight days after his baptism he was consecrated bishop. Paul had written that an overseer should be “not a new convert” (1 Timothy 3:6); Ambrose's case was unusual, since he took office in haste at the people's acclamation. The lesson on Jerome tells of another church father of the same period.
 
 ## 讲道和诗歌 | Preaching and hymns
 
@@ -61,8 +74,8 @@ Ambrose was a well-known preacher, and he also wrote hymns, such as the Latin �
 
 ## 奥古斯丁在米兰 | Augustine in Milan
 
-384 年，年轻的修辞学教师奥古斯丁来到米兰。他去听安波罗修讲道。奥古斯丁在米兰信了主，由安波罗修施洗，388 年离开米兰。一个人忠心的讲道，影响了后来对教会影响很大的一位神学家。“奥古斯丁：《忏悔录》和《上帝之城》”一课讲了奥古斯丁的故事。<br>
-In 384 the young teacher of rhetoric Augustine came to Milan. He went to hear Ambrose preach. Augustine came to faith in Milan, was baptized by Ambrose, and left Milan in 388. One man's faithful preaching influenced a theologian who would later shape the church a great deal. The lesson on Augustine tells his story.
+384 年，年轻的修辞学教师奥古斯丁来到米兰。他去听安波罗修讲道。奥古斯丁在米兰信了主，387 年由安波罗修施洗，同年离开米兰，388 年回到北非。一个人忠心的讲道，影响了后来对教会影响很大的一位神学家。“奥古斯丁：《忏悔录》和《上帝之城》”一课讲了奥古斯丁的故事。<br>
+In 384 the young teacher of rhetoric Augustine came to Milan. He went to hear Ambrose preach. Augustine came to faith in Milan, was baptized by Ambrose in 387, left Milan that same year, and returned to North Africa in 388. One man's faithful preaching influenced a theologian who would later shape the church a great deal. The lesson on Augustine tells his story.
 
 ## 不交出教堂 | Refusing to hand over a church
 

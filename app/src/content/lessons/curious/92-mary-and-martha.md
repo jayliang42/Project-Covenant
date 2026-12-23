@@ -70,8 +70,8 @@ Mary came to Jesus and “fell down at his feet,” saying the same words (John 
 
 ## 伯大尼的筵席 | The supper at Bethany
 
-逾越节前六日，有人在伯大尼为耶稣预备筵席，“马大伺候”。“马利亚就拿着一斤极贵的真哪哒香膏，抹耶稣的脚，又用自己头发去擦，屋里就满了膏的香气”（约 12:1-3）。有人批评她浪费（约 12:4-5），耶稣却说：“由她吧！她是为我安葬之日存留的”（约 12:7）。<br>
-Six days before the Passover a supper was given for Jesus in Bethany, and “Martha served.” “Mary took a pound of ointment of pure nard, very precious, and anointed Jesus's feet and wiped his feet with her hair. The house was filled with the fragrance of the ointment” (John 12:1-3). Some criticised her for waste (John 12:4-5), but Jesus said, “Leave her alone. She has kept this for the day of my burial” (John 12:7).
+逾越节前六日，有人在伯大尼为耶稣预备筵席，“马大伺候”。“马利亚就拿着一斤极贵的真哪哒香膏，抹耶稣的脚，又用自己头发去擦，屋里就满了膏的香气”（约 12:1-3）。加略人犹大问，为什么不把香膏卖了，把钱分给穷人（约 12:4-5）。耶稣却说：“由她吧！她是为我安葬之日存留的”（约 12:7）。<br>
+Six days before the Passover a supper was given for Jesus in Bethany, and “Martha served.” “Mary took a pound of ointment of pure nard, very precious, and anointed Jesus's feet and wiped his feet with her hair. The house was filled with the fragrance of the ointment” (John 12:1-3). Judas Iscariot asked why the ointment had not been sold and the money given to the poor (John 12:4-5). But Jesus said, “Leave her alone. She has kept this for the day of my burial” (John 12:7).
 
 ## 两种不同的人 | Two different people
 

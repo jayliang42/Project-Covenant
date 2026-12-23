@@ -16,6 +16,14 @@ sources:
     url: "https://www.bu.edu/missiology/?p=5087"
   - label: { zh: "艾伟德（伦敦大学亚非学院档案博客）", en: "Gladys Aylward (SOAS Archives blog)" }
     url: "https://blogs.soas.ac.uk/archives/?p=65"
+  - label: { zh: "艾伟德（华人基督教史人物辞典）", en: "Aylward, Gladys May (Biographical Dictionary of Chinese Christianity)" }
+    url: "https://bdcconline.net/en/stories/aylward-gladys-may"
+    kind: reference
+    supports: { zh: "1947 年到英国；在台湾办孤儿院，葬在台北附近", en: "Arrived in England in 1947; founded an orphanage in Taiwan and is buried near Taipei" }
+  - label: { zh: "艾伟德（Encyclopedia.com）", en: "Aylward, Gladys (Encyclopedia.com)" }
+    url: "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/aylward-gladys-1902-1970"
+    kind: reference
+    supports: { zh: "1949 年回到英国；1970 年 1 月在台北去世", en: "Returned to England in 1949; died in Taipei in January 1970" }
 scripture:
   - ref: 以赛亚书 6:8
     refEn: Isaiah 6:8
@@ -64,8 +72,8 @@ A local edict banned binding girls' feet, and the magistrate asked Gladys to ser
 
 ## 带孩子们翻山越岭 | Leading the children over the mountains
 
-抗日战争期间，山西成了战区。据记载，日军把她列为间谍，她决定带孤儿们离开。她领着孤儿院的孩子们翻越山岭，最后到了陕西西安安全的地方。关于这次长途跋涉的年份，资料有不同的记载（1938 年或 1940 年）。后来她在西安建立了一间教会，又到四川的麻风病人聚居的地方工作，1947 年回到英国。她在 1970 年去世。她的故事后来被拍成电影《六福客栈》。<br>
-During the war with Japan, Shanxi became a battleground. According to the records, the Japanese listed her as a spy, and she decided to take the orphans away. She led the orphanage children over the mountains, finally reaching safety in Xi'an, Shaanxi. Sources give different years for this long trek (1938 or 1940). Later she started a church in Xi'an and worked at a leper settlement in Sichuan, and in 1947 she returned to England. She died in 1970. Her story was later made into the film The Inn of the Sixth Happiness.
+抗日战争期间，山西成了战区。据记载，日军把她列为间谍，她决定带孤儿们离开。她领着孤儿院的孩子们翻越山岭，最后到了陕西西安安全的地方。关于这次长途跋涉的年份，资料有不同的记载（1938 年或 1940 年）。后来她在西安建立了一间教会，又到四川的麻风病人聚居的地方工作，1947 年回到英国（也有一份资料说是 1949 年）。她后来到台湾照顾孤儿，1970 年在台北去世。她的故事后来被拍成电影《六福客栈》。<br>
+During the war with Japan, Shanxi became a battleground. According to the records, the Japanese listed her as a spy, and she decided to take the orphans away. She led the orphanage children over the mountains, finally reaching safety in Xi'an, Shaanxi. Sources give different years for this long trek (1938 or 1940). Later she started a church in Xi'an and worked at a leper settlement in Sichuan, and in 1947 she returned to England (one source says 1949). She later cared for orphans in Taiwan and died in Taipei in 1970. Her story was later made into the film The Inn of the Sixth Happiness.
 
 ## 我在这里，请差遣我 | Here I am, send me
 

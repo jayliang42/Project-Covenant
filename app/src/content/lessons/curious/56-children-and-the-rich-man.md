@@ -3,7 +3,7 @@ title:
   zh: "小孩子和有钱的人：谁能进神的国？"
   en: "The children and the rich man: who can enter God's kingdom?"
 summary:
-  zh: "耶稣抱起小孩子祝福，一个有钱的年轻人却忧愁地离开。谁能进神的国？"
+  zh: "耶稣抱起小孩子祝福，一个有钱的人却忧愁地离开。谁能进神的国？"
   en: "Jesus takes children in his arms and blesses them, while a rich man walks away sad. Who can enter God's kingdom?"
 unit: jesus-people
 order: 9
@@ -70,8 +70,8 @@ Right afterwards, “one ran to him, knelt before him, and asked him, ‘Good Te
 耶稣对门徒说：“倚靠钱财的人进神的国是何等地难哪！骆驼穿过针的眼，比财主进神的国还容易呢”（可 10:24-25）。“门徒就分外希奇，对他说：这样谁能得救呢？耶稣看着他们，说：在人是不能，在神却不然，因为神凡事都能”（可 10:26-27）。<br>
 Jesus told his disciples, “how hard it is for those who trust in riches to enter into God's Kingdom! It is easier for a camel to go through a needle's eye than for a rich man to enter into God's Kingdom” (Mark 10:24-25). “They were exceedingly astonished, saying to him, ‘Then who can be saved?’ Jesus, looking at them, said, ‘With men it is impossible, but not with God, for all things are possible with God’” (Mark 10:26-27).
 
-两个故事放在一起：小孩子空着手来，被耶稣抱在怀里；有钱人带着很多东西来，却走不进去。得救是神做成的事，人靠自己做不到。<br>
-Set side by side, the two stories show children coming empty-handed and being held in Jesus' arms, and a man coming with much and unable to enter. Salvation is something God accomplishes; people cannot achieve it on their own.
+两个故事放在一起：小孩子空着手来，被耶稣抱在怀里；有钱人产业很多，听了耶稣的话，忧忧愁愁地走了。得救是神做成的事，人靠自己做不到。<br>
+Set side by side, the two stories show children coming empty-handed and being held in Jesus' arms, and a man with great possessions hearing Jesus' words and going away sorrowful. Salvation is something God accomplishes; people cannot achieve it on their own.
 
 ## 撇下和得着 | Leaving and receiving
 

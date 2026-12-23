@@ -89,7 +89,7 @@ When John the Baptist heard that people were going to Jesus, he said, “He must
 ## 井旁的妇人：活水 | The woman at the well: living water
 
 耶稣经过撒马利亚，在井旁向一个妇人要水喝。她很惊讶，因为“犹太人和撒马利亚人没有来往”（约 4:9）。耶稣说：“凡喝这水的还要再渴；人若喝我所赐的水就永远不渴。我所赐的水要在他里头成为泉源，直涌到永生。”（约 4:13-14）。他又说：“神是个灵……所以拜他的必须用心灵和诚实拜他”（约 4:24）。<br>
-Passing through Samaria, Jesus asked a woman at a well for a drink. She was surprised, “For Jews have no dealings with Samaritans” (John 4:9). Jesus said, “Everyone who drinks of this water will thirst again, but whoever drinks of the water that I will give him will never thirst again” (John 4:13-14). He also said, “God is spirit, and those who worship him must worship in spirit and truth” (John 4:24).
+Passing through Samaria, Jesus asked a woman at a well for a drink. She was surprised, “For Jews have no dealings with Samaritans” (John 4:9). Jesus said, “Everyone who drinks of this water will thirst again, but whoever drinks of the water that I will give him will never thirst again; but the water that I will give him will become in him a well of water springing up to eternal life” (John 4:13-14). He also said, “God is spirit, and those who worship him must worship in spirit and truth” (John 4:24).
 
 妇人回到城里，对人说：“你们来看！有一个人将我素来所行的一切事都给我说出来了，莫非这就是基督吗？”（约 4:29）。许多撒马利亚人信了耶稣，后来对她说，他们亲自听见了，知道这是救世主（约 4:42）。“撒马利亚人：近邻和外人”一课介绍了撒马利亚人的背景。<br>
 The woman went back to town and said, “Come, see a man who told me everything that I did. Can this be the Christ?” (John 4:29). Many Samaritans believed in Jesus, and later told her that they had heard him for themselves and knew he was the Saviour of the world (John 4:42). The lesson on the Samaritans explains their background.

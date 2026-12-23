@@ -39,7 +39,7 @@ check:
       - { zh: "她要成为教会里第一个女使徒", en: "She would become the church's first woman apostle" }
       - { zh: "在哪里传福音，也要述说她所做的", en: "Wherever the gospel is preached, her deed will be told" }
     answer: 2
-    explain: { zh: "耶稣说：“普天之下，无论在什么地方传这福音，也要述说这女人所做的，以为记念”（可 14:9）。门徒看为浪费的事，耶稣称为美事。", en: "Jesus said, “wherever this Good News may be preached throughout the whole world, that which this woman has done will also be spoken of for a memorial of her” (Mark 14:9). What the disciples called waste, Jesus called a beautiful thing." }
+    explain: { zh: "耶稣说：“普天之下，无论在什么地方传这福音，也要述说这女人所做的，以为记念”（可 14:9）。有些人看为浪费的事，耶稣称为美事。", en: "Jesus said, “wherever this Good News may be preached throughout the whole world, that which this woman has done will also be spoken of for a memorial of her” (Mark 14:9). What some called waste, Jesus called a beautiful thing." }
   - q: { zh: "耶稣说这女人把香膏预先浇在他身上，是为了什么事？", en: "Jesus said the woman poured the ointment on him beforehand for what?" }
     options:
       - { zh: "为他安葬的事", en: "For his burial" }
@@ -47,6 +47,15 @@ check:
       - { zh: "为他庆祝生日", en: "For his birthday" }
     answer: 0
     explain: { zh: "耶稣说：“她在我身上做的是一件美事。”（可 14:6）他又说，她是尽她所能的，为他安葬的事把香膏预先浇在他身上（可 14:8）。", en: "Jesus said she had done a beautiful thing for him (Mark 14:6). He added that she had done what she could, anointing his body beforehand for burial (Mark 14:8)." }
+sources:
+  - label: { zh: "马可福音 14:3 注释汇编（Bible Hub）", en: "Commentaries on Mark 14:3 (Bible Hub)" }
+    url: "https://biblehub.com/commentaries/mark/14-3.htm"
+    kind: reference
+    supports: { zh: "Ellicott 和 Jamieson-Fausset-Brown 认为马可和约翰讲的是同一件事", en: "Ellicott and Jamieson-Fausset-Brown take Mark and John to tell of the same event" }
+  - label: { zh: "路加福音 7:37 注释汇编（Bible Hub）", en: "Commentaries on Luke 7:37 (Bible Hub)" }
+    url: "https://biblehub.com/commentaries/luke/7-37.htm"
+    kind: reference
+    supports: { zh: "Ellicott、Poole、Gill 和 Bengel 认为路加记的是另一件事", en: "Ellicott, Poole, Gill and Bengel take Luke's account as a different event" }
 ---
 
 ## 伯大尼的筵席 | A dinner in Bethany
@@ -56,8 +65,8 @@ check:
 
 ## 一斤真哪哒香膏 | A pound of pure nard
 
-“马利亚就拿着一斤极贵的真哪哒香膏，抹耶稣的脚，又用自己头发去擦，屋里就满了膏的香气。”（约 12:3）。马可福音说，她“打破玉瓶，把膏浇在耶稣的头上”（可 14:3）。几位福音书作者从不同角度记下这件事；路加福音 7 章另有一个女人用香膏抹耶稣，解经者多认为那是另一件事。用头发擦脚，是很谦卑、也很亲密的举动。“法利赛人家里的女人：赦免多的，爱也多”一课讲了路加记载的那件事。<br>
-Mary “took a pound of ointment of pure nard” and “anointed Jesus’s feet and wiped his feet with her hair. The house was filled with the fragrance of the ointment” (John 12:3). Mark says she “broke the jar, and poured it over his head” (Mark 14:3). The Gospel writers record this event from different angles; Luke 7 tells of another woman who anointed Jesus, and most interpreters think that was a different event. Wiping his feet with her hair was a humble and intimate act. The lesson on the woman at the Pharisee's house tells the event Luke records.
+“马利亚就拿着一斤极贵的真哪哒香膏，抹耶稣的脚，又用自己头发去擦，屋里就满了膏的香气。”（约 12:3）。马可没有写出这个女人的名字，只说有一个女人“打破玉瓶，把膏浇在耶稣的头上”（可 14:3）。马可讲这顿饭以前，先写了“过两天是逾越节”（可 14:1），约翰写的是六日。许多解经者认为，两处讲的是同一件事，这一课也这样读。路加福音 7 章另有一个女人用香膏抹耶稣，许多解经者认为那是另一件事。用头发擦脚，是很谦卑、也很亲密的举动。“法利赛人家里的女人：赦免多的，爱也多”一课讲了路加记载的那件事。<br>
+Mary “took a pound of ointment of pure nard” and “anointed Jesus’s feet and wiped his feet with her hair. The house was filled with the fragrance of the ointment” (John 12:3). Mark does not name the woman. He says that a woman “broke the jar, and poured it over his head” (Mark 14:3). Before he tells of the dinner, Mark writes that the Passover was two days away (Mark 14:1), while John says six days. Many interpreters think the two accounts tell of the same event, and this lesson reads them that way. Luke 7 tells of another woman who anointed Jesus, and many interpreters think that was a different event. Wiping his feet with her hair was a humble and intimate act. The lesson on the woman at the Pharisee's house tells the event Luke records.
 
 ## 何用这样枉费？ | Why this waste?
 
@@ -66,8 +75,8 @@ Some were indignant, saying, “Why has this ointment been wasted? For this migh
 
 ## 她在我身上做的是一件美事 | She has done a good work for me
 
-耶稣说：“由她吧！为什么难为她呢？她在我身上做的是一件美事。”（可 14:6）。“她所做的，是尽她所能的；她是为我安葬的事把香膏预先浇在我身上。”（可 14:8）。门徒还不明白耶稣快要受死，马利亚却好像已经明白了一些。耶稣也说：“常有穷人和你们同在，只是你们不常有我。”（约 12:8）。耶稣并没有轻看穷人，律法本来就吩咐人要向穷乏的弟兄松开手（申 15:11）；他是说，在他快要受死的这个时刻，马利亚的爱心是合宜的。<br>
-Jesus said, “Leave her alone. Why do you trouble her? She has done a good work for me” (Mark 14:6). “She has done what she could. She has anointed my body beforehand for the burying” (Mark 14:8). The disciples did not yet understand that Jesus was about to die, yet Mary seems to have understood something. Jesus also said, “For you always have the poor with you, but you don’t always have me” (John 12:8). Jesus did not look down on the poor, since the law itself commanded people to open their hands to the needy (Deuteronomy 15:11); he meant that at this moment, just before his death, Mary's act of love was fitting.
+耶稣说：“由她吧！为什么难为她呢？她在我身上做的是一件美事。”（可 14:6）。“她所做的，是尽她所能的；她是为我安葬的事把香膏预先浇在我身上。”（可 14:8）。门徒还不明白耶稣快要受死，献香膏的女人却好像已经明白了一些。耶稣也说：“常有穷人和你们同在，只是你们不常有我。”（约 12:8）。耶稣并没有轻看穷人，律法本来就吩咐人要向穷乏的弟兄松开手（申 15:11）；他是说，在他快要受死的这个时刻，她的爱心是合宜的。<br>
+Jesus said, “Leave her alone. Why do you trouble her? She has done a good work for me” (Mark 14:6). “She has done what she could. She has anointed my body beforehand for the burying” (Mark 14:8). The disciples did not yet understand that Jesus was about to die, yet the woman who brought the perfume seems to have understood something. Jesus also said, “For you always have the poor with you, but you don’t always have me” (John 12:8). Jesus did not look down on the poor, since the law itself commanded people to open their hands to the needy (Deuteronomy 15:11); he meant that at this moment, just before his death, her act of love was fitting.
 
 ## 普天之下都要述说 | Told throughout the whole world
 

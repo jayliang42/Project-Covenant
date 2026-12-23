@@ -36,10 +36,10 @@ check:
   - q: { zh: "1856 年萨里花园音乐厅发生了什么事？", en: "What happened at the Surrey Gardens Music Hall in 1856?" }
     options:
       - { zh: "有人喊“失火”，引起踩踏，有人死亡", en: "A false fire alarm caused a crush and deaths" }
-      - { zh: "司布真在那里第一次讲道", en: "Spurgeon preached his first sermon there" }
-      - { zh: "大都会会幕堂在那里落成", en: "The Metropolitan Tabernacle opened there" }
+      - { zh: "司布真在那里讲了一生的第一篇道", en: "Spurgeon preached the first sermon of his life there" }
+      - { zh: "大会幕在那里落成启用", en: "The Metropolitan Tabernacle opened there" }
     answer: 0
-    explain: { zh: "1856 年 10 月，司布真在萨里花园音乐厅讲道，约有上万人聚集。有人喊“失火”，人群拥挤踩踏，七人死亡。这件事给二十二岁的他留下长久的伤痛，也让他更体会神在软弱中的安慰。", en: "In October 1856 Spurgeon preached at the Surrey Gardens Music Hall to a crowd of about ten thousand. Someone shouted “Fire!” and in the crush seven people died. The disaster left the twenty-two-year-old with lasting grief." }
+    explain: { zh: "1856 年 10 月，司布真在萨里花园音乐厅讲道，约有上万人聚集。有人喊“失火”，人群拥挤踩踏，七人死亡。这件事给二十二岁的他留下长久的伤痛。", en: "In October 1856 Spurgeon preached at the Surrey Gardens Music Hall to a crowd of about ten thousand. Someone shouted “Fire!” and in the crush seven people died. The disaster left the twenty-two-year-old with lasting grief." }
 sources:
   - label: { zh: "司布真（维基百科）", en: "Charles Spurgeon (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Charles_Spurgeon"
@@ -86,8 +86,8 @@ In 1887 an article he published in his own magazine began what became known as t
 
 ## 如果你也在低谷 | If you too are in a low place
 
-司布真的故事告诉我们，忧郁的人也可以是爱神、被神使用的人。如果你长时间心情低落、睡不好、提不起劲，或者有伤害自己的念头，请尽快告诉一个信任的人，也去看医生或心理咨询师。今天有很多司布真那个时代没有的帮助。祷告和专业治疗可以一起进行。<br>
-Spurgeon's story shows that people who suffer from depression can also love God and be used by him. If you have felt low for a long time, cannot sleep, have lost interest in things, or have thoughts of harming yourself, please tell someone you trust soon, and see a doctor or counsellor. Today there is help that did not exist in Spurgeon's day. Prayer and professional treatment can go together.
+司布真的故事告诉我们，忧郁的人也可以是爱神、被神使用的人。如果你长时间心情低落、睡不好、提不起劲，请尽快告诉一个信任的人，也去看医生或心理咨询师。如果你有伤害自己的念头，请马上联系当地的急救服务或心理危机热线，并告诉身边信任的人，不要一个人待着。如果有立即的危险，请马上拨打当地的急救电话。今天有很多司布真那个时代没有的帮助。祷告和专业治疗可以一起进行。<br>
+Spurgeon's story shows that people who suffer from depression can also love God and be used by him. If you have felt low for a long time, cannot sleep, or have lost interest in things, please tell someone you trust soon, and see a doctor or counsellor. If you have thoughts of harming yourself, contact local emergency services or a crisis line right away, tell someone you trust nearby, and do not stay alone. If you are in immediate danger, call your local emergency number now. Today there is help that did not exist in Spurgeon's day. Prayer and professional treatment can go together.
 
 “心情低落的时候”一课讲怎样面对低落的心情，“慕勒：布里斯托的孤儿院和祷告”一课介绍同时代的另一位信徒。<br>
 The lesson on feeling down discusses how to face low moods, and the lesson on George Müller introduces another believer of the same era.

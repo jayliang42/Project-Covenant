@@ -35,7 +35,7 @@ study:
     - { zh: "你在什么地方觉得孤单、像在逃亡？“我也与你同在”对你说什么？", en: "Where do you feel alone, as if on the run? What does “I am with you” say to you?" }
 hard:
   q: { zh: "雅各的愿说“神若与我同在……我就必以耶和华为我的神”（20–21 节）。这是在和神讲条件吗？", en: "Jacob's vow says, “If God will be with me … and Yahweh will be my God” (verses 20–21). Is he bargaining with God?" }
-  a: { zh: "许多解经者认为是的：这时的雅各还是那个惯于讨价还价的人，他的信心刚刚开始。神并没有因此拒绝他；在接下来二十年里，神实现了每一个应许，慢慢改变了他（参 32 章）。也有人指出，希伯来文的“若”可以译作“既然”，表示雅各是在回应神的应许。无论哪种读法，这一章显示，神先向人施恩，人的信心是在这恩典里一步一步长起来的。", en: "Many interpreters think so: Jacob is still a bargainer, and his faith is only beginning. God does not reject him for it; over the next twenty years he fulfils every promise and slowly changes Jacob (see chapter 32). Others note that the Hebrew “if” can be rendered “since,” making Jacob's words a response to God's promise. On either reading, the chapter shows God first showing grace, and faith growing step by step within that grace." }
+  a: { zh: "许多解经者认为是的：这时的雅各还是那个惯于讨价还价的人，他的信心刚刚开始。神并没有因此拒绝他；在接下来二十年里，神照着应许与他同在，保佑他，又领他归回（28:15），也慢慢改变了他（参 32 章）。也有人认为，雅各是在回应神刚刚给他的应许（15 节）。无论哪种读法，这一章显示，神先向人施恩，人的信心是在这恩典里一步一步长起来的。", en: "Many interpreters think so: Jacob is still a bargainer, and his faith is only beginning. God does not reject him for it; over the next twenty years God is with him, keeps him and brings him back as promised (28:15), and slowly changes him (see chapter 32). Others read Jacob's words as a response to the promise God has just given him (verse 15). On either reading, the chapter shows God first showing grace, and faith growing step by step within that grace." }
 check:
   - q: { zh: "以撒这次给雅各祝福，求神把什么赐给他（4 节）？", en: "In this blessing, what did Isaac ask God to give Jacob (verse 4)?" }
     options:
@@ -81,8 +81,8 @@ Jacob went out from Beersheba toward Haran (verse 10). His grandfather's servant
 
 ## 这是神的殿（16–19 节） | This is the house of God (verses 16–19)
 
-雅各睡醒了，说，耶和华真在这里，我竟不知道（16 节）。他以为自己离开了家，也就离开了神。他就惧怕，说，这地方何等可畏，这不是别的，乃是神的殿，也是天的门（17 节）。他清早起来，把所枕的石头立作柱子，浇油在上面，给那地方起名叫伯特利（18–19 节）。那地方原先叫路斯，经文只称它为“一个地方”，因着神在那里向人显现，才成了神的殿。<br>
-Jacob awoke and said: surely Yahweh is in this place, and I did not know it (verse 16). He had supposed that in leaving home he had left God behind. He was afraid and said: how awesome this place is; this is none other than God's house, and this is the gate of heaven (verse 17). He rose early in the morning, took the stone he had put under his head, set it up as a pillar, poured oil on its top, and called the name of that place Bethel (verses 18–19). The town had been called Luz and the text calls the spot only “a certain place”; it became the house of God because God appeared to a man there.
+雅各睡醒了，说，耶和华真在这里，我竟不知道（16 节）。他也许以为离开了家，也就离开了神。他就惧怕，说，这地方何等可畏，这不是别的，乃是神的殿，也是天的门（17 节）。他清早起来，把所枕的石头立作柱子，浇油在上面，给那地方起名叫伯特利（18–19 节）。那地方原先叫路斯，经文只称它为“一个地方”，因着神在那里向人显现，才成了神的殿。<br>
+Jacob awoke and said: surely Yahweh is in this place, and I did not know it (verse 16). He may have supposed that in leaving home he had left God behind. He was afraid and said: how awesome this place is; this is none other than God's house, and this is the gate of heaven (verse 17). He rose early in the morning, took the stone he had put under his head, set it up as a pillar, poured oil on its top, and called the name of that place Bethel (verses 18–19). The town had been called Luz and the text calls the spot only “a certain place”; it became the house of God because God appeared to a man there.
 
 ## 雅各的愿（20–22 节） | Jacob's vow (verses 20–22)
 

@@ -26,7 +26,7 @@ reflect:
   - { zh: "最近读经时，有哪一段让你看不懂？试着照本课的步骤走一遍。", en: "Which passage has puzzled you lately? Try walking through the steps in this lesson." }
   - { zh: "你身边有没有一个可以一起读经、一起提问的人？", en: "Is there someone near you with whom you can read and ask questions?" }
 check:
-  - q: { zh: "埃提阿伯的太监读以赛亚书时，对腓利说了什么？", en: "What did the Ethiopian official say to Philip while reading Isaiah?" }
+  - q: { zh: "衣索匹亚的太监读以赛亚书时，对腓利说了什么？", en: "What did the Ethiopian official say to Philip while reading Isaiah?" }
     options:
       - { zh: "“没有人指教我，怎能明白呢？”", en: "“How can I, unless someone explains it to me?”" }
       - { zh: "“先知这些话我全都明白了。”", en: "“I understand all of the prophet's words.”" }
@@ -54,7 +54,7 @@ check:
 圣经是很久以前、在不同的文化里写成的，有许多不同的文体。读的时候遇到难处，并不表示你读错了，也不表示你信心不够。连使徒彼得也说，保罗的信里“有些难明白的”（彼后 3:16）。<br>
 The Bible was written long ago, in other cultures, and in many kinds of writing. Meeting difficulties as you read does not mean you are reading wrongly or that your faith is weak. Even the apostle Peter said that in Paul's letters “there are some things that are hard to understand” (2 Peter 3:16).
 
-埃提阿伯的太监在车上读以赛亚书，腓利问他：“你所念的，你明白吗？”他说：“没有人指教我，怎能明白呢？”（徒 8:30-31）。他没有因为看不懂就放下书。他请腓利上车，一起读。<br>
+衣索匹亚的太监在车上读以赛亚书，腓利问他：“你所念的，你明白吗？”他说：“没有人指教我，怎能明白呢？”（徒 8:30-31）。他没有因为看不懂就放下书。他请腓利上车，一起读。<br>
 The Ethiopian official was reading Isaiah in his chariot when Philip asked him, “Do you understand what you are reading?” He said, “How can I, unless someone explains it to me?” (Acts 8:30-31). He did not put the book down; he invited Philip to sit with him and read together.
 
 ## 几个实际的做法 | Some practical steps

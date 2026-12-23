@@ -22,7 +22,7 @@ scripture:
     text:
       zh: "愿赐平安的神亲自使你们全然成圣！又愿你们的灵与魂与身子得蒙保守，在我们主耶稣基督降临的时候，完全无可指摘！那召你们的本是信实的，他必成就这事。"
       en: "May the God of peace himself sanctify you completely. May your whole spirit, soul, and body be preserved blameless at the coming of our Lord Jesus Christ. He who calls you is faithful, who will also do it."
-before: { zh: "第 4 章讲已死的信徒。第 5 章接着讲还活着的人：主什么时候来？保罗没有给日期，他讲应当怎样等候。全章有三段：1–11 节儆醒的人，12–22 节群体生活的劝勉，23–28 节祷告和问安。读 12–22 节时，看看哪些劝勉和别人有关，哪些和神有关。", en: "Chapter 4 dealt with believers who had died. Chapter 5 turns to the living: when will the Lord come? Paul gives no date; he speaks of how to wait. There are three parts: people who stay awake in verses 1–11, exhortations for community life in verses 12–22, and prayer and greetings in verses 23–28. In verses 12–22, see which exhortations concern others and which concern God." }
+before: { zh: "第 4 章末了讲已死的信徒。第 5 章接着讲还活着的人：主什么时候来？保罗没有给日期，他讲应当怎样等候。全章有三段：1–11 节儆醒的人，12–22 节群体生活的劝勉，23–28 节祷告和问安。读 12–22 节时，看看哪些劝勉和别人有关，哪些和神有关。", en: "The end of chapter 4 dealt with believers who had died. Chapter 5 turns to the living: when will the Lord come? Paul gives no date; he speaks of how to wait. There are three parts: people who stay awake in verses 1–11, exhortations for community life in verses 12–22, and prayer and greetings in verses 23–28. In verses 12–22, see which exhortations concern others and which concern God." }
 study:
   observe:
     - { zh: "1–11 节里，保罗用了哪些成对的图画（白昼和黑夜……）？", en: "Which paired images does Paul use in verses 1–11 (day and night, and so on)?" }
@@ -32,10 +32,10 @@ study:
     - { zh: "第 19–21 节说“不要消灭圣灵的感动，不要藐视先知的讲论，但要凡事察验”。这三句怎样平衡？", en: "Verses 19–21 say not to quench the Spirit, not to despise prophecy, and to test everything. How do the three balance?" }
   apply:
     - { zh: "第 14 节提到三种人：不守规矩的、灰心的、软弱的。你身边有这样的人吗？你可以怎样对待？", en: "Verse 14 mentions three kinds of people: the disorderly, the fainthearted, the weak. Are such people near you? How could you treat them?" }
-    - { zh: "“凡事谢恩”：今天有哪一件不容易的事，你也可以为它感谢？", en: "“In everything give thanks”: is there something hard today for which you could still give thanks?" }
+    - { zh: "“凡事谢恩”：在今天一件不容易的事当中，你还能为什么向神感谢？如果现在说不出感谢，也可以先向神诉苦。", en: "“In everything give thanks”: in something hard today, what could you still thank God for? If you cannot give thanks now, you can begin by telling God your pain." }
 hard:
   q: { zh: "“凡事谢恩”是不是说，遇到坏事也要为它感谢？", en: "Does “in everything give thanks” mean thanking God for bad things?" }
-  a: { zh: "原文是“在凡事中”谢恩，许多解经者指出，这是说在任何处境里都要感谢；恶事本身并没有因此变成好事。圣经里也有哀歌和诉苦的祷告（参诗 13；22），保罗自己也流过泪（林后 2:4）。在难处中谢恩，是记得神仍然同在、仍然信实；这和假装不痛苦是两回事。", en: "The Greek says “in everything,” and many interpreters note that this means giving thanks in every circumstance, without calling evil itself good. Scripture also contains laments and complaints in prayer (see Psalms 13; 22), and Paul himself wept (2 Corinthians 2:4). Thanksgiving in hardship remembers that God is still present and faithful; it is not pretending there is no pain." }
+  a: { zh: "不是。这一节叫人在凡事当中谢恩，没有叫人为坏事本身感谢。恶事仍然是恶事，受了伤害的人不必为所受的伤害谢恩。圣经里也有哀歌和诉苦的祷告（参诗 13；22），保罗自己也流过泪（林后 2:4）。在难处中谢恩，是记得神仍然同在、仍然信实。人不需要假装不痛苦。", en: "No. The verse says to give thanks in everything. It does not say to give thanks for the bad thing itself. Evil is still evil, and a person who was harmed need not give thanks for the harm. Scripture also contains laments and complaints in prayer (see Psalms 13; 22), and Paul himself wept (2 Corinthians 2:4). To give thanks in hardship is to remember that God is still present and faithful. No one has to pretend there is no pain." }
 check:
   - q: { zh: "主的日子对信徒和对别人有什么不同（4–5 节）？", en: "How does the day of the Lord differ for believers and for others (verses 4–5)?" }
     options:
@@ -77,8 +77,8 @@ The end of the previous chapter spoke of the Lord's coming, and people naturally
 
 ## 教会里的相待（12–15 节） | How to treat one another in the church (verses 12–15)
 
-保罗先讲怎样对待带领的人：要敬重那在他们中间劳苦、在主里面治理他们、劝戒他们的，因他们所做的工，用爱心格外尊重他们（12–13 节）。然后讲怎样对待不同光景的人，各有各的办法：不守规矩的要警戒，灰心的要勉励，软弱的要扶助，又要向众人忍耐（14 节）。对灰心的人用警戒的办法，或者对不守规矩的人只是安慰，都用错了。无论是谁都不可以恶报恶，要追求良善（15 节）。<br>
-Paul first says how to treat those who lead: know those who labor among them, are over them in the Lord and admonish them, and respect and honor them in love for their work's sake (verses 12–13). Then he says how to treat people in different conditions, each in its own way: admonish the disorderly, encourage the fainthearted, support the weak, be patient toward all (verse 14). To admonish the fainthearted, or merely to soothe the disorderly, is to use the wrong remedy. See that no one repays evil for evil, and always follow after what is good (verse 15).
+保罗先讲怎样对待带领的人：要敬重那在他们中间劳苦、在主里面治理他们、劝戒他们的，因他们所做的工，用爱心格外尊重他们（12–13 节）。这里的尊重是因他们所做的工，没有叫人容忍带领的人作恶。凡事仍要察验，各样的恶事仍要禁戒（21–22 节）。然后讲怎样对待不同光景的人，各有各的办法：不守规矩的要警戒，灰心的要勉励，软弱的要扶助，又要向众人忍耐（14 节）。对灰心的人用警戒的办法，或者对不守规矩的人只是安慰，都用错了。无论是谁都不可以恶报恶，要追求良善（15 节）。<br>
+Paul first says how to treat those who lead: know those who labor among them, are over them in the Lord and admonish them, and respect and honor them in love for their work's sake (verses 12–13). This honor is given for their work, and it does not ask anyone to tolerate a leader's wrongdoing. All things are still to be tested, and every form of evil is to be refused (verses 21–22). Then he says how to treat people in different conditions, each in its own way: admonish the disorderly, encourage the fainthearted, support the weak, be patient toward all (verse 14). To admonish the fainthearted, or merely to soothe the disorderly, is to use the wrong remedy. See that no one repays evil for evil, and always follow after what is good (verse 15).
 
 ## 喜乐、祷告、谢恩（16–22 节） | Rejoice, pray, give thanks (verses 16–22)
 

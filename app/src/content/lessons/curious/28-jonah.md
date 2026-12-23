@@ -33,7 +33,7 @@ reflect:
 check:
   - q: { zh: "约拿为什么逃往他施？", en: "Why did Jonah flee to Tarshish?" }
     options:
-      - { zh: "他认为神不会真的毁灭那城", en: "He thought God would never really destroy it" }
+      - { zh: "他想先去他施传神的信息", en: "He wanted to preach God's message there first" }
       - { zh: "他知道神有怜悯，会饶恕尼尼微", en: "He knew God was merciful and would spare Nineveh" }
       - { zh: "他怕尼尼微人会杀害他", en: "He feared the Ninevites would kill him" }
     answer: 1
@@ -52,6 +52,11 @@ check:
       - { zh: "约拿的家人和朋友", en: "Jonah's family and friends" }
     answer: 0
     explain: { zh: "这一课说，约拿书里，外邦水手和尼尼微人都比先知更快回应神。神的怜悯临到以色列，也临到以色列的敌人，甚至顾念城里的牲畜。", en: "The lesson says that in Jonah the foreign sailors and the people of Nineveh respond to God faster than the prophet does. God's mercy reaches Israel and Israel's enemies too, and he cares even for the city's animals." }
+sources:
+  - label: { zh: "Shawn Zelig Aster，《主前 8 世纪上半叶以色列派往亚述的使团》（Biblica 97，2016），第 191 页", en: "Shawn Zelig Aster, “Israelite Embassies to Assyria in the First Half of the Eighth Century” (Biblica 97, 2016), p. 191" }
+    url: "https://www.bsw.org/biblica/vol-97-2016/israelite-embassies-to-assyria-in-the-first-half-of-the-eighth-century/614/article-p191.html"
+    kind: reference
+    supports: { zh: "耶罗波安二世的时候，亚述比以色列强大", en: "In the days of Jeroboam II, Assyria was stronger than Israel" }
 further:
   - label: { zh: "旧约时间线", en: "Old Testament Timeline" }
     path: Bible_Timeline/Old_Testament_Timeline_Bilingual.md
@@ -63,8 +68,8 @@ further:
 约拿是以色列北国的先知。列王纪下 14:25 提到他，说他在耶罗波安二世的时候预言以色列要收回边界。神对他说：“你起来往尼尼微大城去，向其中的居民呼喊，因为他们的恶达到我面前”（拿 1:2）。<br>
 Jonah was a prophet of the northern kingdom of Israel. Second Kings 14:25 mentions him, saying that under Jeroboam II he prophesied that Israel would recover its borders. God told him, “Arise, go to Nineveh, that great city, and preach against it, for their wickedness has come up before me” (Jonah 1:2).
 
-尼尼微是亚述的大城。亚述是当时最强的帝国，后来灭了以色列北国。对约拿来说，这等于叫他去敌人的大城传道。<br>
-Nineveh was a great city of Assyria. Assyria was the strongest empire of the day, and it later destroyed the northern kingdom of Israel. For Jonah, this meant preaching in a great city of the enemy.
+尼尼微是亚述的大城。亚述当时比以色列强大，后来灭了以色列北国。对约拿来说，这等于叫他去敌人的大城传道。<br>
+Nineveh was a great city of Assyria. Assyria was stronger than Israel at that time, and it later destroyed the northern kingdom of Israel. For Jonah, this meant preaching in a great city of the enemy.
 
 ## 往反方向逃 | Running the other way
 
@@ -81,8 +86,8 @@ God spoke to Jonah a second time, and this time he went. His message was one sen
 
 ## 先知生气了 | The prophet gets angry
 
-故事到这里本来可以结束，但第 4 章才是重点。约拿非常不高兴，对神说出他当初逃跑的原因：“我知道你是有恩典、有怜悯的神，不轻易发怒，有丰盛的慈爱，并且后悔不降所说的灾，所以我急速逃往他施去”（拿 4:2）。他甚至说：“我死了比活着还好”（拿 4:3）。<br>
-The story could have ended there, but chapter 4 is the point. Jonah was very displeased and told God why he had run in the first place: “Therefore I hurried to flee to Tarshish, for I knew that you are a gracious God, and merciful, slow to anger, and abundant in loving kindness, and you relent of doing harm” (Jonah 4:2). He even said, “It is better for me to die than to live” (Jonah 4:3).
+故事到这里本来可以结束，但第 4 章才是重点。约拿非常不高兴，对神说出他当初逃跑的原因：“我知道你是有恩典、有怜悯的神，不轻易发怒，有丰盛的慈爱，并且后悔不降所说的灾，所以我急速逃往他施去”（拿 4:2）。他甚至说：“我死了比活着还好”（拿 4:3）。神没有丢下他，继续和他说话（拿 4:4）。如果你也有不想活的念头，请现在就告诉一个你信任的人，或者联系当地的紧急服务或危机热线。<br>
+The story could have ended there, but chapter 4 is the point. Jonah was very displeased and told God why he had run in the first place: “Therefore I hurried to flee to Tarshish, for I knew that you are a gracious God, and merciful, slow to anger, and abundant in loving kindness, and you relent of doing harm” (Jonah 4:2). He even said, “It is better for me to die than to live” (Jonah 4:3). God did not leave him, and kept talking with him (Jonah 4:4). If you also have thoughts of not wanting to live, please tell someone you trust now, or contact your local emergency service or a crisis line.
 
 约拿坐在城外，等着看城怎样。神让一棵蓖麻长起来给他遮阴，第二天又让它枯干，约拿又发怒。神说：这蓖麻不是你栽种的，“一夜发生，一夜干死，你尚且爱惜”；“何况这尼尼微大城，其中不能分辨左手右手的有十二万多人，并有许多牲畜，我岂能不爱惜呢？”（拿 4:10-11）全书就停在这个问题上。<br>
 Jonah sat outside the city to see what would happen. God made a vine grow to give him shade, then made it wither the next day, and Jonah was angry again. God said that Jonah cared about a vine he had not planted, which “came up in a night, and perished in a night”; “Shouldn't I be concerned for Nineveh, that great city, in which are more than one hundred twenty thousand persons who can't discern between their right hand and their left hand; and also much livestock?” (Jonah 4:10-11). The book stops on that question.

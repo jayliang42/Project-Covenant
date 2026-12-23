@@ -6,13 +6,16 @@ import { url } from '../../lib/content';
 <AppLayout title="今日复习" description="学过的课、读过的词和收藏的经文，一次一张卡，隔几天再回来">
   <header class="page-head">
     <h1><T zh="今日复习" en="Today's review" /></h1>
-    <p class="muted"><T zh="一次一张卡。先自己回想，再点开看答案，然后选一档。每个按钮上写着这张卡下次哪天出现。排期只存在这台设备上。" en="One card at a time. Recall it yourself, reveal the answer, then pick how it went. Each button says when the card comes back. The schedule stays on this device." /></p>
-    <p class="muted small"><T zh="电脑上可以按空格或回车点开，按 1 到 4 选档。" en="On a computer, press Space or Enter to reveal and 1 to 4 to answer." /> <a href={url('review/rules/')}><T zh="复习规则" en="How review works" /></a></p>
+    <details class="review-how muted">
+      <summary><T zh="怎样复习" en="How to review" /></summary>
+      <p><T zh="一次一张卡。先自己回想，再点开看答案，然后选一档。每个按钮上写着这张卡下次哪天出现。排期只存在这台设备上。" en="One card at a time. Recall it yourself, reveal the answer, then pick how it went. Each button says when the card comes back. The schedule stays on this device." /></p>
+      <p><T zh="打开“听经文”以后，经文卡先读给你听，不显示文字。" en="When “Listen to verses” is on, verse cards are read aloud first, with the words hidden." /></p>
+      <p><T zh="电脑上可以按空格或回车点开，按 1 到 4 选档。" en="On a computer, press Space or Enter to reveal and 1 to 4 to answer." /> <a href={url('review/rules/')}><T zh="复习规则" en="How review works" /></a></p>
+    </details>
   </header>
   <section class="trainer" data-trainer>
     <p class="trainer-tools" data-trainer-tools hidden>
       <button type="button" class="btn btn-ghost" data-listen aria-pressed="false"><T zh="听经文" en="Listen to verses" /></button>
-      <small class="muted"><T zh="打开以后，经文卡先读给你听，不显示文字。" en="When on, verse cards are read aloud first, with the words hidden." /></small>
     </p>
     <p class="muted" data-review-empty hidden><T zh="今天没有要复习的卡。读完一课、做了测验，明天这里就会有卡。也可以加入一个卡包，不读课也能练。" en="Nothing is due today. Finish a lesson and its quick check, and cards will appear here tomorrow. You can also add a card pack and practise without reading a lesson." /> <a href={url('packs/')}><T zh="看看卡包" en="See the card packs" /></a></p>
     <div data-trainer-stage aria-live="off"></div>

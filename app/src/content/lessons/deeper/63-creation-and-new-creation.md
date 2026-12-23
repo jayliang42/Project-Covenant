@@ -42,7 +42,7 @@ check:
     options:
       - { zh: "“天”还是“地”", en: "Whether it says “heaven” or “earth”" }
       - { zh: "“主的日子”还是“审判的日子”", en: "Whether it says “day of the Lord” or “day of judgment”" }
-      - { zh: "“烧尽”还是“被显露”", en: "Whether it says “burned up” or “laid bare”" }
+      - { zh: "“烧尽”还是“被发现”", en: "Whether it says “burned up” or “found”" }
     answer: 2
     explain: { zh: "和合本照前一种读法。学者沃尔特斯认为后一种读法指世界像金属被火炼净一样，经过审判而被更新。", en: "The Chinese Union Version follows the first reading. The scholar Al Wolters argues that the second pictures the world purified like metal in a furnace, renewed through judgment." }
 further:
@@ -50,14 +50,20 @@ further:
     path: Bible_Timeline/Bible_Covenants_Bilingual.md
     why: { zh: "神和挪亚立约时，也和“一切活物”立约。", en: "When God made his covenant with Noah, it included “every living creature.”" }
 sources:
-  - label: { zh: "Al Wolters：彼得后书 3:10 的世界观和经文鉴别（Westminster Theological Journal，1987）", en: "Al Wolters, Worldview and Textual Criticism in 2 Peter 3:10 (Westminster Theological Journal, 1987)" }
-    url: "https://tukampendatastore.blob.core.windows.net/neocalvinism/allofliferedeemed/Wolters/AMW19872Peter3.pdf"
+  - label: { zh: "彼得后书 3:10 与推测性修订（Aaron K. Tresham，《马斯特神学院期刊》，2010，英文）", en: "A Test Case for Conjectural Emendation: 2 Peter 3:10d (Aaron K. Tresham, The Master's Seminary Journal, 2010)" }
+    url: "https://tms.edu/wp-content/uploads/2021/09/tmsj21c.pdf"
+    kind: reference
+    supports: { zh: "各种抄本写法和译法；沃尔特斯 1987 年文章的论点，以及反对的意见", en: "The manuscript readings and translations; the argument of Wolters' 1987 article and the objections to it" }
+  - label: { zh: "末世中受造界的结局（David W. Jones、Andrew J. Spencer，《东南神学评论》，2018，英文）", en: "The Fate of Creation in the Eschaton (David W. Jones and Andrew J. Spencer, Southeastern Theological Review, 2018)" }
+    url: "https://www.sebts.edu/wp-content/uploads/2023/06/STRIssue9.1_JonesSpencer.pdf"
+    kind: reference
+    supports: { zh: "英王钦定本所依据的写法；西奈抄本和梵蒂冈抄本作“被发现”；毁灭和更新两种看法", en: "The reading behind the King James Version; Sinaiticus and Vaticanus have “will be found”; the views of annihilation and restoration" }
 ---
 
 ## 起初 | In the beginning
 
 创世记第 1 章说，神用六日创造天地万物，然后“神看着一切所造的都甚好”（创 1:31）。人照着神的形象被造，被托付管理这个世界。伊甸园里有河流、生命树，神和人同在。<br>
-Genesis 1 says God made heaven and earth and all that is in them, and then “God saw everything that he had made, and, behold, it was very good” (Genesis 1:31). Humans were made in God's image and entrusted with caring for the world. In Eden there was a river and the tree of life, and God was present with humanity.
+Genesis 1 says God made heaven and earth and all that is in them in six days, and then “God saw everything that he had made, and, behold, it was very good” (Genesis 1:31). Humans were made in God's image and entrusted with caring for the world. In Eden there was a river and the tree of life, and God was present with humanity.
 
 人犯罪以后，地受了咒诅，人被赶出伊甸园，死亡进入世界。但神没有放弃他所造的世界。挪亚洪水以后，神和“一切活物”立约（创 9:10）。<br>
 After humans sinned, the ground was cursed, they were driven out of Eden, and death entered the world. But God did not abandon what he had made. After the flood, God made a covenant with “every living creature” on the earth (Genesis 9:10).
@@ -90,8 +96,8 @@ What will finally become of this world? Christians hold two main understandings:
 - **更新和炼净**：神会审判、炼净现在的世界，使它得到更新，就像人的身体会复活得荣耀一样。常引用罗马书 8 章。<br>
   **Renewal and purification**: God will judge and purify the present world and renew it, as the human body will be raised in glory. Romans 8 is often cited.
 
-彼得后书 3:10 有一处抄本差异和这个讨论有关。和合本和英王钦定本照较晚的抄本，作“都要烧尽了”；较早的西乃抄本和梵蒂冈抄本作“要被显露”（直译“要被发现”），很多现代的经文鉴别本采用这个读法。学者沃尔特斯（Al Wolters）在 1987 年的文章中认为，这里描写的是像炼金属一样的过程，世界经过火的审判以后被炼净。<br>
-A textual variant in 2 Peter 3:10 bears on this discussion. The Chinese Union Version and the King James Version follow later manuscripts that read “will be burned up”; the earlier Codex Sinaiticus and Codex Vaticanus read “will be found” (that is, exposed), the reading adopted by many modern critical editions. In a 1987 article, the scholar Al Wolters argued that the passage describes something like the smelting of metal, with the world purified after passing through the fire of judgment.
+彼得后书 3:10 有一处抄本差异和这个讨论有关。和合本和英王钦定本照较晚的抄本，作“都要烧尽了”；较早的西乃抄本和梵蒂冈抄本作“要被发现”。有的译本把它译作“要被显露”。学者沃尔特斯（Al Wolters）在 1987 年的文章中认为，这里描写的是像炼金属一样的过程，世界经过火的审判以后被炼净。他说“被发现”的意思接近“炼净以后出来”。也有学者不同意，其中一位指出，这个词在别处没有这样用过。<br>
+A textual variant in 2 Peter 3:10 bears on this discussion. The Chinese Union Version and the King James Version follow later manuscripts that read “will be burned up”; the earlier Codex Sinaiticus and Codex Vaticanus read “will be found.” Some translations render it “will be laid bare.” In a 1987 article, the scholar Al Wolters argued that the passage describes something like the smelting of metal, with the world purified after passing through the fire of judgment. He said that “found” here means something like “emerge purified.” Other scholars disagree, and one points out that the word is not used this way anywhere else.
 
 不管持哪一种理解，各传统都同意：神看他所造的为“甚好”，他要亲自和他的子民同住，并且“将一切都更新了”（启 21:5）。<br>
 Whichever view one takes, the traditions agree that God called his creation “very good,” that he will dwell with his people himself, and that he is “making all things new” (Revelation 21:5).

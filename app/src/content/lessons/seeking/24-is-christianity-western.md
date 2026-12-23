@@ -59,7 +59,7 @@ further:
 sources:
   - label: { zh: "景教碑碑文（英译，Fordham 大学资料库）", en: "Nestorian Tablet, 781 (Fordham University Internet History Sourcebooks)" }
     url: "https://sourcebooks.web.fordham.edu/halsall/eastasia/781nestorian.asp"
-  - label: { zh: "阿克苏姆的埃扎纳王（EBSCO Research Starters）", en: "Ezana of Aksum (EBSCO Research Starters)" }
+  - label: { zh: "阿克苏姆的以扎纳王（EBSCO Research Starters）", en: "Ezana of Aksum (EBSCO Research Starters)" }
     url: "https://www.ebsco.com/research-starters/religion-and-philosophy/ezana-aksum"
   - label: { zh: "多马派基督徒（Sebastian Brock，《戈尔吉亚叙利亚传统百科词典》）", en: "Thomas Christians (Sebastian P. Brock, Gorgias Encyclopedic Dictionary of the Syriac Heritage)" }
     url: "https://gedsh.bethmardutho.org/Thomas-Christians"
@@ -87,13 +87,13 @@ Most of the missionaries who came to China in modern times were from Europe and 
 耶稣是犹太人，生在伯利恒，在加利利和耶路撒冷生活和传道。这些地方都在亚洲的西部，就是今天的中东。圣经的作者几乎都是犹太人，其中大多数生活在这一带。<br>
 Jesus was a Jew, born in Bethlehem, who lived and taught in Galilee and Jerusalem. These places are in western Asia, in today's Middle East. Almost all the Bible's writers were Jews, and most of them lived in this region.
 
-五旬节那天，听见门徒讲话的是犹太人和归入犹太教的人。他们来自帕提亚、米底亚、以拦、美索不达米亚、埃及、利比亚和阿拉伯等地，也有从罗马来的客旅（徒 2:9-11）。除了罗马，这些地方大都在今天的伊朗、伊拉克、土耳其、埃及和利比亚。不久，腓利向一位埃塞俄比亚女王的官员传福音，那人受洗以后，欢欢喜喜地继续上路（徒 8:27-39）。耶稣对门徒说，他们要“在耶路撒冷、犹太全地，和撒马利亚，直到地极”为他作见证（徒 1:8）。<br>
-On the day of Pentecost, those who heard the disciples were Jews and converts to Judaism. They came from Parthia, Media, Elam, Mesopotamia, Egypt, Libya, Arabia, and elsewhere, and there were visitors from Rome too (Acts 2:9-11). Apart from Rome, these places are mostly in today's Iran, Iraq, Turkey, Egypt, and Libya. Soon after, Philip shared the gospel with an official of the Ethiopian queen, who was baptised and went on his way rejoicing (Acts 8:27-39). Jesus told his disciples they would be his witnesses “in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth” (Acts 1:8).
+五旬节那天，听见门徒讲话的是犹太人和归入犹太教的人。他们来自帕提亚、米底亚、以拦、美索不达米亚、埃及、利比亚和阿拉伯等地，也有从罗马来的客旅（徒 2:9-11）。除了罗马，这些地方大都在今天的伊朗、伊拉克、土耳其、埃及和利比亚。不久，腓利向衣索匹亚女王的一位官员传福音（这里指古代的古实王国，在今天的苏丹一带），那人受洗以后，欢欢喜喜地继续上路（徒 8:27-39）。耶稣对门徒说，他们要“在耶路撒冷、犹太全地，和撒马利亚，直到地极”为他作见证（徒 1:8）。<br>
+On the day of Pentecost, those who heard the disciples were Jews and converts to Judaism. They came from Parthia, Media, Elam, Mesopotamia, Egypt, Libya, Arabia, and elsewhere, and there were visitors from Rome too (Acts 2:9-11). Apart from Rome, these places are mostly in today's Iran, Iraq, Turkey, Egypt, and Libya. Soon after, Philip shared the gospel with an official of the queen of Ethiopia (here the ancient kingdom of Kush, in today's Sudan), who was baptised and went on his way rejoicing (Acts 8:27-39). Jesus told his disciples they would be his witnesses “in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth” (Acts 1:8).
 
 ## 早期向东、向南传 | Spreading east and south early on
 
-- **非洲**：埃及的亚历山大城很早就是基督教学术的中心，大约 203 年，奥利金在那里负责教导准备受洗的人。在今天埃塞俄比亚一带的阿克苏姆王国，埃扎纳王大约在主后 333 年归信基督；EBSCO 的资料称埃塞俄比亚是“非洲最古老的基督教国家”。<br>
-  **Africa**: Alexandria in Egypt became a centre of Christian learning early on. Around AD 203 Origen was put in charge of teaching those preparing for baptism there. In the kingdom of Aksum, in today's Ethiopia, King Ezana became a Christian around AD 333; an EBSCO reference calls Ethiopia “the oldest Christian state in Africa.”
+- **非洲**：埃及的亚历山大城很早就是基督教学术的中心，大约 203 年，奥利金在那里负责教导准备受洗的人。在今天埃塞俄比亚一带的阿克苏姆王国，以扎纳王在四世纪归信基督；EBSCO 的资料称埃塞俄比亚是“非洲最古老的基督教国家”。<br>
+  **Africa**: Alexandria in Egypt became a centre of Christian learning early on. Around AD 203 Origen was put in charge of teaching those preparing for baptism there. In the kingdom of Aksum, in today's Ethiopia, King Ezana became a Christian in the fourth century; an EBSCO reference calls Ethiopia “the oldest Christian state in Africa.”
 - **印度**：印度西南部喀拉拉一带的“多马派基督徒”，按他们自己的传统，信仰来自使徒多马。6 世纪初，旅行者科斯马斯（Cosmas Indicopleustes）已经提到马拉巴尔有一间教会。<br>
   **India**: The Thomas Christians of Kerala in southwestern India trace their faith, by their own tradition, to the apostle Thomas. In the early sixth century the traveller Cosmas Indicopleustes already mentioned a church in Malabar.
 - **中国**：西安的“大秦景教流行中国碑”立于主后 781 年，记载东方教会的阿罗本在 635 年来到长安，受到唐太宗的接待。“扎根成长”路径里“圣经怎样来到中文世界”一课讲得更详细。<br>

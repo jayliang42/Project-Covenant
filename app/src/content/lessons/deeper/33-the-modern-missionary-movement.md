@@ -61,6 +61,34 @@ sources:
     url: "https://museeprotestant.org/en/notice/the-1910-world-missionary-conference-in-edinburgh/"
   - label: { zh: "基督徒分布的百年变化（皮尤研究中心）", en: "Where Christians live: large global shifts in the last century (Pew Research Center)" }
     url: "https://www.pewresearch.org/short-reads/2012/01/05/where-christians-live-large-global-shifts-in-last-century/"
+  - label: { zh: "爱丁堡 1910：传福音与合一（Brian Stanley，载《Called to Unity》）", en: "Edinburgh 1910: Evangelization and Unity (Brian Stanley, in Called to Unity)" }
+    url: "https://scholar.csl.edu/cgi/viewcontent.cgi?params=%2Fcontext%2Fedinburghcentenary%2Farticle%2F1003%2F&path_info=Called_to_Unity.pdf"
+    kind: reference
+    supports: { zh: "第 5 页：非西方代表的人数和国籍，包括海福德", en: "Page 5: the number and nationality of the non-Western delegates, including Hayford" }
+  - label: { zh: "Edinburgh 2010: Mission Then and Now（导言，Kerr 和 Ross）", en: "Edinburgh 2010: Mission Then and Now (introduction by Kerr and Ross)" }
+    url: "https://www.ocms.ac.uk/wp-content/uploads/2021/01/Mission-Then-and-Now-final-WM.pdf"
+    kind: reference
+    supports: { zh: "大会名单上没有非洲人和拉丁美洲人", en: "No Africans or Latin Americans in the conference lists" }
+  - label: { zh: "戴德生（华人基督教史人物辞典）", en: "James Hudson Taylor (Biographical Dictionary of Chinese Christianity)" }
+    url: "https://www.bdcconline.net/en/stories/taylor-james-hudson/"
+    kind: reference
+    supports: { zh: "内地会穿中国衣服、不分宗派、不募捐；戴德生反对鸦片贸易", en: "CIM dress, non-denominational basis and no appeals for funds; Taylor against the opium trade" }
+  - label: { zh: "摩拉维亚教会史，海外宣教一章（J. E. Hutton，CCEL）", en: "History of the Moravian Church, chapter on the foreign missions (J. E. Hutton, CCEL)" }
+    url: "https://ccel.org/ccel/hutton/moravian.v.vi.html"
+    kind: reference
+    supports: { zh: "1732 年起在加勒比海、1733 年起在格陵兰的宣教", en: "Missions in the Caribbean from 1732 and Greenland from 1733" }
+  - label: { zh: "1860 年代在中国的美国宣教士（康涅狄格学院）", en: "American Missionaries in China in the 1860s (Connecticut College)" }
+    url: "https://omeka.conncoll.edu/exhibits/show/gold-journal/essays/missionaries"
+    kind: reference
+    supports: { zh: "1858 年《天津条约》使传教合法", en: "The 1858 Treaty of Tientsin made missionary work legal" }
+  - label: { zh: "19 世纪中国的天主教生活（Lars Laamann，伦敦大学亚非学院）", en: "Occasional Martyrs: Catholic Life in Nineteenth-Century China (Lars Laamann, SOAS)" }
+    url: "https://soas-repository.worktribe.com/OutputFile/428039"
+    kind: reference
+    supports: { zh: "条约以前已经有士大夫把基督教叫作“洋教”；条约以后教会得到列强支持", en: "Scholar-officials called Christianity a “foreign teaching” (yangjiao) before the treaties; support from foreign powers after them" }
+  - label: { zh: "反对鸦片的新教宣教士，1874–1917（Kathleen Lodwick）", en: "Crusaders Against Opium: Protestant Missionaries in China, 1874–1917 (Kathleen Lodwick)" }
+    url: "https://core.ac.uk/download/232564375.pdf"
+    kind: reference
+    supports: { zh: "在中国的新教宣教士反对鸦片贸易", en: "Protestant missionaries in China against the opium trade" }
 ---
 
 ## 在克理以前 | Before Carey
@@ -84,18 +112,18 @@ After Carey, many mission societies were founded in Britain and America. Some hi
 
 ## 戴德生和内地会 | Hudson Taylor and the China Inland Mission
 
-英国人戴德生 1853 年第一次到中国。1865 年，他创立中国内地会，目标是把福音带到当时还没有宣教士的中国内地省份。内地会的宣教士穿中国人的衣服，不分宗派，不公开募捐。1875 年，戴德生呼吁派十八个人去九个没有宣教士的省份；1876 年到 1880 年之间，内地会的宣教士进入了这些省份。<br>
-The Englishman Hudson Taylor first arrived in China in 1853. In 1865 he founded the China Inland Mission, aiming to take the gospel to the interior provinces of China that had no missionaries. CIM missionaries wore Chinese dress, were non-denominational, and made no public appeals for money. In 1875 Taylor appealed for eighteen people to go to nine provinces without missionaries, and between 1876 and 1880 CIM workers entered those provinces.
+英国人戴德生 1853 年 9 月离开英国，1854 年 3 月第一次到中国。1865 年，他创立中国内地会，目标是把福音带到当时还没有宣教士的中国内地省份。内地会的宣教士穿中国人的衣服，不分宗派，不公开募捐。1875 年，戴德生呼吁派十八个人去九个没有宣教士的省份；1876 年到 1880 年之间，内地会的宣教士进入了这些省份。<br>
+The Englishman Hudson Taylor left England in September 1853 and first arrived in China in March 1854. In 1865 he founded the China Inland Mission, aiming to take the gospel to the interior provinces of China that had no missionaries. CIM missionaries wore Chinese dress, were non-denominational, and made no public appeals for money. In 1875 Taylor appealed for eighteen people to go to nine provinces without missionaries, and between 1876 and 1880 CIM workers entered those provinces.
 
 ## 1910 年爱丁堡大会 | Edinburgh 1910
 
-1910 年 6 月，世界宣教大会在苏格兰爱丁堡召开，有 1215 位代表参加。代表由各差会派出，所以亚洲代表只有十几位，没有来自非洲和拉丁美洲的代表。会上，来自中国的诚静怡发言，盼望早日建立一个不分宗派、合一的中国教会。这次大会通常被看作普世合一运动的开端。<br>
-In June 1910 the World Missionary Conference met in Edinburgh, Scotland, with 1,215 delegates. Delegates were sent by the mission societies, so there were only about fifteen from Asia and none from Africa or Latin America. At the conference Cheng Jingyi from China spoke of his hope for a united, non-denominational Chinese church in the near future. The conference is usually regarded as the beginning of the ecumenical movement.
+1910 年 6 月，世界宣教大会在苏格兰爱丁堡召开，有 1215 位代表参加。代表由各差会派出，所以亚洲代表只有十几位。大会自己的名单上没有非洲本地的代表，也没有拉丁美洲本地的代表。历史学家斯坦利（Brian Stanley）后来统计非西方代表时，列出了一位非洲人，就是来自黄金海岸（今天的加纳）的海福德（Mark Christian Hayford）。会上，来自中国的诚静怡发言，盼望早日建立一个不分宗派、合一的中国教会。这次大会通常被看作普世合一运动的开端。<br>
+In June 1910 the World Missionary Conference met in Edinburgh, Scotland, with 1,215 delegates. Delegates were sent by the mission societies, so fewer than twenty came from Asia. The conference's own lists name no delegate from the peoples of Africa or Latin America. A later count of non-Western delegates by the historian Brian Stanley names one African, Mark Christian Hayford from the Gold Coast (now Ghana). At the conference Cheng Jingyi from China spoke of his hope for a united, non-denominational Chinese church in the near future. The conference is usually regarded as the beginning of the ecumenical movement.
 
 ## 复杂的一面 | The complicated side
 
-宣教运动和西方殖民扩张发生在同一个时代，两者有时交织在一起。在中国，19 世纪的几个不平等条约里有保护传教的条款，这使很多中国人把基督教看作“洋教”，和列强的势力连在一起。也有宣教士带着文化上的优越感，把西方的习俗当作信仰的一部分。<br>
-The missionary movement took place in the same era as Western colonial expansion, and the two were sometimes intertwined. In China, several of the 19th-century unequal treaties included clauses protecting missionary work, which led many Chinese to see Christianity as a “foreign religion” linked to the power of the Western nations. Some missionaries also carried a sense of cultural superiority and treated Western customs as part of the faith.
+宣教运动和西方殖民扩张发生在同一个时代，两者有时交织在一起。在中国，19 世纪的几个不平等条约里有保护传教的条款。早就有人把基督教叫作“洋教”，这些条款又让它和列强的势力连在一起。也有宣教士带着文化上的优越感，把西方的习俗当作信仰的一部分。<br>
+The missionary movement took place in the same era as Western colonial expansion, and the two were sometimes intertwined. In China, several of the 19th-century unequal treaties included clauses protecting missionary work. Some Chinese had long called Christianity a “foreign religion,” and these clauses also linked it to the power of the Western nations. Some missionaries also carried a sense of cultural superiority and treated Western customs as part of the faith.
 
 同时也要看到，很多宣教士反对鸦片贸易，办学校和医院，翻译圣经时整理和推广了当地的文字，有的人为当地的百姓付出了生命。各国的信徒对这段历史有不同的评价，很多教会今天会公开反省其中的错误。<br>
 It should also be seen that many missionaries opposed the opium trade, founded schools and hospitals, and in translating the Bible standardised and spread local scripts, and some gave their lives for the people they served. Believers in different countries judge this history differently, and many churches today openly reflect on its wrongs.

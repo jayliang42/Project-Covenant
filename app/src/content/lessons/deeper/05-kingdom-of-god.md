@@ -55,6 +55,10 @@ further:
 sources:
   - label: { zh: "Ralph P. Martin：近期著作中的神的国（Christianity Today，1964）", en: "Ralph P. Martin, The Kingdom of God in Recent Writing (Christianity Today, 1964)" }
     url: "https://christianitytoday.com/ct/1964/january-17/kingdom-of-god-in-recent-writing.html"
+  - label: { zh: "《天主教教理》668–677 条（梵蒂冈网站，英文）", en: "Catechism of the Catholic Church, 668–677 (Vatican website)" }
+    url: "https://www.vatican.va/archive/ENG0015/__P1V.HTM"
+    kind: primary
+    supports: { zh: "教会是基督的国在地上的“种子和开端”，这国还没有完全实现（669、671 条）", en: "The church is “the seed and the beginning of the kingdom” on earth, and the reign is yet to be fulfilled (669, 671)" }
   - label: { zh: "已开始的末世论（维基百科）", en: "Inaugurated eschatology (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Inaugurated_eschatology"
 ---
@@ -72,8 +76,8 @@ When God made people, he told them to “subdue it” and “have dominion over 
 神在以色列中间立了王。理想的王要按神的律法治理（申 17:18-20）。神应许大卫，他的后裔要作王，国位“直到永远”（撒下 7:13）。可是以色列的王大多失败，国家最后亡了。<br>
 God set up kings in Israel. The ideal king was to rule by God's law (Deuteronomy 17:18–20). God promised David that his descendant would reign and his throne would last “forever” (2 Samuel 7:13). But most of Israel's kings failed, and the nation finally fell.
 
-被掳期间，先知但以理看见一连串帝国兴起又倒下，然后“天上的神必另立一国，永不败坏”（但 2:44）。到了耶稣的时代，很多犹太人盼望神的国来到，赶走罗马人，恢复大卫的王朝。<br>
-During the exile the prophet Daniel saw a series of empires rise and fall, and then “the God of heaven will set up a kingdom which will never be destroyed” (Daniel 2:44). By Jesus' time, many Jews longed for God's kingdom to come, drive out the Romans, and restore David's dynasty.
+被掳期间，先知但以理为尼布甲尼撒王解梦，说一连串帝国会兴起又倒下，然后“天上的神必另立一国，永不败坏”（但 2:44）。到了耶稣的时代，很多犹太人盼望神的国来到，赶走罗马人，恢复大卫的王朝。<br>
+During the exile the prophet Daniel interpreted King Nebuchadnezzar's dream: a series of empires would rise and fall, and then “the God of heaven will set up a kingdom which will never be destroyed” (Daniel 2:44). By Jesus' time, many Jews longed for God's kingdom to come, drive out the Romans, and restore David's dynasty.
 
 ## 耶稣宣告国度来到 | Jesus announces the kingdom
 
@@ -98,15 +102,15 @@ In the twentieth century scholars debated at length what Jesus meant by the king
 
 - **“彻底的末世论”**：史怀哲（Albert Schweitzer）认为，耶稣以为世界的末了马上就要来到；末了没有来，他就上耶路撒冷，以为自己的死可以催促神行动。批评者认为，这个理论是强加在经文上的，忽略了说国度已经临到的经文。<br>
   **“Consistent eschatology”**: Albert Schweitzer held that Jesus expected the end of the age to arrive at once; when it did not, he went to Jerusalem expecting his death to force God's hand. Critics say this theory was imposed on the evidence and ignores passages that speak of the kingdom as present.
-- **“已实现的末世论”**：英国学者多德（C. H. Dodd）认为，神的国已经随着耶稣基督来了，并不是还在将来。批评者认为，这样就失去了国度将来的一面；多德后来也改说“正在实现的末世论”。<br>
-  **“Realized eschatology”**: The British scholar C. H. Dodd argued that “the Kingdom of God is not something yet to come. It came with Jesus Christ.” Critics said this lost the future dimension, and Dodd himself later spoke of “eschatology in the process of realization.”
+- **“已实现的末世论”**：英国学者多德（C. H. Dodd）认为，神的国已经随着耶稣基督来了，并不是还在将来。批评者认为，这样就失去了国度将来的一面；马丁（Ralph P. Martin）在 1964 年的文章中说，多德自己也会接受“正在实现的末世论”这个修正的说法。<br>
+  **“Realized eschatology”**: The British scholar C. H. Dodd argued that “the Kingdom of God is not something yet to come. It came with Jesus Christ.” Critics said this lost the future dimension, and Ralph P. Martin wrote in 1964 that Dodd himself would accept the modified phrase “eschatology in the process of realization.”
 - **“已开始的末世论”**：沃斯（Geerhardus Vos）在 1930 年的《保罗的末世论》中发展了这个看法，赖德（George Eldon Ladd）使它在美国福音派中普及。瑞士学者库尔曼（Oscar Cullmann）想把前两种看法结合起来，用第二次世界大战作比喻：耶稣的死和复活像“诺曼底登陆日”，决定性的一战已经打赢；他的再来像“胜利日”，战争最后结束。今天多数学者都承认国度既有现在的一面，也有将来的一面。<br>
   **“Inaugurated eschatology”**: Geerhardus Vos developed this view in The Pauline Eschatology (1930), and George Eldon Ladd popularised it among American evangelicals. The Swiss scholar Oscar Cullmann sought to combine the first two views with an analogy from the Second World War: Jesus' death and resurrection are like D-Day, when the decisive battle was won; his return is like V-Day, when the war finally ends. Most scholars today accept that the kingdom has both a present and a future side.
 
 ## 国度和教会、国度和今天的生活 | The kingdom, the church, and life today
 
-神的国和教会是什么关系？各传统的说法不同。天主教常说教会是神的国在地上的“开端和萌芽”；很多新教神学家强调国度比教会更大，教会是国度的群体和见证，但不等于国度本身。<br>
-How do the kingdom and the church relate? The traditions put it differently. Catholic teaching often speaks of the church as the beginning and seed of the kingdom on earth; many Protestant theologians stress that the kingdom is larger than the church, which is the community and witness of the kingdom but not identical with it.
+神的国和教会是什么关系？各传统的说法不同。《天主教教理》669 条说，基督的国在教会里已经奥秘地临在，教会是这国在地上的“种子和开端”；671 条说，这国还没有完全实现，要等基督再来。马丁在同一篇文章中说，天主教和一些通俗著作把国度和教会等同起来，他自己不赞成这样做。很多新教神学家强调国度比教会更大，教会是国度的群体和见证，但不等于国度本身。<br>
+How do the kingdom and the church relate? The traditions put it differently. The Catechism of the Catholic Church (669) says that Christ's kingdom is already present in mystery in the church, which is “the seed and the beginning of the kingdom” on earth; it adds (671) that this reign is yet to be fulfilled when Christ returns. In the same article Martin wrote that Roman Catholics and some popular studies equate the kingdom and the church, which he did not accept. Many Protestant theologians stress that the kingdom is larger than the church, which is the community and witness of the kingdom but not identical with it.
 
 在生活上，国度的眼光提醒基督徒：神关心整个世界，包括人的灵魂，也包括身体和社会；工作、家庭、公义和怜悯都在神的国度之内。同时，国度最终的完成是神的工作，不是人靠自己的努力建成的。<br>
 For daily life, a kingdom perspective reminds Christians that God cares for the whole world: souls, bodies, and society alike; work, family, justice, and mercy all lie within God's reign. At the same time, the final completion of the kingdom is God's work, not something people build by their own efforts.

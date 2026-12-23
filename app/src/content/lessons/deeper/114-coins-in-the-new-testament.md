@@ -41,10 +41,10 @@ check:
     answer: 2
     explain: { zh: "一他连得大约是六千得拿利，一万他连得就是大约六千万得拿利，是一百得拿利的六十万倍。", en: "A talent was about six thousand denarii, so ten thousand talents was about sixty million denarii, six hundred thousand times one hundred denarii." }
 sources:
-  - label: { zh: "提比略银币（斯泰伦博斯大学古典钱币收藏）", en: "Silver denarius of Tiberius (Stellenbosch University ancient coin collection)" }
-    url: "https://academic.sun.ac.za/antieke/coins/muntwerf/tibbyr.html"
+  - label: { zh: "提比略得拿利 1968.14（澳大利亚国立大学古典博物馆）", en: "Denarius of Tiberius, 1968.14 (Australian National University Classics Museum)" }
+    url: "https://slll.cass.anu.edu.au/classics-museum/catalogue/objects/denarius-tiberius-196814"
     kind: primary
-    supports: { zh: "这种提比略银币就是马太 22 章、马可 12 章说的“纳税的钱”；正面铭文 TI. CAESAR DIVI AVG. F. AVGVSTVS", en: "This Tiberius denarius is known as the “tribute penny” of Matthew 22 and Mark 12; obverse legend TI. CAESAR DIVI AVG. F. AVGVSTVS" }
+    supports: { zh: "一枚实物：银币，正面是提比略头像和铭文，铸于里昂", en: "An actual coin: silver, with the head and legend of Tiberius, minted at Lyons" }
   - label: { zh: "他连得（重量单位，维基百科）", en: "Talent (measurement) (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Talent_(measurement)"
   - label: { zh: "纳税的银钱（维基百科）", en: "Tribute penny (Wikipedia)" }
@@ -61,8 +61,8 @@ Several Roman, Greek, and Jewish coins circulated in New Testament times. The Ch
 得拿利是罗马的银币。葡萄园的主人“和工人讲定一天一钱银子”（太 20:2），所以一个得拿利大约是一天的工钱。好撒马利亚人临走时“拿出二钱银子来，交给店主”（路 10:35），就是两天的工钱。马利亚用来膏耶稣的香膏值“三十两银子”，就是三百个得拿利，差不多一年的工钱（约 12:5）。<br>
 The denarius was a Roman silver coin. The vineyard owner “agreed with the laborers for a denarius a day” (Matthew 20:2), so a denarius was roughly a day's wage. When the good Samaritan left, he “took out two denarii, gave them to the host” (Luke 10:35), two days' wages. The ointment Mary used to anoint Jesus was worth “three hundred denarii” (John 12:5), close to a year's wages.
 
-有人拿“一个银钱”来问耶稣该不该给凯撒纳税，耶稣问：“这像和这号是谁的？”（可 12:16）。这个银钱通常被认为是印着提庇留皇帝头像的得拿利，上面的拉丁文意思是“神圣奥古斯都之子，提庇留·凯撒·奥古斯都”；也有学者认为可能是另一种钱币。<br>
-When Jesus was asked about paying tax to Caesar, he asked for “a denarius” and said, “Whose is this image and inscription?” (Mark 12:16). The coin is usually thought to be a denarius bearing the head of the emperor Tiberius, with a Latin inscription meaning “Caesar Augustus Tiberius, son of the Divine Augustus”; some scholars suggest a different coin.
+有人问耶稣该不该给凯撒纳税，耶稣叫他们拿“一个银钱”来，问：“这像和这号是谁的？”（可 12:15-16）。这个银钱通常被认为是印着提比略皇帝（和合本译作“提庇留”）头像的得拿利，上面的拉丁文意思是“神圣奥古斯都之子，提比略·凯撒·奥古斯都”；也有学者认为可能是另一种钱币。<br>
+When Jesus was asked about paying tax to Caesar, he asked for “a denarius” and said, “Whose is this image and inscription?” (Mark 12:15-16). The coin is usually thought to be a denarius bearing the head of the emperor Tiberius, with a Latin inscription meaning “Caesar Augustus Tiberius, son of the Divine Augustus”; some scholars suggest a different coin.
 
 ## 他连得：一大笔钱 | The talent: a huge sum
 

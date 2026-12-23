@@ -81,8 +81,10 @@ sources:
     supports: { zh: "达秘影响倪柝声，又影响中国的家庭教会", en: "Darby's influence on Watchman Nee and on house churches in China" }
   - label: { zh: "历史前千禧年观：放眼长远（Christianity Today）", en: "Historic Premillennialism: Taking the Long View (Christianity Today)" }
     url: "https://www.christianitytoday.com/1999/01/historic-premillennialism-taking-long-view/"
-  - label: { zh: "《天主教教理》668–682：他要从那里降来审判生者死者（梵蒂冈）", en: "Catechism of the Catholic Church 668–682: From thence he will come again (Vatican)" }
-    url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/article_7/from_thence_he_will_come_agaln_to_judge_the_living_and_the_dead.html"
+  - label: { zh: "《天主教教理》668–677：他要在荣耀中再来（梵蒂冈）", en: "Catechism of the Catholic Church 668–677: He will come again in glory (Vatican)" }
+    url: "https://www.vatican.va/archive/ENG0015/__P1V.HTM"
+    kind: primary
+    supports: { zh: "第 676 条：教会拒绝千禧年主义，包括它的各种修正形式", en: "Paragraph 676: the Church has rejected millenarianism, even in modified forms" }
   - label: { zh: "重塑美国福音派的畅销串珠圣经（Text & Canon Institute）", en: "The Bestselling Reference Bible That Remade American Evangelicalism (Text & Canon Institute)" }
     url: "https://textandcanon.org/the-bestselling-reference-bible-that-remade-american-evangelicalism"
 ---

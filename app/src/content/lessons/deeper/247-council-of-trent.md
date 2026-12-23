@@ -20,6 +20,10 @@ sources:
     url: "https://lutheranworld.org/sites/default/files/2022-02/original_jddj_english.pdf"
     kind: primary
     supports: { zh: "1999 年的联合声明说双方在称义的基本真理上有共识，仍有分歧", en: "The 1999 declaration's consensus on basic truths of justification, with differences remaining" }
+  - label: { zh: "第五次拉特兰会议文献（1512–1517，Papal Encyclicals Online，英文）", en: "Fifth Lateran Council, documents (1512–1517, Papal Encyclicals Online)" }
+    url: "https://www.papalencyclicals.net/councils/ecum18.htm"
+    kind: primary
+    supports: { zh: "路德以前，天主教会的会议已经颁布改革罗马教廷的法令", en: "A Catholic council was already issuing decrees to reform the Roman curia before Luther" }
   - label: { zh: "维基百科：Council of Trent（英文）", en: "Wikipedia: Council of Trent" }
     url: "https://en.wikipedia.org/wiki/Council_of_Trent"
   - label: { zh: "维基百科：Joint Declaration on the Doctrine of Justification（英文）", en: "Wikipedia: Joint Declaration on the Doctrine of Justification" }
@@ -52,13 +56,13 @@ check:
       - { zh: "东正教会和天主教会", en: "The Orthodox and Catholic churches" }
       - { zh: "世界基督教协进会的所有成员", en: "All members of the World Council of Churches" }
     answer: 0
-    explain: { zh: "后来循道宗、圣公会和改革宗的世界性组织也先后表示认同或加入。", en: "Later the world bodies of Methodists, Anglicans, and Reformed churches also affirmed or associated with it." }
+    explain: { zh: "1999 年签署声明的是天主教会和信义宗世界联合会。后来循道宗、圣公会和改革宗的世界性组织也先后表示认同或加入。", en: "The Catholic Church and the Lutheran World Federation signed it in 1999. Later the world bodies of Methodists, Anglicans, and Reformed churches also affirmed or associated with it." }
 ---
 
 ## 召开会议 | Convening the council
 
-路德的改革开始后，天主教会内部也有改革的呼声。教宗保禄三世召开了特兰托会议，从 1545 年 12 月 13 日开到 1563 年 12 月 4 日，前后共二十五次会议。这次会议常被看作天主教改革最典型的代表。<br>
-After Luther's reform began, there were calls for reform within the Catholic Church as well. Pope Paul III convened the Council of Trent, which met from 13 December 1545 to 4 December 1563, across twenty-five sessions. It is often seen as the most characteristic embodiment of the Catholic Reformation.
+在路德以前，天主教会内部已经有改革的呼声：第五次拉特兰会议（1512–1517）颁布过改革罗马教廷的法令。路德的改革开始后，要求召开会议的呼声更多了。教宗保禄三世召开了特兰托会议，从 1545 年 12 月 13 日开到 1563 年 12 月 4 日，前后共二十五次会议。这次会议常被看作天主教改革最典型的代表。<br>
+There were calls for reform within the Catholic Church before Luther: the Fifth Lateran Council (1512–1517) issued decrees to reform the Roman curia. After Luther's reform began, more people called for a council. Pope Paul III convened the Council of Trent, which met from 13 December 1545 to 4 December 1563, across twenty-five sessions. It is often seen as the most characteristic embodiment of the Catholic Reformation.
 
 ## 教义上的决定 | Decisions on doctrine
 

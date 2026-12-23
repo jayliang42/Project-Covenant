@@ -45,6 +45,13 @@ sources:
     url: "https://www.bu.edu/missiology/2020/03/02/shi-meiyu-mary-stone-1873-1954"
   - label: { zh: "康成（波士顿大学宣教士传记）", en: "Kang Cheng (Ida Kahn) (Boston University, missionary biography)" }
     url: "https://www.bu.edu/missiology/2020/03/02/kang-cheng-ida-kahn-kang-cheng-1873-1930"
+  - label: { zh: "金雅妹（美国科学史研究所）", en: "Yamei Kin (Science History Institute)" }
+    url: "https://www.sciencehistory.org/education/scientific-biographies/yamei-kin/"
+    kind: reference
+    supports: { zh: "1885 年在纽约取得医学学位", en: "Earned her MD in New York in 1885" }
+  - label: { zh: "《近代中国杰出女性》（Margaret E. Burton 著，古腾堡计划）", en: "Notable Women of Modern China (Margaret E. Burton, Project Gutenberg)" }
+    url: "https://gutenberg.org/cache/epub/14492/pg14492-images.html"
+    supports: { zh: "许金訇 1894 年 5 月 8 日毕业于费城女子医学院", en: "Hü King Eng graduated from the Woman's Medical College of Philadelphia on 8 May 1894" }
 ---
 
 ## 两个九江女孩 | Two girls from Jiujiang
@@ -53,12 +60,12 @@ sources:
 Mary Stone (Shi Meiyu) was born in 1873 in Jiujiang, Jiangxi, into a Christian family. Her father was a Methodist pastor, and her mother was the principal of a girls' school who taught her the Chinese classics and Christian literature. Defying the custom of the time, her parents refused to bind her feet. Impressed by a woman medical missionary, her father hoped she would become a doctor.
 
 康成也是 1873 年生在九江，家里很穷。美国循道会宣教士格特鲁德·豪收养了她。她小时候跟着格特鲁德·豪在旧金山、日本和重庆住过，1886 年回到九江。两个女孩都在格特鲁德·豪创办的九江女子学校读书。<br>
-Ida Kahn (Kang Cheng) was also born in Jiujiang in 1873, into a poor family. The American Methodist missionary Gertrude Howe adopted her. As a child she lived with Howe in San Francisco, Japan, and Chongqing, and returned to Jiujiang in 1886. Both girls studied at the girls' school in Jiujiang associated with Howe.
+Ida Kahn (Kang Cheng) was also born in Jiujiang in 1873, into a poor family. The American Methodist missionary Gertrude Howe adopted her. As a child she lived with Howe in San Francisco, Japan, and Chongqing, and returned to Jiujiang in 1886. Both girls studied at the girls' school in Jiujiang founded by Howe.
 
 ## 一同学医 | Studying medicine together
 
-1892 年，两人跟着格特鲁德·豪去美国，进密歇根大学学医，1896 年一起毕业。波士顿大学的传记资料说，她们是最早在美国大学获得医学学位的两位中国女性。<br>
-In 1892 the two went to the United States with Howe to study medicine at the University of Michigan, and they graduated together in 1896. The Boston University biography describes them as the first two Chinese women to receive a medical degree from an American university.
+1892 年，两人跟着格特鲁德·豪去美国，进密歇根大学学医，1896 年一起毕业。波士顿大学的康成传记说，她们是最早从密歇根大学医学专业毕业的亚洲女性。石美玉的传记说，她们是最早在美国取得医学学位的中国女性，但金雅妹（1885 年）和许金訇（1894 年）比她们更早。<br>
+In 1892 the two went to the United States with Howe to study medicine at the University of Michigan, and they graduated together in 1896. Boston University's biography of Kahn says they were the first Asian women to graduate in medicine from Michigan. Its biography of Stone calls them the first Chinese women with an American medical degree, but Yamei Kin (1885) and Hü King Eng (1894) had earned theirs earlier.
 
 毕业后，她们作为美以美会妇女海外宣教会的医疗宣教士回到九江，在一间只有一个房间的诊所里行医。头十个月，她们就看了两千多个门诊病人。<br>
 After graduating, they returned to Jiujiang as medical missionaries of the Methodist women's foreign missionary society and practised in a one-room clinic. In their first ten months they saw more than two thousand outpatients.
@@ -76,8 +83,8 @@ Mary Stone trained more than five hundred Chinese nurses and translated nursing 
 
 ## 康成在南昌 | Ida Kahn in Nanchang
 
-大约 1903 年，康成应邀离开九江，到南昌开设了一所医院。1908 年起，她在美国西北大学读文学，1911 年获得学士学位。1926 年以后她的身体渐渐衰弱，1930 年在上海去世，享年五十八岁。资料说，她是长期过度劳累，最后累垮了。<br>
-Around 1903 Ida Kahn was invited to leave Jiujiang and founded a hospital in Nanchang. From 1908 she studied literature at Northwestern University in the United States and earned a bachelor's degree in 1911. Her health declined from 1926, and she died in Shanghai in 1930 at the age of fifty-eight. The biography says she was finally worn out by long years of heavy work.
+大约 1903 年，康成应邀离开九江，到南昌开设了一所医院。1908 年起，她在美国西北大学读文学，1911 年获得学士学位。1926 年以后她的身体渐渐衰弱，1930 年在上海去世。资料说，她是长期过度劳累，最后累垮了。<br>
+Around 1903 Ida Kahn was invited to leave Jiujiang and founded a hospital in Nanchang. From 1908 she studied literature at Northwestern University in the United States and earned a bachelor's degree in 1911. Her health declined from 1926, and she died in Shanghai in 1930. The biography says she was finally worn out by long years of heavy work.
 
 “我们行善，不可丧志；若不灰心，到了时候就要收成”（加 6:9）。康成的故事也提醒我们，服事的人也需要休息。<br>
 “Let's not be weary in doing good, for we will reap in due season, if we don't give up” (Galatians 6:9). Ida Kahn's story also reminds us that those who serve need rest too.
@@ -87,8 +94,8 @@ Around 1903 Ida Kahn was invited to leave Jiujiang and founded a hospital in Nan
 1918 到 1919 年，石美玉在约翰·霍普金斯大学进修。1920 年回国以后，她离开了原来的差会，到上海和美国宣教士胡遵理一起创办了伯特利，后来发展出医院、学校、布道训练部和孤儿院。伯特利的护士训练一直办到 1937 年。1930 年代，她也参与组织了伯特利布道团。<br>
 In 1918 and 1919 Mary Stone did postgraduate study at Johns Hopkins University. After returning to China in 1920, she left her mission board and founded the Bethel Mission in Shanghai with the American missionary Jennie V. Hughes. Bethel grew to include a hospital, schools, an evangelistic training department, and an orphanage. Its nurse training continued until 1937. In the 1930s she also helped organize the Bethel Worldwide Evangelistic Band.
 
-1937 年以后，伯特利的人员迁到内地和香港，石美玉去美国为伯特利筹款。她晚年住在加州帕萨迪纳，1954 年去世，享年八十二岁。<br>
-After 1937 Bethel's members moved inland and to Hong Kong, and Mary Stone travelled to the United States to raise support for the mission. She spent her last years in Pasadena, California, and died in 1954 at the age of eighty-two.
+1937 年以后，伯特利的人员迁到内地和香港，石美玉去美国为伯特利筹款。她晚年住在加州帕萨迪纳，1954 年去世。<br>
+After 1937 Bethel's members moved inland and to Hong Kong, and Mary Stone travelled to the United States to raise support for the mission. She spent her last years in Pasadena, California, and died in 1954.
 
 ## 读她们的故事 | Reading their story
 

@@ -47,6 +47,11 @@ check:
       - { zh: "把圣殿的门锁上", en: "Lock the temple doors" }
     answer: 0
     explain: { zh: "这一课说，神吩咐被关着的耶利米去买他堂兄弟在亚拿突的一块田。城都快要被攻破了，神却说：“将来在这地必有人再买房屋、田地，和葡萄园”（耶 32:15）。买田是一个记号：审判以后还有将来。", en: "The lesson says God told the imprisoned Jeremiah to buy his cousin's field in Anathoth. The city was about to fall, yet God said houses, fields and vineyards would again be bought in this land (Jeremiah 32:15). Buying the field was a sign that there was a future beyond judgment." }
+sources:
+  - label: { zh: "《耶路撒冷发现烧毁的木梁》（特拉维夫大学）", en: "“Burnt Wooden Beams Discovered in Jerusalem Shed New Light on the First Temple's Destruction” (Tel Aviv University)" }
+    url: "https://english.tau.ac.il/node/3967"
+    kind: reference
+    supports: { zh: "巴比伦在主前 586 年毁了耶路撒冷和第一圣殿；考古人员找到那时烧毁的木梁", en: "Babylon destroyed Jerusalem and the First Temple in 586 BC; excavators found wooden beams burned at that time" }
 ---
 
 ## 不知怎样说话的年轻人 | A young man who did not know how to speak

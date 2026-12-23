@@ -73,15 +73,15 @@ Mary “kept all these sayings, pondering them in her heart” (Luke 2:19). Jour
   **Write your prayers**: the psalmist says, “Pour out your heart before him” (Psalm 62:8). You can write a prayer as a letter to God.
 - **感恩清单**：每天写下一两件值得感谢的事。<br>
   **A thanksgiving list**: each day write one or two things you are thankful for.
-- **祷告和回应**：在一边记下为什么事祷告，过一段时间在另一边记下神怎样回应。<br>
-  **Prayers and answers**: note on one side what you prayed for, and later note on the other side how God answered.
+- **祷告和回应**：在一边记下为什么事祷告，过一段时间在另一边记下神怎样回应。还没有回应的，也可以照实写下来。<br>
+  **Prayers and answers**: note on one side what you prayed for, and later note on the other side how God answered. If there is no answer yet, you can write that down too.
 - **省察**：晚上用诗篇 139:23-24 祷告：“神啊，求你鉴察我，知道我的心思……引导我走永生的道路。”然后写下一天里的一两件事。<br>
   **Reviewing the day**: in the evening pray Psalm 139:23-24: “Search me, God, and know my heart ... lead me in the everlasting way.” Then write down one or two things from the day.
 
 ## 一些提醒 | Some reminders
 
-笔记不需要写得漂亮，也不需要每天都写很多。重要的是诚实地写给神看。笔记是私人的，要放在安全的地方；写到别人的事情时，也要顾及他们的隐私。过一段时间回头翻看，你会看见神怎样一路带领你。<br>
-Your journal does not need to be polished, and you do not need to write a lot every day. What matters is writing plainly before God. A journal is private, so keep it somewhere safe; when you write about other people, respect their privacy too. Looking back after a while, you will see how God has led you along the way.
+笔记不需要写得漂亮，也不需要每天都写很多。重要的是诚实地写给神看。笔记是私人的，要放在安全的地方；写到别人的事情时，也要顾及他们的隐私。过一段时间回头翻看，你也许会看见神怎样一路带领你。<br>
+Your journal does not need to be polished, and you do not need to write a lot every day. What matters is writing plainly before God. A journal is private, so keep it somewhere safe; when you write about other people, respect their privacy too. Looking back after a while, you may see how God has led you along the way.
 
 “感恩：不可忘记他的一切恩惠”和“默想和背诵经文”两课提供更多相关的做法。<br>
 The lessons on giving thanks and on meditating on and memorising Scripture offer more related practices.

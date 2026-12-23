@@ -47,17 +47,22 @@ check:
       - { zh: "让我们自己去想办法", en: "Leave us to find our own way" }
     answer: 0
     explain: { zh: "保罗说：“你们所遇见的试探，无非是人所能受的。神是信实的，必不叫你们受试探过于所能受的；在受试探的时候，总要给你们开一条出路，叫你们能忍受得住。”（林前 10:13）", en: "Paul says no temptation has come to them that is not common to people. God is faithful and will not let them be tempted beyond what they can bear; with the temptation he will also provide a way out, so that they can endure it (1 Corinthians 10:13)." }
+sources:
+  - label: { zh: "保萨尼阿斯《希腊志》2.2–2.5（W. H. S. Jones 英译，Theoi）", en: "Pausanias, Description of Greece 2.2–2.5 (translated by W. H. S. Jones, Theoi)" }
+    url: "https://www.theoi.com/Text/Pausanias2A.html"
+    kind: primary
+    supports: { zh: "记下哥林多城里和卫城上的许多神庙", en: "Describes many temples in the city of Corinth and on its acropolis" }
 ---
 
 ## 知识和爱心 | Knowledge and love
 
-哥林多城里有许多神庙，市场上的肉常常先在庙里献过。信徒可以吃吗？保罗说：“我们晓得我们都有知识。但知识是叫人自高自大，惟有爱心能造就人。”（林前 8:1）。偶像算不得什么，但有些良心软弱的信徒会因此跌倒。保罗说：“食物若叫我弟兄跌倒，我就永远不吃肉，免得叫我弟兄跌倒了。”（林前 8:13）。他为了福音愿意放下自己的权利：“向什么样的人，我就作什么样的人。无论如何，总要救些人。”（林前 9:22）。最后他总结：“所以，你们或吃或喝，无论做什么，都要为荣耀神而行。”（林前 10:31）。“在次要的事上意见不同：罗马书 14 章”一课谈了类似的问题。<br>
-Corinth had many temples, and meat in the market had often been offered in a temple first. Could believers eat it? Paul says, “We know that we all have knowledge. Knowledge puffs up, but love builds up” (1 Corinthians 8:1). An idol is nothing, but some believers with weak consciences could stumble. Paul says, “Therefore if food causes my brother to stumble, I will eat no meat forever more, that I don’t cause my brother to stumble” (1 Corinthians 8:13). For the gospel he was willing to set aside his own rights: “I have become all things to all men, that I may by all means save some” (1 Corinthians 9:22). He sums up, “Whether therefore you eat, or drink, or whatever you do, do all to the glory of God” (1 Corinthians 10:31). The lesson on disagreeing over secondary matters discusses a similar question.
+哥林多城里有许多神庙，市场上的肉有些可能先献过祭（林前 10:25-28）。信徒可以吃吗？保罗说：“我们晓得我们都有知识。但知识是叫人自高自大，惟有爱心能造就人。”（林前 8:1）。偶像算不得什么，但有些良心软弱的信徒会因此跌倒。保罗说：“食物若叫我弟兄跌倒，我就永远不吃肉，免得叫我弟兄跌倒了。”（林前 8:13）。他为了福音愿意放下自己的权利：“向什么样的人，我就作什么样的人。无论如何，总要救些人。”（林前 9:22）。最后他总结：“所以，你们或吃或喝，无论做什么，都要为荣耀神而行。”（林前 10:31）。“在次要的事上意见不同：罗马书 14 章”一课谈了类似的问题。<br>
+Corinth had many temples, and some of the meat in the market may have been offered to idols first (1 Corinthians 10:25-28). Could believers eat it? Paul says, “We know that we all have knowledge. Knowledge puffs up, but love builds up” (1 Corinthians 8:1). An idol is nothing, but some believers with weak consciences could stumble. Paul says, “Therefore if food causes my brother to stumble, I will eat no meat forever more, that I don’t cause my brother to stumble” (1 Corinthians 8:13). For the gospel he was willing to set aside his own rights: “I have become all things to all men, that I may by all means save some” (1 Corinthians 9:22). He sums up, “Whether therefore you eat, or drink, or whatever you do, do all to the glory of God” (1 Corinthians 10:31). The lesson on disagreeing over secondary matters discusses a similar question.
 
 ## 神必开一条出路 | God will make a way out
 
 保罗提醒他们以色列人在旷野的失败，叫他们不要自以为站得稳。他接着说：“你们所遇见的试探，无非是人所能受的。神是信实的，必不叫你们受试探过于所能受的；在受试探的时候，总要给你们开一条出路，叫你们能忍受得住。”（林前 10:13）。“有疑惑、受试探的时候”一课谈了面对试探。<br>
-Paul reminds them of Israel's failures in the wilderness, warning them not to assume they stand firm. He goes on: “No temptation has taken you except what is common to man. God is faithful,” and he will “make the way of escape, that you may be able to endure it” (1 Corinthians 10:13). The lesson on doubt and temptation discusses facing temptation.
+Paul reminds them of Israel's failures in the wilderness, warning them not to assume they stand firm. He goes on: “No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it” (1 Corinthians 10:13). The lesson on doubt and temptation discusses facing temptation.
 
 ## 主的晚餐 | The Lord's Supper
 

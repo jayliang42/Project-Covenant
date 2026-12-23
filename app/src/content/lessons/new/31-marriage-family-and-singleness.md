@@ -71,8 +71,8 @@ Genesis says, “a man will leave his father and his mother, and will join with 
 保罗讲夫妻关系，是从“存敬畏基督的心，彼此顺服”（弗 5:21）开始的。他要丈夫爱妻子，“正如基督爱教会，为教会舍己”（弗 5:25），“不可苦待她们”（西 3:19）。彼得说，丈夫要“按情理和妻子同住”，敬重她，因为她“与你一同承受生命之恩”（彼前 3:7）。<br>
 Paul begins his teaching on marriage with “subjecting yourselves to one another in the fear of Christ” (Ephesians 5:21). He tells husbands to love their wives “even as Christ also loved the assembly, and gave himself up for it” (Ephesians 5:25), and “don't be bitter against them” (Colossians 3:19). Peter says husbands should live with their wives “according to knowledge,” honouring them as “joint heirs of the grace of life” (1 Peter 3:7).
 
-妻子要顺服丈夫的经文（弗 5:22-24），各传统的理解不同，“扎根成长”路径里“女性在教会中的服事”和“以弗所书”导读介绍了这些看法。各方都同意：圣经说的顺服和爱，都不包括忍受暴力或虐待。如果家里有暴力或虐待，先顾安全，联系当地的紧急服务和可以帮助的人。<br>
-The traditions understand the passages on wives submitting to husbands (Ephesians 5:22-24) differently; the lessons on women in ministry and on Ephesians in the Going Deeper path introduce the views. All agree that the Bible's call to submission and love never includes enduring violence or abuse. If there is violence or abuse at home, put safety first and contact local emergency services and people who can help.
+妻子要顺服丈夫的经文（弗 5:22-24），各传统的理解不同，“扎根成长”路径里“女性在教会中的服事”和“以弗所书”导读介绍了这些看法。圣经说的顺服和爱，都不要求人忍受暴力或虐待。如果家里有暴力或虐待，先顾安全，联系当地的紧急服务和可以帮助的人。<br>
+The traditions understand the passages on wives submitting to husbands (Ephesians 5:22-24) differently; the lessons on women in ministry and on Ephesians in the Going Deeper path introduce the views. The Bible's call to submission and love does not ask anyone to endure violence or abuse. If there is violence or abuse at home, put safety first and contact local emergency services and people who can help.
 
 几个实际的做法：<br>
 Some practical steps:
@@ -91,6 +91,9 @@ Some practical steps:
 保罗说：“倘若某弟兄有不信的妻子，妻子也情愿和他同住，他就不要离弃妻子”，反过来也是一样（林前 7:12-13）。彼得说，不信的配偶“虽然不听道，也可以因妻子的品行被感化过来”（彼前 3:1）。<br>
 Paul says, “if any brother has an unbelieving wife, and she is content to live with him, let him not leave her,” and the same for a wife (1 Corinthians 7:12-13). Peter says an unbelieving spouse may be won “by the behavior” of the believer “without a word” (1 Peter 3:1).
 
+保罗也说，不信的一方若要离去，就由他离去；遇着这样的事，信主的一方不必拘束（林前 7:15）。如果配偶打你、威胁你或者虐待你，那不是你的错。先到安全的地方，并向可信任的人和有关部门求助。<br>
+Paul also says that if the unbelieving spouse leaves, the believer is not bound (1 Corinthians 7:15). If your spouse hits, threatens, or abuses you, it is not your fault. Get to safety first, and seek help from people you trust and from the authorities.
+
 在这样的家庭里，可以尊重配偶的想法，不勉强对方去教会；用爱和忍耐生活；为对方祷告。信仰上的不同，不是不爱对方的理由。<br>
 In such a home you can respect your spouse's views and not pressure them to come to church; live with love and patience; and pray for them. A difference in faith is no reason to love them less.
 
@@ -101,8 +104,8 @@ In such a home you can respect your spouse's views and not pressure them to come
 
 ## 单身 | Singleness
 
-耶稣和保罗都没有结婚。保罗说：“我愿意众人像我一样；只是各人领受神的恩赐，一个是这样，一个是那样”（林前 7:7）。单身不是“少了什么”，也可以专心服事神（林前 7:32-35）。教会是神的家，单身的弟兄姊妹在其中同样是家人。<br>
-Neither Jesus nor Paul married. Paul says, “I wish that all men were like me. However each man has his own gift from God, one of this kind, and another of that kind” (1 Corinthians 7:7). Singleness is not a lack, and it can free a person to serve God with undivided attention (1 Corinthians 7:32-35). The church is God's household, and single brothers and sisters are family there too.
+耶稣没有结婚；保罗写这封信的时候也是单身。保罗说：“我愿意众人像我一样；只是各人领受神的恩赐，一个是这样，一个是那样”（林前 7:7）。单身不是“少了什么”，也可以专心服事神（林前 7:32-35）。教会是神的家，单身的弟兄姊妹在其中同样是家人。<br>
+Jesus did not marry, and Paul was single when he wrote this letter. Paul says, “I wish that all men were like me. However each man has his own gift from God, one of this kind, and another of that kind” (1 Corinthians 7:7). Singleness is not a lack, and it can free a person to serve God with undivided attention (1 Corinthians 7:32-35). The church is God's household, and single brothers and sisters are family there too.
 
 关于离婚、再婚和性伦理，各传统的看法，“扎根成长”路径里有专门的两课介绍。<br>
 On divorce, remarriage, and sexual ethics, the Going Deeper path has two lessons introducing the traditions' views.

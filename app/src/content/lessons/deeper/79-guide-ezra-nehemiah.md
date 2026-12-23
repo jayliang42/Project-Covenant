@@ -63,7 +63,7 @@ In the Hebrew Bible, Ezra and Nehemiah were originally one book, simply titled �
 
 ## 三次归回 | Three stages of return
 
-**一、所罗巴伯和圣殿（以斯拉记 1–6 章）。** 波斯王塞鲁士下诏：“耶和华天上的神已将天下万国赐给我，又嘱咐我在犹大的耶路撒冷为他建造殿宇”（拉 1:2）。第一批人在主前 538 年左右回去，先修好祭坛，立下圣殿的根基。那一天，“众民大声呼喊”，可是“见过旧殿的老年人……便大声哭号”（拉 3:11-12）。工程受到周围的人阻挠，停了很多年，到大流士王第六年（主前 515 年）才完成（拉 6:15）。<br>
+**一、所罗巴伯和圣殿（以斯拉记 1–6 章）。** 波斯王塞鲁士（又译居鲁士）下诏：“耶和华天上的神已将天下万国赐给我，又嘱咐我在犹大的耶路撒冷为他建造殿宇”（拉 1:2）。第一批人在主前 538 年左右回去，先修好祭坛，立下圣殿的根基。那一天，“众民大声呼喊”，可是“见过旧殿的老年人……便大声哭号”（拉 3:11-12）。工程受到周围的人阻挠，停了很多年，到大流士王第六年（主前 515 年）才完成（拉 6:15）。<br>
 **1. Zerubbabel and the temple (Ezra 1–6).** The Persian king Cyrus decreed, “Yahweh, the God of heaven, has given me all the kingdoms of the earth; and he has commanded me to build him a house in Jerusalem” (Ezra 1:2). The first group returned around 538 BC, rebuilt the altar, and laid the temple's foundation. That day “all the people shouted with a great shout,” but “the old men who had seen the first house ... wept with a loud voice” (Ezra 3:11-12). The work met opposition from neighbouring peoples and stopped for years; it was finished in the sixth year of King Darius, 515 BC (Ezra 6:15).
 
 **二、以斯拉和律法（以斯拉记 7–10 章）。** 以斯拉是祭司，也是精通律法的文士。传统上认为他在亚达薛西一世第七年（主前 458 年）回到耶路撒冷；也有学者主张是亚达薛西二世时（主前 398 年），这个看法没有取代传统的年代。“以斯拉定志考究遵行耶和华的律法，又将律例典章教训以色列人”（拉 7:10）。<br>
@@ -77,8 +77,8 @@ In the Hebrew Bible, Ezra and Nehemiah were originally one book, simply titled �
 尼希米记 8 章记载，城墙修好以后，全体百姓聚集，请以斯拉把律法书带来。他从清早念到中午，利未人在百姓中间“清清楚楚地念神的律法书，讲明意思，使百姓明白所念的”（尼 8:8）。百姓听了都哭了。尼希米和以斯拉却说：“你们不要忧愁，因靠耶和华而得的喜乐是你们的力量”（尼 8:10），叫他们去吃喝，并把食物分给没有预备的人。<br>
 Nehemiah 8 records that after the wall was finished, all the people gathered and asked Ezra to bring the book of the law. He read from early morning until midday, and the Levites among the people “read in the book, in the law of God, distinctly; and they gave the sense, so that they understood the reading” (Nehemiah 8:8). The people wept when they heard it. But Nehemiah and Ezra said, “Don't be grieved, for the joy of Yahweh is your strength” (Nehemiah 8:10), and told them to eat and drink and to share food with those who had none.
 
-接着，第 9 章是一篇很长的认罪祷告，从亚伯拉罕一直讲到被掳，承认百姓一再悖逆，也承认神“是乐意饶恕人，有恩典，有怜悯，不轻易发怒，有丰盛慈爱的神，并不丢弃他们”（尼 9:17）。<br>
-Chapter 9 follows with a long prayer of confession that runs from Abraham to the exile, admitting the people's repeated rebellion and confessing that God is “ready to pardon, gracious and merciful, slow to anger, and abundant in loving kindness,” and “didn't forsake them” (Nehemiah 9:17).
+接着，第 9 章是一篇很长的认罪祷告，从创造和亚伯拉罕一直讲到他们当时的处境，承认百姓一再悖逆，也承认神“是乐意饶恕人，有恩典，有怜悯，不轻易发怒，有丰盛慈爱的神，并不丢弃他们”（尼 9:17）。<br>
+Chapter 9 follows with a long prayer of confession that runs from creation and Abraham to the people's situation in their own day, admitting the people's repeated rebellion and confessing that God is “ready to pardon, gracious and merciful, slow to anger, and abundant in loving kindness,” and “didn't forsake them” (Nehemiah 9:17).
 
 ## 读的时候要注意 | Things to notice as you read
 
@@ -86,5 +86,5 @@ Chapter 9 follows with a long prayer of confession that runs from Abraham to the
   **Composition and dates.** Scholars date Nehemiah's memoir no earlier than about 400 BC, and the combining of the two parts may be later still. Ezra's date is also debated, so the book's order may not follow strict chronology.
 - **和居鲁士圆柱对照。** “古代近东”一课介绍了居鲁士圆柱。它讲的是巴比伦一带的神庙和人民，没有提到犹太人，但可能反映了波斯类似的政策。<br>
   **Compare the Cyrus Cylinder.** The lesson on the ancient Near East introduces the Cyrus Cylinder. It concerns Babylonian temples and peoples and does not mention the Jews. It may still reflect a similar Persian policy.
-- **难读的部分。** 以斯拉记 9–10 章和尼希米记 13 章要求百姓和外族的妻子分开，这是今天的读者很难接受的段落。书中的理由是怕百姓随从外族拜偶像，重蹈被掳之前的覆辙。读的时候可以把它放在被掳归回、群体几乎消失的处境里理解，也要和路得记等书一起读，路得这个摩押女子进了大卫的家谱。<br>
-  **Hard passages.** Ezra 9–10 and Nehemiah 13 require men to separate from foreign wives, which modern readers find very hard. The reason given is the fear that the people would follow foreign gods and repeat the path that led to exile. These passages can be read in the setting of a small community that had nearly disappeared, and alongside books such as Ruth, in which a Moabite woman enters David's family line.
+- **难读的部分。** 以斯拉记 9–10 章要求百姓和外族的妻子分开。尼希米记 13 章记载，尼希米斥责和外族通婚的人，叫他们起誓不再这样嫁娶。今天的读者很难接受这些段落。书中的理由是怕百姓随从外族拜偶像，重蹈被掳之前的覆辙。读的时候可以把它放在被掳归回、群体几乎消失的处境里理解，也要和路得记等书一起读，路得这个摩押女子进了大卫的家谱。<br>
+  **Hard passages.** Ezra 9–10 requires men to separate from foreign wives. In Nehemiah 13, Nehemiah rebukes those who had married foreigners and makes them swear not to arrange such marriages. Modern readers find these passages very hard. The reason given is the fear that the people would follow foreign gods and repeat the path that led to exile. These passages can be read in the setting of a small community that had nearly disappeared, and alongside books such as Ruth, in which a Moabite woman enters David's family line.

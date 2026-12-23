@@ -37,10 +37,10 @@ check:
       - { zh: "是否像大卫一样敬拜耶和华", en: "Whether he worshiped Yahweh as David did" }
       - { zh: "是否打仗扩大了国家的疆界", en: "Whether he expanded the borders through war" }
     answer: 1
-    explain: { zh: "以色列北国的王则看他们是否承认耶路撒冷的圣殿；耶罗波安在伯特利和但设立金牛犊以后，北国的王几乎都被评为“行耶和华眼中看为恶的事”。", en: "The northern kings are judged by whether they recognized the Jerusalem temple; after Jeroboam set up golden calves at Bethel and Dan, almost every northern king is said to have done “evil in Yahweh's sight.”" }
+    explain: { zh: "列王纪拿大卫作衡量犹大王的标准，例如亚撒（王上 15:11）。以色列北国的王则看他们是否承认耶路撒冷的圣殿；耶罗波安在伯特利和但设立金牛犊以后，北国的王几乎都被评为“行耶和华眼中看为恶的事”。", en: "Kings measures the kings of Judah against David, as with Asa (1 Kings 15:11). The northern kings are judged by whether they recognized the Jerusalem temple; after Jeroboam set up golden calves at Bethel and Dan, almost every northern king is said to have done “evil in Yahweh's sight.”" }
   - q: { zh: "列王纪下最后一段讲了什么？", en: "What does the last section of 2 Kings describe?" }
     options:
-      - { zh: "波斯王古列下诏让犹太人回国", en: "The Persian king Cyrus' decree for the Jews to return" }
+      - { zh: "波斯王塞鲁士（又译古列、居鲁士）下诏让犹太人回国", en: "The Persian king Cyrus' decree for the Jews to return" }
       - { zh: "约雅斤被释放，在巴比伦王面前吃饭", en: "Jehoiachin released, eating at Babylon's king's table" }
       - { zh: "西底家被挖眼，带到巴比伦", en: "Zedekiah blinded and taken to Babylon" }
     answer: 1
@@ -77,8 +77,8 @@ The book repeatedly cites its sources: “the book of the acts of Solomon,” �
 
 ## 评价君王的标准 | How the kings are judged
 
-列王纪对每个王都有一句评语：“行耶和华眼中看为正的事”（例如王上 15:11 亚撒），或“行耶和华眼中看为恶的事”（例如王上 16:30 亚哈）。评价的重点不是国力和战绩，是敬拜：北国的王看他们是否承认耶路撒冷的圣殿，南国的王看他们是否除掉各地“丘坛”上的敬拜。大卫是衡量的标准。<br>
-Kings gives each king a verdict: he “did that which was right in Yahweh's eyes” (for example Asa, 1 Kings 15:11) or “did that which was evil in Yahweh's sight” (for example Ahab, 1 Kings 16:30). The focus is worship, not power or military success: northern kings are judged by whether they recognized the Jerusalem temple, southern kings by whether they removed worship at the “high places.” David is the measure.
+列王纪对几乎每个王都有一句评语：“行耶和华眼中看为正的事”（例如王上 15:11 亚撒），或“行耶和华眼中看为恶的事”（例如王上 16:30 亚哈）。评价的重点不是国力和战绩，是敬拜：北国的王看他们是否承认耶路撒冷的圣殿，南国的王看他们是否除掉各地“丘坛”上的敬拜。大卫是衡量的标准。<br>
+Kings gives nearly every king a verdict: he “did that which was right in Yahweh's eyes” (for example Asa, 1 Kings 15:11) or “did that which was evil in Yahweh's sight” (for example Ahab, 1 Kings 16:30). The focus is worship, not power or military success: northern kings are judged by whether they recognized the Jerusalem temple, southern kings by whether they removed worship at the “high places.” David is the measure.
 
 ## 以利亚和以利沙 | Elijah and Elisha
 
@@ -94,7 +94,7 @@ Kings ends with the nation's fall, yet its final verses record a small event: in
 
 - 留意每个王的评语，看全书反复强调的是什么。<br>
   Watch the verdict on each king and notice what the book keeps emphasizing.
-- 和先知书一起读：以赛亚活在希西家的时代，耶利米活在约西亚以后的时代，何西阿和阿摩司对北国说话。<br>
-  Read it alongside the prophets: Isaiah lived in Hezekiah's day, Jeremiah after Josiah, and Hosea and Amos spoke to the northern kingdom.
+- 和先知书一起读：以赛亚活在希西家的时代，耶利米从约西亚的时代一直工作到耶路撒冷陷落，何西阿和阿摩司对北国说话。<br>
+  Read it alongside the prophets: Isaiah lived in Hezekiah's day, Jeremiah prophesied from Josiah's reign until Jerusalem fell, and Hosea and Amos spoke to the northern kingdom.
 - 读到以利亚的故事时，想一想一个看见火从天降下的先知怎样也会灰心，神怎样照顾他。<br>
   As you read Elijah's story, consider how a prophet who saw fire fall from heaven could also despair, and how God cared for him.

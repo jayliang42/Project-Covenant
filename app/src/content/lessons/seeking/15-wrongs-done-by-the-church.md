@@ -72,10 +72,10 @@ sources:
   - label: { zh: "宗教裁判所（History.com）", en: "Inquisition (History.com)" }
     url: "https://www.history.com/articles/inquisition"
     supports: { zh: "监禁、酷刑和火刑", en: "Imprisonment, torture, and burning" }
-  - label: { zh: "宗教裁判所简史（圣母大学图书馆）", en: "The Inquisition: a brief history (University of Notre Dame library)" }
-    url: "https://inquisition.library.nd.edu/history-brief"
-    kind: reference
-    supports: { zh: "教会定罪以后，交给政府处死", en: "Those condemned were handed to the civil authorities for execution" }
+  - label: { zh: "第四次拉特兰会议教规第 3 条，1215 年（福特汉姆大学网络史料集）", en: "Fourth Lateran Council, canon 3, 1215 (Fordham Internet History Sourcebooks)" }
+    url: "https://sourcebooks.fordham.edu/basis/lateran4.asp"
+    kind: primary
+    supports: { zh: "被定为异端的人要交给世俗的官长惩处", en: "Those condemned as heretics were to be handed over to the secular rulers for punishment" }
   - label: { zh: "新教改革（OpenStax《世界史》第 2 册 5.1 节）", en: "The Protestant Reformation (OpenStax, World History Volume 2, section 5.1)" }
     url: "https://openstax.org/books/world-history-volume-2/pages/5-1-the-protestant-reformation"
     kind: reference

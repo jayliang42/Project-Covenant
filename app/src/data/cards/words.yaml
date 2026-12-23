@@ -89,7 +89,7 @@ holy-spirit:
     zh: "朋友听到“圣灵”这个词，以为是一种看不见的能量。你怎么用自己的话说明“圣灵”？"
     en: "A friend hears about the “Holy Spirit” and imagines some kind of invisible energy. How would you explain the Holy Spirit in your own words?"
 disciple:
-  verse: John 6:66
+  verse: John 8:31
   confuse: [apostle]
   situation:
     zh: "你说想做耶稣的“门徒”，朋友问这个词是什么意思。你怎么说明？"
@@ -127,7 +127,7 @@ priest:
   verse: Luke 1:9
   confuse: [prophet]
   situation:
-    zh: "同事问，旧约里的“祭司”每天做什么工作。你怎么说？"
+    zh: "同事问，旧约里的“祭司”做什么工作。你怎么说？"
     en: "A coworker asks what a “priest” in the Old Testament did. What do you say?"
 law:
   verse: 2 Kings 22:11
@@ -162,9 +162,9 @@ exile:
     zh: "小组读耶利米书，有人问常提到的“被掳”是怎么回事。你怎么说明？"
     en: "In a group reading Jeremiah, someone asks what the “exile” was. How would you explain?"
 return:
-  verse: Isaiah 10:21
+  verse: Jeremiah 30:3
   situation:
-    zh: "读以斯拉记时，有人问“归回”是从哪里回到哪里。你怎么说明？"
+    zh: "读以斯拉记时，有人问“归回”是谁回来，从哪里回到哪里。你怎么说明？"
     en: "Reading Ezra, someone asks about the “return”: who came back, from where to where. How would you explain?"
 resurrection:
   verse: 1 Corinthians 15:21
@@ -182,7 +182,7 @@ psalm:
     zh: "朋友心情低落，你建议她读一篇“诗篇”。她问诗篇是什么样的文字。你怎么介绍？"
     en: "A friend is feeling low and you suggest she read a “Psalm”. She asks what kind of writing a psalm is. How would you describe it?"
 wisdom:
-  verse: Proverbs 3:19
+  verse: Proverbs 2:6
   situation:
     zh: "同学说“智慧”就是聪明、成绩好。你怎么说明圣经里的“智慧”？"
     en: "A classmate says “wisdom” means being clever and getting good grades. How would you explain wisdom as the Bible uses it?"
@@ -202,7 +202,7 @@ worship:
     zh: "朋友以为“敬拜”就是主日唱歌的那一段时间。你怎么说明“敬拜”的意思？"
     en: "A friend thinks “worship” is the singing time on Sunday. How would you explain what worship means?"
 baptism:
-  verse: Mark 1:4
+  verse: Romans 6:4
   situation:
     zh: "朋友要受“洗礼”，她的家人问这个仪式代表什么。你怎么说明？"
     en: "A friend is about to be baptized, and her family asks what “baptism” stands for. How would you explain?"
@@ -282,7 +282,7 @@ sanhedrin:
 confession:
   verse: James 5:16
 prophecy:
-  verse: 2 Peter 1:20
+  verse: 2 Peter 1:21
 son-of-man:
   verse: Daniel 7:13
 son-of-god:

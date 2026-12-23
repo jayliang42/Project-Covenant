@@ -37,7 +37,7 @@ check:
       - { zh: "做买卖的地方", en: "A place of trade" }
       - { zh: "只给祭司用的地方", en: "A place for priests only" }
     answer: 0
-    explain: { zh: "耶稣引用的是以赛亚书 56:7。买卖和兑换银钱占用了外邦人可以进去祷告的院子。", en: "Jesus is quoting Isaiah 56:7. Buying, selling, and money-changing had taken over the court where Gentiles could come to pray." }
+    explain: { zh: "耶稣引用的是以赛亚书 56:7。这些买卖很可能是在外邦人可以进去的外院里进行的。", en: "Jesus is quoting Isaiah 56:7. The trading was probably in the outer court, which Gentiles could enter." }
   - q: { zh: "关于“那日子，那时辰”，耶稣在马可福音 13:32 说了什么？", en: "What does Jesus say in Mark 13:32 about “that day or that hour”?" }
     options:
       - { zh: "仔细计算就能知道", en: "It can be worked out by careful calculation" }
@@ -59,6 +59,19 @@ further:
   - label: { zh: "圣经中的节期", en: "Feasts of the Bible" }
     path: Bible_Timeline/Feasts_of_the_Bible_Bilingual.md
     why: { zh: "了解逾越节，耶稣就是在这个节期进耶路撒冷的。", en: "Learn about Passover, the feast during which Jesus entered Jerusalem." }
+sources:
+  - label: { zh: "科克伦《“万民祷告的殿”：基督洁净圣殿导读》（杨百翰大学 Religious Studies Center，2024）", en: "Joe Cochran, “An House of Prayer for All People”: A Guide to Christ's Cleansing of the Temple (BYU Religious Studies Center, 2024)" }
+    url: "https://rsc.byu.edu/vol-25-no-2-2024/house-prayer-all-people"
+    kind: reference
+    supports: { zh: "买卖很可能在最外面的外邦人院里；犹太人和外邦人都可以进这个院子", en: "The markets were likely in the outermost court, the Court of the Gentiles, which Jews and Gentiles could enter" }
+  - label: { zh: "罗马人毁坏耶路撒冷圣殿（EBSCO Research Starters）", en: "Roman Destruction of the Temple of Jerusalem (EBSCO Research Starters)" }
+    url: "https://www.ebsco.com/research-starters/anthropology/roman-destruction-temple-jerusalem"
+    kind: reference
+    supports: { zh: "主后 70 年提多围攻耶路撒冷，圣殿毁于火", en: "In AD 70 Titus besieged Jerusalem, and the temple was destroyed by fire" }
+  - label: { zh: "约瑟夫《犹太战记》第 6 卷第 4 章（Whiston 英译，CCEL）", en: "Josephus, The Jewish War, book 6, chapter 4 (Whiston translation, CCEL)" }
+    url: "https://www.ccel.org/ccel/josephus/complete.iii.vii.iv.html"
+    kind: primary
+    supports: { zh: "一个罗马兵丁放火，圣殿烧了起来", en: "A Roman soldier set the temple on fire" }
 ---
 
 ## 王来了 | The king arrives
@@ -79,11 +92,11 @@ Mark places this event inside the story of the cursed fig tree (11:12-14, 20-21)
 
 ## 殿里的问答 | Questions in the temple courts
 
-接下来，各方的人轮流来问耶稣难题：他凭什么权柄做这些事，该不该纳税给凯撒，死人复活以后的婚姻怎样算。耶稣一一回答。<br>
-Next, one group after another brings Jesus hard questions: by what authority he does these things, whether to pay taxes to Caesar, and how marriage works at the resurrection. Jesus answers each one.
+接下来，各方的人轮流来问耶稣难题：他凭什么权柄做这些事，该不该纳税给凯撒，死人复活以后的婚姻怎样算。关于权柄，他们不肯回答耶稣的反问，耶稣也就不告诉他们（11:33）。另外两个问题，他都回答了。<br>
+Next, one group after another brings Jesus hard questions: by what authority he does these things, whether to pay taxes to Caesar, and how marriage works at the resurrection. On authority, they will not answer the question he asks in return, so he does not tell them (11:33). He answers the other two.
 
-有一个文士问他，诫命中哪一条是第一要紧的。耶稣回答说：“你要尽心、尽性、尽意、尽力爱主你的神。”其次是“要爱人如己”（可 12:30-31）。他把全部律法归结为这两条。<br>
-A scribe asks which commandment is first of all. Jesus answers, “you shall love the Lord your God with all your heart, and with all your soul, and with all your mind, and with all your strength.” The second is, “You shall love your neighbor as yourself” (Mark 12:30-31). He sums up the whole law in these two.
+有一个文士问他，诫命中哪一条是第一要紧的。耶稣回答说：“你要尽心、尽性、尽意、尽力爱主你的神。”其次是“要爱人如己”（可 12:30-31）。他说，再没有比这两条更大的诫命（12:31）。<br>
+A scribe asks which commandment is first of all. Jesus answers, “you shall love the Lord your God with all your heart, and with all your soul, and with all your mind, and with all your strength.” The second is, “You shall love your neighbor as yourself” (Mark 12:30-31). He says that no other commandment is greater than these (12:31).
 
 耶稣还讲了一个凶恶园户的比喻（12:1-12）：园主一再打发仆人去收果子，园户把仆人打的打、杀的杀。最后园主打发自己的爱子去，园户把他也杀了。宗教领袖听出这比喻是指着他们说的。<br>
 Jesus also tells the parable of the wicked tenants (12:1-12). The owner of a vineyard sends servant after servant to collect its fruit, and the tenants beat some and kill others. At last he sends his beloved son, and they kill him too. The religious leaders realise the parable is aimed at them.

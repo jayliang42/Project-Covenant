@@ -3,8 +3,8 @@ title:
   zh: "逐卷导读：申命记"
   en: "Book guide: Deuteronomy"
 summary:
-  zh: "申命记是摩西在以色列人进迦南之前的几篇讲话，“你要听”那段话出自这里，耶稣受试探时三次引用它。结构和主题。"
-  en: "Deuteronomy gathers Moses' speeches before Israel entered Canaan; the Shema comes from it, and Jesus quoted it three times when tempted. Its structure and themes."
+  zh: "申命记是摩西在以色列人进迦南之前的几篇讲话，“你要听”那段话出自这里，耶稣受试探时三次引用申命记。结构和主题。"
+  en: "Deuteronomy gathers Moses' speeches before Israel entered Canaan; the Shema comes from it, and Jesus quoted Deuteronomy three times when tempted. Its structure and themes."
 unit: guides-ot
 order: 5
 minutes: 9
@@ -37,7 +37,7 @@ check:
       - { zh: "诗篇", en: "Psalms" }
       - { zh: "以赛亚书", en: "Isaiah" }
     answer: 0
-    explain: { zh: "马太福音 4:4、7、10 分别引用申命记 8:3、6:16、6:13。耶稣用以色列在旷野学的功课，回答在旷野的试探。", en: "Matthew 4:4, 7, and 10 quote Deuteronomy 8:3, 6:16, and 6:13. Jesus answered temptation in the wilderness with the lessons Israel learned in the wilderness." }
+    explain: { zh: "马太福音 4:4、7、10 分别引用申命记 8:3、6:16、6:13。耶稣用神在旷野教导以色列的功课，回答在旷野的试探。", en: "Matthew 4:4, 7, and 10 quote Deuteronomy 8:3, 6:16, and 6:13. Jesus answered temptation in the wilderness with the lessons God taught Israel in the wilderness." }
   - q: { zh: "“申命记”这个名字是什么意思？", en: "What does the name “Deuteronomy” mean?" }
     options:
       - { zh: "这些是名字", en: "These are the names" }
@@ -50,18 +50,22 @@ further:
     path: Bible_Timeline/Bible_Covenants_Bilingual.md
     why: { zh: "申命记是在摩押平原重申西奈之约。", en: "Deuteronomy renews the Sinai covenant on the plains of Moab." }
 sources:
-  - label: { zh: "J. A. Thompson，“古代近东条约格式的意义”，《廷代尔学报》", en: "J. A. Thompson, “The Significance of the Ancient Near Eastern Treaty Pattern,” Tyndale Bulletin" }
-    url: "https://tyndalebulletin.org/article/32389-the-significance-of-the-ancient-near-eastern-treaty-pattern.pdf"
+  - label: { zh: "“古代条约的结构和申命记”（ESV Global Study Bible 图表）", en: "“Ancient Treaty Structures and Deuteronomy” (chart, ESV Global Study Bible)" }
+    url: "https://www.esv.org/resources/esv-global-study-bible/chart-05-01"
     kind: reference
-    supports: { zh: "列出条约的常见部分；1954 年 Mendenhall 指出旧约多处可见这种格式，申命记可以按这种格式来读", en: "Lists the usual parts of a treaty; Mendenhall in 1954 saw the pattern in many parts of the Old Testament, and Deuteronomy can be read in its terms" }
+    supports: { zh: "把历史序言、条款、祝福和咒诅、见证等条约部分和申命记的段落对照", en: "Matches treaty parts, including historical prologue, stipulations, blessings and curses, and witnesses, with passages in Deuteronomy" }
+  - label: { zh: "Joachim J. Krause，申命记和古代近东条约的比较，《Religions》14 卷 3 期（2023）", en: "Joachim J. Krause, “The Constellation of Agents: An Often Overlooked Aspect in the Comparison of Deuteronomy and Ancient Near Eastern Treaties,” Religions 14.3 (2023)" }
+    url: "https://www.mdpi.com/2077-1444/14/3/339"
+    kind: reference
+    supports: { zh: "申命记的主要部分仿照条约，有条款、咒诅和祝福、见证；但申命记本身不是条约", en: "Major parts of Deuteronomy are modeled on a treaty, with stipulations, curses and blessings, and witnesses, yet the book itself is no treaty" }
   - label: { zh: "申命记（维基百科）", en: "Book of Deuteronomy (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Deuteronomy"
 ---
 
 ## 进迦南之前的讲话 | Speeches before entering Canaan
 
-以色列人在旷野四十年，出埃及的那一代几乎都死了。现在新的一代站在约旦河东的摩押平原，就要进入应许之地。摩西知道自己不能和他们一起过河，就向他们讲了几篇话，重申神的约和律法。<br>
-Israel had spent forty years in the wilderness, and nearly all of the generation that left Egypt had died. Now a new generation stood on the plains of Moab, east of the Jordan, about to enter the promised land. Moses knew he would not cross with them, so he gave them several speeches restating God's covenant and law.
+以色列人在旷野四十年，出埃及的那一代几乎都死了。现在新的一代站在约旦河东的摩押平原，就要进入应许之地。摩西知道自己不能和他们一起过河，就向他们讲了几篇话，重申神的约和律法。“申命记”来自希腊文书名，意思是“第二次的律法”。<br>
+Israel had spent forty years in the wilderness, and nearly all of the generation that left Egypt had died. Now a new generation stood on the plains of Moab, east of the Jordan, about to enter the promised land. Moses knew he would not cross with them, so he gave them several speeches restating God's covenant and law. The name Deuteronomy comes from the Greek title, which means “second law.”
 
 全书可以这样分：<br>
 The book can be outlined like this:

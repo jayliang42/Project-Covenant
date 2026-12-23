@@ -59,8 +59,8 @@ Different churches and traditions gather in different ways, but a gathering ofte
 
 ## 让每个人都跟得上 | Helping everyone follow along
 
-主持的人可以用简短、清楚的话连接各个部分，例如：“我们一起打开圣经，翻到约翰福音第 3 章，在新约的第几页。”第一次来的人可能不知道什么时候站、什么时候坐，也不熟悉诗歌，可以简单说明。读经时，像以斯拉一样，让大家都看得见、听得见（尼 8:5-6）。避免只有圈内人才懂的用语和玩笑。“接待新朋友：让第一次来的人觉得被欢迎”和“在聚会中读经：怎样把圣经念给大家听”两课有更多建议。<br>
-The leader can use short, clear words to connect the parts, for example: “Let's open our Bibles together to John chapter 3, on page so-and-so in the New Testament.” First-time visitors may not know when to stand or sit and may not know the songs, so a brief explanation helps. When Scripture is read, make sure everyone can see and hear, as Ezra did (Nehemiah 8:5-6). Avoid words and jokes that only insiders understand. The lessons on welcoming newcomers and on reading Scripture aloud give more suggestions.
+主持的人可以用简短、清楚的话连接各个部分，例如：“我们一起打开圣经，翻到约翰福音第 3 章，在新约的第几页。”第一次来的人可能不知道什么时候站、什么时候坐，也不熟悉诗歌，可以简单说明。读经时，像以斯拉一样，让大家都看得见、听得见（尼 8:5-6）。那天众民举手应声说“阿们！阿们！”，低头敬拜耶和华（尼 8:6）。避免只有圈内人才懂的用语和玩笑。“接待新朋友：让第一次来的人觉得被欢迎”和“在聚会中读经：怎样把圣经念给大家听”两课有更多建议。<br>
+The leader can use short, clear words to connect the parts, for example: “Let's open our Bibles together to John chapter 3, on page so-and-so in the New Testament.” First-time visitors may not know when to stand or sit and may not know the songs, so a brief explanation helps. When Scripture is read, make sure everyone can see and hear, as Ezra did (Nehemiah 8:5-6). That day the people lifted their hands, answered “Amen, Amen,” and bowed to worship Yahweh (Nehemiah 8:6). Avoid words and jokes that only insiders understand. The lessons on welcoming newcomers and on reading Scripture aloud give more suggestions.
 
 ## 用祝福结束 | Closing with a blessing
 

@@ -277,6 +277,10 @@
    "Noah built an altar to Yahweh, and took of every clean animal, and of every clean bird, and offered burnt offerings on the altar.",
    "挪亚为耶和华筑了一座坛，拿各类洁净的牲畜、飞鸟献在坛上为燔祭。"
   ],
+  "Genesis 8:21": [
+   "Yahweh smelled the pleasant aroma. Yahweh said in his heart, “I will not again curse the ground any more for man’s sake because the imagination of man’s heart is evil from his youth. I will never again strike every living thing, as I have done.",
+   "耶和华闻那馨香之气，就心里说：「我不再因人的缘故咒诅地（人从小时心里怀着恶念），也不再按着我才行的灭各种的活物了。"
+  ],
   "Genesis 8:22": [
    "While the earth remains, seed time and harvest, and cold and heat, and summer and winter, and day and night will not cease.”",
    "地还存留的时候，稼穑、寒暑、冬夏、昼夜就永不停息了。」"
@@ -296,14 +300,6 @@
   "Genesis 9:13": [
    "I set my rainbow in the cloud, and it will be a sign of a covenant between me and the earth.",
    "我把虹放在云彩中，这就可作我与地立约的记号了。"
-  ],
-  "Genesis 9:14": [
-   "When I bring a cloud over the earth, that the rainbow will be seen in the cloud,",
-   "我使云彩盖地的时候，必有虹现在云彩中，"
-  ],
-  "Genesis 9:15": [
-   "I will remember my covenant, which is between me and you and every living creature of all flesh, and the waters will no more become a flood to destroy all flesh.",
-   "我便记念我与你们和各样有血肉的活物所立的约，水就再不泛滥、毁坏一切有血肉的物了。"
   ],
   "Genesis 9:21": [
    "He drank of the wine and got drunk. He was uncovered within his tent.",
@@ -344,10 +340,6 @@
   "Genesis 13:10": [
    "Lot lifted up his eyes, and saw all the plain of the Jordan, that it was well-watered everywhere, before Yahweh destroyed Sodom and Gomorrah, like the garden of Yahweh, like the land of Egypt, as you go to Zoar.",
    "罗得举目看见约旦河的全平原，直到琐珥，都是滋润的，那地在耶和华未灭所多玛、蛾摩拉以先如同耶和华的园子，也像埃及地。"
-  ],
-  "Genesis 13:11": [
-   "So Lot chose the Plain of the Jordan for himself. Lot traveled east, and they separated themselves from one other.",
-   "于是罗得选择约旦河的全平原，往东迁移；他们就彼此分离了。"
   ],
   "Genesis 13:12": [
    "Abram lived in the land of Canaan, and Lot lived in the cities of the plain, and moved his tent as far as Sodom.",
@@ -492,26 +484,6 @@
   "Genesis 18:14": [
    "Is anything too hard for Yahweh? At the set time I will return to you, when the season comes round, and Sarah will have a son.”",
    "耶和华岂有难成的事吗？到了日期，明年这时候，我必回到你这里，撒拉必生一个儿子。」"
-  ],
-  "Genesis 18:17": [
-   "Yahweh said, “Will I hide from Abraham what I do,",
-   "耶和华说：「我所要做的事岂可瞒着亚伯拉罕呢？"
-  ],
-  "Genesis 18:18": [
-   "since Abraham will surely become a great and mighty nation, and all the nations of the earth will be blessed in him?",
-   "亚伯拉罕必要成为强大的国；地上的万国都必因他得福。"
-  ],
-  "Genesis 18:19": [
-   "For I have known him, to the end that he may command his children and his household after him, that they may keep the way of Yahweh, to do righteousness and justice; to the end that Yahweh may bring on Abraham that which he has spoken of him.”",
-   "我眷顾他，为要叫他吩咐他的众子和他的眷属遵守我的道，秉公行义，使我所应许亚伯拉罕的话都成就了。」"
-  ],
-  "Genesis 18:20": [
-   "Yahweh said, “Because the cry of Sodom and Gomorrah is great, and because their sin is very grievous,",
-   "耶和华说：「所多玛和蛾摩拉的罪恶甚重，声闻于我。"
-  ],
-  "Genesis 18:21": [
-   "I will go down now, and see whether their deeds are as bad as the reports which have come to me. If not, I will know.”",
-   "我现在要下去，察看他们所行的，果然尽像那达到我耳中的声音一样吗？若是不然，我也必知道。」"
   ],
   "Genesis 18:23": [
    "Abraham came near, and said, “Will you consume the righteous with the wicked?",
@@ -664,10 +636,6 @@
   "Genesis 24:15": [
    "Before he had finished speaking, behold, Rebekah came out, who was born to Bethuel the son of Milcah, the wife of Nahor, Abraham’s brother, with her pitcher on her shoulder.",
    "话还没有说完，不料，利百加肩头上扛着水瓶出来。利百加是彼土利所生的；彼土利是亚伯拉罕兄弟拿鹤妻子密迦的儿子。"
-  ],
-  "Genesis 24:26": [
-   "The man bowed his head, and worshiped Yahweh.",
-   "那人就低头向耶和华下拜，"
   ],
   "Genesis 24:27": [
    "He said, “Blessed be Yahweh, the God of my master Abraham, who has not forsaken his loving kindness and his truth toward my master. As for me, Yahweh has led me on the way to the house of my master’s relatives.”",
@@ -972,6 +940,14 @@
   "Genesis 37:24": [
    "and they took him, and threw him into the pit. The pit was empty. There was no water in it.",
    "把他丢在坑里；那坑是空的，里头没有水。"
+  ],
+  "Genesis 37:27": [
+   "Come, and let’s sell him to the Ishmaelites, and not let our hand be on him; for he is our brother, our flesh.” His brothers listened to him.",
+   "我们不如将他卖给以实玛利人，不可下手害他；因为他是我们的兄弟，我们的骨肉。」众弟兄就听从了他。"
+  ],
+  "Genesis 37:32": [
+   "They took the tunic of many colors, and they brought it to their father, and said, “We have found this. Examine it, now, and see if it is your son’s tunic or not.”",
+   "打发人送到他们的父亲那里，说：「我们捡了这个；请认一认是你儿子的外衣不是？」"
   ],
   "Genesis 37:34": [
    "Jacob tore his clothes, and put sackcloth on his waist, and mourned for his son many days.",
@@ -2585,10 +2561,6 @@
    "You shall answer and say before Yahweh your God, “My father was a Syrian ready to perish. He went down into Egypt, and lived there, few in number. There he became a great, mighty, and populous nation.",
    "你要在耶和华─你神面前说：『我祖原是一个将亡的亚兰人，下到埃及寄居。他人口稀少，在那里却成了又大又强、人数很多的国民。"
   ],
-  "Deuteronomy 28:48": [
-   "therefore you will serve your enemies whom Yahweh sends against you, in hunger, in thirst, in nakedness, and in lack of all things. He will put an iron yoke on your neck until he has destroyed you.",
-   "所以你必在饥饿、干渴、赤露、缺乏之中事奉耶和华所打发来攻击你的仇敌。他必把铁轭加在你的颈项上，直到将你灭绝。"
-  ],
   "Deuteronomy 29:29": [
    "The secret things belong to Yahweh our God; but the things that are revealed belong to us and to our children forever, that we may do all the words of this law.",
    "「隐秘的事是属耶和华─我们神的；惟有明显的事是永远属我们和我们子孙的，好叫我们遵行这律法上的一切话。」"
@@ -2748,6 +2720,14 @@
   "Joshua 7:21": [
    "When I saw among the plunder a beautiful Babylonian robe, two hundred shekels of silver, and a wedge of gold weighing fifty shekels, then I coveted them and took them. Behold, they are hidden in the ground in the middle of my tent, with the silver under it.”",
    "我在所夺的财物中看见一件美好的示拿衣服，二百舍客勒银子，一条金子重五十舍客勒，我就贪爱这些物件，便拿去了。现今藏在我帐棚内的地里，银子在衣服底下。」"
+  ],
+  "Joshua 7:24": [
+   "Joshua, and all Israel with him, took Achan the son of Zerah, the silver, the robe, the wedge of gold, his sons, his daughters, his cattle, his donkeys, his sheep, his tent, and all that he had; and they brought them up to the valley of Achor.",
+   "约书亚和以色列众人把谢拉的曾孙亚干和那银子、那件衣服、那条金子，并亚干的儿女、牛、驴、羊、帐棚，以及他所有的，都带到亚割谷去。"
+  ],
+  "Joshua 7:25": [
+   "Joshua said, “Why have you troubled us? Yahweh will trouble you today.” All Israel stoned him with stones, and they burned them with fire and stoned them with stones.",
+   "约书亚说：「你为什么连累我们呢？今日耶和华必叫你受连累。」于是以色列众人用石头打死他，将石头扔在其上，又用火焚烧他所有的（原文是他们）。"
   ],
   "Joshua 7:26": [
    "They raised over him a great heap of stones that remains to this day. Yahweh turned from the fierceness of his anger. Therefore the name of that place was called “The valley of Achor” to this day.",
@@ -4457,6 +4437,14 @@
    "Notwithstanding, Yahweh didn’t turn from the fierceness of his great wrath, with which his anger burned against Judah, because of all the provocation with which Manasseh had provoked him.",
    "然而，耶和华向犹大所发猛烈的怒气仍不止息，是因玛拿西诸事惹动他。"
   ],
+  "II Kings 24:3": [
+   "Surely at the commandment of Yahweh this came on Judah, to remove them out of his sight, for the sins of Manasseh, according to all that he did,",
+   "这祸临到犹大人，诚然是耶和华所命的，要将他们从自己面前赶出，是因玛拿西所犯的一切罪；"
+  ],
+  "II Kings 24:4": [
+   "and also for the innocent blood that he shed; for he filled Jerusalem with innocent blood, and Yahweh would not pardon.",
+   "又因他流无辜人的血，充满了耶路撒冷；耶和华决不肯赦免。"
+  ],
   "II Kings 25:27": [
    "In the thirty-seventh year of the captivity of Jehoiachin king of Judah, in the twelfth month, on the twenty-seventh day of the month, Evilmerodach king of Babylon, in the year that he began to reign, lifted up the head of Jehoiachin king of Judah out of prison;",
    "犹大王约雅斤被掳后三十七年，巴比伦王以未．米罗达元年十二月二十七日，使犹大王约雅斤抬头，提他出监；"
@@ -5881,6 +5869,14 @@
    "Mercy and truth meet together. Righteousness and peace have kissed each other.",
    "慈爱和诚实彼此相遇；公义和平安彼此相亲。"
   ],
+  "Psalms 86:1": [
+   "Hear, Yahweh, and answer me, for I am poor and needy.",
+   "（大卫的祈祷。）耶和华啊，求你侧耳应允我，因我是困苦穷乏的。"
+  ],
+  "Psalms 86:2": [
+   "Preserve my soul, for I am godly. You, my God, save your servant who trusts in you.",
+   "求你保存我的性命，因我是虔诚人。我的神啊，求你拯救这倚靠你的仆人！"
+  ],
   "Psalms 86:5": [
    "For you, Lord, are good, and ready to forgive, abundant in loving kindness to all those who call on you.",
    "主啊，你本为良善，乐意饶恕人，有丰盛的慈爱赐给凡求告你的人。"
@@ -6024,6 +6020,10 @@
   "Psalms 96:2": [
    "Sing to Yahweh! Bless his name! Proclaim his salvation from day to day!",
    "要向耶和华歌唱，称颂他的名！天天传扬他的救恩！"
+  ],
+  "Psalms 98:8": [
+   "Let the rivers clap their hands. Let the mountains sing for joy together.",
+   "愿大水拍手；愿诸山在耶和华面前一同欢呼；"
   ],
   "Psalms 99:9": [
    "Exalt Yahweh, our God. Worship at his holy hill, for Yahweh, our God, is holy!",
@@ -6524,6 +6524,10 @@
   "Proverbs 1:7": [
    "The fear of Yahweh is the beginning of knowledge; but the foolish despise wisdom and instruction.",
    "敬畏耶和华是知识的开端；愚妄人藐视智慧和训诲。"
+  ],
+  "Proverbs 2:6": [
+   "For Yahweh gives wisdom. Out of his mouth comes knowledge and understanding.",
+   "因为，耶和华赐人智慧；知识和聪明都由他口而出。"
   ],
   "Proverbs 3:5": [
    "Trust in Yahweh with all your heart, and don’t lean on your own understanding.",
@@ -7205,6 +7209,10 @@
    "I, Yahweh, am its keeper. I will water it every moment. Lest anyone damage it, I will keep it night and day.",
    "我─耶和华是看守葡萄园的；我必时刻浇灌，昼夜看守，免得有人损害。"
   ],
+  "Isaiah 27:6": [
+   "In days to come, Jacob will take root. Israel will blossom and bud. They will fill the surface of the world with fruit.",
+   "将来雅各要扎根，以色列要发芽开花；他们的果实必充满世界。"
+  ],
   "Isaiah 27:13": [
    "It will happen in that day that a great trumpet will be blown; and those who were ready to perish in the land of Assyria, and those who were outcasts in the land of Egypt, shall come; and they will worship Yahweh in the holy mountain at Jerusalem.",
    "当那日，必大发角声，在亚述地将要灭亡的，并在埃及地被赶散的，都要来，他们就在耶路撒冷圣山上敬拜耶和华。"
@@ -7385,6 +7393,10 @@
    "I, even I, am he who blots out your transgressions for my own sake; and I will not remember your sins.",
    "惟有我为自己的缘故涂抹你的过犯；我也不记念你的罪恶。"
   ],
+  "Isaiah 44:1": [
+   "Yet listen now, Jacob my servant, and Israel, whom I have chosen.",
+   "我的仆人雅各，我所拣选的以色列啊，现在你当听。"
+  ],
   "Isaiah 44:3": [
    "For I will pour water on him who is thirsty, and streams on the dry ground. I will pour my Spirit on your descendants, and my blessing on your offspring:",
    "因为我要将水浇灌口渴的人，将河浇灌干旱之地。我要将我的灵浇灌你的后裔，将我的福浇灌你的子孙。"
@@ -7472,6 +7484,10 @@
   "Isaiah 51:22": [
    "Your Lord Yahweh, your God who pleads the cause of his people, says, “Behold, I have taken out of your hand the cup of staggering, even the bowl of the cup of my wrath. You will not drink it any more.",
    "你的主耶和华─就是为他百姓辨屈的神如此说：看哪，我已将那使人东倒西歪的杯，就是我忿怒的爵，从你手中接过来；你必不致再喝。"
+  ],
+  "Isaiah 51:23": [
+   "I will put it into the hand of those who afflict you, who have said to your soul, ‘Bow down, that we may walk over you;’ and you have laid your back as the ground, like a street to those who walk over.”",
+   "我必将这杯递在苦待你的人手中；他们曾对你说：你屈身，由我们践踏过去吧！你便以背为地，好像街市，任人经过。"
   ],
   "Isaiah 52:7": [
    "How beautiful on the mountains are the feet of him who brings good news, who publishes peace, who brings good news, who proclaims salvation, who says to Zion, “Your God reigns!”",
@@ -7773,6 +7789,10 @@
    "“Woe to the shepherds who destroy and scatter the sheep of my pasture!” says Yahweh.",
    "耶和华说：「那些残害、赶散我草场之羊的牧人有祸了！」"
   ],
+  "Jeremiah 23:5": [
+   "“Behold, the days come,” says Yahweh, “that I will raise to David a righteous Branch, and he will reign as king and deal wisely, and will execute justice and righteousness in the land.",
+   "耶和华说：「日子将到，我要给大卫兴起一个公义的苗裔；他必掌王权，行事有智慧，在地上施行公平和公义。"
+  ],
   "Jeremiah 23:16": [
    "Yahweh of Armies says, “Don’t listen to the words of the prophets who prophesy to you. They teach you vanity. They speak a vision of their own heart, and not out of the mouth of Yahweh.",
    "万军之耶和华如此说：「这些先知向你们说预言，你们不要听他们的话。他们以虚空教训你们，所说的异象是出于自己的心，不是出于耶和华的口。"
@@ -7836,6 +7856,10 @@
   "Jeremiah 29:13": [
    "You shall seek me, and find me, when you search for me with all your heart.",
    "你们寻求我，若专心寻求我，就必寻见。"
+  ],
+  "Jeremiah 30:3": [
+   "For, behold, the days come,’ says Yahweh, ‘that I will reverse the captivity of my people Israel and Judah,’ says Yahweh. ‘I will cause them to return to the land that I gave to their fathers, and they will possess it.’ ”",
+   "耶和华说：日子将到，我要使我的百姓以色列和犹大被掳的人归回；我也要使他们回到我所赐给他们列祖之地，他们就得这地为业。这是耶和华说的。」"
   ],
   "Jeremiah 31:1": [
    "“At that time,” says Yahweh, “I will be the God of all the families of Israel, and they will be my people.”",
@@ -8824,6 +8848,10 @@
   "Haggai 1:6": [
    "You have sown much, and bring in little. You eat, but you don’t have enough. You drink, but you aren’t filled with drink. You clothe yourselves, but no one is warm, and he who earns wages earns wages to put them into a bag with holes in it.”",
    "你们撒的种多，收的却少；你们吃，却不得饱；喝，却不得足；穿衣服，却不得暖；得工钱的，将工钱装在破漏的囊中。」"
+  ],
+  "Haggai 2:3": [
+   "‘Who is left among you who saw this house in its former glory? How do you see it now? Isn’t it in your eyes as nothing?",
+   "你们中间存留的，有谁见过这殿从前的荣耀呢？现在你们看着如何？岂不在眼中看如无有吗？」"
   ],
   "Haggai 2:4": [
    "Yet now be strong, Zerubbabel,’ says Yahweh. ‘Be strong, Joshua, son of Jehozadak, the high priest. Be strong, all you people of the land,’ says Yahweh, ‘and work, for I am with you,’ says Yahweh of Armies.",
@@ -10489,10 +10517,6 @@
    "Then Jesus said to them, “Don’t be afraid. Go tell my brothers that they should go into Galilee, and there they will see me.”",
    "耶稣对她们说：「不要害怕！你们去告诉我的弟兄，叫他们往加利利去，在那里必见我。」"
   ],
-  "Matthew 28:15": [
-   "So they took the money and did as they were told. This saying was spread abroad among the Jews, and continues until today.",
-   "兵丁受了银钱，就照所嘱咐他们的去行。这话就传说在犹太人中间，直到今日。"
-  ],
   "Matthew 28:16": [
    "But the eleven disciples went into Galilee, to the mountain where Jesus had sent them.",
    "十一个门徒往加利利去，到了耶稣约定的山上。"
@@ -11348,6 +11372,10 @@
   "Mark 13:33": [
    "Watch, keep alert, and pray; for you don’t know when the time is.",
    "你们要谨慎，警醒祈祷，因为你们不晓得那日期几时来到。"
+  ],
+  "Mark 14:1": [
+   "It was now two days before the feast of the Passover and the unleavened bread, and the chief priests and the scribes sought how they might seize him by deception, and kill him.",
+   "过两天是逾越节，又是除酵节，祭司长和文士想法子怎么用诡计捉拿耶稣，杀他。"
   ],
   "Mark 14:3": [
    "While he was at Bethany, in the house of Simon the leper, as he sat at the table, a woman came having an alabaster jar of ointment of pure nard—very costly. She broke the jar, and poured it over his head.",
@@ -14129,6 +14157,10 @@
    "Pilate answered, “What I have written, I have written.”",
    "彼拉多说：「我所写的，我已经写上了。」"
   ],
+  "John 19:23": [
+   "Then the soldiers, when they had crucified Jesus, took his garments and made four parts, to every soldier a part; and also the coat. Now the coat was without seam, woven from the top throughout.",
+   "兵丁既然将耶稣钉在十字架上，就拿他的衣服分为四分，每兵一分；又拿他的里衣，这件里衣原来没有缝儿，是上下一片织成的。"
+  ],
   "John 19:24": [
    "Then they said to one another, “Let’s not tear it, but cast lots for it to decide whose it will be,” that the Scripture might be fulfilled, which says, “They parted my garments among them. For my cloak they cast lots.” Therefore the soldiers did these things.",
    "他们就彼此说：「我们不要撕开，只要拈阄，看谁得着。」这要应验经上的话说：他们分了我的外衣，为我的里衣拈阄。兵丁果然做了这事。"
@@ -15901,6 +15933,14 @@
    "but he is a Jew who is one inwardly, and circumcision is that of the heart, in the spirit not in the letter; whose praise is not from men, but from God.",
    "惟有里面作的，才是真犹太人；真割礼也是心里的，在乎灵，不在乎仪文。这人的称赞不是从人来的，乃是从神来的。"
   ],
+  "Romans 3:1": [
+   "Then what advantage does the Jew have? Or what is the profit of circumcision?",
+   "这样说来，犹太人有什么长处？割礼有什么益处呢？"
+  ],
+  "Romans 3:2": [
+   "Much in every way! Because first of all, they were entrusted with the revelations of God.",
+   "凡事大有好处：第一是神的圣言交托他们。"
+  ],
   "Romans 3:9": [
    "What then? Are we better than they? No, in no way. For we previously warned both Jews and Greeks that they are all under sin.",
    "这却怎么样呢？我们比他们强吗？决不是的！因我们已经证明：犹太人和希腊人都在罪恶之下。"
@@ -15948,6 +15988,14 @@
   "Romans 4:3": [
    "For what does the Scripture say? “Abraham believed God, and it was accounted to him for righteousness.”",
    "经上说什么呢？说：「亚伯拉罕信神，这就算为他的义。」"
+  ],
+  "Romans 4:4": [
+   "Now to him who works, the reward is not counted as grace, but as something owed.",
+   "做工的得工价，不算恩典，乃是该得的；"
+  ],
+  "Romans 4:5": [
+   "But to him who doesn’t work, but believes in him who justifies the ungodly, his faith is accounted for righteousness.",
+   "惟有不做工的，只信称罪人为义的神，他的信就算为义。"
   ],
   "Romans 4:7": [
    "“Blessed are they whose iniquities are forgiven, whose sins are covered.",
@@ -16241,6 +16289,10 @@
    "So faith comes by hearing, and hearing by the word of God.",
    "可见，信道是从听道来的，听道是从基督的话来的。"
   ],
+  "Romans 11:1": [
+   "I ask then, did God reject his people? May it never be! For I also am an Israelite, a descendant of Abraham, of the tribe of Benjamin.",
+   "我且说，神弃绝了他的百姓吗？断乎没有！因为我也是以色列人，亚伯拉罕的后裔，属便雅悯支派的。"
+  ],
   "Romans 11:5": [
    "Even so then at this present time also there is a remnant according to the election of grace.",
    "如今也是这样，照着拣选的恩典，还有所留的余数。"
@@ -16260,6 +16312,10 @@
   "Romans 11:22": [
    "See then the goodness and severity of God. Toward those who fell, severity; but toward you, goodness, if you continue in his goodness; otherwise you also will be cut off.",
    "可见，神的恩慈和严厉向那跌倒的人是严厉的，向你是有恩慈的，只要你长久在他的恩慈里；不然，你也要被砍下来。"
+  ],
+  "Romans 11:26": [
+   "and so all Israel will be saved. Even as it is written, “There will come out of Zion the Deliverer, and he will turn away ungodliness from Jacob.",
+   "于是以色列全家都要得救。如经上所记：必有一位救主从锡安出来，要消除雅各家的一切罪恶；"
   ],
   "Romans 11:28": [
    "Concerning the Good News, they are enemies for your sake. But concerning the election, they are beloved for the fathers’ sake.",
@@ -16685,6 +16741,22 @@
    "But I say to the unmarried and to widows, it is good for them if they remain even as I am.",
    "我对着没有嫁娶的和寡妇说，若他们常像我就好。"
   ],
+  "I Corinthians 7:12": [
+   "But to the rest I—not the Lord—say, if any brother has an unbelieving wife, and she is content to live with him, let him not leave her.",
+   "我对其余的人说（不是主说）：倘若某弟兄有不信的妻子，妻子也情愿和他同住，他就不要离弃妻子。"
+  ],
+  "I Corinthians 7:13": [
+   "The woman who has an unbelieving husband, and he is content to live with her, let her not leave her husband.",
+   "妻子有不信的丈夫，丈夫也情愿和她同住，她就不要离弃丈夫。"
+  ],
+  "I Corinthians 7:14": [
+   "For the unbelieving husband is sanctified in the wife, and the unbelieving wife is sanctified in the husband. Otherwise your children would be unclean, but now they are holy.",
+   "因为不信的丈夫就因着妻子成了圣洁，并且不信的妻子就因着丈夫（原文是弟兄）成了圣洁。不然，你们的儿女就不洁净，但如今他们是圣洁的了。"
+  ],
+  "I Corinthians 7:15": [
+   "Yet if the unbeliever departs, let there be separation. The brother or the sister is not under bondage in such cases, but God has called us in peace.",
+   "倘若那不信的人要离去，就由他离去吧！无论是弟兄，是姊妹，遇着这样的事都不必拘束。神召我们原是要我们和睦。"
+  ],
   "I Corinthians 7:17": [
    "Only, as the Lord has distributed to each man, as God has called each, so let him walk. So I command in all the assemblies.",
    "只要照主所分给各人的，和神所召各人的而行。我吩咐各教会都是这样。"
@@ -16704,6 +16776,10 @@
   "I Corinthians 8:1": [
    "Now concerning things sacrificed to idols: We know that we all have knowledge. Knowledge puffs up, but love builds up.",
    "论到祭偶像之物，我们晓得我们都有知识。但知识是叫人自高自大，惟有爱心能造就人。"
+  ],
+  "I Corinthians 8:4": [
+   "Therefore concerning the eating of things sacrificed to idols, we know that no idol is anything in the world, and that there is no other God but one.",
+   "论到吃祭偶像之物，我们知道偶像在世上算不得什么，也知道神只有一位，再没有别的神。"
   ],
   "I Corinthians 8:6": [
    "yet to us there is one God, the Father, of whom are all things, and we for him; and one Lord, Jesus Christ, through whom are all things, and we live through him.",
@@ -17108,10 +17184,6 @@
   "I Corinthians 16:21": [
    "This greeting is by me, Paul, with my own hand.",
    "我─保罗亲笔问安。"
-  ],
-  "I Corinthians 16:22": [
-   "If any man doesn’t love the Lord Jesus Christ, let him be cursed. Come, Lord!",
-   "若有人不爱主，这人可诅可咒。主必要来！"
   ],
   "II Corinthians 1:3": [
    "Blessed be the God and Father of our Lord Jesus Christ, the Father of mercies and God of all comfort;",
@@ -17637,10 +17709,6 @@
    "Don’t be deceived. God is not mocked, for whatever a man sows, that he will also reap.",
    "不要自欺，神是轻慢不得的。人种的是什么，收的也是什么。"
   ],
-  "Galatians 6:8": [
-   "For he who sows to his own flesh will from the flesh reap corruption. But he who sows to the Spirit will from the Spirit reap eternal life.",
-   "顺着情欲撒种的，必从情欲收败坏；顺着圣灵撒种的，必从圣灵收永生。"
-  ],
   "Galatians 6:9": [
    "Let’s not be weary in doing good, for we will reap in due season, if we don’t give up.",
    "我们行善，不可丧志；若不灰心，到了时候就要收成。"
@@ -17933,10 +18001,6 @@
    "that he might present the assembly to himself gloriously, not having spot or wrinkle or any such thing; but that it should be holy and without defect.",
    "可以献给自己，作个荣耀的教会，毫无玷污、皱纹等类的病，乃是圣洁没有瑕疵的。"
   ],
-  "Ephesians 5:29": [
-   "For no man ever hated his own flesh; but nourishes and cherishes it, even as the Lord also does the assembly;",
-   "从来没有人恨恶自己的身子，总是保养顾惜，正像基督待教会一样，"
-  ],
   "Ephesians 5:31": [
    "“For this cause a man will leave his father and mother, and will be joined to his wife. The two will become one flesh.”",
    "为这个缘故，人要离开父母，与妻子连合，二人成为一体。"
@@ -18032,6 +18096,14 @@
   "Philippians 1:23": [
    "But I am hard pressed between the two, having the desire to depart and be with Christ, which is far better.",
    "我正在两难之间，情愿离世与基督同在，因为这是好得无比的。"
+  ],
+  "Philippians 1:24": [
+   "Yet to remain in the flesh is more needful for your sake.",
+   "然而，我在肉身活着，为你们更是要紧的。"
+  ],
+  "Philippians 1:25": [
+   "Having this confidence, I know that I will remain, yes, and remain with you all for your progress and joy in the faith,",
+   "我既然这样深信，就知道仍要住在世间，且与你们众人同住，使你们在所信的道上又长进又喜乐，"
   ],
   "Philippians 1:27": [
    "Only let your way of life be worthy of the Good News of Christ, that whether I come and see you or am absent, I may hear of your state, that you stand firm in one spirit, with one soul striving for the faith of the Good News;",
@@ -18816,10 +18888,6 @@
   "I Timothy 5:23": [
    "Be no longer a drinker of water only, but use a little wine for your stomach’s sake and your frequent infirmities.",
    "因你胃口不清，屡次患病，再不要照常喝水，可以稍微用点酒。"
-  ],
-  "I Timothy 6:1": [
-   "Let as many as are bondservants under the yoke count their own masters worthy of all honor, that the name of God and the doctrine not be blasphemed.",
-   "凡在轭下作仆人的，当以自己主人配受十分的恭敬，免得神的名和道理被人亵渎。"
   ],
   "I Timothy 6:6": [
    "But godliness with contentment is great gain.",
@@ -19861,6 +19929,10 @@
    "Only one is the lawgiver, who is able to save and to destroy. But who are you to judge another?",
    "设立律法和判断人的，只有一位，就是那能救人也能灭人的。你是谁，竟敢论断别人呢？"
   ],
+  "James 4:13": [
+   "Come now, you who say, “Today or tomorrow let’s go into this city, and spend a year there, trade, and make a profit.”",
+   "嗐！你们有话说：「今天明天我们要往某城里去，在那里住一年，做买卖得利。」"
+  ],
   "James 4:14": [
    "Whereas you don’t know what your life will be like tomorrow. For what is your life? For you are a vapor that appears for a little time, and then vanishes away.",
    "其实明天如何，你们还不知道。你们的生命是什么呢？你们原来是一片云雾，出现少时就不见了。"
@@ -20268,6 +20340,10 @@
   "II Peter 3:9": [
    "The Lord is not slow concerning his promise, as some count slowness; but he is patient with us, not wishing that anyone should perish, but that all should come to repentance.",
    "主所应许的尚未成就，有人以为他是耽延，其实不是耽延，乃是宽容你们，不愿有一人沉沦，乃愿人人都悔改。"
+  ],
+  "II Peter 3:10": [
+   "But the day of the Lord will come as a thief in the night; in which the heavens will pass away with a great noise, and the elements will be dissolved with fervent heat, and the earth and the works that are in it will be burned up.",
+   "但主的日子要像贼来到一样。那日，天必大有响声废去，有形质的都要被烈火销化，地和其上的物都要烧尽了。"
   ],
   "II Peter 3:13": [
    "But, according to his promise, we look for new heavens and a new earth, in which righteousness dwells.",

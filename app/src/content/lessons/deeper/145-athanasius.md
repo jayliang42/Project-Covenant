@@ -32,7 +32,7 @@ check:
       - { zh: "两次，前后约三年", en: "Twice, about three years in all" }
       - { zh: "一次，前后约十年", en: "Once, about ten years in all" }
     answer: 0
-    explain: { zh: "亚他那修坚持尼西亚信经，反对亚流派，先后被四位罗马皇帝下令流放五次，前后约十七年。后来有句话说“亚他那修对抗全世界”，形容他的坚持。", en: "Athanasius held to the Nicene Creed against the Arians and was exiled five times by four emperors, about seventeen years in all. The phrase “Athanasius against the world” came to describe his perseverance." }
+    explain: { zh: "亚他那修坚持尼西亚信经，反对阿里乌派，先后被四位罗马皇帝下令流放五次，前后约十七年。后来有句话说“亚他那修对抗全世界”，形容他的坚持。", en: "Athanasius held to the Nicene Creed against the Arians and was exiled five times by four emperors, about seventeen years in all. The phrase “Athanasius against the world” came to describe his perseverance." }
   - q: { zh: "亚他那修写的哪一本书流传最广？", en: "Which of Athanasius's works was most widely read?" }
     options:
       - { zh: "《安东尼传》", en: "The Life of Antony" }
@@ -45,6 +45,30 @@ sources:
     url: "https://www.ccel.org/ccel/athanasius/incarnation.html"
     kind: primary
     supports: { zh: "亚他那修写了《论道成肉身》，讲永恒的道成为人，使人得以恢复", en: "Athanasius' On the Incarnation, on the eternal Word becoming human to restore humanity" }
+  - label: { zh: "亚他那修《驳阿里乌派辩护书》第二部分（New Advent）", en: "Athanasius, Defence against the Arians, part 2 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/28082.htm"
+    kind: primary
+    supports: { zh: "他自己记下受到的指控，包括暴力和威胁扣住粮食，并为自己辩护", en: "His own account of the charges, including violence and withholding grain, and his defence" }
+  - label: { zh: "亚他那修的生平（《尼西亚及后尼西亚教父》第二辑第 4 卷，CCEL）", en: "Life of Athanasius (Nicene and Post-Nicene Fathers, series 2, vol. 4, CCEL)" }
+    url: "https://ccel.org/ccel/schaff/npnf204.v.ii.vi.html"
+    kind: reference
+    supports: { zh: "泰尔会议上的暴力指控；他否认自己能切断粮食供应", en: "The charge of violence at Tyre; he denied that he could stop the grain" }
+  - label: { zh: "Arnold《亚他那修早期的主教生涯》（杜伦大学博士论文，1989）", en: "Arnold, The Early Episcopal Career of Athanasius of Alexandria (Durham University thesis, 1989)" }
+    url: "https://etheses.durham.ac.uk/id/eprint/6738/1/6738_4042.PDF"
+    kind: reference
+    supports: { zh: "历史学者对他是否使用暴力的不同看法", en: "How historians differ over whether he used violence" }
+  - label: { zh: "亚他那修（《天主教百科全书》）", en: "St. Athanasius (Catholic Encyclopedia)" }
+    url: "https://www.newadvent.org/cathen/02035a.htm"
+    kind: reference
+    supports: { zh: "罗马主教儒略支持他，罗马的会议宣布他无罪", en: "Julius of Rome took up his cause, and a synod at Rome declared him innocent" }
+  - label: { zh: "亚他那修神学里的圣灵教义（《苏格兰神学杂志》摘要）", en: "The Doctrine of the Holy Spirit in the Theology of Athanasius (Scottish Journal of Theology, abstract)" }
+    url: "https://www.cambridge.org/core/journals/scottish-journal-of-theology/article/abs/doctrine-of-the-holy-spirit-in-the-theology-of-athanasius/CD91B7AD3CACDCE937E0E6E903BBF567"
+    kind: reference
+    supports: { zh: "他也为圣灵的神性辩护", en: "He also defended the divinity of the Holy Spirit" }
+  - label: { zh: "亚他那修《致塞拉皮翁论圣灵书》（Fourth-Century Christianity）", en: "Athanasius, Letters to Serapion on the Holy Spirit (Fourth-Century Christianity)" }
+    url: "https://www.fourthcentury.com/?p=14198"
+    kind: reference
+    supports: { zh: "这些书信写于 359 至 360 年，在他的晚期", en: "The letters date from 359 to 360, late in his career" }
   - label: { zh: "亚历山大的亚他那修（维基百科）", en: "Athanasius of Alexandria (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Athanasius_of_Alexandria"
 ---
@@ -59,8 +83,8 @@ In May 328 Athanasius became bishop of Alexandria.
 
 ## 五次流放 | Five exiles
 
-亚他那修一生坚持，子和圣灵与父“同质”。这让他和支持亚流派的人发生长期的冲突。他先后五次被流放，前后约十七年；流放他的命令来自四位罗马皇帝：君士坦丁、君士坦提乌二世、尤里安和瓦伦斯。有一段时间，他几乎是孤身一人站在世界的对面。<br>
-Athanasius held throughout his life that the Son and the Holy Spirit are “of one substance” with the Father. This brought him into long conflict with those who supported Arianism. He was exiled five times, for about seventeen years in all, by order of four Roman emperors: Constantine, Constantius II, Julian, and Valens. For a time he stood virtually alone against the world.
+亚他那修坚持子与父“同质”，后来也为圣灵的神性辩护。他对圣子的立场让他和支持阿里乌派的人发生长期的冲突。反对他的人还指控他使用暴力、威胁切断粮食供应。他否认这些指控；他是否使用过暴力，历史学者看法不一。他先后五次被流放，前后约十七年；流放他的命令来自四位罗马皇帝：君士坦丁、君士坦提乌二世、尤利安和瓦伦斯。后人形容他几乎独自对抗全世界，不过他也有支持者，例如罗马主教儒略。<br>
+Athanasius held that the Son is “of one substance” with the Father, and later he also defended the divinity of the Holy Spirit. His stand on the Son brought him into long conflict with those who supported Arianism. His opponents also accused him of using violence and of threatening to cut off the grain supply. He denied the charges, and historians disagree about whether he used violence. He was exiled five times, for about seventeen years in all, by order of four Roman emperors: Constantine, Constantius II, Julian, and Valens. Later writers described him as standing almost alone against the world, though he also had supporters, such as Julius, the bishop of Rome.
 
 ## 《论道成肉身》 | On the Incarnation
 

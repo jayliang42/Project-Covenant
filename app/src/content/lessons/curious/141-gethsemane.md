@@ -3,8 +3,8 @@ title:
   zh: "客西马尼园：“愿你的意旨成全”"
   en: "Gethsemane: “your desire be done”"
 summary:
-  zh: "被捕前一夜，耶稣在客西马尼园忧伤祷告，求父的旨意成全，门徒却睡着了。随后犹大带人来捉拿他。"
-  en: "On the night before his arrest Jesus prays in anguish in Gethsemane, yielding to the Father's will while the disciples sleep. Then Judas arrives with the arresting party."
+  zh: "被捕的那天晚上，耶稣在客西马尼园忧伤祷告，求父的旨意成全，门徒却睡着了。随后犹大带人来捉拿他。"
+  en: "On the night of his arrest Jesus prays in anguish in Gethsemane, yielding to the Father's will while the disciples sleep. Then Judas arrives with the arresting party."
 unit: jesus-cross
 order: 7
 minutes: 6
@@ -32,14 +32,14 @@ check:
       - { zh: "门徒的软弱", en: "The disciples' weakness" }
       - { zh: "这杯", en: "This cup" }
     answer: 2
-    explain: { zh: "耶稣俯伏祷告：“我父啊，倘若可行，求你叫这杯离开我；然而，不要照我的意思，只要照你的意思”（太 26:39）。“杯”在旧约常指神的忿怒和审判，耶稣要承受的就是这杯。", en: "Jesus fell on his face and prayed, “My Father, if it is possible, let this cup pass away from me; nevertheless, not what I desire, but what you desire” (Matthew 26:39). In the Old Testament the cup often stands for God's wrath and judgment, which Jesus was to bear." }
+    explain: { zh: "耶稣俯伏祷告：“我父啊，倘若可行，求你叫这杯离开我；然而，不要照我的意思，只要照你的意思”（太 26:39）。“杯”在旧约常指神的忿怒和审判。耶稣要喝的这杯，就是他将要承受的苦难和死亡。", en: "Jesus fell on his face and prayed, “My Father, if it is possible, let this cup pass away from me; nevertheless, not what I desire, but what you desire” (Matthew 26:39). In the Old Testament the cup often stands for God's wrath and judgment. The cup Jesus was to drink was the suffering and death ahead of him." }
   - q: { zh: "彼得砍掉大祭司仆人的耳朵以后，耶稣做了什么？", en: "After Peter cut off the high priest's servant's ear, what did Jesus do?" }
     options:
       - { zh: "叫兵丁先放走身边的门徒", en: "Told the soldiers to let the disciples with him go first" }
       - { zh: "摸那人的耳朵，把他治好了", en: "Touched his ear and healed him" }
       - { zh: "责备彼得，叫他马上离开园子", en: "Rebuked Peter and sent him out of the garden" }
     answer: 1
-    explain: { zh: "有一个门徒砍掉大祭司仆人的右耳，耶稣说：“到了这个地步，由他们吧！”就摸那人的耳朵，把他治好了（路 22:50-51）。约翰福音说动刀的是彼得，仆人名叫马勒古（约 18:10）。这是耶稣被捕前最后一次医治。", en: "One disciple cut off the high priest's servant's right ear. Jesus said, “Permit them to seize me,” touched the ear and healed him (Luke 22:50-51). John names Peter and the servant Malchus (John 18:10). It was Jesus' last healing before his arrest." }
+    explain: { zh: "有一个门徒砍掉大祭司仆人的右耳，耶稣说：“到了这个地步，由他们吧！”就摸那人的耳朵，把他治好了（路 22:50-51）。约翰福音说动刀的是彼得，仆人名叫马勒古（约 18:10）。这是耶稣被捕前最后一次医治。", en: "One disciple cut off the high priest's servant's right ear. Jesus said, “Let me at least do this,” touched the ear and healed him (Luke 22:50-51). John names Peter and the servant Malchus (John 18:10). It was Jesus' last healing before his arrest." }
   - q: { zh: "这一课说，在旧约里“杯”常常用来讲什么？", en: "According to this lesson, what does “the cup” often stand for in the Old Testament?" }
     options:
       - { zh: "神的忿怒和审判", en: "God's wrath and judgment" }
@@ -62,8 +62,8 @@ Jesus told these three disciples that his soul was sorrowful even to death, and 
 在旧约里，“杯”常常用来讲神的忿怒和审判，例如“他忿怒之杯”（赛 51:17）。耶稣要喝的这杯，就是他将要承受的苦难和死亡。“杯的主线：从“福杯满溢”到“新约的杯””一课讲了这条线。<br>
 In the Old Testament, the “cup” often stands for God's wrath and judgment, as in “the cup of his wrath” (Isaiah 51:17). The cup Jesus was about to drink was the suffering and death ahead of him. The cup thread lesson traces this theme.
 
-路加说，有天使从天上显现，加添他的力量；他祷告更加恳切，“汗珠如大血点滴在地上”（路 22:43-44）。希伯来书说：“基督在肉体的时候，既大声哀哭，流泪祷告，恳求那能救他免死的主”（来 5:7）。耶稣是神的儿子，也是真实的人，他也会忧伤，也会害怕痛苦。<br>
-Luke says an angel from heaven appeared and strengthened him, and he prayed more earnestly; “His sweat became like great drops of blood falling down on the ground” (Luke 22:43-44). Hebrews says that “in the days of his flesh,” he offered up “prayers and petitions with strong crying and tears to him who was able to save him from death” (Hebrews 5:7). Jesus is the Son of God and also fully human; he too felt sorrow and dreaded pain.
+路加说，有天使从天上显现，加添他的力量；他祷告更加恳切，“汗珠如大血点滴在地上”（路 22:43-44）。希伯来书说：“基督在肉体的时候，既大声哀哭，流泪祷告，恳求那能救他免死的主”（来 5:7）。基督徒相信，耶稣是神的儿子，也是真实的人。他也会忧伤，也会害怕痛苦。<br>
+Luke says an angel from heaven appeared and strengthened him, and he prayed more earnestly; “His sweat became like great drops of blood falling down on the ground” (Luke 22:43-44). Hebrews says that “in the days of his flesh,” he offered up “prayers and petitions with strong crying and tears to him who was able to save him from death” (Hebrews 5:7). Christians believe that Jesus is the Son of God and also fully human. He too felt sorrow and dreaded pain.
 
 ## “愿你的意旨成全” | “Your desire be done”
 

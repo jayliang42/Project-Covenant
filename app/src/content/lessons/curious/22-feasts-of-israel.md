@@ -95,7 +95,7 @@ For three of them the men of Israel went up to Jerusalem: Unleavened Bread (join
 - **住棚节（秋季）**：收成结束以后，百姓住在树枝搭的棚里七天，记念祖先在旷野住帐棚的日子（利 23:42-43）。<br>
   **Booths (autumn)**: After the harvest the people lived for seven days in shelters made of branches, remembering the years their ancestors lived in tents in the wilderness (Leviticus 23:42-43).
 
-旧约后期还增加了两个节日：普珥节纪念《以斯帖记》里犹太人得救，修殿节纪念主前 2 世纪圣殿重新洁净。修殿节今天叫光明节，约翰福音 10:22 提到过它。<br>
+后来又增加了两个节日：普珥节纪念《以斯帖记》里犹太人得救，修殿节纪念主前 2 世纪圣殿重新洁净。修殿节今天叫光明节，约翰福音 10:22 提到过它。<br>
 Two more festivals were added later. Purim remembers the rescue of the Jews in the book of Esther, and the Feast of Dedication remembers the cleansing of the temple in the 2nd century BC. The Feast of Dedication is now called Hanukkah, and John 10:22 mentions it.
 
 ## 新约怎样把节期和耶稣连起来 | How the New Testament connects the feasts with Jesus

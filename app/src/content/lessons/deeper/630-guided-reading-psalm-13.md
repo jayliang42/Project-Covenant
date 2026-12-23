@@ -43,14 +43,14 @@ check:
         right: { zh: "向神求：看顾我，应允我", en: "Request to God: look and answer" }
       - left: { zh: "第 5–6 节", en: "Verses 5–6" }
         right: { zh: "倚靠和歌唱", en: "Trust and singing" }
-    explain: { zh: "诗从诉苦到祈求，再到倚靠和歌唱。三段都是对神说的话，没有一段离开神。", en: "The poem moves from complaint to request, then to trust and song. All three parts are spoken to God; none of them turns away from him." }
+    explain: { zh: "诗从诉苦到祈求，再到倚靠和歌唱。三段都向着神，没有一段离开神。", en: "The poem moves from complaint to request, then to trust and song. All three parts are turned toward God; none of them turns away from him." }
   - q: { zh: "第 5 节诗人倚靠的是什么？", en: "In verse 5, what does the psalmist trust in?" }
     options:
       - { zh: "神的慈爱", en: "God’s loving kindness" }
       - { zh: "仇敌的退去", en: "The enemy’s retreat" }
       - { zh: "自己的筹算", en: "His own counsel" }
     answer: 0
-    explain: { zh: "但我倚靠你的慈爱；我的心因你的救恩快乐。这一节以前，处境并没有改变。", en: "But I trust in your loving kindness. My heart rejoices in your salvation. Nothing in the situation has changed before this verse." }
+    explain: { zh: "但我倚靠你的慈爱；我的心因你的救恩快乐。这一节以前，诗里没有说处境改变了。", en: "But I trust in your loving kindness. My heart rejoices in your salvation. Before this verse the psalm does not say that the situation has changed." }
 ---
 
 ## 这一课怎样用 | How to use this lesson
@@ -69,8 +69,8 @@ Write down: which line repeats? To whom is the psalmist speaking? What does he c
 <details class="guided-answer">
 <summary><span data-lang="zh" class="bi-zh">参考答案</span><span data-lang="en" lang="en" class="bi-en">Suggested answer</span></summary>
 
-“要到几时呢”在第 1–2 节里问了四次。诗人从头到尾都是对耶和华说话。他埋怨神忘记他、掩面不顾他，他自己终日愁苦，仇敌升高压制他。第 3–4 节他求神看顾他、应允他、使他眼目光明，免得他沉睡至死，免得仇敌说胜了他。<br>
-“How long” is asked four times in verses 1–2. The psalmist speaks to Yahweh from start to finish. He complains that God has forgotten him and hidden his face, that he himself has sorrow all day, and that his enemy triumphs over him. In verses 3–4 he asks God to look on him, answer him and give light to his eyes, lest he sleep in death and his enemy claim victory.
+“要到几时呢”在第 1–2 节里问了四次。第 1–5 节诗人直接对耶和华说话，称他为“你”；第 6 节改称“他”，说要向耶和华歌唱。他埋怨神忘记他、掩面不顾他，他自己终日愁苦，仇敌升高压制他。第 3–4 节他求神看顾他、应允他、使他眼目光明，免得他沉睡至死，免得仇敌说胜了他。<br>
+“How long” is asked four times in verses 1–2. In verses 1–5 the psalmist speaks directly to Yahweh as “you”; in verse 6 he speaks of him as “he” and says he will sing to him. He complains that God has forgotten him and hidden his face, that he himself has sorrow all day, and that his enemy triumphs over him. In verses 3–4 he asks God to look on him, answer him and give light to his eyes, lest he sleep in death and his enemy claim victory.
 
 第 5 节以“但”开头，语气从这里转了过来：但我倚靠你的慈爱。诗的头一句是“你忘记我要到几时呢”，末一句是“我要向耶和华歌唱，因他用厚恩待我”。<br>
 Verse 5 begins with “but,” and the tone turns there: but I trust in your loving kindness. The first line is “how long will you forget me,” and the last is “I will sing to Yahweh, because he has been good to me.”
@@ -85,8 +85,8 @@ Think: why does someone who feels forgotten by God keep speaking to God? Before 
 <details class="guided-answer">
 <summary><span data-lang="zh" class="bi-zh">参考答案</span><span data-lang="en" lang="en" class="bi-en">Suggested answer</span></summary>
 
-诗人觉得被忘记，却把这种感觉对神说出来，可见他还认定神是听的那一位。诉苦本身就是一种信靠。诗里没有说仇敌退去了，也没有说愁苦消失了，第 5 节的“但”出现的时候，处境看来还是一样。改变的是诗人把眼光放在哪里：他想起神的慈爱和救恩。同一首诗开头说神忘记他，末了说神用厚恩待他，这两句都是诗人对神说的真心话。<br>
-The psalmist feels forgotten, yet he tells this to God, which shows he still holds that God is the one who listens. The complaint is itself a form of trust. The poem does not say the enemy has gone or the sorrow has lifted; when the “but” of verse 5 arrives, the situation seems the same. What changes is where the psalmist looks: he remembers God’s loving kindness and salvation. The same poem begins by saying God has forgotten him and ends by saying God has been good to him, and both are things the psalmist says to God and means.
+诗人觉得被忘记，却把这种感觉对神说出来，可见他还认定神是听的那一位。诉苦本身就是一种信靠。诗里没有说仇敌退去了，也没有说愁苦消失了，第 5 节的“但”出现的时候，处境看来还是一样。改变的是诗人把眼光放在哪里：他想起神的慈爱和救恩。同一首诗开头说神忘记他，末了说神用厚恩待他，这两句都是诗人的真心话。<br>
+The psalmist feels forgotten, yet he tells this to God, which shows he still holds that God is the one who listens. The complaint is itself a form of trust. The poem does not say the enemy has gone or the sorrow has lifted; when the “but” of verse 5 arrives, the situation seems the same. What changes is where the psalmist looks: he remembers God’s loving kindness and salvation. The same poem begins by saying God has forgotten him and ends by saying God has been good to him, and the psalmist means both.
 
 这首诗给了一条诉苦的路：对神直说，向神求，再回到神的慈爱上。耶稣在十字架上喊“我的神！我的神！为什么离弃我？”（可 15:34），用的是另一首哀歌诗篇 22 篇的头一句。向神发问，在圣经里是祷告的一部分。<br>
 This psalm marks out a path for complaint: say it to God plainly, ask him, and come back to his loving kindness. On the cross Jesus cried, “My God, my God, why have you forsaken me?” (Mark 15:34), the first line of another lament, Psalm 22. Questioning God is part of prayer in the Bible.
@@ -101,8 +101,8 @@ Write a prayer of your own in the three parts of this psalm: first the thing you
 <details class="guided-answer">
 <summary><span data-lang="zh" class="bi-zh">参考答案</span><span data-lang="en" lang="en" class="bi-en">Suggested answer</span></summary>
 
-祷告的内容每个人不同，这里只说这首诗本身给的样子。第一段不必修饰，诗人说的是“你忘记我”“你掩面不顾我”，他没有把话说得客气。第二段要具体，诗人求的是“使我眼目光明”。第三段不必等处境改变才写，诗人写第 5 节的时候，仇敌还在。如果你今天只写得出第一段，那也是一个开始，这首诗的第一段本来就占了两节。<br>
-The content of each prayer differs; here is only the shape the psalm itself gives. The first part need not be polished: the psalmist says “you forget me” and “you hide your face,” and he does not soften it. The second part should be specific: he asks, “give light to my eyes.” The third part need not wait for the situation to change; when he wrote verse 5 the enemy was still there. If today you can only write the first part, that is a beginning, and the psalm’s first part fills two verses.
+祷告的内容每个人不同，这里只说这首诗本身给的样子。第一段不必修饰，诗人说的是“你忘记我”“你掩面不顾我”，他没有把话说得客气。第二段要具体，诗人求的是“使我眼目光明”。第三段不必等处境改变才写，诗人写到第 5 节的时候，诗里还没有说仇敌退去了。如果你今天只写得出第一段，那也是一个开始，这首诗的第一段本来就占了两节。<br>
+The content of each prayer differs; here is only the shape the psalm itself gives. The first part need not be polished: the psalmist says “you forget me” and “you hide your face,” and he does not soften it. The second part should be specific: he asks, “give light to my eyes.” The third part need not wait for the situation to change; when he comes to verse 5, the psalm has not said that the enemy is gone. If today you can only write the first part, that is a beginning, and the psalm’s first part fills two verses.
 
 </details>
 

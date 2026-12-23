@@ -39,7 +39,7 @@ check:
       - { zh: "富人", en: "The rich" }
       - { zh: "智者", en: "The wise" }
     answer: 0
-    explain: { zh: "箴言 16:32 说，不轻易发怒的，胜过勇士；治服己心的，强如取城。控制自己比征服别人更难。", en: "Proverbs 16:32: one slow to anger is better than the mighty, and one who rules his spirit than one who takes a city. Self-control is harder than conquest." }
+    explain: { zh: "箴言 16:32 说，不轻易发怒的，胜过勇士；治服己心的，强如取城。箴言看重能管住自己脾气的人，胜过攻下一座城的人。", en: "Proverbs 16:32: one slow to anger is better than the mighty, and one who rules his spirit than one who takes a city. Proverbs values a person who rules their temper above one who takes a city." }
   - q: { zh: "这一课说，忍耐不等于什么？", en: "According to this lesson, what does patience not mean?" }
     options:
       - { zh: "对错事一声不吭，或留在危险里", en: "Keeping silent about wrong, or staying in danger" }
@@ -67,8 +67,8 @@ Paul also warns against despising “the riches of his goodness, forbearance, an
 保罗说：“凡事谦虚、温柔、忍耐，用爱心互相宽容”（弗 4:2）。他也说：“要警戒不守规矩的人，勉励灰心的人，扶助软弱的人，也要向众人忍耐”（帖前 5:14）。人和人相处，总有让我们不耐烦的地方；宽容，是带着爱去承担别人的软弱。<br>
 Paul says, “with all lowliness and humility, with patience, bearing with one another in love” (Ephesians 4:2). He also says, “Admonish the disorderly; encourage the faint-hearted; support the weak; be patient toward all” (1 Thessalonians 5:14). Living with others always brings things that try our patience; bearing with one another means carrying others' weaknesses in love.
 
-箴言说：“不轻易发怒的，大有聪明”（箴 14:29）；“不轻易发怒的，胜过勇士；治服己心的，强如取城”（箴 16:32）。管住自己的脾气，比攻下一座城还难。“生气的时候”一课讲怎样面对怒气。<br>
-Proverbs says, “He who is slow to anger has great understanding” (Proverbs 14:29), and “One who is slow to anger is better than the mighty; one who rules his spirit, than he who takes a city” (Proverbs 16:32). Ruling our own temper is harder than taking a city. The lesson “When you are angry” discusses how to handle anger.
+箴言说：“不轻易发怒的，大有聪明”（箴 14:29）；“不轻易发怒的，胜过勇士；治服己心的，强如取城”（箴 16:32）。箴言看重能管住自己脾气的人，胜过攻下一座城的人。“生气的时候”一课讲怎样面对怒气。<br>
+Proverbs says, “He who is slow to anger has great understanding” (Proverbs 14:29), and “One who is slow to anger is better than the mighty; one who rules his spirit, than he who takes a city” (Proverbs 16:32). Proverbs values a person who rules their temper above one who takes a city. The lesson “When you are angry” discusses how to handle anger.
 
 ## 对事的忍耐 | Patience with circumstances
 

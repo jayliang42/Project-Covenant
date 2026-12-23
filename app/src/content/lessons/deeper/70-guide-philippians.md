@@ -53,32 +53,42 @@ further:
     path: Bible_Timeline/Key_Passages_Bilingual.md
     why: { zh: "腓立比书 2 章的基督颂常和约翰福音 1 章、歌罗西书 1 章一起读。", en: "The hymn to Christ in Philippians 2 is often read with John 1 and Colossians 1." }
 sources:
-  - label: { zh: "腓立比书导论（美国天主教主教团圣经网站）", en: "Introduction to Philippians (USCCB New American Bible)" }
-    url: "https://bible.usccb.org/bible/philippians/0"
+  - label: { zh: "腓立比（Livius.org）", en: "Philippi (Livius.org)" }
+    url: "https://www.livius.org/articles/place/philippi/"
+    kind: reference
+    supports: { zh: "腓力二世接管并改名；安置退伍军人，成为罗马殖民城；保罗在 49 或 50 年来到", en: "Philip II took over and renamed the town; veterans were settled there and it became a Roman colony; Paul came in 49 or 50" }
+  - label: { zh: "腓立比书（《圣经百科全书》，Bible Gateway）", en: "Letter to the Philippians (Encyclopedia of the Bible, Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Letter-Philippians"
+    kind: reference
+    supports: { zh: "马其顿省的第一间教会；罗马、凯撒利亚、以弗所三种看法和年代；三封信合成的看法和反对的理由；2:5-11 可能是早期颂歌", en: "The first church in the province of Macedonia; the Rome, Caesarea and Ephesus views, with dates; the three-letter view and the case against it; 2:5-11 as a possible early hymn" }
+  - label: { zh: "腓立比书（《新天主教百科全书》）", en: "Philippians, Epistle to the (New Catholic Encyclopedia)" }
+    url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/philippians-epistle"
+    kind: reference
+    supports: { zh: "写信地点有罗马、以弗所、凯撒利亚、哥林多几种看法，没有定论；没有抄本显示这封信曾经分开", en: "Rome, Ephesus, Caesarea and Corinth have been proposed, with no settled answer; no manuscript shows the letter in separate parts" }
 ---
 
 ## 腓立比城和教会 | The city and the church
 
-腓立比在马其顿，原是色雷斯人建的城，后来归马其顿王腓力二世，城名就从他来。奥古斯都把它定为罗马殖民城，安置了很多退伍军人。使徒行传说它是“马其顿这一方的头一个城，也是罗马的驻防城”（徒 16:12）。城里的人以罗马人的身份为荣，他们控告保罗时说，他在“传我们罗马人所不可受不可行的规矩”（徒 16:21）。<br>
-Philippi was in Macedonia. It was first founded by the Thracians and later taken over by Philip II of Macedon, from whom it took its name. Augustus made it a Roman colony and settled many veterans there. Acts calls it “a city of Macedonia, the foremost of the district, a Roman colony” (Acts 16:12). Its people were proud of being Roman; when they accused Paul, they said he was advocating “customs which it is not lawful for us to accept or to observe, being Romans” (Acts 16:21).
+腓立比在马其顿，原是一座希腊人的城，后来归马其顿王腓力二世，城名就从他来。主前 42 年的腓立比战役以后，罗马人在这里安置退伍军人，它成了罗马的殖民城。使徒行传说它是“马其顿这一方的头一个城，也是罗马的驻防城”（徒 16:12）。城里的人以罗马人的身份为荣，他们控告保罗时说，他在“传我们罗马人所不可受不可行的规矩”（徒 16:21）。<br>
+Philippi was in Macedonia. It was first a Greek town and was later taken over by Philip II of Macedon, from whom it took its name. After the battle of Philippi in 42 BC, the Romans settled veterans there, and it became a Roman colony. Acts calls it “a city of Macedonia, the foremost of the district, a Roman colony” (Acts 16:12). Its people were proud of being Roman; when they accused Paul, they said he was advocating “customs which it is not lawful for us to accept or to observe, being Romans” (Acts 16:21).
 
-保罗大约在主后 49 或 50 年，第二次宣教旅程时来到这里。使徒行传 16 章记了卖紫色布的吕底亚信主，保罗和西拉被打下监，“约在半夜，保罗和西拉祷告，唱诗赞美神”（徒 16:25），后来禁卒一家也信了。按使徒行传的记载，这是欧洲的第一个基督徒群体。腓立比教会后来一再供给保罗，保罗说：“除了你们以外，并没有别的教会供给我”（腓 4:15）。<br>
-Paul came here about AD 49 or 50, on his second missionary journey. Acts 16 tells how Lydia, a seller of purple cloth, came to faith; how Paul and Silas were beaten and jailed, and “about midnight Paul and Silas were praying and singing hymns to God” (Acts 16:25); and how the jailer's household believed. In Acts' account this was the first Christian community in Europe. The Philippian church later supported Paul again and again; he wrote, “No assembly shared with me in the matter of giving and receiving but you only” (Philippians 4:15).
+保罗大约在主后 49 或 50 年，第二次宣教旅程时来到这里。使徒行传 16 章记了卖紫色布的吕底亚信主，保罗和西拉被打下监，“约在半夜，保罗和西拉祷告，唱诗赞美神”（徒 16:25），后来禁卒一家也信了。这是马其顿省的第一间教会。腓立比教会后来一再供给保罗，保罗说：“除了你们以外，并没有别的教会供给我”（腓 4:15）。<br>
+Paul came here about AD 49 or 50, on his second missionary journey. Acts 16 tells how Lydia, a seller of purple cloth, came to faith; how Paul and Silas were beaten and jailed, and “about midnight Paul and Silas were praying and singing hymns to God” (Acts 16:25); and how the jailer's household believed. This was the first church in the province of Macedonia. The Philippian church later supported Paul again and again; he wrote, “No assembly shared with me in the matter of giving and receiving but you only” (Philippians 4:15).
 
 ## 在哪里坐监 | Where Paul was imprisoned
 
 保罗写这封信时在坐监（腓 1:13），但没有说在哪里。几种看法是：<br>
 Paul was in prison when he wrote (Philippians 1:13), but he does not say where. The main views are:
 
-- **罗马**：传统的看法，时间约在主后 59–63 年。信里提到“御营全军”（腓 1:13）和“凯撒家里的人”（腓 4:22）。<br>
-  **Rome**: the traditional view, about AD 59–63. The letter mentions “the whole palace guard” (Philippians 1:13) and “those who are of Caesar's household” (Philippians 4:22).
-- **以弗所**：近年不少学者支持，时间约在主后 55 年。以弗所离腓立比比较近，信里提到的几次来回容易安排。<br>
-  **Ephesus**: favoured by much recent scholarship, about AD 55. Ephesus was fairly close to Philippi, which makes the several journeys mentioned in the letter easier to fit.
-- **该撒利亚**：时间约在主后 57 或 58 年。也有人提出哥林多。<br>
-  **Caesarea**: about AD 57 or 58. Some have also suggested Corinth.
+- **罗马**：传统的看法，时间在主后 60 年代初。信里提到“御营全军”（腓 1:13）和“凯撒家里的人”（腓 4:22）。<br>
+  **Rome**: the traditional view, in the early 60s AD. The letter mentions “the whole palace guard” (Philippians 1:13) and “those who are of Caesar's household” (Philippians 4:22).
+- **以弗所**：不少学者支持，时间约在主后 54–57 年。以弗所离腓立比比较近，信里提到的几次来回容易安排。<br>
+  **Ephesus**: supported by a good number of scholars, about AD 54–57. Ephesus was fairly close to Philippi, which makes the several journeys mentioned in the letter easier to fit.
+- **凯撒利亚**：保罗曾被关在那里（徒 23:35），但今天支持的人不多。也有人提出哥林多。<br>
+  **Caesarea**: Paul was held there (Acts 23:35), but few support this view today. Some have also suggested Corinth.
 
-也有学者认为现在的腓立比书是由保罗写给腓立比人的三封短信合成的，因为 3:1 和 3:2 之间语气转得很突然。主张全书一体的人认为，保罗可能是在写信中途听到了坏消息。<br>
-Some scholars think the present letter combines parts of three short letters from Paul to the Philippians, because the tone shifts abruptly between 3:1 and 3:2. Those who hold the letter to be a unity suggest that Paul may have received bad news while he was writing.
+也有学者认为现在的腓立比书是由保罗写给腓立比人的三封短信合成的，因为 3:1 和 3:2 之间语气转得很突然。主张全书一体的人认为，保罗可能是在写信中途被打断，或听到了新的消息。现在没有抄本显示这封信曾经分成几封。<br>
+Some scholars think the present letter combines parts of three short letters from Paul to the Philippians, because the tone shifts abruptly between 3:1 and 3:2. Those who hold the letter to be a unity suggest that Paul may have been interrupted, or have received fresh news, while he was writing. No manuscript shows the letter in separate parts.
 
 ## 喜乐的书信 | The letter of joy
 

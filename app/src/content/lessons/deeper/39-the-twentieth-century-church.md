@@ -44,7 +44,7 @@ check:
       - { zh: "两个年份都是一半左右", en: "About half in both years" }
       - { zh: "1910 年约四分之一，2010 年约三分之二", en: "About a quarter in 1910, about two-thirds in 2010" }
     answer: 0
-    explain: { zh: "报告说，2010 年约 61% 的基督徒住在南半球的发展中地区（Global South）。", en: "The report says that in 2010 about 61% of Christians lived in the Global South." }
+    explain: { zh: "报告说，2010 年约 61% 的基督徒住在“全球南方”（Global South）的发展中地区。", en: "The report says that in 2010 about 61% of Christians lived in the Global South." }
 further:
   - label: { zh: "圣经怎样来到我们手中", en: "How the Bible Came to Us" }
     path: Bible_Timeline/How_the_Bible_Came_to_Us_Bilingual.md
@@ -54,8 +54,18 @@ sources:
     url: "https://www.ebsco.com/research-starters/religion-and-philosophy/pentecostalism"
   - label: { zh: "普世教会协会成立（EBSCO Research Starters）", en: "World Council of Churches Is Formed (EBSCO Research Starters)" }
     url: "https://www.ebsco.com/research-starters/religion-and-philosophy/world-council-churches-formed"
-  - label: { zh: "第二次梵蒂冈大公会议（大英百科）", en: "Second Vatican Council (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/event/Second-Vatican-Council"
+  - label: { zh: "第二次梵蒂冈大公会议概览（梵蒂冈新闻网）", en: "An overview of the Second Vatican Council (Vatican News)" }
+    url: "https://www.vaticannews.va/en/vatican-city/news/2022-10/vatican-ii-council-60th-anniversary-video-history-background.html"
+    kind: reference
+    supports: { zh: "宣布、开幕和闭幕的日期", en: "Dates of the announcement, opening and closing" }
+  - label: { zh: "《礼仪宪章》（第二次梵蒂冈大公会议，1963）", en: "Sacrosanctum Concilium (Second Vatican Council, 1963)" }
+    url: "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html"
+    kind: primary
+    supports: { zh: "第 36、54 条：弥撒的一些部分可以使用各地的语言", en: "Articles 36 and 54: local languages in parts of the Mass" }
+  - label: { zh: "《大公主义法令》（第二次梵蒂冈大公会议，1964）", en: "Unitatis Redintegratio (Second Vatican Council, 1964)" }
+    url: "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html"
+    kind: primary
+    supports: { zh: "第 4、9 条：和其他教会对话", en: "Articles 4 and 9: dialogue with other churches" }
   - label: { zh: "洛桑运动的历史（洛桑运动官网）", en: "Story of Lausanne (Lausanne Movement)" }
     url: "https://lausanne.org/about-the-lausanne-movement"
   - label: { zh: "全球基督教（皮尤研究中心，2011）", en: "Global Christianity (Pew Research Center, 2011)" }
@@ -81,8 +91,8 @@ The traditions differ widely on whether gifts such as tongues, healing, and prop
 宗派林立让很多基督徒不安，尤其是在宣教工场上。1948 年 8 月 22 日，普世教会协会（World Council of Churches）在荷兰阿姆斯特丹成立，来自 44 个国家的 147 个教会团体派代表参加，大部分东正教会也在其中。天主教会受到邀请，但没有参加。<br>
 Many Christians were troubled by the number of separate denominations, especially in mission fields. On 22 August 1948 the World Council of Churches was founded in Amsterdam, with representatives of 147 church bodies from 44 countries, including most of the Orthodox churches. The Catholic Church was invited but declined to take part.
 
-1959 年 1 月 25 日，教宗若望二十三世宣布召开大公会议。第二次梵蒂冈大公会议在 1962 年 10 月 11 日开幕，1965 年闭幕。会议的决定包括允许用各地的语言举行弥撒，并开始和其他基督教会对话。<br>
-On 25 January 1959 Pope John XXIII announced an ecumenical council. The Second Vatican Council opened on 11 October 1962 and closed in 1965. Its decisions included allowing the Mass to be celebrated in local languages and opening dialogue with other Christian churches.
+1959 年 1 月 25 日，教宗若望二十三世宣布召开大公会议。第二次梵蒂冈大公会议在 1962 年 10 月 11 日开幕，1965 年闭幕。会议的决定包括允许在弥撒的一些部分使用各地的语言，并开始和其他基督教会对话。<br>
+On 25 January 1959 Pope John XXIII announced an ecumenical council. The Second Vatican Council opened on 11 October 1962 and closed in 1965. Its decisions included allowing local languages in parts of the Mass and opening dialogue with other Christian churches.
 
 对合一运动，各教会的看法不同。有的教会积极参与。也有不少教会没有加入普世教会协会，其中包括许多福音派教会；一些福音派人士担心，追求组织上的合一会淡化对福音和圣经权威的坚持。<br>
 Churches view the ecumenical movement differently. Some take an active part. Many others, including many evangelical churches, have not joined the World Council of Churches; some evangelicals feared that seeking organisational unity would weaken commitment to the gospel and the authority of Scripture.
@@ -94,7 +104,7 @@ In July 1974, at the initiative of Billy Graham, some 2,700 participants and gue
 
 ## 基督徒住在哪里 | Where Christians live
 
-20 世纪最大的变化也许是基督徒分布的改变。皮尤研究中心 2011 年的报告说，1910 年约三分之二的基督徒住在欧洲；到 2010 年，住在欧洲的基督徒只占约四分之一（26%），约 61% 住在南半球的发展中地区，也就是非洲、拉丁美洲和亚洲等地。全世界约有 21.8 亿基督徒，接近世界人口的三分之一。<br>
+20 世纪最大的变化也许是基督徒分布的改变。皮尤研究中心 2011 年的报告说，1910 年约三分之二的基督徒住在欧洲；到 2010 年，住在欧洲的基督徒只占约四分之一（26%），约 61% 住在“全球南方”（Global South），也就是非洲、拉丁美洲和亚洲等地的发展中地区。全世界约有 21.8 亿基督徒，接近世界人口的三分之一。<br>
 Perhaps the biggest change of the twentieth century was in where Christians live. A 2011 Pew Research Center report says that in 1910 about two-thirds of the world's Christians lived in Europe. By 2010 only about a quarter (26%) did, and about 61% lived in the Global South, in regions such as Africa, Latin America, and Asia. There were about 2.18 billion Christians, nearly a third of the world's population.
 
 启示录描写的景象是“从各国、各族、各民、各方来的”人站在宝座前（启 7:9）。20 世纪的历史让很多基督徒更清楚地看到，教会不属于某一个地区或文化。<br>

@@ -75,13 +75,13 @@ In the same psalm David says, “Cast your burden on Yahweh and he will sustain 
 保罗说：“不要以恶报恶……若是能行，总要尽力与众人和睦”（罗 12:17-18）。保罗自己受审时，“没有人前来帮助，竟都离弃我；但愿这罪不归与他们。惟有主站在我旁边，加给我力量”（提后 4:16-17）。<br>
 Paul says, “Repay no one evil for evil ... If it is possible, as much as it is up to you, be at peace with all men” (Romans 12:17-18). When Paul himself stood trial, “no one came to help me, but all left me. May it not be held against them. But the Lord stood by me and strengthened me” (2 Timothy 4:16-17).
 
-饶恕需要时间，也不等于假装没事，或者马上回到原来的关系。“饶恕得罪我的人”一课详细讲这一点。如果背叛牵涉到暴力、虐待或违法的行为，要先顾自己的安全，可以向牧者、辅导员或其他专业人士求助。<br>
-Forgiveness takes time, and it does not mean pretending nothing happened or immediately returning to the old relationship. The lesson on forgiving those who wrong us explains this further. If the betrayal involves violence, abuse, or illegal conduct, put your safety first and seek help from a pastor, counsellor, or other professional.
+饶恕需要时间，也不等于假装没事，或者马上回到原来的关系。“饶恕得罪我的人”一课详细讲这一点。如果背叛牵涉到暴力、虐待或违法的行为，要先顾自己的安全，可以向牧者、辅导员或其他专业人士求助，也可以报警。如果你现在有危险，请马上联系当地的紧急服务。<br>
+Forgiveness takes time, and it does not mean pretending nothing happened or immediately returning to the old relationship. The lesson on forgiving those who wrong us explains this further. If the betrayal involves violence, abuse, or illegal conduct, put your safety first and seek help from a pastor, counsellor, or other professional. You can also go to the police. If you are in danger now, contact your local emergency services right away.
 
 ## 神仍能使用 | God can still work
 
-约瑟被哥哥们卖掉，多年以后对他们说：“从前你们的意思是要害我，但神的意思原是好的”（创 50:20）。彼得背叛了耶稣，复活的耶稣却三次问他“你爱我吗”，又对他说：“你喂养我的羊”（约 21:17）。背叛不是故事的结局。<br>
-Joseph, sold by his brothers, later told them, “you meant evil against me, but God meant it for good” (Genesis 50:20). Peter denied Jesus, yet the risen Jesus asked him three times, “do you have affection for me?” and told him, “Feed my sheep” (John 21:17). Betrayal is not the end of the story.
+约瑟被哥哥们卖掉，多年以后对他们说：“从前你们的意思是要害我，但神的意思原是好的”（创 50:20）。彼得三次不认耶稣，复活的耶稣却三次问他“你爱我吗”，又对他说：“你喂养我的羊”（约 21:15-17）。背叛不是故事的结局。<br>
+Joseph, sold by his brothers, later told them, “you meant evil against me, but God meant it for good” (Genesis 50:20). Peter denied Jesus, yet the risen Jesus asked him three times whether he loved him, and told him, “Feed my sheep” (John 21:15-17). Betrayal is not the end of the story.
 
 “朋友：圣经怎样讲友谊”一课讲友谊，“在教会里受了伤怎么办？”一课讲在教会里受伤的情况。<br>
 The lesson on friendship discusses friendship, and the lesson on being hurt in church covers hurt that happens within the church.

@@ -59,8 +59,8 @@ Failing an exam or losing money in business is failure. There may be reasons on 
 马可跟保罗和巴拿巴出去，半路就回耶路撒冷去了（徒 13:13）。保罗后来不肯再带他（徒 15:37-38）。可是多年以后，保罗写信说：“你来的时候，要把马可带来，因为他在传道……的事上于我有益处”（提后 4:11）。<br>
 Mark set out with Paul and Barnabas but turned back to Jerusalem partway through (Acts 13:13). Paul later refused to take him again (Acts 15:37-38). Yet years afterwards Paul wrote, “Take Mark, and bring him with you, for he is useful to me for service” (2 Timothy 4:11).
 
-约拿逃避神的差遣，后来“耶和华的话二次临到约拿”（拿 3:1）。彼得三次不认主，复活的耶稣三次问他“你爱我吗”，又对他说：“你喂养我的羊。”（约 21:17）。“彼得：跌倒又被挽回的门徒”一课讲了他的故事。神常常给人第二次机会。<br>
-Jonah ran from God's call, and later “Yahweh’s word came to Jonah the second time” (Jonah 3:1). Peter denied the Lord three times; the risen Jesus asked him three times whether he loved him, and told him, “Feed my sheep” (John 21:17). The lesson on Peter tells his story. God often gives people a second chance.
+约拿逃避神的差遣，后来“耶和华的话二次临到约拿”（拿 3:1）。彼得三次不认主，复活的耶稣三次问他“你爱我吗”，又对他说：“你喂养我的羊。”（约 21:17）。“彼得：跌倒又被挽回的门徒”一课讲了他的故事。约拿和彼得的情形是犯罪，和考试没考好不同。神连他们也重新使用，所以没考好的人更不必觉得神不要自己了。<br>
+Jonah ran from God's call, and later “Yahweh’s word came to Jonah the second time” (Jonah 3:1). Peter denied the Lord three times; the risen Jesus asked him three times whether he loved him, and told him, “Feed my sheep” (John 21:17). The lesson on Peter tells his story. Jonah and Peter had sinned, which is different from failing an exam. God took up even them again, so someone who has failed an exam need not think that God is finished with them.
 
 ## 把失望告诉神 | Tell God your disappointment
 
@@ -75,10 +75,13 @@ God knows our limits: “For he knows how we are made. He remembers that we are 
 失败很容易让人觉得“我没用”。可是信徒的价值来自神的爱和基督的救赎，不随着分数、收入、职位上下起落。“我的价值从哪里来？”一课讲了这一点。<br>
 Failure easily makes us feel “I am worthless.” Yet a believer's worth comes from God's love and Christ's redemption, and it does not rise and fall with grades, income, or job title. The lesson on where our worth comes from discusses this.
 
+如果失败让你有伤害自己的念头，或者觉得活不下去，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。<br>
+If a failure has left you with thoughts of harming yourself, or feeling you cannot go on living, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room.
+
 ## 再一次起来 | Get up again
 
-箴言说：“义人虽七次跌倒，仍必兴起”（箴 24:16）。弥迦说：“我虽跌倒，却要起来；我虽坐在黑暗里，耶和华却作我的光”（弥 7:8）。<br>
-Proverbs says, “a righteous man falls seven times and rises up again” (Proverbs 24:16). Micah says, “When I fall, I will arise. When I sit in darkness, Yahweh will be a light to me” (Micah 7:8).
+箴言说：“义人虽七次跌倒，仍必兴起”（箴 24:16）。弥迦说：“我虽跌倒，却要起来；我虽坐在黑暗里，耶和华却作我的光”（弥 7:8）。弥迦下一节承认自己得罪了神（弥 7:9）。神扶起犯了罪又回转的人，也扶持尽了力却失败的人。<br>
+Proverbs says, “a righteous man falls seven times and rises up again” (Proverbs 24:16). Micah says, “When I fall, I will arise. When I sit in darkness, Yahweh will be a light to me” (Micah 7:8). In the next verse Micah admits that he has sinned against God (Micah 7:9). God raises up people who have sinned and turned back, and he also upholds people who did their best and failed.
 
 - 先休息一下，也让信任的人知道你的难处。<br>
   Rest for a while first, and let people you trust know what you are going through.
@@ -86,5 +89,5 @@ Proverbs says, “a righteous man falls seven times and rises up again” (Prove
   Once you are calmer, think about what you can learn and how you might prepare next time.
 - 求神带领下一步。“人心筹算自己的道路；惟耶和华指引他的脚步”（箴 16:9）。“怎样做决定：寻求神的带领”一课可以帮助你想下一步。<br>
   Ask God to lead your next step. “A man’s heart plans his course, but Yahweh directs his steps” (Proverbs 16:9). The lesson on making decisions can help you think about what comes next.
-- 如果失败以后你长期吃不下、睡不着，或者有伤害自己的念头，请马上告诉身边的人，并寻求专业的帮助。<br>
-  If after a failure you cannot eat or sleep for a long time, or you have thoughts of harming yourself, tell someone near you right away and seek professional help.
+- 如果失败以后你长期吃不下、睡不着，请找医生或专业辅导员帮助你。<br>
+  If after a failure you cannot eat or sleep for a long time, see a doctor or a professional counsellor.

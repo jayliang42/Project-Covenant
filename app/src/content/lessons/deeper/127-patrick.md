@@ -44,7 +44,7 @@ sources:
   - label: { zh: "帕特里克《忏悔录》英译（爱尔兰皇家学院 confessio.ie）", en: "St Patrick's Confessio in English (Royal Irish Academy, confessio.ie)" }
     url: "https://confessio.ie/etexts/confessio_english"
     kind: primary
-    supports: { zh: "第 1 节：被掳时大约十六岁；第 50 节：给成千上万的人施洗", en: "Section 1: he was about sixteen when taken captive; section 50: he baptized many thousands" }
+    supports: { zh: "第 1 节：被掳时大约十六岁；第 23 节：回到不列颠父母身边以后看见异象；第 50 节：给成千上万的人施洗", en: "Section 1: he was about sixteen when taken captive; section 23: the vision came when he was back with his parents in Britain; section 50: he baptized many thousands" }
   - label: { zh: "圣帕特里克（维基百科）", en: "Saint Patrick (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Saint_Patrick"
 ---
@@ -62,8 +62,8 @@ Later he heard a voice telling him he would soon go home. He fled, travelled abo
 
 ## “爱尔兰人的呼声” | “The voice of the Irish”
 
-多年以后，他在异象中看见一个人带来一封信，题目是“爱尔兰人的呼声”。信里的人呼喊：“圣洁的仆人少年，我们求你回来，在我们中间行走。”这很像保罗在异象中看见马其顿人求他：“请你过到马其顿来帮助我们”（徒 16:9）。<br>
-Years later, in a vision, he saw a man bringing a letter headed “The Voice of the Irish.” In it the people cried out, “We appeal to you, holy servant boy, to come and walk among us.” It is much like Paul's vision of the man of Macedonia begging him, “Come over into Macedonia and help us” (Acts 16:9).
+回到不列颠的家人身边以后，他在异象中看见一个人带来一封信，题目是“爱尔兰人的呼声”。信里的人呼喊：“圣洁的仆人少年，我们求你回来，在我们中间行走。”这很像保罗在异象中看见马其顿人求他：“请你过到马其顿来帮助我们”（徒 16:9）。<br>
+After he was back with his family in Britain, he saw in a vision a man bringing a letter headed “The Voice of the Irish.” In it the people cried out, “We appeal to you, holy servant boy, to come and walk among us.” It is much like Paul's vision of the man of Macedonia begging him, “Come over into Macedonia and help us” (Acts 16:9).
 
 帕特里克回到了曾经奴役他的地方。他在《忏悔录》里说，他给成千上万的人施了洗。耶稣说：“要爱你们的仇敌，为那逼迫你们的祷告”（太 5:44）。保罗也说：“没有传道的，怎能听见呢？若没有奉差遣，怎能传道呢？”（罗 10:14-15）。<br>
 Patrick returned to the land that had enslaved him. In his Confession he says he baptized thousands of people. Jesus said, “Love your enemies ... and pray for those who mistreat you and persecute you” (Matthew 5:44). Paul wrote, “How will they hear without a preacher? And how will they preach unless they are sent?” (Romans 10:14-15).

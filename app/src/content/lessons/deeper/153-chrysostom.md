@@ -44,7 +44,11 @@ sources:
   - label: { zh: "帕拉狄乌《金口约翰传对话录》（Moore 英译，tertullian.org）", en: "Palladius, Dialogue on the Life of St John Chrysostom (Moore translation, tertullian.org)" }
     url: "https://tertullian.org/fathers/palladius_dialogus_02_text.htm"
     kind: primary
-    supports: { zh: "第 5 章：约翰到山里隐居，在山洞里住了两年，大部分时间不睡觉，研读圣经", en: "Chapter 5: John withdrew to the mountains and lived two years in a cave, mostly without sleep, studying the Scriptures" }
+    supports: { zh: "第 5 章：约翰到山里隐居，在山洞里住了两年，大部分时间不睡觉，研读圣经；后来在安提阿作长老十二年", en: "Chapter 5: John withdrew to the mountains and lived two years in a cave, mostly without sleep, studying the Scriptures; later he was a presbyter at Antioch for twelve years" }
+  - label: { zh: "金口约翰（《天主教百科全书》）", en: "St. John Chrysostom (Catholic Encyclopedia)" }
+    url: "https://www.newadvent.org/cathen/08452b.htm"
+    kind: reference
+    supports: { zh: "381 年作执事，386 年作长老，之后十二年主要在安提阿讲道", en: "Deacon in 381, priest in 386, then twelve years mainly of preaching in Antioch" }
   - label: { zh: "金口约翰（维基百科）", en: "John Chrysostom (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/John_Chrysostom"
 ---
@@ -54,13 +58,13 @@ sources:
 约翰大约在公元 347 年生于叙利亚的安提阿，就是今天土耳其的安塔基亚。他跟当时有名的修辞学家利巴尼乌斯学习，做过律师，后来又跟大数的狄奥多若学习神学。<br>
 John was born around AD 347 in Antioch in Syria, today's Antakya in Turkey. He studied rhetoric under the well-known teacher Libanius and worked as a lawyer, then studied theology under Diodorus of Tarsus.
 
-大约 375 年，他到山里做隐修士，大约两年里很少睡觉，背诵圣经。这样的苦修伤了他的胃和肾，他只好回到安提阿。381 年他被按立为执事，388 年左右成为长老。<br>
-Around 375 he became a hermit in the mountains. For about two years he slept little and memorised Scripture. This harsh discipline damaged his stomach and kidneys, and he returned to Antioch. He was ordained deacon in 381 and became a presbyter around 388.
+大约 375 年，他到山里做隐修士，大约两年里很少睡觉，背诵圣经。这样的苦修伤了他的胃和肾，他只好回到安提阿。381 年他被按立为执事，386 年成为长老。<br>
+Around 375 he became a hermit in the mountains. For about two years he slept little and memorised Scripture. This harsh discipline damaged his stomach and kidneys, and he returned to Antioch. He was ordained deacon in 381 and became a presbyter in 386.
 
 ## 一卷一卷地讲圣经 | Preaching through books of the Bible
 
-在安提阿的十多年里，约翰常常讲道。他一卷一卷地讲解圣经，流传下来的讲章包括创世记、诗篇、马太福音、约翰福音、使徒行传和保罗的很多书信。他少用寓意解经，多讲经文对生活的实际应用。“金口”（Chrysostom）这个称号就和他的讲道有关。<br>
-During his years in Antioch John preached often. He preached through books of the Bible, and surviving sermons cover Genesis, the Psalms, Matthew, John, Acts, and many of Paul's letters. He used little allegory and stressed practical application. The title “Chrysostom,” meaning “golden-mouthed,” is tied to his preaching.
+在安提阿作长老的十二年里，约翰常常讲道。他一卷一卷地讲解圣经，流传下来的讲章包括创世记、诗篇、马太福音、约翰福音、使徒行传和保罗的很多书信。他少用寓意解经，多讲经文对生活的实际应用。“金口”（Chrysostom）这个称号就和他的讲道有关。<br>
+During his twelve years as a presbyter in Antioch John preached often. He preached through books of the Bible, and surviving sermons cover Genesis, the Psalms, Matthew, John, Acts, and many of Paul's letters. He used little allegory and stressed practical application. The title “Chrysostom,” meaning “golden-mouthed,” is tied to his preaching.
 
 这让人想起保罗对提摩太说的话：“务要传道，无论得时不得时，总要专心”（提后 4:2）。也像以斯拉的时候，利未人“清清楚楚地念神的律法书，讲明意思，使百姓明白所念的”（尼 8:8）。<br>
 This recalls Paul's words to Timothy: “preach the word; be urgent in season and out of season” (2 Timothy 4:2). It is also like the Levites in Ezra's day, who “read in the book, in the law of God, distinctly; and they gave the sense, so that they understood the reading” (Nehemiah 8:8).

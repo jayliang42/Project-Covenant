@@ -33,20 +33,29 @@ check:
       - { zh: "她一直悄悄投钱，很多年都没有间断", en: "She had given quietly for many years" }
     answer: 0
     explain: { zh: "耶稣说这穷寡妇所投的比众人还多，“因为他们都是自己有余，拿出来投在里头；但这寡妇是自己不足，把她一切养生的都投上了”（可 12:43-44）。她投的是两个小钱，就是一个大钱。", en: "Jesus said this poor widow gave more than all the others, for they gave out of their abundance, but she out of her poverty gave everything she had to live on (Mark 12:43-44). She gave two small coins." }
-  - q: { zh: "这件事之前，耶稣警告门徒防备谁？", en: "Just before this, whom did Jesus warn his disciples about?" }
+  - q: { zh: "这件事之前，耶稣叫人防备谁？", en: "Just before this, whom did Jesus tell people to beware of?" }
     options:
       - { zh: "在圣殿外院兑换银钱、卖鸽子的商人", en: "Money-changers and dove-sellers in the temple court" }
       - { zh: "向百姓多收重税的罗马税吏", en: "Roman tax collectors who overcharged the people" }
       - { zh: "侵吞寡妇家产、假意长祷的文士", en: "Scribes who devour widows' houses and make long prayers for show" }
     answer: 2
-    explain: { zh: "耶稣刚警告门徒要防备文士：他们好穿长衣游行，喜爱人在街市上问他们安，“他们侵吞寡妇的家产，假意作很长的祷告”（可 12:38-40）。紧接着一个穷寡妇的奉献，形成强烈的对比。", en: "Jesus had just warned against the scribes who like long robes and greetings in the marketplace, who devour widows' houses and for a pretense make long prayers (Mark 12:38-40). Right after comes a poor widow's offering, a stark contrast." }
+    explain: { zh: "耶稣刚叫人要防备文士：他们好穿长衣游行，喜爱人在街市上问他们安，“他们侵吞寡妇的家产，假意作很长的祷告”（可 12:38-40）。紧接着一个穷寡妇的奉献，形成强烈的对比。", en: "Jesus had just warned against the scribes who like long robes and greetings in the marketplace, who devour widows' houses and for a pretense make long prayers (Mark 12:38-40). Right after comes a poor widow's offering, a stark contrast." }
   - q: { zh: "这一课说，耶稣看见了寡妇的什么？", en: "According to this lesson, what did Jesus see about the widow?" }
     options:
-      - { zh: "投了什么，也看见剩下什么", en: "What she gave and what she had left" }
+      - { zh: "投了什么，没有留下什么", en: "What she gave, and that she kept nothing back" }
       - { zh: "她身上穿的衣服是不是很旧", en: "Whether her clothes were old" }
       - { zh: "她一年来圣殿多少次", en: "How often she came to the temple" }
     answer: 0
-    explain: { zh: "这一课说，没有人注意这个寡妇，耶稣却看见了。他看见她投了什么，也看见她剩下什么。我们给出去的、做过的，即使别人看来很小，耶稣都看见。", en: "The lesson says no one noticed this widow, but Jesus did. He saw what she put in and what she had left. Whatever we give or do, even if others think it small, Jesus sees." }
+    explain: { zh: "这一课说，别人也许没有注意这个寡妇，耶稣却看见了。他看见她投了什么，也看见她没有留下什么。我们给出去的、做过的，即使别人看来很小，耶稣都看见。", en: "The lesson says that Jesus saw this widow, though others may not have noticed her. He saw what she gave, and he saw that she kept nothing back. Whatever we give or do, even if others think it small, Jesus sees." }
+sources:
+  - label: { zh: "寡妇的小钱（桑佛德大学图书馆特藏）", en: "The Widow's Mite (Samford University Library, Special Collection)" }
+    url: "https://library.samford.edu/special/treasures/2005/mite.html"
+    kind: reference
+    supports: { zh: "勒普顿是犹太钱币，也是新约时代最小的钱币；页面有实物照片", en: "The lepton was a Jewish coin and the smallest used in New Testament times; the page shows an actual coin" }
+  - label: { zh: "Adam Kubiś，“穷寡妇的小钱：马可福音 12:41-44”（The Biblical Annals，2013）", en: "Adam Kubiś, “The Poor Widow's Mites. A Contextual Reading of Mark 12:41-44” (The Biblical Annals, 2013)" }
+    url: "https://bazhum.muzhp.pl/media/texts/the-biblical-annals/2013-tom-3-numer-2/the_biblical_annals-r2013-t3-n2-s339-381.pdf"
+    kind: reference
+    supports: { zh: "两种读法：称赞寡妇的奉献，或为她受剥削而叹息；勒普顿是最小的币值", en: "Two readings: praise for the widow's gift, or lament that she was exploited; the lepton as the smallest denomination" }
 ---
 
 ## 防备文士 | Beware of the scribes
@@ -56,8 +65,8 @@ Teaching in the temple, Jesus said, “Beware of the scribes, who like to walk i
 
 ## 两个小钱 | Two small coins
 
-“耶稣对银库坐着，看众人怎样投钱入库。有好些财主往里投了若干的钱。有一个穷寡妇来，往里投了两个小钱，就是一个大钱。”（可 12:41-42）。许多学者指出，这两个小钱是当时最小的铜币，几乎不值什么。“新约里的钱：一钱银子、他连得和寡妇的两个小钱”一课介绍了这些钱币。<br>
-“Jesus sat down opposite the treasury, and saw how the multitude cast money into the treasury. Many who were rich cast in much. A poor widow came, and she cast in two small brass coins, which equal a quadrans coin” (Mark 12:41-42). Many scholars note that these were the smallest copper coins of the time, worth almost nothing. The lesson on money in the New Testament introduces these coins.
+“耶稣对银库坐着，看众人怎样投钱入库。有好些财主往里投了若干的钱。有一个穷寡妇来，往里投了两个小钱，就是一个大钱。”（可 12:41-42）。这种小钱的希腊文名字是“勒普顿”，是当时最小的犹太钱币，值不了多少。“新约里的钱：一钱银子、他连得和寡妇的两个小钱”一课介绍了这些钱币。<br>
+“Jesus sat down opposite the treasury, and saw how the multitude cast money into the treasury. Many who were rich cast in much. A poor widow came, and she cast in two small brass coins, which equal a quadrans coin” (Mark 12:41-42). The Greek name of this coin is the lepton. It was the smallest Jewish coin of the time, and it was worth very little. The lesson on money in the New Testament introduces these coins.
 
 ## 她比众人投得更多 | She gave more than all
 
@@ -71,5 +80,5 @@ Many readers learn wholehearted giving from this story: the widow gave everythin
 
 ## 耶稣看见 | Jesus sees
 
-没有人注意这个寡妇，耶稣却看见了。他看见她投了什么，也看见她剩下什么。我们给出去的、做过的，即使别人看来很小，耶稣都看见。“加略人犹大：跟随耶稣三年，却出卖了他”一课接着讲耶稣最后一周的事。<br>
-No one noticed this widow, but Jesus did. He saw what she gave and what she had left. Whatever we give or do, however small it seems to others, Jesus sees. The lesson on Judas Iscariot continues the story of Jesus' last week.
+别人也许没有注意这个寡妇，耶稣却看见了。他看见她投了什么，也看见她没有留下什么。我们给出去的、做过的，即使别人看来很小，耶稣都看见。“加略人犹大：跟随耶稣三年，却出卖了他”一课接着讲耶稣最后一周的事。<br>
+Jesus saw this widow, though others may not have noticed her. He saw what she gave, and he saw that she kept nothing back. Whatever we give or do, however small it seems to others, Jesus sees. The lesson on Judas Iscariot continues the story of Jesus' last week.

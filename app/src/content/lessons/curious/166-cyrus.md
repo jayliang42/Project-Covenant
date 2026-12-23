@@ -47,6 +47,11 @@ check:
       - { zh: "他从小在圣殿长大", en: "He grew up in the temple" }
     answer: 0
     explain: { zh: "这一课说，古列不是以色列人，以赛亚书说他“不认识”耶和华，神却使用他成就自己的应许。神说：“我是耶和华，在我以外并没有别神”（赛 45:5）。", en: "The lesson says Cyrus was not an Israelite, and Isaiah says he did not know the LORD, yet God used him to keep his promise. God says, I am the LORD, and there is no other; besides me there is no God (Isaiah 45:5)." }
+sources:
+  - label: { zh: "牛津大学出版社《旧约简介》第 4 版学生资源，第 21 章摘要", en: "Chapter 21 Summary, A Brief Introduction to the Old Testament, 4th ed., student resources (Oxford University Press)" }
+    url: "https://learninglink.oup.com/access/content/coogan-brief-4e-student-resources/coogan-brief-4e-chapter-21-summary"
+    kind: reference
+    supports: { zh: "古列在主前 539 年进入巴比伦，巴比伦被波斯取代", en: "Cyrus entered Babylon in 539 BC, and Babylon gave way to Persia" }
 ---
 
 ## 七十年满了 | When seventy years are complete

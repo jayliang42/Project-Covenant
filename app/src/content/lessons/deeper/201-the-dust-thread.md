@@ -3,8 +3,8 @@ title:
   zh: "尘土的主线：从“你本是尘土”到“属天的形状”"
   en: "The dust thread: from “you are dust” to “the image of the heavenly”"
 summary:
-  zh: "神用尘土造人，人要归于尘土；神却从灰尘里抬举贫寒人，应许睡在尘埃中的要醒过来。尘土的主线。"
-  en: "God formed humans from dust, and to dust they return; yet God lifts the poor from the dust and promises that those who sleep in the dust will wake. The dust thread."
+  zh: "神用尘土造人，人要归于尘土；神却从灰尘里抬举贫寒人，又说睡在尘埃中的必有多人醒来，有得永生的，也有受羞辱的。尘土的主线。"
+  en: "God formed humans from dust, and to dust they return; yet God lifts the poor from the dust and says that many who sleep in the dust will wake, some to life and some to shame. The dust thread."
 unit: images-2
 order: 13
 minutes: 6
@@ -30,9 +30,9 @@ check:
     options:
       - { zh: "你本是尘土，仍要归于尘土", en: "You are dust, and to dust you shall return" }
       - { zh: "你必在地上流离飘荡", en: "You will be a wanderer on the earth" }
-      - { zh: "你必终身劳苦，地必长荆棘", en: "You will toil all your life among thorns" }
+      - { zh: "我必赐福给你，叫你的名为大", en: "I will bless you and make your name great" }
     answer: 0
-    explain: { zh: "神对亚当说，你必汗流满面才得糊口，“直到你归了土，因为你是从土而出的。你本是尘土，仍要归于尘土”（创 3:19）。流离飘荡是神对该隐说的（4:12）。", en: "God told Adam he would eat bread by the sweat of his face until he returned to the ground, “For you are dust, and you shall return to dust” (Genesis 3:19). Being a wanderer was said to Cain (4:12)." }
+    explain: { zh: "神对亚当说，你必汗流满面才得糊口，“直到你归了土，因为你是从土而出的。你本是尘土，仍要归于尘土”（创 3:19）。流离飘荡是神对该隐说的（4:12），叫名为大是神对亚伯兰说的（12:2）。", en: "God told Adam he would eat bread by the sweat of his face until he returned to the ground, “For you are dust, and you shall return to dust” (Genesis 3:19). Being a wanderer was said to Cain (4:12), and a great name was promised to Abram (12:2)." }
   - q: { zh: "但以理书 12:2 说，睡在尘埃中的人会怎样？", en: "According to Daniel 12:2, what will happen to those who sleep in the dust?" }
     options:
       - { zh: "必像星星一样永远发光", en: "They will shine like stars forever" }
@@ -65,13 +65,13 @@ God also “raises up the poor out of the dust. Lifts up the needy from the ash 
 
 ## 睡在尘埃中的要醒来 | Those who sleep in the dust will awake
 
-神应许亚伯拉罕，他的后裔要像“地上的尘沙那样多”（创 13:16）。先知更进一步说到复活：“睡在尘埃中的，必有多人复醒”（但 12:2）。“睡在尘埃的啊，要醒起歌唱！”（赛 26:19）。<br>
-God promised Abraham that his offspring would be as many as “the dust of the earth” (Genesis 13:16). The prophets go further and speak of resurrection: “Many of those who sleep in the dust of the earth will awake” (Daniel 12:2). “Awake and sing, you who dwell in the dust” (Isaiah 26:19).
+神应许亚伯拉罕，他的后裔要像“地上的尘沙那样多”（创 13:16）。那里的尘沙比喻数目多得数不清。尘土也用来指坟墓。但以理书说：“睡在尘埃中的，必有多人复醒。其中有得永生的，有受羞辱永远被憎恶的”（但 12:2）。以赛亚书说：“睡在尘埃的啊，要醒起歌唱！”（赛 26:19）。<br>
+God promised Abraham that his offspring would be as many as “the dust of the earth” (Genesis 13:16). There the dust is a picture of a number too large to count. Dust is also a picture of the grave. Daniel says, “Many of those who sleep in the dust of the earth will awake, some to everlasting life, and some to shame and everlasting contempt” (Daniel 12:2). Isaiah says, “Awake and sing, you who dwell in the dust” (Isaiah 26:19).
 
 ## 属天的形状 | The image of the heavenly
 
-保罗说：“头一个人是出于地，乃属土；第二个人是出于天……我们既有属土的形状，将来也必有属天的形状”（林前 15:47-49）。人从尘土而来，归于尘土，却不停在尘土里。因着基督，属土的人有复活、得着属天形状的盼望。<br>
-Paul writes, “The first man is of the earth, made of dust. The second man is the Lord from heaven ... As we have borne the image of those made of dust, let's also bear the image of the heavenly” (1 Corinthians 15:47-49). We come from dust and return to dust, yet we do not end in the dust. Because of Christ, people of dust have the hope of resurrection and of bearing the image of the heavenly.
+保罗说：“头一个人是出于地，乃属土；第二个人是出于天……我们既有属土的形状，将来也必有属天的形状”（林前 15:47-49）。最后一句，中文和合本译作将来的事，这里引用的英文译本译作劝勉。同一章也明说将来的盼望：“死人要复活成为不朽坏的，我们也要改变”（林前 15:52）。人从尘土而来，归于尘土，却不停在尘土里。因着基督，属土的人有复活、得着属天形状的盼望。<br>
+Paul writes, “The first man is of the earth, made of dust. The second man is the Lord from heaven ... As we have borne the image of those made of dust, let's also bear the image of the heavenly” (1 Corinthians 15:47-49). In the last sentence, the English translation quoted here gives an encouragement, and the Chinese Union Version speaks of the future (“we will also bear”). The same chapter also states the future hope plainly: “the dead will be raised incorruptible, and we will be changed” (1 Corinthians 15:52). We come from dust and return to dust, yet we do not end in the dust. Because of Christ, people of dust have the hope of resurrection and of bearing the image of the heavenly.
 
 “创造和新创造：从伊甸园到新耶路撒冷”一课讲创造，“身体的复活：读哥林多前书 15 章”一课讲复活的身体，“失去亲人的时候”一课讲面对死亡和哀伤。<br>
 The lesson on creation and new creation traces creation through Scripture, the lesson on the resurrection of the body reads 1 Corinthians 15, and the lesson on grief speaks to facing death and loss.

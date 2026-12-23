@@ -40,13 +40,13 @@ check:
       - { zh: "好为首，把接待弟兄的人赶出教会", en: "Loved to be first and expelled those who welcomed brothers" }
     answer: 2
     explain: { zh: "约翰三书 9-10 节说，丢特腓好为首，不接待使徒，用恶言妄论他们，自己不接待弟兄，有人愿意接待，他就禁止，并且把那人赶出教会。这是滥用权力的例子。", en: "3 John 9-10: Diotrephes loved to be first, refused the apostles, slandered them, would not welcome the brothers, stopped those who wanted to, and put them out of the church. It is an example of abused authority." }
-  - q: { zh: "离开一间教会以后，这一课劝人怎样做？", en: "After leaving a church, what does this lesson urge?" }
+  - q: { zh: "因为搬家离开一间教会以后，这一课劝人怎样做？", en: "After leaving a church because of a move, what does this lesson urge?" }
     options:
       - { zh: "尽快找到新的教会", en: "Find a new church soon" }
       - { zh: "先在家休息几年再说", en: "Rest at home for a few years first" }
       - { zh: "从此只在网上听道", en: "Only listen to sermons online from now on" }
     answer: 0
-    explain: { zh: "这一课说，离开一间教会以后，要尽快找到新的教会。希伯来书说：“你们不可停止聚会，好像那些停止惯了的人，倒要彼此劝勉”（来 10:25）。", en: "The lesson says that after leaving a church you should find a new one soon. Hebrews says not to give up meeting together, as some are in the habit of doing, and to encourage one another (Hebrews 10:25)." }
+    explain: { zh: "这一课说，因为搬家等一般原因离开以后，要尽快找到新的教会。希伯来书说：“你们不可停止聚会，好像那些停止惯了的人，倒要彼此劝勉”（来 10:25）。因为受了伤害才离开的人，可以慢慢来。", en: "The lesson says that after leaving for an ordinary reason such as a move, you should find a new church soon. Hebrews says not to give up meeting together, as some are in the habit of doing, and to encourage one another (Hebrews 10:25). A person who left because of harm can take their time." }
 ---
 
 ## 先停一停 | Pause first
@@ -60,11 +60,11 @@ There are many reasons to think about changing churches: a move, a new job, chil
 Music style, meeting times, sermon length, and views on secondary questions are usually matters where we can bear with one another. The lesson on disagreeing over secondary matters discusses this. Some situations, though, are more serious:
 
 - 教导离开了福音。保罗写信给加拉太人：“我希奇你们这么快离开那借着基督之恩召你们的，去从别的福音。”（加 1:6）。“怎样分辨异端和有害的团体”一课讲了怎样分辨。<br>
-  The teaching has departed from the gospel. Paul wrote to the Galatians, “I marvel that you are so quickly deserting him who called you in the grace of Christ” (Galatians 1:6). The lesson on recognizing false teaching explains how to discern this.
+  The teaching has departed from the gospel. Paul wrote to the Galatians, “I marvel that you are so quickly deserting him who called you in the grace of Christ to a different ‘good news’” (Galatians 1:6). The lesson on recognizing false teaching explains how to discern this.
 - 带领的人辖制、控制人。约翰提到一个叫丢特腓的人，“好为首”，“用恶言妄论我们”，还“将接待弟兄的人赶出教会”（约叁 9-10）。彼得劝长老不要辖制所托付的人，要作群羊的榜样（彼前 5:3）。<br>
-  Leaders domineer and control people. John mentions Diotrephes, “who loves to be first among them,” who accused the apostles “with wicked words” and “throws out of the assembly” those who welcomed the brothers (3 John 9-10). Peter urges elders to be examples to the flock rather than lording it over those entrusted to them (1 Peter 5:3).
-- 你或你的家人受到伤害，或者有安全上的担心。这时离开、寻求帮助是正确的，不要因为“不可分裂”而默默忍受。“在教会里受了伤怎么办？”一课讲了怎样寻求帮助。<br>
-  You or your family are being harmed, or there are safety concerns. Then leaving and seeking help is right; do not endure in silence for the sake of “unity.” The lesson on being hurt in church discusses how to get help.
+  Leaders domineer and control people. John mentions Diotrephes, “who loves to be first among them,” who was “unjustly accusing us with wicked words” and “throws out of the assembly” those who welcomed the brothers (3 John 9-10). Peter urges elders to be examples to the flock rather than lording it over those entrusted to them (1 Peter 5:3).
+- 你或你的家人受到伤害，或者有安全上的担心。这时离开、寻求帮助是正确的，不要因为“不可分裂”而默默忍受。如果你现在有危险，请马上联系当地的紧急服务。“在教会里受了伤怎么办？”一课讲了怎样寻求帮助。<br>
+  You or your family are being harmed, or there are safety concerns. Then leaving and seeking help is right; do not endure in silence for the sake of “unity.” If you are in danger now, contact your local emergency services right away. The lesson on being hurt in church discusses how to get help.
 
 ## 怎样做决定 | How to decide
 
@@ -77,10 +77,13 @@ Music style, meeting times, sermon length, and views on secondary questions are 
 
 ## 好好地离开 | Leaving well
 
-如果决定离开，尽量好好地离开：向带领的人说明，感谢这间教会给你的帮助；不要在背后拉人、传话，制造分裂（林前 1:10）；能饶恕的就饶恕（西 3:13）。保罗和巴拿巴曾经因为马可“起了争论，甚至彼此分开”（徒 15:39），可是多年以后，保罗写信说：“要把马可带来，因为他在传道……的事上于我有益处。”（提后 4:11）。分开以后，仍然可以和好。<br>
-If you decide to leave, try to leave well: explain to the leaders and thank the church for how it helped you; don't recruit others or spread gossip behind people's backs, creating division (1 Corinthians 1:10); forgive where you can (Colossians 3:13). Paul and Barnabas once had such sharp contention over Mark “that they separated from each other” (Acts 15:39), yet years later Paul wrote, “Take Mark, and bring him with you, for he is useful to me for service” (2 Timothy 4:11). Even after parting, reconciliation is possible.
+如果决定离开，尽量好好地离开：向带领的人说明，感谢这间教会给你的帮助；不要在背后拉人、传话，制造分裂（林前 1:10）；能饶恕的就饶恕（西 3:13）。如果你受到伤害或控制，那不是你的错，你不必当面向他们说明，先顾安全。把伤害告诉能帮助你的人或有关部门，不算传话。<br>
+If you decide to leave, try to leave well: explain to the leaders and thank the church for how it helped you; don't recruit others or spread gossip behind people's backs, creating division (1 Corinthians 1:10); forgive where you can (Colossians 3:13). If you were harmed or controlled, it is not your fault; you do not have to explain to them in person, and your safety comes first. Telling people who can help, or the authorities, about harm is not gossip.
+
+保罗和巴拿巴曾经因为马可“起了争论，甚至彼此分开”（徒 15:39），可是多年以后，保罗写信说：“要把马可带来，因为他在传道……的事上于我有益处。”（提后 4:11）。分开以后，仍然可以和好。<br>
+Paul and Barnabas once had such sharp contention over Mark “that they separated from each other” (Acts 15:39), yet years later Paul wrote, “Take Mark, and bring him with you, for he is useful to me for service” (2 Timothy 4:11). Even after parting, reconciliation is possible.
 
 ## 不要停在外面太久 | Don't stay outside too long
 
-离开一间教会以后，尽快找到新的教会。希伯来书说：“你们不可停止聚会，好像那些停止惯了的人，倒要彼此劝勉”（来 10:25）。一个人长期在外面，很容易冷淡下来。“怎样找一间教会，并在那里扎根”一课讲了怎样找教会。<br>
-After leaving a church, find a new one as soon as you can. Hebrews speaks of “not forsaking our own assembling together” (Hebrews 10:25). Staying away for a long time makes it easy to grow cold. The lesson on finding a church explains how to find one.
+如果你是因为受了伤害才离开，可以慢慢来，先和信任的基督徒朋友保持联系。如果是因为搬家或别的一般原因离开，就尽快找到新的教会。希伯来书说：“你们不可停止聚会，好像那些停止惯了的人，倒要彼此劝勉”（来 10:25）。一个人长期在外面，很容易冷淡下来。“怎样找一间教会，并在那里扎根”一课讲了怎样找教会。<br>
+If you left because you were harmed, you can take your time, and stay in touch with Christian friends you trust. If you left because of a move or another ordinary reason, find a new church as soon as you can. Hebrews speaks of “not forsaking our own assembling together” (Hebrews 10:25). Staying away for a long time makes it easy to grow cold. The lesson on finding a church explains how to find one.

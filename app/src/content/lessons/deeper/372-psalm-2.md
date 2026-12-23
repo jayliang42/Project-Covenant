@@ -64,7 +64,7 @@ check:
       - { zh: "挣开捆绑的", en: "Those who break their bonds" }
       - { zh: "世上的臣宰", en: "The rulers of the earth" }
     answer: 0
-    explain: { zh: "凡投靠他的，都是有福的。第 1 篇用“有福”开头，第 2 篇用“有福”结尾。", en: "Blessed are all those who take refuge in him. Psalm 1 begins with “blessed,” and Psalm 2 ends with it." }
+    explain: { zh: "凡投靠他的，都是有福的。第 1 篇一开头就说什么人“有福”（1:1–2），第 2 篇用“有福”结尾。", en: "Blessed are all those who take refuge in him. Psalm 1 begins with “blessed,” and Psalm 2 ends with it." }
 ---
 
 ## 地上的君王（1–3 节） | The kings of the earth (verses 1–3)
@@ -84,5 +84,5 @@ The third stanza is the anointed king himself speaking. I will tell of the decre
 
 ## 现在应当省悟（10–12 节） | Now therefore be wise (verses 10–12)
 
-最后一段是诗人对君王说话，口气从宣告转成劝告。现在，你们君王应当省悟，你们世上的审判官该受管教（10 节）。前面说了他们的谋算是虚妄，说了神的怒气和铁杖，接下来却没有宣布他们灭亡，而是说“现在”。审判还没有落下来，这段时间是留给人回转的。当存畏惧事奉耶和华，又当存战兢而快乐（11 节）。畏惧和快乐放在一起，事奉这位王的人两样都有。当以嘴亲子，恐怕他发怒，你们便在道中灭亡，因为他的怒气快要发作（12 节）。亲嘴是臣服的表示，叛乱的人被邀请来向这位儿子俯伏。全篇最后一句是：凡投靠他的，都是有福的。第 1 篇用“有福”开头，第 2 篇用“有福”结尾，两篇合起来像是诗篇的一道门。第 1 篇说有福的人喜爱耶和华的律法，这一篇说有福的人投靠他所立的王。叫人惧怕的那一位，正是可以投靠的那一位。躲避他的怒气，路只有一条，就是投奔到他那里去。<br>
+最后一段是诗人对君王说话，口气从宣告转成劝告。现在，你们君王应当省悟，你们世上的审判官该受管教（10 节）。前面说了他们的谋算是虚妄，说了神的怒气和铁杖，接下来却没有宣布他们灭亡，而是说“现在”。审判还没有落下来，这段时间是留给人回转的。当存畏惧事奉耶和华，又当存战兢而快乐（11 节）。畏惧和快乐放在一起，事奉这位王的人两样都有。当以嘴亲子，恐怕他发怒，你们便在道中灭亡，因为他的怒气快要发作（12 节）。亲嘴是臣服的表示，叛乱的人被邀请来向这位儿子俯伏。全篇最后一句是：凡投靠他的，都是有福的。第 1 篇一开头就说什么人“有福”（1:1–2），第 2 篇用“有福”结尾，两篇合起来像是诗篇的一道门。第 1 篇说有福的人喜爱耶和华的律法，这一篇说有福的人投靠他所立的王。叫人惧怕的那一位，正是可以投靠的那一位。躲避他的怒气，路只有一条，就是投奔到他那里去。<br>
 The last stanza is the psalmist addressing the kings, and the tone turns from proclamation to counsel. Now therefore be wise, you kings; be instructed, you judges of the earth (verse 10). Their plot has been called vain, and God's anger and the rod of iron have been named; what follows is no announcement of their destruction; it is the word “now.” Judgment has not yet fallen, and this interval is left for people to turn. Serve Yahweh with fear, and rejoice with trembling (verse 11). Fear and joy are set together, and those who serve this King have both. Give sincere homage to the Son, lest he be angry and you perish on the way, for his wrath will soon be kindled (verse 12). The Chinese version reads “kiss the son”; a kiss is a sign of submission, and the rebels are invited to bow before this Son. The last sentence of the whole psalm is: blessed are all those who take refuge in him. Psalm 1 begins with “blessed” and Psalm 2 ends with “blessed,” and together the two are like a gateway into the Psalter. Psalm 1 says the blessed person delights in Yahweh's law, and this psalm says the blessed take refuge in the King he has installed. The one to be feared is the very one in whom refuge is found. There is a single way to escape his wrath, and it is to flee to him.

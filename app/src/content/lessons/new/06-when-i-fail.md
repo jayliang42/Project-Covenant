@@ -61,8 +61,8 @@ further:
 刚信主的人常常会失望：以为信了耶稣就不会再发脾气、说谎、看不该看的东西，结果过几天又犯了。有人会想：“我是不是没有真信？”<br>
 New believers are often disappointed. They expected that after trusting Jesus they would stop losing their temper, lying, or looking at things they should not, and a few days later they fail again. Some wonder, “Did I really believe at all?”
 
-圣经从来没有说基督徒不会再犯罪。约翰写信给信徒说：“我们若说自己无罪，便是自欺，真理不在我们心里了”（约壹 1:8）。保罗也说：“我所愿意的善，我反不做；我所不愿意的恶，我倒去做”（罗 7:19）。<br>
-The Bible never says Christians stop sinning. John wrote to believers, “If we say that we have no sin, we deceive ourselves, and the truth is not in us” (1 John 1:8). Paul also wrote, “The good which I desire, I don’t do; but the evil which I don’t desire, that I practice” (Romans 7:19).
+圣经没有要信徒假装自己已经不会犯罪。约翰写信给信徒说：“我们若说自己无罪，便是自欺，真理不在我们心里了”（约壹 1:8）。保罗写过：“我所愿意的善，我反不做；我所不愿意的恶，我倒去做”（罗 7:19）。很多人认为，他在这里也说到信徒的挣扎。<br>
+The Bible does not ask Christians to pretend they no longer sin. John wrote to believers, “If we say that we have no sin, we deceive ourselves, and the truth is not in us” (1 John 1:8). Paul wrote, “The good which I desire, I don’t do; but the evil which I don’t desire, that I practice” (Romans 7:19). Many readers think he is also describing a believer's struggle here.
 
 ## 认罪是什么 | What confession is
 

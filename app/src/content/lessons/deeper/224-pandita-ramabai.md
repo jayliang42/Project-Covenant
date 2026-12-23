@@ -28,7 +28,7 @@ scripture:
       zh: "在神我们的父面前，那清洁没有玷污的虔诚，就是看顾在患难中的孤儿寡妇，并且保守自己不沾染世俗。"
       en: "Pure religion and undefiled before our God and Father is this: to visit the fatherless and widows in their affliction, and to keep oneself unstained by the world."
 reflect:
-  - { zh: "拉玛拜自己做过寡妇，后来专门照顾寡妇。你经历过的难处，可以怎样帮助你去体恤别人？", en: "Ramabai had been a widow herself, and later devoted herself to caring for widows. How might your own hardships help you show compassion to others?" }
+  - { zh: "拉玛拜自己是寡妇，后来专门照顾寡妇。你经历过的难处，可以怎样帮助你去体恤别人？", en: "Ramabai was a widow herself, and she devoted herself to caring for widows. How might your own hardships help you show compassion to others?" }
   - { zh: "她花了很多年把圣经译成自己同胞的语言。今天你可以怎样帮助别人读懂圣经？", en: "She spent years translating the Bible into her people's language. How could you help someone understand the Bible today?" }
 check:
   - q: { zh: "拉玛拜在饥荒中做了什么？", en: "What did Ramabai do during the famine?" }
@@ -37,7 +37,7 @@ check:
       - { zh: "到乡村收容数以千计的妇女和孩子", en: "Took in thousands of women and children from villages" }
       - { zh: "暂时离开印度，到英国为灾民募款", en: "Left India for a time to raise funds in England" }
     answer: 1
-    explain: { zh: "据记载，1896 年饥荒时，她坐牛车走访马哈拉施特拉的村庄，把数以千计的妇女和孩子带到她的机构。", en: "In the 1896 famine she toured villages in Maharashtra by bullock cart and brought thousands of women and children to her mission." }
+    explain: { zh: "据记载，1896 年饥荒时，她坐牛车走访马哈拉施特拉的村庄，把数以千计的妇女和孩子带回来收容。", en: "In the 1896 famine she toured villages in Maharashtra by bullock cart and brought back thousands of women and children and gave them shelter." }
   - q: { zh: "拉玛拜把圣经译成了哪一种语言？", en: "Into which language did Ramabai translate the Bible?" }
     options:
       - { zh: "马拉地语", en: "Marathi" }
@@ -65,11 +65,11 @@ From 1886 to 1888 she lectured in the United States and wrote a book on the situ
 
 ## 为寡妇开学校 | Schools for widows
 
-1889 年，她回到印度，为年轻的寡妇开办了一所学校，后来迁到浦那。她自己也做过寡妇。后来她在凯德冈建立了“穆克提”（Mukti，意思是“救恩”）机构，收容孤儿和无依无靠的妇女。<br>
-In 1889 she returned to India and opened a school for young widows, later moved to Pune. She had been a widow herself. Later, at Kedgaon, she founded the Mukti (“salvation”) mission, a home for orphans and destitute women.
+1889 年，她回到印度，为年轻的寡妇开办了一所学校，后来迁到浦那。她自己也是寡妇。后来她在凯德冈建立了“穆克提”（Mukti，意思是“救恩”）机构，收容孤儿和无依无靠的妇女。<br>
+In 1889 she returned to India and opened a school for young widows, later moved to Pune. She was a widow herself. Later, at Kedgaon, she founded the Mukti (“salvation”) mission, a home for orphans and destitute women.
 
-1896 年，马哈拉施特拉发生严重饥荒。她坐牛车走访一个又一个村庄，把数以千计的贫困妇女和孩子带回穆克提。诗篇说，神“作孤儿的父，作寡妇的伸冤者”（诗 68:5）。拉玛拜用一生做了这样的事。<br>
-In 1896 a severe famine struck Maharashtra. She travelled from village to village by bullock cart and brought thousands of destitute women and children back to Mukti. The psalm calls God “A father of the fatherless, and a defender of the widows” (Psalm 68:5). Ramabai spent her life doing this kind of work.
+1896 年，马哈拉施特拉发生严重饥荒。她坐牛车走访一个又一个村庄，把数以千计的贫困妇女和孩子带回来收容。诗篇说，神“作孤儿的父，作寡妇的伸冤者”（诗 68:5）。拉玛拜用一生做了这样的事。<br>
+In 1896 a severe famine struck Maharashtra. She travelled from village to village by bullock cart and brought thousands of destitute women and children back and gave them shelter. The psalm calls God “A father of the fatherless, and a defender of the widows” (Psalm 68:5). Ramabai spent her life doing this kind of work.
 
 ## 马拉地语圣经 | The Marathi Bible
 

@@ -39,7 +39,7 @@ check:
       - { zh: "指望的门", en: "A door of hope" }
       - { zh: "流奶与蜜之地", en: "A land of milk and honey" }
     answer: 1
-    explain: { zh: "亚干在亚割谷被处死，“亚割”的意思是连累、苦恼。何西阿书 2:15 说神要“使亚割谷作为指望的门”。曾经因罪受审判的地方，神应许要使它成为盼望的开始。", en: "Achan was executed in the Valley of Achor, meaning “trouble.” Hosea 2:15 says God will make the Valley of Achor a door of hope. The place of judgment for sin becomes, by God's promise, a beginning of hope." }
+    explain: { zh: "亚干在亚割谷被处死，“亚割”的意思是连累、苦恼。何西阿书 2:15 说神又赐她“亚割谷作为指望的门”。曾经因罪受审判的地方，神应许要使它成为盼望的开始。", en: "Achan was executed in the Valley of Achor, meaning “trouble.” Hosea 2:15 says God will make the Valley of Achor a door of hope. The place of judgment for sin becomes, by God's promise, a beginning of hope." }
   - q: { zh: "这一课用哪几个词描述亚干犯罪的经过？", en: "Which words does this lesson use to describe how Achan sinned?" }
     options:
       - { zh: "看见、贪爱、拿去、藏起来", en: "Saw, coveted, took, hid" }
@@ -47,6 +47,11 @@ check:
       - { zh: "梦见、祷告、拿去、献上", en: "Dreamed, prayed, took, offered" }
     answer: 0
     explain: { zh: "亚干承认，他在所夺的财物中看见一件美好的衣服和一些金银，就贪爱这些物件，便拿去了，藏在帐棚内的地里（书 7:21）。这一课用“看见，贪爱，拿去，藏起来”来描述这个过程。", en: "Achan admitted that among the spoil he saw a fine robe and some silver and gold, coveted them, took them and hid them in the ground in his tent (Joshua 7:21). The lesson sums up the steps as saw, coveted, took, hid." }
+sources:
+  - label: { zh: "Jared August、Jonathan Lough，“亚干与灭绝？”（《Themelios》50.3）", en: "Jared August and Jonathan Lough, “Achan and Annihilation?” (Themelios 50.3)" }
+    url: "https://www.thegospelcoalition.org/themelios/article/achan-and-annihilation-hyperbolic-language-and-the-justiceof-yahweh-in-joshua-7/"
+    kind: reference
+    supports: { zh: "介绍解经者对亚干儿女的不同看法：家人知情、刑罚包括整个家族、犯罪的人所有的都要毁灭；作者认为经文没有说清楚儿女是否被处死", en: "Reviews what interpreters say about Achan's children: the family knew, the penalty took in the whole clan, or all that the guilty man had was to be destroyed; the authors hold that the text does not settle whether the children were killed" }
 ---
 
 ## 当灭的物 | The devoted things
@@ -66,8 +71,8 @@ Joshua said to Achan, “My son, please give glory to Yahweh, the God of Israel,
 
 ## 沉重的结局 | A grim ending
 
-经文说，以色列人用石头打死亚干，又焚烧他所有的，还提到他的儿女被一同带到亚割谷（书 7:24-26）。这个结局令许多读者不安。申命记规定“不可因子杀父，也不可因父杀子”（申 24:16）。解经者有不同的理解：有人认为他的家人知情，一同隐藏了这些东西；也有人认为这反映了古代以色列看待家族的方式；也有人把它放在征服迦南时期特殊的“当灭的物”制度里来理解。这样的问题需要认真面对，“旧约里的战争和审判：神为什么下这样的命令？”一课介绍了几种看法。<br>
-The text says that Israel stoned Achan and burned all that he had, and it also mentions that his sons and daughters were brought with him to the valley of Achor (Joshua 7:24-26). Many readers find this ending troubling. Deuteronomy says, “The fathers shall not be put to death for the children, neither shall the children be put to death for the fathers” (Deuteronomy 24:16). Interpreters understand the passage in different ways: some think his family knew and helped hide the goods; some think it reflects ancient Israel's way of seeing the family as a unit; others read it within the special practice of devoting things to destruction during the conquest of Canaan. Questions like this deserve careful attention; the lesson on war and judgment in the Old Testament introduces several views.
+经文说，亚干的儿女也被带到亚割谷。以色列人用石头打死亚干，“又用火焚烧他所有的”（书 7:24-25）。和合本在这里加了小注，说“他所有的”原文是“他们”。绝大多数解经者认为，他的儿女也一同被处死。也有少数人认为，经文没有说清楚儿女是不是被处死。这个结局令许多读者不安。申命记规定“不可因子杀父，也不可因父杀子”（申 24:16）。认为儿女被处死的解经者，有不同的解释：一位认为东西埋在帐棚里，家人不可能不知情；另一位认为当时这样的刑罚包括整个家族，没有直接责任的人也在内；还有一位认为，神吩咐把犯罪的人所有的都毁灭（书 7:15），这里把家人也算在内。这样的问题需要认真面对，“旧约里的战争和审判：神为什么下这样的命令？”一课介绍了几种看法。<br>
+The text says that Achan's sons and daughters were also brought to the valley of Achor. Israel stoned Achan, “and they burned them with fire and stoned them with stones” (Joshua 7:24-25). Almost all interpreters think that his children were put to death with him. A few say that the text does not make clear whether they were. Many readers find this ending troubling. Deuteronomy says, “The fathers shall not be put to death for the children, neither shall the children be put to death for the fathers” (Deuteronomy 24:16). Interpreters who think the children were killed explain it in different ways. One says that his family must have known, because the goods were buried under the tent. Another says that this kind of penalty took in the whole clan, even those not directly responsible. A third says that God had ordered all that the guilty man had to be destroyed (Joshua 7:15), and that his family was counted in this. Questions like this deserve careful attention; the lesson on war and judgment in the Old Testament introduces several views.
 
 ## 连累谷变成指望的门 | From the valley of trouble to a door of hope
 

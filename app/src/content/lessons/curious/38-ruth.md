@@ -54,6 +54,7 @@ sources:
     supports: { zh: "摩押女子路得在波阿斯的田里拾麦穗，后来嫁给他，生了大卫的祖父俄备得", en: "Ruth the Moabitess gleaned in Boaz's field, married him, and bore Obed, David's grandfather" }
   - label: { zh: "路得记（维基百科）", en: "Book of Ruth (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Ruth"
+    supports: { zh: "拿俄米这个名字的意思是“令人喜悦”，玛拉的意思是“苦”", en: "The name Naomi means “pleasing” and Mara means “bitter”" }
 ---
 
 ## 饥荒和死亡 | Famine and death
@@ -61,8 +62,8 @@ sources:
 “当士师秉政的时候，国中遭遇饥荒。在犹大的伯利恒，有一个人带着妻子和两个儿子往摩押地去寄居”（得 1:1）。士师记最后一句说：“那时，以色列中没有王，各人任意而行”（士 21:25）。路得的故事就发生在这个混乱的年代。<br>
 “In the days when the judges judged, there was a famine in the land. A certain man of Bethlehem Judah went to live in the country of Moab with his wife and his two sons” (Ruth 1:1). The last line of Judges says, “In those days there was no king in Israel. Everyone did that which was right in his own eyes” (Judges 21:25). Ruth's story is set in that troubled time.
 
-这个人名叫以利米勒，他的妻子名叫拿俄米。两个儿子在摩押娶了摩押女子俄珥巴和路得。大约十年间，以利米勒和两个儿子都死了，只剩下三个寡妇。<br>
-The man was Elimelech and his wife was Naomi. Their two sons married Moabite women, Orpah and Ruth. Within about ten years Elimelech and both sons had died, leaving three widows.
+这个人名叫以利米勒，他的妻子名叫拿俄米。以利米勒死在摩押。后来两个儿子娶了摩押女子俄珥巴和路得，在那里住了大约十年。两个儿子也死了，只剩下三个寡妇。<br>
+The man was Elimelech and his wife was Naomi. Elimelech died in Moab. Then the two sons married Moabite women, Orpah and Ruth, and they lived there about ten years. Both sons died too, leaving three widows.
 
 ## “你的神就是我的神” | “Your God my God”
 
@@ -70,7 +71,7 @@ The man was Elimelech and his wife was Naomi. Their two sons married Moabite wom
 When Naomi heard there was food again at home, she set out for Bethlehem and urged her daughters-in-law to go back to their families. Orpah left in tears, but Ruth would not go: “Where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God” (Ruth 1:16).
 
 回到伯利恒，拿俄米对城里的妇人说：“不要叫我拿俄米（就是甜的意思），要叫我玛拉（就是苦的意思），因为全能者使我受了大苦。我满满地出去，耶和华使我空空地回来”（得 1:20-21）。圣经没有删掉她的苦话。<br>
-Back in Bethlehem, Naomi told the women, “Don't call me Naomi. Call me Mara, for the Almighty has dealt very bitterly with me. I went out full, and Yahweh has brought me home again empty” (Ruth 1:20-21). The Bible keeps her bitter words in the story.
+Back in Bethlehem, Naomi told the women, “Don't call me Naomi. Call me Mara, for the Almighty has dealt very bitterly with me. I went out full, and Yahweh has brought me home again empty” (Ruth 1:20-21). The name Naomi means pleasing, and Mara means bitter. The Bible keeps her bitter words in the story.
 
 ## 在田里拾麦穗 | Gleaning in the fields
 

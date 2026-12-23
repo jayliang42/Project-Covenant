@@ -56,8 +56,8 @@ Moses prayed, “So teach us to count our days, that we may gain a heart of wisd
 
 ## 勤劳和拖延 | Diligence and procrastination
 
-“懒惰人哪，你去察看蚂蚁的动作就可得智慧。蚂蚁没有元帅，没有官长，没有君王，尚且在夏天预备食物”（箴 6:6-8）。“再睡片时，打盹片时，抱着手躺卧片时，你的贫穷就必如强盗速来”（箴 6:10-11）。“殷勤筹划的，足致丰裕；行事急躁的，都必缺乏”（箴 21:5）。<br>
-“Go to the ant, you sluggard. Consider her ways, and be wise; which having no chief, overseer, or ruler, provides her bread in the summer” (Proverbs 6:6-8). “A little sleep, a little slumber, a little folding of the hands to sleep: so your poverty will come as a robber” (Proverbs 6:10-11). “The plans of the diligent surely lead to profit; and everyone who is hasty surely rushes to poverty” (Proverbs 21:5).
+“懒惰人哪，你去察看蚂蚁的动作就可得智慧。蚂蚁没有元帅，没有官长，没有君王，尚且在夏天预备食物”（箴 6:6-8）。“再睡片时，打盹片时，抱着手躺卧片时，你的贫穷就必如强盗速来”（箴 6:10-11）。“殷勤筹划的，足致丰裕；行事急躁的，都必缺乏”（箴 21:5）。这些箴言提醒的是能做却不肯做的人。贫穷有很多原因，《箴言》也说，穷人的粮食会因不义而失去（箴 13:23）。如果你因为生病或情绪低落而做不动，那不是懒惰，请找医生帮助你。<br>
+“Go to the ant, you sluggard. Consider her ways, and be wise; which having no chief, overseer, or ruler, provides her bread in the summer” (Proverbs 6:6-8). “A little sleep, a little slumber, a little folding of the hands to sleep: so your poverty will come as a robber” (Proverbs 6:10-11). “The plans of the diligent surely lead to profit; and everyone who is hasty surely rushes to poverty” (Proverbs 21:5). These proverbs warn people who can work and will not. Poverty has many causes, and Proverbs also says that injustice can sweep away a poor person's food (Proverbs 13:23). If illness or low mood leaves you unable to get going, that is not laziness, and a doctor can help.
 
 保罗说：“无论做什么，都要从心里做，像是给主做的”（西 3:23）。学习和工作都可以是对神的事奉。<br>
 Paul says, “whatever you do, work heartily, as for the Lord” (Colossians 3:23). Study and work can both be service to God.

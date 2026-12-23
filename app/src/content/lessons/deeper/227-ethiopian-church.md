@@ -20,12 +20,25 @@ sources:
     url: "https://ccel.org/ccel/schaff/npnf202.ii.iv.xix.html"
     kind: primary
     supports: { zh: "弗鲁门修和埃德修斯流落到这个王国，后来弗鲁门修在亚历山大受亚他那修委任作主教", en: "Frumentius and Edesius were brought to the kingdom, and Frumentius was later made bishop by Athanasius in Alexandria" }
+  - label: { zh: "弗鲁门修（《非洲基督徒传记词典》）", en: "Frumentius (Dictionary of African Christian Biography)" }
+    url: "https://dacb.org/stories/ethiopia/frumentius2/"
+    kind: reference
+    supports: { zh: "“印度”的港口可能是红海边的阿杜利斯；君士坦提乌 356 年写信以后，没有记载说阿克苏姆照办", en: "The “Indian” port was perhaps Adulis on the Red Sea; no record that Aksum complied with the letter of 356" }
   - label: { zh: "维基百科：Frumentius（英文）", en: "Wikipedia: Frumentius" }
     url: "https://en.wikipedia.org/wiki/Frumentius"
   - label: { zh: "维基百科：Ethiopian eunuch（英文）", en: "Wikipedia: Ethiopian eunuch" }
     url: "https://en.wikipedia.org/wiki/Ethiopian_eunuch"
+  - label: { zh: "麦罗埃的历代甘大基（世界历史百科）", en: "The Candaces of Meroe (World History Encyclopedia)" }
+    url: "https://www.worldhistory.org/The_Candaces_of_Meroe/"
+    kind: reference
+    supports: { zh: "“甘大基”是王室称号，可能指王室女性，也用来称呼王的母亲和执政的女王", en: "“Candace” was a royal title that may mean royal woman, used for the king's mother and for ruling queens" }
+  - label: { zh: "谁的圣经，哪一套正典？（《基督教世纪》）", en: "Which Bible, whose canon? (The Christian Century)" }
+    url: "https://www.christiancentury.org/article/2011-08/which-bible-whose-canon"
+    kind: reference
+    supports: { zh: "埃塞俄比亚较窄的正典有 81 卷，包括《以诺书》和《禧年书》", en: "The narrower Ethiopian canon has 81 books, with Enoch and Jubilees" }
   - label: { zh: "维基百科：Orthodox Tewahedo biblical canon（英文）", en: "Wikipedia: Orthodox Tewahedo biblical canon" }
     url: "https://en.wikipedia.org/wiki/Orthodox_Tewahedo_biblical_canon"
+    supports: { zh: "厄立特里亚正教会使用同一套正典；《以诺书》和《禧年书》只见于这套正典", en: "The Eritrean Orthodox Church uses the same canon; Enoch and Jubilees are unique to it" }
 scripture:
   - ref: 诗篇 68:31
     refEn: Psalm 68:31
@@ -54,21 +67,21 @@ check:
       - { zh: "古实王国，首都在麦罗埃", en: "The kingdom of Kush, capital Meroë" }
       - { zh: "今天的埃塞俄比亚高原", en: "Today's Ethiopian highlands" }
     answer: 1
-    explain: { zh: "使徒行传 8:27 说他是“埃提阿伯女王干大基的银库总管”。古代说的“埃提阿伯”多指埃及以南的古实王国，首都在麦罗埃，在今天苏丹一带；“干大基”是那里王太后的称号。和合本也注明“就是古实”。", en: "Acts 8:27 calls him treasurer of Candace, queen of the Ethiopians. Ancient “Ethiopia” usually meant the kingdom of Kush south of Egypt, with its capital at Meroë in today's Sudan; “Candace” was a title of its queen mother." }
+    explain: { zh: "使徒行传 8:27 说他“在衣索匹亚女王甘大基的手下总管银库”。古代说的“衣索匹亚”多指埃及以南的古实王国，首都在麦罗埃，在今天苏丹一带；“甘大基”是那里王室女性的称号。和合本也注明“就是古实”。", en: "Acts 8:27 calls him treasurer of Candace, queen of the Ethiopians. Ancient “Ethiopia” usually meant the kingdom of Kush south of Egypt, with its capital at Meroë in today's Sudan; “Candace” was a title for its royal women." }
 ---
 
 ## 使徒行传里的太监 | The official in Acts
 
 使徒行传 8 章记载，腓利在往迦萨的路上，遇见“衣索匹亚女王甘大基的手下总管银库”的太监，他正在车上读以赛亚书。“腓利就开口从这经上起，对他传讲耶稣”（徒 8:35），太监随即受了洗。<br>
-In Acts chapter eight, Philip, travelling toward Gaza, met an official of Candace, queen of the Ethiopians, who was reading Isaiah in his chariot. “Philip opened his mouth, and beginning from this Scripture, preached to him about Jesus” (Acts 8:35), and the official was baptized.
+In Acts chapter eight, Philip, travelling toward Gaza, met a eunuch, an official of Candace, queen of the Ethiopians, who was reading Isaiah in his chariot. “Philip opened his mouth, and beginning from this Scripture, preached to him about Jesus” (Acts 8:35), and the official was baptized.
 
 和合本在这里注明，“衣索匹亚”就是“古实”。学者一般认为，这位太监来自古实王国，首都在麦罗埃，在今天的苏丹一带，并不是今天的埃塞俄比亚；“甘大基”是古实王室女性的称号。不过，埃塞俄比亚教会的传统把这位太监看作自己教会的奠基人物之一。<br>
 The Chinese Union Version notes here that “Ethiopia” means Kush. Scholars generally hold that this official came from the kingdom of Kush, whose capital was Meroë in today's Sudan region, and not from today's Ethiopia; “Candace” was a title for royal women of Kush. Even so, Ethiopian church tradition regards him as one of its founding figures.
 
 ## 被掳的两个少年 | Two captured boys
 
-关于埃塞俄比亚教会的开始，这段故事主要来自教会史家鲁菲努斯的记载。他说，推罗人弗鲁门修和弟弟埃德修斯大约在 316 年随叔叔航海。回程时在红海的一个港口，当地人杀了船上的人，只留下这两个少年，把他们带到阿克苏姆王那里作奴隶。<br>
-The story of the beginnings of the Ethiopian church comes mainly from the church historian Rufinus. He says that Frumentius of Tyre and his brother Edesius sailed with their uncle around 316. On the return voyage, at a Red Sea harbour, local people killed the crew but spared the two boys, who were taken as slaves to the king of Aksum.
+关于埃塞俄比亚教会的开始，这段故事主要来自教会史家鲁菲努斯的记载。他说，推罗人弗鲁门修和他的兄弟埃德修斯随一位亲戚航海去“印度”。船停在一个港口时，当地人杀了船上的人，只留下这两个少年，把他们带到王那里。后人认为，这里的“印度”指红海边的阿克苏姆王国。<br>
+The story of the beginnings of the Ethiopian church comes mainly from the church historian Rufinus. He says that Frumentius of Tyre and his brother Edesius sailed with a relative to “India.” At a harbour, local people killed those on board but spared the two boys, who were taken to the king. His “India” is understood to mean the kingdom of Aksum by the Red Sea.
 
 埃德修斯成了王的侍酒者，弗鲁门修成了王的书记和管库的人。王临终前释放了他们，王后请他们留下，帮助教导年幼的王子以扎纳。他们先鼓励在那里经商的基督徒公开敬拜，后来也有本地人信主。<br>
 Edesius became the king's cupbearer, and Frumentius his secretary and treasurer. The king freed them shortly before he died, and the widowed queen asked them to stay and help educate the young heir, Ezana. They first encouraged Christian merchants there to worship openly, and later some local people came to faith.
@@ -81,16 +94,16 @@ Later Frumentius went to Alexandria and asked Athanasius to send a bishop and pr
 弗鲁门修回到阿克苏姆，据记载为以扎纳王施洗，王此后建造教会，推广基督教。埃塞俄比亚人称他为“阿巴·塞拉马”，意思是“和平之父”。从他开始，形成了由亚历山大的宗主教为埃塞俄比亚按立主教的传统。<br>
 Frumentius returned to Aksum and is recorded as having baptized King Ezana, who then built churches and spread Christianity. Ethiopians call him Abba Selama, “Father of Peace.” With him began the tradition of the Patriarch of Alexandria appointing bishops for Ethiopia.
 
-大约在 356 年，罗马皇帝君士坦提乌二世写信给以扎纳，要求用一位支持阿里乌派的主教取代弗鲁门修，被阿克苏姆的王拒绝了。<br>
-Around 356 the Roman emperor Constantius II wrote to Ezana asking that Frumentius be replaced by a bishop who supported Arianism; the king of Aksum refused.
+大约在 356 年，罗马皇帝君士坦提乌二世写信给以扎纳和他的兄弟，要他们把弗鲁门修送到埃及，由支持阿里乌派的主教乔治审查。没有记载说他们照办了。<br>
+Around 356 the Roman emperor Constantius II wrote to Ezana and his brother, telling them to send Frumentius to Egypt to be examined by George, a bishop who supported the Arians. There is no record that they did so.
 
 ## 传统和记载 | Tradition and record
 
 埃塞俄比亚的传统还说，弗鲁门修最早把新约译成吉兹语，并参与发展了吉兹文字。这些是教会的传统说法，历史上还不能确定。<br>
 Ethiopian tradition also credits Frumentius with the first translation of the New Testament into Geʽez and with a role in developing the Geʽez script. These are church traditions and have not been firmly established historically.
 
-今天的埃塞俄比亚正教会有自己的圣经正典，是传统基督教中书卷最多的一种，较窄的正典有 81 卷，其中包括《以诺书》和《禧年书》等别的教会没有收入的书。<br>
-Today the Ethiopian Orthodox Tewahedo Church has its own biblical canon, the largest in traditional Christianity; its narrower canon has 81 books, including 1 Enoch and Jubilees, which other churches do not include.
+今天的埃塞俄比亚正教会有自己的圣经正典，是传统基督教中书卷最多的一种，较窄的正典有 81 卷，其中包括《以诺书》和《禧年书》等书。厄立特里亚正教会的正典和它相同，其他教会没有收入这两卷。<br>
+Today the Ethiopian Orthodox Tewahedo Church has its own biblical canon, the largest in traditional Christianity; its narrower canon has 81 books, including 1 Enoch and Jubilees. The Eritrean Orthodox Church has the same canon; other churches do not include these two books.
 
 诗篇说：“古实人要急忙举手祷告”（诗 68:31）。在罗马帝国以外的非洲，福音也很早就有人领受，并且一代一代地传了下来。<br>
 The psalm says, “Ethiopia shall hurry to stretch out her hands to God” (Psalm 68:31). Beyond the Roman Empire, in Africa, the gospel was received very early and handed down from generation to generation.

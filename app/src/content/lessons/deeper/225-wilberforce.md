@@ -16,10 +16,16 @@ sources:
     url: "https://www.gutenberg.org/ebooks/25709"
     kind: primary
     supports: { zh: "他 1797 年出版的那本呼吁信仰复兴的书", en: "The 1797 book in which he called for a renewal of faith" }
-  - label: { zh: "大英百科：William Wilberforce 概要（英文）", en: "Encyclopaedia Britannica: William Wilberforce summary" }
-    url: "https://www.britannica.com/summary/William-Wilberforce"
+  - label: { zh: "威伯福斯生平（The Peel Web）", en: "William Wilberforce, 1759–1833 (The Peel Web)" }
+    url: "https://historyhome.co.uk/people/wilberf.htm"
+    supports: { zh: "生平、历次投票的票数；1795 年他支持政府的压制措施", en: "His life, the votes in Parliament, and his support for the government's coercive measures in 1795" }
+  - label: { zh: "威伯福斯（《英国议会史》1790–1820 卷）", en: "WILBERFORCE, William (History of Parliament, 1790–1820)" }
+    url: "https://www.historyofparliamentonline.org/volume/1790-1820/member/wilberforce-william-1759-1833"
+    kind: reference
+    supports: { zh: "1799 年 4 月他发言支持限制工会的法案，也支持 1795、1817、1819 年的限制措施", en: "He spoke for a Combination Act in April 1799 and backed the restrictive measures of 1795, 1817 and 1819" }
   - label: { zh: "维基百科：William Wilberforce（英文）", en: "Wikipedia: William Wilberforce" }
     url: "https://en.wikipedia.org/wiki/William_Wilberforce"
+    supports: { zh: "他投票支持限制集会的法案，也支持 1799 年限制工会的法案", en: "His votes for bills restricting meetings and his support for the 1799 act against trade unions" }
 scripture:
   - ref: 箴言 31:8-9
     refEn: Proverbs 31:8-9
@@ -82,5 +88,5 @@ Wilberforce also drew criticism in his own day. Some said he cared about the ens
 箴言说：“你当开口按公义判断，为困苦和穷乏的辨屈”（箴 31:9）。威伯福斯用他所在的位置，为没有声音的人说话。<br>
 Proverbs says, “Open your mouth, judge righteously, and serve justice to the poor and needy” (Proverbs 31:9). Wilberforce used the place he had been given to speak for those who had no voice.
 
-“圣经支持奴隶制吗？”一课讨论圣经和奴隶制，“教会做过很多错事，基督教还可信吗？”一课讨论教会历史的两面，“敬虔运动和大觉醒：重生、小组和复兴”一课讲威伯福斯信主前后的福音派复兴。<br>
-The lesson on whether the Bible supports slavery discusses Scripture and slavery, the lesson on the church's wrongs discusses both sides of church history, and the lesson on Pietism and the awakenings describes the evangelical revival around the time of Wilberforce's conversion.
+“圣经支持奴隶制吗？”一课讨论圣经和奴隶制，“教会做过很多错事，基督教还可信吗？”一课讨论教会历史的两面，“敬虔运动和大觉醒：重生、小组和复兴”一课讲威伯福斯信主以前几十年的福音派复兴。<br>
+The lesson on whether the Bible supports slavery discusses Scripture and slavery, the lesson on the church's wrongs discusses both sides of church history, and the lesson on Pietism and the awakenings describes the evangelical revival in the decades before Wilberforce's conversion.

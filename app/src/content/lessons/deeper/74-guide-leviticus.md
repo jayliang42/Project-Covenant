@@ -57,6 +57,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Book_of_Leviticus"
   - label: { zh: "在基督的光中读利未记（Roland Elliott，Themelios）", en: "Leviticus in light of Christ (Roland Elliott, Themelios)" }
     url: "https://www.thegospelcoalition.org/themelios/article/leviticus-in-light-of-christ/"
+  - label: { zh: "神圣的责任（Christian History Institute，《基督教历史》杂志）", en: "The Sacred Duty (Christian History Institute, Christian History magazine)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/the-sacred-duty"
+    kind: reference
+    supports: { zh: "基督复临安息日会的多数信徒不吃“不洁净”的肉", en: "Most Seventh-day Adventists avoid “unclean” meats" }
 ---
 
 ## 利未记要回答什么问题 | The question Leviticus answers
@@ -100,8 +104,8 @@ The Jubilee in Leviticus 25 is similar: every fiftieth year, “proclaim liberty
 
 ## 基督徒怎样读利未记 | How Christians read Leviticus
 
-新约说，耶稣是大祭司，也是赎罪祭；他已经“只一次”献上了自己（来 9:12）。耶稣说，入口的不能使人污秽；马可在这里加了一句说明：“这是说，各样的食物都是洁净的”（可 7:19）。所以基督徒不再照着利未记献祭，也不守食物条例。<br>
-The New Testament says that Jesus is the high priest and also the sin offering, having offered himself “once for all” (Hebrews 9:12). Jesus said that what goes into a person does not defile him, and Mark adds a note: “making all foods clean” (Mark 7:19). So Christians no longer offer the sacrifices of Leviticus or keep its food laws.
+新约说，耶稣是大祭司，也是赎罪祭；他已经“只一次”献上了自己（来 9:12）。耶稣说，入口的不能使人污秽；马可在这里加了一句说明：“这是说，各样的食物都是洁净的”（可 7:19）。所以基督徒不再照着利未记献祭，多数基督徒也不守食物条例。基督复临安息日会的多数信徒仍然不吃利未记所说“不洁净”的肉。<br>
+The New Testament says that Jesus is the high priest and also the sin offering, having offered himself “once for all” (Hebrews 9:12). Jesus said that what goes into a person does not defile him, and Mark adds a note: “making all foods clean” (Mark 7:19). So Christians no longer offer the sacrifices of Leviticus, and most do not keep its food laws. Most Seventh-day Adventists still avoid the meats that Leviticus calls unclean.
 
 研究者埃利奥特（Roland Elliott）提出一种读法：读每条规定时，先问它的目的是什么，再问这个目的怎样在基督里成全。关于怎样到神面前的规定，例如献祭和会幕的洁净，基督已经完成了它们指向的事，可以按预表来理解；关于怎样在神面前生活的规定，例如“爱人如己”，它们的目的今天仍然适用，只是表达方式可能不同。彼得前书也引用利未记说：“你们要圣洁，因为我是圣洁的”（彼前 1:16）。<br>
 Researcher Roland Elliott proposes a way to read it: for each law, first ask its purpose, then ask how that purpose is fulfilled in Christ. Laws about how to approach God, such as sacrifice and the purity of the tabernacle, point to what Christ has completed and can be read typologically. Laws about how to live in God's presence, such as “love your neighbor as yourself,” keep their purpose today, though their expression may differ. First Peter also quotes Leviticus: “You shall be holy; for I am holy” (1 Peter 1:16).

@@ -39,17 +39,17 @@ check:
       - { zh: "王自己", en: "The King himself" }
       - { zh: "他们自己的家人", en: "Their own families" }
     answer: 1
-    explain: { zh: "王说：“这些事你们既做在我这弟兄中一个最小的身上，就是做在我身上了”（太 25:40）；不做的，也就是不做在他身上（25:45）。耶稣把自己和饥饿、作客旅、生病、坐监的人连在一起。", en: "The King says that whatever they did for one of the least of these his brothers, they did for him (Matthew 25:40), and whatever they did not do, they did not do for him (25:45). Jesus identifies himself with the hungry, the stranger, the sick and the prisoner." }
+    explain: { zh: "王说：“这些事你们既做在我这弟兄中一个最小的身上，就是做在我身上了”（太 25:40）；不做的，也就是不做在他身上（25:45）。", en: "The King says that whatever they did for one of the least of these his brothers, they did for him (Matthew 25:40), and whatever they did not do, they did not do for him (25:45)." }
   - q: { zh: "按才受托的比喻里，第三个仆人为什么把银子埋在地里？", en: "In the parable of the talents, why did the third servant bury his money?" }
     options:
-      - { zh: "他害怕，又看错了主人", en: "He was afraid and misjudged his master" }
+      - { zh: "他心里害怕", en: "He was afraid" }
       - { zh: "他想留着以后自己用", en: "He wanted to keep it for himself" }
       - { zh: "主人吩咐他这样做", en: "His master told him to" }
     answer: 0
-    explain: { zh: "第三个仆人说：“主啊，我知道你是忍心的人……我就害怕，去把你的一千银子埋藏在地里”（太 25:24-25）。这一课说，他看错了主人，也因为害怕什么都没有做。主人看重的，是仆人有没有忠心地使用交托给他的东西。", en: "The third servant said he knew his master was a hard man, so he was afraid and hid the talent in the ground (Matthew 25:24-25). The lesson says he misjudged his master and, out of fear, did nothing. What the master valued was whether his servants used faithfully what had been entrusted to them." }
+    explain: { zh: "第三个仆人说：“主啊，我知道你是忍心的人……我就害怕，去把你的一千银子埋藏在地里”（太 25:24-25）。他因为害怕，没有用这笔银子做什么。主人看重的，是仆人有没有忠心地使用交托给他的东西。", en: "The third servant said he knew his master was a hard man, so he was afraid and hid the talent in the ground (Matthew 25:24-25). Out of fear he did nothing with the money. What the master valued was whether his servants used faithfully what had been entrusted to them." }
 sources:
   - label: { zh: "IVP 新约注释：马太福音 25:31–46“绵羊和山羊的分别”（Bible Gateway）", en: "IVP New Testament Commentary, Matthew 25:31–46, “The Division of the Sheep and the Goats” (Bible Gateway)" }
-    url: "https://search.biblegateway.com/resources/ivp-nt/Division-Sheep-Goats"
+    url: "https://www.biblegateway.com/resources/ivp-nt/Division-Sheep-Goats"
     kind: reference
     supports: { zh: "一种看法：马太福音里门徒是耶稣的弟兄，这段讲的是接待福音的使者（参 10:40–42）", en: "One view: in Matthew the disciples are Jesus' brothers, so the passage is about receiving the gospel's messengers (cf. 10:40–42)" }
   - label: { zh: "绵羊和山羊的比喻（维基百科）", en: "The Sheep and the Goats (Wikipedia)" }
@@ -74,24 +74,24 @@ All ten fell asleep; the difference was whether they had prepared oil. Jesus con
 一个人要往外国去，“就叫了仆人来，把他的家业交给他们，按着各人的才干给他们银子：一个给了五千，一个给了二千，一个给了一千”（太 25:14-15）。前两个仆人去做买卖，各赚了一倍。主人对他们说：“好，你这又良善又忠心的仆人，你在不多的事上有忠心，我要把许多事派你管理”（太 25:21）。<br>
 A man going abroad “called his own servants, and entrusted his goods to them. To one he gave five talents, to another two, to another one; to each according to his own ability” (Matthew 25:14-15). The first two traded and doubled what they had. Their master said, “Well done, good and faithful servant. You have been faithful over a few things, I will set you over many things” (Matthew 25:21).
 
-第三个仆人说：“主啊，我知道你是忍心的人……我就害怕，去把你的一千银子埋藏在地里”（太 25:24-25）。他看错了主人，也因为害怕什么都没有做。这里的“银子”原文是“他连得”，“新约里的钱：一钱银子、他连得和寡妇的两个小钱”一课介绍它的价值。主人看重的，是仆人有没有忠心地使用交托给他的东西。<br>
-The third servant said, “Lord, I knew you that you are a hard man ... I was afraid, and went away and hid your talent in the earth” (Matthew 25:24-25). He misjudged his master and, out of fear, did nothing. The word translated “talent” was a unit of money; the lesson on money in the New Testament explains its value. What the master valued was whether each servant faithfully used what had been entrusted to him.
+第三个仆人说：“主啊，我知道你是忍心的人……我就害怕，去把你的一千银子埋藏在地里”（太 25:24-25）。他因为害怕，没有用这笔银子做什么。主人责备他又恶又懒，叫人把他丢在外面的黑暗里（太 25:26-30）。这里的“银子”原文是“他连得”，“新约里的钱：一钱银子、他连得和寡妇的两个小钱”一课介绍它的价值。主人看重的，是仆人有没有忠心地使用交托给他的东西。<br>
+The third servant said, “Lord, I knew you that you are a hard man ... I was afraid, and went away and hid your talent in the earth” (Matthew 25:24-25). Out of fear he did nothing with the money. The master called him wicked and lazy, and had him thrown into the darkness outside (Matthew 25:26-30). The word translated “talent” was a unit of money; the lesson on money in the New Testament explains its value. What the master valued was whether each servant faithfully used what had been entrusted to him.
 
 ## 绵羊和山羊：做在最小的身上 | The sheep and goats: done to the least
 
 “当人子在他荣耀里、同着众天使降临的时候，要坐在他荣耀的宝座上。万民都要聚集在他面前。他要把他们分别出来，好像牧羊的分别绵羊山羊一般”（太 25:31-32）。王对右边的人说：“因为我饿了，你们给我吃，渴了，你们给我喝；我作客旅，你们留我住；我赤身露体，你们给我穿；我病了，你们看顾我；我在监里，你们来看我”（太 25:35-36）。<br>
 “But when the Son of Man comes in his glory, and all the holy angels with him, then he will sit on the throne of his glory. Before him all the nations will be gathered, and he will separate them one from another, as a shepherd separates the sheep from the goats” (Matthew 25:31-32). The King says to those on his right, “for I was hungry, and you gave me food to eat. I was thirsty, and you gave me drink. I was a stranger, and you took me in. I was naked, and you clothed me. I was sick, and you visited me. I was in prison, and you came to me” (Matthew 25:35-36).
 
-义人很惊讶：“主啊，我们什么时候见你饿了，给你吃……？”王说：“这些事你们既做在我这弟兄中一个最小的身上，就是做在我身上了”（太 25:37-40）。<br>
-The righteous are surprised: “Lord, when did we see you hungry, and feed you ...?” The King answers, “because you did it to one of the least of these my brothers, you did it to me” (Matthew 25:37-40).
+义人很惊讶：“主啊，我们什么时候见你饿了，给你吃……？”王说：“这些事你们既做在我这弟兄中一个最小的身上，就是做在我身上了”（太 25:37-40）。王也对左边的人说，他们没有这样做，他们要受永远的刑罚（太 25:41-46）。<br>
+The righteous are surprised: “Lord, when did we see you hungry, and feed you ...?” The King answers, “because you did it to one of the least of these my brothers, you did it to me” (Matthew 25:37-40). The King also tells those on his left that they did not do this, and they go away into eternal punishment (Matthew 25:41-46).
 
 “我这弟兄中一个最小的”指的是谁，有不同的理解。有学者认为指耶稣差出去传福音的门徒，可以对照“人接待你们就是接待我”（太 10:40）。也有读者把它理解为一切有需要的人，无论他们是谁。<br>
 Readers understand “the least of these my brothers” in different ways. Some scholars hold that it refers to the disciples Jesus sent out on mission, comparing “He who receives you receives me” (Matthew 10:40). Other readers take it to mean anyone in need, whoever that person may be.
 
 ## 三个比喻合在一起 | The three parables together
 
-这三个比喻都在讲等候主再来的时候怎样生活：要警醒预备，要忠心使用神交托的，要爱身边有需要的人。等候并不是什么都不做。<br>
-All three parables are about how to live while waiting for the Lord's return: be watchful and ready, faithfully use what God has entrusted, and love the people in need around you. Waiting does not mean doing nothing.
+这三个比喻都在讲等候主再来的时候怎样生活：要警醒预备，要忠心使用神交托的，要善待耶稣所说的“最小的”。等候并不是什么都不做。<br>
+All three parables are about how to live while waiting for the Lord's return: be watchful and ready, faithfully use what God has entrusted, and care for those Jesus calls “the least.” Waiting does not mean doing nothing.
 
 “耶稣的最后一周：从进城到空坟墓”一课讲这些教导前后发生的事，“基督再来和“千禧年”：几种末世观”一课讨论耶稣再来的不同理解。<br>
 The lesson on Jesus' last week tells what happened around this teaching, and the lesson on Christ's return and the millennium discusses different views of his coming.

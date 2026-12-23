@@ -47,6 +47,18 @@ sources:
     supports: { zh: "亚他那修写的《安东尼传》", en: "The Life of Antony written by Athanasius" }
   - label: { zh: "安东尼（维基百科）", en: "Anthony the Great (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Anthony_the_Great"
+  - label: { zh: "帕科米乌（《非洲基督徒传记词典》）", en: "Pachomius (Dictionary of African Christian Biography)" }
+    url: "https://www.dacb.org/stories/egypt/pachomius/"
+    kind: reference
+    supports: { zh: "他的父母信奉异教；他被征入军队时，当地的基督徒善待他", en: "His parents were pagan; local Christians befriended him when he was a conscript" }
+  - label: { zh: "帕科米乌派修道制度（Veilleux，《科普特百科全书》）", en: "Pachomian Monasticism (Veilleux, Coptic Encyclopedia)" }
+    url: "https://cdm15831.contentdm.oclc.org/digital/api/collection/cce/id/1382/download"
+    kind: reference
+    supports: { zh: "他去世时有九座男修道院、两座女修道院，修士约五千人", en: "At his death there were nine monasteries, two convents of women and about 5,000 monks" }
+  - label: { zh: "圣帕科米乌（《天主教百科全书》）", en: "St. Pachomius (Catholic Encyclopedia)" }
+    url: "https://www.newadvent.org/cathen/11381a.htm"
+    kind: reference
+    supports: { zh: "他大约在 346 年去世", en: "He died around 346" }
   - label: { zh: "帕科米乌（维基百科）", en: "Pachomius the Great (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Pachomius_the_Great"
   - label: { zh: "旷野教父（维基百科）", en: "Desert Fathers (Wikipedia)" }
@@ -68,7 +80,7 @@ From the third century on, some Christians in Egypt left their towns and village
 安东尼大约生于 251 年，是埃及一个基督徒家庭的孩子。他大约 20 岁的时候，父母去世了。他决定照着耶稣的话去做：“你若愿意作完全人，可去变卖你所有的，分给穷人，就必有财宝在天上；你还要来跟从我”（太 19:21）。他把一些田地送给邻舍，把其余的卖掉，钱分给穷人，又把妹妹托付给一群守贞的基督徒女子照顾。<br>
 Antony was born around 251 to a Christian family in Egypt. When he was about twenty, his parents died. He resolved to follow Jesus' words: “If you want to be perfect, go, sell what you have, and give to the poor, and you will have treasure in heaven; and come, follow me” (Matthew 19:21). He gave some of the family land to neighbours, sold the rest, gave the money to the poor, and placed his sister in the care of a community of Christian virgins.
 
-后来他越走越远，最后四十五年住在旷野深处的一座山上。很多人去旷野找他，求他指教。338 年，他曾离开旷野到亚历山大城，帮助驳斥亚流否认基督完全神性的教导。他大约在 356 年去世，据说活了 105 岁。<br>
+后来他越走越远，最后四十五年住在旷野深处的一座山上。很多人去旷野找他，求他指教。338 年，他曾离开旷野到亚历山大城，帮助驳斥阿里乌否认基督完全神性的教导。他大约在 356 年去世，据说活了 105 岁。<br>
 Over time he moved further away, spending his last forty-five years on a mountain in the inner desert. Many people went into the desert to seek his counsel. In 338 he left the desert for Alexandria to help refute the teaching of Arius, which denied Christ's full divinity. He died around 356, reportedly aged 105.
 
 亚历山大的主教亚他那修大约在 360 年写了《安东尼传》。这本书很快被译成拉丁文，在西方广为流传。奥古斯丁归信的经过，也和这本书的影响有关。“奥古斯丁：《忏悔录》和《上帝之城》”一课讲到奥古斯丁。<br>
@@ -76,11 +88,11 @@ Around 360, Athanasius, bishop of Alexandria, wrote the Life of Antony. It was s
 
 ## 帕科米乌和修道团体 | Pachomius and monastic communities
 
-帕科米乌出生在一个不信神的家庭。他大约 21 岁时被强征入罗马军队。在底比斯，当地的基督徒给这些被强征的年轻人送来食物，安慰他们，这件事给他留下了很深的印象。离开军队以后，他在 314 年受洗。<br>
+帕科米乌的父母信奉异教。他大约 21 岁时被强征入罗马军队。在底比斯，当地的基督徒给这些被强征的年轻人送来食物，安慰他们，这件事给他留下了很深的印象。离开军队以后，他在 314 年受洗。<br>
 Pachomius was born to pagan parents. At about twenty-one he was conscripted into the Roman army against his will. In Thebes, local Christians brought food and comfort to the conscripts, and this left a lasting impression on him. After leaving the army he was baptized in 314.
 
-大约在 318 到 323 年间，他在埃及的塔本尼西建立了第一座修道院。修士们住在一起，有共同的规章：顺服、劳动、安静、禁食和固定的祷告时间。到他 348 年去世的时候，已经有八座修道院、几百位修士跟随他的带领。他一般被看作群居修道生活的创始人。<br>
-Between about 318 and 323 he founded his first monastery at Tabennisi in Egypt. The monks lived together under a shared rule: obedience, manual work, silence, fasting, and set times of prayer. By his death in 348, eight monasteries and several hundred monks followed his guidance. He is generally regarded as the founder of communal monasticism.
+大约在 318 到 323 年间，他在埃及的塔本尼西建立了第一座修道院。修士们住在一起，有共同的规章：顺服、劳动、安静、禁食和固定的祷告时间。到他大约 346 年去世的时候，跟随他带领的有九座男修道院和两座女修道院，修士大约五千人。他一般被看作群居修道生活的创始人。<br>
+Between about 318 and 323 he founded his first monastery at Tabennisi in Egypt. The monks lived together under a shared rule: obedience, manual work, silence, fasting, and set times of prayer. By his death in about 346, nine monasteries for men and two for women followed his guidance, with about five thousand monks. He is generally regarded as the founder of communal monasticism.
 
 ## 《旷野教父语录》 | The Sayings of the Desert Fathers
 

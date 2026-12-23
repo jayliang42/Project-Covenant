@@ -64,12 +64,16 @@ sources:
     url: "https://earlychristianwritings.com/papias.html"
   - label: { zh: "《马可福音的独特贡献》（杨百翰大学 Religious Studies Center）", en: "Mark's Unique Contribution (BYU Religious Studies Center)" }
     url: "https://rsc.byu.edu/vol-17-no-2-2016/marks-unique-contribution"
+  - label: { zh: "斯特劳斯《马可福音是谁写的？》（Zondervan Academic）", en: "Mark L. Strauss, Who Wrote the Gospel of Mark? (Zondervan Academic)" }
+    url: "https://zondervanacademic.com/blog/who-wrote-the-gospel-of-mark"
+    kind: reference
+    supports: { zh: "早期教会的见证都说作者是马可；传统上认为他就是约翰·马可", en: "The early witnesses name Mark as the author; he is traditionally identified with John Mark" }
 ---
 
 ## 这卷书的背景 | About this book
 
-《马可福音》共 16 章，是四福音里最短的一卷。许多学者认为它也是最早写成的一卷，写作时间在主后 70 年前后。书里没有写作者的名字。早期教会一致认为作者是马可，也就是《使徒行传》里的“称呼马可的约翰”。<br>
-Mark has 16 chapters and is the shortest of the four Gospels. Many scholars think it was also the first to be written, around AD 70. The book does not name its author. The early church was agreed that the writer was Mark, the “John who was called Mark” of Acts.
+《马可福音》共 16 章，是四福音里最短的一卷。许多学者认为它也是最早写成的一卷，写作时间在主后 70 年前后。书里没有写作者的名字。早期教会的传统认为作者是马可，传统上也认为他就是《使徒行传》里“称呼马可的约翰”。<br>
+Mark has 16 chapters and is the shortest of the four Gospels. Many scholars think it was also the first to be written, around AD 70. The book does not name its author. Early church tradition names Mark as the writer, and he has traditionally been identified with the “John who was called Mark” of Acts.
 
 2 世纪初的帕皮亚说，马可是彼得的传译，他把彼得所讲的主的言行准确地写下来。这卷书的节奏很快，“立刻”一词在希腊文里出现了 41 次，光是第 1 章就有 10 次。<br>
 Papias, in the early 2nd century, says that Mark was Peter's interpreter and wrote down accurately what Peter related of the Lord's words and deeds. The book moves fast. The Greek word for “immediately” occurs 41 times, ten of them in chapter 1 alone.
@@ -94,8 +98,8 @@ Chapters 1–8 record a series of events, each showing Jesus' authority:
   **Teaching**: The people are astonished, because he teaches as one who has authority (1:22).
 - **污鬼和疾病**：他赶出污鬼，医好许多病人（1:21-34）。<br>
   **Unclean spirits and illness**: He drives out unclean spirits and heals many who are sick (1:21-34).
-- **赦罪**：他对瘫子说“你的罪赦了”，又叫他起来行走，证明“人子在地上有赦罪的权柄”（可 2:10）。<br>
-  **Forgiving sins**: He tells a paralysed man that his sins are forgiven and then tells him to get up and walk, to show “that the Son of Man has authority on earth to forgive sins” (Mark 2:10).
+- **赦罪**：他对瘫子说“你的罪赦了”。文士心里议论：“除了神以外，谁能赦罪呢？”（2:7）耶稣又叫他起来行走，证明“人子在地上有赦罪的权柄”（可 2:10）。<br>
+  **Forgiving sins**: He tells a paralysed man that his sins are forgiven. The scribes object in their hearts, “Who can forgive sins but God alone?” (2:7). Jesus then tells the man to get up and walk, to show “that the Son of Man has authority on earth to forgive sins” (Mark 2:10).
 - **安息日**：他说人子是安息日的主（2:28）。<br>
   **The Sabbath**: He says the Son of Man is lord of the Sabbath (2:28).
 - **风和海**：他平静风浪，门徒彼此说：“这到底是谁，连风和海也听从他了”（可 4:41）。<br>

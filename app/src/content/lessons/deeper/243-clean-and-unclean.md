@@ -3,8 +3,8 @@ title:
   zh: "洁净和不洁净：耶稣摸了谁"
   en: "Clean and unclean: whom Jesus touched"
 summary:
-  zh: "长大麻风的、患血漏的、摸了死尸的，在律法里都和不洁净有关。耶稣却伸手摸了他们。洁净和不洁净的背景。"
-  en: "People with leprosy, a woman with bleeding, anyone who touched a corpse: all were unclean under the law. Yet Jesus reached out and touched them. The background of clean and unclean."
+  zh: "长大痲疯、患血漏、摸死尸，在律法里都使人不洁净。耶稣却伸手摸了长大痲疯的人，拉了死去女孩的手，也医好了摸他衣裳的女人。洁净和不洁净的背景。"
+  en: "Leprosy, bleeding and touching a dead body all made a person unclean under the law. Yet Jesus touched a man with leprosy, took a dead girl by the hand, and healed a bleeding woman who touched his clothes. The background of clean and unclean."
 unit: background-worship
 order: 7
 minutes: 7

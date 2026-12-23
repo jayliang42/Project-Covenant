@@ -46,8 +46,10 @@ check:
     answer: 2
     explain: { zh: "但以理看见“一位像人子的，驾着天云而来”，得了永远的权柄和国度。“人子”是耶稣最常用的自称。", en: "Daniel saw “one like a son of man” coming with the clouds and receiving an everlasting dominion and kingdom. “Son of Man” was Jesus' most frequent way of referring to himself." }
 sources:
-  - label: { zh: "圣经文学：但以理书（大英百科）", en: "Biblical literature: Daniel (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/biblical-literature/Daniel"
+  - label: { zh: "但以理书（Encyclopedia.com，Encyclopaedia Judaica）", en: "Daniel, Book of (Encyclopedia.com, Encyclopaedia Judaica)" }
+    url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/daniel-book"
+    kind: reference
+    supports: { zh: "批判学者的看法：7–12 章写于安提阿古四世在位时，1–6 章更早；以及波菲利的看法", en: "The critical view: chapters 7–12 from the reign of Antiochus IV, chapters 1–6 earlier; and Porphyry's view" }
   - label: { zh: "但以理书（Bible Gateway《圣经百科》）", en: "Book of Daniel (Encyclopedia of the Bible, Bible Gateway)" }
     url: "https://biblegateway.com/resources/encyclopedia-of-the-bible/Book-Daniel"
 ---
@@ -57,7 +59,7 @@ sources:
 但以理书分成两半：<br>
 Daniel falls into two halves:
 
-- **1–6 章：故事**。但以理和三个朋友被掳到巴比伦，在王的宫廷里服事。他们“立志不以王的膳和王所饮的酒玷污自己”（但 1:8）；三个朋友不拜金像，被扔进烈火的窑；但以理在禁令之下照常祷告，被扔进狮子坑。<br>
+- **1–6 章：故事**。但以理和三个朋友被掳到巴比伦，在王的宫廷里服事。但以理“立志不以王的膳和王所饮的酒玷污自己”（但 1:8）；三个朋友不拜金像，被扔进烈火的窑；但以理在禁令之下照常祷告，被扔进狮子坑。<br>
   **Chapters 1–6: stories.** Daniel and his three friends are taken to Babylon and serve at the king's court. Daniel “purposed in his heart that he would not defile himself with the king's dainties” (Daniel 1:8); the three friends refuse to bow to the golden image and are thrown into the fiery furnace; Daniel keeps praying despite the ban and is thrown into the lions' den.
 - **7–12 章：异象**。但以理看见四个巨兽代表的列国，看见“一位像人子的”得着永远的国度，也看见关于末后的异象。<br>
   **Chapters 7–12: visions.** Daniel sees nations represented by four great beasts, sees “one like a son of man” receive an everlasting kingdom, and sees visions of the end.
@@ -72,11 +74,11 @@ This is one of the most debated questions in Old Testament study.
 
 - **传统的看法**：作者是主前 6 世纪被掳到巴比伦的但以理，书写于主前 6 到 5 世纪。持这个看法的学者指出：书中的亚兰文和波斯借词符合较早的时代；死海古卷里有好几份保存良好的但以理书抄本，说明它的原稿要比马加比时代更早；耶稣称他为“先知但以理”（太 24:15）。<br>
   **Traditional view**: The author is Daniel, exiled to Babylon in the sixth century BC, and the book was written in the sixth or fifth century BC. Scholars holding this view point out that the book's Aramaic and Persian loanwords fit an earlier period; that several well-preserved copies of Daniel were found among the Dead Sea Scrolls, which suggests the original is earlier than the Maccabean period; and that Jesus refers to “Daniel the prophet” (Matthew 24:15).
-- **批判学者的看法**：大英百科说，批判学者把它定在主前 167–164 年，安提阿古四世逼迫犹太人的时候。理由是：书中对希腊时期的历史描写到安提阿古统治时都很准确，之后就不准确了，看起来是从回顾历史转向预言；它在希伯来圣经里没有列在先知书中；它明确讲到复活（但 12:2）。按这个看法，异象是一种“启示文学”，借古人的名义写成，用来鼓励受逼迫的人。<br>
-  **Critical view**: Britannica says critical scholars date it to 167–164 BC, during the persecution of the Jews under Antiochus IV. Their reasons: the book's account of the Greek period is accurate up to Antiochus's reign and then becomes inaccurate, suggesting a shift from history to prediction; it is not placed among the Prophets in the Hebrew Bible; and it clearly speaks of resurrection (Daniel 12:2). On this view the visions are apocalyptic literature written under the name of an ancient figure to encourage the persecuted.
+- **批判学者的看法**：《犹太百科全书》（Encyclopaedia Judaica）的条目认为，7–12 章写于安提阿古四世在位、逼迫犹太人的时候，1–6 章的故事更早。它的主要理由是：11 章对希腊各王国的战争和联姻写得很准确，一直写到安提阿古逼迫犹太人；11:40 起讲的事却和后来的历史不合，看起来是从回顾历史转向预测。按这个看法，异象是一种“启示文学”，借古人的名义写成，用来鼓励受逼迫的人。<br>
+  **Critical view**: The Encyclopaedia Judaica article holds that chapters 7–12 were written in the reign of Antiochus IV, when he persecuted the Jews, and that the stories in chapters 1–6 are older. Its main reason is that chapter 11 describes the wars and marriages of the Greek kingdoms accurately down to Antiochus's measures against the Jews, while the events from 11:40 on do not match what followed, which suggests a shift from history to prediction. On this view the visions are apocalyptic literature written under the name of an ancient figure to encourage the persecuted.
 
-最早提出后一种看法的，是 3 世纪的新柏拉图主义哲学家波菲利（Porphyry），他认为书中的预言其实是事后写成的历史。持守传统的学者认为，这个看法的前提是预言不可能发生。两种看法的人都同意，这卷书是写给在外邦势力下受苦的神的百姓的。<br>
-The first to propose the later date was the third-century Neoplatonist philosopher Porphyry, who argued that the book's predictions were really history written after the fact. Scholars holding the traditional view argue that this assumes predictive prophecy is impossible. Both sides agree that the book was written for God's people suffering under foreign powers.
+最早提出后一种看法的，是 3 世纪的新柏拉图主义哲学家波菲利（Porphyry），他认为书中的预言其实是事后写成的历史。持守传统的学者认为，这个看法的前提是预言不可能发生。两种看法的人都认为，这卷书是写给活在外邦势力之下的神的百姓的。<br>
+The first to propose the later date was the third-century Neoplatonist philosopher Porphyry, who argued that the book's predictions were really history written after the fact. Scholars holding the traditional view argue that this assumes predictive prophecy is impossible. Both sides hold that the book was written for God's people living under foreign powers.
 
 ## 主题：在外邦人的国里忠于神 | Theme: faithful to God under foreign rule
 

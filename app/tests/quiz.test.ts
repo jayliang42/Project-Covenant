@@ -73,6 +73,12 @@ test('markup carries what the page script needs, and escapes text', () => {
   assert.ok(match.includes('右2 / R2') && match.includes('data-quiz-check'));
 });
 
+test('the lesson a question comes from is a link above it, and a wrong answer is named', () => {
+  const html = quizHtml(prepare({ q: t('谁？'), options: [t('甲'), t('乙')], answer: 1 }), { n: 1, lessonId: 'new/01', from: { title: t('<课>'), url: '/learn/new/01/' } });
+  assert.ok(html.indexOf('href="/learn/new/01/"') < html.indexOf('quiz-q') && html.includes('&lt;课&gt;'));
+  assert.match(html, /wrong-msg.*答案是.*乙/s);
+});
+
 test('the quiz version changes when a question changes', () => {
   const a = [{ q: t('谁？'), options: [t('甲'), t('乙')], answer: 1 }];
   const b = [{ q: t('谁？'), options: [t('甲'), t('丙')], answer: 1 }];

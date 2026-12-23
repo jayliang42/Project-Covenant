@@ -68,7 +68,7 @@ Martha said to Jesus, “Lord, if you would have been here, my brother wouldn't 
 Mary came to Jesus' feet and said the same words. “When Jesus therefore saw her weeping, and the Jews weeping who came with her, he groaned in the spirit, and was troubled ... Jesus wept. The Jews therefore said, ‘See how much affection he had for him!’” (John 11:32-36).
 
 耶稣知道自己马上要叫拉撒路复活，他还是哭了。他和悲伤的人一起悲伤。希伯来书说，我们的大祭司“并非不能体恤我们的软弱”（来 4:15）。<br>
-Jesus knew he was about to raise Lazarus, yet he wept. He grieved with those who grieved. Hebrews says our high priest is one “who has been in all points tempted like we are, yet without sin,” able to sympathize with our weaknesses (Hebrews 4:15).
+Jesus knew he was about to raise Lazarus, yet he wept. He grieved with those who grieved. Hebrews says our high priest is able to sympathize with our weaknesses (Hebrews 4:15).
 
 ## 拉撒路出来！ | Lazarus, come out!
 

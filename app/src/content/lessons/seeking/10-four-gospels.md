@@ -58,7 +58,7 @@ sources:
   - label: { zh: "四福音合参（维基百科）", en: "Diatessaron (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Diatessaron"
   - label: { zh: "体裁的意义：福音书是哪一类古代传记？（The Bible and Interpretation）", en: "Genre Matters: What Kind of Bioi are the Canonical Gospels? (The Bible and Interpretation)" }
-    url: "https://bibleinterp.arizona.edu/node/3135"
+    url: "https://bibleinterp.arizona.edu/articles/2015/04/smi398016"
   - label: { zh: "马可福音（维基百科）", en: "Gospel of Mark (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Gospel_of_Mark"
 ---

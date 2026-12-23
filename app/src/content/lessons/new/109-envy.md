@@ -56,11 +56,11 @@ Envy often begins with comparison: others have what I lack, others receive more 
 
 ## 圣经里的嫉妒 | Envy in the Bible
 
-该隐看见神看中亚伯的供物，就发怒变了脸色。神对他说：“你若行得好，岂不蒙悦纳？你若行得不好，罪就伏在门前。它必恋慕你，你却要制伏它。”（创 4:7）。神提醒该隐，嫉妒会变成罪；该隐没有听，后来杀了弟弟。<br>
-When Cain saw that God accepted Abel's offering, he was angry and his face fell. God said to him, “If you do well, won’t it be lifted up? If you don’t do well, sin crouches at the door. Its desire is for you, but you are to rule over it” (Genesis 4:7). God warned Cain that envy could turn into sin; Cain did not listen, and later killed his brother.
+该隐看见神看中亚伯的供物，就发怒变了脸色。神对他说：“你若行得好，岂不蒙悦纳？你若行得不好，罪就伏在门前。它必恋慕你，你却要制伏它。”（创 4:7）。神提醒发怒的该隐，罪就在门前，他要制伏它；该隐没有听，后来杀了弟弟。<br>
+When Cain saw that God accepted Abel's offering, he was angry and his face fell. God said to him, “If you do well, won’t it be lifted up? If you don’t do well, sin crouches at the door. Its desire is for you, but you are to rule over it” (Genesis 4:7). God warned the angry Cain that sin was at the door and that he must rule over it; Cain did not listen, and later killed his brother.
 
-约瑟的哥哥们“见父亲爱约瑟过于爱他们，就恨约瑟，不与他说和睦的话”（创 37:4），“他哥哥们都嫉妒他”（创 37:11），后来把他卖了。扫罗听见妇女们唱“扫罗杀死千千，大卫杀死万万”，就说：“将万万归大卫，千千归我，只剩下王位没有给他了。”“从这日起，扫罗就怒视大卫”（撒上 18:7-9）。“约瑟：被卖的弟弟和神的安排”一课讲了约瑟的故事。<br>
-Joseph's brothers “saw that their father loved him more than all his brothers, and they hated him, and couldn’t speak peaceably to him” (Genesis 37:4); “His brothers envied him” (Genesis 37:11), and later sold him. When Saul heard the women sing, “Saul has slain his thousands, and David his ten thousands,” he was angry, and “Saul watched David from that day and forward” (1 Samuel 18:7-9). The lesson on Joseph tells his story.
+约瑟的哥哥们“见父亲爱约瑟过于爱他们，就恨约瑟，不与他说和睦的话”（创 37:4），“他哥哥们都嫉妒他”（创 37:11），后来把他卖了。扫罗听见妇女们唱“扫罗杀死千千，大卫杀死万万”，就甚发怒，说：“将万万归大卫，千千归我，只剩下王位没有给他了。”“从这日起，扫罗就怒视大卫”（撒上 18:7-9）。“约瑟：被卖的弟弟和神的安排”一课讲了约瑟的故事。<br>
+Joseph's brothers “saw that their father loved him more than all his brothers, and they hated him, and couldn’t speak peaceably to him” (Genesis 37:4); “His brothers envied him” (Genesis 37:11), and later sold him. When Saul heard the women sing, “Saul has slain his thousands, and David his ten thousands,” he was very angry and said that only the kingdom was left for David to have, and “Saul watched David from that day and forward” (1 Samuel 18:7-9). The lesson on Joseph tells his story.
 
 ## 嫉妒伤害自己，也伤害别人 | Envy harms us and others
 

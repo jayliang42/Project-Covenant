@@ -27,6 +27,11 @@ const { lesson, track, prev, next } = Astro.props as {
 const d = lesson.data;
 const unit = track.units.find((u) => u.id === d.unit)!;
 const { Content } = await render(lesson);
+// Step view (`steps: true`): the same page cut into screens. src/scripts/lesson-steps.ts shows one at a time.
+const steps = d.steps;
+const body = steps ? splitSections(lesson.rendered?.html || '') : undefined;
+if (body && body.sections.length !== countSections(lesson.body || ''))
+  throw new Error(`lessons/${lesson.id}.md: found ${body.sections.length} sections in the page but ${countSections(lesson.body || '')} "## " headings in the file. Write section headings as "## English | 中文", outside lists and quotations.`);
 const unitDone = unit.lessons.filter((l) => l.data.status === 'published');
 const endsUnit = unitDone.length > 1 && unitDone[unitDone.length - 1].id === lesson.id;
 const unitIndex = unitDone.findIndex((l) => l.id === lesson.id);
@@ -98,10 +103,60 @@ import QNote from '../../components/QNote.astro';
 import SceneLink from '../../components/SceneLink.astro';
 import { sceneForLesson } from '../../lib/scenes.mjs';
 const sceneLink = sceneForLesson(lesson.id);
+import '../../styles/lesson-steps.css';
+import Figure from '../../components/Figure.astro';
+import LessonStep from '../../components/LessonStep.astro';
+import Opening from '../../components/Opening.astro';
+import { hasOpening } from '../../data/figures/openings';
+import { thread, type P } from '../../data/figures/pen';
+import { countSections, planSteps, splitSections } from '../../lib/steps';
+const hasPassage = d.scripture.length > 0 || Boolean(sceneLink || d.before || fullText || body?.intro.trim());
+const plan = body ? planSteps(body.sections.length, d.check, hasPassage, d.figures) : [];
+/** Screen number of the first step of a kind, for the wrappers below. */
+const nOf = (kind: string) => plan.findIndex((x) => x.kind === kind) + 1;
+const asked = plan.filter((x) => x.kind === 'question').map((x) => x.at!);
+const opening = steps && hasOpening(lesson.id);
+/** One verse to take along on the last screen. */
+const keepVerse = steps ? d.scripture.find((s) => s.text) : undefined;
+/** The red thread on the last screen, with one knot for each question. */
+const knots = asked.map((qi, i): { qi: number; at: P } => ({ qi, at: [18 + (324 * i) / Math.max(1, asked.length - 1), i % 2 ? 40 : 18] }));
+const scoreThread = knots.length ? thread([[0, 34], ...knots.map((k) => k.at), [360, 26]]) : '';
+const askOf = (qi: number) => (['order', 'match'].includes(d.check[qi].type) ? 'task' : 'quick');
+const middle = plan.map((x, i) => ({ ...x, n: i + 1 })).filter((x) => ['section', 'figure', 'question'].includes(x.kind));
+const quizOf = (qi: number, n: number) =>
+  quizHtml(prepare(d.check[qi], d.scripture), {
+    n,
+    lessonId: lesson.id,
+    qi,
+    after: explainQuotes[qi] ? `<span class="explain-quote">${bi({ zh: explainQuotes[qi]!.zh, en: explainQuotes[qi]!.en })}</span>` : '',
+  });
 ---
 <AppLayout title={d.title.zh} description={d.summary.zh} accent={track.data.color} back={{ href: trackUrl(track.id), label: track.data.title }}>
   <div class="read-progress" aria-hidden="true"></div>
-  <article class="lesson" data-lesson-id={lesson.id} data-quiz-count={d.check.length} data-quiz-version={d.check.length ? quizVersion(d.check) : undefined} data-words={words.length ? words.map((w) => w.id).join(' ') : undefined}>
+  <article class="lesson" data-lesson-id={lesson.id} data-quiz-count={d.check.length} data-quiz-version={d.check.length ? quizVersion(d.check) : undefined} data-words={words.length ? words.map((w) => w.id).join(' ') : undefined} data-steps={steps ? plan.length : undefined}>
+    {steps && (
+      <script is:inline>
+        // Choose the view before the first paint. Without JavaScript the lesson stays one normal page.
+        (function (d) {
+          try { if ((JSON.parse(localStorage.getItem('covenant-learn:v2') || '{}').settings || {}).lesson === 'whole') return; } catch (e) {}
+          d.lessonView = 'steps';
+          d.step = 'open';
+        })(document.documentElement.dataset);
+      </script>
+    )}
+    {steps && (
+      <div class="step-ui step-top">
+        <div class="step-segs" role="progressbar" aria-label="阅读进度 / Progress" aria-valuemin="1" aria-valuemax={plan.length} aria-valuenow="1" data-step-progress>
+          {plan.map((x, i) => <span class:list={['step-seg', { q: x.kind === 'question', now: i === 0 }]}></span>)}
+        </div>
+        <div class="step-tools">
+          <span class="step-count" aria-hidden="true" data-step-count>1 / {plan.length}</span>
+          <button type="button" data-read-aloud="step" hidden><span class="when-off"><T zh="朗读" en="Listen" /></span><span class="when-on"><T zh="停止朗读" en="Stop" /></span></button>
+          <button type="button" data-view-whole><T zh="显示整课" en="Show the whole lesson" /></button>
+        </div>
+      </div>
+    )}
+    <LessonStep on={steps} n={1} kind="open">
     <header class="lesson-head">
       <p class="crumbs">
         <a href={trackUrl(track.id)}><Bi text={track.data.title} /></a>
@@ -111,6 +166,12 @@ const sceneLink = sceneForLesson(lesson.id);
       <h1><Bi text={{ zh: mainZh, en: mainEn || undefined }} /></h1>
       {subZh && <p class="lesson-subtitle"><Bi text={{ zh: subZh, en: subEn || undefined }} /></p>}
       <p class="lead"><Bi text={d.summary} /></p>
+      {steps && (
+        <p class="step-ui step-start">
+          <button type="button" data-step-resume hidden><T zh="继续读第 " en="Continue from screen " /><span data-resume-n></span><T zh=" 屏" en="" /><Icon name="right" size={22} /></button>
+          <button type="button" data-step-next><span data-start-label><T zh="开始" en="Start" /></span><span data-restart-label hidden><T zh="从头读" en="Start from the beginning" /></span><Icon name="right" size={22} /></button>
+        </p>
+      )}
       <p class="lesson-meta">
         <span><Icon name="clock" size={16} /><T zh={`约 ${d.minutes} 分钟`} en={`${d.minutes} min read`} /></span>
         <span><T zh={`本单元第 ${unitIndex + 1} / ${unitDone.length} 课`} en={`Lesson ${unitIndex + 1} of ${unitDone.length} in this unit`} /></span>
@@ -120,8 +181,12 @@ const sceneLink = sceneForLesson(lesson.id);
       </p>
     </header>
 
-    {d.art && <img class="lesson-art" src={artUrl(d.art)} alt="" />}
+    {opening
+      ? <div class="lesson-opening"><Opening id={lesson.id} /></div>
+      : d.art && <img class="lesson-art" src={artUrl(d.art)} alt="" />}
+    </LessonStep>
 
+    {(!steps || hasPassage) && <LessonStep on={steps} n={nOf('passage')} kind="passage">
     {d.scripture.length > 0 && (
       <section class="scripture" aria-label="Scripture">
         <h2 class="block-title"><Icon name="book" size={18} /><T zh="今天读的经文" en="Read today" /></h2>
@@ -165,10 +230,35 @@ const sceneLink = sceneForLesson(lesson.id);
       </details>
     )}
 
-    <div class="prose">
-      <Content />
-    </div>
+    {body?.intro.trim() && <div class="prose" set:html={body.intro} />}
+    </LessonStep>}
 
+    {!steps && <div class="prose">
+      <Content />
+    </div>}
+
+    {body && middle.map((x) => x.kind === 'section'
+      ? (
+        <LessonStep on n={x.n} kind="section">
+          <div class="prose" set:html={body.sections[x.at! - 1].heading} />
+          <div class="prose" set:html={body.sections[x.at! - 1].body} />
+        </LessonStep>
+      )
+      : x.kind === 'figure'
+      ? (
+        <LessonStep on n={x.n} kind="figure">
+          <Figure id={d.figures[x.at!].id} />
+        </LessonStep>
+      )
+      : (
+        <LessonStep on n={x.n} kind="question" ask={askOf(x.at!)}>
+          <h2 class="block-title"><T zh={`问题 ${asked.indexOf(x.at!) + 1} / ${asked.length}`} en={`Question ${asked.indexOf(x.at!) + 1} of ${asked.length}`} /></h2>
+          <Fragment set:html={quizOf(x.at!, asked.indexOf(x.at!) + 1)} />
+        </LessonStep>
+      ))}
+
+    <LessonStep on={steps} n={nOf('more')} kind="more">
+    {steps && <h2 class="step-ui step-title"><T zh="想多看一点" en="If you want more" /></h2>}
     {words.length > 0 && (
       <section class="lesson-words">
         <h2 class="block-title"><Icon name="book" size={18} /><T zh="本课词语" en="Words in this lesson" /></h2>
@@ -235,16 +325,11 @@ const sceneLink = sceneForLesson(lesson.id);
       </section>
     )}
 
-    {d.check.length > 0 && (
+    {!steps && d.check.length > 0 && (
       <section class="checks">
         <h2 class="block-title"><Icon name="quiz" size={18} /><T zh="小测验" en="Quick check" /></h2>
         {d.check.map((q, qi) => (
-          <Fragment set:html={quizHtml(prepare(q, d.scripture), {
-            n: qi + 1,
-            lessonId: lesson.id,
-            qi,
-            after: explainQuotes[qi] ? `<span class="explain-quote">${bi({ zh: explainQuotes[qi]!.zh, en: explainQuotes[qi]!.en })}</span>` : '',
-          })} />
+          <Fragment set:html={quizOf(qi, qi + 1)} />
         ))}
       </section>
     )}
@@ -286,6 +371,28 @@ const sceneLink = sceneForLesson(lesson.id);
     <p class="print-row"><button type="button" class="btn btn-ghost" data-read-aloud hidden><span class="when-off"><T zh="朗读这一课" en="Read this lesson aloud" /></span><span class="when-on"><T zh="停止朗读" en="Stop reading" /></span></button>
       <button type="button" class="btn btn-ghost" data-print><T zh="打印这一课（可作小组讨论单）" en="Print this lesson (works as a group handout)" /></button></p>
 
+    </LessonStep>
+
+    <LessonStep on={steps} n={nOf('finish')} kind="finish">
+    {steps && <h2 class="step-ui step-title"><T zh="这一课读完了" en="You have reached the end" /></h2>}
+    {steps && d.check.length > 0 && (
+      <div class="step-ui finish-score" data-finish-score>
+        <p class="score-line" data-score-line></p>
+        <svg class="finish-thread" viewBox="0 0 360 58" aria-hidden="true" focusable="false">
+          <Fragment set:html={scoreThread} />
+          {knots.map((k) => <circle data-knot={k.qi} cx={k.at[0]} cy={k.at[1]} r="8" />)}
+        </svg>
+        <details>
+          <summary><T zh="看每一题" en="See each question" /></summary>
+          <ol>
+            {asked.map((qi) => (
+              <li><a href={`#step-${plan.findIndex((x) => x.kind === 'question' && x.at === qi) + 1}`} data-score-of={qi}><span class="score-q"><Bi text={prepare(d.check[qi], d.scripture).q} /></span><span class="score-state" data-score-state></span></a></li>
+            ))}
+          </ol>
+          <button type="button" class="score-again" data-answer-again hidden><T zh="把这一课的题重新答一遍" en="Answer this lesson's questions again" /></button>
+        </details>
+      </div>
+    )}
     <div class="complete-bar">
       <button type="button" class="btn btn-primary btn-complete" data-complete aria-pressed="false">
         <Icon name="check" />
@@ -293,6 +400,8 @@ const sceneLink = sceneForLesson(lesson.id);
         <span class="when-done"><T zh="已完成" en="Completed" /></span>
       </button>
     </div>
+
+    {steps && <p class="step-ui finish-note" role="status" data-finish-note></p>}
 
     <section class="after-complete" data-after-complete hidden>
       {endsUnit && (
@@ -314,6 +423,17 @@ const sceneLink = sceneForLesson(lesson.id);
             <Icon name="right" />
           </a>}
     </section>
+
+    {keepVerse && (
+      <section class="step-ui finish-verse">
+        <h3><T zh="带走一节经文" en="A verse to keep" /></h3>
+        <blockquote><Bi text={keepVerse.text!} /></blockquote>
+        <div class="scripture-foot">
+          <span class="verse-ref"><span data-lang="zh">{keepVerse.ref}</span><span class="ref-sep" aria-hidden="true"> · </span><span data-lang="en">{keepVerse.refEn}</span></span>
+          <button type="button" class="save-verse" data-save-verse data-ref={keepVerse.ref} data-ref-en={keepVerse.refEn} data-zh={keepVerse.text!.zh} data-en={keepVerse.text!.en || ''} data-lesson={lesson.id} aria-pressed="false"><span class="when-off"><T zh="收藏这节经文" en="Save this verse" /></span><span class="when-on"><T zh="已收藏" en="Saved" /></span></button>
+        </div>
+      </section>
+    )}
 
     {related.length > 0 && (
       <section class="further related">
@@ -345,5 +465,21 @@ const sceneLink = sceneForLesson(lesson.id);
         en="Shortcuts: L language · ← / → prev/next · N note · C complete"
       />
     </p>
+    {steps && <p class="step-ui step-keys" aria-hidden="true">
+      <T zh="快捷键：← / → 上一步、下一步 · [ / ] 上下课 · L 切换语言 · N 写笔记 · C 标记完成" en="Shortcuts: ← / → step · [ / ] lesson · L language · N note · C complete" />
+    </p>}
+    </LessonStep>
+    {steps && (
+      <div class="step-ui step-bar">
+        <button type="button" class="step-back" data-step-back><Icon name="left" size={20} /><T zh="上一步" en="Back" /></button>
+        <button type="button" class="step-next" data-step-next>
+          <span data-next-label="next"><T zh="下一步" en="Next" /></span>
+          <span data-next-label="skip" hidden><T zh="先跳过" en="Skip" /></span>
+          <span data-next-label="go" hidden><T zh="继续" en="Continue" /></span>
+          <Icon name="right" size={20} />
+        </button>
+      </div>
+    )}
+    {steps && <p class="step-switch"><button type="button" class="btn btn-primary" data-view-steps hidden><T zh="一步一步读" en="Read step by step" /></button></p>}
   </article>
 </AppLayout>

@@ -32,7 +32,7 @@ check:
       - { zh: "创世记或出埃及记", en: "Genesis or Exodus" }
       - { zh: "罗马书或希伯来书", en: "Romans or Hebrews" }
     answer: 0
-    explain: { zh: "福音书讲耶稣的一生，是圣经的中心。马可福音最短，路加福音写得最有次序。读完一卷福音书以后，可以接着读使徒行传。", en: "The Gospels tell the life of Jesus, who is at the centre of the Bible. Mark is the shortest, and Luke is the most orderly. After a Gospel, Acts is a good next book." }
+    explain: { zh: "福音书讲耶稣的一生，基督徒相信他是圣经的中心。马可福音最短，路加说他要按着次序写（路 1:3）。读完一卷福音书以后，可以接着读使徒行传。", en: "The Gospels tell the life of Jesus, and Christians believe that he is the centre of the Bible. Mark is the shortest, and Luke says that he set out to write in order (Luke 1:3). After a Gospel, Acts is a good next book." }
   - q: { zh: "庇哩亚人读经有什么值得学的地方？", en: "What is worth imitating in how the Bereans read Scripture?" }
     options:
       - { zh: "天天考查圣经，看所听的是不是这样", en: "Examined the Scriptures daily to check what they heard" }
@@ -61,8 +61,8 @@ further:
 圣经不必从创世记第一页一直读到启示录最后一页。第一次读，可以按这个次序：<br>
 You do not have to read the Bible from the first page of Genesis to the last page of Revelation. For a first reading, try this order:
 
-1. **一卷福音书**：马可福音最短，16 章；路加福音写得最有次序。福音书讲耶稣的一生，整本圣经都围绕着他。<br>
-   **A Gospel**: Mark is the shortest, at 16 chapters; Luke is the most orderly. The Gospels tell the life of Jesus, and the whole Bible centres on him.
+1. **一卷福音书**：马可福音最短，16 章；路加说他要按着次序写（路 1:3）。福音书讲耶稣的一生，基督徒相信整本圣经都围绕着他。<br>
+   **A Gospel**: Mark is the shortest, at 16 chapters; Luke says that he set out to write in order (Luke 1:3). The Gospels tell the life of Jesus, and Christians believe that the whole Bible centres on him.
 2. **使徒行传**：接着福音书，讲教会怎样开始、福音怎样从耶路撒冷传到罗马。<br>
    **Acts**: It follows the Gospels and tells how the church began and how the gospel spread from Jerusalem to Rome.
 3. **创世记**：回到开头，看世界、人和以色列的来历。<br>
@@ -78,8 +78,8 @@ You do not have to read the Bible from the first page of Genesis to the last pag
   **Write down what you don't understand**: You need not settle every question at once. Many become clear as you read on.
 - **读完整段，不要只读一节**：单独读一节经文，很容易误解它的意思。<br>
   **Read whole passages, not single verses**: A verse read on its own is easily misunderstood.
-- **选一本读得懂的译本**：和合本是华人教会最常用的，文字比较古雅。如果觉得难读，可以对照新译本、和合本修订版或英文译本。<br>
-  **Choose a translation you can understand**: The Union Version is the most widely used in Chinese churches and its language is somewhat old-fashioned. If you find it hard, compare it with the Chinese New Version, the Revised Chinese Union Version, or an English translation.
+- **选一本读得懂的译本**：和合本的文字比较古雅。如果觉得难读，可以对照新译本、和合本修订版或英文译本。<br>
+  **Choose a translation you can understand**: The language of the Chinese Union Version is somewhat old-fashioned. If you find it hard, compare it with the Chinese New Version, the Revised Chinese Union Version, or an English translation.
 
 ## 读不懂的时候 | When you don't understand
 

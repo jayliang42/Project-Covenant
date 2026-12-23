@@ -65,7 +65,7 @@ sources:
     url: "https://shop.catholic.com/blog/how-did-judas-iscariot-die/"
     supports: { zh: "上吊以后坠落的解释，以及两个独立的传统", en: "The explanation that the body fell after the hanging, and the two independent traditions" }
   - label: { zh: "犹大是怎样死的？福音书差异个案（Peter Bolt，摩尔神学院）", en: "How did Judas die? A case study in Gospel discrepancies (Peter Bolt, Moore College)" }
-    url: "https://moore.edu.au/?p=11297"
+    url: "https://moore.edu.au/resource/how-did-judas-die-a-case-study-in-gospel-discrepancies/"
     supports: { zh: "谁买了那块田", en: "Who bought the field" }
   - label: { zh: "数点百姓（BiblicalTraining 圣经词典）", en: "Numbering of the People (BiblicalTraining library)" }
     url: "https://www.biblicaltraining.org/library/numbering-of-the-people"

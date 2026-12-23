@@ -50,12 +50,57 @@ further:
     path: Christian_Traditions/README.md
     why: { zh: "了解循道宗（卫理宗）等传统的来历。", en: "Learn where traditions such as Methodism came from." }
 sources:
-  - label: { zh: "17 世纪的敬虔运动（大英百科）", en: "Protestantism: Pietism in the 17th century (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/Protestantism/Pietism-in-the-17th-century"
-  - label: { zh: "18 世纪中欧和英格兰的敬虔运动（大英百科）", en: "Protestantism: 18th-century Pietism in central Europe and England (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/Protestantism/18th-century-Pietism-in-central-Europe-and-England"
-  - label: { zh: "大觉醒（大英百科）", en: "Great Awakening (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/event/Great-Awakening"
+  - label: { zh: "敬虔运动（《新沙夫-赫尔佐格宗教百科全书》，CCEL）", en: "Pietism (New Schaff-Herzog Encyclopedia, CCEL)" }
+    url: "https://ccel.org/ccel/schaff/encyc/encyc09/htm/ii.lxxxiii.htm"
+    kind: reference
+    supports: { zh: "当时教会的情况、1670 年的小组，以及施本尔反对离开教会", en: "The state of the church, the groups of 1670, and Spener's opposition to separation" }
+  - label: { zh: "敬虔主义（《天主教百科全书》，New Advent）", en: "Pietism (Catholic Encyclopedia, New Advent)" }
+    url: "https://www.newadvent.org/cathen/12080c.htm"
+    kind: reference
+    supports: { zh: "“敬虔派”之名来自这些小组；“教会中的小教会”的想法", en: "The name Pietists comes from these groups; the idea of a church within the church" }
+  - label: { zh: "《敬虔的愿望》选介（Christian History Institute）", en: "From the Archives: The Pia Desideria (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/pietist-archives-pia-desideria"
+    supports: { zh: "施本尔的六项提议", en: "Spener's six proposals" }
+  - label: { zh: "施本尔（Christianity Today）", en: "Philipp Jakob Spener (Christianity Today)" }
+    url: "https://www.christianitytoday.com/2019/04/philipp-jakob-spener/"
+    supports: { zh: "小组在周日和周三聚会", en: "The groups met on Sundays and Wednesdays" }
+  - label: { zh: "法兰克（《新沙夫-赫尔佐格宗教百科全书》，CCEL）", en: "Francke, August Hermann (New Schaff-Herzog Encyclopedia, CCEL)" }
+    url: "https://ccel.org/ccel/schaff/encyc04/htm/iii.xv.xvii.htm"
+    kind: reference
+    supports: { zh: "1692 年在哈勒任教、他建立的机构，以及坎斯坦男爵创办的圣经机构", en: "His chair at Halle in 1692, the institutions he founded, and the Bible institute founded by Canstein" }
+  - label: { zh: "法兰克（维基百科）", en: "August Hermann Francke (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/August_Hermann_Francke"
+    supports: { zh: "1691 年 12 月受聘，1698 年任神学教授", en: "His appointment in December 1691 and the chair of theology in 1698" }
+  - label: { zh: "法兰克（查尔默斯《通用传记词典》第 15 卷）", en: "Francke, Augustus Herman (Chalmers, General Biographical Dictionary, vol. 15)" }
+    url: "https://words.fromoldbooks.org/Chalmers-Biography/f/francke-augustus-herman.html"
+    kind: reference
+    supports: { zh: "先任语言教授，1698 年改任神学教授", en: "Professor of languages, then of divinity from 1698" }
+  - label: { zh: "法兰克和他在哈勒的工作（Christianity Today）", en: "A Pastor's Revolutionary Vision (Christianity Today)" }
+    url: "https://www.christianitytoday.com/2009/01/pastors-revolutionary-vision/"
+    supports: { zh: "1702 年建立的语言学院，以及信仰更新和社会改善的关系", en: "The language college of 1702 and the link between renewal and social change" }
+  - label: { zh: "赫顿《摩拉维亚教会史》：亲岑多夫的青年时代（CCEL）", en: "Hutton, A History of the Moravian Church: the youth of Zinzendorf (CCEL)" }
+    url: "https://www.ccel.org/ccel/hutton/moravian.v.i.html"
+    supports: { zh: "他在敬虔派家庭长大，见过施本尔；受洗登记册上没有施本尔的名字", en: "He grew up in a Pietist family and met Spener, whose name is not in the baptismal register" }
+  - label: { zh: "赫顿《摩拉维亚教会史》：赫恩胡特的建立（CCEL）", en: "Hutton, A History of the Moravian Church: the founding of Herrnhut (CCEL)" }
+    url: "https://ccel.org/ccel/hutton/moravian/moravian.v.iii.html"
+    supports: { zh: "1722 年难民在亲岑多夫的庄园上建立赫恩胡特", en: "The refugees' settlement of Herrnhut on Zinzendorf's estate in 1722" }
+  - label: { zh: "富有的年轻官：亲岑多夫（Christian History Institute）", en: "The Rich Young Ruler: Zinzendorf (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/the-rich-young-ruler"
+    supports: { zh: "1722 年克里斯蒂安·大卫和难民，以及 1727 年的规章", en: "Christian David and the refugees in 1722, and the rules of 1727" }
+  - label: { zh: "卫斯理日记，1738 年 5 月（CCEL）", en: "The Journal of John Wesley, May 1738 (CCEL)" }
+    url: "https://ccel.org/ccel/wesley/journal/journal.vi.ii.xvi.html"
+    kind: primary
+    supports: { zh: "奥德斯门街的聚会", en: "The meeting in Aldersgate Street" }
+  - label: { zh: "摩拉维亚弟兄会和卫斯理（Christian History Institute）", en: "The Moravians and John Wesley (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/moravians-and-wesley"
+    supports: { zh: "卫斯理 1738 年 8 月到访赫恩胡特", en: "Wesley's visit to Herrnhut in August 1738" }
+  - label: { zh: "大觉醒之后（Christian History Institute）", en: "In the Wake of the Great Awakening (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/wake-of-the-great-awakening"
+    supports: { zh: "普林斯顿、布朗、罗格斯和达特茅斯的建立", en: "The founding of Princeton, Brown, Rutgers and Dartmouth" }
+  - label: { zh: "第一次大觉醒（EBSCO Research Starters）", en: "First Great Awakening (EBSCO Research Starters)" }
+    url: "https://ebsco.com/research-starters/history/first-great-awakening"
+    kind: reference
+    supports: { zh: "各宗派的分裂和建立的学院", en: "The splits in denominations and the colleges founded" }
   - label: { zh: "亲岑多夫和摩拉维亚弟兄会（Christian History）", en: "Zinzendorf and the Moravians: Did You Know? (Christian History)" }
     url: "https://christianhistoryinstitute.org/magazine/article/moravians-did-you-know"
 ---
@@ -86,13 +131,13 @@ In 1675 the Lutheran pastor Philipp Jakob Spener published Pia Desideria (“Pio
 早在 1670 年，施本尔就在法兰克福的家中开办查经小组，每周日和周三聚会，参加的人后来被称为“敬虔派”。这些小组有时变得排外，自成“教会中的小教会”。施本尔反对离开教会的敬拜和圣礼。<br>
 From 1670 Spener had held Bible study groups in his home in Frankfurt, meeting on Sundays and Wednesdays; those who took part came to be called Pietists. The groups sometimes became exclusive, forming “little churches within the church.” Spener opposed separating from the church's worship and sacraments.
 
-他的同工法兰克（August Hermann Francke）从 1698 年起在哈勒大学任教，在那里建立了孤儿院和学校、出版社、圣经机构，以及为宣教士学语言的学院。法兰克认为信仰的更新和社会的改善是连在一起的。<br>
-His colleague August Hermann Francke taught at the University of Halle from 1698. There he built an orphanage with schools, a publishing house, a Bible institute, and a college for training missionaries in languages. Francke held that religious renewal and social reform belong together.
+他的同工法兰克（August Hermann Francke）从 1692 年起在哈勒大学任教，1698 年成为神学教授。他在那里建立了孤儿院、学校和出版社，以及教授圣经语言和现代语言的学院。在他的支持下，坎斯坦男爵创办了圣经机构。法兰克认为信仰的更新和社会的改善是连在一起的。<br>
+His colleague August Hermann Francke taught at the University of Halle from 1692 and became professor of theology there in 1698. In Halle he built an orphanage with schools, a publishing house, and a college for biblical and modern languages. With his support Baron von Canstein founded a Bible institute. Francke held that religious renewal and social reform belong together.
 
 ## 摩拉维亚弟兄会 | The Moravians
 
-施本尔的教子亲岑多夫伯爵（Zinzendorf）在 1722 年接纳了一批从摩拉维亚逃来的信徒，在他的庄园上建立了赫恩胡特（Herrnhut）。1732 年 12 月，赫恩胡特差派的杜伯（Leonard Dober）和尼区曼（David Nitschmann）到达西印度群岛的圣托马斯岛，向那里的奴隶传福音。杜伯原是陶匠，他照顾患热病的人，自己也几乎病死。<br>
-Count Zinzendorf, Spener's godson, received a group of refugees from Moravia in 1722 and organised the settlement of Herrnhut on his estate. In December 1732 Leonard Dober and David Nitschmann, sent from Herrnhut, arrived on St. Thomas in the West Indies to preach the gospel to enslaved people. Dober, a potter by trade, cared for those sick with fever and nearly died of fever himself.
+亲岑多夫伯爵（Zinzendorf）在敬虔派家庭长大，小时候见过施本尔。1722 年，一批从摩拉维亚逃来的信徒由克里斯蒂安·大卫带领，在他的庄园上建立了赫恩胡特（Herrnhut）。1727 年，他为这个群体订立了规章。1732 年 12 月，赫恩胡特差派的杜伯（Leonard Dober）和尼区曼（David Nitschmann）到达西印度群岛的圣托马斯岛，向那里的奴隶传福音。杜伯原是陶匠，他照顾患热病的人，自己也几乎病死。<br>
+Count Zinzendorf grew up in a Pietist family and met Spener as a child. In 1722 refugees from Moravia, led by Christian David, settled on his estate and founded Herrnhut. In 1727 he gave the community its rules. In December 1732 Leonard Dober and David Nitschmann, sent from Herrnhut, arrived on St. Thomas in the West Indies to preach the gospel to enslaved people. Dober, a potter by trade, cared for those sick with fever and nearly died of fever himself.
 
 ## 卫斯理、怀特腓和大觉醒 | Wesley, Whitefield, and the Great Awakening
 

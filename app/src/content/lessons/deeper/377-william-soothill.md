@@ -1,10 +1,10 @@
 ---
 title:
-  zh: "苏慧廉：在温州学方言、译圣经的宣教士"
-  en: "William Soothill: the missionary who learned the Wenzhou dialect and translated the Bible"
+  zh: "苏慧廉：在温州学方言、译新约的宣教士"
+  en: "William Soothill: the missionary who learned the Wenzhou dialect and translated the New Testament"
 summary:
-  zh: "苏慧廉 1882 年来到温州，学会了难懂的温州话，用温州话翻译圣经，又办学校和医院。一位扎根地方的宣教士。"
-  en: "William Soothill came to Wenzhou in 1882, mastered its difficult dialect, translated Scripture into it, and founded schools and a hospital. A missionary rooted in one place."
+  zh: "苏慧廉 1882 年来到温州，学会了难懂的温州话，把新约译成温州话，又办学校和医院。一位扎根地方的宣教士。"
+  en: "William Soothill came to Wenzhou in 1882, mastered its difficult dialect, translated the New Testament into it, and founded schools and a hospital. A missionary rooted in one place."
 unit: history-china
 order: 11
 minutes: 7
@@ -15,6 +15,18 @@ sources:
   - label: { zh: "苏慧廉（华人基督教史人物辞典）", en: "William Soothill (Biographical Dictionary of Chinese Christianity)" }
     url: "https://bdcconline.net/en/stories/soothill-william"
     kind: reference
+  - label: { zh: "温州话四福音和使徒行传（苏黎世大学“中国与西方”资料库，英文）", en: "Gospels and Acts in the Wenzhou dialect (University of Zurich, China and the West)" }
+    url: "https://e-aoi.uzh.ch/apps/china-west/documents/8912"
+    kind: reference
+    supports: { zh: "苏慧廉译，1892 年出版，1894 年再版", en: "Translated by Soothill, published in 1892, second edition 1894" }
+  - label: { zh: "《多种语言的福音》（英国圣经公会，1921 年，英文）", en: "The Gospel in Many Tongues (British and Foreign Bible Society, 1921)" }
+    url: "https://archive.org/stream/gospelinmanytong01brit/gospelinmanytong01brit_djvu.txt"
+    kind: reference
+    supports: { zh: "温州话条目写作 1902 年", en: "The Wenchow entry gives 1902" }
+  - label: { zh: "年轻时的苏慧廉（英国循道会历史资料，2012 年，英文）", en: "The young William Soothill (Methodist missionary history paper, 2012)" }
+    url: "https://media.methodist.org.uk/media/documents/missionary-history-young-william-soothill-2012.pdf"
+    kind: reference
+    supports: { zh: "书目把温州话新约写作 1904 年出版", en: "The bibliography dates the Wenzhou New Testament to 1904" }
   - label: { zh: "苏慧廉（维基百科）", en: "William Edward Soothill (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/William_Edward_Soothill"
 scripture:
@@ -55,8 +67,8 @@ William Edward Soothill was born in 1861 in Halifax, Yorkshire, England, and bel
 
 ## 学说温州话 | Learning the Wenzhou dialect
 
-温州话和官话差别很大。苏慧廉下功夫学，起初也闹过笑话，后来能用当地话讲道，成了公认的行家。他为温州方言设计了一套罗马字拼音；1902 年，他把新约译成了温州话。保罗说：“舌头若不说容易明白的话，怎能知道所说的是什么呢？”（林前 14:9）。苏慧廉的工作，就是让温州人用自己的话听见福音。“圣经怎样来到中文世界”一课讲了中文圣经的翻译。<br>
-The Wenzhou dialect differs greatly from Mandarin. Soothill worked hard at it; at first he made mistakes, but later he preached in the local speech and became an acknowledged expert. He devised a romanized script for the Wenzhou dialect; in 1902 he translated the New Testament into the Wenzhou dialect. Paul says, “unless you uttered by the tongue words easy to understand, how would it be known what is spoken?” (1 Corinthians 14:9). Soothill's work was to let the people of Wenzhou hear the gospel in their own speech. The lesson on the Bible in Chinese tells of Chinese Bible translation.
+温州话和官话差别很大。苏慧廉下功夫学，起初也闹过笑话，后来能用当地话讲道，成了公认的行家。他为温州方言设计了一套罗马字拼音；他先译出四福音和使徒行传，1892 年出版；整本新约的年份，资料多写作 1902 年，也有写作 1904 年的。保罗说：“舌头若不说容易明白的话，怎能知道所说的是什么呢？”（林前 14:9）。苏慧廉的工作，就是让温州人用自己的话听见福音。“圣经怎样来到中文世界”一课讲了中文圣经的翻译。<br>
+The Wenzhou dialect differs greatly from Mandarin. Soothill worked hard at it; at first he made mistakes, but later he preached in the local speech and became an acknowledged expert. He devised a romanized script for the Wenzhou dialect; he first translated the Gospels and Acts, published in 1892. Sources usually date the whole New Testament to 1902, though one gives 1904. Paul says, “unless you uttered by the tongue words easy to understand, how would it be known what is spoken?” (1 Corinthians 14:9). Soothill's work was to let the people of Wenzhou hear the gospel in their own speech. The lesson on the Bible in Chinese tells of Chinese Bible translation.
 
 ## 戒烟所、医院和学校 | An opium refuge, hospitals, and schools
 

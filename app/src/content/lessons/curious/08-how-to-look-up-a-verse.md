@@ -54,6 +54,15 @@ further:
   - label: { zh: "圣经故事线第一步", en: "First Steps in the Bible Story" }
     path: Bible_Timeline/First_Steps_Bilingual.md
     why: { zh: "一条短的入门读经路线，适合第一次自己读圣经的人。", en: "A short first reading route for people reading the Bible on their own for the first time." }
+sources:
+  - label: { zh: "“圣经的章节划分”（《新沙夫—赫尔佐克宗教知识百科全书》，1908–1912）", en: "“Chapter and Verse Divisions of the Bible” (New Schaff-Herzog Encyclopedia of Religious Knowledge, 1908–1912)" }
+    url: "https://www.bible-researcher.com/chapter-verse.html"
+    kind: reference
+    supports: { zh: "较可取的看法是，坎特伯雷大主教兰顿（1228 年去世）分了章；现在的新约分节始于斯蒂芬努斯 1551 年的新约", en: "The better opinion is that Stephen Langton, archbishop of Canterbury (d. 1228), made the chapters; the present New Testament verses began with the 1551 Testament of Robert Stephens (Estienne)" }
+  - label: { zh: "“皮茨图书馆购得 1551 年斯蒂芬努斯新约”（埃默里大学皮茨神学图书馆）", en: "“Pitts acquires 1551 Estienne New Testament” (Pitts Theology Library, Emory University)" }
+    url: "https://pitts.emory.edu/2023/11/05/pitts-acquires-1551-estienne-new-testament/"
+    kind: reference
+    supports: { zh: "斯蒂芬努斯 1551 年在日内瓦出版的希腊文和拉丁文新约，最早印上他编的节号，这套节号沿用至今", en: "Estienne's Greek and Latin New Testament, published in Geneva in 1551, was the first with his verse numbers, which are still the standard" }
 ---
 
 ## 一处经文由三部分组成 | A reference has three parts
@@ -73,8 +82,8 @@ Here are a few other common forms:
 
 ## 章节号是后人加的 | Chapter and verse numbers came later
 
-圣经的作者写书时没有分章分节。现在用的分章方法，一般认为出自 13 世纪的英国学者兰顿（Stephen Langton）。新约的分节出自 16 世纪的法国印刷商斯蒂芬努斯（Robert Estienne），他 1551 年出版的希腊文新约第一次印上了节号。<br>
-The biblical authors did not divide their books into chapters and verses. The chapter divisions used today are generally traced to the English scholar Stephen Langton in the 13th century. The New Testament verse numbers come from the 16th-century French printer Robert Estienne, whose Greek New Testament of 1551 was the first to print them.
+圣经的作者写书时没有分章分节。现在用的分章方法，很可能出自坎特伯雷大主教兰顿（Stephen Langton，1228 年去世）。新约的分节出自 16 世纪的印刷商斯蒂芬努斯（Robert Estienne）。他 1551 年在日内瓦出版希腊文和拉丁文对照的新约，第一次印上了他编的节号。这套节号今天仍在用。<br>
+The biblical authors did not divide their books into chapters and verses. The chapter divisions used today probably come from Stephen Langton, archbishop of Canterbury, who died in 1228. The New Testament verse numbers come from the 16th-century printer Robert Estienne. His Greek and Latin New Testament, published in Geneva in 1551, was the first to print his numbers, and they are still used today.
 
 章节号让人很快找到一句话，可是它也会把一段完整的意思切开。所以读经的时候，最好看看前后几节，再看整段在讲什么。<br>
 The numbers make a sentence quick to find, but they can also cut a single thought in two. So when you read, look at a few verses before and after, and then at what the whole passage is about.

@@ -51,8 +51,8 @@ check:
 
 ## 我岂是看守我兄弟的吗？ | Am I my brother's keeper?
 
-圣经里第一对兄弟就出了事：“该隐起来打他兄弟亚伯，把他杀了。”耶和华问：“你兄弟亚伯在哪里？”该隐说：“我不知道！我岂是看守我兄弟的吗？”（创 4:8-9）。嫉妒和怒气没有处理，可以把兄弟变成仇人。约翰说：“凡恨他弟兄的，就是杀人的”（约壹 3:15）。“嫉妒的时候：看见别人比我好”一课讲了嫉妒。<br>
-The Bible's first brothers ended in tragedy: “Cain rose up against Abel, his brother, and killed him.” Yahweh asked, “Where is Abel, your brother?” Cain said, “I don’t know. Am I my brother’s keeper?” (Genesis 4:8-9). Envy and anger left unchecked can turn brothers into enemies. John says, “Whoever hates his brother is a murderer” (1 John 3:15). The lesson on envy discusses this.
+圣经里第一对兄弟就出了事：“该隐起来打他兄弟亚伯，把他杀了。”耶和华问：“你兄弟亚伯在哪里？”该隐说：“我不知道！我岂是看守我兄弟的吗？”（创 4:8-9）。嫉妒和怒气没有处理，可以把兄弟变成仇人。约翰说：“凡恨他弟兄的，就是杀人的”（约壹 3:15）。新约常用“弟兄”称呼一同信主的人；这里的提醒也可以用在家里的手足之间。如果手足伤害过你，请看本课最后一节。“嫉妒的时候：看见别人比我好”一课讲了嫉妒。<br>
+The Bible's first brothers ended in tragedy: “Cain rose up against Abel, his brother, and killed him.” Yahweh asked, “Where is Abel, your brother?” Cain said, “I don’t know. Am I my brother’s keeper?” (Genesis 4:8-9). Envy and anger left unchecked can turn brothers into enemies. John says, “Whoever hates his brother is a murderer” (1 John 3:15). The New Testament often uses “brother” for a fellow believer; this warning can also be applied to brothers and sisters in a family. If a brother or sister has harmed you, see the last section of this lesson. The lesson on envy discusses this.
 
 ## 比较、偏爱和家产 | Comparison, favoritism, and inheritance
 
@@ -66,10 +66,10 @@ Years later Jacob returned home, afraid of Esau's revenge; yet “Esau ran to me
 
 ## 先去同弟兄和好 | First be reconciled
 
-耶稣说：“你在祭坛上献礼物的时候，若想起弟兄向你怀怨，就把礼物留在坛前，先去同弟兄和好，然后来献礼物。”（太 5:23-24）。保罗说：“爱弟兄，要彼此亲热；恭敬人，要彼此推让。”（罗 12:10）。“朋友乃时常亲爱，弟兄为患难而生。”（箴 17:17）。可以从一个小步骤开始：一通电话、一句道歉、一次祷告。“我得罪了别人：认错、道歉和弥补”一课和“饶恕得罪我的人”一课讲了怎样和好。<br>
-Jesus said, “If therefore you are offering your gift at the altar, and there remember that your brother has anything against you, leave your gift there before the altar, and go your way. First be reconciled to your brother, and then come and offer your gift” (Matthew 5:23-24). Paul says, “In love of the brothers be tenderly affectionate to one another; in honor preferring one another” (Romans 12:10). “A friend loves at all times; and a brother is born for adversity” (Proverbs 17:17). You can start with a small step: a phone call, an apology, a prayer. The lessons on making amends and on forgiving others discuss reconciliation.
+耶稣说：“你在祭坛上献礼物的时候，若想起弟兄向你怀怨，就把礼物留在坛前，先去同弟兄和好，然后来献礼物。”（太 5:23-24）。保罗对罗马的信徒说：“爱弟兄，要彼此亲热；恭敬人，要彼此推让。”（罗 12:10）。“朋友乃时常亲爱，弟兄为患难而生。”（箴 17:17）。可以从一个小步骤开始：一通电话、一句道歉、一次祷告。“我得罪了别人：认错、道歉和弥补”一课和“饶恕得罪我的人”一课讲了怎样和好。<br>
+Jesus said, “If therefore you are offering your gift at the altar, and there remember that your brother has anything against you, leave your gift there before the altar, and go your way. First be reconciled to your brother, and then come and offer your gift” (Matthew 5:23-24). Paul told the believers in Rome, “In love of the brothers be tenderly affectionate to one another; in honor preferring one another” (Romans 12:10). “A friend loves at all times; and a brother is born for adversity” (Proverbs 17:17). You can start with a small step: a phone call, an apology, a prayer. The lessons on making amends and on forgiving others discuss reconciliation.
 
 ## 有时和睦需要时间 | Sometimes peace takes time
 
-“看哪，弟兄和睦同居是何等地善，何等地美！”（诗 133:1）。可是和好不一定马上发生，也不是只靠一方的努力：“若是能行，总要尽力与众人和睦”（罗 12:18）。如果某位家人一直伤害你、威胁你，保持适当的距离、寻求可信的人帮助，也是合乎圣经的智慧。<br>
-“See how good and how pleasant it is for brothers to live together in unity!” (Psalm 133:1). Yet reconciliation does not always happen at once, and it does not depend on one side alone: “If it is possible, as much as it is up to you, be at peace with all men” (Romans 12:18). If a family member keeps harming or threatening you, keeping a healthy distance and seeking help from people you trust is also biblical wisdom.
+“看哪，弟兄和睦同居是何等地善，何等地美！”（诗 133:1）。可是和好不一定马上发生，也不是只靠一方的努力：“若是能行，总要尽力与众人和睦”（罗 12:18）。如果某位家人一直伤害你、威胁你，保持适当的距离、寻求可信的人帮助，也是合乎圣经的智慧。受到伤害不是你的错。如果你现在有危险，请马上联系当地的紧急服务。<br>
+“See how good and how pleasant it is for brothers to live together in unity!” (Psalm 133:1). Yet reconciliation does not always happen at once, and it does not depend on one side alone: “If it is possible, as much as it is up to you, be at peace with all men” (Romans 12:18). If a family member keeps harming or threatening you, keeping a healthy distance and seeking help from people you trust is also biblical wisdom. The harm done to you is not your fault. If you are in danger now, contact your local emergency services right away.

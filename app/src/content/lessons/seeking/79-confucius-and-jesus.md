@@ -12,12 +12,18 @@ status: published
 review: checked
 art: compass-rose
 sources:
-  - label: { zh: "《论语·卫灵公》（Chinese Notes）", en: "Analects, Wei Ling Gong (Chinese Notes)" }
-    url: "https://chinesenotes.com/lunyu/lunyu015.html"
+  - label: { zh: "《论语》理雅各英译（古腾堡计划）", en: "The Analects of Confucius, translated by James Legge (Project Gutenberg)" }
+    url: "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html"
     kind: primary
-    supports: { zh: "子贡问一言可以终身行之，孔子答“其恕乎”；理雅各英译", en: "Zigong asks for one word to practice for life and Confucius answers with reciprocity, in Legge's translation" }
-  - label: { zh: "《论语·先进》（Chinese Notes）", en: "Analects, Xian Jin (Chinese Notes)" }
-    url: "https://chinesenotes.com/lunyu/lunyu011.html"
+    supports: { zh: "第 15 篇第 23 章的“恕”，第 11 篇第 11 章论事鬼神和死", en: "Book XV, chapter XXIII on reciprocity; Book XI, chapter XI on serving the spirits and on death" }
+  - label: { zh: "《论语·卫灵公》原文（维基文库）", en: "Analects, Wei Ling Gong, Chinese text (Wikisource)" }
+    url: "https://zh.wikisource.org/wiki/論語/衛靈公第十五"
+    kind: primary
+    supports: { zh: "子贡问一言可以终身行之，孔子答“其恕乎”", en: "Zigong asks for one word to practice for life and Confucius answers with reciprocity" }
+  - label: { zh: "《论语·先进》原文（维基文库）", en: "Analects, Xian Jin, Chinese text (Wikisource)" }
+    url: "https://zh.wikisource.org/wiki/論語/先進第十一"
+    kind: primary
+    supports: { zh: "季路问事鬼神和死，孔子答“未知生，焉知死”", en: "Ji Lu asks about the spirits and about death; Confucius answers, not yet knowing life, how can one know death" }
   - label: { zh: "孔子（网络哲学百科，英文）", en: "Confucius (Internet Encyclopedia of Philosophy)" }
     url: "https://iep.utm.edu/confucius/"
     kind: reference

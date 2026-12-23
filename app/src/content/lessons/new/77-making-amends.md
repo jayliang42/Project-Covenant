@@ -51,8 +51,8 @@ check:
 
 ## 先去和好 | First be reconciled
 
-耶稣说：“你在祭坛上献礼物的时候，若想起弟兄向你怀怨，就把礼物留在坛前，先去同弟兄和好，然后来献礼物”（太 5:23-24）。这里说的是“弟兄向你怀怨”，也就是我们得罪了别人。耶稣把和好放在献礼物之前。<br>
-Jesus said, “If therefore you are offering your gift at the altar, and there remember that your brother has anything against you, leave your gift there before the altar, and go your way. First be reconciled to your brother, and then come and offer your gift” (Matthew 5:23-24). Here it is the brother who has something against you, which means we are the ones who did wrong. Jesus puts reconciliation ahead of the offering.
+耶稣说：“你在祭坛上献礼物的时候，若想起弟兄向你怀怨，就把礼物留在坛前，先去同弟兄和好，然后来献礼物”（太 5:23-24）。这里说的是“弟兄向你怀怨”，讲的多半是我们得罪了别人的情形。耶稣把和好放在献礼物之前。别人怪你，不一定就是你的错。如果对方在伤害你或控制你，你不需要去找他和好，请先到安全的地方，并向可信任的人和有关部门求助。<br>
+Jesus said, “If therefore you are offering your gift at the altar, and there remember that your brother has anything against you, leave your gift there before the altar, and go your way. First be reconciled to your brother, and then come and offer your gift” (Matthew 5:23-24). Here it is the brother who has something against you, which most naturally covers a case where we did wrong. Jesus puts reconciliation ahead of the offering. Being blamed does not always mean you are at fault. If the person is harming or controlling you, you do not have to go to them to be reconciled; get to safety first, and seek help from people you trust and from the authorities.
 
 ## 承认，不遮掩 | Admit it without covering it
 

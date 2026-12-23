@@ -68,8 +68,8 @@ Tradition credits Jeremiah, as the Septuagint's opening line states; most schola
 
 ## 字母诗 | Alphabetic poems
 
-前四首是字母诗：希伯来文有二十二个字母，第 1、2、4 章各有 22 节，每节按字母顺序开头；第 3 章有 66 节，每个字母三节。第 5 章不是字母诗，但也是 22 行。这样严整的形式，好像要把痛苦“从头到尾”都说出来，也让无法控制的悲伤有了一个框架。<br>
-The first four poems are acrostics: Hebrew has twenty-two letters, and chapters 1, 2, and 4 each have 22 verses beginning with successive letters; chapter 3 has 66 verses, three for each letter. Chapter 5 is not an acrostic, though it also has 22 lines. Such a strict form seems to say the pain “from A to Z,” and it gives a frame to grief that could not otherwise be contained.
+前四首是字母诗：希伯来文有二十二个字母，第 1、2、4 章各有 22 节，每节按字母顺序开头；第 3 章有 66 节，每个字母三节。第 2 至 4 章里有两个字母的次序和通常的相反。第 5 章不是字母诗，但也是 22 行。这样严整的形式，好像要把痛苦“从头到尾”都说出来，也让无法控制的悲伤有了一个框架。<br>
+The first four poems are acrostics: Hebrew has twenty-two letters, and chapters 1, 2, and 4 each have 22 verses beginning with successive letters; chapter 3 has 66 verses, three for each letter. In chapters 2–4 two of the letters come in the reverse of the usual order. Chapter 5 is not an acrostic, though it also has 22 lines. Such a strict form seems to say the pain “from A to Z,” and it gives a frame to grief that could not otherwise be contained.
 
 ## 全书正中间的盼望 | Hope at the centre
 
@@ -93,5 +93,5 @@ Such an ending shows readers that the Bible allows believers to pray to God with
   Read one poem at a time, slowly and aloud.
 - 读第 3 章时，留意从痛苦转到盼望的那一句（哀 3:21）。<br>
   In chapter 3, notice the line where pain turns to hope (Lamentations 3:21).
-- 如果你正在为失去而悲伤，可以把这些诗当作自己的祷告。“陪伴受苦的人”一课也谈到怎样陪伴悲伤中的人。<br>
-  If you are grieving a loss, you can pray these poems as your own. The lesson on walking with those who suffer also discusses how to accompany people in grief.
+- 如果你正在为失去而悲伤，可以把这些诗当作自己的祷告。诗里说耶路撒冷因为犯罪而受苦（哀 1:5），这是讲那座城的事，不表示你的失去是神在惩罚你。“陪伴受苦的人”一课也谈到怎样陪伴悲伤中的人。<br>
+  If you are grieving a loss, you can pray these poems as your own. The poems say that Jerusalem suffered for its sin (Lamentations 1:5). That is about the city, and it does not mean that your loss is a punishment from God. The lesson on walking with those who suffer also discusses how to accompany people in grief.

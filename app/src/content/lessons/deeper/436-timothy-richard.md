@@ -15,6 +15,10 @@ sources:
   - label: { zh: "李提摩太（华人基督教史人物辞典）", en: "Timothy Richard (Biographical Dictionary of Chinese Christianity)" }
     url: "https://bdcconline.net/en/stories/richard-timothy"
     kind: reference
+  - label: { zh: "《大同报》和中国知识阶层的阅读（Yanhua Song、Shulin Tan，2025 年，英文）", en: "Yanhua Song and Shulin Tan, “Western Knowledge in Print: The Chinese Weekly and the Reading Integration of China’s Modern Elites” (Religions, 2025)" }
+    url: "https://www.mdpi.com/2077-1444/16/12/1511"
+    kind: reference
+    supports: { zh: "《万国公报》的英文名是 A Review of the Times；李提摩太任广学会总干事", en: "The Wanguo gongbao was known in English as A Review of the Times; Richard was general secretary of the society" }
 scripture:
   - ref: 马太福音 25:35
     refEn: Matthew 25:35
@@ -58,7 +62,7 @@ From 1876 to 1879 a great famine struck northern China. According to the Biograp
 
 ## 寻找“寻求真理的人” | Seeking out sincere seekers
 
-李提摩太的一个特点，是去寻找他称为“有价值的人”（the worthy），就是佛教、道教团体中虔诚的人和有心改革的宗教领袖，也努力影响读书人和官员。他把基督教书籍译成中文，写单张时用中国读者熟悉的词语。1891 年他搬到上海，后来担任广学会的总干事，编辑过几种刊物。他在北京见过康有为、李鸿章和翁同龢；维新运动失败后，他帮助康有为和梁启超逃走。<br>
+李提摩太的一个特点，是去寻找他称为“有价值的人”（the worthy），就是佛教、道教团体中虔诚的人和有心改革的宗教领袖，也努力影响读书人和官员。他把基督教书籍译成中文，写单张时用中国读者熟悉的词语。1891 年他搬到上海，后来担任广学会的总干事，编辑过《万国公报》等刊物。他在北京见过康有为、李鸿章和翁同龢；维新运动失败后，他帮助康有为和梁启超逃走。<br>
 One mark of Richard's approach was his search for those he called “the worthy”: devout members of Buddhist and Daoist groups and reform-minded religious leaders. He also worked to influence the scholar-gentry. He translated Christian books into Chinese and wrote tracts using terms familiar to Chinese readers. In 1891 he moved to Shanghai, and he later became general director of the Christian Literature Society, editing periodicals such as the Review of the Times. In Beijing he met Kang Youwei, Li Hongzhang, and Weng Tonghe; after the reform movement was crushed, he helped Kang Youwei and Liang Qichao escape.
 
 ## 山西大学堂 | The university in Shanxi
