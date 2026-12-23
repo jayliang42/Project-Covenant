@@ -78,8 +78,8 @@ Paul says that people who are free should serve others in love (Galatians 5:13).
 
 ## 如果一再跌倒 | When someone keeps falling
 
-也有人问：我不想犯罪，却一再跌倒，怎么办？保罗写过这样的话：“我所愿意的善，我反不做；我所不愿意的恶，我倒去做”（罗 7:19）。有人认为，他讲的是信徒的挣扎。也有人认为，他讲的是还没有信基督、努力遵守律法的人。不管怎样读，这段话最后都感谢神，因为耶稣基督能救这样的人（罗 7:24-25）。<br>
-Others ask: what if I do not want to sin and still keep falling? Paul once wrote, “the good which I desire, I don’t do; but the evil which I don’t desire, that I practice” (Romans 7:19). Some think that he is describing a believer's struggle. Others think that he is describing a person who does not yet believe in Christ and tries to keep the law. On either reading, the passage ends by thanking God, because Jesus Christ can rescue such a person (Romans 7:24-25).
+也有人问：我不想犯罪，却一再跌倒，怎么办？保罗写过这样的话：“我所愿意的善，我反不做；我所不愿意的恶，我倒去做”（罗 7:19）。有人认为，他讲的是信徒的挣扎。也有人认为，他讲的是还没有信基督、努力遵守律法的人。不管怎样读，保罗接下去都感谢神，因为耶稣基督能救这样的人（罗 7:24-25）。<br>
+Others ask: what if I do not want to sin and still keep falling? Paul once wrote, “the good which I desire, I don’t do; but the evil which I don’t desire, that I practice” (Romans 7:19). Some think that he is describing a believer's struggle. Others think that he is describing a person who does not yet believe in Christ and tries to keep the law. On either reading, Paul goes on to thank God, because Jesus Christ can rescue such a person (Romans 7:24-25).
 
 ## 可以再回来 | The way back is open
 
