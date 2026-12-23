@@ -3,6 +3,7 @@ import siteContentRaw from '../../../publication/site-content.txt?raw';
 import { LIBRARY_BASE_URL, PASSAGE_URL, TRACK_ORDER } from '../config';
 import { REFERENCE_BY_PATH } from '../data/reference.mjs';
 import { problems as questionProblems } from './quiz';
+import { countSections, sectionProblems } from './steps';
 
 export type TrackEntry = CollectionEntry<'tracks'>;
 export type LessonEntry = CollectionEntry<'lessons'>;
@@ -57,6 +58,7 @@ export function loadTracks(): Promise<TrackNode[]> {
       for (const [i, q] of l.data.check.entries()) {
         for (const msg of questionProblems(q, l.data.scripture)) problems.push(`lessons/${l.id}.md check #${i + 1}: ${msg}`);
       }
+      for (const msg of sectionProblems(countSections(l.body || ''), l.data.check, l.data.figures)) problems.push(`lessons/${l.id}.md ${msg}`);
       for (const f of l.data.further) {
         const [file] = f.path.split('#');
         if (allowlist && !allowlist.has(file)) {

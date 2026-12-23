@@ -1,0 +1,8 @@
+---
+// The two small arrows of a drawing (Figure.astro). They stay hidden until its script has started.
+import T from './T.astro';
+---
+<div class="fig-arrows" hidden>
+  <button type="button" data-fig-prev><span aria-hidden="true">←</span><span class="visually-hidden"><T zh="图上的上一处" en="Previous part of the drawing" /></span></button>
+  <button type="button" data-fig-next><span aria-hidden="true">→</span><span class="visually-hidden"><T zh="图上的下一处" en="Next part of the drawing" /></span></button>
+</div>

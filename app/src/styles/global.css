@@ -249,8 +249,8 @@ small, .small { font-size: 0.84rem; }
 .toast {
   position: fixed; left: 50%; bottom: calc(var(--tabbar-h) + var(--safe-bottom) + 16px); z-index: 50;
   transform: translate(-50%, 20px); opacity: 0; pointer-events: none;
-  background: var(--text); color: var(--bg); padding: 10px 18px; border-radius: 999px; font-weight: 600; font-size: 0.9rem;
-  transition: opacity 0.2s, transform 0.2s; white-space: nowrap;
+  background: var(--text); color: var(--bg); padding: 10px 18px; border-radius: 22px; font-weight: 600; font-size: 0.9rem;
+  transition: opacity 0.2s, transform 0.2s; width: max-content; max-width: calc(100vw - 32px); text-align: center;
 }
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 @media (min-width: 1024px) { .toast { bottom: 32px; left: calc(50% + 134px); } }
@@ -559,7 +559,7 @@ html:not([data-lang-mode="both"]) .prose h2 .lang-seg { display: inline; }
 .quiz-order button:disabled { cursor: default; }
 .quiz-order button.picked { border-color: var(--accent-text); }
 .quiz-order button.correct { border-color: var(--good); background: color-mix(in srgb, var(--good) 13%, transparent); }
-.quiz-order button.wrong { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 10%, transparent); }
+.quiz-was { flex: none; margin-left: auto; font-size: 0.8rem; color: var(--muted); }
 .quiz-pick {
   flex: none; width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--line);
   display: grid; place-items: center; font-size: 0.82rem; font-weight: 700;
@@ -570,10 +570,13 @@ html:not([data-lang-mode="both"]) .prose h2 .lang-seg { display: inline; }
   display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 12px; align-items: center;
   background: var(--bg); border: 1.5px solid transparent; border-radius: var(--radius-sm); padding: 8px 12px 8px 16px;
 }
-.quiz-pair select { font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 8px 10px; min-height: 44px; max-width: 100%; }
+.quiz-pair > * { min-width: 0; }
+.quiz-pair select { width: 100%; font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 8px 10px; min-height: 44px; max-width: 100%; }
 .quiz-pair.correct { border-color: var(--good); background: color-mix(in srgb, var(--good) 13%, transparent); }
 .quiz-pair.wrong { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 10%, transparent); }
-.quiz-tools { margin: 10px 0 0; }
+.quiz-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 10px 0 0; }
+.quiz-tools:not(:has(button:not([hidden]))) { display: none; }
+.quiz-fill { padding: 0 0.15em; border-radius: 4px; background: color-mix(in srgb, var(--good) 16%, transparent); color: inherit; }
 @media (max-width: 520px) { .quiz-pair { grid-template-columns: 1fr; gap: 6px; padding: 10px 12px; } }
 
 .further a {
@@ -591,7 +594,12 @@ html:not([data-lang-mode="both"]) .prose h2 .lang-seg { display: inline; }
 .sources a { color: var(--accent-text); overflow-wrap: anywhere; }
 .review-node .node-card { border-style: dashed; }
 .review-node .node-dot { color: var(--accent-text); }
-.review-back { display: inline-block; margin-left: 8px; font-size: 0.86rem; color: var(--accent-text); }
+.quiz-from { margin: 0 0 6px; font-size: 0.88rem; }
+.quiz-from a { display: inline-flex; flex-wrap: wrap; gap: 0 8px; align-items: center; min-height: 44px; color: var(--accent-text); }
+.half-read { display: grid; gap: 2px; margin-bottom: 24px; padding: 16px 20px; text-decoration: none; }
+.half-read > span { font-size: 0.88rem; font-weight: 650; color: var(--accent-text); }
+.half-read strong { font-family: var(--font-serif); font-size: 1.2rem; }
+.half-read small { color: var(--muted); }
 
 .for-you-block { margin-top: 8px; }
 
@@ -860,6 +868,7 @@ a.term:hover { text-decoration-style: solid; }
 
 /* Daily review as a trainer: one card at a time (/review/). */
 .trainer { margin: 8px 0 28px; }
+[data-trainer-stage] { scroll-margin-top: calc(var(--topbar-h) + var(--safe-top) + 8px); }
 .trainer-card {
   background: var(--surface); border: 1px solid var(--line-soft); border-radius: var(--radius);
   padding: 20px 20px 18px; display: flex; flex-direction: column; gap: 12px; box-shadow: var(--shadow);
@@ -874,6 +883,25 @@ a.term:hover { text-decoration-style: solid; }
 .trainer-back { border-top: 1px solid var(--line-soft); padding-top: 12px; }
 .trainer-back p { margin: 0 0 8px; }
 .trainer-card .quiz { border: 0; padding: 0; margin: 0; background: none; }
+.trainer-ask.visually-hidden { margin: -1px; }
+/* Matching by tapping cards, the same as in the step view of a lesson (src/scripts/tap-match.ts). */
+.trainer .quiz-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 10px; padding: 0; background: none; }
+.trainer .quiz-pair select { display: none; }
+.trainer :is(.pair-slot, .pair-card) { display: block; min-height: 46px; padding: 8px 12px; border: 1.5px solid var(--line); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font: inherit; line-height: 1.35; text-align: left; cursor: pointer; }
+.trainer .pair-slot { width: 100%; }
+.trainer .pair-slot:not(.filled) { border-style: dashed; }
+.trainer .pair-slot.open { border: 2.5px solid var(--accent-text); }
+.trainer .pair-slot:disabled { cursor: default; opacity: 1; }
+.trainer .pair-slot s { display: block; font-size: 0.86em; }
+.trainer .quiz-pair:is(.correct, .wrong) { border: 0; }
+.trainer .quiz-pair.correct .pair-slot { border-color: var(--good); background: color-mix(in srgb, var(--good) 13%, transparent); }
+.trainer .pair-pool { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: 8px; }
+.trainer .pair-tray { position: sticky; bottom: calc(var(--tabbar-h) + var(--safe-bottom)); z-index: 5; margin-top: 12px; padding: 10px 0; border-top: 1px solid var(--line); background: var(--surface); }
+.trainer .pair-tray.empty, .trainer .pair-tray .btn:disabled, .trainer .pair-tray:has(.pair-pool[hidden]) .step-how { display: none; }
+.trainer .pair-pool + .quiz-tools { margin-top: 0; }
+.trainer .step-how { margin: 0 0 8px; font-size: 0.94rem; color: var(--muted); }
+@media (min-width: 1024px) { .trainer .pair-tray { bottom: 0; } }
+.review-how summary { min-height: 44px; padding: 10px 0; cursor: pointer; }
 .trainer-actions { display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
 .trainer-reveal { align-self: stretch; min-height: 48px; }
 .trainer-after { display: flex; flex-direction: column; gap: 10px; }

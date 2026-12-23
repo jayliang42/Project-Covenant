@@ -6,6 +6,9 @@ import { resolve } from 'node:path';
 // The build runs from app/; the glossary lives one level up, at the repository root.
 const FILE = ['../Glossary/README.md', 'Glossary/README.md'].map((p) => resolve(process.cwd(), p)).find((p) => existsSync(p));
 
+/** A definition may hold Markdown links to other entries. Everywhere the app shows it, it is plain text. */
+export const plainText = (s) => s.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/(\*\*|`)(.+?)\1/g, '$2');
+
 let cache;
 /**
  * `groups` and `terms` are the words lessons link to. `further` is the glossary's "Further Study" group:
@@ -45,7 +48,7 @@ export function loadGlossary() {
     const en = h3[1].trim();
     const zhForms = zh.split(/[（）()、\/]/).map((s) => s.trim()).filter((s) => s.length >= 2);
     const enForms = en.split(/ or |\//).map((s) => s.trim()).filter((s) => s.length >= 4);
-    const term = { id, en, zh, defEn: body[0], defZh: body[1], zhForms, enForms };
+    const term = { id, en, zh, defEn: plainText(body[0]), defZh: plainText(body[1]), zhForms, enForms };
     if (group !== further) terms.push(term);
     group.terms.push(term);
   }

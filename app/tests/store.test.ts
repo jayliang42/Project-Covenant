@@ -338,3 +338,27 @@ test('starting and stopping a pack, and counting its cards', () => {
   store.setPack('books-law', false);
   assert.equal(store.get().packs['books-law'], undefined);
 });
+
+test('a half-read lesson: where to go on, and which lesson was last', () => {
+  const s = (reading: object, completed = {}) => ({ ...store.get(), reading, completed }) as ReturnType<typeof store.get>;
+  assert.equal(store.resumeStep('a', s({})), 0);
+  assert.equal(store.resumeStep('a', s({ a: { step: 5, total: 18 } })), 5);
+  assert.equal(store.resumeStep('a', s({ a: { step: 17, total: 18 } })), 0); // the last screen
+  assert.equal(store.resumeStep('a', s({ a: { step: 5, total: 18 } }, { a: '2027-03-01' })), 0);
+  assert.equal(store.halfRead(s({ a: { step: 5, total: 18, at: '2027-03-01T08:00' }, b: { step: 2, total: 9, at: '2027-03-02T08:00' } })), 'b');
+  assert.equal(store.halfRead(s({})), undefined);
+});
+
+test('answers are kept for one version of the questions', () => {
+  store.saveStep('a', 3, 10);
+  store.saveAnswer('a', 0, { first: false, pick: [2] }, 'v1');
+  store.saveAnswer('a', 1, { first: true, pick: [0] }, 'v1');
+  assert.deepEqual(Object.keys(store.answersOf('a', 'v1')), ['0', '1']);
+  assert.deepEqual(store.answersOf('a', 'v2'), {});
+  store.saveAnswer('a', 1, { first: true, pick: [0] }, 'v2');
+  assert.deepEqual(Object.keys(store.answersOf('a', 'v2')), ['1']);
+  store.clearAnswers('a');
+  assert.deepEqual(store.answersOf('a', 'v2'), {});
+  assert.equal(store.get().reading.a.again, 'v2');
+  assert.equal(store.get().reading.a.step, 3);
+});

@@ -19,6 +19,8 @@ export interface RawQuestion {
   verse?: string;
   blank?: Text;
   explain?: Text;
+  /** In a lesson with `steps: true`: the `## ` section this question follows. */
+  section?: number;
 }
 
 export interface ScriptureBlock { ref: string; refEn: string; text?: Text }
@@ -34,7 +36,7 @@ export interface Question {
   explain?: Text;
 }
 
-const GAP = '＿＿＿';
+export const GAP = '＿＿＿';
 const PROMPT: Record<string, Text> = {
   order: { zh: '按经文里的先后，依次点下面各项。', en: 'Tap the items in the order the passage gives them.' },
   match: { zh: '给每一项选出对应的一项。', en: 'Choose the match for each item.' },
@@ -106,9 +108,12 @@ export function shuffled(n: number, random: () => number = Math.random): number[
   return order;
 }
 
-/** A short code that changes whenever a lesson's questions change. Old review records are dropped when it differs. */
+/**
+ * A short code that changes whenever a lesson's questions change. Old review records are dropped when it differs.
+ * `section` is left out: moving a question to another place in the lesson does not change the question.
+ */
 export function quizVersion(questions: RawQuestion[]): string {
-  const s = JSON.stringify(questions);
+  const s = JSON.stringify(questions.map(({ section, ...q }) => q));
   let h = 2166136261;
   for (let i = 0; i < s.length; i++) {
     h ^= s.charCodeAt(i);
@@ -134,18 +139,20 @@ export interface QuizHtmlOptions {
   qi?: number;
   /** Trusted HTML placed after the explanation (a verse quotation, a link back to the lesson). */
   after?: string;
+  /** The lesson the question comes from, shown as a link above it (daily review, course review). */
+  from?: { title: Text; url: string };
 }
 
 export function quizHtml(q: Question, o: QuizHtmlOptions): string {
   const attrs = `data-quiz data-type="${q.type}" data-lesson="${esc(o.lessonId)}"${o.qi === undefined ? '' : ` data-qi="${o.qi}"`}`;
   let body: string;
-  let wrong = ui('再想想，正确答案已标出。', 'Not quite. The right answer is marked.');
+  let wrong = q.options[q.answer] ? `${ui('不对。答案是：', 'Not quite. The answer is: ')}${bi(q.options[q.answer])}` : '';
   if (q.type === 'order') {
     body =
       `<ol class="quiz-order" data-count="${q.items.length}">` +
       q.items.map((t, i) => `<li><button type="button" data-item="${i}"><span class="quiz-pick" aria-hidden="true"></span><span>${bi(t)}</span></button></li>`).join('') +
-      `</ol><p class="quiz-tools"><button type="button" class="btn btn-ghost" data-quiz-undo hidden>${ui('撤销上一步', 'Undo the last tap')}</button></p>`;
-    wrong = ui('顺序不对，正确的顺序已排好。', 'Not this order. The right order is shown.');
+      `</ol><p class="quiz-tools"><button type="button" class="btn btn-ghost" data-quiz-undo hidden>${ui('撤销上一步', 'Undo the last tap')}</button><button type="button" class="btn" data-quiz-check hidden>${ui('核对', 'Check')}</button></p>`;
+    wrong = ui('顺序不对。上面已经换成正确的顺序，也写着你排的位置。', 'Not this order. The list above now shows the right order, with the place you gave each item.');
   } else if (q.type === 'match') {
     body =
       `<div class="quiz-match" data-count="${q.pairs.length}">` +
@@ -158,12 +165,13 @@ export function quizHtml(q: Question, o: QuizHtmlOptions): string {
         )
         .join('') +
       `</div><p class="quiz-tools"><button type="button" class="btn" data-quiz-check disabled>${ui('核对', 'Check')}</button></p>`;
-    wrong = ui('有配错的，正确的配对已标出。', 'Some are not matched. The right matches are shown.');
+    wrong = ui('有配错的。正确的配对写在上面。', 'Some are not matched. The right matches are shown above.');
   } else {
     body = `<div class="quiz-options">${q.options.map((t, i) => `<button type="button" data-option="${i}">${bi(t)}</button>`).join('')}</div>`;
   }
   return (
     `<div class="quiz" ${attrs}${q.type === 'order' || q.type === 'match' ? '' : ` data-answer="${q.answer}"`}>` +
+    (o.from ? `<p class="quiz-from"><a href="${esc(o.from.url)}">${bi(o.from.title)}</a></p>` : '') +
     `<p class="quiz-q"><span class="quiz-n">${o.n}</span><span>${bi(q.q)}</span></p>` +
     body +
     `<p class="quiz-result" data-quiz-result hidden><strong class="right-msg">${ui('答对了。', 'Correct.')}</strong><strong class="wrong-msg">${wrong}</strong>` +

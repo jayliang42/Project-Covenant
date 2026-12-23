@@ -31,6 +31,7 @@ const bigQuestions = [
 const firstLook = bigQuestions[1];
 ---
 <AppLayout wide>
+  <a class="card half-read" data-half-read hidden></a>
   <!-- First visit: zero-friction entry + path selection. -->
   <section class="onboarding" data-show-when="no-track">
     <div class="hero">
@@ -44,7 +45,7 @@ const firstLook = bigQuestions[1];
       </h1>
       <p class="hero-sub"><T zh="每课 5–10 分钟，四条学习路径。不用注册，学习记录只留在你的设备上。" en="Lessons take 5–10 minutes, on four learning paths. No account, and your progress stays on your device." /></p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href={lessonUrl(firstLook.id)}><T zh="先读第一课 · 约 5 分钟" en="Read a first lesson · 5 min" /><Icon name="right" size={18} /></a>
+        <a class="btn btn-primary" href={lessonUrl(firstLook.id)} data-first-lesson><T zh="先读第一课 · 约 5 分钟" en="Read a first lesson · 5 min" /><Icon name="right" size={18} /></a>
         <a class="btn btn-ghost" href="#paths"><T zh="选一条学习路径" en="Choose a learning path" /></a>
       </div>
     </div>

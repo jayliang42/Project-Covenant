@@ -2,6 +2,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { termsIn } from '../src/lib/rehype-glossary.mjs';
+import { loadGlossary, plainText } from '../src/lib/glossary.mjs';
+
+test('definitions are plain text, without Markdown links', () => {
+  assert.equal(plainText('因着[恩典](#grace)和**信心**'), '因着恩典和信心');
+  for (const t of loadGlossary().terms) assert.ok(!/\]\(|\*\*/.test(t.defZh + t.defEn), t.id);
+});
 
 test('新约 meaning the new covenant is not taken for the New Testament', () => {
   for (const s of [

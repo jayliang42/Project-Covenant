@@ -1,0 +1,51 @@
+// The opening pictures (src/data/figures/openings.ts): each belongs to a lesson, both compositions are
+// there, and the counts in them agree with the text.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+import { COUNTS, OPENING_IDS, TALL, WIDE, hasOpening, openingById } from '../src/data/figures/openings.ts';
+
+const arts = OPENING_IDS.map((id) => ({ id, ...openingById(id) }));
+const both = arts.flatMap((a) => [{ id: `${a.id} wide`, art: a.wide, box: WIDE }, { id: `${a.id} tall`, art: a.tall, box: TALL }]);
+const count = (art: string, what: RegExp) => [...art.matchAll(what)].length;
+
+test('the ten opening pictures belong to lessons that exist', () => {
+  assert.equal(OPENING_IDS.length, 10);
+  for (const id of OPENING_IDS) assert.ok(existsSync(new URL(`../src/content/lessons/${id}.md`, import.meta.url)), id);
+  assert.ok(hasOpening('curious/52-hagar'));
+  for (const id of ['curious/no-such-lesson', '52-hagar', 'toString', '']) assert.equal(hasOpening(id), false, id);
+  assert.throws(() => openingById('curious/no-such-lesson'), /No opening picture for the lesson "curious\/no-such-lesson".*curious\/52-hagar/);
+});
+
+test('every picture has the red thread, no broken numbers, no words and no colours of its own', () => {
+  for (const { id, art } of both) {
+    assert.match(art, /class="thread"/, id);
+    assert.doesNotMatch(art, /NaN|undefined|Infinity/, id);
+    assert.doesNotMatch(art, /<text|<image|href|style=|#[0-9a-f]{3,6}|\bid=/i, id);
+  }
+});
+
+test('every class in the pictures has a colour in the component', () => {
+  const css = readFileSync(new URL('../src/components/Opening.astro', import.meta.url), 'utf8');
+  for (const { id, art } of both) for (const [, cls] of art.matchAll(/<path class="([^"]+)"/g)) assert.ok(css.includes(`.opening-art .${cls.replace(' ', '.')} {`), `${id}: ${cls}`);
+});
+
+test('the pictures are the same on every build and small enough for a phone', () => {
+  for (const a of arts) {
+    assert.deepEqual(openingById(a.id), { ref: a.ref, wide: a.wide, tall: a.tall });
+    assert.ok(a.wide.length + a.tall.length < 200_000, `${a.id}: ${a.wide.length + a.tall.length}`);
+  }
+});
+
+test('the counts agree with Genesis 18:24-32 and 24:10', () => {
+  assert.deepEqual(COUNTS, [50, 45, 40, 30, 20, 10]);
+  for (const { id, art } of both) {
+    if (id.includes('86-abraham-pleads')) assert.deepEqual([...art.matchAll(/data-count="(\d+)"><path class="ink" d="([^"]*)"/g)].map(([, n, d]) => [Number(n), count(d, /M/g)]), COUNTS.map((n) => [n, n]), id);
+    if (id.includes('63-isaac-and-rebekah')) assert.equal(count(art, /data-camel/g), 10, id);
+  }
+});
+
+test('counted people, camels, tents and houses stay inside the view box, so no box can cut them', () => {
+  for (const { id, art, box } of both) for (const [, x, y] of art.matchAll(/translate\(([-\d.]+) ([-\d.]+)\)/g)) assert.ok(Number(x) > 0 && Number(x) < box.w && Number(y) > 0 && Number(y) < box.h, `${id}: ${x} ${y}`);
+  for (const { id, art, box } of both) for (const [, part] of art.matchAll(/<g data-c[^>]*>(.*?)<\/g>/g)) for (const [, x, y] of part.matchAll(/([-\d.]+) ([-\d.]+)(?=[LZ])/g)) assert.ok(Number(x) >= 0 && Number(x) <= box.w && Number(y) >= 0 && Number(y) <= box.h, `${id}: ${x} ${y}`);
+});

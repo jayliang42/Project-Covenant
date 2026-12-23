@@ -5,6 +5,7 @@
 import * as store from './store';
 import type { Grade, Mode } from './store';
 import { quizHtml, type Question } from '../lib/quiz';
+import { setupTapping } from './tap-match';
 
 type Text = { zh: string; en?: string };
 export interface TrainerLesson { id: string; title: Text; unit: string; url: string }
@@ -24,8 +25,6 @@ const bi = (t: Text) =>
 type VerseText = { ref: string; refEn: string; zh: string; en?: string };
 /** [Chinese, English, Chinese definition, English definition, example verse, easy-to-mix-up ids] (data/glossary.json). */
 type Term = [string, string, string, string, VerseText | null, string[], [string, string] | null];
-/** Glossary definitions may hold Markdown links to other entries; a card shows only their words. */
-const plain = (s = '') => s.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
 interface Item { key: string; practice: boolean; fresh?: boolean }
 interface PackBook { en: string; zh: string; group: string; prev?: Text; next?: Text }
 interface PackPerson { zh: string; en: string; verse: VerseText; lessons: { id: string; title: Text }[]; more: number }
@@ -226,9 +225,9 @@ export async function setupTrainer(d: TrainerDeps) {
         html: `<h2 class="trainer-ask" tabindex="-1">${ask}</h2>
           <div class="trainer-back" hidden>
             <p class="trainer-term"><strong>${esc(zh)} · <span lang="en">${esc(en)}</span></strong></p>
-            <p>${bi({ zh: plain(defZh), en: plain(defEn) })}</p>
+            <p>${bi({ zh: defZh, en: defEn })}</p>
             ${example ? `<figure class="trainer-example"><figcaption class="muted small">${ui('例句', 'Example')} · ${bi({ zh: example.ref, en: example.refEn })}</figcaption><blockquote>${bi({ zh: example.zh, en: example.en })}</blockquote></figure>` : ''}
-            ${others.length ? `<div class="trainer-confuse"><p class="muted small">${ui('容易和它混淆的词', 'Easy to mix up with')}</p><dl>${others.map((o) => `<dt>${esc(terms[o][0])} · <span lang="en">${esc(terms[o][1])}</span></dt><dd>${bi({ zh: plain(terms[o][2]), en: plain(terms[o][3]) })}</dd>`).join('')}</dl></div>` : ''}
+            ${others.length ? `<div class="trainer-confuse"><p class="muted small">${ui('容易和它混淆的词', 'Easy to mix up with')}</p><dl>${others.map((o) => `<dt>${esc(terms[o][0])} · <span lang="en">${esc(terms[o][1])}</span></dt><dd>${bi({ zh: terms[o][2], en: terms[o][3] })}</dd>`).join('')}</dl></div>` : ''}
             ${store.struggling(card) ? `<p class="small"><a href="${d.base}glossary/#${esc(id)}">${ui('这个词连着两次没想起来，到词汇表再看一遍', 'Missed twice in a row. Read it again in the glossary')}</a></p>` : ''}
           </div>`,
       };
@@ -345,7 +344,7 @@ export async function setupTrainer(d: TrainerDeps) {
           n: pos + 1,
           lessonId: id,
           qi: item.practice ? undefined : qi,
-          after: lesson ? ` <a class="review-back" href="${lesson.url}">${ui('回到这一课', 'Back to this lesson')}：${bi(lesson.title)}</a>` : '',
+          from: lesson ? { title: lesson.title, url: lesson.url } : undefined,
         }),
     };
   }
@@ -368,6 +367,7 @@ export async function setupTrainer(d: TrainerDeps) {
       </div>
     </article>`;
     stage.querySelector<HTMLElement>('.trainer-ask')?.focus({ preventScroll: true });
+    if (stage.getBoundingClientRect().top < 0) stage.scrollIntoView(); // the last card was scrolled down
     stage.querySelector('[data-reveal]')?.addEventListener('click', reveal);
     stopSpeaking();
     if (store.kindOf(item.key) === 'v' && modeOf(item.key) === 'listen') {
@@ -388,6 +388,7 @@ export async function setupTrainer(d: TrainerDeps) {
     bindGrades(item);
     if (!f.reveal) {
       d.setupQuizzes(stage);
+      stage.querySelectorAll<HTMLElement>('[data-quiz]').forEach(setupTapping);
       stage.querySelector('[data-quiz]')?.addEventListener('quiz-answered', (e) => {
         revealed = true;
         stage.querySelector('.trainer-after')?.removeAttribute('hidden');
