@@ -11,6 +11,7 @@ minutes: 7
 status: published
 review: checked
 art: rebuilding
+steps: true
 scripture:
   - ref: 撒迦利亚书 9:9
     refEn: Zechariah 9:9
@@ -26,54 +27,76 @@ reflect:
   - { zh: "哈该说：“你们要省察自己的行为。”你是不是也常常先顾自己的事，把神的事放在后面？", en: "Haggai said, “Consider your ways.” Do you also often put your own affairs first and God's work last?" }
   - { zh: "旧约在等候中结束。你在等候神做什么？", en: "The Old Testament ends in waiting. What are you waiting for God to do?" }
 check:
-  - q: { zh: "哈该责备百姓什么？", en: "What did Haggai rebuke the people for?" }
+  - q: { zh: "先知哈该说，神的殿仍然荒凉，百姓却只顾自己的房屋。百姓听了怎样做（该 1:12-14）？", en: "The prophet Haggai said that God's house lay in ruins while the people were busy with their own houses. What did they do when they heard him (Haggai 1:12-14)?" }
+    section: 1
     options:
-      - { zh: "他们在殿里的坛上献上有残疾的祭牲", en: "They offered blemished animals at the temple" }
-      - { zh: "他们中间有许多人娶了外邦女子为妻", en: "Many of them married foreign wives" }
-      - { zh: "神的殿荒凉，他们却住天花板的房屋", en: "God's house lay in ruins while they lived in paneled houses" }
+      - { zh: "说要等到收成以后再建", en: "Said they would build after the harvest" }
+      - { zh: "请波斯王派工人来建", en: "Asked the king of Persia to send workers" }
+      - { zh: "听从神，来殿里做工", en: "Obeyed God and came to work on the temple" }
     answer: 2
-    explain: { zh: "被掳归回的百姓说“建造耶和华殿的时候还没有到”，哈该就问：“这殿仍然荒凉，你们自己还住天花板的房屋吗？”（该 1:2-4）。献有残疾的祭牲是玛拉基的责备（玛 1:8），娶外邦女子是以斯拉和尼希米处理的问题。", en: "The returned exiles said the time had not come to build Yahweh's house, so Haggai asked whether it was time for them to live in paneled houses while this house lay waste (Haggai 1:2-4). Blemished sacrifices are Malachi's charge (Malachi 1:8); foreign marriages were addressed by Ezra and Nehemiah." }
-  - q: { zh: "马太福音说，耶稣骑驴进耶路撒冷应验了哪位先知的话？", en: "According to Matthew, Jesus riding into Jerusalem on a donkey fulfilled which prophet's words?" }
+    explain: { zh: "哈该在六月初一日说话，二十四日他们就动工了（该 1:1、14-15）。神对他们说：“我与你们同在”（该 1:13）。", en: "Haggai spoke on the first day of the sixth month, and by the twenty-fourth they were at work (Haggai 1:1, 14-15). God told them, “I am with you” (Haggai 1:13)." }
+  - q: { zh: "先知撒迦利亚说，有一位王要骑着驴来到耶路撒冷。这位王要怎样对待列国（亚 9:10）？", en: "The prophet Zechariah said that a king would come to Jerusalem riding on a donkey. What would this king do for the nations (Zechariah 9:10)?" }
+    section: 2
     options:
-      - { zh: "撒迦利亚", en: "Zechariah" }
-      - { zh: "约拿", en: "Jonah" }
-      - { zh: "俄巴底亚", en: "Obadiah" }
+      - { zh: "向他们讲和平", en: "Speak peace to them" }
+      - { zh: "叫他们来进贡", en: "Make them pay tribute" }
+      - { zh: "带战车攻打他们", en: "Attack them with chariots" }
     answer: 0
-    explain: { zh: "撒迦利亚书 9:9 说锡安的王谦谦和和地骑着驴来。马太福音 21:4-5 说耶稣骑驴进城应验了这话。", en: "Zechariah 9:9 says Zion’s king comes lowly, riding on a donkey. Matthew 21:4-5 says Jesus’ entry on a donkey fulfilled this." }
-  - q: { zh: "玛拉基书开头，神说“我曾爱你们”，百姓怎样回应？", en: "At the start of Malachi, God says, I have loved you. How do the people respond?" }
+    explain: { zh: "神说，他要除灭以法莲的战车和耶路撒冷的战马，争战的弓也要除灭（亚 9:10）。王的权柄要到地极。", en: "God said that he would cut off the chariots of Ephraim, the war horses of Jerusalem and the battle bow (Zechariah 9:10). The king's rule would reach to the ends of the earth." }
+  - q: { zh: "玛拉基的时候，祭司把瞎眼的、有病的牲畜献给神。神叫他们把这样的礼物拿去献给谁试试（玛 1:8）？", en: "In Malachi's time the priests offered God blind and sick animals. To whom did God tell them to try giving such a gift (Malachi 1:8)?" }
+    section: 3
     options:
-      - { zh: "你在何事上爱我们呢", en: "How have you loved us?" }
-      - { zh: "我们也一直爱你", en: "We have always loved you too" }
-      - { zh: "求你赦免我们的罪", en: "Forgive our sins" }
-    answer: 0
-    explain: { zh: "玛拉基书开头，神说：“我曾爱你们。”百姓却问：“你在何事上爱我们呢？”（玛 1:2）。这一课说，回来的百姓变得冷淡，怀疑神的爱。", en: "Malachi opens with God saying, I have loved you, and the people asking, How have you loved us? (Malachi 1:2). The lesson says the returned people had grown cold and doubted God's love." }
+      - { zh: "波斯王", en: "The king of Persia" }
+      - { zh: "省长", en: "The governor" }
+      - { zh: "大祭司", en: "The high priest" }
+    answer: 1
+    explain: { zh: "神问，省长会喜悦这样的礼物吗（玛 1:8）？人不会喜悦的东西，他们却拿来献给神。", en: "God asked whether the governor would be pleased with such a gift (Malachi 1:8). They were bringing to God what a man would not welcome." }
+  - type: order
+    q: { zh: "犹太人被掳回来以后，重建耶路撒冷的圣殿。请把这几件事按先后排好。", en: "After the exile the Jews rebuilt the temple in Jerusalem. Put these events in order." }
+    section: 4
+    items:
+      - { zh: "建殿的工程停了下来", en: "The work on the temple stops" }
+      - { zh: "哈该叫百姓省察自己", en: "Haggai tells the people to consider their ways" }
+      - { zh: "百姓来殿里做工", en: "The people come to work on the temple" }
+      - { zh: "撒迦利亚开始传话", en: "Zechariah begins to speak" }
+      - { zh: "圣殿修成了", en: "The temple is finished" }
+    explain: { zh: "见以斯拉记 4:24、哈该书 1:1-5、1:14-15，撒迦利亚书 1:1 和以斯拉记 6:15。哈该在大流士第二年六月说话，撒迦利亚在八月。", en: "See Ezra 4:24, Haggai 1:1-5 and 1:14-15, Zechariah 1:1 and Ezra 6:15. Haggai spoke in the sixth month of the second year of Darius, and Zechariah in the eighth." }
 ---
 
-## 先顾自己的房子 | Their own houses first
+## 哈该：先顾自己的房子 | Haggai: their own houses first
 
-被掳的人回到耶路撒冷，开始重建圣殿，后来工程却停了下来（拉 4:24）。“那时，先知哈该和易多的孙子撒迦利亚奉以色列神的名向犹大和耶路撒冷的犹大人说劝勉的话”（拉 5:1）。哈该说：“这殿仍然荒凉，你们自己还住天花板的房屋吗？……你们要省察自己的行为。你们撒的种多，收的却少；你们吃，却不得饱……得工钱的，将工钱装在破漏的囊中”（该 1:4-6）。<br>
-The exiles returned to Jerusalem and began rebuilding the temple, but the work stopped (Ezra 4:24). “Now the prophets, Haggai the prophet and Zechariah the son of Iddo, prophesied to the Jews who were in Judah and Jerusalem” (Ezra 5:1). Haggai said, “Is it a time for you yourselves to dwell in your paneled houses, while this house lies waste? ... Consider your ways. You have sown much, and bring in little. You eat, but you don't have enough ... he who earns wages earns wages to put them into a bag with holes in it” (Haggai 1:4-6).
+犹太人被掳回来以后，开始重建圣殿，工程却停了（拉 4:24）。大流士王第二年，神借哈该对省长所罗巴伯、大祭司约书亚和百姓说话（该 1:1-3）。<br>
+After the exile the Jews began to rebuild the temple, but the work stopped (Ezra 4:24). In the second year of King Darius, God spoke through Haggai to the governor Zerubbabel, the high priest Joshua and the people (Haggai 1:1-3).
 
-神鼓励他们：“你们都当刚强做工，因为我与你们同在”（该 2:4），又应许：“这殿后来的荣耀必大过先前的荣耀；在这地方我必赐平安”（该 2:9）。<br>
-God encouraged them: “Be strong, all you people of the land ... and work, for I am with you” (Haggai 2:4), and promised, “The latter glory of this house will be greater than the former ... and in this place I will give peace” (Haggai 2:9).
+百姓说，建殿的时候还没有到。哈该问，神的殿仍然荒凉，他们自己还住天花板的房屋吗（该 1:2-4）？他们撒的种多，收的却少。神说：“你们要省察自己的行为”（该 1:5-6）。<br>
+The people said that the time to build had not come. Haggai asked whether they should live in paneled houses while God's house lay in ruins (Haggai 1:2-4). They sowed much and harvested little. God said, “Consider your ways” (Haggai 1:5-6).
 
-## 撒迦利亚的盼望 | Zechariah's hope
+这话是对当时的百姓说的。我们不能用它断定，今天贫穷的人都是得罪了神。<br>
+This was said to the people of that time. We cannot use it to claim that people who are poor today have offended God.
 
-撒迦利亚提醒带领重建的所罗巴伯，要倚靠神的灵成事（亚 4:6）。他看见将来的耶路撒冷：“将来必有年老的男女坐在耶路撒冷街上……城中街上必满有男孩女孩玩耍”（亚 8:4-5）。<br>
-Zechariah reminded Zerubbabel, who led the rebuilding, that the work would be accomplished by God's Spirit (Zechariah 4:6). He saw a future Jerusalem: “Old men and old women will again dwell in the streets of Jerusalem ... The streets of the city will be full of boys and girls playing in its streets” (Zechariah 8:4-5).
+## 撒迦利亚：王要来 | Zechariah: a king will come
 
-他也看见一位王：“看哪，你的王来到你这里！他是公义的，并且施行拯救，谦谦和和地骑着驴，就是骑着驴的驹子”（亚 9:9）。几百年后，耶稣骑着驴进耶路撒冷，马太说：“这事成就是要应验先知的话”（太 21:4-5）。<br>
-He also saw a king: “Behold, your King comes to you! He is righteous, and having salvation; lowly, and riding on a donkey, even on a colt, the foal of a donkey” (Zechariah 9:9). Centuries later Jesus rode into Jerusalem on a donkey, and Matthew wrote, “All this was done, that it might be fulfilled which was spoken through the prophet” (Matthew 21:4-5).
+同一年，撒迦利亚也开始传神的话（亚 1:1）。他对所罗巴伯说，这工作要倚靠神的灵成就，他的手必完成这殿（亚 4:6、9）。大流士第六年，圣殿修成了（拉 6:15）。<br>
+In the same year Zechariah too began to speak for God (Zechariah 1:1). He told Zerubbabel that the work would be done by God's Spirit and that his own hands would finish the temple (Zechariah 4:6, 9). In the sixth year of Darius it was finished (Ezra 6:15).
+
+撒迦利亚说，将来耶路撒冷的街上，必有年老的男女，也有男孩女孩玩耍（亚 8:4-5）。<br>
+Zechariah said that one day there would be old men and old women in the streets of Jerusalem, and boys and girls playing there (Zechariah 8:4-5).
+
+他又说，锡安的王要来，谦和地骑着驴（亚 9:9）。马太福音说，耶稣骑驴进耶路撒冷，应验了先知的话（太 21:4-7）。<br>
+He also said that Zion's king would come, humble and riding on a donkey (Zechariah 9:9). Matthew says that Jesus rode a donkey into Jerusalem and fulfilled the prophet's words (Matthew 21:4-7).
 
 ## 玛拉基：“你在何事上爱我们呢？” | Malachi: “How have you loved us?”
 
-玛拉基书开头，神说：“我曾爱你们。”百姓却问：“你在何事上爱我们呢？”（玛 1:2）。回来的百姓变得冷淡，怀疑神的爱。<br>
-Malachi opens with God saying, “I have loved you.” The people reply, “How have you loved us?” (Malachi 1:2). The returned people had grown cold and doubted God's love.
+玛拉基说话的时候，祭司已经在坛上献祭（玛 1:6-7）。神说：“我曾爱你们。”百姓却问：“你在何事上爱我们呢？”（玛 1:2）。<br>
+When Malachi spoke, priests were already offering sacrifices on the altar (Malachi 1:6-7). God said, “I have loved you.” The people asked, “How have you loved us?” (Malachi 1:2).
 
-神应许：“我要差遣我的使者在我前面预备道路。你们所寻求的主必忽然进入他的殿”（玛 3:1）。书的最后说：“耶和华大而可畏之日未到以前，我必差遣先知以利亚到你们那里去。他必使父亲的心转向儿女，儿女的心转向父亲”（玛 4:5-6）。<br>
-God promised, “Behold, I send my messenger, and he will prepare the way before me; and the Lord, whom you seek, will suddenly come to his temple” (Malachi 3:1). The book ends, “Behold, I will send you Elijah the prophet before the great and terrible day of Yahweh comes. He will turn the hearts of the fathers to the children, and the hearts of the children to their fathers” (Malachi 4:5-6).
+祭司藐视神的名，把瞎眼的、瘸腿的、有病的牲畜献上（玛 1:6-8）。有人说，事奉神是徒然的（玛 3:14）。也有人敬畏神，彼此谈论，神都听见了（玛 3:16）。<br>
+The priests despised God's name and offered blind, lame and sick animals (Malachi 1:6-8). Some said that it was useless to serve God (Malachi 3:14). Others feared God and talked with one another, and God heard them (Malachi 3:16).
 
 ## 等候那一位 | Waiting for the one to come
 
-旧约就在这个应许里结束。耶稣后来说到施洗约翰：“你们若肯领受，这人就是那应当来的以利亚”（太 11:14）。“施洗约翰：为耶稣预备道路的人”一课接着讲这个故事，“回到耶路撒冷：重建圣殿、城墙和信仰”一课讲归回的背景。<br>
-The Old Testament ends with this promise. Jesus later said of John the Baptist, “If you are willing to receive it, this is Elijah, who is to come” (Matthew 11:14). The lesson on John the Baptist continues the story, and the lesson on the return gives the background.
+神借玛拉基应许，要差遣使者在他前面预备道路（玛 3:1）。在耶和华的日子以前，他还要差遣先知以利亚来（玛 4:5）。在基督徒的圣经里，旧约到这里就结束了。<br>
+Through Malachi, God promised to send a messenger to prepare the way before him (Malachi 3:1). Before the day of Yahweh he would also send the prophet Elijah (Malachi 4:5). In Christian Bibles the Old Testament ends here.
+
+后来耶稣说，预备道路的使者就是施洗约翰。他又说，人若肯领受，约翰就是那应当来的以利亚（太 11:10-14）。<br>
+Later Jesus said that John the Baptist was the messenger who prepares the way. He also said that John was the Elijah who was to come, if people were willing to receive it (Matthew 11:10-14).

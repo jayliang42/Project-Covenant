@@ -11,6 +11,9 @@ minutes: 7
 status: published
 review: checked
 art: dry-bones
+steps: true
+figures:
+  - { id: dry-bones, section: 4 }
 scripture:
   - ref: 以西结书 36:26-27
     refEn: Ezekiel 36:26-27
@@ -26,59 +29,87 @@ reflect:
   - { zh: "被掳的人说：“我们的指望失去了。”你生活中有没有看起来像“枯骨”的地方？", en: "The exiles said, “our hope is lost.” Is there any part of your life that looks like “dry bones”?" }
   - { zh: "神应许把“石心”换成“肉心”。你觉得“石心”说的是人心里的什么光景？", en: "God promises to replace a heart of stone with a heart of flesh. What condition of the heart do you think “stone” describes?" }
 check:
-  - q: { zh: "以西结书开头，天开了，以西结看见神的异象。那时他在哪里？", en: "At the start of the book, the heavens were opened and Ezekiel saw visions of God. Where was he?" }
+  - q: { zh: "以西结当着被掳的人挖通了墙，把行李搭在肩头上带出去。神说，这件事预告什么（结 12:10-11）？", en: "Ezekiel dug through a wall in front of the exiles and carried his baggage out on his shoulder. What did God say this pointed to (Ezekiel 12:10-11)?" }
+    section: 2
     options:
-      - { zh: "约旦河东边的摩押旷野", en: "In the wilderness of Moab east of the Jordan" }
-      - { zh: "迦勒底人之地的迦巴鲁河边", en: "By the river Chebar in the land of the Chaldeans" }
-      - { zh: "耶路撒冷圣殿的内院", en: "In the inner court of the Jerusalem temple" }
+      - { zh: "被掳的人很快就要回家", en: "The exiles would soon go home" }
+      - { zh: "耶路撒冷的人也要被掳去", en: "People in Jerusalem would go into exile too" }
+      - { zh: "以西结要搬到别的城去", en: "Ezekiel would move to another city" }
     answer: 1
-    explain: { zh: "以西结是被掳到巴比伦的祭司，在迦勒底人之地的迦巴鲁河边看见神的异象（结 1:1-3）。神的荣耀在被掳之地向他显现，说明神不局限在耶路撒冷。", en: "Ezekiel was a priest exiled to Babylon and saw visions of God by the river Chebar in the land of the Chaldeans (Ezekiel 1:1-3). God's glory appeared to him in exile, showing that God was not confined to Jerusalem." }
-  - q: { zh: "以西结书最后说，那城的名字要叫什么？", en: "At the end of Ezekiel, what is the city's name to be?" }
+    explain: { zh: "神叫以西结对他们说：“我作你们的预兆”（结 12:11）。那时耶路撒冷还没有被攻破，城破的消息后来才传来（结 33:21）。", en: "God told Ezekiel to say to them, “I am your sign” (Ezekiel 12:11). Jerusalem had not yet fallen. The news of its fall came later (Ezekiel 33:21)." }
+  - q: { zh: "圣殿在耶路撒冷，许多以色列人却已经分散在列邦。神对这些人怎样说（结 11:16）？", en: "The temple was in Jerusalem, but many Israelites were already scattered among other countries. What did God say about them (Ezekiel 11:16)?" }
+    section: 3
     options:
-      - { zh: "耶和华我们的义", en: "Yahweh our righteousness" }
-      - { zh: "平安的城", en: "The city of peace" }
-      - { zh: "耶和华的所在", en: "Yahweh is there" }
-    answer: 2
-    explain: { zh: "以西结书最后一句说：“从此以后，这城的名字必称为‘耶和华的所在’”（结 48:35）。书中先讲神的荣耀离开圣殿（10 章），最后讲神重新住在他百姓中间。“耶和华我们的义”出自耶利米书 23:6。", en: "The last line of Ezekiel: “The name of the city from that day shall be, ‘Yahweh is there’” (Ezekiel 48:35). The book tells how God's glory left the temple (chapter 10), and it ends with God dwelling among his people again. “Yahweh our righteousness” comes from Jeremiah 23:6." }
-  - q: { zh: "神借以西结应许要赐给百姓怎样的心？", en: "What kind of heart did God promise through Ezekiel to give his people?" }
-    options:
-      - { zh: "除掉石心，赐给肉心", en: "A heart of flesh in place of stone" }
-      - { zh: "除掉肉心，赐给石心", en: "A heart of stone in place of flesh" }
-      - { zh: "一颗更加骄傲的心", en: "A prouder heart" }
+      - { zh: "神在他们所到的列邦，暂时作他们的圣所", en: "God would be a sanctuary to them for a little while in those countries" }
+      - { zh: "他们要先回到耶路撒冷，神才听他们祷告", en: "God would hear their prayers only after they came back to Jerusalem" }
+      - { zh: "他们要在巴比伦，为神另外造一座圣殿", en: "They were to build another temple for God in Babylon" }
     answer: 0
-    explain: { zh: "这一课说，神应许要赐给他们一个新心，将新灵放在他们里面，除掉石心，赐给他们肉心，并且把神的灵放在他们里面（结 36:26-27）。", en: "The lesson says God promised to give them a new heart and put a new spirit within them, removing the heart of stone and giving them a heart of flesh, and putting his Spirit within them (Ezekiel 36:26-27)." }
+    explain: { zh: "耶路撒冷的居民叫这些人远离耶和华，又说地归自己（结 11:15）。神却没有丢下他们，还说要招聚他们，把以色列地赐给他们（结 11:17）。", en: "People in Jerusalem told them to go far from Yahweh and said that the land was now their own (Ezekiel 11:15). God had not left the scattered people. He said that he would gather them and give them the land of Israel (Ezekiel 11:17)." }
+  - q: { zh: "以西结在异象里看见，平原上的枯骨活过来，站了起来。神说，这些骸骨是谁（结 37:11）？", en: "In a vision Ezekiel saw dry bones in a valley come to life and stand up. Who did God say the bones were (Ezekiel 37:11)?" }
+    section: 4
+    options:
+      - { zh: "巴比伦阵亡的军兵", en: "Babylon's fallen soldiers" }
+      - { zh: "死在旷野的那一代人", en: "The generation that died in the wilderness" }
+      - { zh: "以色列全家", en: "The whole house of Israel" }
+    answer: 2
+    explain: { zh: "以色列人说，他们的骨头枯干了，指望失去了（结 37:11）。神用这个异象告诉他们，他要使他们活过来，带他们回以色列地（结 37:12-14）。", en: "The people of Israel were saying that their bones were dried up and their hope was lost (Ezekiel 37:11). Through this vision God told them that he would give them life and bring them back to the land of Israel (Ezekiel 37:12-14)." }
+  - type: order
+    q: { zh: "以西结书里的几件事，请按书里的先后排好。", en: "Put these events in the order in which the book of Ezekiel tells them." }
+    section: 5
+    items:
+      - { zh: "以西结在迦巴鲁河边看见异象", en: "Ezekiel sees a vision by the river Chebar" }
+      - { zh: "耶和华的荣耀离开圣殿", en: "Yahweh's glory leaves the temple" }
+      - { zh: "有人来报信：城已攻破", en: "A man brings news that the city has fallen" }
+      - { zh: "平原上的枯骨活了过来", en: "The dry bones in the valley come to life" }
+      - { zh: "耶和华的荣光充满新的殿", en: "Yahweh's glory fills a new temple" }
+    explain: { zh: "见以西结书 1:1、10:18-19、33:21、37:10 和 43:5。荣耀离开圣殿，后来又回来，中间是耶路撒冷被攻破。", en: "See Ezekiel 1:1, 10:18-19, 33:21, 37:10 and 43:5. The glory leaves the temple and later returns. Between the two, Jerusalem falls." }
 ---
 
 ## 河边的祭司 | A priest by the river
 
-以西结是“布西的儿子祭司以西结”。“约雅斤王被掳去第五年”，他在“迦勒底人之地、迦巴鲁河边”，和被掳的人在一起。那时“天就开了，得见神的异象”（结 1:1-3）。他看见的光辉像“云中虹”，“这就是耶和华荣耀的形像。我一看见就俯伏在地”（结 1:28）。<br>
-Ezekiel was “Ezekiel the priest, the son of Buzi.” In “the fifth year of king Jehoiachin's captivity,” he was among the captives “in the land of the Chaldeans by the river Chebar.” There “the heavens were opened, and I saw visions of God” (Ezekiel 1:1-3). The brightness he saw was like “the rainbow that is in the cloud”: “This was the appearance of the likeness of Yahweh's glory. When I saw it, I fell on my face” (Ezekiel 1:28).
+以西结是祭司。约雅斤王被掳去第五年，以西结在迦勒底人之地的迦巴鲁河边，和被掳的人在一起（结 1:1-3）。<br>
+Ezekiel was a priest. In the fifth year of King Jehoiachin's captivity, he was among the captives by the river Chebar, in the land of the Chaldeans (Ezekiel 1:1-3).
 
-被掳的人远离圣殿，神却在异乡向他们显出荣耀。神说：“我还要在他们所到的列邦，暂作他们的圣所”（结 11:16）。<br>
-The exiles were far from the temple, yet God showed his glory to them in a foreign land. God said, “I will be to them a sanctuary for a little while in the countries where they have come” (Ezekiel 11:16).
+在那里天开了，他看见耶和华荣耀的形像。那光辉像云中的虹，他就俯伏在地（结 1:28）。<br>
+There the heavens were opened, and he saw the likeness of Yahweh's glory. Its brightness was like a rainbow in the clouds, and he fell on his face (Ezekiel 1:28).
 
-## 守望的人和离开的荣耀 | The watchman and the departing glory
+神立他作以色列家守望的人。他要听神口中的话，替神警戒百姓（结 3:17）。<br>
+God made him a watchman for the house of Israel. He was to hear the word from God's mouth and warn the people for him (Ezekiel 3:17).
 
-神对以西结说：“人子啊，我立你作以色列家守望的人，所以你要听我口中的话，替我警戒他们”（结 3:17）。在异象里，以西结看见“耶和华的荣耀从殿的门槛那里出去”（结 10:18）。因为百姓的罪，神的同在离开了圣殿。<br>
-God told Ezekiel, “Son of man, I have made you a watchman to the house of Israel. Therefore hear the word from my mouth, and warn them from me” (Ezekiel 3:17). In a vision Ezekiel saw “Yahweh's glory went out from over the threshold of the house” (Ezekiel 10:18). Because of the people's sin, God's presence left the temple.
+## 做给众人看的预兆 | Signs acted out for people to see
 
-神也呼唤人回转：“自做一个新心和新灵。以色列家啊，你们何必死亡呢？主耶和华说：我不喜悦那死人之死，所以你们当回头而存活”（结 18:31-32）。<br>
-God also called people to return: “make yourself a new heart and a new spirit: for why will you die, house of Israel? For I have no pleasure in the death of him who dies,” says the Lord Yahweh. “Therefore turn yourselves, and live!” (Ezekiel 18:31-32).
+神有时叫以西结做一件事，给众人看。他要拿一块砖，把耶路撒冷画在上面，又在四围摆出攻城的样子，作以色列家的预兆（结 4:1-3）。<br>
+At times God told Ezekiel to act something out for the people. He was to take a brick, draw Jerusalem on it, and set up a siege around it as a sign to the house of Israel (Ezekiel 4:1-3).
 
-## 神亲自作牧人 | God himself as shepherd
+又有一次，他照神的吩咐，白天当着众人把行李带出来。晚上他用手挖通了墙，天黑时把行李搭在肩头上带出去（结 12:3-7）。众人问他在做什么（结 12:9）。<br>
+Another time he did as God told him and brought out his baggage by day while people watched. In the evening he dug through the wall with his hands, and in the dark he carried the baggage out on his shoulder (Ezekiel 12:3-7). People asked him what he was doing (Ezekiel 12:9).
 
-以色列的首领没有好好照顾百姓（结 34:2-4）。神说：“看哪，我必亲自寻找我的羊，将牠们寻见”（结 34:11）。他又说：“我必立一牧人照管他们，牧养他们，就是我的仆人大卫”（结 34:23）。后来耶稣说：“我是好牧人；好牧人为羊舍命”（约 10:11）。<br>
-Israel's leaders had not cared for the people (Ezekiel 34:2-4). God said, “Behold, I myself, even I, will search for my sheep, and will seek them out” (Ezekiel 34:11). He also said, “I will set up one shepherd over them, and he will feed them, even my servant David” (Ezekiel 34:23). Later Jesus said, “I am the good shepherd. The good shepherd lays down his life for the sheep” (John 10:11).
+## 荣耀离开圣殿 | The glory leaves the temple
+
+在另一个异象里，以西结被带到耶路撒冷的圣殿。他看见那里有偶像。神说，百姓在那里行可憎的事，使神远离自己的圣所（结 8:3-6）。<br>
+In another vision Ezekiel was brought to the temple in Jerusalem. He saw an idol there. God said that the people were doing detestable things there, which drove him far from his own sanctuary (Ezekiel 8:3-6).
+
+后来，以西结看见耶和华的荣耀离开了殿，又从城中上升，停在城东的山上（结 10:18-19；11:23）。<br>
+Then Ezekiel saw Yahweh's glory leave the temple. It went up from the city and stood on the mountain east of it (Ezekiel 10:18-19; 11:23).
+
+神仍然呼唤人回转：“我不喜悦那死人之死，所以你们当回头而存活”（结 18:32）。<br>
+God still called people to turn back: “I have no pleasure in the death of him who dies ... Therefore turn yourselves, and live!” (Ezekiel 18:32).
 
 ## 新心和枯骨 | A new heart and dry bones
 
-神应许：“我也要赐给你们一个新心，将新灵放在你们里面，又从你们的肉体中除掉石心，赐给你们肉心。我必将我的灵放在你们里面”（结 36:26-27）。<br>
-God promised, “I will also give you a new heart, and I will put a new spirit within you. I will take away the stony heart out of your flesh, and I will give you a heart of flesh. I will put my Spirit within you” (Ezekiel 36:26-27).
+神应许百姓，要除掉他们的石心，赐给他们肉心，把自己的灵放在他们里面（结 36:26-27）。<br>
+God promised to take away the people's heart of stone, to give them a heart of flesh, and to put his Spirit within them (Ezekiel 36:26-27).
 
-以西结在异象中看见满了枯骨的平原。神问他：“人子啊，这些骸骨能复活吗？”他说：“主耶和华啊，你是知道的”（结 37:3）。他遵命说预言，“气息就进入骸骨，骸骨便活了，并且站起来，成为极大的军队”。神说，这些骸骨就是以色列全家，他们说：“我们的骨头枯干了，我们的指望失去了”（结 37:10-11）。神给失去盼望的人带来生命。<br>
-In a vision Ezekiel saw a valley full of dry bones. God asked, “Son of man, can these bones live?” He answered, “Lord Yahweh, you know” (Ezekiel 37:3). He prophesied as commanded, “and the breath came into them, and they lived, and stood up on their feet, an exceedingly great army.” God said these bones were the whole house of Israel, who were saying, “Our bones are dried up, and our hope is lost” (Ezekiel 37:10-11). God brings life to people who have lost hope.
+以西结又在异象里看见，平原上满了骸骨，都枯干了。神问：“人子啊，这些骸骨能复活吗？”他说：“主耶和华啊，你是知道的”（结 37:1-3）。<br>
+In a further vision Ezekiel saw a valley full of bones, all very dry. God asked, “Son of man, can these bones live?” He answered, “Lord Yahweh, you know” (Ezekiel 37:1-3).
 
-## 荣耀回来，河水流出 | The glory returns, the river flows
+他照神的吩咐说预言，骨与骨就连在一起，长出筋和肉，又有皮遮蔽，只是还没有气息。他再说预言，气息就进入骸骨，他们活了，站起来（结 37:7-10）。<br>
+He prophesied as God told him. The bones came together, and sinews, flesh and skin covered them, but there was no breath in them. He prophesied again, breath came into them, and they lived and stood up (Ezekiel 37:7-10).
 
-书的最后，以西结看见新的圣殿，“耶和华的荣光充满了殿”（结 43:5）。殿里有水流出来，“这河水所到之处，百物都必生活”（结 47:9）。那城的名字要叫“耶和华的所在”（结 48:35）。启示录的结尾也有从宝座流出的生命水的河（启 22:1）。<br>
-At the end of the book Ezekiel sees a new temple, and “Yahweh's glory filled the house” (Ezekiel 43:5). Water flows out from the temple, and “everything will live wherever the river comes” (Ezekiel 47:9). The city's name will be “Yahweh is there” (Ezekiel 48:35). The end of Revelation also has a river of the water of life flowing from the throne (Revelation 22:1).
+## 神要住在他们中间 | God will live among them
+
+以色列的首领像牧人，却只牧养自己（结 34:2）。神说，他要亲自寻找他的羊，又要立他的仆人大卫作他们的牧人（结 34:11、23）。后来耶稣说：“我是好牧人；好牧人为羊舍命”（约 10:11）。<br>
+Israel's leaders were like shepherds who fed only themselves (Ezekiel 34:2). God said that he himself would search for his sheep and would set his servant David over them as their shepherd (Ezekiel 34:11, 23). Later Jesus said, “I am the good shepherd. The good shepherd lays down his life for the sheep” (John 10:11).
+
+耶路撒冷被攻破以后十四年，以西结在异象里看见一座新的殿（结 40:1-5）。耶和华的荣光回来，充满了殿（结 43:4-5）。书的最后说，那城的名字要叫“耶和华的所在”（结 48:35）。<br>
+Fourteen years after Jerusalem fell, Ezekiel saw a new temple in a vision (Ezekiel 40:1-5). Yahweh's glory came back and filled it (Ezekiel 43:4-5). The book ends with the name of the city: “Yahweh is there” (Ezekiel 48:35).
