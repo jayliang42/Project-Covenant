@@ -8,6 +8,7 @@ import { acts5 } from './acts5.ts';
 import { acts6 } from './acts6.ts';
 import { acts7 } from './acts7.ts';
 import { acts8 } from './acts8.ts';
+import { acts9 } from './acts9.ts';
 import { family } from './family.ts';
 import { maps } from './maps.ts';
 import { laterMaps } from './maps2.ts';
@@ -20,7 +21,7 @@ import { lives, spread, story } from './scrolls.ts';
 import { BOOK_ROWS } from '../../lib/bible-books.mjs';
 
 export type { Fact, Figure, Label, Lives, Ref, Scroll, Sheet, Text } from './types.ts';
-export const FIGURES: Figure[] = [story(), spread(), lives(), ...maps(), family(), count(), bonds(), ...laterMaps(), ...acts2(), ...acts3(), ...kingMaps(), ...acts4(), ...dividedMaps(), ...acts5(), ...acts6(), ...acts7(), ...exileDrawings(), ...storyEndMaps(), ...jesusMaps(), ...acts8()];
+export const FIGURES: Figure[] = [story(), spread(), lives(), ...maps(), family(), count(), bonds(), ...laterMaps(), ...acts2(), ...acts3(), ...kingMaps(), ...acts4(), ...dividedMaps(), ...acts5(), ...acts6(), ...acts7(), ...exileDrawings(), ...storyEndMaps(), ...jesusMaps(), ...acts8(), ...acts9()];
 
 export function figureById(id: string): Figure {
   const found = FIGURES.find((f) => f.id === id);
