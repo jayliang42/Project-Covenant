@@ -13,7 +13,7 @@ review: checked
 art: royal-scepter
 steps: true
 figures:
-  - { id: esther-turns, section: 4 }
+  - { id: esther-turns, section: 3 }
 scripture:
   - ref: 以斯帖记 4:14
     refEn: Esther 4:14
