@@ -62,7 +62,7 @@ sources:
   - label: { zh: "法拉第 1844 年 10 月 24 日的信（Epsilon）", en: "Faraday’s letter of 24 October 1844 (Epsilon)" }
     url: "https://epsilon.ac.uk/view/faraday/letters/Faraday1631"
     kind: primary
-    supports: { zh: "没有必要把自然科学的研究和宗教绑在一起", en: "He does not think it “at all necessary to tie the study of the natural sciences & religion together”" }
+    supports: { zh: "神在自然里的作为，绝不会和关于我们将来的更高的事相矛盾；没有必要把自然科学的研究和宗教绑在一起", en: "The natural works of God can never contradict “the higher things that belong to our future existence”; he does not think it “at all necessary to tie the study of the natural sciences & religion together”" }
   - label: { zh: "法拉第的信仰（Phillip Eichman，1991）", en: "Michael Faraday: Man of God, Man of Science (Phillip Eichman, 1991)" }
     url: "https://www.asa3.org/ASA/PSCF/1991/PSCF6-91Eichman.html"
     kind: reference
@@ -87,7 +87,7 @@ sources:
 
 ## 1606 年的秋天 | Autumn 1606
 
-1606 年秋天，意大利传教士利玛窦口述，徐光启用中文一句一句写下来。他们翻译的是欧几里得的《几何原本》。第二年，前六卷印了出来。徐光启写道，这本书“举世无一人不当学”，就是世上没有一个人不应该学。<br>
+1606 年秋天，意大利传教士利玛窦口述，徐光启用中文一句一句写下来。他们翻译的是欧几里得的《几何原本》。第二年，前六卷印了出来。徐光启写道，这本书“举世无一人不当学”。<br>
 In the autumn of 1606 the Italian missionary Matteo Ricci spoke, and Xu Guangqi wrote it down in Chinese, sentence by sentence. They were translating Euclid's geometry. The next year the first six books were printed. Xu wrote that there is nobody in the world who should not study this book.
 
 徐光启是天主教徒。他后来主持修订历法，还写了《农政全书》。<br>
@@ -99,8 +99,8 @@ Xu was a Catholic. Later he directed the reform of the calendar and wrote a grea
   **Kepler** had wanted to be a theologian. In 1595 he wrote to his teacher that God was now celebrated in his astronomical work too. He thought that the paths of the planets were arranged by the five regular solids. When the data did not fit, he looked for another explanation of one part.
 - **牛顿**写道，太阳、行星和彗星这个美丽的体系，只能出自一位有智慧、有能力的主宰。可是他不接受“三位一体”，就是大多数教会所信的“圣父、圣子、圣灵是一位神”。<br>
   **Newton** wrote that the beautiful system of sun, planets and comets could only come from “an intelligent and powerful being”. But he did not accept the Trinity, the belief of most churches that Father, Son and Holy Spirit are one God.
-- **法拉第**研究电和磁，属于一个很小的教会。他在 1844 年的信里说，完全没有必要把自然科学和宗教绑在一起。<br>
-  **Faraday** studied electricity and magnetism and belonged to a very small church. In a letter of 1844 he said that it was not at all necessary to tie natural science and religion together.
+- **法拉第**研究电和磁，属于一个很小的教会。他在 1844 年的信里说，神在自然里的作为，绝不会和信仰所讲的更高的事相矛盾；不过，完全没有必要把自然科学和宗教绑在一起。<br>
+  **Faraday** studied electricity and magnetism and belonged to a very small church. In a letter of 1844 he said that the works of God in nature can never contradict the higher things of which faith speaks. Yet he saw no need at all to tie natural science and religion together.
 
 ## 豌豆和宇宙 | Peas and the universe
 
@@ -115,13 +115,13 @@ Lemaître was a Catholic priest who put forward a model of an expanding universe
 有人会说，牛顿的时代，欧洲几乎人人都信神，公开不信还要付代价。这话有道理。今天的科学家，总的来说比一般民众更少信教。1998 年有人问美国国家科学院的院士，信不信一位会回应祷告的神，约七成说不信，7% 说信。<br>
 Someone may say that in Newton's day almost everyone in Europe believed in God, and that open unbelief had a price. That is a fair point. Scientists today are in general less religious than the public. In 1998 members of the US National Academy of Sciences were asked whether they believed in a God who answers prayer. About seven in ten said no, and 7% said yes.
 
-也有例外。莱斯大学 2015 年公布的调查里，香港的科学家有 39% 说自己信教，一般民众是 20%。这次没有调查中国大陆。<br>
-There are exceptions. In a survey that Rice University published in 2015, 39% of scientists in Hong Kong called themselves religious, compared with 20% of the public there. Mainland China was not included.
+也有例外。莱斯大学 2015 年公布的调查里，香港的生物学家和物理学家有 39% 说自己信教，一般民众是 20%。这次没有调查中国大陆。<br>
+There are exceptions. In a survey that Rice University published in 2015, 39% of the biologists and physicists in Hong Kong called themselves religious, compared with 20% of the public there. Mainland China was not included.
 
 ## 这说明什么 | What this shows
 
 这些人说明了一件事：认真做科学的人，也可以信神。神到底在不在，要看别的理由。<br>
 These people show one thing: a person can do serious science and believe in God. Whether God is really there depends on other reasons.
 
-可是科学的理论本身呢？大爆炸和进化论，是不是已经推翻了神？<br>
-But what about the theories themselves? Have the big bang and evolution already done away with God?
+有人说，推翻神的是科学的理论，例如大爆炸和进化论。下一课就看这两个理论。<br>
+Some say that it is the theories of science that do away with God, such as the big bang and evolution. The next lesson looks at these two.

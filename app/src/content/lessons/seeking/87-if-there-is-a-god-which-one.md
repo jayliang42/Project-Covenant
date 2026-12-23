@@ -34,7 +34,7 @@ check:
       - { zh: "他做事是不是细心", en: "Whether he works with care" }
       - { zh: "他为什么留下这把伞", en: "Why he left the umbrella" }
     answer: 2
-    explain: { zh: "东西能显出一个人的本领和习惯。他心里想什么，要等他说出来，例如在伞上贴一张字条。基督徒把“神让人认识他”叫作“启示”，意思是把遮住的打开。", en: "Things can show what a person is able to do and how he works. What he has in mind we learn when he tells us, perhaps with a note on the umbrella. When God makes himself known, Christians call it “revelation”. The word means to uncover what was hidden." }
+    explain: { zh: "东西能显出一个人的本领和习惯。他心里想什么，要等他说出来，例如在伞上贴一张字条。神让人认识他，基督徒叫作“启示”。", en: "Things can show what a person is able to do and how he works. What he has in mind we learn when he tells us, perhaps with a note on the umbrella. When God makes himself known, Christians call it “revelation”." }
   - type: match
     q: { zh: "下面几句话，和哪一家的说法相合？", en: "Which tradition does each statement fit?" }
     section: 2
@@ -94,8 +94,8 @@ sources:
 冬天，你收到一条手织的围巾，上面没有名字。针脚很密，看得出织的人很用心。可是她是谁？为什么送给你？围巾说不出来。要等她来敲门，自己告诉你。<br>
 One winter you receive a hand-knitted scarf, and there is no name on it. The stitches are close, and you can see that someone took trouble. But who is she? Why did she give it to you? The scarf cannot say. You have to wait until she knocks at your door and tells you.
 
-世界的规律和人的良心，可以叫人想到一位创造者。要像认识一个人那样认识他，还需要他自己开口。<br>
-The order of the world and our conscience can make a person think of a maker. To know him as we know a person, we also need him to speak.
+围巾总有人织；世界背后有没有谁，正是还在问的事。假如有，规律和良心可以叫人想到他；要像认识一个人那样认识他，还需要他自己开口。<br>
+A scarf always has a maker. Whether there is anyone behind the world is just what we are still asking. If there is, the order of the world and our conscience can make a person think of him. To know him as we know a person, we also need him to speak.
 
 ## 几家怎样说 | What several traditions say
 
@@ -110,19 +110,19 @@ The order of the world and our conscience can make a person think of a maker. To
 
 ## 基督徒指着一个人 | Christians point to a person
 
-基督徒说，那位创造者来敲门了。约翰福音写道：“从来没有人看见神，只有在父怀里的独生子将他表明出来”（约翰福音 1:18）。“父”是耶稣对神的称呼，“独生子”说的是耶稣。基督徒相信，神只有一位，耶稣就是神，他成了人。<br>
-Christians say that the maker did come and knock. John's Gospel says, “No one has seen God at any time. The one and only Son, who is in the bosom of the Father, has declared him” (John 1:18). “The Father” is what Jesus calls God, and “the one and only Son” means Jesus. Christians believe that there is one God, and that Jesus is himself God, who became human.
+基督徒说，那位创造者来敲门了。约翰福音写道：“从来没有人看见神，只有在父怀里的独生子将他表明出来”（约翰福音 1:18）。“父”是耶稣对神的称呼，“独生子”说的是耶稣。基督徒相信，耶稣就是神，他成了人；神仍然只有一位。这不容易明白，基督徒自己也这样说。他们叫它“三位一体”：圣父、圣子、圣灵是一位神。<br>
+Christians say that the maker did come and knock. John's Gospel says, “No one has seen God at any time. The one and only Son, who is in the bosom of the Father, has declared him” (John 1:18). “The Father” is what Jesus calls God, and “the one and only Son” means Jesus. Christians believe that Jesus is himself God, who became human, and that there is still one God. This is hard to grasp, and Christians say so too. They call it the Trinity: Father, Son and Holy Spirit are one God.
 
-所以，你问基督徒神是怎样的，他会请你看耶稣怎样待人。你爱一个人，光传话不够，你会亲自去。很多基督徒觉得，神若是爱人的，也会这样做。<br>
-So when you ask Christians what God is like, they invite you to look at how Jesus treated people. If you love someone, a message is too little, and you go yourself. Many Christians feel that a God who loves people would do the same.
+所以，你问基督徒神是怎样的，他会请你看耶稣怎样待人。你爱一个人，会想去见他。基督徒相信，神爱人，所以自己来了。<br>
+So when you ask Christians what God is like, they invite you to look at how Jesus treated people. If you love someone, you want to go and see them. Christians believe that God loves people, and so he came himself.
 
 ## “每家都这样说” | “They all say that”
 
 有人会说：“好些宗教都说自己从神那里听到了什么。再多一家，能说明什么？”<br>
 Someone may say, “Many religions claim to have heard something from God. What does one more claim show?”
 
-说得对，光是宣称，说明不了什么。基督徒的说法系在一个人身上，他活在一世纪的加利利和耶路撒冷。早期的传道人保罗说，若基督没有复活，信他就是枉然（哥林多前书 15:14）。“基督”就是弥赛亚，保罗这样称呼耶稣。这样的说法可以查，也可能查出是错的。<br>
-That is right: a claim alone shows nothing. The Christian claim is tied to one man, who lived in Galilee and Jerusalem in the first century. Paul, an early preacher, says that if Christ has not been raised, the faith is in vain (1 Corinthians 15:14). “Christ” is the Greek word for Messiah, and Paul uses it for Jesus. A claim like this can be examined, and it could be found false.
+说得对，光是宣称，说明不了什么。基督徒的说法系在一个人身上，他活在一世纪的加利利和耶路撒冷。早期的传道人保罗说，若基督（就是弥赛亚，指耶稣）没有复活，信他就是枉然（哥林多前书 15:14）。<br>
+That is right: a claim alone shows nothing. The Christian claim is tied to one man, who lived in Galilee and Jerusalem in the first century. Paul, an early preacher, says that if Christ (the Messiah, by which he means Jesus) has not been raised, the faith is in vain (1 Corinthians 15:14).
 
-那么，先看看这个人。<br>
-So let us look at the man first.
+这样的说法，历史能查到一部分，例如他怎样死的，跟随他的人后来怎样说；也可能查出错来。是不是神叫他复活，历史不能简单地证明。先看看这个人。<br>
+History can examine part of such a claim, for example how he died and what his followers said afterwards, and it may find mistakes. Whether God raised him, history cannot simply prove. Let us look at the man first.

@@ -50,7 +50,7 @@ check:
       - { zh: "宇宙到底有多少个星系", en: "How many galaxies there are in the universe" }
       - { zh: "这个来源是谁，是怎样的", en: "Who this source is, and what he is like" }
     answer: 2
-    explain: { zh: "穆斯林和犹太教徒也说世界出自一位神。基督教还说了很多关于耶稣的事，这些要另外去看。", en: "Muslims and Jews also say that the world comes from one God. Christianity goes on to say a great deal about Jesus, and that has to be looked at separately." }
+    explain: { zh: "由规律想到的那一位，不一定就是基督徒所信的神。基督教还说了很多关于耶稣的事，这些要另外去看。", en: "A maker whom someone infers from the laws of nature need not be the God in whom Christians believe. Christianity goes on to say a great deal about Jesus, and that has to be looked at separately." }
 sources:
   - label: { zh: "数学在自然科学里不可思议的有效性（维格纳，1960 年）", en: "The Unreasonable Effectiveness of Mathematics in the Natural Sciences (Eugene Wigner, 1960)" }
     url: "https://math.dartmouth.edu/~matc/MathDrama/reading/Wigner.html"
@@ -66,7 +66,7 @@ sources:
   - label: { zh: "目的论论证（斯坦福哲学百科）", en: "Teleological Arguments (Stanford Encyclopedia of Philosophy)" }
     url: "https://plato.stanford.edu/entries/teleological-arguments/"
     kind: reference
-    supports: { zh: "从自然规律推到一位有心意的神，以及三种别的看法（第 4.2 节）", en: "The argument from laws of nature to a God with a mind, and three rival views (section 4.2)" }
+    supports: { zh: "从自然规律推到一位有心意的神，以及三种别的看法；这样推出来的，不一定是传统所信的神（第 4.2 节）", en: "The argument from laws of nature to a God with a mind, and three rival views; the one inferred in this way need not be the God of classical theism (section 4.2)" }
   - label: { zh: "为什么有东西，而不是什么都没有？（卡罗尔，2018 年）", en: "Why Is There Something, Rather Than Nothing? (Sean Carroll, 2018)" }
     url: "https://arxiv.org/abs/1802.02231"
     kind: primary
@@ -112,8 +112,8 @@ The unbeliever will ask, “If you may stop at God, why may I not stop at the un
 基督徒回答：宇宙看起来也可以不存在，或者是另一个样子。神照他们的理解，是不可能不存在的。所以他们觉得，停在一位有智慧的神那里更说得通。<br>
 Christians answer that the universe looks as if it might not have existed, or might have been different. God, as they understand him, cannot fail to exist. So it makes more sense to them to stop at a wise God.
 
-反对的人说，宇宙里的东西可以不存在，不等于整个宇宙也是这样，而且宇宙和我们见过的一切都很不同。<br>
-Those who object say that the things in the universe might not have existed, and that this need not hold for the universe as a whole. The universe, they add, is very different from anything we know.
+反对的人说，宇宙里的东西可以不存在，不等于整个宇宙也是这样。<br>
+Those who object say that the things in the universe might not have existed, and that this need not hold for the universe as a whole.
 
 ## 还不知道是谁 | Still not knowing who
 
@@ -123,5 +123,5 @@ Even if the Christians' reason holds, it speaks only of a source. It does not sa
 圣经里有一位诗人，看着月亮和星星问神：“人算什么，你竟顾念他？”（诗篇 8:4）他相信神顾念人，也为此惊讶。<br>
 A poet in the Bible looks at the moon and the stars and asks God, “what is man, that you think of him?” (Psalm 8:4). He believes that God thinks of people, and he is astonished at it.
 
-公式不会顾念谁。可是你会。一个陌生的孩子有危险，你的心会一紧。这又是从哪里来的？<br>
-A formula cares about nobody. But you do. When a child you do not know is in danger, your heart jumps. Where does that come from?
+公式不会顾念谁。可是你会。一个陌生的孩子有危险，你的心会一紧。下一课就从这里讲起。<br>
+A formula cares about nobody. But you do. When a child you do not know is in danger, your heart jumps. The next lesson begins there.

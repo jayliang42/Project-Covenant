@@ -96,19 +96,19 @@ If you like, you can say something like this too, in your own words and in any p
 
 ## 找一个人谈谈 | Talk with someone
 
-找一个信耶稣、也听得进不同意见的人，把你最难的问题带去。有的教会开免费的“启发课程”，大家吃饭，听一段短讲，再自由讨论。<br>
-Find someone who believes in Jesus and can listen to other views, and bring your hardest question. Some churches offer a free course called Alpha, with a meal, a short talk and an open discussion.
+如果在你那里，和人谈信仰会带来危险，先等一等也没有关系，连读也可以等。想读的时候，可以先自己读；手机可能会记下你看过什么，别人也许会看到。只告诉你信得过的人。没有人可以要求你冒险。<br>
+If it is dangerous to talk about faith where you live, it is all right to wait, and even the reading can wait. When you want to read, you can read alone at first. Your phone may keep a record of what you have opened, and others may see it. Tell only people you trust. Nobody may demand that you take a risk.
+
+没有这样的危险，就可以找一个信耶稣、也听得进不同意见的人，把你最难的问题带去。有的教会开免费的“启发课程”，大家吃饭，听一段短讲，再自由讨论。<br>
+If there is no such danger, find someone who believes in Jesus and can listen to other views, and bring your hardest question. Some churches offer a free course called Alpha, with a meal, a short talk and an open discussion.
 
 如果有人催你交钱，不让你提问，或者要你瞒着家人又不说原因，你就可以离开。<br>
 If anyone presses you for money, does not let you ask questions, or wants you to hide things from your family without giving a reason, you can leave.
 
-如果在你那里，这样的事会带来危险，先等一等也没有关系，连读也可以等。想读的时候，可以先自己读；手机可能会记下你看过什么，别人也许会看到。只告诉你信得过的人。没有人可以要求你冒险。<br>
-If this could bring you danger where you live, it is all right to wait, and even the reading can wait. When you want to read, you can read alone at first. Your phone may keep a record of what you have opened, and others may see it. Tell only people you trust. Nobody may demand that you take a risk.
-
 ## 可以先放着 | You may leave it open
 
-保罗在雅典讲到复活，有人讥笑，有人说还想再听（使徒行传 17:32）。没有想通的问题，你可以带着往前走。<br>
-When Paul spoke in Athens about the resurrection, some mocked, and others wanted to hear more (Acts 17:32). You can take your open questions with you as you go.
+保罗在雅典讲到复活，有人讥笑，有人说还想再听（使徒行传 17:32）。没有想通的问题，你可以带着往前走。第一课问，爱人的神为什么不让人看得更清楚；这十课没有解决它，“如果有神，为什么他好像藏起来了？”那一课讲得更多。<br>
+When Paul spoke in Athens about the resurrection, some mocked, and others wanted to hear more (Acts 17:32). You can take your open questions with you as you go. The first lesson asked why a loving God would not let people see him more clearly. These ten lessons have not settled that, and the lesson “If God exists, why does he seem hidden?” says more about it.
 
 如果今晚想开始，就打开马可福音第一章。<br>
 If you would like to begin tonight, open the first chapter of Mark.

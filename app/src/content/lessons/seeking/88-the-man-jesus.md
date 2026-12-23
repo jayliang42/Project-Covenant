@@ -79,7 +79,11 @@ sources:
   - label: { zh: "新约导论第 2 讲（Dale Martin，耶鲁公开课）", en: "Introduction to the New Testament, lecture 2 (Dale Martin, Open Yale Courses)" }
     url: "https://oyc.yale.edu/religious-studies/rlst-152/lecture-2"
     kind: reference
-    supports: { zh: "保罗的书信从主后 50 年左右开始；耶稣大约在 30 年被钉十字架；马可福音写在耶稣死后约四十年", en: "Paul’s letters begin about AD 50; Jesus was crucified around the year 30; Mark was written about forty years after his death" }
+    supports: { zh: "保罗的书信从主后 50 年左右开始；耶稣大约在 30 年被钉十字架；马可福音写在耶稣死后约四十年，作者自己不在场；几卷福音书的细节有出入", en: "Paul’s letters begin about AD 50; Jesus was crucified around the year 30; Mark was written about forty years after his death by someone who had not been present; the accounts differ in details" }
+  - label: { zh: "罗马与犹太人的战争（四）（Livius.org）", en: "Roman-Jewish Wars, part 4 (Livius.org)" }
+    url: "https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-4/"
+    kind: reference
+    supports: { zh: "公元 70 年圣殿被烧毁", en: "The temple was burned in AD 70" }
 ---
 
 ## 一顿叫人议论的饭 | A meal that made people talk
@@ -92,35 +96,32 @@ Jesus answers, “Those who are healthy have no need for a physician, but those 
 
 ## 不信他的人怎样写 | What outsiders wrote
 
-福音书说，他是犹太人，来自加利利的拿撒勒，作过木匠（马可福音 6:3）。大约主后 30 年，他在耶路撒冷被钉十字架。<br>
-The Gospels say that he was a Jew from Nazareth in Galilee. He had worked as a carpenter (Mark 6:3). About AD 30 he was crucified in Jerusalem.
-
-教外的人也写到他。罗马史家塔西佗看不起基督徒，他写到，巡抚彼拉多处死了基督。犹太史家约瑟夫提到，耶稣有个兄弟名叫雅各。耶稣这个人活过，信不信教的学者大多都接受。<br>
-People outside the church wrote of him too. The Roman historian Tacitus despised Christians, and he writes that the governor Pilate had Christ put to death. The Jewish historian Josephus mentions that Jesus had a brother named James. Most scholars, religious or not, accept that Jesus lived.
+耶稣是犹太人，大约主后 30 年在耶路撒冷被钉十字架。教外的人也写到他。罗马史家塔西佗看不起基督徒，他写到，巡抚彼拉多处死了基督。犹太史家约瑟夫提到，耶稣有个兄弟名叫雅各。耶稣这个人活过，信不信教的学者大多都接受。<br>
+Jesus was a Jew, and about AD 30 he was crucified in Jerusalem. People outside the church wrote of him too. The Roman historian Tacitus despised Christians, and he writes that the governor Pilate had Christ put to death. The Jewish historian Josephus mentions that Jesus had a brother named James. Most scholars, religious or not, accept that Jesus lived.
 
 ## “你们说我是谁？” | “Who do you say that I am?”
 
 有人抬来一个瘫痪的人。耶稣对他说，他的罪赦了。旁边的人心里想：“除了神以外，谁能赦罪呢？”（马可福音 2:7）后来，耶稣问跟随他的人：“你们说我是谁？”（马可福音 8:29）<br>
 Some people carried a paralyzed man to Jesus. Jesus told him that his sins were forgiven. Others who sat there thought, “Who can forgive sins but God alone?” (Mark 2:7). Later Jesus asked those who followed him, “But who do you say that I am?” (Mark 8:29).
 
-基督徒从这里听出，他带着神的权柄说话。他又说，自己来是要服事人（马可福音 10:45）。这两样在一个人身上，吸引了很多基督徒。<br>
-Christians hear in this that he spoke with the authority of God. He also said that he had come to serve (Mark 10:45). To find both in one man is what draws many Christians to him.
+基督徒从这里听出，他带着神的权柄说话。<br>
+Christians hear in this that he spoke with the authority of God.
 
 ## 会不会是传说 | Could it be a legend?
 
-不信基督教的学者叶尔曼说，耶稣没有自称是神，他大概相信自己要在神的国里作王。“我与父原为一”（约翰福音 10:30）这样的话，只在最晚的约翰福音里。很多学者认为，马可福音也写在约四十年以后。书里还记着，有人称他是良善的夫子，他反问：“你为什么称我是良善的？除了神一位之外，再没有良善的”（马可福音 10:18）。<br>
-Bart Ehrman, a scholar who is not a Christian, says that Jesus did not call himself God, and that he probably expected to be king in God's kingdom. Words such as “I and the Father are one” (John 10:30) stand only in John, the latest Gospel. Many scholars think that Mark too was written about forty years after the events. It also records that when a man called Jesus a good teacher, he asked back, “Why do you call me good? No one is good except one—God” (Mark 10:18).
+不信基督教的学者叶尔曼说，耶稣没有自称是神，他大概相信自己要在神的国里作王。“我与父原为一”（约翰福音 10:30）这样的话，只在最晚的约翰福音里。很多学者认为，马可福音也写在约四十年以后，作者自己不在场；几卷福音书的细节也有出入。<br>
+Bart Ehrman, a scholar who is not a Christian, says that Jesus did not call himself God, and that he probably expected to be king in God's kingdom. Words such as “I and the Father are one” (John 10:30) stand only in John, the latest Gospel. Many scholars think that Mark too was written about forty years after the events, by someone who had not been there. The Gospels also differ in details.
 
-基督徒回答，赦罪的事在马可福音里已经有了。保罗的书信更早，他也见过彼得和雅各。“良善”那句话是反问，耶稣没有说自己不良善。<br>
-Christians answer that the forgiving of sins already stands in Mark. Paul's letters are earlier still, and he had met Peter and James. The words about “good” are a question, and Jesus did not say that he was not good.
+基督徒回答，赦罪的事在马可福音里已经有了。保罗的书信更早，他也见过彼得和耶稣的兄弟雅各。<br>
+Christians answer that the forgiving of sins already stands in Mark. Paul's letters are earlier still, and he had met Peter and James, the brother of Jesus.
 
 ## 他会不会弄错了 | Could he have been mistaken?
 
-有人认为，耶稣很真诚，可是弄错了。他说：“这世代还没有过去，这些事都要成就”（马可福音 13:30）。马可福音 9:1 也有相近的话。听起来，结局很快就要来。<br>
-Some think that Jesus was sincere and mistaken. He said, “this generation will not pass away until all these things happen” (Mark 13:30), and there is a similar saying in Mark 9:1. It sounds as if the end was near.
+有人认为，耶稣很真诚，可是弄错了。他说：“这世代还没有过去，这些事都要成就”（马可福音 13:30）。他还说，站在那里的人，有的在死以前会看见神的国来到（马可福音 9:1）。可是那一代人都过去了，结局没有来。<br>
+Some think that Jesus was sincere and mistaken. He said, “this generation will not pass away until all these things happen” (Mark 13:30). He also said that some who stood there would see the kingdom of God come before they died (Mark 9:1). But that generation passed away, and the end did not come.
 
-很多基督徒认为，“这些事”主要指圣殿被毁，那在公元 70 年，就在那一代人之内。耶稣也说，那日子他不知道（马可福音 13:32）。“读马可福音 13 章：要警醒”那一课讲得更细。<br>
-Many Christians think that “these things” are mainly about the fall of the temple, which came in AD 70, within that generation. Jesus also said that even he did not know the day (Mark 13:32). The lesson “Reading Mark 13: watch” says more about this.
+有些基督徒回答，“这些事”主要指圣殿被毁，门徒问的就是它（马可福音 13:1-4）。圣殿毁于公元 70 年，就在那一代人之内。耶稣也说，那日子他不知道（马可福音 13:32）。可是同一章又讲到“人子”（基督徒认为指耶稣）驾云降临（马可福音 13:26），所以问题没有完全解决。“读马可福音 13 章：要警醒”那一课讲得更细。<br>
+Some Christians answer that “these things” are mainly about the fall of the temple, since that is what the disciples had asked about (Mark 13:1-4). The temple fell in AD 70, within that generation. Jesus also said that even he did not know the day (Mark 13:32). Yet the same chapter also speaks of the “Son of Man”, whom Christians take to be Jesus, coming in clouds (Mark 13:26), so the question is not fully settled. The lesson “Reading Mark 13: watch” says more about this.
 
-耶稣死了以后，事情没有停下来。<br>
+耶稣死后，事情没有停下来。<br>
 After Jesus died, things did not stop there.

@@ -71,10 +71,6 @@ sources:
     url: "https://plato.stanford.edu/entries/religion-science/"
     kind: reference
     supports: { zh: "教宗若望保禄二世肯定进化论，但不用在人的灵魂上（第 1.1 节）", en: "John Paul II affirmed evolutionary theory but not for the human soul (section 1.1)" }
-  - label: { zh: "奥古斯丁《上帝之城》第 11 卷（英译）", en: "Augustine, City of God, book XI (English)" }
-    url: "https://www.newadvent.org/fathers/120111.htm"
-    kind: primary
-    supports: { zh: "那些“日”是怎样的，很难想象，甚至不可能想象（第 6 章）；前三日没有太阳（第 7 章）", en: "What kind of days these were is extremely difficult, perhaps impossible, to conceive (chapter 6); the first three had no sun (chapter 7)" }
 ---
 
 ## 外婆的信 | Grandmother's letter
@@ -100,7 +96,7 @@ This lesson accepts both conclusions of mainstream science.
 从前许多人说，眼睛和翅膀这样精巧，一定有一位设计者。达尔文说，发现了自然选择以后，这个理由就站不住了。基督徒应当承认。<br>
 People used to say that an eye or a wing is so well made that it must have a designer. Darwin said that this argument fails now that natural selection has been discovered. Christians should grant the point.
 
-1860 年，达尔文写信给信神的朋友格雷，说世上的苦难似乎太多；可是他也不甘心认为，这个奇妙的宇宙只是盲目力量的结果。1879 年他写道，一个人当然可以既热心信神，又接受进化；他自己多半是不可知论者。<br>
+1860 年，达尔文写信给信神的朋友格雷，说世上的苦难似乎太多；可是他也不甘心认为，这个奇妙的宇宙只是盲目力量的结果。1879 年他写道，一个人当然可以既热心信神，又接受进化；他自己多数时候是不可知论者。<br>
 In 1860 Darwin wrote to his friend Asa Gray, a believer, that there seemed to him too much misery in the world. Yet he could not be content to think that this wonderful universe came from blind force alone. In 1879 he wrote that a person can of course be an ardent believer in God and accept evolution. He himself was most of the time an agnostic.
 
 ## 最难回答的一句话 | The hardest thing to answer
@@ -113,11 +109,8 @@ Christians answer that this sentence is about the whole world and goes beyond bi
 
 ## 创世记第一章呢 | What about Genesis 1?
 
-圣经第一句说：“起初，神创造天地”（创世记 1:1）。接着讲神用六日造了万物。有些基督徒认为那是六个普通的日子，不接受进化论。许多基督徒接受它，教宗若望保禄二世也肯定过，只把人的灵魂除外。<br>
-The first sentence of the Bible says, “In the beginning, God created the heavens and the earth” (Genesis 1:1). Then it tells how God made everything in six days. Some Christians take these as ordinary days and do not accept evolution. Many others do accept it. Pope John Paul II affirmed it too, though not for the human soul.
-
-一千六百年前，主教奥古斯丁已经注意到，前三日没有太阳。他说，那是怎样的日子，我们很难想象。<br>
-Some sixteen hundred years ago the bishop Augustine already noticed that the first three days had no sun. What kind of days they were, he said, is very hard for us to conceive.
+圣经第一句说：“起初，神创造天地”（创世记 1:1）。接着讲神用六日造了万物。有些基督徒认为那是六个普通的日子，不接受进化论。也有基督徒接受它，例如教宗若望保禄二世，他只把人的灵魂除外。这两种人都相信圣经的第一句：世界出自神。<br>
+The first sentence of the Bible says, “In the beginning, God created the heavens and the earth” (Genesis 1:1). Then it tells how God made everything in six days. Some Christians take these as ordinary days and do not accept evolution. There are also Christians who accept it, such as Pope John Paul II, who made an exception only for the human soul. Both believe the first sentence of the Bible: the world comes from God.
 
 科学讲世界怎样变成今天的样子。可是为什么会有世界，而且有规律？<br>
 Science tells how the world came to be as it is today. But why is there a world at all, and why does it have laws?

@@ -51,6 +51,10 @@ sources:
     url: "https://bksy.ecnu.edu.cn/_upload/article/files/51/eb/3c1adf774e569c6143b4e852b26a/c23ad604-8a2d-4282-b156-8513e6fec87a.pdf"
     kind: primary
     supports: { zh: "“哲学与文化”内容要求 1.3：“表达无神论立场”；同页的教学提示：“说明破除迷信的意义和独立思考的价值”（第 21 页）", en: "“Philosophy and Culture”, item 1.3: to express an atheist standpoint; teaching notes on the same page: the point of doing away with superstition and the value of independent thinking (p. 21)" }
+  - label: { zh: "宗教与科学（斯坦福哲学百科）", en: "Religion and Science (Stanford Encyclopedia of Philosophy)" }
+    url: "https://plato.stanford.edu/entries/religion-science/"
+    kind: reference
+    supports: { zh: "讲宗教的认知科学那一段：有些研究者用人头脑平常的运作方式，或者用共同信仰对合作的帮助，来说明人为什么信神", en: "Paragraph on the cognitive science of religion: some researchers explain belief in gods by the ordinary working of the mind, or by the help that shared belief gives to cooperation" }
   - label: { zh: "神的隐藏（斯坦福哲学百科）", en: "Hiddenness of God (Stanford Encyclopedia of Philosophy)" }
     url: "https://plato.stanford.edu/entries/divine-hiddenness/"
     kind: reference
@@ -75,11 +79,11 @@ In 1948 the philosopher Bertrand Russell, who did not believe in God, debated wi
 
 ## 我的看法从哪里来 | Where did my view come from?
 
-中国 2017 年版的高中政治课程标准，要求学生“表达无神论立场”；同一页也提到“独立思考的价值”。你当年是怎样学的？家里人又怎样说？<br>
-China's 2017 standard for senior-high politics asks pupils to express an atheist standpoint. The same page also speaks of the value of independent thinking. How were you taught? And what did your family say?
+中国 2017 年版的高中政治课程标准，要求学生“表达无神论立场”；同一页也提到“破除迷信的意义和独立思考的价值”。你当年是怎样学的？家里人又怎样说？<br>
+China's 2017 standard for senior-high politics asks pupils to express an atheist standpoint. The same page also speaks of the point of doing away with superstition and the value of independent thinking. How were you taught? And what did your family say?
 
-基督徒的看法也有来历，有些人是从父母那里听来的。一个看法从哪里来，还不能说明它对不对。圣经里有一句古老的箴言说，先开口的人“似乎有理”，等别人来问过，才看得清楚（箴言 18:17）。<br>
-Christians also got their view from somewhere, and some heard it from their parents. Where a view comes from does not yet show whether it is right. An old proverb in the Bible says that the one who speaks first “seems right”, until another comes and asks questions (Proverbs 18:17).
+基督徒的看法也有来历，有些人是从父母那里听来的。有些研究者说，人会信神，是因为人的头脑本来就容易这样想，或者因为共同的信仰帮助人合作。一个看法从哪里来，还不能说明它对不对，信神和不信神都是这样。圣经里有一句古老的箴言说，先开口的人“似乎有理”，等别人来问过，才看得清楚（箴言 18:17）。<br>
+Christians also got their view from somewhere, and some heard it from their parents. Some researchers say that people believe in gods because the human mind easily thinks in this way, or because a shared belief helped people to work together. Where a view comes from does not yet show whether it is right. This holds for belief and for unbelief. An old proverb in the Bible says that the one who speaks first “seems right”, until another comes and asks questions (Proverbs 18:17).
 
 ## 一个不信的好理由 | A good reason not to believe
 

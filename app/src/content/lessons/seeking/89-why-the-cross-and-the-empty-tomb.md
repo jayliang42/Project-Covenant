@@ -24,7 +24,7 @@ scripture:
       zh: "惟有基督在我们还作罪人的时候为我们死，神的爱就在此向我们显明了。"
       en: "But God commends his own love toward us, in that while we were yet sinners, Christ died for us."
 reflect:
-  - { zh: "这几种解释里，哪一种你觉得最说得通？它还有什么难处？", en: "Which of these explanations makes most sense to you? What difficulty does it still have?" }
+  - { zh: "“他复活了”和“他们看见的是异象”，哪一种你觉得更说得通？它还有什么难处？", en: "“He was raised” or “they saw visions”: which makes more sense to you? What difficulty does it still have?" }
   - { zh: "如果神真的像耶稣那样待人，你对神的想法会有什么不同？", en: "If God treated people as Jesus did, how would that change what you think of God?" }
 check:
   - q: { zh: "保罗写下自己领受的几句话：基督死了，埋葬了，复活了，显给彼得和十二使徒看（哥林多前书 15:3-5）。博克米尔是基督徒，卡里尔怀疑耶稣是否活过。关于这几句话，两个人都接受什么？", en: "Paul writes down words that he had received: Christ died, was buried, was raised, and appeared to Peter and the twelve (1 Corinthians 15:3-5). Bockmuehl is a Christian, and Carrier doubts that Jesus ever lived. What do both accept about these words?" }
@@ -42,7 +42,7 @@ check:
       - { zh: "保罗说自己是最后一个看见的", en: "Paul says that he was the last to see him" }
       - { zh: "保罗没有写他看见的细节", en: "Paul does not write what it looked like" }
     answer: 0
-    explain: { zh: "保罗原来是反对耶稣的人，没有为他伤心。有人会回答，保罗心里也许早有挣扎，只是没有写出来。这是一种猜测，你可以掂量。", en: "Paul was an opponent of Jesus and did not grieve for him. Some would answer that he may have struggled inside without writing of it. That is a guess, and you can weigh it." }
+    explain: { zh: "保罗原来是反对耶稣的人，没有为他伤心。你也许会问，保罗心里会不会早有挣扎。那是一种猜测，你可以掂量。", en: "Paul was an opponent of Jesus and did not grieve for him. You may ask whether he had long struggled inside. That is a guess, and you can weigh it." }
   - q: { zh: "耶稣和名声很坏的人一同吃饭。照基督徒的理解，如果神叫耶稣复活，为他作了证，神怎样看那些饭？", en: "Jesus ate with people who had a bad name. As Christians understand it, if God raised Jesus and so spoke up for him, how does God see those meals?" }
     section: 4
     options:
@@ -71,61 +71,55 @@ sources:
   - label: { zh: "保罗怎样讲复活的身体（Dale Martin，耶鲁公开课第 15 讲）", en: "Paul on the risen body (Dale Martin, Open Yale Courses, lecture 15)" }
     url: "https://oyc.yale.edu/religious-studies/rlst-152/lecture-15"
     kind: reference
-    supports: { zh: "他认为保罗说的复活身体，和原来的血肉之体不同", en: "He holds that the risen body Paul means is not the same flesh and blood" }
+    supports: { zh: "保罗把自己的经历和别人的列在一起（15:8）；他认为保罗说的复活身体，和原来的血肉之体不同", en: "Paul lists his own experience with the others (15:8); Martin holds that the risen body Paul means is not the same flesh and blood" }
   - label: { zh: "保罗怎样讲耶稣的复活（James P. Ware，2016）", en: "On the resurrection of Jesus according to Paul (James P. Ware, 2016)" }
     url: "https://hc.edu/news-and-events/2016/07/15/jesuss-resurrection-according-paul-apostle/"
     kind: reference
     supports: { zh: "他认为保罗说的是埋葬了的身体变成不朽坏的", en: "He holds that Paul means the buried body, made imperishable" }
-  - label: { zh: "解释空坟墓（William Lane Craig，America 杂志，2013）", en: "Accounting for the empty tomb (William Lane Craig, America, 2013)" }
-    url: "https://www.americamagazine.org/faith/2013/03/19/accounting-empty-tomb-quest-risen-historical-jesus/"
-    kind: reference
-    supports: { zh: "一位基督徒学者对偷尸体、走错坟墓和幻觉几种解释的回答", en: "A Christian scholar’s answers to theft, wrong tomb and hallucination" }
 ---
 
 ## 院子里的彼得 | Peter in the courtyard
 
-耶稣被捕的那一夜，和他在一起的门徒都逃走了（马可福音 14:50）。彼得在院子里烤火，有人认出他来，他发誓说：“我不认得你们说的这个人”（马可福音 14:71）。<br>
-On the night when Jesus was arrested, the disciples who were with him all ran away (Mark 14:50). Peter warmed himself in a courtyard. When people recognized him, he swore, “I don’t know this man of whom you speak!” (Mark 14:71).
+耶稣被捕的那一夜，门徒都逃走了（马可福音 14:50）。彼得被人认出来，发誓说：“我不认得你们说的这个人”（马可福音 14:71）。<br>
+On the night when Jesus was arrested, his disciples all ran away (Mark 14:50). In a courtyard people recognized Peter, and he swore, “I don’t know this man of whom you speak!” (Mark 14:71).
 
-第二天，耶稣死在十字架上。事情看来结束了。<br>
-The next day Jesus died on a cross. It looked like the end.
+第二天，耶稣死在十字架上。<br>
+The next day Jesus died on a cross.
 
 ## 后来，他们说他活着 | Then they said he was alive
 
-四卷福音书都说，最先发现耶稣的坟墓空了的是妇女。<br>
-All four Gospels say that it was women who first found the tomb of Jesus empty.
+保罗的一封信里，有几句他“领受”的话：基督为我们的罪死了，埋葬了，第三天复活了，显给彼得和十二使徒看（哥林多前书 15:3-5）。基督徒学者博克米尔，和怀疑耶稣活过的卡里尔，都认为这些话在耶稣死后几年内就有了。<br>
+In a letter of Paul stand some words that he had “received”: Christ died for our sins, was buried, was raised on the third day, and appeared to Peter and to the twelve (1 Corinthians 15:3-5). Markus Bockmuehl, a Christian scholar, and Richard Carrier, who doubts that Jesus lived, both think that these words go back to within a few years of his death.
 
-保罗的一封信写得更早，里面有他“领受”的话：基督为我们的罪死了，埋葬了，第三天复活了，显给彼得和十二使徒看（哥林多前书 15:3-5）。基督徒学者博克米尔，和怀疑耶稣活过的卡里尔，都认为这几句话在耶稣死后几年之内就有了。<br>
-A letter of Paul was written earlier. In it stand words that he had “received”: Christ died for our sins, was buried, was raised on the third day, and appeared to Peter and to the twelve (1 Corinthians 15:3-5). Markus Bockmuehl, a Christian scholar, and Richard Carrier, who doubts that Jesus lived, both think that these words go back to within a few years of his death.
+保罗从前逼迫跟随耶稣的人，后来他说，自己也看见了耶稣（哥林多前书 15:8-9）。<br>
+Paul had persecuted the followers of Jesus, and later he says that he too has seen him (1 Corinthians 15:8-9).
 
-保罗最后加上自己。他从前逼迫这些人，现在说，他也看见了耶稣（哥林多前书 15:8-9）。<br>
-Last of all Paul adds himself. He had persecuted the followers of Jesus, and now he says that he too has seen him (1 Corinthians 15:8-9).
+## 有没有别的解释 | Is there another explanation?
 
-## 有没有别的解释 | Are there other explanations?
+有学者说，门徒看见的是异象，别人看不到。这个意见很有力。1971 年发表的一项研究里，丧偶的人约七分之一说见过去世的伴侣，这本身不是病。保罗把自己的经历和别人的列在一起，还说复活的身体和血肉之体不同。所以最早说的可能就是异象。<br>
+Some scholars say that the disciples saw visions, that is, something that others could not see. This is a strong objection. In a study published in 1971 about one in seven widowed people said they had seen the partner who had died, and such an experience is not in itself an illness. Paul also lists his own experience with the others, and he says that the risen body is not flesh and blood. So the first reports may have been about visions.
 
-- **有人偷走了身体**：这可以解释空坟墓，还不能解释为什么有人说看见了他。<br>
-  **Someone took the body**: This would explain an empty tomb. It does not yet explain why people said they had seen him.
-- **他们看见了异象**：这个意见很有力。1971 年发表的一项研究里，丧偶的人约七分之一说见过去世的伴侣。这样的经历本身不是病，多数人觉得有帮助。有的学者又说，保罗讲的复活身体和血肉之体不同。<br>
-  **They saw visions**: This is a strong objection. In a study published in 1971 about one in seven widowed people said they had seen the partner who had died. Such an experience is not in itself an illness, and most people found it a help. Some scholars add that the risen body Paul speaks of is not flesh and blood.
-
-基督徒回答，保罗本来反对耶稣，没有为他伤心。他说“埋葬了”，又说“复活了”，指的是同一位耶稣，身体改变了。<br>
+基督徒回答，保罗本来反对耶稣，没有为他伤心。他写“埋葬了”“复活了”，说的是同一位耶稣，身体改变了。<br>
 Christians answer that Paul had been an opponent of Jesus and did not grieve for him. He says “buried” and then “raised”, and means the same Jesus, with a changed body.
 
-坟墓是不是空的，学者意见不一：四卷福音书都说是空的，保罗没有提到。<br>
-Scholars disagree on whether the tomb was empty. All four Gospels say that it was, and Paul does not mention it.
+坟墓是不是空的，学者意见不一。四卷福音书都说，妇女发现坟墓空了；保罗没有提到。叶尔曼说，罗马人通常把尸体留在十字架上。<br>
+Scholars disagree on whether the tomb was empty. All four Gospels say that women found it empty. Paul does not mention this. Bart Ehrman says that the Romans usually left bodies on the cross.
 
 ## 历史到这里，信仰往前走 | Where history stops and faith goes on
 
-历史研究看到，很早就有人说耶稣复活了。神有没有叫他复活，它不能简单地证明。下面是基督徒所信的。<br>
-Historical study can see that people said very early that Jesus had risen. Whether God raised him, it cannot simply prove. What follows is what Christians believe.
+很早就有人说耶稣复活了。神有没有叫他复活，历史研究不能简单地证明。<br>
+People said very early that Jesus had risen. Whether God raised him, historical study cannot simply prove.
 
-他们相信，神叫耶稣复活，就是为他作了证。单有这一点，还不能说明耶稣就是神。可是耶稣赦免过人的罪，在场的人认为，只有神能赦罪（马可福音 2:7）。在基督徒看来，神为他作证，也就认可了他的权柄。所以他们说，在耶稣身上，神自己来了。<br>
-They believe that by raising Jesus God spoke up for him. This alone does not show that Jesus is God. But Jesus had forgiven sins, and people who were there thought that only God can do that (Mark 2:7). As Christians see it, when God spoke up for him, he also confirmed this authority. So they say that in Jesus God himself came.
+基督徒相信，神叫耶稣复活，就是为他作了证。耶稣赦免过人的罪，在场的人认为，只有神能赦罪（马可福音 2:7）。所以在基督徒看来，神也认可了这个权柄；在耶稣身上，神自己来了。<br>
+Christians believe that by raising Jesus God spoke up for him. Jesus had forgiven sins, and people who were there thought that only God can do that (Mark 2:7). So as Christians see it, God also confirmed this authority, and in Jesus God himself came.
+
+别人可以回答，神也能把这样的权柄交给一个人。所以这个理由算不上证明。<br>
+Others can reply that God could give such authority to a human being. So this reason falls short of a proof.
 
 ## 如果神是这样的 | If God is like this
 
-如果是这样，神就知道被朋友丢下的滋味，知道疼，也知道死。保罗写道：“惟有基督在我们还作罪人的时候为我们死，神的爱就在此向我们显明了”（罗马书 5:8）。“罪人”在这里指所有的人，没犯过法的也在内：人离开了神，也亏负过别人。基督徒相信，耶稣的死使人可以和神和好；神没有等人变好，就先爱了人。<br>
-If this is so, God knows what it is to be left by friends, to be in pain, and to die. Paul writes, “But God commends his own love toward us, in that while we were yet sinners, Christ died for us” (Romans 5:8). “Sinners” here means all people, also those who have committed no crime: people have turned away from God and wronged one another. Christians believe that through the death of Jesus people can be at peace with God, and that God did not wait until they were better: he loved them first.
+如果是这样，神就知道被朋友丢下的滋味，知道疼，也知道死。保罗写道：“惟有基督在我们还作罪人的时候为我们死，神的爱就在此向我们显明了”（罗马书 5:8）。“罪人”在这里指所有的人：人离开了神，也亏负过别人。基督徒相信，耶稣的死使人可以和神和好。<br>
+If this is so, God knows what it is to be left by friends, to be in pain, and to die. Paul writes, “But God commends his own love toward us, in that while we were yet sinners, Christ died for us” (Romans 5:8). “Sinners” here means all people: people have turned away from God and wronged one another. Christians believe that through the death of Jesus people can be at peace with God.
 
-还记得那条没有署名的围巾吗？基督徒相信，织围巾的人来敲门了，就是耶稣。你可以自己去看，再作判断。<br>
-Do you remember the scarf without a name? Christians believe that the one who made it has come to the door, and that he is Jesus. You can go and look for yourself, and then judge.
+还记得那条围巾吗？基督徒相信，织围巾的人来敲门了，就是耶稣。<br>
+Do you remember the scarf? Christians believe that the one who made it has come to the door, and that he is Jesus.
