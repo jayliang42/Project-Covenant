@@ -113,6 +113,7 @@ stations:
   about: { zh: "房顶的一角切开了，好让你看见里面。从下往上数：木梁、树枝、芦苇、泥。要从上面打开它，先碰到的是哪一层？", en: "One corner of the roof is cut away so that you can see inside it. Count the layers from the bottom: beams, branches, reeds, earth. If you open the roof from above, which layer do you meet first?" }
   stated: { zh: "那时的人会上房顶，彼得在另一座城的房顶上祷告过。摩西的律法吩咐人，在新房子的房顶四围安栏杆", en: "People went up on their roofs, and Peter once prayed on one in another town. The law of Moses told people to put a railing around the roof of a new house" }
   guess: { zh: "经文没有说这座房子的房顶用什么做，泥顶是推测。每一层的厚薄，木梁的数目，撑着梁的柱子，房顶的矮边，石滚子和放在这里的别的东西，都是推测", en: "The text does not say what this roof was made of, so the earth roof is a guess. So are the thickness of each layer, the number of beams, the posts that hold them up, the low edge around the roof, and the stone roller and other things lying here" }
+  dial: { zh: "一层一层铺上房顶", en: "Lay the roof, layer by layer" }
   history:
   - text: { zh: "考古学家认为，这些房顶用木梁做架子，上面铺芦苇，再抹一层泥。压平晒干以后，房顶可以用来干轻活、睡觉、存放东西和晒农产品。", en: "Archaeologists think that these roofs had wooden beams, with reeds laid over them and a layer of mud on top. Once it was smooth and dry, the roof could be used for light work, sleeping, storage and drying crops." }
     source: { label: { zh: "格雷，2014 年", en: "Grey, 2014" }, url: "https://rsc.byu.edu/ministry-peter-chief-apostle/simon-peter-capernaum-archaeological-survey-first-century-village" }
@@ -128,6 +129,7 @@ stations:
   about: { zh: "马可用的希腊词意思是“挖开”，路加写的是“从瓦间”。看看洞口的两边：四个人有没有弄断木梁？", en: "The Greek word in Mark means “dug out”, and Luke writes “through the tiles”. Look along both sides of the opening: did the four have to break a beam?" }
   stated: { zh: "他们在耶稣所在的地方拆通了房顶，把这个人连褥子缒到当中，正在耶稣面前", en: "They opened the roof where Jesus was, and let the man down on his mat into the middle, in front of Jesus" }
   guess: { zh: "洞口开在两根梁中间，所以梁都是完整的。洞口的大小，绳子，用什么挖，挖出来的土，都是推测。这里画的泥顶合乎马可的说法。照路加的说法，房顶也可能有瓦", en: "The opening lies between two beams, so no beam is broken. Its size, the ropes, the way they dug and the heap of earth are guesses. The earth roof shown here fits the word in Mark. From Luke's words, the roof may have had tiles" }
+  dial: { zh: "把褥子缒下去", en: "Let the mat down" }
   history:
   - text: { zh: "马可用的希腊词意思是“挖开”。", en: "The Greek word in Mark means “dug out”." }
     source: { label: { zh: "希腊文词典，BibleHub", en: "Greek lexicons, BibleHub" }, url: "https://biblehub.com/greek/1846.htm" }
@@ -151,6 +153,7 @@ stations:
   about: { zh: "抬头看，光从洞口照下来。上面有几个人在往下看？耶稣先说的是赦罪。他没有说，这个人瘫痪是因为犯了罪。", en: "Look up. Light falls through the opening. How many people are looking down? Jesus speaks first of forgiveness. He does not say that the man is paralysed because he sinned." }
   stated: { zh: "耶稣看见“他们的信心”。有几个文士坐在那里，就是教导律法的人。他们心里议论，耶稣知道，就问他们哪一样容易（可 2:8-9）", en: "Jesus saw “their faith”. Some scribes, teachers of the law, were sitting there. Jesus knew what they were thinking, and he asked them which is easier (Mark 2:8-9)" }
   guess: { zh: "屋子的大小借自村里的一间屋子，那是4世纪末改建以后的尺寸。有多少人也是推测：在耶稣面前留出4平方米空地，其余的地方每平方米站两个人，大约65人；站四个人，大约130人。各人的位置，灯，撑着梁的柱子，也都是推测。场景里没有画耶稣，你左后方的那个角落是留给他的位置", en: "The size is borrowed from a room in the village, measured as it was after a rebuilding in the late fourth century. The number of people is a guess too. With four square metres left open in front of Jesus, there is room for about 65 with two to a square metre, or about 130 with four. Their places, the lamp, and the posts under the beams are guesses too. Jesus is not shown. The corner behind you on the left is the place kept for him" }
+  dial: { zh: "把褥子缒下去", en: "Let the mat down" }
   history:
   - text: { zh: "发掘的人公布过村里一间屋子的尺寸：里面约5.8米乘6.45米，大约37平方米。这是4世纪末改建以后的尺寸，当时北墙重砌了，另外三面还是旧墙。", en: "The excavators published the size of one room in the village: 5.8 by 6.45 m inside, about 37 square metres. This is its size after a rebuilding that they date to the late fourth century. The north wall was new then, and the other three walls were the old ones." }
     source: { label: { zh: "洛弗雷达论改建的房子，1996 年", en: "Loffreda on the rebuilt house, 1996" }, url: "https://web.archive.org/web/19970124134624/http://www.christusrex.org/www1/ofm/sites/TScpdomu.html" }

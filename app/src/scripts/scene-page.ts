@@ -11,6 +11,7 @@ const engines: Record<string, () => Promise<Engine>> = {
   noah: () => import('./scenes/noah.js').then((m) => m.mountNoah as unknown as Engine),
   temple: () => import('./scenes/temple.js').then((m) => m.mountTemple as unknown as Engine),
   capernaum: () => import('./scenes/capernaum.js').then((m) => m.mountCapernaum as unknown as Engine),
+  philippi: () => import('./scenes/philippi.js').then((m) => m.mountPhilippi as unknown as Engine),
 };
 
 const body = document.body;
@@ -71,6 +72,8 @@ function openStop(i: number) {
   $('.stops').scrollTop = 0;
   all('.next').forEach((b) => (b.hidden = Number(b.dataset.from) !== i));
   all('.dial').forEach((d) => (d.hidden = Number(d.dataset.at) !== i));
+  all('.care-next').forEach((n) => (n.hidden = Number(n.dataset.from) !== i)); // the note before a hard stop
+  $('.scene-card').scrollTop = 0;
   $('#prev').style.visibility = i > 0 ? 'visible' : 'hidden';
   all('.dots button').forEach((b, k) => b.setAttribute('aria-current', String(k === i)));
   history.replaceState(null, '', `#${stops[i].dataset.stop}`);
@@ -178,6 +181,7 @@ function textOnly(e?: unknown) {
 $('#start').addEventListener('click', () => go(0));
 $('#prev').addEventListener('click', () => go(current - 1));
 all('.next').forEach((b) => b.addEventListener('click', () => go(current + 1)));
+all('.skip').forEach((b) => b.addEventListener('click', () => go(stops.findIndex((s) => s.dataset.stop === b.dataset.skip))));
 all('[data-goto]').forEach((b) => b.addEventListener('click', () => go(Number(b.dataset.goto))));
 $('#above').addEventListener('click', () =>
   cut(() => {

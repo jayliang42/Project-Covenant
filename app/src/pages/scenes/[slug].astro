@@ -8,15 +8,14 @@ import Bi from '../../components/Bi.astro';
 import Icon from '../../components/Icon.astro';
 import { APP } from '../../config';
 import { url } from '../../lib/content';
-import { loadScenes } from '../../lib/scenes.mjs';
+import { careBefore, loadScenes } from '../../lib/scenes.mjs';
 
 export function getStaticPaths() {
   return loadScenes().map((scene) => ({ params: { slug: scene.slug }, props: { scene } }));
 }
 const { scene } = Astro.props;
-// Stops where the visitor can move something with a slider.
-const lower = { zh: '把褥子缒下去', en: 'Let the mat down' };
-const dials = ({ capernaum: { roof: { zh: '一层一层铺上房顶', en: 'Lay the roof, layer by layer' }, opening: lower, room: lower } } as Record<string, Record<string, { zh: string; en: string }>>)[scene.engine] ?? {};
+// `dial` on a stop is the label of its slider. `care` is a note before a hard stop: it stands on the card of the stop before,
+// with a way past, and at the top of the stop itself, where a reader can also arrive by a dot, the map or a link.
 ---
 <!doctype html>
 <html lang="zh-Hans" data-lang-mode="zh" data-theme="dark" data-size="m" data-base={url('')}>
@@ -57,8 +56,14 @@ const dials = ({ capernaum: { roof: { zh: '一层一层铺上房顶', en: 'Lay t
       <section class="scene-card" aria-live="polite">
         <div class="stops">
           {scene.stations.map((s, i) => (
-            <article data-stop={s.id} data-index={i} data-name={s.name.zh} data-name-en={s.name.en}>
+            <article id={`text-${s.id}`} data-stop={s.id} data-index={i} data-name={s.name.zh} data-name-en={s.name.en}>
               <h2><Bi text={s.name} /></h2>
+              {s.care && (
+                <div class="care" role="note">
+                  <p><Bi text={s.care} /></p>
+                  <a class="skip-text" href={`#text-${scene.stations[i + 1].id}`}><T zh="跳过这一站" en="Leave this stop out" /></a>
+                </div>
+              )}
               <p class="size"><Bi text={s.size} /></p>
               {s.verses.map((v) => (
                 <blockquote>
@@ -92,8 +97,14 @@ const dials = ({ capernaum: { roof: { zh: '一层一层铺上房顶', en: 'Lay t
             </article>
           ))}
         </div>
-        {scene.stations.map((s, i) => dials[s.id] && (
-          <label class="dial only-3d" data-at={i} hidden><span><Bi text={dials[s.id]} /></span><input type="range" min="0" max="1" step="0.01" value="0" /></label>
+        {scene.stations.map((s, i) => s.dial && (
+          <label class="dial only-3d" data-at={i} hidden><span><Bi text={s.dial} /></span><input type="range" min="0" max="1" step="0.01" value="0" /></label>
+        ))}
+        {scene.stations.map((s, i) => s.care && (
+          <div class="care care-next only-3d" role="note" data-from={i - 1} hidden>
+            <p><Bi text={careBefore(s.care)} /></p>
+            <button class="pill skip" type="button" data-skip={scene.stations[i + 1].id}><T zh="跳过这一站" en="Leave this stop out" /></button>
+          </div>
         ))}
         <nav class="only-3d">
           <button class="pill" type="button" id="prev"><T zh="后退" en="Back" /></button>
@@ -151,18 +162,21 @@ const dials = ({ capernaum: { roof: { zh: '一层一层铺上房顶', en: 'Lay t
   .scene .history li { margin-bottom: 10px; }
   .scene .history a { color: var(--glow); }
   html[data-lang-mode="both"] .scene .bi-en { color: var(--soft); }
+  .scene .care { margin: 0 0 16px; padding: 12px 14px; border: 1px solid var(--glow); border-radius: 10px; }
+  .scene .care p { margin: 0; line-height: 1.6; }
+  .scene .skip-text { display: inline-flex; align-items: center; min-height: 44px; color: var(--glow); font-weight: 700; }
 
   /* text version */
   .scene[data-mode="text"] :is(.only-3d, .dots, .labels, #gl, #fade, .above-note, .to-text) { display: none !important; }
   .scene:not([data-has3d]) .has-3d { display: none; }
   .scene[data-mode="text"] main { max-width: 720px; margin: 0 auto; padding: calc(84px + var(--safe-top)) 20px 80px; }
   .scene[data-mode="text"] .intro h1 { font-size: 44px; margin-bottom: 12px; }
-  .scene[data-mode="text"] article { padding-top: 44px; }
+  .scene[data-mode="text"] article { padding-top: 44px; scroll-margin-top: calc(24px + var(--safe-top)); }
   .scene[data-mode="text"] article h2 { font-size: 28px; }
 
   /* 3D version */
   .scene[data-mode="3d"] { position: fixed; inset: 0; overflow: hidden; }
-  .scene[data-mode="3d"] .to-3d { display: none; }
+  .scene[data-mode="3d"] :is(.to-3d, .skip-text) { display: none; }
   .scene #gl { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; }
   .scene #fade { position: fixed; inset: 0; background: #0d0720; opacity: 0; pointer-events: none; transition: opacity .3s; }
   .scene[data-mode="3d"] .intro { position: fixed; left: max(6vw, 20px); right: 20px; bottom: max(7vh, 28px); max-width: 560px; text-shadow: 0 1px 14px #170f33; }
@@ -181,6 +195,14 @@ const dials = ({ capernaum: { roof: { zh: '一层一层铺上房顶', en: 'Lay t
   .scene .dial:not([hidden]) ~ nav { border-top: 0; }
   .scene .dial input { width: 100%; height: 44px; margin: 0; accent-color: var(--glow); cursor: pointer; }
   .scene .dial input:focus-visible { outline: 3px solid var(--glow); outline-offset: -4px; border-radius: 10px; }
+  .scene .care-next { margin: 8px 14px 4px; }
+  /* `position` and `background` undo the site-wide `.skip`, the hidden link to the main text. */
+  .scene .scene-card .skip { position: static; width: 100%; min-height: 48px; margin-top: 10px; justify-content: center; border: 1px solid var(--rule); background: none; font-weight: 700; white-space: normal; }
+  /* A card that ends with a note scrolls as a whole, so the note is read on the way to its two buttons. The slider stays in sight. */
+  .scene[data-mode="3d"] .scene-card:has(.care-next:not([hidden])) { display: block; overflow-y: auto; overscroll-behavior: contain; }
+  .scene[data-mode="3d"] .scene-card:has(.care-next:not([hidden])) .stops { overflow: visible; }
+  .scene .scene-card:has(.care-next:not([hidden])) .dial { position: sticky; bottom: 0; background: var(--panel); }
+  .scene .scene-card:has(.care-next:not([hidden])) nav { border-top: 0; }
   .scene .dots { position: fixed; display: flex; }
   .scene .dots button { width: 30px; height: 44px; padding: 0; border: 0; background: none; display: grid; place-items: center; }
   .scene .dots button::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: rgb(246 239 226 / 50%); }
