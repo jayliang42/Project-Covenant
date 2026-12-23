@@ -93,8 +93,8 @@ Abram was seventy-five when he set out (Genesis 12:4), and his wife Sarai had no
 后来，神带他到外面看星星，说他的后裔也要这样多。亚伯兰信了，神就算他为义（创 15:5-6）。<br>
 Later God took him outside to look at the stars and said his descendants would be as many. Abram believed, and God counted him righteous (Genesis 15:5-6).
 
-可是等待很漫长。亚伯兰照撒莱的主意，和使女夏甲生了以实玛利（创 16 章）。后来神给他改名叫亚伯拉罕，给撒莱改名叫撒拉（创 17:5, 15）。后来在基拉耳，亚伯拉罕自己也说撒拉是他的妹妹（创 20:1-2）。直到他一百岁，撒拉才生了以撒（创 21:2-5）。<br>
-But the wait was long. On Sarai's suggestion Abram had a son, Ishmael, with her servant Hagar (Genesis 16). Later God renamed him Abraham and renamed Sarai Sarah (Genesis 17:5, 15). Later, in Gerar, Abraham himself said that Sarah was his sister (Genesis 20:1-2). He was a hundred when Sarah bore Isaac (Genesis 21:2-5).
+可是等待很漫长。亚伯兰照撒莱的主意，和使女夏甲生了以实玛利（创 16 章）。后来神给他改名叫亚伯拉罕，给撒莱改名叫撒拉（创 17:5, 15）。在基拉耳，亚伯拉罕自己也说撒拉是他的妹妹（创 20:1-2）。直到他一百岁，撒拉才生了以撒（创 21:2-5）。<br>
+But the wait was long. On Sarai's suggestion Abram had a son, Ishmael, with her servant Hagar (Genesis 16). Later God renamed him Abraham and renamed Sarai Sarah (Genesis 17:5, 15). In Gerar Abraham himself said that Sarah was his sister (Genesis 20:1-2). He was a hundred when Sarah bore Isaac (Genesis 21:2-5).
 
 ## 应许传了下去 | The promise passes on
 
