@@ -95,7 +95,7 @@ const scenes = [
 export const spread = (): Scroll => ({
   id: 'cain-to-babel', kind: 'scroll', layout: 'under', w: 320, h: 108,
   title: t('从该隐到巴别', 'From Cain to Babel'),
-  lead: t('五个场景，按经文的次序。红线到巴别塔散开，又从一个家庭接着往前走。', 'Five scenes in the order of the text. The red line flies apart at Babel and goes on with one family.'),
+  lead: t('红线到巴别塔散开，又从一个家庭往前走。', 'The red line flies apart at Babel and goes on with one family.'),
   scenes: [
     { name: t('该隐和亚伯', 'Cain and Abel'), text: t('兄弟两人都献上供物。该隐大大地发怒，在田间杀了弟弟。神立了记号保护该隐。', 'Both brothers bring a gift. Cain is very angry and kills his brother in the field. God puts a mark on Cain to protect him.'), refs: ['Genesis 4:3-8', 'Genesis 4:15'], art: scenes[0] },
     { name: t('洪水', 'The flood'), text: t('地上满了罪恶，神心中忧伤。挪亚一家和各样的动物进了方舟。', 'The earth is full of evil, and God is grieved. Noah’s family and every kind of animal go into the ark.'), refs: ['Genesis 6:5-8', 'Genesis 7:13-18'], art: scenes[1] },
@@ -111,7 +111,7 @@ const life = (zh: string, en: string, years: number, sonAt: number, sonZh: strin
 export const lives = (): Lives => ({
   id: 'enoch-generations', kind: 'lives', max: 969,
   title: t('从亚当到挪亚，十代人', 'Ten generations, Adam to Noah'),
-  lead: t('每条线是一个人的一生，线越长，年岁越大。竖线停在“就死了”。以诺的线没有停住。', 'Each line is one life. A longer line means more years. The bar at the end is where “he died.” Enoch’s line has no bar.'),
+  lead: t('每条线是一个人的年岁。竖线是“就死了”。以诺的线没有停住。', 'Each line is one life, in years. The bar is “he died.” Enoch’s line has no bar.'),
   note: t('线上的圆点是下一个名字出生的年岁。挪亚的圆点是五百岁，圣经在那里写他生了三个儿子。数字照创世记 5 章的写法；基督徒对这些年岁有不同的理解。挪亚的总年岁在创世记 9:29。', 'The dot on each line marks the age at which the next person was born. Noah’s dot stands at 500, where the Bible names his three sons. The numbers are the ones Genesis 5 gives, and Christians understand them in different ways. Noah’s total comes from Genesis 9:29.'),
   lives: [
     life('亚当', 'Adam', 930, 130, '塞特', 'Seth', 'Genesis 5:3-5'),
