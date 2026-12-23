@@ -74,8 +74,8 @@ sources:
 
 ## 旷野里的声音 | A voice in the wilderness
 
-约翰是祭司撒迦利亚的儿子（路 3:2）。他在旷野生活，穿骆驼毛的衣服，吃蝗虫和野蜜（可 1:6）。他叫人悔改，就是离开罪，转向神。来的人承认自己的罪，他就在约旦河里给他们施洗，所以人叫他施洗约翰（可 1:4-5）。<br>
-John was the son of the priest Zechariah (Luke 3:2). He lived in the wilderness, wore clothes of camel's hair, and ate locusts and wild honey (Mark 1:6). He called people to repent, that is, to leave their sins and turn to God. They confessed their sins, and he baptized them in the water of the Jordan River, so people called him John the Baptist (Mark 1:4-5).
+约翰是祭司撒迦利亚的儿子（路 1:5；3:2）。他在旷野生活，穿骆驼毛的衣服，吃蝗虫和野蜜（可 1:6）。他叫人悔改，就是离开罪，转向神。来的人承认自己的罪，他就在约旦河里给他们施洗，所以人叫他施洗约翰（可 1:4-5）。<br>
+John was the son of the priest Zechariah (Luke 1:5; 3:2). He lived in the wilderness, wore clothes of camel's hair, and ate locusts and wild honey (Mark 1:6). He called people to repent, that is, to leave their sins and turn to God. They confessed their sins, and he baptized them in the water of the Jordan River, so people called him John the Baptist (Mark 1:4-5).
 
 众人问他，他们当做什么。他说，有两件衣裳的人，要分给没有的人（路 3:10-11）。税吏就是收税的人，他们也来问他（路 3:12）。<br>
 The people asked him what they should do. He said that anyone with two coats should share with someone who had none (Luke 3:10-11). Tax collectors came and asked him too (Luke 3:12).
@@ -93,8 +93,8 @@ The New Testament says that Jesus did not sin (Hebrews 4:15). Why then did he re
 
 ## 众人都往他那里去 | Everyone is going to him
 
-有人猜想，约翰会不会是基督，就是神应许的君王（路 3:15）。约翰说他不是（约 1:20）。<br>
-Some people wondered whether John might be the Christ, the king God had promised (Luke 3:15). John said that he was not (John 1:20).
+有人猜想，约翰会不会是基督，就是神应许的君王（路 3:15）。约翰说他不是（约 1:20）。他说，自己是旷野里的声音，叫人为主预备道路（约 1:23）。<br>
+Some people wondered whether John might be the Christ, the king God had promised (Luke 3:15). John said that he was not (John 1:20). He said that he was a voice in the wilderness, telling people to make the way ready for the Lord (John 1:23).
 
 约翰福音说，施洗约翰看见耶稣，就说：“看哪，神的羔羊，除去世人罪孽的！”（约 1:29）。以色列人献羊羔为祭（出 29:38-39），所以这个说法让人想到献祭。第二天，约翰的两个门徒就去跟从耶稣（约 1:35-37）。<br>
 In John's Gospel, when John the Baptist saw Jesus, he said, “Behold, the Lamb of God, who takes away the sin of the world!” (John 1:29). Israel offered lambs as sacrifices (Exodus 29:38-39), so these words bring a sacrifice to mind. The next day two of John's disciples went and followed Jesus (John 1:35-37).

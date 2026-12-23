@@ -21,8 +21,8 @@ scripture:
 reflect:
   - zh: 耶稣问门徒：“你们说我是谁？”如果今天有人问你对耶稣的印象，你会怎么回答？
     en: Jesus asked his disciples, "But who do you say that I am?" If someone asked what you think of Jesus today, what would you say?
-  - zh: 为什么耶稣在福音书里既行大能、赦免人的罪，却又主动走上十字架服事人？
-    en: Why does the Jesus of the Gospels both claim authority to forgive sins and yet kneel to serve and go to the cross?
+  - zh: 耶稣说自己有赦罪的权柄，又说他来是要服事人、舍命。你觉得这两件事怎样放在一起？
+    en: Jesus said that he had authority to forgive sins, and also that he came to serve and to give his life. How do you think these two fit together?
 check:
   - q: { zh: "耶稣对一个瘫痪的人说，他的罪赦了。旁边几个文士心里不同意。他们的理由是什么（可 2:7）？", en: "Jesus told a paralyzed man that his sins were forgiven. Some scribes nearby disagreed in their hearts. What was their reason (Mark 2:7)?" }
     section: 2
@@ -47,12 +47,12 @@ check:
       - { zh: "离开本地，到外国去住", en: "He must leave and live in another country" }
       - { zh: "受苦、被杀，然后复活", en: "He must suffer, be killed, and rise again" }
     answer: 2
-    explain: { zh: "耶稣说，他必须受许多的苦，被杀，过三天复活。彼得没有想到会这样，就拉着他劝他（可 8:32）。", en: "Jesus said that he must suffer many things, be killed, and after three days rise again. Peter took him aside and objected (Mark 8:32)." }
+    explain: { zh: "耶稣说，他必须受许多的苦，被杀，过三天复活。彼得就拉着他，劝他（可 8:32）。", en: "Jesus said that he must suffer many things, be killed, and after three days rise again. Peter took him aside and objected (Mark 8:32)." }
   - type: match
     q: { zh: "在马可福音里，谁怎样说耶稣？", en: "In Mark's Gospel, who said what about Jesus?" }
     section: 5
     pairs:
-      - { left: { zh: "有些众人", en: "Some of the people" }, right: { zh: "他是先知里的一位", en: "He is one of the prophets" } }
+      - { left: { zh: "众人中有些人", en: "Some of the people" }, right: { zh: "他是先知里的一位", en: "He is one of the prophets" } }
       - { left: { zh: "几个文士", en: "Some scribes" }, right: { zh: "他说的话冒犯神", en: "His words offend God" } }
       - { left: { zh: "彼得", en: "Peter" }, right: { zh: "他是基督", en: "He is the Christ" } }
       - { left: { zh: "耶稣自己", en: "Jesus himself" }, right: { zh: "他来是要服事人", en: "He came to serve" } }
@@ -100,21 +100,21 @@ Mark tells how some people carried a paralyzed man to Jesus. Jesus said to him, 
 文士想，只有神能赦罪。耶稣说，他在地上有赦罪的权柄。他叫那人起来，那人就拿着褥子走出去了（可 2:7-12）。<br>
 The scribes thought that only God can forgive sins. Jesus said that he had authority on earth to forgive them. He told the man to get up, and the man took his mat and walked out (Mark 2:7-12).
 
-耶稣也和税吏一同吃饭。税吏就是收税的人，有人问他为什么和这样的人同席（可 2:15-16）。<br>
-Jesus also ate with tax collectors, and some asked why he shared a table with such people (Mark 2:15-16).
+耶稣也和税吏一同吃饭。税吏就是收税的人。有些文士就问门徒，耶稣为什么和这样的人同席（可 2:15-16）。<br>
+Jesus also ate with tax collectors, and some scribes asked his disciples why he shared a table with such people (Mark 2:15-16).
 
-后来他在路上问门徒，人说他是谁。他们说，有人说是施洗的约翰，有人说是以利亚，有人说是先知里的一位（可 8:27-28）。先知是替神说话的人，以利亚是古时的先知。耶稣又问：“你们说我是谁？”（可 8:29）。<br>
-Later, on the road, he asked his disciples who people said he was. They said that some called him John the Baptizer, some Elijah, and others one of the prophets (Mark 8:27-28). A prophet is someone who speaks for God, and Elijah was a prophet of long ago. Then Jesus asked, “But who do you say that I am?” (Mark 8:29).
+后来他在路上问门徒，人说他是谁。他们说，有人说是施洗约翰，有人说是以利亚，有人说是先知里的一位（可 8:27-28）。施洗约翰在约旦河给人施洗（可 1:4-5）。先知是替神说话的人，以利亚是古时的先知。耶稣又问：“你们说我是谁？”（可 8:29）。<br>
+Later, on the road, he asked his disciples who people said he was. They said that some called him John the Baptist, some Elijah, and others one of the prophets (Mark 8:27-28). John the Baptist baptized people in the Jordan River (Mark 1:4-5). A prophet is someone who speaks for God, and Elijah was a prophet of long ago. Then Jesus asked, “But who do you say that I am?” (Mark 8:29).
 
 ## 彼得的回答 | Peter's answer
 
 彼得说：“你是基督”（可 8:29）。“基督”来自希腊文，“弥赛亚”来自希伯来文，意思都是受膏的人。古时以色列人立王，要把油倒在他头上，这叫作膏（撒上 16:13）。<br>
 Peter said, “You are the Christ” (Mark 8:29). “Christ” comes from Greek and “Messiah” from Hebrew, and both mean the anointed one. When Israel of old made a man king, oil was poured on his head, and this is called anointing (1 Samuel 16:13).
 
-大卫是以色列古时的王。耶稣那个时代，有些犹太人盼望神兴起大卫的子孙作王，使外族人离开耶路撒冷。有一首犹太人的祷告诗就这样求神。<br>
-David was a king of Israel long before. In the time of Jesus, some Jews hoped that God would raise up a son of David as king and free Jerusalem from foreign nations. One Jewish prayer asks God for this.
+大卫是以色列古时的王。古时有些犹太人盼望神兴起大卫的子孙作王，使外族人离开耶路撒冷。有一首犹太人的祷告诗就这样求神。<br>
+David was a king of Israel long before. Some Jews of old hoped that God would raise up a son of David as king and free Jerusalem from foreign nations. One Jewish prayer asks God for this.
 
-耶稣叫门徒先不要告诉人。然后他讲到自己必须遇见的事（可 8:30-31）。<br>
+耶稣叫门徒不要告诉人。然后他讲到自己必须遇见的事（可 8:30-31）。<br>
 Jesus told the disciples to tell no one. Then he spoke of what must happen to him (Mark 8:30-31).
 
 ## 今天的回答 | Answers today

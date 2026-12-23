@@ -44,7 +44,7 @@ check:
     answer: 2
     explain: { zh: "亚拿对一切盼望耶路撒冷得救赎的人讲说这孩子的事。所以，等候的人不只有西面和亚拿。", en: "Anna spoke of the child to all who were looking for redemption in Jerusalem. So Simeon and Anna were not the only ones waiting." }
   - type: order
-    q: { zh: "婴孩耶稣被带进圣殿那天的事，请按先后排好。", en: "Put the events of the day the baby Jesus was brought to the temple in order." }
+    q: { zh: "婴孩耶稣被带进圣殿，前后有这几件事。请按先后排好。", en: "Put these events in order, from the time the baby Jesus was brought to the temple." }
     section: 5
     items:
       - { zh: "父母抱着孩子进圣殿", en: "The parents bring the child into the temple" }

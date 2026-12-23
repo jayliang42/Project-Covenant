@@ -72,8 +72,8 @@ In the synagogue was a man with an unclean spirit, an evil spirit that harms peo
 耶稣对污鬼说：“不要作声！从这人身上出来吧。”污鬼就出来了。众人都惊讶，说连污鬼也听从他（可 1:25-27）。<br>
 Jesus said to the spirit, “Be quiet, and come out of him!” The spirit came out. The people were amazed that even the unclean spirits obeyed him (Mark 1:25-27).
 
-生病和被污鬼附着是两回事，马可也分开来写（可 1:32）。这个故事不是治疗精神疾病的方法。如果你或身边的人心里很痛苦，或者听见别人听不见的声音，请找医生。如果有人想伤害自己，请马上拨打当地的急救电话或危机热线。<br>
-Being ill and having an unclean spirit are different things, and Mark names them separately (Mark 1:32). This story is not a treatment for mental illness. If you or someone near you is in great distress, or hears voices that others do not hear, please see a doctor. If someone is thinking of self-harm, call your local emergency number or a crisis line at once.
+生病和被污鬼附着是两回事，马可也分开来写（可 1:32）。这个故事不是治疗精神疾病的方法。如果你或身边的人心里很痛苦，或者听见别人听不见的声音，请找医生。听见这样的声音，不表示人被污鬼附着。如果有人想伤害自己，请马上拨打当地的急救电话或危机热线。<br>
+Being ill and having an unclean spirit are different things, and Mark names them separately (Mark 1:32). This story is not a treatment for mental illness. If you or someone near you is in great distress, or hears voices that others do not hear, please see a doctor. Hearing such voices does not mean that a person has an unclean spirit. If someone is thinking of self-harm, call your local emergency number or a crisis line at once.
 
 ## 西门的家 | Simon's house
 

@@ -63,7 +63,7 @@ The Sabbath is the seventh day of the week, a day to rest and worship God (Exodu
 耶稣念道：“主的灵在我身上，因为他用膏膏我，叫我传福音给贫穷的人”（路 4:18）。膏就是把油倒在人头上，表示神拣选了他，像大卫作王以前那样（撒上 16:12-13）。福音就是好消息。<br>
 Jesus read, “The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor” (Luke 4:18). To anoint is to pour oil on someone's head as a sign that God has chosen him, as was done to David before he was king (1 Samuel 16:12-13).
 
-这个人又要叫被掳的得释放，失明的得看见，受压制的得自由，还要报告神悦纳人的禧年（路 4:18-19）。在以色列，每五十年有一个禧年，那一年要向遍地的人宣告自由（利 25:10）。<br>
+这个人又要叫被掳的得释放，失明的得看见，受压制的得自由，还要报告主悦纳人的年，和合本译作禧年（路 4:18-19）。在以色列，每五十年有一个禧年，那一年要向遍地的人宣告自由（利 25:10）。<br>
 This person would also bring release to captives, sight to the blind and freedom to the crushed, and would announce “the acceptable year of the Lord” (Luke 4:18-19). The Chinese Union Version calls it a year of jubilee. In Israel every fiftieth year was a jubilee, when liberty was proclaimed to all the people of the land (Leviticus 25:10).
 
 耶稣把书卷起来，坐下。会堂里的人都看着他（路 4:20）。<br>
@@ -71,8 +71,8 @@ Jesus closed the book and sat down. Everyone in the synagogue was looking at him
 
 ## 这不是约瑟的儿子吗 | Isn't this Joseph's son?
 
-耶稣说：“今天这经应验在你们耳中了”（路 4:21）。众人希奇他的话，说：“这不是约瑟的儿子吗？”（路 4:22）。他们是惊讶，还是不信？路加没有说明。<br>
-Jesus said, “Today, this Scripture has been fulfilled in your hearing” (Luke 4:21). The people wondered at his words and said, “Isn’t this Joseph’s son?” (Luke 4:22). Were they amazed, or did they doubt him? Luke does not say.
+耶稣说：“今天这经应验在你们耳中了”（路 4:21）。众人都称赞他，希奇他的话，又说：“这不是约瑟的儿子吗？”（路 4:22）。路加没有说明，他们为什么这样问。<br>
+Jesus said, “Today, this Scripture has been fulfilled in your hearing” (Luke 4:21). The people all spoke well of him and wondered at his words. They said, “Isn’t this Joseph’s son?” (Luke 4:22). Luke does not explain why they asked this.
 
 耶稣说，没有先知在自己家乡被人悦纳（路 4:24）。他讲到以利亚，那是古时以色列的先知。饥荒的时候，神差他到撒勒法，去一个寡妇那里（路 4:25-26）。后来又有先知以利沙。那时有一个人的大痲疯得了洁净，他是叙利亚人乃缦（路 4:27）。<br>
 Jesus said that no prophet is accepted in his hometown (Luke 4:24). He spoke of Elijah, a prophet of Israel long before. In a famine God sent him to a widow in Zarephath (Luke 4:25-26). Later came the prophet Elisha. In his time one man was cleansed of leprosy, Naaman the Syrian (Luke 4:27).

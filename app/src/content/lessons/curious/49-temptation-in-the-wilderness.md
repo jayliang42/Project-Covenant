@@ -85,16 +85,16 @@ This story does not tell anyone to go without food for forty days.
 魔鬼说，耶稣若是神的儿子，可以叫石头变成食物。耶稣说，经上记着：“人活着，不是单靠食物，乃是靠神口里所出的一切话”（太 4:3-4）。<br>
 The devil said that if Jesus was the Son of God, he could turn stones into bread. Jesus said that it is written, “Man shall not live by bread alone, but by every word that proceeds out of God’s mouth” (Matthew 4:3-4).
 
-魔鬼又带他站在圣殿的顶上，叫他跳下去。这一次魔鬼也引用圣经。诗篇是圣经里的一卷诗歌，有一首说，神的使者要用手托着人（太 4:5-6；诗 91:11-12）。<br>
-Then the devil set him on the top of the temple and told him to jump. This time the devil quoted Scripture too. The Psalms are a book of songs in the Bible, and one of them says that God's angels will hold a person up in their hands (Matthew 4:5-6; Psalm 91:11-12).
+魔鬼又带他站在圣殿的顶上，叫他跳下去。这一次魔鬼也引用圣经。诗篇是圣经里的一卷诗歌，有一首说，神的使者要用手托着人（太 4:5-6；诗 91:11-12）。耶稣没有跳。<br>
+Then the devil set him on the top of the temple and told him to jump. This time the devil quoted Scripture too. The Psalms are a book of songs in the Bible, and one of them says that God's angels will hold a person up in their hands (Matthew 4:5-6; Psalm 91:11-12). Jesus did not jump.
 
 如果你有伤害自己的念头，请现在就告诉信任的人，或者拨打当地的急救电话或危机热线。<br>
 If you have thoughts of harming yourself, please tell someone you trust now, or call your local emergency number or a crisis line.
 
 ## 世上的万国 | The kingdoms of the world
 
-耶稣说：“经上又记着说：不可试探主你的神”（太 4:7）。他没有跳。<br>
-Jesus said, “Again, it is written, ‘You shall not test the Lord, your God’” (Matthew 4:7). He did not jump.
+耶稣说：“经上又记着说：不可试探主你的神”（太 4:7）。<br>
+Jesus said, “Again, it is written, ‘You shall not test the Lord, your God’” (Matthew 4:7).
 
 魔鬼带他上了一座高山，把世上的万国指给他看。魔鬼说，耶稣若拜他，这一切就都给耶稣。耶稣叫撒但退去，说经上记着，只可拜主你的神，单要事奉他（太 4:8-10）。魔鬼就离开了，有天使来伺候耶稣（太 4:11）。<br>
 The devil took him up a high mountain and showed him all the kingdoms of the world. He said that he would give Jesus all of this if Jesus worshiped him. Jesus told Satan to go away, because it is written that one must worship the Lord God and serve him only (Matthew 4:8-10). The devil left, and angels came and served Jesus (Matthew 4:11).

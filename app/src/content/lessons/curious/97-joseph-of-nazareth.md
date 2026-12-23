@@ -68,8 +68,11 @@ Their engagement was a serious bond, and Matthew already calls Joseph “her hus
 
 ## 第一个梦 | The first dream
 
-约瑟不愿意当众羞辱马利亚，想悄悄地和她分开（太 1:19）。他正在想这事，天使在梦中对他说，不要怕，把马利亚娶过来，因为她所怀的孕是从圣灵来的。她要生一个儿子，约瑟要给他起名叫耶稣，“因他要将自己的百姓从罪恶里救出来”（太 1:20-21）。<br>
-Joseph did not want to shame Mary in public, and he meant to part from her quietly (Matthew 1:19). While he was thinking about it, an angel spoke to him in a dream. The angel told him not to be afraid to take Mary as his wife, because the child in her was from the Holy Spirit. She would have a son, and Joseph was to name him Jesus, “for it is he who shall save his people from their sins” (Matthew 1:20-21).
+约瑟不愿意当众羞辱马利亚，想悄悄地和她分开（太 1:19）。<br>
+Joseph did not want to shame Mary in public, and he meant to part from her quietly (Matthew 1:19).
+
+他正在想这事，天使在梦中对他说，不要怕，把马利亚娶过来，因为她所怀的孕是从圣灵来的。她要生一个儿子，约瑟要给他起名叫耶稣，“因他要将自己的百姓从罪恶里救出来”（太 1:20-21）。<br>
+While he was thinking about it, an angel spoke to him in a dream. The angel told him not to be afraid to take Mary as his wife, because the child in her was from the Holy Spirit. She would have a son, and Joseph was to name him Jesus, “for it is he who shall save his people from their sins” (Matthew 1:20-21).
 
 约瑟醒了，就照天使的话把马利亚娶过来。孩子生下来，他给他起名叫耶稣（太 1:24-25）。<br>
 When Joseph woke up, he took Mary as his wife, as the angel had said. When the child was born, he named him Jesus (Matthew 1:24-25).
