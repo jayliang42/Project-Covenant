@@ -230,7 +230,7 @@ export function bethany(): Sheet {
       fact(t('往犹太去', 'Back to Judea'), t('耶稣说，再往犹太去。他告诉门徒，拉撒路死了。', 'Jesus says that they will go to Judea again. He tells his disciples that Lazarus is dead.'), ['John 11:7-15'], t('两天以后', 'After two days')),
       fact(t('已经四天', 'Four days already'), t('拉撒路在坟墓里已经四天。马大出来迎接耶稣。耶稣说：“你兄弟必然复活。”', 'Lazarus has been in the tomb four days. Martha goes out to meet Jesus. He says, “Your brother will rise again.”'), ['John 11:17-23'], t('快到伯大尼', 'Near Bethany')),
       fact(t('耶稣哭了', 'Jesus wept'), t('马利亚俯伏在他脚前。她哭，和她同来的人也哭。耶稣也哭了。', 'Mary falls down at his feet. She weeps, and those who came with her weep. Jesus weeps too.'), ['John 11:32-35'], t('马利亚来了', 'Mary comes')),
-      fact(t('“拉撒路出来！”', '“Lazarus, come out!”'), t('石头挪开了。耶稣大声叫他，他就出来了，手脚裹着布。耶稣说：“解开，叫他走！”', 'The stone is taken away. Jesus calls him, and he comes out, wrapped in cloths. Jesus says, “Free him, and let him go.”'), ['John 11:41-44'], t('到坟墓去', 'To the tomb')),
+      fact(t('“拉撒路出来！”', '“Lazarus, come out!”'), t('石头挪开了。耶稣叫他，他就出来了，身上裹着布。耶稣说：“解开，叫他走！”', 'The stone is taken away. Jesus calls him, and he comes out, wrapped in cloths. Jesus says, “Free him, and let him go.”'), ['John 11:41-44'], t('到坟墓去', 'To the tomb')),
       fact(t('那日以后', 'After that day'), t('来看马利亚的犹太人，有许多信了耶稣。祭司长和法利赛人却商议要杀他。', 'Many of the Jews who had come to Mary believed in Jesus. The chief priests and the Pharisees planned to put him to death.'), ['John 11:45-53'], t('以后呢？', 'And then?')),
     ],
   };
