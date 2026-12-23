@@ -81,7 +81,7 @@ sources:
   - label: { zh: "使徒保罗和他的时代年表（Christian History Institute）", en: "Christian History Timeline: The Apostle Paul and His Times (Christian History Institute)" }
     url: "https://christianhistoryinstitute.org/magazine/article/apostle-paul-timeline"
     kind: reference
-    supports: { zh: "大数在今天的土耳其；约主后 33 至 36 年信主；约 47 至 57 年的几次旅程", en: "Tarsus in modern Turkey; conversion about AD 33 to 36; the journeys from about AD 47 to 57" }
+    supports: { zh: "大数在今天的土耳其；约主后 33 年信主；约 47 至 57 年的几次旅程", en: "Tarsus in modern Turkey; conversion about AD 33; the journeys from about AD 47 to 57" }
 ---
 
 ## 年轻的扫罗 | Saul as a young man
@@ -94,8 +94,8 @@ When Stephen was stoned to death for speaking about Jesus, Saul was there and ap
 
 ## 去大马士革的路上 | On the road to Damascus
 
-扫罗又去大马士革捉拿信徒（徒 9:1-2）。快到的时候，忽然有光从天上照着他。他仆倒在地，听见有声音说：“扫罗！扫罗！你为什么逼迫我？”（徒 9:3-4）。他问：“主啊！你是谁？”回答是：“我就是你所逼迫的耶稣”（徒 9:5）。有人推算，这是在主后 33 至 36 年之间。<br>
-Saul set out for Damascus to arrest believers there too (Acts 9:1-2). As he came near, a light from the sky suddenly shone around him. He fell to the ground and heard a voice: “Saul, Saul, why do you persecute me?” (Acts 9:3-4). He asked, “Who are you, Lord?” The answer was, “I am Jesus, whom you are persecuting” (Acts 9:5). By one reckoning this was between AD 33 and 36.
+扫罗又去大马士革捉拿信徒（徒 9:1-2）。快到的时候，忽然有光从天上照着他。他仆倒在地，听见有声音说：“扫罗！扫罗！你为什么逼迫我？”（徒 9:3-4）。他问：“主啊！你是谁？”回答是：“我就是你所逼迫的耶稣”（徒 9:5）。有人推算，这是在主后 33 年前后。<br>
+Saul set out for Damascus to arrest believers there too (Acts 9:1-2). As he came near, a light from the sky suddenly shone around him. He fell to the ground and heard a voice: “Saul, Saul, why do you persecute me?” (Acts 9:3-4). He asked, “Who are you, Lord?” The answer was, “I am Jesus, whom you are persecuting” (Acts 9:5). By one reckoning this was about AD 33.
 
 扫罗睁开眼睛，什么也看不见。有人拉着他的手，领他进城（徒 9:8）。<br>
 Saul opened his eyes and could see nothing. People led him by the hand into the city (Acts 9:8).

@@ -78,7 +78,7 @@ The two sailed to the island of Cyprus, where Barnabas was born (Acts 13:4, 4:36
 二人走过全岛，到了帕弗（徒 13:6）。方伯想听他们讲，可是有一个行法术的人敌挡他们，要叫方伯不信（徒 13:8）。保罗责备他，说他要暂时瞎眼，他立刻就看不见了（徒 13:9-11）。方伯看见，就信了（徒 13:12）。<br>
 The two crossed the island to Paphos (Acts 13:6). The governor wanted to listen, but a sorcerer opposed them and tried to keep him from believing (Acts 13:8). Paul rebuked the sorcerer and said that he would be blind for a time, and at once he could not see (Acts 13:9-11). The governor saw it and believed (Acts 13:12).
 
-这里只讲这一个人。另有一个人生来看不见，耶稣说，那不是谁犯了罪（约 9:1-3）。<br>
+这里只讲这一个人。另有一个人生来看不见，耶稣说，那不是因为谁犯了罪（约 9:1-3）。<br>
 This is told of one man only. Another man was blind from birth, and Jesus said that this was not because anyone had sinned (John 9:1-3).
 
 ## 会堂里的客人 | Guests in the synagogue

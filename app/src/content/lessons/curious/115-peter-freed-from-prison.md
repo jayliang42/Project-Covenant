@@ -93,8 +93,8 @@ After daybreak Herod could not find Peter, and he ordered the guards to be put t
 彼得被救出来了，约翰的哥哥雅各却死了。经文没有说原因，也没有说为雅各祷告的人做错了什么。<br>
 Peter was rescued, but James, the brother of John, had died. The text gives no reason, and it does not say that anyone who prayed for James had done something wrong.
 
-如果你为一个人祷告过，他还是离开了，这一章没有说那是你的错。<br>
-If you prayed for someone and that person still died, this chapter does not say that it was your fault.
+如果你为一个人祷告过，他还是去世了，请不要用这一章来责怪自己。<br>
+If you prayed for someone and that person still died, please do not use this chapter to blame yourself.
 
 ## 王和神的道 | The king and the word of God
 

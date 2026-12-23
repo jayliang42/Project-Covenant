@@ -84,8 +84,8 @@ Paul and Barnabas were Jews too. They disagreed and argued sharply with these me
 在耶路撒冷，有几个信徒是法利赛人，就是严格守律法的一派犹太人。他们说，外邦人必须受割礼，守律法（徒 15:5）。大家辩论了很多（徒 15:7）。<br>
 In Jerusalem some of the believers were Pharisees, a group of Jews who kept the law strictly. They said that Gentiles must be circumcised and keep the law (Acts 15:5). There was much debate (Acts 15:7).
 
-彼得讲完外邦人受圣灵的事，又问，为什么要把犹太人自己也不能负的轭，放在外邦门徒身上（徒 15:10）。他说，犹太人和外邦人一样，都是因主耶稣的恩得救（徒 15:11）。<br>
-Peter told how Gentiles had received the Holy Spirit. Then he asked why they should lay on Gentile disciples a yoke that the Jews themselves had not been able to bear (Acts 15:10). He said that Jews and Gentiles alike are saved through the grace of the Lord Jesus (Acts 15:11).
+彼得讲完外邦人受圣灵的事，又问，为什么要把“我们祖宗和我们所不能负的轭”放在外邦门徒身上（徒 15:10）。轭是架在牛颈上的横木，这里比喻沉重的要求。他说，犹太人和外邦人一样，都是因主耶稣的恩得救（徒 15:11）。<br>
+Peter told how Gentiles had received the Holy Spirit. Then he asked why they should lay on Gentile disciples a yoke “which neither our fathers nor we were able to bear” (Acts 15:10). A yoke is the wooden bar on the neck of an ox. Here it is a picture of a heavy demand. He said that Jews and Gentiles alike are saved through the grace of the Lord Jesus (Acts 15:11).
 
 众人都安静下来，听巴拿巴和保罗讲神在外邦人中所做的事（徒 15:12）。<br>
 Everyone became silent and listened to Barnabas and Paul tell what God had done among the Gentiles (Acts 15:12).
@@ -103,8 +103,8 @@ The apostles, the elders and the whole church agreed. They chose Judas and Silas
 
 ## 一封信 | A letter
 
-信上说，那几个人的话搅扰了安提阿的信徒，使徒和长老并没有吩咐他们这样说（徒 15:24）。信上又说：“圣灵和我们定意不将别的重担放在你们身上”，只请他们禁戒那四件事（徒 15:28-29）。<br>
-The letter said that the men who had troubled the believers in Antioch had not been told by the apostles and elders to say this (Acts 15:24). It also said that “it seemed good to the Holy Spirit, and to us, to lay no greater burden on you.” It asked them only to keep away from those four things (Acts 15:28-29).
+信上说，那几个人的话搅扰了安提阿的信徒，使徒和长老并没有吩咐他们这样说（徒 15:24）。信上又说：“圣灵和我们定意不将别的重担放在你们身上”。惟有那四件事“是不可少的”，要他们禁戒（徒 15:28-29）。<br>
+The letter said that the men who had troubled the believers in Antioch had not been told by the apostles and elders to say this (Acts 15:24). It also said that “it seemed good to the Holy Spirit, and to us, to lay no greater burden on you.” It called only those four things “necessary” and told them to keep away from them (Acts 15:28-29).
 
 后来的教会对吃血有不同的决定。692 年的特鲁洛会议仍然禁止吃血。1442 年的佛罗伦萨会议说，这条禁令是为使徒那个时候定的。<br>
 Later churches decided differently about eating blood. In 692 the Council in Trullo still forbade it. In 1442 the Council of Florence said that this ban was meant for the time of the apostles.

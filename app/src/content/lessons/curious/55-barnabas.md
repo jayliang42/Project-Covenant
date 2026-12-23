@@ -77,7 +77,7 @@ Many people in Antioch in Syria believed in the Lord, and the church in Jerusale
 
 ## 一同做工 | Working together
 
-巴拿巴和扫罗在安提阿一同教导了一年。门徒叫“基督徒”，是从这个城开始的（徒 11:26）。后来犹太地方有饥荒，安提阿的门徒捐了钱，托他们二人送去（徒 11:28-30）。<br>
+巴拿巴和扫罗在安提阿一同教导了一年。门徒叫“基督徒”，是从这个城开始的（徒 11:26）。后来有饥荒，安提阿的门徒捐了钱，托他们二人送给犹太的信徒（徒 11:28-30）。<br>
 Barnabas and Saul taught together in Antioch for a year. It was in this city that the disciples were first called “Christians” (Acts 11:26). Later there was a famine, and the disciples in Antioch gave money for the believers in Judea. They sent it with these two men (Acts 11:28-30).
 
 二人又一同坐船出去传道，带着马可作帮手（徒 13:4-5）。马可半路离开了他们，回到耶路撒冷（徒 13:13）。经文没有说原因。<br>

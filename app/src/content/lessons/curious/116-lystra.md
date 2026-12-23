@@ -80,8 +80,8 @@ Paul and Barnabas were preaching in Iconium when some people planned to stone th
 那里坐着一个人，两脚没有力气，生来就没有走过路。他听保罗讲道（徒 14:8-9）。保罗看见他有信心，就大声叫他站起来。他就跳起来，行走了（徒 14:9-10）。<br>
 A man was sitting there whose feet had no strength. He had never walked in his life. He listened to Paul speaking (Acts 14:8-9). Paul saw that he had faith and told him in a loud voice to stand up. He leaped up and walked (Acts 14:9-10).
 
-保罗自己也为一根“刺”三次求主，主没有叫它离开（林后 12:7-9）。所以，没有得到医治，不能说明一个人信心不够。<br>
-Paul himself begged the Lord three times to take away a “thorn,” and the Lord did not remove it (2 Corinthians 12:7-9). So when someone is not healed, that does not show a lack of faith.
+保罗说自己身上有一根“刺”，经文没有说那是什么。他三次求主叫它离开，主没有这样做（林后 12:7-9）。所以，没有得到医治，不能说明一个人信心不够。<br>
+Paul wrote that he had a “thorn” in his flesh. The text does not say what it was. He begged the Lord three times to take it away, and the Lord did not (2 Corinthians 12:7-9). So when someone is not healed, that does not show a lack of faith.
 
 ## “有神降临” | “The gods have come down”
 
@@ -96,8 +96,8 @@ The priest of the temple of Zeus outside the city brought oxen and garlands. He 
 巴拿巴和保罗喊着说：“我们也是人，性情和你们一样”（徒 14:15）。他们劝众人离开这些虚妄的事，归向创造天、地、海的永生神（徒 14:15）。<br>
 Barnabas and Paul called out, “We also are men of like passions with you” (Acts 14:15). They urged the people to turn from these vain things to the living God, who made the sky, the earth and the sea (Acts 14:15).
 
-在会堂里，保罗从以色列的历史讲起（徒 13:16-17）。在这里，他讲人人都看得见的事：神从天降雨，赏赐丰年，叫人吃饱、喜乐（徒 14:17）。<br>
-In the synagogue Paul had begun with the history of Israel (Acts 13:16-17). Here he spoke of what everyone could see: God gives rain and good harvests, and he fills people with food and gladness (Acts 14:17).
+先前在彼西底的安提阿，保罗在犹太人的会堂里从以色列的历史讲起（徒 13:14-17）。在这里，他讲人人都看得见的事：神从天降雨，赏赐丰年，叫人吃饱、喜乐（徒 14:17）。<br>
+Earlier, in the Jewish synagogue at Antioch in Pisidia, Paul had begun with the history of Israel (Acts 13:14-17). Here he spoke of what everyone could see: God gives rain and good harvests, and he fills people with food and gladness (Acts 14:17).
 
 说了这些话，他们才勉强拦住众人，没有献祭（徒 14:18）。<br>
 Even with these words they could hardly keep the crowd from offering the sacrifice (Acts 14:18).
