@@ -106,8 +106,8 @@ The Gospel of Luke says that on the third day after Jesus died, some women went 
 
 ## 基督徒的两种看法 | Two views among Christians
 
-《丹弗斯声明》说，男女在神面前同等，职分却不同：在家里由丈夫带领，在教会里有些治理和教导的职分只给男人。持这种看法的人说，保罗的理由是创造的先后（提前 2:13）。<br>
-The Danvers Statement says that men and women are equal before God but have different roles: the husband leads at home, and some governing and teaching roles in the church are only for men. Those who hold this view say that Paul's reason is the order of creation (1 Timothy 2:13).
+《丹弗斯声明》说，男女在神面前同等，职分却不同：在家里由丈夫带领，在教会里有些治理和教导的职分只给男人。持这种看法的人说，保罗的理由是创造的先后（提前 2:13）。下一节还说，被引诱的是女人，不是亚当（提前 2:14）。这一节也很难读。<br>
+The Danvers Statement says that men and women are equal before God but have different roles: the husband leads at home, and some governing and teaching roles in the church are only for men. Those who hold this view say that Paul's reason is the order of creation (1 Timothy 2:13). The next verse also says that the woman was deceived, and Adam was not (1 Timothy 2:14). That verse is hard to read too.
 
 另一个团体叫圣经平等协会（CBE）。它说，圣经叫男女在家庭和教会里同等地带领和服事。照它的解释，保罗那句话针对的是当时一个城里的假教导。<br>
 Another group is called CBE International. It says that the Bible calls men and women to lead and serve equally in the home and the church. As it explains the text, Paul was answering false teaching in one city at that time.
@@ -117,5 +117,5 @@ Another group is called CBE International. It says that the Bible calls men and 
 有一句经文说，妻子当顺服丈夫（弗 5:22）。美国的天主教主教们说，虐待妻子的人常常歪曲这句话。他们写道，对妇女的暴力永远没有理由，谁也不必留在受虐待的婚姻里。<br>
 One verse tells wives to be subject to their husbands (Ephesians 5:22). The Catholic bishops of the United States say that men who abuse their wives often twist this verse. They wrote that violence against women is never justified, and that nobody is expected to stay in an abusive marriage.
 
-如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
-If someone at home or anywhere else hurts you or threatens you, it is not your fault. Go to a safe place first, tell someone you trust, and call the police or ask the authorities for help.
+如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。离开伤害你的人，那段时间可能更危险。如果情况不紧急，先和救助机构悄悄商量好怎样离开。<br>
+If someone at home or anywhere else hurts you or threatens you, it is not your fault. Go to a safe place first, tell someone you trust, and call the police or ask the authorities for help. The time of leaving someone who hurts you can be more dangerous. If it is not an emergency, first plan quietly with an aid organization how to leave.

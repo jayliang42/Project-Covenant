@@ -76,8 +76,8 @@ The Code of Hammurabi in ancient Babylon says that if a wife has no children, he
 
 ## 这些家里的女子 | The women in these homes
 
-撒莱没有孩子，就把自己的使女夏甲给丈夫为妾。经文没有说夏甲愿不愿意。夏甲怀孕以后，小看撒莱。撒莱苦待她，她就逃走了（创 16:1-6）。<br>
-Sarai had no children, so she gave her servant Hagar to her husband as a wife. The text does not say whether Hagar was willing. When Hagar was pregnant, she looked down on Sarai. Sarai treated her harshly, and she ran away (Genesis 16:1-6).
+撒莱没有孩子，就把自己的使女夏甲给丈夫为妾。经文没有说夏甲愿不愿意。夏甲怀孕以后，小看撒莱。撒莱苦待她，她就逃走了（创 16:1-6）。神的使者叫她回去服在撒莱手下，又应许她有许多后代（创 16:9-10）。<br>
+Sarai had no children, so she gave her servant Hagar to her husband as a wife. The text does not say whether Hagar was willing. When Hagar was pregnant, she looked down on Sarai. Sarai treated her harshly, and she ran away (Genesis 16:1-6). God's angel told her to go back and submit to Sarai, and promised her many descendants (Genesis 16:9-10).
 
 哈拿没有孩子，丈夫的另一个妻子年年激动她，她就哭泣不吃饭（撒上 1:6-7）。<br>
 Hannah had no children. Her husband's other wife provoked her year after year, and she wept and did not eat (1 Samuel 1:6-7).
@@ -103,5 +103,5 @@ Some people asked Jesus whether a man may divorce his wife. Jesus quoted the sto
 1988 年，圣公会各地的主教说，一夫一妻是神的计划。他们又说，已有几个妻子的人信了主，答应不再娶，当地的教会也同意，就可以受洗。<br>
 In 1988 Anglican bishops from many countries said that monogamy is God's plan. They also said that a man who has several wives and comes to believe may be baptized, if he promises not to marry again and the local church agrees.
 
-如果你在这样的家里长大，你和你的母亲并不比别人低。谁也不可以用这些故事，逼你接受一段婚姻。<br>
-If you grew up in such a home, you and your mother are worth no less than anyone else. Nobody may use these stories to force you into a marriage.
+如果你在这样的家里长大，你和你的母亲并不比别人低。谁也不可以用这些故事，逼你接受一段婚姻，或者逼你回到伤害你的人那里。<br>
+If you grew up in such a home, you and your mother are worth no less than anyone else. Nobody may use these stories to force you into a marriage, or to make you go back to someone who hurts you.
