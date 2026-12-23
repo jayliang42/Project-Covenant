@@ -54,7 +54,7 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
               <span class="fig-refs">{f.refs.map((r) => <a href={href(r)}><Bi text={{ zh: refZh(r), en: r.replace('-', '–') }} /></a>)}</span>
               {fig.asks && (
                 <span class="fig-do" hidden>
-                  <button type="button" class="fig-pill" data-fig-go={(i + 2) % (fig.facts.length + 1)}><Bi text={fig.facts[i + 1]?.ask || { zh: '从头再问', en: 'Start again' }} /></button>
+                  <button type="button" class="fig-pill" data-fig-go={(i + 2) % (fig.facts.length + 1)}><Bi text={fig.facts[i + 1]?.ask || { zh: '从头再来', en: 'Start again' }} /></button>
                 </span>
               )}
             </li>
