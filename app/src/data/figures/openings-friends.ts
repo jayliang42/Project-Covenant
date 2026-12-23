@@ -1,4 +1,4 @@
-// The opening pictures of the path for new believers (new), unit "living-people": nine lessons on friends, strangers and neighbours, and on being left, mocked or refused. The rules are at the top of openings.ts.
+// The opening pictures of the path for new believers (new), unit "living-people": lessons on friends, strangers and neighbours, and on being left, mocked or refused. The rules are at the top of openings.ts.
 // Some readers are lonely or have been hurt by others: the pictures are calm, most of them show people who are there for each other, and nobody is hurt or shut in.
 // God and Jesus are not drawn, and no picture answers a question of its lesson.
 import { curve, type P } from './pen.ts';
@@ -80,25 +80,6 @@ const underTheOak = (): Opening => {
     ref: 'Genesis 18:4',
     wide: draw(WIDE_X, [[-130, 152], [-10, 136], [110, 150], [230, 128], [350, 146], [520, 130]], [[-130, 184], [100, 180], [300, 184], [520, 180]], 289, [226, 196, 1.0], 62, [[60, 6, 1.2], [150, 0, 1.2], [250, 4, 1.3], [386, 8, 1.3], [-8, 26, 1.2], [104, 38, 1], [196, 36, 1.05], [292, 40, 1.05], [350, 48, 1.1]], [[[352, 60], [350, 150], [356, 236]], 34, 50], [[-130, 214], [40, 208], [240, 212], [520, 204], [520, 290], [-130, 290]], [[204, 230], [344, 230], [372, 284], [184, 284]], [[[238, 246, 0.86], -4], [[306, 246, 0.86], 5], [[348, 246, 0.8], 76]], [148, 286, 0.86], [38, 280, 0.95], [94, 270, 138], 1, 4),
     tall: draw(TALL_X, [[-150, 372], [-10, 342], [110, 368], [230, 330], [350, 360], [600, 330]], [[-150, 440], [100, 432], [300, 440], [600, 430]], 689, [268, 464, 1.5], 176, [[60, 20, 2.2], [210, 10, 2.2], [380, 20, 2.2], [20, 92, 2], [150, 84, 2], [290, 90, 2.1], [430, 100, 2], [66, 142, 1.6], [204, 146, 1.6], [330, 150, 1.5], [424, 168, 1.7]], [[[404, 170], [400, 350], [410, 560]], 54, 82], [[-150, 520], [40, 506], [240, 512], [600, 500], [600, 690], [-150, 690]], [[212, 556], [414, 556], [452, 664], [184, 664]], [[[262, 592, 1.25], -4], [[352, 588, 1.25], 5], [[406, 596, 1.2], 78]], [158, 680, 1.25], [30, 672, 1.35], [92, 640, 214], 1.6, 6.2),
-  };
-};
-
-// ---------- 1 Kings 19:19-21: Elisha has left his plough and goes with Elijah; the two walk side by side past the field, with Elijah's hand on Elisha's shoulder, and the oxen stand behind; that one cloak lies round both of them is imagined, the text says that Elijah threw it on him; the thread is the border of the cloak ----------
-/** An ox that stands, facing right, about 85 high. */
-const ox = ([x, y, s]: Spot, cls: string, dir: Side = 1) => { const put = thing([x, y, s], 0, dir); const leg = (a: number, b: number, back: boolean) => solid(put([[a - 6, -40], [a + 6, -40], [a + 4, -18], [b + 5, 0], [b - 5, 0], [a - 4, -18]]), back ? 'shade' : cls, 1.5);
-  return leg(-40, -44, true) + leg(34, 36, true) + soft(put([[-62, -54], [-60, -74], [-44, -82], [-14, -80], [10, -82], [26, -92], [42, -90], [58, -86], [74, -82], [88, -66], [98, -52], [96, -44], [86, -44], [76, -50], [64, -52], [52, -40], [44, -36], [20, -33], [-10, -31], [-40, -34], [-58, -40]]), cls, 1.9, 6) + leg(-52, -54, false) + leg(24, 22, false) + strokes([put([[72, -82], [78, -98], [92, -104]]), put([[64, -84], [64, -100], [74, -110]])], 4.4 * s) + soft(put([[64, -80], [52, -80], [46, -72], [54, -70], [64, -74]]), cls, 1.4, 5) + blot(put(ring(82, -66, 2.2, 2.2, 7))) + strokes([put([[-61, -70], [-70, -52], [-68, -26]])], 2 * s + 0.8); };
-const theyWalkTogether = (): Opening => {
-  const draw = (X: Pair, hills: P[], land: P[], bottom: number, rows: number, oxen: [Spot, string][], trees: Spot[], track: [P[], P[]], [a, b]: [At, At], grass: Pair[], k: number, w: number) => { const top = land[1][1]; const ya = on(a); const mid = (b[0] - a[0]) / (a[2] / 24);
-    const cloak: P[] = ya([[-4.8, -13], [-3.4, -17.2], [0.6, -18.2], [3, -16.8], [mid / 2, -11.8], [mid - 3, -16.8], [mid - 0.4, -18.2], [mid + 3, -17.2], [mid + 4.4, -13], [mid + 4.8, -7.4], [mid / 2 + 2.4, -7.4], [mid / 2, -8.6], [mid / 2 - 2.4, -7.4], [-5.4, -7.4]]);
-    return [flat('day', ...X, -140, hills[0][1] + 40), far('water', hills, bottom), ...trees.map((o) => tree(...o)), far('ochre', land, bottom),
-      folds(Array.from({ length: rows }, (_, i): P[] => { const y = top + 9 * k + i * 11 * k * (1 + i * 0.12); return [[X[0], y], [X[0] + (X[1] - X[0]) * 0.33, y - 3 * k], [X[0] + (X[1] - X[0]) * 0.66, y + 1], [X[1], y - 3 * k]]; }), 1.6 * k),
-      ...oxen.map(([o, c]) => ox(o, c)),
-      path('glow', ...track), strides(a, 1, 'water', 0.6), strides(b, 1, 'paper', 0.6), soft(cloak, 'roast', 2, 6), thread(ya([[-5.4, -7.5], [mid / 2 - 2.4, -7.5], [mid / 2, -8.7], [mid / 2 + 2.4, -7.5], [mid + 4.8, -7.5]]), { w, taper: 0 }), folds([ya([[0, -15.4], [-1.4, -9]]), ya([[mid, -15.4], [mid + 1.2, -9]])], 1.5),
-      veil(a, 'paper', -1, 0.6), beard(a, 1, 'paper', 0.4), wound(b, 'ochre', 0.8), sleeved(a, 1, [[1.4, -14.4], [mid / 2, -12.6], [mid + 0.6, -15]], 'roast', 3.4), strokes([ya([[mid + 8.4, -16], [mid + 9.4, 0.6]])], 3 * k), reach(b, 1, [[3, -11], [6, -10.4], [8.8, -11.8]]), tufts(grass, k)].join(''); };
-  return {
-    ref: '1 Kings 19:19-21',
-    wide: draw(WIDE_X, [[-130, 124], [-20, 104], [90, 120], [220, 94], [340, 116], [520, 98]], [[-130, 148], [100, 142], [300, 147], [520, 140]], 289, 6, [[[322, 196, 0.72], 'shade'], [[304, 206, 0.76], 'glow']], [[24, 148, 0.6], [370, 146, 0.5]], [[[-130, 240], [100, 232], [300, 236], [520, 230]], [[-130, 284], [100, 280], [300, 282], [520, 276]]], [[100, 266, 144], [164, 268, 144]], [[30, 290], [332, 272]], 1, 4),
-    tall: draw(TALL_X, [[-150, 290], [-20, 254], [90, 282], [220, 236], [340, 274], [600, 242]], [[-150, 348], [100, 338], [300, 346], [600, 336]], 689, 7, [[[330, 420, 1.12], 'shade'], [[304, 440, 1.2], 'glow']], [[48, 346, 1.1], [402, 344, 0.9]], [[[-150, 590], [100, 574], [300, 582], [600, 570]], [[-150, 676], [100, 668], [300, 674], [600, 664]]], [[148, 646, 226], [248, 650, 226]], [[40, 690], [404, 640]], 1.6, 6.2),
   };
 };
 
@@ -203,7 +184,6 @@ const DRAWN: Record<string, () => Opening> = {
   'new/34-loving-your-neighbour': toTheInn,
   'new/43-friendship': edgeOfTheWood,
   'new/49-hospitality': underTheOak,
-  'new/55-loneliness': theyWalkTogether,
   'new/81-far-from-home': waterForRuth,
   'new/84-betrayed': wingsLikeADove,
   'new/100-encouraging-one-another': heAsksTheWay,
