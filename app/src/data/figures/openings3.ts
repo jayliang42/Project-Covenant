@@ -1,14 +1,10 @@
 // The opening pictures from Samuel and Saul to Job. The rules are at the top of openings.ts.
 import { at, curve, nib, wash, type P } from './pen.ts';
 import { lamb, oak, star, tent } from './motifs.ts';
-import { arm, beast, blot, corner, edges, field, head, ink, line, moon, move, n1, person, ring, rnd, shape, strokes, thread, turn, type Opening } from './openings-kit.ts';
+import { arm, beast, blot, bows, corner, edges, field, head, ink, line, moon, move, n1, person, ring, rnd, runner, shape, strokes, thread, town, tufts, turn, waits, type Opening } from './openings-kit.ts';
 
 /** The same person further away, in grey. */
 const grey = (art: string) => art.replaceAll('class="ink"', 'class="wash shade"');
-/** Someone who runs to the right (dir 1) or to the left. */
-const runner = (x: number, y: number, h: number, dir: 1 | -1) => blot(move([[-3.6, -7], [-1.6, -15], [1.6, -17.4], [4, -14.6], [3.6, -8], [7.4, -5], [6.4, 0.4], [4.6, 0], [4.6, -3.6], [0.4, -5.4], [-3.4, -2], [-8.6, -1.6], [-8.8, -3.4], [-5, -4.2]], x, y, (dir * h) / 24, h / 24)) + head(x + (dir * 3.4 * h) / 24, y - (20.4 * h) / 24, (3 * h) / 24) + arm(x, y, h, [[dir * 2.4, -14], [dir * 6.4, -11.4], [dir * 9, -14]], 1.7) + arm(x, y, h, [[dir * 0.6, -14], [dir * -4, -12], [dir * -5.4, -8.6]], 1.7);
-/** Someone who bows with the face to the ground, and faces right (dir 1) or left. */
-const bows = (x: number, y: number, h: number, dir: 1 | -1) => { const s = h / 24; const put = (pts: P[]) => move(pts, x, y, dir * s, s); return blot(put([[-13, 0], [-13.4, -5], [-10.4, -11], [-5, -12.8], [1, -10], [5.4, -5.6], [5, -3], [0, -3.6], [-3, -2.4], [-2, 0]])) + head(x + dir * 8.6 * s, y - 4.4 * s, 3 * s) + ink(put([[3, -5.4], [7, -0.8], [14.4, -0.4]]), { w: 2.1 * Math.sqrt(s) }); };
 
 // ---------- Samuel and Saul: a line over the heads of the people, and one head stands above it ----------
 const taller = (): Opening => {
@@ -75,8 +71,6 @@ const sling = (): Opening => {
 
 // ---------- David and Jonathan: an arrow that flies past the boy is a message for someone else ----------
 const arrow = (): Opening => {
-  const town = (x: number, y: number, s: number) => blot(move([[-30, 0], [-30, -11], [-22, -11], [-22, -19], [-12, -19], [-12, -12], [0, -12], [0, -24], [9, -24], [9, -13], [20, -13], [20, -9], [30, -9], [30, 0]], x, y, s), false);
-  const grass = (all: [number, number][], s: number) => strokes(all.flatMap(([x, y]): P[][] => [[[x, y], [x - 3 * s, y - 8 * s]], [[x + 2 * s, y], [x + 2.4 * s, y - 11 * s]], [[x + 4 * s, y], [x + 8 * s, y - 7 * s]]]), 1.4);
   const draw = (hills: P[], city: string, tufts: string, bow: [number, number, number], boy: string, flight: P[], fall: number, rock: P[], hidden: string, floor: number, w: number) => {
     const [x, y, h] = bow;
     const s = h / 24;
@@ -91,9 +85,9 @@ const arrow = (): Opening => {
   const crouch = (x: number, y: number, h: number) => blot(move([[-8, 0], [-8.6, -7], [-5, -12.4], [0, -13], [4.6, -8], [9, -5], [9, 0]], x, y, -h / 24, h / 24)) + head(x + (3 * h) / 24, y - (15.6 * h) / 24, (3 * h) / 24);
   return {
     ref: '1 Samuel 20:18-23, 35-40',
-    wide: draw([[-130, 112], [-20, 90], [60, 76], [140, 100], [260, 116], [380, 98], [520, 108]], town(52, 80, 0.8), grass([[150, 268], [214, 196], [96, 180], [270, 200], [24, 286], [372, 190], [186, 286]], 0.9), [50, 250, 72], runner(196, 222, 34, 1), [[86, 198], [124, 154], [186, 124], [256, 130], [306, 164], [330, 196]], 60,
+    wide: draw([[-130, 112], [-20, 90], [60, 76], [140, 100], [260, 116], [380, 98], [520, 108]], town(52, 80, 0.8), tufts([[150, 268], [214, 196], [96, 180], [270, 200], [24, 286], [372, 190], [186, 286]], 0.9), [50, 250, 72], runner(196, 222, 34, 1), [[86, 198], [124, 154], [186, 124], [256, 130], [306, 164], [330, 196]], 60,
       [[232, 286], [230, 262], [242, 240], [268, 232], [294, 242], [304, 264], [306, 286], [270, 290]], crouch(328, 284, 58), 289, 3.6),
-    tall: draw([[-150, 232], [-20, 196], [80, 176], [180, 206], [300, 226], [420, 200], [600, 214]], town(86, 180, 1.3), grass([[210, 600], [60, 420], [320, 470], [150, 344], [404, 420], [30, 660], [262, 340]], 1.5), [72, 590, 128], runner(246, 432, 56, 1), [[138, 498], [170, 390], [224, 300], [294, 262], [350, 292], [378, 352]], 68,
+    tall: draw([[-150, 232], [-20, 196], [80, 176], [180, 206], [300, 226], [420, 200], [600, 214]], town(86, 180, 1.3), tufts([[210, 600], [60, 420], [320, 470], [150, 344], [404, 420], [30, 660], [262, 340]], 1.5), [72, 590, 128], runner(246, 432, 56, 1), [[138, 498], [170, 390], [224, 300], [294, 262], [350, 292], [378, 352]], 68,
       [[232, 664], [228, 620], [250, 582], [294, 566], [336, 584], [354, 622], [356, 664], [296, 672]], crouch(388, 662, 96), 689, 5),
   };
 };
@@ -234,7 +228,6 @@ const news = (): Opening => {
     const joints = [[-150, -60], [-110, -34], [-84, -70], [-66, -24], [-130, -20], [-38, -84], [29, -88], [30, -30], [-40, -30], [27, -136], [-40, -128]].map(([a, b]): P[] => put([[a, b], [a + 7, b - 0.8], [a + 13, b + 0.4]]));
     return shape('wash ochre', wall, false) + line(wall.slice(1, -1), 1.9) + shape('wash ochre', tower, false) + line(tower, 2.2) + strokes(joints, 1.4) + shape('wash deeper', arch, false) + ink(arch, 2.1) + shape('wash glow', inner, false) + ink(inner, 1.6) + shape('wash deeper', room, false) + edges(room, 1.8);
   };
-  const waits = (x: number, y: number, h: number) => { const s = h / 24; const seat = move([[-9, 0], [-9, -6], [7, -6], [7, 0]], x, y, s); return shape('wash ochre', seat, false) + edges(seat, 1.5) + blot(move([[-6, -5], [-6, -13], [-3, -18.6], [1, -18.6], [3.6, -13], [4.6, -9.4], [9.6, -8.6], [10.6, 0], [6.4, 0], [5.6, -4.6]], x, y, s)) + head(x - 0.6 * s, y - 22 * s, 3 * s); };
   const wood = (all: [number, number, number][]) => all.map(([x, y, s]) => at(x, y, oak(), s)).join('');
   const draw = (hills: P[][], land: P[], bottom: number, trees: string, plain: P[], over: P[], art: string, w: number) => [...hills.map((h) => ink(h, 1.4)), field('glow', land, bottom, 5), ink(land, 1.7), trees, thread(over, { w: w * 0.86, taper: 0.4 }), thread(plain, { w, taper: 0.4 }), art].join('');
   return {
@@ -304,7 +297,6 @@ const garment = (): Opening => {
       return `<g data-c="piece">${shape('wash paper', o, false)}${shape('wash deep', o, false)}${band}${edges(o, 1.8)}${seams.map((l) => thread(lay(l), { w, taper: 0.25 })).join('')}</g>`;
     }).join('');
   };
-  const tufts = (all: P[], s: number) => strokes(all.flatMap(([x, y]): P[][] => [[[x, y], [x - 3 * s, y - 8 * s]], [[x + 2 * s, y], [x + 2.4 * s, y - 11 * s]], [[x + 4 * s, y], [x + 8 * s, y - 7 * s]]]), 1.4);
   return {
     ref: '1 Kings 11:29-32; 12:16-20',
     wide: [ink([[-130, 58], [-20, 40], [80, 50], [190, 30], [300, 44], [410, 28], [520, 40]], 1.5), tufts([[20, 110], [64, 78], [330, 84], [372, 120], [96, 282], [286, 286], [-60, 180], [450, 190]], 0.9), pieces(195, 52, 48, 38, 6, 12, 4), person(46, 268, 78, 0.6), arm(46, 268, 78, [[2.4, -14.4], [6, -15], [9, -18]]), person(346, 272, 78, -0.6), arm(346, 272, 78, [[-2.4, -14.4], [-6, -13.4], [-9, -15]])].join(''),
