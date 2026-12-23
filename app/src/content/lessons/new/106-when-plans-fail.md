@@ -3,14 +3,15 @@ title:
   zh: "考试没考好、计划失败的时候"
   en: "When an exam goes badly or a plan falls through"
 summary:
-  zh: "考试、面试、生意或计划失败，常让人觉得自己没用。这一类失败和犯罪不同。圣经里的例子，以及失败以后怎样往前走。"
-  en: "Failing an exam, an interview, a business or a plan can leave you feeling worthless. This kind of failure is different from sin. Biblical examples, and how to move forward."
+  zh: "考试、面试或生意失败，会让人觉得自己没用。这一课看保罗走不通的路，看雅各怎样讲计划，也讲难过的时候可以怎样做。"
+  en: "A failed exam, interview or business can make you feel useless. This lesson looks at roads that were closed to Paul and at what James says about plans, and tells what you can do when it hurts."
 unit: living
 order: 11
 minutes: 6
 status: published
 review: checked
 art: anchor-hope
+steps: true
 scripture:
   - ref: 弥迦书 7:8
     refEn: Micah 7:8
@@ -23,71 +24,71 @@ scripture:
       zh: "义人的脚步被耶和华立定；他的道路，耶和华也喜爱。他虽失脚也不致全身仆倒，因为耶和华用手搀扶他（或译：搀扶他的手）。"
       en: "A man’s steps are established by Yahweh. He delights in his way. Though he stumble, he shall not fall, for Yahweh holds him up with his hand."
 reflect:
-  - { zh: "最近有什么事没有照你的计划成功？你把这份失望告诉神了吗？", en: "What recently did not go the way you planned? Have you told God about your disappointment?" }
-  - { zh: "回头看，你有没有从一次失败里学到什么，或者看见神带你走了另一条路？", en: "Looking back, have you learned something from a failure, or seen God lead you down a different path?" }
+  - { zh: "最近有什么事没有照你的计划成功？你想对神说什么？", en: "What recently did not go the way you planned? What would you like to say to God about it?" }
+  - { zh: "你失败的时候，谁的陪伴帮助过你？", en: "When something failed, whose company has helped you?" }
 check:
-  - q: { zh: "弥迦说跌倒以后会怎样？", en: "What does Micah say about falling?" }
+  - q: { zh: "小林没有考上研究生。朋友说：“一定是你犯了什么罪，神才拦住你。”从使徒行传 16:6-10 看，可以怎样回答？", en: "Lin was not admitted to graduate school. A friend says, “You must have sinned, and so God has stopped you.” What could one answer from Acts 16:6-10?" }
+    section: 2
     options:
-      - { zh: "义人从来不会跌倒", en: "The righteous never fall" }
-      - { zh: "我虽跌倒，却要起来", en: "Though I fall, I will rise" }
-      - { zh: "跌倒就永远起不来", en: "Once fallen, never rising" }
+      - { zh: "保罗走不通，是因为他没有先祷告", en: "Paul's road was closed because he had not prayed first" }
+      - { zh: "保罗的路也受阻，路加没有说他有罪", en: "Paul's way was blocked too, and Luke does not say that he had sinned" }
+      - { zh: "保罗受阻以后，就不再作计划了", en: "After Paul was stopped, he made no more plans" }
     answer: 1
-    explain: { zh: "弥迦书 7:8 说，我的仇敌啊，不要向我夸耀；我虽跌倒，却要起来；我虽坐在黑暗里，耶和华却作我的光。跌倒不是结局。", en: "Micah 7:8: do not rejoice over me, my enemy; when I fall, I will arise; when I sit in darkness, Yahweh will be my light. Falling is not the end." }
-  - q: { zh: "马可在第一次旅程中途离开，后来保罗怎样说他？", en: "Mark left partway through the first journey. What did Paul later say about him?" }
+    explain: { zh: "没有人知道小林为什么没有考上，说是因为罪，就说得太多了。保罗在别处也说，他屡次想去罗马，都有阻隔（罗 1:13）。", en: "Nobody knows why Lin was not admitted. To say that it was because of sin is to say too much. Elsewhere Paul writes that he often planned to go to Rome and was hindered (Romans 1:13)." }
+  - q: { zh: "雅各书 4:13-16 里，雅各责备那些人什么？", en: "In James 4:13-16, what does James blame those people for?" }
+    section: 3
     options:
-      - { zh: "他在传道的事上于我有益处", en: "He is useful to me for ministry" }
-      - { zh: "永远不要再用这个人", en: "Never use him again" }
-      - { zh: "保罗以后没有再提到他", en: "Paul never mentioned him again" }
-    answer: 0
-    explain: { zh: "马可在第一次旅程中途离开，保罗后来不肯带他（徒 13:13；15:37-38）。多年以后，保罗却对提摩太说，你来的时候要把马可带来，因为他在传道的事上于我有益处（提后 4:11）。", en: "Mark left during the first journey, and Paul later refused to take him (Acts 13:13; 15:37-38). Years later Paul told Timothy to bring Mark, for he was useful to him in ministry (2 Timothy 4:11)." }
-  - q: { zh: "这一课说失败和犯罪有什么不同？", en: "According to this lesson, how does failure differ from sin?" }
+      - { zh: "他们离开家，到别的城里去住", en: "They leave home and go to live in another city" }
+      - { zh: "他们做买卖，又想从中得利", en: "They trade and want to make a profit from it" }
+      - { zh: "他们说得好像明天全由自己做主", en: "They talk as if tomorrow were entirely in their own hands" }
+    answer: 2
+    explain: { zh: "雅各没有叫人不作计划。他教他们说的那句话里，也有“做这事，或做那事”。计划可以写下来，也可以改。", en: "James does not tell them to stop planning. The sentence he teaches them also has “do this or that” in it. A plan can be written down, and it can be changed." }
+  - q: { zh: "阿伟的小店关门了，他很难过。你去看他。照罗马书 12:15，你说哪一句比较好？", en: "Wei's small shop has closed, and he is sad. You go to see him. Going by Romans 12:15, which would be better to say?" }
+    section: 4
     options:
-      - { zh: "失败本身不是罪", en: "Failure in itself is not sin" }
-      - { zh: "失败一定是因为犯了罪", en: "Failure always comes from sin" }
-      - { zh: "失败比犯罪更加严重", en: "Failure is worse than sin" }
+      - { zh: "“这真难受。今晚来我家吃饭，好吗？”", en: "“This is hard. Will you come and eat with us tonight?”" }
+      - { zh: "“别难过，神一定有更好的店给你。”", en: "“Do not be sad. God surely has a better shop for you.”" }
+      - { zh: "“想一想，神要借这事教你什么功课？”", en: "“Think: what lesson does God want to teach you by this?”" }
     answer: 0
-    explain: { zh: "这一课说，考试没考好、生意亏了，这些是失败。它们可能有自己的原因，也可能有很多不在自己手里的原因，但本身不是罪。", en: "The lesson says a failed exam or a lost business is a failure. It may have causes of our own, or many beyond our control, but in itself it is not sin." }
+    explain: { zh: "保罗说：“与哀哭的人要同哭”（罗 12:15）。更好的店，圣经没有应许。要学什么，阿伟以后自己会想，现在有人陪他吃饭就很好。", en: "Paul says, “Weep with those who weep” (Romans 12:15). The Bible does not promise a better shop. What there is to learn, Wei can think about later. For now it is good that someone eats with him." }
 ---
 
-## 失败和犯罪不一样 | Failure is different from sin
+## 失败和犯罪不一样 | Failing and sinning are different
 
-考试没考好、生意亏了，这些是失败，可能有自己的原因，也可能有很多不在自己手里的原因，但它们本身不是罪。如果失败和犯罪有关，可以读“信主以后又犯错了，怎么办？”一课。这里讲的是：尽了力，结果还是不如意。<br>
-Failing an exam or losing money in business is failure. There may be reasons on our side, and there may be many reasons beyond our control, but these failures are not sin in themselves. If a failure involves sin, see the lesson on what to do when you sin after coming to faith. This lesson is about doing your best and still not getting the result you hoped for.
+考试没考好，面试没通过，店关了门，这些事本身不是罪。原因可能是准备得不够，可能是你管不了的事，有时候谁也说不清楚。<br>
+A failed exam, an interview that led nowhere, a shop that had to close: these are not sins in themselves. The reason may be that you were not well prepared, or something beyond your control, and sometimes no one can tell.
 
-## 圣经里失败过的人 | People in the Bible who failed
+圣经没有说，每一次失败背后都有一个人的罪。你不用急着找出神为什么让这事发生。<br>
+The Bible does not say that behind every failure lies someone's sin. You need not hurry to find out why God let it happen.
 
-马可跟保罗和巴拿巴出去，半路就回耶路撒冷去了（徒 13:13）。保罗后来不肯再带他（徒 15:37-38）。可是多年以后，保罗写信说：“你来的时候，要把马可带来，因为他在传道……的事上于我有益处”（提后 4:11）。<br>
-Mark set out with Paul and Barnabas but turned back to Jerusalem partway through (Acts 13:13). Paul later refused to take him again (Acts 15:37-38). Yet years afterwards Paul wrote, “Take Mark, and bring him with you, for he is useful to me for service” (2 Timothy 4:11).
+## 保罗的路也走不通 | Paul's way was blocked too
 
-约拿逃避神的差遣，后来“耶和华的话二次临到约拿”（拿 3:1）。彼得三次不认主，复活的耶稣三次问他“你爱我吗”，又对他说：“你喂养我的羊。”（约 21:17）。“彼得：跌倒又被挽回的门徒”一课讲了他的故事。约拿和彼得的情形是犯罪，和考试没考好不同。神连他们也重新使用，所以没考好的人更不必觉得神不要自己了。<br>
-Jonah ran from God's call, and later “Yahweh’s word came to Jonah the second time” (Jonah 3:1). Peter denied the Lord three times; the risen Jesus asked him three times whether he loved him, and told him, “Feed my sheep” (John 21:17). The lesson on Peter tells his story. Jonah and Peter had sinned, which is different from failing an exam. God took up even them again, so someone who has failed an exam need not think that God is finished with them.
+保罗和同伴想在亚细亚省讲道，圣灵不许。他们想往庇推尼去，耶稣的灵也不许（徒 16:6-7）。路加没有写为什么。<br>
+Paul and his companions wanted to preach in the province of Asia, and the Holy Spirit did not let them. They tried to go to Bithynia, and the Spirit did not allow that either (Acts 16:6-7). Luke does not say why.
 
-## 把失望告诉神 | Tell God your disappointment
+后来保罗在夜里看见异象：有一个马其顿人求他过去帮忙，他们就去了（徒 16:9-10）。我们失败以后，不一定有这样的异象，也不一定看得出下一条路在哪里。<br>
+Later Paul had a vision at night: a man of Macedonia begged him to come over and help, and they went (Acts 16:9-10). After a failure we may have no such vision, and we may not see where the next road is.
 
-诗篇里有许多诗人把失望、难过直接告诉神。诗篇 73 篇说：“我的肉体和我的心肠衰残；但神是我心里的力量，又是我的福分，直到永远”（诗 73:26）。你不必装作没事，可以把心里的话都说出来。“想抱怨的时候：发怨言和向神倾诉有什么分别？”一课讲怎样向神倾诉。<br>
-Many psalm writers told God plainly about their disappointment and sorrow. Psalm 73 says, “My flesh and my heart fails, but God is the strength of my heart and my portion forever” (Psalm 73:26). You do not need to pretend everything is fine; you can pour out what is in your heart. The lesson on complaining and lament discusses how to pour out your heart to God.
+## 作计划的时候 | When you make plans
 
-神知道我们的有限：“他知道我们的本体，思念我们不过是尘土”（诗 103:14）。以赛亚说到神的仆人：“压伤的芦苇，他不折断；将残的灯火，他不吹灭”（赛 42:3）。<br>
-God knows our limits: “For he knows how we are made. He remembers that we are dust” (Psalm 103:14). Isaiah says of God's servant, “He won’t break a bruised reed. He won’t quench a dimly burning wick” (Isaiah 42:3).
+有人说，今天明天要到某城去住一年，做买卖赚钱。雅各对他们说：“其实明天如何，你们还不知道”（雅 4:13-14）。他说这样夸口是恶的，叫他们说：“主若愿意，我们就可以活着，也可以做这事，或做那事”（雅 4:15-16）。<br>
+Some people said that today or tomorrow they would go to a certain city, spend a year there, trade and make money. James told them, “you don’t know what your life will be like tomorrow” (James 4:13-14). He called such boasting evil, and taught them to say, “If the Lord wills, we will both live, and do this or that” (James 4:15-16).
 
-## 你的价值不在成绩上 | Your worth is not in your results
+## 难过的时候 | When it hurts
 
-失败很容易让人觉得“我没用”。可是信徒的价值来自神的爱和基督的救赎，不随着分数、收入、职位上下起落。“我的价值从哪里来？”一课讲了这一点。<br>
-Failure easily makes us feel “I am worthless.” Yet a believer's worth comes from God's love and Christ's redemption, and it does not rise and fall with grades, income, or job title. The lesson on where our worth comes from discusses this.
+诗篇里有人说：“我的肉体和我的心肠衰残；但神是我心里的力量”（诗 73:26）。你难过，生气，都可以告诉神。他“思念我们不过是尘土”（诗 103:14），知道我们会软弱。<br>
+Someone in the Psalms says, “My flesh and my heart fails, but God is the strength of my heart” (Psalm 73:26). You can tell God that you are sad or angry. He “remembers that we are dust” (Psalm 103:14) and knows that we are weak.
 
-如果失败让你有伤害自己的念头，或者觉得活不下去，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。<br>
-If a failure has left you with thoughts of harming yourself, or feeling you cannot go on living, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room.
+你的价值不随着分数、收入和职位上下。如果你不想活下去，或者想伤害自己，请马上告诉你信任的人，并打当地的危机热线或急救电话。<br>
+Your worth does not rise and fall with grades, income or position. If you do not want to go on living, or want to harm yourself, please tell someone you trust right away, and call your local crisis line or emergency number.
 
-## 再一次起来 | Get up again
+## 再起来 | Getting up again
 
-箴言说：“义人虽七次跌倒，仍必兴起”（箴 24:16）。弥迦说：“我虽跌倒，却要起来；我虽坐在黑暗里，耶和华却作我的光”（弥 7:8）。弥迦下一节承认自己得罪了神（弥 7:9）。神扶起犯了罪又回转的人，也扶持尽了力却失败的人。<br>
-Proverbs says, “a righteous man falls seven times and rises up again” (Proverbs 24:16). Micah says, “When I fall, I will arise. When I sit in darkness, Yahweh will be a light to me” (Micah 7:8). In the next verse Micah admits that he has sinned against God (Micah 7:9). God raises up people who have sinned and turned back, and he also upholds people who did their best and failed.
+弥迦书里说：“我虽跌倒，却要起来；我虽坐在黑暗里，耶和华却作我的光”（弥 7:8）。下一节讲到得罪神的事（弥 7:9）。没有犯罪、只是失败了的人，也可以用这句话祷告。<br>
+The book of Micah says, “When I fall, I will arise. When I sit in darkness, Yahweh will be a light to me” (Micah 7:8). The next verse speaks of having sinned against God (Micah 7:9). Those who have failed without sinning can pray these words too.
 
-- 先休息一下，也让信任的人知道你的难处。<br>
-  Rest for a while first, and let people you trust know what you are going through.
-- 冷静以后，想一想这次可以学到什么，下次可以怎样准备。<br>
-  Once you are calmer, think about what you can learn and how you might prepare next time.
-- 求神带领下一步。“人心筹算自己的道路；惟耶和华指引他的脚步”（箴 16:9）。“怎样做决定：寻求神的带领”一课可以帮助你想下一步。<br>
-  Ask God to lead your next step. “A man’s heart plans his course, but Yahweh directs his steps” (Proverbs 16:9). The lesson on making decisions can help you think about what comes next.
-- 如果失败以后你长期吃不下、睡不着，请找医生或专业辅导员帮助你。<br>
-  If after a failure you cannot eat or sleep for a long time, see a doctor or a professional counsellor.
+马可从前半路离开，保罗不肯再带他（徒 15:38）。多年以后，保罗却说马可对他有帮助（提后 4:11）。<br>
+Mark once left Paul on the way, and Paul would not take him again (Acts 15:38). Yet years later Paul said that Mark was useful to him (2 Timothy 4:11).
+
+先吃饭，睡觉，过几天再想下一步。可以再试，也可以选别的路。很久吃不下、睡不着，请去看医生。<br>
+Eat and sleep first, and think about the next step in a few days. You can try again, and you can also take another road. If you cannot eat or sleep for a long time, please see a doctor.

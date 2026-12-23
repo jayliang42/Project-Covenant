@@ -3,14 +3,15 @@ title:
   zh: "饶恕得罪我的人"
   en: "Forgiving those who wrong me"
 summary:
-  zh: "耶稣教导门徒饶恕人，并把这件事和神对我们的饶恕连在一起。本课看饶恕是什么、不是什么，以及伤害很深的时候可以怎样开始。"
-  en: "Jesus taught his disciples to forgive and tied this to God's forgiveness of us. This lesson looks at what forgiveness is and is not, and how to begin when the hurt is serious."
+  zh: "这一课读耶稣讲的一个比喻，看饶恕是什么，也看它不要求你做什么。对方还在伤害你的时候，你可以先保护自己。"
+  en: "This lesson reads a parable of Jesus, and looks at what forgiving is and what it does not ask of you. When someone is still harming you, you can protect yourself first."
 unit: living
 order: 2
 minutes: 7
 status: published
 review: checked
 art: bridge-reconcile
+steps: true
 scripture:
   - ref: 马太福音 18:21-22
     refEn: Matthew 18:21-22
@@ -28,30 +29,33 @@ scripture:
       zh: "亲爱的弟兄，不要自己伸冤，宁可让步，听凭主怒；因为经上记着：“主说：‘伸冤在我，我必报应。’”"
       en: "Don’t seek revenge yourselves, beloved, but give place to God’s wrath. For it is written, “Vengeance belongs to me; I will repay, says the Lord.”"
 reflect:
-  - { zh: "现在有没有一个人，你一想到就生气？你愿意开始为这个人祷告吗？", en: "Is there someone who makes you angry whenever you think of them? Are you willing to start praying for that person?" }
-  - { zh: "神饶恕了你什么？把它和别人欠你的放在一起比较，你看到什么？", en: "What has God forgiven you? When you set that beside what others owe you, what do you see?" }
+  - { zh: "有没有一件事，你一想到就生气？你愿意把它原原本本地告诉神吗？", en: "Is there something that makes you angry whenever you think of it? Would you be willing to tell God exactly what happened?" }
+  - { zh: "从前有没有人饶恕过你？那时候你心里怎样？", en: "Has someone ever forgiven you? How did you feel then?" }
 check:
-  - q: { zh: "在马太福音 18 章的比喻里，那个仆人错在哪里？", en: "In the parable of Matthew 18, what did the servant do wrong?" }
+  - q: { zh: "马太福音 18:23-34 的比喻里，王起先免了仆人的债，后来又为什么发怒？", en: "In the parable of Matthew 18:23-34 the king first forgave the servant's debt. Why was he angry later?" }
+    section: 1
     options:
-      - { zh: "被免了极大的债，却不肯免同伴小债", en: "Forgiven a huge debt, he would not forgive a small one" }
-      - { zh: "欠了主人很多债，一直没有还清", en: "He owed his master and never repaid" }
-      - { zh: "没有按时上工，被主人当众责备", en: "He came late to work and was rebuked publicly" }
-    answer: 0
-    explain: { zh: "主人对他说：“你不应当怜恤你的同伴，像我怜恤你吗？”（太 18:33）饶恕别人的力量，来自先被神饶恕。", en: "The master says to him, “Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?” (Matthew 18:33). The strength to forgive others comes from first being forgiven by God." }
-  - q: { zh: "下面哪一项符合圣经讲的饶恕？", en: "Which of these fits what the Bible means by forgiveness?" }
-    options:
-      - { zh: "假装事情没有发生过", en: "Pretending that nothing happened" }
-      - { zh: "不再自己报复，把审判交给神", en: "Giving up personal revenge and leaving judgment to God" }
-      - { zh: "必须马上像从前一样信任对方", en: "Having to trust the person again at once, just as before" }
+      - { zh: "仆人答应要还清，后来却一直没有还", en: "The servant had promised to repay and then never did" }
+      - { zh: "仆人得了怜恤，却不肯怜恤他的同伴", en: "The servant received mercy and refused mercy to another" }
+      - { zh: "仆人把别人欠债的事说了出去", en: "The servant told other people about someone's debt" }
     answer: 1
-    explain: { zh: "罗马书 12:19 说：“不要自己伸冤。”饶恕是放下报复。信任要靠对方的改变慢慢重建，有些情况还需要保护自己或寻求法律帮助。", en: "Romans 12:19 says, “Don’t seek revenge yourselves.” Forgiveness is laying down revenge. Trust is rebuilt slowly as the other person changes, and some situations also call for protecting yourself or seeking legal help." }
-  - q: { zh: "彼得问要饶恕弟兄几次，耶稣怎样回答？", en: "Peter asked how many times to forgive a brother. How did Jesus answer?" }
+    explain: { zh: "同伴求他宽容的话，和他自己求王的话几乎一样（太 18:26、29）。他听见了，还是不肯。", en: "The other man begged with almost the same words that the servant had used before the king (Matthew 18:26, 29). He heard them and still refused." }
+  - q: { zh: "同事偷了小莉的钱，后来道了歉。小莉说她不会报复他。他说：“你饶恕了我，就让我再管你的钱包吧。”小莉可以怎样做？", en: "A colleague stole money from Li and later apologized. Li says that she will not take revenge. He says, “You have forgiven me, so let me look after your purse again.” What can Li do?" }
+    section: 3
     options:
-      - { zh: "七十个七次", en: "Seventy times seven" }
-      - { zh: "到七次为止", en: "Up to seven times" }
-      - { zh: "到三次为止", en: "Up to three times" }
+      - { zh: "把钱包交给他，这样才算饶恕了他", en: "Hand him the purse, or she has not forgiven him" }
+      - { zh: "收回饶恕的话，因为他又来提要求", en: "Take back her forgiveness, because he is making demands" }
+      - { zh: "不向他报复，也自己保管钱包", en: "Leave revenge alone, and keep the purse herself" }
+    answer: 2
+    explain: { zh: "饶恕和信任是两件事。小莉也可以请他把钱还来。税吏长撒该就说，他讹诈了谁，要还给谁（路 19:8）。", en: "Forgiveness and trust are two things. Li can also ask him to pay the money back. Zacchaeus the tax collector said that he would repay anyone he had cheated (Luke 19:8)." }
+  - q: { zh: "阿芳被丈夫打了，已经离开。有人对她说：“耶稣说要饶恕七十个七次，你应当回去。”可以怎样回答？", en: "Fang's husband beat her, and she has left. Someone tells her, “Jesus said to forgive seventy times seven, so you should go back.” What could one answer?" }
+    section: 4
+    options:
+      - { zh: "耶稣讲的是饶恕，没有叫她回去挨打", en: "Jesus speaks of forgiving, and does not send her back to be beaten" }
+      - { zh: "她可以先回去，他再打的时候再离开", en: "She can go back first, and leave if he beats her again" }
+      - { zh: "她可以告诉他住处，请他来当面道歉", en: "She can tell him where she lives, so that he can come and apologize" }
     answer: 0
-    explain: { zh: "彼得问耶稣，弟兄得罪他，他当饶恕几次，到七次可以吗？耶稣回答说，要到“七十个七次”（太 18:21-22）。这一课说，他的意思是不要再数了。", en: "Peter asked how many times he should forgive a brother who sins against him: up to seven times? Jesus answered, seventy times seven (Matthew 18:21-22). The lesson says he meant to stop counting." }
+    explain: { zh: "丈夫知道了她住在哪里，她可能又有危险。她可以继续请帮助受害者的机构陪着她。她心里什么时候能饶恕，不由别人来定。", en: "If her husband learns where she lives, she may be in danger again. She can keep getting help from an organization for victims. When she can forgive is not for others to decide." }
 further:
   - label: { zh: "主祷文逐句读", en: "The Lord’s Prayer, Phrase by Phrase" }
     path: Bible_Timeline/Lords_Prayer_Bilingual.md
@@ -59,45 +63,62 @@ further:
   - label: { zh: "耶稣的比喻", en: "Parables of Jesus" }
     path: Bible_Timeline/Parables_of_Jesus_Bilingual.md
     why: { zh: "收录不饶恕人的仆人等比喻，并说明每个比喻的重点。", en: "Includes the parable of the unforgiving servant and others, with the point of each." }
+sources:
+  - label: { zh: "为什么有人留在受虐待的关系里（美国全国家庭暴力热线）", en: "Why People Stay (National Domestic Violence Hotline, United States)" }
+    url: "https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/"
+    kind: reference
+    supports: { zh: "离开施暴的人，常常是最危险的时候", en: "Leaving is often the most dangerous time for survivors of abuse" }
+  - label: { zh: "离开施暴的人（美国妇女健康办公室）", en: "Leaving an abusive relationship (Office on Women's Health, United States)" }
+    url: "https://womenshealth.gov/relationships-and-safety/domestic-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "许多施暴的人在对方离开以后更加暴力；计划只告诉不会传话的人；帮助受害者的人可以一起作安全计划", en: "Many abusers get more violent after the victim leaves; share plans only with people who will not tell the abuser; advocates can help make a safety plan" }
 ---
 
-## 耶稣怎样讲饶恕 | How Jesus spoke about forgiveness
+## 耶稣讲的一个比喻 | A parable of Jesus
 
-彼得问耶稣：“主啊，我弟兄得罪我，我当饶恕他几次呢？到七次可以吗？”耶稣回答说，要到“七十个七次”（太 18:21-22）。他的意思是不要再数了。<br>
-Peter asks Jesus, “Lord, how often shall my brother sin against me, and I forgive him? Until seven times?” Jesus answers, “until seventy times seven” (Matthew 18:21-22). He means: stop counting.
+彼得问，饶恕弟兄七次够不够。耶稣说，要到“七十个七次”（太 18:21-22），意思是不要数次数。<br>
+Peter asked whether it was enough to forgive a brother seven times. Jesus said, “until seventy times seven” (Matthew 18:21-22). He meant that we should not keep count.
 
-接着耶稣讲了一个比喻。一个仆人欠主人一万他连得银子（和合本译作“一千万银子”），这是一辈子也还不清的数目，主人免了他的债。他出来遇见一个同伴，同伴只欠他一百个银币（和合本译作“十两银子”），他却把同伴下在监里。主人知道后对他说：“你不应当怜恤你的同伴，像我怜恤你吗？”（太 18:33）<br>
-Jesus then tells a parable. A servant owes his master ten thousand talents, a sum no one could repay in a lifetime, and the master cancels the debt. The servant goes out and meets a fellow servant who owes him only a hundred silver coins, and has him thrown into prison. When the master hears of it he says, “Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?” (Matthew 18:33).
+接着他讲了一个比喻。有个仆人欠王一千万银子，还不起。王动了慈心，免了他的债。这仆人出来，遇见一个欠他十两银子的同伴。他掐住同伴的喉咙，又把他下在监里（太 18:24-30）。王听说了，大怒，把这仆人交给掌刑的（太 18:31-34）。<br>
+Then he told a parable. A servant owed a king ten thousand talents and could not pay. The king had compassion and forgave the debt. The servant went out and met another servant, who owed him a hundred denarii. He took him by the throat and had him put in prison (Matthew 18:24-30). When the king heard of it, he was angry and handed the servant over to the tormentors (Matthew 18:31-34).
 
-保罗把同样的道理写成一句话：“彼此饶恕，正如神在基督里饶恕了你们一样”（弗 4:32）。基督徒饶恕人，是因为自己先被饶恕了。<br>
-Paul puts the same point in one sentence: “forgiving each other, just as God also in Christ forgave you” (Ephesians 4:32). Christians forgive because they were forgiven first.
+耶稣警告门徒，他们若不从心里饶恕弟兄，天父也要这样待他们（太 18:35）。<br>
+Jesus warned his disciples that the Father would do the same to them if they did not forgive a brother from the heart (Matthew 18:35).
 
-## 饶恕是什么 | What forgiveness is
+## 饶恕是什么 | What forgiving is
 
-饶恕是一个决定：我不再向这个人讨债，也不再自己报复。圣经说：“不要自己伸冤……因为经上记着：主说：伸冤在我，我必报应”（罗 12:19）。饶恕的人把审判交给神，神是公义的。<br>
-Forgiveness is a decision: I will no longer collect this debt from the person, and I will not take revenge myself. Scripture says, “Don’t seek revenge yourselves... For it is written, ‘Vengeance belongs to me; I will repay, says the Lord’” (Romans 12:19). The one who forgives hands judgment over to God, who is just.
+饶恕就是放下报复。保罗说：“不要自己伸冤”（罗 12:19），他叫信徒把审判交给神。他也说，要彼此饶恕，“正如神在基督里饶恕了你们一样”（弗 4:32）。<br>
+To forgive is to give up revenge. Paul says, “Don’t seek revenge yourselves” (Romans 12:19), and he tells believers to leave judgment to God. He also tells them to forgive each other, “just as God also in Christ forgave you” (Ephesians 4:32).
 
-饶恕也包括为对方祷告，愿意对方得益处。这常常需要时间，也常常需要一再重新做这个决定。<br>
-Forgiveness also includes praying for the other person and wishing them good. This often takes time, and the decision often has to be made again and again.
+同一章里，耶稣叫人去指出弟兄的错（太 18:15）。所以错的事可以说是错的，饶恕的人不用说“没关系”。<br>
+In the same chapter Jesus tells people to show a brother his fault (Matthew 18:15). So a wrong may be called a wrong, and the one who forgives need not say, “It was nothing.”
 
-## 饶恕不等于什么 | What forgiveness does not mean
+## 饶恕不要求什么 | What forgiving does not ask
 
-- **不等于说“没关系”**。饶恕的前提是确实有人做错了事。<br>
-  **It does not mean saying “it was nothing.”** Forgiveness assumes that a real wrong was done.
-- **不等于马上恢复信任**。饶恕可以由一个人决定，和好需要两个人，信任要靠对方的悔改和时间来重建。<br>
-  **It does not mean trusting again at once.** One person can decide to forgive. Reconciliation takes two, and trust is rebuilt through the other person's repentance and through time.
-- **不等于留在危险里**。如果有人正在伤害你，你可以离开，可以寻求帮助，也可以报警。这样做和饶恕并不冲突。<br>
-  **It does not mean staying in danger.** If someone is harming you, you may leave, seek help, and call the police. Doing so does not conflict with forgiveness.
-- **不等于不再难过**。伤口愈合需要时间。你可以一边难过，一边选择不报复。<br>
-  **It does not mean the pain is gone.** Wounds take time to heal. You can still hurt and still choose to give up revenge.
+你饶恕了一个人以后：<br>
+When you have forgiven someone:
 
-## 很难饶恕的时候 | When forgiving is hard
+- 你还可以把事情告诉别人，不用替他隐瞒。<br>
+  You can still tell others what happened. You need not hide it for him.
+- 你还可以报警，也不用撤案。保罗说，掌权的人刑罚作恶的（罗 13:4）。<br>
+  You can still go to the police, and you need not withdraw a report. Paul says that those in authority punish the one who does evil (Romans 13:4).
+- 你不用马上信任他。信任要看他以后怎样做，也可能不再恢复。<br>
+  You need not trust him at once. Trust depends on what he does from now on, and it may not come back.
+- 你不用和他见面，也不用回到他身边。<br>
+  You need not meet him or go back to him.
 
-先把事情原原本本地告诉神。《诗篇》里有很多这样的祷告，作者把愤怒和委屈都说了出来。<br>
-Begin by telling God exactly what happened. The Psalms contain many prayers like this, in which the writer pours out anger and grief.
+## 如果他还在伤害你 | If the harm is still going on
 
-然后回想神怎样饶恕了你。主祷文里有一句：“免我们的债，如同我们免了人的债。”每次这样祷告，就是在提醒自己这两件事是连在一起的。<br>
-Then remember how God has forgiven you. The Lord's Prayer has the line, “Forgive us our debts, as we also forgive our debtors.” Each time you pray it, you remind yourself that the two belong together.
+有人打你、威胁你，那不是你的错。不管饶恕了没有，你都可以离开。<br>
+If someone beats or threatens you, it is not your fault. Whether you have forgiven or not, you may leave.
 
-如果伤害很深，不要一个人扛。去找牧者或你信任的成熟信徒，请他们陪你走这段路。如果你受过虐待或侵害，那不是你的错。也请找医生或专业辅导员帮助你，你仍然可以报警或向有关部门求助。如果你现在有危险，请先到安全的地方，并马上联系当地的紧急服务。<br>
-If the hurt is serious, do not carry it alone. Go to a pastor or a mature believer you trust and ask them to walk with you through it. If you were abused or assaulted, it was not your fault. Please also see a doctor or a professional counsellor, and you can still go to the police or other authorities. If you are in danger now, get to safety first and contact your local emergency services right away.
+离开的时候可能更危险，所以不要先让他知道。和信得过的人，或者帮助受害者的机构，悄悄计划。情况紧急，先到安全的地方，马上报警。<br>
+Leaving can raise the danger, so do not let that person know beforehand. Plan quietly with someone you trust or with an organization that helps victims. In an emergency, get to a safe place first and call the police at once.
+
+## 需要时间 | It takes time
+
+比喻里的仆人一口回绝了求他的人。你还在疼，还说不出“我饶恕”，这和他做的事不一样。耶稣叫人在祷告的时候饶恕人（可 11:25）。圣经没有给伤得很深的人定下期限，别人也不可以催你。<br>
+The servant in the parable flatly refused a man who was begging him. If you are still in pain and cannot yet say “I forgive,” that is different from what he did. Jesus tells people to forgive when they pray (Mark 11:25). The Bible sets no timetable for someone who is badly hurt, and others may not hurry you.
+
+你可以把饶恕的心愿和怒气都带到神面前。诗人问神：“要到几时呢？”（诗 13:1）。你也可以说：“神啊，我现在做不到，求你帮助我。”你也可以找医生或心理咨询师。如果你不想活下去，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+You can bring both your wish to forgive and your anger to God. The psalmist asks God, “How long?” (Psalm 13:1). You can also say, “God, I cannot do it now. Please help me.” You can see a doctor or a counselor too. If you do not want to go on living, tell someone you trust now, and contact your local emergency services or a crisis line right away.

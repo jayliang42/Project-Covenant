@@ -3,89 +3,101 @@ title:
   zh: "被批评的时候：受教的心，也不被话压垮"
   en: "When you are criticized: a teachable heart that is not crushed"
 summary:
-  zh: "被指出错处时，常想辩解、反击，或被一句话压垮。大卫怎样回应拿单的责备，怎样有受教的心又不被话压垮。"
-  en: "When corrected we may defend, retaliate or be crushed. How David responded to Nathan's rebuke, and how to stay teachable without being crushed."
+  zh: "被人指出错处，常常很难受。这一课看大卫和哈拿怎样回应，讲怎样分辨批评，也讲羞辱和控制不是批评。"
+  en: "It often hurts to be told that we are wrong. This lesson looks at how David and Hannah answered, tells how to weigh criticism, and says that insults and control are something else."
 unit: living
 order: 4
 minutes: 6
 status: published
 review: checked
 art: weighing-evidence
+steps: true
 scripture:
   - ref: 箴言 12:1
     refEn: Proverbs 12:1
     text:
       zh: "喜爱管教的，就是喜爱知识；恨恶责备的，却是畜类。"
       en: "Whoever loves correction loves knowledge, but he who hates reproof is stupid."
-  - ref: 诗篇 141:5
-    refEn: Psalm 141:5
+  - ref: 雅各书 1:19-20
+    refEn: James 1:19-20
     text:
-      zh: "任凭义人击打我，这算为仁慈；任凭他责备我，这算为头上的膏油；我的头不要躲闪。正在他们行恶的时候，我仍要祈祷。"
-      en: "Let the righteous strike me, it is kindness; let him reprove me, it is like oil on the head; don’t let my head refuse it; Yet my prayer is always against evil deeds."
+      zh: "我亲爱的弟兄们，这是你们所知道的。但你们各人要快快地听，慢慢地说，慢慢地动怒，因为人的怒气并不成就神的义。"
+      en: "So, then, my beloved brothers, let every man be swift to hear, slow to speak, and slow to anger; for the anger of man doesn’t produce the righteousness of God."
 reflect:
-  - { zh: "最近一次被人批评，你的第一个反应是什么？辩解、反击、躲开，还是被压垮？", en: "The last time you were criticized, what was your first reaction: defending yourself, striking back, withdrawing, or feeling crushed?" }
-  - { zh: "在你身边，有没有一个可以对你说真话的朋友？你可以怎样让他知道，你愿意听？", en: "Is there a friend near you who can tell you the truth? How could you let them know you are willing to listen?" }
+  - { zh: "最近一次被人批评，你的第一个反应是什么？辩解、反击、躲开，还是很久都难受？", en: "The last time you were criticized, what was your first reaction: to defend yourself, strike back, withdraw, or feel bad for a long time?" }
+  - { zh: "在你身边，有没有一个可以好好对你说真话的朋友？", en: "Is there a friend near you who can tell you the truth in a kind way?" }
 check:
-  - q: { zh: "箴言说，喜爱管教的人喜爱什么？", en: "According to Proverbs, what does the one who loves correction love?" }
+  - q: { zh: "组长很不客气地说小秦常常迟到。小秦这个月确实迟到了两次。从雅各书 1:19 看，他怎样想比较好？", en: "A group leader tells Qin rudely that he is often late. Qin has in fact been late twice this month. Going by James 1:19, what would be a good way to think?" }
+    section: 2
     options:
-      - { zh: "称赞", en: "Praise" }
-      - { zh: "知识", en: "Knowledge" }
-      - { zh: "争吵", en: "Quarrels" }
-    answer: 1
-    explain: { zh: "箴言 12:1 说，喜爱管教的，就是喜爱知识；恨恶责备的，却是畜类。愿意被指正的人才会进步。", en: "Proverbs 12:1: whoever loves correction loves knowledge, but one who hates reproof is stupid. Those willing to be corrected grow." }
-  - q: { zh: "百基拉和亚居拉听了亚波罗讲道以后怎样做？", en: "What did Priscilla and Aquila do after hearing Apollos preach?" }
-    options:
-      - { zh: "叫他以后不要再在会堂讲道", en: "Told him to stop preaching in the synagogue" }
-      - { zh: "接他来，将神的道讲解得更详细", en: "Took him aside and explained more accurately" }
-      - { zh: "在会堂里当着众人指责他讲错了", en: "Rebuked him in front of everyone for getting it wrong" }
-    answer: 1
-    explain: { zh: "百基拉、亚居拉听了亚波罗讲道，就接他来，将神的道给他讲解更加详细（徒 18:26）。他们是私下讲给他听的。经文没有写亚波罗怎样回答，只写他后来大大帮助了信徒（徒 18:27-28）。", en: "Priscilla and Aquila heard Apollos, took him aside and explained the way of God more accurately (Acts 18:26). They spoke with him in private. The text does not tell how he answered; it tells that he later helped the believers a great deal (Acts 18:27-28)." }
-  - q: { zh: "这一课引用雅各书，说被批评的时候要怎样？", en: "Which words from James does this lesson give for when we are criticized?" }
-    options:
-      - { zh: "快快地听，慢慢地说，慢慢地动怒", en: "Quick to hear, slow to speak, slow to anger" }
-      - { zh: "快快地说，慢慢地听，不要动怒", en: "Quick to speak, slow to hear, never angry" }
-      - { zh: "马上回答，先为自己辩明清楚", en: "Answer at once and defend yourself fully" }
+      - { zh: "迟到的事是真的；他的语气，我可以另外跟他说", en: "It is true that I was late. His tone I can raise with him separately" }
+      - { zh: "他说话这样难听，所以迟到的事我也不用理", en: "He spoke so rudely that I need not care about being late either" }
+      - { zh: "他说得对，我这个人什么事都做不好", en: "He is right. I am a person who cannot do anything well" }
     answer: 0
-    explain: { zh: "这一课说，被批评的时候先听完，慢一点回答。雅各说：“你们各人要快快地听，慢慢地说，慢慢地动怒”（雅 1:19）。", en: "The lesson says to hear the other person out and answer slowly. James says everyone should be quick to hear, slow to speak and slow to anger (James 1:19)." }
+    explain: { zh: "一句话可以有对的地方，也有不对的地方。指出别人的错，也可以做得更好：百基拉和亚居拉听出亚波罗讲得不完全，就私下讲给他听（徒 18:26）。", en: "A remark can be right in one part and wrong in another. Correcting others can also be done better: when Priscilla and Aquila heard that something was missing in what Apollos taught, they took him aside and explained it (Acts 18:26)." }
+  - q: { zh: "有人误会了你，责备你没有做过的事。从撒母耳记上 1:14-17 哈拿的回答，可以学到什么？", en: "Someone misunderstands you and blames you for something you did not do. What can we learn from Hannah's answer in 1 Samuel 1:14-17?" }
+    section: 3
+    options:
+      - { zh: "对方在教会里带领人，就不要说他弄错了", en: "If the other is a leader in the church, do not say that he is mistaken" }
+      - { zh: "不出声地走开，对方自己会明白过来", en: "Walk away in silence, and the other will come to see it" }
+      - { zh: "可以把实情说出来，说的时候不用骂人", en: "We can tell what really happened, and do so without insults" }
+    answer: 2
+    explain: { zh: "以利是祭司，他也会弄错。哈拿说了，他就改口。有的人听了也不改，那时候可以找别的人帮忙说明。", en: "Eli was a priest, and he too could be mistaken. When Hannah spoke, he changed his words. Some people do not change theirs, and then you can ask someone else to help explain." }
+  - q: { zh: "小玉的男友天天说她又笨又丑，不准她见朋友，还说：“我批评你是为你好，箴言说要喜爱管教。”可以怎样看？", en: "Every day Yu's boyfriend tells her that she is stupid and ugly, and he does not let her see her friends. He says, “I criticize you for your own good. Proverbs says to love correction.” How could one see this?" }
+    section: 4
+    options:
+      - { zh: "他说得太重了，不过她可以先改掉这些缺点", en: "He is too harsh, but she can first work on these faults" }
+      - { zh: "他在贬低她、控制她，她可以找人帮助", en: "He is belittling and controlling her, and she can get help" }
+      - { zh: "她可以多解释几次，让他明白她不笨", en: "She can explain a few more times, so that he sees she is not stupid" }
+    answer: 1
+    explain: { zh: "箴言 12:1 讲的是能帮人改正的责备。天天骂人、不准人见朋友，都不是这种责备。箴言也说：“说话浮躁的，如刀刺人；智慧人的舌头却为医人的良药”（箴 12:18）。如果小玉想离开他，可以先悄悄和信得过的人计划。", en: "Proverbs 12:1 speaks of correction that helps a person to change. Daily insults and keeping her from her friends are not that. Proverbs also says, “There is one who speaks rashly like the piercing of a sword, but the tongue of the wise heals” (Proverbs 12:18). If Yu wants to leave him, she can first plan quietly with someone she trusts." }
+sources:
+  - label: { zh: "为什么有人留在受虐待的关系里（美国全国家庭暴力热线）", en: "Why People Stay (National Domestic Violence Hotline, United States)" }
+    url: "https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/"
+    kind: reference
+    supports: { zh: "离开施暴的人，常常是最危险的时候", en: "Leaving is often the most dangerous time for survivors of abuse" }
+  - label: { zh: "离开施暴的人（美国妇女健康办公室）", en: "Leaving an abusive relationship (Office on Women's Health, United States)" }
+    url: "https://womenshealth.gov/relationships-and-safety/domestic-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "许多施暴的人在对方离开以后更加暴力；计划只告诉不会传话的人；帮助受害者的人可以一起作安全计划", en: "Many abusers get more violent after the victim leaves; share plans only with people who will not tell the abuser; advocates can help make a safety plan" }
 ---
 
-## 为什么被批评这么难受 | Why criticism hurts
+## 大卫听了 | David listened
 
-被人指出错处，常常碰到我们的面子、自尊和不安全感。有人马上辩解，有人记在心里很久，有人觉得自己一无是处。这些反应都很常见。圣经没有说批评一定好受：“凡管教的事，当时不觉得快乐，反觉得愁苦；后来却为那经练过的人结出平安的果子，就是义。”（来 12:11）。这节经文讲的是神对儿女的管教。人的批评不都是神的管教，但合理的指正也可能当时难受，后来有益处。<br>
-Being told we are wrong often touches our pride, our self-respect, and our insecurity. Some of us defend ourselves at once, some carry the words for a long time, and some feel worthless. These reactions are common. Scripture does not pretend correction feels good: discipline seems painful at the time, “yet afterward it yields the peaceful fruit of righteousness to those who have been trained by it” (Hebrews 12:11). This verse is about God's discipline of his children. People's criticism is not always that, yet fair correction can also hurt at first and help later.
+大卫王夺了乌利亚的妻子，又借敌人的刀杀了乌利亚。先知拿单来见他，说：“你就是那人！”（撒下 12:7-9）。大卫是王，可以把拿单赶出去。他却说：“我得罪耶和华了！”（撒下 12:13）。<br>
+King David took Uriah's wife, and had Uriah killed by the sword of the enemy. The prophet Nathan came to him and said, “You are the man!” (2 Samuel 12:7-9). As king, David could have sent Nathan away. Instead he said, “I have sinned against Yahweh” (2 Samuel 12:13).
 
-## 受教的心 | A teachable heart
+这是很重的罪。平常别人批评我们，多半是小得多的事，听了还是会难受。<br>
+This was a grave sin. The things we are usually criticized for are much smaller, and it still hurts to hear them.
 
-箴言一再称赞肯听劝的人：“喜爱管教的，就是喜爱知识”（箴 12:1）；“要责备智慧人，他必爱你。教导智慧人，他就越发有智慧”（箴 9:8-9）；“听从责备的，却得智慧。”（箴 15:32）。诗人甚至说，义人的责备“算为头上的膏油；我的头不要躲闪。”（诗 141:5）。“朋友加的伤痕出于忠诚”（箴 27:6）：肯说真话的朋友，是神给我们的礼物。<br>
-Proverbs repeatedly praises those who accept advice: “Whoever loves correction loves knowledge” (Proverbs 12:1); “Reprove a wise person, and he will love you. Instruct a wise person, and he will be still wiser” (Proverbs 9:8-9); “he who listens to reproof gets understanding” (Proverbs 15:32). The psalmist even says that a righteous person's rebuke “is like oil on the head; don’t let my head refuse it” (Psalm 141:5). “The wounds of a friend are faithful” (Proverbs 27:6): a friend willing to tell us the truth is a gift from God.
+## 先听，再分辨 | Listen, then weigh it
 
-## 两个肯受教的人 | Two people who listened
+雅各叫人“快快地听，慢慢地说，慢慢地动怒”（雅 1:19）。箴言说：“听从责备的，却得智慧”（箴 15:32）。<br>
+James tells people to be “swift to hear, slow to speak, and slow to anger” (James 1:19). Proverbs says, “he who listens to reproof gets understanding” (Proverbs 15:32).
 
-先知拿单指出大卫的罪，大卫是王，本来可以不听，他却说：“我得罪耶和华了！”（撒下 12:13）。“‘你就是那人！’拿单、大卫和诗篇 51 篇”一课讲了这件事。亚波罗是有学问、有口才的传道人，百基拉、亚居拉听见他讲道，“就接他来，将神的道给他讲解更加详细。”（徒 18:26）。经文没有写他怎样回答，只写他后来大大帮助了信徒（徒 18:27-28）。注意百基拉和亚居拉是私下接他来讲的，这也是给批评人的人的一个榜样。“亚波罗：有口才的传道人”一课讲了他的故事。<br>
-When the prophet Nathan exposed David's sin, David was king and could have refused to listen; instead he said, “I have sinned against Yahweh” (2 Samuel 12:13). The lesson on Nathan and David tells this story. Apollos was a learned and eloquent preacher. When Priscilla and Aquila heard him, “they took him aside, and explained to him the way of God more accurately” (Acts 18:26). The text does not tell how he answered; it tells that he later helped the believers a great deal (Acts 18:27-28). Notice that Priscilla and Aquila spoke with him in private, an example for those who need to correct others. The lesson on Apollos tells his story.
+听完可以问自己：他说的是哪一件事？有没有说对的地方？我可以请谁帮我看一看？不用当场回答。你可以说：“谢谢你告诉我，我想一想。”真的做错了，就道歉。<br>
+Afterwards you can ask yourself: what exactly does he mean? Is any part of it right? Whom could I ask to look at it with me? You need not answer on the spot. You can say, “Thank you for telling me. I will think about it.” If you did wrong, apologize.
 
-## 听的时候可以怎样做 | What to do while listening
+## 批评也会出错 | Criticism can be wrong
 
-- 先听完，慢一点回答：“你们各人要快快地听，慢慢地说，慢慢地动怒”（雅 1:19）。<br>
-  Hear the person out and answer slowly: “let every man be swift to hear, slow to speak, and slow to anger” (James 1:19).
-- 问自己：这句话里有没有真实的部分？即使说的人态度不好，里面也可能有值得听的话。<br>
-  Ask yourself: is any part of this true? Even when someone speaks badly, there may be something worth hearing.
-- 回答柔和：“回答柔和，使怒消退；言语暴戾，触动怒气。”（箴 15:1）。<br>
-  Answer gently: “A gentle answer turns away wrath, but a harsh word stirs up anger” (Proverbs 15:1).
-- 把这件事带到神面前：“神啊，求你鉴察我，知道我的心思”（诗 139:23）。<br>
-  Bring it to God: “Search me, God, and know my heart” (Psalm 139:23).
-- 如果确实做错了，就认错、道歉。“我得罪了别人：认错、道歉和弥补”一课讲了怎样做。<br>
-  If you were wrong, admit it and apologize. The lesson on making amends explains how.
+哈拿默默地向神祷告，嘴唇动，没有声音。祭司以利以为她喝醉了，责备她。哈拿回答，她没有喝酒，她心里愁苦，在神面前倾心吐意。以利听了，就祝她平安（撒上 1:12-17）。<br>
+Hannah prayed to God in silence. Her lips moved, and there was no sound. Eli the priest thought that she was drunk, and rebuked her. Hannah answered that she had drunk no wine, that her heart was full of sorrow, and that she was pouring out her soul before God. When Eli heard this, he told her to go in peace (1 Samuel 1:12-17).
 
-## 不公平的话和伤人的话 | Unfair and hurtful words
+哥林多有人论断保罗，保罗说：“判断我的乃是主”（林前 4:4）。不对的话，听过了可以放下。<br>
+When some in Corinth judged Paul, he said, “he who judges me is the Lord” (1 Corinthians 4:4). Words that are not right you can hear and then let go.
 
-不是每一句批评都对。保罗被哥林多的一些人论断，他说他把这看作很小的事，连自己也不论断自己，“但判断我的乃是主。”（林前 4:3-4）。他也说：“若仍旧讨人的喜欢，我就不是基督的仆人了。”（加 1:10）。“惧怕人的，陷入网罗；惟有倚靠耶和华的，必得安稳。”（箴 29:25）。听完以后，可以在神面前分辨：哪些该接受，哪些可以放下。“受了冤屈的时候：交托、不报复，也可以说话”一课讲了怎样面对不公平的对待。<br>
-Not every criticism is right. When some in Corinth judged Paul, he said he counted it a small matter and did not even judge himself; in the end, “he who judges me is the Lord” (1 Corinthians 4:3-4). He also wrote, “if I were still pleasing men, I wouldn’t be a servant of Christ” (Galatians 1:10). “The fear of man proves to be a snare, but whoever puts his trust in Yahweh is kept safe” (Proverbs 29:25). After listening, we can sort things out before God: what to accept and what to let go. The lesson on being treated unfairly discusses how to face injustice.
+## 羞辱和控制 | Insults and control
 
-如果有人长期用话羞辱你、贬低你、控制你，这已经超出了“批评”，是伤害，不是你的错。你不需要默默承受，可以告诉信任的人、牧者或专业的辅导人员，请他们帮助你；如果你担心自己的安全，可以离开，先到安全的地方，并向警方或有关部门求助。如果你现在有危险，请马上联系当地的紧急服务。“在教会里受了伤怎么办？”一课也讲到这些。<br>
-If someone keeps using words to humiliate you, belittle you, or control you, that goes beyond criticism; it is harm, and it is not your fault. You do not have to bear it in silence. Tell someone you trust, a pastor, or a professional counselor, and ask for help. If you are worried about your safety, you may leave, get to a safe place first, and seek help from the police or other authorities. If you are in danger now, contact your local emergency services right away. The lesson on being hurt in church also discusses this.
+批评是讲一件事，让你可以改。有人天天骂你没用，当众羞辱你，不准你见朋友，用神的名吓你，这是伤害，错不在你。<br>
+Criticism speaks about one thing, so that you can change it. If someone tells you every day that you are useless, humiliates you in public, does not let you see friends or frightens you in the name of God, that is harm, and the fault is not yours.
 
-## 价值不在别人的评价里 | Your worth is not in others' verdicts
+你不用忍着听，你可以离开。离开的时候可能更危险，所以不要先让他知道。和信得过的人，或者帮助受害者的机构，悄悄计划。情况紧急，先到安全的地方，马上报警。<br>
+You do not have to put up with it, and you may leave. Leaving can raise the danger, so do not let that person know beforehand. Plan quietly with someone you trust or with an organization that helps victims. In an emergency, get to a safe place first and call the police at once.
 
-批评说的是我们做的某件事，并不能决定我们是谁。“如今，那些在基督耶稣里的就不定罪了。”（罗 8:1）。在基督里被神接纳的人，可以比较安心地听别人指出错处，因为错处不会让神收回他的爱。“我的价值从哪里来？”一课讲了这一点。<br>
-Criticism addresses something we did; it cannot decide who we are. “There is therefore now no condemnation to those who are in Christ Jesus” (Romans 8:1). Those accepted by God in Christ can listen to correction with less fear, because their faults will not make God take back his love. The lesson on where our worth comes from discusses this.
+## 做错了，神仍然爱你 | God still loves you when you are wrong
+
+保罗说：“如今，那些在基督耶稣里的就不定罪了”（罗 8:1）。你做错了一件事，不说明你整个人都不好。<br>
+Paul says, “There is therefore now no condemnation to those who are in Christ Jesus” (Romans 8:1). If you did one thing wrong, that does not mean that all of you is bad.
+
+一句批评让你很久吃不下、睡不着，可以找信得过的人或者医生谈。如果你不想活下去，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+If a criticism keeps you from eating or sleeping for a long time, you can talk with someone you trust or with a doctor. If you do not want to go on living, tell someone you trust now, and contact your local emergency services or a crisis line right away.
