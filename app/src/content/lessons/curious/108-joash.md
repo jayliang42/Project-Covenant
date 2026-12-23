@@ -74,7 +74,7 @@ Jehosheba first took the child to a safe place. If someone at home or elsewhere 
 ## 七岁的王 | A king at seven
 
 耶何耶大和护卫的百夫长立约，把王的儿子指给他们看。他给约阿施戴上冠冕，把律法书交给他，膏他作王（王下 11:4、12）。约阿施那年七岁（王下 11:21）。<br>
-Jehoiada made a covenant with the captains of the guard and showed them the king's son. He put the crown on Joash, gave him the covenant, and anointed him king (2 Kings 11:4, 12). Joash was seven years old (2 Kings 11:21).
+Jehoiada made a covenant with the captains of the guard and showed them the king's son. He put the crown on Joash, gave him the written covenant, and anointed him king (2 Kings 11:4, 12). Joash was seven years old (2 Kings 11:21).
 
 士兵杀了亚她利雅，百姓拆了巴力的庙，也杀了那里的祭司（王下 11:16-18）。经文记下这些事，并没有叫今天的人照样做。我们不可毁坏别人敬拜的地方，也不可伤害那里的人。<br>
 The soldiers killed Athaliah, and the people tore down the house of Baal and killed its priest (2 Kings 11:16-18). The text records these events, and it does not tell people today to do the same. We must not destroy other people's places of worship or hurt the people there.

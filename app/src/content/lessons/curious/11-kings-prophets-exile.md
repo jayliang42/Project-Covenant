@@ -119,13 +119,13 @@ The prophets also passed on God's promises. Jeremiah said that God would raise u
 大约主前 722 年，亚述攻取撒马利亚，灭了北国以色列，把百姓掳走（王下 17:6）。<br>
 About 722 BC Assyria took Samaria, ended the northern kingdom of Israel, and carried its people away (2 Kings 17:6).
 
-大约主前 586 年，巴比伦人烧毁耶路撒冷和圣殿，把许多犹大人掳走（王下 25:8-11）。诗篇 137 篇写到他们的哀伤：“我们曾在巴比伦的河边坐下，一追想锡安就哭了”（诗 137:1）。<br>
-About 586 BC the Babylonians burned Jerusalem and the temple and carried away many people of Judah (2 Kings 25:8-11). Psalm 137 tells of their grief: “By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion” (Psalm 137:1).
+大约主前 586 年，巴比伦人烧毁耶路撒冷和圣殿，把许多犹大人掳走（王下 25:8-11）。诗篇 137 篇写到他们的哀伤：“我们曾在巴比伦的河边坐下，一追想锡安就哭了”（诗 137:1）。锡安就是耶路撒冷。<br>
+About 586 BC the Babylonians burned Jerusalem and the temple and carried away many people of Judah (2 Kings 25:8-11). Psalm 137 tells of their grief: “By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion” (Psalm 137:1). Zion is another name for Jerusalem.
 
 ## 回乡以后 | After the return
 
 后来波斯灭了巴比伦。大约主前 538 年，波斯王塞鲁士准许犹太人回去重建圣殿（拉 1:1-4）。圣殿后来重建完工（拉 6:15）。到了另一位波斯王亚达薛西的时候，尼希米带领百姓修完了耶路撒冷的城墙（尼 2:1；6:15）。<br>
 Later Persia conquered Babylon. About 538 BC the Persian king Cyrus let the Jews go back and rebuild the temple (Ezra 1:1-4). The temple was later finished (Ezra 6:15). In the time of another Persian king, Artaxerxes, Nehemiah led the people until the wall of Jerusalem was finished (Nehemiah 2:1; 6:15).
 
-一部分百姓回了家，可是先知应许的那位王还没有来。基督徒相信，耶稣就是这位王。犹太教不这样认为。<br>
-Some of the people were home, but the king whom the prophets had promised had not yet come. Christians believe that Jesus is this king. Judaism does not hold this belief.
+一部分百姓回了家，可是仍在外国的王手下（尼 9:36-37）。先知应许的那位王也还没有来。基督徒相信，耶稣就是这位王。犹太教不这样认为。<br>
+Some of the people were home, but foreign kings still ruled them (Nehemiah 9:36-37). The king whom the prophets had promised had not yet come. Christians believe that Jesus is this king. Judaism does not hold this belief.

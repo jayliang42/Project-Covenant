@@ -68,8 +68,8 @@ check:
 犹大王希西家倚靠神，他的儿子玛拿西却行耶和华眼中看为恶的事。他在耶路撒冷作王五十五年（王下 21:1-2）。他重建父亲拆毁的邱坛，又在圣殿里立偶像（王下 21:3-7）。<br>
 Hezekiah, king of Judah, trusted God, but his son Manasseh did what was evil in Yahweh's eyes. He reigned in Jerusalem for fifty-five years (2 Kings 21:1-2). He rebuilt the high places his father had torn down, and he set up idols in the temple (2 Kings 21:3-7).
 
-他在欣嫩子谷使自己的儿女经火，先知耶利米说，神从来没有吩咐人在那里焚烧儿女（代下 33:6；耶 7:31）。他又流了许多无辜人的血（王下 21:16）。<br>
-In the valley of Hinnom he made his own children pass through the fire, and the prophet Jeremiah says that God had never commanded anyone to burn children there (2 Chronicles 33:6; Jeremiah 7:31). He also shed much innocent blood (2 Kings 21:16).
+他在欣嫩子谷使自己的儿女经火。先知耶利米说，神从来没有吩咐人在那里焚烧儿女（代下 33:6；耶 7:31）。他又流了许多无辜人的血（王下 21:16）。<br>
+In the valley of Hinnom he made his own children pass through the fire. The prophet Jeremiah says that God had never commanded anyone to burn children there (2 Chronicles 33:6; Jeremiah 7:31). He also shed much innocent blood (2 Kings 21:16).
 
 圣经说这些事是恶。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
 The Bible calls these things evil. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help.
@@ -89,8 +89,8 @@ Manasseh took away the foreign gods and the idol in the temple, and he threw the
 
 ## 两卷书怎样说 | What the two books say
 
-列王纪没有记玛拿西的祷告。列王纪说，犹大后来受祸，是因为他的罪和他所流无辜人的血（王下 24:3）。它还说，耶和华决不肯赦免这流血的罪（王下 24:4）。历代志记下他的祷告，也记下神垂听了他。两卷书没有解释这两件事怎样合在一起。<br>
-Kings does not record Manasseh's prayer. It says that disaster came on Judah later because of his sins and the innocent blood he had shed (2 Kings 24:3). It also says that Yahweh would not pardon this bloodshed (2 Kings 24:4). Chronicles records his prayer, and that God heard him. The books do not explain how these two things fit together.
+列王纪没有记玛拿西的祷告。列王纪说，犹大后来受祸，是因为他的罪和他所流无辜人的血（王下 24:3-4）。它还说，耶和华决不肯赦免这流血的罪（王下 24:4）。历代志记下他的祷告，也记下神垂听了他。两卷书没有解释这两件事怎样合在一起。<br>
+Kings does not record Manasseh's prayer. It says that disaster came on Judah later because of his sins and the innocent blood he had shed (2 Kings 24:3-4). It also says that Yahweh would not pardon this bloodshed (2 Kings 24:4). Chronicles records his prayer, and that God heard him. The books do not explain how these two things fit together.
 
 神听了玛拿西，被他害死的人却没有活过来。今天，伤害过你的人说自己悔改了，你也不必因此回到危险里。<br>
 God heard Manasseh, but the people he had killed did not come back to life. Today, if someone who hurt you says that he has repented, you do not have to go back into danger because of it.
@@ -100,5 +100,8 @@ God heard Manasseh, but the people he had killed did not come back to life. Toda
 神借先知以西结说，他不喜悦恶人死亡，他喜悦恶人回头离开所行的道存活（结 18:23）。以赛亚书也说：“你们的罪虽像朱红，必变成雪白”（赛 1:18）。<br>
 Through the prophet Ezekiel God said that he has no pleasure in the death of the wicked; he wants them to turn from their way and live (Ezekiel 18:23). Isaiah also says, “Though your sins are as scarlet, they shall be as white as snow” (Isaiah 1:18).
 
-做过许多恶事的玛拿西向神祷告，神听了他。一个人觉得自己坏到没有盼望的时候，也可以这样来到神面前。如果你在绝望中想过伤害自己，请马上联系当地的紧急服务或危机热线，也告诉身边可信任的人。<br>
-Manasseh had done much evil, and when he prayed, God heard him. A person who feels too bad to have any hope can come to God in the same way. If you have thought of hurting yourself in despair, contact your local emergency services or a crisis line right away, and tell someone you trust.
+做过许多恶事的玛拿西向神祷告，神听了他。一个人觉得自己坏到没有盼望的时候，也可以这样来到神面前。<br>
+Manasseh had done much evil, and when he prayed, God heard him. A person who feels too bad to have any hope can come to God in the same way.
+
+有伤害自己的念头，不表示你是坏人。如果你有这样的念头，请马上联系当地的紧急服务或危机热线，也告诉身边可信任的人。<br>
+Having thoughts of hurting yourself does not mean that you are a bad person. If you have such thoughts, contact your local emergency services or a crisis line right away, and tell someone you trust.

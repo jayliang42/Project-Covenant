@@ -74,7 +74,7 @@ sources:
 
 ## 希西家除掉偶像 | Hezekiah removes the idols
 
-希西家作犹大王，倚靠耶和华。他废去邱坛，毁坏柱像，砍下木偶（王下 18:3-5）。邱坛是人在圣殿以外献祭烧香的地方（王下 14:4；18:22）。<br>
+希西家作犹大王，倚靠耶和华。他废去邱坛，毁坏柱像，砍下亚舍拉的木像（王下 18:3-5）。邱坛是人在圣殿以外献祭烧香的地方（王下 14:4；18:22）。<br>
 Hezekiah was king of Judah, and he trusted Yahweh. He removed the high places, broke the pillars and cut down the Asherah, a wooden idol (2 Kings 18:3-5). The high places were sites away from the temple where people sacrificed and burned incense (2 Kings 14:4; 18:22).
 
 他还打碎了一条铜蛇。那是摩西在旷野照神的吩咐造的，被蛇咬的人望它就活了（民 21:8-9）。<br>
@@ -101,11 +101,11 @@ Shaphan the scribe read the book to the king. When Josiah heard its words, he to
 
 ## 约西亚带领百姓 | Josiah leads the people
 
-约西亚叫人去求问耶和华，他们就去见女先知户勒大（王下 22:12-14）。神借她说，灾祸仍要临到这地。约西亚在神面前自卑，所以他不会亲眼看见这灾祸（王下 22:16-20）。约西亚把约书念给百姓听，和他们一同立约（王下 23:2-3）。<br>
-Josiah sent men to inquire of Yahweh, and they went to the prophetess Huldah (2 Kings 22:12-14). Through her God said that disaster would still come on the land. Because Josiah had humbled himself, he would not see it himself (2 Kings 22:16-20). Josiah read the book of the covenant to the people, and they joined in the covenant (2 Kings 23:2-3).
+约西亚叫人去求问耶和华，他们就去见女先知户勒大（王下 22:12-14）。神借她说，灾祸仍要临到这地。约西亚在神面前自卑，所以他不会亲眼看见这灾祸（王下 22:16-20）。约西亚把约书念给百姓听，又在耶和华面前立约，百姓都服从这约（王下 23:2-3）。<br>
+Josiah sent men to inquire of Yahweh, and they went to the prophetess Huldah (2 Kings 22:12-14). Through her God said that disaster would still come on the land. Because Josiah had humbled himself, he would not see it himself (2 Kings 22:16-20). Josiah read the book of the covenant to the people and made a covenant before Yahweh, and all the people agreed to it (2 Kings 23:2-3).
 
-他除掉殿里为别神所造的东西，拆了各处的坛，也杀了撒马利亚各城邱坛的祭司（王下 23:4-20）。然后他吩咐百姓守逾越节（王下 23:21）。<br>
-He removed the things made for other gods from the temple, tore down altars in many places, and also killed the priests of the high places in the cities of Samaria (2 Kings 23:4-20). Then he told the people to keep the Passover (2 Kings 23:21).
+他除掉殿里为别神所造的东西，拆了各处的坛。他也杀了撒马利亚各城邱坛的祭司（王下 23:4-20）。然后他吩咐百姓守逾越节（王下 23:21）。<br>
+He removed the things made for other gods from the temple and tore down altars in many places. He also killed the priests of the high places in the cities of Samaria (2 Kings 23:4-20). Then he told the people to keep the Passover (2 Kings 23:21).
 
 经文记下这些事，并没有叫今天的人照样做。我们不可毁坏别人敬拜的地方，也不可伤害那里的人。<br>
 The text records these events, and it does not tell people today to do the same. We must not destroy other people's places of worship or hurt the people there.

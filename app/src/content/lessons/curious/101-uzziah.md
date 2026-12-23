@@ -53,6 +53,11 @@ check:
       - { zh: "额上发出大痲疯", en: "Leprosy breaks out on his forehead" }
       - { zh: "儿子约坦治理国民", en: "His son Jotham governs the people" }
     explain: { zh: "见历代志下 26:3、26:9、26:15-16、26:19 和 26:21。他强盛以后才进圣殿烧香，生病以后就由约坦治理国民。", en: "See 2 Chronicles 26:3, 26:9, 26:15-16, 26:19 and 26:21. He went into the temple after he had grown strong, and Jotham governed after he fell ill." }
+sources:
+  - label: { zh: "“麻风”（《犹太百科全书》1906）", en: "“Leprosy” (Jewish Encyclopedia, 1906)" }
+    url: "https://jewishencyclopedia.com/articles/9774-leprosy"
+    kind: reference
+    supports: { zh: "圣经的“大麻风”和现代麻风病很可能不是同一种病，包括多种皮肤病", en: "Biblical and modern leprosy are in all probability not the same disease; the biblical term covered several skin conditions" }
 ---
 
 ## 寻求神的年轻王 | A young king who sought God
@@ -80,6 +85,9 @@ The priests said that burning incense was for the priests, the sons of Aaron, an
 The priests hurried him out, and he himself hurried to go (2 Chronicles 26:20). He had leprosy until the day he died, lived in a separate house, and could no longer enter the temple. His son Jotham governed the people (2 Chronicles 26:21).
 
 ## 怎样看别人的病 | How to think about illness
+
+圣经里的“大痲疯”指好几种皮肤上的病。学者一般认为，它不是今天所说的麻风病。<br>
+In the Bible “leprosy” covers several skin conditions. Scholars generally hold that it is not the disease called leprosy today.
 
 历代志说，这一次是耶和华降灾给乌西雅（代下 26:20）。经文讲的是这一位王和这一件事。它没有说，别人生病也是因为犯了罪。<br>
 Chronicles says that this time Yahweh had struck Uzziah (2 Chronicles 26:20). The text is about this one king and this one event. It does not say that other people are ill because they have sinned.

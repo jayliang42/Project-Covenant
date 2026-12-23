@@ -91,8 +91,8 @@ Isaiah spoke to the people of Judah and Jerusalem (Isaiah 1:1). He told them, �
 
 ## 一个婴孩 | A child is born
 
-以赛亚书 9 章说：“因有一婴孩为我们而生；有一子赐给我们”（赛 9:6）。他要在大卫的宝座上治理他的国（赛 9:7）。<br>
-Isaiah 9 says, “For a child is born to us. A son is given to us” (Isaiah 9:6). He is to rule his kingdom on David's throne (Isaiah 9:7).
+以赛亚书 9 章说：“因有一婴孩为我们而生；有一子赐给我们”（赛 9:6）。这一节接着说，他名称为“奇妙策士、全能的神、永在的父、和平的君”。他要在大卫的宝座上治理他的国（赛 9:7）。<br>
+Isaiah 9 says, “For a child is born to us. A son is given to us” (Isaiah 9:6). The verse goes on, “His name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.” He is to rule his kingdom on David's throne (Isaiah 9:7).
 
 基督徒认为，这婴孩就是耶稣。马太福音也引用这一章开头的话来讲耶稣（太 4:13-16）。<br>
 Christians believe that this child is Jesus. Matthew's Gospel also quotes words from the opening of this chapter about Jesus (Matthew 4:13-16).
@@ -105,8 +105,8 @@ The medieval Jewish commentator Rashi understood the child as Hezekiah, king of 
 40 章开始，语气变了：“你们要安慰，安慰我的百姓”（赛 40:1）。后面几章对被掳到巴比伦的人说话，还提到波斯王塞鲁士的名字（赛 45:1）。<br>
 From chapter 40 the tone changes: “Comfort, comfort my people” (Isaiah 40:1). The chapters that follow speak to the people exiled in Babylon, and they name Cyrus, king of Persia (Isaiah 45:1).
 
-这些话是谁写的，读者看法不同。有人认为全书都出于以赛亚，因为神能让先知预先说到将来的事。大多数现代学者认为，40 章以后出于后来的作者，因为 40 到 55 章是对已经被掳的人说的，56 章以后又像是对已经回乡的人说的。<br>
-Readers differ on who wrote these words. Some hold that the whole book comes from Isaiah, because God can let a prophet speak of things far ahead. Most modern scholars hold that chapter 40 onward comes from later writers, because chapters 40 to 55 speak to people already in exile, and chapter 56 onward seems to speak to people who have returned.
+这些话是谁写的，读者看法不同。有人认为全书都出于以赛亚，因为神能让先知预先说到将来的事。大多数现代学者认为，40 章以后出于后来的作者。40 到 55 章是对已经被掳的人说的，56 章以后又像是对已经回乡的人说的。<br>
+Readers differ on who wrote these words. Some hold that the whole book comes from Isaiah, because God can let a prophet speak of things far ahead. Most modern scholars hold that chapter 40 onward comes from later writers. Chapters 40 to 55 speak to people already in exile. Chapter 56 onward seems to speak to people who have returned.
 
 ## 受苦的仆人 | The suffering servant
 
