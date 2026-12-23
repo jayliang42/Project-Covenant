@@ -3,80 +3,96 @@ title:
   zh: "为什么恶人亨通，好人受苦？"
   en: "Why do the wicked prosper while good people suffer?"
 summary:
-  zh: "骗人的发财，老实人吃亏，诗人、先知和约伯都问过恶人为何亨通。诗篇 73 篇的作者进了圣所才明白。圣经怎样面对这个问题。"
-  en: "Cheats prosper while upright people lose; psalmists, prophets and Job all asked why. The writer of Psalm 73 understood only in God's sanctuary. How Scripture faces the question."
+  zh: "有人骗人，却发了财；有人守规矩，却吃了亏。圣经里也有人为这件事问神。这一课听他们怎样说，也看哪些地方没有答案。"
+  en: "Some people cheat and get rich, and some keep the rules and lose. In the Bible too, people ask God about this. This lesson listens to what they say, and looks at what stays without an answer."
 unit: hard-questions
 order: 11
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: weighing-evidence
+steps: true
 scripture:
-  - ref: 诗篇 73:16-17
-    refEn: Psalm 73:16-17
+  - ref: 耶利米书 12:1
+    refEn: Jeremiah 12:1
     text:
-      zh: "我思索怎能明白这事，眼看实系为难，等我进了神的圣所，思想他们的结局。"
-      en: "When I tried to understand this, it was too painful for me, until I entered God’s sanctuary, and considered their latter end."
-  - ref: 诗篇 73:25-26
-    refEn: Psalm 73:25-26
+      zh: "耶和华啊，我与你争辩的时候，你显为义；但有一件，我还要与你理论：恶人的道路为何亨通呢？大行诡诈的为何得安逸呢？"
+      en: "You are righteous, Yahweh, when I contend with you; yet I would like to reason the cause with you. Why does the way of the wicked prosper? Why are they all at ease who deal very treacherously?"
+  - ref: 诗篇 73:2-3
+    refEn: Psalms 73:2-3
     text:
-      zh: "除你以外，在天上我有谁呢？除你以外，在地上我也没有所爱慕的。我的肉体和我的心肠衰残；但神是我心里的力量，又是我的福分，直到永远。"
-      en: "Whom do I have in heaven? There is no one on earth whom I desire besides you. My flesh and my heart fails, but God is the strength of my heart and my portion forever."
+      zh: "至于我，我的脚几乎失闪；我的脚险些滑跌。我见恶人和狂傲人享平安就心怀不平。"
+      en: "But as for me, my feet were almost gone. My steps had nearly slipped. For I was envious of the arrogant, when I saw the prosperity of the wicked."
 reflect:
-  - { zh: "你有没有因为看见不公平的事，而怀疑神是不是公义？", en: "Have you ever doubted God's justice because of something unfair you saw?" }
-  - { zh: "诗人说“神是我心里的力量，又是我的福分”。在不公平的处境里，这句话对你有什么意义？", en: "The psalmist says, “God is the strength of my heart and my portion forever.” What does this mean for you in an unfair situation?" }
+  - { zh: "你见过哪一件事，让你觉得守规矩不值得？", en: "What have you seen that made you feel that keeping the rules is not worth it?" }
+  - { zh: "如果可以为一件不公平的事问神，你会问什么？不想问也可以。", en: "If you could ask God about one unfair thing, what would you ask? It is fine not to ask." }
 check:
-  - q: { zh: "诗篇 73 篇的作者什么时候才明白过来？", en: "When did the writer of Psalm 73 begin to understand?" }
+  - q: { zh: "有人看见邻居很穷，就说：“他一定做过坏事。”传道书 8:14 可以怎样回应？", en: "Someone sees that a neighbor is poor and says, “He must have done something bad.” How could Ecclesiastes 8:14 answer?" }
+    section: 2
     options:
-      - { zh: "他到诗篇的最后也没有明白", en: "He never understood, even by the end of the psalm" }
-      - { zh: "等他进了神的圣所，思想他们的结局", en: "When he entered God's sanctuary and saw their end" }
-      - { zh: "等他自己也像恶人一样发了大财以后", en: "When he became rich like the wicked" }
-    answer: 1
-    explain: { zh: "诗篇 73 篇的诗人看见恶人亨通，几乎失脚。他说：我思索怎能明白这事，眼看实系为难，等我进了神的圣所，思想他们的结局，我才明白（诗 73:16-17）。", en: "The psalmist nearly slipped when he saw the wicked prosper. He tried to understand and it was troublesome, until he entered God's sanctuary and considered their end (Psalm 73:16-17)." }
-  - q: { zh: "彼得说主还没有成就应许，原因是什么？", en: "According to Peter, why has the Lord not yet fulfilled his promise?" }
+      - { zh: "坏人最后都会变穷", en: "Bad people all end up poor" }
+      - { zh: "穷人都比富人正直", en: "The poor are all more upright" }
+      - { zh: "好人有时也遭遇坏事", en: "Bad things happen to good people too" }
+    answer: 2
+    explain: { zh: "传道书 8:14 说，有的义人遭遇的，像是恶人该得的，也有的恶人刚好相反。所以，从一个人的遭遇看不出他是好是坏。", en: "Ecclesiastes 8:14 says that some righteous people get what the wicked deserve, and that for some wicked people it is the other way round. So what happens to a person does not show whether that person is good or bad." }
+  - type: order
+    q: { zh: "诗篇 73 篇的诗人心里经过了几步。请照诗里的顺序排列。", en: "The poet of Psalm 73 went through several steps. Put them in the order of the psalm." }
+    section: 3
+    items:
+      - { zh: "他羡慕狂傲的人过得平安", en: "He envies the arrogant for their easy life" }
+      - { zh: "他觉得自己守正都是白费", en: "He feels that his clean life was for nothing" }
+      - { zh: "他进圣所，想到恶人的结局", en: "In God's sanctuary he considers how they end" }
+      - { zh: "他说神是他永远的福分", en: "He says that God is his portion forever" }
+    explain: { zh: "这几步写在诗篇 73:3、73:13、73:17 和 73:26。诗里没有说，他后来也有了钱。", en: "The steps stand in Psalm 73:3, 73:13, 73:17 and 73:26. The psalm does not say that he became rich in the end." }
+  - q: { zh: "保罗说“不要自己伸冤”（罗 12:19），又说官府的职分是惩罚作恶的人（罗 13:4）。一个人被骗了钱，下面哪种做法是保罗劝人不要做的？", en: "Paul says, “Don’t seek revenge yourselves” (Romans 12:19), and that it is the task of the authorities to punish evildoers (Romans 13:4). Someone has been cheated out of money. Which of these does Paul tell people not to do?" }
+    section: 4
     options:
-      - { zh: "他不在乎人间的事", en: "He does not care" }
-      - { zh: "他宽容人，愿人人都悔改", en: "He is patient, wanting all to repent" }
-      - { zh: "他已经忘记了应许", en: "He forgot his promise" }
-    answer: 1
-    explain: { zh: "彼得后书 3:9 说，主所应许的尚未成就，是因为他宽容你们，不愿有一人沉沦，愿人人都悔改。", en: "2 Peter 3:9: what looks like delay in the Lord's promise is his patience toward you, for he wants everyone to come to repentance and none to perish." }
-  - q: { zh: "诗篇 73 篇的作者最后发现最宝贵的是什么？", en: "What does the writer of Psalm 73 finally find most precious?" }
-    options:
-      - { zh: "神自己是他的福分", en: "God himself is his portion" }
-      - { zh: "他终于也发了财", en: "He finally became rich too" }
-      - { zh: "恶人都已经灭亡", en: "The wicked have all perished" }
+      - { zh: "找人去打那个骗子", en: "Have the cheat beaten up" }
+      - { zh: "向警察报案", en: "Report it to the police" }
+      - { zh: "请法院来判这件事", en: "Take the case to court" }
     answer: 0
-    explain: { zh: "诗人最后说：“除你以外，在天上我有谁呢？……神是我心里的力量，又是我的福分，直到永远”（诗 73:25-26）。这一课说，他发现最宝贵的是神自己。", en: "The psalmist ends by saying that he has no one in heaven but God, and that God is the strength of his heart and his portion forever (Psalm 73:25-26). The lesson says he found that God himself is most precious." }
+    explain: { zh: "“伸冤”在这里是报复的意思。报案和上法院，是把事情交给有责任处理的人，和自己报复不同。", en: "Paul speaks here against taking revenge. To go to the police or to court is to hand the matter to those whose task it is, which is different from revenge." }
 ---
 
-## 圣经里的人也问过 | People in Scripture asked too
+## 圣经里也有人问 | People in the Bible asked too
 
-耶利米说：“耶和华啊，我与你争辩的时候，你显为义；但有一件，我还要与你理论：恶人的道路为何亨通呢？大行诡诈的为何得安逸呢？”（耶 12:1）。约伯问：“恶人为何存活，享大寿数，势力强盛呢？”（伯 21:7）。哈巴谷也问过同样的问题。圣经允许人把这样的问题带到神面前。<br>
-Jeremiah said, “You are righteous, Yahweh, when I contend with you; yet I would like to reason the cause with you. Why does the way of the wicked prosper? Why are they all at ease who deal very treacherously?” (Jeremiah 12:1). Job asked, “Why do the wicked live, become old, yes, and grow mighty in power?” (Job 21:7). Habakkuk asked the same question. Scripture lets people bring such questions to God.
+先知耶利米问神：“恶人的道路为何亨通呢？”（耶 12:1）。受苦的约伯也问，恶人为什么活得长久，又有势力（伯 21:7）。<br>
+The prophet Jeremiah asked God, “Why does the way of the wicked prosper?” (Jeremiah 12:1). Job, who was suffering, also asked why the wicked live long and have power (Job 21:7).
 
-## 几乎滑跌的诗人 | A psalmist who nearly slipped
+神接着对耶利米说话，却没有在那里说明原因，只说后面的路会更难（耶 12:5-6）。<br>
+God then spoke to Jeremiah, but he did not explain the reason there. He only said that the road ahead would be harder (Jeremiah 12:5-6).
 
-诗篇 73 篇的作者说：“至于我，我的脚几乎失闪；我的脚险些滑跌。我见恶人和狂傲人享平安就心怀不平”（诗 73:2-3）。他看见“他们既是常享安逸，财宝便加增”，就觉得：“我实在徒然洁净了我的心”（诗 73:12-13）。<br>
-The writer of Psalm 73 says, “But as for me, my feet were almost gone. My steps had nearly slipped. For I was envious of the arrogant, when I saw the prosperity of the wicked” (Psalm 73:2-3). Seeing that “Being always at ease, they increase in riches,” he felt, “Surely I have cleansed my heart in vain” (Psalm 73:12-13).
+## 两种话都有 | Both are in the Bible
 
-转折点是：“我思索怎能明白这事，眼看实系为难，等我进了神的圣所，思想他们的结局”（诗 73:16-17）。在神面前，他从更长远的角度看事情。<br>
-The turning point is: “When I tried to understand this, it was too painful for me, until I entered God's sanctuary, and considered their latter end” (Psalm 73:16-17). In God's presence, he saw things from a longer view.
+有一首诗的作者说，他从年轻到老，没有见过义人被弃，也没有见过义人的孩子讨饭（诗 37:25）。许多人看到的却不是这样，好人也会挨饿。<br>
+The writer of one psalm says that from youth to old age he has never seen the righteous forsaken or their children begging for bread (Psalm 37:25). Many people have seen something else: good people go hungry too.
 
-## 圣经给的几个角度 | Several perspectives Scripture gives
+传道书就说，世上有的事是倒过来的，义人和恶人所遭遇的，好像换了位置（传 8:14）。这两种话都写在圣经里。<br>
+Ecclesiastes says that some things on earth are the wrong way round, as if what happens to the righteous and to the wicked had been exchanged (Ecclesiastes 8:14). Both of these stand in the Bible.
 
-- **还没有到结局**：“他们如草快被割下，又如青菜快要枯干”（诗 37:2）。“人种的是什么，收的也是什么”（加 6:7）。今天看到的，还不是故事的最后一页。<br>
-  **The end has not yet come**: “For they shall soon be cut down like the grass, and wither like the green herb” (Psalm 37:2). “Whatever a man sows, that he will also reap” (Galatians 6:7). What we see today is not the last page of the story.
-- **神的忍耐**：彼得说，主还没有成就应许，是因为他宽容人，愿人人都悔改（彼后 3:9）。神迟延审判，也给了恶人回转的机会。<br>
-  **God's patience**: Peter says the Lord has not yet fulfilled his promise because he is patient, wanting all to come to repentance (2 Peter 3:9). God's delay in judgment also gives the wicked a chance to turn.
-- **伸冤在神**：“不要自己伸冤……主说：伸冤在我，我必报应”（罗 12:19）。我们不必自己去报复，可以把不公交给公义的神。<br>
-  **Vengeance belongs to God**: “Don't seek revenge yourselves ... ‘Vengeance belongs to me; I will repay, says the Lord’” (Romans 12:19). We need not take revenge ourselves; we can hand injustice over to the just God.
-- **神自己就是福分**：诗人最后说：“除你以外，在天上我有谁呢？……神是我心里的力量，又是我的福分，直到永远”（诗 73:25-26）。他发现，最宝贵的是神自己。<br>
-  **God himself is our portion**: the psalmist concludes, “Whom do I have in heaven? ... God is the strength of my heart and my portion forever” (Psalm 73:25-26). He discovered that God himself is the greatest treasure.
+## 一位诗人的转变 | How one poet changed
 
-## 十字架上的义人 | The righteous one on the cross
+诗篇 73 篇的诗人最后说，神是他的福分，“直到永远”（诗 73:26）。他原来不是这样想的。看见恶人的日子好过，他差一点滑倒（诗 73:2-3）。<br>
+At the end of Psalm 73 the poet says that God is his portion “forever” (Psalm 73:26). He had not always thought so. When he saw how well the wicked lived, his feet had nearly slipped (Psalm 73:2-3).
 
-在十字架上，最无辜的那一位受了最大的不公。可是神借着这件事成就了救恩，第三天叫他从死里复活。基督徒的盼望是，神最后会使一切不公得到公正的审判，也会擦去一切眼泪（启 21:4）。<br>
-On the cross the most innocent one suffered the greatest injustice. Yet through it God accomplished salvation and raised him from the dead on the third day. Christians hope that in the end God will bring every injustice to just judgment and wipe away every tear (Revelation 21:4).
+他说，自己想不明白，直到进了神的圣所，就是敬拜神的地方（诗 73:16-17）。他在那里想到，恶人站的才是滑地（诗 73:18）。他们当时的日子，可能一点也没有变。<br>
+He says that he could not make sense of it until he entered God's sanctuary, the place where people worshiped God (Psalm 73:16-17). There he saw that it is the wicked who stand on slippery ground (Psalm 73:18). Their daily life may not have changed at all by then.
 
-“如果神是良善的，为什么有苦难？”一课讨论苦难的问题，“哈巴谷：一个向神抱怨、最后歌唱的先知”一课讲另一位问过这个问题的先知，“地狱和审判：慈爱的神怎么会定人的罪？”一课谈神的审判。<br>
-The lesson on why there is suffering if God is good discusses suffering, the lesson on Habakkuk tells of another prophet who asked this question, and the lesson on hell and judgment discusses God's judgment.
+## 一种回答和反对的意见 | One answer, and the objections
+
+基督徒说，事情还没有到结局，将来神会审判。彼得说，神现在忍耐，是盼望人悔改（彼后 3:9）。<br>
+Christians say that this is not yet the end, and that God will judge. Peter says that God is patient now because he wants people to repent (2 Peter 3:9).
+
+反对的人说，神忍耐恶人的时候，付代价的是受害的人。叫人等将来，还会让欺压人的更放心。这些话很有分量。<br>
+Those who object say that while God is patient with the wicked, it is their victims who pay. And telling people to wait makes things easier for those who oppress them. These are weighty words.
+
+圣经也叫人现在就做事：寻求公平，帮助受欺压的人（赛 1:17）。如果有人正在伤害你，请先到安全的地方。你可以告诉信任的人，也可以报警或者找律师。<br>
+The Bible also tells people to act now: to seek justice and to help the oppressed (Isaiah 1:17). If someone is harming you, get to a safe place first. You can tell someone you trust, go to the police or see a lawyer.
+
+## 没有答案的部分 | What stays without an answer
+
+有的人一生正直，到死也没有等到公道。神为什么不早一点拦住恶人，圣经没有完全回答。<br>
+Some people live upright lives and die without seeing justice. Why God does not stop the wicked sooner, the Bible does not fully answer.
+
+基督徒会想到耶稣。和他同钉十字架的一个犯人说，这个人没有做过一件不好的事（路 23:41）。他们因此相信，神知道受冤枉的滋味。这也没有说明，你遇到的事为什么会发生。<br>
+Christians think of Jesus. One of the criminals crucified with him said that this man had done nothing wrong (Luke 23:41). So they believe that God knows what it is like to suffer injustice. This does not explain either why it happened to you.
