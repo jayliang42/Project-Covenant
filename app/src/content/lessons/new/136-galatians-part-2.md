@@ -36,7 +36,7 @@ check:
     answer: 2
     explain: { zh: "他可以找朋友商量怎样慢慢还。保罗在下一节说，全律法都包在“爱人如己”这一句话里（加 5:14）。", en: "He can talk with his friend about paying it back bit by bit. In the next verse Paul says that the whole law is fulfilled in one word, to love your neighbor as yourself (Galatians 5:14)." }
   - q: { zh: "她信主一年了，还是常常想发火，心里很挣扎。她怕圣灵不在她里面。加拉太书 5:16-17 可以怎样帮助她？", en: "She has believed for a year, and she still often feels anger rising and struggles with it. She is afraid that the Spirit is not in her. How can Galatians 5:16-17 help her?" }
-    section: 3
+    section: 4
     options:
       - { zh: "保罗知道，信徒心里会有这样的争战", en: "Paul knows that believers have this struggle within" }
       - { zh: "保罗说，有圣灵的人不会再有怒气", en: "Paul says that those with the Spirit feel no more anger" }
@@ -45,7 +45,7 @@ check:
     explain: { zh: "她可以求圣灵帮助她。如果发火伤了人，可以去道歉；如果总是停不下来，也可以找牧者或者辅导员谈一谈。", en: "She can ask the Spirit to help her. If her anger has hurt someone, she can say sorry. If she cannot stop, she can also talk with a pastor or a counselor." }
   - type: match
     q: { zh: "加拉太书 6 章讲到几种处境，保罗劝人怎样做？请连起来。", en: "Galatians 6 speaks of several situations. What does Paul advise in each? Match them." }
-    section: 4
+    section: 5
     pairs:
       - left: { zh: "有人犯了错（6:1）", en: "Someone is caught in a fault (6:1)" }
         right: { zh: "用温柔的心挽回他", en: "Restore him gently" }
@@ -82,8 +82,19 @@ Christ has set us free (Galatians 5:1). Read on to 5:13 and see how Paul says fr
 5:4 说到“从恩典中坠落”的人。保罗在那里是对想靠律法称义的人说话。<br>
 5:4 speaks of people who have “fallen away from grace”. There Paul is speaking to those who want to be justified by the law.
 
-5:13 说的是“互相服事”，两边都服事对方。如果有人用这句话控制你，甚至打你，你可以离开。先悄悄告诉信得过、不会说出去的人，一起计划。情况紧急就报警，也要想到，报警可能叫他更凶。<br>
-5:13 says to serve “one another”, so each side serves the other. If someone uses this verse to control you, or even beats you, you may leave. First quietly tell someone you trust who will not pass it on, and plan together. In an emergency call the police, and bear in mind that a report may make that person more violent.
+5:13 说的是“互相服事”，两边都服事对方。这句话没有叫人受别人控制。<br>
+5:13 says to serve “one another”, so each side serves the other. It does not tell anyone to live under another person's control.
+
+## 如果有人打你 | If someone beats you
+
+你可以离开。“用爱心互相服事”没有叫你留下来挨打。<br>
+You may leave. Serving one another through love does not mean that you have to stay and be beaten.
+
+先悄悄告诉信得过、不会说出去的人，或者援助受害者的机构，和他们一起计划。离开的时候，暴力可能加重，所以不要让打你的人知道你的打算。<br>
+First quietly tell someone you trust who will not pass it on, or an organization that helps victims, and plan with them. The violence can grow worse when someone leaves, so do not let the person who beats you know your plan.
+
+能先到安全的地方，就先去。报警以前和以后，都想一想怎样保护自己。情况紧急，就马上报警。<br>
+Go to a safe place first if you can. Before and after a report to the police, think about how to keep yourself safe. In an emergency, call the police at once.
 
 ## 5:16-26：圣灵的果子 | 5:16-26: The fruit of the Spirit
 
@@ -92,6 +103,9 @@ Paul says that the flesh and the Spirit are against each other (Galatians 5:17).
 
 请比较两张单子，5:19-21 和 5:22-23。第一张说的是“行这样事的人”（加 5:21），就是一直这样生活的人。第二张叫作果子。果子要时间才能长成。<br>
 Compare the two lists, 5:19-21 and 5:22-23. The first is about “those who practice such things” (Galatians 5:21), that is, people who go on living like this. The second is called fruit. Fruit needs time to grow.
+
+第一张里也有恼怒。如果你还常常发怒，心里挣扎，愿意改，不要以为这句话是说你没有指望了。<br>
+The first list also has outbursts of anger. If you still often feel anger, struggle with it and want to change, do not take these words to mean that there is no hope for you.
 
 ## 6 章：互相担当 | 6: Bearing burdens together
 

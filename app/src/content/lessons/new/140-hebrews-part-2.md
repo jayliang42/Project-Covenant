@@ -108,11 +108,14 @@ The veil was the curtain in front of the inner part. The writer says that Jesus 
 
 ## 10:26-39：又一个警告 | 10:26-39: Another warning
 
-10:26-31 的话很重。请看 10:29，这里说的人是怎样对待耶稣的。<br>
-The words in 10:26-31 are hard. In 10:29 see how the people it speaks of treat Jesus.
+10:26 说到“故意犯罪”，话很重。请看 10:29，这里说的人是怎样对待耶稣的。<br>
+10:26 speaks of those who “sin willfully”, and its words are hard. In 10:29 see how the people it speaks of treat Jesus.
 
-卫斯理说，他们得过恩典，后来公开弃绝了基督；不安的人没有这样做。有些改革宗信徒说，最后否认基督的人，从来没有真的信过他。<br>
-Wesley says that they had received grace and later openly renounced Christ, and that people who are troubled have not done this. Some Reformed believers say that those who finally deny Christ never had faith in him.
+这几节没有说，信徒跌倒了就不得赦免。我们若认自己的罪，神必要赦免（约壹 1:9）。<br>
+These verses do not say that a believer who stumbles cannot be forgiven. If we confess our sins, God forgives us (1 John 1:9).
 
-如果你怕这说的是你，可以把害怕告诉神，也告诉一个可靠的信徒。请读到 10:39，看看作者怎样讲他的读者。<br>
-If you are afraid that this means you, you can tell God about your fear, and also tell a sound believer. Read on to 10:39, and see what the writer says of his readers.
+卫斯理说，这些人得过恩典，后来公开弃绝了基督；不安的人没有这样做。改革宗的一种解释说，他们从来没有真的信过。<br>
+Wesley says that these people had received grace and later openly renounced Christ, and that people who are troubled have not done this. A Reformed explanation says that they never had real faith.
+
+如果你害怕，可以告诉神，也告诉一个可靠的信徒。请读到 10:39，看看作者怎样讲他的读者。<br>
+If you are afraid, you can tell God, and also tell a sound believer. Read on to 10:39, and see what the writer says of his readers.

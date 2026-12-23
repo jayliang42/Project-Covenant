@@ -91,30 +91,33 @@ They asked whether they might eat food that had been offered to idols. Paul says
 哥林多人一同吃主的晚餐，有人饥饿，有人喝醉，没有的人觉得羞愧（林前 11:21-22）。读 11:27-32 的警告，要连着这件事读。<br>
 When the Corinthians came together for the Lord's Supper, one was hungry and another drunk, and those who had nothing were put to shame (1 Corinthians 11:21-22). Read the warning in 11:27-32 together with this.
 
-11:29 说到“不分辨是主的身体”的人。11:30 讲的是那个教会当时的病人和死人。保罗没有说，每一种病都是神的审判。<br>
-11:29 speaks of the person who “doesn’t discern the Lord’s body”. 11:30 is about those who were sick or had died in that church at that time. Paul does not say that every illness is a judgment of God.
+11:29 说到“不分辨是主的身体”的人。11:30 说，那个教会当时有人因为这件事患病，也有人死了。<br>
+11:29 speaks of the person who “doesn’t discern the Lord’s body”. 11:30 says that because of this some in that church at that time were sick, and some had died.
+
+保罗没有说，每一种病都是神的审判。如果你病了，不用从这一节断定神在罚你。你可以祷告，也可以看医生。<br>
+Paul does not say that every illness is a judgment of God. If you are ill, you need not conclude from this verse that God is punishing you. You can pray, and you can see a doctor.
 
 ## 12 和 14 章：各样的恩赐 | 12 and 14: Many gifts
 
 教会好像一个身子，软弱的肢体也不可少（林前 12:22）。保罗问：“岂都是说方言的吗？”（林前 12:30）。<br>
 The church is like a body, and the weaker members are needed too (1 Corinthians 12:22). Paul asks, “Do all speak with various languages?” (1 Corinthians 12:30).
 
-神召会看说方言是受圣灵洗起初的凭据。天主教说，恩赐要由牧者分辨。有些新教信徒认为，方言已经停止了。<br>
-The Assemblies of God see tongues as the first sign of baptism in the Holy Spirit. The Catholic Church says that its shepherds are to discern gifts. Some Protestants hold that tongues have ceased.
+神召会看说方言是受圣灵洗起初的凭据。天主教说，各样恩赐都为造就教会，要由牧者分辨。新教信徒中，有人认为方言已经停止，也有人认为还在继续。<br>
+The Assemblies of God see tongues as the first sign of baptism in the Holy Spirit. The Catholic Church says that all gifts are for building up the church, and that its shepherds are to discern them. Among Protestants, some hold that tongues have ceased, and others that they continue.
 
 11:5 讲到妇女在聚会中祷告、讲道，14:34 又叫她们闭口不言。教会对这两处的解释不同，“女性在教会中的服事：几种看法”一课讲得更细。<br>
 11:5 speaks of women praying and prophesying in worship, and 14:34 tells them to be silent. Churches explain these two places differently, and the lesson on women serving in the church says more.
 
 ## 13 章：爱 | 13: Love
 
-保罗讲恩赐，讲到一半，写了这一章。请慢慢读 13:4-7，看看哪一句像耶稣待人的样子。<br>
-In the middle of what he says about gifts, Paul wrote this chapter. Read 13:4-7 slowly, and see which line reminds you of how Jesus treated people.
+请慢慢读 13:4-7，看看哪一句像耶稣待人的样子。<br>
+Read 13:4-7 slowly, and see which line reminds you of how Jesus treated people.
 
 “凡事忍耐”（林前 13:7）没有叫人留下来挨打。前一节说，爱“不喜欢不义，只喜欢真理”（林前 13:6）。<br>
 “Endures all things” (1 Corinthians 13:7) does not tell anyone to stay and be beaten. The verse before says that love “doesn’t rejoice in unrighteousness, but rejoices with the truth” (1 Corinthians 13:6).
 
-如果有人打你，你可以离开。先悄悄告诉信得过、不会说出去的人，一起计划。情况紧急就报警，也要想到，报警可能叫他更凶。<br>
-If someone beats you, you may leave. First quietly tell someone you trust who will not pass it on, and plan together. In an emergency call the police, and bear in mind that a report may make him more violent.
+如果有人打你，你可以离开。先悄悄告诉信得过、不会说出去的人，或者援助受害者的机构，一起计划。离开时暴力可能加重，不要让他知道你的打算，先到安全的地方去。报警前后都想一想怎样保护自己；情况紧急，就马上报警。<br>
+If someone beats you, you may leave. First quietly tell someone you trust who will not pass it on, or an organization that helps victims, and plan together. The violence can grow worse when you leave, so do not let that person know your plan, and go to a safe place first. Before and after a report to the police, think about how to keep yourself safe. In an emergency, call the police at once.
 
 ## 15–16 章：基督复活了 | 15–16: Christ has been raised
 

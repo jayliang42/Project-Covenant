@@ -55,7 +55,7 @@ check:
         right: { zh: "信的人不要离弃对方", en: "The believer is not to leave" }
       - left: { zh: "不信的配偶要离去（7:15）", en: "An unbelieving spouse wants to leave (7:15)" }
         right: { zh: "就由他离去", en: "Let him or her go" }
-    explain: { zh: "保罗在回答教会来信问的事，没有写到每一种处境。如果你在家里被打，你可以离开。先悄悄找信得过的人，或者援助受害者的机构商量。", en: "Paul is answering what the church asked in its letter, and he does not write about every situation. If you are being beaten at home, you may leave. First talk quietly with someone you trust, or with an organization that helps victims." }
+    explain: { zh: "保罗在回答教会来信问的事，没有写到每一种处境。如果你在家里被打，你可以离开。先悄悄找信得过、不会说出去的人，或者援助受害者的机构商量。", en: "Paul is answering what the church asked in its letter, and he does not write about every situation. If you are being beaten at home, you may leave. First talk quietly with someone you trust who will not pass it on, or with an organization that helps victims." }
 sources:
   - label: { zh: "斯特拉波《地理学》8.6.20（H. L. Jones 英译，Perseus）", en: "Strabo, Geography 8.6.20 (translated by H. L. Jones, Perseus)" }
     url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=8:chapter=6:section=20"
@@ -95,8 +95,8 @@ As you read 3:5-11, look for who plants, who waters, who gives the growth, and w
 
 ## 5–6 章：罪，官司，身体 | 5–6: Sin, lawsuits, the body
 
-教会里有人和继母同住，大家却不当一回事（林前 5:1-2）。保罗要教会处理这件事。请看 5:5，他盼望这个人最后怎样。<br>
-A man in the church was living with his father's wife, and the others were not troubled by it (1 Corinthians 5:1-2). Paul wants the church to deal with it. In 5:5 see what he hopes for this man in the end.
+教会里有人和继母有了夫妻那样的关系，大家却不当一回事（林前 5:1-2）。保罗要教会处理这件事。请看 5:5，他盼望这个人最后怎样。<br>
+A man in the church was living with his father's wife as if she were his own wife, and the others were not troubled by it (1 Corinthians 5:1-2). Paul wants the church to deal with it. In 5:5 see what he hopes for this man in the end.
 
 6:1-8 讲信徒之间日常的纠纷，保罗也责备欺压人的人。遇到虐待或者犯罪，可以报警。<br>
 6:1-8 is about everyday disputes between believers, and Paul also rebukes those who do the wrong. Abuse or a crime can be reported to the police.
@@ -106,19 +106,19 @@ Paul says that a believer's body is a temple of the Holy Spirit (1 Corinthians 6
 
 ## 7 章：婚姻和独身 | 7: Marriage and single life
 
-保罗看结婚和独身都是神的恩赐（林前 7:7）。夫妻的事要“两相情愿”（林前 7:5），谁也不可以强迫对方。<br>
-Paul sees both marriage and single life as gifts from God (1 Corinthians 7:7). Between husband and wife things are to be “by consent” (1 Corinthians 7:5), and neither may force the other.
+保罗看结婚和独身都是神的恩赐（林前 7:7）。7:3-5 对丈夫和妻子说同样的话，连暂时分房也要“两相情愿”（林前 7:5）。所以谁也不可以强迫对方。<br>
+Paul sees both marriage and single life as gifts from God (1 Corinthians 7:7). 7:3-5 says the same to husband and wife, and even a time apart is to be “by consent” (1 Corinthians 7:5). So neither may force the other.
 
 读 7:10-16 的时候，留意他在对谁说话。教会对离婚和再婚的看法不同，“婚姻、离婚和再婚：各传统的教导”一课讲得更细。<br>
 As you read 7:10-16, notice to whom he is speaking. Churches differ on divorce and remarriage, and the lesson on marriage, divorce and remarriage says more.
 
 ## 如果你在家里被打 | If you are beaten at home
 
-你可以离开。第 7 章没有叫被打的人留下来。<br>
-You may leave. Chapter 7 does not tell a person who is being beaten to stay.
+你可以离开。第 7 章没有讲到挨打的事。7:11 也对已经离开的妻子说话；那里讲到和好，没有叫人回到危险里去。<br>
+You may leave. Chapter 7 does not speak of beating. 7:11 also speaks to a wife who has already left. It mentions being reconciled, and it does not tell anyone to go back into danger.
 
-请悄悄告诉一个信得过、不会说出去的人，或者援助受害者的机构，和他们一起计划。不要让打你的人知道你想离开，因为许多打人的人在这时候会更凶暴。<br>
-Quietly tell someone you trust who will not pass it on, or an organization that helps victims, and plan with them. Do not let the person who beats you know that you want to leave, because many abusers become more violent then.
+先悄悄告诉信得过、不会说出去的人，或者援助受害者的机构，和他们一起计划。离开的时候，暴力可能加重，所以不要让打你的人知道你的打算。<br>
+First quietly tell someone you trust who will not pass it on, or an organization that helps victims, and plan with them. The violence can grow worse when someone leaves, so do not let the person who beats you know your plan.
 
-情况紧急，就报警。报警也可能叫他更凶，能先到安全的地方，就先去。<br>
-In an emergency, call the police. A report can also make him more violent, so go to a safe place first if you can.
+能先到安全的地方，就先去。报警以前和以后，都想一想怎样保护自己。情况紧急，就马上报警。<br>
+Go to a safe place first if you can. Before and after a report to the police, think about how to keep yourself safe. In an emergency, call the police at once.

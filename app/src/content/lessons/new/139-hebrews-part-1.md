@@ -64,15 +64,19 @@ sources:
   - label: { zh: "约翰·卫斯理：讲道第 86 篇《对后退之人的呼召》（西北拿撒勒大学卫斯理中心，英文）", en: "John Wesley, Sermon 86, A Call to Backsliders (Wesley Center, Northwest Nazarene University)" }
     url: "https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/sermon-86-a-call-to-backsliders/"
     kind: primary
-    supports: { zh: "第 6 和第 10 章的警告说的是已经称义、成圣的人；他们的罪是公开弃绝基督", en: "The warnings of chapters 6 and 10 concern people who had been justified and sanctified; their sin was openly renouncing Christ" }
+    supports: { zh: "第 6 章描写的是已经称义的人；他们的罪是公开弃绝基督；感到不安的人并没有这样弃绝", en: "Chapter 6 describes people who had been justified; their sin was openly renouncing Christ; those who are troubled have not renounced him in this way" }
   - label: { zh: "离弃信仰的危险（Ligonier 事工，英文）", en: "The Threat of Apostasy (Ligonier Ministries)" }
     url: "https://learn.ligonier.org/devotionals/the-threat-of-apostasy"
     kind: reference
     supports: { zh: "改革宗的读法：第 4–5 节也可以用来描写只在口头上承认信仰的人；真有信心的人会坚持到底", en: "The Reformed reading: verses 4–5 can also be true of people who only profess faith; those who have faith will persevere" }
   - label: { zh: "希伯来书 6:4-6：离弃信仰（美国东正教会）", en: "Hebrews 6:4-6: Falling Away from the Faith (Orthodox Church in America)" }
     url: "https://www.oca.org/questions/scripture/hebrews-64-6-falling-away-from-the-faith"
-    kind: primary
-    supports: { zh: "东正教（美国正教会）：离弃信仰的人可以借着悔改、祷告和认罪回来", en: "Orthodox (Orthodox Church in America): those who fall away can return through repentance, prayer and confession" }
+    kind: reference
+    supports: { zh: "教会网站上回答一位读者的问题，没有署名：离弃信仰的人可以借着悔改、祷告和认罪回来", en: "An unsigned answer to a reader's question on the church's website: those who fall away can return through repentance, prayer and confession" }
+  - label: { zh: "Robert Picirilli：《希伯来书 6:4–6 与离弃信仰的可能》（英文 PDF）", en: "Robert E. Picirilli, Hebrews 6:4-6 and the Possibility of Apostasy (PDF)" }
+    url: "https://evangelicalarminians.org/wp-content/uploads/2024/01/Picirilli.-Hebrews-6.4-6-and-the-Possibility-of-Apostasy.pdf"
+    kind: reference
+    supports: { zh: "对“不能”的两种理解：Shank 认为只在人继续弃绝基督时不能，Picirilli 认为是最终的不能", en: "Two views of “impossible”: Shank takes it to hold only while people go on rejecting Christ, and Picirilli takes it as final" }
   - label: { zh: "什么是强迫症和宗教顾虑（国际强迫症基金会）", en: "What is OCD & Scrupulosity? (International OCD Foundation)" }
     url: "https://iocdf.org/faith-ocd/what-is-ocd-scrupulosity/"
     kind: reference
@@ -103,25 +107,28 @@ A high priest went before God for the people and offered sacrifices for sins (He
 请看 4:15，他和我们哪里一样，哪里不一样。再看 5:7，他是怎样祷告的。<br>
 In 4:15 see how he is like us, and how he is different. Then see in 5:7 how he prayed.
 
-## 5:11–6:12：叫人害怕的警告 | 5:11–6:12: A frightening warning
+## 5:11–6:8：叫人害怕的警告 | 5:11–6:8: A frightening warning
 
-6:4-6 讲到离弃道理的人。教会的解释不同：<br>
-6:4-6 speaks of people who fell away. Churches explain it differently:
+6:4-6 说，有人离弃道理，“就不能叫他们重新懊悔了”。这是说谁？教会的解释不同：<br>
+6:4-6 says of people who fell away that “it is impossible to renew them again to repentance”. Who are they? Churches explain it differently:
 
-- **循道宗**：卫斯理说，这些人真的得过恩典，后来公开弃绝了基督。<br>
-  **Methodist**: Wesley says that these people had received grace, and later openly renounced Christ.
+- **循道宗**：卫斯理说，这些人得过恩典，后来公开弃绝了基督；心里不安的人没有这样做。<br>
+  **Methodist**: Wesley says that these people had received grace and later openly renounced Christ, and that people who are troubled have not done this.
 - **改革宗**：这些人可能只在口头上信过；真有信心的人会坚持到底。<br>
   **Reformed**: these people may have believed in words only; those who have faith will persevere.
-- **东正教**：离开的人可以借着悔改、祷告和认罪回来。<br>
-  **Orthodox**: those who have left can return through repentance, prayer and confession.
+- **东正教**：美国东正教会在网站上回答说，离开的人可以借着悔改、祷告和认罪回来。<br>
+  **Orthodox**: an answer on the website of the Orthodox Church in America says that those who have left can return through repentance, prayer and confession.
 
-卫斯理又说，心里不安的人，并没有这样弃绝基督。请接着读 6:9-10，看看作者怎样对读者说话。<br>
-Wesley adds that people who are troubled have not renounced Christ in this way. Read on to 6:9-10, and see how the writer speaks to his readers.
+“不能”也有两种解释：永远不能；或者人继续弃绝基督的时候不能，回转了仍然可以悔改。<br>
+“Impossible” is also explained in two ways: it is permanent, or it holds while a person goes on rejecting Christ, and one who turns back can still repent.
 
-## 6:13-20：灵魂的锚 | 6:13-20: An anchor for the soul
+## 6:9-20：灵魂的锚 | 6:9-20: An anchor for the soul
 
-作者用神给亚伯拉罕的应许来鼓励读者。请看 6:17-18，这个指望凭什么牢靠。<br>
-The writer encourages his readers with the promise God gave to Abraham. In 6:17-18 see why this hope is sure.
+警告以后，作者的语气变了。请看 6:9-10，他怎样对读者说话。<br>
+After the warning the writer's tone changes. In 6:9-10 see how he speaks to his readers.
+
+他又用神给亚伯拉罕的应许来鼓励他们。请看 6:17-18，这个指望凭什么牢靠。<br>
+He also encourages them with the promise God gave to Abraham. In 6:17-18 see why this hope is sure.
 
 6:19 说，这指望“如同灵魂的锚”。你可以画一只船和一个锚，把你担心的事写在旁边，交给神。<br>
 6:19 calls this hope “an anchor of the soul”. You could draw a ship and an anchor, write beside it what worries you, and give it to God.

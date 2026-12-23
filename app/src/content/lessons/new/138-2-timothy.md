@@ -76,8 +76,8 @@ sources:
 请读提摩太后书，大约十五分钟。写信的保罗正坐监（提后 1:8），收信的提摩太是他的同工。<br>
 Please read 2 Timothy. It takes about fifteen minutes. Paul writes as a prisoner (2 Timothy 1:8), and Timothy is his fellow worker.
 
-早期教会的优西比乌记下，这是保罗第二次在罗马坐监时写的。今天许多学者认为，是跟随保罗的人写的，里面可能有保罗自己的片段。<br>
-Eusebius, in the early church, records that Paul wrote it when he was in prison in Rome a second time. Many scholars today think that followers of Paul wrote it, perhaps with pieces by Paul himself.
+早期教会的优西比乌说，相传这是保罗第二次在罗马坐监时写的。今天许多学者认为，是跟随保罗的人写的，里面可能有保罗自己的片段。也有人认为，整封信是保罗写的。<br>
+Eusebius, in the early church, passes on the report that Paul wrote it when he was in prison in Rome a second time. Many scholars today think that followers of Paul wrote it, perhaps with pieces by Paul himself. Others hold that Paul wrote the whole letter.
 
 保罗记得提摩太流过眼泪（提后 1:4），也深信他有信心（提后 1:5）。请看 1:7，神给人怎样的心。<br>
 Paul remembers Timothy's tears (2 Timothy 1:4), and he is sure of his faith (2 Timothy 1:5). In 1:7 see what kind of spirit God gives.

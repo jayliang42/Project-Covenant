@@ -55,7 +55,7 @@ check:
       - { zh: "他认了暗中的罪，刺就离开了他", en: "When he confessed a hidden sin, the thorn left him" }
       - { zh: "他求了三次，得着恩典，刺还在", en: "He asked three times and received grace, and the thorn stayed" }
     answer: 2
-    explain: { zh: "保罗的同工特罗非摩也病了，留在米利都（提后 4:20）。有病可以看医生，可以吃药，也可以请人代祷。", en: "Paul's fellow worker Trophimus was also ill and stayed behind in Miletus (2 Timothy 4:20). A sick person can see a doctor, take medicine and ask others to pray." }
+    explain: { zh: "主没有拿走那根刺，他说：“我的恩典够你用的”（林后 12:9）。经文没有说刺是什么。有病可以看医生、吃药，也可以请人代祷。", en: "The Lord did not take the thorn away. He said, “My grace is sufficient for you” (2 Corinthians 12:9). The text does not say what the thorn was. A sick person can see a doctor, take medicine and ask others to pray." }
 sources:
   - label: { zh: "《保罗达哥林多人后书》导论（BYU Studies）", en: "Introduction to Paul's Second Epistle to the Corinthians (BYU Studies)" }
     url: "https://byustudies.byu.edu/online-book/pauls-second-epistle-to-the-corinthians/introduction-108"
@@ -74,8 +74,8 @@ Paul and Timothy send this letter (2 Corinthians 1:1). From chapter 10 the tone 
 保罗说，他在亚细亚“连活命的指望都绝了”（林后 1:8）。请看 1:3-11，他从神那里得着什么，又请教会为他做什么。<br>
 Paul says that in Asia “we despaired even of life” (2 Corinthians 1:8). In 1:3-11 see what he received from God, and what he asks the church to do for him.
 
-如果你也不想活下去，请现在就告诉一个信得过的人，或者联系当地的紧急服务。<br>
-If you too feel that you do not want to live, please tell someone you trust now, or contact your local emergency services.
+如果你现在不想活下去，请现在就告诉一个信得过的人，或者联系当地的紧急服务。<br>
+If you feel now that you do not want to live, please tell someone you trust right away, or contact your local emergency services.
 
 ## 3–5 章：瓦器里的宝贝 | 3–5: Treasure in clay jars
 
@@ -101,8 +101,11 @@ Chapters 8 and 9 are about a collection for poor believers in Jerusalem (Romans 
 有人说保罗“气貌不扬”（林后 10:10）。他说，如果必须自夸，就夸自己的软弱（林后 11:30）。<br>
 Some said of Paul that “his bodily presence is weak” (2 Corinthians 10:10). He says that if he must boast, he will boast of his weakness (2 Corinthians 11:30).
 
-他有一根刺，经文没有说是什么。他求了三次，请看 12:9 主怎样回答。病没有好，不表示信心不够。<br>
-He had a thorn, and the text does not say what it was. He asked three times, and in 12:9 you can see how the Lord answered. When an illness does not heal, it does not mean that there is too little faith.
+他有一根刺，经文没有说是什么。他求了三次，请看 12:9 主怎样回答。<br>
+He had a thorn, and the text does not say what it was. He asked three times, and in 12:9 you can see how the Lord answered.
+
+如果你求了很久，难处还在，这不表示你信心不够。<br>
+If you have asked for a long time and the trouble is still there, it does not mean that you have too little faith.
 
 13:5 叫人省察自己。这句话写给向保罗要凭据的人（林后 13:3）。如果你常常害怕自己没有得救，可以读“我怎么知道自己得救了？”一课。<br>
 13:5 tells people to examine themselves. It was written to people who wanted proof from Paul (2 Corinthians 13:3). If you are often afraid that you are not saved, you can read the lesson on how to know that you are saved.

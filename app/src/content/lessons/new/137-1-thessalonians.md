@@ -84,8 +84,8 @@ How did Paul treat them? Look in 2:5-12 for what he did not do, and for the two 
 
 ## 4:1-12：圣洁和相爱 | 4:1-12: Holiness and love
 
-保罗说，要用圣洁、尊贵守着自己的身体（帖前 4:4），也不可在这事上欺负人（帖前 4:6）。<br>
-Paul says to keep one's own body in holiness and honor (1 Thessalonians 4:4), and not to wrong anyone in this matter (1 Thessalonians 4:6).
+保罗说，要远避淫行（帖前 4:3），用圣洁、尊贵守着自己的身体（帖前 4:4），也不可在这事上欺负人（帖前 4:6）。<br>
+Paul says to abstain from sexual immorality (1 Thessalonians 4:3), to keep one's own body in holiness and honor (1 Thessalonians 4:4), and not to wrong anyone in this matter (1 Thessalonians 4:6).
 
 他又劝他们彼此相爱，亲手做工（帖前 4:9-11）。如果你失业了，或者病得不能工作，保罗在这里没有责备你。<br>
 He also urges them to love one another and to work with their own hands (1 Thessalonians 4:9-11). If you have lost your job or are too ill to work, Paul is not rebuking you here.

@@ -1,6 +1,6 @@
 ---
 title:
-  zh: "希伯来书（三）：信心的云彩，奔那摆在前头的路程（11–13 章）"
+  zh: "希伯来书（三）：见证人如同云彩，奔那摆在前头的路程（11–13 章）"
   en: "Hebrews (3): A cloud of witnesses; running the race set before us (chapters 11–13)"
 summary:
   zh: "希伯来书 11–13 章讲许多凭信心生活的人，又叫读者仰望耶稣。这一课分段陪你读，也讲“管教”这个难处。"
@@ -49,7 +49,7 @@ check:
     answer: 0
     explain: { zh: "以弗所书 6:4 叫父亲不要惹儿女的气。孩子挨打，不是孩子的错。看见的人可以先顾孩子的安全，再找保护儿童的机构；情况紧急就报警。", en: "Ephesians 6:4 tells fathers not to provoke their children to wrath. A child who is beaten is not to blame. Anyone who sees it can look to the child's safety first, and then turn to a child protection service; in an emergency, call the police." }
   - q: { zh: "一位带领人伤害了她，还说：“希伯来书 13:17 叫你顺服，所以你不可以说出去。”她可以怎样做？", en: "A leader has harmed her and says, “Hebrews 13:17 tells you to submit, so you may not tell anyone.” What can she do?" }
-    section: 4
+    section: 5
     options:
       - { zh: "不说出去，只在祷告里告诉神", en: "Keep silent, and tell only God in prayer" }
       - { zh: "告诉信得过的人，也可以报警", en: "Tell someone she trusts; she may also go to the police" }
@@ -88,11 +88,19 @@ The writer uses a race as a picture. The “witnesses” in 12:1 are the people 
 读者因为信耶稣受过苦。作者引箴言 3:11-12，说神待他们像待儿女。请看 12:10，神是为了什么。<br>
 The readers had suffered because they believed in Jesus. The writer quotes Proverbs 3:11-12 and says that God treats them as his children. In 12:10 see what God's purpose is.
 
-这一段没有准许人打孩子，也没有解释你或者家人为什么生病。门徒问一个人为什么生来瞎眼，耶稣说，不是他犯了罪，也不是他父母犯了罪（约 9:3）。<br>
-This passage gives no one permission to beat a child, and it does not explain why you or your family are ill. When the disciples asked why a man was born blind, Jesus said that neither he nor his parents had sinned (John 9:3).
+12:6 的“鞭打”是引箴言的话，讲神和他的儿女。这一段没有准许人打孩子，也没有解释你或者家人为什么生病。门徒问一个人为什么生来瞎眼，耶稣说，不是他犯了罪，也不是他父母犯了罪（约 9:3）。<br>
+“Chastises” in 12:6 is quoted from Proverbs and speaks of God and his children. This passage gives no one permission to beat a child, and it does not explain why you or your family are ill. When the disciples asked why a man was born blind, Jesus said that neither he nor his parents had sinned (John 9:3).
 
-如果有人打你，那不是你的错。你可以离开。先悄悄告诉一个信得过、不会说出去的人，一起计划。情况紧急就报警，也要想到，报警可能叫他更凶。<br>
-If someone beats you, it is not your fault. You may leave. First quietly tell someone you trust who will not pass it on, and plan together. In an emergency call the police, and bear in mind that a report may make that person more violent.
+## 如果有人打你 | If someone beats you
+
+那不是你的错，也不要把它当作神的管教。你可以离开。<br>
+It is not your fault, and you need not take it as God's discipline. You may leave.
+
+先悄悄告诉信得过、不会说出去的人，或者援助受害者的机构，和他们一起计划。离开的时候，暴力可能加重，所以不要让打你的人知道你的打算。<br>
+First quietly tell someone you trust who will not pass it on, or an organization that helps victims, and plan with them. The violence can grow worse when someone leaves, so do not let the person who beats you know your plan.
+
+能先到安全的地方，就先去。报警以前和以后，都想一想怎样保护自己。情况紧急，就马上报警。<br>
+Go to a safe place first if you can. Before and after a report to the police, think about how to keep yourself safe. In an emergency, call the police at once.
 
 ## 12:14–13:25：怎样一起生活 | 12:14–13:25: How to live together
 
