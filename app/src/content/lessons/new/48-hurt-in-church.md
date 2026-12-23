@@ -47,10 +47,10 @@ check:
     section: 4
     options:
       - { zh: "答应他保密，免得他以后什么都不敢说", en: "Promise to keep it secret, or he will never dare to speak again" }
-      - { zh: "告诉他说出来是对的，然后马上去报警", en: "Tell him that he was right to speak, and then call the police at once" }
+      - { zh: "告诉他做得对，马上找警察或儿童保护机构", en: "Tell him he was right to speak, and go at once to the police or a child protection agency" }
       - { zh: "先去问那位老师，听听他怎样解释", en: "Go and ask that teacher first, and hear how he explains it" }
     answer: 1
-    explain: { zh: "你可以对孩子说：“我相信你，这不是你的错。我要找能帮助你的人。”不要答应保密，因为要告诉别人，才能保护他。不要追问细节，把他说的话写下来。先去问那位老师，会使孩子更危险。也可以找保护儿童的机构；如果报警会使孩子更危险，就先找这样的机构。", en: "You can say to the child, “I believe you. It is not your fault. I will find people who can help you.” Do not promise secrecy, because others must be told so that he can be protected. Do not press him for details. Write down what he said. To ask the teacher first could put the child in more danger. You can also turn to a child protection agency. If calling the police could put the child in more danger, go to such an agency first." }
+    explain: { zh: "你可以对孩子说：“我相信你，这不是你的错。我要找能帮助你的人。”不要答应保密，因为要告诉别人，才能保护他。不要追问细节，把他说的话写下来。先去问那位老师，会使孩子更危险。如果报警会使孩子更危险，就先找保护儿童的机构。", en: "You can say to the child, “I believe you. It is not your fault. I will find people who can help you.” Do not promise secrecy, because others must be told so that he can be protected. Do not press him for details. Write down what he said. To ask the teacher first could put the child in more danger. If calling the police could put the child in more danger, go to a child protection agency first." }
 sources:
   - label: { zh: "为什么马太福音 18 章不能用在虐待上（英国基督教保护机构 Thirtyone:eight）", en: "Matthew 18 and abuse (Thirtyone:eight, Christian safeguarding charity, United Kingdom)" }
     url: "https://thirtyoneeight.org/blogs/matthew-18-and-abuse"
@@ -72,16 +72,19 @@ sources:
 
 ## 圣经知道这种痛 | The Bible knows this pain
 
+如果你现在有危险，先到安全的地方，打报警电话。<br>
+If you are in danger now, first get to a safe place and call the police.
+
 诗篇 55 篇的诗人说，伤害他的人是“我知己的朋友”，从前和他一同走进神的殿（诗 55:13-14）。<br>
 The poet of Psalm 55 says that the one who hurt him was “my familiar friend,” who used to walk with him in the house of God (Psalm 55:13-14).
 
-以西结的时候，有些牧人只顾自己，用强暴辖制羊。神借着先知责备他们（结 34:2-4）。有人在教会里伤害了你，那不是你的错。<br>
-In the days of Ezekiel some shepherds cared for themselves and ruled the sheep by force. God rebuked them through the prophet (Ezekiel 34:2-4). If someone in a church has harmed you, it is not your fault.
+以西结的时候，以色列的一些首领只顾自己，用强暴辖制百姓。神把他们比作坏牧人，借着先知责备他们（结 34:2-4）。有人在教会里伤害了你，那不是你的错。<br>
+In the days of Ezekiel some leaders of Israel cared for themselves and ruled the people by force. God compared them to bad shepherds and rebuked them through the prophet (Ezekiel 34:2-4). If someone in a church has harmed you, it is not your fault.
 
 ## 是哪一种伤 | What kind of hurt it is
 
-- **误会，说话伤人**：你愿意的话，可以先私下谈。“教会里有矛盾的时候”一课讲怎样谈。<br>
-  **Misunderstandings and hurtful words**: if you are willing, you can first talk in private. The lesson “When there is conflict in the church” tells how.
+- **误会，说话伤人**：你愿意的话，可以先私下谈。“教会里有矛盾的时候”一课讲怎样谈。如果是带领的人常常骂你，或者你怕他，就不用单独和他谈。<br>
+  **Misunderstandings and hurtful words**: if you are willing, you can first talk in private. The lesson “When there is conflict in the church” tells how. If a leader often insults you or shouts at you, or you are afraid of the person, you do not need to talk with him alone.
 - **控制**：有人叫你凡事听他，不准你问，用神的名吓你。你可以不再去，找教会以外的人谈。<br>
   **Control**: someone wants you to obey him in everything, allows no questions, and frightens you in the name of God. You can stop going, and talk with someone outside that church.
 - **殴打、性侵、恐吓、骗钱**：这是犯罪，可以直接报警。<br>
@@ -103,14 +106,17 @@ To forgive takes time. Even when you have forgiven, you do not have to go back t
 
 ## 谁可以帮助你 | Who can help you
 
-现在有危险，就先到安全的地方，打报警电话。受了性侵，尽快去医院；想保留证据，先不要洗澡换衣服；已经洗了，也可以去医院和报警。还没决定报不报警，也可以看医生。<br>
-If you are in danger now, get to a safe place and call the police. After a sexual assault, go to a hospital as soon as you can. To keep evidence, do not wash or change your clothes first. If you have already washed, you can still go to a hospital and to the police. You can see a doctor even if you have not decided about the police.
+受了性侵，尽快去医院；想保留证据，先不要洗澡换衣服；已经洗了，也可以去医院和报警。还没决定报不报警，也可以看医生。各地的规定不同，可以先问医生会不会通知警察。<br>
+After a sexual assault, go to a hospital as soon as you can. To keep evidence, do not wash or change your clothes first. If you have already washed, you can still go to a hospital and to the police. You can see a doctor even if you have not decided about the police. Rules differ from place to place, so you can first ask whether the doctor must tell the police.
 
 写下日期和经过，留着短信，放在伤害你的人找不到的地方。如果报警或离开会使你更危险，先找帮助受害者的机构，或者你信任的人，悄悄计划。<br>
 Write down the dates and what happened, and keep the messages, in a place where the person who harmed you cannot find them. If going to the police or leaving could put you in more danger, turn first to an organization that helps victims, or to someone you trust, and plan quietly together.
 
-如果你不想活下去，请马上告诉身边的人，并打当地的危机热线。<br>
-If you do not want to go on living, please tell someone near you right away, and call your local crisis line.
+如果孩子告诉你有人伤害他，告诉他说出来是对的，不要答应保密，马上找警察或保护儿童的机构。如果你还没有成年，告诉一个你信任的大人；他不帮你，就再告诉另一个。<br>
+If a child tells you that someone has harmed him, tell him that he was right to speak, do not promise secrecy, and go to the police or a child protection agency at once. If you are under age, tell an adult you trust. If that adult does not help you, tell another.
+
+如果你不想活下去，请马上告诉一个你信任的人，并打当地的危机热线。<br>
+If you do not want to go on living, please tell someone you trust right away, and call your local crisis line.
 
 ## 慢慢来 | In your own time
 

@@ -178,7 +178,7 @@ Work in this repository is split between agents so that no agent approves its ow
 - **Source finder and source checker.** Two different agents confirm every statement from outside the Bible before it is added. Both follow `.claude/skills/verify-source/SKILL.md`.
 - **Scene team.** A 3D walk-through scene is made by a historian, an artist, a writer and a reviewer, each with its own files. Follows `.claude/skills/build-scene/SKILL.md`.
 - **Shipper.** Runs the checks, opens the pull request, merges when the checks pass, and deals with a failing check. Follows `.claude/skills/ship-change/SKILL.md`. The writer may also be the shipper.
-- The maintainer does not review pull requests. The gate is the scripts plus the agent review. Do not ask the maintainer to review content; put an unsettled question in `docs/maintenance/review-queue.md` and carry on with other work.
+- The gate is the scripts plus the agent review, with one exception: a change to a lesson on a sensitive topic listed in `app/REVIEW_PLAN.md`. Agents review it first and put the findings together for the maintainer, who reviews it before it is merged. Do not ask the maintainer to review other content; put an unsettled question in `docs/maintenance/review-queue.md` and carry on with other work.
 - Measure the reviewer with `python3 app/tools/review_bench.py` when its instructions or the model change, and record the result in `docs/maintenance/agent-reviews.md`.
 - Read `docs/maintenance/agent-notes.md` before starting, and add a line when something slows you down.
 
@@ -190,6 +190,6 @@ Work in this repository is split between agents so that no agent approves its ow
 - **找来源的 agent 和验来源的 agent。** 圣经以外的每一句说法，加进仓库之前由两个不同的 agent 确认。两者都照 `.claude/skills/verify-source/SKILL.md` 做。
 - **场景组。** 3D 场景由史料、美术、内容和审核四个 agent 来做，各管各的文件。照 `.claude/skills/build-scene/SKILL.md` 做。
 - **提交的 agent。** 跑检查，开 PR，检查通过后合并，处理失败的检查。照 `.claude/skills/ship-change/SKILL.md` 做。写的 agent 可以兼任。
-- 维护者不审 PR。把关的是脚本加上 agent 审阅。不要请维护者审内容；定不下来的问题记进 `docs/maintenance/review-queue.md`，然后继续做别的工作。
+- 把关的是脚本加上 agent 审阅，只有一个例外：改动了 `app/REVIEW_PLAN.md` 列出的敏感题目的课。这样的课先由 agent 审，把发现的问题整理给维护者，维护者审过才合并。别的内容不要请维护者审；定不下来的问题记进 `docs/maintenance/review-queue.md`，然后继续做别的工作。
 - 审课的说明或者模型有变动时，用 `python3 app/tools/review_bench.py` 量一次审的 agent，把结果记进 `docs/maintenance/agent-reviews.md`。
 - 开工前先读 `docs/maintenance/agent-notes.md`；有什么事拖慢了你，就加一行。
