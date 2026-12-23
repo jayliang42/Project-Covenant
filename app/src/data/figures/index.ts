@@ -1,12 +1,13 @@
 // The drawings for the lessons, looked up by id. A lesson names one with `figures: [{ id, section }]`.
 import type { Figure } from './types.ts';
+import { bonds, count } from './acts.ts';
 import { family } from './family.ts';
 import { maps } from './maps.ts';
 import { lives, spread, story } from './scrolls.ts';
 import { BOOK_ROWS } from '../../lib/bible-books.mjs';
 
 export type { Fact, Figure, Label, Lives, Ref, Scroll, Sheet, Text } from './types.ts';
-export const FIGURES: Figure[] = [story(), spread(), lives(), ...maps(), family()];
+export const FIGURES: Figure[] = [story(), spread(), lives(), ...maps(), family(), count(), bonds()];
 
 export function figureById(id: string): Figure {
   const found = FIGURES.find((f) => f.id === id);

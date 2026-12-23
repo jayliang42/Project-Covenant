@@ -18,7 +18,7 @@ const fig = figureById(id);
 const href = (ref: Ref) => { const p = refPath(ref); return p ? url(p) : passageUrl(ref); };
 const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
 ---
-<figure class:list={['lesson-figure', `fig-${fig.kind}`]} data-figure={id} aria-labelledby={`fig-${id}`}>
+<figure class:list={['lesson-figure', `fig-${fig.kind}`, fig.kind === 'sheet' && fig.asks && 'fig-asks']} data-figure={id} aria-labelledby={`fig-${id}`}>
   <figcaption>
     <strong class="fig-title" id={`fig-${id}`}><Bi text={fig.title} /></strong>
     {fig.kind !== 'sheet' && <span class="fig-lead"><Bi text={fig.lead} /></span>}
@@ -27,40 +27,52 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
   {fig.kind === 'sheet' && (
     <div class="fig-tool">
       <div class="fig-window">
-        <div class="fig-stage" style={`aspect-ratio:${fig.w}/${fig.h}`}>
+        <div class="fig-stage" data-whole-view={fig.whole} style={`aspect-ratio:${fig.w}/${fig.h}`}>
           <svg viewBox={`0 0 ${fig.w} ${fig.h}`} aria-hidden="true" focusable="false" set:html={fig.art} />
           {fig.labels.map((l) => {
-            const at = `left:${pct(l.x, fig.w)};top:${pct(l.y, fig.h)}`;
-            const cls = ['fig-label', `side-${l.side || 'r'}`, `is-${l.kind || 'place'}`, l.knot && 'has-knot', l.knot && l.facts && l.facts.length > 1 && 'is-twice', l.unsure && 'is-unsure', l.narrow && 'is-narrow'];
+            const at = `left:${pct(l.x, fig.w)};top:${pct(l.y, fig.h)}${l.dx ? `;--dx:${l.dx}cqw` : ''}`;
+            const cls = ['fig-label', `side-${l.side || 'r'}`, `is-${l.kind || 'place'}`, l.knot && 'has-knot', l.knot === true && l.facts && l.facts.length > 1 && 'is-twice', l.unsure && 'is-unsure', l.narrow && 'is-narrow', l.bare && 'is-bare'];
             return l.facts
-              ? <a class:list={cls} style={at} href={`#fig-${id}-${l.facts[0]}`} data-facts={l.facts.join(' ')} data-word={l.text.en}>{l.knot && <span class="fig-knot">{l.facts.join('·')}</span>}<span class="fig-word"><Bi text={l.text} /></span></a>
+              ? <a class:list={cls} style={at} href={`#fig-${id}-${l.facts[0]}`} data-facts={l.facts.join(' ')} data-word={l.text.en}>{l.knot && <span class="fig-knot">{l.knot === true ? l.facts.join('·') : l.knot}</span>}<span class="fig-word"><Bi text={l.text} /></span></a>
               : <span class:list={cls} style={at} aria-hidden="true"><span class="fig-word"><Bi text={l.text} /></span></span>;
           })}
         </div>
       </div>
       <div class="fig-strip">
-        <p class="fig-panel fig-open is-now"><strong class="fig-hint" hidden><Bi text={fig.walk} /></strong><span class="fig-text"><Bi text={fig.lead} /></span></p>
+        <p class="fig-panel fig-open is-now"><strong class="fig-hint" hidden><Bi text={fig.walk} /></strong><span class="fig-text"><Bi text={fig.lead} /></span>
+          <span class="fig-do" hidden>
+            {fig.tasks && <button type="button" class="fig-pill" data-fig-try><Bi text={{ zh: '找一找', en: 'Find it' }} /></button>}
+            {fig.asks && <button type="button" class="fig-pill" data-fig-go="1"><Bi text={fig.facts[0].ask!} /></button>}
+          </span>
+        </p>
         <ol class="fig-facts" role="list">
           {fig.facts.map((f, i) => (
             <li class="fig-panel" id={`fig-${id}-${i + 1}`} value={i + 1}>
-              <span class="fig-num" aria-hidden="true">{i + 1}<small>/{fig.facts.length}</small></span>
+              <span class="fig-num" aria-hidden="true">{f.mark || i + 1}{!f.mark && <small>/{fig.facts.length}</small>}</span>
               <strong><Bi text={f.name} /></strong>
               <span class="fig-text"><Bi text={f.text} /></span>
               <span class="fig-refs">{f.refs.map((r) => <a href={href(r)}><Bi text={{ zh: refZh(r), en: r.replace('-', '–') }} /></a>)}</span>
+              {fig.asks && (
+                <span class="fig-do" hidden>
+                  <button type="button" class="fig-pill" data-fig-go={(i + 2) % (fig.facts.length + 1)}><Bi text={fig.facts[i + 1]?.ask || { zh: '从头再问', en: 'Start again' }} /></button>
+                </span>
+              )}
             </li>
           ))}
         </ol>
-        {fig.tasks?.map((k) => (
-          <div class="fig-panel fig-task" data-task={k.tap} hidden>
+        {fig.tasks?.map((k, i) => (
+          <div class="fig-panel fig-task" data-task={k.tap} data-view={k.view.join(' ')} hidden>
             <strong><Bi text={k.ask} /></strong>
             <div class="fig-reply">
               <span class="fig-no"><Bi text={k.no} /></span>
               <span class="fig-yes"><Bi text={k.yes} /></span>
             </div>
             <span class="fig-refs fig-yes">{k.refs.map((r) => <a href={href(r)}><Bi text={{ zh: refZh(r), en: r.replace('-', '–') }} /></a>)}</span>
+            {i + 1 < fig.tasks!.length && <span class="fig-do fig-yes"><button type="button" class="fig-pill" data-fig-try><Bi text={{ zh: '再找一个', en: 'Find one more' }} /></button></span>}
           </div>
         ))}
-        <FigArrows />
+        {!fig.asks && <FigArrows />}
+        {fig.tasks && <button type="button" class="fig-close" data-fig-close hidden><span aria-hidden="true">×</span><span class="visually-hidden"><T zh="回到图上" en="Back to the drawing" /></span></button>}
       </div>
     </div>
     <p class="visually-hidden" role="status" data-fig-status></p>
@@ -86,6 +98,7 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     </div>
   )}
 
+  {fig.kind === 'lives' && <FigArrows />}
   {fig.kind === 'lives' && (
     <ol class="fig-lives" role="list">
       {fig.lives.map((l, i) => (
@@ -107,9 +120,8 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     </ol>
   )}
 
-  {(fig.note || fig.mapCredit || (fig.kind === 'sheet' && fig.tasks)) && (
+  {(fig.note || fig.mapCredit) && (
     <div class="fig-foot">
-      {fig.kind === 'sheet' && fig.tasks && <button type="button" class="fig-try" data-fig-try aria-pressed="false" hidden><span data-when="off"><Bi text={{ zh: '找一找', en: 'Find it' }} /></span><span data-when="on"><Bi text={{ zh: '回到图上', en: 'Back to the drawing' }} /></span></button>}
       {(fig.note || fig.mapCredit) && (
         <details class="fig-note" open>
           <summary><T zh="关于这张图" en="About this drawing" /></summary>
@@ -149,6 +161,9 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
   .lesson-figure .shore { stroke: var(--fig-sea-line); }
   .lesson-figure .shore-gap { stroke: var(--fig-sea); }
   .lesson-figure .river { fill: var(--fig-sea-line); }
+  /* Art in two states. On paper and without JavaScript the threads are frayed, as the text tells it. */
+  .lesson-figure [data-whole] { display: none; }
+  .lesson-figure .hit { fill: none; stroke: transparent; stroke-width: 44; pointer-events: none; }
   .lesson-figure .unsure { fill: color-mix(in srgb, var(--surface) 55%, transparent); stroke: var(--fig-ink); stroke-width: 1.4; stroke-dasharray: 5 4; stroke-linecap: round; }
 
   .lesson-figure figcaption { margin: 0 0 14px; }
@@ -159,7 +174,7 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
   .lesson-figure .is-narrow .fig-word { max-width: 5.6em; }
 
   /* ---------- words on a sheet ---------- */
-  .lesson-figure .fig-stage { position: relative; width: 100%; container-type: inline-size; }
+  .lesson-figure .fig-stage { position: relative; width: 100%; margin-inline: auto; container-type: inline-size; }
   .lesson-figure .fig-stage > svg { position: absolute; inset: 0; height: 100%; }
   .lesson-figure .fig-label { position: absolute; width: 0; height: 0; text-decoration: none; color: var(--fig-ink); }
   .lesson-figure .fig-word {
@@ -174,13 +189,14 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
   .lesson-figure .is-twice.side-r .fig-word { left: 20px; }
   .lesson-figure .side-l .fig-word { right: 13px; top: 0; transform: translateY(-50%); text-align: right; }
   .lesson-figure .is-twice.side-l .fig-word { right: 20px; }
-  .lesson-figure .side-t .fig-word { left: 0; bottom: 12px; transform: translateX(-50%); text-align: center; }
-  .lesson-figure .side-b .fig-word { left: 0; top: 13px; transform: translateX(-50%); text-align: center; }
+  .lesson-figure .side-t .fig-word { left: var(--dx, 0px); bottom: 12px; transform: translateX(-50%); text-align: center; }
+  .lesson-figure .side-b .fig-word { left: var(--dx, 0px); top: 13px; transform: translateX(-50%); text-align: center; }
   .lesson-figure .side-c .fig-word { left: 0; top: 0; transform: translate(-50%, -50%); text-align: center; }
   .lesson-figure .is-water .fig-word { color: var(--fig-sea-word); font-style: italic; font-weight: 600; font-size: 13px; }
   html[data-lang-mode="en"] .lesson-figure .is-water .fig-word { font-size: 12.5px; }
   .lesson-figure .is-land .fig-word, .lesson-figure .is-note .fig-word { font-weight: 500; font-size: 13px; }
   .lesson-figure .is-person .fig-word { padding: 4px 2px; }
+  .lesson-figure .is-bare .fig-word { width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .lesson-figure .fig-knot {
     position: absolute; left: 0; top: 0; transform: translate(-50%, -50%); min-width: 22px; height: 22px; padding: 0 5px;
     border: 1.8px solid var(--fig-ink); border-radius: 11px 12px 10px 12px; background: var(--surface); color: var(--fig-ink);
@@ -188,7 +204,9 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
   }
   .lesson-figure .is-unsure .fig-knot { border-style: dashed; }
   /* A finger needs more room than the knot itself. */
-  .lesson-figure a.fig-label .fig-knot::after { content: ""; position: absolute; inset: -9px; }
+  .lesson-figure a.fig-label .fig-knot::after { content: ""; position: absolute; inset: -11px; }
+  /* The same for a name. Names that stand close together share the room between them. */
+  .lesson-figure a.is-person .fig-word::after { content: ""; position: absolute; left: 50%; top: 50%; width: 100%; min-width: 44px; height: min(44px, 13cqw); transform: translate(-50%, -50%); }
   .lesson-figure a.fig-label:is(:hover, :focus-visible) .fig-word { text-decoration: underline; text-underline-offset: 3px; }
   .lesson-figure a.fig-label:focus-visible { outline: none; }
   .lesson-figure a.fig-label:focus-visible .fig-word { outline: 3px solid color-mix(in srgb, var(--fig-thread) 60%, transparent); outline-offset: 1px; }
@@ -226,9 +244,10 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
   .lesson-figure .fig-note[open] summary { list-style-type: disclosure-open; }
   .lesson-figure .fig-note p { margin: 0 0 6px; }
   .lesson-figure .fig-note a { display: inline-block; color: inherit; padding: 11px 0; margin: -11px 0; }
-  .lesson-figure .fig-try { min-height: 44px; padding: 0; border: 0; background: none; color: var(--fig-thread); font: 650 0.9rem/1.3 var(--font); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
-  .lesson-figure .fig-try[aria-pressed="false"] [data-when="on"], .lesson-figure .fig-try[aria-pressed="true"] [data-when="off"] { display: none; }
-  html[data-lang-mode="both"] .lesson-figure .fig-try .bi-en { display: inline; color: inherit; margin-left: 0.4em; }
+  .lesson-figure .fig-do:not([hidden]) { display: flex; flex-wrap: wrap; gap: 8px; }
+  .lesson-figure .fig-pill { min-height: 44px; padding: 6px 16px; border: 1.8px solid var(--fig-thread); border-radius: 23px 21px 24px 20px; background: var(--bg); color: var(--fig-thread); font: 650 0.94rem/1.2 var(--font); cursor: pointer; }
+  html[data-lang-mode="both"] .lesson-figure .fig-pill .bi-en { display: inline; color: inherit; margin-left: 0.4em; }
+  .lesson-figure .fig-close { width: 44px; height: 44px; padding: 0; border: 1.8px solid var(--line); border-radius: 23px 21px 24px 20px; background: var(--bg); color: var(--muted); font: 400 1.5rem/1 var(--font); cursor: pointer; }
 
   /* ---------- picture scrolls ---------- */
   .lesson-figure li .fig-scene-name { display: flex; align-items: baseline; gap: 10px; }
@@ -261,10 +280,11 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
   /* ---------- with JavaScript, on a screen: one tool that fits the free part of the window ---------- */
   @media screen {
     /* What is left between the sticky bars of the step view, less the title. */
-    .lesson-figure.is-live { --fig-head: 34px; --fig-room: calc(100vh - 204px - var(--fig-head)); --fig-room: calc(100svh - 204px - var(--fig-head)); font-size: 0.92rem; line-height: 1.5; }
+    .lesson-figure.is-live { --fig-head: 34px; --fig-room: calc(100vh - 250px - var(--fig-head)); --fig-room: calc(100svh - 250px - var(--fig-head)); font-size: 0.92rem; line-height: 1.5; }
     html[data-lang-mode="both"] .lesson-figure.is-live { --fig-head: 56px; }
+    @media (max-height: 739px) { html[data-lang-mode="both"] .lesson-figure.is-live { --fig-room: calc(100svh - 212px - var(--fig-head)); } }
     /* On a taller window there is room for the line under the tool as well. */
-    @media (min-height: 740px) { .lesson-figure.fig-sheet.is-live { --fig-room: calc(100svh - 250px - var(--fig-head)); } }
+    @media (min-height: 740px) { .lesson-figure.fig-sheet.is-live { --fig-room: calc(100svh - 304px - var(--fig-head)); } }
     .lesson-figure.is-live figcaption { margin-bottom: 6px; }
     .lesson-figure.is-live .fig-title { font-size: 1.16rem; }
     .lesson-figure.is-live .fig-lead { margin-top: 0; font-size: 0.86rem; line-height: 1.45; }
@@ -275,11 +295,11 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     /* The numbers of a second reference are the same in both languages. */
     html[data-lang-mode="both"] .lesson-figure.is-live .fig-refs a + a .bi-en { display: none; }
     .is-live .fig-tool { display: flex; flex-direction: column; max-height: max(var(--fig-room), 340px); scroll-margin: calc(118px + var(--fig-head)) 0 84px; }
-    .is-live .fig-window { flex: 0 1 auto; min-height: 170px; overflow: hidden auto; position: relative; scrollbar-width: none; }
+    .is-live .fig-window { flex: 0 1 auto; min-height: 160px; overflow: hidden auto; position: relative; scrollbar-width: none; }
     .is-live .fig-window::-webkit-scrollbar { display: none; }
     .is-live .fig-window { --up: 0px; --down: 0px; mask-image: linear-gradient(transparent, #000 var(--up), #000 calc(100% - var(--down)), transparent); }
-    .is-live .fig-window.more-up { --up: 22px; }
-    .is-live .fig-window.more-down { --down: 22px; }
+    .is-live .fig-window.more-up { --up: 12px; }
+    .is-live .fig-window.more-down { --down: 12px; }
     /* Every panel lies in the same cell, so the strip keeps the height of the longest one. */
     .is-live .fig-strip { flex: none; display: grid; margin-top: 8px; padding-top: 6px; border-top: 1px solid var(--line); }
     .is-live .fig-facts { display: contents; }
@@ -290,10 +310,31 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     .is-live .fig-strip .fig-panel > strong { grid-column: 2; align-self: center; min-height: 44px; margin-right: 102px; display: flex; flex-direction: column; justify-content: center; font-size: 1rem; line-height: 1.25; }
     .is-live .fig-strip .fig-panel:is(.fig-open, .fig-task) > strong { grid-column: 1 / -1; }
     .is-live .fig-strip .fig-open > strong[hidden] { display: none; }
-    .is-live .fig-strip .fig-task > strong { margin-right: 0; }
+    .is-live .fig-strip .fig-task > strong { margin-right: 52px; }
+    .is-live.fig-asks .fig-strip .fig-panel > strong { margin-right: 0; }
+    .is-live .fig-strip .fig-close:not([hidden]) { grid-area: 1 / 1; align-self: start; justify-self: end; }
+    /* The links and the button share one line. */
+    .is-live .fig-panel > .fig-do { grid-column: 1 / -1; justify-content: flex-end; }
+    .is-live .fig-open > .fig-do { justify-content: flex-start; margin-top: 4px; }
+    .is-live .fig-panel > .fig-refs:has(+ .fig-do) { margin: 0; }
+    .is-live .fig-panel > .fig-refs + .fig-do { margin-top: -44px; justify-self: end; }
     .is-live .fig-strip .fig-arrows { grid-area: 1 / 1; align-self: start; justify-self: end; }
     .is-live.is-asking .fig-arrows { display: none; }
+    html[data-lang-mode="both"] .is-live .fig-refs:has(+ .fig-do) a .bi-en { display: none; }
+    html[data-lang-mode="both"] .is-live .fig-panel > .fig-refs + .fig-do .bi-en { display: block; margin: 0; }
+    html[data-lang-mode="both"] .is-live .fig-pill { padding-block: 3px; }
+    /* A task needs less room under the drawing, so the drawing takes it. */
+    .is-live.is-asking .fig-strip .fig-panel:not(.is-now) { display: none; }
+    .is-live.is-asking .clue { display: none; }
     .is-live.is-walking [data-step].is-ahead { opacity: 0.22; }
+    .is-live.fig-asks [data-step].is-ahead { opacity: 0; }
+    .is-live.fig-asks .fig-label.is-ahead { visibility: hidden; }
+    .is-live [data-gone] { transition: opacity 0.35s; }
+    .is-live [data-gone].is-gone { opacity: 0.13; }
+    .is-live [data-tap] { cursor: pointer; }
+    .is-live [data-tap] .hit { pointer-events: stroke; }
+    .lesson-figure.is-live [data-tap]:not(.is-seen) [data-whole] { display: inline; }
+    .is-live [data-tap]:not(.is-seen) [data-torn] { display: none; }
     .is-live .fig-reply { display: grid; }
     .is-live .fig-reply > * { grid-area: 1 / 1; }
     .is-live .fig-reply .bi-en { font-size: 0.92em; }
@@ -323,8 +364,13 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     .is-live :is(.fig-lives, .lay-beside) li { scroll-margin: 130px 0 90px; }
     .is-live .fig-lives li { grid-template-columns: 4.9em 1fr 2.4em; gap: 0 8px; align-items: center; margin: 0; padding: 0 2px; }
     html:not([data-lang-mode="zh"]) .is-live .fig-lives li { grid-template-columns: 6.4em 1fr 2.4em; }
-    .is-live .fig-lives li strong { grid-area: 1 / 1; min-height: 28px; display: flex; flex-direction: column; justify-content: center; font-size: 0.96rem; line-height: 1.1; cursor: pointer; }
-    html[data-lang-mode="both"] .is-live .fig-lives li strong { min-height: 32px; }
+    /* As near to a finger's width as the ten rows allow in the window. */
+    .is-live .fig-lives { --row: clamp(28px, (100svh - 254px - 252px) / 9, 44px); }
+    html[data-lang-mode="both"] .is-live .fig-lives { --row: clamp(32px, (100svh - 254px - 300px) / 9, 44px); }
+    .fig-lives.is-live { position: relative; }
+    .fig-lives.is-live figcaption { margin-right: 104px; }
+    .fig-lives.is-live > .fig-arrows { position: absolute; right: 0; top: 0; }
+    .is-live .fig-lives li strong { grid-area: 1 / 1; min-height: var(--row); display: flex; flex-direction: column; justify-content: center; font-size: 0.96rem; line-height: 1.1; cursor: pointer; }
     html[data-lang-mode="both"] .is-live .fig-lives li strong .bi-en { margin: 0; font-size: 12px; }
     .is-live .fig-lives .fig-life { grid-area: 1 / 2; }
     .is-live .fig-lives .fig-years { grid-area: 1 / 3; font-size: 0.9rem; }
@@ -337,7 +383,7 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     .is-live .fig-life-rise { width: 46px !important; height: 36px !important; }
   }
   @media print {
-    .lesson-figure :is(.fig-try, .fig-arrows, .fig-task, .fig-hint) { display: none !important; }
+    .lesson-figure :is(.fig-do, .fig-close, .fig-arrows, .fig-task, .fig-hint) { display: none !important; }
     .lesson-figure a.fig-label.is-now .fig-word { color: var(--fig-ink); text-decoration: none; }
     .lesson-figure a.fig-label.is-now .fig-knot { background: var(--surface); border-color: var(--fig-ink); color: var(--fig-ink); }
     .lesson-figure a.fig-label.is-unsure.is-now .fig-knot { border-style: dashed; }
@@ -353,7 +399,8 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
   const behavior = (): ScrollBehavior => (calm.matches ? 'auto' : 'smooth');
   const arrowsOf = (fig: Element) => {
-    const box = fig.querySelector<HTMLElement>('.fig-arrows')!;
+    const box = fig.querySelector<HTMLElement>('.fig-arrows');
+    if (!box) return [];
     box.hidden = false;
     return [box.querySelector<HTMLButtonElement>('[data-fig-prev]')!, box.querySelector<HTMLButtonElement>('[data-fig-next]')!];
   };
@@ -366,26 +413,40 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     const tasks = all(fig, '.fig-task');
     const labels = all<HTMLAnchorElement>(fig, 'a.fig-label');
     const status = fig.querySelector<HTMLElement>('[data-fig-status]')!;
-    const tryIt = fig.querySelector<HTMLButtonElement>('[data-fig-try]');
+    const stage = fig.querySelector<HTMLElement>('.fig-stage')!;
+    const close = fig.querySelector<HTMLButtonElement>('[data-fig-close]');
     const [prev, next] = arrowsOf(fig);
     const factsOf = (a: HTMLElement) => a.dataset.facts!.split(' ').map(Number);
     let now = 0; // 0 is the opening panel
-    let asked = -1;
     let task: HTMLElement | undefined;
 
     const edges = () => {
       view.classList.toggle('more-up', view.scrollTop > 4);
       view.classList.toggle('more-down', view.scrollTop + view.clientHeight < view.scrollHeight - 4);
     };
-    /** Bring the words of a fact into the window. When they do not all fit, the lowest ones win. */
+    /** Make the drawing smaller, a little at a time, until this part of it fits the window; then go there. */
+    const fit = (part: () => [number, number], least = 0.58) => {
+      if (!view.clientHeight) return;
+      let [top, bottom, room] = [0, 0, 0];
+      for (let size = 1; size >= least; size -= 0.04) {
+        stage.style.width = `${size * 100}%`;
+        [top, bottom] = part();
+        room = view.clientHeight;
+        if (bottom - top <= room) break;
+      }
+      view.scrollTo({ top: bottom - top > room ? bottom - room : (top + bottom - room) / 2, behavior: behavior() });
+    };
+    /** A part given in drawing units. */
+    const area = (from: number, to: number) => (): [number, number] => { const k = stage.clientWidth / 320; return [from * k, to * k]; };
+    const whole = () => fit(() => [0, stage.offsetHeight], 0.5);
+    /** Bring the words of a fact into the window. */
     const look = (words: HTMLAnchorElement[]) => {
-      const boxes = words.flatMap((a) => all(a, '.fig-word, .fig-knot')).map((e) => e.getBoundingClientRect());
-      if (!boxes.length || !view.clientHeight) return;
-      const base = view.getBoundingClientRect().top - view.scrollTop;
-      const top = Math.min(...boxes.map((b) => b.top)) - base;
-      const bottom = Math.max(...boxes.map((b) => b.bottom)) - base;
-      const room = view.clientHeight;
-      view.scrollTo({ top: bottom - top > room - 24 ? bottom + 14 - room : (top + bottom - room) / 2, behavior: behavior() });
+      if (!words.length) return;
+      fit(() => {
+        const boxes = words.flatMap((a) => all(a, '.fig-word, .fig-knot')).map((e) => e.getBoundingClientRect());
+        const base = view.getBoundingClientRect().top - view.scrollTop;
+        return [Math.min(...boxes.map((b) => b.top)) - base - 7, Math.max(...boxes.map((b) => b.bottom)) - base + 7];
+      });
     };
     const of = (n: number) => labels.filter((a) => factsOf(a).includes(n));
     const mark = (on: HTMLAnchorElement[]) => labels.forEach((a) => a.classList.toggle('is-now', on.includes(a)));
@@ -397,15 +458,24 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
       task = undefined;
       fig.classList.remove('is-asking');
       fig.classList.toggle('is-walking', n > 0);
-      tryIt?.setAttribute('aria-pressed', 'false');
       panel(panels[n]);
+      if (close) close.hidden = true;
       mark(of(n));
+      labels.forEach((a) => a.classList.toggle('is-ahead', factsOf(a)[0] > n));
+      all<SVGElement>(fig, '[data-gone]').forEach((g) => g.classList.toggle('is-gone', Number(g.dataset.gone) <= n));
+      // A thread stays frayed once the reader has touched it.
+      if (n) fig.querySelector(`[data-tap="${n}"]`)?.classList.add('is-seen');
       all<SVGElement>(fig, '[data-step]').forEach((g) => g.classList.toggle('is-ahead', Number(g.dataset.step) > n));
-      prev.disabled = n === 0;
-      next.disabled = n === panels.length - 1;
+      if (prev) {
+        prev.disabled = n === 0;
+        // After the last stop comes the first thing to find.
+        next.disabled = n === panels.length - 1 && !tasks.length;
+      }
       if (!from) return;
       status.textContent = panels[n].innerText;
-      if (n) look(of(n)); else view.scrollTo({ top: 0, behavior: behavior() });
+      if (stage.dataset.wholeView !== undefined) whole();
+      else if (n) look(of(n));
+      else { stage.style.width = ''; view.scrollTo({ top: 0, behavior: behavior() }); }
       tool.scrollIntoView({ block: 'nearest', behavior: behavior() });
     };
     const answer = (a: HTMLAnchorElement) => {
@@ -427,27 +497,40 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
       const facts = factsOf(a);
       show(facts[(facts.indexOf(now) + 1) % facts.length], 'reader');
     }));
-    prev.addEventListener('click', () => show(now - 1, 'reader'));
-    next.addEventListener('click', () => show(now + 1, 'reader'));
+    prev?.addEventListener('click', () => show(now - 1, 'reader'));
+    next?.addEventListener('click', () => (now < panels.length - 1 ? show(now + 1, 'reader') : ask(0)));
+    all(fig, '[data-fig-go]').forEach((b) => b.addEventListener('click', () => {
+      const n = Number(b.dataset.figGo);
+      show(n, 'reader');
+      panels[n].querySelector<HTMLElement>('[data-fig-go]')?.focus({ preventScroll: true });
+    }));
+    all<SVGElement>(fig, '[data-tap]').forEach((g) => g.addEventListener('click', () => show(Number(g.dataset.tap), 'reader')));
     view.addEventListener('scroll', edges, { passive: true });
-    new ResizeObserver(edges).observe(view);
-    if (tryIt) {
-      tryIt.hidden = false;
-      tasks.forEach((t) => (t.hidden = false));
-      tryIt.addEventListener('click', () => {
-        if (task) return show(0, 'reader');
-        show(0);
-        asked = (asked + 1) % tasks.length;
-        task = tasks[asked];
-        delete task.dataset.reply;
-        fig.classList.add('is-asking');
-        tryIt.setAttribute('aria-pressed', 'true');
-        panel(task);
-        status.textContent = task.querySelector('strong')!.innerText;
-        look(labels.filter((a) => a.dataset.word === task!.dataset.task));
-        tool.scrollIntoView({ block: 'nearest', behavior: behavior() });
-      });
-    }
+    // The window gets its size when the reader opens this screen, and again when the phone is turned.
+    let width = 0;
+    new ResizeObserver(() => {
+      if (stage.dataset.wholeView !== undefined && view.clientWidth !== width) { width = view.clientWidth; if (width) whole(); }
+      edges();
+    }).observe(view);
+    const ask = (i: number) => {
+      const back = now;
+      show(0);
+      now = back;
+      task = tasks[i];
+      delete task.dataset.reply;
+      close!.hidden = false;
+      fig.classList.add('is-asking');
+      panel(task);
+      status.textContent = task.querySelector('strong')!.innerText;
+      const [from, to] = task.dataset.view!.split(' ').map(Number);
+      fit(area(from, to), 0.5);
+      tool.scrollIntoView({ block: 'nearest', behavior: behavior() });
+      close!.focus({ preventScroll: true });
+    };
+    tasks.forEach((k) => (k.hidden = false));
+    all(fig, '[data-fig-try]').forEach((b) => b.addEventListener('click', () => ask(task ? tasks.indexOf(task) + 1 : 0)));
+    close?.addEventListener('click', () => show(now, 'reader'));
+    all(fig, '.fig-do').forEach((d) => (d.hidden = false));
     fig.querySelector<HTMLElement>('.fig-hint')!.hidden = false;
     show(0);
   }
@@ -470,14 +553,23 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
   }
 
   /** Rows that fold, one open at a time. */
-  function rows(items: HTMLElement[], start: number) {
+  function rows(fig: HTMLElement, items: HTMLElement[], start: number) {
+    const [prev, next] = arrowsOf(fig);
+    let now = start;
     const heads = items.map((li) => li.querySelector<HTMLElement>('strong')!);
-    const open = (n: number) => items.forEach((li, i) => { li.classList.toggle('is-now', i === n); heads[i].setAttribute('aria-expanded', String(i === n)); });
+    const open = (n: number) => {
+      now = n;
+      items.forEach((li, i) => { li.classList.toggle('is-now', i === n); heads[i].setAttribute('aria-expanded', String(i === n)); });
+      if (prev) { prev.disabled = n === 0; next.disabled = n === items.length - 1; }
+    };
+    const turn = (n: number) => { open(n); items[n].scrollIntoView({ block: 'nearest', behavior: behavior() }); };
+    prev?.addEventListener('click', () => turn(now - 1));
+    next?.addEventListener('click', () => turn(now + 1));
     items.forEach((li, i) => {
       heads[i].setAttribute('role', 'button');
       heads[i].tabIndex = 0;
-      li.addEventListener('click', (e) => { if ((e.target as Element).closest('a')) return; open(i); li.scrollIntoView({ block: 'nearest', behavior: behavior() }); });
-      heads[i].addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(i); li.scrollIntoView({ block: 'nearest', behavior: behavior() }); } });
+      li.addEventListener('click', (e) => { if ((e.target as Element).closest('a')) return; turn(i); });
+      heads[i].addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); turn(i); } });
     });
     open(start);
   }
@@ -488,8 +580,8 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     const lives = all(fig, '.fig-lives > li');
     if (fig.classList.contains('fig-sheet')) sheet(fig);
     else if (strip) scenes(fig, strip);
-    else if (lives.length) rows(lives, lives.findIndex((li) => li.classList.contains('taken')));
-    else rows(all(fig, '.fig-scenes > li'), 0);
+    else if (lives.length) rows(fig, lives, lives.findIndex((li) => li.classList.contains('taken')));
+    else rows(fig, all(fig, '.fig-scenes > li'), 0);
     const note = fig.querySelector<HTMLDetailsElement>('.fig-note');
     if (!note) continue;
     note.open = false;
