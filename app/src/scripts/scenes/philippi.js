@@ -113,6 +113,8 @@ const SURFACES = {
   // lime plaster with stains, thin cracks and lost patches
   plaster: [0.4, 4, `float a = fbm(uv, vec2(4.), 6), b = fbm(uv + .4, vec2(26.), 4), f = fbm(uv + .1, vec2(90.), 2); vec3 c = cells(uv + (a - .5) * .16, 5.); float crack = (1. - smoothstep(.0, .022, c.y - c.x)) * smoothstep(.6, .72, fbm(uv + .6, vec2(3.), 3)) * .7, lost = smoothstep(.655, .69, a * .8 + b * .2); float run = fbm(uv, vec2(38., 3.), 4);
     h = .4 - lost * .3 + b * .1 + f * .03 - crack * .2; r = .93; col = vec3(.86, .82, .74) * (.66 + .34 * a + .14 * b) * (.86 + .24 * run); col = mix(col, srgb(168., 134., 100.) * (.6 + .7 * b), lost * .85); col *= 1. - .45 * crack;`],
+  // new lime plaster, without cracks and stains, for the new square
+  fresh: [0.25, 4, `float a = fbm(uv, vec2(4.), 5), b = fbm(uv + .4, vec2(26.), 4), f = fbm(uv + .1, vec2(90.), 2); h = .4 + b * .1 + f * .03; r = .93; col = vec3(.86, .82, .74) * (.94 + .1 * a + .06 * b);`],
   // roof tiles: u counts the round cover tiles, v the rows
   tile: [0.9, 1, `vec2 q = uv * 8.; float row = floor(q.y), lane = floor(q.x + .5), fy = fract(q.y), k = h21(vec2(mod(lane, 8.), row) + 4.1), g = fbm(uv, vec2(14.), 5), lip = smoothstep(.0, .1, fy); h = lip * .3 * (1. - .5 * fy) + g * .1; r = .9; col = mix(srgb(150., 78., 48.), srgb(196., 116., 74.), k) * (.62 + .56 * g) * mix(.45, 1., lip); col = mix(col, srgb(122., 108., 84.), smoothstep(.55, .8, fbm(uv + .3, vec2(7.), 4)) * .55);`],
   // beaten earth and dust
@@ -131,6 +133,7 @@ function makeMaterials(baker, tier, own, U) {
   const M = {
     ashlar: d(std(S.ashlar)), cityWall: d(std(S.ashlar, { color: 0xf2dfc0 }), { foot: 1 }), dark: d(std(S.ashlar, { color: 0xb8aa9a, normalScale: rel(1.25) })), paving: d(std(S.paving), { foot: 0.8 }), floor: d(std(S.paving, { color: 0x8c7f70, normalScale: rel(1.3) })), wet: d(std(S.paving, { color: 0x9a9a9c, roughness: 0.62 }), { foot: 0.8 }), basalt: d(std(S.basalt, { side: D }), { foot: 1 }), wetRoad: d(std(S.basalt, { color: 0x8f9298, roughness: 0.6 }), { foot: 0.8 }),
     cream: d(std(S.plaster, { color: 0xf3e6cc })), ochre: d(std(S.plaster, { color: 0xe0b478 })), rose: d(std(S.plaster, { color: 0xcf9478 })), red: d(std(S.plaster, { color: 0x8a3528, normalScale: rel(0.6) })), white: d(std(S.plaster, { color: 0xfff6e4, normalScale: rel(0.7) })), cut: d(std(S.earth, { color: 0x6d4a3a })),
+    newCream: d(std(S.fresh, { color: 0xf3e6cc })), newOchre: d(std(S.fresh, { color: 0xe0b478 })), newRose: d(std(S.fresh, { color: 0xcf9478 })), newRed: d(std(S.fresh, { color: 0x8a3528 })), newWhite: d(std(S.fresh, { color: 0xfff6e4 })),
     tile: d(std(S.tile, { side: D })), roofs: d(std(S.tile, { vertexColors: false }), { foot: 1 }), walls: d(std(S.plaster), { foot: 1 }), earth: d(std(S.earth), { foot: 0.8 }), land: d(std(S.grass, { vertexColors: true, normalScale: rel(0.28) }), { foot: 1 }),
     wood: d(std(S.wood)), plank: d(std(S.wood, { color: 0xa88868 })), bark: d(std(S.stone, { color: 0x9a8a70 })), linen: d(std(S.linen, { side: D })), cloth: d(std(S.linen, { side: D, vertexColors: true })), stone: d(std(S.stone, { color: 0xc9bca4 })), clay: d(std(S.linen, { color: 0xb8704a, normalScale: rel(0.4) })), dish: d(std(S.linen, { color: 0xa84a30, normalScale: rel(0.25), roughness: 0.55 })), bread: d(std(S.stone, { color: 0xb87a3c, normalScale: rel(0.7) })),
     iron: d(new T.MeshStandardMaterial({ color: 0x3a3431, roughness: 0.55, metalness: 0.75 })), shining: d(new T.MeshStandardMaterial({ color: 0xf0a848, roughness: 0.42, metalness: 0.9 })), runner: d(std(S.linen, { color: 0x8a6a4c })), birch: d(std(S.wood, { color: 0xffe0ae })), rut: d(std(S.earth, { color: 0x8f7e6a }), { foot: 1 }), statue: d(std(S.linen, { color: 0xe9dcc4, normalScale: rel(0.5) })), bronze: d(new T.MeshStandardMaterial({ color: 0x8a5e2c, roughness: 0.38, metalness: 0.85 })), black: d(new T.MeshStandardMaterial({ color: 0x0d0b0a, roughness: 1 })),
@@ -340,7 +343,7 @@ function earth(root, M, U) {
   // mountains round the plain, highest in the south-west
   const ridge = sheet(120, 3, (u, v) => { const a = u * 2 * PI, sw = Math.max(0, Math.cos(a - 2.45)), top = 90 + 330 * sw ** 3 + 120 * Math.max(0, Math.cos(a - 5.3)) ** 2 + 70 * (Math.sin(a * 7) * 0.5 + 0.5) * (0.5 + 0.5 * Math.sin(a * 17 + 1)), r = 1880 + 260 * v; return [Math.cos(a) * r, -20 + top * Math.sin((v * PI) / 2) * (0.86 + 0.14 * Math.sin(a * 43 + v * 3)), Math.sin(a) * r, u * 60, v * 8]; }, true);
   tinted(ridge, (c, x, y) => c.set('#8b8a72').multiplyScalar(0.8 + 0.4 * hash(Math.round(x), Math.round(y)))); root.add(mesh(ridge, M.land, false));
-  root.add(mesh(tinted(new T.PlaneGeometry(9000, 9000).rotateX(-PI / 2).translate(0, -24, 0), (c) => c.set('#a09a70')), M.land, false)); // under the edge, for the view from above on a phone
+  root.add(mesh(tinted(new T.PlaneGeometry(30000, 30000).rotateX(-PI / 2).translate(0, -24, 0), (c) => c.set('#a09a70')), M.land, false)); // under the edge, for the view from above on a phone
   // the marsh in the south
   const marsh = mesh(new T.PlaneGeometry(3700, 1500).rotateX(-PI / 2).translate(0, LEVEL, 1190), waterMat(U, { still: 0.55 }), false); marsh.receiveShadow = false; root.add(marsh);
   const r = random(5), tufts = []; for (let i = 0; i < 1500 && tufts.length < 620; i++) { const x = r.range(-900, 1250), z = r.range(430, 960), y = onLand(x, z); if (y < LEVEL + 1.1 && y > LEVEL - 0.9) tufts.push({ p: [x, Math.max(y, LEVEL) + 0.8, z], r: [0, r.range(0, 3), 0], s: [r.range(5, 12), r.range(1.8, 3), 4], c: r.pick(['#b7a860', '#9a9550', '#c6b678', '#84894a']) }); }
@@ -431,15 +434,15 @@ function onTheWay(g, M, r) {
 function square(g, M, r) {
   const b = new Batch(), k = 1 / 4.4; b.add(new T.BoxGeometry(2 * FORUM.x, 0.3, 2 * FORUM.z), M.paving, { p: [0, 0.0, 0] }, k); b.add(new T.BoxGeometry(2 * FORUM.x + 7, 0.3, 2 * FORUM.z + 7), M.paving, { p: [0, -0.1, 0] }, k); // top of the paving: y = 0.15
   const Y = 0.15, porch = (x, z, len, ry, wall) => { const put = local(b, matrix({ p: [x, Y, z], r: [0, ry, 0] })), n = Math.round(len / 3.1); // local: x to the square, z along the porch
-    put(new T.BoxGeometry(5.6, 0.2, len + 0.6), M.paving, [-1.2, 0.0, 0], [0, 0, 0], 1, k); put(new T.BoxGeometry(0.4, 5.6, len), wall, [-4.0, 2.8, 0], [0, 0, 0], 1, 1 / 4); put(new T.BoxGeometry(0.06, 1.2, len), M.red, [-3.78, 0.6, 0], [0, 0, 0], 1, 1 / 4); for (const s of [1, -1]) put(new T.BoxGeometry(4.9, 5.6, 0.4), wall, [-1.6, 2.8, s * (len / 2)], [0, 0, 0], 1, 1 / 4);
-    for (let i = 0; i <= n; i++) { const q = -len / 2 + 0.5 + (i * (len - 1)) / n; put(lathe([[0.3, 0], [0.3, 0.12], [0.235, 0.16], [0.22, 1.6], [0.2, 3.15], [0.25, 3.22], [0.3, 3.32], [0.3, 3.45], [0, 3.45]], 14), M.white, [1.05, 0.1, q], [0, 0, 0], 1, 1 / 3); if (i % 2) { put(new T.BoxGeometry(0.1, 2.5, 1.25), M.wood, [-3.76, 1.35, q], [0, 0, 0], 1, 0.7); put(new T.BoxGeometry(0.16, 0.2, 1.7), M.stone, [-3.74, 2.72, q], [0, 0, 0], 1, 0.7); } }
+    put(new T.BoxGeometry(5.6, 0.2, len + 0.6), M.paving, [-1.2, 0.0, 0], [0, 0, 0], 1, k); put(new T.BoxGeometry(0.4, 5.6, len), wall, [-4.0, 2.8, 0], [0, 0, 0], 1, 1 / 4); put(new T.BoxGeometry(0.06, 1.2, len), M.newRed, [-3.78, 0.6, 0], [0, 0, 0], 1, 1 / 4); for (const s of [1, -1]) put(new T.BoxGeometry(4.9, 5.6, 0.4), wall, [-1.6, 2.8, s * (len / 2)], [0, 0, 0], 1, 1 / 4);
+    for (let i = 0; i <= n; i++) { const q = -len / 2 + 0.5 + (i * (len - 1)) / n; put(lathe([[0.3, 0], [0.3, 0.12], [0.235, 0.16], [0.22, 1.6], [0.2, 3.15], [0.25, 3.22], [0.3, 3.32], [0.3, 3.45], [0, 3.45]], 14), M.newWhite, [1.05, 0.1, q], [0, 0, 0], 1, 1 / 3); if (i % 2) { put(new T.BoxGeometry(0.1, 2.5, 1.25), M.wood, [-3.76, 1.35, q], [0, 0, 0], 1, 0.7); put(new T.BoxGeometry(0.16, 0.2, 1.7), M.stone, [-3.74, 2.72, q], [0, 0, 0], 1, 0.7); } }
     put(softBox(0.42, 0.36, len + 0.2, 0.03), M.wood, [1.05, 3.72, 0], [0, 0, 0], 1, 0.6); for (let i = 0; i < len / 0.8; i++) put(new T.BoxGeometry(5.4, 0.14, 0.12), M.wood, [-1.25, 4.35, -len / 2 + 0.4 + i * 0.8], [0, 0, -0.2], 1, 0.7);
     const slope = sheet(2, 1, (u, v) => { const X = mix(-4.4, 1.8, v); return [X, 4.95 - (X + 4.4) * 0.2, (u - 0.5) * (len + 0.6), (u - 0.5) * (len + 0.6) / 1.6, X / 1.6]; }, true); put(slope, M.tile); put(new T.BoxGeometry(0.1, 0.16, len + 0.6), M.tile, [1.8, 3.72, 0], [0, 0, 0], 1, 0.7); };
-  porch(-27.6, 0, 39, 0, M.ochre);
+  porch(-27.6, 0, 39, 0, M.newOchre);
   // plain houses on the other sides, and behind the porch
   const house = (x, z, w, d, h, m, flip = 0) => { b.add(new T.BoxGeometry(w, h, d), m, { p: [x, h / 2, z] }, 1 / 4); const put = local(b, matrix({ p: [x, h, z], r: [0, flip, 0], s: [flip ? d : w, (flip ? w : d) * 0.52, flip ? w : d] })); put(gable(), M.tile); };
   const shop = (x, z, s) => { b.add(new T.BoxGeometry(2.3, 2.6, 0.12), M.black, { p: [x, 1.45, z] }); b.add(softBox(2.7, 0.26, 0.3, 0.03), M.wood, { p: [x, 2.86, z] }, 0.7); if (s) b.add(softBox(1.5, 0.9, 0.55, 0.04), M.stone, { p: [x - 0.4, 0.6, z + s * 0.2] }, 0.7); };
-  const mats = [M.cream, M.rose, M.ochre, M.white]; let x = -30; for (let i = 0; x < 30; i++) { const w = r.range(9, 13), d = r.range(8, 10), h = r.range(4.6, 7.6); house(x + w / 2, -23.5 - d / 2, w, d, h, mats[i % 4]); for (const q of [0.28, 0.72]) shop(x + w * q, -23.44, 1); house(x + w / 2, 23.5 + d / 2, w, d, h * 0.3 + 2, mats[(i + 2) % 4]); x += w; } for (let z = -21, i = 1; z < 18; i++) { const w = r.range(9, 12); house(35.5 + 4.5, z + w / 2, 9, w, r.range(4.6, 7), mats[i % 4], PI / 2); house(-32.6 - 5, z + w / 2, 9, w, r.range(5.6, 8.4), mats[(i + 1) % 4], PI / 2); z += w + (i === 2 ? 3 : 0); }
+  const mats = [M.newCream, M.newRose, M.newOchre, M.newWhite]; let x = -30; for (let i = 0; x < 30; i++) { const w = r.range(9, 13), d = r.range(8, 10), h = r.range(4.6, 7.6); house(x + w / 2, -23.5 - d / 2, w, d, h, mats[i % 4]); for (const q of [0.28, 0.72]) shop(x + w * q, -23.44, 1); house(x + w / 2, 23.5 + d / 2, w, d, h * 0.3 + 2, mats[(i + 2) % 4]); x += w; } for (let z = -21, i = 1; z < 18; i++) { const w = r.range(9, 12); house(35.5 + 4.5, z + w / 2, 9, w, r.range(4.6, 7), mats[i % 4], PI / 2); house(-32.6 - 5, z + w / 2, 9, w, r.range(5.6, 8.4), mats[(i + 1) % 4], PI / 2); z += w + (i === 2 ? 3 : 0); }
   // market things on the edge of the square: awning, baskets, jars
   for (const [px, pz] of [[-15.5, -18.6], [-9.2, -19]]) { for (const [a, c] of [[-1.5, -1], [1.5, -1], [-1.5, 1], [1.5, 1]]) b.add(new T.CylinderGeometry(0.04, 0.045, 2.4, 7), M.wood, { p: [px + a, 1.3, pz + c] }, 1); b.add(sheet(8, 6, (u, v) => [px + (u - 0.5) * 3.4, 2.5 - 0.16 * Math.sin(PI * u) * Math.sin(PI * v) - (v - 0.5) * 0.2, pz + (v - 0.5) * 2.5, u * 3, v * 2]), M.linen); b.add(softBox(2.6, 0.08, 1.1, 0.02), M.wood, { p: [px, 0.95, pz] }, 1); for (let i = 0; i < 6; i++) b.add(lathe([[0, 0], [0.18, 0], [0.24, 0.2], [0.22, 0.2], [0.15, 0.03], [0, 0.03]], 12), M.wood, { p: [px - 1 + i * 0.4, 1.0, pz + 0.2 * (i % 2)] }, 2); }
   for (let i = 0; i < 9; i++) b.add(wineJar(), M.clay, { p: [-24.2 + (i % 5) * 0.4, Y + 0.02, -18.2 + Math.floor(i / 5) * 0.4], r: [0.08 * ((i % 3) - 1), i, 0.06], s: 0.95 }, 1);
@@ -448,7 +451,7 @@ function square(g, M, r) {
   for (let i = 0; i < 25; i++) for (const [a, c, d, e] of SIGN[(i * 3 + (i >> 2)) % 7]) { const f = (q, h) => [LINE.x + 0.31 - h * 0.62, Y + 0.012, at0 - (i * LINE.len) / 25 - 0.1 - q * 0.72]; const [A, B] = [f(a, c), f(d, e)], l = Math.hypot(B[0] - A[0], B[2] - A[2]); bars.push({ p: [(A[0] + B[0]) / 2, Y + 0.012, (A[2] + B[2]) / 2], r: [0, -Math.atan2(B[2] - A[2], B[0] - A[0]), 0], s: [l + 0.1, 0.026, 0.1] }); }
   g.add(instances(new T.BoxGeometry(1, 1, 1), M.shining, bars));
   // the monument with statues in the north-east corner. Number, size and look are guesses; no faces
-  { const put = local(b, matrix({ p: [24.6, Y, -14.8], r: [0, 0.72, 0] })); put(softBox(2.4, 0.3, 6.2, 0.03), M.stone, [0, 0.15, 0], [0, 0, 0], 1, 0.7); put(softBox(1.8, 1.9, 5.6, 0.03), M.white, [0, 1.25, 0], [0, 0, 0], 1, 1 / 3); put(softBox(2.05, 0.22, 5.9, 0.04), M.stone, [0, 2.3, 0], [0, 0, 0], 1, 0.7);
+  { const put = local(b, matrix({ p: [24.6, Y, -14.8], r: [0, 0.72, 0] })); put(softBox(2.4, 0.3, 6.2, 0.03), M.stone, [0, 0.15, 0], [0, 0, 0], 1, 0.7); put(softBox(1.8, 1.9, 5.6, 0.03), M.newWhite, [0, 1.25, 0], [0, 0, 0], 1, 1 / 3); put(softBox(2.05, 0.22, 5.9, 0.04), M.stone, [0, 2.3, 0], [0, 0, 0], 1, 0.7);
     for (const [q, pose, look, h] of [[-1.8, 'toga', 'maid', 1.12], [0, 'toga', 'toga', 1.28], [1.8, 'hold', 'toga', 1.15]]) put(person(POSES[pose], 0.06, { ...LOOKS[look] }), M.statue, [0, 2.4, q], [0, PI, 0], h, 1); }
   b.build(g);
 }
@@ -458,9 +461,9 @@ const atForum = () => {
   const c = [-22.6 + EAST, -1.0], judge = (x, z, o) => P('toga', 'toga', x, z, [-21, -1], { y: 0.15, robe: '#eadfca', cloak: '#f4ecdc', hair: '#5d5148', twist: 0, cell: 0.05, ...o }), y = 0.15, big = { cell: 0.05, y };
   const east = (p) => ({ ...p, x: p.x + EAST, to: [p.to[0] + EAST, p.to[1]] });
   const main = [judge(-24.8, -2.3, { nod: 0.15 }), judge(-24.7, -0.7, { hair: '#8d857c', pose: 'arms' }),
-    P('stand', 'man', -21.7, -2.0, [-24.8, -1.9], { ...PAUL, ...big, twist: 0, nod: 0.1 }), P('stand', 'man', -21.5, -0.6, [-24.8, -0.9], { ...SILAS, ...big, twist: 0, nod: -0.1 }),
-    P('point', 'man', -22.0, -3.7, [-24.5, -1.7], { robe: '#c58b3c', cloak: '#5d2f3a', ...big, twist: 0, nod: 0 }), P('drag', 'plain', -20.75, -2.7, [-22.4, -1.6], { robe: '#6f828a', ...big, twist: 0 }), P('drag', 'cloth', -20.55, 0.05, [-22.2, -0.9], { robe: '#8c5736', cloak: '#dccdaa', hair: '#dccdaa', ...big, twist: 0 })].map(east);
-  const lictor = [[-20.4, 2.6], [-22.0, 3.6], [-20.1, -5.0], [-21.7, -5.9]].map(([x, z], i) => P('rods', 'plain', x, z, [-24.8, -1.5], { robe: ['#a8583c', '#9c5038', '#a8583c', '#b06244'][i], ...big, twist: 0.0, nod: 0 })).map(east);
+    P('stand', 'man', -21.28, 0.29, [-24.8, -1.4], { ...PAUL, ...big, twist: 0, nod: 0.1 }), P('stand', 'man', -20.96, -0.69, [-24.8, -1.6], { ...SILAS, ...big, twist: 0, nod: -0.1 }),
+    P('point', 'man', -20.79, -3.4, [-24.5, -1.7], { robe: '#c58b3c', cloak: '#5d2f3a', ...big, twist: 0, nod: 0 }), P('drag', 'plain', -22.2, -1.75, [-21.28, 0.29], { robe: '#6f828a', ...big, twist: 0 }), P('drag', 'cloth', -20.15, -1.05, [-20.96, -0.69], { robe: '#8c5736', cloak: '#dccdaa', hair: '#dccdaa', ...big, twist: 0 })].map(east);
+  const lictor = [[-18.6, -0.9], [-22.0, 3.6], [-20.1, -5.0], [-21.7, -5.9]].map(([x, z], i) => P('rods', 'plain', x, z, [-24.8, -1.5], { robe: ['#a8583c', '#9c5038', '#a8583c', '#b06244'][i], ...big, twist: 0.0, nod: 0 })).map(east);
   const free = (x, z) => { const d = Math.hypot(x - c[0], z - c[1]); if (d < 4.6 || x < -25.4 || Math.abs(x - LINE.x) < 0.95 && z < 5.6 && z > -15.6) return false; const f = (x + 12.3) * -0.479 - (z - 9.4) * 0.878, q = (x + 12.3) * 0.878 - (z - 9.4) * 0.479; return !(f > -2 && f < 15.5 && Math.abs(q) < 1.8 + f * 0.36) && !(z > 1 && x < -15 && Math.abs(q) < 7) && !lictor.some((l) => Math.hypot(l.x - x, l.z - z) < 1); };
   const near = scatter(21, 22, [-24.5, -11.5, -13, -4], 0.75, free), far = scatter(22, 26, [-25, 12, -18, 15], 1.6, (x, z) => free(x, z) && Math.hypot(x + 22, z + 1) > 9), kinds = ['man', 'plain', 'cloth', 'woman', 'man', 'maid', 'cloth', 'plain'], act = ['stand', 'arms', 'talk', 'hold', 'stand', 'shade', 'arms', 'talk'];
   const people = [...near.map(([x, z], i) => P(act[i % 8], kinds[(i * 3) % 8], x, z, [-20.5 + hash(i) * 1.4, -1.2 + hash(i, 2)], { y, cell: 0.07 })), ...far.map(([x, z], i) => P(i % 3 ? 'walk' : act[(i * 5) % 8], kinds[(i * 5 + 1) % 8], x, z, i % 4 ? [-20, -1] : [x + 3, z + hash(i) * 6 - 3], { y, cell: 0.09 }))];
@@ -611,6 +614,9 @@ function marks(root) {
 }
 
 // ---------------------------------------------------------------- the scene
+/** The strength of the shaking after `q` seconds, before the visitor touches the slider: up to the resting value, never above it. */
+export const quakeRise = (q, rest) => rest * smooth(0, 2.4, q);
+
 export function mountPhilippi(canvas, options = {}) {
   const { reducedMotion = false, onReady, onArrive, onQuality, onError, onDial } = options;
   const auto = !['high', 'low'].includes(options.quality), own = new Owner(); let tier = auto ? guessQuality() : options.quality, dead = false, paused = false, away = false, raf = 0, renderer;
@@ -671,7 +677,7 @@ export function mountPhilippi(canvas, options = {}) {
   const head = () => (aerial ? 0 : Math.min(56, H * 0.08)), free = () => ({ w: Math.max(80, W - inset.left), h: Math.max(80, H - inset.bottom - head()) });
   /** Sets the lens so the free part of the screen shows `half` (tangent), with the subject in its middle. */
   function lensTo(half) {
-    const f = free(), full = half * (H / f.h), lift = (inset.bottom - head()) / 2; cam.aspect = W / H; cam.fov = (Math.atan(Math.min(full, 2.6)) * 360) / PI; cam.near = aerial ? 20 : station < 3 ? 0.4 : 0.08;
+    const f = free(), full = half * (H / f.h), lift = (inset.bottom - head()) / 2; cam.aspect = W / H; cam.fov = (Math.atan(Math.min(full, 2.6)) * 360) / PI; cam.near = aerial ? 20 : station < 3 ? 0.4 : 0.08; cam.far = aerial ? 20000 : 6000;
     if (inset.left || lift) cam.setViewOffset(W, H, -inset.left / 2, lift, W, H); else cam.clearViewOffset(); cam.updateProjectionMatrix();
   }
   const at = (i) => (i < 0 ? OPENING : STATIONS[i]), walks = (a, b) => b === a + 1 && a >= 0 && !!STATIONS[a].walk;
@@ -680,15 +686,15 @@ export function mountPhilippi(canvas, options = {}) {
     const on = new Set([...at(a).show.split(' '), ...at(b).show.split(' ')]); if (a === 0 && !aerial) on.add('travel'); if (aerial) { on.clear(); for (const n of ['land', 'town', 'road', 'marks']) on.add(n); }
     for (const n of on) need(n); for (const [n, g] of Object.entries(part)) g.visible = on.has(n); shadowDirty = keyDirty = 4; size();
   }
-  function setDial(i, stay = false) { const name = NAMES[i], d = DIAL[name]; dial.on = d ? name : null; if (d) { if (!stay) dial.now = reducedMotion ? d[1] : d[0]; dial.to = d[1]; dial.slow = true; onDial?.(d[1]); } night.since = 0; if (name === 'midnight' || !name) { night.open = 0; night.freed = false; night.level = 0; } if (name === 'here' || (name === 'quake' && reducedMotion)) { night.open = 1; night.freed = true; } if (name === 'midnight') night.flame = 0.06; night.dip = 0; }
+  function setDial(i, stay = false) { const name = NAMES[i], d = DIAL[name]; dial.on = d ? name : null; if (d) { if (!stay) dial.now = reducedMotion ? d[1] : d[0]; dial.to = d[1]; dial.slow = true; onDial?.(d[1]); } night.since = 0; if (name === 'midnight' || !name) { night.open = 0; night.freed = false; night.level = 0; } if (name === 'here' || (name === 'quake' && reducedMotion)) { night.open = 1; night.freed = true; } if (name === 'midnight') night.flame = 0.06; if (name === 'quake') night.flame = Math.max(night.flame, 0.8); night.dip = 0; }
   const ease = (x) => x * x * (3 - 2 * x), ripple = (a) => 0.94 + 0.04 * Math.sin(clock.value * 7.3 + a * 9) + 0.03 * Math.sin(clock.value * 11.9 + a * 4) * Math.sin(clock.value * 2.3 + a);
   function turnDial(dt) {
     const quake = dial.on === 'quake'; if (quake) night.since += dt;
     if (dial.on && dial.now !== dial.to && !(quake && dial.slow)) { const k = dial.slow ? dt * (dial.on === 'midnight' ? 0.22 : 0.085) : dt * 1.6, d = dial.to - dial.now; dial.now = Math.abs(d) <= k ? dial.to : dial.now + Math.sign(d) * k; }
-    if (quake && dial.slow) { const q = night.since; dial.now = reducedMotion ? dial.to : q < 1.4 ? smooth(0, 1.4, q) : mix(1, dial.to, smooth(2.6, 5.4, q)); } // it comes, stays for a moment, and calms
+    if (quake && dial.slow) { const q = night.since; dial.now = reducedMotion ? dial.to : quakeRise(q, dial.to); }
     night.level = quake && !aerial ? dial.now : 0;
     if (quake && night.open === 0 && (night.since > 1.5 || (!dial.slow && dial.now > 0.45))) night.open = 0.0001;
-    if (night.open > 0 && night.open < 1) { night.open = Math.min(1, night.open + dt / 1.5); if (night.open > 0.1) night.freed = true; night.dip = Math.sin(PI * clamp(night.open / 0.24)) * (night.open < 0.24 ? 1 : 0); keyDirty = 2; } // the lamp nearly goes out for a moment; when it burns again, every bond is loose
+    if (night.open > 0 && night.open < 1) { night.open = Math.min(1, night.open + dt / 1.5); if (night.open > 0.1) night.freed = true; night.dip = Math.sin(PI * clamp(night.open / 0.24)) * (night.open < 0.24 ? 1 : 0); keyDirty = 2; } // the light sinks for a moment, and every bond is loose
   }
   const tipAt = V(0, 0, 0), put = (i, p, w, c) => { U.uLamp.value[i].set(p.x, p.y, p.z, w); if (c) U.uLampC.value[i].set(...c); }, AMBER = [1, 0.47, 0.17], BLUE = [0.32, 0.5, 1], NONE = V(0, -50, 0);
   /** Where each flame is and how strongly it burns; doors, chains and the stocks. */
@@ -701,7 +707,7 @@ export function mountPhilippi(canvas, options = {}) {
       // the upper timber lifts, turns and lies on the floor before the lower one
       { const a = clamp(o * 1.4), rise = Math.sin(PI * a) * 0.22; doors.top.position.set(STOCK.x + 0.42 * ease(a), mix(0.152, 0.0, ease(clamp(a * 1.5 - 0.5))) + rise, STOCK.z0 + 0.12 * a); doors.top.rotation.set(0.0, 0.16 * ease(a), -0.0 + 0.5 * Math.sin(PI * a)); }
       if (doors.bound) { doors.bound.visible = !night.freed; doors.free.visible = night.freed; doors.fast.visible = !night.freed; doors.loose.visible = night.freed; }
-      const want = name === 'midnight' ? mix(0.08, 1.75, (dial.on ? dial.now : 0.62) ** 1.4) : name === 'quake' ? 0.8 : 0, f = (night.flame += (want - night.flame) * (reducedMotion || name === 'here' ? 1 : 1 - Math.exp(-dt * 5))) * (1 - 0.93 * night.dip);
+      const want = name === 'midnight' ? mix(0.08, 1.75, (dial.on ? dial.now : 0.62) ** 1.4) : name === 'quake' ? 0.8 : 0, f = (night.flame += (want - night.flame) * (reducedMotion || name === 'here' ? 1 : 1 - Math.exp(-dt * 5))) * (1 - 0.35 * night.dip);
       night.sway += ((name === 'here' ? 0 : 0.012 + 0.42 * swing) - night.sway) * (1 - Math.exp(-dt * 1.6)); const ax = reducedMotion ? 0 : night.sway * Math.sin(T0 * 3.62), az = reducedMotion ? 0 : night.sway * 0.62 * Math.sin(T0 * 3.62 * 0.93 + 1.1); doors.lamp.rotation.set(ax, 0.6, az); doors.lamp.updateMatrixWorld(); tipAt.copy(doors.lamp.userData.tip).applyMatrix4(doors.lamp.matrixWorld);
       doors.lamp.userData.flame.visible = doors.lamp.userData.halo.visible = f > 0.03; doors.lamp.userData.flame.material.uniforms.uGain.value = 0.35 + 0.65 * Math.min(1, f); doors.lamp.userData.halo.material.uniforms.uGain.value = 0.42 * f;
       doors.dust.material.uniforms.uShake.value = clamp(L * 1.15 + (name === 'quake' ? 0.06 : 0)); doors.dust.visible = name === 'quake' && L > 0.01; doors.grit.material.uniforms.uShake.value = L; doors.grit.visible = name !== 'here';
@@ -768,7 +774,7 @@ export function mountPhilippi(canvas, options = {}) {
       const a = station; station = i; look.reset(); from = s; to = i; dur = 2.6; t = 0; setParts(a, i); dial.on = null; return new Promise((done) => { arrive = () => { if (t === 1) { setDial(i); onArrive?.(i); } done(); }; });
     },
     setAerial(on) { if (!!on === aerial) return; settle(); aerial = !!on; setParts(station, station); look.reset(); look.yaw = look.pitch = 0; },
-    project(name) { const p = PLACES[name]; if (!p) return { x: 0, y: 0, visible: false }; v1.set(p[0], onLand(p[0], p[2]) + 12, p[2]).project(cam); const x = (v1.x * 0.5 + 0.5) * W, y = (0.5 - v1.y * 0.5) * H; return { x, y, visible: v1.z < 1 && x >= 0 && x <= W && y >= 0 && y <= H }; },
+    project(name) { const p = PLACES[name]; if (!p) return { x: 0, y: 0, visible: false }; v1.set(p[0], onLand(p[0], p[2]) + 12, p[2]).project(cam); const x = (v1.x * 0.5 + 0.5) * W, y = (0.5 - v1.y * 0.5) * H, seen = v1.z < 1, ring = Object.values(RINGS).find((q) => q[0] === p[0] && q[1] === p[2]); let r = 0; if (ring) { v1.set(p[0] + ring[2], onLand(p[0], p[2]) + 12, p[2]).project(cam); r = Math.abs((v1.x * 0.5 + 0.5) * W - x); } return { x, y, r: r || undefined, visible: seen && x >= 0 && x <= W && y >= 0 && y <= H }; },
     /** 0..1. `midnight`: light of the lamp; `quake`: strength of the shaking; `here`: lamps brought in; `house`: from the yard up to the table. */
     setDial(x) { if (!dial.on) return; dial.to = clamp(x); dial.slow = false; if (reducedMotion) dial.now = dial.to; keyDirty = 2; }, get dial() { return dial.on ? dial.to : null; },
     setInset({ left = 0, bottom = 0 } = {}) { inset.left = left; inset.bottom = bottom; }, setTime() { /* each stop has its own hour */ },

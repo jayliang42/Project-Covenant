@@ -40,6 +40,18 @@ test('the note before a hard stop can be passed', () => {
   assert.match(page, /dataset\.stop === b\.dataset\.skip/);
 });
 
+test('the shaking rises to its resting value and never above it, and the lamp stays alight', async () => {
+  const { quakeRise } = await import('../src/scripts/scenes/philippi.js');
+  let before = 0;
+  for (let t = 0; t < 8; t += 0.05) {
+    const v = quakeRise(t, 0.3);
+    assert.ok(v >= before && v <= 0.3, `${v} after ${t} s`);
+    before = v;
+  }
+  assert.equal(before, 0.3);
+  assert.ok(Number(code.match(/\(1 - ([\d.]+) \* night\.dip\)/)?.[1]) <= 0.5, 'the light sinks by half at most');
+});
+
 test('every see-through layer fades to nothing at its edge', () => {
   const layers = code.split('new T.ShaderMaterial({ transparent: true').slice(1);
   assert.equal(layers.length, 3, 'the soft shadows, the trickling dust and the falling grains');

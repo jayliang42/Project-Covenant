@@ -36,9 +36,11 @@ test('the note before a hard stop speaks of the next stop on the card before it'
 test('the page prints the note twice and takes the labels of the sliders from the scene', () => {
   const page = readFileSync(new URL('../src/pages/scenes/[slug].astro', import.meta.url), 'utf8');
   assert.match(page, /<Bi text=\{s\.care\} \/>/);
-  assert.match(page, /<Bi text=\{careBefore\(s\.care\)\} \/>/);
-  assert.match(page, /data-skip=\{scene\.stations\[i \+ 1\]\.id\}/);
-  assert.match(page, /<Bi text=\{s\.dial\} \/>/);
+  assert.match(page, /<Bi text=\{careBefore\(next\.care\)\} \/>/);
+  // both notes have a way past: from the stop itself, and from the stop before it
+  assert.match(page, /only-3d" type="button" data-skip=\{scene\.stations\[i \+ 1\]\.id\}/);
+  assert.match(page, /data-skip=\{scene\.stations\[i \+ 2\]\.id\}/);
+  assert.equal(page.match(/<Dial at=\{i\} text=\{s\.dial\} \/>/g)?.length, 3, 'after a note, before a note, or at the foot of the card');
   // global.css moves every `.skip` off the screen, because it is also the link to the main text.
   assert.match(page, /\.scene-card \.skip \{ position: static;/);
   const dials = (slug: string) => loadScenes().find((x) => x.slug === slug)!.stations.filter((s) => s.dial).map((s) => s.id);

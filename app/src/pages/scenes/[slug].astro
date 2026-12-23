@@ -6,6 +6,7 @@ import '../../styles/global.css';
 import T from '../../components/T.astro';
 import Bi from '../../components/Bi.astro';
 import Icon from '../../components/Icon.astro';
+import Dial from '../../components/SceneDial.astro';
 import { APP } from '../../config';
 import { url } from '../../lib/content';
 import { careBefore, loadScenes } from '../../lib/scenes.mjs';
@@ -16,6 +17,7 @@ export function getStaticPaths() {
 const { scene } = Astro.props;
 // `dial` on a stop is the label of its slider. `care` is a note before a hard stop: it stands on the card of the stop before,
 // with a way past, and at the top of the stop itself, where a reader can also arrive by a dot, the map or a link.
+// On these two cards the slider scrolls with the text: before the note that ends the first, after the note that opens the second.
 ---
 <!doctype html>
 <html lang="zh-Hans" data-lang-mode="zh" data-theme="dark" data-size="m" data-base={url('')}>
@@ -55,15 +57,19 @@ const { scene } = Astro.props;
       </div>
       <section class="scene-card" aria-live="polite">
         <div class="stops">
-          {scene.stations.map((s, i) => (
+          {scene.stations.map((s, i) => {
+            const next = scene.stations[i + 1];
+            return (
             <article id={`text-${s.id}`} data-stop={s.id} data-index={i} data-name={s.name.zh} data-name-en={s.name.en}>
               <h2><Bi text={s.name} /></h2>
               {s.care && (
                 <div class="care" role="note">
                   <p><Bi text={s.care} /></p>
                   <a class="skip-text" href={`#text-${scene.stations[i + 1].id}`}><T zh="跳过这一站" en="Leave this stop out" /></a>
+                  <button class="pill skip only-3d" type="button" data-skip={scene.stations[i + 1].id}><T zh="跳过这一站" en="Leave this stop out" /></button>
                 </div>
               )}
+              {s.care && s.dial && <Dial at={i} text={s.dial} />}
               <p class="size"><Bi text={s.size} /></p>
               {s.verses.map((v) => (
                 <blockquote>
@@ -94,18 +100,18 @@ const { scene } = Astro.props;
                   </ul>
                 </details>
               )}
+              {next?.care && !s.care && s.dial && <Dial at={i} text={s.dial} />}
+              {next?.care && (
+                <div class="care care-next only-3d" role="note" tabindex="-1" data-from={i} hidden>
+                  <p><Bi text={careBefore(next.care)} /></p>
+                  <button class="pill skip" type="button" data-skip={scene.stations[i + 2].id}><T zh="跳过这一站" en="Leave this stop out" /></button>
+                </div>
+              )}
             </article>
-          ))}
+            );
+          })}
         </div>
-        {scene.stations.map((s, i) => s.dial && (
-          <label class="dial only-3d" data-at={i} hidden><span><Bi text={s.dial} /></span><input type="range" min="0" max="1" step="0.01" value="0" /></label>
-        ))}
-        {scene.stations.map((s, i) => s.care && (
-          <div class="care care-next only-3d" role="note" data-from={i - 1} hidden>
-            <p><Bi text={careBefore(s.care)} /></p>
-            <button class="pill skip" type="button" data-skip={scene.stations[i + 1].id}><T zh="跳过这一站" en="Leave this stop out" /></button>
-          </div>
-        ))}
+        {scene.stations.map((s, i) => s.dial && !s.care && !scene.stations[i + 1]?.care && <Dial at={i} text={s.dial} />)}
         <nav class="only-3d">
           <button class="pill" type="button" id="prev"><T zh="后退" en="Back" /></button>
           {scene.stations.map((s, i) => <button class="go next" type="button" data-from={i} hidden><T zh={s.go.zh} en={s.go.en} /></button>)}
@@ -162,7 +168,7 @@ const { scene } = Astro.props;
   .scene .history li { margin-bottom: 10px; }
   .scene .history a { color: var(--glow); }
   html[data-lang-mode="both"] .scene .bi-en { color: var(--soft); }
-  .scene .care { margin: 0 0 16px; padding: 12px 14px; border: 1px solid var(--glow); border-radius: 10px; }
+  .scene .care { margin: 12px 0 16px; padding: 12px 14px; border: 1px solid var(--glow); border-radius: 10px; }
   .scene .care p { margin: 0; line-height: 1.6; }
   .scene .skip-text { display: inline-flex; align-items: center; min-height: 44px; color: var(--glow); font-weight: 700; }
 
@@ -195,14 +201,14 @@ const { scene } = Astro.props;
   .scene .dial:not([hidden]) ~ nav { border-top: 0; }
   .scene .dial input { width: 100%; height: 44px; margin: 0; accent-color: var(--glow); cursor: pointer; }
   .scene .dial input:focus-visible { outline: 3px solid var(--glow); outline-offset: -4px; border-radius: 10px; }
-  .scene .care-next { margin: 8px 14px 4px; }
+  .scene .care-next { margin: 14px 0 12px; }
+  .scene .care-next:focus { outline: none; }
   /* `position` and `background` undo the site-wide `.skip`, the hidden link to the main text. */
   .scene .scene-card .skip { position: static; width: 100%; min-height: 48px; margin-top: 10px; justify-content: center; border: 1px solid var(--rule); background: none; font-weight: 700; white-space: normal; }
-  /* A card that ends with a note scrolls as a whole, so the note is read on the way to its two buttons. The slider stays in sight. */
-  .scene[data-mode="3d"] .scene-card:has(.care-next:not([hidden])) { display: block; overflow-y: auto; overscroll-behavior: contain; }
-  .scene[data-mode="3d"] .scene-card:has(.care-next:not([hidden])) .stops { overflow: visible; }
-  .scene .scene-card:has(.care-next:not([hidden])) .dial { position: sticky; bottom: 0; background: var(--panel); }
-  .scene .scene-card:has(.care-next:not([hidden])) nav { border-top: 0; }
+  /* A slider inside the text. Before a note it stays at the foot of the text until the reader has come down to the note. */
+  .scene article .dial { margin: 0 -20px 14px; }
+  .scene article .care + .dial { padding-top: 0; border-top: 0; }
+  .scene article .dial:has(+ .care-next) { position: sticky; bottom: -8px; background: var(--panel); }
   .scene .dots { position: fixed; display: flex; }
   .scene .dots button { width: 30px; height: 44px; padding: 0; border: 0; background: none; display: grid; place-items: center; }
   .scene .dots button::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: rgb(246 239 226 / 50%); }
@@ -220,10 +226,12 @@ const { scene } = Astro.props;
     .scene .dots { bottom: 46%; left: 50%; transform: translateX(-50%); }
     .scene .bar { gap: 6px; padding-inline: 8px; }
     .scene .pill { padding: 0 11px; font-size: 14px; }
+    .scene .labels button { max-width: calc(50vw - 8px); padding-block: 5px; white-space: normal; line-height: 1.2; text-align: start; }
   }
   @media (max-width: 359px) {
     .scene .bar { gap: 4px; }
     .scene .pill { flex: none; min-width: 44px; justify-content: center; padding: 0 8px; }
+    .scene .labels button { font-size: 13px; }
     .scene .bar:has(#night:not([hidden])) .pill svg { display: none; }
   }
 </style>
