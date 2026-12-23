@@ -13,7 +13,7 @@ const WHO: Record<string, Who> = {
   bethuel: [40, 232, '彼土利', 'Bethuel', [4]], ishmael: [156, 232, '以实玛利', 'Ishmael', [3]], isaac: [220, 232, '以撒', 'Isaac', [3, 5]], six: [284, 232, '六个儿子', 'six sons', [3]],
   laban: [40, 304, '拉班', 'Laban', [4, 6]], rebekah: [134, 304, '利百加', 'Rebekah', [4, 5]],
   jacob: [184, 376, '雅各', 'Jacob', [5]], esau: [262, 376, '以扫', 'Esau', [5]],
-  leah: [40, 452, '利亚', 'Leah', [6, 7]], zilpah: [200, 452, '悉帕', 'Zilpah', [6, 8]], rachel: [120, 452, '拉结', 'Rachel', [6, 8]], bilhah: [280, 452, '辟拉', 'Bilhah', [6, 8]],
+  leah: [60, 452, '利亚', 'Leah', [6, 7]], zilpah: [218, 452, '悉帕', 'Zilpah', [6, 8]], rachel: [149, 452, '拉结', 'Rachel', [6, 8]], bilhah: [284, 452, '辟拉', 'Bilhah', [6, 8]],
 };
 /** Sons under their mothers, as Genesis 35:23-26 lists them. */
 export const SONS: Record<string, [string, string][]> = {
@@ -24,6 +24,8 @@ export const SONS: Record<string, [string, string][]> = {
 };
 const FIRST = 514;
 const GAP = 40;
+/** Leah's six sons stand two by two, so that they fit in one view with her. */
+const sonAt = (m: string, i: number): P => (m === 'leah' ? [i % 2 ? 94 : 32, FIRST + (i >> 1) * GAP] : [WHO[m][0], FIRST + i * GAP]);
 const WOMEN = ['milcah', 'hagar', 'sarah', 'keturah', 'rebekah', 'leah', 'zilpah', 'rachel', 'bilhah'];
 
 export function family(): Sheet {
@@ -42,7 +44,10 @@ export function family(): Sheet {
   const mothers = ['leah', 'rachel', 'zilpah', 'bilhah'];
   const sons = (of: string[]) => of.map((m) => {
     const [x] = p(m);
-    return thread([[x, 452 + drop + 4], [x + 0.8, 490], [x, FIRST - 16]], { w: 2.6 }) + SONS[m].slice(1).map((_, i) => thread([[x, FIRST + i * GAP + 14], [x, FIRST + (i + 1) * GAP - 14]], { w: 2.2, taper: 0.1 })).join('');
+    const kids = SONS[m].map((_, k) => sonAt(m, k));
+    const tops = [...new Set(kids.map(([kx]) => kx))];
+    return tops.map((kx) => thread([[x, 452 + drop + 4], [x + (kx - x) * 0.25 + 0.8, 484], [kx, FIRST - 16]], { w: 2.6 })).join('')
+      + kids.filter(([, y]) => y > FIRST).map(([kx, y]) => thread([[kx, y - GAP + 14], [kx, y - 14]], { w: 2.2, taper: 0.1 })).join('');
   }).join('');
   const patch = (k: string) => { const [x, y] = p(k); return wash('ochre', [[x - 24, y - 2], [x - 13, y - 14], [x + 10, y - 13], [x + 25, y - 3], [x + 15, y + 13], [x - 12, y + 14]], true, [0, 0]); };
   const art = [
@@ -52,23 +57,23 @@ export function family(): Sheet {
     step(3, wed([204, 114], [168, 147]) + wed([220, 116], [220, 146]) + wed([236, 114], [272, 147]) + ink(branch('hagar', 'ishmael'), 1.6) + thread(branch('sarah', 'isaac')) + ink(branch('keturah', 'six'), 1.6)),
     step(4, ink(branch('milcah', 'bethuel'), 1.6) + ink(branch('bethuel', 'laban'), 1.6) + ink(branch('bethuel', 'rebekah'), 1.6)),
     step(5, wed([160, 296], [208, 250]) + thread([[186, 274], [194, 300], [188, 330], [184, 358]]) + ink([[192, 318], [214, 336], [248, 344], [261, 358]], 1.6)),
-    step(6, [40, 120, 200, 280].map((x) => wed([184 + (x - 184) * 0.1, 394], [x + (184 - x) * 0.08, 435])).join('') + ink(branch('laban', 'leah'), 1.6) + ink([[46, 325], [52, 370], [84, 400], [112, 416], [119, 434]], 1.6)),
+    step(6, mothers.map((m) => p(m)[0]).map((x) => wed([184 + (x - 184) * 0.1, 394], [x + (184 - x) * 0.08, 435])).join('') + ink(branch('laban', 'leah'), 1.6) + ink([[46, 325], [52, 370], [86, 402], [138, 418], [148, 434]], 1.6)),
     step(7, sons(['leah'])), step(8, sons(mothers.slice(1))),
     dot(160, 46, 2.4, 'thread'),
-    at(228, 721, tent(), 1.9), at(140, 721, oak(), 1.15), at(294, 721, oak(), 0.8), ink([[84, 722], [150, 723.4], [230, 721.6], [316, 723]], 1.6),
+    at(250, 611, tent(), 1.1), at(192, 611, oak(), 0.8), ink([[150, 611.6], [230, 612.4], [316, 611]], 1.5),
   ].join('');
   const labels: Label[] = Object.entries(WHO).map(([, [x, y, zh, en, facts]]) => ({ x, y, text: t(zh, en), side: 'c', kind: 'person', facts }));
-  mothers.forEach((m) => SONS[m].forEach(([zh, en], i) => labels.push({ x: p(m)[0], y: FIRST + i * GAP, text: t(zh, en), side: 'c', kind: 'person', facts: [m === 'leah' ? 7 : 8] })));
+  mothers.forEach((m) => SONS[m].forEach(([zh, en], i) => labels.push({ x: sonAt(m, i)[0], y: sonAt(m, i)[1], text: t(zh, en), side: 'c', kind: 'person', facts: [m === 'leah' ? 7 : 8] })));
   return {
-    id: 'family-of-promise', kind: 'sheet', w: 320, h: FIRST + 5 * GAP + 16, art, labels,
+    id: 'family-of-promise', kind: 'sheet', w: 320, h: FIRST + 2 * GAP + 20, art, labels,
     walk: t('点名字，或按箭头', 'Tap a name or an arrow'),
     tasks: [
-      { ask: t('雅各和以扫是双胞胎。他们的母亲是谁？点她的名字。', 'Jacob and Esau were twins. Who was their mother? Tap her name.'), tap: 'Rebekah', refs: ['Genesis 25:21-26'],
+      { ask: t('雅各和以扫是双胞胎。点一点他们母亲的名字。', 'Jacob and Esau were twins. Tap their mother’s name.'), tap: 'Rebekah', refs: ['Genesis 25:21-26'], view: [214, 394],
         yes: t('对，是利百加。以撒为她祷告，神就让她怀了孕。', 'Yes, Rebekah. Isaac prayed for her, and God let her conceive.'),
-        no: t('不对，再找找。从雅各的名字顺着红线往上看。', 'is not the one. Look again: follow the red line up from Jacob.') },
+        no: t('不对。从雅各的名字顺着红线往上看。', 'is not the one. Follow the red line up from Jacob.') },
     ],
     title: t('从他拉到十二个儿子', 'From Terah to the twelve sons'),
-    lead: t('红线是应许传下来的一支。双线是婚姻，底色标出作妻子和作母亲的人。', 'The red line is the branch the promise follows. A double line is a marriage. The shaded names are the wives and mothers.'),
+    lead: t('红线是应许传下来的一支。双线是婚姻。底色标出妻子和母亲。', 'Red line: the branch the promise follows. Double line: a marriage. Shaded: wives and mothers.'),
     note: t('图上没有画出每一个孩子。撒莱后来改名叫撒拉，亚伯兰改名叫亚伯拉罕（创 17 章）。', 'Not every child is drawn. Abram and Sarai were later renamed Abraham and Sarah (Genesis 17).'),
     facts: [
       { name: t('他拉的三个儿子', 'Terah’s three sons'), text: t('他拉生了亚伯兰、拿鹤、哈兰。', 'Terah is the father of Abram, Nahor and Haran.'), refs: ['Genesis 11:26-27'] },

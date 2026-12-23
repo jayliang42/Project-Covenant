@@ -4,7 +4,14 @@ export interface Text { zh: string; en: string }
 export type Ref = string;
 
 /** One stop, person or event. The list of these under a drawing carries everything the drawing says. */
-export interface Fact { name: Text; text: Text; refs: Ref[] }
+export interface Fact {
+  name: Text;
+  text: Text;
+  refs: Ref[];
+  /** On a drawing with `asks`: the words on the button that opens this fact, and its mark in the list. */
+  ask?: Text;
+  mark?: string;
+}
 
 /** A word on the drawing. x and y are in drawing units; `side` says where the word sits from that point. */
 export interface Label {
@@ -15,8 +22,12 @@ export interface Label {
   kind?: 'place' | 'water' | 'land' | 'person' | 'note';
   /** 1-based number of the fact this word belongs to; the word then opens that fact. */
   facts?: number[];
-  /** Show the fact numbers in a knot at the point itself. */
-  knot?: boolean;
+  /** Show a knot at the point itself: with the fact numbers, or with these characters. */
+  knot?: boolean | string;
+  /** Move a word above or below its point to the right, in hundredths of the drawing's width. */
+  dx?: number;
+  /** The knot says enough: keep the word for screen readers only. */
+  bare?: boolean;
   /** The Bible names the place, but nobody is sure where it was. */
   unsure?: boolean;
   /** Let a long name break over two lines. */
@@ -25,11 +36,11 @@ export interface Label {
 
 /** A small thing to look for on a drawing. It is not graded. `tap` is the English word on the drawing that
  * answers it; `no` follows the word the reader tapped ("Hebron" + "is not the place…"). */
-export interface Task { ask: Text; tap: string; yes: Text; no: Text; refs: Ref[] }
+export interface Task { ask: Text; tap: string; yes: Text; no: Text; refs: Ref[]; /** The part of the sheet to show, top and bottom in drawing units. */ view: [number, number] }
 
 interface Base { id: string; title: Text; lead: Text; note?: Text; mapCredit?: boolean }
 /** A drawing on one sheet with words placed on it: the maps and the family tree. */
-export interface Sheet extends Base { kind: 'sheet'; w: number; h: number; art: string; labels: Label[]; facts: Fact[]; walk: Text; tasks?: Task[] }
+export interface Sheet extends Base { kind: 'sheet'; w: number; h: number; art: string; labels: Label[]; facts: Fact[]; walk: Text; tasks?: Task[]; /** Show all of it at every stop. */ whole?: boolean; /** The reader goes on with a button that asks the next question. */ asks?: boolean }
 /** Small scenes in order. `beside` is a list of rows that fold, `under` is a strip that moves sideways. */
 export interface Scroll extends Base { kind: 'scroll'; layout: 'beside' | 'under'; w: number; h: number; scenes: (Fact & { art: string })[] }
 /** One line for each life, as long as the years the text gives. */

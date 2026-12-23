@@ -18,10 +18,10 @@ function texts(v: unknown): Text[] {
   return Object.values(v).flatMap(texts);
 }
 
-test('the nine drawings are there, each with its own id', () => {
+test('the eleven drawings are there, each with its own id', () => {
   const ids = FIGURES.map((f) => f.id);
   assert.equal(new Set(ids).size, ids.length);
-  assert.deepEqual([...ids].sort(), ['abraham-journey', 'cain-to-babel', 'enoch-generations', 'family-of-promise', 'hagar-road', 'jacob-journey', 'lot-and-sodom', 'one-story-line', 'rebekah-journey']);
+  assert.deepEqual([...ids].sort(), ['abraham-journey', 'broken-bonds', 'cain-to-babel', 'enoch-generations', 'family-of-promise', 'hagar-road', 'jacob-journey', 'lot-and-sodom', 'one-story-line', 'rebekah-journey', 'sodom-count']);
 });
 
 test('an unknown id stops the build and names the ids that exist', () => {
@@ -71,6 +71,22 @@ test('a thing to look for has its answer on the drawing, and only once', () => {
     for (const ref of k.refs) assert.ok(refZh(ref));
   }
   assert.ok(n >= 2);
+});
+
+test('the people in the Sodom drawing are the numbers of Genesis 18:24-32', () => {
+  const f = figureById('sodom-count');
+  assert.ok(f.kind === 'sheet');
+  const groups = [...f.art.matchAll(/<g( data-gone="(\d)")?>((?:<g transform="[^"]+">(?:<path [^>]+>)+<\/g>){5,})<\/g>/g)].map((m) => ({ gone: Number(m[2] || 99), people: [...m[3].matchAll(/<g transform/g)].length }));
+  const left = (n: number) => groups.filter((g) => g.gone > n).reduce((s, g) => s + g.people, 0);
+  assert.deepEqual([1, 2, 3, 4, 5, 6].map(left), [50, 45, 40, 30, 20, 10]);
+  assert.deepEqual(f.facts.slice(0, 6).map((x) => x.mark), ['50', '45', '40', '30', '20', '10']);
+  for (const x of f.facts) assert.ok(x.ask);
+});
+
+test('each of the four threads is drawn whole and frayed', () => {
+  const f = figureById('broken-bonds');
+  assert.ok(f.kind === 'sheet');
+  for (const n of [1, 2, 3, 4]) for (const what of ['tap', 'whole', 'torn']) assert.equal(f.art.split(`data-${what}="${n}"`).length, 2, `${what} ${n}`);
 });
 
 test('the art is complete: no broken numbers in a path', () => {
