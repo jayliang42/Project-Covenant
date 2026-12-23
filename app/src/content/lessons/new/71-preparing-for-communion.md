@@ -84,7 +84,7 @@ sources:
   - label: { zh: "《教会法规》2025-2027 年版，G-1.0404、W-3.0409（美国长老会）", en: "Book of Order 2025-2027, G-1.0404 and W-3.0409 (Presbyterian Church U.S.A.)" }
     url: "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf"
     kind: primary
-    supports: { zh: "领圣餐不是给配得的人的权利；心里有疑惑的人也可以来", en: "Communion is no right of the worthy; even those who doubt may come to the table" }
+    supports: { zh: "邀请发给受过洗的人；凡来领的人都给，心里有疑惑的人也可以来；还没有受洗的人，请他预备受洗", en: "The invitation goes to all who have been baptized; all who come are offered the bread and cup, even those who doubt; those not yet baptized are invited to prepare for baptism" }
   - label: { zh: "《浸信会信仰与信息》2000 年版（美南浸信会）", en: "The Baptist Faith and Message, 2000 (Southern Baptist Convention)" }
     url: "https://bfm.sbc.net/bfm2000/"
     kind: primary
