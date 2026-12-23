@@ -88,6 +88,14 @@ export const PLACE = {
   sardis: [28.040278, 38.488333] as P,
   philadelphia: [28.516667, 38.35] as P,
   laodicea: [29.1075, 37.835833] as P,
+  // For the birth of Jesus and the miracles around the lake. OpenBible.info's current data, except Kursi, which is the
+  // point in the Wikipedia article on Kursi.
+  nazareth: [35.29769, 32.70214] as P,
+  cana: [35.30269, 32.8222] as P, // Horbat Qana, the site with the most support of three
+  capernaum: [35.575, 32.881111] as P,
+  gennesaret: [35.507222, 32.860556] as P, // the plain
+  bethsaida: [35.63096, 32.91038] as P, // et-Tell, one of the sites proposed; another is el-Araj, nearby
+  kursi: [35.650378, 32.826086] as P,
 };
 
 /** Modern courses of the rivers, drawn by eye through a few towns that stand on them. */
