@@ -142,7 +142,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'curious/14-the-church-begins': [
     { id: 'deeper/12-pauls-cities', reason: { zh: '背景 · 保罗去过的罗马城市', en: 'Background · The Roman cities Paul visited' } },
     { id: 'new/08-i-believe-in-the-holy-spirit', reason: { zh: '相关一课 · 圣灵是谁', en: 'Related lesson · Who the Holy Spirit is' } },
-    { id: 'curious/146-the-beautiful-gate', reason: { zh: '接着读 · 美门口的瘸腿人：“只把我所有的给你”', en: "Next · The lame man at the Beautiful Gate: “what I have, that I give you”" } },
+    { id: 'curious/146-the-beautiful-gate', reason: { zh: '接着读 · 美门口的人：“只把我所有的给你”', en: "Next · The man at the Beautiful Gate: “what I have, that I give you”" } },
   ],
   'curious/15-new-heaven-new-earth': [
     { id: 'deeper/10-reading-revelation', reason: { zh: '读深一点 · 怎样读启示录', en: 'Going deeper · How to read Revelation' } },
@@ -4793,7 +4793,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'deeper/356-the-faithfulness-of-god', reason: { zh: '读深一点 · 神的信实：他应许的，一句也没有落空', en: "Going deeper · The faithfulness of God: not one of his promises has failed" } },
   ],
   'deeper/449-acts-4': [
-    { id: 'curious/146-the-beautiful-gate', reason: { zh: '背景 · 美门口的瘸腿人：“只把我所有的给你”', en: "Background · The lame man at the Beautiful Gate: “what I have, that I give you”" } },
+    { id: 'curious/146-the-beautiful-gate', reason: { zh: '背景 · 美门口的人：“只把我所有的给你”', en: "Background · The man at the Beautiful Gate: “what I have, that I give you”" } },
     { id: 'seeking/44-those-who-never-heard', reason: { zh: '相关问题 · 从来没有听过福音的人会怎样？', en: "Related question · What about people who never heard the gospel?" } },
     { id: 'curious/55-barnabas', reason: { zh: '相关一课 · 巴拿巴：劝慰子', en: "Related lesson · Barnabas: the son of encouragement" } },
     { id: 'deeper/372-psalm-2', reason: { zh: '读深一点 · 读诗篇 2 篇：外邦为什么争闹？你是我的儿子', en: "Going deeper · Reading Psalm 2: why do the nations rage? You are my Son" } },

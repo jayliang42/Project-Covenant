@@ -64,8 +64,8 @@ Not every member was the same. Nicodemus was “a ruler of the Jews” (John 3:1
 
 ## 使徒在公会面前 | The apostles before the council
 
-后来，彼得和约翰被带到公会，大祭司亚那和该亚法都在场（徒 4:5-6）。公会禁止他们奉耶稣的名讲论（徒 4:18）。后来使徒再次被带到公会，他们回答：“顺从神，不顺从人，是应当的。”（徒 5:29）。教法师迦玛列劝公会：“他们所谋的、所行的，若是出于人，必要败坏；若是出于神，你们就不能败坏他们，恐怕你们倒是攻击神了。”（徒 5:38-39）。“美门口的瘸腿人：“只把我所有的给你””一课讲了使徒第一次被带到公会的事。<br>
-Later Peter and John were brought before the council, with Annas the high priest and Caiaphas present (Acts 4:5-6). The council forbade them to teach in Jesus' name (Acts 4:18). When the apostles were brought before the council again, they answered, “We must obey God rather than men” (Acts 5:29). The teacher of the law Gamaliel advised the council, “For if this counsel or this work is of men, it will be overthrown. But if it is of God, you will not be able to overthrow it, and you would be found even to be fighting against God!” (Acts 5:38-39). The lesson on the lame man at the Beautiful Gate tells of the apostles' first appearance before the council.
+后来，彼得和约翰被带到公会，大祭司亚那和该亚法都在场（徒 4:5-6）。公会禁止他们奉耶稣的名讲论（徒 4:18）。后来使徒再次被带到公会，他们回答：“顺从神，不顺从人，是应当的。”（徒 5:29）。教法师迦玛列劝公会：“他们所谋的、所行的，若是出于人，必要败坏；若是出于神，你们就不能败坏他们，恐怕你们倒是攻击神了。”（徒 5:38-39）。“美门口的人：“只把我所有的给你””一课讲了使徒第一次被带到公会的事。<br>
+Later Peter and John were brought before the council, with Annas the high priest and Caiaphas present (Acts 4:5-6). The council forbade them to teach in Jesus' name (Acts 4:18). When the apostles were brought before the council again, they answered, “We must obey God rather than men” (Acts 5:29). The teacher of the law Gamaliel advised the council, “For if this counsel or this work is of men, it will be overthrown. But if it is of God, you will not be able to overthrow it, and you would be found even to be fighting against God!” (Acts 5:38-39). The lesson on the man at the Beautiful Gate tells of the apostles' first appearance before the council.
 
 司提反也在公会面前讲道，最后被人用石头打死（徒 6:12–7:60）；保罗被捕以后，也在公会面前为自己辩护（徒 23:1-10）。“司提反和腓利：福音走出耶路撒冷”一课讲了司提反。<br>
 Stephen also spoke before the council and was then stoned (Acts 6:12–7:60); after his arrest Paul too defended himself before the council (Acts 23:1-10). The lesson on Stephen and Philip tells Stephen's story.
