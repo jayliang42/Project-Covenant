@@ -17,16 +17,20 @@ sources:
   - label: { zh: "多萝西·克理的病（基督教历史研究所，英文）", en: "Dorothy's Devastating Delusions (Christian History Institute)" }
     url: "https://christianhistoryinstitute.org/magazine/article/dorothys-devastating-delusions"
     supports: { zh: "儿子彼得 1794 年去世，多萝西患精神疾病直到 1807 年去世", en: "Peter's death in 1794 and Dorothy's mental illness until her death in 1807" }
-  - label: { zh: "克里希纳·帕尔（William Carey University，英文）", en: "Krishna Pal (William Carey University)" }
-    url: "https://www.wmcarey.edu/carey/krishna_pal/krishna-pal.htm"
-    supports: { zh: "他是浸信会在印度的第一位归信者，1800 年 12 月 28 日受浸", en: "He was the first Baptist convert in India, baptised on 28 December 1800" }
+  - label: { zh: "克里希纳·帕尔受浸（基督教历史研究所，英文）", en: "Krishna Pal Baptized in a Blessed Day (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/dailystory/permalink/krishna-pal-baptized-in-a-blessed-day"
+    supports: { zh: "克理 1800 年 12 月 28 日为他施洗", en: "Carey baptised him on 28 December 1800" }
+  - label: { zh: "克理的同伴和归信者（基督教历史研究所，英文）", en: "William Carey: A Gallery of Companions and Converts (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/william-carey-gallery-of-companions-and-converts"
+    supports: { zh: "他是差会工作七年以后的第一位本地归信者", en: "He was the mission's first native convert, after seven years of work" }
   - label: { zh: "波士顿大学宣教学人物传记：Carey, William（英文）", en: "Boston University missionary biography: Carey, William (1761–1834)" }
     url: "https://www.bu.edu/missiology/missionary-biography/c-d/carey-william-1761-1834"
   - label: { zh: "印度宣教的开路人（基督教历史研究所，英文）", en: "India: The Trailblazer (Christian History Institute)" }
     url: "https://christianhistoryinstitute.org/magazine/article/india-trailblazer"
     supports: { zh: "1715 年已有泰米尔文新约，1733 年已有泰米尔人牧师", en: "A Tamil New Testament by 1715 and a Tamil pastor ordained in 1733" }
-  - label: { zh: "“期待大事，尝试大事”（William Carey University，英文）", en: "“Expect Great Things; Attempt Great Things” (William Carey University)" }
-    url: "https://www.wmcarey.edu/carey/expect/"
+  - label: { zh: "克理的“不朽讲道”（Michael Haykin，Andrew Fuller Center，英文）", en: "William Carey's “Deathless Sermon” (Michael Haykin, Andrew Fuller Center)" }
+    url: "https://andrewfullercenter.org/media/blog/2006/02/william-careys-deathless-sermon"
+    supports: { zh: "最早的说法没有“向神”和“为神”，这些字是后来加上的解释", en: "The original summary had no “from God” or “for God”; those words were a later interpretation" }
   - label: { zh: "维基百科：Deathless Sermon（英文）", en: "Wikipedia: Deathless Sermon" }
     url: "https://en.wikipedia.org/wiki/Deathless_Sermon"
 scripture:
@@ -73,8 +77,8 @@ In May 1792 he published a pamphlet, An Enquiry into the Obligations of Christia
 同年 5 月 30 日，他在诺丁汉的一次浸信会聚会上讲道。据记载，这次讲道的经文是以赛亚书 54:2-3：“要扩张你帐幕之地，张大你居所的幔子，不要限止；要放长你的绳子，坚固你的橛子。”<br>
 On 30 May that year he preached at a Baptist association meeting in Nottingham. The sermon is recorded as based on Isaiah 54:2-3: “Enlarge the place of your tent, and let them stretch out the curtains of your habitations; don’t spare: lengthen your cords, and strengthen your stakes.”
 
-这次讲道常被总结成一句话：“期待大事，尝试大事。”这句话在不同的资料里有不同的说法，比如“向神期待大事，为神尝试大事”；究竟哪一种是他的原话，研究者看法不一。同年 10 月，浸信会差会成立，克理成了最早的宣教士之一。<br>
-The sermon is often summed up in one line: “Expect great things; attempt great things.” Different sources give different forms of it, such as “Expect great things from God; attempt great things for God”; researchers differ on which form he actually used. That October the Baptist Missionary Society was founded, and Carey became one of its first missionaries.
+这次讲道常被总结成一句话：“期待大事，尝试大事。”这句话在不同的资料里有不同的说法，比如“向神期待大事，为神尝试大事”。历史学者海金（Michael Haykin）引用史密斯（Christopher Smith）的研究说，较短的说法是最早的，“向神”和“为神”是后来加上的。同年 10 月，浸信会差会成立，克理成了最早的宣教士之一。<br>
+The sermon is often summed up in one line: “Expect great things; attempt great things.” Different sources give different forms of it, such as “Expect great things from God; attempt great things for God”. The historian Michael Haykin, citing a study by Christopher Smith, says the shorter form is the original and the words about God were added later. That October the Baptist Missionary Society was founded, and Carey became one of its first missionaries.
 
 保罗问：“没有传道的，怎能听见呢？若没有奉差遣，怎能传道呢？”（罗 10:14-15）。克理相信，差派人去传福音，是整个教会的事。<br>
 Paul asks, “How will they hear without a preacher? And how will they preach unless they are sent?” (Romans 10:14-15). Carey believed that sending people to preach the gospel was the work of the whole church.

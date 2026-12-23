@@ -41,10 +41,10 @@ check:
     answer: 2
     explain: { zh: "保罗在非斯都面前说：“我要上告于凯撒”（徒 25:11）。他用了罗马公民的合法权利，后来被送到罗马受审。", en: "Before Festus, Paul said, “I appeal to Caesar!” (Acts 25:11). He used his lawful rights as a Roman citizen and was later sent to Rome for trial." }
 sources:
-  - label: { zh: "家庭暴力：教会的应对指引（英国圣公会）", en: "Domestic abuse: guidance for churches (Church of England)" }
-    url: "https://www.churchofengland.org/node/42392/printable/print"
+  - label: { zh: "妥善应对家庭暴力：政策和实务指引，2017 年（英国圣公会，莱斯特教区网站，PDF）", en: "Responding Well to Domestic Abuse: Policy and Practice Guidance, 2017 (Church of England, on the Diocese of Leicester site, PDF)" }
+    url: "https://www.leicester.anglican.org/content/pages/documents/1566314587.pdf"
     kind: primary
-    supports: { zh: "第 3.4 节：有立刻的危险要打紧急电话；不要劝人和好，也不要提供调解", en: "Section 3.4: call the emergency number in immediate danger; do not encourage reconciliation or offer mediation" }
+    supports: { zh: "第 2.1 节：有立刻的危险要报警；第 2.3 和 2.6 节：不要调解，也不要劝受害的人把对方接回来", en: "Section 2.1: call the police in immediate danger; sections 2.3 and 2.6: do not pursue mediation or encourage the victim to take the abuser back" }
   - label: { zh: "我认识的人正受虐待，该不该报警？（美国全国家庭暴力热线）", en: "Someone I Know Is Being Abused. Should I Call the Police? (National Domestic Violence Hotline, US)" }
     url: "https://www.thehotline.org/resources/someone-i-know-is-being-abused-should-i-call-the-police/"
     kind: reference
@@ -91,5 +91,5 @@ When Paul had been tied up to be flogged, he asked the centurion, “Is it lawfu
 耶稣说：“你同告你的对头还在路上，就赶紧与他和息”（太 5:25）。他也教导，弟兄得罪你，先私下去指出他的错；他若不听，再带一两个人去；若再不听，就告诉教会（太 18:15-17）。保罗说：“若是能行，总要尽力与众人和睦。”（罗 12:18）。在一般的纠纷里，无论最后是否走法律途径，基督徒都应当先求和好。“教会里有矛盾的时候”一课讲了怎样处理矛盾。<br>
 Jesus says, “Agree with your adversary quickly, while you are with him on the way” (Matthew 5:25). He also teaches that if a brother sins against you, you should first point out his fault privately; if he does not listen, take one or two others; if he still does not listen, tell the church (Matthew 18:15-17). Paul says, “If it is possible, as much as it is up to you, be at peace with all men” (Romans 12:18). In ordinary disputes, whether or not a matter ends in court, a Christian should first seek reconciliation. The lesson on conflict in church discusses handling conflict.
 
-这些步骤讲的是一般的纠纷。受到暴力、虐待或威胁的人，或者和对方在一起不安全的人，不需要私下去见对方，也不要因为别人催促和好就去见。安全和报警在先。英国圣公会给教会的指引也说，遇到家庭暴力，不要劝人和好，也不要居中调解。<br>
-These steps are for ordinary disputes. A person who has suffered violence, abuse, or threats, or who is not safe with the other person, need not meet them privately, and should not be pressed to do so for the sake of reconciliation. Safety and reporting come first. The Church of England's guidance for churches also says not to encourage reconciliation or offer mediation in cases of domestic abuse.
+这些步骤讲的是一般的纠纷。受到暴力、虐待或威胁的人，或者和对方在一起不安全的人，不需要私下去见对方，也不要因为别人催促和好就去见。安全和报警在先。英国圣公会 2017 年给教会的指引也说，遇到家庭暴力，不要劝受害的人把对方接回来，也不要居中调解。<br>
+These steps are for ordinary disputes. A person who has suffered violence, abuse, or threats, or who is not safe with the other person, need not meet them privately, and should not be pressed to do so for the sake of reconciliation. Safety and reporting come first. The Church of England's 2017 guidance for churches also says that, in cases of domestic abuse, clergy should not encourage the victim to take the abuser back or pursue mediation.

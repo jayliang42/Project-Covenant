@@ -55,7 +55,7 @@ sources:
   - label: { zh: "小普林尼论基督徒（维基百科）", en: "Pliny the Younger on Christians (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Pliny_the_Younger_on_Christians"
   - label: { zh: "赫塔多：最早期基督教对耶稣的敬拜", en: "Larry Hurtado, Devotion to Jesus in Earliest Christianity" }
-    url: "https://bibleinterp.arizona.edu/node/3088"
+    url: "https://bibleinterp.arizona.edu/articles/Devotion_to_Jesus"
   - label: { zh: "柯克：对“早期高基督论”的几个质疑", en: "Michael Kok, Critical Questions for the Early High Christology Club" }
     url: "https://bibleinterp.arizona.edu/opeds/2015/07/kok398030"
 ---
