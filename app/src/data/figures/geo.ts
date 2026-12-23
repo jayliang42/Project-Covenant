@@ -26,6 +26,38 @@ export const PLACE = {
   peniel: [35.70287, 32.184373] as P,
   zoar: [35.487657, 31.036904] as P,
   shur: [33.247, 30.2354] as P,
+  // For the maps of Joseph, the exodus, the wilderness, Joshua and Ruth. The first three are in batch2-places.json;
+  // the others come from the same OpenBible.info point list (geo/data/merged.txt), which marks Goshen as a region
+  // and Hazeroth as approximate.
+  rameses: own('Rameses'), sinai: own('Musa'),
+  dothan: [35.180198, 32.420643] as P,
+  goshen: [31.804692, 30.728502] as P,
+  succoth: [32.258693, 30.620774] as P,
+  rephidim: [33.8417, 28.731061] as P,
+  hazeroth: [34.5, 28.916667] as P,
+  hor: [35.407152, 30.317396] as P,
+  shittim: [35.641566, 31.858262] as P,
+  gilgal: [35.518547, 31.863783] as P,
+  jericho: [35.443864, 31.870601] as P,
+  ai: [35.261226, 31.916978] as P,
+  ebal: [35.273042, 32.232938] as P,
+  gerizim: [35.272852, 32.199562] as P,
+  bethlehem: [35.210266, 31.705361] as P,
+  // For the maps of David's flight and of the two kingdoms. Each place below was looked up in two lists: OpenBible.info's
+  // current data (openbible.info/geo, the site with the most support) and the article on the place in Wikipedia.
+  // For Hachilah there is only the first list. For Nob the two disagree: Wikipedia names Shuafat, nearby. Mizpeh of Moab is set by hand, since its site is not known.
+  ramah: [35.23161, 31.85434] as P, // er-Ram
+  nob: [35.244167, 31.7925] as P, // Mount Scopus, one of several hills proposed
+  gath: [34.84694, 31.69972] as P, // Tell es-Safi
+  adullam: [35.001667, 31.651667] as P,
+  keilah: [35.0036, 31.6137] as P,
+  ziph: [35.13514, 31.47475] as P,
+  maon: [35.133839, 31.409448] as P,
+  engedi: [35.383333, 31.45] as P,
+  hachilah: [35.2228, 31.4703] as P,
+  ziklag: [34.6816, 31.3912] as P, // Tel Sera, one of many sites proposed
+  jerusalem: [35.234167, 31.776667] as P,
+  dan: [35.652, 33.249] as P,
 };
 
 /** Modern courses of the rivers, drawn by eye through a few towns that stand on them. */
@@ -36,6 +68,7 @@ const RIVERS: Record<string, P[]> = {
   nileEast: [[31.1, 30.2], [31.35, 30.9], [31.8, 31.45]],
   jordan: [[35.62, 33.1], [35.6, 32.88]],
   jordanLower: [[35.57, 32.71], [35.58, 32.5], [35.54, 32.35], [35.57, 32.2], [35.53, 32.05], [35.55, 31.9], [35.54, 31.76]],
+  zered: [[35.5, 31.03], [35.65, 30.97], [35.9, 30.88], [36.16, 30.84]],
   jabbok: [[35.95, 32.2], [35.85, 32.15], [35.7, 32.19], [35.6, 32.13], [35.55, 32.1]],
 };
 

@@ -62,8 +62,8 @@ All reused coordinates are unchanged. No additional modern KML points, OSM data,
 <a id="lesson-drawing-data"></a>
 ## Lesson Drawing Data | 课程插图的地图数据
 
-The drawings in `app/src/data/figures/` are original. Their maps reuse the Natural Earth coast and lake shapes and the OpenBible.info points named above. Peniel and Shur were added from the same OpenBible.info list, and Zoar from its current [page on es-Safi](https://www.openbible.info/geo/modern/m28cd4b/al-safi), all under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The wilderness of Paran, the spring on the way to Shur, the rivers, and the roads were placed by hand and are only rough.<br>
-`app/src/data/figures/` 里的图是原创的。其中的地图复用上面写明的 Natural Earth 海岸与湖泊轮廓，以及 OpenBible.info 的地点坐标。毘努伊勒和书珥取自同一份 OpenBible.info 列表，琐珥取自它现在的[萨菲页面](https://www.openbible.info/geo/modern/m28cd4b/al-safi)，授权都是 CC BY 4.0。巴兰的旷野、书珥路上的水泉、河道和路线是手工画的，只表示大概。
+The drawings in `app/src/data/figures/` are original. Their maps reuse the Natural Earth coast and lake shapes and the OpenBible.info points named above. Peniel and Shur were added from the same OpenBible.info list, and Zoar from its current [page on es-Safi](https://www.openbible.info/geo/modern/m28cd4b/al-safi), all under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The places on the maps of David's flight and of the two kingdoms come from the current [OpenBible.info data](https://www.openbible.info/geo/), under the same license; none of the points used comes from OpenStreetMap. Mizpeh of Moab was placed by hand. The wilderness of Paran, the spring on the way to Shur, the rivers, and the roads were placed by hand and are only rough.<br>
+`app/src/data/figures/` 里的图是原创的。其中的地图复用上面写明的 Natural Earth 海岸与湖泊轮廓，以及 OpenBible.info 的地点坐标。毘努伊勒和书珥取自同一份 OpenBible.info 列表，琐珥取自它现在的[萨菲页面](https://www.openbible.info/geo/modern/m28cd4b/al-safi)，授权都是 CC BY 4.0。大卫逃亡图和两国分立图上的地点取自 [OpenBible.info 现在的数据](https://www.openbible.info/geo/)，授权相同，所用的点都不来自 OpenStreetMap。摩押的米斯巴是手工放的。巴兰的旷野、书珥路上的水泉、河道和路线是手工画的，只表示大概。
 
 <a id="artworks"></a>
 ## Public-Domain Artworks | 公有领域画作

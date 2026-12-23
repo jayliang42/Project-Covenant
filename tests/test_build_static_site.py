@@ -706,14 +706,14 @@ class CurrentPublicationCorpusTests(unittest.TestCase):
 
             report = build_site(snapshot, digest, output)
 
-            self.assertEqual(99, report.page_count)
-            self.assertEqual(230, report.file_count)
+            self.assertEqual(105, report.page_count)
+            self.assertEqual(236, report.file_count)
             file_paths = {
                 path.relative_to(output).as_posix()
                 for path in output.rglob("*")
                 if path.is_file()
             }
-            self.assertEqual(99, sum(path.endswith(".html") for path in file_paths))
+            self.assertEqual(105, sum(path.endswith(".html") for path in file_paths))
             self.assertEqual(
                 {build_static_site.SITE_CSS_PATH},
                 {path for path in file_paths if path.endswith(".css")},
@@ -731,11 +731,12 @@ class CurrentPublicationCorpusTests(unittest.TestCase):
             # Three book-guide section indexes now use the reader outline;
             # their heading IDs remain anchors, and their local-only tables go.
             # The glossary groups "More Words from the Lessons" add 1 + 37 and 1 + 30 headings.
+            # Six reading lists add 10 headings and one table each; the book hub adds one heading.
             self.assertEqual(
-                2688,
+                2749,
                 sum(len(re.findall(r"<h[1-6](?: |>)", text)) for text in html_texts),
             )
-            self.assertEqual(247, sum(text.count("<table>") for text in html_texts))
+            self.assertEqual(253, sum(text.count("<table>") for text in html_texts))
             self.assertEqual(24, sum(text.count("<pre><code>") for text in html_texts))
             self.assertGreaterEqual(sum(text.count("<a ") for text in html_texts), 1850)
 
@@ -803,7 +804,7 @@ class CurrentPublicationCorpusTests(unittest.TestCase):
                     "00_研究总索引与路线图.md",
                 }
             ]
-            self.assertEqual(81, len(core_sources))
+            self.assertEqual(87, len(core_sources))
             for source_path in core_sources:
                 page = (output / source_path_to_output(source_path)).read_text(encoding="utf-8")
                 with self.subTest(core_page=source_path):

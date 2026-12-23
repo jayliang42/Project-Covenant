@@ -9,6 +9,7 @@ const engines: Record<string, () => Promise<Engine>> = {
   tabernacle: () => import('./scenes/tabernacle.js').then((m) => m.mountTabernacle as Engine),
   shipwreck: () => import('./scenes/shipwreck.js').then((m) => m.mountShipwreck as unknown as Engine),
   noah: () => import('./scenes/noah.js').then((m) => m.mountNoah as unknown as Engine),
+  temple: () => import('./scenes/temple.js').then((m) => m.mountTemple as unknown as Engine),
 };
 
 const body = document.body;

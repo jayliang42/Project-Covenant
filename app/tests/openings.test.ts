@@ -9,8 +9,8 @@ const arts = OPENING_IDS.map((id) => ({ id, ...openingById(id) }));
 const both = arts.flatMap((a) => [{ id: `${a.id} wide`, art: a.wide, box: WIDE }, { id: `${a.id} tall`, art: a.tall, box: TALL }]);
 const count = (art: string, what: RegExp) => [...art.matchAll(what)].length;
 
-test('the ten opening pictures belong to lessons that exist', () => {
-  assert.equal(OPENING_IDS.length, 10);
+test('the opening pictures belong to lessons that exist', () => {
+  assert.equal(OPENING_IDS.length, 45);
   for (const id of OPENING_IDS) assert.ok(existsSync(new URL(`../src/content/lessons/${id}.md`, import.meta.url)), id);
   assert.ok(hasOpening('curious/52-hagar'));
   for (const id of ['curious/no-such-lesson', '52-hagar', 'toString', '']) assert.equal(hasOpening(id), false, id);
@@ -42,6 +42,20 @@ test('the counts agree with Genesis 18:24-32 and 24:10', () => {
   for (const { id, art } of both) {
     if (id.includes('86-abraham-pleads')) assert.deepEqual([...art.matchAll(/data-count="(\d+)"><path class="ink" d="([^"]*)"/g)].map(([, n, d]) => [Number(n), count(d, /M/g)]), COUNTS.map((n) => [n, n]), id);
     if (id.includes('63-isaac-and-rebekah')) assert.equal(count(art, /data-camel/g), 10, id);
+  }
+});
+
+test('the pictures from Joseph to Job are smaller, and their counts agree with the text', () => {
+  const later = arts.slice(arts.findIndex((a) => a.id === 'curious/29-joseph'));
+  assert.equal(later.length, 35);
+  for (const a of later) assert.ok(a.wide.length + a.tall.length < 100_000, `${a.id}: ${a.wide.length + a.tall.length}`);
+  // Joshua 4:3: twelve stones.
+  for (const { id, art } of both) if (id.includes('159-joshua')) assert.equal(count(art, /data-c="stone"/g), 12, id);
+  for (const { id, art } of both) {
+    // 1 Kings 10:19-20: twelve lions on the six steps, and two beside the armrests.
+    if (id.includes('42-solomon')) assert.equal(count(art, /data-c="lion"/g), 14, id);
+    // 1 Kings 11:30: the new garment is torn into twelve pieces.
+    if (id.includes('134-the-kingdom-divided')) assert.equal(count(art, /data-c="piece"/g), 12, id);
   }
 });
 

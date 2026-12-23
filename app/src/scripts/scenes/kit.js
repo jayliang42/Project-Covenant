@@ -562,3 +562,54 @@ export function frameWatch(limit, slow) {
   let t = 0, bad = 0, n = 0, warm = 0;
   return (ms) => { warm += ms; if (++n < 20 && warm < 3000) return; t += ms; if (ms > limit) bad += ms; if (t > 2000) { if (bad > t * 0.6) slow(); t = bad = 0; } };
 }
+
+// ---------------------------------------------------------------- embossed work and people (added for the temple)
+
+/**
+ * Relief from a drawing: a canvas in greys (black = ground, white = highest) becomes a colour, normal and
+ * roughness/metal map. `body` works like the one of Baker.surface and may also use `d` (height of the soft relief at uv),
+ * `e` (how deep the point lies below its surroundings) and `g` (the grey of the drawing).
+ */
+export function reliefSurface(baker, own, source, w, h, body, relief = 1, soft = 1) {
+  const fn = `uniform sampler2D tDraw; uniform vec2 uStep;
+    float grey(vec2 uv){ return texture2D(tDraw, uv).r; }
+    float around(vec2 uv, float r){ float s = 0.; for (int i = 0; i < 8; i++){ float a = float(i) * .7854 + r * .4; s += grey(uv + vec2(cos(a), sin(a)) * uStep * r); } return s * .125; }
+    void surf(vec2 uv, out vec3 col, out float h, out float r, out float m){
+      float g = grey(uv), d = g * .22 + around(uv, 1.2) * .3 + around(uv, 2.6) * .26 + around(uv, 5.) * .22, e = around(uv, 9.) - d; col = vec3(.5); h = d; r = .5; m = 1.;\n${body}\n }`;
+  const vars = 'vec3 c; float h, r, m;', bake = (main, srgb) => {
+    const rt = new T.WebGLRenderTarget(w, h, { depthBuffer: false, generateMipmaps: true, minFilter: T.LinearMipmapLinearFilter, wrapS: T.RepeatWrapping, wrapT: T.RepeatWrapping, colorSpace: srgb ? T.SRGBColorSpace : T.NoColorSpace, anisotropy: 8 });
+    const mat = new T.ShaderMaterial({ uniforms: { tDraw: { value: source }, uStep: { value: new T.Vector2((soft * 1.0) / 512, (soft * 1.0) / (512 * source.image.height / source.image.width)) } }, vertexShader: FULL_VERT, fragmentShader: `varying vec2 vUv;\n${NOISE}\n${fn}\n void main(){ ${vars} ${main} }`, depthTest: false, depthWrite: false });
+    const before = baker.renderer.getRenderTarget(); baker.quad.material = mat; baker.renderer.setRenderTarget(rt); baker.renderer.render(baker.scene, baker.cam); baker.renderer.setRenderTarget(before); mat.dispose(); own.add(rt); return rt.texture;
+  };
+  const k = ((relief * w) / 64).toFixed(3);
+  return {
+    map: bake('surf(vUv, c, h, r, m); gl_FragColor = vec4(c, 1.);', true),
+    normalMap: bake(`float s = 1. / ${w.toFixed(1)}; vec2 t = vec2(s, s * ${(w / h).toFixed(5)}) ; t.y = 1. / ${h.toFixed(1)}; surf(vUv, c, h, r, m); float a = h; surf(vUv + vec2(t.x, 0.), c, h, r, m); float b = h; surf(vUv + vec2(0., t.y), c, h, r, m); vec3 n = normalize(vec3((a - b) * ${k}, (a - h) * ${k}, 1.)); gl_FragColor = vec4(n * .5 + .5, 1.);`, false),
+    orm: bake('surf(vUv, c, h, r, m); gl_FragColor = vec4(1., r, m, 1.);', false),
+  };
+}
+
+/** Joints of a person at rest, in metres. A pose gives only the joints that differ. */
+export const STAND = { pelvis: [0, 0.95, 0], chest: [0.02, 1.3, 0], head: [0.05, 1.63, 0], elbowL: [0, 1.13, 0.29], handL: [0.14, 0.92, 0.26], elbowR: [0, 1.13, -0.29], handR: [0.14, 0.92, -0.26], kneeL: [0.05, 0.5, 0.1], kneeR: [0.02, 0.5, -0.1], footL: [0.03, 0.05, 0.12], footR: [-0.03, 0.05, -0.12] };
+/** One person as a smooth mesh. aTint = 1 where the clothes take the colour of each copy. */
+export function person(pose, cell, { fine = false, helmet = false, mantle = 0.62, hair = '#2b1f18', bare = false, bald = false, hood = false, tuck = false, long = false } = {}) {
+  const j = { ...STAND, ...pose, ...(long ? { kneeL: [0, 0.5, 0.06], kneeR: [0, 0.5, -0.06], footL: [-0.04, 0.2, 0.07], footR: [-0.04, 0.2, -0.07] } : {}) }, { limb, egg, join } = sdf, up = (a, b, t) => a.map((x, i) => mix(x, b[i], t)), H = j.head, C = j.chest, sh = (s) => [C[0] - 0.01, C[1] + 0.13, C[2] + s * 0.18];
+  const lean = [H[0] - C[0], H[1] - C[1]], ln = Math.hypot(...lean) || 1, ux = lean[0] / ln, uy = lean[1] / ln;
+  const at = (f, u) => [H[0] + uy * f + ux * u, H[1] - ux * f + uy * u, H[2]];
+  const arm = Math.max(0.034, cell * 0.68), skin = join(0.03, egg(...H, 0.098, 0.125, 0.085), limb(up(C, H, 0.35), up(C, H, 0.8), 0.06), limb(j.elbowL, j.handL, Math.max(0.045, cell * 0.75), arm), limb(j.elbowR, j.handR, Math.max(0.045, cell * 0.75), arm), egg(...j.handL, 0.055, 0.055, 0.045), ...(fine && !tuck ? [egg(j.handR[0], j.handR[1] + 0.03, j.handR[2], 0.034, 0.11, 0.065), limb([j.handR[0], j.handR[1] + 0.02, j.handR[2] + 0.03], [j.handR[0] + 0.02, j.handR[1] + 0.08, j.handR[2] + 0.1], 0.024)] : [egg(...j.handR, 0.055, 0.055, 0.045)]), limb(j.kneeL, j.footL, 0.06, 0.042), limb(j.kneeR, j.footR, 0.06, 0.042), limb(j.footL, [j.footL[0] + 0.15, Math.max(j.footL[1] - 0.01, 0.03), j.footL[2] + 0.02], 0.042, 0.034), limb(j.footR, [j.footR[0] + 0.15, Math.max(j.footR[1] - 0.01, 0.03), j.footR[2] - 0.02], 0.042, 0.034));
+  const beard = at(0.045, -0.085), crown = at(-0.022, bald ? -0.01 : 0.025), covers = helmet ? join(0.02, egg(...at(-0.005, 0.035), 0.125, 0.12, 0.112), egg(...at(-0.06, -0.06), 0.09, 0.09, 0.1)) : join(0.025, egg(...crown, 0.101, bald ? 0.095 : 0.117, 0.096), egg(...beard, 0.062, 0.075, 0.06));
+  const upright = j.pelvis[1] > 0.7, hang = bare ? 0.06 : upright ? 0.45 : 0.72, hemL = up(j.kneeL, j.footL, hang), hemR = up(j.kneeR, j.footR, hang), legs = [limb(j.pelvis, j.kneeL, 0.15, 0.115), limb(j.pelvis, j.kneeR, 0.15, 0.115), limb(j.kneeL, hemL, 0.115, 0.115), limb(j.kneeR, hemR, 0.115, 0.115)]; if (!bare) legs.push(limb(j.pelvis, up(hemL, hemR, 0.5), 0.17, 0.16), limb(up(j.kneeL, j.kneeR, 0.5), up(hemL, hemR, 0.5), 0.12, 0.13)); else legs.push(limb(j.pelvis, up(j.kneeL, j.kneeR, 0.5), 0.16, 0.13));
+  if (long) legs.splice(0, legs.length, limb([j.pelvis[0] * 0.6, j.pelvis[1] - 0.1, 0], [0, 0, 0], 0.17, 0.25)); // a robe to the ground, cut off straight
+  const robe = join(0.07, limb(up(C, j.pelvis, -0.12), j.pelvis, 0.155, 0.15), limb(sh(1), sh(-1), 0.078), limb(sh(1), up(sh(1), j.elbowL, 0.95), 0.074, 0.066), limb(sh(-1), up(sh(-1), j.elbowR, 0.95), 0.074, 0.066), ...legs);
+  const folds = (p) => { const a = Math.atan2(p[2], p[0] - j.pelvis[0]), low = smooth(C[1], j.pelvis[1] - 0.25, p[1]); return (0.004 + 0.015 * low) * (Math.sin(a * 8 + p[1] * 3.2) + 0.5 * Math.sin(a * 13 - p[1] * 5)); };
+  // a cloak over the left shoulder and down the back
+  const back = [C[0] - 0.09, C[1] + 0.1, C[2] + 0.04], hem = upright ? [j.pelvis[0] - 0.12, 0.45, 0.03] : [j.pelvis[0] - 0.14, j.pelvis[1] - 0.05, 0.02], wrap = tuck ? limb(back, hem, 0.12, 0.13) : mantle ? join(0.09, limb(back, hem, 0.145, upright ? 0.165 : 0.185), limb([C[0], C[1] + 0.16, C[2] + 0.19], [j.pelvis[0] + 0.1, j.pelvis[1] + 0.1, -0.12], 0.07, 0.085), limb([C[0], C[1] + 0.13, C[2] + 0.18], up(j.elbowL, j.handL, 0.2), 0.088, 0.085), ...(hood ? [egg(...at(-0.035, 0.03), 0.118, 0.135, 0.118), limb(at(-0.05, -0.05), back, 0.1, 0.13)] : [])) : () => 9;
+  const drape = (p) => 0.011 * Math.sin(p[1] * 16 + p[2] * 22 - p[0] * 9) + 0.006 * Math.sin(p[2] * 41 + p[1] * 7);
+  const dRobe = (p) => (long ? Math.max(robe(p) + folds(p), 0.012 - p[1]) : robe(p) + folds(p)), dWrap = (p) => wrap(p) + drape(p), all = (p) => Math.min(skin(p), covers(p), dRobe(p), dWrap(p));
+  const J = Object.values(j), lo = [0, 1, 2].map((i) => Math.min(...J.map((p) => p[i])) - (i ? 0.34 : 0.5)), hi = [0, 1, 2].map((i) => Math.max(...J.map((p) => p[i])) + 0.34); if (lo[1] > -0.4) lo[1] = -0.09;
+  const belt = upright && !mantle, g = sculpt(all, lo, hi, cell), P = g.attributes.position, col = new Float32Array(P.count * 3), tint = new Float32Array(P.count);
+  { const N = g.attributes.normal, q = [0, 0, 0]; for (let i = 0; i < P.count; i++) { q[0] = P.getX(i); q[1] = P.getY(i); q[2] = P.getZ(i); const d = clamp(all(q), -cell * 0.6, cell * 0.6); P.setXYZ(i, q[0] - N.getX(i) * d, q[1] - N.getY(i) * d, q[2] - N.getZ(i) * d); } } // onto the true surface: large cells leave no peaks
+  const c = { belt: new T.Color('#4a3426'), skin: new T.Color('#a87552'), hair: new T.Color(helmet ? '#8a7a58' : hair), robe: new T.Color('#ffffff'), wrap: new T.Color(mantle, mantle, mantle) };
+  for (let i = 0; i < P.count; i++) { const p = [P.getX(i), P.getY(i), P.getZ(i)], d = [skin(p), covers(p) - (fine ? 0.004 : 0.012), dRobe(p), dWrap(p)], k = d.indexOf(Math.min(...d)), q = k === 2 && belt && Math.abs(p[1] - j.pelvis[1] - 0.1) < 0.028 ? c.belt : [c.skin, c.hair, c.robe, c.wrap][k]; col[i * 3] = q.r; col[i * 3 + 1] = q.g; col[i * 3 + 2] = q.b; tint[i] = k > 1 ? 1 : 0; }
+  g.setAttribute('color', new T.BufferAttribute(col, 3)); g.setAttribute('aTint', new T.BufferAttribute(tint, 1)); return g;
+}

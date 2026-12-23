@@ -3,14 +3,15 @@ title:
   zh: "亚比该：拦阻大卫报仇的聪明妇人"
   en: "Abigail: the wise woman who stopped David's revenge"
 summary:
-  zh: "拿八羞辱大卫的人，大卫要去报仇，拿八的妻子亚比该带着礼物迎上去求情，拦住了他。怒气、智慧和使人和睦的勇气。"
-  en: "Nabal insults David's men and David sets out for revenge, but Nabal's wife Abigail meets him with gifts and pleads, stopping him. Anger, wisdom and the courage to make peace."
+  zh: "拿八辱骂大卫的人，大卫要去报仇。拿八的妻子亚比该带着食物迎上去求情，大卫听了她的话。"
+  en: "Nabal insults David's men, and David sets out for revenge. Nabal's wife Abigail goes to meet him with food and pleads with him, and David listens."
 unit: story-kings
 order: 6
 minutes: 6
 status: published
 review: checked
 art: bridge-reconcile
+steps: true
 scripture:
   - ref: 撒母耳记上 25:32-33
     refEn: 1 Samuel 25:32-33
@@ -24,67 +25,82 @@ scripture:
       en: "A gentle answer turns away wrath, but a harsh word stirs up anger."
 reflect:
   - { zh: "你最近有没有在气头上，想要“亲手报仇”的时候？", en: "Have you recently been angry enough to want to “avenge yourself with your own hand”?" }
-  - { zh: "亚比该冒险去劝阻大卫。你身边有没有需要有人站出来劝和的事？", en: "Abigail took a risk to stop David. Is there a situation near you where someone needs to step in as a peacemaker?" }
+  - { zh: "大卫在气头上听了亚比该的劝。你生气的时候，听得进谁的话？", en: "David listened to Abigail while he was angry. When you are angry, whose words can you hear?" }
 check:
-  - q: { zh: "大卫为什么要去找拿八报仇？", en: "Why did David set out for revenge on Nabal?" }
+  - q: { zh: "大卫派人请富户拿八随手给些东西，拿八拒绝了，还辱骂他们。大卫听了以后怎样做（撒上 25:13）？", en: "David sent men to ask the rich man Nabal for whatever he could give. Nabal refused and insulted them. What did David do when he heard (1 Samuel 25:13)?" }
+    section: 1
     options:
-      - { zh: "拿八的牧人抢走了大卫的羊", en: "Nabal's shepherds stole David's sheep" }
-      - { zh: "拿八拒绝给食物，还羞辱大卫的仆人", en: "Nabal refused food and insulted David's men" }
-      - { zh: "拿八向扫罗告发了大卫的行踪", en: "Nabal reported David's location to Saul" }
+      - { zh: "再派人去，好好解释一次", en: "He sent men again to explain politely" }
+      - { zh: "叫众人都带上刀，跟他去", en: "He told his men to put on their swords and follow him" }
+      - { zh: "离开那里，去别处找食物", en: "He left to look for food elsewhere" }
     answer: 1
-    explain: { zh: "大卫的人曾在旷野保护拿八的牧人（撒上 25:15-16），剪羊毛时大卫派人去要些食物，拿八却说“大卫是谁？”还羞辱他们（25:10-11）。大卫就带四百人去报仇。", en: "David's men had protected Nabal's shepherds in the wilderness (1 Samuel 25:15-16). At shearing time David asked for food, but Nabal said, “Who is David?” and insulted them (25:10-11). David set out with four hundred men for revenge." }
-  - q: { zh: "大卫为什么称赞亚比该？", en: "Why did David praise Abigail?" }
+    explain: { zh: "约有四百人带着刀跟随大卫上去。大卫起誓，要在天亮以前把拿八家的男丁都杀掉（撒上 25:22）。", en: "About four hundred men followed David with their swords. He swore to kill every male of Nabal's household before morning (1 Samuel 25:22)." }
+  - q: { zh: "大卫要去杀拿八一家，亚比该在路上求他不要流无辜人的血。她说，大卫现在不报仇，将来会怎样（撒上 25:30-31）？", en: "David was on his way to kill Nabal's household, and Abigail begged him not to shed innocent blood. What did she say would come of it later if he took no revenge (1 Samuel 25:30-31)?" }
+    section: 2
     options:
-      - { zh: "她拦阻他亲手报仇流血", en: "She kept him from avenging himself with bloodshed" }
-      - { zh: "她答应劝丈夫向大卫道歉", en: "She promised her husband would apologize" }
-      - { zh: "她送来的食物救了他的军队", en: "Her food saved his starving army" }
-    answer: 0
-    explain: { zh: "大卫对亚比该说：“你和你的见识也当称赞；因为你今日拦阻我亲手报仇、流人的血”（撒上 25:32-33）。她带来的食物固然有用，大卫感谢的却是她使他免于犯罪。", en: "David said to Abigail, “blessed is your discretion, and blessed are you, who have kept me today from blood guiltiness, and from avenging myself with my own hand” (1 Samuel 25:33). Her food helped, but David thanked her above all for keeping him from sin." }
-  - q: { zh: "亚比该知道大卫要来报仇以后，怎样做？", en: "When Abigail learned David was coming for revenge, what did she do?" }
+      - { zh: "扫罗会不再追捕他", en: "Saul would stop hunting him" }
+      - { zh: "拿八会分给他田地", en: "Nabal would give him some land" }
+      - { zh: "他作王时不会心里不安", en: "As king, he would have no guilt on his heart" }
+    answer: 2
+    explain: { zh: "亚比该说，神必立大卫作王。他现在若不亲手报仇，到那时就不必为流过无辜人的血心里不安。", en: "Abigail said that God would make David king. If he did not take revenge now, he would not then have to live with having shed innocent blood." }
+  - q: { zh: "亚比该带着食物迎接大卫，求他不要报仇。大卫听完以后怎样回答（撒上 25:32-35）？", en: "Abigail met David with food and begged him not to take revenge. How did David answer (1 Samuel 25:32-35)?" }
+    section: 3
     options:
-      - { zh: "带着食物亲自去迎接", en: "Took food and went to meet him herself" }
-      - { zh: "派仆人去向扫罗告发", en: "Sent a servant to inform Saul" }
-      - { zh: "躲起来等大卫离开", en: "Hid until David left" }
+      - { zh: "称颂神差她来，叫她平安回家", en: "He praised God for sending her and told her to go home in peace" }
+      - { zh: "收下食物，仍然去找拿八算账", en: "He took the food and still went after Nabal" }
+      - { zh: "说拿八要亲自来道歉才肯罢手", en: "He said that Nabal had to come and apologize himself" }
     answer: 0
-    explain: { zh: "“亚比该急忙将二百饼，两皮袋酒，五只收拾好了的羊……都驮在驴上”（撒上 25:18），亲自去迎接大卫。这一课说，她请大卫不要让自己将来因为流无辜人的血而心里不安。", en: "Abigail quickly took two hundred loaves, two skins of wine and five sheep ready dressed, loaded them on donkeys (1 Samuel 25:18), and went to meet David herself. The lesson says she urged David not to burden his conscience by shedding innocent blood." }
+    explain: { zh: "大卫说，是神借她拦阻了自己亲手报仇、流人的血。她若不快来，到天亮拿八家的男丁就一个也不留了（撒上 25:33-34）。", en: "David said that God had used her to keep him from taking revenge and shedding blood. If she had not hurried, no male of Nabal's household would have been left by morning (1 Samuel 25:33-34)." }
+  - type: match
+    q: { zh: "亚比该拦阻大卫的故事里，谁做了哪件事？", en: "In the story of Abigail stopping David, who did what?" }
+    section: 5
+    pairs:
+      - { left: { zh: "拿八", en: "Nabal" }, right: { zh: "辱骂大卫派来的人", en: "Insulted the men whom David sent" } }
+      - { left: { zh: "拿八的一个仆人", en: "One of Nabal's servants" }, right: { zh: "把祸事临近告诉亚比该", en: "Told Abigail that disaster was near" } }
+      - { left: { zh: "亚比该", en: "Abigail" }, right: { zh: "带着食物去迎接大卫", en: "Went to meet David with food" } }
+      - { left: { zh: "大卫", en: "David" }, right: { zh: "听了劝，没有报仇", en: "Listened, and did not take revenge" } }
+    explain: { zh: "见撒母耳记上 25:10-11、25:14-17、25:18-20 和 25:35。仆人说拿八性情凶暴，没有人敢和他说话，所以来找亚比该。", en: "See 1 Samuel 25:10-11, 25:14-17, 25:18-20 and 25:35. The servant came to Abigail because, he said, Nabal was such a worthless fellow that no one could speak to him." }
 ---
 
-## 拿八和亚比该 | Nabal and Abigail
+## 剪羊毛的日子 | Sheep-shearing time
 
-“在玛云有一个人，他的产业在迦密，是一个大富户……那人名叫拿八，是迦勒族的人；他的妻名叫亚比该，是聪明俊美的妇人。拿八为人刚愎凶恶”（撒上 25:2-3）。<br>
-“There was a man in Maon, whose possessions were in Carmel; and the man was very great ... Now the name of the man was Nabal; and the name of his wife Abigail. This woman was intelligent and had a beautiful face; but the man was surly and evil in his doings” (1 Samuel 25:2-3).
+拿八是个大富户，为人刚愎凶恶。他的妻子亚比该聪明俊美（撒上 25:2-3）。<br>
+Nabal was a very rich man, and he was harsh and did evil. His wife Abigail was intelligent and beautiful (1 Samuel 25:2-3).
 
-那时大卫正在躲避扫罗，他的人曾在旷野保护拿八的牧人（撒上 25:15-16）。大卫派人去，在剪羊毛的节期向拿八要一些食物。拿八回答：“大卫是谁？耶西的儿子是谁？……我岂可将饮食和为我剪羊毛人所宰的肉给我不知道从哪里来的人呢？”（撒上 25:10-11）。<br>
-At that time David was hiding from Saul, and his men had protected Nabal's shepherds in the wilderness (1 Samuel 25:15-16). David sent men at the sheep-shearing festival to ask Nabal for some food. Nabal answered, “Who is David? Who is the son of Jesse? ... Shall I then take my bread, my water, and my meat that I have killed for my shearers, and give it to men who I don't know where they come from?” (1 Samuel 25:10-11).
+大卫那时在旷野躲避扫罗，他的人保护过拿八的牧人（撒上 25:15-16）。剪羊毛的时候，大卫派人去问安，说这是好日子，请拿八随手给些东西（撒上 25:5-8）。拿八说：“大卫是谁？”他说不能把饮食给来历不明的人（撒上 25:10-11）。<br>
+At that time David was in the wilderness, hiding from Saul, and his men had protected Nabal's shepherds (1 Samuel 25:15-16). At shearing time David sent men to greet Nabal. They said that it was a good day, and asked for whatever he could give (1 Samuel 25:5-8). Nabal said, “Who is David?” He would not give his food to men when he did not know where they came from (1 Samuel 25:10-11).
 
-## 大卫的怒气 | David's anger
+## 赶来的四百人 | Four hundred men on the way
 
-大卫听了，对跟随他的人说：“你们各人都要带上刀！”“跟随大卫上去的约有四百人”（撒上 25:13）。大卫起誓，要在天亮以前杀尽拿八家里所有的男丁（撒上 25:22）。羞辱他的只有拿八一个人。<br>
-When David heard this, he said to his men, “Every man put on his sword!” “About four hundred men followed David” (1 Samuel 25:13). David swore to kill every male in Nabal's household before morning (1 Samuel 25:22). Only Nabal had insulted him.
+大卫说，拿八以恶报善，就带着约四百人上路，起誓要杀尽他家的男丁（撒上 25:13、21-22）。可是辱骂大卫的只有拿八一个人。<br>
+David said that Nabal had repaid good with evil. He set out with about four hundred men and swore to kill all the males of Nabal's household (1 Samuel 25:13, 21-22). Yet the insult had come from Nabal alone.
 
-## 亚比该的行动 | Abigail acts
+一个仆人把这事告诉了亚比该。他说，大卫的人昼夜保护过他们，现在祸患要临到全家了（撒上 25:14-17）。亚比该急忙预备了饼、酒、羊和果饼，驮在驴上，没有告诉丈夫（撒上 25:18-19）。<br>
+A servant told Abigail. He said that David's men had protected them day and night, and that disaster was now coming on the whole house (1 Samuel 25:14-17). Abigail quickly prepared bread, wine, sheep and cakes of fruit, and loaded them on donkeys. She did not tell her husband (1 Samuel 25:18-19).
 
-一个仆人告诉了亚比该。“亚比该急忙将二百饼，两皮袋酒，五只收拾好了的羊……都驮在驴上”（撒上 25:18），亲自去迎接大卫。“亚比该见大卫，便急忙下驴，在大卫面前脸伏于地叩拜，俯伏在大卫的脚前”，说：“我主啊，愿这罪归我！”（撒上 25:23-24）。<br>
-A servant told Abigail what had happened. “Then Abigail hurried and took two hundred loaves of bread, two containers of wine, five sheep ready dressed ... and laid them on donkeys” (1 Samuel 25:18), and went herself to meet David. “When Abigail saw David, she hurried and got off her donkey, and fell before David on her face, and bowed herself to the ground,” saying, “On me, my lord, on me be the blame!” (1 Samuel 25:23-24).
+## 亚比该迎上去 | Abigail goes to meet him
 
-她提醒大卫，神必为他“建立坚固的家，因我主为耶和华争战”（撒上 25:28）。她请大卫不要让自己将来因为流无辜人的血而心里不安（撒上 25:31）。<br>
-She reminded David that the Lord “will certainly make my lord a sure house, because my lord fights Yahweh's battles” (1 Samuel 25:28). She urged him not to carry the burden of having shed blood without cause (1 Samuel 25:31).
+亚比该正下山坡的时候，遇见了大卫。她急忙下驴，俯伏在他脚前（撒上 25:20-24）。<br>
+Abigail met David on the way down the mountain. She quickly got off her donkey and fell at his feet (1 Samuel 25:20-24).
 
-## 大卫听劝 | David listens
+她把食物送给大卫的人。她说，神必为大卫建立坚固的家，因为大卫为神争战（撒上 25:27-28）。她求他不要亲手报仇、流无辜人的血，免得作王以后心里不安（撒上 25:30-31）。<br>
+She gave the food to David's men. She said that God would build David a lasting house, because he fought God's battles (1 Samuel 25:27-28). She begged him not to take revenge himself or shed innocent blood, so that he would not grieve over it when he was king (1 Samuel 25:30-31).
 
-大卫说：“耶和华─以色列的神是应当称颂的，因为他今日使你来迎接我。你和你的见识也当称赞；因为你今日拦阻我亲手报仇、流人的血”（撒上 25:32-33）。<br>
-David said, “Blessed is Yahweh, the God of Israel, who sent you today to meet me! Blessed is your discretion, and blessed are you, who have kept me today from blood guiltiness, and from avenging myself with my own hand” (1 Samuel 25:32-33).
+## 后来的事 | What came afterward
 
-后来拿八醒了酒，听说了这些事，“就魂不附体，身僵如石头一般。过了十天，耶和华击打拿八，他就死了”（撒上 25:37-38）。大卫说，神“阻止仆人行恶”（撒上 25:39）。后来大卫娶了亚比该为妻。<br>
-Later, when Nabal had sobered up and heard what had happened, “his heart died within him, and he became as a stone. About ten days later, Yahweh struck Nabal, so that he died” (1 Samuel 25:37-38). David said the Lord “has kept back his servant from evil” (1 Samuel 25:39). Later David took Abigail as his wife.
+大卫收下食物，没有去杀人（撒上 25:35）。第二天早晨，拿八醒了酒，亚比该把事情告诉他，他就“身僵如石头一般”（撒上 25:37）。<br>
+David accepted the food and killed no one (1 Samuel 25:35). The next morning, when Nabal was sober again, Abigail told him what had happened, and “he became as a stone” (1 Samuel 25:37).
 
-## 怒气、智慧和和睦 | Anger, wisdom, and peace
+过了十天，耶和华击打拿八，他就死了（撒上 25:38）。这里说的是拿八一个人的事。经文没有说别人生病或者突然去世是神的惩罚。<br>
+About ten days later Yahweh struck Nabal, and he died (1 Samuel 25:38). This is about Nabal alone. The text does not say that other people's illness or sudden death is a punishment from God.
 
-“回答柔和，使怒消退；言语暴戾，触动怒气”（箴 15:1）。“你们各人要快快地听，慢慢地说，慢慢地动怒，因为人的怒气并不成就神的义”（雅 1:19-20）。神说：“伸冤在我，我必报应”（罗 12:19）。耶稣说：“使人和睦的人有福了！因为他们必称为神的儿子”（太 5:9）。<br>
-“A gentle answer turns away wrath, but a harsh word stirs up anger” (Proverbs 15:1). “let every man be swift to hear, slow to speak, and slow to anger; for the anger of man doesn't produce the righteousness of God” (James 1:19-20). God says, “Vengeance belongs to me; I will repay” (Romans 12:19). Jesus said, “Blessed are the peacemakers, for they shall be called children of God” (Matthew 5:9).
+大卫听见拿八死了，就称颂神，因为神为他伸了冤，又阻止了他行恶。后来他娶了亚比该为妻（撒上 25:39-42）。<br>
+When David heard that Nabal was dead, he praised God for taking up his case and for keeping him from doing evil. Later he took Abigail as his wife (1 Samuel 25:39-42).
 
-大卫在气头上差一点杀了许多没有得罪他的人，亚比该的智慧和勇气拦阻了他；大卫也有谦卑的心，肯听人劝。<br>
-In his anger David nearly killed many people who had done him no wrong, and Abigail's wisdom and courage stopped him; David, for his part, was humble enough to listen.
+## 怒气和劝和 | Anger and making peace
 
-“生气的时候”一课讲怎样面对怒气，“大卫和约拿单：立约的友谊”一课讲大卫逃避扫罗的那段日子。<br>
-The lesson on anger discusses how to handle anger, and the lesson on David and Jonathan covers the years when David was fleeing from Saul.
+雅各书劝人慢慢地动怒（雅 1:19）。大卫在怒气里差一点杀了没有得罪他的人。亚比该来劝，他肯听。<br>
+James tells people to be slow to anger (James 1:19). In his anger David nearly killed people who had done him no wrong. Abigail came and pleaded, and he was willing to listen.
+
+温和的话不一定能使凶暴的人停下来。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
+Gentle words do not always make a violent person stop. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help.
