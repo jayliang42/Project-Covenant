@@ -43,10 +43,10 @@ check:
         right: { zh: "《论语》里的孔子", en: "Confucius in the Analects" }
       - left: { zh: "没有永恒、全能的创造主", en: "There is no eternal, all-powerful creator" }
         right: { zh: "佛教僧人向智尊者", en: "The Buddhist monk Nyanaponika" }
-      - left: { zh: "耶稣是使者，不是神的儿子", en: "Jesus is a messenger and not God’s son" }
+      - left: { zh: "耶稣应当受尊敬，但不该称他为神的儿子", en: "Jesus deserves honor, and he should not be called God’s son" }
         right: { zh: "伊斯兰教", en: "Islam" }
     explain: { zh: "这几家的说法很不一样，说的人都很认真。尊重一个人，包括把他说的话当真，不替他改成“其实大家都一样”。", en: "These traditions say very different things, and they are in earnest. To respect people includes taking their words seriously, without turning them into “you all mean the same”." }
-  - q: { zh: "保罗说，若基督没有复活，他传的和人所信的都是枉然（哥林多前书 15:14）。从这句话可以看出什么？", en: "Paul says that if Christ has not been raised, his preaching and the faith of his hearers are in vain (1 Corinthians 15:14). What does this show?" }
+  - q: { zh: "保罗说，若基督（就是耶稣）没有复活，他传的和人所信的都是枉然（哥林多前书 15:14）。从这句话可以看出什么？", en: "Paul says that if Christ, that is Jesus, has not been raised, his preaching and the faith of his hearers are in vain (1 Corinthians 15:14). What does this show?" }
     section: 4
     options:
       - { zh: "他把信仰系在一件可以落空的事上", en: "He ties the faith to something that could prove empty" }
@@ -75,6 +75,10 @@ sources:
     url: "https://quran.com/4/171"
     kind: primary
     supports: { zh: "耶稣是真主的使者；真主没有儿子", en: "Jesus is a messenger of God; God has no son" }
+  - label: { zh: "《古兰经》4:157（Quran.com）", en: "Qur’an 4:157 (Quran.com)" }
+    url: "https://quran.com/4/157"
+    kind: primary
+    supports: { zh: "耶稣没有被杀，也没有被钉十字架", en: "Jesus was not killed or crucified" }
   - label: { zh: "犹太人怎样看耶稣？（My Jewish Learning）", en: "What do Jews believe about Jesus? (My Jewish Learning)" }
     url: "https://www.myjewishlearning.com/article/what-do-jews-believe-about-jesus/"
     kind: reference
@@ -90,24 +94,24 @@ sources:
 冬天，你收到一条手织的围巾，上面没有名字。针脚很密，看得出织的人很用心。可是她是谁？为什么送给你？围巾说不出来。要等她来敲门，自己告诉你。<br>
 One winter you receive a hand-knitted scarf, and there is no name on it. The stitches are close, and you can see that someone took trouble. But who is she? Why did she give it to you? The scarf cannot say. You have to wait until she knocks at your door and tells you.
 
-世界的规律和人的良心，最多叫人想到一位创造者。要认识他，需要他自己开口。<br>
-The order of the world and our conscience can at most make a person think of a maker. To know him, we need him to speak.
+世界的规律和人的良心，可以叫人想到一位创造者。要像认识一个人那样认识他，还需要他自己开口。<br>
+The order of the world and our conscience can make a person think of a maker. To know him as we know a person, we also need him to speak.
 
 ## 几家怎样说 | What several traditions say
 
-- **孔子**敬重天。他也问：“天何言哉？”四季运行，百物生长，天没有说话。<br>
-  **Confucius** honored Heaven. He also asked, “Does Heaven speak?” The seasons go round and all things grow, and Heaven says nothing.
+- **孔子**敬重天。有一次他说自己不想多说话，就拿天作例子：“天何言哉？”天不用说话，四季照样运行，百物照样生长。他心里的天有多像一位有心意的神，学者看法不同。<br>
+  **Confucius** honored Heaven. Once he said that he would rather not speak, and he took Heaven as his example: “Does Heaven speak?” Heaven needs no words, and still the seasons go round and all things grow. Scholars differ on how far he thought of Heaven as a God with a mind and a will.
 - **佛教**僧人向智尊者说，佛陀的教导里没有永恒、全能的创造主；佛陀教人怎样止息苦。<br>
   The **Buddhist** monk Nyanaponika says that the Buddha's teaching has no eternal, all-powerful creator. The Buddha taught how suffering comes to an end.
 - **犹太教**相信，独一的神对以色列人说过话。弥赛亚，就是神应许的王，要带来普世的和平；犹太教不认为耶稣是这位王。<br>
   **Judaism** believes that the one God spoke to Israel. The Messiah, the king whom God promised, is to bring peace to the whole world, and Judaism does not hold Jesus to be this king.
-- **伊斯兰教**相信，独一的神借着使者说话，耶稣是其中一位，很受尊敬。<br>
-  **Islam** believes that the one God spoke through messengers. Jesus is one of them, and he is held in honor.
+- **伊斯兰教**相信，独一的神借着使者说话，耶稣是其中一位，很受尊敬。《古兰经》说，他不是神的儿子，也没有被钉十字架。<br>
+  **Islam** believes that the one God spoke through messengers. Jesus is one of them, and he is held in honor. The Qur'an says that he is not God's son and that he was not crucified.
 
 ## 基督徒指着一个人 | Christians point to a person
 
-基督徒说，那位创造者来敲门了。约翰福音写道：“从来没有人看见神，只有在父怀里的独生子将他表明出来”（约翰福音 1:18）。“独生子”说的是耶稣。<br>
-Christians say that the maker did come and knock. John's Gospel says, “No one has seen God at any time. The one and only Son, who is in the bosom of the Father, has declared him” (John 1:18). “The one and only Son” means Jesus.
+基督徒说，那位创造者来敲门了。约翰福音写道：“从来没有人看见神，只有在父怀里的独生子将他表明出来”（约翰福音 1:18）。“父”是耶稣对神的称呼，“独生子”说的是耶稣。基督徒相信，神只有一位，耶稣就是神，他成了人。<br>
+Christians say that the maker did come and knock. John's Gospel says, “No one has seen God at any time. The one and only Son, who is in the bosom of the Father, has declared him” (John 1:18). “The Father” is what Jesus calls God, and “the one and only Son” means Jesus. Christians believe that there is one God, and that Jesus is himself God, who became human.
 
 所以，你问基督徒神是怎样的，他会请你看耶稣怎样待人。你爱一个人，光传话不够，你会亲自去。很多基督徒觉得，神若是爱人的，也会这样做。<br>
 So when you ask Christians what God is like, they invite you to look at how Jesus treated people. If you love someone, a message is too little, and you go yourself. Many Christians feel that a God who loves people would do the same.
@@ -117,8 +121,8 @@ So when you ask Christians what God is like, they invite you to look at how Jesu
 有人会说：“好些宗教都说自己从神那里听到了什么。再多一家，能说明什么？”<br>
 Someone may say, “Many religions claim to have heard something from God. What does one more claim show?”
 
-说得对，光是宣称，说明不了什么。基督徒的说法系在一个人身上，他活在一世纪的加利利和耶路撒冷。早期的传道人保罗说，若基督没有复活，信他就是枉然（哥林多前书 15:14）。这样的说法可以查，也可能查出是错的。<br>
-That is right: a claim alone shows nothing. The Christian claim is tied to one man, who lived in Galilee and Jerusalem in the first century. Paul, an early preacher, says that if Christ has not been raised, the faith is in vain (1 Corinthians 15:14). A claim like this can be examined, and it could be found false.
+说得对，光是宣称，说明不了什么。基督徒的说法系在一个人身上，他活在一世纪的加利利和耶路撒冷。早期的传道人保罗说，若基督没有复活，信他就是枉然（哥林多前书 15:14）。“基督”就是弥赛亚，保罗这样称呼耶稣。这样的说法可以查，也可能查出是错的。<br>
+That is right: a claim alone shows nothing. The Christian claim is tied to one man, who lived in Galilee and Jerusalem in the first century. Paul, an early preacher, says that if Christ has not been raised, the faith is in vain (1 Corinthians 15:14). “Christ” is the Greek word for Messiah, and Paul uses it for Jesus. A claim like this can be examined, and it could be found false.
 
 那么，先看看这个人。<br>
 So let us look at the man first.
