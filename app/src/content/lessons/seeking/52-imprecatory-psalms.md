@@ -3,14 +3,15 @@ title:
   zh: "诗篇里求神报应的祷告，怎么读？"
   en: "How should we read the psalms that call down judgment?"
 summary:
-  zh: "诗篇里有求神敲碎仇敌牙齿的祷告，耶稣却教人爱仇敌。这些咒诅诗为什么在圣经里，教会历史上的几种看法，基督徒今天能这样祷告吗？"
-  en: "Some psalms ask God to break the enemy's teeth, yet Jesus taught love for enemies. Why these psalms are in the Bible, views from church history, and whether Christians can pray them today."
+  zh: "有些诗篇求神惩罚仇敌，话说得很重。这一课看这些诗说了什么，看基督徒怎样读它们，也看心里有恨的人可以怎样做。"
+  en: "Some psalms ask God to punish enemies, in very harsh words. This lesson looks at what these psalms say, at how Christians read them, and at what a person who feels hatred can do."
 unit: hard-questions
 order: 21
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: lyre-dawn
+steps: true
 scripture:
   - ref: 诗篇 94:1-2
     refEn: Psalm 94:1-2
@@ -20,76 +21,96 @@ scripture:
   - ref: 诗篇 62:8
     refEn: Psalm 62:8
     text:
-      zh: "你们众民当时时倚靠他，在他面前倾心吐意；神是我们的避难所。（细拉）"
+      zh: "你们众民当时时倚靠他，在他面前倾心吐意；神是我们的避难所。"
       en: "Trust in him at all times, you people. Pour out your heart before him. God is a refuge for us."
 reflect:
-  - { zh: "你曾经对伤害你的人有过很强烈的愤怒吗？你把这份愤怒告诉过神吗？", en: "Have you felt intense anger toward someone who hurt you? Have you told God about that anger?" }
-  - { zh: "耶稣在十字架上说“父啊！赦免他们”。这对你怎样处理仇恨有什么启发？", en: "On the cross Jesus said, “Father, forgive them.” How does this shape the way you deal with hatred?" }
+  - { zh: "这些诗里，哪一句让你最难受，或者最明白？", en: "Which line of these psalms troubles you most, or which do you understand best?" }
+  - { zh: "你有没有一句话，觉得不可以对神说？不想写出来也可以。", en: "Is there something you feel you may not say to God? You need not write it down." }
 check:
-  - q: { zh: "下面哪一篇一般被认为是咒诅诗？", en: "Which of these is generally considered an imprecatory psalm?" }
+  - q: { zh: "《诗篇》109 篇的诗人求神惩罚害他的人。照诗里说，那人做过什么（诗 109:16）？", en: "The writer of Psalm 109 asks God to punish the man who harmed him. According to the psalm, what had that man done (Psalm 109:16)?" }
+    section: 1
     options:
-      - { zh: "诗篇 109 篇", en: "Psalm 109" }
-      - { zh: "诗篇 23 篇", en: "Psalm 23" }
-      - { zh: "诗篇 100 篇", en: "Psalm 100" }
-    answer: 0
-    explain: { zh: "一般被看作咒诅诗的有诗篇 55、59、69、79、109 和 137 篇，诗篇 109 篇是其中一篇。", en: "Psalms 55, 59, 69, 79, 109, and 137 are generally considered imprecatory, and Psalm 109 is one of them." }
-  - q: { zh: "罗马书 12:19 说，伸冤是谁的事？", en: "According to Romans 12:19, whose is vengeance?" }
-    options:
-      - { zh: "受害者的家族", en: "The victim's family" }
-      - { zh: "主", en: "The Lord" }
-      - { zh: "受害者自己", en: "The victim" }
+      - { zh: "欠了他许多钱，却逃到外国去了", en: "He owed him money and fled abroad" }
+      - { zh: "逼迫困苦伤心的人，要治死他们", en: "He persecuted the poor, to kill them" }
+      - { zh: "拜了别国的神，又拆毁了祭坛", en: "He served foreign gods and broke the altar" }
     answer: 1
-    explain: { zh: "罗马书 12:19 说，亲爱的弟兄，不要自己伸冤，宁可让步，听凭主怒，因为经上记着：主说，伸冤在我，我必报应。咒诅诗把愤怒交给神，没有自己动手报复。", en: "Romans 12:19: leave room for God's wrath instead of avenging yourselves, for it is written, vengeance is mine, I will repay, says the Lord. The imprecatory psalms hand anger to God instead of taking revenge." }
-  - q: { zh: "这一课指出，这些求报应的祷告是向谁说的？", en: "According to this lesson, to whom are these prayers for vengeance spoken?" }
+    explain: { zh: "诗里说，那人不想施恩，却逼迫困苦、穷乏和伤心的人，要把他们治死（诗 109:16）。这样重的话，是受欺压的人说的。也有人认为，从 6 节到 20 节，诗人是在转述仇敌咒他的话。", en: "The psalm says that the man showed no kindness, and persecuted the poor, the needy and the broken-hearted, to kill them (Psalm 109:16). These harsh words come from someone who was oppressed. Some think that in verses 6 to 20 the poet is repeating his enemies' curse on him." }
+  - q: { zh: "启示录里，为信仰被杀的人大声问神，还要多久才替他们伸冤。他们得到什么回应（启 6:11）？", en: "In Revelation, people who were killed for their faith cry out and ask God how long it will be until he avenges them. What answer do they receive (Revelation 6:11)?" }
+    section: 4
     options:
-      - { zh: "向神说的，求神来审判", en: "To God, asking him to judge" }
-      - { zh: "向仇敌当面说的，要吓退他们", en: "To the enemies' faces, to frighten them off" }
-      - { zh: "向众人宣告的，号召大家报仇", en: "To the people, calling them to take revenge" }
+      - { zh: "神责备他们，叫他们先去原谅仇敌", en: "God rebukes them and tells them to forgive first" }
+      - { zh: "神当时就惩罚了杀害他们的人", en: "God punishes their killers at that very moment" }
+      - { zh: "神给他们白衣，叫他们再等一等", en: "They are given white robes and told to wait a while" }
+    answer: 2
+    explain: { zh: "他们得了白衣，又听见说还要安息片时（启 6:11）。经文没有记下责备的话。可是他们还要等，因为别的信徒也会被杀。这个回答并不容易听。", en: "They are given white robes and told to rest a while longer (Revelation 6:11). The text records no rebuke. Yet they must still wait, because other believers will be killed too. This is not an easy answer to hear." }
+  - q: { zh: "《诗篇》139 篇的诗人对神说，他切切地恨恶神的仇敌。说完以后，他接着求神做什么（诗 139:23-24）？", en: "The writer of Psalm 139 tells God that he hates God's enemies with perfect hatred. What does he ask God to do right after that (Psalm 139:23-24)?" }
+    section: 5
+    options:
+      - { zh: "察看他的心，看他有没有恶行", en: "Search his own heart for any wicked way" }
+      - { zh: "把这些仇敌交给他，由他惩罚", en: "Hand these enemies over for him to punish" }
+      - { zh: "使他忘记仇敌，心里不再生气", en: "Let him forget his enemies and his anger" }
     answer: 0
-    explain: { zh: "这一课说，这些祷告是向神说的，求神来审判，诗人没有说要自己动手。“耶和华啊，你是伸冤的神”（诗 94:1）。新约也说：“伸冤在我，我必报应”（罗 12:19）。", en: "The lesson says these prayers are spoken to God, asking him to judge; the psalmist does not say he will act himself. Psalm 94:1 calls Yahweh the God to whom vengeance belongs, and the New Testament says vengeance belongs to the Lord (Romans 12:19)." }
+    explain: { zh: "诗人请神察看他的心思，看他里面有什么恶行没有，并且引导他（诗 139:23-24）。他把恨也放在神面前。这不是说，受伤害的人有错。", en: "The poet asks God to search his thoughts, to see whether there is any wicked way in him, and to lead him (Psalm 139:23-24). He lays his hatred before God as well. This does not mean that a person who was hurt is at fault." }
 sources:
-  - label: { zh: "Felix Just，“《时辰祈祷》省略的诗篇”（Catholic Resources）", en: "Felix Just, “Psalter Omissions in the Liturgy of the Hours” (Catholic Resources)" }
-    url: "https://1981.catholic-resources.org/LoH/Psalter-Omissions.html"
+  - label: { zh: "诗篇 109:6 的注释（Ellicott 等，Bible Hub）", en: "Commentaries on Psalm 109:6 (Ellicott and others; Bible Hub)" }
+    url: "https://biblehub.com/commentaries/psalms/109-6.htm"
     kind: reference
-    supports: { zh: "诗篇 58、83、109 篇整篇省略，另有一些诗篇省略了部分经节", en: "Psalms 58, 83 and 109 are omitted entirely, and verses are omitted from other psalms" }
-  - label: { zh: "咒诅诗（维基百科）", en: "Imprecatory Psalms (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Imprecatory_Psalms"
+    supports: { zh: "有人认为 109:6-20 是诗人引用仇敌咒诅他的话；Ellicott 觉得说得通，但不太可能", en: "Some argue that 109:6-20 quotes the enemies' curse on the psalmist; Ellicott finds this tenable but improbable" }
+  - label: { zh: "奥古斯丁《诗篇讲解》137 篇（New Advent）", en: "Augustine, Exposition on Psalm 137 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/1801137.htm"
+    kind: primary
+    supports: { zh: "巴比伦的婴孩指刚生出来的恶念，要趁它还小就除掉", en: "The little ones of Babylon are evil desires at their birth, to be destroyed while they are little" }
+  - label: { zh: "路易斯与咒诅诗（《今日基督教》，2025）", en: "On C. S. Lewis and the cursing psalms (Christianity Today, 2025)" }
+    url: "https://www.christianitytoday.com/2025/03/c-s-lewis-reflections-study-psalms-lament-grief-suffering-ferocious-parts"
+    supports: { zh: "路易斯说，这些诗提醒人，世上有恶，神恨恶它；人的恨要用基督的教导来过滤", en: "Lewis says that these psalms remind us that wickedness exists and is hateful to God; anger must be filtered through the teaching of Christ" }
+  - label: { zh: "路易斯怎样读错了咒诅诗（瓦克斯，福音联盟，2023）", en: "Trevin Wax, What C. S. Lewis Got Wrong About the Cursing Psalms (The Gospel Coalition, 2023)" }
+    url: "https://www.thegospelcoalition.org/blogs/trevin-wax/cs-lewis-cursing-psalms/"
+    kind: primary
+    supports: { zh: "路易斯认为这种恨不可赞成；瓦克斯说，耶稣和使徒引用这些诗，并不难为情，今天仍要这样祷告，自己不动手报复，也盼望恶人悔改", en: "Lewis held that this hatred cannot be approved; Wax replies that Jesus and the apostles quote these psalms without embarrassment, and that we should still pray them, without taking vengeance ourselves and in the hope that evildoers repent" }
 ---
 
-## 这些诗篇说了什么 | What these psalms say
+## 有人说了出来 | Someone said it aloud
 
-一般被看作咒诅诗的，有诗篇 55、59、69、79、109 和 137 篇，还有一些诗篇里有类似的句子。诗人求神：“求你将你的恼恨倒在他们身上，叫你的烈怒追上他们”（诗 69:24），“神啊，求你敲碎他们口中的牙”（诗 58:6）。诗篇 139 篇在赞美神全知全在以后，忽然说：“耶和华啊，恨恶你的，我岂不恨恶他们吗？……我切切地恨恶他们，以他们为仇敌”（诗 139:21-22）。<br>
-Psalms 55, 59, 69, 79, 109, and 137 are generally regarded as imprecatory, and similar lines appear in other psalms. The psalmists pray, “Pour out your indignation on them. Let the fierceness of your anger overtake them” (Psalm 69:24), and “Break their teeth, God, in their mouth” (Psalm 58:6). After praising God's knowledge and presence, Psalm 139 suddenly says, “Yahweh, don't I hate those who hate you? ... I hate them with perfect hatred. They have become my enemies” (Psalm 139:21-22).
+有人伤害了你，你可能恨他，也可能为自己的恨害怕。圣经里也有带着恨的祷告。《诗篇》109 篇的诗人说，有人向他以恶报善（诗 109:5）。他求神叫那人早死，叫那人的孩子讨饭，没有人可怜他们（诗 109:8-12）。<br>
+If someone has hurt you, you may hate him, and you may be frightened by your own hatred. The Bible also holds prayers spoken out of hatred. The writer of Psalm 109 says that someone repaid him evil for good (Psalm 109:5). He asks God to let that man die early, and his children beg with nobody to pity them (Psalm 109:8-12).
 
-耶稣却说：“要爱你们的仇敌，为那逼迫你们的祷告”（太 5:44）。他在十字架上祷告：“父啊！赦免他们；因为他们所做的，他们不晓得”（路 23:34）。这两者怎样放在一起？<br>
-Yet Jesus said, “love your enemies ... pray for those who mistreat you and persecute you” (Matthew 5:44). On the cross he prayed, “Father, forgive them, for they don't know what they are doing” (Luke 23:34). How do these fit together?
+诗人把这些话说给神听，没有说自己要动手。可是诗里没有说，那些孩子做错过什么。<br>
+The poet says these things to God, and does not say that he will act himself. Yet the psalm does not say that those children had done anything wrong.
 
-## 几种理解 | Several understandings
+## 最难读的一首 | The hardest one
 
-教会历史上对这些诗篇有过不少解释：<br>
-Over church history these psalms have been explained in several ways:
+下面第二段提到杀害婴孩，你可以跳过那一段。<br>
+The second paragraph below mentions the killing of infants, and you may skip that paragraph.
 
-- **向神倾吐**：有人认为，这些诗让人把心里的痛苦和愤怒带到神面前。诗篇说：“在他面前倾心吐意”（诗 62:8）。<br>
-  **Pouring out to God**: some see them as a way of bringing pain and anger before God. A psalm says, “Pour out your heart before him” (Psalm 62:8).
-- **把报应交给神**：这些祷告是向神说的，求神来审判，诗人没有说要自己动手。“耶和华啊，你是伸冤的神”（诗 94:1）。新约也说：“伸冤在我，我必报应”（罗 12:19）。<br>
-  **Handing vengeance to God**: these prayers are addressed to God, asking him to judge; the psalmist does not say he will act himself. “Yahweh, you God to whom vengeance belongs” (Psalm 94:1). The New Testament says, “Vengeance belongs to me; I will repay” (Romans 12:19).
-- **预言或弥赛亚的话**：也有人把它们读成预言，或者读成弥赛亚的话。<br>
-  **Prophecy or the Messiah's words**: others read them as prophecy or as words of the Messiah.
-- **时代的产物**：还有人认为，这些话反映了写作时代的处境；也有人认为，其中一些句子是诗人在引用仇敌的话。<br>
-  **Products of their time**: others think these words reflect the setting in which they were written; still others think some lines quote the psalmist's enemies.
+巴比伦人毁了耶路撒冷，把许多人掳走。《诗篇》137 篇说，他们坐在河边哭，掳掠他们的人还要他们唱歌取乐（诗 137:1-3）。<br>
+The Babylonians destroyed Jerusalem and carried many people off. Psalm 137 says that they sat by the rivers and wept, and their captors demanded cheerful songs (Psalm 137:1-3).
 
-## 历史上的提醒 | Cautions from history
+诗的结尾对巴比伦说：“拿你的婴孩摔在磐石上的，那人便为有福”（诗 137:9）。前一句说，要照巴比伦待他们的样子报复（诗 137:8）。古代的奥古斯丁说，婴孩指刚生出来的恶念。可是这首诗讲的是一场真的战争。这一课不替这句话辩解。谁也不可以伤害孩子。<br>
+At its end the psalm says to Babylon, “Happy shall he be, who takes and dashes your little ones against the rock” (Psalm 137:9). The line before it speaks of paying Babylon back for what it did to them (Psalm 137:8). Augustine, long ago, said that the little ones are evil desires just born. But this psalm speaks of a real war. This lesson does not excuse the line. Nobody may harm a child.
 
-有学者说这些诗篇在神学上令人困惑。19 世纪有人说，很多基督徒读这些经文时是“半闭着眼睛”的。C. S. 路易斯提醒，人可能把自己的情绪和意见说成“耶和华如此说”。第二次梵蒂冈大公会议以后，天主教的日课删去了一些咒诅诗。<br>
-Some scholars call these psalms theologically puzzling. In the nineteenth century one writer said many Christians read these scriptures “with a half-closed eye.” C. S. Lewis warned that people may attach “Thus saith the Lord” to their own emotions and opinions. After the Second Vatican Council, some imprecatory psalms were removed from the Catholic Liturgy of the Hours.
+## 基督徒怎样读 | How Christians read them
 
-## 我们可以学到什么 | What we can learn
+作家路易斯说，这些诗里的恨不可以赞成。但是它们提醒人，世上有恶，神恨恶它。<br>
+The writer C. S. Lewis said that the hatred in these psalms cannot be approved. But they remind us that there is evil in the world, and that God hates it.
 
-启示录里，殉道者在神面前呼喊：“圣洁真实的主啊，你不审判住在地上的人，给我们伸流血的冤，要等到几时呢？”（启 6:10）。神没有责备他们的呼求。神关心不公义，也愿意听人的哭诉。<br>
-In Revelation the martyrs cry out before God, “How long, Master, the holy and true, until you judge and avenge our blood on those who dwell on the earth?” (Revelation 6:10). God does not rebuke their cry. He cares about injustice and is willing to hear a lament.
+作者瓦克斯不同意。他说，耶稣和使徒引用过这类诗，并不难为情，所以今天仍然可以这样祷告：求神拦住恶人，自己不去报复，也盼望恶人悔改。有人会问：《诗篇》109 篇没有求神使那人悔改，这还是原来的意思吗？<br>
+Trevin Wax, an American writer, disagrees. He says that Jesus and the apostles quoted psalms of this kind without embarrassment. So people can still pray like this today: ask God to stop evildoers, take no revenge themselves, and hope that the evildoers repent. One may ask: Psalm 109 does not pray for the man to repent, so is this still what it meant?
 
-同时，耶稣给我们看见另一条路：在受苦中为仇敌祷告。诗篇 109 篇里的诗人也说：“他们与我为敌以报我爱，但我专心祈祷”（诗 109:4）。我们可以把愤怒交给神，求他按公义审判，也求他帮助我们像耶稣一样饶恕。<br>
-At the same time, Jesus shows us another way: praying for enemies in the midst of suffering. Even the psalmist of Psalm 109 says, “In return for my love, they are my adversaries; but I am in prayer” (Psalm 109:4). We can hand our anger to God, ask him to judge justly, and ask him to help us forgive as Jesus did.
+## 新约里的两种话 | Two kinds of words in the New Testament
 
-“生气的时候”一课讲怎样面对怒气，“用诗篇祷告”一课讲怎样用诗篇祷告，“饶恕得罪我的人”一课讲饶恕。<br>
-The lesson on anger discusses how to handle anger, the lesson on praying the Psalms explains how to pray with them, and the lesson on forgiving those who wrong us covers forgiveness.
+耶稣说：“要爱你们的仇敌，为那逼迫你们的祷告”（太 5:44）。保罗说，要祝福，不可咒诅（罗 12:14）。<br>
+Jesus said, “love your enemies”, and told his followers to pray for those who persecute them (Matthew 5:44). Paul said to bless and not to curse (Romans 12:14).
+
+《启示录》里，为信仰被杀的人却大声问神，要等到几时才给他们伸冤（启 6:9-10）。两种话都在新约里。<br>
+Yet in Revelation people who were killed for their faith cry out to God and ask how long it will be until he avenges them (Revelation 6:9-10). Both stand in the New Testament.
+
+## 如果你正在恨 | If you feel hatred now
+
+你可以把恨照实告诉神。说给神听，和动手报复是两回事。不要用这些诗去咒骂或威吓别人。<br>
+You can tell God about your hatred just as it is. Saying it to God and taking revenge are two different things. Do not use these psalms to curse or threaten anyone.
+
+爱仇敌，不等于回到伤害你的人身边。你可以报警。饶恕不饶恕，什么时候饶恕，由你自己决定。<br>
+Loving an enemy does not mean going back to the person who hurt you. You can go to the police. Whether you forgive, and when, is for you to decide.
+
+如果现在有人伤害你，这不是你的错。情况紧急，请马上报警。离开他的时候可能更危险，所以不紧急的话，先和救助机构悄悄商量怎样离开。如果你很想伤害他或者自己，请先和他分开，马上告诉信任的人，或者联系当地的紧急服务或危机热线。<br>
+If someone is hurting you now, it is not your fault. In an emergency, call the police at once. The time of leaving him can be more dangerous, so if it is not an emergency, first plan quietly with an aid organization how to leave. If you feel a strong urge to harm that person or yourself, first get away from him. Tell someone you trust right away, or contact local emergency services or a crisis line.
