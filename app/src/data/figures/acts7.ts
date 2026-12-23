@@ -68,9 +68,9 @@ export function answers(): Sheet {
 
 // ==================== one day in Capernaum ====================
 export function day(): Scroll {
-  const [W, H, G] = [320, 116, 90];
+  const [W, H, G] = [320, 108, 90];
   // One picture, six screens long. The red thread is the way of the sun: down at evening, under the earth, up again.
-  const sun: P[] = [[-20, 30], [80, 20], [250, 13], [430, 12], [620, 13], [800, 19], [890, 36], [950, 60], [990, G], [1040, 102], [1180, 104], [1330, 104], [1470, 103], [1630, 101], [1716, G], [1746, 62], [1800, 38], [1860, 24], [1945, 13]];
+  const sun: P[] = [[-20, 30], [80, 20], [250, 13], [430, 12], [620, 13], [800, 19], [890, 36], [950, 60], [990, G], [1040, 99], [1180, 100], [1330, 101], [1470, 101], [1630, 99], [1716, G], [1746, 62], [1800, 38], [1860, 24], [1945, 13]];
   const disc = (x: number, y: number) => wash('ochre', oval(x, y, 11, 11, 0, 340, 16), true, [0, 0]) + ink(oval(x, y, 11, 11, 0, 360, 17), { w: 1.6, taper: 0 }) + [0, 45, 90, 135, 180, 225, 270, 315].map((a) => { const [c, s] = [Math.cos((a * Math.PI) / 180), Math.sin((a * Math.PI) / 180)]; return ink([[x + c * 14.5, y + s * 14.5], [x + c * 19, y + s * 19]], 1.2); }).join('');
   const hall = (x: number, w: number) => rect('shade', x, 38, w, G - 38, 1.6) + ink([[x - 6, 37], [x + w + 6, 36.6]], { w: 5, taper: 0.04 }) + [x + 14, x + w - 14].map((p) => rect('paper', p - 4, 46, 8, G - 46, 1.2) + ink([[p - 7, 44], [p + 7, 44]], 2.4)).join('');
   const home = (x: number, w = 116) => rect('ochre', x, 38, w, G - 38, 1.6) + ink([[x - 5, 37], [x + w + 5, 36.6]], { w: 5, taper: 0.04 });
@@ -98,7 +98,7 @@ export function day(): Scroll {
   // Night darkens the sky from the sunset to the dawn, above the ground and below it.
   const sky = [`<g opacity=".5">${night(985, 1700)}</g>`, night(1212, 1640), stars, ink([[1270, 66], [1310, 52], [1360, 62], [1410, 46], [1470, 60], [1530, 50], [1580, 66]], 1.3), ink([[1660, 74], [1710, 62], [1770, 68], [1830, 54], [1900, 62], [1960, 56]], 1.1), thread(sun, { w: 3, taper: 0.02 }), disc(200, 15), disc(518, 14), disc(800, 19)].join('');
   // At evening the sun is already under the ground; at dawn half of it has come up.
-  const under = wash('ochre', oval(1174, 104, 8.6, 8.6, 0, 340, 16), true, [0, 0]) + ink(oval(1174, 104, 8.6, 8.6, 0, 360, 17), { w: 1.5, taper: 0 });
+  const under = wash('ochre', oval(1174, 99.6, 7, 7, 0, 340, 16), true, [0, 0]) + ink(oval(1174, 99.6, 7, 7, 0, 360, 17), { w: 1.5, taper: 0 });
   const half = disc(1716, G);
   const earth = ink(Array.from({ length: 27 }, (_, i): P => [-10 + i * 76, G + [0, 1.4, 0.4, -0.8][i % 4]]), 1.6);
   const scene = (i: number, f: Omit<Fact, 'ask'>) => {
