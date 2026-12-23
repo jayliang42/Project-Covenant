@@ -19,7 +19,8 @@ export interface Label {
   y: number;
   text: Text;
   side?: 'l' | 'r' | 't' | 'b' | 'c';
-  kind?: 'place' | 'water' | 'land' | 'person' | 'note';
+  /** `chapter` and `verse` are numbers on a drawn page of a Bible: the number is the knot, without a ring. */
+  kind?: 'place' | 'water' | 'land' | 'person' | 'note' | 'chapter' | 'verse';
   /** 1-based number of the fact this word belongs to; the word then opens that fact. */
   facts?: number[];
   /** Show a knot at the point itself: with the fact numbers, or with these characters. */
@@ -30,13 +31,15 @@ export interface Label {
   bare?: boolean;
   /** The Bible names the place, but nobody is sure where it was. */
   unsure?: boolean;
+  /** A wrong answer that stands beside the right one: it can be tapped, and its stop does not mark it. */
+  also?: boolean;
   /** Let a long name break over two lines. */
   narrow?: boolean;
 }
 
 /** A small thing to look for on a drawing. It is not graded. `tap` is the English word on the drawing that
  * answers it; `no` follows the word the reader tapped ("Hebron" + "is not the place…"). */
-export interface Task { ask: Text; tap: string; yes: Text; no: Text; refs: Ref[]; /** The part of the sheet to show, top and bottom in drawing units. */ view: [number, number] }
+export interface Task { ask: Text; tap: string; yes: Text; no: Text; refs: Ref[]; /** The words on the button to the next thing to find, if they are not “Find one more”. */ go?: Text; /** The part of the sheet to show, top and bottom in drawing units. */ view: [number, number] }
 
 interface Base { id: string; title: Text; lead: Text; note?: Text; mapCredit?: boolean }
 /** A drawing on one sheet with words placed on it: the maps and the family tree. */

@@ -5069,10 +5069,6 @@
    "Sing to Yahweh! Bless his name! Proclaim his salvation from day to day!",
    "要向耶和华歌唱，称颂他的名！天天传扬他的救恩！"
   ],
-  "Psalms 98:8": [
-   "Let the rivers clap their hands. Let the mountains sing for joy together.",
-   "愿大水拍手；愿诸山在耶和华面前一同欢呼；"
-  ],
   "Psalms 99:9": [
    "Exalt Yahweh, our God. Worship at his holy hill, for Yahweh, our God, is holy!",
    "你们要尊崇耶和华─我们的神，在他的圣山下拜，因为耶和华─我们的神本为圣！"
@@ -5272,6 +5268,10 @@
   "Psalms 118:24": [
    "This is the day that Yahweh has made. We will rejoice and be glad in it!",
    "这是耶和华所定的日子，我们在其中要高兴欢喜！"
+  ],
+  "Psalms 118:25": [
+   "Save us now, we beg you, Yahweh! Yahweh, we beg you, send prosperity now.",
+   "耶和华啊，求你拯救！耶和华啊，求你使我们亨通！"
   ],
   "Psalms 119:11": [
    "I have hidden your word in my heart, that I might not sin against you.",
@@ -6604,6 +6604,14 @@
   "Isaiah 55:11": [
    "so is my word that goes out of my mouth: it will not return to me void, but it will accomplish that which I please, and it will prosper in the thing I sent it to do.",
    "我口所出的话也必如此，决不徒然返回，却要成就我所喜悦的，在我发他去成就（发他去成就：或译所命定）的事上必然亨通。"
+  ],
+  "Isaiah 56:4": [
+   "For Yahweh says, “To the eunuchs who keep my Sabbaths, choose the things that please me, and hold fast to my covenant,",
+   "因为耶和华如此说：那些谨守我的安息日，拣选我所喜悦的事，持守我约的太监，"
+  ],
+  "Isaiah 56:5": [
+   "I will give them in my house and within my walls a memorial and a name better than of sons and of daughters. I will give them an everlasting name that will not be cut off.",
+   "我必使他们在我殿中，在我墙内，有记念，有名号，比有儿女的更美。我必赐他们永远的名，不能剪除。"
   ],
   "Isaiah 58:6": [
    "“Isn’t this the fast that I have chosen: to release the bonds of wickedness, to undo the straps of the yoke, to let the oppressed go free, and that you break every yoke?",
@@ -12261,10 +12269,6 @@
    "The first book I wrote, Theophilus, concerned all that Jesus began both to do and to teach,",
    "提阿非罗啊，我已经作了前书，论到耶稣开头一切所行所教训的，"
   ],
-  "Acts 1:3": [
-   "To these he also showed himself alive after he suffered, by many proofs, appearing to them over a period of forty days, and speaking about God’s Kingdom.",
-   "他受害之后，用许多的凭据将自己活活地显给使徒看，四十天之久向他们显现，讲说神国的事。"
-  ],
   "Acts 1:4": [
    "Being assembled together with them, he commanded them, “Don’t depart from Jerusalem, but wait for the promise of the Father, which you heard from me.",
    "耶稣和他们聚集的时候，嘱咐他们说：「不要离开耶路撒冷，要等候父所应许的，就是你们听见我说过的。"
@@ -12385,10 +12389,6 @@
    "All who believed were together, and had all things in common.",
    "信的人都在一处，凡物公用，"
   ],
-  "Acts 2:45": [
-   "They sold their possessions and goods, and distributed them to all, according as anyone had need.",
-   "并且卖了田产、家业，照各人所需用的分给各人。"
-  ],
   "Acts 2:46": [
    "Day by day, continuing steadfastly with one accord in the temple, and breaking bread at home, they took their food with gladness and singleness of heart,",
    "他们天天同心合意恒切地在殿里，且在家中擘饼，存着欢喜、诚实的心用饭，"
@@ -12404,14 +12404,6 @@
   "Acts 3:6": [
    "But Peter said, “I have no silver or gold, but what I have, that I give you. In the name of Jesus Christ of Nazareth, get up and walk!”",
    "彼得说：「金银我都没有，只把我所有的给你：我奉拿撒勒人耶稣基督的名，叫你起来行走！」"
-  ],
-  "Acts 3:8": [
-   "Leaping up, he stood and began to walk. He entered with them into the temple, walking, leaping, and praising God.",
-   "就跳起来，站着，又行走，同他们进了殿，走着，跳着，赞美神。"
-  ],
-  "Acts 3:12": [
-   "When Peter saw it, he responded to the people, “You men of Israel, why do you marvel at this man? Why do you fasten your eyes on us, as though by our own power or godliness we had made him walk?",
-   "彼得看见，就对百姓说：「以色列人哪，为什么把这事当作希奇呢？为什么定睛看我们，以为我们凭自己的能力和虔诚使这人行走呢？"
   ],
   "Acts 3:19": [
    "“Repent therefore, and turn again, that your sins may be blotted out, so that there may come times of refreshing from the presence of the Lord,",
@@ -12433,10 +12425,6 @@
    "But Peter and John answered them, “Whether it is right in the sight of God to listen to you rather than to God, judge for yourselves,",
    "彼得、约翰说：「听从你们，不听从神，这在神面前合理不合理，你们自己酌量吧！"
   ],
-  "Acts 4:20": [
-   "for we can’t help telling the things which we saw and heard.”",
-   "我们所看见所听见的，不能不说。」"
-  ],
   "Acts 4:24": [
    "When they heard it, they lifted up their voice to God with one accord, and said, “O Lord, you are God, who made the heaven, the earth, the sea, and all that is in them;",
    "他们听见了，就同心合意地高声向神说：「主啊！你是造天、地、海，和其中万物的，"
@@ -12453,45 +12441,13 @@
    "Now, Lord, look at their threats, and grant to your servants to speak your word with all boldness,",
    "他们恐吓我们，现在求主鉴察，一面叫你仆人大放胆量讲你的道，一面伸出你的手来医治疾病，并且使神迹奇事因着你圣仆（仆：或译子）耶稣的名行出来。」"
   ],
-  "Acts 4:30": [
-   "while you stretch out your hand to heal; and that signs and wonders may be done through the name of your holy Servant Jesus.”",
-   ""
-  ],
-  "Acts 4:31": [
-   "When they had prayed, the place was shaken where they were gathered together. They were all filled with the Holy Spirit, and they spoke the word of God with boldness.",
-   "祷告完了，聚会的地方震动，他们就都被圣灵充满，放胆讲论神的道。"
-  ],
   "Acts 4:32": [
    "The multitude of those who believed were of one heart and soul. Not one of them claimed that anything of the things which he possessed was his own, but they had all things in common.",
    "那许多信的人都是一心一意的，没有一人说他的东西有一样是自己的，都是大家公用。"
   ],
-  "Acts 4:33": [
-   "With great power, the apostles gave their testimony of the resurrection of the Lord Jesus. Great grace was on them all.",
-   "使徒大有能力，见证主耶稣复活；众人也都蒙大恩。"
-  ],
-  "Acts 4:34": [
-   "For neither was there among them any who lacked, for as many as were owners of lands or houses sold them, and brought the proceeds of the things that were sold,",
-   "内中也没有一个缺乏的；因为人人将田产房屋都卖了，"
-  ],
-  "Acts 4:35": [
-   "and laid them at the apostles’ feet, and distribution was made to each, according as anyone had need.",
-   "把所卖的价银拿来，放在使徒脚前，照各人所需用的，分给各人。"
-  ],
   "Acts 4:36": [
    "Joses, who by the apostles was also called Barnabas (which is, being interpreted, Son of Encouragement), a Levite, a man of Cyprus by race,",
    "有一个利未人，生在塞浦路斯，名叫约瑟，使徒称他为巴拿巴（巴拿巴翻出来就是劝慰子）。"
-  ],
-  "Acts 4:37": [
-   "having a field, sold it and brought the money and laid it at the apostles’ feet.",
-   "他有田地，也卖了，把价银拿来，放在使徒脚前。"
-  ],
-  "Acts 5:1": [
-   "But a certain man named Ananias, with Sapphira, his wife, sold a possession,",
-   "有一个人，名叫亚拿尼亚，同他的妻子撒非喇卖了田产，"
-  ],
-  "Acts 5:2": [
-   "and kept back part of the price, his wife also being aware of it, then brought a certain part and laid it at the apostles’ feet.",
-   "把价银私自留下几分，他的妻子也知道，其余的几分拿来放在使徒脚前。"
   ],
   "Acts 5:3": [
    "But Peter said, “Ananias, why has Satan filled your heart to lie to the Holy Spirit and to keep back part of the price of the land?",
@@ -12501,13 +12457,9 @@
    "While you kept it, didn’t it remain your own? After it was sold, wasn’t it in your power? How is it that you have conceived this thing in your heart? You haven’t lied to men, but to God.”",
    "田地还没有卖，不是你自己的吗？既卖了，价银不是你作主吗？你怎么心里起这意念呢？你不是欺哄人，是欺哄神了。」"
   ],
-  "Acts 5:5": [
-   "Ananias, hearing these words, fell down and died. Great fear came on all who heard these things.",
-   "亚拿尼亚听见这话，就仆倒，断了气；听见的人都甚惧怕。"
-  ],
-  "Acts 5:11": [
-   "Great fear came on the whole assembly, and on all who heard these things.",
-   "全教会和听见这事的人都甚惧怕。"
+  "Acts 5:8": [
+   "Peter answered her, “Tell me whether you sold the land for so much.” She said, “Yes, for so much.”",
+   "彼得对她说：「你告诉我，你们卖田地的价银就是这些吗？」她说：「就是这些。」"
   ],
   "Acts 5:29": [
    "But Peter and the apostles answered, “We must obey God rather than men.",
@@ -12561,10 +12513,6 @@
    "He kneeled down, and cried with a loud voice, “Lord, don’t hold this sin against them!” When he had said this, he fell asleep.",
    "又跪下大声喊着说：「主啊，不要将这罪归于他们！」说了这话，就睡了。扫罗也喜悦他被害。"
   ],
-  "Acts 8:1": [
-   "Saul was consenting to his death. A great persecution arose against the assembly which was in Jerusalem in that day. They were all scattered abroad throughout the regions of Judea and Samaria, except for the apostles.",
-   "从这日起，耶路撒冷的教会大遭逼迫，除了使徒以外，门徒都分散在犹太和撒马利亚各处。"
-  ],
   "Acts 8:2": [
    "Devout men buried Stephen and lamented greatly over him.",
    "有虔诚的人把司提反埋葬了，为他捶胸大哭。"
@@ -12617,10 +12565,6 @@
    "Philip opened his mouth, and beginning from this Scripture, preached to him about Jesus.",
    "腓利就开口从这经上起，对他传讲耶稣。"
   ],
-  "Acts 8:39": [
-   "When they came up out of the water, the Spirit of the Lord caught Philip away, and the eunuch didn’t see him any more, for he went on his way rejoicing.",
-   "从水里上来，主的灵把腓利提了去，太监也不再见他了，就欢欢喜喜地走路。"
-  ],
   "Acts 9:1": [
    "But Saul, still breathing threats and slaughter against the disciples of the Lord, went to the high priest",
    "扫罗仍然向主的门徒口吐威吓凶煞的话，去见大祭司，"
@@ -12640,10 +12584,6 @@
   "Acts 9:5": [
    "He said, “Who are you, Lord?” The Lord said, “I am Jesus, whom you are persecuting.",
    "他说：「主啊！你是谁？」主说：「我就是你所逼迫的耶稣。"
-  ],
-  "Acts 9:6": [
-   "But rise up and enter into the city, then you will be told what you must do.”",
-   "起来！进城去，你所当做的事，必有人告诉你。」"
   ],
   "Acts 9:15": [
    "But the Lord said to him, “Go your way, for he is my chosen vessel to bear my name before the nations and kings, and the children of Israel.",
@@ -12681,33 +12621,9 @@
    "He, fastening his eyes on him, and being frightened, said, “What is it, Lord?” He said to him, “Your prayers and your gifts to the needy have gone up for a memorial before God.",
    "哥尼流定睛看他，惊怕说：「主啊，什么事呢？」天使说：「你的祷告和你的赒济达到神面前，已蒙记念了。"
   ],
-  "Acts 10:5": [
-   "Now send men to Joppa, and get Simon, who is also called Peter.",
-   "现在你当打发人往约帕去，请那称呼彼得的西门来。"
-  ],
   "Acts 10:9": [
    "Now on the next day as they were on their journey, and got close to the city, Peter went up on the housetop to pray at about noon.",
    "第二天，他们行路将近那城。彼得约在午正，上房顶去祷告，"
-  ],
-  "Acts 10:10": [
-   "He became hungry and desired to eat, but while they were preparing, he fell into a trance.",
-   "觉得饿了，想要吃。那家的人正预备饭的时候，彼得魂游象外，"
-  ],
-  "Acts 10:11": [
-   "He saw heaven opened and a certain container descending to him, like a great sheet let down by four corners on the earth,",
-   "看见天开了，有一物降下，好像一块大布，系着四角，缒在地上，"
-  ],
-  "Acts 10:12": [
-   "in which were all kinds of four-footed animals of the earth, wild animals, reptiles, and birds of the sky.",
-   "里面有地上各样四足的走兽和昆虫，并天上的飞鸟；"
-  ],
-  "Acts 10:13": [
-   "A voice came to him, “Rise, Peter, kill and eat!”",
-   "又有声音向他说：「彼得，起来，宰了吃！」"
-  ],
-  "Acts 10:14": [
-   "But Peter said, “Not so, Lord; for I have never eaten anything that is common or unclean.”",
-   "彼得却说：「主啊，这是不可的！凡俗物和不洁净的物，我从来没有吃过。」"
   ],
   "Acts 10:15": [
    "A voice came to him again the second time, “What God has cleansed, you must not call unclean.”",
@@ -12716,6 +12632,18 @@
   "Acts 10:22": [
    "They said, “Cornelius, a centurion, a righteous man and one who fears God, and well spoken of by all the nation of the Jews, was directed by a holy angel to invite you to his house, and to listen to what you say.”",
    "他们说：「百夫长哥尼流是个义人，敬畏神，为犹太通国所称赞。他蒙一位圣天使指示，叫他请你到他家里去，听你的话。」"
+  ],
+  "Acts 10:25": [
+   "When Peter entered, Cornelius met him, fell down at his feet, and worshiped him.",
+   "彼得一进去，哥尼流就迎接他，俯伏在他脚前拜他。"
+  ],
+  "Acts 10:26": [
+   "But Peter raised him up, saying, “Stand up! I myself am also a man.”",
+   "彼得却拉他，说：「你起来，我也是人。」"
+  ],
+  "Acts 10:27": [
+   "As he talked with him, he went in and found many gathered together.",
+   "彼得和他说着话进去，见有好些人在那里聚集，"
   ],
   "Acts 10:28": [
    "He said to them, “You yourselves know how it is an unlawful thing for a man who is a Jew to join himself or come to one of another nation, but God has shown me that I shouldn’t call any man unholy or unclean.",
@@ -12737,89 +12665,9 @@
    "While Peter was still speaking these words, the Holy Spirit fell on all those who heard the word.",
    "彼得还说这话的时候，圣灵降在一切听道的人身上。"
   ],
-  "Acts 10:45": [
-   "They of the circumcision who believed were amazed, as many as came with Peter, because the gift of the Holy Spirit was also poured out on the Gentiles.",
-   "那些奉割礼、和彼得同来的信徒，见圣灵的恩赐也浇在外邦人身上，就都希奇；"
-  ],
-  "Acts 11:2": [
-   "When Peter had come up to Jerusalem, those who were of the circumcision contended with him,",
-   "及至彼得上了耶路撒冷，那些奉割礼的门徒和他争辩说："
-  ],
-  "Acts 11:3": [
-   "saying, “You went in to uncircumcised men, and ate with them!”",
-   "「你进入未受割礼之人的家和他们一同吃饭了。」"
-  ],
-  "Acts 11:4": [
-   "But Peter began, and explained to them in order, saying,",
-   "彼得就开口把这事挨次给他们讲解说："
-  ],
-  "Acts 11:5": [
-   "“I was in the city of Joppa praying, and in a trance I saw a vision: a certain container descending, like it was a great sheet let down from heaven by four corners. It came as far as me.",
-   "「我在约帕城里祷告的时候，魂游象外，看见异象，有一物降下，好像一块大布，系着四角，从天缒下，直来到我跟前。"
-  ],
-  "Acts 11:6": [
-   "When I had looked intently at it, I considered, and saw the four-footed animals of the earth, wild animals, creeping things, and birds of the sky.",
-   "我定睛观看，见内中有地上四足的牲畜和野兽、昆虫，并天上的飞鸟。"
-  ],
-  "Acts 11:7": [
-   "I also heard a voice saying to me, ‘Rise, Peter, kill and eat!’",
-   "我且听见有声音向我说：『彼得，起来，宰了吃！』"
-  ],
-  "Acts 11:8": [
-   "But I said, ‘Not so, Lord, for nothing unholy or unclean has ever entered into my mouth.’",
-   "我说：『主啊，这是不可的！凡俗而不洁净的物从来没有入过我的口。』"
-  ],
-  "Acts 11:9": [
-   "But a voice answered me the second time out of heaven, ‘What God has cleansed, don’t you call unclean.’",
-   "第二次，有声音从天上说：『神所洁净的，你不可当作俗物。』"
-  ],
-  "Acts 11:10": [
-   "This was done three times, and all were drawn up again into heaven.",
-   "这样一连三次，就都收回天上去了。"
-  ],
-  "Acts 11:11": [
-   "Behold, immediately three men stood before the house where I was, having been sent from Caesarea to me.",
-   "正当那时，有三个人站在我们所住的房门前，是从凯撒利亚差来见我的。"
-  ],
-  "Acts 11:12": [
-   "The Spirit told me to go with them, without discriminating. These six brothers also accompanied me, and we entered into the man’s house.",
-   "圣灵吩咐我和他们同去，不要疑惑（或译：不要分别等类）。同着我去的，还有这六位弟兄，我们都进了那人的家。"
-  ],
-  "Acts 11:13": [
-   "He told us how he had seen the angel standing in his house, and saying to him, ‘Send to Joppa, and get Simon, who is called Peter,",
-   "那人就告诉我们，他如何看见一位天使站在他屋里，说：『你打发人往约帕去，请那称呼彼得的西门来，"
-  ],
-  "Acts 11:14": [
-   "who will speak to you words by which you will be saved, you and all your house.’",
-   "他有话告诉你，可以叫你和你的全家得救。』"
-  ],
-  "Acts 11:15": [
-   "As I began to speak, the Holy Spirit fell on them, even as on us at the beginning.",
-   "我一开讲，圣灵便降在他们身上，正像当初降在我们身上一样。"
-  ],
-  "Acts 11:16": [
-   "I remembered the word of the Lord, how he said, ‘John indeed baptized in water, but you will be baptized in the Holy Spirit.’",
-   "我就想起主的话说：『约翰是用水施洗，但你们要受圣灵的洗。』"
-  ],
-  "Acts 11:17": [
-   "If then God gave to them the same gift as us, when we believed in the Lord Jesus Christ, who was I, that I could withstand God?”",
-   "神既然给他们恩赐，像在我们信主耶稣基督的时候给了我们一样；我是谁，能拦阻神呢？」"
-  ],
-  "Acts 11:18": [
-   "When they heard these things, they held their peace, and glorified God, saying, “Then God has also granted to the Gentiles repentance to life!”",
-   "众人听见这话，就不言语了，只归荣耀与神，说：「这样看来，神也赐恩给外邦人，叫他们悔改得生命了。」"
-  ],
-  "Acts 11:23": [
-   "who, when he had come, and had seen the grace of God, was glad. He exhorted them all, that with purpose of heart they should remain near to the Lord.",
-   "他到了那里，看见神所赐的恩就欢喜，劝勉众人，立定心志，恒久靠主。"
-  ],
   "Acts 11:24": [
    "For he was a good man, and full of the Holy Spirit and of faith, and many people were added to the Lord.",
    "这巴拿巴原是个好人，被圣灵充满，大有信心。于是有许多人归服了主。"
-  ],
-  "Acts 11:25": [
-   "Barnabas went out to Tarsus to look for Saul.",
-   "他又往大数去找扫罗，"
   ],
   "Acts 11:26": [
    "When he had found him, he brought him to Antioch. For a whole year they were gathered together with the assembly, and taught many people. The disciples were first called Christians in Antioch.",
@@ -12837,37 +12685,13 @@
    "Peter therefore was kept in the prison, but constant prayer was made by the assembly to God for him.",
    "于是彼得被囚在监里；教会却为他切切地祷告神。"
   ],
-  "Acts 12:7": [
-   "And behold, an angel of the Lord stood by him, and a light shone in the cell. He struck Peter on the side, and woke him up, saying, “Stand up quickly!” His chains fell off his hands.",
-   "忽然，有主的一个使者站在旁边，屋里有光照耀，天使拍彼得的肋旁，拍醒了他，说：「快快起来！」那铁链就从他手上脱落下来。"
-  ],
   "Acts 12:8": [
    "The angel said to him, “Get dressed and put on your sandals.” He did so. He said to him, “Put on your cloak and follow me.”",
    "天使对他说：「束上带子，穿上鞋。」他就那样做。天使又说：「披上外衣，跟着我来。」"
   ],
-  "Acts 12:10": [
-   "When they were past the first and the second guard, they came to the iron gate that leads into the city, which opened to them by itself. They went out, and went down one street, and immediately the angel departed from him.",
-   "过了第一层第二层监牢，就来到临街的铁门，那门自己开了。他们出来，走过一条街，天使便离开他去了。"
-  ],
-  "Acts 12:11": [
-   "When Peter had come to himself, he said, “Now I truly know that the Lord has sent out his angel and delivered me out of the hand of Herod, and from everything the Jewish people were expecting.”",
-   "彼得醒悟过来，说：「我现在真知道主差遣他的使者，救我脱离希律的手和犹太百姓一切所盼望的。」"
-  ],
   "Acts 12:12": [
    "Thinking about that, he came to the house of Mary, the mother of John who was called Mark, where many were gathered together and were praying.",
    "想了一想，就往那称呼马可的约翰、他母亲马利亚家去，在那里有好些人聚集祷告。"
-  ],
-  "Acts 12:14": [
-   "When she recognized Peter’s voice, she didn’t open the gate for joy, but ran in, and reported that Peter was standing in front of the gate.",
-   "听得是彼得的声音，就欢喜的顾不得开门，跑进去告诉众人说：「彼得站在门外。」"
-  ],
-  "Acts 12:15": [
-   "They said to her, “You are crazy!” But she insisted that it was so. They said, “It is his angel.”",
-   "他们说：「你是疯了！」使女极力地说：「真是他！」他们说：「必是他的天使！」"
-  ],
-  "Acts 12:16": [
-   "But Peter continued knocking. When they had opened, they saw him, and were amazed.",
-   "彼得不住地敲门。他们开了门，看见他，就甚惊奇。"
   ],
   "Acts 12:22": [
    "The people shouted, “The voice of a god, and not of a man!”",
@@ -12889,29 +12713,9 @@
    "Then, when they had fasted and prayed and laid their hands on them, they sent them away.",
    "于是禁食祷告，按手在他们头上，就打发他们去了。"
   ],
-  "Acts 13:4": [
-   "So, being sent out by the Holy Spirit, they went down to Seleucia. From there they sailed to Cyprus.",
-   "他们既被圣灵差遣，就下到西流基，从那里坐船往塞浦路斯去。"
-  ],
-  "Acts 13:7": [
-   "who was with the proconsul, Sergius Paulus, a man of understanding. This man summoned Barnabas and Saul, and sought to hear the word of God.",
-   "这人常和方伯士求•保罗同在。士求•保罗是个通达人，他请了巴拿巴和扫罗来，要听神的道。"
-  ],
-  "Acts 13:8": [
-   "But Elymas the sorcerer (for so is his name by interpretation) withstood them, seeking to turn the proconsul away from the faith.",
-   "只是那行法术的以吕马（这名翻出来就是行法术的意思）敌挡使徒，要叫方伯不信真道。"
-  ],
   "Acts 13:9": [
    "But Saul, who is also called Paul, filled with the Holy Spirit, fastened his eyes on him,",
    "扫罗又名保罗，被圣灵充满，定睛看他，"
-  ],
-  "Acts 13:12": [
-   "Then the proconsul, when he saw what was done, believed, being astonished at the teaching of the Lord.",
-   "方伯看见所做的事，很希奇主的道，就信了。"
-  ],
-  "Acts 13:13": [
-   "Now Paul and his company set sail from Paphos, and came to Perga in Pamphylia. John departed from them and returned to Jerusalem.",
-   "保罗和他的同人从帕弗开船，来到旁非利亚的别加，约翰就离开他们，回耶路撒冷去。"
   ],
   "Acts 13:15": [
    "After the reading of the law and the prophets, the rulers of the synagogue sent to them, saying, “Brothers, if you have any word of exhortation for the people, speak.”",
@@ -12925,18 +12729,6 @@
    "Brothers, children of the stock of Abraham, and those among you who fear God, the word of this salvation is sent out to you.",
    "「弟兄们，亚伯拉罕的子孙和你们中间敬畏神的人哪，这救世的道是传给我们的。"
   ],
-  "Acts 13:38": [
-   "Be it known to you therefore, brothers, that through this man is proclaimed to you remission of sins,",
-   "所以，弟兄们，你们当晓得：赦罪的道是由这人传给你们的。"
-  ],
-  "Acts 13:39": [
-   "and by him everyone who believes is justified from all things, from which you could not be justified by the law of Moses.",
-   "你们靠摩西的律法，在一切不得称义的事上信靠这人，就都得称义了。"
-  ],
-  "Acts 13:43": [
-   "Now when the synagogue broke up, many of the Jews and of the devout proselytes followed Paul and Barnabas; who, speaking to them, urged them to continue in the grace of God.",
-   "散会以后，犹太人和敬虔进犹太教的人多有跟从保罗、巴拿巴的。二人对他们讲道，劝他们务要恒久在神的恩中。"
-  ],
   "Acts 13:48": [
    "As the Gentiles heard this, they were glad, and glorified the word of God. As many as were appointed to eternal life believed.",
    "外邦人听见这话，就欢喜了，赞美神的道；凡预定得永生的人都信了。"
@@ -12945,21 +12737,9 @@
    "The disciples were filled with joy and with the Holy Spirit.",
    "门徒满心喜乐，又被圣灵充满。"
   ],
-  "Acts 14:1": [
-   "In Iconium, they entered together into the synagogue of the Jews, and so spoke that a great multitude both of Jews and of Greeks believed.",
-   "二人在以哥念同进犹太人的会堂，在那里讲的，叫犹太人和希腊人信的很多。"
-  ],
-  "Acts 14:8": [
-   "At Lystra a certain man sat, impotent in his feet, a cripple from his mother’s womb, who never had walked.",
-   "路司得城里坐着一个两脚无力的人，生来是瘸腿的，从来没有走过。"
-  ],
-  "Acts 14:9": [
-   "He was listening to Paul speaking, who, fastening eyes on him, and seeing that he had faith to be made whole,",
-   "他听保罗讲道，保罗定睛看他，见他有信心，可得痊愈，"
-  ],
-  "Acts 14:10": [
-   "said with a loud voice, “Stand upright on your feet!” He leaped up and walked.",
-   "就大声说：「你起来，两脚站直！」那人就跳起来，而且行走。"
+  "Acts 14:11": [
+   "When the multitude saw what Paul had done, they lifted up their voice, saying in the language of Lycaonia, “The gods have come down to us in the likeness of men!”",
+   "众人看见保罗所做的事，就用吕高尼的话大声说：「有神借着人形降临在我们中间了。」"
   ],
   "Acts 14:14": [
    "But when the apostles, Barnabas and Paul, heard of it, they tore their clothes, and sprang into the multitude, crying out,",
@@ -12977,14 +12757,6 @@
    "Yet he didn’t leave himself without witness, in that he did good and gave you rains from the sky and fruitful seasons, filling our hearts with food and gladness.”",
    "然而为自己未尝不显出证据来，就如常施恩惠，从天降雨，赏赐丰年，叫你们饮食饱足，满心喜乐。」"
   ],
-  "Acts 14:19": [
-   "But some Jews from Antioch and Iconium came there, and having persuaded the multitudes, they stoned Paul, and dragged him out of the city, supposing that he was dead.",
-   "但有些犹太人从安提阿和以哥念来，挑唆众人，就用石头打保罗，以为他是死了，便拖到城外。"
-  ],
-  "Acts 14:20": [
-   "But as the disciples stood around him, he rose up, and entered into the city. On the next day he went out with Barnabas to Derbe.",
-   "门徒正围着他，他就起来，走进城去。第二天，同巴拿巴往特庇去，"
-  ],
   "Acts 14:22": [
    "strengthening the souls of the disciples, exhorting them to continue in the faith, and that through many afflictions we must enter into God’s Kingdom.",
    "坚固门徒的心，劝他们恒守所信的道；又说：「我们进入神的国，必须经历许多艰难。」"
@@ -12997,29 +12769,17 @@
    "When they had arrived, and had gathered the assembly together, they reported all the things that God had done with them, and that he had opened a door of faith to the nations.",
    "到了那里，聚集了会众，就述说神借他们所行的一切事，并神怎样为外邦人开了信道的门。"
   ],
-  "Acts 15:1": [
-   "Some men came down from Judea and taught the brothers, “Unless you are circumcised after the custom of Moses, you can’t be saved.”",
-   "有几个人从犹太下来，教训弟兄们说：「你们若不按摩西的规条受割礼，不能得救。」"
-  ],
-  "Acts 15:2": [
-   "Therefore when Paul and Barnabas had no small discord and discussion with them, they appointed Paul and Barnabas, and some others of them, to go up to Jerusalem to the apostles and elders about this question.",
-   "保罗、巴拿巴与他们大大地纷争辩论；众门徒就定规，叫保罗、巴拿巴和本会中几个人，为所辩论的，上耶路撒冷去见使徒和长老。"
-  ],
   "Acts 15:5": [
    "But some of the sect of the Pharisees who believed rose up, saying, “It is necessary to circumcise them, and to command them to keep the law of Moses.”",
    "惟有几个信徒，是法利赛教门的人，起来说：「必须给外邦人行割礼，吩咐他们遵守摩西的律法。」"
   ],
-  "Acts 15:7": [
-   "When there had been much discussion, Peter rose up and said to them, “Brothers, you know that a good while ago God made a choice among you that by my mouth the nations should hear the word of the Good News and believe.",
-   "辩论已经多了，彼得就起来，说：「诸位弟兄，你们知道神早已在你们中间拣选了我，叫外邦人从我口中得听福音之道，而且相信。"
+  "Acts 15:6": [
+   "The apostles and the elders were gathered together to see about this matter.",
+   "使徒和长老聚会商议这事；"
   ],
   "Acts 15:8": [
    "God, who knows the heart, testified about them, giving them the Holy Spirit, just like he did to us.",
    "知道人心的神也为他们作了见证，赐圣灵给他们，正如给我们一样；"
-  ],
-  "Acts 15:9": [
-   "He made no distinction between us and them, cleansing their hearts by faith.",
-   "又借着信洁净了他们的心，并不分他们我们。"
   ],
   "Acts 15:10": [
    "Now therefore why do you tempt God, that you should put a yoke on the neck of the disciples which neither our fathers nor we were able to bear?",
@@ -13028,10 +12788,6 @@
   "Acts 15:11": [
    "But we believe that we are saved through the grace of the Lord Jesus, just as they are.”",
    "我们得救乃是因主耶稣的恩，和他们一样，这是我们所信的。」"
-  ],
-  "Acts 15:12": [
-   "All the multitude kept silence, and they listened to Barnabas and Paul reporting what signs and wonders God had done among the nations through them.",
-   "众人都默默无声，听巴拿巴和保罗述说神借他们在外邦人中所行的神迹奇事。"
   ],
   "Acts 15:16": [
    "‘After these things I will return. I will again build the tabernacle of David, which has fallen. I will again build its ruins. I will set it up",
@@ -13045,17 +12801,21 @@
    "Therefore my judgment is that we don’t trouble those from among the Gentiles who turn to God,",
    "「所以据我的意见，不可难为那归服神的外邦人；"
   ],
-  "Acts 15:20": [
-   "but that we write to them that they abstain from the pollution of idols, from sexual immorality, from what is strangled, and from blood.",
-   "只要写信，吩咐他们禁戒偶像的污秽和奸淫，并勒死的牲畜和血。"
-  ],
   "Acts 15:21": [
    "For Moses from generations of old has in every city those who preach him, being read in the synagogues every Sabbath.”",
    "因为从古以来，摩西的书在各城有人传讲，每逢安息日，在会堂里诵读。」"
   ],
+  "Acts 15:24": [
+   "Because we have heard that some who went out from us have troubled you with words, unsettling your souls, saying, ‘You must be circumcised and keep the law,’ to whom we gave no commandment;",
+   "我们听说，有几个人从我们这里出去，用言语搅扰你们，惑乱你们的心。（有古卷加：你们必须受割礼，守摩西的律法。）其实我们并没有吩咐他们。"
+  ],
   "Acts 15:28": [
    "For it seemed good to the Holy Spirit, and to us, to lay no greater burden on you than these necessary things:",
    "因为圣灵和我们定意不将别的重担放在你们身上，惟有几件事是不可少的，"
+  ],
+  "Acts 15:29": [
+   "that you abstain from things sacrificed to idols, from blood, from things strangled, and from sexual immorality, from which if you keep yourselves, it will be well with you. Farewell.”",
+   "就是禁戒祭偶像的物和血，并勒死的牲畜和奸淫。这几件你们若能自己禁戒不犯就好了。愿你们平安！」"
   ],
   "Acts 15:30": [
    "So, when they were sent off, they came to Antioch. Having gathered the multitude together, they delivered the letter.",
@@ -13064,14 +12824,6 @@
   "Acts 15:31": [
    "When they had read it, they rejoiced over the encouragement.",
    "众人念了，因为信上安慰的话就欢喜了。"
-  ],
-  "Acts 15:37": [
-   "Barnabas planned to take John, who was called Mark, with them also.",
-   "巴拿巴有意要带称呼马可的约翰同去；"
-  ],
-  "Acts 15:38": [
-   "But Paul didn’t think that it was a good idea to take with them someone who had withdrawn from them in Pamphylia, and didn’t go with them to do the work.",
-   "但保罗因为马可从前在旁非利亚离开他们，不和他们同去做工，就以为不可带他去。"
   ],
   "Acts 15:39": [
    "Then the contention grew so sharp that they separated from each other. Barnabas took Mark with him and sailed away to Cyprus,",
@@ -13656,10 +13408,6 @@
   "Romans 2:10": [
    "But glory, honor, and peace go to every man who does good, to the Jew first, and also to the Greek.",
    "却将荣耀、尊贵、平安加给一切行善的人，先是犹太人，后是希腊人。"
-  ],
-  "Romans 2:11": [
-   "For there is no partiality with God.",
-   "因为神不偏待人。"
   ],
   "Romans 2:14": [
    "(for when Gentiles who don’t have the law do by nature the things of the law, these, not having the law, are a law to themselves,",
@@ -15225,10 +14973,6 @@
    "For you have heard of my way of living in time past in the Jews’ religion, how that beyond measure I persecuted the assembly of God and ravaged it.",
    "你们听见我从前在犹太教中所行的事，怎样极力逼迫残害神的教会。"
   ],
-  "Galatians 1:14": [
-   "I advanced in the Jews’ religion beyond many of my own age among my countrymen, being more exceedingly zealous for the traditions of my fathers.",
-   "我又在犹太教中，比我本国许多同岁的人更有长进，为我祖宗的遗传更加热心。"
-  ],
   "Galatians 1:15": [
    "But when it was the good pleasure of God, who separated me from my mother’s womb and called me through his grace",
    "然而，那把我从母腹里分别出来、又施恩召我的神，"
@@ -15268,10 +15012,6 @@
   "Galatians 2:12": [
    "For before some people came from James, he ate with the Gentiles. But when they came, he drew back and separated himself, fearing those who were of the circumcision.",
    "从雅各那里来的人未到以先，他和外邦人一同吃饭，及至他们来到，他因怕奉割礼的人，就退去与外邦人隔开了。"
-  ],
-  "Galatians 2:13": [
-   "And the rest of the Jews joined him in his hypocrisy, so that even Barnabas was carried away with their hypocrisy.",
-   "其余的犹太人也都随着他装假，甚至连巴拿巴也随伙装假。"
   ],
   "Galatians 2:14": [
    "But when I saw that they didn’t walk uprightly according to the truth of the Good News, I said to Peter before them all, “If you, being a Jew, live as the Gentiles do, and not as the Jews do, why do you compel the Gentiles to live as the Jews do?",
@@ -16229,10 +15969,6 @@
    "together with Onesimus, the faithful and beloved brother, who is one of you. They will make known to you everything that is going on here.",
    "我又打发一位亲爱忠心的兄弟阿尼西谋同去；他也是你们那里的人。他们要把这里一切的事都告诉你们。"
   ],
-  "Colossians 4:10": [
-   "Aristarchus, my fellow prisoner, greets you, and Mark, the cousin of Barnabas (concerning whom you received commandments, “if he comes to you, receive him”),",
-   "与我一同坐监的亚里达古问你们安。巴拿巴的表弟马可也问你们安。（说到这马可，你们已经受了吩咐；他若到了你们那里，你们就接待他。）"
-  ],
   "Colossians 4:12": [
    "Epaphras, who is one of you, a servant of Christ, salutes you, always striving for you in his prayers, that you may stand perfect and complete in all the will of God.",
    "有你们那里的人，作基督耶稣仆人的以巴弗问你们安。他在祷告之间，常为你们竭力地祈求，愿你们在神一切的旨意上得以完全，信心充足，能站立得稳。"
@@ -16712,10 +16448,6 @@
   "II Timothy 3:5": [
    "holding a form of godliness, but having denied its power. Turn away from these, also.",
    "有敬虔的外貌，却背了敬虔的实意；这等人你要躲开。"
-  ],
-  "II Timothy 3:11": [
-   "persecutions, and sufferings: those things that happened to me at Antioch, Iconium, and Lystra. I endured those persecutions. The Lord delivered me out of them all.",
-   "以及我在安提阿、以哥念、路司得所遭遇的逼迫、苦难。我所忍受是何等的逼迫；但从这一切苦难中，主都把我救出来了。"
   ],
   "II Timothy 3:14": [
    "But you remain in the things which you have learned and have been assured of, knowing from whom you have learned them.",
