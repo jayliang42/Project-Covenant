@@ -64,58 +64,52 @@ check:
 
 ## 等不及的百姓 | A people who could not wait
 
-摩西上了西奈山，四十昼夜没有下来（出 24:18）。百姓对亚伦说：“起来！为我们做神像，可以在我们前面引路。”他们说，不知道摩西遭了什么事（出 32:1）。<br>
-Moses went up Mount Sinai and stayed there forty days and forty nights (Exodus 24:18). The people said to Aaron, “Come, make us gods, which shall go before us.” They said that they did not know what had become of Moses (Exodus 32:1).
+摩西在西奈山上四十昼夜（出 24:18）。百姓不知道他遭了什么事，就对亚伦说：“起来！为我们做神像，可以在我们前面引路”（出 32:1）。<br>
+Moses was on Mount Sinai for forty days and forty nights (Exodus 24:18). The people did not know what had become of him, and they said to Aaron, “Come, make us gods, which shall go before us” (Exodus 32:1).
 
-亚伦收了他们的金环，用雕刻的器具做成一只牛犊。他们说：“以色列啊，这是领你出埃及地的神”（出 32:4）。亚伦又宣告，第二天要向耶和华守节（出 32:5）。<br>
-Aaron collected their gold rings and used an engraving tool to make a calf. They said, “These are your gods, Israel, which brought you up out of the land of Egypt” (Exodus 32:4). Aaron also announced a feast to Yahweh for the next day (Exodus 32:5).
+亚伦收了他们的金环，用雕刻的器具做成一只牛犊。他们说：“以色列啊，这是领你出埃及地的神”（出 32:4）。<br>
+Aaron collected their gold rings and used an engraving tool to make a calf. They said, “These are your gods, Israel, which brought you up out of the land of Egypt” (Exodus 32:4).
 
-神早已吩咐过：“不可为自己雕刻偶像”，也不可跪拜（出 20:4-5），百姓也答应要遵行（出 24:3）。现在他们向自己造的像下拜献祭（出 32:6, 8）。“十诫：神给蒙救之民的十句话”一课讲到这条诫命。<br>
-God had already told them, “You shall not make for yourselves an idol,” nor bow down to one (Exodus 20:4-5), and the people had promised to obey (Exodus 24:3). Now they were worshiping an image that they had made and sacrificing to it (Exodus 32:6, 8). The lesson on the Ten Commandments discusses this commandment.
+神早已吩咐他们不可造偶像，也不可跪拜（出 20:4-5），百姓也答应过要遵行（出 24:3）。<br>
+God had already told them not to make idols or bow down to them (Exodus 20:4-5), and the people had promised to obey (Exodus 24:3).
 
 ## 摩西为百姓恳求 | Moses pleads for the people
 
-神在山上对摩西说，百姓“快快偏离了我所吩咐的道”（出 32:8）。神要灭绝他们，使摩西的后裔成为大国（出 32:10）。<br>
-On the mountain God told Moses that the people had “turned away quickly out of the way which I commanded them” (Exodus 32:8). God would destroy them and make a great nation of Moses (Exodus 32:10).
-
-摩西恳求神，说这是神自己从埃及领出来的百姓。他说，不要让埃及人议论神领他们出去是要杀他们。他又求神记念向亚伯拉罕、以撒、以色列所起的誓（出 32:11-13）。<br>
-Moses pleaded with God. This was the people whom God himself had brought out of Egypt. The Egyptians should not be able to say that God had led them out to kill them. He also asked God to remember his oath to Abraham, Isaac and Israel (Exodus 32:11-13).
+神要灭绝他们，使摩西的后裔成为大国（出 32:10）。摩西恳求神，说这是神自己从埃及领出来的百姓。他说，不要让埃及人议论神领他们出去是要杀他们。他又求神记念向列祖所起的誓（出 32:11-13）。<br>
+God would destroy them and make a great nation of Moses (Exodus 32:10). Moses pleaded that this was the people whom God himself had brought out of Egypt. He said that the Egyptians should not be able to say that God had led them out to kill them. He also asked God to remember his oath to their ancestors (Exodus 32:11-13).
 
 “于是耶和华后悔，不把所说的祸降与他的百姓”（出 32:14）。圣经在这里用人的话来讲神的作为。<br>
 “So Yahweh turned away from the evil which he said he would do to his people” (Exodus 32:14). Here Scripture speaks of God's action in human terms.
 
 ## 摔碎的石版 | The broken tablets
 
-摩西拿着两块法版下山，看见牛犊，又看见人跳舞，就发烈怒，把版扔在山下摔碎了。他又把牛犊烧了，磨成粉（出 32:15-20）。<br>
-Moses came down with the two tablets. When he saw the calf and the dancing, he was very angry, and he threw the tablets down and broke them at the foot of the mountain. He also burned the calf and ground it to powder (Exodus 32:15-20).
+摩西拿着两块法版下山，看见牛犊和跳舞的人，就发烈怒，把版摔碎了（出 32:15-19）。<br>
+Moses came down with the two tablets. When he saw the calf and the dancing, he was very angry and broke the tablets (Exodus 32:15-19).
 
-亚伦说自己把金子扔在火里，牛犊就出来了（出 32:24）。人犯了罪，常常想推卸责任。<br>
-Aaron said that he had thrown the gold into the fire and the calf had come out (Exodus 32:24). People who have sinned often try to shift the blame.
+他见百姓放肆，就叫属耶和华的人到他那里去，利未的子孙都来了。他们照摩西所传的神的话，在营中杀自己的弟兄、同伴和邻舍，约有三千人被杀（出 32:25-28）。<br>
+He saw that the people were out of control and called those on Yahweh's side to come to him. All the sons of Levi came. On God's word, as Moses gave it to them, they went through the camp and killed their own brothers, companions and neighbors, and about three thousand men died (Exodus 32:25-28).
 
-摩西见百姓放肆，就叫属耶和华的人到他那里去，利未的子孙都来了。他们照摩西所传的神的话，在营中杀自己的弟兄、同伴和邻舍，约有三千人被杀（出 32:25-28）。经文没有说明被杀的是哪些人。这是很难读的一段，“旧约里的战争和审判：神为什么下这样的命令？”一课讨论了这类经文。<br>
-Moses saw that the people were out of control. He called those on Yahweh's side to come to him, and all the sons of Levi came. On God's word, as Moses gave it to them, they went through the camp and killed their own brothers, companions and neighbors, and about three thousand men died (Exodus 32:25-28). The text does not explain who these men were. This is a hard passage to read, and the lesson on war and judgment in the Old Testament discusses passages like it.
+这是很难读的一段，“旧约里的战争和审判：神为什么下这样的命令？”一课讨论了这类经文。<br>
+This is a hard passage to read, and the lesson on war and judgment in the Old Testament discusses passages like it.
 
 ## 神还与他们同去吗 | Would God still go with them?
 
-第二天，摩西又上去求神赦免百姓；“不然，求你从你所写的册上涂抹我的名”（出 32:32）。神说，谁得罪他，他就涂抹谁的名，又叫摩西继续领百姓走，并说将来必追讨他们的罪（出 32:33-34）。<br>
-The next day Moses went up again and asked God to forgive the people; “and if not, please blot me out of your book” (Exodus 32:32). God answered that he would blot out whoever had sinned against him, and he told Moses to go on leading the people. He also said that a day would come when he would punish them for their sin (Exodus 32:33-34).
+第二天，摩西求神赦免百姓；“不然，求你从你所写的册上涂抹我的名”（出 32:32）。神说，谁得罪他，他就涂抹谁的名（出 32:33）。<br>
+The next day Moses asked God to forgive the people; “and if not, please blot me out of your book” (Exodus 32:32). God answered that he would blot out whoever had sinned against him (Exodus 32:33).
 
-神要派使者引路，自己却不和他们同去，因为他们是硬着颈项的百姓，恐怕他在路上把他们灭绝。百姓听见就悲哀（出 33:2-4）。<br>
-God would send an angel ahead of them, but he would not go among them himself. They were a stiff-necked people, and he might destroy them on the way. The people mourned when they heard this (Exodus 33:2-4).
+神说，百姓是硬着颈项的，他若同去，恐怕在路上把他们灭绝。百姓听见就悲哀（出 33:3-4）。<br>
+God said that the people were stiff-necked, and that if he went among them he might destroy them on the way. The people mourned when they heard this (Exodus 33:3-4).
 
-摩西再求神，神说：“我必亲自和你同去，使你得安息。”摩西说：“你若不亲自和我同去，就不要把我们从这里领上去”（出 33:14-15）。神答应了他（出 33:17）。<br>
-Moses pleaded again, and God said, “My presence will go with you, and I will give you rest.” Moses said, “If your presence doesn't go with me, don't carry us up from here” (Exodus 33:14-15). God agreed to what he asked (Exodus 33:17).
+摩西再求神，神说：“我必亲自和你同去”（出 33:14）。摩西说，神若不同去，就不要领他们离开那里。神答应了他（出 33:15-17）。<br>
+Moses pleaded again, and God said, “My presence will go with you” (Exodus 33:14). Moses said that if God did not go with them, he should not lead them away from there. God agreed to what he asked (Exodus 33:15-17).
 
 ## 神宣告自己的名 | God proclaims his name
 
-摩西求神显出荣耀给他看（出 33:18）。神叫他凿出两块石版，和摔碎的一样，再上山来（出 34:1-2）。<br>
-Moses asked God to show him his glory (Exodus 33:18). God told him to cut two stone tablets like the broken ones and come up the mountain again (Exodus 34:1-2).
+神叫摩西凿出两块新石版，再上山来（出 34:1-2）。他在摩西面前宣告：“耶和华，耶和华，是有怜悯有恩典的神，不轻易发怒，并有丰盛的慈爱和诚实”（出 34:6）。<br>
+God told Moses to cut two new stone tablets and come up the mountain again (Exodus 34:1-2). He proclaimed before Moses, “Yahweh! Yahweh, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth” (Exodus 34:6).
 
-神在他面前经过，宣告说：“耶和华，耶和华，是有怜悯有恩典的神，不轻易发怒，并有丰盛的慈爱和诚实”（出 34:6）。神说他赦免罪，也说他不以有罪的为无罪，要追讨罪直到三、四代（出 34:7）。<br>
-God passed by before him and proclaimed, “Yahweh! Yahweh, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth” (Exodus 34:6). He said that he forgives sin. He also said that he does not clear the guilty, and that he visits sin to the third and fourth generation (Exodus 34:7).
+神说他为千万人存留慈爱，赦免罪。他也说不以有罪的为无罪，要追讨罪直到三、四代（出 34:7）。这节经文没有说，某一个人受苦就是因为父母的罪。<br>
+God said that he keeps loving kindness for thousands and forgives sin. He also said that he does not clear the guilty, and that he punishes sin to the third and fourth generation (Exodus 34:7). The verse does not say that a particular person suffers because of a parent's sin.
 
-百姓刚刚犯了大罪，神就这样介绍自己：他赦免，也公义。后来的诗篇和先知书又用到这几句话（诗 103:8；珥 2:13）。<br>
-The people had just sinned greatly, and this is how God described himself: he forgives, and he is just. Later a psalm and a prophet use these words again (Psalm 103:8; Joel 2:13).
-
-摩西急忙下拜，求神在百姓中间同行，赦免他们的罪。神说：“我要立约”（出 34:8-10）。<br>
-Moses quickly bowed down. He asked God to go among the people and to pardon their sin. God said, “I make a covenant” (Exodus 34:8-10).
+摩西求神赦免百姓，神说：“我要立约”（出 34:9-10）。<br>
+Moses asked God to pardon the people, and God said, “I make a covenant” (Exodus 34:9-10).

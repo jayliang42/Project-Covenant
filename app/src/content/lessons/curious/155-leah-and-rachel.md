@@ -60,64 +60,49 @@ check:
 
 ## 姐姐和妹妹 | The elder and the younger
 
-拉班有两个女儿，姐姐叫利亚，妹妹叫拉结。经文说利亚的眼睛“没有神气”，拉结却美貌俊秀（创 29:16-17）。“没有神气”原文的意思不容易确定，可能是柔弱，也可能是温柔。<br>
-Laban had two daughters. The elder was Leah and the younger was Rachel. The text says that Leah's eyes were “weak,” but Rachel was beautiful (Genesis 29:16-17). The word translated “weak” is hard to pin down; it may mean weak, or it may mean tender.
+拉班有两个女儿，姐姐叫利亚，妹妹叫拉结。雅各爱拉结，为了娶她，服事了拉班七年（创 29:16-20）。<br>
+Laban had two daughters. The elder was Leah and the younger was Rachel. Jacob loved Rachel and served Laban seven years to marry her (Genesis 29:16-20).
 
-雅各爱拉结，为了娶她，服事了拉班七年。可是婚礼那天晚上，拉班送来的是利亚，到早晨雅各才发现（创 29:20-25）。<br>
-Jacob loved Rachel and served Laban seven years to marry her. But on the evening of the wedding Laban brought him Leah, and Jacob found out only in the morning (Genesis 29:20-25).
+婚礼那天晚上，拉班送来的却是利亚，到早晨雅各才发现。拉班说，按当地的规矩，不能先把小女儿嫁出去（创 29:23-26）。<br>
+But on the evening of the wedding Laban brought him Leah, and Jacob found out only in the morning. Laban said that in their place the younger daughter was not given in marriage before the elder (Genesis 29:23-26).
 
-拉班说，按当地的规矩，不能先把小女儿嫁出去。过了七日，他也把拉结给了雅各，条件是雅各再服事他七年。雅各爱拉结胜过爱利亚（创 29:26-30）。<br>
-Laban said that in their place the younger daughter was not given in marriage before the elder. After a week he gave Rachel to Jacob too, in return for seven more years of service. Jacob loved Rachel more than Leah (Genesis 29:26-30).
-
-利亚和拉结怎样看这些安排，这一段经文没有写。<br>
-This passage does not tell us what Leah and Rachel thought of these arrangements.
+过了七日，拉班也把拉结给了雅各，雅各要再服事他七年。雅各爱拉结胜过爱利亚（创 29:27-30）。两姐妹怎样看这些事，这一段没有写。<br>
+After a week Laban gave Rachel to Jacob too, in return for seven more years of service. Jacob loved Rachel more than Leah (Genesis 29:27-30). This passage does not tell us what the two sisters thought.
 
 ## 神看见利亚 | God saw Leah
 
-“耶和华见利亚失宠（原文是被恨；下同），就使她生育，拉结却不生育”（创 29:31）。丈夫不看重利亚，神却看见了她。<br>
-“Yahweh saw that Leah was hated, and he opened her womb, but Rachel was barren” (Genesis 29:31). Her husband did not value her, yet God saw her.
+“耶和华见利亚失宠（原文是被恨；下同），就使她生育，拉结却不生育”（创 29:31）。<br>
+“Yahweh saw that Leah was hated, and he opened her womb, but Rachel was barren” (Genesis 29:31).
 
-利亚给儿子起名时说的话，记下了她的心事。生流便时，她说：“如今我的丈夫必爱我”（创 29:32）。<br>
-What Leah said when she named her sons shows what was in her heart. At Reuben's birth she said, “Now my husband will love me” (Genesis 29:32).
-
-生西缅时，她说耶和华听见她失宠。生第三个儿子利未时，她仍然盼望丈夫与她联合（创 29:33-34）。<br>
-At Simeon's birth she said that Yahweh had heard that she was hated. When Levi, her third son, was born, she still hoped that her husband would be joined to her (Genesis 29:33-34).
+利亚给儿子起名时说的话，记下了她的心事。生流便时，她说：“如今我的丈夫必爱我”（创 29:32）。生西缅时，她说耶和华听见她失宠。生利未时，她仍然盼望丈夫与她联合（创 29:33-34）。<br>
+What Leah said when she named her sons shows what was in her heart. At Reuben's birth she said, “Now my husband will love me” (Genesis 29:32). At Simeon's birth she said that Yahweh had heard that she was hated. At Levi's birth she still hoped that her husband would be joined to her (Genesis 29:33-34).
 
 ## 两姐妹各缺一样 | What each sister lacked
 
-第四个儿子出生，利亚说：“这回我要赞美耶和华”，给他起名叫犹大（创 29:35）。马太福音的家谱从犹大一路写到耶稣（太 1:2-16）。<br>
-When her fourth son was born, Leah said, “This time I will praise Yahweh,” and named him Judah (Genesis 29:35). Matthew's genealogy runs from Judah to Jesus (Matthew 1:2-16).
+第四个儿子出生，利亚说：“这回我要赞美耶和华”，给他起名叫犹大（创 29:35）。<br>
+When her fourth son was born, Leah said, “This time I will praise Yahweh,” and named him Judah (Genesis 29:35).
 
 拉结有丈夫的爱，却没有孩子。她嫉妒姐姐，对雅各说：“你给我孩子，不然我就死了。”雅各生气了，说叫她不生育的是神，他不能代替神作主（创 30:1-2）。<br>
 Rachel had her husband's love but no children. She envied her sister and told Jacob, “Give me children, or else I will die.” Jacob was angry and said that he was not in God's place, and that it was God who had kept her from having children (Genesis 30:1-2).
 
-拉结就把使女辟拉给了雅各，想借她得孩子。利亚也把使女悉帕给了雅各（创 30:3-13）。辟拉和悉帕自己愿不愿意，经文没有写。<br>
-So Rachel gave her servant Bilhah to Jacob, to have children through her. Leah also gave him her servant Zilpah (Genesis 30:3-13). The text does not say whether Bilhah and Zilpah were willing.
-
-圣经照实记下这个家的嫉妒和伤痛，没有说这样的家庭是理想的样子。“旧约里的一夫多妻：圣经赞成吗？”一课讲到这个问题。<br>
-The Bible records the envy and hurt in this family as they were, and it does not present such a family as an ideal. The lesson on polygamy in the Old Testament discusses this question.
+拉结就把使女辟拉给了雅各，想借她得孩子，利亚也把使女悉帕给了他（创 30:3-13）。两个使女愿不愿意，经文没有写。圣经照实记下这个家的伤痛，没有说这样的家庭是理想的样子。<br>
+So Rachel gave her servant Bilhah to Jacob, to have children through her, and Leah gave him her servant Zilpah (Genesis 30:3-13). The text does not say whether the two servants were willing. The Bible records this family's hurt as it was, and it does not present such a family as an ideal.
 
 ## 神顾念拉结 | God remembered Rachel
 
-“神顾念拉结，应允了她，使她能生育”（创 30:22）。拉结生了一个儿子，说：“神除去了我的羞耻”（创 30:23）。<br>
-“God remembered Rachel, and God listened to her, and opened her womb” (Genesis 30:22). Rachel bore a son and said, “God has taken away my reproach” (Genesis 30:23).
+神顾念拉结，应允了她。她生了一个儿子，说：“神除去了我的羞耻”（创 30:22-23）。她给孩子起名叫约瑟，说：“愿耶和华再增添我一个儿子”（创 30:24）。<br>
+God remembered Rachel and listened to her. She bore a son and said, “God has taken away my reproach” (Genesis 30:22-23). She named him Joseph, saying, “May Yahweh add another son to me” (Genesis 30:24).
 
-她给孩子起名叫约瑟，说：“愿耶和华再增添我一个儿子”（创 30:24）。后来约瑟被哥哥们卖到埃及，神借着他保全了全家（创 45:5-7）。<br>
-She named him Joseph, saying, “May Yahweh add another son to me” (Genesis 30:24). Joseph was later sold into Egypt by his brothers, and God used him to keep the whole family alive (Genesis 45:5-7).
-
-如果你也在等待孩子，或者经历过不能生育的痛苦，这份痛是真实的。你可以把它告诉神，也可以告诉信任的人。“哈拿：在耶和华面前倾心吐意”一课讲了另一位为这件事祷告的女人。<br>
-If you are also waiting for a child, or have known the pain of not being able to have children, that pain is real. You can tell God about it, and you can tell someone you trust. The lesson on Hannah tells of another woman who prayed about this.
+如果你也在等待孩子，或者经历过不能生育的痛苦，这份痛是真实的。你可以把它告诉神，也可以告诉信任的人。<br>
+If you are also waiting for a child, or have known the pain of not being able to have children, that pain is real. You can tell God about it, and you can tell someone you trust.
 
 ## 路旁的墓碑 | A pillar by the road
 
-雅各一家回到迦南以后，从伯特利起行，离以法他还有一段路，拉结临产，十分艰难。她临死时给孩子起名叫便‧俄尼，雅各却叫他便雅悯（创 35:16-18）。<br>
-After Jacob's family had returned to Canaan, they set out from Bethel. Still some distance from Ephrath, Rachel went into a hard labor. As she was dying she named the child Benoni, but Jacob named him Benjamin (Genesis 35:16-18).
+雅各一家回到迦南以后，在往以法他的路上，拉结难产。她临死时给孩子起名叫便‧俄尼，雅各却叫他便雅悯（创 35:16-18）。<br>
+After Jacob's family had returned to Canaan, Rachel went into a hard labor on the road to Ephrath. As she was dying she named the child Benoni, but Jacob named him Benjamin (Genesis 35:16-18).
 
-拉结葬在往以法他的路旁，以法他就是伯利恒。雅各在她的坟上立了一块碑（创 35:19-20）。利亚后来葬在亚伯拉罕、撒拉、以撒和利百加的坟墓里（创 49:31）。<br>
-Rachel was buried by the road to Ephrath, which is Bethlehem. Jacob set up a pillar on her grave (Genesis 35:19-20). Leah was later buried where Abraham, Sarah, Isaac and Rebekah lay (Genesis 49:31).
-
-两姐妹都成了以色列家的母亲。许多年以后，伯利恒的长老祝福路得，愿她“像建立以色列家的拉结、利亚二人一样”（得 4:11）。<br>
-Both sisters became mothers of the house of Israel. Many years later the elders of Bethlehem prayed that Ruth would be “like Rachel and like Leah, which both built the house of Israel” (Ruth 4:11).
+拉结葬在路旁，雅各在她的坟上立了一块碑（创 35:19-20）。许多年以后，伯利恒的长老祝福路得，愿她“像建立以色列家的拉结、利亚二人一样”（得 4:11）。<br>
+Rachel was buried by the road, and Jacob set up a pillar on her grave (Genesis 35:19-20). Many years later the elders of Bethlehem prayed that Ruth would be “like Rachel and like Leah, which both built the house of Israel” (Ruth 4:11).
 
 如果你正在为失去亲人悲伤，请给自己时间，也让身边的人陪伴你。<br>
 If you are grieving the loss of someone you love, give yourself time, and let those around you keep you company.

@@ -64,58 +64,52 @@ check:
 
 ## 从水里拉出来 | Drawn out of the water
 
-法老怕以色列人越来越多，就下令把他们生的男孩都丢在河里（出 1:9-10, 22）。有一个利未女子生了儿子，把他藏了三个月。后来藏不住了，她就把孩子放进蒲草箱，搁在河边的芦荻中（出 2:1-3）。<br>
-Pharaoh feared the growing number of Israelites, so he ordered that their newborn sons be thrown into the river (Exodus 1:9-10, 22). A woman of the tribe of Levi had a son and hid him for three months. When she could hide him no longer, she put him in a papyrus basket among the reeds by the river (Exodus 2:1-3).
+法老怕以色列人越来越多，下令把他们生的男孩都丢在河里（出 1:9-10, 22）。有一个以色列母亲把儿子藏了三个月。后来藏不住了，她就把孩子放进蒲草箱，搁在河边的芦荻中（出 2:2-3）。<br>
+Pharaoh feared the growing number of Israelites, so he ordered that their newborn sons be thrown into the river (Exodus 1:9-10, 22). An Israelite mother hid her son for three months. When she could hide him no longer, she put him in a papyrus basket among the reeds by the river (Exodus 2:2-3).
 
-法老的女儿来洗澡，看见箱子，打开一看，孩子正在哭。她知道这是希伯来人的孩子，仍然可怜他（出 2:5-6）。孩子的姊姊替她找来的奶妈，就是孩子的母亲（出 2:7-9）。<br>
-Pharaoh's daughter came to bathe, saw the basket and opened it, and the baby was crying. She knew that he was a Hebrew child, and she had compassion on him (Exodus 2:5-6). The baby's sister found her a nurse, who was the baby's own mother (Exodus 2:7-9).
-
-孩子长大一些，就作了法老女儿的儿子。她给孩子起名叫摩西，说：“因我把他从水里拉出来”（出 2:10）。<br>
-When the child was older, he became the son of Pharaoh's daughter. She named him Moses and said, “Because I drew him out of the water” (Exodus 2:10).
+法老的女儿看见孩子在哭，就可怜他，后来收养了他。她给孩子起名叫摩西，说：“因我把他从水里拉出来”（出 2:5-10）。<br>
+Pharaoh's daughter saw the baby crying. She had compassion on him and later adopted him. She named him Moses and said, “Because I drew him out of the water” (Exodus 2:5-10).
 
 ## 逃到米甸 | Flight to Midian
 
-摩西长大以后，去看望自己的同胞，看见他们的重担。有一个埃及人正在打希伯来人，摩西见四周没有人，就把埃及人打死，藏在沙土里（出 2:11-12）。<br>
-When Moses had grown up, he went out to his own people and saw their burdens. An Egyptian was beating a Hebrew. Moses saw that no one was around, killed the Egyptian, and hid him in the sand (Exodus 2:11-12).
+摩西长大以后，看见一个埃及人打希伯来人，就把埃及人打死，藏在沙土里（出 2:11-12）。<br>
+When Moses had grown up, he saw an Egyptian beating a Hebrew. He killed the Egyptian and hid him in the sand (Exodus 2:11-12).
 
-第二天，他劝两个争斗的希伯来人。欺负人的那个说：“谁立你作我们的首领和审判官呢？难道你要杀我，像杀那埃及人吗？”（出 2:14）。摩西就害怕了，因为事情已经被人知道。<br>
-The next day he spoke to two Hebrews who were fighting. The one in the wrong said, “Who made you a prince and a judge over us? Do you plan to kill me, as you killed the Egyptian?” (Exodus 2:14). Moses was afraid, because what he had done was known.
+第二天，他劝两个争斗的希伯来人。欺负人的那个说：“谁立你作我们的首领和审判官呢？”他知道摩西杀过人（出 2:13-14）。<br>
+The next day he spoke to two Hebrews who were fighting. The one in the wrong said, “Who made you a prince and a judge over us?” He knew that Moses had killed a man (Exodus 2:13-14).
 
-法老听见了，要杀摩西。摩西逃到米甸，娶了西坡拉，在那里给岳父放羊，过了很多年（出 2:15-23；3:1）。<br>
-Pharaoh heard about it and wanted to kill Moses. Moses fled to Midian and married Zipporah. He lived there for many years and kept his father-in-law's sheep (Exodus 2:15-23; 3:1).
+法老听见这事，要杀摩西。摩西逃到米甸，在那里娶妻、放羊，过了很多年（出 2:15-23；3:1）。<br>
+Pharaoh heard about it and wanted to kill Moses. Moses fled to Midian, where he married and kept sheep for many years (Exodus 2:15-23; 3:1).
 
 ## 燃烧的荆棘 | The burning bush
 
-一天，摩西看见荆棘被火烧着，却没有烧毁。神从荆棘里呼叫他：“当把你脚上的鞋脱下来，因为你所站之地是圣地”（出 3:5）。神看见了百姓在埃及的困苦，要差摩西去领他们出来（出 3:7-10）。<br>
-One day Moses saw a bush that was on fire and yet was not burned up. God called to him from it: “Take off your sandals, for the place you are standing on is holy ground” (Exodus 3:5). God had seen his people's suffering in Egypt, and he was sending Moses to bring them out (Exodus 3:7-10).
+一天，摩西看见荆棘被火烧着，却没有烧毁。神从荆棘里呼叫他，说自己看见了百姓在埃及的困苦，要差他去领他们出来（出 3:2-10）。<br>
+One day Moses saw a bush that was on fire and yet was not burned up. God called to him from it. He said that he had seen his people's suffering in Egypt and was sending Moses to bring them out (Exodus 3:2-10).
 
 摩西说：“我是什么人，竟能去见法老？”神说：“我必与你同在”（出 3:11-12）。摩西问神的名字，神说：“我是自有永有的”（出 3:14）。<br>
 Moses said, “Who am I, that I should go to Pharaoh?” God said, “Certainly I will be with you” (Exodus 3:11-12). Moses asked God's name, and God said, “I AM WHO I AM” (Exodus 3:14).
 
-摩西又怕百姓不信他，神就给他神迹作凭据（出 4:1-9）。他说自己拙口笨舌，最后说：“主啊，你愿意打发谁，就打发谁去吧！”（出 4:10, 13）。<br>
-Moses was also afraid that the people would not believe him, and God gave him signs to show them (Exodus 4:1-9). He said that he was slow of speech, and finally he said, “Oh, Lord, please send someone else” (Exodus 4:10, 13).
+摩西又说自己拙口笨舌，最后求神打发别人去（出 4:10, 13）。<br>
+Moses also said that he was slow of speech, and finally he asked God to send someone else (Exodus 4:10, 13).
 
 ## 为百姓求情 | Pleading for the people
 
-神没有换人。他让摩西的哥哥亚伦同去，替摩西说话（出 4:14-16）。摩西回到埃及，把以色列人领了出来。“出埃及：神先拯救，再立约”一课讲了这段经过。<br>
-God did not choose someone else. He sent Moses' brother Aaron with him to speak for him (Exodus 4:14-16). Moses went back to Egypt and led the Israelites out. The lesson on the exodus tells how it happened.
+神让摩西的哥哥亚伦同去，替摩西说话（出 4:14-16）。摩西回到埃及，把以色列人领了出来。<br>
+God sent Moses' brother Aaron with him to speak for him (Exodus 4:14-16). Moses went back to Egypt and led the Israelites out.
 
-在西奈山下，百姓造了金牛犊来拜。摩西到神那里承认他们犯了大罪，求神赦免他们；“不然，求你从你所写的册上涂抹我的名”（出 32:31-32）。他愿意和犯罪的百姓站在一起。<br>
-At the foot of Mount Sinai the people made a golden calf and worshiped it. Moses went to God, admitted that they had sinned greatly, and asked God to forgive them; “and if not, please blot me out of your book” (Exodus 32:31-32). He was willing to stand with a people who had sinned.
+在西奈山下，百姓造了金牛犊来拜。摩西求神赦免他们；“不然，求你从你所写的册上涂抹我的名”（出 32:31-32）。他愿意和犯罪的百姓站在一起。<br>
+At the foot of Mount Sinai the people made a golden calf and worshiped it. Moses asked God to forgive them; “and if not, please blot me out of your book” (Exodus 32:31-32). He was willing to stand with a people who had sinned.
 
-“耶和华与摩西面对面说话，好像人与朋友说话一般”（出 33:11）。民数记说摩西非常谦和，胜过世上的众人（民 12:3）。<br>
-“Yahweh spoke to Moses face to face, as a man speaks to his friend” (Exodus 33:11). The book of Numbers says that Moses was very humble, more than anyone else on earth (Numbers 12:3).
+“耶和华与摩西面对面说话，好像人与朋友说话一般”（出 33:11）。<br>
+“Yahweh spoke to Moses face to face, as a man speaks to his friend” (Exodus 33:11).
 
 ## 远远看见那地 | Seeing the land from far away
 
-在加低斯，百姓又因为没有水和摩西争闹。神叫摩西吩咐磐石出水。摩西却对百姓说：“我为你们使水从这磐石中流出来吗？”又用杖击打磐石两下（民 20:8-11）。<br>
-At Kadesh the people quarreled with Moses again because they had no water. God told Moses to speak to the rock so that water would come out. But Moses said to the people, “Shall we bring water out of this rock for you?” and struck the rock twice with his rod (Numbers 20:8-11).
+在加低斯，百姓又因为没有水争闹。神叫摩西吩咐磐石出水。摩西却问百姓：“我为你们使水从这磐石中流出来吗？”又用杖击打磐石两下（民 20:2-11）。<br>
+At Kadesh the people quarreled again because they had no water. God told Moses to speak to the rock so that water would come out. But Moses asked the people, “Shall we bring water out of this rock for you?” and struck the rock twice with his rod (Numbers 20:2-11).
 
-水流出来了。神却对摩西和亚伦说，因为他们不信他，没有在百姓眼前尊他为圣，他们不能领百姓进那地（民 20:12）。<br>
-Water came out. But God told Moses and Aaron that, because they had not believed him or honored him as holy before the people, they would not bring the people into the land (Numbers 20:12).
+水流出来了。神却说，摩西和亚伦不信他，没有尊他为圣，所以不能领百姓进那地（民 20:12）。摩西在尼波山上看见应许之地，就死在摩押（申 34:1-5）。<br>
+Water came out. But God said that Moses and Aaron had not believed him or honored him as holy, and so they would not bring the people into the land (Numbers 20:12). Moses saw the promised land from Mount Nebo and died in Moab (Deuteronomy 34:1-5).
 
-旷野的四十年快要结束，摩西登上尼波山，神让他看见应许之地。他死在摩押地，神把他埋葬在那里的谷中（申 34:1-6）。<br>
-As the forty years in the wilderness were ending, Moses went up Mount Nebo, and God let him see the promised land. He died in the land of Moab, and God buried him in a valley there (Deuteronomy 34:1-6).
-
-摩西说过，神要给以色列人兴起一位像他的先知，“你们要听从他”（申 18:15）。彼得在圣殿里引用这句话，说到耶稣（徒 3:20-22）。<br>
-Moses had said that God would raise up for Israel a prophet like him: “You shall listen to him” (Deuteronomy 18:15). In the temple Peter quoted these words and spoke of Jesus (Acts 3:20-22).
+摩西说过，神要兴起一位像他的先知（申 18:15）。彼得引用这句话，说到耶稣（徒 3:20-22）。<br>
+Moses had said that God would raise up a prophet like him (Deuteronomy 18:15). Peter quoted these words and spoke of Jesus (Acts 3:20-22).

@@ -66,61 +66,46 @@ check:
 
 ## “耶和华是谁？” | “Who is Yahweh?”
 
-以色列人在埃及作奴隶，法老还下令把他们生的男孩丢进河里（出 1:22）。神对摩西说，他看见了百姓的困苦，也听见了他们的哀声，要差摩西去领他们出来（出 3:7-10）。<br>
-The Israelites were slaves in Egypt, and Pharaoh had ordered that their newborn sons be thrown into the river (Exodus 1:22). God told Moses that he had seen his people's suffering and heard their cry, and that he was sending Moses to bring them out (Exodus 3:7-10).
+以色列人在埃及作奴隶。神看见他们的困苦，就差摩西去领他们出来（出 3:7-10）。摩西和亚伦对法老传神的话：“容我的百姓去，在旷野向我守节”（出 5:1）。<br>
+The Israelites were slaves in Egypt. God saw their suffering and sent Moses to bring them out (Exodus 3:7-10). Moses and Aaron gave Pharaoh God's message: “Let my people go, that they may hold a feast to me in the wilderness” (Exodus 5:1).
 
-摩西和亚伦去见法老，传神的话：“容我的百姓去，在旷野向我守节”（出 5:1）。<br>
-Moses and Aaron went to Pharaoh with God's message: “Let my people go, that they may hold a feast to me in the wilderness” (Exodus 5:1).
-
-法老说：“耶和华是谁，使我听他的话，容以色列人去呢？我不认识耶和华，也不容以色列人去！”（出 5:2）。<br>
-Pharaoh said, “Who is Yahweh, that I should listen to his voice to let Israel go? I don't know Yahweh, and moreover I will not let Israel go” (Exodus 5:2).
+法老说：“耶和华是谁，使我听他的话，容以色列人去呢？”（出 5:2）。<br>
+Pharaoh said, “Who is Yahweh, that I should listen to his voice to let Israel go?” (Exodus 5:2).
 
 ## 一样又一样的灾 | One plague after another
 
-法老不再给百姓草，做砖的数目却一点不减（出 5:7-8）。百姓埋怨摩西，摩西也问神为什么差他来（出 5:21-23）。<br>
-Pharaoh stopped giving the people straw and still demanded as many bricks (Exodus 5:7-8). The people blamed Moses, and Moses asked God why he had sent him (Exodus 5:21-23).
+法老加重了百姓的工。以色列人的官长埋怨摩西和亚伦，摩西也问神为什么差他来（出 5:9, 19-23）。<br>
+Pharaoh made the people's work heavier. The Israelite officers blamed Moses and Aaron, and Moses asked God why he had sent him (Exodus 5:9, 19-23).
 
-法老说过他不认识耶和华。神说，他伸手攻击埃及，领以色列人出来的时候，“埃及人就要知道我是耶和华”（出 7:5）。<br>
-Pharaoh had said that he did not know Yahweh. God said that when he stretched out his hand on Egypt and brought Israel out, “the Egyptians shall know that I am Yahweh” (Exodus 7:5).
+神说，他伸手攻击埃及的时候，“埃及人就要知道我是耶和华”（出 7:5）。<br>
+God said that when he stretched out his hand on Egypt, “the Egyptians shall know that I am Yahweh” (Exodus 7:5).
 
-灾一样接一样临到埃及：河水变血、青蛙、虱子、苍蝇、牲畜的瘟疫、疮、冰雹、蝗虫和黑暗（出 7–10 章）。许多解经者认为，这些灾也针对埃及人所拜的神，例如尼罗河和太阳，因为神说他要“败坏埃及一切的神”（出 12:12）。<br>
-One plague after another struck Egypt: water turned to blood, frogs, lice, flies, disease on the livestock, boils, hail, locusts and darkness (Exodus 7–10). Many interpreters think that the plagues were also aimed at gods the Egyptians worshiped, such as the Nile and the sun, because God said, “I will execute judgments against all the gods of Egypt” (Exodus 12:12).
+灾一样接一样临到：河水变血、青蛙、虱子、苍蝇、牲畜的瘟疫、疮、冰雹、蝗虫和黑暗（出 7–10 章）。<br>
+One plague came after another: water turned to blood, frogs, lice, flies, disease on the livestock, boils, hail, locusts and darkness (Exodus 7–10).
 
 ## 法老的心 | Pharaoh's heart
 
-到第三样灾，埃及行法术的人说：“这是神的手段”，法老不听（出 8:19）。<br>
-At the third plague Egypt's magicians said, “This is God's finger,” but Pharaoh still would not listen (Exodus 8:19).
+有几次，法老答应放人，灾一停又反悔（出 8:8, 15；9:28, 34-35）。他也讲过条件：在埃及献祭，或者只让壮年男人去，或者把牛羊留下（出 8:25；10:11, 24）。<br>
+Several times Pharaoh promised to let the people go and took it back when the plague stopped (Exodus 8:8, 15; 9:28, 34-35). He also set terms: sacrifice in Egypt, or let only the men go, or leave the flocks and herds behind (Exodus 8:25; 10:11, 24).
 
-有几次，灾正重的时候，法老答应放人，灾一停又反悔（出 8:8, 15；9:27-28, 34-35）。他也讲过条件：在埃及献祭，或者只让壮年男人去，或者把牛羊留下（出 8:25；10:11, 24）。<br>
-Several times Pharaoh promised to let the people go while a plague was at its worst, and took it back when the plague stopped (Exodus 8:8, 15; 9:27-28, 34-35). He also set terms: sacrifice in Egypt, or let only the men go, or leave the flocks and herds behind (Exodus 8:25; 10:11, 24).
-
-经文有时说法老“硬着心”（出 8:15），有时说“耶和华使法老的心刚硬”（出 9:12）。这两种说法怎样合在一起，经文没有解释，解经者也有不同的看法。<br>
-Sometimes the text says that Pharaoh “hardened his heart” (Exodus 8:15), and sometimes that “Yahweh hardened the heart of Pharaoh” (Exodus 9:12). The text does not explain how the two fit together, and interpreters differ.
-
-有人认为，法老先一次次自己硬心，神后来任凭他照自己的选择走下去。也有人更强调神的主权。“神的主权和人的选择”一课讲到这个问题。<br>
-Some think that Pharaoh first hardened his own heart again and again, and that God later gave him over to his own choice. Others put more weight on God's sovereignty. The lesson on God's sovereignty and human choice discusses this question.
+经文有时说法老“硬着心”（出 8:15），有时说“耶和华使法老的心刚硬”（出 9:12），没有解释两者怎样合在一起。有人认为，法老先自己硬心，神后来任凭他。也有人更强调神的主权。<br>
+Sometimes the text says that Pharaoh “hardened his heart” (Exodus 8:15), and sometimes that “Yahweh hardened the heart of Pharaoh” (Exodus 9:12). It does not explain how the two fit together. Some think that Pharaoh first hardened his own heart and that God later gave him over to it. Others put more weight on God's sovereignty.
 
 ## 门框上的血 | Blood on the doorframes
 
-法老仍然不肯放人。神说最后一样灾要临到，埃及一切头生的都要死，从法老的长子到婢女的长子（出 11:4-5, 10）。<br>
-Pharaoh still refused to let the people go. God said that in the last plague all the firstborn in Egypt would die, from Pharaoh's firstborn to the firstborn of a servant woman (Exodus 11:4-5, 10).
+法老仍然不肯放人。神说，埃及一切头生的都要死（出 11:4-5, 10）。他吩咐以色列各家宰一只羊羔，把血涂在门框上，说：“我一见这血，就越过你们去”（出 12:5-7, 13）。<br>
+Pharaoh still refused to let the people go. God said that all the firstborn in Egypt would die (Exodus 11:4-5, 10). He told each Israelite household to kill a lamb and put its blood on the doorframe, and he said, “When I see the blood, I will pass over you” (Exodus 12:5-7, 13).
 
-神吩咐以色列各家宰一只没有残疾的羊羔，把血涂在门框和门楣上，早晨以前谁也不可出门（出 12:5-7, 22）。神说：“我一见这血，就越过你们去”（出 12:13）。“逾越节”的名字就是从“越过”来的。<br>
-God told each Israelite household to kill a lamb without defect and put its blood on the doorposts and the lintel. No one was to go out before morning (Exodus 12:5-7, 22). God said, “When I see the blood, I will pass over you” (Exodus 12:13). The name Passover comes from this passing over.
-
-半夜，埃及一切头生的都死了，“无一家不死一个人的”，全地有大哀号（出 12:29-30）。法老连夜召了摩西、亚伦来，叫以色列人离开（出 12:31）。<br>
-At midnight all the firstborn of Egypt died. “There was not a house where there was not one dead,” and there was a great cry in the land (Exodus 12:29-30). That same night Pharaoh called for Moses and Aaron and told Israel to leave (Exodus 12:31).
+半夜，埃及一切头生的都死了，“无一家不死一个人的”。法老连夜叫以色列人离开（出 12:29-31）。<br>
+At midnight all the firstborn of Egypt died, and “there was not a house where there was not one dead.” That same night Pharaoh told Israel to leave (Exodus 12:29-31).
 
 这一段很沉重，读的人会问神的审判是否公义。“旧约里的战争和审判：神为什么下这样的命令？”一课谈了这类问题。<br>
 This passage is heavy, and readers ask whether God's judgment was just. The lesson on war and judgment in the Old Testament discusses such questions.
 
 ## 年年记念 | Remembering every year
 
-神吩咐以色列人年年守逾越节，把这件事讲给儿女听：耶和华越过以色列人的房屋，“救了我们各家”（出 12:24-27）。犹太人到今天还守逾越节，记念神的拯救。<br>
-God told Israel to keep the Passover every year and to tell their children how Yahweh passed over Israel's houses “and spared our houses” (Exodus 12:24-27). Jewish people still keep the Passover today to remember God's deliverance.
+神吩咐以色列人年年守逾越节，把他越过以色列人房屋的事讲给儿女听（出 12:24-27）。犹太人到今天还守这个节，记念神的拯救。<br>
+God told Israel to keep the Passover every year and to tell their children how he had passed over Israel's houses (Exodus 12:24-27). Jewish people still keep this feast today to remember God's deliverance.
 
-耶稣在逾越节期间和门徒吃最后的晚餐，然后被钉十字架（路 22:15-20）。保罗说：“我们逾越节的羔羊基督已经被杀献祭了”（林前 5:7）。<br>
-Jesus ate the Last Supper with his disciples at Passover time and was then crucified (Luke 22:15-20). Paul says that Christ is “our Passover” and “has been sacrificed in our place” (1 Corinthians 5:7).
-
-以色列人因羊羔的血得救。基督徒相信，信耶稣的人因基督的死得救。“出埃及：贯穿全本圣经的救赎图画”一课讲了这条主线。<br>
-The Israelites were saved by the blood of the lamb. Christians believe that those who trust in Jesus are saved through his death. The lesson on the exodus theme follows this thread.
+耶稣在逾越节期间和门徒吃最后的晚餐，然后被钉十字架（路 22:15-20）。保罗说：“我们逾越节的羔羊基督已经被杀献祭了”（林前 5:7）。基督徒相信，信耶稣的人因基督的死得救。<br>
+Jesus ate the Last Supper with his disciples at Passover time and was then crucified (Luke 22:15-20). Paul says that Christ is “our Passover” and “has been sacrificed in our place” (1 Corinthians 5:7). Christians believe that those who trust in Jesus are saved through his death.

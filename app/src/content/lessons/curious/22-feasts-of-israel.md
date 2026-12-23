@@ -3,8 +3,8 @@ title:
   zh: "圣经里的节期：以色列人一年怎样过"
   en: "The feasts of the Bible: Israel's year"
 summary:
-  zh: "逾越节、五旬节、赎罪日、住棚节各纪念什么，新约怎样把它们和耶稣连起来，基督徒今天怎样看待。"
-  en: "What Passover, Pentecost, the Day of Atonement and Booths commemorate, how the New Testament links them to Jesus, and how Christians regard them today."
+  zh: "逾越节、五旬节、赎罪日、住棚节各纪念什么，新约怎样把它们和耶稣连起来，保罗怎样劝看法不同的信徒。"
+  en: "What Passover, Pentecost, the Day of Atonement and Booths commemorate, how the New Testament links them to Jesus, and what Paul says to believers who differ about them."
 unit: story-exodus
 order: 9
 minutes: 7
@@ -55,7 +55,7 @@ check:
     explain: { zh: "希伯来书说，大祭司一年一次带着血进去（来 9:7），基督却用自己的血，只一次进入圣所，成了永远赎罪的事。", en: "Hebrews says that the high priest went in once a year with blood (Hebrews 9:7). Christ entered once for all through his own blood and obtained eternal redemption." }
   - type: match
     q: { zh: "以色列的这几个节期，各和哪件事连在一起？", en: "What is each of these feasts of Israel linked with?" }
-    section: 5
+    section: 4
     pairs:
       - { left: { zh: "逾越节", en: "Passover" }, right: { zh: "神越过门上有血的房屋", en: "God passed over the houses marked with blood" } }
       - { left: { zh: "七七节", en: "Weeks (Pentecost)" }, right: { zh: "献上初熟的麦子", en: "The first of the wheat is offered" } }
@@ -84,60 +84,43 @@ sources:
 
 ## 为什么要有节期 | Why there were feasts
 
-神救以色列人出埃及以后，在西奈山给了他们律法，律法里规定了每年的节期（利 23 章）。一代一代的人过节，就记住神做过的事，也为收成感谢神。<br>
-After God brought Israel out of Egypt, he gave them the law at Mount Sinai, and the law set out the yearly feasts (Leviticus 23). By keeping them each generation remembered what God had done and thanked him for the harvest.
-
-每周还有安息日，第七天停下工作（利 23:3），记念神的创造，也记念神领他们出埃及（出 20:11；申 5:15）。<br>
-There was also the Sabbath every week. Work stopped on the seventh day (Leviticus 23:3), to remember God's creation and how he brought them out of Egypt (Exodus 20:11; Deuteronomy 5:15).
+神救以色列人出埃及以后，在律法里规定了每年的节期（利 23 章）。一代一代的人过节，就记住神做过的事，也为收成感谢神。<br>
+After God brought Israel out of Egypt, he set out the yearly feasts in the law (Leviticus 23). By keeping them each generation remembered what God had done and thanked him for the harvest.
 
 每年有三次，以色列的男丁要到神所选择的地方去过节：除酵节、七七节和住棚节（申 16:16）。后来这个地方就是耶路撒冷，所以耶稣也上耶路撒冷过节（约 2:13）。<br>
 Three times a year the men of Israel went to the place that God chose, for the feasts of Unleavened Bread, Weeks and Booths (Deuteronomy 16:16). That place was later Jerusalem, and so Jesus too went up to Jerusalem for a feast (John 2:13).
 
 ## 春天和初夏的节期 | Spring and early summer
 
-- **逾越节**在正月十四日的黄昏（利 23:5），纪念出埃及的那一夜。以色列人把羊羔的血涂在门框上，神说：“我一见这血，就越过你们去”（出 12:13）。<br>
-  **Passover** is on the evening of the fourteenth day of the first month (Leviticus 23:5). It remembers the night of the exodus. The Israelites put a lamb's blood on their doorframes, and God said, “When I see the blood, I will pass over you” (Exodus 12:13).
-- **除酵节**接着逾越节，七天吃无酵饼（利 23:6）。当年他们走得急，面来不及发酵（出 12:39）。<br>
-  **Unleavened Bread** follows Passover, with seven days of bread without yeast (Leviticus 23:6). They had left Egypt in such haste that the dough had no time to rise (Exodus 12:39).
-- **七七节**，又叫五旬节，在献上初熟禾捆以后的第五十天（利 23:15-17）。百姓献上初熟的麦子（出 34:22）。后来犹太人也在这一天纪念神在西奈山赐下律法。<br>
-  **Weeks**, also called Pentecost, is on the fiftieth day, counted from the offering of the first sheaf (Leviticus 23:15-17). The people offered the first of the wheat harvest (Exodus 34:22). Later the Jews also remembered on this day the giving of the law at Sinai.
+- **逾越节**纪念出埃及的那一夜。以色列人把羊羔的血涂在门框上，神说：“我一见这血，就越过你们去”（出 12:13）。<br>
+  **Passover** remembers the night of the exodus. The Israelites put a lamb's blood on their doorframes, and God said, “When I see the blood, I will pass over you” (Exodus 12:13).
+- **除酵节**紧接着逾越节，七天吃无酵饼（利 23:6）。当年他们走得急，面来不及发酵（出 12:39）。<br>
+  **Unleavened Bread** follows at once, with seven days of bread without yeast (Leviticus 23:6). They had left Egypt in such haste that the dough had no time to rise (Exodus 12:39).
+- **七七节**，又叫五旬节，献上初熟的麦子（出 34:22）。后来犹太人也在这一天纪念神在西奈山赐下律法。<br>
+  **Weeks**, also called Pentecost, is when the first of the wheat harvest was offered (Exodus 34:22). Later the Jews also remembered on this day the giving of the law at Sinai.
 
 ## 秋天的节期 | Autumn
 
 - **吹角节**在七月初一，百姓停工，吹角作纪念（利 23:24）。它后来成为犹太新年。<br>
   **Trumpets** is on the first day of the seventh month. Work stopped, and trumpets were blown as a memorial (Leviticus 23:24). It later became the Jewish New Year.
-- **赎罪日**在七月初十，百姓刻苦己心，什么工都不做（利 23:27-28）。大祭司进入至圣所，为全体百姓赎罪，“使你们洁净”（利 16:30）。<br>
-  **The Day of Atonement** is on the tenth day of that month. The people humbled themselves and did no work (Leviticus 23:27-28). The high priest entered the Most Holy Place to make atonement for all the people, “to cleanse you” (Leviticus 16:30).
-- **住棚节**从七月十五日开始，那时收成已经结束。百姓住在棚里七日，记念祖先出埃及时住过棚（利 23:39-43）。<br>
+- **赎罪日**在七月初十，百姓什么工都不做，大祭司为全体百姓赎罪（利 16:29-34）。<br>
+  **The Day of Atonement** is on the tenth day of that month. The people did no work, and the high priest made atonement for all of them (Leviticus 16:29-34).
+- **住棚节**从七月十五日开始，那时收成已经结束。百姓在棚里住七天，记念祖先出埃及时住过棚（利 23:39-43）。<br>
   **Booths** begins on the fifteenth day of that month, when the harvest is in. The people lived in shelters for seven days, remembering how their ancestors lived after leaving Egypt (Leviticus 23:39-43).
 
-后来又增加了两个节日。普珥日纪念《以斯帖记》里犹太人得救（斯 9:20-28）。修殿节纪念主前 2 世纪圣殿重新洁净，今天叫光明节，约翰福音 10:22 提到过它。<br>
-Two more festivals were added later. Purim remembers the rescue of the Jews in the book of Esther (Esther 9:20-28). The Feast of Dedication remembers the cleansing of the temple in the 2nd century BC. It is now called Hanukkah, and John 10:22 mentions it.
+后来又增加了普珥日（斯 9:20-28）和修殿节。修殿节纪念圣殿里的坛重新奉献，今天叫光明节（约 10:22）。<br>
+Purim (Esther 9:20-28) and the Feast of Dedication were added later. The Feast of Dedication remembers the rededication of the altar in the temple. It is now called Hanukkah (John 10:22).
 
 ## 新约怎样讲这些节期 | How the New Testament speaks of the feasts
 
-- **逾越节**：耶稣在逾越节期间被钉十字架。保罗说：“我们逾越节的羔羊基督已经被杀献祭了”（林前 5:7）。<br>
-  **Passover**: Jesus was crucified at Passover time. Paul says, “Christ, our Passover, has been sacrificed in our place” (1 Corinthians 5:7).
-- **五旬节**：耶稣复活以后，门徒在五旬节聚集，都被圣灵充满（徒 2:1-4）。<br>
-  **Pentecost**: After Jesus rose, the disciples were together on the day of Pentecost, and they were all filled with the Holy Spirit (Acts 2:1-4).
-- **赎罪日**：希伯来书说，基督用自己的血只一次进入圣所，“成了永远赎罪的事”（来 9:12）。<br>
-  **The Day of Atonement**: Hebrews says that Christ entered the Holy Place once for all through his own blood, “having obtained eternal redemption” (Hebrews 9:12).
-- **住棚节**：在节期的末日，耶稣站着高声说：“人若渴了，可以到我这里来喝”（约 7:37）。<br>
-  **Booths**: On the last day of the feast Jesus stood and cried out, “If anyone is thirsty, let him come to me and drink!” (John 7:37).
+- **逾越节**：耶稣在逾越节期间被钉十字架。保罗称他是“我们逾越节的羔羊”（林前 5:7）。<br>
+  **Passover**: Jesus was crucified at Passover time. Paul calls him “Christ, our Passover” (1 Corinthians 5:7).
+- **五旬节**：耶稣复活以后，门徒在五旬节被圣灵充满（徒 2:1-4）。<br>
+  **Pentecost**: After Jesus rose, the disciples were filled with the Holy Spirit on the day of Pentecost (Acts 2:1-4).
+- **赎罪日**：基督用自己的血只一次进入圣所，“成了永远赎罪的事”（来 9:12）。<br>
+  **The Day of Atonement**: Christ entered the Holy Place once for all through his own blood, “having obtained eternal redemption” (Hebrews 9:12).
+- **住棚节**：在节期的末日，耶稣高声说：“人若渴了，可以到我这里来喝”（约 7:37）。<br>
+  **Booths**: On the last day of the feast Jesus cried out, “If anyone is thirsty, let him come to me and drink!” (John 7:37).
 
-保罗说，节期和安息日“原是后事的影儿；那形体却是基督”（西 2:16-17）。<br>
-Paul says that feast days and Sabbaths “are a shadow of the things to come; but the body is Christ's” (Colossians 2:16-17).
-
-## 今天谁还守这些节期 | Who keeps these feasts today
-
-- **犹太人**今天仍然守这些节期。信耶稣的犹太人很多也守，并把它们看作指向耶稣的记号。<br>
-  **Jewish people** still keep these feasts today. Many Jewish believers in Jesus keep them too and see them as signs pointing to Jesus.
-- **大多数教会**不守旧约的节期，因为他们认为这些节期所指向的，已经在基督里实现了。很多教会有自己的节日，例如圣诞节、复活节和五旬节（圣灵降临节）。<br>
-  **Most churches** do not keep the Old Testament feasts, because they hold that what the feasts pointed to has come in Christ. Many have days of their own, such as Christmas, Easter and Pentecost.
-- **天主教、东正教、圣公会和信义宗**等有完整的教会年历。有些新教教会只守主日。<br>
-  **Catholic, Orthodox, Anglican and Lutheran churches**, among others, keep a full church year. Some Protestant churches keep only the Lord's Day.
-- **安息日**：多数教会在星期日聚会，纪念耶稣复活。基督复临安息日会等教会在星期六守安息日。<br>
-  **The Sabbath**: Most churches meet on Sunday to remember that Jesus rose. Seventh-day Adventists and some other churches keep the Sabbath on Saturday.
-
-保罗说，在饮食、节期和安息日上，“都不可让人论断你们”（西 2:16）。<br>
-Paul says, “Let no one therefore judge you” about food and drink, feast days or Sabbaths (Colossians 2:16).
+犹太人今天仍然守这些节期。保罗说，节期“原是后事的影儿；那形体却是基督”（西 2:17）。当时的信徒对守日子有不同的看法（罗 14:5-6），保罗说，不可让人因节期论断他们（西 2:16）。<br>
+Jewish people still keep these feasts today. Paul says that the feasts “are a shadow of the things to come; but the body is Christ's” (Colossians 2:17). Believers then held different views about keeping special days (Romans 14:5-6), and Paul told them to let no one judge them over a feast day (Colossians 2:16).

@@ -74,61 +74,46 @@ sources:
 
 ## 从一家人到一个民族 | From one family to a people
 
-雅各一家到埃及的时候，只有七十人。许多年以后，他们的后代生养众多，“满了那地”（出 1:5-7）。<br>
-When Jacob's family came to Egypt, there were only seventy of them. Many years later their descendants had multiplied, “and the land was filled with them” (Exodus 1:5-7).
+雅各一家到埃及的时候，只有七十人。许多年以后，他们的后代“满了那地”（出 1:5-7）。<br>
+When Jacob's family came to Egypt, there were only seventy of them. Many years later “the land was filled with them” (Exodus 1:5-7).
 
-有一个不认识约瑟的新王起来。他怕以色列人太多，将来打仗时会和敌人联合，又离开埃及（出 1:8-10）。<br>
-A new king arose who did not know Joseph. He was afraid that the Israelites were too many, and that in a war they would join Egypt's enemies and leave the land (Exodus 1:8-10).
-
-所以埃及人派督工管他们，逼他们和泥、做砖，又在田里做各样的工，“使他们因做苦工觉得命苦”（出 1:11-14）。<br>
-So the Egyptians set taskmasters over them and forced them to work with mortar and brick and in the fields. “They made their lives bitter with hard service” (Exodus 1:11-14).
+有一个不认识约瑟的新王起来。他怕以色列人太多，打仗时会和敌人联合，又离开埃及。他就派督工管他们，逼他们和泥、做砖、种田（出 1:8-14）。<br>
+A new king arose who did not know Joseph. He feared that the Israelites were too many, and that in a war they would join Egypt's enemies and leave the land. So he set taskmasters over them and forced them to work with mortar and brick and in the fields (Exodus 1:8-14).
 
 ## 神差遣摩西 | God sends Moses
 
 以色列人反而越来越多。法老就下令，把他们生的男孩都丢在河里（出 1:22）。<br>
 The Israelites only grew in number. So Pharaoh ordered that their newborn sons be thrown into the river (Exodus 1:22).
 
-有一个男孩被法老的女儿救起来收养，他就是摩西。摩西长大以后，看见一个埃及人打以色列人，就把那埃及人打死了。法老要杀他，他逃到米甸，在那里放羊（出 2:10-15；3:1）。<br>
-Pharaoh's daughter rescued one of these boys and adopted him. He was Moses. When Moses had grown up, he saw an Egyptian beating an Israelite, and he killed the Egyptian. Pharaoh wanted to kill him, so he fled to Midian and kept sheep there (Exodus 2:10-15; 3:1).
+法老的女儿收养了其中一个孩子，给他起名叫摩西。摩西长大以后，打死了一个打以色列人的埃及人，就逃到米甸去放羊（出 2:10-15；3:1）。<br>
+Pharaoh's daughter adopted one of these boys and named him Moses. When Moses had grown up, he killed an Egyptian who was beating an Israelite. He fled to Midian and kept sheep there (Exodus 2:10-15; 3:1).
 
-以色列人哀求，神“听见他们的哀声，就记念他与亚伯拉罕、以撒、雅各所立的约”（出 2:24）。神在燃烧的荆棘里呼叫摩西，差他回去领百姓出来。摩西问神的名字，神说：“我是自有永有的”（出 3:14）。<br>
-The Israelites cried out, and God “heard their groaning, and God remembered his covenant with Abraham, with Isaac, and with Jacob” (Exodus 2:24). God called to Moses from a burning bush and sent him back to bring the people out. Moses asked God's name, and God said, “I AM WHO I AM” (Exodus 3:14).
+以色列人哀求，神就记念他与亚伯拉罕、以撒、雅各所立的约（出 2:23-24）。神在燃烧的荆棘里呼叫摩西，差他回去领百姓出来（出 3:2-10）。<br>
+The Israelites cried out, and God remembered his covenant with Abraham, Isaac and Jacob (Exodus 2:23-24). He called to Moses from a burning bush and sent him back to bring the people out (Exodus 3:2-10).
 
 ## 逾越节的夜晚 | The night of the Passover
 
-法老不肯放人，埃及就遭了十样灾。在最后一样灾以前，神吩咐以色列各家宰一只羊羔，把血涂在门框上，当夜吃羊羔、无酵饼和苦菜（出 12:6-8）。<br>
-Pharaoh refused to let the people go, and ten plagues struck Egypt. Before the last one, God told each Israelite household to kill a lamb, put its blood on the doorframe, and eat the lamb that night with unleavened bread and bitter herbs (Exodus 12:6-8).
+法老不肯放人，埃及就遭了十样灾。在最后一样灾以前，神吩咐以色列各家宰一只羊羔，把血涂在门框上（出 12:6-7）。神说：“我一见这血，就越过你们去”（出 12:13）。<br>
+Pharaoh refused to let the people go, and ten plagues struck Egypt. Before the last one, God told each Israelite household to kill a lamb and put its blood on the doorframe (Exodus 12:6-7). God said, “When I see the blood, I will pass over you” (Exodus 12:13).
 
-神说：“我一见这血，就越过你们去”（出 12:13）。“逾越节”的名字就是从这里来的。犹太家庭到今天仍然每年守这个节，记念那一夜。<br>
-God said, “When I see the blood, I will pass over you” (Exodus 12:13). This is where the name Passover comes from. Jewish families still keep the feast every year to remember that night.
-
-半夜，埃及一切头生的都死了，全地有大哀号。法老连夜叫以色列人离开（出 12:29-31）。<br>
-At midnight all the firstborn of Egypt died, and there was a great cry in the land. That same night Pharaoh told the Israelites to leave (Exodus 12:29-31).
+半夜，埃及一切头生的都死了，全地有大哀号。法老连夜叫以色列人离开（出 12:29-31）。犹太家庭到今天仍然每年守逾越节，记念那一夜。<br>
+At midnight all the firstborn of Egypt died, and there was a great cry in the land. That same night Pharaoh told the Israelites to leave (Exodus 12:29-31). Jewish families still keep Passover every year to remember that night.
 
 ## 过海，到西奈山 | Through the sea to Sinai
 
-法老和臣仆后悔放走了服事他们的人，就带着军兵去追。以色列人在海边看见追兵，十分害怕，埋怨摩西领他们来死在旷野（出 14:5-12）。<br>
-Pharaoh and his servants were sorry that they had let their workers go, and they set out after them with an army. By the sea the Israelites saw the army coming. They were very afraid, and they blamed Moses for bringing them out to die in the wilderness (Exodus 14:5-12).
+法老后悔了，带着军兵去追。以色列人在海边看见追兵，十分害怕（出 14:5-10）。摩西说：“不要惧怕，只管站住！”（出 14:13）。海水分开，百姓走干地过去，追进海里的埃及军兵被水淹没了（出 14:21-28）。<br>
+Pharaoh was sorry and went after them with an army. By the sea the Israelites saw the army coming, and they were very afraid (Exodus 14:5-10). Moses said, “Don't be afraid. Stand still” (Exodus 14:13). The waters parted, and the people crossed on dry ground. The Egyptian army that followed them into the sea was drowned (Exodus 14:21-28).
 
-摩西说：“不要惧怕，只管站住！看耶和华今天向你们所要施行的救恩”（出 14:13）。海水分开，百姓走干地过去。追进海里的埃及军兵被水淹没了（出 14:21-28）。<br>
-Moses said, “Don't be afraid. Stand still, and see the salvation of Yahweh, which he will work for you today” (Exodus 14:13). The waters parted, and the people crossed on dry ground. The Egyptian army that followed them into the sea was drowned (Exodus 14:21-28).
-
-在旷野，百姓因为没有水、没有食物发怨言。神给他们水喝，又从天上降下吗哪（出 15:22-25；16:2-4, 31）。出埃及大约三个月以后，他们来到西奈山下（出 19:1-2）。<br>
-In the wilderness the people complained because they had no water and no food. God gave them water to drink and sent manna from the sky (Exodus 15:22-25; 16:2-4, 31). About three months after leaving Egypt they came to Mount Sinai (Exodus 19:1-2).
+在旷野，百姓因为没有水、没有食物发怨言，神就给他们水和吗哪（出 15:22-25；16:2-4, 31）。大约三个月以后，他们来到西奈山下（出 19:1-2）。<br>
+In the wilderness the people complained because they had no water and no food, and God gave them water and manna (Exodus 15:22-25; 16:2-4, 31). After about three months they came to Mount Sinai (Exodus 19:1-2).
 
 ## 西奈山的约 | The covenant at Sinai
 
-在西奈山，神先说自己做过的事：“我如鹰将你们背在翅膀上，带来归我”（出 19:4）。然后他请以色列人遵守他的约，作属他的子民（出 19:5-6）。<br>
-At Sinai God first spoke of what he had done: “I bore you on eagles' wings, and brought you to myself” (Exodus 19:4). Then he called Israel to keep his covenant and be his own people (Exodus 19:5-6).
+神先说：“我如鹰将你们背在翅膀上，带来归我”，然后请他们遵守他的约（出 19:4-5）。十诫也这样开头：“我是耶和华─你的神，曾将你从埃及地为奴之家领出来”（出 20:2）。神先救了他们，才吩咐他们守律法。<br>
+God first said, “I bore you on eagles' wings, and brought you to myself,” and then called them to keep his covenant (Exodus 19:4-5). The Ten Commandments begin the same way: “I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage” (Exodus 20:2). God rescued them first and then told them to keep the law.
 
-十诫也这样开头：“我是耶和华─你的神，曾将你从埃及地为奴之家领出来”（出 20:2）。神先救了他们，才吩咐他们守律法。<br>
-The Ten Commandments begin the same way: “I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage” (Exodus 20:2). God rescued them first and then told them to keep the law.
+耶稣在逾越节期间被钉十字架，保罗称他是“我们逾越节的羔羊”（林前 5:7）。<br>
+Jesus was crucified at Passover time, and Paul calls him “Christ, our Passover” (1 Corinthians 5:7).
 
-可是百姓很快就造了一只金牛犊来拜（出 32 章）。后来他们怕迦南地的人强壮，不肯进去，结果在旷野飘流了四十年（民 13:31–14:4；14:33）。<br>
-But the people soon made a golden calf and worshiped it (Exodus 32). Later they were afraid of the strong people of Canaan and refused to go in, so Israel wandered in the wilderness for forty years (Numbers 13:31–14:4; 14:33).
-
-新约常用出埃及来讲耶稣。他在逾越节期间被钉十字架，保罗称他是“我们逾越节的羔羊”（林前 5:7）。<br>
-The New Testament often uses the exodus to speak about Jesus. He was crucified at Passover time, and Paul calls him “Christ, our Passover” (1 Corinthians 5:7).
-
-出埃及的年代，学者看法不同。主要的两种说法是主前 15 世纪和主前 13 世纪，也有学者认为这件事定不出年代。<br>
-Scholars disagree about the date of the exodus. The two main views place it in the 15th or the 13th century BC, and some scholars think that it cannot be dated.
+出埃及的年代，主要的两种说法是主前 15 世纪和主前 13 世纪。也有学者认为，这个故事不是出于某一次可以定年代的事件。<br>
+The two main views date the exodus to the 15th or the 13th century BC. Some scholars think that the story does not go back to one event that can be dated.
