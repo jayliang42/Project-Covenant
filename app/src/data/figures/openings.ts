@@ -14,6 +14,7 @@ import { KINGS } from './openings3.ts';
 import { DIVIDED } from './openings4.ts';
 import { JESUS } from './openings7.ts';
 import { MET } from './openings8.ts';
+import { WEEK } from './openings9.ts';
 
 export { TALL, WIDE, type Opening } from './openings-kit.ts';
 
@@ -341,6 +342,7 @@ const DRAWINGS: Record<string, () => Opening> = {
   ...DIVIDED,
   ...JESUS,
   ...MET,
+  ...WEEK,
 };
 export const OPENING_IDS = Object.keys(DRAWINGS);
 
