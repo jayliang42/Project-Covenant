@@ -36,8 +36,8 @@ function david(): SheetFigure {
   const spear = ink([[-6, 2], [-5.4, -14], [-5, -29]], 1.5) + ink([[-7.6, -28], [-5, -36], [-2.4, -28], [-5, -26.5]], { w: 1.3, closed: true }) + wash('ochre', [[2, 0], [1, -8], [5, -12], [9, -8], [8, 0]]) + ink([[2, 1], [0.6, -6], [3.6, -11], [3.4, -14]], 1.4) + ink([[8, 1], [9.6, -6], [6.8, -11], [7, -14]], 1.4) + ink([[2.6, -14], [7.8, -14]], 1.4) + ink([[2, 1], [8, 1]], 1.2);
   const art = [
     ground('david-map', s, { detail: true, rivers: ['jordanLower'], gap: 3 }),
-    '<g clip-path="url(#david-map)">', hills(s, [[35.1, 31.86], [35.36, 31.88], [35.36, 31.68], [35.1, 31.57], [35.02, 31.4], [35.26, 31.29], [35.08, 31.25], [35.7, 31.56], [35.62, 31.26], [35.69, 31.84], [34.98, 31.86]]),
-    at(...s.to([35.33, 31.585]), cave, 0.72), at(...s.to([35.2, 31.57]), spear, 0.72), at(...s.to([35.37, 31.305]), cloth, 0.85),
+    '<g clip-path="url(#david-map)">', hills(s, [[35.1, 31.86], [35.36, 31.88], [35.36, 31.68], [35.1, 31.57], [35.26, 31.29], [35.08, 31.25], [35.7, 31.56], [35.62, 31.26], [35.69, 31.84], [34.98, 31.86]]),
+    '<g class="map-extra">', at(...s.to([35.33, 31.585]), cave, 0.72), at(...s.to([35.2, 31.57]), spear, 0.72), at(...s.to([35.37, 31.305]), cloth, 0.85), '</g>',
     ...legs.map(([n, l]) => step(n, thread(l, { w: 3 }) + arrow(l, n === 10 ? 0.6 : 0.55, 7))),
     step(5, stitches(trip) + arrow(trip, 0.5, 7)), step(11, thread(last, { w: 3 }) + arrow(last, 0.55, 7)), '</g>',
   ].join('');
@@ -45,8 +45,8 @@ function david(): SheetFigure {
   return {
     id: 'david-runs', kind: 'sheet', w: 320, h, art, mapCredit: true, walk: TAP,
     title: t('大卫躲避扫罗', 'David on the run from Saul'),
-    lead: t('撒母耳记上 19 到 27 章，站的次序照经文。针脚是大卫送父母去摩押的路。', '1 Samuel 19 to 27, with the stops in the order of the text. Stitches: the trip to Moab with his parents.'),
-    note: t('经文写到的站不止这些，例如哈列的树林（22:5）和巴兰的旷野（25:1）。圣经没有写他走哪条路，线是示意。拉玛、挪伯、亚杜兰、哈基拉山和洗革拉的位置都不确定，单是洗革拉就有许多说法。摩押的米斯巴在哪里不清楚，图上只把它放在死海东边。拉玛和挪伯离得很近，亚杜兰和基伊拉也是，图上稍微分开了一点。', 'The text names more stops than these, such as the forest of Hereth (22:5) and the wilderness of Paran (25:1). It does not describe his roads, so the lines are only a sketch. The sites of Ramah, Nob, Adullam, the hill of Hachilah and Ziklag are uncertain, and for Ziklag alone many places have been proposed. The site of Mizpeh of Moab is not known; the map only puts it east of the Dead Sea. Ramah and Nob lie close together, and so do Adullam and Keilah; the map moves them slightly apart.'),
+    lead: t('撒母耳记上 19 到 27 章，站的次序照经文。针脚是大卫送父母去摩押的路。', '1 Samuel 19 to 27, with the stops in the order of the text. Stitches: David’s trip to Moab with his parents.'),
+    note: t('经文写到的站不止这些，例如他去见约拿单（20 章）、哈列的树林（22:5）和巴兰的旷野（25:1）。圣经没有写他走哪条路，线是示意。虚线圈的数字表示位置不确定。拉玛、挪伯、亚杜兰、哈基拉山和洗革拉的位置都不确定，单是洗革拉就有许多说法。摩押的米斯巴在哪里不清楚，图上只把它放在死海东边。7 号放在西弗和玛云两座城之间，表示那一带的旷野。拉玛和挪伯离得很近，亚杜兰和基伊拉也是，图上稍微分开了一点。', 'The text names more stops than these, such as his meeting with Jonathan (chapter 20), the forest of Hereth (22:5) and the wilderness of Paran (25:1). It does not describe his roads, so the lines are only a sketch. A dashed ring round a number means that the place is uncertain. The sites of Ramah, Nob, Adullam, the hill of Hachilah and Ziklag are uncertain, and for Ziklag alone many places have been proposed. The site of Mizpeh of Moab is not known; the map only puts it east of the Dead Sea. Number 7 stands between the towns of Ziph and Maon, for the wilderness around them. Ramah and Nob lie close together, and so do Adullam and Keilah; the map moves them slightly apart.'),
     tasks: [
       { ask: t('点一点大卫割下扫罗衣襟的地方。', 'Tap where David cut off a piece of Saul’s robe.'), tap: 'En Gedi', refs: ['1 Samuel 24:1-4'], view: [s.to([35, 31.75])[1], h],
         yes: t('对，是隐基底的旷野。扫罗进了一个洞，大卫正藏在里面。', 'Yes, the wilderness of En Gedi. Saul went into a cave, and David was hiding inside.'),
@@ -109,8 +109,8 @@ function kingdoms(): SheetFigure {
   const art = [
     ground('kingdoms-map', s, { detail: true, rivers: ['jordan', 'jordanLower', 'jabbok'], gap: 3 }),
     '<g clip-path="url(#kingdoms-map)">', '<g opacity="0.62">', wash('shade', north), wash('ochre', south), '</g>',
-    hills(s, [[35.3, 32.42], [35.42, 32.06], [35.4, 32.9], [35.82, 32.4], [35.84, 32.06], [35.22, 31.46], [34.84, 31.42], [35.7, 31.4], [35.86, 31.6], [36.0, 32.9], [36.1, 31.3]]),
-    '<g class="map-seam">', ...threads.map((l) => thread(l, { w: 2.2 })), '</g>',
+    hills(s, [[35.3, 32.42], [35.42, 32.06], [35.4, 32.9], [35.82, 32.4], [35.84, 32.06], [35.22, 31.46], [34.84, 31.42], [35.86, 31.6], [36.0, 32.9], [36.1, 31.3]]),
+    '<g class="map-seam">', ...threads.map((l) => thread(l, { w: 2.2 })), '</g>', ink(G([35.565, 31.85], [35.61, 31.847], [35.66, 31.848]), 1.1),
     at(...s.to([34.89, 31.62]), temple, 0.78), at(...s.to([35.03, 32.03]), calf, 0.78), at(...s.to([35.94, 33.2]), calf, 0.78), '</g>',
   ].join('');
   const h = Math.ceil(s.y + s.h + 5);
@@ -121,14 +121,14 @@ function kingdoms(): SheetFigure {
     walk: t('随便点一个地方', 'Tap any place'),
     title: t('一个国成了两个', 'One kingdom becomes two'),
     lead: t('北边是以色列，南边是犹大。列王纪上 12 章。', 'Israel in the north, Judah in the south. 1 Kings 12.'),
-    note: t('列王纪上 12 章没有写出两国的界线，所以图上不画线，只留一条宽带。两种颜色也只表示大概的范围。毘努伊勒的位置不确定。', '1 Kings 12 does not say where the border ran, so the map draws no line and leaves a wide band. The two colours show only the rough extent of each kingdom. The site of Penuel is uncertain.'),
+    note: t('列王纪上 12 章没有写出两国的界线，所以图上不画界线。红色的线头表示两国大约在这一带分开。两种颜色也只表示大概的范围。图上是列王纪里的两个古代王国，没有画今天的国界。毘努伊勒的位置不确定。', '1 Kings 12 does not say where the border ran, so the map draws no border. The red threads show roughly where the two kingdoms parted. The two colours show only the rough extent of each kingdom. These are the two ancient kingdoms in Kings; today’s borders are not drawn. The site of Penuel is uncertain.'),
     tasks: [
       { ask: t('圣殿在哪座城？点一点。', 'Which city had the temple? Tap it.'), tap: 'Jerusalem', refs: ['1 Kings 12:27'], view: [s.to([35, 32.1])[1], s.to([35, 31.3])[1]],
         yes: t('对，是耶路撒冷，在罗波安的国里。', 'Yes, Jerusalem, in Rehoboam’s kingdom.'),
         no: t('不对。要在南边的国里找。', 'is not the answer. Look in the southern kingdom.') },
       { ask: t('一个金牛犊离耶路撒冷很近。点一点它在的城。', 'One golden calf stood near Jerusalem. Tap its town.'), tap: 'Bethel', refs: ['1 Kings 12:29'], view: [s.to([35, 32.1])[1], s.to([35, 31.3])[1]],
         yes: t('对，是伯特利。在图上量，它到耶路撒冷不到 20 公里。', 'Yes, Bethel. Measured on the map, it is less than 20 km (12 miles) from Jerusalem.'),
-        no: t('不对。要在宽带北边不远的地方找。', 'is not the answer. Look just north of the wide band.') },
+        no: t('不对。要在红色线头北边不远的地方找。', 'is not the answer. Look just north of the red threads.') },
       { ask: t('另一个金牛犊在很远的北边。点一点它在的城。', 'The other calf stood far to the north. Tap its town.'), tap: 'Dan', refs: ['1 Kings 12:29-30'], view: [0, s.to([35, 31.9])[1]],
         yes: t('对，是但。在图上量，它到耶路撒冷大约 170 公里。', 'Yes, Dan. Measured on the map, it is about 170 km (105 miles) from Jerusalem.'),
         no: t('不对。要到图的最北边找。', 'is not the answer. Look at the very top of the map.') },
@@ -148,11 +148,11 @@ function kingdoms(): SheetFigure {
     facts: [
       { mark: km, name: t('以色列', 'Israel'), text: t('北方的人不再跟从大卫家。他们的王是耶罗波安。', 'The people of the north no longer follow David’s house. Their king is Jeroboam.'), refs: ['1 Kings 12:19-20'] },
       { mark: km, name: t('犹大', 'Judah'), text: t('这里的王是所罗门的儿子罗波安。经文说，只有犹大支派跟从大卫家。', 'The king here is Rehoboam, Solomon’s son. The text says that only the tribe of Judah follows David’s house.'), refs: ['1 Kings 12:17', '1 Kings 12:20'] },
-      { mark: km, name: t('两国之间', 'Between the two'), text: t('这一章没有写界线在哪里。罗波安的军兵里有便雅悯支派的人，耶罗波安却能在伯特利安放牛犊。', 'The chapter does not say where the border is. Men of the tribe of Benjamin are in Rehoboam’s army, while Jeroboam can set up a calf in Bethel.'), refs: ['1 Kings 12:21', '1 Kings 12:29'] },
+      { mark: km, name: t('两国之间', 'Between the two'), text: t('这一章没有写界线在哪里。罗波安的军兵里有便雅悯支派的人，耶罗波安却能在伯特利安放牛犊。约书亚记把伯特利列在便雅悯的城邑里。', 'The chapter does not say where the border is. Men of the tribe of Benjamin are in Rehoboam’s army, while Jeroboam can set up a calf in Bethel. Joshua lists Bethel among the towns of Benjamin.'), refs: ['1 Kings 12:21', '1 Kings 12:29', 'Joshua 18:21-22'] },
       { mark: km, name: t('耶路撒冷', 'Jerusalem'), text: t('耶和华的殿在这里。罗波安在这里作王。', 'Yahweh’s house is here, and Rehoboam reigns here.'), refs: ['1 Kings 12:27', '1 Kings 14:21'] },
       { mark: km, name: t('伯特利', 'Bethel'), text: t('这里有一个金牛犊。耶罗波安在这里上坛献祭。', 'One golden calf is here. Jeroboam goes up to the altar here and sacrifices.'), refs: ['1 Kings 12:29', '1 Kings 12:32-33'] },
       { mark: km, name: t('示剑', 'Shechem'), text: t('以色列人在这里聚集，和罗波安说话。耶罗波安建筑了这座城，住在这里。', 'Israel gathers here and speaks with Rehoboam. Jeroboam builds up the city and lives in it.'), refs: ['1 Kings 12:1-3', '1 Kings 12:25'] },
-      { mark: km, name: t('毘努伊勒', 'Penuel'), text: t('耶罗波安也建筑了这座城。它在约旦河东边。', 'Jeroboam builds up this town too. It lies east of the Jordan.'), refs: ['1 Kings 12:25'] },
+      { mark: km, name: t('毘努伊勒', 'Penuel'), text: t('耶罗波安也建筑了这座城。它在约旦河东边。', 'Jeroboam builds up this town too. It lies east of the Jordan.'), refs: ['1 Kings 12:25', 'Judges 8:4-8'] },
       { mark: km, name: t('但', 'Dan'), text: t('另一个金牛犊在这里。百姓往这里来拜它。', 'The other golden calf is here. The people come all this way to worship it.'), refs: ['1 Kings 12:29-30'] },
     ],
   };

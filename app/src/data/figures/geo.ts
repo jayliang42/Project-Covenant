@@ -43,7 +43,7 @@ export const PLACE = {
   ebal: [35.273042, 32.232938] as P,
   gerizim: [35.272852, 32.199562] as P,
   bethlehem: [35.210266, 31.705361] as P,
-  // For the maps of David's flight and of the two kingdoms. Each place was looked up in two lists: OpenBible.info's
+  // For the maps of David's flight and of the two kingdoms. Each place below was looked up in two lists: OpenBible.info's
   // current data (openbible.info/geo, the site with the most support) and the article on the place in Wikipedia.
   // For Hachilah there is only the first list. For Nob the two disagree: Wikipedia names Shuafat, nearby. Mizpeh of Moab is set by hand, since its site is not known.
   ramah: [35.23161, 31.85434] as P, // er-Ram
