@@ -5,11 +5,12 @@ import { acts2 } from './acts2.ts';
 import { family } from './family.ts';
 import { maps } from './maps.ts';
 import { laterMaps } from './maps2.ts';
+import { kingMaps } from './maps3.ts';
 import { lives, spread, story } from './scrolls.ts';
 import { BOOK_ROWS } from '../../lib/bible-books.mjs';
 
 export type { Fact, Figure, Label, Lives, Ref, Scroll, Sheet, Text } from './types.ts';
-export const FIGURES: Figure[] = [story(), spread(), lives(), ...maps(), family(), count(), bonds(), ...laterMaps(), ...acts2()];
+export const FIGURES: Figure[] = [story(), spread(), lives(), ...maps(), family(), count(), bonds(), ...laterMaps(), ...acts2(), ...kingMaps()];
 
 export function figureById(id: string): Figure {
   const found = FIGURES.find((f) => f.id === id);
