@@ -3,14 +3,15 @@ title:
   zh: "神为什么要人敬拜他？"
   en: "Why does God want to be worshipped?"
 summary:
-  zh: "要求人不停赞美的神听起来很自我，这是合理的疑问。圣经的回答：神不缺什么，敬拜对人有益，人总会把心交给某样东西，耶稣来服事人。"
-  en: "A God who demands praise sounds self-centred; it is a fair question. Scripture's answer: God lacks nothing, worship does us good, everyone gives their heart to something, and Jesus came to serve."
+  zh: "总要别人称赞的人，会让我们觉得自私。那么神为什么要人敬拜他？这一课听一位批评者的话，也看圣经和基督徒怎样回答，还有哪些问题没有解决。"
+  en: "Someone who always wants praise seems selfish to us. So why does God want people to worship him? This lesson listens to a critic, looks at how the Bible and Christians answer, and says which questions remain."
 unit: big-questions
 order: 12
 minutes: 6
 status: published
 review: checked
 art: incense-rising
+steps: true
 scripture:
   - ref: 使徒行传 17:24-25
     refEn: Acts 17:24-25
@@ -23,67 +24,85 @@ scripture:
       zh: "你必将生命的道路指示我。在你面前有满足的喜乐；在你右手中有永远的福乐。"
       en: "You will show me the path of life. In your presence is fullness of joy. In your right hand there are pleasures forever more."
 reflect:
-  - { zh: "你生活里最占据你的心的是什么？它给了你什么，又向你要了什么？", en: "What occupies your heart most in your life? What does it give you, and what does it ask of you?" }
-  - { zh: "看见很美的风景或者听到很好的音乐时，你会不会想告诉别人？这和敬拜有什么相似的地方？", en: "When you see a beautiful view or hear wonderful music, do you want to tell someone? How might that resemble worship?" }
+  - { zh: "看见很美的风景，你会想告诉别人吗？你觉得这和敬拜像不像？", en: "When you see a beautiful view, do you want to tell someone? Do you think this is like worship, or not?" }
+  - { zh: "对“神要人敬拜他”这件事，你还有什么疑问？没有想清楚也可以。", en: "What do you still wonder about the idea that God wants worship? It is fine if you have not worked it out." }
 check:
-  - q: { zh: "保罗在雅典说神“不用人手服事”的原因是什么？", en: "Why did Paul say in Athens that God is not “served by men's hands”?" }
+  - q: { zh: "奥古斯丁说，人敬拜神，得到好处的是人，不是神。下面哪个比方最合他的意思？", en: "Augustine said that when people worship God, the benefit goes to them and not to God. Which comparison fits this best?" }
+    section: 2
     options:
-      - { zh: "神只要人献上祭物，别的什么都不要", en: "God wants offerings from people and nothing else at all" }
-      - { zh: "神不缺什么，他将生命气息万物赐给人", en: "God lacks nothing; he gives life and breath to all" }
-      - { zh: "神不在乎人，也不关心人间发生的事", en: "God does not care about people or what happens on earth" }
+      - { zh: "人给王送礼，王的库房就更满", en: "A man brings a king gifts and fills his treasury" }
+      - { zh: "人喝泉水，泉水没有得到什么", en: "A man drinks from a spring and adds nothing to it" }
+      - { zh: "人给树浇水，树就长得更高了", en: "A man waters a tree and makes it grow taller" }
     answer: 1
-    explain: { zh: "保罗在雅典说，创造宇宙的神不住人手所造的殿，也不用人手服事，好像缺少什么，自己倒将生命、气息、万物赐给万人（徒 17:24-25）。敬拜没有给神补上什么缺口；敬拜是人对神恩典的回应。", en: "In Athens Paul said the God who made the world does not live in temples made by hands, nor is he served by human hands as though he needed anything, since he gives everyone life, breath and all things (Acts 17:24-25). Worship meets no need in God; it is our response to his grace." }
-  - q: { zh: "以赛亚书第 1 章里，神为什么不喜悦以色列人的聚会和献祭？", en: "In Isaiah 1, why was God displeased with Israel's assemblies and offerings?" }
+    explain: { zh: "泉水的比方是奥古斯丁自己用的。他说，没有人会认为自己喝了水，就给了泉水好处。在另外两个比方里，得到好处的是王和树。", en: "Augustine himself used the spring: nobody would say that he did it a good turn by drinking. In the other two comparisons the king and the tree are the ones who gain." }
+  - q: { zh: "以赛亚的时候，耶路撒冷的人献祭、守节、祷告，神却说不听他们的祷告。照以赛亚书 1:15-17，问题在哪里？", en: "In Isaiah's time the people of Jerusalem brought sacrifices, kept feasts and prayed, yet God said that he would not hear them. According to Isaiah 1:15-17, what was wrong?" }
+    section: 4
     options:
-      - { zh: "他们聚会唱诗唱得不好听", en: "Their singing was poor" }
-      - { zh: "一边守节期，一边作恶，不行公平", en: "They kept feasts while doing evil and injustice" }
-      - { zh: "他们献上的祭物太少太差", en: "Their offerings were too few" }
-    answer: 1
-    explain: { zh: "见以赛亚书 1:13-17。神说：“学习行善，寻求公平，解救受欺压的。”", en: "See Isaiah 1:13-17. God says, “Learn to do well. Seek justice. Relieve the oppressed.”" }
-  - q: { zh: "这一课说，人如果不敬拜神，会怎样？", en: "According to this lesson, what happens when people do not worship God?" }
+      - { zh: "他们祷告的次数少，话也太短", en: "They prayed too seldom and too briefly" }
+      - { zh: "他们献的祭物少，也不够贵重", en: "Their offerings were too few and too cheap" }
+      - { zh: "他们照常敬拜，却也照常作恶", en: "They kept on worshipping and doing evil" }
+    answer: 2
+    explain: { zh: "神说他们的手满了杀人的血，又叫他们止住作恶，解救受欺压的人（赛 1:15-17）。他们的祭物和祷告都很多（赛 1:11，1:15）。", en: "God says that their hands are full of blood, and tells them to stop doing evil and to help the oppressed (Isaiah 1:15-17). Their sacrifices and prayers were many (Isaiah 1:11, 1:15)." }
+  - q: { zh: "耶稣说，他来是要服事人（可 10:45）。照他前面的话（可 10:42-44），门徒里想居首位的人应当怎样？", en: "Jesus says that he came to serve (Mark 10:45). According to his words just before this (Mark 10:42-44), what should a disciple do who wants to be first?" }
+    section: 5
     options:
-      - { zh: "总会把心交给别的东西", en: "They give their hearts to something else" }
-      - { zh: "就再也不需要任何东西", en: "They no longer need anything at all" }
-      - { zh: "就会变得完全自由", en: "They become completely free" }
+      - { zh: "作众人的仆人", en: "Be a servant of all" }
+      - { zh: "得众人的称赞", en: "Win the praise of all" }
+      - { zh: "作众人的君王", en: "Be a ruler over all" }
     answer: 0
-    explain: { zh: "这一课说，圣经认为人总会把心交给某样东西。金钱、成功、别人的认可、一段关系，都可能成为心里最高的东西；它们向人要很多，却给不了人想要的满足。", en: "The lesson says the Bible holds that people always give their hearts to something. Money, success, others' approval or a relationship can become the highest thing in the heart; they demand a great deal and cannot give the satisfaction people want." }
+    explain: { zh: "耶稣说，外邦人的君王和大臣管辖别人，门徒中间却不是这样：“谁愿为首，就必作众人的仆人”（可 10:44）。他说自己来也是这样。", en: "Jesus says that rulers of the nations lord it over others, and that it shall not be so among his disciples: whoever wants to be first shall be “bondservant of all” (Mark 10:44). He says that he himself came in this way." }
+sources:
+  - label: { zh: "休谟《自然宗教对话录》第 12 部分（古腾堡计划）", en: "David Hume, Dialogues Concerning Natural Religion, Part 12 (Project Gutenberg)" }
+    url: "https://www.gutenberg.org/ebooks/4583"
+    kind: primary
+    supports: { zh: "斐罗的话：以为神有“不停渴望掌声”这样低下的欲望，是荒谬的；奉承神就是把神贬低到人的地步", en: "Philo's words: it is absurd to think that God has so low a passion as “a restless appetite for applause”; flattery degrades God to the condition of mankind" }
+  - label: { zh: "奥古斯丁《上帝之城》第 10 卷第 5 章（New Advent）", en: "Augustine, The City of God, Book 10, chapter 5 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/120110.htm"
+    kind: primary
+    supports: { zh: "敬拜的益处归给人，不归给神；喝泉水的比方", en: "Worship profits people and not God; the comparison with drinking from a fountain" }
+  - label: { zh: "奥古斯丁《忏悔录》第 1 卷第 1 章（New Advent）", en: "Augustine, Confessions, Book 1, chapter 1 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/110101.htm"
+    kind: primary
+    supports: { zh: "神使人乐意赞美他；人的心在神里面才得安息", en: "God moves people to delight in praising him; the heart is restless until it rests in God" }
+  - label: { zh: "《威斯敏斯特小要理问答》第 1 问（正统长老会）", en: "Westminster Shorter Catechism, question 1 (Orthodox Presbyterian Church)" }
+    url: "https://opc.org/sc.html"
+    kind: primary
+    supports: { zh: "人的首要目的是荣耀神，并且永远以他为乐", en: "Man's chief end is to glorify God and to enjoy him forever" }
 ---
 
 ## 一个合理的疑问 | A fair question
 
-如果一个人总是要别人称赞他，我们会觉得他很自我。那么，神为什么要人敬拜他？这个问题值得认真想一想。<br>
-If a person always wanted others to praise him, we would think him self-centred. So why does God want people to worship him? The question deserves careful thought.
+一个人如果总要别人称赞他，我们会觉得他自私。那么，神为什么要人敬拜他？<br>
+If a person always wants to be praised, we think him selfish. So why does God want people to worship him?
 
-## 神并不缺少什么 | God lacks nothing
+哲学家休谟写过一本对话。里面有个人物说，以为神也“不停渴望掌声”，是荒谬的；这样的欲望在人身上已经算很低下了。圣经里也有让人这样问的话。神说：“我为自己的缘故必行这事”（赛 48:11）。前面两节说，神为自己的名忍住怒气，没有剪除百姓（赛 48:9）。<br>
+The philosopher David Hume wrote a dialogue in which one speaker says that it is absurd to think that God has “a restless appetite for applause”: even in people this is one of the lowest passions. Some words in the Bible raise the same question. God says, “For my own sake, for my own sake, I will do it” (Isaiah 48:11). Two verses before, God holds back his anger for the sake of his name and spares the people (Isaiah 48:9).
 
-保罗在雅典说：“创造宇宙和其中万物的神……也不用人手服事，好像缺少什么；自己倒将生命、气息、万物，赐给万人”（徒 17:24-25）。神在诗篇里说：“我若是饥饿，我不用告诉你，因为世界和其中所充满的都是我的”（诗 50:12）。按照圣经，敬拜没有给神补上什么缺口。<br>
-Paul said in Athens, “The God who made the world and all things in it ... isn't served by men's hands, as though he needed anything, seeing he himself gives to all life and breath, and all things” (Acts 17:24-25). In a psalm God says, “If I were hungry, I would not tell you, for the world is mine, and all that is in it” (Psalm 50:12). According to Scripture, worship fills no gap in God.
+## 神缺少什么吗？ | Does God lack anything?
 
-诗人说：“在你面前有满足的喜乐；在你右手中有永远的福乐”（诗 16:11）。他又说：“有一件事，我曾求耶和华……就是一生一世住在耶和华的殿中，瞻仰他的荣美”（诗 27:4）。在圣经里，敬拜神是人得到喜乐的地方。<br>
-The psalmist says, “In your presence is fullness of joy. In your right hand there are pleasures forever more” (Psalm 16:11). He also says, “One thing I have asked of Yahweh ... that I may dwell in Yahweh's house all the days of my life, to see Yahweh's beauty” (Psalm 27:4). In Scripture, worshipping God is where people find joy.
+保罗在雅典说，神不用人手服事，“好像缺少什么”。他说，是神把生命和气息赐给所有的人（徒 17:24-25）。<br>
+Paul said in Athens that God is not served by human hands, “as though he needed anything”. It is God, he said, who gives life and breath to all (Acts 17:24-25).
 
-## 看见美好的东西，自然会说出来 | We naturally speak of what delights us
+古代的神学家奥古斯丁也说，敬拜没有使神得到什么，得到好处的是人。<br>
+Augustine, a theologian of the ancient church, also said that God gains nothing from worship, and that people do.
 
-看见很美的日落，人会说“你快来看”。读到一本好书，人会推荐给朋友。称赞我们喜爱的东西，是很自然的事。“诸天述说神的荣耀；穹苍传扬他的手段”（诗 19:1）。圣经里的赞美，常常是人看见了神的美善以后自然的回应。<br>
-Seeing a beautiful sunset, people say, “Come and look.” Reading a good book, they recommend it to friends. Praising what we love comes naturally. “The heavens declare the glory of God. The expanse shows his handiwork” (Psalm 19:1). Praise in Scripture is often the natural response of people who have seen God's goodness.
+## 敬拜和喜乐 | Worship and joy
 
-## 人总会敬拜某样东西 | Everyone worships something
+那么人得到什么好处？奥古斯丁对神说，人的心在你里面安息以前，总是不安。新教的一份要理问答说，人活着首先是为了荣耀神，并且永远以他为乐。诗人也说，在神面前“有满足的喜乐”（诗 16:11）。<br>
+What good does it do people, then? Augustine said to God that the human heart is restless until it rests in him. A Protestant catechism says that people live first of all to glorify God and to enjoy him forever. A poet, too, says that in God's presence there is “fullness of joy” (Psalm 16:11).
 
-圣经认为，人总会把心交给某样东西。保罗说人“将神的真实变为虚谎，去敬拜事奉受造之物，不敬奉那造物的主”（罗 1:25）。诗篇讲到人手所造的偶像，“有口却不能言，有眼却不能看……造他的要和他一样；凡靠他的也要如此”（诗 115:5-8）。<br>
-Scripture holds that everyone gives their heart to something. Paul says people “exchanged the truth of God for a lie, and worshiped and served the creature rather than the Creator” (Romans 1:25). A psalm says of idols made by human hands, “They have mouths, but they don't speak. They have eyes, but they don't see ... Those who make them will be like them; yes, everyone who trusts in them” (Psalm 115:5-8).
+反对的人仍然可以问：如果敬拜对人好，为什么要用命令？有人敬拜多年，也没有感到喜乐，这又怎么说？这一课没有最后的答案。<br>
+Someone who objects can still ask: if worship is good for people, why command it? And what about those who have worshipped for years and felt no joy? This lesson has no final answer.
 
-金钱、成功、别人的认可、一段关系，都可能成为我们心里最高的东西。它们向人要很多，却给不了人想要的满足。圣经说人会变得像他所敬拜的东西。按照这个看法，神吩咐人敬拜他，等于把人从这些东西的辖制里领出来。<br>
-Money, success, other people's approval, or a relationship can each become the highest thing in our hearts. They demand a great deal and cannot give the satisfaction people want. Scripture says people become like what they worship. On this view, God's call to worship him leads people out from under the control of these things.
+## 神不听的祷告 | Prayers that God would not hear
 
-## 这位神自己来服事人 | This God came to serve
+圣经里的神也有不要敬拜的时候。以赛亚的时候，耶路撒冷的人献祭，守节期，也常常祷告。神却说：“就是你们多多地祈祷，我也不听”（赛 1:15）。这话是对那时的人说的。如果你祷告过，没有得到回应，这段经文没有说你做错了什么。<br>
+There are also times in the Bible when God does not want worship. In Isaiah's day the people of Jerusalem brought sacrifices, kept the feasts and prayed often. Yet God said, “when you make many prayers, I will not hear” (Isaiah 1:15). This was said to the people of that time. If you have prayed and had no answer, the passage does not say that you did something wrong.
 
-一个自我的神，会要别人为他付出。耶稣说他来“要服事人，并且要舍命作多人的赎价”（可 10:45）。保罗说他“本有神的形像……反倒虚己，取了奴仆的形像”（腓 2:6-7）。最后的晚餐上，耶稣给门徒洗脚，说：“我是你们的主，你们的夫子，尚且洗你们的脚，你们也当彼此洗脚”（约 13:14）。<br>
-A self-centred god would demand that others give for his sake. Jesus said he came “to serve, and to give his life as a ransom for many” (Mark 10:45). Paul says that he, “existing in the form of God ... emptied himself, taking the form of a servant” (Philippians 2:6-7). At the Last Supper Jesus washed his disciples' feet and said, “If I then, the Lord and the Teacher, have washed your feet, you also ought to wash one another's feet” (John 13:14).
+## 神要的是什么 | What God asks for
 
-## 敬拜也包括怎样生活 | Worship includes how we live
+以赛亚时候的那些人一边敬拜，一边欺压别人。神要他们“寻求公平，解救受欺压的”，也替孤儿和寡妇说话（赛 1:17）。<br>
+Those people in Isaiah's day worshipped and at the same time oppressed others. God told them, “Seek justice. Relieve the oppressed”, and to speak up for orphans and widows (Isaiah 1:17).
 
-神借以赛亚责备以色列人：“你们不要再献虚浮的供物……作罪孽，又守严肃会，我也不能容忍”（赛 1:13）。他要的是：“学习行善，寻求公平，解救受欺压的；给孤儿伸冤，为寡妇辨屈”（赛 1:17）。保罗说，把身体献上当作活祭，就是我们的事奉（罗 12:1）。耶稣说，父要人“用心灵和诚实拜他”（约 4:23）。<br>
-Through Isaiah God rebuked Israel: “Bring no more vain offerings ... I can't stand evil assemblies” (Isaiah 1:13). What he wanted was this: “Learn to do well. Seek justice. Relieve the oppressed. Defend the fatherless. Plead for the widow” (Isaiah 1:17). Paul says that presenting our bodies as a living sacrifice is our service (Romans 12:1). Jesus said the Father seeks those who “worship the Father in spirit and truth” (John 4:23).
-
-“为什么每周聚会”一课讲到教会一起敬拜，“为什么唱诗”一课讲到敬拜中的诗歌。<br>
-The lesson on why we gather every week discusses worshipping together as a church, and the lesson on why we sing discusses song in worship.
+基督徒相信，看见耶稣，就看见神是怎样的。耶稣和门徒吃最后的晚饭时，替他们洗了脚（约 13:4-5）。他也说，他来“不是要受人的服事，乃是要服事人”（可 10:45）。<br>
+Christians believe that Jesus shows what God is like. At the last supper with his disciples, Jesus washed their feet (John 13:4-5). He also said that he “came not to be served, but to serve” (Mark 10:45).
