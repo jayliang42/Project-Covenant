@@ -20,7 +20,7 @@ scripture:
   - ref: 彼得前书 4:12-14
     refEn: 1 Peter 4:12-14
     text:
-      zh: "亲爱的弟兄啊，有火炼的试验临到你们，不要以为奇怪，倒要欢喜；因为你们是与基督一同受苦，使你们在他荣耀显现的时候，也可以欢喜快乐。你们若为基督的名受辱骂，便是有福的；因为神荣耀的灵常住在你们身上。"
+      zh: "亲爱的弟兄啊，有火炼的试验临到你们，不要以为奇怪（似乎是遭遇非常的事），倒要欢喜；因为你们是与基督一同受苦，使你们在他荣耀显现的时候，也可以欢喜快乐。你们若为基督的名受辱骂，便是有福的；因为神荣耀的灵常住在你们身上。"
       en: "Beloved, don’t be astonished at the fiery trial which has come upon you to test you, as though a strange thing happened to you. But because you are partakers of Christ’s sufferings, rejoice, that at the revelation of his glory you also may rejoice with exceeding joy. If you are insulted for the name of Christ, you are blessed; because the Spirit of glory and of God rests on you. On their part he is blasphemed, but on your part he is glorified."
   - ref: 希伯来书 10:32-34
     refEn: Hebrews 10:32-34

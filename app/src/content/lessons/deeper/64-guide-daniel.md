@@ -20,7 +20,7 @@ scripture:
   - ref: 但以理书 6:10
     refEn: Daniel 6:10
     text:
-      zh: "但以理知道这禁令盖了玉玺，就到自己家里，一日三次，双膝跪在他神面前，祷告感谢，与素常一样。"
+      zh: "但以理知道这禁令盖了玉玺，就到自己家里（他楼上的窗户开向耶路撒冷），一日三次，双膝跪在他神面前，祷告感谢，与素常一样。"
       en: "When Daniel knew that the writing was signed, he went into his house (now his windows were open in his room toward Jerusalem) and he kneeled on his knees three times a day, and prayed, and gave thanks before his God, as he did before."
   - ref: 但以理书 7:13-14
     refEn: Daniel 7:13-14

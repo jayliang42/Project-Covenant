@@ -6,6 +6,7 @@ import { acts3 } from './acts3.ts';
 import { acts4 } from './acts4.ts';
 import { acts5 } from './acts5.ts';
 import { acts6 } from './acts6.ts';
+import { acts7 } from './acts7.ts';
 import { family } from './family.ts';
 import { maps } from './maps.ts';
 import { laterMaps } from './maps2.ts';
@@ -13,11 +14,12 @@ import { kingMaps } from './maps3.ts';
 import { dividedMaps } from './maps4.ts';
 import { exileDrawings } from './maps5.ts';
 import { storyEndMaps } from './maps6.ts';
+import { jesusMaps } from './maps7.ts';
 import { lives, spread, story } from './scrolls.ts';
 import { BOOK_ROWS } from '../../lib/bible-books.mjs';
 
 export type { Fact, Figure, Label, Lives, Ref, Scroll, Sheet, Text } from './types.ts';
-export const FIGURES: Figure[] = [story(), spread(), lives(), ...maps(), family(), count(), bonds(), ...laterMaps(), ...acts2(), ...acts3(), ...kingMaps(), ...acts4(), ...dividedMaps(), ...acts5(), ...acts6(), ...exileDrawings(), ...storyEndMaps()];
+export const FIGURES: Figure[] = [story(), spread(), lives(), ...maps(), family(), count(), bonds(), ...laterMaps(), ...acts2(), ...acts3(), ...kingMaps(), ...acts4(), ...dividedMaps(), ...acts5(), ...acts6(), ...acts7(), ...exileDrawings(), ...storyEndMaps(), ...jesusMaps()];
 
 export function figureById(id: string): Figure {
   const found = FIGURES.find((f) => f.id === id);

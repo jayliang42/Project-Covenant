@@ -155,7 +155,7 @@ function letters(): SheetFigure {
     lead: t('约翰在拔摩岛上，奉命写信给七个教会。每个灯台代表一个教会。', 'On Patmos John is told to write to seven churches. Each lampstand stands for one church.'),
     note: t('数目是启示录里七封信的次序。针脚把七座城照这个次序连起来，不是说信走的就是这条路，经文没有写信是怎样送去的。灯台是照启示录 1:20 画的。每封信这里只讲一两句，全文在启示录 2 至 3 章。', 'The numbers follow the order of the letters in Revelation. The stitches join the towns in that order. They do not show a road, since the text does not say how the letters were carried. The lampstands come from Revelation 1:20. Only a line or two of each letter is given here, and the whole text is in Revelation 2 to 3.'),
     tasks: [
-      { ask: t('哪个教会有人快要被关进监里，耶稣叫他们不用怕？点一点。', 'Some in one church would soon be put in prison, and Jesus told them not to be afraid. Which church was it? Tap it.'), tap: 'Smyrna', refs: ['Revelation 2:10'], view: [60, 250],
+      { ask: t('哪个教会有人快要被关进监里，耶稣叫他们不用怕？点一点。', 'Some would soon be put in prison. Jesus told them not to be afraid. Which church was it? Tap it.'), tap: 'Smyrna', refs: ['Revelation 2:10'], view: [60, 250],
         yes: t('对，是士每拿。', 'Yes, Smyrna.'),
         no: t('不对。找第二封信。', 'is not the place. Look for the second letter.') },
       { ask: t('耶稣称安提帕是他忠心的见证人。他在哪座城被杀？点一点。', 'Jesus calls Antipas his faithful witness. In which town was he killed? Tap it.'), tap: 'Pergamum', refs: ['Revelation 2:13'], view: [0, 190],

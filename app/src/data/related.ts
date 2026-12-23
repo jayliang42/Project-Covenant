@@ -2407,7 +2407,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/17-miracles-of-jesus', reason: { zh: '背景 · 耶稣的神迹：这些故事想说明什么？', en: "Background · The miracles of Jesus: what are these stories for?" } },
     { id: 'curious/85-parables-of-prayer', reason: { zh: '相关一课 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Related lesson · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
     { id: 'seeking/24-is-christianity-western', reason: { zh: '相关问题 · 基督教是西方的宗教吗？', en: "Related question · Is Christianity a Western religion?" } },
-    { id: 'curious/139-ephphatha', reason: { zh: '接着读 · 耳聋舌结的人：“以法大！”就是“开了吧！”', en: "Next · The deaf man: “Ephphatha!” that is, “Be opened!”" } },
+    { id: 'curious/139-ephphatha', reason: { zh: '接着读 · 听不见的人：“以法大！”就是“开了吧！”', en: "Next · The deaf man: “Ephphatha!” that is, “Be opened!”" } },
   ],
   'deeper/181-cyril-and-methodius': [
     { id: 'deeper/32-east-and-west', reason: { zh: '接着读 · 东方和西方：1054 年的大分裂', en: "Next · East and West: the great schism of 1054" } },
@@ -2443,7 +2443,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'curious/98-simeon-and-anna': [
     { id: 'curious/37-john-the-baptist', reason: { zh: '接着读 · 施洗约翰：为耶稣预备道路的人', en: "Next · John the Baptist: the one who prepared the way for Jesus" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '动手做 · 等候神：还没有答案的时候', en: "Try it · Waiting on God: when the answer has not come" } },
-    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '背景 · 拿撒勒的约瑟：一个安静顺服的义人', en: "Background · Joseph of Nazareth: a quiet, obedient, righteous man" } },
+    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '背景 · 拿撒勒的约瑟：照神的话去做的义人', en: "Background · Joseph of Nazareth: a righteous man who did what God told him" } },
     { id: 'deeper/69-guide-luke', reason: { zh: '读深一点 · 逐卷导读：路加福音', en: "Going deeper · Book guide: Luke" } },
   ],
   'deeper/182-how-paul-wrote-letters': [
@@ -2459,7 +2459,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'seeking/56-why-jesus-came-when-he-did', reason: { zh: '接着想 · 神为什么等了那么久，才差耶稣来？', en: "Thinking further · Why did God wait so long to send Jesus?" } },
   ],
   'curious/99-zechariah-and-elizabeth': [
-    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '接着读 · 拿撒勒的约瑟：一个安静顺服的义人', en: "Next · Joseph of Nazareth: a quiet, obedient, righteous man" } },
+    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '接着读 · 拿撒勒的约瑟：照神的话去做的义人', en: "Next · Joseph of Nazareth: a righteous man who did what God told him" } },
     { id: 'curious/37-john-the-baptist', reason: { zh: '相关一课 · 施洗约翰：为耶稣预备道路的人', en: "Related lesson · John the Baptist: the one who prepared the way for Jesus" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
   ],
@@ -2535,7 +2535,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'curious/103-jairus-and-the-woman': [
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
-    { id: 'curious/119-the-paralysed-man', reason: { zh: '接着读 · 从房顶缒下来的瘫子：朋友的信心和赦罪的权柄', en: "Next · The paralysed man let down through the roof: friends' faith and the authority to forgive" } },
+    { id: 'curious/119-the-paralysed-man', reason: { zh: '接着读 · 从房顶缒下来的瘫痪的人：“他们的信心”和赦罪的权柄', en: "Next · Let down through the roof: “their faith” and the authority to forgive" } },
   ],
   'curious/104-walking-on-the-water': [
     { id: 'new/78-short-prayers', reason: { zh: '动手做 · 简短的祷告：“主啊，救我！”', en: "Try it · Short prayers: “Lord, save me!”" } },
@@ -3280,7 +3280,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'deeper/244-weddings-in-the-bible', reason: { zh: '背景 · 圣经里的婚礼：许配、七日筵席和半夜迎接新郎', en: "Background · Weddings in the Bible: betrothal, seven-day feasts, and meeting the bridegroom at midnight" } },
     { id: 'deeper/172-the-vine-thread', reason: { zh: '读深一点 · 葡萄树的主线：从“葡萄园之歌”到“我是真葡萄树”', en: "Going deeper · The vine thread: from “the song of the vineyard” to “I am the true vine”" } },
     { id: 'deeper/26-guide-john', reason: { zh: '读深一点 · 逐卷导读：约翰福音', en: "Going deeper · Book guide: John" } },
-    { id: 'curious/124-cleansing-the-temple', reason: { zh: '接着读 · 耶稣洁净圣殿：不要将我父的殿当作买卖的地方', en: "Next · Jesus clears the temple: don't make my Father's house a marketplace" } },
+    { id: 'curious/124-cleansing-the-temple', reason: { zh: '接着读 · 耶稣清理圣殿：不要将我父的殿当作买卖的地方', en: "Next · Jesus clears the temple: don't make my Father's house a marketplace" } },
   ],
   'curious/119-the-paralysed-man': [
     { id: 'deeper/192-houses-in-the-bible', reason: { zh: '背景 · 圣经里的房子：房顶、楼房和院子', en: "Background · Houses in the Bible: roofs, upper rooms, and courtyards" } },
@@ -3911,7 +3911,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'deeper/339-trades-in-the-bible': [
     { id: 'deeper/133-the-samaritans', reason: { zh: '接着读 · 撒马利亚人：近邻和外人', en: "Next · The Samaritans: neighbours and outsiders" } },
     { id: 'new/18-work-and-study', reason: { zh: '动手做 · 工作和学业也是事奉', en: "Try it · Work and study are service too" } },
-    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '相关一课 · 拿撒勒的约瑟：一个安静顺服的义人', en: "Related lesson · Joseph of Nazareth: a quiet, obedient, righteous man" } },
+    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '相关一课 · 拿撒勒的约瑟：照神的话去做的义人', en: "Related lesson · Joseph of Nazareth: a righteous man who did what God told him" } },
   ],
   'curious/148-lord-of-the-sabbath': [
     { id: 'curious/125-feeding-the-five-thousand', reason: { zh: '接着读 · 五个饼两条鱼：分给这许多人还算什么呢？', en: "Next · Five loaves and two fish: what are these among so many?" } },
@@ -5268,7 +5268,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/517-luke-5': [
     { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
-    { id: 'curious/119-the-paralysed-man', reason: { zh: '相关一课 · 从房顶缒下来的瘫子：朋友的信心和赦罪的权柄', en: "Related lesson · The paralysed man let down through the roof: friends' faith and the authority to forgive" } },
+    { id: 'curious/119-the-paralysed-man', reason: { zh: '相关一课 · 从房顶缒下来的瘫痪的人：“他们的信心”和赦罪的权柄', en: "Related lesson · Let down through the roof: “their faith” and the authority to forgive" } },
     { id: 'deeper/245-tax-collectors', reason: { zh: '背景 · 税吏：被看作罪人的同胞', en: "Background · Tax collectors: neighbours counted as sinners" } },
     { id: 'deeper/532-luke-7', reason: { zh: '接着读 · 读路加福音 7 章：百夫长的信心，拿因城的寡妇，用眼泪湿脚的女人', en: "Next · Reading Luke 7: the centurion's faith, the widow of Nain, the woman who wet his feet with tears" } },
   ],

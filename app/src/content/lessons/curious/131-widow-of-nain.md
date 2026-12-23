@@ -3,91 +3,95 @@ title:
   zh: "拿因城的寡妇：主看见她，就怜悯她"
   en: "The widow of Nain: when the Lord saw her, he had compassion"
 summary:
-  zh: "在拿因城门口，耶稣遇见一个寡妇为独生子送殡。没有人求他，他看见就怜悯她，叫少年人起来。"
-  en: "At the gate of Nain Jesus meets a widow burying her only son. Unasked, he has compassion and raises the young man."
+  zh: "在拿因城门口，耶稣遇见一个寡妇为独生的儿子送殡。他先对她说话，然后走上前去，对她的儿子说话。"
+  en: "At the gate of Nain, Jesus meets a widow who is burying her only son. He speaks to her, and then he goes up and speaks to her son."
 unit: jesus-works
 order: 16
-minutes: 5
+minutes: 4
 status: published
 review: checked
 art: well-cup
+steps: true
 scripture:
-  - ref: 路加福音 7:13
-    refEn: Luke 7:13
+  - ref: 路加福音 7:12
+    refEn: Luke 7:12
     text:
-      zh: "主看见那寡妇，就怜悯她，对她说：“不要哭！”"
-      en: "When the Lord saw her, he had compassion on her, and said to her, “Don’t cry.”"
-  - ref: 路加福音 7:16
-    refEn: Luke 7:16
-    text:
-      zh: "众人都惊奇，归荣耀与神，说：“有大先知在我们中间兴起来了！”又说：“神眷顾了他的百姓！”"
-      en: "Fear took hold of all, and they glorified God, saying, “A great prophet has arisen among us!” and, “God has visited his people!”"
+      zh: "将近城门，有一个死人被抬出来。这人是他母亲独生的儿子；他母亲又是寡妇。有城里的许多人同着寡妇送殡。"
+      en: "Now when he came near to the gate of the city, behold, one who was dead was carried out, the only son of his mother, and she was a widow. Many people of the city were with her."
 reflect:
   - { zh: "那寡妇没有开口求，耶稣却先看见了她。这个细节让你对耶稣有什么印象？", en: "The widow asked for nothing; Jesus saw her first. What impression of Jesus does that detail give you?" }
-  - { zh: "耶稣对她说“不要哭”，然后为她做了事。你可以怎样在别人的伤痛里，既说安慰的话，也伸出实际的手？", en: "Jesus said “Don’t cry,” and then acted for her. How could you both speak comfort and offer practical help in someone else's grief?" }
+  - { zh: "城里有许多人陪着寡妇送殡。你可以怎样陪伴一个正在哀伤的人？", en: "Many people of the city walked with the widow to the burial. How could you be with someone who is grieving?" }
 check:
-  - q: { zh: "死的人是谁？", en: "Who was the man who had died?" }
+  - q: { zh: "耶稣在拿因城门口遇见一个寡妇为儿子送殡。照路加福音，是谁请他帮忙的（路 7:12-13）？", en: "At the gate of Nain Jesus met a widow who was burying her son. According to Luke, who asked him to help (Luke 7:12-13)?" }
+    section: 1
     options:
-      - { zh: "马大和马利亚的兄弟", en: "Martha and Mary's brother" }
-      - { zh: "一个寡妇独生的儿子", en: "A widow's only son" }
-      - { zh: "管会堂之人的女儿", en: "The synagogue ruler's daughter" }
-    answer: 1
-    explain: { zh: "耶稣走近拿因城门，有人抬着一个死人出来，“这人是他母亲独生的儿子，他母亲又是寡妇”（路 7:12）。主看见她就怜悯她，说“不要哭”。管会堂之人的女儿是睚鲁的女儿（路 8:41-42），马大的兄弟是拉撒路。", en: "As Jesus neared the gate of Nain, a dead man was carried out, the only son of his mother, who was a widow (Luke 7:12). The Lord had compassion and said, “Don’t cry.” The synagogue ruler's daughter was Jairus' (Luke 8:41-42); Martha's brother was Lazarus." }
-  - q: { zh: "耶稣叫少年人起来以后，做了什么？", en: "After raising the young man, what did Jesus do?" }
-    options:
-      - { zh: "叫他跟随自己", en: "Called him to follow him" }
-      - { zh: "吩咐他去见祭司", en: "Told him to show himself to the priest" }
-      - { zh: "把他交给他母亲", en: "Gave him back to his mother" }
+      - { zh: "寡妇跪下来求他", en: "The widow knelt and asked him" }
+      - { zh: "门徒替寡妇求他", en: "The disciples asked him for her" }
+      - { zh: "路加没有写谁求他", en: "Luke does not say that anyone asked" }
     answer: 2
-    explain: { zh: "死人坐起，并且说话，“耶稣便把他交给他母亲”（路 7:15）。对一个寡妇来说，独子是她的依靠，耶稣把儿子和生活的保障一起还给她。众人都惊奇，说有大先知在他们中间兴起来了。", en: "The dead man sat up and spoke, and Jesus gave him to his mother (Luke 7:15). For a widow, an only son was her support; Jesus gave back both her son and her security. The people said a great prophet had arisen among them." }
-  - q: { zh: "这一课说，拿因城的这件事是谁先开始的？", en: "According to this lesson, who took the first step at Nain?" }
+    explain: { zh: "路加说，主看见那寡妇，就怜悯她（路 7:13）。他没有写寡妇开口求什么，也没有写别人替她求。", en: "Luke says that when the Lord saw the widow, he had compassion on her (Luke 7:13). He does not say that she asked for anything, or that others asked for her." }
+  - q: { zh: "在拿因城，耶稣使寡妇的儿子活过来，把他交给他母亲。旧约里，撒勒法也有一个寡妇，她的儿子死了又活过来。是哪位先知把孩子交还给她（王上 17:23）？", en: "At Nain Jesus brought a widow's son back to life and gave him to his mother. In the Old Testament, a widow at Zarephath also had a son who died and came back to life. Which prophet gave him back to her (1 Kings 17:23)?" }
+    section: 3
     options:
-      - { zh: "耶稣先看见她，怜悯她", en: "Jesus saw her and had compassion first" }
-      - { zh: "寡妇先跑来求耶稣", en: "The widow ran to Jesus first" }
-      - { zh: "门徒先请耶稣帮忙", en: "The disciples asked Jesus first" }
+      - { zh: "以利亚", en: "Elijah" }
+      - { zh: "摩西", en: "Moses" }
+      - { zh: "耶利米", en: "Jeremiah" }
     answer: 0
-    explain: { zh: "这一课说，没有人来求耶稣。“主看见那寡妇，就怜悯她，对她说”：“不要哭！”（路 7:13）。耶稣先看见了她，先怜悯她。", en: "The lesson says no one asked Jesus for help. When the Lord saw the widow, he had compassion on her and said, Do not weep (Luke 7:13). Jesus saw her first and had compassion first." }
+    explain: { zh: "以利亚住在撒勒法一个寡妇的家里，她的儿子死了。以利亚求告神，孩子活了，以利亚就把他交给他母亲（王上 17:17-23）。", en: "Elijah was staying with a widow at Zarephath when her son died. He called on God, the child came back to life, and Elijah gave him to his mother (1 Kings 17:17-23)." }
+  - type: order
+    q: { zh: "按路加福音 7 章，把拿因城门口的事排好。", en: "Put the events at the gate of Nain in order, as Luke 7 tells them." }
+    section: 4
+    items:
+      - { zh: "有人抬着死人出城", en: "A dead man is carried out of the city" }
+      - { zh: "耶稣对寡妇说，不要哭", en: "Jesus tells the widow not to cry" }
+      - { zh: "耶稣按着杠，抬的人站住", en: "Jesus touches the bier, and the bearers stop" }
+      - { zh: "少年人坐起来，并且说话", en: "The young man sits up and speaks" }
+      - { zh: "众人说，有大先知兴起了", en: "The people say that a great prophet has arisen" }
+    explain: { zh: "见路加福音 7:12 到 7:16。耶稣先对那位母亲说话，然后才叫她的儿子起来。", en: "See Luke 7:12 to 7:16. Jesus spoke to the mother first, and then told her son to get up." }
 ---
 
 ## 城门口的两队人 | Two crowds at the gate
 
-耶稣往拿因城去，“他的门徒和极多的人与他同行”（路 7:11）。快到城门的时候，迎面来了另一队人：“有一个死人被抬出来。这人是他母亲独生的儿子；他母亲又是寡妇。有城里的许多人同着寡妇送殡”（路 7:12）。<br>
-Jesus was going to the city of Nain, and “Many of his disciples, along with a great multitude, went with him” (Luke 7:11). As he neared the gate, another crowd came toward them: “one who was dead was carried out, the only son of his mother, and she was a widow. Many people of the city were with her” (Luke 7:12).
+《路加福音》是新约里讲耶稣生平的一卷书。它说，耶稣往拿因城去，门徒和许多人跟他同行（路 7:11）。快到城门的时候，他们遇见另一队人，正抬着一个死人出城。<br>
+The Gospel of Luke is one of the books of the New Testament that tell the life of Jesus. It says that Jesus was going to a town called Nain, and his disciples and a great crowd went with him (Luke 7:11). Near the gate they met another crowd, carrying a dead man out of the town.
 
-这位母亲先失去了丈夫，现在又失去了独生的儿子。在当时，一个没有丈夫、也没有儿子的妇人，生活很可能失去了依靠。“孤儿、寡妇和寄居的：圣经怎样关心穷人”一课讲到圣经怎样关心寡妇。<br>
-This mother had already lost her husband, and now she had lost her only son. At that time a woman with neither husband nor son may well have lost her means of support. The lesson on the fatherless, the widow, and the foreigner explains how Scripture cares for widows.
+死的人是他母亲独生的儿子，他母亲又是寡妇（路 7:12）。她先失去了丈夫，现在又失去了儿子。律法叫以色列人把田里剩下的庄稼留给寡妇和孤儿（申 24:19），可见寡妇的生活往往很难。城里有许多人陪着她送殡（路 7:12）。<br>
+The dead man was his mother's only son, and she was a widow (Luke 7:12). She had lost her husband, and now she had lost her son. The law told Israel to leave what was left in the fields for widows and orphans (Deuteronomy 24:19), which shows that a widow's life was often hard. Many people from the town walked with her (Luke 7:12).
 
 ## “不要哭！” | “Don’t cry”
 
-没有人来求耶稣。路加说：“主看见那寡妇，就怜悯她，对她说”：“不要哭！”（路 7:13）。耶稣先看见了她，先怜悯她。<br>
-No one came to ask Jesus for help. Luke says, “When the Lord saw her, he had compassion on her, and said to her,” “Don’t cry” (Luke 7:13). Jesus saw her first, and had compassion first.
+主看见那寡妇，就怜悯她，对她说：“不要哭！”（路 7:13）。路加没有写有谁求过耶稣，也没有写这位母亲有没有信心。<br>
+When the Lord saw the widow, he had compassion on her, and said to her, “Don’t cry” (Luke 7:13). Luke does not say that anyone had asked Jesus, or whether this mother had faith.
 
-“于是进前按着杠，抬的人就站住了”（路 7:14）。按照摩西的律法，摸了人死尸的就不洁净（民 19:11）。耶稣却伸手按着。“洁净和不洁净：耶稣摸了谁”一课讲了这个背景。<br>
-“He came near and touched the coffin, and the bearers stood still” (Luke 7:14). Under the law of Moses, whoever touched a dead body was unclean (Numbers 19:11). Yet Jesus reached out and touched. The lesson on clean and unclean explains this background.
+耶稣说完这句话，就走上前去做了一件事。这句话不等于说，哀伤的人不可以哭。拉撒路死了以后，耶稣自己也哭了（约 11:35）。<br>
+When Jesus had said this, he went up and did something for her. His words do not mean that people who grieve may not cry. After Lazarus died, Jesus himself wept (John 11:35).
 
-## “少年人，我吩咐你，起来！” | “Young man, I tell you, arise!”
+## “少年人，起来！” | “Young man, arise!”
 
-“耶稣说”：“少年人，我吩咐你，起来！”“那死人就坐起，并且说话。耶稣便把他交给他母亲”（路 7:14-15）。<br>
-“He said,” “Young man, I tell you, arise!” “He who was dead sat up, and began to speak. And he gave him to his mother” (Luke 7:14-15).
+耶稣上前按着抬死人的杠，抬的人就站住了。他说：“少年人，我吩咐你，起来！”（路 7:14）。<br>
+Jesus came near and touched the bier, the frame on which the dead man was carried, and the bearers stood still. He said, “Young man, I tell you, arise!” (Luke 7:14).
 
-“把他交给他母亲”这句话，让人想起旧约里以利亚的故事：以利亚使撒勒法寡妇的儿子复活，“进屋子交给他母亲”（王上 17:23）。<br>
-The words “gave him to his mother” recall the story of Elijah in the Old Testament: Elijah raised the son of the widow of Zarephath and “delivered him to his mother” (1 Kings 17:23).
+那死人就坐起来，并且说话。耶稣把他交给他母亲（路 7:15）。<br>
+The dead man sat up and began to speak. Jesus gave him to his mother (Luke 7:15).
 
-## 神眷顾了他的百姓 | God has visited his people
+## 众人想起了先知 | The people think of the prophets
 
-“众人都惊奇，归荣耀与神，说”：“有大先知在我们中间兴起来了！”又说：“神眷顾了他的百姓！”（路 7:16）。在这个寡妇身上，众人看见神亲自来看顾他的百姓。<br>
-“Fear took hold of all, and they glorified God, saying,” “A great prophet has arisen among us!” and, “God has visited his people!” (Luke 7:16). In what happened to this widow, the people saw God himself coming to care for his people.
+众人都惊奇，说：“有大先知在我们中间兴起来了！”又说：“神眷顾了他的百姓！”（路 7:16）。<br>
+Everyone was filled with awe. They said, “A great prophet has arisen among us!” and, “God has visited his people!” (Luke 7:16).
 
-不久以后，施洗约翰打发人来问耶稣是不是那要来的。耶稣说：“你们去，把所看见所听见的事告诉约翰，就是……死人复活，穷人有福音传给他们”（路 7:22）。<br>
-Soon afterwards John the Baptist sent messengers to ask Jesus whether he was the one who was to come. Jesus said, “Go and tell John the things which you have seen and heard: that ... the dead are raised up, and the poor have good news preached to them” (Luke 7:22).
+以色列人知道先知以利亚的故事。撒勒法一个寡妇的儿子死了，以利亚求神使他活过来。孩子就活了，以利亚把他交给他母亲（王上 17:21-23）。<br>
+Israel knew the story of the prophet Elijah. A widow's son died at Zarephath, and Elijah asked God to give him life again. The child came back to life, and Elijah gave him to his mother (1 Kings 17:21-23).
 
-## 给正在哀伤的人 | For those who are grieving
+在拿因城，路加没有写耶稣先祷告。他写的是，耶稣直接吩咐那少年人起来。<br>
+At Nain, Luke does not say that Jesus prayed first. He writes that Jesus spoke directly to the young man and told him to get up.
 
-今天，失去亲人的人未必会看见亲人像这样复活。但这段经文让我们看见，耶稣看见哀哭的人，怜悯他们，也有胜过死亡的能力。如果你正在哀伤中，可以把心里的痛告诉他，也可以请信任的人陪伴你；如果悲伤重得难以承受，请寻求医生或辅导者的帮助。<br>
-Today, those who lose someone they love may not see them raised like this. Yet this passage shows that Jesus sees those who mourn, has compassion on them, and has power over death. If you are grieving, you can tell him about your pain, and you can ask someone you trust to be with you; if the grief is too heavy to bear, please seek help from a doctor or a counsellor.
+这件事传遍了犹太和周围的地方（路 7:17）。<br>
+The news went out through all Judea and the region around it (Luke 7:17).
 
-耶稣对这位母亲说“不要哭”，随后就叫她的儿子起来。这句话不是说哀伤的人不可以哭。拉撒路死了以后，耶稣自己也哭了（约 11:35）。如果你的孩子或亲人没有活过来，这也不表示你的信心太小。<br>
-Jesus said “Don’t cry” to this mother, and then he raised her son. The words do not mean that people who grieve should not weep. After Lazarus died, Jesus himself wept (John 11:35). If your child or someone you love did not live, this does not mean that your faith was too small.
+## 如果你正在哀伤 | If you are grieving
 
-“失去亲人的时候”一课讲怎样面对哀伤，“拉撒路：耶稣哭了，又叫死人出来”一课讲耶稣另一次叫死人复活，“以利亚：迦密山上的火和微小的声音”一课讲以利亚的故事。<br>
-The lesson on losing someone you love discusses grief, the lesson on Lazarus tells of another time Jesus raised the dead, and the lesson on Elijah tells his story.
+有人失去了丈夫、妻子或孩子，也祷告过，亲人却没有活过来。如果你也是这样，这不表示你的信心太小，也不是神在惩罚你。这个故事没有说明，为什么有的人活了，有的人没有。<br>
+Some people have lost a husband, a wife or a child, and they prayed, but the one they loved did not come back to life. If this has happened to you, it does not mean that your faith was too small, or that God is punishing you. The story does not explain why one person lived and another did not.
+
+你可以哭，也可以请信任的人陪着你。如果悲伤重得难以承受，请找医生或辅导者。如果你觉得活不下去，请马上拨打当地的急救电话或危机热线，并请一个人留在你身边。<br>
+You may cry, and you can ask someone you trust to be with you. If the grief is too heavy to bear, please see a doctor or a counselor. If you feel that you cannot go on, call your local emergency number or a crisis line now, and ask someone to stay with you.

@@ -21,6 +21,20 @@ def lesson(**extra):
     return fm
 
 
+class UnionVersionBrackets(unittest.TestCase):
+    def test_notes_go_and_words_of_the_verse_stay(self):
+        import bible
+
+        for verse, want in [
+            ("神是个灵（或无个字），", "神是个灵，"),
+            ("（大卫的诗。）耶和华是我的牧者", "耶和华是我的牧者"),
+            ("他名叫迦得（就是万幸的意思）。", "他名叫迦得。"),
+            ("自己家里（他楼上的窗户开向耶路撒冷），", "自己家里（他楼上的窗户开向耶路撒冷），"),
+            ("“大利大，古米！”（翻出来就是说：“起来！”）", "“大利大，古米！”（翻出来就是说：“起来！”）"),
+        ]:
+            self.assertEqual(bible.zh_without_notes(verse), want)
+
+
 class Measure(unittest.TestCase):
     def test_counts_only_chinese_and_separates_quotations(self):
         body = "## 小标题 | Heading\n\n耶稣说：“让小孩子到我这里来”，门徒不明白。<br>\nJesus said, “Allow the little children to come to me.”\n"

@@ -44,7 +44,7 @@ check:
 
 ## 木匠的儿子 | The carpenter's son
 
-耶稣回到家乡，众人说：“这不是那木匠吗？”（可 6:3）。马太记下的是：“这不是木匠的儿子吗？”（太 13:55）。可见耶稣在开始传道以前，在家乡是一个做手艺的人，很可能是跟着约瑟学的。神的儿子在世上的大部分年日，是在一个普通手艺人的家里度过的。“拿撒勒的约瑟：一个安静顺服的义人”一课讲了这个家。<br>
+耶稣回到家乡，众人说：“这不是那木匠吗？”（可 6:3）。马太记下的是：“这不是木匠的儿子吗？”（太 13:55）。可见耶稣在开始传道以前，在家乡是一个做手艺的人，很可能是跟着约瑟学的。神的儿子在世上的大部分年日，是在一个普通手艺人的家里度过的。“拿撒勒的约瑟：照神的话去做的义人”一课讲了这个家。<br>
 When Jesus returned to his hometown, the people said, “Isn’t this the carpenter” (Mark 6:3). Matthew records, “Isn’t this the carpenter’s son?” (Matthew 13:55). So before his public ministry Jesus was known in his hometown as a craftsman, probably having learned the trade from Joseph. The Son of God spent most of his years on earth in the home of an ordinary craftsman. The lesson on Joseph of Nazareth describes this home.
 
 ## 制造帐棚的 | Tentmakers

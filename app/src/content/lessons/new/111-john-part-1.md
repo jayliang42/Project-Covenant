@@ -75,7 +75,7 @@ John the Baptist saw Jesus and said, “Behold, the Lamb of God, who takes away 
 耶稣在迦拿的婚宴上把水变成酒。“这是耶稣所行的头一件神迹，是在加利利的迦拿行的，显出他的荣耀来；他的门徒就信他了”（约 2:11）。约翰把耶稣的神迹称为“神迹”或“记号”，因为它们指向耶稣是谁。“迦拿的婚宴：耶稣行的头一件神迹”一课读了这件事。<br>
 At a wedding in Cana Jesus turned water into wine. “This beginning of his signs Jesus did in Cana of Galilee, and revealed his glory; and his disciples believed in him” (John 2:11). John calls Jesus' miracles “signs” because they point to who Jesus is. The lesson on the wedding at Cana reads this story.
 
-然后耶稣在圣殿里赶出做买卖的人，说：“你们拆毁这殿，我三日内要再建立起来。”约翰解释：“耶稣这话是以他的身体为殿”（约 2:19-21）。“耶稣洁净圣殿：不要将我父的殿当作买卖的地方”一课讲了这件事。<br>
+然后耶稣在圣殿里赶出做买卖的人，说：“你们拆毁这殿，我三日内要再建立起来。”约翰解释：“耶稣这话是以他的身体为殿”（约 2:19-21）。“耶稣清理圣殿：不要将我父的殿当作买卖的地方”一课讲了这件事。<br>
 Then Jesus drove the traders out of the temple and said, “Destroy this temple, and in three days I will raise it up.” John explains, “he spoke of the temple of his body” (John 2:19-21). The lesson on Jesus clearing the temple discusses this.
 
 ## 尼哥底母：重生 | Nicodemus: born anew
