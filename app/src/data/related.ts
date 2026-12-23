@@ -3379,7 +3379,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/107-absalom', reason: { zh: '相关一课 · 押沙龙：大卫家里的伤痛', en: "Related lesson · Absalom: grief in David's household" } },
   ],
   'new/100-encouraging-one-another': [
-    { id: 'new/84-betrayed', reason: { zh: '接着读 · 被朋友背叛的时候', en: "Next · When a friend betrays you" } },
+    { id: 'new/84-betrayed', reason: { zh: '接着读 · 被亲近的人背叛的时候', en: "Next · When someone close betrays you" } },
     { id: 'curious/55-barnabas', reason: { zh: '相关一课 · 巴拿巴：劝慰子', en: "Related lesson · Barnabas: the son of encouragement" } },
     { id: 'deeper/76-speech-truth-and-the-tongue', reason: { zh: '读深一点 · 说话的伦理：诚实、传闲话和舌头', en: "Going deeper · The ethics of speech: truthfulness, gossip, and the tongue" } },
     { id: 'new/52-praying-for-others', reason: { zh: '动手做 · 为别人祷告', en: "Try it · Praying for others" } },

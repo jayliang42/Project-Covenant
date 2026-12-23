@@ -40,6 +40,8 @@ import { NEW_LETTERS_3 } from './openings-letters3.ts';
 import { NEW_PRACTICE } from './openings27.ts';
 import { NEW_HEART } from './openings-heart.ts';
 import { NEW_LIVING } from './openings-living.ts';
+import { NEW_HOME } from './openings-home.ts';
+import { NEW_FRIENDS } from './openings-friends.ts';
 import { HISTORY } from './openings20.ts';
 
 export { TALL, WIDE, type Opening } from './openings-kit.ts';
@@ -395,6 +397,8 @@ const DRAWINGS: Record<string, () => Opening> = {
   ...NEW_PRACTICE,
   ...NEW_HEART,
   ...NEW_LIVING,
+  ...NEW_HOME,
+  ...NEW_FRIENDS,
 };
 export const OPENING_IDS = Object.keys(DRAWINGS);
 

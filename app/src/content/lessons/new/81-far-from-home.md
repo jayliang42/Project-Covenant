@@ -3,90 +3,89 @@ title:
   zh: "离家在外：在异乡跟随耶稣"
   en: "Far from home: following Jesus in a new place"
 summary:
-  zh: "离开家乡读书工作，要重新适应语言、饮食和人际关系，也常想家。约瑟、但以理、路得都离家在外。圣经怎样陪伴他们，以及在新地方怎样持守信仰。"
-  en: "Leaving home to study or work means adjusting to new language, food and people, and homesickness. Joseph, Daniel and Ruth lived far from home. How Scripture accompanies them, and keeping faith in a new place."
+  zh: "路得在外邦拾麦穗，被掳的人在河边想家。这一课讲怎样在新地方生活，怎样想家，被老板欺负时怎样找人帮助。"
+  en: "Ruth gleaned in a foreign land, and exiles by a river longed for home. This lesson speaks of living in a new place, of homesickness, and of finding help when an employer mistreats you."
 unit: living-people
 order: 14
 minutes: 6
 status: published
 review: checked
 art: wanderer-home
+steps: true
 scripture:
   - ref: 耶利米书 29:7
     refEn: Jeremiah 29:7
     text:
       zh: "我所使你们被掳到的那城，你们要为那城求平安，为那城祷告耶和华；因为那城得平安，你们也随着得平安。"
       en: "Seek the peace of the city where I have caused you to be carried away captive, and pray to Yahweh for it; for in its peace you will have peace.”"
-  - ref: 诗篇 68:6
-    refEn: Psalm 68:6
+  - ref: 申命记 24:14-15
+    refEn: Deuteronomy 24:14-15
     text:
-      zh: "神叫孤独的有家，使被囚的出来享福；惟有悖逆的住在干燥之地。"
-      en: "God sets the lonely in families. He brings out the prisoners with singing, but the rebellious dwell in a sun-scorched land."
+      zh: "“困苦穷乏的雇工，无论是你的弟兄或是在你城里寄居的，你不可欺负他。要当日给他工价，不可等到日落─因为他穷苦，把心放在工价上─恐怕他因你求告耶和华，罪便归你了。"
+      en: "You shall not oppress a hired servant who is poor and needy, whether he is one of your brothers or one of the foreigners who are in your land within your gates. In his day you shall give him his wages, neither shall the sun go down on it; for he is poor and sets his heart on it; lest he cry against you to Yahweh, and it be sin to you."
 reflect:
-  - { zh: "在新的地方，你最想念家乡的什么？可以怎样把这份想念带到神面前？", en: "In a new place, what do you miss most about home? How could you bring that longing to God?" }
-  - { zh: "你身边有没有刚到这里、还没有朋友的人？你可以怎样接待他？", en: "Is there someone near you who has just arrived and has no friends yet? How could you welcome them?" }
+  - { zh: "你最想念家乡的什么？可以怎样告诉神？", en: "What do you miss most about home? How could you tell God about it?" }
+  - { zh: "你身边有没有刚来的人？他今天可能需要知道什么？", en: "Is there someone near you who has just arrived? What might this person need to know today?" }
 check:
-  - q: { zh: "神对被掳到巴比伦的人说，要为那城做什么？", en: "What did God tell the exiles in Babylon to do for the city?" }
+  - q: { zh: "单位里来了一个外地的同事，有人学他说话的口音取笑他。照波阿斯在路得记 2:8-9 做的，你可以怎样做？", en: "A new colleague has come from another region, and some people imitate his accent to make fun of him. Following what Boaz did in Ruth 2:8-9, what could you do?" }
+    section: 1
     options:
-      - { zh: "尽快想办法离开那城", en: "Leave the city as soon as possible" }
-      - { zh: "不要和城里的人来往", en: "Avoid the people there" }
-      - { zh: "为那城求平安，为那城祷告", en: "Seek the city's peace and pray for it" }
+      - { zh: "劝他忍一忍，过些日子大家笑够了就好了", en: "Tell him to bear it, since people will tire of laughing after a while" }
+      - { zh: "请大家给他捐一点钱，别的事就不用管了", en: "Ask everyone to give him some money, and leave the rest alone" }
+      - { zh: "请那些人不要再笑，也带他认识吃饭的地方", en: "Ask those people to stop, and show him where one can eat" }
     answer: 2
-    explain: { zh: "耶利米写信给被掳到巴比伦的人，说要盖房、栽种、成家，又说：要为那城求平安，为那城祷告耶和华，因为那城得平安，你们也随着得平安（耶 29:5-7）。", en: "Jeremiah wrote to the exiles in Babylon to build houses, plant gardens and raise families, and to seek the peace of the city and pray for it, for in its peace they would have peace (Jeremiah 29:5-7)." }
-  - q: { zh: "但以理在巴比伦，每天怎样祷告？", en: "How did Daniel pray each day in Babylon?" }
+    explain: { zh: "波阿斯想到两件事：不许人欺负路得，也让她有水喝。他也没有要路得为这些事报答他。", en: "Boaz thought of two things: nobody was to harm Ruth, and she was to have water to drink. He did not ask her to repay him for it either." }
+  - q: { zh: "耶利米的信叫被掳的人盖房、栽种，也说神将来要领他们回去（耶 29:5、10）。下面哪个人和这封信比较相合？", en: "Jeremiah's letter tells the exiles to build and to plant, and also says that God will bring them back one day (Jeremiah 29:5, 10). Which of these people fits the letter?" }
+    section: 3
     options:
-      - { zh: "一日三次双膝跪下，祷告感谢", en: "Knelt three times a day, praying and giving thanks" }
-      - { zh: "只在过节的时候祷告", en: "Only on feast days" }
-      - { zh: "回耶路撒冷以后才祷告", en: "Only after returning home" }
+      - { zh: "他常常想念家乡，也学当地话，认识邻居", en: "He often misses home, and he learns the local language and gets to know his neighbors" }
+      - { zh: "他天天算着回去的日子，不和当地人来往", en: "He counts the days until he goes back, and has nothing to do with the local people" }
+      - { zh: "他不再提起家乡，免得别人知道他从哪里来", en: "He no longer speaks of home, so that nobody learns where he comes from" }
     answer: 0
-    explain: { zh: "但以理知道禁令已经盖印，还是回到家里，窗户开向耶路撒冷，一日三次，双膝跪在神面前，祷告感谢，与素常一样（但 6:10）。在异乡，他保持着自己的信仰习惯。", en: "Knowing the decree was signed, Daniel went home, windows open toward Jerusalem, and knelt three times a day, praying and giving thanks as before (Daniel 6:10). Far from home he kept his habits of faith." }
-  - q: { zh: "约瑟被卖到埃及，住在主人家中，圣经怎样说？", en: "When Joseph was sold to Egypt and lived in his master's house, what does the Bible say?" }
+    explain: { zh: "那时有人托神的名，对他们说假预言，耶利米叫他们不要听（耶 29:8-9）。盼望回去和好好过今天，可以放在一起。", en: "At that time some people prophesied falsely in God's name, and Jeremiah told them not to listen (Jeremiah 29:8-9). Hoping to return and living well today can go together." }
+  - q: { zh: "老板收走了阿莲的护照，也不给她工钱。他说：“你是外来的，去告也没有用。”从申命记 24:14-15 看，可以怎样回答？", en: "Lian's boss has taken her passport and does not pay her. He says, “You are a foreigner. Complaining will do you no good.” What could one answer from Deuteronomy 24:14-15?" }
+    section: 4
     options:
-      - { zh: "耶和华与他同在", en: "The LORD was with him" }
-      - { zh: "他每天都想逃跑", en: "He tried to run away every day" }
-      - { zh: "他忘记了自己的神", en: "He forgot his God" }
-    answer: 0
-    explain: { zh: "约瑟被卖到埃及，“住在他主人埃及人的家中，耶和华与他同在”（创 39:2）。这一课说，想家、孤单、不适应，圣经里的人也经历过。", en: "Joseph was sold to Egypt and lived in the house of his Egyptian master, and the LORD was with him (Genesis 39:2). The lesson says homesickness, loneliness and struggling to adjust are things people in the Bible knew too." }
+      - { zh: "这条律法讲的是本地工人，她最好忍到合同结束", en: "This law is about local workers, and she had better bear it until the contract ends" }
+      - { zh: "神也听见外来工人的呼求，她可以悄悄找机构帮忙", en: "God hears foreign workers too, and she can quietly turn to an organization for help" }
+      - { zh: "她可以一个人去和老板吵，叫他马上把护照还来", en: "She can go to him alone, argue with him, and tell him to return the passport at once" }
+    answer: 1
+    explain: { zh: "律法特意提到寄居的雇工，也说他求告耶和华，欠工钱的人就有罪。阿莲没有做错什么。她不用先让老板知道她在找人帮忙。", en: "The law names foreign workers on purpose. It says that when such a worker cries to Yahweh, the one who holds back the wages is guilty. Lian has done nothing wrong, and she need not let her boss know that she is looking for help." }
 ---
 
-## 离家的人 | People far from home
+## 路得在别人的田里 | Ruth in someone else's field
 
-约瑟被卖到埃及，“住在他主人埃及人的家中，耶和华与他同在”（创 39:2）。路得跟着婆婆来到伯利恒，对波阿斯说：“我既是外邦人，怎么蒙你的恩，这样顾恤我呢？”（得 2:10）。被掳到巴比伦的人在河边坐下，“一追想锡安就哭了”，他们问：“我们怎能在外邦唱耶和华的歌呢？”（诗 137:1、4）。<br>
-Joseph was sold into Egypt, and “Yahweh was with Joseph ... He was in the house of his master the Egyptian” (Genesis 39:2). Ruth followed her mother-in-law to Bethlehem and asked Boaz, “Why have I found favor in your sight, that you should take knowledge of me, since I am a foreigner?” (Ruth 2:10). The exiles in Babylon sat by the rivers and “wept, when we remembered Zion,” asking, “How can we sing Yahweh's song in a foreign land?” (Psalm 137:1, 4).
+路得是摩押人，跟着婆婆来到伯利恒。她很穷，到田里捡别人收割时掉下的麦穗（得 2:2-3）。田主波阿斯吩咐仆人不可欺负她，又告诉她，渴了可以喝仆人打来的水（得 2:9）。<br>
+Ruth was from Moab and had come to Bethlehem with her mother-in-law. She was poor, and she went to a field to gather the grain that the harvesters had dropped (Ruth 2:2-3). Boaz, the owner, ordered his men not to harm her, and told her to drink from the water they had drawn when she was thirsty (Ruth 2:9).
 
-想家、孤单、不适应，圣经里的人也经历过。可以把这些感受诚实地告诉神。<br>
-Homesickness, loneliness, and struggling to adjust were known to people in Scripture as well. We can tell God plainly how we feel.
+路得很惊讶，她说：“我既是外邦人，怎么蒙你的恩，这样顾恤我呢？”（得 2:10）。<br>
+Ruth was surprised. She asked, “Why have I found favor in your sight, that you should take knowledge of me, since I am a foreigner?” (Ruth 2:10).
 
-## 为那城求平安 | Seek the peace of the city
+## 想家的时候 | When you miss home
 
-耶利米写信给被掳的人：“你们要盖造房屋，住在其中；栽种田园，吃其中所产的……我所使你们被掳到的那城，你们要为那城求平安，为那城祷告耶和华；因为那城得平安，你们也随着得平安”（耶 29:5-7）。<br>
-Jeremiah wrote to the exiles: “Build houses and dwell in them. Plant gardens and eat their fruit ... Seek the peace of the city where I have caused you to be carried away captive, and pray to Yahweh for it; for in its peace you will have peace” (Jeremiah 29:5-7).
+被掳到巴比伦的人坐在河边，“一追想锡安就哭了”（诗 137:1）。锡安就是耶路撒冷。他们不知道在外邦怎样唱耶和华的歌（诗 137:4）。<br>
+The exiles in Babylon sat by the rivers, and “we wept, when we remembered Zion” (Psalm 137:1). Zion is Jerusalem. They did not know how to sing Yahweh's song in a foreign land (Psalm 137:4).
 
-在新的地方，可以安顿下来，认真读书和工作，关心身边的人，为所在的城市祷告。<br>
-In a new place we can settle in, study and work diligently, care for those around us, and pray for the city where we live.
+你想家，也可以哭。你可以用家乡话祷告，也可以给家里打个电话。<br>
+You too may cry when you miss home. You can pray in the language of your home, and you can call your family.
 
-## 持守信仰的习惯 | Keeping the habits of faith
+## 在那里生活 | Living there
 
-但以理在巴比伦“立志不以王的膳和王所饮的酒玷污自己”（但 1:8）。后来，他仍然照常“一日三次，双膝跪在他神面前，祷告感谢，与素常一样”（但 6:10）。<br>
-In Babylon Daniel “purposed in his heart that he would not defile himself with the king's dainties” (Daniel 1:8). Later he still “kneeled on his knees three times a day, and prayed, and gave thanks before his God, as he did before” (Daniel 6:10).
+先知耶利米写信给他们，说：“你们要盖造房屋，住在其中”（耶 29:5）。他也叫他们为那城求平安，为那城祷告（耶 29:7）。<br>
+The prophet Jeremiah wrote to them, “Build houses and dwell in them” (Jeremiah 29:5). He also told them to seek the peace of that city and to pray for it (Jeremiah 29:7).
 
-环境改变以后，旧的习惯容易丢掉。可以尽早定下读经和祷告的时间，也可以用手机和家乡的弟兄姊妹保持联系。<br>
-When our surroundings change, old habits are easily lost. Set times for Bible reading and prayer early on, and keep in touch with believers back home.
+但以理也在巴比伦。他学了当地的文字言语（但 1:4），也照素常一样，每天三次跪下祷告（但 6:10）。<br>
+Daniel was in Babylon too. He learned the language and the writings of the place (Daniel 1:4), and he went on kneeling to pray three times a day, as he had always done (Daniel 6:10).
 
-## 神叫孤独的有家 | God sets the lonely in families
+## 有人欺负你 | When someone mistreats you
 
-“神叫孤独的有家”（诗 68:6）。保罗对外邦的信徒说，他们“不再作外人和客旅，是与圣徒同国，是神家里的人了”（弗 2:19）。在新的地方，尽早找一间教会，参加一个小组，让自己有一个属灵的家。<br>
-“God sets the lonely in families” (Psalm 68:6). Paul told Gentile believers that they are “fellow citizens with the saints and of the household of God” (Ephesians 2:19). In a new place, look for a church and join a small group early, so that you have a spiritual family.
+律法说，困苦的雇工，无论是本地人还是寄居的，都不可欺负，工钱要当天给（申 24:14-15）。有人扣住你的工钱或证件，不让你出门，或者打你，那不是你的错。<br>
+The law says that a poor worker is not to be oppressed, whether he is a local or a foreigner, and that he is to be paid the same day (Deuteronomy 24:14-15). If someone holds back your pay or your papers, will not let you go out, or beats you, it is not your fault.
 
-## 天上的国民 | Citizens of heaven
+许多地方有帮助工人、学生和移民的机构。先悄悄问他们，不要让欺负你的人知道。留好合同和短信。有危险，就到安全的地方，联系当地的紧急服务。<br>
+In many places there are organizations that help workers, students and migrants. Ask them quietly first, and do not let the person who mistreats you know. Keep your contract and the messages. If you are in danger, get to a safe place and contact the local emergency services.
 
-新约说，信徒在世上都是“客旅，是寄居的”（彼前 2:11）。旧约的信心伟人“承认自己在世上是客旅，是寄居的”（来 11:13）。保罗说：“我们却是天上的国民”（腓 3:20）。离家在外的经历，也提醒我们，最终的家在神那里。<br>
-The New Testament calls believers “foreigners and pilgrims” in the world (1 Peter 2:11). The heroes of faith “confessed that they were strangers and pilgrims on the earth” (Hebrews 11:13). Paul says, “our citizenship is in heaven” (Philippians 3:20). Being far from home also reminds us that our final home is with God.
+## 找几个人 | Finding a few people
 
-## 接待离家的人 | Welcoming those far from home
-
-律法吩咐以色列人：“你们要怜爱寄居的，因为你们在埃及地也作过寄居的”（申 10:19）。如果你曾经离家在外，就更明白刚到的人需要什么。一顿饭、一次邀请、一句问候，都可能对他们意义很大。<br>
-The law told Israel, “love the foreigner, for you were foreigners in the land of Egypt” (Deuteronomy 10:19). If you have been far from home yourself, you understand what newcomers need. A meal, an invitation, or a greeting can mean a great deal to them.
-
-“孤单的时候”一课讲怎样面对孤单，“怎样找一间教会，并在那里扎根”一课讲怎样找教会，“但以理：在异乡忠心的人”一课讲但以理的故事。<br>
-The lesson on loneliness discusses facing loneliness, the lesson on finding a church explains how to find a church and put down roots, and the lesson on Daniel tells his story.
+保罗对外邦信徒说，他们“是神家里的人了”（弗 2:19）。在新地方，你可以去看看一间教会，先认识两三个人。有人帮了你，就要你交出证件，或者事事听他，你可以离开他。<br>
+Paul told Gentile believers that they were “of the household of God” (Ephesians 2:19). In a new place you can visit a church and get to know two or three people first. If someone helps you and then wants your papers, or wants you to obey him in everything, you can leave him.
