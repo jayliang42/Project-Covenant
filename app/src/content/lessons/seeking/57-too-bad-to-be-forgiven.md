@@ -77,8 +77,8 @@ Jesus said, “He who comes to me I will in no way throw out” (John 6:37). The
 
 ## 赦免以后 | After forgiveness
 
-神赦免人，不等于事情没有发生。玛拿西流的血，后来仍给全国带来灾祸（王下 24:3-4）。伤害过别人的人，可以承认、道歉、尽力弥补。犯了法，就要承担法律责任，受害的人也可以报警。<br>
-God's forgiveness does not mean that nothing happened. The blood that Manasseh shed still brought disaster on the whole country later (2 Kings 24:3-4). A person who has hurt others can admit it, apologize and do what is possible to make amends. Someone who has broken the law must answer to the law, and those who were hurt can go to the police.
+神赦免人，不等于事情没有发生。神听了玛拿西的祷告，使他回国（代下 33:13）。但他流的血后来仍给全国带来灾祸，列王纪下说，耶和华“决不肯赦免”（王下 24:3-4）。这句话讲的是犹大国受的审判，没有说神不再听玛拿西的祷告。伤害过别人的人，可以承认、道歉、尽力弥补。犯了法，就要承担法律责任，受害的人也可以报警。<br>
+God's forgiveness does not mean that nothing happened. God heard Manasseh's prayer and brought him home (2 Chronicles 33:13). But the blood he shed still brought disaster on the whole country later, and 2 Kings says that “Yahweh would not pardon” (2 Kings 24:3-4). That verse speaks of the judgment on Judah, and it does not say that God stopped hearing Manasseh. A person who has hurt others can admit it, apologize and do what is possible to make amends. Someone who has broken the law must answer to the law, and those who were hurt can go to the police.
 
 原谅不原谅，由受伤害的人自己决定，谁也不能勉强他。他也不必回到伤害他的人身边。<br>
 Those who were hurt decide for themselves whether to forgive, and no one may force them. Nor do they have to go back to the person who hurt them.

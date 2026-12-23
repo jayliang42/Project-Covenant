@@ -89,10 +89,10 @@ Jesus told a parable. A younger son left his father, spent all his property far 
 撒该是税吏长，很有钱（路 19:2）。税吏替官府收税，有人多收，百姓常看不起他们。耶稣路过，说要住在他家里，撒该欢欢喜喜地接待他（路 19:5-6）。众人都议论，说耶稣到罪人家里去了（路 19:7）。<br>
 Zacchaeus was a chief tax collector and was rich (Luke 19:2). Tax collectors gathered taxes for the rulers, some took too much, and people often looked down on them. Jesus was passing by and said that he would stay at his house, and Zacchaeus received him joyfully (Luke 19:5-6). The people grumbled that Jesus had gone to the house of a sinner (Luke 19:7).
 
-## 两种难过 | Two kinds of sorrow
+## 难过和悔改 | Sorrow and repentance
 
-路加没有写撒该哭，他写的是撒该打算怎样用自己的钱（路 19:8）。保罗说，有一种忧愁使人悔改，还有一种忧愁叫人死（林后 7:10）。他讲的是为自己做错的事难过。失去亲人的哀伤和抑郁是另外的事。<br>
-Luke does not say that Zacchaeus wept, and what he reports is how Zacchaeus planned to use his money (Luke 19:8). Paul says that one kind of sorrow leads people to repent and another kind produces death (2 Corinthians 7:10). He is speaking of sorrow over a wrong one has done. Grief after a loss and depression are different matters.
+路加没有写撒该哭，他写的是撒该打算怎样用自己的钱（路 19:8）。保罗说，有一种忧愁使人悔改（林后 7:10）。他讲的是为自己做错的事难过。失去亲人的哀伤和抑郁是另外的事。<br>
+Luke does not say that Zacchaeus wept, and what he reports is how Zacchaeus planned to use his money (Luke 19:8). Paul says that one kind of sorrow leads people to repent (2 Corinthians 7:10). He is speaking of sorrow over a wrong one has done. Grief after a loss and depression are different matters.
 
 怎样认罪，各教会的做法不同。天主教徒在圣事里向神父认罪，长老会的信条说各人私下向神认罪。路德在 1517 年写道，信徒的一生都应当悔改。<br>
 Churches differ on how to confess sins. Catholics confess to a priest in a sacrament, and the Presbyterian confession says that each person confesses privately to God. Luther wrote in 1517 that the whole life of believers should be repentance.

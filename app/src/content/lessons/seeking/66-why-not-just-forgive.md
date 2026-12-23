@@ -72,16 +72,16 @@ We can first look at what happens when someone forgives. Jesus told a parable ab
 债免了，损失还在，由王自己担起来。别人伤了你的心，你饶恕他，伤也还在。<br>
 The debt was forgiven, but the loss was still there, and the king bore it himself. When someone hurts you and you forgive, the hurt is still there too.
 
-饶恕不等于说事情没关系。你不必回到伤害你的人身边，犯法的事仍然可以报警。<br>
-To forgive is not to say that it did not matter. You do not have to go back to someone who hurts you, and a crime can still be reported to the police.
+饶恕不等于说事情没关系。要不要饶恕，由受伤害的人自己决定，谁也不能勉强他。你不必回到伤害你的人身边，犯法的事仍然可以报警。<br>
+To forgive is not to say that it did not matter. Those who were hurt decide for themselves whether to forgive, and no one may force them. You do not have to go back to someone who hurts you, and a crime can still be reported to the police.
 
 如果法官对重伤别人的人说“算了”，受害的人会觉得公平吗？圣经说神是慈爱的，也是公义的。他不会把罪当作没有发生。<br>
 If a judge said “never mind” to someone who had badly injured others, would the victims think it fair? The Bible says that God is loving and also just. He does not treat sin as if it never happened.
 
 ## 十字架上 | At the cross
 
-耶稣被钉死在十字架上，那是罗马人处死人的方法。保罗说，神借着这件事显明，他自己是公义的，也称信耶稣的人为义（罗 3:25-26）。称人为义，就是宣告他不再被定罪。<br>
-Jesus was put to death on a cross, a Roman way of execution. Paul says that by this God showed that he himself is just and that he justifies those who have faith in Jesus (Romans 3:25-26). To justify people is to declare that they are no longer condemned.
+耶稣被钉死在十字架上，那是罗马人处死人的方法。保罗说，神借着这件事显明，他自己是公义的，也称信耶稣的人为义（罗 3:25-26）。称人为义，就是赦免他，不再定他的罪。<br>
+Jesus was put to death on a cross, a Roman way of execution. Paul says that by this God showed that he himself is just and that he justifies those who have faith in Jesus (Romans 3:25-26). To justify people is to forgive them and no longer condemn them.
 
 基督徒相信，在十字架上，神没有放过罪，也赦免了罪人。有人会接着问：让无辜的人替别人受罚，公平吗？<br>
 Christians believe that at the cross God did not overlook sin, and that he also forgave sinners. Some then ask: is it fair for an innocent person to be punished for others?
@@ -96,5 +96,5 @@ Paul says that Christ died for people while they were still sinners, and that Go
 
 ## 几种画面 | Several pictures
 
-新约用几种画面来讲十字架：耶稣**代替**人受罚；他付出赎价，把人**赎回**来；他**胜过**罪和死亡；他让人看见神的**爱**。教会历史上，有人着重这一种，有人着重那一种。<br>
-The New Testament uses several pictures for the cross: Jesus was punished **in place of** people; he paid a ransom and **bought** them free; he **defeated** sin and death; and he let people see God's **love**. In the history of the church some have stressed one of these, and some another.
+新约用几种画面来讲十字架：耶稣**代替**人受死；他付出赎价，把人**赎回**来；他**胜过**罪和死亡；他让人看见神的**爱**。教会历史上，有人着重这一种，有人着重那一种。<br>
+The New Testament uses several pictures for the cross: Jesus died **in place of** people; he paid a ransom and **bought** them free; he **defeated** sin and death; and he let people see God's **love**. In the history of the church some have stressed one of these, and some another.

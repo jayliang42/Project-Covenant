@@ -41,7 +41,7 @@ check:
     pairs:
       - { left: { zh: "风吹过，人听见响声（约 3:8）", en: "The wind blows, and people hear it (John 3:8)" }, right: { zh: "圣灵作工，人看不见", en: "The Spirit works unseen" } }
       - { left: { zh: "清水洒在人身上（结 36:25）", en: "Clean water is sprinkled on people (Ezekiel 36:25)" }, right: { zh: "神使人洁净", en: "God makes people clean" } }
-      - { left: { zh: "铜蛇在旷野举起来（约 3:14）", en: "The serpent is lifted up in the wilderness (John 3:14)" }, right: { zh: "信耶稣的人得永生", en: "Those who believe in Jesus live" } }
+      - { left: { zh: "铜蛇在旷野举起来（约 3:14）", en: "The serpent is lifted up in the wilderness (John 3:14)" }, right: { zh: "信耶稣的人得永生", en: "Those who believe in Jesus have eternal life" } }
     explain: { zh: "耶稣说，摩西怎样举蛇，他也必照样被举起来，叫一切信他的都得永生（约 3:14-15）。基督徒认为，这说的是他被钉在十字架上。", en: "Jesus said that he must be lifted up as Moses lifted up the serpent, so that whoever believes in him has eternal life (John 3:14-15). Christians understand this to mean his death on the cross." }
   - q: { zh: "尼哥底母夜里来见过耶稣。约翰福音后来又两次写到他（约 7:50-51；19:39）。他做了什么？", en: "Nicodemus once came to Jesus by night. John's Gospel mentions him twice more (John 7:50-51; 19:39). What did he do?" }
     section: 5
@@ -108,5 +108,5 @@ Christians agree that new birth is God's work, but they explain its relation to 
 出生只是开始。保罗说，在基督里的人是“新造的人”（林后 5:17）。他又说，圣灵会在人身上结出果子，例如仁爱、忍耐和温柔（加 5:22-23）。<br>
 Birth is only a beginning. Paul says that a person in Christ is “a new creation” (2 Corinthians 5:17). He also says that the Spirit bears fruit in people, such as love, patience and gentleness (Galatians 5:22-23).
 
-尼哥底母那天夜里怎样回去，约翰没有写。约翰也没有写他在哪一天信了耶稣，只是后来又两次写到他。<br>
-John does not say how Nicodemus went home that night. Nor does he say on which day Nicodemus came to believe, but he mentions him twice more.
+尼哥底母那天夜里怎样回去，约翰没有写。约翰也没有写他后来信了没有，只是又两次写到他。<br>
+John does not say how Nicodemus went home that night. Nor does he say whether Nicodemus came to believe, but he mentions him twice more.

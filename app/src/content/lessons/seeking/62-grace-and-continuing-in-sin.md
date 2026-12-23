@@ -27,13 +27,13 @@ reflect:
   - { zh: "你有没有被人原谅过？那件事对你有什么影响？", en: "Has someone ever forgiven you? What effect did it have on you?" }
   - { zh: "一个人想改，却一再做不到。你会对他说什么？", en: "Someone wants to change and fails again and again. What would you say to that person?" }
 check:
-  - q: { zh: "保罗料到有人会问：“我们可以仍在罪中、叫恩典显多吗？”（罗 6:1）。他先前说了什么，会让人这样问（罗 5:20）？", en: "Paul expected someone to ask, “Shall we continue in sin, that grace may abound?” (Romans 6:1). What had he said that could lead people to ask this (Romans 5:20)?" }
+  - q: { zh: "有人听了保罗讲恩典，可能会问：“我们可以仍在罪中、叫恩典显多吗？”（罗 6:1）。如果保罗讲的是下面哪一句，就不会有人这样问？", en: "Some who heard Paul speak of grace might ask, “Shall we continue in sin, that grace may abound?” (Romans 6:1). If Paul had said one of these instead, no one would ask this. Which one?" }
     section: 1
     options:
       - { zh: "罪显多的地方，恩典就更多", en: "Where there is more sin, there is more grace" }
       - { zh: "人要多行善，才能得到恩典", en: "People must do much good to receive grace" }
-      - { zh: "神并不在意人有没有犯罪", en: "God does not mind whether people sin" }
-    answer: 0
+      - { zh: "恩典是神白白给的", en: "God gives grace freely" }
+    answer: 1
     explain: { zh: "保罗说：“罪在哪里显多，恩典就更显多了”（罗 5:20）。如果他说恩典要靠行善来换，就没有人会这样问。", en: "Paul said, “where sin abounded, grace abounded more exceedingly” (Romans 5:20). If he had said that grace is earned by doing good, no one would have asked this." }
   - q: { zh: "保罗写信给加拉太的信徒，说他们蒙召是要得自由。他说，这自由应当怎样用（加 5:13）？", en: "Paul wrote to the believers in Galatia that they were called for freedom. How did he say they should use it (Galatians 5:13)?" }
     section: 2
@@ -78,8 +78,8 @@ Paul says that people who are free should serve others in love (Galatians 5:13).
 
 ## 如果一再跌倒 | When someone keeps falling
 
-也有人问：我不想犯罪，却一再跌倒，怎么办？保罗写过这样的话：“我所愿意的善，我反不做；我所不愿意的恶，我倒去做”（罗 7:19）。有人认为，他讲的是信徒的挣扎。也有人认为，他讲的是还没有信基督、努力遵守律法的人。两种读法都看到，保罗最后感谢神，因为耶稣基督能救他（罗 7:24-25）。<br>
-Others ask: what if I do not want to sin and still keep falling? Paul once wrote, “the good which I desire, I don’t do; but the evil which I don’t desire, that I practice” (Romans 7:19). Some think that he is describing a believer's struggle. Others think that he is describing a person who does not yet believe in Christ and tries to keep the law. Both readings see that in the end Paul thanks God, because Jesus Christ can rescue him (Romans 7:24-25).
+也有人问：我不想犯罪，却一再跌倒，怎么办？保罗写过这样的话：“我所愿意的善，我反不做；我所不愿意的恶，我倒去做”（罗 7:19）。有人认为，他讲的是信徒的挣扎。也有人认为，他讲的是还没有信基督、努力遵守律法的人。不管怎样读，这段话最后都感谢神，因为耶稣基督能救这样的人（罗 7:24-25）。<br>
+Others ask: what if I do not want to sin and still keep falling? Paul once wrote, “the good which I desire, I don’t do; but the evil which I don’t desire, that I practice” (Romans 7:19). Some think that he is describing a believer's struggle. Others think that he is describing a person who does not yet believe in Christ and tries to keep the law. On either reading, the passage ends by thanking God, because Jesus Christ can rescue such a person (Romans 7:24-25).
 
 ## 可以再回来 | The way back is open
 

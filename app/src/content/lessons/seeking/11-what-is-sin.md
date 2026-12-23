@@ -110,8 +110,8 @@ The Bible also says that people put other things in God's place. Paul says that 
 
 ## 罪从哪里来 | Where sin came from
 
-《创世记》说，神看一切所造的都甚好（创 1:31）。后来那人和他妻子违背了神的命令。他们听见神的声音，就藏在园里的树木中（创 3:6-8）。<br>
-Genesis says that God saw everything he had made, and it was very good (Genesis 1:31). Later the man and his wife disobeyed God's command. When they heard God's voice, they hid among the trees of the garden (Genesis 3:6-8).
+《创世记》说，神看一切所造的都甚好（创 1:31）。后来那人亚当和他妻子违背了神的命令。他们听见神的声音，就藏在园里的树木中（创 3:6-8）。<br>
+Genesis says that God saw everything he had made, and it was very good (Genesis 1:31). Later the man, Adam, and his wife disobeyed God's command. When they heard God's voice, they hid among the trees of the garden (Genesis 3:6-8).
 
 基督徒相信，从那以后，人人都受到罪的影响。这叫“原罪”，各教会的讲法不同。信义宗的《奥格斯堡信条》说，人生来就带着它，它本身就是罪。天主教说，人生来缺少起初的圣洁，这不算他自己犯的过错。东正教说，人承受亚当犯罪的后果，不承受他个人的罪责。<br>
 Christians believe that sin has affected everyone since then. This is called “original sin,” and churches explain it differently. The Lutheran Augsburg Confession says that people are born with it and that it is itself sin. The Catholic Church says that people are born without the holiness of the beginning, and that this is not a fault of their own. The Orthodox Church says that people bear the consequences of Adam's sin and do not bear his personal guilt.
