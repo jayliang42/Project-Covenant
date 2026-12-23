@@ -94,8 +94,8 @@ Gallio was then proconsul of Achaia, the Roman governor of that province. The Je
 
 ## 公堂前挨打的人 | A man beaten before the court
 
-迦流不肯审这件事，叫他们离开公堂（徒 18:15-16）。众人（有的译本作“希腊人”）就揪住管会堂的所提尼，在公堂前打他，迦流却不管（徒 18:17）。经文没有说所提尼做错了什么。<br>
-Gallio would not judge the case and sent them out of the court (Acts 18:15-16). Then the crowd (“all the Greeks” in the English version used here) seized Sosthenes, the ruler of the synagogue, and beat him in front of the court, and Gallio did not care (Acts 18:17). The text does not say that Sosthenes had done anything wrong.
+迦流不肯审这件事，叫他们离开公堂（徒 18:15-16）。众人（有的译本作“希腊人”）就揪住管会堂的所提尼，在公堂前打他。迦流却不管（徒 18:17）。经文没有说所提尼做错了什么。<br>
+Gallio would not judge the case and sent them out of the court (Acts 18:15-16). Then the crowd (“all the Greeks” in the English version used here) seized Sosthenes, the ruler of the synagogue, and beat him in front of the court. Gallio did not care (Acts 18:17). The text does not say that Sosthenes had done anything wrong.
 
 保罗后来写信给哥林多人，提到一位“兄弟所提尼”（林前 1:1）。圣经没有说这是不是同一个人。<br>
 When Paul later wrote to the Corinthians, he mentioned “our brother Sosthenes” (1 Corinthians 1:1). The Bible does not say whether this was the same man.

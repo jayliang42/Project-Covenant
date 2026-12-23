@@ -97,8 +97,8 @@ A Jew named Alexander wanted to speak to the people. When they saw that he was a
 
 ## 书记叫众人回家 | The town clerk sends them home
 
-城里的书记叫众人安静。他说，这些人没有偷庙里的东西，也没有毁谤女神（徒 19:35-37）。底米丢若要控告谁，可以到公堂去（徒 19:38）。他说完，就叫众人散去（徒 19:41）。<br>
-The town clerk quieted the crowd. He said that these men had not robbed the temple or insulted the goddess (Acts 19:35-37). If Demetrius had a charge against anyone, he could go to court (Acts 19:38). Then he sent the people home (Acts 19:41).
+城里的书记叫众人安静。他说，保罗的这两个同伴没有偷庙里的东西，也没有毁谤女神（徒 19:35-37）。底米丢若要控告谁，可以到公堂去（徒 19:38）。他说完，就叫众人散去（徒 19:41）。<br>
+The town clerk quieted the crowd. He said that Paul's two companions had not robbed the temple or insulted the goddess (Acts 19:35-37). If Demetrius had a charge against anyone, he could go to court (Acts 19:38). Then he sent the people home (Acts 19:41).
 
 保罗和门徒告别，往马其顿去了（徒 20:1）。<br>
 Paul took leave of the disciples and set out for Macedonia (Acts 20:1).

@@ -62,24 +62,27 @@ check:
 保罗和西拉离开腓立比，来到帖撒罗尼迦，那里有犹太人的会堂（徒 17:1）。保罗自己也是犹太人（徒 22:3）。他照平常的习惯进去，一连三个安息日，用圣经和他们讨论（徒 17:2）。<br>
 Paul and Silas left Philippi and came to Thessalonica, where there was a Jewish synagogue (Acts 17:1). Paul was himself a Jew (Acts 22:3). He went in, as was his custom, and on three Sabbaths he reasoned with them from the Scriptures (Acts 17:2).
 
+这里的圣经是犹太人的圣经，基督徒称为旧约。“基督”就是弥赛亚，犹太人所盼望的那一位。<br>
+These Scriptures were the Jewish Scriptures, which Christians call the Old Testament. “Christ” means the Messiah, the one the Jewish people were waiting for.
+
 保罗讲明，基督必须受害，从死里复活，又说耶稣就是基督（徒 17:3）。会堂里有些人信了，还有许多敬拜神的希腊人和不少尊贵的妇女（徒 17:4）。<br>
 Paul explained that the Christ had to suffer and rise from the dead, and that Jesus is the Christ (Acts 17:3). Some in the synagogue believed, along with many devout Greeks and a good number of leading women (Acts 17:4).
 
 ## 耶孙家的门口 | At Jason's house
 
 有些不信的犹太人心里嫉妒，就找来市井匪类，聚成一群，在城里闹起来。他们闯进耶孙的家，要找保罗和西拉（徒 17:5）。<br>
-Some of the Jews who did not believe were jealous, as many Bibles say. They found some wicked men from the marketplace, gathered a crowd, and set the city in an uproar. They attacked Jason's house, looking for Paul and Silas (Acts 17:5).
+Some of the Jews who did not believe were jealous (many Bibles have this word; the English version used here does not). They found some wicked men from the marketplace, gathered a crowd, and set the city in an uproar. They attacked Jason's house, looking for Paul and Silas (Acts 17:5).
 
-他们找不到这两个人，就把耶孙和几个信徒拉到地方官那里，说耶孙收留了“那搅乱天下的”人（徒 17:6-7），又说这些人违背罗马皇帝凯撒的命令（徒 17:7）。<br>
-They did not find the two men, so they dragged Jason and some other believers before the city rulers. They said that Jason had taken in men “who have turned the world upside down” (Acts 17:6-7), and that these men acted against the decrees of Caesar, the Roman emperor (Acts 17:7).
+他们找不到这两个人，就把耶孙和几个信徒拉到地方官那里，说耶孙收留了“那搅乱天下的”人（徒 17:6-7）。他们又说，这些人违背罗马皇帝凯撒的命令（徒 17:7）。<br>
+They did not find the two men, so they dragged Jason and some other believers before the city rulers. They said that Jason had taken in men “who have turned the world upside down” (Acts 17:6-7). They also said that these men acted against the decrees of Caesar, the Roman emperor (Acts 17:7).
 
 ## 庇哩亚：听了就去考查 | Berea: they listened and then examined
 
 地方官叫耶孙和其余的人交了保，就放了他们（徒 17:9）。弟兄们当夜送保罗和西拉往庇哩亚去。二人到了，又进犹太人的会堂（徒 17:10）。<br>
 The rulers took security from Jason and the others and let them go (Acts 17:9). That night the believers sent Paul and Silas away to Berea. When the two arrived, they again went into the Jewish synagogue (Acts 17:10).
 
-庇哩亚会堂里的人“甘心领受这道，天天考查圣经，要晓得这道是与不是”（徒 17:11）。他们愿意听，也自己去查对。连保罗讲的，他们也查对。<br>
-The people in that synagogue “received the word with all readiness of mind, examining the Scriptures daily to see whether these things were so” (Acts 17:11). They were willing to listen, and they checked for themselves. They checked even what Paul said.
+庇哩亚会堂里听保罗讲道的也是犹太人。他们“甘心领受这道，天天考查圣经，要晓得这道是与不是”（徒 17:11）。他们愿意听，也自己去查对。连保罗讲的，他们也查对。<br>
+Those who heard Paul in the synagogue of Berea were Jews too. They “received the word with all readiness of mind, examining the Scriptures daily to see whether these things were so” (Acts 17:11). They were willing to listen, and they checked for themselves. They checked even what Paul said.
 
 ## 又离开一座城 | Leaving another city
 

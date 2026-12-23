@@ -69,8 +69,11 @@ sources:
 
 ## 路司得的门徒 | A disciple in Lystra
 
-使徒保罗到各地传讲耶稣。他来到路司得，在那里遇见一个门徒，名叫提摩太。他的母亲是信主的犹太人，父亲是希腊人（徒 16:1）。路司得和以哥念的信徒都称赞他（徒 16:2）。保罗就要带他一同去（徒 16:3）。<br>
-The apostle Paul went from place to place telling people about Jesus. He came to Lystra and met a disciple there named Timothy. His mother was a Jewish believer, and his father was Greek (Acts 16:1). The believers in Lystra and Iconium spoke well of him (Acts 16:2). Paul wanted to take Timothy along with him (Acts 16:3).
+使徒保罗到各地传讲耶稣。他来到路司得，在那里遇见一个门徒，名叫提摩太。他的母亲是信主的犹太人，父亲是希腊人（徒 16:1）。路司得和以哥念的信徒都称赞他（徒 16:2）。<br>
+The apostle Paul went from place to place telling people about Jesus. He came to Lystra and met a disciple there named Timothy. His mother was a Jewish believer, and his father was Greek (Acts 16:1). The believers in Lystra and Iconium spoke well of him (Acts 16:2).
+
+保罗要带他一同去。那里的犹太人都知道提摩太的父亲是希腊人，保罗就给他行了割礼（徒 16:3）。割礼是犹太男子身上的记号，表示神和亚伯拉罕的后代立了约（创 17:10-11）。<br>
+Paul wanted to take Timothy along with him. The Jews who lived there all knew that his father was a Greek, so Paul circumcised him (Acts 16:3). Circumcision is a mark on the bodies of Jewish men. It is a sign of God's covenant with the descendants of Abraham (Genesis 17:10-11).
 
 ## 外祖母和母亲 | A grandmother and a mother
 

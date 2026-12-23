@@ -65,8 +65,8 @@ check:
 
 ## 特罗亚楼上的聚会 | The upper room at Troas
 
-七日的第一日，信徒在特罗亚聚会擘饼。保罗第二天要走，就和他们讲论，一直讲到半夜（徒 20:7）。聚会的地方在楼上，点着好些灯（徒 20:8）。<br>
-On the first day of the week the believers at Troas gathered to break bread. Paul was to leave the next day, so he talked with them until midnight (Acts 20:7). They met in an upper room with many lamps (Acts 20:8).
+七日的第一日，信徒在特罗亚聚会擘饼，就是掰开饼一起吃。保罗第二天要走，就和他们讲论，一直讲到半夜（徒 20:7）。聚会的地方在楼上，点着好些灯（徒 20:8）。<br>
+On the first day of the week the believers at Troas gathered to break bread, that is, to share bread together. Paul was to leave the next day, so he talked with them until midnight (Acts 20:7). They met in an upper room with many lamps (Acts 20:8).
 
 少年人犹推古坐在窗台上。保罗讲了很久，他睡熟了，就从三层楼上掉下去。人扶起他来，他已经死了（徒 20:9）。<br>
 A young man named Eutychus was sitting in the window. As Paul talked on and on, he fell fast asleep and dropped from the third floor. When they picked him up, he was dead (Acts 20:9).
@@ -76,13 +76,13 @@ A young man named Eutychus was sitting in the window. As Paul talked on and on, 
 保罗下去抱着他，叫众人不要发慌（徒 20:10）。保罗又上楼，和他们擘饼，谈到天亮才走（徒 20:11）。有人把那少年人活活地领来，大家得了很大的安慰（徒 20:12）。<br>
 Paul went down, embraced him, and told the people not to be troubled (Acts 20:10). He went up again, broke bread with them, and talked until daybreak before he left (Acts 20:11). They brought the young man in alive, and everyone was greatly comforted (Acts 20:12).
 
-这里写的是一个少年人的事。经文没有说，别的家庭失去孩子，是因为信心或祷告不够。<br>
-This tells what happened to one young man. The text does not say that other families lose a child because their faith or prayers fell short.
+这里写的是一个少年人的事。如果你失去了孩子，请不要用这个故事责怪自己。经文没有说，这是因为你的信心或祷告不够。<br>
+This tells what happened to one young man. If you have lost a child, please do not use this story to blame yourself. The text does not say that your faith or prayers fell short.
 
 ## 请长老到米利都来 | The elders come to Miletus
 
-保罗想在五旬节赶到耶路撒冷，就没有进以弗所（徒 20:16）。他在米利都停下，请以弗所教会的长老来（徒 20:17）。他曾在他们中间三年，流着泪劝戒他们（徒 20:31）。<br>
-Paul hoped to reach Jerusalem by Pentecost, so he did not go into Ephesus (Acts 20:16). He stopped at Miletus and sent for the elders of the church in Ephesus (Acts 20:17). He had been among them for three years and had warned them with tears (Acts 20:31).
+保罗想在五旬节赶到耶路撒冷，就没有进以弗所（徒 20:16）。五旬节是犹太人的一个节期。他在米利都停下，请以弗所教会的长老来（徒 20:17）。他曾在他们中间三年，流着泪劝戒他们（徒 20:31）。<br>
+Paul hoped to reach Jerusalem by Pentecost, so he did not go into Ephesus (Acts 20:16). Pentecost is a Jewish feast. He stopped at Miletus and sent for the elders of the church in Ephesus (Acts 20:17). He had been among them for three years and had warned them with tears (Acts 20:31).
 
 保罗说，他不知道在耶路撒冷会遇见什么，只知道有捆锁和患难等着他（徒 20:22-23）。他仍要走完自己的路，传讲神恩惠的福音（徒 20:24）。<br>
 Paul said that he did not know what would happen to him in Jerusalem, except that chains and trouble were waiting for him (Acts 20:22-23). Still he wanted to finish his course and tell the good news of God's grace (Acts 20:24).
@@ -97,8 +97,8 @@ Paul could no longer stay with them, so he entrusted them to God and to the word
 
 ## 流泪告别 | A farewell in tears
 
-保罗提醒长老，他曾用自己的手做工（徒 20:34）。他要他们也这样劳苦，扶助软弱的人，记念主耶稣的话：“施比受更为有福”（徒 20:35）。四本福音书里没有记下这句话。<br>
-Paul reminded the elders that he had worked with his own hands (Acts 20:34). He wanted them to work in the same way, help the weak, and remember the words of the Lord Jesus, “It is more blessed to give than to receive” (Acts 20:35). None of the four Gospels records this saying.
+保罗提醒长老，他曾用自己的手做工（徒 20:34）。他要他们也这样劳苦，扶助软弱的人。他又要他们记念主耶稣的话：“施比受更为有福”（徒 20:35）。四本福音书里没有记下这句话。<br>
+Paul reminded the elders that he had worked with his own hands (Acts 20:34). He wanted them to work in the same way and help the weak. He also wanted them to remember the words of the Lord Jesus, “It is more blessed to give than to receive” (Acts 20:35). None of the four Gospels records this saying.
 
 保罗跪下，和众人一同祷告（徒 20:36）。众人痛哭，抱着他。他们最伤心的，是以后不能再见他的面（徒 20:37-38）。<br>
 Paul knelt down and prayed with them all (Acts 20:36). They wept and embraced him. What hurt them most was that they would not see his face again (Acts 20:37-38).

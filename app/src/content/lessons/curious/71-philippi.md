@@ -30,7 +30,7 @@ check:
   - q: { zh: "在腓立比，主开导了吕底亚的心，她和一家都领了洗。接着她求保罗一行人做什么（徒 16:15）？", en: "In Philippi the Lord opened Lydia's heart, and she and her household were baptized. What did she then beg Paul and his companions to do (Acts 16:15)?" }
     section: 1
     options:
-      - { zh: "带她去马其顿别的城", en: "Take her to other cities" }
+      - { zh: "带她去马其顿别的城", en: "Take her to other cities in Macedonia" }
       - { zh: "到她的家里来住", en: "Come and stay in her house" }
       - { zh: "帮她在河边卖布", en: "Help her sell cloth by the river" }
     answer: 1
@@ -73,14 +73,14 @@ On the Sabbath they spoke to the women who had gathered by the river outside the
 
 ## 被利用的使女 | A slave girl used for money
 
-有一个使女被巫鬼所附。她的主人们用她占卜，得了许多钱（徒 16:16）。她一连多日跟着保罗他们喊叫。保罗心中厌烦，就奉耶稣基督的名叫那鬼出来，鬼就出来了（徒 16:17-18）。经文没有说她后来怎样。<br>
-There was a slave girl who had a spirit of divination. Her masters used her fortune telling to make much money (Acts 16:16). For many days she followed Paul and his companions, crying out. Paul was greatly annoyed and commanded the spirit in the name of Jesus Christ to come out, and it did (Acts 16:17-18). The text does not say what became of her.
+有一个使女被巫鬼所附。她的主人们用她占卜，得了许多钱（徒 16:16）。她一连多日跟着保罗他们，喊着说他们是至高神的仆人。保罗心中厌烦，就奉耶稣基督的名叫那鬼出来，鬼就出来了（徒 16:17-18）。经文没有说她后来怎样。<br>
+There was a slave girl who had a spirit of divination. Her masters used her fortune telling to make much money (Acts 16:16). For many days she followed Paul and his companions, crying out that they were servants of the Most High God. Paul was greatly annoyed and commanded the spirit in the name of Jesus Christ to come out, and it did (Acts 16:17-18). The text does not say what became of her.
 
 今天有人听见别人听不见的声音，或者心里很困扰，请不要当作“被鬼附”。如果是你自己，请告诉信任的人，也去看医生。<br>
 Today, when someone hears voices or is in great distress of mind, please do not treat it as possession by a spirit. If this is you, tell someone you trust and see a doctor.
 
-如果有人控制你、伤害你，或者逼你为他赚钱，这不是你的错。如果能安全离开，请先到安全的地方。如果不能，请先悄悄告诉信任的人，或者联系警察或帮助受害者的机构。现在有危险，就马上打当地的紧急电话。<br>
-If someone controls you, hurts you, or forces you to earn money for them, it is not your fault. If you can leave safely, go to a safe place. If you cannot, quietly tell someone you trust, or contact the police or an organization that helps victims. If you are in danger now, call your local emergency number at once.
+如果有人控制你、伤害你，或者逼你为他赚钱，这不是你的错。请悄悄告诉信任的人，或者联系帮助受害者的机构或警察。现在有危险，就马上打当地的紧急电话。<br>
+If someone controls you, hurts you, or forces you to earn money for them, it is not your fault. Quietly tell someone you trust, or contact an organization that helps victims or the police. If you are in danger now, call your local emergency number at once.
 
 ## 没有审问就挨打 | Beaten without a trial
 
