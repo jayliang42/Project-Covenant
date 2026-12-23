@@ -10,7 +10,7 @@ const both = arts.flatMap((a) => [{ id: `${a.id} wide`, art: a.wide, box: WIDE }
 const count = (art: string, what: RegExp) => [...art.matchAll(what)].length;
 
 test('the opening pictures belong to lessons that exist', () => {
-  assert.equal(OPENING_IDS.length, 326);
+  assert.equal(OPENING_IDS.length, 336);
   for (const id of OPENING_IDS) assert.ok(existsSync(new URL(`../src/content/lessons/${id}.md`, import.meta.url)), id);
   assert.ok(hasOpening('curious/52-hagar'));
   for (const id of ['curious/no-such-lesson', '52-hagar', 'toString', '']) assert.equal(hasOpening(id), false, id);
@@ -47,7 +47,7 @@ test('the counts agree with Genesis 18:24-32 and 24:10', () => {
 
 test('the pictures from Joseph on are smaller, and their counts agree with the text', () => {
   const later = arts.slice(arts.findIndex((a) => a.id === 'curious/29-joseph'));
-  assert.equal(later.length, 316);
+  assert.equal(later.length, 326);
   for (const a of later) assert.ok(a.wide.length + a.tall.length < 100_000, `${a.id}: ${a.wide.length + a.tall.length}`);
   // Matthew 10:29: two sparrows for one coin.
   for (const { id, art } of both) if (id.includes('63-does-god-care')) assert.equal(count(art, /data-c="sparrow"/g), 2, id);
@@ -103,6 +103,10 @@ test('the pictures from Joseph on are smaller, and their counts agree with the t
     if (id.includes('58-paul-to-rome')) assert.equal(count(art, /data-c="anchor"/g), 4, id);
     // Acts 11:12: six brothers go with Peter to the house of Cornelius.
     if (id.includes('95-peter-and-cornelius')) assert.equal(count(art, /data-c="brother"/g), 6, id);
+    // Galatians 5:22-23: nine fruits. Acts 17:10: Paul and Silas leave. Exodus 25:37 and Leviticus 24:5: seven lamps and twelve loaves.
+    if (id.includes('new/136-galatians')) assert.equal(count(art, /data-c="fruit"/g), 9, id);
+    if (id.includes('new/137-1-thessalonians')) assert.equal(count(art, /data-c="leaves"/g), 2, id);
+    if (id.includes('new/140-hebrews')) assert.deepEqual([count(art, /data-c="lamp"/g), count(art, /data-c="loaf"/g)], [7, 12], id);
     // The lesson explains ten words: one stone for each.
     if (id.includes('23-common-words')) assert.equal(count(art, /data-c="stone"/g), 10, id);
   }
