@@ -47,6 +47,15 @@ check:
       - { zh: "生在信徒的家里，自然就称义", en: "By being born into a believing family" }
     answer: 0
     explain: { zh: "保罗说：“因为世人都犯了罪，亏缺了神的荣耀；如今却蒙神的恩典，因基督耶稣的救赎，就白白地称义。”（罗 3:23-24）", en: "Paul says all have sinned and fall short of the glory of God, and are justified freely by his grace through the redemption that is in Christ Jesus (Romans 3:23-24)." }
+sources:
+  - label: { zh: "《威斯敏斯特信条》第 11 章：论称义（CCEL）", en: "Westminster Confession, chapter 11: Of Justification (CCEL)" }
+    url: "https://www.ccel.org/ccel/anonymous/westminster3.i.xiii.html"
+    kind: primary
+    supports: { zh: "新教的一种信条：神称人为义，是赦免他们的罪，并且算他们为义", en: "A Protestant confession: God justifies people by pardoning their sins and accounting them righteous" }
+  - label: { zh: "《天主教教理》1987 至 1995 条：成义（梵蒂冈）", en: "Catechism of the Catholic Church 1987–1995: Justification (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_2/i_justification.html"
+    kind: primary
+    supports: { zh: "第 1989 和 1992 条：称义包括赦罪和里面的更新，使人里面成为义", en: "Paragraphs 1989 and 1992: justification includes forgiveness and inner renewal, and makes a person inwardly just" }
 ---
 
 ## 这封信的背景 | Background to the letter
@@ -66,8 +75,8 @@ Next Paul describes the human condition. People can know God from what he has ma
 
 ## 白白地称义 | Justified freely
 
-“但如今，神的义在律法以外已经显明出来”，“因为世人都犯了罪，亏缺了神的荣耀；如今却蒙神的恩典，因基督耶稣的救赎，就白白地称义。”（罗 3:21-24）。“称义”就是被神宣告为义。第 4 章用亚伯拉罕作例子：“亚伯拉罕信神，这就算为他的义。”（罗 4:3）。亚伯拉罕是在受割礼以前、在律法颁布以前，因信被算为义的（罗 4:10-13）。“读罗马书 3 章：世人都犯了罪，如今却白白地称义”一课细读了这一章。<br>
-“But now apart from the law, a righteousness of God has been revealed”; “for all have sinned, and fall short of the glory of God; being justified freely by his grace through the redemption that is in Christ Jesus” (Romans 3:21-24). To be “justified” is to be declared righteous by God. Chapter 4 uses Abraham as an example: “Abraham believed God, and it was accounted to him for righteousness” (Romans 4:3). Abraham was counted righteous by faith before he was circumcised and before the law was given (Romans 4:10-13). The lesson on Romans 3 reads this chapter closely.
+“但如今，神的义在律法以外已经显明出来”，“因为世人都犯了罪，亏缺了神的荣耀；如今却蒙神的恩典，因基督耶稣的救赎，就白白地称义。”（罗 3:21-24）。新教的《威斯敏斯特信条》说，神称人为义，就是赦免他们的罪，并且算他们为义；天主教认为，称义还包括神使人里面成为义。第 4 章用亚伯拉罕作例子：“亚伯拉罕信神，这就算为他的义。”（罗 4:3）。亚伯拉罕是在受割礼以前、在律法颁布以前，因信被算为义的（罗 4:10-13）。“读罗马书 3 章：世人都犯了罪，如今却白白地称义”一课细读了这一章。<br>
+“But now apart from the law, a righteousness of God has been revealed”; “for all have sinned, and fall short of the glory of God; being justified freely by his grace through the redemption that is in Christ Jesus” (Romans 3:21-24). The Westminster Confession, a Protestant confession, says that God justifies people by pardoning their sins and accounting them righteous; Catholic teaching holds that being justified also includes God making a person inwardly righteous. Chapter 4 uses Abraham as an example: “Abraham believed God, and it was accounted to him for righteousness” (Romans 4:3). Abraham was counted righteous by faith before he was circumcised and before the law was given (Romans 4:10-13). The lesson on Romans 3 reads this chapter closely.
 
 ## 得与神相和 | Peace with God
 

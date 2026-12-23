@@ -67,8 +67,8 @@ Jesus said, “Aren't five sparrows sold for two assaria coins? Not one of them 
 
 ## 在我们最糟的时候 | At our worst
 
-神爱我们，不是因为我们够好。“惟有基督在我们还作罪人的时候为我们死，神的爱就在此向我们显明了”（罗 5:8）。“你看父赐给我们是何等的慈爱，使我们得称为神的儿女”（约壹 3:1）。神说：“我看你为宝为尊；又因我爱你”（赛 43:4）。<br>
-God's love does not depend on our being good enough. “But God commends his own love toward us, in that while we were yet sinners, Christ died for us” (Romans 5:8). “See how great a love the Father has given to us, that we should be called children of God!” (1 John 3:1). God says, “you have been precious and honored in my sight, and I have loved you” (Isaiah 43:4).
+神爱我们，不是因为我们够好。“惟有基督在我们还作罪人的时候为我们死，神的爱就在此向我们显明了”（罗 5:8）。“你看父赐给我们是何等的慈爱，使我们得称为神的儿女”（约壹 3:1）。神对以色列说：“我看你为宝为尊；又因我爱你”（赛 43:4）。信徒也从这句话认识神怎样爱属他的人。<br>
+God's love does not depend on our being good enough. “But God commends his own love toward us, in that while we were yet sinners, Christ died for us” (Romans 5:8). “See how great a love the Father has given to us, that we should be called children of God!” (1 John 3:1). God says to Israel, “you have been precious and honored in my sight, and I have loved you” (Isaiah 43:4). Believers also learn from these words how God loves his people.
 
 所以失败、被拒绝、考得不好，都不能改变你在神眼中的价值。我们仍然可以努力，因为“我们原是他的工作，在基督耶稣里造成的，为要叫我们行善”（弗 2:10）。努力是回应神的爱，不必为了证明自己。<br>
 So failure, rejection, or a poor exam result cannot change your worth in God's eyes. We can still work hard, because “we are his workmanship, created in Christ Jesus for good works” (Ephesians 2:10). Hard work becomes a response to God's love, with no need to prove ourselves.
@@ -78,5 +78,5 @@ So failure, rejection, or a poor exam result cannot change your worth in God's e
 别人也是照着神的形像造的。雅各说，我们“用舌头颂赞那为主、为父的，又用舌头咒诅那照着神形像被造的人”，这是不应当的（雅 3:9-10）。保罗说，身上看起来软弱的肢体“更是不可少的”（林前 12:22）。不论是成绩差的同学、年老的人、有残疾的人，还是做低薪工作的人，都有同样的尊严。<br>
 Others are also made in God's image. James says that with the tongue “we bless our God and Father, and with it we curse men who are made in the image of God,” and this ought not to be (James 3:9-10). Paul says the parts of the body that seem weaker “are necessary” (1 Corinthians 12:22). Whether a struggling classmate, an elderly person, someone with a disability, or someone in a low-paid job, each has the same dignity.
 
-如果你常常觉得自己一文不值，“羞耻感：神怎样遮盖和医治”和“心情低落的时候”两课也许对你有帮助。“形像主线：从‘照着神的形像’到‘变成主的形状’”一课从整本圣经讲这个主题。<br>
-If you often feel worthless, the lessons on shame and on feeling low may help. The image thread lesson traces this theme through the whole Bible.
+如果你常常觉得自己一文不值，“羞耻感：神怎样遮盖和医治”和“心情低落的时候”两课也许对你有帮助。如果这种感觉持续很久，请告诉信任的人，也可以看医生或心理辅导。“形像主线：从‘照着神的形像’到‘变成主的形状’”一课从整本圣经讲这个主题。<br>
+If you often feel worthless, the lessons on shame and on feeling low may help. If this feeling lasts, tell someone you trust, and consider seeing a doctor or counsellor. The image thread lesson traces this theme through the whole Bible.

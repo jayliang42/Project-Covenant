@@ -68,8 +68,8 @@ Cain was angry because God did not accept his offering. God said to him, “Why 
 约拿看见神宽恕尼尼微，就很生气。神问他：“你这样发怒合乎理吗？”（拿 4:4）。我们的怒气常常来自自己的利益受了损失、面子受了伤，或者事情没有照着我们的意思发生。<br>
 Jonah was angry when God spared Nineveh. God asked him, “Is it right for you to be angry?” (Jonah 4:4). Our anger often comes from losing something we wanted, from wounded pride, or from things not going our way.
 
-耶稣在登山宝训里说，向弟兄动怒、骂弟兄，都要受审判（太 5:21-22）。雅各说：“人的怒气并不成就神的义”（雅 1:20）。<br>
-In the Sermon on the Mount Jesus said that being angry with a brother and insulting him bring judgment (Matthew 5:21-22). James says, “the anger of man doesn't produce the righteousness of God” (James 1:20).
+耶稣在登山宝训里说，向弟兄动怒（有古卷加“无缘无故地”）、骂弟兄，都要受审判（太 5:21-22）。雅各说：“人的怒气并不成就神的义”（雅 1:20）。<br>
+In the Sermon on the Mount Jesus said that being angry with a brother (some manuscripts add “without a cause”) and insulting him bring judgment (Matthew 5:21-22). James says, “the anger of man doesn't produce the righteousness of God” (James 1:20).
 
 ## 发出来和压下去 | Letting it out and holding it in
 
@@ -87,15 +87,15 @@ Yet holding anger inside indefinitely also causes trouble. Paul says, “Don't l
   **Tell God**: the psalmists often brought their anger straight to God. The lesson on praying the Psalms explains how to pray this way.
 - **问问自己为什么生气**：是因为不公平的事，还是因为自己的骄傲和失望？“人有见识就不轻易发怒；宽恕人的过失便是自己的荣耀”（箴 19:11）。<br>
   **Ask why you are angry**: is it injustice, or your own pride and disappointment? “The discretion of a man makes him slow to anger. It is his glory to overlook an offense” (Proverbs 19:11).
-- **把伸冤交给神**：“不要自己伸冤……主说：伸冤在我，我必报应”（罗 12:19）。“你不可为恶所胜，反要以善胜恶”（罗 12:21）。<br>
-  **Leave vengeance to God**: “Don't seek revenge yourselves ... ‘Vengeance belongs to me; I will repay, says the Lord’” (Romans 12:19). “Don't be overcome by evil, but overcome evil with good” (Romans 12:21).
-- **主动和好**：耶稣说，如果想起弟兄向你怀怨，“先去同弟兄和好，然后来献礼物”（太 5:24）。“教会里有矛盾的时候”和“饶恕得罪我的人”两课讲到怎样去谈和饶恕。<br>
-  **Seek reconciliation**: Jesus said that if you remember a brother has something against you, “First be reconciled to your brother, and then come and offer your gift” (Matthew 5:24). The lessons on conflict in church and on forgiving others discuss how to talk things through and forgive.
+- **把伸冤交给神**：“不要自己伸冤……主说：伸冤在我，我必报应”（罗 12:19）。“你不可为恶所胜，反要以善胜恶”（罗 12:21）。把伸冤交给神，不妨碍你报警或求助；保罗接着说，掌权的是神的用人，刑罚作恶的（罗 13:4）。<br>
+  **Leave vengeance to God**: “Don't seek revenge yourselves ... ‘Vengeance belongs to me; I will repay, says the Lord’” (Romans 12:19). “Don't be overcome by evil, but overcome evil with good” (Romans 12:21). Leaving vengeance to God does not stop you from going to the police or getting help; Paul goes on to call the authorities God's servants who punish evil (Romans 13:4).
+- **主动和好**：耶稣说，如果想起弟兄向你怀怨，“先去同弟兄和好，然后来献礼物”（太 5:24）。如果对方虐待或威胁过你，那不是你的错，这一步也不要求你去找他。请先到安全的地方，向可信任的人和有关部门求助。“教会里有矛盾的时候”和“饶恕得罪我的人”两课讲到怎样去谈和饶恕。<br>
+  **Seek reconciliation**: Jesus said that if you remember a brother has something against you, “First be reconciled to your brother, and then come and offer your gift” (Matthew 5:24). If the person has abused or threatened you, it is not your fault, and this step does not ask you to go to them. Get to safety first, and seek help from people you trust and from the authorities. The lessons on conflict in church and on forgiving others discuss how to talk things through and forgive.
 
 ## 恩慈相待 | Kind to one another
 
 保罗在吩咐除掉怒气以后说：“要以恩慈相待，存怜悯的心，彼此饶恕，正如神在基督里饶恕了你们一样”（弗 4:32）。“不轻易发怒的，胜过勇士；治服己心的，强如取城”（箴 16:32）。圣灵结的果子包括忍耐、温柔和节制（加 5:22-23）。“品格的成长”一课讲到圣灵怎样改变人。<br>
 After telling believers to put away anger, Paul says, “be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you” (Ephesians 4:32). “One who is slow to anger is better than the mighty; one who rules his spirit, than he who takes a city” (Proverbs 16:32). The fruit of the Spirit includes patience, gentleness, and self-control (Galatians 5:22-23). The lesson on growing in character discusses how the Spirit changes us.
 
-如果你的怒气让你打人、砸东西或者威胁别人，或者你在家里或别处受到这样的对待，请尽快告诉可信任的人，并寻求专业的帮助。保护人的安全是第一位的。<br>
-If your anger leads you to hit people, break things, or threaten others, or if you are being treated this way at home or elsewhere, please tell someone you trust soon and seek professional help. Keeping people safe comes first.
+如果你的怒气让你打人、砸东西或者威胁别人，或者你在家里或别处受到这样的对待，请马上告诉可信任的人，并寻求专业的帮助。如果现在有危险，请马上联系当地的紧急服务。保护人的安全是第一位的。<br>
+If your anger leads you to hit people, break things, or threaten others, or if you are being treated this way at home or elsewhere, please tell someone you trust right away and seek professional help. If anyone is in danger now, contact your local emergency services right away. Keeping people safe comes first.

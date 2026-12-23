@@ -80,8 +80,11 @@ Speaking of believers who disagree on secondary matters, Paul wrote, “Who are 
 
 ## 用温柔的心挽回 | Restoring with gentleness
 
-不论断，并不表示看见弟兄姊妹犯错就什么也不说。保罗说：“若有人偶然被过犯所胜，你们属灵的人就当用温柔的心把他挽回过来；又当自己小心，恐怕也被引诱。”（加 6:1）。耶稣教导，先“趁着只有他和你在一处的时候，指出他的错来”（太 18:15），不要先在背后传开。说的时候要“用爱心说诚实话”（弗 4:15）。<br>
-Not judging does not mean saying nothing when a brother or sister does wrong. Paul says, “Brothers, even if a man is caught in some fault, you who are spiritual must restore such a one in a spirit of gentleness; looking to yourself so that you also aren’t tempted” (Galatians 6:1). Jesus taught us first to “go, show him his fault between you and him alone” (Matthew 18:15), before spreading it behind his back. And we are to speak “truth in love” (Ephesians 4:15).
+不论断，并不表示看见弟兄姊妹犯错就什么也不说。保罗说：“若有人偶然被过犯所胜，你们属灵的人就当用温柔的心把他挽回过来；又当自己小心，恐怕也被引诱。”（加 6:1）。耶稣教导，先“趁着只有他和你在一处的时候，指出他的错来”（太 18:15），不要在背后传开。他若不听，耶稣说要另外带一两个人同去，再不听，就告诉教会（太 18:16-17）。说的时候要“用爱心说诚实话”（弗 4:15）。<br>
+Not judging does not mean saying nothing when a brother or sister does wrong. Paul says, “Brothers, even if a man is caught in some fault, you who are spiritual must restore such a one in a spirit of gentleness; looking to yourself so that you also aren’t tempted” (Galatians 6:1). Jesus taught us first to “go, show him his fault between you and him alone” (Matthew 18:15), rather than spreading it behind his back. If he does not listen, Jesus says to take one or two others, and if he still does not listen, to tell the church (Matthew 18:16-17). And we are to speak “truth in love” (Ephesians 4:15).
+
+如果你遇到虐待、暴力或犯罪，那不是你的错，你也不必单独去找对方。请先到安全的地方，向可信任的人和有关部门求助；如果现在有危险，请马上联系当地的紧急服务。这样做不算论断人。<br>
+If you face abuse, violence or crime, it is not your fault, and you need not go to that person alone. Get to safety first and seek help from people you trust and from the authorities; if you are in danger now, contact your local emergency services right away. Doing this is not judging.
 
 ## 几个实际的做法 | Some practical steps
 
@@ -91,7 +94,7 @@ Not judging does not mean saying nothing when a brother or sister does wrong. Pa
   Don't guess at other people's motives; leave what is unclear to the Lord.
 - 为你常常论断的人祷告，求神祝福他。<br>
   Pray for the person you often judge, and ask God to bless them.
-- 真的需要指出错处时，私下、温柔地说，目的是帮助对方，别只想着证明自己对。<br>
-  When a fault must be pointed out, speak privately and gently, aiming to help the other person rather than to prove yourself right.
+- 真的需要指出错处，而且你自己是安全的，就私下、温柔地说，目的是帮助对方，别只想着证明自己对。<br>
+  When a fault must be pointed out and it is safe for you to do so, speak privately and gently, aiming to help the other person rather than to prove yourself right.
 - “被批评的时候：受教的心，也不被话压垮”一课讲了另一面：别人指出我们的错时怎样听。<br>
   The lesson on receiving criticism covers the other side: how to listen when others point out our faults.

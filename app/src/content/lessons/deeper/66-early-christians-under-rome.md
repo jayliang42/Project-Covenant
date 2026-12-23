@@ -38,7 +38,7 @@ check:
       - { zh: "天亮前聚会唱诗赞美基督，立誓不行恶", en: "Met before dawn to sing to Christ and vowed to do no wrong" }
     answer: 2
     explain: { zh: "普林尼处死了坚持不放弃信仰的人。图拉真回信说，不要主动搜捕基督徒，也不要接受匿名的指控。", en: "Pliny executed those who refused to give up their faith. Trajan replied that Christians were not to be sought out, and anonymous accusations were not to be accepted." }
-  - q: { zh: "主后 362 年前后，罗马皇帝尤利安（反对基督教）在信中承认了什么？", en: "Around AD 362, what did the emperor Julian, an opponent of Christianity, admit in a letter?" }
+  - q: { zh: "罗马皇帝尤利安（361 到 363 年在位，反对基督教）在信中承认了什么？", en: "What did the emperor Julian (ruled 361 to 363), an opponent of Christianity, admit in a letter?" }
     options:
       - { zh: "他们从来不向皇帝纳税", en: "They never pay taxes to the emperor" }
       - { zh: "他们也养活我们的穷人", en: "They feed our poor as well as theirs" }
@@ -74,8 +74,18 @@ sources:
     url: "https://www.ebsco.com/research-starters/religion-and-philosophy/diocletianic-persecution"
     kind: reference
     supports: { zh: "303 年重新开始的逼迫，以及 313 年的宗教自由", en: "The persecution that began in 303, and religious freedom in 313" }
-  - label: { zh: "尤利安致阿萨修斯的信（约 362 年，Roman Letters）", en: "Julian to Arsacius, c. 362 (Roman Letters)" }
-    url: "https://romanletters.org/letters/julian_emperor/22"
+  - label: { zh: "图拉真对基督徒的政策（EBSCO）", en: "Trajan Adopts Anti-Christian Religious Policy (EBSCO Research Starters)" }
+    url: "https://www.ebsco.com/research-starters/history/trajan-adopts-anti-christian-religious-policy"
+    kind: reference
+    supports: { zh: "小普林尼约在 112 年作庇推尼和本都的总督", en: "Pliny the Younger was governor of Bithynia-Pontus around 112" }
+  - label: { zh: "叛教者尤利安（Livius）", en: "Julian the Apostate (Livius)" }
+    url: "https://www.livius.org/articles/person/julian-the-apostate/"
+    kind: reference
+    supports: { zh: "尤利安 361 年成为唯一的皇帝，363 年阵亡", en: "Julian became sole ruler in 361 and was killed in 363" }
+  - label: { zh: "索佐门《教会史》5.16，收录尤利安致阿萨修斯的信（维基文库）", en: "Sozomen, Church History 5.16, which preserves Julian's letter to Arsacius (Wikisource)" }
+    url: "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_II/Sozomen/Book_V/Chapter_16"
+    kind: primary
+    supports: { zh: "尤利安在信中说，对陌生人的善待和对死者的敬重帮助了基督教传开，又说加利利人也照顾他那一边的穷人", en: "Julian writes that kindness to strangers and respect for the dead helped Christianity spread, and that the Galileans also provide for the needy on his side" }
 ---
 
 ## 少数人的信仰 | A minority faith
@@ -107,8 +117,8 @@ Peter wrote, “don't be astonished at the fiery trial which has come upon you..
 2 世纪左右写成的《致丢格那妥书》这样描写基督徒：他们和别人“在国家、语言、习俗上”没有分别；“以每一个异乡为本乡，以每一个本乡为异乡”；“他们和众人一样结婚生子，但不丢弃自己的婴孩”；“他们贫穷，却使许多人富足”。<br>
 The Epistle to Diognetus, probably written in the second century, describes Christians this way: they are distinguished from others “neither by country, nor language, nor the customs which they observe”; “every foreign land is to them as their native country, and every land of their birth as a land of strangers”; “they marry, as do all; they beget children; but they do not destroy their offspring”; “they are poor, yet make many rich.”
 
-大约主后 362 年，罗马皇帝尤利安想恢复罗马的传统宗教。他在给一位祭司的信里抱怨说，基督徒对陌生人的善待和对死者的照顾，帮助了他们的信仰传开；又说“不敬的加利利人（指基督徒）不但养活他们自己的穷人，也养活我们的穷人”，而“我们的人”却得不到我们的帮助。<br>
-Around AD 362 the emperor Julian, who sought to restore Rome's traditional religion, complained in a letter to a priest that the Christians' charity to strangers and care for the graves of the dead had helped spread their faith. He wrote that “the impious Galileans [Christians] feed not only their own poor but ours as well,” while “our people are seen to lack any help from us.”
+罗马皇帝尤利安（361 到 363 年在位）想恢复罗马的传统宗教。他在给一位祭司的信里抱怨说，基督徒对陌生人的善待和对死者的照顾，帮助了他们的信仰传开；又说，“不敬的加利利人”（指基督徒）不但供应他们自己缺乏的人，也供应跟从传统宗教的人。他说，如果传统宗教的人让自己人受穷，就是羞耻。<br>
+The emperor Julian (ruled 361 to 363), who sought to restore Rome's traditional religion, complained in a letter to a priest that the Christians' charity to strangers and reverence for the dead had helped spread their faith. He wrote that “even the impious Galileans [Christians] provide not only for those of their own party who are in want, but also for those who hold with us.” He said it would be disgraceful if followers of the traditional religion let their own people suffer from poverty.
 
 ## 留给今天的 | What it leaves for today
 

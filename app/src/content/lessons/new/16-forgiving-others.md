@@ -99,5 +99,5 @@ Begin by telling God exactly what happened. The Psalms contain many prayers like
 然后回想神怎样饶恕了你。主祷文里有一句：“免我们的债，如同我们免了人的债。”每次这样祷告，就是在提醒自己这两件事是连在一起的。<br>
 Then remember how God has forgiven you. The Lord's Prayer has the line, “Forgive us our debts, as we also forgive our debtors.” Each time you pray it, you remind yourself that the two belong together.
 
-如果伤害很深，不要一个人扛。去找牧者或你信任的成熟信徒，请他们陪你走这段路。<br>
-If the hurt is serious, do not carry it alone. Go to a pastor or a mature believer you trust and ask them to walk with you through it.
+如果伤害很深，不要一个人扛。去找牧者或你信任的成熟信徒，请他们陪你走这段路。如果你受过虐待或侵害，那不是你的错。也请找医生或专业辅导员帮助你，你仍然可以报警或向有关部门求助。如果你现在有危险，请先到安全的地方，并马上联系当地的紧急服务。<br>
+If the hurt is serious, do not carry it alone. Go to a pastor or a mature believer you trust and ask them to walk with you through it. If you were abused or assaulted, it was not your fault. Please also see a doctor or a professional counsellor, and you can still go to the police or other authorities. If you are in danger now, get to safety first and contact your local emergency services right away.

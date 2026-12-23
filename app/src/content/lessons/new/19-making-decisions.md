@@ -62,6 +62,24 @@ further:
 sources:
   - label: { zh: "对《做决定与神的旨意》一书的评介（Christian Research Institute）", en: "Summary critique of Decision Making and the Will of God (Christian Research Institute)" }
     url: "https://www.equip.org/articles/decision-making-and-the-will-of-god/"
+    kind: reference
+    supports: { zh: "Friesen 书中所讲的两种看法：神有具体的个人计划，或凭智慧选择", en: "The two views discussed in Friesen's book: a detailed individual plan, and choosing with wisdom" }
+  - label: { zh: "《做决定与神的旨意》书评（9Marks）", en: "Book review: Decision Making and the Will of God, by Garry Friesen (9Marks)" }
+    url: "https://www.9marks.org/review/decision-making-and-will-god-garry-friesen/"
+    kind: reference
+    supports: { zh: "“传统的看法”用哪些记号分辨神的带领：圣经、内心的见证、个人的愿望、环境、成熟的意见和常识", en: "The signs used in the “traditional view”: the Bible, an inner witness, personal desires, circumstances, mature counsel, and common sense" }
+  - label: { zh: "《圣灵与能力：十国五旬节派调查》（皮尤研究中心，2006 年）", en: "Spirit and Power: A 10-Country Survey of Pentecostals (Pew Research Center, 2006)" }
+    url: "https://www.pewresearch.org/religion/2006/10/05/spirit-and-power/"
+    kind: reference
+    supports: { zh: "五旬节派和灵恩派信徒比其他基督徒更相信神借着圣灵直接在日常生活里工作", en: "Pentecostals and charismatics believe, even more than other Christians, that God acts directly in everyday life through the Holy Spirit" }
+  - label: { zh: "“属灵的分辨”（Encyclopedia.com）", en: "Discernment, Spiritual (Encyclopedia.com)" }
+    url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/discernment-spiritual"
+    kind: reference
+    supports: { zh: "“分辨”的传统从教父时期延续下来，依纳爵用一系列操练教人分辨", en: "The tradition of discernment runs from the church fathers, and Ignatius taught it through a series of exercises" }
+  - label: { zh: "依纳爵《神操》：怎样作选择（CCEL）", en: "Ignatius of Loyola, Spiritual Exercises: Prelude for Making Election (CCEL)" }
+    url: "https://ccel.org/ccel/ignatius/exercises.xiii.vii.html"
+    kind: primary
+    supports: { zh: "《神操》里有一部分专门教人在神面前怎样作选择", en: "A section of the Spiritual Exercises teaches how to make a choice before God" }
 ---
 
 ## 神已经说明的事 | What God has already stated
@@ -91,8 +109,8 @@ Many decisions are not addressed directly in the Bible: which school to attend, 
 信徒对“神的带领”有两种常见的理解。<br>
 Believers commonly understand God's leading in one of two ways.
 
-- **寻求神具体的指示**：这种看法认为，神对每个信徒的人生有一个具体的计划，包括和谁结婚、做什么工作。信徒要借着祷告、内心的感动、环境的印证和别人的话，来分辨神在这件事上的心意。五旬节派和灵恩派的教会特别看重圣灵直接的引导，很多福音派信徒也这样理解。天主教有悠久的“分辨”传统，例如耶稣会创始人依纳爵的《神操》。<br>
-  **Seeking God's specific direction**: On this view God has a detailed plan for each believer's life, including whom to marry and what work to do. The believer discerns God's mind on the matter through prayer, inner prompting, confirming circumstances, and the words of others. Pentecostal and charismatic churches give special weight to the Spirit's direct guidance, and many evangelicals share this understanding. The Catholic Church has a long tradition of discernment, for example the Spiritual Exercises of Ignatius of Loyola, founder of the Jesuits.
+- **寻求神具体的指示**：这种看法认为，神对每个信徒的人生有一个具体的计划，包括和谁结婚、做什么工作。信徒要从圣经、内心的感动、环境和成熟的人的意见等几方面，来分辨神在这件事上的心意。Garry Friesen 把这种看法称为“传统的看法”。五旬节派和灵恩派的信徒特别相信，神今天仍然借着圣灵直接在日常生活里工作。天主教有悠久的“分辨”传统，例如耶稣会创始人依纳爵的《神操》。<br>
+  **Seeking God's specific direction**: On this view God has a detailed plan for each believer's life, including whom to marry and what work to do. The believer discerns God's mind on the matter from several signs, such as the Bible, inner prompting, circumstances, and mature counsel. Garry Friesen calls this the traditional view. Pentecostal and charismatic believers hold especially strongly that God still acts directly in daily life through the Holy Spirit. The Catholic Church has a long tradition of discernment, for example the Spiritual Exercises of Ignatius of Loyola, founder of the Jesuits.
 - **凭智慧选择**：这种看法认为，圣经已经足够指导人的生活。圣经有教导的事，信徒要顺服。圣经没有讲的事，信徒可以自由选择，也要为选择负责，只要在神的道德旨意之内，凭智慧做的决定神都接纳。Garry Friesen 的《Decision Making and the Will of God》一书详细讲了这种看法。<br>
   **Choosing with wisdom**: On this view the Bible is sufficient to guide a person's life. Where the Bible teaches, believers obey. Where it is silent, believers are free to choose and are responsible for the choice, and God accepts any wise decision made within his moral will. Garry Friesen sets out this view at length in Decision Making and the Will of God.
 

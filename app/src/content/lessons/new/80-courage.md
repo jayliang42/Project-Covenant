@@ -3,8 +3,8 @@ title:
   zh: "害怕的时候：“当刚强壮胆”"
   en: "When you are afraid: “Be strong and courageous”"
 summary:
-  zh: "说出信仰、做对的事、面对手术或未知的将来，人都会害怕，约书亚、以斯帖和彼得也怕过。圣经怎样讲惧怕和勇气，害怕时怎样与神同行。"
-  en: "Speaking of our faith, doing right, facing surgery or an unknown future: everyone feels afraid, as Joshua, Esther and Peter did. Scripture on fear and courage, and going on with God when afraid."
+  zh: "说出信仰、做对的事、面对手术或未知的将来，人都会害怕。门徒怕过，约书亚和以斯帖也许也怕过。圣经怎样讲惧怕和勇气，害怕时怎样与神同行。"
+  en: "Speaking of our faith, doing right, facing surgery or an unknown future: everyone feels afraid. The disciples did, and perhaps Joshua and Esther too. Scripture on fear and courage, and going on with God when afraid."
 unit: living-heart
 order: 8
 minutes: 6
@@ -39,7 +39,7 @@ check:
       - { zh: "他们受过拉比的训练", en: "They had rabbinic training" }
       - { zh: "他们背后有罗马官长支持", en: "Roman officials backed them" }
     answer: 0
-    explain: { zh: "公会的人见彼得、约翰的胆量，又看出他们原是没有学问的小民，就希奇，认明他们是跟过耶稣的（徒 4:13）。他们的勇气来自和耶稣在一起。", en: "The council saw the boldness of Peter and John, realized they were unschooled ordinary men, marveled, and recognized that they had been with Jesus (Acts 4:13). Their courage came from time with Jesus." }
+    explain: { zh: "公会的人见彼得、约翰的胆量，又看出他们原是没有学问的小民，就希奇，认明他们是跟过耶稣的（徒 4:13）。路加也说，彼得那时被圣灵充满（徒 4:8）。", en: "The council saw the boldness of Peter and John, realized they were unschooled ordinary men, marveled, and recognized that they had been with Jesus (Acts 4:13). Luke also says that Peter was filled with the Holy Spirit then (Acts 4:8)." }
   - q: { zh: "诗篇 56:3 的诗人害怕的时候怎样做？", en: "What did the psalmist in Psalm 56:3 do when he was afraid?" }
     options:
       - { zh: "倚靠神", en: "Trusted God" }
@@ -51,14 +51,14 @@ check:
 
 ## 害怕的人 | People who were afraid
 
-摩西死后，约书亚要带领百姓进入应许之地。神几次对他说：“你当刚强壮胆！不要惧怕，也不要惊惶；因为你无论往哪里去，耶和华─你的神必与你同在”（书 1:9）。这句话说了好几次，可见约书亚也会害怕。<br>
-After Moses died, Joshua had to lead the people into the promised land. God told him more than once, “Be strong and courageous. Don't be afraid. Don't be dismayed, for Yahweh your God is with you wherever you go” (Joshua 1:9). That God repeated it suggests Joshua was afraid too.
+摩西死后，约书亚要带领百姓进入应许之地。神几次对他说：“你当刚强壮胆！不要惧怕，也不要惊惶；因为你无论往哪里去，耶和华─你的神必与你同在”（书 1:9）。这句话说了好几次，也许约书亚也会害怕。<br>
+After Moses died, Joshua had to lead the people into the promised land. God told him more than once, “Be strong and courageous. Don't be afraid. Don't be dismayed, for Yahweh your God is with you wherever you go” (Joshua 1:9). God repeated it, so perhaps Joshua was afraid too.
 
 以斯帖要冒生命危险去见王，为自己的民族求情。她请众人为她禁食，然后说：“我违例进去见王，我若死就死吧！”（斯 4:16）。<br>
 Esther had to risk her life to go before the king and plead for her people. She asked others to fast for her and then said, “Then I will go in to the king, which is against the law; and if I perish, I perish” (Esther 4:16).
 
-耶稣被捉拿的时候，“门徒都离开他，逃走了”（可 14:50）。复活的那天晚上，“门徒所在的地方，因怕犹太人，门都关了”（约 20:19）。耶稣来，站在当中，对他们说：“愿你们平安！”<br>
-When Jesus was arrested, “They all left him, and fled” (Mark 14:50). On the evening of the resurrection, “the doors were locked where the disciples were assembled,” out of fear (John 20:19). Jesus came, stood among them, and said, “Peace be to you.”
+耶稣被捉拿的时候，“门徒都离开他，逃走了”（可 14:50）。复活的那天晚上，“门徒所在的地方，因怕犹太人，门都关了”（约 20:19）。这里指反对耶稣的犹太领袖，门徒自己也是犹太人。耶稣来，站在当中，对他们说：“愿你们平安！”<br>
+When Jesus was arrested, “They all left him, and fled” (Mark 14:50). On the evening of the resurrection, “the doors were locked where the disciples were assembled, for fear of the Jews” (John 20:19). This means the Jewish leaders who opposed Jesus; the disciples were Jews themselves. Jesus came, stood among them, and said, “Peace be to you.”
 
 ## 勇气从哪里来 | Where courage comes from
 
@@ -70,16 +70,16 @@ Courage means trusting God and doing what is right even while afraid. In Scriptu
 
 ## 怕人 | Fearing people
 
-“惧怕人的，陷入网罗；惟有倚靠耶和华的，必得安稳”（箴 29:25）。我们常常怕别人怎样看自己、怕被嘲笑、怕关系变坏，于是不敢说真话，不敢做对的事。希伯来书说：“主是帮助我的，我必不惧怕；人能把我怎么样呢？”（来 13:6）。<br>
-“The fear of man proves to be a snare, but whoever puts his trust in Yahweh is kept safe” (Proverbs 29:25). We often fear what others think, fear being mocked, or fear damaging a relationship, and so we hold back from speaking the truth or doing what is right. Hebrews says, “The Lord is my helper. I will not fear. What can man do to me?” (Hebrews 13:6).
+“惧怕人的，陷入网罗；惟有倚靠耶和华的，必得安稳”（箴 29:25）。我们常常怕别人怎样看自己、怕被嘲笑、怕关系变坏，于是不敢说真话，不敢做对的事。希伯来书说：“主是帮助我的，我必不惧怕；人能把我怎么样呢？”（来 13:6）。如果你怕的人正在伤害或威胁你，那不是你的错。离开危险、向人求助，也是勇敢的事。请先到安全的地方，向可信任的人和有关部门求助。<br>
+“The fear of man proves to be a snare, but whoever puts his trust in Yahweh is kept safe” (Proverbs 29:25). We often fear what others think, fear being mocked, or fear damaging a relationship, and so we hold back from speaking the truth or doing what is right. Hebrews says, “The Lord is my helper. I will not fear. What can man do to me?” (Hebrews 13:6). If the person you fear is harming or threatening you, it is not your fault, and leaving danger and asking for help is also brave. Get to safety first, and seek help from people you trust and from the authorities.
 
-被圣灵充满以后，彼得和约翰在公会面前放胆讲道。公会的人“见彼得、约翰的胆量，又看出他们原是没有学问的小民，就希奇，认明他们是跟过耶稣的”（徒 4:13）。他们回去以后，和信徒一起祷告：“叫你仆人大放胆量讲你的道”（徒 4:29）。他们的胆量，是祷告求来的。<br>
-Filled with the Spirit, Peter and John spoke boldly before the council. The council “saw the boldness of Peter and John, and had perceived that they were unlearned and ignorant men, they marveled. They recognized that they had been with Jesus” (Acts 4:13). Afterwards they prayed with the believers, “grant to your servants to speak your word with all boldness” (Acts 4:29). Their boldness came through prayer.
+被圣灵充满以后，彼得和约翰在公会面前放胆讲道。公会的人“见彼得、约翰的胆量，又看出他们原是没有学问的小民，就希奇，认明他们是跟过耶稣的”（徒 4:13）。他们回去以后，和信徒一起祷告：“叫你仆人大放胆量讲你的道”（徒 4:29）。祷告以后，他们都被圣灵充满，放胆讲论神的道（徒 4:31）。<br>
+Filled with the Spirit, Peter and John spoke boldly before the council. The council “saw the boldness of Peter and John, and had perceived that they were unlearned and ignorant men, they marveled. They recognized that they had been with Jesus” (Acts 4:13). Afterwards they prayed with the believers, “grant to your servants to speak your word with all boldness” (Acts 4:29). After they prayed, they were all filled with the Holy Spirit and spoke God's word with boldness (Acts 4:31).
 
 ## 爱除去惧怕 | Love drives out fear
 
-约翰说：“爱里没有惧怕；爱既完全，就把惧怕除去”（约壹 4:18）。知道自己被神爱着，就不必一直活在害怕里。耶稣在海上对门徒说：“你们放心，是我，不要怕！”（太 14:27）。<br>
-John says, “There is no fear in love,” and “perfect love casts out fear” (1 John 4:18). Knowing we are loved by God frees us from living in constant fear. On the lake Jesus said to his disciples, “Cheer up! It is I! Don't be afraid” (Matthew 14:27).
+约翰说：“爱里没有惧怕；爱既完全，就把惧怕除去”（约壹 4:18）。约翰在这里讲的是怕审判、怕刑罚（约壹 4:17-18）。心里仍然会紧张害怕，不表示你不爱神。知道自己被神爱着，就不必一直活在害怕里。耶稣在海上对门徒说：“你们放心，是我，不要怕！”（太 14:27）。<br>
+John says, “There is no fear in love,” and “perfect love casts out fear” (1 John 4:18). John is speaking here of the fear of judgment and punishment (1 John 4:17-18). Still feeling anxious does not mean you do not love God. Knowing we are loved by God frees us from living in constant fear. On the lake Jesus said to his disciples, “Cheer up! It is I! Don't be afraid” (Matthew 14:27).
 
 ## 害怕的时候可以做什么 | What to do when you are afraid
 

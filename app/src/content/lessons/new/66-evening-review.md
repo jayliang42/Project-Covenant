@@ -65,8 +65,8 @@ The five steps below take about five to ten minutes. You don't need to do every 
   **Give thanks**: think of the good things today, however small. “Praise Yahweh, my soul, and don't forget all his benefits” (Psalm 103:2).
 - **请神鉴察**：“神啊，求你鉴察我，知道我的心思……看在我里面有什么恶行没有”（诗 139:23-24）。回想今天的话语、态度和选择。<br>
   **Ask God to search you**: “Search me, God, and know my heart ... See if there is any wicked way in me” (Psalm 139:23-24). Think back over today's words, attitudes, and choices.
-- **承认和领受赦免**：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义”（约壹 1:9）。如果得罪了人，记下来，明天去道歉。“不可含怒到日落”（弗 4:26）。<br>
-  **Confess and receive forgiveness**: “If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness” (1 John 1:9). If you wronged someone, note it and apologise tomorrow. “Don't let the sun go down on your wrath” (Ephesians 4:26).
+- **承认和领受赦免**：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义”（约壹 1:9）。如果得罪了人，记下来，明天去道歉。如果你自己心里还有怒气，也把它带到神面前：“不可含怒到日落”（弗 4:26）。<br>
+  **Confess and receive forgiveness**: “If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness” (1 John 1:9). If you wronged someone, note it and apologise tomorrow. If you are still angry yourself, bring that to God too: “Don't let the sun go down on your wrath” (Ephesians 4:26).
 - **交托明天**：把明天要做的事和担心的人交给神，然后睡觉。<br>
   **Entrust tomorrow**: hand tomorrow's tasks and the people you are worried about to God, and then go to sleep.
 
@@ -75,8 +75,8 @@ The five steps below take about five to ten minutes. You don't need to do every 
 省察自己的目的是回到神面前。“我们当深深考察自己的行为，再归向耶和华”（哀 3:40）。大卫说：“我向你陈明我的罪，不隐瞒我的恶……你就赦免我的罪恶”（诗 32:5）。<br>
 The purpose of self-examination is to return to God. “Let us search and try our ways, and turn again to Yahweh” (Lamentations 3:40). David says, “I acknowledged my sin to you. I didn't hide my iniquity ... and you forgave the iniquity of my sin” (Psalm 32:5).
 
-省察的时候，求神来鉴察，比自己翻来覆去地检查更好。“谁能知道自己的错失呢？愿你赦免我隐而未现的过错”（诗 19:12）。如果你发现自己总是想起同样的错，越想越难过，可以停下来，记得神已经赦免。“我们不致消灭，是出于耶和华诸般的慈爱；是因他的怜悯不致断绝”（哀 3:22）。如果这种自责的感觉一直很重，“羞耻感：神怎样遮盖和医治”和“心情低落的时候”两课也许对你有帮助，也可以和信任的人谈一谈。<br>
-When reflecting, it is better to ask God to search you than to keep going over yourself again and again. “Who can discern his errors? Forgive me from hidden errors” (Psalm 19:12). If you find yourself dwelling on the same faults and feeling worse and worse, stop and remember that God has forgiven. “It is because of Yahweh's loving kindnesses that we are not consumed, because his compassion doesn't fail” (Lamentations 3:22). If that sense of self-blame stays heavy, the lessons on shame and on feeling low may help, and you can also talk with someone you trust.
+省察的时候，求神来鉴察，比自己翻来覆去地检查更好。“谁能知道自己的错失呢？愿你赦免我隐而未现的过错”（诗 19:12）。如果你发现自己总是想起同样的错，越想越难过，可以停下来，记得神已经赦免。“我们不致消灭，是出于耶和华诸般的慈爱；是因他的怜悯不致断绝”（哀 3:22）。如果这种自责的感觉一直很重，“羞耻感：神怎样遮盖和医治”和“心情低落的时候”两课也许对你有帮助，也可以和信任的人谈一谈。如果持续很久，请看医生或心理辅导。这段时间可以先不做省察，只感谢神，把这一天交托给他。<br>
+When reflecting, it is better to ask God to search you than to keep going over yourself again and again. “Who can discern his errors? Forgive me from hidden errors” (Psalm 19:12). If you find yourself dwelling on the same faults and feeling worse and worse, stop and remember that God has forgiven. “It is because of Yahweh's loving kindnesses that we are not consumed, because his compassion doesn't fail” (Lamentations 3:22). If that sense of self-blame stays heavy, the lessons on shame and on feeling low may help, and you can also talk with someone you trust. If it goes on for a long time, please see a doctor or counsellor. For now you can leave out the self-examination and only give thanks and entrust the day to God.
 
 ## 和早晨连起来 | Connecting with the morning
 

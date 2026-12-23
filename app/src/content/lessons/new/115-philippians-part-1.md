@@ -64,8 +64,11 @@ Paul says, “I thank my God whenever I remember you, always in every request of
 
 ## 活着就是基督 | To live is Christ
 
-保罗说，他受的捆锁反而让许多人知道福音，御营全军都知道他是为基督的缘故被捆锁（腓 1:12-13）。他不知道自己会被释放还是被处死，却说：“因我活着就是基督，我死了就有益处。”（腓 1:21）。活着可以服事基督，死了可以和基督同在。<br>
-Paul says his chains have actually helped the gospel spread, since the whole palace guard knows he is in chains for Christ (Philippians 1:12-13). He did not know whether he would be released or executed, yet he says, “For to me to live is Christ, and to die is gain” (Philippians 1:21). Living means serving Christ; dying means being with Christ.
+保罗说，他受的捆锁反而让许多人知道福音，御营全军都知道他是为基督的缘故被捆锁（腓 1:12-13）。他不知道自己会被释放还是被处死，却说：“因我活着就是基督，我死了就有益处。”（腓 1:21）。活着可以服事基督，死了可以和基督同在。保罗接着说，他活着对腓立比人更要紧，他也相信自己会继续和他们同住（腓 1:24-25）。<br>
+Paul says his chains have actually helped the gospel spread, since the whole palace guard knows he is in chains for Christ (Philippians 1:12-13). He did not know whether he would be released or executed, yet he says, “For to me to live is Christ, and to die is gain” (Philippians 1:21). Living means serving Christ; dying means being with Christ. Paul goes on to say that staying alive is more needful for the Philippians, and that he expects to remain with them (Philippians 1:24-25).
+
+保罗没有叫人寻死。如果你有伤害自己的念头，请马上告诉身边信任的人，或者联系当地的紧急服务或危机热线。<br>
+Paul is not telling anyone to seek death. If you have thoughts of harming yourself, tell someone near you now or contact your local emergency services or a crisis line right away.
 
 他劝腓立比人：“只要你们行事为人与基督的福音相称”，同心站立得稳（腓 1:27）。<br>
 He urges the Philippians, “Only let your way of life be worthy of the Good News of Christ,” standing firm together (Philippians 1:27).

@@ -59,8 +59,8 @@ The psalmist told God, “Turn to me, and have mercy on me, for I am desolate an
 
 ## 圣经里孤单的人 | Lonely people in the Bible
 
-以利亚逃到何烈山，对神说：“只剩下我一个人，他们还要寻索我的命”（王上 19:10）。神给他饮食，让他休息，在微小的声音里对他说话，又告诉他：“我在以色列人中为自己留下七千人”（王上 19:18）。他并不像自己以为的那样孤单。<br>
-Elijah fled to Mount Horeb and told God, “I, even I only, am left; and they seek my life” (1 Kings 19:10). God gave him food and rest, spoke to him in a still small voice, and told him, “I reserved seven thousand in Israel” (1 Kings 19:18). He was less alone than he thought.
+以利亚逃到旷野，神给他饮食，让他休息。他到了何烈山，对神说：“只剩下我一个人，他们还要寻索我的命”（王上 19:10）。神在微小的声音里对他说话，又告诉他：“我在以色列人中为自己留下七千人”（王上 19:18）。他并不像自己以为的那样孤单。<br>
+Elijah fled into the wilderness, and God gave him food and rest. At Mount Horeb he told God, “I, even I only, am left; and they seek my life” (1 Kings 19:10). God spoke to him in a still small voice and told him, “I reserved seven thousand in Israel” (1 Kings 19:18). He was less alone than he thought.
 
 耶稣在客西马尼园对门徒说：“我心里甚是忧伤，几乎要死；你们在这里等候，和我一同警醒。”回来却看见他们睡着了：“你们不能同我警醒片时吗？”（太 26:38-40）。耶稣自己知道孤单是什么滋味。<br>
 In Gethsemane Jesus told his disciples, “My soul is exceedingly sorrowful, even to death. Stay here, and watch with me.” He came back to find them asleep: “couldn't you watch with me for one hour?” (Matthew 26:38-40). Jesus himself knows what loneliness feels like.
@@ -91,8 +91,8 @@ From prison Paul wrote, “Demas left me, having loved this present world ... On
 - **给自己时间**：在新的地方建立关系需要时间，不要因为一开始很难就放弃。<br>
   **Give it time**: building relationships in a new place takes time, so don't give up because it is hard at first.
 
-如果孤单让你长期低落、睡不好、不想见人，或者开始想要伤害自己，请马上告诉一个信任的人，并寻求专业的帮助。<br>
-If loneliness leaves you persistently low, unable to sleep, withdrawing from people, or thinking of harming yourself, please tell someone you trust right away and seek professional help.
+如果孤单让你长期低落、睡不好、不想见人，请告诉一个信任的人，并寻求专业的帮助。如果你有伤害自己的念头，请现在就告诉身边的人，或者马上联系当地的紧急服务或危机热线。身边没有人可以说，也可以直接联系他们。<br>
+If loneliness leaves you persistently low, unable to sleep, or withdrawing from people, please tell someone you trust and seek professional help. If you have thoughts of harming yourself, tell someone near you now, or contact your local emergency services or a crisis line right away. You can contact them directly even if you have no one near you to tell.
 
 “朋友：圣经怎样讲友谊”和“小组和团契”两课提供更多建议，“家人不理解怎么办？”一课讲到家人不理解时的孤单。<br>
 The lessons on friendship and on small groups offer more suggestions, and the lesson on when family does not understand your faith discusses the loneliness that can bring.

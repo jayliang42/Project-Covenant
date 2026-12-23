@@ -43,7 +43,7 @@ check:
   - q: { zh: "主给以弗所教会的话有哪三步？", en: "What three steps are in the Lord's words to the church in Ephesus?" }
     options:
       - { zh: "回想、悔改、行起初所行的事", en: "Remember, repent, do the first works" }
-      - { zh: "离开、休息、换一间教会", en: "Leave, rest, change churches" }
+      - { zh: "读书、写信、去远方旅行", en: "Read, write, travel far" }
       - { zh: "忍耐、等候、什么都不做", en: "Endure, wait, do nothing" }
     answer: 0
     explain: { zh: "主给以弗所教会的话有三步：“应当回想你是从哪里坠落的，并要悔改，行起初所行的事。”（启 2:5）", en: "The Lord's words to the church in Ephesus have three steps: remember from where you have fallen, repent, and do the first works (Revelation 2:5)." }
@@ -51,8 +51,8 @@ check:
 
 ## 起初的爱心 | Your first love
 
-以弗所教会做了许多好事。主说：“我知道你的行为、劳碌、忍耐”，他们也能分辨假使徒（启 2:2）。可是主又说：“然而有一件事我要责备你，就是你把起初的爱心离弃了。”（启 2:4）。一个人可以照常做许多事，心里对主的爱却慢慢冷了。很多信徒都经历过这样的时候，这并不罕见。“启示录里的七封信：写给七个教会”一课讲了这封信。<br>
-The church in Ephesus did many good things. The Lord said, “I know your works, and your toil and perseverance,” and they could test false apostles (Revelation 2:2). Yet the Lord also said, “But I have this against you, that you left your first love” (Revelation 2:4). A person can keep doing many things while love for the Lord slowly cools. Many believers have gone through times like this; it is not unusual. The lesson on the seven letters of Revelation discusses this letter.
+以弗所教会做了许多好事。主说：“我知道你的行为、劳碌、忍耐”，他们也能分辨假使徒（启 2:2）。可是主又说：“然而有一件事我要责备你，就是你把起初的爱心离弃了。”（启 2:4）。一个人可以照常做许多事，心里对主、对人的爱却慢慢冷了。很多信徒都经历过这样的时候，这并不罕见。“启示录里的七封信：写给七个教会”一课讲了这封信。<br>
+The church in Ephesus did many good things. The Lord said, “I know your works, and your toil and perseverance,” and they could test false apostles (Revelation 2:2). Yet the Lord also said, “But I have this against you, that you left your first love” (Revelation 2:4). A person can keep doing many things while love for the Lord and for one another slowly cools. Many believers have gone through times like this; it is not unusual. The lesson on the seven letters of Revelation discusses this letter.
 
 ## 冷淡可能从哪里来 | Where coldness may come from
 
@@ -63,6 +63,9 @@ Coldness has many causes. Sometimes it is busyness, as Bible reading and prayer 
 
 主给以弗所教会的话有三步：“应当回想你是从哪里坠落的，并要悔改，行起初所行的事。”（启 2:5）。回想，是记起神从前的恩典；悔改，是把心转回来，向神承认；行起初所行的事，是重新做那些简单的事：读一段经文，说一句祷告，回到聚会中。不必等到感觉回来才开始。大卫犯罪以后祷告说：“求你使我仍得救恩之乐”（诗 51:12）。““悔改”是什么意思？”一课讲了悔改。<br>
 The Lord's words to Ephesus have three steps: “Remember therefore from where you have fallen, and repent and do the first works” (Revelation 2:5). To remember is to recall God's past grace; to repent is to turn the heart back and confess to God; to do the first works is to take up the simple things again: read a passage, pray a sentence, return to the gathering. You need not wait for feelings to return before you begin. After his sin David prayed, “Restore to me the joy of your salvation” (Psalm 51:12). The lesson on what repentance means discusses this.
+
+如果你是在教会里受了伤害或虐待，那不是你的错。你可以离开那里，先到安全的地方，向可信任的人和有关部门求助；亲近神不要求你回到伤害你的地方。<br>
+If you were harmed or abused in a church, it is not your fault. You may leave, get to safety first, and seek help from people you trust and from the authorities; drawing near to God does not require you to go back to the place that harmed you.
 
 ## 父亲跑去迎接 | The father runs to meet him
 

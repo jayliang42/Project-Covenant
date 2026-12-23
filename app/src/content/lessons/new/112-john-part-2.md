@@ -26,13 +26,13 @@ reflect:
   - { zh: "许多门徒退去以后，彼得说：“主啊，你有永生之道，我们还归从谁呢？”你有没有过想离开、却发现没有别处可去的时候？", en: "After many disciples left, Peter said, “Lord, to whom would we go? You have the words of eternal life.” Have you ever wanted to leave, only to find there was nowhere else to go?" }
   - { zh: "生来瞎眼的人说：“有一件事我知道，从前我是眼瞎的，如今能看见了。”你可以怎样用简单的话说出耶稣为你做的事？", en: "The man born blind said, “One thing I do know: that though I was blind, now I see.” How could you put into simple words what Jesus has done for you?" }
 check:
-  - q: { zh: "耶稣喂饱五千人以后，说自己是什么？", en: "After feeding the five thousand, what did Jesus call himself?" }
+  - q: { zh: "耶稣喂饱五千人的第二天，众人又来找他。他说自己是什么？", en: "The day after Jesus fed the five thousand, the crowds came looking for him. What did he call himself?" }
     options:
       - { zh: "羊的门", en: "The gate for the sheep" }
       - { zh: "生命的粮", en: "The bread of life" }
       - { zh: "世界的光", en: "The light of the world" }
     answer: 1
-    explain: { zh: "喂饱五千人以后，耶稣说：我就是生命的粮，到我这里来的，必定不饿；信我的，永远不渴（约 6:35）。“世界的光”和“羊的门”是他在第 8 章和第 10 章说的。", en: "After feeding the five thousand, Jesus said, I am the bread of life; whoever comes to me will not hunger (John 6:35). “Light of the world” and “the gate” come in chapters 8 and 10." }
+    explain: { zh: "喂饱五千人的第二天，耶稣说：我就是生命的粮，到我这里来的，必定不饿；信我的，永远不渴（约 6:35）。“世界的光”和“羊的门”是他在第 8 章和第 10 章说的。", en: "The day after feeding the five thousand, Jesus said, I am the bread of life; whoever comes to me will not hunger (John 6:35). “Light of the world” and “the gate” come in chapters 8 and 10." }
   - q: { zh: "耶稣说好牧人为羊做什么？", en: "What does Jesus say the good shepherd does for the sheep?" }
     options:
       - { zh: "遇见狼就逃走", en: "Flees from wolves" }
@@ -52,7 +52,7 @@ check:
 ## 毕士大池边 | At the pool of Bethesda
 
 耶路撒冷的毕士大池边躺着许多病人，其中一个已经病了三十八年。耶稣看见他躺着，知道他病了许久，就问他：“你要痊愈吗？”（约 5:6）。耶稣说：“起来，拿你的褥子走吧！”那人立刻痊愈了（约 5:8-9）。那天是安息日，于是有人开始反对耶稣。耶稣说：“那听我话、又信差我来者的，就有永生；不至于定罪，是已经出死入生了”（约 5:24）。“毕士大池边：你要痊愈吗？”一课读了这件事。<br>
-Many sick people lay by the pool of Bethesda in Jerusalem, among them a man who had been ill for thirty-eight years. Jesus saw him lying there and asked him, “Do you want to be made well?” (John 5:6). Jesus said, “Arise, take up your mat, and walk,” and at once the man was made well (John 5:8-9). It was the Sabbath, and some began to oppose Jesus. Jesus said, “he who hears my word and believes him who sent me has eternal life, and doesn’t come into judgment, but has passed out of death into life” (John 5:24). The lesson on the pool of Bethesda reads this story.
+Many sick people lay by the pool of Bethesda in Jerusalem, among them a man who had been ill for thirty-eight years. Jesus saw him lying there, knew that he had been sick for a long time, and asked him, “Do you want to be made well?” (John 5:6). Jesus said, “Arise, take up your mat, and walk,” and at once the man was made well (John 5:8-9). It was the Sabbath, and some began to oppose Jesus. Jesus said, “he who hears my word and believes him who sent me has eternal life, and doesn’t come into judgment, but has passed out of death into life” (John 5:24). The lesson on the pool of Bethesda reads this story.
 
 ## 生命的粮 | The bread of life
 

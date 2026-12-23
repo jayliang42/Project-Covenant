@@ -51,8 +51,8 @@ check:
 
 ## 这很常见 | This is common
 
-读经觉得枯燥，并不表示你的信仰出了大问题。诗篇 119 篇是讲神的话最长的一篇，作者也说：“我的性命几乎归于尘土；求你照你的话将我救活！”（诗 119:25），“我的心因愁苦而消化；求你照你的话使我坚立！”（诗 119:28）。大卫在旷野说：“在干旱疲乏无水之地，我渴想你”（诗 63:1）。<br>
-Feeling that Bible reading is dry does not mean something is badly wrong with your faith. Psalm 119, the longest psalm about God's word, says, “My soul is laid low in the dust. Revive me according to your word!” (Psalm 119:25) and, “My soul is weary with sorrow: strengthen me according to your word” (Psalm 119:28). In the wilderness David said, “My soul thirsts for you ... in a dry and weary land, where there is no water” (Psalm 63:1).
+读经觉得枯燥，并不表示你的信仰出了大问题。诗篇 119 篇是讲神的话最长的一篇，作者也说：“我的性命几乎归于尘土；求你照你的话将我救活！”（诗 119:25），“我的心因愁苦而消化；求你照你的话使我坚立！”（诗 119:28）。这两节讲的是愁苦，没有说读经枯燥。不过可以看出，爱神话语的人也有低谷。大卫在旷野说：“在干旱疲乏无水之地，我渴想你”（诗 63:1）。<br>
+Feeling that Bible reading is dry does not mean something is badly wrong with your faith. Psalm 119, the longest psalm about God's word, says, “My soul is laid low in the dust. Revive me according to your word!” (Psalm 119:25) and, “My soul is weary with sorrow: strengthen me according to your word” (Psalm 119:28). Here the psalmist is speaking of sorrow rather than dull reading. Even so, his words show that people who love God's word have low times too. In the wilderness David said, “My soul thirsts for you ... in a dry and weary land, where there is no water” (Psalm 63:1).
 
 ## 几个可能的原因 | Some possible reasons
 
@@ -83,5 +83,5 @@ Feeling that Bible reading is dry does not mean something is badly wrong with yo
 神说，雨雪从天降下，“滋润地土，使地上发芽结实……我口所出的话也必如此，决不徒然返回”（赛 55:10-11）。雨水落进土里，常常看不出马上的变化，种子却在慢慢生长。诗篇说，昼夜思想神律法的人，“要像一棵树栽在溪水旁，按时候结果子”（诗 1:3）。<br>
 God says that rain and snow come down and water the earth, “and makes it grow and bud ... so is my word that goes out of my mouth: it will not return to me void” (Isaiah 55:10-11). When rain soaks into the ground, there is often no immediate change to see, yet the seed is slowly growing. The psalm says that one who meditates on God's law day and night “will be like a tree planted by the streams of water, that produces its fruit in its season” (Psalm 1:3).
 
-即使没有特别的感动，也可以继续读。何西阿说：“我们务要认识耶和华，竭力追求认识他。他出现确如晨光”（何 6:3）。“怎样开始每天读一点圣经（观察 · 解释 · 应用）”和“默想和背诵经文”两课有更多方法。<br>
-Even without any special feeling, you can keep reading. Hosea says, “Let's press on to know Yahweh. As surely as the sun rises, Yahweh will appear” (Hosea 6:3). The lessons on reading a little every day and on meditating on and memorising Scripture offer more approaches.
+即使没有特别的感动，也可以继续读。何西阿书里，百姓彼此说：“我们务要认识耶和华，竭力追求认识他。他出现确如晨光”（何 6:3）。“怎样开始每天读一点圣经（观察 · 解释 · 应用）”和“默想和背诵经文”两课有更多方法。<br>
+Even without any special feeling, you can keep reading. In Hosea the people say to one another, “Let's press on to know Yahweh. As surely as the sun rises, Yahweh will appear” (Hosea 6:3). The lessons on reading a little every day and on meditating on and memorising Scripture offer more approaches.

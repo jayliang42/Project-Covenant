@@ -51,7 +51,7 @@ check:
       - { zh: "当天的感觉", en: "How we feel that day" }
       - { zh: "别人的评价", en: "What others think of us" }
     answer: 0
-    explain: { zh: "这一课说，确据建立在神的应许、圣灵的见证和生命的改变上面。感觉最不稳定，同一个人今天觉得很有把握，明天可能觉得很远，所以确据要建立在神说过的话上面。", en: "The lesson says assurance rests on God's promises, the Spirit's witness and a changed life. Feelings are the least steady: the same person may feel sure today and far away tomorrow, so assurance should rest on what God has said." }
+    explain: { zh: "这一课说，确据建立在神的应许、圣灵的见证和生命的改变上面。感觉不在这三样里面，而且很不稳定。同一个人今天觉得很有把握，明天可能觉得很远，所以确据要建立在神说过的话上面。", en: "The lesson says assurance rests on God's promises, the Spirit's witness and a changed life. Feelings are not one of these three, and they are unstable. The same person may feel sure today and far away tomorrow, so assurance should rest on what God has said." }
 further:
   - label: { zh: "第一步", en: "First Steps" }
     path: Bible_Timeline/First_Steps_Bilingual.md
@@ -64,10 +64,26 @@ sources:
     url: "https://www.ccel.org/ccel/anonymous/westminster3.i.xx.html"
   - label: { zh: "特兰托会议第六期《论称义》（1547 年，EWTN）", en: "Council of Trent, Session VI, Decree on Justification (1547, EWTN)" }
     url: "https://www.ewtn.com/catholicism/library/decree-on-justification-1496"
+    kind: primary
+    supports: { zh: "没有特别启示就没有信德的确定性；大罪使人失去称义的恩典（第 15 章）；借告解圣事恢复（第 14 章）", en: "No certainty of faith without special revelation; mortal sin loses the grace of justification (chapter XV); it is recovered through penance (chapter XIV)" }
   - label: { zh: "《浸信会信仰与信息》（2000 年）第 5 条（美南浸信会）", en: "Baptist Faith and Message 2000, Article V (Southern Baptist Convention)" }
     url: "https://bfm.sbc.net/bfm2000/"
-  - label: { zh: "联合卫理公会问答：会不会失去救恩", en: "Ask the UMC: can we lose our salvation? (United Methodist Church)" }
-    url: "https://admin.umc.org/content/ask-the-umc-do-united-methodists-believe-once-saved-always-saved-or-can-we-lose-our-salvation"
+  - label: { zh: "《协同式·全面宣言》第 11 条：论拣选（英译，Book of Concord）", en: "Formula of Concord, Solid Declaration, Article XI: Election (English translation, Book of Concord)" }
+    url: "https://bookofconcord.org/solid-declaration/election/"
+    kind: primary
+    supports: { zh: "基督用圣礼向每个信徒印证福音的应许（37 段）；人要在基督里寻找拣选（66 段）", en: "Christ seals the gospel promise to each believer through the sacraments (paragraph 37); people should seek their election in Christ (paragraph 66)" }
+  - label: { zh: "《奥格斯堡信条》第 12 条：论悔改（英译，Book of Concord）", en: "Augsburg Confession, Article XII: Of Repentance (English translation, Book of Concord)" }
+    url: "https://bookofconcord.org/augsburg-confession/article-xii/"
+    kind: primary
+    supports: { zh: "称义的人可能失去圣灵；跌倒后悔改的人得赦免", en: "The justified can lose the Holy Spirit; those who fall and repent are forgiven" }
+  - label: { zh: "约翰·卫斯理讲道第 10 篇《圣灵的见证》（CCEL）", en: "John Wesley, Sermon 10, The Witness of the Spirit, Discourse I (CCEL)" }
+    url: "https://ccel.org/ccel/wesley/sermons.v.x.html"
+    kind: primary
+    supports: { zh: "圣灵直接向信徒见证他是神的儿女，已经与神和好", en: "The Spirit witnesses directly to believers that they are children of God and reconciled to him" }
+  - label: { zh: "循道宗二十五条信条", en: "The Methodist Articles of Religion" }
+    url: "https://www.crivoice.org/creed25.html"
+    kind: primary
+    supports: { zh: "第 12 条：受了圣灵以后，人可能离开恩典、陷在罪里，也可以再起来", en: "Article XII: after receiving the Holy Spirit we may depart from grace, fall into sin, and rise again" }
 ---
 
 ## 圣经希望人知道 | Scripture wants you to know
@@ -86,8 +102,8 @@ John states why he wrote his letter: “These things I have written to you who b
 **第三，生命的改变。**《约翰一书》提到几个记号：遵行神的话，爱弟兄姊妹，不再安心留在罪里。这些改变常常很慢，但方向变了。彼得也说，要“更加殷勤，使你们所蒙的恩召和拣选坚定不移”（彼后 1:10）。<br>
 **Third, a changed life.** 1 John mentions several signs: keeping God's word, loving brothers and sisters, and no longer being at ease in sin. These changes are often slow, but the direction is different. Peter also says to “be more diligent to make your calling and election sure” (2 Peter 1:10).
 
-三样当中，感觉最不稳定。同一个人今天觉得很有把握，明天可能觉得很远。确据要建立在神说过的话上面。<br>
-Of these, feelings are the least stable. The same person may feel sure today and far away tomorrow. Assurance has to rest on what God has said.
+感觉不在这三样里面，而且很不稳定。同一个人今天觉得很有把握，明天可能觉得很远。确据要建立在神说过的话上面。<br>
+Feelings are not one of these three, and they are unstable. The same person may feel sure today and far away tomorrow. Assurance has to rest on what God has said.
 
 ## 各传统的看法 | What the traditions teach
 
@@ -98,12 +114,12 @@ How sure a believer can be, and whether a true believer can finally fall away, a
   **Reformed**: Chapter 18 of the Westminster Confession says true believers may in this life be certainly assured that they are in a state of grace. It also says this assurance does not belong to the essence of faith, that a true believer may wait long for it, and that it can be shaken by negligence or sin. Reformed churches also teach that God keeps true believers to the end.
 - **浸信会**：美南浸信会的《信仰与信息》第 5 条说，凡真信徒都必坚忍到底，不会从恩典的地位上失落。很多人把这叫作“一次得救，永远得救”。<br>
   **Baptist**: Article V of the Southern Baptist Faith and Message says that all true believers endure to the end and will never fall away from the state of grace. Many people call this “once saved, always saved.”
-- **信义宗**：强调确据来自神在福音、洗礼和圣餐里给人的应许，人要看基督，不要看自己的内心。信义宗也教导，已经称义的人可能离弃信仰。<br>
-  **Lutheran**: Lutherans stress that assurance comes from the promise God gives in the gospel, baptism, and the Lord's Supper, so a person should look to Christ and away from the inner self. Lutherans also teach that those who have been justified can fall away from faith.
-- **卫斯理宗和循道会**：约翰·卫斯理很看重“圣灵的见证”，认为信徒可以确知自己现在蒙神接纳。同时，联合卫理公会说明，他们不接受“一次得救，永远得救”，认为人可能远离神以致失落。<br>
-  **Wesleyan and Methodist**: John Wesley gave great weight to the witness of the Spirit and held that believers can know they are accepted by God now. The United Methodist Church also explains that it does not accept “once saved, always saved” and holds that a person can drift so far from God as to be lost.
-- **天主教**：特兰托会议（1547 年）说，若没有特别的启示，没有人能以信德的确定性知道自己已经得到神的恩典，或一定能坚持到底。信徒应当把最坚固的盼望放在神的帮助上。<br>
-  **Catholic**: The Council of Trent (1547) says that, apart from a special revelation, no one can know with the certainty of faith that he has obtained God's grace or will surely persevere to the end. Believers are to place the firmest hope in God's help.
+- **信义宗**：《协同式》说，神在福音里给人应许，又用圣礼向每个信徒印证这应许，人要在基督里寻找自己的拣选。《奥格斯堡信条》第 12 条也教导，已经称义的人可能失去圣灵，悔改归回的人可以得赦免。<br>
+  **Lutheran**: The Formula of Concord says that God gives his promise in the gospel and seals it to each believer through the sacraments, and that people should look for their election in Christ. Article XII of the Augsburg Confession also teaches that those who have been justified can lose the Holy Spirit, and that those who return in repentance can be forgiven.
+- **卫斯理宗和循道会**：约翰·卫斯理很看重“圣灵的见证”，认为信徒可以确知自己现在蒙神接纳。同时，循道宗《二十五条信条》第 12 条说，人受了圣灵以后，可能离开所得的恩典、陷在罪里，也可以靠神的恩典再起来。<br>
+  **Wesleyan and Methodist**: John Wesley gave great weight to the witness of the Spirit and held that believers can know they are accepted by God now. Article XII of the Methodist Articles of Religion also says that after receiving the Holy Spirit a person may depart from grace and fall into sin, and by God's grace may rise again.
+- **天主教**：特兰托会议（1547 年）说，若没有特别的启示，没有人能以信德的确定性知道自己已经得到神的恩典，或一定能坚持到底。信徒应当把最坚固的盼望放在神的帮助上。会议也说，人犯了大罪会失去称义的恩典，可以借着告解圣事重新得着。<br>
+  **Catholic**: The Council of Trent (1547) says that, apart from a special revelation, no one can know with the certainty of faith that he has obtained God's grace or will surely persevere to the end. Believers are to place the firmest hope in God's help. The council also says that the grace of justification is lost by mortal sin and can be regained through the sacrament of penance.
 
 各方都同意：救恩从头到尾出于神的恩典，信徒要一直信靠基督，不能因为有把握就随便犯罪。<br>
 All sides agree that salvation is by God's grace from start to finish, that believers must go on trusting Christ, and that confidence is no excuse for careless sin.

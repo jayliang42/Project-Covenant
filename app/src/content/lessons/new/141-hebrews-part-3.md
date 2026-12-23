@@ -46,13 +46,13 @@ check:
       - { zh: "必任凭他", en: "He leaves them to themselves" }
       - { zh: "必离弃他", en: "He abandons them" }
     answer: 0
-    explain: { zh: "作者提醒读者，苦难中也有神的管教：“因为主所爱的，他必管教”（来 12:6）。管教当时不觉得快乐，后来却为经练过的人结出平安的果子，就是义（来 12:11）。", en: "The writer reminds readers that God disciplines in hardship too: the Lord disciplines the one he loves (Hebrews 12:6). Discipline is painful at the time, and later it yields the peaceful fruit of righteousness for those trained by it (Hebrews 12:11)." }
+    explain: { zh: "作者对因信仰受过逼迫的读者说：“因为主所爱的，他必管教”（来 12:6）。管教当时不觉得快乐，后来却为经练过的人结出平安的果子，就是义（来 12:11）。这不表示每一种苦难都是管教；别人的虐待是他的错。", en: "The writer tells readers who had been mistreated for their faith that the Lord disciplines those he loves (Hebrews 12:6). Discipline is painful at the time, and later it yields the peaceful fruit of righteousness for those trained by it (Hebrews 12:11). This does not mean that every suffering is discipline; abuse is the wrong of the person who does it." }
 ---
 
 ## 信就是所望之事的实底 | Faith is assurance
 
-“信就是所望之事的实底，是未见之事的确据。”（来 11:1）。“人非有信，就不能得神的喜悦；因为到神面前来的人必须信有神，且信他赏赐那寻求他的人。”（来 11:6）。接着是一长串名字：亚伯、以诺、挪亚、亚伯拉罕、撒拉、以撒、雅各、约瑟、摩西、喇合，还有许多没有留下名字的人。他们“都是存着信心死的，并没有得着所应许的”，却从远处望见，承认自己在世上是客旅（来 11:13）。“读希伯来书 11 章：信就是所望之事的实底”一课细读了这一章。<br>
-“Now faith is assurance of things hoped for, proof of things not seen” (Hebrews 11:1). “Without faith it is impossible to be well pleasing to him, for he who comes to God must believe that he exists, and that he is a rewarder of those who seek him” (Hebrews 11:6). Then comes a long list of names: Abel, Enoch, Noah, Abraham, Sarah, Isaac, Jacob, Joseph, Moses, Rahab, and many who remain unnamed. They all died in faith without receiving what was promised, yet they saw it from afar and confessed that they were strangers and pilgrims on the earth (Hebrews 11:13). The lesson on Hebrews 11 reads this chapter closely.
+“信就是所望之事的实底，是未见之事的确据。”（来 11:1）。“人非有信，就不能得神的喜悦；因为到神面前来的人必须信有神，且信他赏赐那寻求他的人。”（来 11:6）。接着是一长串名字：亚伯、以诺、挪亚、亚伯拉罕、撒拉、以撒、雅各、约瑟、摩西、喇合，还有许多没有留下名字的人。讲到亚伯拉罕一家时，这一章说，他们“都是存着信心死的，并没有得着所应许的”，却从远处望见，承认自己在世上是客旅（来 11:13）。“读希伯来书 11 章：信就是所望之事的实底”一课细读了这一章。<br>
+“Now faith is assurance of things hoped for, proof of things not seen” (Hebrews 11:1). “Without faith it is impossible to be well pleasing to him, for he who comes to God must believe that he exists, and that he is a rewarder of those who seek him” (Hebrews 11:6). Then comes a long list of names: Abel, Enoch, Noah, Abraham, Sarah, Isaac, Jacob, Joseph, Moses, Rahab, and many who remain unnamed. Of Abraham and his family the chapter says that they all died in faith without receiving what was promised, yet they saw it from afar and confessed that they were strangers and pilgrims on the earth (Hebrews 11:13). The lesson on Hebrews 11 reads this chapter closely.
 
 ## 仰望耶稣 | Looking to Jesus
 
@@ -61,13 +61,16 @@ check:
 
 ## 主所爱的，他必管教 | The Lord disciplines those he loves
 
-作者提醒读者，苦难中也有神的管教：“因为主所爱的，他必管教”（来 12:6）。“凡管教的事，当时不觉得快乐，反觉得愁苦；后来却为那经练过的人结出平安的果子，就是义。”（来 12:11）。所以要“把下垂的手、发酸的腿挺起来”（来 12:12）。管教是父亲的爱，不是报复。如果你正在难处中，也可以读“遇到不好的事，是不是神在惩罚我？”这一课。<br>
-The author reminds readers that God's discipline is present even in suffering: “for whom the Lord loves, he disciplines” (Hebrews 12:6). All discipline seems painful at the time, “yet afterward it yields the peaceful fruit of righteousness to those who have been trained by it” (Hebrews 12:11). So, “lift up the hands that hang down and the feeble knees” (Hebrews 12:12). Discipline is a father's love; it is not revenge. If you are going through hardship, you may also read the lesson on whether hardship is God's punishment.
+这些读者曾经因为信仰受过逼迫（来 10:32-34），也正在与罪恶相争（来 12:4）。作者对他们说，神在他们所忍受的事上管教他们：“因为主所爱的，他必管教”（来 12:6）。“凡管教的事，当时不觉得快乐，反觉得愁苦；后来却为那经练过的人结出平安的果子，就是义。”（来 12:11）。所以要“把下垂的手、发酸的腿挺起来”（来 12:12）。神管教他们，像父亲爱自己的儿女一样，和报复不同。<br>
+These readers had been mistreated for their faith (Hebrews 10:32-34) and were struggling against sin (Hebrews 12:4). The author tells them that God is disciplining them in what they endure: “for whom the Lord loves, he disciplines” (Hebrews 12:6). All discipline seems painful at the time, “yet afterward it yields the peaceful fruit of righteousness to those who have been trained by it” (Hebrews 12:11). So, “lift up the hands that hang down and the feeble knees” (Hebrews 12:12). God disciplines them as a father who loves his children, which is different from revenge.
+
+这段经文没有说每一种病痛或损失都是因为你犯了罪。如果有人虐待你，那是他的错，不是你的错，也不是神在管教你。你可以先到安全的地方，并向可信任的人和有关部门求助；如果你现在有危险，请马上联系当地的紧急服务。“遇到不好的事，是不是神在惩罚我？”一课讲了苦难和罪的关系。<br>
+The passage does not say that every illness or loss comes because you sinned. If someone abuses you, that is their wrong. It is not your fault, and it is not God disciplining you. You may get to safety first and seek help from people you trust and from the authorities; if you are in danger now, contact your local emergency services right away. The lesson on whether hardship is God's punishment discusses how suffering and sin are related.
 
 ## 日常的生活 | Daily life
 
-第 13 章给了许多具体的劝勉：“不可忘记用爱心接待客旅；因为曾有接待客旅的，不知不觉就接待了天使。”（来 13:2）。“你们存心不可贪爱钱财，要以自己所有的为足”，因为主曾说：“我总不撇下你，也不丢弃你。”（来 13:5）。理由是：“耶稣基督昨日、今日、一直到永远，是一样的。”（来 13:8）。“我们在这里本没有常存的城，乃是寻求那将来的城。”（来 13:14）。“接待：打开家门和饭桌”和“知足：不再和别人比”两课讲了这些。<br>
-Chapter 13 gives many concrete exhortations: “Don’t forget to show hospitality to strangers, for in doing so, some have entertained angels without knowing it” (Hebrews 13:2). “Be free from the love of money, content with such things as you have,” for God has said he will never leave or forsake us (Hebrews 13:5). The reason: “Jesus Christ is the same yesterday, today, and forever” (Hebrews 13:8). “For we don’t have here an enduring city, but we seek that which is to come” (Hebrews 13:14). The lessons on hospitality and on contentment discuss these things.
+第 13 章给了许多具体的劝勉：“不可忘记用爱心接待客旅；因为曾有接待客旅的，不知不觉就接待了天使。”（来 13:2）。“你们存心不可贪爱钱财，要以自己所有的为足”，因为主曾说：“我总不撇下你，也不丢弃你。”（来 13:5）。作者又劝他们想念从前引导他们的人，效法他们的信心（来 13:7），接着说：“耶稣基督昨日、今日、一直到永远，是一样的。”（来 13:8）。“我们在这里本没有常存的城，乃是寻求那将来的城。”（来 13:14）。“接待：打开家门和饭桌”和“知足：不再和别人比”两课讲了这些。<br>
+Chapter 13 gives many concrete exhortations: “Don’t forget to show hospitality to strangers, for in doing so, some have entertained angels without knowing it” (Hebrews 13:2). “Be free from the love of money, content with such things as you have,” for God has said he will never leave or forsake us (Hebrews 13:5). The author also urges them to remember their leaders and imitate their faith (Hebrews 13:7), and then says, “Jesus Christ is the same yesterday, today, and forever” (Hebrews 13:8). “For we don’t have here an enduring city, but we seek that which is to come” (Hebrews 13:14). The lessons on hospitality and on contentment discuss these things.
 
 ## 群羊的大牧人 | The great shepherd of the sheep
 

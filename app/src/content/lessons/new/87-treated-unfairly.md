@@ -56,8 +56,8 @@ Joseph was falsely accused by his master's wife and put in prison. Yet “Yahweh
 
 ## 交托那按公义审判的主 | Entrusting ourselves to the righteous Judge
 
-彼得写信给受苦的信徒：“倘若人为叫良心对得住神，就忍受冤屈的苦楚，这是可喜爱的。”他指着基督说：“他被骂不还口；受害不说威吓的话，只将自己交托那按公义审判人的主”（彼前 2:19, 23）。<br>
-Peter wrote to suffering believers: “For it is commendable if someone endures pain, suffering unjustly, because of conscience toward God.” Of Christ he said, “When he was cursed, he didn't curse back. When he suffered, he didn't threaten, but committed himself to him who judges righteously” (1 Peter 2:19, 23).
+彼得写信给作仆人的信徒，其中有些人的主人待他们不好（彼前 2:18）。他说：“倘若人为叫良心对得住神，就忍受冤屈的苦楚，这是可喜爱的。”这段话讲的是他们的处境，没有叫能离开危险的人留下来。他指着基督说：“他被骂不还口；受害不说威吓的话，只将自己交托那按公义审判人的主”（彼前 2:19, 23）。<br>
+Peter wrote to believers who were servants, some of them under harsh masters (1 Peter 2:18): “For it is commendable if someone endures pain, suffering unjustly, because of conscience toward God.” He was speaking to their situation, and he does not tell people who can leave danger to stay in it. Of Christ he said, “When he was cursed, he didn't curse back. When he suffered, he didn't threaten, but committed himself to him who judges righteously” (1 Peter 2:19, 23).
 
 诗篇说：“当将你的事交托耶和华，并倚靠他，他就必成全。他要使你的公义如光发出，使你的公平明如正午”（诗 37:5-6）。交托，就是把最后的判断留给神。<br>
 A psalm says, “Commit your way to Yahweh. Trust also in him, and he will do this: he will make your righteousness shine out like light, and your justice as the noon day sun” (Psalm 37:5-6). To entrust is to leave the final verdict to God.
@@ -88,8 +88,8 @@ Scripture also tells us to speak for others: “Open your mouth for the mute ...
 
 ## 如果你正在受到伤害 | If you are being harmed
 
-如果你受到的是辱骂、威胁、暴力或别的伤害，忍耐不等于留在危险里。请先保护自己的安全，告诉信任的人，也可以寻求专业机构或有关部门的帮助。耶稣说：“神的选民昼夜呼吁他，他……岂不终久给他们伸冤吗？”（路 18:7）。<br>
-If what you face is abuse, threats, violence, or other harm, patience does not mean staying in danger. Please protect your safety first, tell someone you trust, and seek help from professional services or the proper authorities. Jesus said, “Won't God avenge his chosen ones who are crying out to him day and night” (Luke 18:7).
+如果你受到的是虐待、辱骂、威胁、暴力或别的伤害，忍耐不等于留在危险里。请先保护自己的安全，告诉信任的人，也可以寻求专业机构或有关部门的帮助。如果你现在有危险，请马上联系当地的紧急服务。耶稣说：“神的选民昼夜呼吁他，他……岂不终久给他们伸冤吗？”（路 18:7）。<br>
+If what you face is abuse, insults, threats, violence, or other harm, patience does not mean staying in danger. Please protect your safety first, tell someone you trust, and seek help from professional services or the proper authorities. If you are in danger now, contact your local emergency services right away. Jesus said, “Won't God avenge his chosen ones who are crying out to him day and night” (Luke 18:7).
 
 “生气的时候”一课讲怎样面对怒气，“饶恕得罪我的人”一课讲饶恕，“被朋友背叛的时候”一课讲被背叛的痛苦。<br>
 The lesson on anger discusses how to handle anger, the lesson on forgiving others covers forgiveness, and the lesson on betrayal speaks to the pain of being betrayed.

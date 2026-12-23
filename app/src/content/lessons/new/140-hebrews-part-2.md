@@ -4,7 +4,7 @@ title:
   en: "Hebrews (2): A better high priest; a once-for-all sacrifice (chapters 7–10)"
 summary:
   zh: "希伯来书 7–10 章：耶稣照着麦基洗德的等次作大祭司，是更美之约的中保，一次献上自己，永远完成了救赎。"
-  en: "Hebrews 7–10: Jesus is high priest after the order of Melchizedek, mediator of a better covenant, who offered himself once for all."
+  en: "Hebrews 7–10: Jesus is high priest after the order of Melchizedek, mediator of a better covenant, who offered himself once for all and obtained eternal redemption."
 unit: letter
 order: 24
 minutes: 9
@@ -62,7 +62,7 @@ Chapter 7 discusses Melchizedek, king of Salem and priest of God Most High, to w
 ## 只一次进入圣所 | Once for all into the Holy Place
 
 第 9 章描写会幕和大祭司每年一次进入至圣所的规矩，然后说：基督“并且不用山羊和牛犊的血，乃用自己的血，只一次进入圣所，成了永远赎罪的事。”（来 9:12）。“按着定命，人人都有一死，死后且有审判。像这样，基督既然一次被献，担当了多人的罪，将来要向那等候他的人第二次显现”（来 9:27-28）。第 10 章说：“我们凭这旨意，靠耶稣基督，只一次献上他的身体，就得以成圣。”（来 10:10）。“旧约为什么要杀动物献祭？”一课讨论了旧约的献祭。<br>
-Chapter 9 describes the tabernacle and the high priest's yearly entry into the Most Holy Place, then says that Christ entered “through his own blood, entered in once for all into the Holy Place, having obtained eternal redemption” (Hebrews 9:12). “Inasmuch as it is appointed for men to die once, and after this, judgment, so Christ also, having been offered once to bear the sins of many, will appear a second time” (Hebrews 9:27-28). Chapter 10 says, “by which will we have been sanctified through the offering of the body of Jesus Christ once for all” (Hebrews 10:10). The lesson on why the Old Testament required animal sacrifices discusses the old sacrifices.
+Chapter 9 describes the tabernacle and the high priest's yearly entry into the Most Holy Place, then says that Christ did not use the blood of goats and calves, but “through his own blood, entered in once for all into the Holy Place, having obtained eternal redemption” (Hebrews 9:12). “Inasmuch as it is appointed for men to die once, and after this, judgment, so Christ also, having been offered once to bear the sins of many, will appear a second time” (Hebrews 9:27-28). Chapter 10 says, “by which will we have been sanctified through the offering of the body of Jesus Christ once for all” (Hebrews 10:10). The lesson on why the Old Testament required animal sacrifices discusses the old sacrifices.
 
 ## 坦然进入，彼此相顾 | Draw near, and consider one another
 

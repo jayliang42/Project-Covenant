@@ -74,8 +74,8 @@ Jesus said, “In praying, don't use vain repetitions, as the Gentiles do; for t
 
 ## 一起祷告的力量 | The strength of praying together
 
-早期的信徒常常一起祷告。他们“同心合意地高声向神说：主啊！你是造天、地、海，和其中万物的”（徒 4:24）。彼得在监里的时候，“好些人聚集祷告”（徒 12:12）。耶稣说：“若是你们中间有两个人在地上同心合意地求什么事，我在天上的父必为他们成全”（太 18:19）。<br>
-The early believers often prayed together. “They lifted up their voice to God with one accord, and said, ‘O Lord, you are God, who made the heaven, the earth, the sea, and all that is in them’” (Acts 4:24). While Peter was in prison, “many were gathered together and were praying” (Acts 12:12). Jesus said, “if two of you will agree on earth concerning anything that they will ask, it will be done for them by my Father who is in heaven” (Matthew 18:19).
+早期的信徒常常一起祷告。他们“同心合意地高声向神说：主啊！你是造天、地、海，和其中万物的”（徒 4:24）。彼得在监里的时候，“好些人聚集祷告”（徒 12:12）。耶稣说：“若是你们中间有两个人在地上同心合意地求什么事，我在天上的父必为他们成全”（太 18:19）。这句话出现在教会怎样处理弟兄犯罪的一段里（太 18:15-20）。它的意思，并非两个人同意了，求什么都一定得到。耶稣接着说，有两三个人奉他的名聚会，他就在他们中间（太 18:20）。<br>
+The early believers often prayed together. “They lifted up their voice to God with one accord, and said, ‘O Lord, you are God, who made the heaven, the earth, the sea, and all that is in them’” (Acts 4:24). While Peter was in prison, “many were gathered together and were praying” (Acts 12:12). Jesus said, “if two of you will agree on earth concerning anything that they will ask, it will be done for them by my Father who is in heaven” (Matthew 18:19). This saying comes in a passage on how the church deals with a brother who sins (Matthew 18:15-20). It does not mean that whatever two people agree on will be given. Jesus goes on to say that where two or three gather in his name, he is among them (Matthew 18:20).
 
 ## 还不想开口的时候 | When you're not ready to speak
 

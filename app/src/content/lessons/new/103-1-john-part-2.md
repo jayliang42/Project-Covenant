@@ -37,7 +37,7 @@ check:
     options:
       - { zh: "叫信的人知道自己有永生", en: "So believers may know they have eternal life" }
       - { zh: "教信徒怎样经营生意、管理钱财", en: "To teach believers business and money management" }
-      - { zh: "记录以弗所教会早年的历史", en: "To record the early history of the church" }
+      - { zh: "记录教会早年的历史", en: "To record the early history of the church" }
     answer: 0
     explain: { zh: "约翰一书 5:13 说，我将这些话写给你们信奉神儿子之名的人，要叫你们知道自己有永生。这封信要给信徒确据。", en: "1 John 5:13: I write these things to you who believe in the name of the Son of God, so that you may know you have eternal life. The letter aims to give assurance." }
   - q: { zh: "约翰给了什么标准来试验那些灵？", en: "What test does John give for the spirits?" }
