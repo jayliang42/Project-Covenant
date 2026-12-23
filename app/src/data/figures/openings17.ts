@@ -8,14 +8,14 @@ import { far, sun } from './openings13.ts';
 
 type At = [number, number, number];
 /** A soft shape in colour, with fewer points than solid(), which keeps the page small. */
-const soft = (o: P[], cls: string, w = 1.9) => shape('wash paper', o, true, 7) + shape(`wash ${cls}`, o, true, 7) + ink(o, { w, closed: true, step: 7 });
+export const soft = (o: P[], cls: string, w = 1.9) => shape('wash paper', o, true, 7) + shape(`wash ${cls}`, o, true, 7) + ink(o, { w, closed: true, step: 7 });
 /** Someone who walks to the right, in dark ink or in a coloured robe: the robe, two feet and the head. */
 const walks = (x: number, y: number, h: number, cls?: string, lean = 1.2, stride = 1) => { const s = h / 24; const put = (pts: P[]) => move(pts, x, y, s); const robe = put([[-5.8, -2.2], [-4.6, -8], [-3.2, -15], [0.4 + lean * 0.3, -17.6], [3.4 + lean * 0.3, -15.2], [4.4, -8], [5.6, -2.4], [0, -1.6]]);
   return strokes([put([[-2, -4], [-2 - 2.6 * stride, -0.5], [-2 - 0.6 * stride, 0.2]]), put([[2, -4], [2 + 2.2 * stride, -0.2], [2 + 4.6 * stride, 0.2]])], 2 * Math.sqrt(s)) + (cls ? solid(robe, cls, 2, true) + strokes([put([[-1.6, -9], [-2.4, -3]]), put([[1.8, -9], [2.4, -3]])], 1.3) : blot(robe)) + head(x + lean * s, y - 20.7 * s, 3 * s); };
 /** A shawl over the head and back of someone who looks to the right; the face stays free. */
-const shawl = (x: number, y: number, h: number, cls: string) => solid(move([[3.4, -23.4], [1.2, -24.8], [-1.6, -23.8], [-3, -20.4], [-4.4, -16], [-5.8, -9.8], [-1.8, -8.4], [1.4, -12.4], [2.6, -16.6], [0.8, -18.6], [0.6, -20.8], [1.6, -22.6]], x, y, h / 24), cls, 2, true);
+export const shawl = (x: number, y: number, h: number, cls: string) => solid(move([[3.4, -23.4], [1.2, -24.8], [-1.6, -23.8], [-3, -20.4], [-4.4, -16], [-5.8, -9.8], [-1.8, -8.4], [1.4, -12.4], [2.6, -16.6], [0.8, -18.6], [0.6, -20.8], [1.6, -22.6]], x, y, h / 24), cls, 2, true);
 /** A scarf tied close over the hair of a head with its middle on (x, y), for a person of h units, with one end on the shoulder (side 1: on the right). The face stays free. */
-const scarf = (x: number, y: number, h: number, cls: string, side: 1 | -1 = -1) => { const s = h / 24; const put = (pts: P[], d: number) => move(pts, x, y, d * s, s); return soft(put([[-3.3, -0.4], [-2.5, 0.2], [-2.3, 2.6], [-2.6, 5.6], [-4.4, 5.4], [-4, 2.4]], -side), cls, 1.6) + soft(put([[-3.3, 0.1], [-3.2, -1.9], [-1.8, -3.5], [0, -3.9], [1.8, -3.5], [3.2, -1.9], [3.3, 0.1], [1.7, -1.2], [0, -1.6], [-1.7, -1.2]], 1), cls, 1.7); };
+export const scarf = (x: number, y: number, h: number, cls: string, side: 1 | -1 = -1) => { const s = h / 24; const put = (pts: P[], d: number) => move(pts, x, y, d * s, s); return soft(put([[-3.3, -0.4], [-2.5, 0.2], [-2.3, 2.6], [-2.6, 5.6], [-4.4, 5.4], [-4, 2.4]], -side), cls, 1.6) + soft(put([[-3.3, 0.1], [-3.2, -1.9], [-1.8, -3.5], [0, -3.9], [1.8, -3.5], [3.2, -1.9], [3.3, 0.1], [1.7, -1.2], [0, -1.6], [-1.7, -1.2]], 1), cls, 1.7); };
 
 // ---------- Joshua 2: inside the house on the wall Rahab ties the red cord in the window; it is still early, and outside the land lies quiet ----------
 const inTheWindow = (): Opening => {
