@@ -42,14 +42,14 @@ check:
       - { zh: "就睡了", en: "then he slept" }
     answer: 0
     explain: { zh: "亚当活了九百三十岁，玛土撒拉活了九百六十九岁，两个人的记载都以“就死了”结尾（创 5:5, 27）。", en: "Adam lived 930 years and Methuselah 969, and both records end with “then he died” (Genesis 5:5, 27)." }
-  - q: { zh: "创世记 5 章说以诺怎样了？", en: "What does Genesis 5 say happened to Enoch?" }
+  - q: { zh: "以诺的记载，和亚当、玛土撒拉的记载有什么不同？", en: "How does the record of Enoch differ from those of Adam and Methuselah?" }
     section: 2
     options:
-      - { zh: "他造了一座城，叫以诺城", en: "He built a city named Enoch" }
-      - { zh: "他与神同行，神将他取去", en: "He walked with God, and God took him" }
-      - { zh: "他活到九百六十九岁才死", en: "He lived to nine hundred sixty-nine" }
+      - { zh: "没有提到他的儿女", en: "It does not mention his children" }
+      - { zh: "没有用“就死了”结尾", en: "It does not end with “then he died”" }
+      - { zh: "没有说他和神的关系", en: "It does not speak of him and God" }
     answer: 1
-    explain: { zh: "创世记 5 章的家谱一再说“就死了”，讲到以诺却不一样：“以诺与神同行，神将他取去，他就不在世了”（创 5:24）。活到九百六十九岁的是他儿子玛土撒拉；以诺城是该隐为儿子以诺建的（4:17），那是另一个以诺。", en: "The genealogy of Genesis 5 keeps saying “then he died,” but the record of Enoch is different: “Enoch walked with God, and he was not found, for God took him” (Genesis 5:24). His son Methuselah lived 969 years; the city of Enoch was built by Cain for a different Enoch, his son (4:17)." }
+    explain: { zh: "以诺的记载这样结尾：“以诺与神同行，神将他取去，他就不在世了”（创 5:24）。经文提到他的儿女，也两次说他与神同行（5:22, 24）。", en: "Enoch's record ends this way: “Enoch walked with God, and he was not found, for God took him” (Genesis 5:24). The text mentions his children and says twice that he walked with God (5:22, 24)." }
   - type: cloze
     section: 3
     verse: Genesis 5:22
@@ -105,7 +105,7 @@ sources:
     supports: { zh: "第 1 章第 9 节有犹大书 14-15 节引用的话", en: "Chapter 1, verse 9 has the words quoted in Jude 14-15" }
 ---
 
-## 一长串“就死了” | A long list of “then he died”
+## 创世记 5 章的家谱 | The genealogy of Genesis 5
 
 创世记 5 章开头说：“亚当的后代记在下面”（创 5:1），接着一代一代地列出名字和年岁。亚当“共活了九百三十岁就死了”（创 5:5），连最长寿的玛土撒拉，也是“共活了九百六十九岁就死了”（创 5:27）。<br>
 Genesis 5 begins, “This is the book of the generations of Adam” (Genesis 5:1), and then lists names and ages generation by generation. “All the days that Adam lived were nine hundred thirty years, then he died” (Genesis 5:5); even Methuselah, who lived longest, ends the same way: “All the days of Methuselah were nine hundred sixty-nine years, then he died” (Genesis 5:27).
@@ -116,12 +116,12 @@ The chapter seems to remind readers that since sin entered the world, death come
 至于这些很长的年岁，基督徒有不同的理解，有人按字面理解，也有人认为这些数字另有用意。“怎样读圣经里的家谱”一课谈了这些问题。<br>
 Christians understand these long lifespans in different ways: some read them literally, while others think the numbers serve another purpose. The lesson on reading the genealogies discusses these questions.
 
-## 以诺与神同行 | Enoch walked with God
+## 以诺的记载不一样 | Enoch's record is different
 
 在这一串名字当中，以诺的记载不一样：“以诺生玛土撒拉之后，与神同行三百年，并且生儿养女。”（创 5:22）。“以诺与神同行，神将他取去，他就不在世了。”（创 5:24）。<br>
 In this list of names, the record of Enoch stands out: “After Methuselah’s birth, Enoch walked with God for three hundred years, and became the father of more sons and daughters” (Genesis 5:22). “Enoch walked with God, and he was not found, for God took him” (Genesis 5:24).
 
-## 在生儿养女的年日里 | In the years of raising children
+## 以诺的日常生活 | Enoch's daily life
 
 以诺没有离开家庭和日常生活去修行；他是在生儿养女的年日里与神同行。<br>
 Enoch did not leave family and daily life behind to pursue holiness; he walked with God through the years of raising children.
@@ -129,7 +129,7 @@ Enoch did not leave family and daily life behind to pursue holiness; he walked w
 后来挪亚也是这样：“挪亚与神同行。”（创 6:9）。“该隐、挪亚和巴别塔：罪的扩散和神的保守”一课讲了这一段的其他故事。<br>
 Later Noah did the same: “Noah walked with God” (Genesis 6:9). The lesson on Cain, Noah, and Babel tells the other stories of this period.
 
-## 因着信被接去 | Taken by faith
+## 希伯来书怎样说以诺 | What Hebrews says about Enoch
 
 希伯来书说：“以诺因着信，被接去，不至于见死，人也找不着他，因为神已经把他接去了；只是他被接去以先，已经得了神喜悦他的明证。”<br>
 Hebrews says, “By faith, Enoch was taken away, so that he wouldn’t see death, and he was not found, because God translated him. For he has had testimony given to him that before his translation he had been well pleasing to God.”

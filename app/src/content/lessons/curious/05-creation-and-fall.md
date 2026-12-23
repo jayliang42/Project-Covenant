@@ -29,21 +29,21 @@ reflect:
   - zh: 当人犯罪躲藏之后，神说的第一句话是“你在哪里？”（创 3:9）。这显明神怎样的心意？
     en: After humanity hid in shame, God's first question was "Where are you?" (Genesis 3:9). What does that question reveal about God's heart?
 check:
-  - q: { zh: "《创世记》第 1–3 章对世界的哪两面都有交代？", en: "Which two sides of the world does Genesis 1–3 give an account of?" }
+  - q: { zh: "许多基督徒认为，如果世界没有出过问题，什么就说不通？", en: "Many Christians think that if nothing has gone wrong with the world, what makes no sense?" }
     section: 1
     options:
-      - { zh: "世界的美和世界的痛", en: "Its beauty and its pain" }
-      - { zh: "天上的星和海里的鱼", en: "Its stars and its fish" }
-      - { zh: "古代的王和今天的人", en: "Its kings and its people today" }
+      - { zh: "苦难和邪恶", en: "Suffering and evil" }
+      - { zh: "美和道德尊严", en: "Beauty and moral dignity" }
+      - { zh: "星空和海洋", en: "The night sky and the sea" }
     answer: 0
-    explain: { zh: "这一段说，世界一面很美，一面很痛。《创世记》第 1–3 章对这两面都有交代。", en: "This section says the world has a beautiful side and a painful side, and that Genesis 1–3 gives an account of both." }
+    explain: { zh: "这一段讲了两面。如果世界只是物质偶然碰撞的结果，美和道德尊严很难解释。如果世界没有出过问题，苦难和邪恶说不通。《创世记》第 1–3 章对这两面都有交代。", en: "This section gives two sides. If the world is only matter colliding by chance, beauty and moral dignity are hard to explain. If nothing has gone wrong, suffering and evil make no sense. Genesis 1–3 gives an account of both." }
   - type: cloze
     section: 2
     verse: Genesis 1:27
     blank: { zh: "造男造女", en: "male and female" }
     options:
       - { zh: "造君造民", en: "kings and subjects" }
-      - { zh: "造天造地", en: "sky and sea" }
+      - { zh: "造天造地", en: "heaven and earth" }
     explain: { zh: "经文说男和女都是神照着自己的形像造的，没有把君王单独分出来。", en: "The verse says God made both male and female in his own image. It does not set kings apart." }
   - q: { zh: "在《创世记》第 1 章里，“人按着神的形像被造”包含哪一个重要的意思？", en: "In Genesis 1, what is a central meaning of humans being made \"in the image of God\"?" }
     section: 3
@@ -83,8 +83,8 @@ check:
       - { zh: "人听见神在园中的声音", en: "The man and woman hear God in the garden" }
       - { zh: "他们藏在树木中", en: "They hide among the trees" }
       - { zh: "神问：“你在哪里？”", en: "God asks, “Where are you?”" }
-      - { zh: "那人说他害怕，就藏了", en: "The man says he was afraid and hid" }
-    explain: { zh: "人先躲藏，神后来呼唤。那人回答以后，才说出他害怕（创 3:8-10）。", en: "The people hid first, and then God called. Only in his answer does the man say that he was afraid (Genesis 3:8-10)." }
+      - { zh: "那人回答说，他因为害怕才藏起来", en: "The man answers that he hid because he was afraid" }
+    explain: { zh: "人先躲藏，神后来呼唤。那人回答的时候，才说出他害怕（创 3:8-10）。", en: "The people hid first, and then God called. Only in his answer does the man say that he was afraid (Genesis 3:8-10)." }
 further:
   - label: { zh: "三一之爱中的创造（双语研读笔记 Part 1）", en: "Creation from Triune Love (Part 1)" }
     path: Bilingual_Notes/2026-01-28_Wednesday_Creation_from_Triune_Love_Part_1.md
@@ -120,12 +120,12 @@ Many Christians think that if the world is only the result of matter colliding b
 《创世记》第 1 章里，神创造万物，一再说“神看着是好的”。造人的时候，经文说神“照着自己的形像造人……造男造女”。<br>
 In Genesis 1, God creates all things and says again and again that it is "good." When he makes humans, the text says God made them "in his own image... male and female."
 
-## 人的尊严 | Human dignity
+## 谁有神的形像？ | Who bears God's image?
 
 在古代近东的王权观念里，君王被看作神明的“形像”和代表。《创世记》却说，**每一个普通人，无论男女、贫富、强弱，都有创造主的形像**。人的尊严、平等和良心都以此为根基。<br>
 In ancient Near Eastern ideas about kingship, the king was seen as the "image" and representative of a god. Genesis says that **every ordinary person, male or female, rich or poor, strong or weak, bears the Creator's image**. Human dignity, equality, and conscience rest on this.
 
-## 信任破裂，四种关系受损 | Trust breaks and four relationships are damaged
+## 信任破裂以后 | After trust breaks
 
 《创世记》第 3 章讲这一切是怎么坏的：人不再信任神的良善，想自己作主，自己定义善恶。人与神之间的信任一断，四种关系跟着受损：<br>
 Genesis 3 tells how things went wrong: humans stopped trusting God's goodness and wanted to rule themselves and define good and evil on their own. Once trust with God broke, four relationships were damaged with it:
@@ -139,7 +139,7 @@ Genesis 3 tells how things went wrong: humans stopped trusting God's goodness an
 4. **人与大地**：劳动成了汗流满面的重担，地里长出荆棘。<br>
    **With the earth**: Work became sweat and burden, and the ground grew thorns.
 
-## 神问：“你在哪里？” | God asks, "Where are you?"
+## 神来找人 | God comes looking
 
 人听见神在园中行走，就躲了起来（创 3:8）。神对他们说的第一句话是<strong>“你在哪里？”</strong>，是在找人。<br>
 The humans heard God walking in the garden and hid (Genesis 3:8). His first words to them were **"Where are you?"** He was looking for them.

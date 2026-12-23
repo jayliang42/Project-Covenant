@@ -32,8 +32,8 @@ check:
     verse: Genesis 18:14
     blank: { zh: "难成", en: "too hard for" }
     options:
-      - { zh: "忘记", en: "forgotten by" }
-      - { zh: "看不见", en: "hidden from" }
+      - { zh: "喜悦", en: "pleasing to" }
+      - { zh: "容易", en: "easy for" }
     explain: { zh: "撒拉听见要生儿子，就在帐棚里暗笑。神用一个问题回应她，意思是在他没有难成的事。", en: "Sarah laughed inside the tent when she heard she would have a son. God answered with a question, which means that nothing is too hard for him." }
   - q: { zh: "神眷顾亚伯拉罕，为要叫他吩咐众子和眷属做什么？", en: "God chose Abraham so that he would command his children and household to do what?" }
     section: 2
@@ -42,7 +42,7 @@ check:
       - { zh: "搬进城里，积蓄财物", en: "Move into the city and gather wealth" }
       - { zh: "建造坚城，抵挡仇敌", en: "Build strong walls against enemies" }
     answer: 0
-    explain: { zh: "见创世记 18:19。亚伯拉罕的家要学习公义，所以神把审判的事告诉他。", en: "See Genesis 18:19. Abraham's household was to learn justice, and God told him about the coming judgment." }
+    explain: { zh: "见创世记 18:19。亚伯拉罕的家要学习公义，所以神把审判的事告诉他。", en: "See Genesis 18:19. Abraham's household was to learn justice, so God told him about the coming judgment." }
   - q: { zh: "亚伯拉罕认为，审判全地的主不会做什么事？", en: "What did Abraham believe the Judge of all the earth would not do?" }
     section: 3
     options:
@@ -77,7 +77,7 @@ check:
     explain: { zh: "经文总结说：神毁灭平原诸城的时候，“他记念亚伯拉罕”，就打发罗得从倾覆之中出来（创 19:29）。罗得得救，和亚伯拉罕的代求有关。", en: "The text sums up: when God destroyed the cities of the plain, he remembered Abraham and sent Lot out of the overthrow (Genesis 19:29). Lot's rescue is tied to Abraham's intercession." }
   - type: match
     section: 7
-    q: { zh: "这一段讲到四个人为别人祈求。谁配哪一句？", en: "This section names four who prayed or taught prayer for others. Which line fits each?" }
+    q: { zh: "这一段讲到四个人，他们为别人祈求，或者劝人为别人祈求。谁配哪一句？", en: "This section names four who prayed for others or urged people to do so. Which line fits each?" }
     pairs:
       - { left: { zh: "亚伯拉罕", en: "Abraham" }, right: { zh: "为所多玛求情", en: "Pleaded for Sodom" } }
       - { left: { zh: "摩西", en: "Moses" }, right: { zh: "为犯罪的以色列人恳求", en: "Pleaded for Israel after they sinned" } }
@@ -117,7 +117,7 @@ Abraham said, “See now, I have taken it on myself to speak to the Lord, althou
 最后亚伯拉罕说：“求主不要动怒，我再说这一次，假若在那里见有十个呢？”神回答：“为这十个的缘故，我也不毁灭那城”（创 18:32）。<br>
 Finally Abraham said, “Oh don't let the Lord be angry, and I will speak just once more. What if ten are found there?” The Lord answered, “I will not destroy it for the ten's sake” (Genesis 18:32).
 
-## 神记念亚伯拉罕 | God remembered Abraham
+## 罗得被领出来 | Lot is brought out
 
 后来，那城里连十个义人也没有。可是天使拉着亚伯拉罕的侄子罗得和他家人的手，“因为耶和华怜恤罗得”，把他们领出城外（创 19:16）。“当神毁灭平原诸城的时候，他记念亚伯拉罕……就打发罗得从倾覆之中出来”（创 19:29）。<br>
 In the end not even ten righteous people were found. Yet the angels took the hands of Abraham's nephew Lot and his family, “Yahweh being merciful to him,” and brought them out of the city (Genesis 19:16). “When God destroyed the cities of the plain, God remembered Abraham, and sent Lot out of the middle of the overthrow” (Genesis 19:29).

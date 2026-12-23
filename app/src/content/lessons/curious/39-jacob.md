@@ -30,14 +30,14 @@ reflect:
   - { zh: "雅各醒来说：“耶和华真在这里，我竟不知道！”你有没有在很低落的时候，后来才发现神其实在那里？", en: "Jacob woke and said, “Surely Yahweh is in this place, and I didn't know it.” Have you ever found, looking back on a low point, that God was there?" }
   - { zh: "雅各抓住那人说：“你不给我祝福，我就不容你去。”雅各一生都在抓，这一次抓住的有什么不同？", en: "Jacob held on and said, “I won’t let you go unless you bless me.” Jacob had been grasping all his life. What is different about what he holds on to this time?" }
 check:
-  - q: { zh: "弟弟出生的时候，手里抓住什么，所以起名叫雅各？", en: "What was the younger twin holding when he was born, so that he was named Jacob?" }
+  - q: { zh: "孩子出生以前，耶和华对利百加怎样说这两个儿子？", en: "Before the birth, what did Yahweh tell Rebekah about her two sons?" }
     section: 1
     options:
-      - { zh: "以扫的脚跟", en: "Esau's heel" }
-      - { zh: "以扫的头发", en: "Esau's hair" }
-      - { zh: "母亲的手指", en: "His mother's finger" }
-    answer: 0
-    explain: { zh: "双胞胎出生时，弟弟随后出来，“手抓住以扫的脚跟，因此给他起名叫雅各”（创 25:26）。", en: "The younger twin came out second, “and his hand had hold on Esau's heel. He was named Jacob” (Genesis 25:26)." }
+      - { zh: "小的要服事大的", en: "The younger will serve the elder" }
+      - { zh: "大的要服事小的", en: "The elder will serve the younger" }
+      - { zh: "两个要一同作王", en: "The two will rule together" }
+    answer: 1
+    explain: { zh: "耶和华说：“将来大的要服事小的”（创 25:23）。以扫先出生，是大的。雅各随后出来，是小的。这句话在他们出生以前就说了。", en: "Yahweh said, “The elder will serve the younger” (Genesis 25:23). Esau was born first and was the elder; Jacob came second. These words were spoken before they were born." }
   - type: order
     section: 2
     q: { zh: "雅各为什么要逃走？把这四件事按先后排好。", en: "Why did Jacob have to flee? Put these four events in order." }
@@ -79,14 +79,14 @@ check:
       - { zh: "他的灯", en: "His lamp" }
     answer: 0
     explain: { zh: "雅各逃走时只有一根杖，回来时成了两队人（创 32:10）。他说这都出于神的慈爱，他一点也不配得。", en: "Jacob left with only a staff and came back as two companies (Genesis 32:10). He said this came from God's kindness, and that he was not worthy of it." }
-  - q: { zh: "雅各和那人摔跤以后，有什么改变？", en: "What changed for Jacob after he wrestled with the man?" }
+  - q: { zh: "雅各和那人摔跤的时候，为什么抓住不放？", en: "As Jacob wrestled with the man, why did he hold on and not let go?" }
     section: 7
     options:
-      - { zh: "他和哥哥以扫立约，把地分开", en: "He made a treaty with Esau to divide the land" }
-      - { zh: "名字改为以色列，大腿也瘸了", en: "He was renamed Israel and left limping" }
-      - { zh: "他得到父亲以撒的祝福", en: "He received his father Isaac's blessing" }
+      - { zh: "要问出以扫走到了哪里", en: "He wanted to learn where Esau was" }
+      - { zh: "要那人给他祝福", en: "He wanted the man to bless him" }
+      - { zh: "要拦住那人过河", en: "He wanted to keep him from the river" }
     answer: 1
-    explain: { zh: "那人说：“你的名不要再叫雅各，要叫以色列”（创 32:28），雅各“经过毘努伊勒，他的大腿就瘸了”（创 32:31）。父亲的祝福是他早年骗来的（27 章）。", en: "The man said, “Your name will no longer be called Jacob, but Israel” (Genesis 32:28), and as he passed Peniel he was limping because of his thigh (Genesis 32:31). The father's blessing he had obtained by deceit years earlier (chapter 27)." }
+    explain: { zh: "雅各说：“你不给我祝福，我就不容你去”（创 32:26）。那人给他改名叫以色列（32:28），也在那里给他祝福（32:29）。雅各离开的时候，大腿瘸了（32:31）。", en: "Jacob said, “I won't let you go unless you bless me” (Genesis 32:26). The man renamed him Israel (32:28) and blessed him there (32:29). Jacob was limping when he left (32:31)." }
   - q: { zh: "雅各说，见了以扫的面，如同见了什么？", en: "Jacob said that seeing Esau's face was like seeing what?" }
     section: 8
     options:
@@ -104,7 +104,7 @@ check:
     explain: { zh: "雅各逃亡的时候，神应许领他回来。过了二十年，雅各回到这地，也和哥哥和好了。", en: "While Jacob was fleeing, God promised to bring him back. Twenty years later he returned to this land and was reconciled with his brother." }
 ---
 
-## 抓住脚跟 | Grabbing the heel
+## 双胞胎出生 | The birth of twins
 
 以撒的妻子利百加怀了双胞胎。耶和华对她说：“两国在你腹内；两族要从你身上出来。这族必强于那族；将来大的要服事小的”（创 25:23）。<br>
 Isaac's wife Rebekah was carrying twins. Yahweh told her, “Two nations are in your womb. Two peoples will be separated from your body. The one people will be stronger than the other people. The elder will serve the younger” (Genesis 25:23).
@@ -120,10 +120,10 @@ Jacob spent his life grabbing. When Esau came home hungry, Jacob traded him a bo
 父亲以撒年老眼花，雅各在母亲的安排下扮成以扫，对父亲说：“我是你的长子以扫”（创 27:19），骗得了父亲的祝福。<br>
 When their father Isaac was old and nearly blind, Jacob, at his mother's urging, dressed up as Esau and told his father, “I am Esau your firstborn” (Genesis 27:19), and took the blessing by deceit.
 
-以扫知道以后，心里说：“我要杀我的兄弟雅各”（创 27:41）。雅各只好逃到远方的舅舅拉班那里。<br>
-When Esau found out, he said in his heart, “I will kill my brother Jacob” (Genesis 27:41). Jacob had to flee to his uncle Laban, far away.
+以扫知道以后，心里说：“我要杀我的兄弟雅各”（创 27:41）。雅各只好逃往远方的哈兰，去舅舅拉班那里（创 27:43）。<br>
+When Esau found out, he said in his heart, “I will kill my brother Jacob” (Genesis 27:41). Jacob had to flee to his uncle Laban in Haran, far away (Genesis 27:43).
 
-## 旷野里的梯子 | A stairway in the wilderness
+## 逃亡路上的梦 | A dream on the way
 
 逃亡的路上，雅各枕着石头睡觉，“梦见一个梯子立在地上，梯子的头顶着天，有神的使者在梯子上，上去下来”（创 28:12）。<br>
 On the run, Jacob slept with a stone for a pillow, and “dreamed and saw a stairway set upon the earth, and its top reached to heaven. Behold, the angels of God were ascending and descending on it” (Genesis 28:12).

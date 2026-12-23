@@ -78,14 +78,13 @@ check:
     answer: 2
     explain: { zh: "巴别塔在创世记 11 章，接着 12:1-3 神呼召亚伯拉罕，应许地上的万族都要因他得福。与挪亚立约在巴别塔之前（9 章），西奈山的律法要到出埃及记才出现。", en: "Babel is in Genesis 11; right after, in 12:1-3, God calls Abraham and promises that all the families of the earth will be blessed through him. The covenant with Noah comes earlier (chapter 9), and the law at Sinai not until Exodus." }
   - type: order
-    q: { zh: "把这五件事按创世记的先后排好。", en: "Put these five events in the order Genesis gives." }
+    q: { zh: "回到第一个故事：该隐和神之间的这几件事，先后是怎样的？", en: "Go back to the first story. In what order did these things happen between Cain and God?" }
     items:
-      - { zh: "该隐杀了弟弟亚伯", en: "Cain kills his brother Abel" }
-      - { zh: "挪亚造方舟", en: "Noah builds the ark" }
-      - { zh: "神以虹作立约的记号", en: "God makes the rainbow a covenant sign" }
-      - { zh: "人在巴别造城和塔", en: "People build a city and tower at Babel" }
-      - { zh: "神呼召亚伯拉罕", en: "God calls Abraham" }
-    explain: { zh: "该隐在第 4 章，方舟在第 6 章，虹在第 9 章，巴别塔在第 11 章，亚伯拉罕蒙召在第 12 章。", en: "Cain is in chapter 4, the ark in chapter 6, the rainbow in chapter 9, Babel in chapter 11, and the call of Abraham in chapter 12." }
+      - { zh: "神警告该隐，罪伏在门前", en: "God warns Cain that sin is at the door" }
+      - { zh: "该隐在田间杀了亚伯", en: "Cain kills Abel in the field" }
+      - { zh: "神问该隐，亚伯在哪里", en: "God asks Cain where Abel is" }
+      - { zh: "神给该隐立了一个记号", en: "God puts a mark on Cain" }
+    explain: { zh: "见创世记 4:7-15。神在该隐动手以前就警告他，事后又来问他。该隐犯了罪，神仍然立记号保护他。", en: "See Genesis 4:7-15. God warned Cain before he acted and came to question him afterwards. Cain had sinned, and God still put a mark on him to protect him." }
 sources:
   - label: { zh: "楔形文字：宗教（《考古》杂志，2016 年 5/6 月号）", en: "Cuneiform: Religion (Archaeology magazine, May/June 2016)" }
     url: "https://archaeology.org/issues/online/collection/cuneiform-religion"
@@ -119,7 +118,7 @@ God's response was judgment, but the text first says he was grieved. Then: “Bu
 神叫挪亚造方舟，保全他一家和各样的动物。<br>
 God told Noah to build an ark to save his family and every kind of animal.
 
-## 云彩中的记号 | A sign in the clouds
+## 神和挪亚立约 | God's covenant with Noah
 
 洪水以后，神和挪亚以及一切活物立约：“我把虹放在云彩中，这就可作我与地立约的记号了……水就再不泛滥、毁坏一切有血肉的物了”（创 9:13-15）。<br>
 After the flood God made a covenant with Noah and every living creature: “I set my rainbow in the cloud, and it will be a sign of a covenant between me and the earth ... the waters will no more become a flood to destroy all flesh” (Genesis 9:13-15).
@@ -152,7 +151,7 @@ After the flood people gathered and said, “Come, let's build ourselves a city,
 希伯来文“巴别”和“变乱”（balal）发音相近，这是一个文字游戏。学者常把这个故事和巴比伦城里的阶梯式神庙塔联系起来。<br>
 In Hebrew “Babel” sounds like balal, “to confuse,” a play on words. Scholars often connect the story with the stepped temple towers of Babylon.
 
-## 接下来是亚伯拉罕 | Then comes Abraham
+## 巴别塔之后 | After Babel
 
 创世记 1–11 章讲的罪越来越扩散：从一对夫妻，到一个家庭，到全地，再到人联合起来要“传扬我们的名”。紧接着第 12 章，神呼召亚伯拉罕，应许要叫他的名为大，并且“地上的万族都要因你得福”（创 12:3）。<br>
 Genesis 1–11 shows sin spreading further and further: from a couple, to a family, to the whole earth, to people uniting to “make a name for ourselves.” Then in chapter 12 God calls Abraham, promises to make his name great, and says, “All the families of the earth will be blessed through you” (Genesis 12:3).

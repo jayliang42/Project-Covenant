@@ -54,14 +54,14 @@ check:
       - { zh: "神赐福", en: "God blesses" }
     answer: 0
     explain: { zh: "和合本注明“就是神听见的意思”，因为“耶和华听见了你的苦情”（创 16:11）。", en: "The Chinese Union Version notes that it means “God hears,” because “Yahweh has heard your affliction” (Genesis 16:11)." }
-  - q: { zh: "夏甲给对她说话的耶和华起了什么名字？", en: "What name did Hagar give to Yahweh who spoke to her?" }
+  - q: { zh: "夏甲给神起这个名字的时候，她的处境怎样？", en: "What was Hagar's situation when she gave God this name?" }
     section: 4
     options:
-      - { zh: "全能的神", en: "God Almighty" }
-      - { zh: "耶和华以勒", en: "Yahweh Will Provide" }
-      - { zh: "看顾人的神", en: "A God who sees" }
-    answer: 2
-    explain: { zh: "夏甲逃到旷野，耶和华的使者在泉水旁找到她。她称那对她说话的耶和华为“看顾人的神”（创 16:13）。“全能的神”是神向亚伯拉罕的自称（创 17:1），“耶和华以勒”是亚伯拉罕在摩利亚山起的名（创 22:14）。", en: "Hagar fled to the wilderness, and the angel of Yahweh found her by a spring. She called Yahweh who spoke to her “a God who sees” (Genesis 16:13). “God Almighty” is how God named himself to Abraham (Genesis 17:1); “Yahweh Will Provide” is Abraham's name for Mount Moriah (Genesis 22:14)." }
+      - { zh: "她生了孩子，和撒莱和好了", en: "She had her baby and was at peace with Sarai" }
+      - { zh: "她被主母苦待，逃到旷野", en: "She had been mistreated and had fled to the wilderness" }
+      - { zh: "她得了自由，回到埃及老家", en: "She had been set free and was home in Egypt" }
+    answer: 1
+    explain: { zh: "夏甲怀了孕，被撒莱苦待，逃到旷野。耶和华的使者在水泉旁找到她。她在那里称神为“看顾人的神”（创 16:6-13）。那时孩子还没有出生。", en: "Hagar was pregnant, Sarai had mistreated her, and she had fled to the wilderness. The angel of Yahweh found her by a spring. There she called him “a God who sees” (Genesis 16:6-13). Her child was not yet born." }
   - q: { zh: "亚伯拉罕忧愁的时候，神应许以实玛利什么？", en: "When Abraham was troubled, what did God promise about Ishmael?" }
     section: 5
     options:
@@ -84,9 +84,9 @@ check:
     pairs:
       - { left: { zh: "撒莱", en: "Sarai" }, right: { zh: "苦待自己的使女", en: "Mistreated her servant" } }
       - { left: { zh: "亚伯拉罕", en: "Abraham" }, right: { zh: "拿饼和水，打发人走", en: "Gave bread and water and sent someone away" } }
-      - { left: { zh: "夏甲", en: "Hagar" }, right: { zh: "称神为“看顾人的神”", en: "Called God “a God who sees”" } }
+      - { left: { zh: "夏甲", en: "Hagar" }, right: { zh: "放声大哭，后来看见一口水井", en: "Wept aloud, then saw a well of water" } }
       - { left: { zh: "神的使者", en: "The angel of God" }, right: { zh: "从天上呼叫，叫人不要害怕", en: "Called from the sky, “Don't be afraid”" } }
-    explain: { zh: "撒莱苦待夏甲（创 16:6），亚伯拉罕打发她走（21:14）。神的使者两次对她说话。她称耶和华为“看顾人的神”（16:13；21:17）。", en: "Sarai mistreated Hagar (Genesis 16:6), and Abraham sent her away (21:14). An angel spoke to her both times. She called Yahweh “a God who sees” (16:13; 21:17)." }
+    explain: { zh: "撒莱苦待夏甲（创 16:6），亚伯拉罕打发她走（21:14）。神的使者两次对她说话。孩子快要死的时候，夏甲放声大哭，神使她看见一口水井（21:16-19）。", en: "Sarai mistreated Hagar (Genesis 16:6), and Abraham sent her away (21:14). An angel spoke to her both times. When the boy was close to death, Hagar wept aloud, and God showed her a well (21:16-19)." }
 ---
 
 ## 一个没有选择的使女 | A servant with no choice
@@ -105,7 +105,7 @@ When Hagar conceived, “her mistress was despised in her eyes.” Abram told Sa
 ## 以实玛利这个名字 | The name Ishmael
 
 神的使者应许夏甲要生一个儿子，“可以给他起名叫以实玛利（就是神听见的意思），因为耶和华听见了你的苦情”（创 16:11）。<br>
-The angel promised Hagar that she would bear a son: “You shall call his name Ishmael, because Yahweh has heard your affliction” (Genesis 16:11).
+The angel promised Hagar that she would bear a son: “You shall call his name Ishmael, because Yahweh has heard your affliction” (Genesis 16:11). The name Ishmael means “God hears.”
 
 使者也叫她回到撒莱那里，服在她手下（创 16:9）。这句话是当时对夏甲说的，并没有叫今天受伤害的人回到伤害他们的人那里。<br>
 The angel also told her to go back to Sarai and submit to her (Genesis 16:9). Those words were spoken to Hagar then; they do not tell people who are being hurt today to return to those who hurt them.

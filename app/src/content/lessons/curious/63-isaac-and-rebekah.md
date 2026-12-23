@@ -77,7 +77,7 @@ check:
     blank: { zh: "宽阔之地", en: "has made room" }
     options:
       - { zh: "坚固之城", en: "has built walls" }
-      - { zh: "及时之雨", en: "has sent rain" }
+      - { zh: "争竞之地", en: "has brought strife" }
     explain: { zh: "利河伯就是宽阔的意思。以撒一再让出水井，最后得了一口没有人来争的井。", en: "Rehoboth means a broad place. Isaac gave up well after well and at last had one that no one argued over." }
   - type: match
     section: 7
@@ -110,7 +110,7 @@ The servant prayed, “Yahweh, the God of my master Abraham, please give me succ
 家人问利百加：“你和这人同去吗？”她说：“我去”（创 24:58）。以撒娶了她，“并且爱她。以撒自从他母亲不在了，这才得了安慰”（创 24:67）。<br>
 Her family asked Rebekah, “Will you go with this man?” She said, “I will go” (Genesis 24:58). Isaac married her, “He loved her. So Isaac was comforted after his mother's death” (Genesis 24:67).
 
-## 为不生育的妻子祷告 | Praying for a childless wife
+## 等候孩子的年月 | Years of waiting for a child
 
 和撒拉一样，利百加也不生育。“以撒因他妻子不生育，就为她祈求耶和华；耶和华应允他的祈求”（创 25:21）。神对利百加说：“两国在你腹内……将来大的要服事小的”（创 25:23）。她生了以扫和雅各。<br>
 Like Sarah, Rebekah could not have children. “Isaac entreated Yahweh for his wife, because she was barren. Yahweh was entreated by him” (Genesis 25:21). God told Rebekah, “Two nations are in your womb ... The elder will serve the younger” (Genesis 25:23). She bore Esau and Jacob.
@@ -124,7 +124,7 @@ God appeared to Isaac and renewed the promise to Abraham: “I will be with you,
 The Philistines had stopped up Abraham's wells, and Isaac dug them again. When herdsmen quarrelled over wells, he moved on and dug another.
 
 最后，“他们不为这井争竞了，他就给那井起名叫利河伯（就是宽阔的意思）。他说：耶和华现在给我们宽阔之地”（创 26:22）。<br>
-At last “They didn't argue over that one. He called it Rehoboth. He said, ‘For now Yahweh has made room for us’” (Genesis 26:22).
+At last “They didn't argue over that one. He called it Rehoboth. He said, ‘For now Yahweh has made room for us’” (Genesis 26:22). The name Rehoboth means a broad place.
 
 ## 一个不完美的家 | An imperfect family
 

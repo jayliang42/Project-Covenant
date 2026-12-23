@@ -89,15 +89,14 @@ check:
       - { zh: "从亚伯拉罕蒙召开始，到耶稣复活结束", en: "From Abraham's call to Jesus' resurrection" }
     answer: 1
     explain: { zh: "《创世记》第 1–2 章和《启示录》第 21–22 章首尾呼应，中间讲的是从创造走到新创造的过程。", en: "Genesis 1–2 and Revelation 21–22 open and close the story, and everything between follows the path from one to the other." }
-  - type: order
-    q: { zh: "六幕都读完了。把这五件事按故事的先后排好。", en: "You have read all six acts. Put these five events in the order of the story." }
-    items:
-      - { zh: "神创造天地", en: "God creates the heavens and the earth" }
-      - { zh: "神呼召亚伯拉罕", en: "God calls Abraham" }
-      - { zh: "以色列人被掳到外邦", en: "Israel goes into exile" }
-      - { zh: "耶稣从死里复活", en: "Jesus rises from the dead" }
-      - { zh: "门徒把好消息带到万国", en: "His followers carry the good news to the nations" }
-    explain: { zh: "这五件事分别在第一幕、第三幕、第三幕、第四幕和第五幕。第二幕是人的失落，第六幕是新创造。", en: "These five events belong to Acts 1, 3, 3, 4 and 5. Act 2 is the fall, and Act 6 is the new creation." }
+  - type: match
+    q: { zh: "六幕都读完了。下面四句经文，各出自哪一幕？", en: "You have read all six acts. Which act does each of these four lines come from?" }
+    pairs:
+      - { left: { zh: "“地必为你的缘故受咒诅”", en: "“The ground is cursed for your sake”" }, right: { zh: "第二幕：失落", en: "Act 2: The fall" } }
+      - { left: { zh: "“求你为我们立一个王治理我们”", en: "“Now make us a king to judge us”" }, right: { zh: "第三幕：应许与以色列", en: "Act 3: Promise and Israel" } }
+      - { left: { zh: "“他不在这里，照他所说的，已经复活了”", en: "“He is not here, for he has risen”" }, right: { zh: "第四幕：耶稣", en: "Act 4: Jesus" } }
+      - { left: { zh: "“看哪，我将一切都更新了”", en: "“Behold, I am making all things new”" }, right: { zh: "第六幕：新创造", en: "Act 6: New creation" } }
+    explain: { zh: "这四句依次在创世记 3:17、撒母耳记上 8:5、马太福音 28:6 和启示录 21:5。知道一句话在哪一幕，就知道它是在什么处境里说的。", en: "They are in Genesis 3:17, 1 Samuel 8:5, Matthew 28:6 and Revelation 21:5. When you know which act a line is in, you know the situation in which it was spoken." }
 further:
   - label: { zh: "圣经时间线一页速览", en: "Bible Timeline Cheat Sheet" }
     path: Bible_Timeline/Bible_Timeline_Cheat_Sheet.md
@@ -107,7 +106,7 @@ further:
     why: { zh: "按时代讲解圣经大故事的转折点，看各卷历史书和先知书分别属于哪一幕。", en: "Walks era by era through the turning points, showing where each history book and prophet fits." }
 ---
 
-## 每卷书都在一个大故事里 | Every book sits in one larger story
+## 怎样读一句经文 | How to read a single line
 
 如果把圣经当成名言集，随手抽一句来读，很容易读偏，因为每一卷书都在一个更大的故事里。有些圣经学者（例如《圣经的戏剧》一书的作者巴塞洛缪和戈欣）把这个故事分成**六幕**。<br>
 If you treat the Bible as a book of quotations and pull out single lines, it is easy to misread them, because every book sits inside a larger story. Some Bible scholars (for example Craig Bartholomew and Michael Goheen in *The Drama of Scripture*) divide that story into **six acts**.
