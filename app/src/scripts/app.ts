@@ -2,7 +2,7 @@
 // this adds language switching, local progress, quizzes and settings.
 import * as store from './store';
 import type { LangMode, State } from './store';
-import { gradeChoice, gradeMatch, gradeOrder, shuffled } from '../lib/quiz';
+import { GAP, gradeChoice, gradeMatch, gradeOrder, shuffled } from '../lib/quiz';
 import { setupTrainer } from './trainer';
 import { moveStep, revealStep, setupLessonSteps } from './lesson-steps';
 
@@ -262,11 +262,12 @@ function renderHome(s: State) {
   $$('[data-home-track-link]').forEach((el) => el.setAttribute('href', t.url));
   if (next) {
     const unit = t.units.find((u) => u.id === next.unit);
+    const step = store.resumeStep(next.id, s);
     box.innerHTML = `
-      <p class="eyebrow">${done ? ui('继续学习', 'Continue') : ui('从这里开始', 'Start here')}</p>
+      <p class="eyebrow">${step || done ? ui('继续学习', 'Continue') : ui('从这里开始', 'Start here')}</p>
       <h2 class="continue-title">${bi(next.title)}</h2>
       <p class="muted">${unit ? bi(unit.title) : ''} · ${ui(`约 ${next.minutes} 分钟`, `${next.minutes} min`)}</p>
-      <a class="btn btn-primary" href="${next.url}">${done ? ui('继续', 'Continue') : ui('开始第一课', 'Start lesson 1')}</a>`;
+      <a class="btn btn-primary" href="${next.url}${step ? `#step-${step + 1}` : ''}">${step ? ui(`继续读第 ${step + 1} 屏`, `Continue from screen ${step + 1}`) : done ? ui('继续', 'Continue') : ui('开始第一课', 'Start lesson 1')}</a>`;
   } else if (t.lessons.length) {
     box.innerHTML = `
       <p class="eyebrow">${ui('这条路径已完成', 'Path complete')}</p>
@@ -350,6 +351,7 @@ async function renderForYou(s: State, primaryNextId?: string) {
 
 // ---------- lesson page ----------
 function setupLesson() {
+  const passing = toast;
   const article = document.querySelector<HTMLElement>('[data-lesson-id]');
   if (!article) return;
   const id = article.dataset.lessonId!;
@@ -400,6 +402,9 @@ function setupLesson() {
     const queued = store.setComplete(id, done, quizCount, words);
     if (done) {
       const n = Object.keys(store.get().completed).length;
+      const line = document.querySelector<HTMLElement>('[data-finish-note]');
+      // The last screen of the step view has a line for this. Elsewhere it is a passing message.
+      const toast = line && document.documentElement.dataset.lessonView === 'steps' ? (zh: string, en: string) => (line.innerHTML = ui(zh, en)) : passing;
       if (n > 0 && n % 10 === 0) toast(`已经完成 ${n} 课。建议到“我的”页面导出一次备份。`, `${n} lessons done. Consider exporting a backup from the Me page.`);
       else if (queued) toast(`完成了。这一课的 ${queued} 道题明天会出现在复习里。`, `Lesson complete. ${queued === 1 ? 'Its 1 question' : `Its ${queued} questions`} will come up in tomorrow's review.`);
       else toast('完成了！做得好', 'Lesson complete. Well done.');
@@ -412,28 +417,79 @@ function setupLesson() {
 }
 
 // ---------- quick check ----------
+/** What a question type needs: check an answer, and draw a finished one (also after a reload). */
+interface Quiz {
+  /** The reader gave an answer. `pick` says which; `hint` is shown when there is one more try. */
+  submit: (pick: number[], right: boolean, hint: string) => 'again' | 'done';
+}
+type Settle = (pick: number[]) => void;
+
 function setupQuizzes(root: ParentNode = document) {
   $$('[data-quiz]', root).forEach((quiz) => {
     if (quiz.dataset.ready) return;
     quiz.dataset.ready = '1';
-    const finish = (right: boolean) => {
+    const { lesson = '', qi } = quiz.dataset;
+    // In a lesson with a step view the answers are kept, and a wrong answer gets one more try.
+    const article = quiz.closest<HTMLElement>('[data-steps]');
+    const version = article?.dataset.quizVersion;
+    const keep = (a: store.Answer) => {
+      if (article && qi !== undefined) store.saveAnswer(lesson, Number(qi), a, version);
+    };
+    let firstTry = true;
+    let settle: Settle = () => undefined;
+    const close = (pick: number[], right: boolean, restored = false) => {
+      quiz.dataset.pick = pick.join(',');
+      settle(pick);
+      quiz.querySelector('[data-quiz-retry]')?.remove();
+      quiz.classList.remove('try-again');
       quiz.classList.add(right ? 'answered-right' : 'answered-wrong');
+      quiz.classList.toggle('first-try', right && firstTry);
+      if (right && !firstTry) quiz.querySelector('.right-msg')!.innerHTML = ui('这次对了。', 'Right this time.');
       quiz.querySelector('[data-quiz-result]')?.removeAttribute('hidden');
-      // Remember the answer so the question can come back in the daily review.
-      if (quiz.dataset.lesson && quiz.dataset.qi !== undefined && !quiz.dataset.recorded) {
+      quiz.dispatchEvent(new CustomEvent('quiz-answered', { detail: { right, restored } }));
+    };
+    const submit: Quiz['submit'] = (pick, right, hint) => {
+      // Only the first answer counts for the daily review.
+      if (firstTry && lesson && qi !== undefined && !quiz.dataset.recorded) {
         quiz.dataset.recorded = '1';
-        store.recordQuiz(quiz.dataset.lesson, Number(quiz.dataset.qi), right);
+        if (!article || store.get().reading[lesson]?.again !== version) store.recordQuiz(lesson, Number(qi), right);
       }
-      quiz.dispatchEvent(new CustomEvent('quiz-answered', { detail: { right } }));
+      if (!right && firstTry && article && canRetry(quiz) && document.documentElement.dataset.lessonView === 'steps') {
+        firstTry = false;
+        keep({ first: false });
+        quiz.classList.add('try-again');
+        const note = Object.assign(document.createElement('p'), { className: 'quiz-retry', innerHTML: hint, tabIndex: -1 });
+        note.dataset.quizRetry = '';
+        quiz.querySelector('[data-quiz-result]')?.before(note);
+        quiz.dispatchEvent(new CustomEvent('quiz-retry'));
+        return 'again';
+      }
+      keep({ first: right && firstTry, pick });
+      close(pick, right);
+      return 'done';
     };
     const type = quiz.dataset.type || 'choice';
-    if (type === 'order') setupOrder(quiz, finish);
-    else if (type === 'match') setupMatch(quiz, finish);
-    else setupChoice(quiz, finish);
+    settle = (type === 'order' ? setupOrder : type === 'match' ? setupMatch : setupChoice)(quiz, { submit });
+    const before = article && qi !== undefined ? store.answersOf(lesson, version)[qi] : undefined;
+    if (before) {
+      quiz.dataset.recorded = '1';
+      firstTry = before.first;
+      if (before.pick) close(before.pick, isRight(quiz, before.pick), true);
+    }
   });
 }
 
-function setupChoice(quiz: HTMLElement, finish: (right: boolean) => void) {
+/** With two options the second try would answer itself. */
+const canRetry = (quiz: HTMLElement) => !quiz.dataset.answer || $$('[data-option]', quiz).length > 2;
+
+function isRight(quiz: HTMLElement, pick: number[]) {
+  const n = Number(quiz.querySelector<HTMLElement>('[data-count]')?.dataset.count);
+  if (quiz.dataset.type === 'order') return gradeOrder(pick, n);
+  if (quiz.dataset.type === 'match') return gradeMatch(pick, n);
+  return gradeChoice(pick[0], Number(quiz.dataset.answer));
+}
+
+function setupChoice(quiz: HTMLElement, { submit }: Quiz): Settle {
   const answer = Number(quiz.dataset.answer);
   const options = $$<HTMLButtonElement>('[data-option]', quiz);
   // Shuffle the display order so the position of the right answer carries no hint.
@@ -441,26 +497,44 @@ function setupChoice(quiz: HTMLElement, finish: (right: boolean) => void) {
   if (holder && options.every((o) => o.parentElement === holder)) shuffled(options.length).forEach((i) => holder.appendChild(options[i]));
   options.forEach((opt) =>
     opt.addEventListener('click', () => {
-      const right = gradeChoice(Number(opt.dataset.option), answer);
-      options.forEach((o) => {
-        o.disabled = true;
-        if (Number(o.dataset.option) === answer) o.classList.add('correct');
-      });
-      if (!right) opt.classList.add('wrong');
-      finish(right);
+      const i = Number(opt.dataset.option);
+      if (submit([i], gradeChoice(i, answer), ui('不对。再选一次。', 'Not quite. Choose once more.')) === 'done') return;
+      opt.classList.add('wrong');
+      opt.disabled = true;
     }),
   );
+  return ([pick]) => {
+    options.forEach((o) => {
+      const i = Number(o.dataset.option);
+      o.disabled = true;
+      o.classList.toggle('correct', i === answer);
+      if (i === pick && i !== answer) o.classList.add('wrong');
+    });
+    if (quiz.dataset.type === 'cloze') fillGap(quiz, options.find((o) => Number(o.dataset.option) === answer));
+  };
 }
 
-// Order: the reader taps the items one by one; each tap takes the next number.
-function setupOrder(quiz: HTMLElement, finish: (right: boolean) => void) {
-  const list = quiz.querySelector<HTMLElement>('.quiz-order');
-  if (!list) return;
+/** Put the right words into the gap of a verse. */
+function fillGap(quiz: HTMLElement, answer?: HTMLElement) {
+  if (!answer) return;
+  $$('.quiz-q [data-lang]', quiz).forEach((seg) => {
+    const words = (answer.querySelector(`[data-lang="${seg.dataset.lang}"]`) || answer).textContent || '';
+    const [head, ...tail] = (seg.textContent || '').split(GAP);
+    if (!tail.length) return;
+    const mark = Object.assign(document.createElement('mark'), { className: 'quiz-fill', textContent: words });
+    seg.replaceChildren(head, mark, tail.join(GAP));
+  });
+}
+
+// Order: the reader taps the items one by one; each tap takes the next number. Nothing is checked until the button is pressed.
+function setupOrder(quiz: HTMLElement, { submit }: Quiz): Settle {
+  const list = quiz.querySelector<HTMLElement>('.quiz-order')!;
   const rows = $$<HTMLLIElement>('li', list);
   const buttons = rows.map((li) => li.querySelector<HTMLButtonElement>('[data-item]')!);
-  const undo = quiz.querySelector<HTMLButtonElement>('[data-quiz-undo]');
+  const undo = quiz.querySelector<HTMLButtonElement>('[data-quiz-undo]')!;
+  const check = quiz.querySelector<HTMLButtonElement>('[data-quiz-check]')!;
   shuffled(rows.length).forEach((i) => list.appendChild(rows[i]));
-  const picked: number[] = [];
+  let picked: number[] = [];
   const paint = () => {
     buttons.forEach((b) => {
       const at = picked.indexOf(Number(b.dataset.item));
@@ -468,7 +542,8 @@ function setupOrder(quiz: HTMLElement, finish: (right: boolean) => void) {
       b.classList.toggle('picked', at >= 0);
       b.setAttribute('aria-pressed', String(at >= 0));
     });
-    if (undo) undo.hidden = picked.length === 0;
+    undo.hidden = picked.length === 0;
+    check.hidden = picked.length < rows.length;
   };
   buttons.forEach((b) =>
     b.addEventListener('click', () => {
@@ -476,31 +551,40 @@ function setupOrder(quiz: HTMLElement, finish: (right: boolean) => void) {
       if (picked.includes(i)) return;
       picked.push(i);
       paint();
-      if (picked.length < rows.length) return;
-      const right = gradeOrder(picked, rows.length);
-      buttons.forEach((x) => {
-        const item = Number(x.dataset.item);
-        x.disabled = true;
-        x.classList.add(picked[item] === item ? 'correct' : 'wrong');
-        x.querySelector('.quiz-pick')!.textContent = String(item + 1);
-      });
-      rows.forEach((li) => list.appendChild(li)); // show the right order
-      if (undo) undo.hidden = true;
-      finish(right);
     }),
   );
-  undo?.addEventListener('click', () => {
+  undo.addEventListener('click', () => {
     picked.pop();
     paint();
   });
+  check.addEventListener('click', () => {
+    const kept = picked.findIndex((v, i) => v !== i);
+    const hint = kept > 0
+      ? ui(`前 ${kept} 项对了。从第 ${kept + 1} 项起再排一次。`, `${kept === 1 ? 'Number 1 is' : `The first ${kept} are`} right. Try again from number ${kept + 1}.`)
+      : ui('第 1 项不对。再排一次。', 'Number 1 is not right yet. Try the order once more.');
+    if (submit(picked, gradeOrder(picked, rows.length), hint) === 'done') return;
+    picked = picked.slice(0, Math.max(0, kept));
+    paint();
+  });
   paint();
+  return (pick) => {
+    buttons.forEach((b, item) => {
+      const at = pick.indexOf(item);
+      b.disabled = true;
+      b.classList.remove('picked');
+      b.classList.add(at === item ? 'correct' : 'moved');
+      b.querySelector('.quiz-pick')!.textContent = String(item + 1);
+      if (at !== item && at >= 0) b.insertAdjacentHTML('beforeend', `<small class="quiz-was">${ui(`你排第 ${at + 1}`, `You: ${at + 1}`)}</small>`);
+    });
+    rows.forEach((li) => list.appendChild(li)); // show the right order
+    undo.hidden = check.hidden = true;
+  };
 }
 
 // Match: one drop-down list for each item on the left.
-function setupMatch(quiz: HTMLElement, finish: (right: boolean) => void) {
+function setupMatch(quiz: HTMLElement, { submit }: Quiz): Settle {
   const selects = $$<HTMLSelectElement>('select[data-left]', quiz);
-  const check = quiz.querySelector<HTMLButtonElement>('[data-quiz-check]');
-  if (!selects.length || !check) return;
+  const check = quiz.querySelector<HTMLButtonElement>('[data-quiz-check]')!;
   const lang = () => document.documentElement.dataset.langMode || 'zh';
   selects.forEach((sel) => {
     const opts = Array.from(sel.options).slice(1);
@@ -523,15 +607,23 @@ function setupMatch(quiz: HTMLElement, finish: (right: boolean) => void) {
   store.subscribe(label);
   check.addEventListener('click', () => {
     const chosen = selects.map((x) => Number(x.value));
-    const right = gradeMatch(chosen, selects.length);
+    const good = chosen.filter((v, i) => v === i).length;
+    const hint = ui(`配对了 ${good} 个。把空出来的再配一次。`, `${good} matched. Fill the empty ones once more.`);
+    if (submit(chosen, gradeMatch(chosen, selects.length), hint) === 'done') return;
+    selects.forEach((sel, i) => {
+      if (chosen[i] === i) sel.disabled = true;
+      else sel.value = '';
+    });
+    selects[0].dispatchEvent(new Event('change'));
+  });
+  return (chosen) => {
     selects.forEach((sel, i) => {
       sel.closest('.quiz-pair')?.classList.add(chosen[i] === i ? 'correct' : 'wrong');
       sel.value = String(i);
       sel.disabled = true;
     });
     check.hidden = true;
-    finish(right);
-  });
+  };
 }
 
 
@@ -618,6 +710,7 @@ function setupReviewSample() {
         q.classList.remove('answered-right', 'answered-wrong');
         $$<HTMLButtonElement>('[data-option]', q).forEach((o) => { o.disabled = false; o.classList.remove('correct', 'wrong'); });
         q.querySelector('[data-quiz-result]')?.setAttribute('hidden', '');
+        $$('.quiz-fill', q).forEach((m) => m.replaceWith(GAP));
       }
       if (pick.has(q)) { const num = q.querySelector('.quiz-n'); if (num) num.textContent = String(++n); }
     });
@@ -969,10 +1062,26 @@ function setupKeyboard() {
   });
 }
 
+/** Home: one link back to the lesson left half-read. */
+function renderHalfRead(s: State) {
+  const link = document.querySelector<HTMLAnchorElement>('[data-half-read]');
+  if (!link) return;
+  const id = store.halfRead(s);
+  const lesson = id && data.tracks.flatMap((t) => t.lessons).find((l) => l.id === id);
+  // The card for the reader's own path already goes to the same place.
+  const track = trackById(s.track);
+  link.hidden = !lesson || Boolean(track && nextIn(track, s)?.id === id);
+  if (!lesson || link.hidden) return;
+  const n = store.resumeStep(id, s) + 1;
+  link.href = `${lesson.url}#step-${n}`;
+  link.innerHTML = `<span>${ui('继续读', 'Continue')}</span><strong>${bi(lesson.title)}</strong><small>${ui(`第 ${n} 屏，共 ${s.reading[id].total} 屏`, `Screen ${n} of ${s.reading[id].total}`)}</small>`;
+}
+
 function renderAll(s: State) {
   applySettings(s);
   renderProgress(s);
   renderHome(s);
+  renderHalfRead(s);
   renderReviewCount(s);
   renderSavedVerses(s);
 }

@@ -33,6 +33,16 @@ export interface Card {
 /** A verse the reader saved. Its schedule is the card `v:<refEn>`. */
 export interface SavedVerse { ref: string; refEn: string; zh: string; en?: string; lesson: string; added: string }
 
+/** What the reader gave as the final answer to a lesson question, so the page can show it again. */
+export interface Answer {
+  /** Right at the first try. */
+  first: boolean;
+  /** Option, order or matches chosen last. Missing while the second try is still open. */
+  pick?: number[];
+}
+/** A lesson read step by step: where the reader is, and the answers so far. */
+export interface Reading { step?: number; total?: number; at?: string; quiz?: string; again?: string; answers?: Record<string, Answer> }
+
 export interface State {
   v: 2;
   track?: string;
@@ -57,6 +67,8 @@ export interface State {
   introduced?: { day: string; n: number };
   /** The add-to-home-screen hint (iPhone and iPad Safari only): when it was shown after a lesson, and whether the reader closed it. */
   homeHint?: { shown?: string; closed?: string };
+  /** lessonId -> place and answers in a lesson read step by step. */
+  reading: Record<string, Reading>;
   /** Reading plans the reader started: plan id -> start date and finished day numbers. */
   plans?: Record<string, { start: string; done: number[] }>;
 }
@@ -71,6 +83,7 @@ const fresh = (): State => ({
   quiz: {},
   saved: {},
   packs: {},
+  reading: {},
 });
 
 const obj = <T>(x: unknown): Record<string, T> => (x && typeof x === 'object' && !Array.isArray(x) ? (x as Record<string, T>) : {});
@@ -89,6 +102,7 @@ function normalise(raw: Partial<State>): State {
     quiz: obj(raw.quiz),
     saved: obj(raw.saved),
     packs: obj(raw.packs),
+    reading: obj(raw.reading),
     introduced: raw.introduced && typeof raw.introduced.day === 'string' ? raw.introduced : undefined,
   };
 }
@@ -299,6 +313,41 @@ export const struggling = (c?: Card) => (c?.miss || 0) >= 2;
 export function recordQuiz(lessonId: string, index: number, right: boolean) {
   return rate(`q:${lessonId}#${index}`, right ? 3 : 1);
 }
+
+// ---------- lessons read step by step ----------
+/** Remember the screen the reader is on (0 is the opening). */
+export function saveStep(id: string, step: number, total: number) {
+  update((s) => {
+    s.reading[id] = { ...s.reading[id], step, total, at: new Date().toISOString() };
+  });
+}
+/** The answers given in a lesson, by question index. Answers to an older set of questions are not returned. */
+export const answersOf = (id: string, version = '', s = state): Record<string, Answer> => {
+  const r = s.reading[id];
+  return r?.answers && (r.quiz || '') === version ? r.answers : {};
+};
+export function saveAnswer(id: string, index: number, answer: Answer, version = '') {
+  const answers = { ...answersOf(id, version), [index]: answer };
+  update((s) => {
+    s.reading[id] = { ...s.reading[id], quiz: version, answers };
+  });
+}
+/** Let the reader answer a lesson's questions again. `again` keeps the review schedule on the first answers. */
+export function clearAnswers(id: string) {
+  update((s) => {
+    if (!s.reading[id]) return;
+    delete s.reading[id].answers;
+    s.reading[id].again = s.reading[id].quiz;
+  });
+}
+/** The screen to go back to in a lesson, or 0: past the opening, before the end, and not marked complete. */
+export const resumeStep = (id: string, s = state) => {
+  const { step = 0, total = 0 } = s.reading[id] || {};
+  return !s.completed[id] && step > 0 && step < total - 1 ? step : 0;
+};
+/** The lesson the reader left half-read most recently. */
+export const halfRead = (s = state) =>
+  Object.keys(s.reading).filter((id) => resumeStep(id, s)).sort((a, b) => (s.reading[b].at || '').localeCompare(s.reading[a].at || ''))[0];
 
 // ---------- quiz versions and mastery ----------
 /** What the pages told us about each lesson's quiz: how many questions, and the version code of the current set. */

@@ -1,7 +1,13 @@
 ---
 /** One screen of a lesson's step view. With `on` false it adds nothing around its content. */
 import type { StepKind } from '../lib/steps';
-interface Props { on: boolean; n?: number; kind: StepKind }
-const { on, n = 1, kind } = Astro.props;
+interface Props {
+  on: boolean;
+  n?: number;
+  kind: StepKind;
+  /** For a question: `quick` is one tap, `task` is putting in order or matching. */
+  ask?: 'quick' | 'task';
+}
+const { on, n = 1, kind, ask } = Astro.props;
 ---
-{on ? <section class:list={['step', { 'is-now': n === 1 }]} id={`step-${n}`} data-step={kind}><slot /></section> : <slot />}
+{on ? <section class:list={['step', { 'is-now': n === 1 }]} id={`step-${n}`} data-step={kind} data-ask={ask}><slot /></section> : <slot />}
