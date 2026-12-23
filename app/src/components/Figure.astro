@@ -64,8 +64,9 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
         </ol>
         {fig.tasks?.map((k, i) => (
           <div class="fig-panel fig-task" data-task={k.tap} data-also={k.also?.tap} data-n={i + 1} data-view={k.view.join(' ')} hidden>
-            <strong><Bi text={k.ask} /></strong>
+            <strong>{k.art && <svg class="fig-card" viewBox="-20 -24 40 48" aria-hidden="true" focusable="false" set:html={k.art} />}<span><Bi text={k.ask} /></span></strong>
             <div class="fig-reply">
+              {fig.sorts && <span class="fig-tap"><Bi text={fig.sorts.tap} /></span>}
               <span class="fig-no"><Bi text={k.no} /></span>
               <span class="fig-yes fig-first"><Bi text={k.yes} /></span>
               {k.also && <span class="fig-yes fig-second"><Bi text={k.also.yes} /></span>}
@@ -364,6 +365,14 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     .is-live.fig-sorts .fig-tool { max-height: none; }
     .is-live.fig-sorts .fig-window { flex: none; }
     .is-live.fig-sorts .fig-stage { min-width: 100%; }
+    /* On a low screen the button that begins has to stand clear of the bar with the steps. */
+    @media (max-height: 700px) and (min-width: 350px) { .is-live.fig-sorts .fig-stage.fig-stage { min-width: 0; max-width: 90%; } }
+    html[data-lang-mode="both"] .is-live.fig-sorts .fig-open .fig-pill { padding-inline: 12px; }
+    html[data-lang-mode="both"] .is-live.fig-sorts .fig-open .fig-pill .bi-en { display: block; margin: 0; }
+    .is-live.fig-sorts .fig-strip .fig-task > strong { display: flex; flex-flow: row; align-items: center; justify-content: flex-start; gap: 9px; }
+    .is-live.fig-sorts .fig-card { flex: none; width: 32px; height: 39px; }
+    .is-live.fig-sorts .fig-tap { color: var(--muted); }
+    .is-live.fig-sorts .fig-task:is([data-reply="yes"], [data-reply="no"]) .fig-tap { display: none; }
     .is-live.fig-sorts .fig-task { scroll-margin: 128px 0 92px; }
     .is-live.fig-sorts .fig-task:not([data-reply="no"]) .fig-no, .is-live.fig-sorts .fig-task:not([data-reply="yes"]) .fig-yes,
     .is-live.fig-sorts .fig-task[data-by="also"] .fig-first, .is-live.fig-sorts .fig-task:not([data-by="also"]) .fig-second { display: none; }
