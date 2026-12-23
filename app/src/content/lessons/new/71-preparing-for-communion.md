@@ -55,7 +55,7 @@ check:
       - { zh: "受了别人伤害、现在还害怕的人", en: "Someone who was hurt by another and is still afraid of him" }
       - { zh: "看见别人吵架、想去劝和的人", en: "Someone who sees others quarrel and wants to help them make peace" }
     answer: 0
-    explain: { zh: "耶稣说的是“弟兄向你怀怨”的时候，要先去求和好。小梅是受伤害的人，这两节没有叫她回去找打她的人。她可以把这件事告诉牧者，照样来领。", en: "Jesus speaks of the case in which your brother “has anything against you.” Mei is the one who was hurt, and these verses do not send her back to the man who beat her. She can tell the pastor about it, and she may still come to communion." }
+    explain: { zh: "耶稣说的是“弟兄向你怀怨”的时候，要先去求和好。小梅是受伤害的人，这两节没有叫她回去找打她的人。她可以把这件事告诉牧者。这两节没有拦阻她领圣餐。", en: "Jesus speaks of the case in which your brother “has anything against you.” Mei is the one who was hurt, and these verses do not send her back to the man who beat her. She can tell the pastor about it. These two verses do not keep her from communion." }
 sources:
   - label: { zh: "哥林多前书 11 章和注释（美国天主教主教团，NABRE）", en: "1 Corinthians 11 with notes (United States Conference of Catholic Bishops, NABRE)" }
     url: "https://bible.usccb.org/bible/1corinthians/11"
@@ -64,7 +64,11 @@ sources:
   - label: { zh: "《天主教教理》1384-1401 条：领圣体（梵蒂冈网站）", en: "Catechism of the Catholic Church, 1384-1401: Communion (Vatican website)" }
     url: "https://www.vatican.va/archive/ENG0015/__P42.HTM"
     kind: primary
-    supports: { zh: "知道自己犯了大罪的人先办和好圣事（1385 条）；只领饼也领受全部恩典（1390 条）；和其他教会共领的限制（1400-1401 条）", en: "Anyone conscious of grave sin first receives the sacrament of Reconciliation (1385); communion under bread alone gives all the grace (1390); limits on sharing with other churches (1400-1401)" }
+    supports: { zh: "知道自己犯了大罪的人先办和好圣事（1385 条，引用林前 11:27-29）；只领饼也领受全部恩典（1390 条）；和其他教会共领的限制（1400-1401 条）", en: "Anyone conscious of grave sin first receives the sacrament of Reconciliation (1385, quoting 1 Corinthians 11:27-29); communion under bread alone gives all the grace (1390); limits on sharing with other churches (1400-1401)" }
+  - label: { zh: "《天主教法典》第 919 条：圣体斋（梵蒂冈网站）", en: "Code of Canon Law, canon 919: the fast before communion (Vatican website)" }
+    url: "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann879-958_en.html"
+    kind: primary
+    supports: { zh: "领圣体前至少一小时不吃不喝，水和药除外；年老、有病的人和照顾他们的人吃过也可以领", en: "No food or drink for at least one hour before communion, except water and medicine; the elderly, the infirm and those who care for them may receive even if they have eaten" }
   - label: { zh: "圣事（美国东正教会，信经讲解）", en: "Sacraments (Orthodox Church in America, on the Creed)" }
     url: "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/sacraments"
     kind: primary
@@ -88,7 +92,7 @@ sources:
   - label: { zh: "《我们怎样相信圣餐》（美国神召会 Influence 杂志）", en: "What We Believe About Communion (Influence, Assemblies of God, United States)" }
     url: "https://influencemagazine.com/en/Practice/What-We-Believe-About-Communion"
     kind: primary
-    supports: { zh: "凡认基督为救主的人都可以领；美国的神召会习惯用葡萄汁；哥林多晚到的人很可能是整天做工的穷人", en: "Anyone who confesses Christ as Savior may receive; the custom of using grape juice; the latecomers in Corinth were likely the poor who had worked all day" }
+    supports: { zh: "凡认基督为救主的人都可以领；美国的神召会习惯用葡萄汁；哥林多晚到的人很可能是整天做工的穷人；不分辨主的身体，是不顾同属一个身体的人", en: "Anyone who confesses Christ as Savior may receive; the custom of using grape juice; the latecomers in Corinth were likely the poor who had worked all day; they failed to discern the body of Christ to which they all belonged" }
   - label: { zh: "乳糜泻、不能饮酒的人和教会的牧养（美国天主教主教团）", en: "Celiac Disease, Alcohol Intolerance, and the Church's Pastoral Response (United States Conference of Catholic Bishops)" }
     url: "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/liturgy-of-the-eucharist/celiac-disease-and-alcohol-intolerance"
     kind: primary
@@ -111,16 +115,16 @@ The believers in Corinth came together to eat the Lord's Supper. Each one ate hi
 保罗说，这算不得主的晚餐。他叫他们聚会吃的时候，“要彼此等待”（林前 11:33）。<br>
 Paul said that this was not the Lord's Supper. He told them, when they came together to eat, to “wait for one another” (1 Corinthians 11:33).
 
+他又说，因为这样吃喝，他们中间有好些人软弱、患病，死的也不少；主管教他们，免得他们和世人一同定罪（林前 11:30、32）。他没有说，今天谁生病是因为领错了圣餐。<br>
+He also says that because they ate and drank like this, many among them were weak and ill and not a few had died, and that the Lord disciplined them so that they would not be condemned with the world (1 Corinthians 11:30, 32). He does not say that anyone who is ill today took communion wrongly.
+
 ## 使人害怕的几句话 | The words that frighten people
 
-保罗接着说，“不按理”吃喝的人得罪主，是吃喝自己的罪（林前 11:27、29）。他写这话，是因为有人只顾自己吃，不理会挨饿的人。<br>
-Paul goes on to say that whoever eats and drinks in an unworthy way sins against the Lord, and eats and drinks judgment to himself (1 Corinthians 11:27, 29). He wrote this because some thought of their own food and ignored those who were hungry.
+保罗说，“不按理”吃喝的人得罪主；人吃喝的时候若不分辨主的身体，就是吃喝自己的罪（林前 11:27、29）。他写这话，是因为有人不理会挨饿的人。“主的身体”，有的教会说是圣餐里基督的身体，有的说是教会，就是同领圣餐的人。<br>
+Paul says that whoever eats and drinks in an unworthy way sins against the Lord, and that a person who does not discern the Lord's body eats and drinks judgment to himself (1 Corinthians 11:27, 29). He wrote this because some ignored those who were hungry. Some churches say that “the Lord's body” is the body of Christ in communion, and some say that it is the church, the people who share the meal.
 
-他没有叫心里不安的人走开。他说，人应当省察自己，“然后吃这饼、喝这杯”（林前 11:28）。省察，就是在神面前看看自己。<br>
-He does not send away people whose hearts are troubled. He says that a person should examine himself, “and so let him eat of the bread, and drink of the cup” (1 Corinthians 11:28). To examine yourself is to look at yourself before God.
-
-保罗说，那里有人因此生病、去世；主管教他们，免得他们被定罪（林前 11:30-32）。他没有说，今天谁生病是因为领错了圣餐。<br>
-Paul says that for this reason some in Corinth were ill and some had died, and that the Lord disciplined them so that they would not be condemned (1 Corinthians 11:30-32). He does not say that anyone who is ill today took communion wrongly.
+他没有叫害怕的人永远不来。他说，人应当省察自己，“然后吃这饼、喝这杯”（林前 11:28）。省察，就是在神面前看看自己。<br>
+He does not tell frightened people to stay away for ever. He says that a person should examine himself, “and so let him eat of the bread, and drink of the cup” (1 Corinthians 11:28). To examine yourself is to look at yourself before God.
 
 如果你怕自己不配，停不下来，可以找牧者或医生谈。<br>
 If you fear that you are unworthy and the fear does not stop, you can talk to a pastor or a doctor.
@@ -131,17 +135,17 @@ If you fear that you are unworthy and the fear does not stop, you can talk to a 
   **Catholic**: As a rule, only Catholics. Someone who knows that he has committed a grave sin first confesses it to a priest.
 - **东正教**：借着洗礼和敷油加入东正教会的人。<br>
   **Orthodox**: Those who have joined the Orthodox Church through baptism and anointing with oil.
-- **信义宗**：各教会不同。密苏里总会一般只请本会和姊妹教会的成员。<br>
-  **Lutheran**: Churches differ. The Missouri Synod as a rule invites members of its own and its sister churches.
-- **改革宗**：美国长老会说，心里有疑惑的人也可以来。<br>
-  **Reformed**: The Presbyterian Church (U.S.A.) says that even those who doubt may come.
+- **信义宗**：密苏里总会一般只请本会和姊妹教会的成员。<br>
+  **Lutheran**: The Missouri Synod as a rule invites members of its own and its sister churches.
+- **改革宗**：美国长老会邀请受过洗的人，也说心里有疑惑的人可以来。<br>
+  **Reformed**: The Presbyterian Church (U.S.A.) invites those who have been baptized, and says that even those who doubt may come.
 - **浸信会**：美南浸信会说，先受浸，再领圣餐。<br>
   **Baptist**: The Southern Baptist Convention says that baptism by immersion comes first.
 - **神召会**：凡认基督为救主的人。<br>
   **Assemblies of God**: Anyone who confesses Christ as Savior.
 
-先问一声。不领的时候，坐着就好。<br>
-Ask beforehand. If you do not receive, you can simply stay in your seat.
+同一个传统里，各教会也不同，先问一声。不领的时候，坐着就好。<br>
+Churches differ within one tradition too, so ask beforehand. If you do not receive, you can simply stay in your seat.
 
 ## 不能吃麦，不能喝酒 | No wheat, no alcohol
 
@@ -153,8 +157,11 @@ Before the service you can ask: Is there bread without gluten? Is it wine or gra
 
 ## 可以怎样预备 | How you can prepare
 
-安静一会儿，把心里的事告诉神。想一想耶稣的话：“这是我的身体，为你们舍的”（路 22:19）。<br>
-Be quiet for a moment and tell God what is on your heart. Think of the words of Jesus, “This is my body which is given for you” (Luke 22:19).
+安静一会儿，把心里的事告诉神。<br>
+Be quiet for a moment and tell God what is on your heart.
+
+天主教请人领圣餐前一小时不吃不喝，水和药除外；年老、有病的人和照顾他们的人，吃了也可以领。不论哪间教会，如果你怀孕、有饮食失调，或者不吃东西会伤身体，就照常吃，再告诉神父或牧者。<br>
+The Catholic Church asks people not to eat or drink for one hour before communion, except water and medicine. The old, the ill and those who care for them may receive even if they have eaten. In any church, if you are pregnant, have an eating disorder, or would be harmed by going without food, eat as usual and tell the priest or pastor.
 
 你得罪了人，耶稣叫你先去求和好（太 5:23-24）。如果是别人打你、威胁你，这两节没有叫你去找他。<br>
 If you have wronged someone, Jesus tells you to seek peace first (Matthew 5:23-24). If someone beats or threatens you, these verses do not tell you to go to him.

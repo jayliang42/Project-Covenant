@@ -114,8 +114,8 @@ You can leave, and you need nobody's permission. Where it is dangerous to believ
 去几次，和几个人说说话，或者参加小组。别人认识你，你也认识他们，就可以互相帮助。<br>
 Go a few times, talk with a few people, or join a small group. When they know you and you know them, you can help one another.
 
-教会里的人也会说错话、忘记你。保罗劝信徒“用爱心互相宽容”（弗 4:2）。可是有人打你、威胁你、侵犯你，那是另一回事，不用忍耐。先到安全的地方，告诉可靠的人，并且报警。“在教会里受了伤怎么办？”一课讲这样的事。<br>
-People in a church also say the wrong thing or forget you. Paul urges believers to go on “bearing with one another in love” (Ephesians 4:2). If someone beats, threatens or molests you, that is another matter, and you do not have to bear it. Get to a safe place, tell someone reliable, and call the police. The lesson “What if you have been hurt in church?” speaks about this.
+教会里的人也会说错话、忘记你。保罗劝信徒“用爱心互相宽容”（弗 4:2）。可是有人打你、威胁你、侵犯你，那是另一回事，不用忍耐。先到安全的地方，告诉可靠的人，并且报警。如果在你那里报警也有危险，就先找你信任的人，或者帮助受害者的机构。“在教会里受了伤怎么办？”一课讲这样的事。<br>
+People in a church also say the wrong thing or forget you. Paul urges believers to go on “bearing with one another in love” (Ephesians 4:2). If someone beats, threatens or molests you, that is another matter, and you do not have to bear it. Get to a safe place, tell someone reliable, and call the police. If calling the police is dangerous where you live, turn first to someone you trust, or to an organization that helps victims. The lesson “What if you have been hurt in church?” speaks about this.
 
 ## 附近没有教会的时候 | When there is no church nearby
 

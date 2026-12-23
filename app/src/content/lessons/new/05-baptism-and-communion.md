@@ -42,7 +42,7 @@ check:
       - { zh: "老板在教会里也管着清洁工", en: "The owner is over the cleaner in church too" }
       - { zh: "他们在工厂里也领一样的工资", en: "They earn the same wages at the factory too" }
     answer: 0
-    explain: { zh: "保罗说“我们虽多”，仍是一个身体，因为大家都分受一个饼。哥林多教会后来在吃主的晚餐时不理会穷人，保罗就责备他们（林前 11:22）。", en: "Paul says that “we, who are many, are one body,” because all share one loaf. In the next chapter he rebukes the church in Corinth because its members ignored the poor at the Lord's Supper (1 Corinthians 11:22)." }
+    explain: { zh: "保罗说“我们虽多”，仍是一个身体，因为大家都分受一个饼。在下一章，保罗责备哥林多教会，因为他们吃主的晚餐时不理会穷人（林前 11:22）。", en: "Paul says that “we, who are many, are one body,” because all share one loaf. In the next chapter he rebukes the church in Corinth because its members ignored the poor at the Lord's Supper (1 Corinthians 11:22)." }
   - type: match
     q: { zh: "三位信徒各自说明圣餐里的饼。哪句话合乎哪一种教会的教导？", en: "Three believers each explain the bread of communion. Which words go with which church's teaching?" }
     section: 5
@@ -127,8 +127,8 @@ On the day of Pentecost many people believed and were baptized. After that they 
 
 ## 洗礼 | Baptism
 
-耶稣吩咐门徒，“奉父、子、圣灵的名”用水给人施洗（太 28:19）。<br>
-Jesus told his disciples to baptize people with water “in the name of the Father and of the Son and of the Holy Spirit” (Matthew 28:19).
+耶稣吩咐门徒，“奉父、子、圣灵的名”给人施洗（太 28:19）。使徒行传里，门徒用水施洗（徒 10:47-48）。<br>
+Jesus told his disciples to baptize people “in the name of the Father and of the Son and of the Holy Spirit” (Matthew 28:19). In Acts the disciples baptize with water (Acts 10:47-48).
 
 保罗说，信徒借着洗礼和基督一同埋葬。基督从死里复活，信徒也要过新的生活（罗 6:4）。彼得在五旬节讲洗礼，也讲到罪得赦免（徒 2:38）。<br>
 Paul says that believers are buried with Christ through baptism. As Christ was raised from the dead, they too are to live a new life (Romans 6:4). When Peter spoke of baptism at Pentecost, he also spoke of the forgiveness of sins (Acts 2:38).

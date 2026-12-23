@@ -77,6 +77,10 @@ sources:
     url: "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf"
     kind: primary
     supports: { zh: "公开认信、转会或重申信仰；不是会友的人也受欢迎，可以得到牧养", en: "Profession of faith, transfer or reaffirmation; people who are not members are welcome and may receive pastoral care" }
+  - label: { zh: "为什么加入教会（正统长老会基督教教育委员会，2006）", en: "Why Join a Church? (Committee on Christian Education, Orthodox Presbyterian Church, 2006)" }
+    url: "https://www.opc.org/books/eBooks/Why_Join_a_Church.pdf"
+    kind: primary
+    supports: { zh: "用希伯来书 13:17 和哥林多前书 5:12-13 说明为什么要有会友", en: "Gives Hebrews 13:17 and 1 Corinthians 5:12-13 as reasons for church membership" }
   - label: { zh: "重新想象会友制度（英国浸信会联会，2016）", en: "Reimagining church membership (Baptists Together, Great Britain, 2016)" }
     url: "https://baptist.org.uk/Articles/457304/Reimagining_church_membership.aspx"
     kind: primary
@@ -92,8 +96,8 @@ sources:
 五旬节那天，信的人受了洗，加入门徒中间，一起听道、擘饼、祷告（徒 2:41-42）。保罗说，信徒在基督里“互相联络作肢体”（罗 12:5），好像一个身体的各部分。<br>
 At Pentecost those who believed were baptized, joined the disciples, and listened, broke bread and prayed together (Acts 2:41-42). Paul says that believers are “individually members of one another” in Christ (Romans 12:5), like the parts of one body.
 
-今天有些教会请人申请、上课、签名、投票。圣经没有写这样的会友制度。教会用它来说清楚：谁属于这里，彼此答应了什么。<br>
-Today some churches ask people to apply, take a class, sign or vote. The Bible does not describe membership of this kind. Churches use it to make clear who belongs here and what people have promised one another.
+今天有些教会请人申请、上课、签名、投票。圣经没有写这样的会友制度。用它的教会也举出圣经的理由，例如美国的正统长老会：圣经叫信徒依从带领的人（来 13:17），又分开教内和教外的人（林前 5:12），所以要知道谁属于这里。<br>
+Today some churches ask people to apply, take a class, sign or vote. The Bible does not describe membership of this kind. Churches that use it also give reasons from the Bible. The Orthodox Presbyterian Church in the United States, for example, says: the Bible tells believers to obey their leaders (Hebrews 13:17) and speaks of people inside and outside the church (1 Corinthians 5:12), so a church needs to know who belongs to it.
 
 ## 各教会怎样做 | What churches do
 

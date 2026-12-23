@@ -91,8 +91,8 @@ The writer of 2 John had much more to write, but he hoped to come to them and �
 在网上，你可以听道、祷告、唱诗，也可以和别人说话。可是别人不容易看出你累了，也不能替你端一碗饭。<br>
 Online you can hear a sermon, pray, sing and talk with others. But people cannot easily see that you are tired, and they cannot bring you a bowl of food through a screen.
 
-天主教一份 2002 年的文件说，网络不能代替人和人的团体，但可以补充它。美国东正教会一位主教说，直播能帮助人，人也要关上屏幕，自己安静祷告。<br>
-A Catholic document of 2002 says that the internet cannot replace a community of people, but that it can add to it. A bishop of the Orthodox Church in America says that livestreams help people, and that people also need to turn off the screen and pray quietly by themselves.
+天主教一份 2002 年的文件说，网络不能代替人和人的团体，但可以补充它。2020 年疫情中，许多人不能去教堂，美国东正教会一位主教说，直播能帮助人，人也要关上屏幕，自己安静祷告。<br>
+A Catholic document of 2002 says that the internet cannot replace a community of people, but that it can add to it. During the pandemic of 2020, when many could not go to church, a bishop of the Orthodox Church in America said that livestreams help people, and that people also need to turn off the screen and pray quietly by themselves.
 
 所以，能去的时候，去和人见面；不能去的时候，网上聚会是很好的帮助。<br>
 So when you can go, go and meet people. When you cannot, online worship is a good help.

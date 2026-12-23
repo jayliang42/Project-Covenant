@@ -127,6 +127,9 @@ About AD 155 Justin Martyr explained to the Roman emperor what Christians did on
 - 愿意的人捐钱，帮助孤儿、寡妇、病人和坐监的人。<br>
   those who were willing gave money for orphans, widows, the sick and prisoners.
 
+游斯丁也说明为什么选这一天：神在这一天开始造世界，耶稣也在这一天从死里复活。<br>
+Justin also says why they chose this day: on it God began to make the world, and on it Jesus rose from the dead.
+
 ## 今天的聚会 | A service today
 
 今天许多教会仍旧读经、讲道、祷告、守圣餐、奉献，也唱诗。天主教和东正教的礼仪有固定的次序；别的教会有的也照次序，有的比较自由。你不知道什么时候站、什么时候坐，看看旁边的人就好。<br>
