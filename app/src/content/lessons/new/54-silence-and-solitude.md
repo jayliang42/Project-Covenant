@@ -82,8 +82,8 @@ In the quiet all kinds of thoughts come up. Do not take a thought for the word o
 有人一安静，害怕或者从前受伤害的事就涌上来。你可以停下来，睁开眼睛，开灯，走一走，或者打电话给信任的人。停下来不说明你信心小。常常这样，请找医生。<br>
 For some people, fear or memories of being harmed come up as soon as it is quiet. You can stop. Open your eyes, turn on a light, walk about, or phone someone you trust. Stopping does not mean that your faith is small. If this happens often, please see a doctor.
 
-如果你听见别人听不见的声音，也请告诉信任的人，去看医生。声音叫你伤害自己或别人，请马上告诉身边的人，并联系当地的紧急服务。<br>
-If you hear voices that others do not hear, please tell someone you trust and see a doctor. If a voice tells you to harm yourself or others, tell someone near you right away and contact your local emergency services.
+如果你听见别人听不见的声音，也请告诉信任的人，去看医生。声音叫你伤害自己或别人，请马上告诉一个你信任的人，并联系当地的紧急服务。<br>
+If you hear voices that others do not hear, please tell someone you trust and see a doctor. If a voice tells you to harm yourself or others, tell someone you trust right away and contact your local emergency services.
 
 ## 现在安静一分钟 | One quiet minute now
 

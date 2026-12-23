@@ -93,5 +93,5 @@ If you like, say one sentence to God now: “God, how long?” If you would rath
 生病的时候，请照常看医生、吃药。难过很久，也可以找医生或者辅导的人。不要一个人承受，告诉一个信得过的人。<br>
 If you are ill, please go on seeing your doctor and taking your medicine. If your grief stays heavy, a doctor or a counsellor can help. Do not carry it alone. Tell someone you trust.
 
-如果你不想活下去，或者有伤害自己的念头，请马上告诉身边的人，不要一个人待着，并联系当地的紧急服务或危机热线。<br>
-If you do not want to go on living, or have thoughts of harming yourself, tell someone near you right away. Do not stay alone, and contact your local emergency services or a crisis line.
+如果你不想活下去，或者有伤害自己的念头，请马上告诉一个你信任的人，不要一个人待着，并联系当地的紧急服务或危机热线。<br>
+If you do not want to go on living, or have thoughts of harming yourself, tell someone you trust right away. Do not stay alone, and contact your local emergency services or a crisis line.
