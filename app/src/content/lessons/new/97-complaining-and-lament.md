@@ -3,14 +3,15 @@ title:
   zh: "想抱怨的时候：发怨言和向神倾诉有什么分别？"
   en: "When you want to complain: grumbling and pouring out your heart to God"
 summary:
-  zh: "圣经说凡事不要发怨言，诗篇里却有很多人向神哭诉。旷野里的怨言和诗篇里的哀告有什么不同，以及不如意时怎样把心里的话带到神面前。"
-  en: "Scripture says do everything without complaining, yet the Psalms are full of cries to God. How Israel's grumbling differs from lament, and how to bring what is in our hearts to God when things go wrong."
+  zh: "圣经叫人不要发怨言，摩西和大卫却常常向神诉苦。这一课讲两样有什么分别，也讲受了伤害向人求助不是发怨言。"
+  en: "Scripture tells people not to grumble, yet Moses and David often told God their troubles. This lesson shows the difference, and says that asking for help when you are harmed is no grumbling."
 unit: living-heart
 order: 13
 minutes: 6
 status: published
 review: checked
 art: wilderness-camp
+steps: true
 scripture:
   - ref: 腓立比书 2:14-15
     refEn: Philippians 2:14-15
@@ -23,78 +24,71 @@ scripture:
       zh: "（大卫在洞里作的训诲诗，乃是祈祷。）我发声哀告耶和华，发声恳求耶和华。我在他面前吐露我的苦情，陈说我的患难。"
       en: "I cry with my voice to Yahweh. With my voice, I ask Yahweh for mercy. I pour out my complaint before him. I tell him my troubles."
 reflect:
-  - { zh: "最近你抱怨最多的是什么事？你是对着别人说，还是对神说？", en: "What have you complained about most lately? Have you said it to other people, or to God?" }
-  - { zh: "试着照诗篇 13 篇的样子，写一段向神说的话：先说出你的难处，再说出你仍然倚靠他的地方。", en: "Following the pattern of Psalm 13, try writing a few lines to God: first name what is hard, then name where you still trust him." }
+  - { zh: "你难受的时候，比较容易告诉人，还是告诉神？", en: "When things are hard, do you find it easier to tell people or to tell God?" }
+  - { zh: "诗篇 13 篇和 142 篇里，哪一句像你想说的话？", en: "Which line in Psalms 13 and 142 is like something you would want to say?" }
 check:
-  - q: { zh: "诗篇 142 篇里，大卫把他的苦情吐露在谁面前？", en: "In Psalm 142, before whom does David pour out his complaint?" }
+  - q: { zh: "小敏照顾生病的父亲一年了。她对神说：“这太重了，我担不起。”说完又怕自己是在发怨言。从民数记 11 章摩西的事看，可以怎样回答？", en: "Min has cared for her sick father for a year. She told God, “This is too heavy, I cannot carry it,” and then feared that she was grumbling. What could one answer from Moses in Numbers 11?" }
+    section: 2
     options:
-      - { zh: "在耶和华面前", en: "Before Yahweh" }
-      - { zh: "在百姓面前", en: "Before the people" }
-      - { zh: "在仇敌面前", en: "Before his enemies" }
-    answer: 0
-    explain: { zh: "“我在他面前吐露我的苦情，陈说我的患难。”（诗 142:2）", en: "“I pour out my complaint before him. I tell him my troubles.” (Psalm 142:2)" }
-  - q: { zh: "诗篇 13 篇在问了几次“要到几时呢”以后，是怎样结束的？", en: "After asking “How long?” several times, how does Psalm 13 end?" }
-    options:
-      - { zh: "诗人说神已经永远离开他，不会再回来", en: "God had left him forever and would not return" }
-      - { zh: "但我倚靠你的慈爱，我要向耶和华歌唱", en: "But I trust in your love; I will sing to Yahweh" }
-      - { zh: "诗人决定从此再也不向神祷告了", en: "The psalmist resolved never to pray to God again" }
+      - { zh: "摩西说完就后悔了，她也应当收回这句话", en: "Moses was sorry afterwards, and she should take her words back too" }
+      - { zh: "摩西也这样对神说过，她可以说，也可以请人帮忙", en: "Moses said this to God too. She can say it, and she can ask for help" }
+      - { zh: "摩西后来一个人担起来了，她也再忍一忍就好", en: "Moses carried it alone in the end, and she can bear it a little longer" }
     answer: 1
-    explain: { zh: "诗篇 13 篇一连问了四次“要到几时呢”，最后说：但我倚靠你的慈爱，我的心因你的救恩快乐；我要向耶和华歌唱，因他用厚恩待我（诗 13:5-6）。哀歌可以从诉苦走到信靠。", en: "Psalm 13 asks “How long?” four times, then ends, “But I trust in your loving kindness. My heart rejoices in your salvation. I will sing to Yahweh, because he has been good to me” (13:5-6). Lament can move from complaint to trust." }
-  - q: { zh: "这一课说，旷野里的怨言和诗篇的哀告，一个分别在于对着谁说。哀告是对着谁说的？", en: "This lesson says one difference between grumbling in the wilderness and lament in the Psalms is who it is spoken to. Who is lament spoken to?" }
+    explain: { zh: "神对摩西说，长老要和他“同当这管百姓的重任”（民 11:17）。小敏可以问亲戚、朋友或教会的人，谁能每星期替她半天。", en: "God told Moses that the elders “shall bear the burden of the people with you” (Numbers 11:17). Min can ask relatives, friends or people from church who could take over for half a day each week." }
+  - q: { zh: "大卫在洞里诉苦。诗篇 142 篇里，哪一句说出他仍然倚靠神？", en: "David tells his troubles in the cave. Which line in Psalm 142 says that he still trusts God?" }
+    section: 3
     options:
-      - { zh: "直接对神说的", en: "Directly to God" }
-      - { zh: "说给仇敌听的", en: "To enemies" }
-      - { zh: "写给后人看的", en: "To later readers" }
+      - { zh: "“你是我的避难所”（诗 142:5）", en: "“You are my refuge” (Psalm 142:5)" }
+      - { zh: "“我无处避难”（诗 142:4）", en: "“Refuge has fled from me” (Psalm 142:4)" }
+      - { zh: "“他们比我强盛”（诗 142:6）", en: "“they are too strong for me” (Psalm 142:6)" }
     answer: 0
-    explain: { zh: "这一课说，旷野里的怨言常常是对着摩西、对着彼此说的，在背后议论；诗篇的哀告是直接对神说的，带着痛苦往神那里去，求他回应。", en: "The lesson says the grumbling in the wilderness was often spoken to Moses or to one another, behind people's backs; the laments in the Psalms are spoken straight to God, taking pain to him and asking him to answer." }
+    explain: { zh: "大卫在前一节说无处避难，下一节就称神是他的避难所。他的难处还没有过去，他把两句话都告诉了神。", en: "In one verse David says that he has no refuge, and in the next he calls God his refuge. His trouble was not over yet, and he told God both things." }
+  - q: { zh: "老板三个月没有给阿强工钱。阿强想去劳动部门投诉。同事说：“圣经叫人不要发怨言。”可以怎样回答？", en: "Qiang's boss has not paid him for three months. Qiang wants to report it to the labor office. A colleague says, “The Bible tells us not to grumble.” What could one answer?" }
+    section: 4
+    options:
+      - { zh: "他可以私下对同事们说，不要去投诉老板", en: "He can talk about it among his colleagues and not report the boss" }
+      - { zh: "他可以等老板自己想起来，这样比较和睦", en: "He can wait until the boss remembers it, which keeps the peace" }
+      - { zh: "他可以去投诉，这是向能处理的人求助", en: "He can report it, because he is asking those who can deal with it" }
+    answer: 2
+    explain: { zh: "雅各责备过不给工钱的富人，他说，那工钱有声音呼叫，主也听见了（雅 5:4）。阿强可以带着证据去，说清楚事情就好。", en: "James rebukes rich people who kept back wages. He says that the wages cry out and that the Lord has heard (James 5:4). Qiang can take his evidence along and simply state the facts." }
 ---
 
 ## 旷野里的怨言 | Grumbling in the wilderness
 
-以色列人出埃及以后，在旷野里一再发怨言。过红海才三天，没有水喝，“百姓就向摩西发怨言，说”：“我们喝什么呢？”（出 15:24）。后来又因为食物抱怨。民数记说：“众百姓发怨言，他们的恶语达到耶和华的耳中”（民 11:1）。<br>
-After leaving Egypt, the Israelites grumbled again and again in the wilderness. Three days after crossing the sea, with nothing to drink, “The people murmured against Moses, saying,” “What shall we drink?” (Exodus 15:24). Later they complained about food. Numbers says, “The people were complaining in the ears of Yahweh” (Numbers 11:1).
+以色列人在旷野里走了三天，找不着水（出 15:22）。缺水是真的难处。他们对着摩西发怨言，后来还说，摩西领他们出来，是要把他们饿死（出 16:3）。<br>
+The Israelites walked three days in the wilderness and found no water (Exodus 15:22). The lack of water was a real trouble. They grumbled against Moses, and later they said that he had brought them out to starve them (Exodus 16:3).
 
-摩西对百姓说，他们的怨言其实是向耶和华发的（出 16:8）。这些怨言的底下，常常是不信：他们怀疑神能不能、愿不愿照顾他们，甚至说还是回埃及好。保罗后来提醒信徒：“你们也不要发怨言，像他们有发怨言的”（林前 10:10）。<br>
-Moses told the people that their grumbling was really against Yahweh (Exodus 16:8). Underneath such complaints there was often unbelief: they doubted whether God could or would take care of them, and even said it would be better to go back to Egypt. Paul later warned believers, “Don’t grumble, as some of them also grumbled” (1 Corinthians 10:10).
+摩西说，他们的怨言其实是向耶和华发的（出 16:8）。神还是给了他们粮食（出 16:4）。保罗也叫信徒行事“不要发怨言，起争论”（腓 2:14）。<br>
+Moses said that their grumbling was really against Yahweh (Exodus 16:8). God still gave them food (Exodus 16:4). Paul too tells believers to do all things “without complaining and arguing” (Philippians 2:14).
 
-## 诗篇里的哀告 | Lament in the Psalms
+## 摩西也说太重了 | Moses said it was too heavy
 
-可是诗篇里也有很多人向神说出自己的痛苦，而且说得很直接：“耶和华啊，你忘记我要到几时呢？要到永远吗？你掩面不顾我要到几时呢？”（诗 13:1）。大卫在洞里说：“我在他面前吐露我的苦情，陈说我的患难”（诗 142:2）。<br>
-Yet the Psalms also contain many people telling God their pain, and telling it plainly: “How long, Yahweh? Will you forget me forever? How long will you hide your face from me?” (Psalm 13:1). In the cave David said, “I pour out my complaint before him. I tell him my troubles” (Psalm 142:2).
+有一次，百姓在帐棚门口哭着要吃肉。摩西也受不了了。他去对神说：“你为何苦待仆人？”（民 11:11）。他又说，管理百姓的责任太重，他独自担当不起（民 11:14）。<br>
+Once the people wept at the doors of their tents and asked for meat. Moses could bear it no longer either. He said to God, “Why have you treated your servant so badly?” (Numbers 11:11). He said that the people were too heavy a burden for him to carry alone (Numbers 11:14).
 
-神没有责备这样的祷告，反而把它们放在圣经里，让后来的人也可以这样祷告。<br>
-God did not rebuke such prayers; he placed them in Scripture so that later generations could pray them too.
+神听了，就叫他找七十个长老来分担（民 11:16-17）。<br>
+God heard him, and told him to gather seventy elders to share the load (Numbers 11:16-17).
 
-## 分别在哪里？ | What is the difference?
+## 大卫在洞里 | David in the cave
 
-两者都说出了难处。分别在于方向和信靠：<br>
-Both name what is hard. The difference lies in direction and trust:
+诗篇 142 篇的标题说，大卫在洞里。他说：“我在他面前吐露我的苦情”（诗 142:2）。诗篇 13 篇里，他四次问神“要到几时呢”（诗 13:1-2）。<br>
+The heading of Psalm 142 says that David was in the cave. He says, “I pour out my complaint before him” (Psalm 142:2). In Psalm 13 he asks God four times, “How long?” (Psalm 13:1-2).
 
-- **对着谁说**：旷野里的怨言常常是对着摩西、对着彼此说的，在背后议论；诗篇的哀告是直接对神说的。<br>
-  **To whom it is spoken**: the grumbling in the wilderness was often aimed at Moses and at one another, muttered among themselves; lament in the Psalms is spoken directly to God.
-- **心里的方向**：怨言常常带着“神不管我们”的结论，想转身离开；哀告是带着痛苦往神那里去，求他回应。<br>
-  **The heart's direction**: grumbling often carries the verdict that God does not care, and wants to turn away; lament takes the pain toward God and asks him to answer.
-- **最后落在哪里**：诗篇 13 篇问了四次“要到几时呢”，结尾却说：“但我倚靠你的慈爱；我的心因你的救恩快乐”（诗 13:5）。也有的哀歌到最后仍在黑暗里，例如诗篇 88 篇（诗 88:18）；那也是祷告。<br>
-  **Where it ends**: Psalm 13 asks “How long?” four times, yet ends, “But I trust in your loving kindness. My heart rejoices in your salvation” (Psalm 13:5). Some laments are still in darkness at the end, such as Psalm 88 (Psalm 88:18), and that is prayer too.
+这样的祷告叫作哀歌。旷野里的百姓对着摩西埋怨，想回埃及去（民 14:4）。大卫带着痛苦去找神，求他回答。<br>
+Such a prayer is called a lament. The people in the wilderness complained at Moses and wanted to go back to Egypt (Numbers 14:4). David took his pain to God and asked him to answer.
 
-所以“不要发怨言”的意思，并非要我们假装一切都好。我们可以把真实的难处带到神面前。<br>
-So “do not grumble” does not mean we must pretend everything is fine. We can bring our real troubles to God.
+## 说给人听 | Telling other people
 
-## 和别人相处的时候 | With other people
+雅各说：“你们不要彼此埋怨”（雅 5:9）。在背后越说越气，事情常常没有变好。你可以和那个人谈，或者找能处理的人。<br>
+James says, “Don’t grumble, brothers, against one another” (James 5:9). When people talk behind someone's back and grow angrier, things often do not get better. You can talk with that person, or with someone who can deal with the matter.
 
-雅各书说：“弟兄们，你们不要彼此埋怨，免得受审判”（雅 5:9）。在家里、在工作中、在教会里，抱怨很容易传开，让人心里越来越苦。如果对别人有意见，可以直接、温和地和当事人谈；如果需要帮助，可以找能帮忙的人商量。如果有人伤害、虐待或威胁你，那不是你的错。告诉别人并求助不是发怨言，也不必单独去找对方谈。请先到安全的地方，向可信任的人和有关部门求助。<br>
-James says, “Don’t grumble, brothers, against one another, so that you won’t be judged” (James 5:9). At home, at work, and in church, complaining spreads easily and makes hearts more bitter. If you have a concern about someone, speak with that person directly and gently; if you need help, talk with someone who can help. If someone is harming, abusing or threatening you, it is not your fault. Telling others and getting help is not grumbling, and you need not speak to that person alone. Get to safety first, and seek help from people you trust and from the authorities.
+求助不是发怨言。有人打你、威胁你，你可以告诉信得过的人，也可以报警。你不用单独去见他。先到安全的地方。<br>
+Asking for help is not grumbling. If someone beats or threatens you, you can tell someone you trust, and you can call the police. You do not have to meet him alone. Get to a safe place first.
 
-## 几个实际的做法 | Some practical steps
+## 写几句给神 | A few lines to God
 
-- **先对神说**：想抱怨的时候，先把话带到祷告里，照实说出来。<br>
-  **Tell God first**: when you want to complain, bring it to prayer first and say it as it is.
-- **用诗篇祷告**：诗篇 13 篇、42 篇、142 篇都可以借来用。<br>
-  **Pray the Psalms**: Psalms 13, 42, and 142 can lend you words.
-- **也数一数恩典**：保罗说“凡事谢恩”（帖前 5:18）。在难处里，也可以写下几件仍然值得感谢的事。<br>
-  **Count the gifts too**: Paul says, “In everything give thanks” (1 Thessalonians 5:18). Even in hard times you can write down a few things you are still thankful for.
-- **该说的话，找对的人说**：如果是需要解决的问题，就去找能处理的人，用尊重的方式提出来。<br>
-  **Say what needs saying to the right person**: if there is a real problem to solve, raise it respectfully with someone who can deal with it.
+诗篇 13 篇先诉苦，再求神帮助，最后说倚靠神的慈爱（诗 13:5）。你可以照这个次序写三句。只写得出诉苦的话，也是祷告。诗篇 88 篇的最后一句还是黑暗（诗 88:18）。<br>
+Psalm 13 first tells the trouble, then asks for help, and at last trusts in God's love (Psalm 13:5). You can write three sentences in this order. If you can write only about the trouble, that is prayer too. The last line of Psalm 88 is still dark (Psalm 88:18).
 
-“用诗篇祷告”一课介绍怎样借诗篇祷告，“感恩：不可忘记他的一切恩惠”一课讲感恩，“生气的时候”一课讲怎样面对怒气。<br>
-The lesson on praying the Psalms shows how to pray with them, the lesson on thanksgiving discusses gratitude, and the lesson on anger discusses how to deal with anger.
+如果难过很久都不过去，请告诉信得过的人，也去看医生。如果你有伤害自己的念头，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+If the sadness does not pass for a long time, please tell someone you trust, and see a doctor. If you have thoughts of harming yourself, tell someone you trust now, and contact your local emergency services or a crisis line right away.
