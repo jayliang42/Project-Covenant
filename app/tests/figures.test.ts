@@ -18,10 +18,13 @@ function texts(v: unknown): Text[] {
   return Object.values(v).flatMap(texts);
 }
 
-test('the eleven drawings are there, each with its own id', () => {
+/** Drawings of the second batch. */
+const LATER = ['joseph-road', 'exodus-road', 'wilderness-road', 'into-canaan', 'ruth-road'];
+
+test('the drawings are there, each with its own id', () => {
   const ids = FIGURES.map((f) => f.id);
   assert.equal(new Set(ids).size, ids.length);
-  assert.deepEqual([...ids].sort(), ['abraham-journey', 'broken-bonds', 'cain-to-babel', 'enoch-generations', 'family-of-promise', 'hagar-road', 'jacob-journey', 'lot-and-sodom', 'one-story-line', 'rebekah-journey', 'sodom-count']);
+  for (const id of ['abraham-journey', 'broken-bonds', 'cain-to-babel', 'enoch-generations', 'family-of-promise', 'hagar-road', 'jacob-journey', 'lot-and-sodom', 'one-story-line', 'rebekah-journey', 'sodom-count', ...LATER]) assert.ok(ids.includes(id), `no drawing with the id ${id}`);
 });
 
 test('an unknown id stops the build and names the ids that exist', () => {

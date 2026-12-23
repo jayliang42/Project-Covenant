@@ -1,13 +1,13 @@
-// The five maps. Roads are drawn by eye between the places the text names; the notes say so.
+// The maps for the first ten lessons; maps2.ts has the later ones. Roads are drawn by eye between the places the text names; the notes say so.
 import type { Label, Sheet as SheetFigure, Text } from './types.ts';
 import { arrow, at, ink, step, stitches, thread, type P } from './pen.ts';
 import { ground, PLACE, sheet, type Sheet } from './geo.ts';
 import { altar, camel, hill, jar, oak, stairway, tent, well } from './motifs.ts';
 
-const t = (zh: string, en: string): Text => ({ zh, en });
-const TAP = t('点地名，或按箭头', 'Tap a place or an arrow');
-const put = (s: Sheet, p: P, text: Text, o: Partial<Label> = {}): Label => { const [x, y] = s.to(p); return { x, y, text, kind: 'place', ...o }; };
-const hills = (s: Sheet, pts: P[]) => pts.map((p) => at(...s.to(p), hill())).join('');
+export const t = (zh: string, en: string): Text => ({ zh, en });
+export const TAP = t('点地名，或按箭头', 'Tap a place or an arrow');
+export const put = (s: Sheet, p: P, text: Text, o: Partial<Label> = {}): Label => { const [x, y] = s.to(p); return { x, y, text, kind: 'place', ...o }; };
+export const hills = (s: Sheet, pts: P[]) => pts.map((p) => at(...s.to(p), hill())).join('');
 const RANGE: P[] = [[35.0, 31.78], [35.31, 32.06], [35.05, 32.1], [35.1, 32.43], [34.95, 32.3]];
 const EAST: P[] = [[35.78, 31.62], [35.86, 31.42], [35.8, 31.92], [35.92, 32.02], [35.86, 32.36], [35.74, 32.4]];
 
@@ -23,7 +23,7 @@ function twoSheets(id: string, lat: [number, number], close: [number, number]) {
 }
 
 /** The close sheet, for a task. */
-const near = (s: Sheet): [number, number] => [s.y - 4, s.y + s.h + 5];
+export const near = (s: Sheet): [number, number] => [s.y - 4, s.y + s.h + 5];
 
 function abraham(): SheetFigure {
   const { small, large, h, lens } = twoSheets('abraham', [29, 38], [31.3, 32.5]);
