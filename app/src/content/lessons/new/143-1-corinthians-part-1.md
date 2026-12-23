@@ -70,7 +70,7 @@ Corinth was a wealthy trading city in southern Greece, with two harbors, many tr
 
 ## 栽种的和叫他生长的 | Who plants and who gives the growth
 
-保罗说，他和亚波罗都只是神的仆人：“我栽种了，亚波罗浇灌了，惟有神叫他生长。”（林前 3:6）。“因为那已经立好的根基就是耶稣基督，此外没有人能立别的根基。”（林前 3:11）。他又提醒他们：“岂不知你们是神的殿，神的灵住在你们里头吗？”（林前 3:16）。这里的“你们”是复数，说的是整个教会。服事的人是“基督的执事，为神奥秘事的管家”，“所求于管家的，是要他有忠心。”（林前 4:1-2）。“亚波罗：有口才、也肯受教的传道人”一课讲了亚波罗。<br>
+保罗说，他和亚波罗都只是神的仆人：“我栽种了，亚波罗浇灌了，惟有神叫他生长。”（林前 3:6）。“因为那已经立好的根基就是耶稣基督，此外没有人能立别的根基。”（林前 3:11）。他又提醒他们：“岂不知你们是神的殿，神的灵住在你们里头吗？”（林前 3:16）。这里的“你们”是复数，说的是整个教会。服事的人是“基督的执事，为神奥秘事的管家”，“所求于管家的，是要他有忠心。”（林前 4:1-2）。“亚波罗：有口才的传道人”一课讲了亚波罗。<br>
 Paul says that he and Apollos are only God's servants: “I planted. Apollos watered. But God gave the increase” (1 Corinthians 3:6). “For no one can lay any other foundation than that which has been laid, which is Jesus Christ” (1 Corinthians 3:11). He reminds them, “Don’t you know that you are a temple of God, and that God’s Spirit lives in you?” (1 Corinthians 3:16). The “you” here is plural and refers to the whole church. Those who serve are “Christ’s servants, and stewards of God’s mysteries,” and “it is required of stewards that they be found faithful” (1 Corinthians 4:1-2). The lesson on Apollos tells of him.
 
 ## 一点面酵 | A little yeast
