@@ -3,80 +3,105 @@ title:
   zh: "小孩子和有钱的人：谁能进神的国？"
   en: "The children and the rich man: who can enter God's kingdom?"
 summary:
-  zh: "耶稣抱起小孩子祝福，一个有钱的人却忧愁地离开。谁能进神的国？"
-  en: "Jesus takes children in his arms and blesses them, while a rich man walks away sad. Who can enter God's kingdom?"
+  zh: "门徒拦阻人带小孩子来见耶稣。接着，一个有钱的人跑来问，怎样才可以得永生。"
+  en: "The disciples try to stop people from bringing children to Jesus. Then a rich man runs up and asks how he can have eternal life."
 unit: jesus-people
 order: 9
 minutes: 6
 status: published
 review: checked
 art: hidden-treasure
+steps: true
 scripture:
-  - ref: 马可福音 10:15
-    refEn: Mark 10:15
+  - ref: 马可福音 10:17
+    refEn: Mark 10:17
     text:
-      zh: "我实在告诉你们，凡要承受神国的，若不像小孩子，断不能进去。"
-      en: "Most certainly I tell you, whoever will not receive God’s Kingdom like a little child, he will in no way enter into it."
-  - ref: 马可福音 10:27
-    refEn: Mark 10:27
-    text:
-      zh: "耶稣看着他们，说：“在人是不能，在神却不然，因为神凡事都能。”"
-      en: "Jesus, looking at them, said, “With men it is impossible, but not with God, for all things are possible with God.”"
+      zh: "耶稣出来行路的时候，有一个人跑来，跪在他面前，问他说：“良善的夫子，我当做什么事才可以承受永生？”"
+      en: "As he was going out into the way, one ran to him, knelt before him, and asked him, “Good Teacher, what shall I do that I may inherit eternal life?”"
 reflect:
   - { zh: "“像小孩子一样承受神的国”，对你来说是什么意思？", en: "What does it mean for you to “receive God's Kingdom like a little child”?" }
   - { zh: "如果耶稣对你说“你还缺少一件”，你觉得他会指什么？", en: "If Jesus said to you, “One thing you lack,” what do you think he would point to?" }
 check:
-  - q: { zh: "门徒拦阻人带小孩子来，耶稣有什么反应？", en: "How did Jesus react when the disciples tried to stop people bringing children?" }
+  - q: { zh: "有人带小孩子来见耶稣，门徒责备他们。耶稣看见了，怎样反应（可 10:14）？", en: "Some people brought little children to Jesus, and the disciples rebuked them. How did Jesus respond when he saw it (Mark 10:14)?" }
+    section: 1
     options:
-      - { zh: "他恼怒，让小孩子到他这里来", en: "He was indignant and welcomed the children" }
-      - { zh: "他说等教导完了再见孩子", en: "He said he would see them after teaching" }
-      - { zh: "他请父母先把孩子带回家", en: "He asked the parents to take them home first" }
-    answer: 0
-    explain: { zh: "“耶稣看见就恼怒”，说：“让小孩子到我这里来，不要禁止他们”，然后抱着他们，为他们按手祝福（可 10:14-16）。门徒以为孩子不重要，耶稣却说神的国正是这样的人的。", en: "“When Jesus saw it, he was moved with indignation,” and said, “Allow the little children to come to me! Don’t forbid them,” then took them in his arms and blessed them (Mark 10:14-16). The disciples thought children unimportant; Jesus said the Kingdom belongs to such as these." }
-  - q: { zh: "那个有钱人听了耶稣的话以后怎样？", en: "What did the rich man do after hearing Jesus' words?" }
+      - { zh: "他说孩子长大以后再来", en: "He said that they should come when they were older" }
+      - { zh: "他恼怒，叫孩子到他这里来", en: "He was indignant and told the children to come" }
+      - { zh: "他称赞门徒把秩序管得好", en: "He praised the disciples for keeping order" }
+    answer: 1
+    explain: { zh: "“耶稣看见就恼怒”，说：“让小孩子到我这里来，不要禁止他们”（可 10:14）。然后他抱着他们，为他们祝福（可 10:16）。", en: "Jesus was indignant and said, “Allow the little children to come to me! Don’t forbid them” (Mark 10:14). Then he took them in his arms and blessed them (Mark 10:16)." }
+  - q: { zh: "一个有钱的人对耶稣说，诫命他从小都遵守了。耶稣说他还缺少一件，要他做什么（可 10:21）？", en: "A rich man told Jesus that he had kept the commandments since his youth. Jesus said that he lacked one thing. What was he to do (Mark 10:21)?" }
+    section: 3
     options:
-      - { zh: "忧忧愁愁地走了", en: "He went away sorrowful" }
-      - { zh: "卖了一半产业跟从耶稣", en: "He sold half and followed Jesus" }
-      - { zh: "和耶稣争论律法的意思", en: "He argued with Jesus about the law" }
+      - { zh: "把所有的分给穷人，来跟从他", en: "Give all he has to the poor and follow Jesus" }
+      - { zh: "把所有的献给圣殿，作祭司", en: "Give all he has to the temple and be a priest" }
+      - { zh: "回家去，把诫命再学一遍", en: "Go home and learn the commandments again" }
     answer: 0
-    explain: { zh: "耶稣叫他变卖所有的分给穷人，“他听见这话，脸上就变了色，忧忧愁愁地走了，因为他的产业很多”（可 10:22）。经文说耶稣是“爱他”才这样说的（可 10:21）。", en: "Jesus told him to sell everything and give to the poor; “his face fell at that saying, and he went away sorrowful, for he was one who had great possessions” (Mark 10:22). The text says Jesus said this because he loved him (Mark 10:21)." }
-  - q: { zh: "门徒问“这样谁能得救呢？”耶稣怎样回答？", en: "When the disciples asked, Then who can be saved? how did Jesus answer?" }
+    explain: { zh: "耶稣叫他去变卖所有的，分给穷人，还要来跟从自己（可 10:21）。钱是给穷人的，耶稣没有为自己要。", en: "Jesus told him to sell whatever he had, give to the poor, and come and follow him (Mark 10:21). The money was for the poor. Jesus did not ask for any of it himself." }
+  - q: { zh: "耶稣说，有钱的人进神的国何等地难。门徒希奇，问谁能得救。耶稣怎样回答（可 10:27）？", en: "Jesus said how hard it is for the rich to enter God's Kingdom. The astonished disciples asked who could be saved. What did Jesus answer (Mark 10:27)?" }
+    section: 4
     options:
-      - { zh: "在人是不能，在神凡事都能", en: "With people it is impossible, but with God all things are possible" }
-      - { zh: "只要多做善事就一定能", en: "Anyone who does enough good can" }
-      - { zh: "只有跟从他的门徒才能", en: "Only his disciples can" }
-    answer: 0
-    explain: { zh: "“门徒就分外希奇，对他说：这样谁能得救呢？耶稣看着他们，说：在人是不能，在神却不然，因为神凡事都能”（可 10:26-27）。这一课说，得救是神做成的事，人靠自己做不到。", en: "The disciples were astonished and asked who then could be saved. Jesus looked at them and said that with people it is impossible, but not with God, for all things are possible with God (Mark 10:26-27). The lesson says salvation is God's work; people cannot do it themselves." }
+      - { zh: "穷人能，有钱人都不能", en: "The poor can, and no rich person can" }
+      - { zh: "守住全部诫命的人才能", en: "Only those who keep every commandment can" }
+      - { zh: "人不能，神却凡事都能", en: "People cannot, but God can do all things" }
+    answer: 2
+    explain: { zh: "耶稣说，在人是不能，在神却凡事都能（可 10:27）。他没有说穷人靠贫穷就能得救，也没有说有钱的人没有希望。", en: "Jesus said that with people it is impossible, and that all things are possible with God (Mark 10:27). He did not say that being poor saves the poor, or that there is no hope for the rich." }
+  - type: match
+    q: { zh: "马可福音 10 章里，有人带小孩子来见耶稣，后来一个有钱的人来问永生。谁做了什么？", en: "In Mark 10, people bring children to Jesus, and then a rich man asks about eternal life. Who did what?" }
+    section: 5
+    pairs:
+      - { left: { zh: "门徒", en: "The disciples" }, right: { zh: "责备带孩子来的人", en: "rebuked those who brought children" } }
+      - { left: { zh: "耶稣", en: "Jesus" }, right: { zh: "抱着孩子祝福", en: "held the children and blessed them" } }
+      - { left: { zh: "有钱的人", en: "The rich man" }, right: { zh: "忧忧愁愁地走了", en: "went away sorrowful" } }
+      - { left: { zh: "彼得", en: "Peter" }, right: { zh: "说自己撇下了一切", en: "said that they had left everything" } }
+    explain: { zh: "见马可福音 10:13、10:16、10:22 和 10:28。那人走以前，耶稣看着他，就爱他（可 10:21）。", en: "See Mark 10:13, 10:16, 10:22 and 10:28. Before the man left, Jesus looked at him and loved him (Mark 10:21)." }
 ---
 
-## 让小孩子到我这里来 | Let the little children come
+## 被拦住的孩子 | The children who were stopped
 
-“有人带着小孩子来见耶稣，要耶稣摸他们，门徒便责备那些人。耶稣看见就恼怒”（可 10:13-14）。他说：“让小孩子到我这里来，不要禁止他们；因为在神国的，正是这样的人。”他还说：“凡要承受神国的，若不像小孩子，断不能进去”（可 10:14-15）。“于是抱着小孩子，给他们按手，为他们祝福”（可 10:16）。<br>
-“They were bringing to him little children, that he should touch them, but the disciples rebuked those who were bringing them. But when Jesus saw it, he was moved with indignation” (Mark 10:13-14). He said, “Allow the little children to come to me! Don't forbid them, for God's Kingdom belongs to such as these.” He added, “whoever will not receive God's Kingdom like a little child, he will in no way enter into it” (Mark 10:14-15). “He took them in his arms, and blessed them, laying his hands on them” (Mark 10:16).
+《马可福音》是新约里讲耶稣生平的一卷书。它说，有人带着小孩子来见耶稣，要耶稣摸他们。门徒却责备那些人（可 10:13）。马可没有说门徒为什么这样做。<br>
+The Gospel of Mark is one of the books of the New Testament that tell the life of Jesus. It says that people were bringing little children to Jesus, so that he would touch them. The disciples rebuked those people (Mark 10:13). Mark does not say why they did this.
 
-小孩子没有什么成就可以拿来夸口，只能接受别人给的。耶稣说，人要这样承受神的国。<br>
-Little children have no achievements to boast of; they can only receive what is given. Jesus said that this is how people must receive God's kingdom.
+## 像小孩子一样 | Like a little child
 
-## 一个有钱的人 | A wealthy man
+耶稣看见门徒拦阻孩子，就恼怒，说：“让小孩子到我这里来，不要禁止他们；因为在神国的，正是这样的人”（可 10:14）。神的国，就是神作王掌权的地方。<br>
+When Jesus saw the disciples stopping the children, he was indignant. He said, “Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these” (Mark 10:14). The Kingdom of God is where God rules as king.
 
-紧接着，“有一个人跑来，跪在他面前，问他说：良善的夫子，我当做什么事才可以承受永生？”（可 10:17）。马太说他是一个少年人（太 19:20），路加说他是一个官（路 18:18）。耶稣提到诫命，他说：“夫子，这一切我从小都遵守了”（可 10:20）。<br>
-Right afterwards, “one ran to him, knelt before him, and asked him, ‘Good Teacher, what shall I do that I may inherit eternal life?’” (Mark 10:17). Matthew calls him a young man (Matthew 19:20), and Luke calls him a ruler (Luke 18:18). When Jesus mentioned the commandments, he said, “Teacher, I have observed all these things from my youth” (Mark 10:20).
+他又说，人要像小孩子一样承受神的国，不然就不能进去（可 10:15）。马可没有解释哪一点像小孩子。小孩子接受别人给他的东西，不用先去赚来。耶稣可能指的是这一点。<br>
+He also said that whoever does not receive God's Kingdom like a little child will not enter it (Mark 10:15). Mark does not explain in what way like a child. A small child accepts what is given, without earning it first. Jesus may have meant this.
 
-“耶稣看着他，就爱他，对他说：你还缺少一件：去变卖你所有的，分给穷人，就必有财宝在天上”（可 10:21）。“他听见这话，脸上就变了色，忧忧愁愁地走了，因为他的产业很多”（可 10:22）。他问的是“做什么”，耶稣却请他放下手里最紧握的东西，来跟从他。<br>
-“Jesus looking at him loved him, and said to him, ‘One thing you lack. Go, sell whatever you have, and give to the poor, and you will have treasure in heaven’” (Mark 10:21). “But his face fell at that saying, and he went away sorrowful, for he was one who had great possessions” (Mark 10:22). He asked what to do; Jesus invited him to let go of what he held most tightly and follow him.
+耶稣抱着小孩子，给他们按手，为他们祝福（可 10:16）。<br>
+Jesus took the children in his arms, laid his hands on them and blessed them (Mark 10:16).
 
-## 骆驼穿过针的眼 | A camel through a needle's eye
+## 一个跑来的人 | A man who came running
 
-耶稣对门徒说：“倚靠钱财的人进神的国是何等地难哪！骆驼穿过针的眼，比财主进神的国还容易呢”（可 10:24-25）。“门徒就分外希奇，对他说：这样谁能得救呢？耶稣看着他们，说：在人是不能，在神却不然，因为神凡事都能”（可 10:26-27）。<br>
-Jesus told his disciples, “how hard it is for those who trust in riches to enter into God's Kingdom! It is easier for a camel to go through a needle's eye than for a rich man to enter into God's Kingdom” (Mark 10:24-25). “They were exceedingly astonished, saying to him, ‘Then who can be saved?’ Jesus, looking at them, said, ‘With men it is impossible, but not with God, for all things are possible with God’” (Mark 10:26-27).
+耶稣又上路的时候，有一个人跑来，跪在他面前，问他：“良善的夫子，我当做什么事才可以承受永生？”（可 10:17）。马可后来说，他的产业很多（可 10:22）。永生就是神所赐、永远的生命。<br>
+As Jesus set out again, a man ran up, knelt before him and asked, “Good Teacher, what shall I do that I may inherit eternal life?” (Mark 10:17). Mark tells us later that he had great possessions (Mark 10:22). Eternal life is life from God that does not end.
 
-两个故事放在一起：小孩子空着手来，被耶稣抱在怀里；有钱人产业很多，听了耶稣的话，忧忧愁愁地走了。得救是神做成的事，人靠自己做不到。<br>
-Set side by side, the two stories show children coming empty-handed and being held in Jesus' arms, and a man with great possessions hearing Jesus' words and going away sorrowful. Salvation is something God accomplishes; people cannot achieve it on their own.
+耶稣提到诫命：不可杀人，不可偷盗，当孝敬父母，等等（可 10:19）。那人说，这一切他从小都遵守了（可 10:20）。耶稣看着他，就爱他，说：“你还缺少一件”（可 10:21）。<br>
+Jesus named commandments: do not murder, do not steal, honor your father and mother, and others (Mark 10:19). The man said that he had kept them all since his youth (Mark 10:20). Jesus looked at him, loved him, and said, “One thing you lack” (Mark 10:21).
 
-## 撇下和得着 | Leaving and receiving
+## 变卖所有的 | Sell whatever you have
 
-彼得说：“看哪，我们已经撇下所有的跟从你了。”耶稣说，为他和福音撇下房屋、亲人、田地的人，“没有不在今世得百倍的……并且要受逼迫，在来世必得永生”（可 10:28-30）。<br>
-Peter said, “Behold, we have left all, and have followed you.” Jesus said that whoever has left house, family, or land for his sake and the gospel's “will receive one hundred times more now in this time ... with persecutions; and in the age to come eternal life” (Mark 10:28-30).
+耶稣叫那个有钱的人去变卖所有的，分给穷人，就必有财宝在天上，还要来跟从自己（可 10:21）。那人听了，忧忧愁愁地走了，因为他的产业很多（可 10:22）。马可没有写他后来怎样。<br>
+Jesus told the rich man to sell whatever he had and give to the poor, and he would have treasure in heaven. Then he was to come and follow Jesus (Mark 10:21). At this the man went away sorrowful, because he had great possessions (Mark 10:22). Mark does not say what became of him.
 
-耶稣没有对每一个人都说同样的话。撒该遇见耶稣以后说：“我把所有的一半给穷人；我若讹诈了谁，就还他四倍”（路 19:8）。耶稣说过：“你的财宝在哪里，你的心也在那里”（太 6:21）。“耶稣遇见的三个人”一课讲到撒该的故事，“金钱和奉献”一课讲到信徒怎样看待钱财。<br>
-Jesus did not say the same thing to everyone. After meeting Jesus, Zacchaeus said, “half of my goods I give to the poor. If I have wrongfully exacted anything of anyone, I restore four times as much” (Luke 19:8). Jesus said, “where your treasure is, there your heart will be also” (Matthew 6:21). The lesson on three people Jesus met tells Zacchaeus's story, and the lesson on money and giving discusses how believers regard wealth.
+如果有人用这个故事逼你把钱交给他，你可以拒绝。耶稣叫这个人把钱分给穷人。<br>
+If anyone uses this story to press you to hand over your money to them, you may refuse. Jesus told this man to give to the poor.
+
+耶稣对门徒说，有钱财的人进神的国何等地难。骆驼穿过针的眼，比财主进神的国还容易（可 10:23-25）。门徒非常希奇，说：“这样谁能得救呢？”（可 10:26）。<br>
+Jesus told his disciples how hard it is for those who have riches to enter God's Kingdom. It is easier for a camel to go through a needle's eye than for a rich man to enter (Mark 10:23-25). The disciples were astonished and said, “Then who can be saved?” (Mark 10:26).
+
+## 撇下一切的人 | Those who left everything
+
+耶稣说，在人是不能，在神却不然，因为神凡事都能（可 10:27）。有钱的人和没有钱的人都要靠神得救。<br>
+Jesus said that with people this is impossible, but not with God, because all things are possible with God (Mark 10:27). Rich or poor, people need God to save them.
+
+彼得说，他们已经撇下所有的跟从耶稣了（可 10:28）。耶稣说，有人为他和他的好消息撇下房屋、亲人、田地。这样的人今世必得百倍，也要受逼迫，来世必得永生（可 10:29-30）。<br>
+Peter said that they had left everything and followed Jesus (Mark 10:28). Jesus spoke of those who leave house, family or land for his sake and for his good news. They will receive a hundred times more in this time, with persecutions. In the age to come they will receive eternal life (Mark 10:29-30).
+
+他也说过，遵行神旨意的人就是他的弟兄姊妹和母亲（可 3:35）。所以这百倍可能是指，跟从他的人成为一家人。耶稣没有说，捐钱的人会发财。<br>
+He had also said that whoever does the will of God is his brother, sister and mother (Mark 3:35). So the hundred times more may mean that his followers become one family. Jesus did not say that people who give money will get rich.
+
+《路加福音》里另一个有钱的人撒该说，要把一半分给穷人。耶稣说，救恩到了他的家（路 19:8-9）。<br>
+In the Gospel of Luke another rich man, Zacchaeus, said that he would give half to the poor. Jesus said that salvation had come to his house (Luke 19:8-9).
