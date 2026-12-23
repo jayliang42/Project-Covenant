@@ -80,8 +80,8 @@ sources:
 圣经里有四卷书讲耶稣的一生，叫作福音书。它们记载耶稣行了许多神迹：<br>
 Four books of the Bible, called the Gospels, tell of the life of Jesus. They record many miracles:
 
-- 他医治病人，也把污鬼从人身上赶出去。福音书把这两件事分开说（可 1:34）。<br>
-  He healed the sick, and he drove unclean spirits out of people. The Gospels speak of these as two different things (Mark 1:34).
+- 他医治病人，也把污鬼从人身上赶出去。马可在这里把这两件事分开说（可 1:34）。<br>
+  He healed the sick, and he drove unclean spirits out of people. Mark names these as two different things here (Mark 1:34).
 - 他平静了风浪（可 4:39），又使一大群人吃饱（可 6:41-44）。<br>
   He calmed a storm (Mark 4:39) and fed a great crowd (Mark 6:41-44).
 - 他使死人复活（路 7:14-15；约 11:43-44）。<br>
@@ -104,15 +104,15 @@ At that very time Jesus was healing many sick people and giving sight to many wh
 Jesus told them to report what they had seen: the blind saw, the lame walked, and the poor heard good news (Luke 7:22). The prophet Isaiah had written that when God came to save, the eyes of the blind would be opened and the lame would leap (Isaiah 35:4-6). So these events were Jesus' answer to John.
 
 约翰福音得名于另一位约翰。书里说，记下这些神迹，是要叫人信耶稣是基督，是神的儿子（约 20:31）。英文译本在这里把神迹译作“记号”（signs）。<br>
-The Gospel of John is named after another John. It says that these signs were written down so that people may believe that Jesus is the Christ, the Son of God (John 20:31).
+The Gospel of John is named after another John. It says that these signs were written down so that people may believe that Jesus is the Christ, the Son of God (John 20:31). The Chinese Union Version says “miracles” where the English has “signs.”
 
 ## 他伸手摸他 | He reached out and touched him
 
 有一个长大痲疯的人跪下求耶稣：“你若肯，必能叫我洁净了”（可 1:40）。按律法，患这种皮肤病的人要独自住在营外（利 13:45-46）。耶稣动了慈心，伸手摸他，说：“我肯，你洁净了吧！”（可 1:41）。<br>
 A man with leprosy knelt and begged Jesus, “If you want to, you can make me clean” (Mark 1:40). Under the law, a person with this skin disease had to live alone outside the camp (Leviticus 13:45-46). Jesus was moved with compassion, touched him and said, “I want to. Be made clean” (Mark 1:41).
 
-圣经里也有人没有得医治。保罗是早期教会的一位使徒。他三次求主除去他身上的一根“刺”，主没有除去（林后 12:7-9）。他的同工特罗非摩病了，保罗只好把他留在米利都（提后 4:20）。<br>
-Some people in the Bible were not healed. Paul was an apostle in the early church. Three times he asked the Lord to take away a “thorn” in his body, and the Lord did not take it away (2 Corinthians 12:7-9). His coworker Trophimus fell ill, and Paul had to leave him at Miletus (2 Timothy 4:20).
+圣经里也有人没有得医治。保罗是早期教会的一位使徒。他三次求主除去他身上的一根“刺”，主没有除去（林后 12:7-9）。经文没有说这根刺是什么。他的同工特罗非摩病了，保罗只好把他留在米利都（提后 4:20）。<br>
+Some people in the Bible were not healed. Paul was an apostle in the early church. Three times he asked the Lord to take away a “thorn” in his body, and the Lord did not take it away (2 Corinthians 12:7-9). The text does not say what the thorn was. His coworker Trophimus fell ill, and Paul had to leave him at Miletus (2 Timothy 4:20).
 
 所以，没有得医治，不表示信心太小。耶稣也说过，有一个人生来失明，不是因为他或他父母犯了罪（约 9:3）。生病的人请继续看医生，也可以祷告。<br>
 So when someone is not healed, it does not mean that their faith is too small. Jesus also said that a man born blind was not blind because he or his parents had sinned (John 9:3). If you are ill, please keep seeing your doctor. You can pray as well.
@@ -126,5 +126,5 @@ So when someone is not healed, it does not mean that their faith is too small. J
 - 基督徒相信，创造世界的神能在世界里行事。<br>
   Christians believe that the God who made the world can act in it.
 
-医病的恩赐，就是神给人医治别人的能力。五旬节派和灵恩派的教会认为，这种恩赐今天仍然有。另一些教会认为，它是为了证实使徒所传的信息。他们也相信神能行神迹，也为病人祷告。<br>
-A gift of healing is a power to heal that God gives to a person. Pentecostal and charismatic churches hold that such gifts continue today. Other churches hold that they were given to confirm the message of the apostles. These churches also believe that God can work miracles, and they pray for the sick.
+医病的恩赐，就是神给人医治别人的能力。五旬节派和灵恩派的教会认为，这种恩赐今天仍然有。另一些教会认为，它是为了证实使徒所传的信息，现在已经停止了。这些教会也相信神能行神迹，也为病人祷告。<br>
+A gift of healing is a power to heal that God gives to a person. Pentecostal and charismatic churches hold that such gifts continue today. Other churches hold that they were given to confirm the message of the apostles and have now ceased. These churches also believe that God can work miracles, and they pray for the sick.

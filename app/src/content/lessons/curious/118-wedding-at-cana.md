@@ -64,7 +64,7 @@ check:
 The Gospel of John is one of the four books of the Bible that tell of the life of Jesus. It says that there was a wedding at Cana in Galilee. Jesus' mother was there, and Jesus and his disciples were invited too (John 2:1-2).
 
 酒用尽了。母亲对耶稣说：“他们没有酒了”（约 2:3）。耶稣回答：“我与你有什么相干？我的时候还没有到”（约 2:4）。在约翰福音里，耶稣的“时候”后来指他离开世界、归到父那里的时候（约 13:1）。<br>
-The wine ran out. His mother said to him, “They have no wine” (John 2:3). Jesus answered, “What does that have to do with you and me? My hour has not yet come” (John 2:4). Later in the Gospel of John, Jesus' “time” is the time for him to leave this world and go to the Father (John 13:1).
+The wine ran out. His mother said to him, “They have no wine” (John 2:3). Jesus answered, “What does that have to do with you and me? My hour has not yet come” (John 2:4). Later in the Gospel of John, this “hour” is the time for Jesus to leave this world and go to the Father (John 13:1).
 
 耶稣在这里叫她“妇人”，和合本把这个词译作“母亲”（约 2:4）。他在十字架上托付门徒照顾她的时候，也这样叫她（约 19:26-27）。<br>
 Jesus calls her “Woman” here, which the Chinese Union Version translates as “Mother” (John 2:4). He calls her the same on the cross, when he gives her into the care of a disciple (John 19:26-27).

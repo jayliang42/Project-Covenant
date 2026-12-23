@@ -1,7 +1,7 @@
 ---
 title:
-  zh: "从房顶缒下来的瘫子：朋友的信心和赦罪的权柄"
-  en: "The paralysed man let down through the roof: friends' faith and the authority to forgive"
+  zh: "从房顶缒下来的瘫痪的人：四个人的信心和赦罪的权柄"
+  en: "The paralysed man let down through the roof: the faith of four people and the authority to forgive"
 summary:
   zh: "四个人抬着一个瘫痪的人来见耶稣，屋里挤满了人，他们就从房顶把他缒下来。耶稣对他说的头一句话，让几个文士很不满。"
   en: "Four people carry a paralysed man to Jesus. The house is full, so they lower him through the roof. The first thing Jesus says to him troubles some of the scribes."
@@ -74,8 +74,11 @@ Some scribes, teachers of the law, were sitting there. What they heard troubled 
 文士心里想：“除了神以外，谁能赦罪呢？”（可 2:7）。他们认为耶稣说了冒犯神的话。<br>
 The scribes thought, “Who can forgive sins but God alone?” (Mark 2:7). To them, Jesus' words were an insult to God.
 
-耶稣知道他们的心思。他问他们，说“你的罪赦了”，和说“起来！拿你的褥子行走”，哪一样容易（可 2:8-9）。罪有没有得赦免，人看不见。这个人能不能起来，屋里的人都看得见。<br>
-Jesus knew what they were thinking. He asked them which is easier: to say “Your sins are forgiven,” or to say “Arise, and take up your bed, and walk” (Mark 2:8-9). No one can see whether sins have been forgiven. Everyone in the house could see whether the man got up.
+耶稣知道他们的心思。他问他们，说“你的罪赦了”，和说“起来！拿你的褥子行走”，哪一样容易（可 2:8-9）。<br>
+Jesus knew what they were thinking. He asked them which is easier: to say “Your sins are forgiven,” or to say “Arise, and take up your bed, and walk” (Mark 2:8-9).
+
+罪有没有得赦免，人看不见。这个人能不能起来，屋里的人都看得见。<br>
+No one can see whether sins have been forgiven. Everyone in the house could see whether the man got up.
 
 ## 起来，回家去 | Get up and go home
 

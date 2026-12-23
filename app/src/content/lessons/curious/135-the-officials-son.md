@@ -59,7 +59,7 @@ The Gospel of John is one of the four books of the Bible that tell of the life o
 By the Sea of Galilee was a town called Capernaum. An official there had a son who was so ill that he was about to die. When he heard that Jesus had come, he went and begged him to come down and heal the boy (John 4:46-47).
 
 耶稣说：“若不看见神迹奇事，你们总是不信”（约 4:48）。他说的是“你们”，所以这话可能也是对别的加利利人说的。<br>
-Jesus said, “Unless you see signs and wonders, you will in no way believe” (John 4:48). In the Chinese Bible the “you” is plural, so he may have been speaking to other people in Galilee as well.
+Jesus said, “Unless you see signs and wonders, you will in no way believe” (John 4:48). The “you” here is plural, so he may have been speaking to other people in Galilee as well.
 
 ## 只有一句话 | Only a word
 

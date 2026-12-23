@@ -84,8 +84,8 @@ At once the girl rose and walked. She was twelve years old (Mark 5:42).
 
 ## 没有好起来的时候 | When healing does not come
 
-今天，有的人病了许多年也没有好，有的父母失去了孩子。这不表示他们的信心太小，也不表示神在罚他们。“你的信救了你”是耶稣对这一个女人说的。他没有说，没有好的人都是不信。<br>
-Today some people are ill for many years and do not get better, and some parents lose a child. This does not mean that their faith is too small, or that God is punishing them. Jesus said “your faith has made you well” to this one woman. He did not say that everyone who stays ill lacks faith.
+今天，有的人病了许多年也没有好，有的父母失去了孩子。这不表示他们的信心太小，也不表示神在罚他们。“你的信救了你”是耶稣对这一个女人说的。他没有说，没有好的人都是不信。“只要信”是他那天对睚鲁说的。他没有说，孩子没有活过来的父母是不信。<br>
+Today some people are ill for many years and do not get better, and some parents lose a child. This does not mean that their faith is too small, or that God is punishing them. Jesus said “your faith has made you well” to this one woman. He did not say that everyone who stays ill lacks faith. He said “only believe” to Jairus that day. He did not say that parents whose child has died did not believe.
 
 生病的人可以祷告，也请继续看医生。失去亲人的人可以哀哭，耶稣也为死去的朋友哭过（约 11:35）。请让信任的人陪伴你。<br>
 If you are ill, you can pray, and please keep seeing your doctor. If you have lost someone, you may weep; Jesus wept for a friend who had died (John 11:35). Let people you trust be with you.

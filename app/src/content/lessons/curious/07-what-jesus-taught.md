@@ -93,11 +93,11 @@ So Jesus told several parables, and this is one of them. A younger son asked his
 
 ## 父亲和大儿子 | The father and the older son
 
-父亲跑去抱住小儿子，叫人给他穿上最好的袍子，又摆上筵席（路 15:20-24）。大儿子从田里回来，生气了，不肯进去。他说，自己服事父亲多年，连一只山羊羔也没有得过（路 15:25-29）。<br>
-The father ran and hugged his younger son. He had the best robe put on him and gave a feast (Luke 15:20-24). The older son came in from the field, was angry, and would not go in. He said that he had served his father for many years and had never been given even a goat (Luke 15:25-29).
+父亲跑去抱住小儿子，叫人给他穿上最好的袍子，又摆上筵席（路 15:20-24）。大儿子从田里回来，生气了，不肯进去（路 15:25-28）。<br>
+The father ran and hugged his younger son. He had the best robe put on him and gave a feast (Luke 15:20-24). The older son came in from the field, was angry, and would not go in (Luke 15:25-28).
 
-父亲出来劝他，对他说：“我一切所有的都是你的”（路 15:31）。父亲又说，弟弟“失而又得”，所以全家理当欢喜（路 15:32）。<br>
-His father came out and pleaded with him. He said, “All that is mine is yours” (Luke 15:31). He added that they should all be glad, because this brother “was lost, and is found” (Luke 15:32).
+父亲就出来劝他。大儿子说，自己服事父亲多年，连一只山羊羔也没有得过（路 15:28-29）。父亲对他说：“我一切所有的都是你的”（路 15:31）。父亲又说，弟弟“失而又得”，所以全家理当欢喜（路 15:32）。<br>
+So his father came out and pleaded with him. The son said that he had served his father for many years and had never been given even a goat (Luke 15:28-29). His father said, “All that is mine is yours” (Luke 15:31). He added that they should all be glad, because this brother “was lost, and is found” (Luke 15:32).
 
 ## 故事停在门外 | The story stops outside the door
 

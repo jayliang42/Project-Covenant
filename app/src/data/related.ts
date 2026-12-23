@@ -2535,7 +2535,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'curious/103-jairus-and-the-woman': [
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
-    { id: 'curious/119-the-paralysed-man', reason: { zh: '接着读 · 从房顶缒下来的瘫子：朋友的信心和赦罪的权柄', en: "Next · The paralysed man let down through the roof: friends' faith and the authority to forgive" } },
+    { id: 'curious/119-the-paralysed-man', reason: { zh: '接着读 · 从房顶缒下来的瘫痪的人：四个人的信心和赦罪的权柄', en: "Next · The paralysed man let down through the roof: the faith of four people and the authority to forgive" } },
   ],
   'curious/104-walking-on-the-water': [
     { id: 'new/78-short-prayers', reason: { zh: '动手做 · 简短的祷告：“主啊，救我！”', en: "Try it · Short prayers: “Lord, save me!”" } },
@@ -5268,7 +5268,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/517-luke-5': [
     { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
-    { id: 'curious/119-the-paralysed-man', reason: { zh: '相关一课 · 从房顶缒下来的瘫子：朋友的信心和赦罪的权柄', en: "Related lesson · The paralysed man let down through the roof: friends' faith and the authority to forgive" } },
+    { id: 'curious/119-the-paralysed-man', reason: { zh: '相关一课 · 从房顶缒下来的瘫痪的人：四个人的信心和赦罪的权柄', en: "Related lesson · The paralysed man let down through the roof: the faith of four people and the authority to forgive" } },
     { id: 'deeper/245-tax-collectors', reason: { zh: '背景 · 税吏：被看作罪人的同胞', en: "Background · Tax collectors: neighbours counted as sinners" } },
     { id: 'deeper/532-luke-7', reason: { zh: '接着读 · 读路加福音 7 章：百夫长的信心，拿因城的寡妇，用眼泪湿脚的女人', en: "Next · Reading Luke 7: the centurion's faith, the widow of Nain, the woman who wet his feet with tears" } },
   ],

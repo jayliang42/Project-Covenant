@@ -57,11 +57,11 @@ sources:
 
 ## 过节时的圣殿 | The temple at the feast
 
-耶稣和他的门徒都是犹太人。逾越节是犹太人记念神救他们离开埃及的节期（出 12:26-27）。节期近了，耶稣就到耶路撒冷去（约 2:13）。那里的圣殿是他们敬拜神、献祭的地方。<br>
-Jesus and his disciples were Jews. Passover is the feast at which Jews remember how God rescued them from Egypt (Exodus 12:26-27). When it was near, Jesus went up to Jerusalem (John 2:13). The temple there was where they worshipped God and offered sacrifices.
+圣经里有四卷福音书讲耶稣的一生，这一课照约翰福音讲。耶稣和他的门徒都是犹太人。逾越节是犹太人记念神救他们离开埃及的节期（出 12:26-27）。节期近了，耶稣就到耶路撒冷去（约 2:13）。那里的圣殿是他们敬拜神、献祭的地方。<br>
+Four Gospels in the Bible tell of the life of Jesus, and this lesson follows the Gospel of John. Jesus and his disciples were Jews. Passover is the feast at which Jews remember how God rescued them from Egypt (Exodus 12:26-27). When it was near, Jesus went up to Jerusalem (John 2:13). The temple there was where they worshipped God and offered sacrifices.
 
-殿里有人卖牛、羊、鸽子，也有人兑换银钱（约 2:14）。牛、羊、鸽子都可以作祭牲。律法准许远道来的人带银子，到了再买牛羊（申 14:24-26）。买不起羊羔的人，可以献鸽子（利 5:7）。<br>
-In the temple people were selling oxen, sheep and doves, and others were changing money (John 2:14). All these animals could be offered as sacrifices. The law let people from far away bring money and buy cattle or sheep when they arrived (Deuteronomy 14:24-26). Someone who could not afford a lamb could offer doves or pigeons (Leviticus 5:7).
+殿里有人卖牛、羊、鸽子，也有人兑换银钱（约 2:14）。牛、羊、鸽子都可以作祭牲，买不起羊羔的人可以献鸽子（利 5:7）。律法也准许远道来的人把十分之一的出产换成银子带来，到了再买牛羊，在神面前吃喝快乐（申 14:22-26）。<br>
+In the temple people were selling oxen, sheep and doves, and others were changing money (John 2:14). All these animals could be offered as sacrifices, and someone who could not afford a lamb could offer doves or pigeons (Leviticus 5:7). The law also let people from far away turn their tithe, a tenth of their harvest, into money. When they arrived they could buy cattle or sheep and eat and rejoice before God (Deuteronomy 14:22-26).
 
 ## 绳子做的鞭子 | A whip of cords
 
@@ -92,8 +92,8 @@ After Jesus rose, those who believed in him still went to the temple every day (
 
 ## 另外三卷福音书 | The other three Gospels
 
-圣经里有四卷福音书讲耶稣的一生，这一课照约翰福音讲。约翰把这件事写在耶稣刚开始传道的时候。马太、马可、路加写在耶稣受死以前的最后几天（太 21:12-13；可 11:15-17；路 19:45-46）。在马可福音里，耶稣引用先知的话说：“我的殿必称为万国祷告的殿”（可 11:17；赛 56:7）。<br>
-Four Gospels in the Bible tell of the life of Jesus, and this lesson follows the Gospel of John. John places this event soon after Jesus began his work. Matthew, Mark and Luke place it in the last days before his death (Matthew 21:12-13; Mark 11:15-17; Luke 19:45-46). In Mark, Jesus quotes a prophet: “My house will be called a house of prayer for all the nations” (Mark 11:17; Isaiah 56:7).
+约翰把这件事写在耶稣刚开始传道的时候。马太、马可、路加写在耶稣受死以前的最后几天（太 21:12-13；可 11:15-17；路 19:45-46）。在马可福音里，耶稣引用先知的话说：“我的殿必称为万国祷告的殿”（可 11:17；赛 56:7）。<br>
+John places this event soon after Jesus began his work. Matthew, Mark and Luke place it in the last days before his death (Matthew 21:12-13; Mark 11:15-17; Luke 19:45-46). In Mark, Jesus quotes a prophet: “My house will be called a house of prayer for all the nations” (Mark 11:17; Isaiah 56:7).
 
 大多数学者认为这是同一件事，约翰把它写在前面。也有人认为，耶稣这样做过两次。<br>
 Most scholars think that this was one event and that John put it early in his book. Others think that Jesus did this twice.
