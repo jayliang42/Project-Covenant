@@ -5,7 +5,7 @@
 import type { Fact, Figure, Label, Scroll, Sheet, Text } from './types.ts';
 import { arrow, at, dot, ink, step, thread, wash, type P } from './pen.ts';
 import { hill, house, star } from './motifs.ts';
-import { again, bowed, calling, edges, flip, n1, oval, person, solid, spread, store } from './acts-kit.ts';
+import { again, bowed, calling, edges, flip, n1, oval, person, solid, spread, store, turn } from './acts-kit.ts';
 
 const t = (zh: string, en: string): Text => ({ zh, en });
 type Paint = 'paper' | 'shade' | 'ochre' | 'water';
@@ -45,7 +45,7 @@ export function answers(): Sheet {
   const no = t('是另一次的回答。', 'is his answer to another test.');
   return {
     id: 'three-answers', kind: 'sheet', w: 320, h: 238, whole: true, art,
-    labels: [verse(row[0], '单要事奉他', 'serve him only', 3), verse(row[1], '不可试探神', 'do not test God', 2), verse(row[2], '不是单靠食物', 'not bread alone', 1), { x: 44, y: 22, text: t('耶稣', 'Jesus'), side: 'r', kind: 'note' }],
+    labels: [verse(row[0], '事奉他', 'serve him', 3), verse(row[1], '不可试探神', 'do not test God', 2), verse(row[2], '不是单靠食物', 'not bread alone', 1), { x: 44, y: 22, text: t('耶稣', 'Jesus'), side: 'r', kind: 'note' }],
     walk: t('用哪一句回答？', 'Which words answer?'),
     title: t('三次试探，三句回答', 'Three tests, three answers'),
     lead: t('右边是申命记的书卷，上面有摩西说过的三句话。', 'On the right is the roll of Deuteronomy, with three things that Moses said.'),
@@ -55,7 +55,7 @@ export function answers(): Sheet {
         yes: t('对。摩西说这句话的时候，讲到吗哪。', 'Yes. Moses said this when he spoke of the manna.') },
       { ask: t('在殿顶上，魔鬼引用诗篇。耶稣用哪一句回答？', 'On the temple roof the devil quotes a psalm. Which words does Jesus answer with?'), tap: 'do not test God', refs: ['Deuteronomy 6:16'], view, no,
         yes: t('对。摩西提到玛撒，百姓在那里试探过神。', 'Yes. Moses speaks of Massah, where the people had tested God.') },
-      { ask: t('魔鬼说，拜他就得万国。耶稣用哪一句回答？', 'The devil offers all the kingdoms if Jesus worships him. Which words answer him?'), tap: 'serve him only', refs: ['Deuteronomy 6:13'], view, no,
+      { ask: t('魔鬼说，拜他就得万国。耶稣用哪一句回答？', 'The devil offers all the kingdoms if Jesus worships him. Which words answer him?'), tap: 'serve him', refs: ['Deuteronomy 6:13'], view, no,
         yes: t('对。三句话都出自申命记。', 'Yes. All three sentences are from Deuteronomy.') },
     ],
     facts: [
@@ -68,9 +68,9 @@ export function answers(): Sheet {
 
 // ==================== one day in Capernaum ====================
 export function day(): Scroll {
-  const [W, H, G] = [320, 108, 90];
+  const [W, H, G] = [320, 116, 90];
   // One picture, six screens long. The red thread is the way of the sun: down at evening, under the earth, up again.
-  const sun: P[] = [[-20, 30], [80, 20], [250, 13], [430, 12], [620, 13], [800, 19], [960, 38], [1080, 62], [1168, G], [1230, 101], [1330, 104], [1470, 103], [1630, 101], [1716, G], [1746, 62], [1800, 38], [1860, 24], [1945, 13]];
+  const sun: P[] = [[-20, 30], [80, 20], [250, 13], [430, 12], [620, 13], [800, 19], [890, 36], [950, 60], [990, G], [1040, 102], [1180, 104], [1330, 104], [1470, 103], [1630, 101], [1716, G], [1746, 62], [1800, 38], [1860, 24], [1945, 13]];
   const disc = (x: number, y: number) => wash('ochre', oval(x, y, 11, 11, 0, 340, 16), true, [0, 0]) + ink(oval(x, y, 11, 11, 0, 360, 17), { w: 1.6, taper: 0 }) + [0, 45, 90, 135, 180, 225, 270, 315].map((a) => { const [c, s] = [Math.cos((a * Math.PI) / 180), Math.sin((a * Math.PI) / 180)]; return ink([[x + c * 14.5, y + s * 14.5], [x + c * 19, y + s * 19]], 1.2); }).join('');
   const hall = (x: number, w: number) => rect('shade', x, 38, w, G - 38, 1.6) + ink([[x - 6, 37], [x + w + 6, 36.6]], { w: 5, taper: 0.04 }) + [x + 14, x + w - 14].map((p) => rect('paper', p - 4, 46, 8, G - 46, 1.2) + ink([[p - 7, 44], [p + 7, 44]], 2.4)).join('');
   const home = (x: number, w = 116) => rect('ochre', x, 38, w, G - 38, 1.6) + ink([[x - 5, 37], [x + w + 5, 36.6]], { w: 5, taper: 0.04 });
@@ -85,24 +85,25 @@ export function day(): Scroll {
     // In Simon’s house: he takes her by the hand, and she sits up on the bed.
     home(108) + rect('paper', 168, G - 9, 44, 6, 1.3) + ink([[170, G - 3], [170, G]], 2) + ink([[210, G - 3], [210, G]], 2) + at(142, G, jesus([[5, -35], [14, -28], [23, -25]]))
       + at(180, G - 9, solid([[-7, 0], [-6, -13], [-2, -18], [3, -18], [7, -10], [16, -4], [26, 0]]) + dot(0, -22.6, 3.6) + ink([[-4, -15], [-10, -14], [-17, -14]], { w: 2.6, taper: 0.2 })) + row([[78, 1.2], [92, 1.3], [242, 1.25], [256, 1.15]], person),
-    // The whole town at the door, when the sun has set.
+    // The whole town at the door. The sun has set and lies under the ground.
     home(8, 78) + '<path class="door" d="M58 90L58 52L78 52L78 90Z"/>' + at(98, G, jesus()) + at(142, G - 2, lies(), 1.15) + row([[126, 1.05], [166, 1.2], [180, 1.05], [236, 1.2], [248, 1.05], [261, 1.2], [274, 1.1], [286, 1.2], [299, 1.05], [312, 1.2]], person, (i) => G + (i % 3) * 1.5),
     // Alone in a deserted place, before the day.
-    at(150, G, solid([[-11, 0], [-11, -9], [-6, -19], [1, -22], [6, -18], [8, -8], [13, -3], [13, 0], [0, 1]]) + dot(4, -27, 4.6) + ink([[3, -18], [10, -17], [13, -23]], { w: 3, taper: 0.2 }), 1.05) + ([[34, 9], [62, 6], [246, 8], [292, 11]] as P[]).map(([x, r]) => at(x, G, boulder(r, 'ochre'))).join('') + ink([[206, G], [204, G - 8]], 1.1) + ink([[206, G], [210, G - 7]], 1.1),
+    at(150, G, solid([[-11, 0], [-11, -9], [-6, -19], [1, -22], [6, -18], [8, -8], [13, -3], [13, 0], [0, 1]]) + dot(4, -27, 4.6) + ink([[3, -18], [10, -17], [13, -23]], { w: 3, taper: 0.2 }), 1.05) + ([[34, 9], [62, 6], [246, 8], [292, 11]] as P[]).map(([x, r]) => at(x, G, boulder(r, 'shade'))).join('') + ink([[206, G], [204, G - 8]], 1.1) + ink([[206, G], [210, G - 7]], 1.1),
     // The day comes, and the road goes on to the next towns.
     ink([[126, G - 1], [154, 82], [184, 76], [226, 70], [256, 67]], 1.2) + ink([[140, G], [168, 84], [200, 78], [236, 71], [258, 68]], 1.2) + at(64, G, jesus([[5, -35], [15, -37], [24, -42]])) + row([[24, 1.25], [38, 1.35], [11, 1.15]], person)
       + ([[176, 72, 0.9], [192, 73, 0.8], [246, 64, 0.62], [258, 65, 0.7], [272, 64, 0.6]] as [number, number, number][]).map(([x, y, s]) => at(x, y, house(), s)).join(''),
   ];
   const stars = ([[1290, 18, 3.2], [1330, 34, 2.4], [1372, 14, 3], [1416, 26, 2.4], [1462, 12, 3.2], [1508, 30, 2.6], [1552, 16, 3], [1236, 14, 2.6], [1588, 36, 2.2]] as [number, number, number][]).map(([x, y, r]) => star(x, y, r)).join('');
-  const night = (x0: number, x1: number) => wash('shade', [[x0, -10], [x0 + 5, 30], [x0 - 3, 70], [x0 + 4, G + 20], [x1, G + 20], [x1 - 5, 66], [x1 + 4, 28], [x1 - 2, -10]], false, [0, 0]);
+  const night = (x0: number, x1: number) => wash('shade', [[x0, -10], [x0 + 5, 30], [x0 - 3, 70], [x0 + 4, G + 30], [x1, G + 30], [x1 - 5, 66], [x1 + 4, 28], [x1 - 2, -10]], false, [0, 0]);
   // Night darkens the sky from the sunset to the dawn, above the ground and below it.
-  const sky = [`<g opacity=".5">${night(1092, 1700)}</g>`, night(1212, 1640), stars, ink([[1270, 66], [1310, 52], [1360, 62], [1410, 46], [1470, 60], [1530, 50], [1580, 66]], 1.3), ink([[1660, 74], [1710, 62], [1770, 68], [1830, 54], [1900, 62], [1960, 56]], 1.1), thread(sun, { w: 3, taper: 0.02 }), disc(200, 15), disc(518, 14), disc(800, 19)].join('');
-  // The sun on the horizon: half of it is under the ground.
-  const half = [1168, 1716].map((x) => disc(x, G)).join('');
+  const sky = [`<g opacity=".5">${night(985, 1700)}</g>`, night(1212, 1640), stars, ink([[1270, 66], [1310, 52], [1360, 62], [1410, 46], [1470, 60], [1530, 50], [1580, 66]], 1.3), ink([[1660, 74], [1710, 62], [1770, 68], [1830, 54], [1900, 62], [1960, 56]], 1.1), thread(sun, { w: 3, taper: 0.02 }), disc(200, 15), disc(518, 14), disc(800, 19)].join('');
+  // At evening the sun is already under the ground; at dawn half of it has come up.
+  const under = wash('ochre', oval(1174, 104, 8.6, 8.6, 0, 340, 16), true, [0, 0]) + ink(oval(1174, 104, 8.6, 8.6, 0, 360, 17), { w: 1.5, taper: 0 });
+  const half = disc(1716, G);
   const earth = ink(Array.from({ length: 27 }, (_, i): P => [-10 + i * 76, G + [0, 1.4, 0.4, -0.8][i % 4]]), 1.6);
   const scene = (i: number, f: Omit<Fact, 'ask'>) => {
     const move = (art: string) => `<g transform="translate(${-i * W} 0)">${near(art, i * W - 30, (i + 1) * W + 30)}</g>`;
-    return { ...f, art: `<defs><clipPath id="a7-w${i}"><rect x="0" y="-8" width="${W}" height="${H + 8}"/></clipPath><clipPath id="a7-g${i}"><rect x="0" y="-8" width="${W}" height="${G + 8}"/></clipPath></defs><g clip-path="url(#a7-w${i})">${move(sky)}<g clip-path="url(#a7-g${i})">${move(half)}</g>${move(earth)}${six[i]}</g>` };
+    return { ...f, art: `<defs><clipPath id="a7-w${i}"><rect x="0" y="-8" width="${W}" height="${H + 8}"/></clipPath><clipPath id="a7-g${i}"><rect x="0" y="-8" width="${W}" height="${G + 8}"/></clipPath></defs><g clip-path="url(#a7-w${i})">${move(sky)}<g clip-path="url(#a7-g${i})">${move(half)}</g>${move(earth + under)}${six[i]}</g>` };
   };
   return {
     id: 'capernaum-day', kind: 'scroll', layout: 'under', w: W, h: H,
@@ -113,9 +114,9 @@ export function day(): Scroll {
       scene(0, { name: t('在会堂里', 'In the synagogue'), text: t('安息日，耶稣进会堂教训人。众人很希奇，因为他说话像有权柄的人。', 'On the Sabbath Jesus teaches in the synagogue. The people are astonished, because he teaches with authority.'), refs: ['Mark 1:21-22'] }),
       scene(1, { name: t('一个人得了自由', 'A man is set free'), text: t('会堂里有一个被污鬼附着的人。耶稣吩咐污鬼出来，污鬼就出来了。', 'A man in the synagogue has an unclean spirit. Jesus tells the spirit to come out of him, and it comes out.'), refs: ['Mark 1:23-27'] }),
       scene(2, { name: t('西门的家', 'Simon’s house'), text: t('他们一出会堂就到这里。耶稣拉着西门岳母的手，扶她起来，热就退了。', 'They go there straight from the synagogue. Jesus takes Simon’s mother-in-law by the hand and raises her up, and the fever leaves her.'), refs: ['Mark 1:29-31'] }),
-      scene(3, { name: t('日落的时候', 'At sunset'), text: t('有人把一切害病的都带来。合城的人聚在门前，耶稣治好了许多人。', 'People bring all who are sick. The whole town gathers at the door, and Jesus heals many.'), refs: ['Mark 1:32-34'] }),
+      scene(3, { name: t('日落以后', 'After sunset'), text: t('有人把一切害病的都带来。合城的人聚在门前，耶稣治好了许多人。', 'People bring all who are sick. The whole town gathers at the door, and Jesus heals many.'), refs: ['Mark 1:32-34'] }),
       scene(4, { name: t('天未亮', 'Still dark'), text: t('第二天清早，天未亮，耶稣起来，到旷野地方去，在那里祷告。', 'Early the next morning, while it is still dark, Jesus gets up, goes to a deserted place and prays there.'), refs: ['Mark 1:35'] }),
-      scene(5, { name: t('往别处去', 'On to other towns'), text: t('西门找到他，说：“众人都找你。”耶稣说：“我们可以往别处去。”', 'Simon finds him and says, “Everyone is looking for you.” Jesus says, “Let’s go elsewhere into the next towns.”'), refs: ['Mark 1:36-38'] }),
+      scene(5, { name: t('往别处去', 'On to other towns'), text: t('西门找到他，说：“众人都找你。”耶稣说：“我们可以往别处去，到邻近的乡村。”', 'Simon finds him and says, “Everyone is looking for you.” Jesus says, “Let’s go elsewhere into the next towns.”'), refs: ['Mark 1:36-38'] }),
     ],
   };
 }
@@ -180,7 +181,7 @@ export function sermon(): Sheet {
     labels: [...facts.map((f, i): Label => { const [x, y] = place(i); return { x, y, text: f.name, side: 'c', bare: true, facts: [i + 1] }; }), ...[5, 6, 7].map((n): Label => ({ x: 28, y: CY[n - 5], text: t(`第 ${n} 章`, `chapter ${n}`), side: 'c', kind: 'note', narrow: true }))],
     walk: t('随便打开一扇窗', 'Open any window'),
     title: t('登山宝训的九扇窗', 'Nine windows into the sermon'),
-    lead: t('耶稣坐在山上教导门徒。马太福音 5 到 7 章，每章有三扇窗。', 'Jesus sits on the mountain and teaches. There are three windows for each chapter of Matthew 5 to 7.'),
+    lead: t('耶稣坐在山上教导门徒。马太福音 5 到 7 章，每章有三扇窗。', 'Jesus sits on the mountain and teaches his disciples. There are three windows for each chapter of Matthew 5 to 7.'),
     note: t('九扇窗没有包括整篇讲论，例如窄门（太 7:13-14）和好树坏树（太 7:15-20）就没有画。分成九段是为了容易看，经文没有这样分。山的样子、听的人有多少，都是猜的。', 'The nine windows do not hold the whole sermon. The narrow gate (Matthew 7:13-14) and the good and bad trees (Matthew 7:15-20), for example, are not drawn. The nine parts are there to make it easier to see; the text is not divided like this. The look of the mountain and the number of hearers are guesses.'),
     facts,
   };
@@ -196,7 +197,7 @@ export function roof(): Sheet {
   const carry = (x: number, y: number) => bearer(x - 27, y) + bearer(x + 27, y, true) + at(x, y - 14, mat()) + bearer(x - 14, y + 4) + bearer(x + 14, y + 4, true);
   const ropes = (y: number) => [[H0 + 1, -23], [H0 + 6, -17], [H1 - 6, 17], [H1 - 1, 23]].map(([x, d]) => thread([[x, R - 9], [x, R + 8], [M + d, y]], { w: 1.9, taper: 0.02 })).join('');
   const people = (list: [number, number, number][]) => list.map(([x, y, s]) => at(x, y, person(), s)).join('');
-  const css = `<style>@media screen{.is-live .a7-out.is-gone{opacity:0;transition:none}}@media screen and (prefers-reduced-motion:no-preference){.is-walking.is-live [data-step]:not(.is-ahead)>.a7-low{animation:a7-low 1.3s ease-in-out}.is-walking.is-live [data-step]:not(.is-ahead)>.a7-rope{animation:a7-rope 1.3s ease-in-out}.is-walking.is-live [data-step]:not(.is-ahead)>.a7-more{animation-name:a7-more}}@keyframes a7-low{0%{transform:translateY(-56px)}}@keyframes a7-rope{0%{transform:scaleY(.19)}}@keyframes a7-more{0%{transform:scaleY(.57)}}.a7-rope{transform-origin:${M}px ${R - 9}px}[data-figure="through-the-roof"]:not(.is-live) :is(.a7-slab,.a7-way){display:none}@media print{.a7-slab,.a7-way{display:none}}</style>`;
+  const css = `<style>@media screen{.is-live .a7-out.is-gone{opacity:0;transition:none}[data-figure="through-the-roof"].is-live .fig-facts .fig-text{padding-bottom:6px}}@media screen and (prefers-reduced-motion:no-preference){.is-walking.is-live [data-step]:not(.is-ahead)>.a7-low{animation:a7-low 1.3s ease-in-out}.is-walking.is-live [data-step]:not(.is-ahead)>.a7-rope{animation:a7-rope 1.3s ease-in-out}.is-walking.is-live [data-step]:not(.is-ahead)>.a7-more{animation-name:a7-more}}@keyframes a7-low{0%{transform:translateY(-56px)}}@keyframes a7-rope{0%{transform:scaleY(.19)}}@keyframes a7-more{0%{transform:scaleY(.57)}}.a7-rope{transform-origin:${M}px ${R - 9}px}[data-figure="through-the-roof"]:not(.is-live) :is(.a7-slab,.a7-way){display:none}@media print{.a7-slab,.a7-way{display:none}}</style>`;
   const slab = (x0: number, x1: number) => rect('ochre', x0, R, x1 - x0, 11, 1.6) + Array.from({ length: Math.floor((x1 - x0) / 13) }, (_, i) => ink([[x0 + 6 + i * 13, R + 3], [x0 + 8 + i * 13, R + 8]], 0.9)).join('');
   const until = (n: number, art: string, more = '') => `<g data-gone="${n}" class="a7-out${more}">${art}</g>`;
   const turned: P[] = [[40, 144], [66, 132], [92, 133], [101, 124], [92, 115], [66, 116]];
@@ -206,7 +207,9 @@ export function roof(): Sheet {
     css, wash('shade', [[114, R + 6], [312, R + 6], [312, G], [114, G]], false, [0, 0]), ink([[-4, G + 1], [100, G + 2], [220, G + 1], [324, G + 2]], 1.6),
     // The walls; the door is on the left, and people stand in it and before it.
     rect('ochre', 108, R + 11, 10, 46), rect('ochre', 306, R + 11, 10, G - R - 11), slab(102, H0), slab(H1, 320), until(3, slab(H0, H1), ' a7-slab'),
-    people([[84, G, 1.5], [97, G + 2, 1.35], [109, G, 1.5], [122, G + 2, 1.4], [135, G, 1.5], [149, G + 2, 1.35], [163, G, 1.45], [90, G + 7, 1.45], [116, G + 8, 1.5], [142, G + 8, 1.5], [286, G, 1.4], [298, G + 4, 1.5]]),
+    people([[84, G, 1.5], [97, G + 2, 1.35], [109, G, 1.5], [122, G + 2, 1.4], [135, G, 1.5], [149, G + 2, 1.35], [163, G, 1.45], [176, G + 2, 1.4], [187, G, 1.42], [90, G + 7, 1.45], [116, G + 8, 1.5], [142, G + 8, 1.5], [168, G + 8, 1.45], [277, G + 1, 1.4], [288, G, 1.5], [299, G + 4, 1.45]]),
+    // No room is left. Only when the roof is opened does the place under it come free.
+    until(3, people([[200, G + 2, 1.35], [213, G, 1.5], [226, G + 2, 1.4], [239, G, 1.45], [194, G + 8, 1.5], [220, G + 8, 1.45], [246, G + 8, 1.35]]), ' a7-way'),
     until(6, at(260, G, robe([LOW, DOWN]), 1.02)), until(2, carry(36, G + 1)),
     // The red thread is their way: to the crowd and back, and then up.
     step(1, until(2, thread(turned, { w: 3, taper: 0.3 }) + arrow(turned, 0.98, 8), ' a7-way')), step(2, until(3, thread(up, { w: 3, taper: 0.3 }) + arrow(up, 0.98, 8))),
@@ -226,7 +229,7 @@ export function roof(): Sheet {
     lead: t('耶稣在房子里讲道。有四个人抬来一个瘫痪的人。', 'Jesus is speaking in the house. Four people come, carrying a man who is paralysed.'),
     note: t('图只画到马可福音 2:5，后面的事课文会讲。经文没有写四个人是谁，没有写他们怎样上房顶，也没有写用什么把他缒下去；绳子是猜的。房子、房顶的样子和人数也是猜的。经文没有说他瘫痪是因为犯罪。', 'The drawing goes as far as Mark 2:5; the lesson tells what comes next. The text does not say who the four were, how they got onto the roof, or what they used to let him down. The ropes are a guess. The look of the house and the roof, and the number of people, are guesses too. The text does not say that he was paralysed because of sin.'),
     facts: [
-      { name: t('门口', 'At the door'), text: t('人太多，连门前都没有空地。他们到不了耶稣跟前。', 'So many people are there that no room is left, even around the door. They cannot get near Jesus.'), refs: ['Mark 2:2-4'], ask: t('从门进去', 'Go in by the door') },
+      { name: t('门口', 'At the door'), text: t('人太多，连门前都没有空地。他们到不了耶稣跟前。', 'No room is left, not even around the door. They cannot get near Jesus.'), refs: ['Mark 2:2-4'], ask: t('从门进去', 'Go in by the door') },
       { name: t('房顶上', 'On the roof'), text: t('他们把他抬到房顶上，在耶稣所在的地方上面。', 'They bring him up on the roof, above the place where Jesus is.'), refs: ['Mark 2:4', 'Luke 5:19'], ask: t('上房顶', 'Go up on the roof') },
       { name: t('拆通了', 'An opening'), text: t('他们把房顶拆通了。', 'They break through the roof.'), refs: ['Mark 2:4'], ask: t('拆开房顶', 'Open the roof') },
       { name: t('往下放', 'On the way down'), text: t('他们把他连褥子一起往下放。', 'They let him down, together with the mat he is lying on.'), refs: ['Mark 2:4'], ask: t('放下去', 'Let him down') },
@@ -266,7 +269,9 @@ export function crowd(): Sheet {
   }).join('');
   const END = Math.ceil(low);
   const fish = () => solid([[-13, 0], [-7, -4], [2, -4.4], [9, 0], [2, 4.4], [-7, 4]]) + solid([[7, 0], [14, -4.6], [13, 0], [14, 4.6]]) + dot(-8.4, -0.8, 0.9, 'wash paper');
-  const basket = () => [[-9, -13], [0, -16], [9, -13], [-4, -12], [5, -12]].map(([x, y]) => at(x, y, loaf(6))).join('') + box('ochre', [[-17, -11], [17, -11], [13, 8], [-13, 8]], 1.6) + [-5, 1].map((y) => ink([[-15 - y * 0.2, y], [15 + y * -0.2, y + 0.3]], 1)).join('') + [-9, -3, 3, 9].map((x) => ink([[x * 1.1, -10], [x, 7]], 0.9)).join('');
+  // A piece broken off a loaf: round on one side, torn on the other.
+  const piece = (deg: number) => { const p: P[] = [...oval(0, 0, 6.4, 5.4, 180, 360, 9), [3.4, 1.8], [1.6, -0.6], [-1, 2], [-3.4, 0.2]]; return turn(deg, wash('ochre', p, false, [0, 0]) + edges([...p, p[0]], 1.2)); };
+  const basket = () => ([[-10, -12, -20], [0, -16, 14], [10, -12, 200], [-4, -11, 160], [5, -11, -8]] as [number, number, number][]).map(([x, y, a]) => at(x, y, piece(a))).join('') + box('ochre', [[-17, -11], [17, -11], [13, 8], [-13, 8]], 1.6) + [-5, 1].map((y) => ink([[-15 - y * 0.2, y], [15 + y * -0.2, y + 0.3]], 1)).join('') + [-9, -3, 3, 9].map((x) => ink([[x * 1.1, -10], [x, 7]], 0.9)).join('');
   const [G, UP] = [118, 12];
   // Beside the men, an open place without a number: the women and the children.
   const [OX, OY] = [238, (ends[4] + END) / 2 - 3];
@@ -294,7 +299,7 @@ export function crowd(): Sheet {
     walk: t('往下滑，走过人群', 'Go down through the crowd'),
     title: t('五个饼和五千人', 'Five loaves and five thousand'),
     lead: t('每一点是一个男人。看看五个饼要分给多少人。', 'Each mark is one man. See how many people the five loaves are for.'),
-    note: t('图上正好有 5000 点。经文说“约有五千”，也没有说一百一排和五十一排的各有多少，图上的数目是猜的。马太说另外还有妇女和孩子，经文没有写她们有多少，所以没有点出来。福音书没有描写饼怎样变得够吃。红线代表分出去的饼和鱼。人和篮子的样子也是猜的。', 'There are exactly 5000 marks. The text says “about five thousand”. It does not say how many groups were hundreds and how many were fifties; the numbers here are a guess. Matthew says that there were women and children as well. The text does not say how many, so they have no marks. The Gospels do not describe how the bread became enough. The red lines stand for the bread and the fish as they are given out. The look of the people and the baskets is a guess too.'),
+    note: t('图上正好有 5000 点。经文说“约有五千”，也没有说一百一排和五十一排的各有多少，图上的数目是猜的。马太说另外还有妇女和孩子，经文没有写他们有多少，所以没有点出来，经文也没有写他们坐在哪里。红线代表分出去的饼和鱼。人和篮子的样子也是猜的。', 'There are exactly 5000 marks. The text says “about five thousand”. It does not say how many groups were hundreds and how many were fifties; the numbers here are a guess. Matthew says that there were women and children as well. The text does not say how many, so they have no marks. Nor does it say where they sat. The red lines stand for the bread and the fish as they are given out. The look of the people and the baskets is a guess too.'),
     facts: [
       { name: t('五个饼，两条鱼', 'Five loaves, two fish'), text: t('一个孩童带着五个大麦饼、两条鱼。安得烈说：“分给这许多人还算什么呢？”', 'A boy has five barley loaves and two fish. Andrew asks, “What are these among so many?”'), refs: ['John 6:8-9'] },
       { name: t('一百和五十', 'Hundreds and fifties'), text: t('众人坐在草地上，有一百一排的，有五十一排的。数一数：图上每行有十点。', 'The people sit on the grass, by hundreds and by fifties. Count them: there are ten marks in a line.'), refs: ['Mark 6:39-40'] },
