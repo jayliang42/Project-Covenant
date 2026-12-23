@@ -3,92 +3,113 @@ title:
   zh: "约翰一书（二）：神就是爱（2:28–5:21）"
   en: "1 John (2): God is love (2:28–5:21)"
 summary:
-  zh: "约翰一书后半：我们现在是神的儿女，神就是爱，爱里没有惧怕，人有了神的儿子就有生命。"
-  en: "The second half of 1 John: we are God's children now, God is love, perfect love casts out fear, and whoever has the Son has life."
+  zh: "约翰一书的后半说信徒是神的儿女，也说神就是爱。这一课分段陪你读，并讲怎样把 3:9 和 1:8–2:2 放在一起读。"
+  en: "The second half of 1 John says that believers are God's children and that God is love. This lesson goes with you through it, and shows how to read 3:9 beside 1:8–2:2."
 unit: letter
 order: 2
-minutes: 8
+minutes: 7
 status: published
 review: checked
 art: open-hands
+steps: true
 scripture:
   - ref: 约翰一书 3:1
     refEn: 1 John 3:1
     text:
       zh: "你看父赐给我们是何等的慈爱，使我们得称为神的儿女；我们也真是他的儿女。世人所以不认识我们，是因未曾认识他。"
       en: "See how great a love the Father has given to us, that we should be called children of God! For this cause the world doesn’t know us, because it didn’t know him."
+  - ref: 约翰一书 3:20
+    refEn: 1 John 3:20
+    text:
+      zh: "我们的心若责备我们，神比我们的心大，一切事没有不知道的。"
+      en: "because if our heart condemns us, God is greater than our heart, and knows all things."
   - ref: 约翰一书 5:13
     refEn: 1 John 5:13
     text:
       zh: "我将这些话写给你们信奉神儿子之名的人，要叫你们知道自己有永生。"
       en: "These things I have written to you who believe in the name of the Son of God, that you may know that you have eternal life, and that you may continue to believe in the name of the Son of God."
 reflect:
-  - { zh: "约翰说“我们的心若责备我们，神比我们的心大”。当你心里自责的时候，这句话可以怎样帮助你？", en: "John says, “if our heart condemns us, God is greater than our heart.” When you are full of self-blame, how might these words help you?" }
-  - { zh: "约翰说，不爱看得见的弟兄，就不能爱看不见的神。这个星期，你可以怎样用行动去爱一个人？", en: "John says that whoever does not love the brother he has seen cannot love God whom he has not seen. This week, how could you love someone in action?" }
+  - { zh: "约翰说“我们的心若责备我们，神比我们的心大”。你心里自责的时候，这句话对你有什么帮助？", en: "John says, “if our heart condemns us, God is greater than our heart.” When you blame yourself, how does this sentence help you?" }
+  - { zh: "这个星期，有没有一个人需要你实际的帮助？你能做的一件小事是什么？", en: "Is there someone who needs practical help from you this week? What is one small thing you could do?" }
 check:
-  - q: { zh: "约翰说，我们从哪里知道何为爱？", en: "How does John say we know what love is?" }
+  - q: { zh: "甲说了谎，心里难过，向神承认了。乙说：“信了耶稣，犯罪没关系。”约翰在 3:7 写道：“不要被人诱惑。”他防备的是谁说的那种话？", en: "Ann told a lie, was sorry, and confessed it to God. Ben says, “I believe in Jesus, so sin does not matter.” In 3:7 John writes, “let no one lead you astray”. Whose kind of talk is he guarding against?" }
+    section: 2
     options:
-      - { zh: "别人对我们好", en: "Others' kindness to us" }
-      - { zh: "我们自己的感觉", en: "Our own feelings" }
-      - { zh: "主为我们舍命", en: "He laid down his life for us" }
+      - { zh: "甲的话，因为信徒认了罪就不该再难过", en: "Ann’s, because a believer who has confessed should not be sad" }
+      - { zh: "乙的话，因为他把犯罪看成没关系的事", en: "Ben’s, because he treats sin as something that does not matter" }
+      - { zh: "两个人的话，因为他们都还没有认识神", en: "Both, because neither of the two has come to know God yet" }
+    answer: 1
+    explain: { zh: "3:7 接着说：“行义的才是义人。”约翰对甲这样的人写的是 1:9：我们若认自己的罪，神必要赦免。", en: "3:7 goes on: “He who does righteousness is righteous”. For people like Ann, John wrote 1:9: if we confess our sins, God will forgive them." }
+  - q: { zh: "小组里有一位姊妹没了工作，米也快吃完了。照约翰一书 3:17-18，哪一种做法合他说的爱？", en: "A woman in your group has lost her job, and she is nearly out of rice. Which of these fits the love that 1 John 3:17-18 speaks of?" }
+    section: 3
+    options:
+      - { zh: "送她一袋米，也问问她还缺什么", en: "Bring her a bag of rice and ask what else she lacks" }
+      - { zh: "发一段经文给她，请她不要忧虑", en: "Send her a Bible passage and ask her not to worry" }
+      - { zh: "对大家说她没工作，请大家注意", en: "Tell everyone that she has lost her job, so that they know" }
+    answer: 0
+    explain: { zh: "雅各也举过差不多的例子（雅 2:15-16）。约翰说的是“有世上财物”的人。如果你自己也缺乏，你也可以请人帮助你。", en: "James gives a similar example (James 2:15-16). John speaks of someone who “has the world’s goods”. If you are in need yourself, you too may ask for help." }
+  - q: { zh: "一个信徒说：“我这几天祷告没有感觉，大概已经没有永生了。”照约翰一书 5:11-13，他可以从哪里知道自己有永生？", en: "A believer says, “I have felt nothing in prayer these days. I have probably lost eternal life.” Going by 1 John 5:11-13, from what can he know that he has it?" }
+    section: 5
+    options:
+      - { zh: "从他祷告时心里的平安", en: "From the peace he feels when he prays" }
+      - { zh: "从他最近做过的好事", en: "From the good things he has done lately" }
+      - { zh: "从神为他儿子作的见证", en: "From what God testifies about his Son" }
     answer: 2
-    explain: { zh: "约翰一书 3:16 说，主为我们舍命，我们从此就知道何为爱；我们也当为弟兄舍命。爱的定义来自十字架。", en: "1 John 3:16: by this we know love, that he laid down his life for us, and we ought to lay down our lives for one another. The cross defines love." }
-  - q: { zh: "约翰写这封信的目的是什么？", en: "Why did John write this letter?" }
-    options:
-      - { zh: "叫信的人知道自己有永生", en: "So believers may know they have eternal life" }
-      - { zh: "教信徒怎样经营生意、管理钱财", en: "To teach believers business and money management" }
-      - { zh: "记录教会早年的历史", en: "To record the early history of the church" }
-    answer: 0
-    explain: { zh: "约翰一书 5:13 说，我将这些话写给你们信奉神儿子之名的人，要叫你们知道自己有永生。这封信要给信徒确据。", en: "1 John 5:13: I write these things to you who believe in the name of the Son of God, so that you may know you have eternal life. The letter aims to give assurance." }
-  - q: { zh: "约翰给了什么标准来试验那些灵？", en: "What test does John give for the spirits?" }
-    options:
-      - { zh: "是否认耶稣基督是成了肉身来的", en: "Whether it confesses that Jesus Christ came in the flesh" }
-      - { zh: "说话的人有没有行过许多神迹奇事", en: "Whether the speaker has done many signs and wonders" }
-      - { zh: "说话的人在教会里是不是很有名望", en: "Whether the speaker is well known in the church" }
-    answer: 0
-    explain: { zh: "约翰说：“一切的灵，你们不可都信，总要试验那些灵是出于神的不是”（约壹 4:1）。他给的标准是：“凡灵认耶稣基督是成了肉身来的，就是出于神的”（约壹 4:2）。", en: "John tells his readers to test the spirits to see whether they are from God, and not to believe every spirit (1 John 4:1). His test: every spirit that confesses that Jesus Christ has come in the flesh is from God (1 John 4:2)." }
+    explain: { zh: "感觉每天会变。约翰写的是，神赐给我们永生，这永生在他儿子里面（约壹 5:11）。基督徒对“得救会不会失去”看法不同，“我怎么知道自己得救了？”一课讲到这一点。", en: "Feelings change from day to day. John writes that God gave us eternal life, and that this life is in his Son (1 John 5:11). Christians differ on whether salvation can be lost. The lesson on how to know that you are saved speaks of this." }
+sources:
+  - label: { zh: "奥古斯丁，《约翰一书讲道》第 5 篇（New Advent，英文）", en: "Augustine, Homilies on the First Epistle of John, 5 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/170205.htm"
+    kind: primary
+    supports: { zh: "他认为 3:9 说的是某一种罪，就是违背彼此相爱的命令", en: "He takes 3:9 to speak of one particular sin: breaking the commandment to love one another" }
+  - label: { zh: "加尔文，《约翰一书注释》3:7-10（CCEL，英文）", en: "John Calvin, Commentary on 1 John 3:7-10 (CCEL)" }
+    url: "https://www.ccel.org/ccel/calvin/calcom45.v.iv.iii.html"
+    kind: primary
+    supports: { zh: "神的儿女天天还会犯罪；神的灵不容罪在他们里面作王", en: "God's children still sin daily; the Spirit of God does not let sin reign in them" }
+  - label: { zh: "NET 圣经注释：约翰一书 3:9（Biblia，英文）", en: "NET Bible notes on 1 John 3:9 (Biblia)" }
+    url: "https://biblia.com/bible/gs-netbible/1-john/3/9"
+    kind: reference
+    supports: { zh: "约翰拿真信徒和看轻罪的反对者作对比；在 2:1-2 他承认真信徒也可能犯罪", en: "John contrasts true believers with opponents who make light of sin; in 2:1-2 he acknowledges that a true believer may sin" }
 ---
 
-## 我们现在是神的儿女 | We are now God's children
+## 2:28–3:3：神的儿女 | 2:28–3:3: God's children
 
-“你看父赐给我们是何等的慈爱，使我们得称为神的儿女”（约壹 3:1）。约翰说：“我们现在是神的儿女，将来如何，还未显明；但我们知道，主若显现，我们必要像他，因为必得见他的真体”（约壹 3:2）。“得儿子的名分：成为神的儿女”一课讲了这个题目。<br>
-“See how great a love the Father has given to us, that we should be called children of God!” (1 John 3:1). John says, “Beloved, now we are children of God. It is not yet revealed what we will be; but we know that when he is revealed, we will be like him; for we will see him just as he is” (1 John 3:2). The lesson on adoption discusses this.
+请读约翰一书 2:28 到信的末了，大约十分钟，也可以一天读一段。<br>
+Please read from 1 John 2:28 to the end of the letter. It takes about ten minutes, or you can read one part a day.
 
-## 用行为相爱 | Love in action
+先读到 3:3。留意 3:2 里的“现在”和“将来”。约翰说，信徒现在已经是什么人？什么事还没有显明？<br>
+First read as far as 3:3. In 3:2 notice what is true now and what is still to come. What does John say that believers already are? What is not yet revealed?
 
-“主为我们舍命，我们从此就知道何为爱；我们也当为弟兄舍命”（约壹 3:16）。约翰接着说得很实际：“凡有世上财物的，看见弟兄穷乏，却塞住怜恤的心，爱神的心怎能存在他里面呢？”（约壹 3:17）。爱要落在行为上。<br>
-“By this we know love, because he laid down his life for us. And we ought to lay down our lives for the brothers” (1 John 3:16). John then becomes practical: “But whoever has the world’s goods and sees his brother in need, then closes his heart of compassion against him, how does God’s love remain in him?” (1 John 3:17). Love must show in action.
+## 3:4-10：“就不犯罪” | 3:4-10: “Doesn’t commit sin”
 
-## 神比我们的心大 | God is greater than our heart
+“凡从神生的，就不犯罪”（约壹 3:9）。这句话叫许多人害怕。请把它和同一封信的 1:8 放在一起读：“我们若说自己无罪，便是自欺。”<br>
+“Whoever is born of God doesn’t commit sin” (1 John 3:9). This sentence frightens many people. Please read it beside 1:8 in the same letter: “If we say that we have no sin, we deceive ourselves”.
 
-有时候，我们的良心会不停地控告自己。约翰说：“我们的心若责备我们，神比我们的心大，一切事没有不知道的”（约壹 3:20）。我们的安慰，在于神完全知道我们，也仍然爱我们。“已经认罪了，心里还是不安的时候”一课讲到这一点。<br>
-Sometimes our conscience keeps accusing us. John says, “because if our heart condemns us, God is greater than our heart, and knows all things” (1 John 3:20). Our comfort lies in this: God knows us completely, and still loves us. The lesson on lingering guilt after confession discusses this.
+两句怎样合在一起？奥古斯丁认为，3:9 说的是一种罪，就是不爱弟兄。加尔文认为，神的儿女天天还会犯罪，但罪不在他们里面作王。也有近代的注释说，约翰在拿信徒和看轻罪的人作对比。<br>
+How do the two go together? Augustine thought that 3:9 speaks of one sin: not loving one's brother. Calvin thought that God's children still sin every day, but that sin does not rule in them. A modern commentary says that John is contrasting believers with people who make light of sin.
 
-## 试验那些灵 | Test the spirits
+如果你犯了罪，心里难过，请读 1:9 和 2:1-2。这几节也是写给你的。<br>
+If you have sinned and are sorry, please read 1:9 and 2:1-2. These verses are written for you too.
 
-“亲爱的弟兄啊，一切的灵，你们不可都信，总要试验那些灵是出于神的不是”（约壹 4:1）。约翰给了一个标准：“凡灵认耶稣基督是成了肉身来的，就是出于神的”（约壹 4:2）。<br>
-“Beloved, don’t believe every spirit, but test the spirits, whether they are of God” (1 John 4:1). John gives a test: “every spirit who confesses that Jesus Christ has come in the flesh is of God” (1 John 4:2).
+## 3:11-24：相爱，心里安稳 | 3:11-24: Love, and a heart at rest
 
-## 神就是爱 | God is love
+约翰说，我们从主为我们舍命，知道什么是爱（约壹 3:16）。看看下一节，他举了哪个平常的例子。3:15 讲到恨。为了安全，远离伤害过你的人，和恨他是两回事。<br>
+John says that we know love because the Lord laid down his life for us (1 John 3:16). See what everyday example he gives in the next verse. 3:15 speaks of hatred. Keeping away from someone who has harmed you, for your safety, is a different thing from hating that person.
 
-“亲爱的弟兄啊，我们应当彼此相爱，因为爱是从神来的……因为神就是爱”（约壹 4:7-8）。神的爱是这样显明的：“神差他独生子到世间来，使我们借着他得生”（约壹 4:9）。“神既是这样爱我们，我们也当彼此相爱”（约壹 4:11）。<br>
-“Beloved, let’s love one another, for love is of God ... for God is love” (1 John 4:7-8). God's love was shown like this: “God has sent his one and only Son into the world that we might live through him” (1 John 4:9). “Beloved, if God loved us in this way, we also ought to love one another” (1 John 4:11).
+如果你读完了还是责备自己，请把 3:19 和 3:20 连起来读。约翰讲到我们的心怎样在神面前安稳，就说：“神比我们的心大，一切事没有不知道的。”如果你一遍一遍查验自己，停不下来，可以告诉信得过的牧者，也可以看医生。“已经认罪了，心里还是不安的时候”一课讲到这种情形。<br>
+If you still blame yourself after reading, read 3:19 and 3:20 together. John is speaking of how our hearts come to rest before God, and he says, “God is greater than our heart, and knows all things.” If you examine yourself again and again and cannot stop, you can tell a pastor you trust, and you can see a doctor. The lesson on guilt that stays after confession speaks of this.
 
-“爱里没有惧怕；爱既完全，就把惧怕除去”（约壹 4:18）。“我们爱，因为神先爱我们”（约壹 4:19）。约翰也说，人若说自己爱神，“却恨他的弟兄，就是说谎话的”（约壹 4:20）。“读约翰一书 4 章：神就是爱”一课细读这一章。<br>
-“There is no fear in love; but perfect love casts out fear” (1 John 4:18). “We love him, because he first loved us” (1 John 4:19). John also says that whoever claims to love God “and hates his brother, he is a liar” (1 John 4:20). The lesson on 1 John 4 reads this chapter closely.
+## 4:1-21：神就是爱 | 4:1-21: God is love
 
-## 胜过世界的信心 | Faith that overcomes the world
+4:1-3 讲怎样分辨一个教导是不是出于神。看看约翰问的是什么。4:7-21 讲爱。留意是谁先爱（约壹 4:10，19）。<br>
+4:1-3 is about how to tell whether a teaching comes from God. See what John asks about it. 4:7-21 is about love. Notice who loved first (1 John 4:10, 19).
 
-“我们遵守神的诫命，这就是爱他了，并且他的诫命不是难守的”（约壹 5:3）。“使我们胜了世界的，就是我们的信心”（约壹 5:4）。<br>
-“For this is loving God, that we keep his commandments. His commandments are not grievous” (1 John 5:3). “This is the victory that has overcome the world: your faith” (1 John 5:4).
+“爱里没有惧怕”（约壹 4:18）。上一节讲的是审判的日子。约翰说，惧怕的人在爱里还没有得完全。他没有说，神不爱这样的人。<br>
+“There is no fear in love” (1 John 4:18). The verse before speaks of the day of judgment. John says that someone who fears is not yet made perfect in love. He does not say that God does not love this person.
 
-## 叫你们知道自己有永生 | That you may know you have eternal life
+## 5:1-21：叫你们知道 | 5:1-21: That you may know
 
-“这见证就是神赐给我们永生；这永生也是在他儿子里面。人有了神的儿子就有生命”（约壹 5:11-12）。约翰说：“我将这些话写给你们信奉神儿子之名的人，要叫你们知道自己有永生”（约壹 5:13）。得救的确据，建立在神的见证上，不在于我们每天的感觉。“我怎么知道自己得救了？”一课讲得救的确据。<br>
-“The testimony is this, that God gave to us eternal life, and this life is in his Son. He who has the Son has the life” (1 John 5:11-12). John says, “These things I have written to you who believe in the name of the Son of God, that you may know that you have eternal life” (1 John 5:13). Assurance of salvation rests on God's testimony, rather than on how we feel each day. The lesson on assurance discusses this.
+读到 5:13，约翰说出他写信的原因。请从 5:11 读起，看永生在谁里面。<br>
+In 5:13 John says why he writes. Please start at 5:11 and see in whom eternal life is.
 
-信的最后一句是：“小子们哪，你们要自守，远避偶像！”（约壹 5:21）。<br>
-The letter's last words are: “Little children, keep yourselves from idols” (1 John 5:21).
-
-这一周请读约翰一书 2:28–5:21，大约需要 20 分钟。读完以后，可以从头再把整封信读一遍。<br>
-This week, read 1 John 2:28–5:21. It takes about 20 minutes. When you finish, read the whole letter again from the beginning.
+5:16 提到“至于死的罪”。约翰没有说明是哪一种罪，后来的人解释不同。如果你怕自己犯了这样的罪，“什么是“不得赦免的罪”？我会不会犯了？”一课可以帮助你。<br>
+5:16 mentions “a sin leading to death”. John does not explain which sin he means, and people have understood it in different ways. If you fear that you have committed such a sin, the lesson on the sin that will not be forgiven may help you.
