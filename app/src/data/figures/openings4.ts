@@ -26,34 +26,34 @@ const loose = (): Opening => {
     const leaves: P[] = [[-116, -46], [-112, -92], [-74, -128], [-20, -146], [38, -142], [90, -110], [116, -66], [108, -40], [60, -22], [0, -14], [-60, -22]];
     return shape('wash glow', move(leaves, x, y, s)) + strokes(stems.map((l) => move(l, x, y, s)), 2.4) + strokes(twigs.map((l) => move(l, x, y, s)), 1.3);
   };
-  const lies = (x: number, y: number, h: number) => { const s = h / 24; const put = (pts: P[]) => move(pts, x, y, s); return blot(put([[-25, 0], [-26, -3.4], [-20, -5], [-12, -7.4], [-5, -7], [3, -9.6], [10, -9], [13, -5], [12.6, 0], [-6, 0.8]])) + head(put([[17, -4.4]])[0][0], put([[17, -4.4]])[0][1], 3.2 * s) + ink(put([[9, -5], [15, -0.6], [22, -0.4]]), { w: 2 * Math.sqrt(s) }); };
+  /** Asleep on his side: knees bent, the head on the arm, the cloak over him. */
+  const lies = (x: number, y: number, h: number) => { const s = h / 24; const put = (pts: P[]) => move(pts, x, y, s); const cloak = put([[13.4, -6], [10, -10.4], [3, -9.6], [-4, -9.8], [-10, -12.6], [-15.6, -10], [-17.4, -5], [-15, -1], [-9, -2], [-4, 1], [3, -0.4], [9, 1.2], [13.8, -1.4]]); return blot(put([[-16, -6], [-10, -7], [-3.4, -1], [1.6, 5], [0, 8.2], [-6, 8.4], [-14, 8.6], [-20.6, 10.4], [-23.4, 8.8], [-21.6, 6.2], [-14, 4.8], [-7, 4], [-13, -1]])) + blot(put([[6, -8], [13, -8], [15, -3], [13, 1.6], [4, 1.6], [-6, 1.4]])) + ink(put([[11, -1], [17, 2], [25, 1.6], [27.4, -1]]), { w: 3 * Math.sqrt(s) }) + head(...put([[19.6, -4.2]])[0], 4.4 * s) + shape('wash paper', cloak) + shape('wash shade', cloak) + ink(cloak, { w: 1.9 * Math.sqrt(s), closed: true }) + strokes([[[9, -7.4], [6.4, -3.4], [7.4, 0]], [[-11, -10], [-9, -6], [-10, -2.6]], [[-2, -7.6], [-1, -4], [-2.4, -0.6]]].map((l) => put(l as P[])), 1.3 * Math.sqrt(s)); };
   const coals = (x: number, y: number, s: number) => blot(move([[-17, 2], [-15, -2], [-8, -4], [0, -3], [9, -4.4], [16, -1.6], [17, 2]], x, y, s)) + loafs([[x, y - 6 * s, 14 * s]]);
   const draw = (hills: P[], land: P[], bottom: number, things: string, knot: [number, number, number, number], away: P[], food: string, w: number) => [ink(hills, 1.6), field('ochre', land, bottom, 5), ink(land, 1.8), things, thread([...tangle(...knot, 46), ...away], { w, taper: 0.35, step: 5 }), food].join('');
   return {
     ref: '1 Kings 19:3-8',
-    wide: draw([[-130, 176], [-40, 162], [60, 172], [160, 166], [250, 158], [300, 120], [334, 82], [352, 78], [380, 112], [430, 150], [520, 158]], [[-130, 246], [0, 240], [130, 244], [260, 238], [390, 244], [520, 240]], 289, broom(78, 246, 1) + lies(112, 268, 58), [222, 96, 44, 36], [[232, 150], [250, 190], [286, 206], [326, 190], [322, 164], [350, 140], [340, 116], [346, 92]], coals(204, 262, 0.9) + pot(246, 266, 0.66), 3.6),
-    tall: draw([[-150, 330], [-40, 306], [60, 322], [170, 310], [280, 296], [338, 230], [376, 166], [398, 162], [430, 220], [480, 280], [600, 296]], [[-150, 560], [0, 550], [150, 556], [300, 546], [450, 556], [600, 548]], 689, broom(124, 556, 1.55) + lies(160, 606, 96), [246, 290, 86, 74], [[262, 400], [316, 446], [382, 452], [414, 404], [366, 362], [360, 316], [404, 280], [390, 230], [392, 184]], coals(300, 600, 1.4) + pot(372, 612, 1.1), 5),
+    wide: draw([[-130, 176], [-40, 162], [60, 172], [160, 166], [250, 158], [300, 120], [334, 82], [352, 78], [380, 112], [430, 150], [520, 158]], [[-130, 246], [0, 240], [130, 244], [260, 238], [390, 244], [520, 240]], 289, broom(62, 246, 1) + lies(126, 262, 60), [222, 96, 44, 36], [[232, 150], [250, 190], [286, 206], [326, 190], [322, 164], [350, 140], [340, 116], [346, 92]], coals(204, 262, 0.9) + pot(246, 266, 0.66), 3.6),
+    tall: draw([[-150, 330], [-40, 306], [60, 322], [170, 310], [280, 296], [338, 230], [376, 166], [398, 162], [430, 220], [480, 280], [600, 296]], [[-150, 560], [0, 550], [150, 556], [300, 546], [450, 556], [600, 548]], 689, broom(100, 554, 1.5) + lies(166, 598, 96), [246, 290, 86, 74], [[262, 400], [316, 446], [382, 452], [414, 404], [366, 362], [360, 316], [404, 280], [390, 230], [392, 184]], coals(300, 600, 1.4) + pot(372, 612, 1.1), 5),
   };
 };
 
-// ---------- The widow of Zarephath: a small jar, and the oil that runs from it in a long thread ----------
+// ---------- The widow of Zarephath: a small jar, and one thin thread of oil that ends at the meal ----------
 const oil = (): Opening => {
   const draw = (floor: number, bottom: number, woman: [number, number, number], jarAt: [number, number, number], bowl: [number, number, number], boy: [number, number, number], man: [number, number, number], meal: string, hearth: [number, number, number], wall: string, w: number) => {
     const [x, y, h] = woman; const [jx, jy, js] = jarAt; const [bx, by, r] = bowl; const [hx, hy, hs] = hearth;
     const mouth = move(turn([[2, -58]], 112), jx, jy, js)[0];
-    const coil = Array.from({ length: 34 }, (_, i): P => { const a = -Math.PI / 2 + (i / 33) * Math.PI * 6.2; const k = 0.82 * (0.12 + 0.88 * (i / 33)); return [bx + Math.cos(a) * r * k, by + Math.sin(a) * r * k * 0.34]; });
     const dish = curve(move([[-1.06, 0], [-0.9, 0.5], [-0.5, 0.86], [0.5, 0.86], [0.9, 0.5], [1.06, 0]], bx, by, r), false, 4);
-    const rim = ring(bx, by, r * 1.04, r * 0.4, 14);
+    const rim = ring(bx, by, r * 1.04, r * 0.36, 14); const meal0 = curve(move([[-0.86, 0.1], [-0.6, -0.16], [-0.2, -0.36], [0.16, -0.38], [0.56, -0.18], [0.88, 0.1], [0.4, 0.26], [-0.4, 0.26]], bx, by, r), true, 3);
     return [field('glow', [[-150, floor], [600, floor]], bottom, 5), wall, floorLine(floor), meal, person(...boy), person(...man, -0.4), staff(...man, 1),
       shape('wash ochre', move([[-13, -4], [-15, -18], [-8, -26], [-7, -38], [2, -30], [5, -44], [12, -28], [16, -16], [12, -4]], hx, hy, hs)) + strokes([[[-13, -4], [-15, -18], [-8, -26], [-7, -38], [2, -30], [5, -44], [12, -28], [16, -16], [12, -4]], [[-3, -6], [-4, -14], [2, -22]]].map((l) => move(l as P[], hx, hy, hs)), 1.5) + strokes([[[-28, 1], [26, -7]], [[-22, -8], [28, 2]]].map((l) => move(l as P[], hx, hy, hs)), 3.4 * Math.sqrt(hs)),
       person(x, y, h, 0.5), shape('wash paper', dish, false), shape('wash ochre', dish, false), ink(dish, 2.1), shape('wash paper', rim), ink(rim, { w: 1.9, closed: true }),
-      thread([mouth, [mouth[0] + r * 0.12, mouth[1] + r * 0.2], [bx + r * 0.02, mouth[1] + r * 0.8], [bx, by - r * 0.5], ...coil], { w, taper: 0.2, step: 4 }), pot(jx, jy, js, 'deep', 112),
+      `<g class="salt">${shape('wash paper', meal0, false)}${ink(meal0, { w: 1.3, closed: true })}</g>`, thread([mouth, [mouth[0] + (bx - mouth[0]) * 0.7, mouth[1] + r * 0.5], [bx, mouth[1] + r * 1.4], [bx, by - r * 0.32]], { w, taper: 0.3, step: 4 }), pot(jx, jy, js, 'deep', 112),
       arm(x, y, h, [[2.4, -14.6], [6, -15], [((jx - x) * 24) / h + 2, ((jy - y) * 24) / h + 1]], 1.9)].join('');
   };
   return {
     ref: '1 Kings 17:10-16',
-    wide: draw(218, 289, [76, 262, 142], [122, 150, 0.6], [178, 244, 38], [280, 256, 72], [334, 258, 134], pot(238, 232, 0.86), [24, 276, 0.7], ink([[-130, 60], [60, 57], [300, 60], [520, 57]], 1.5) + slab(box(196, 128, 34, 38), 'deep', 1.7), 3.8),
-    tall: draw(470, 689, [96, 566, 252], [178, 366, 1.05], [272, 560, 62], [316, 540, 116], [376, 530, 214], pot(190, 500, 1), [110, 648, 1.3], ink([[-150, 170], [60, 165], [300, 170], [600, 165]], 1.9) + slab(box(216, 300, 58, 70), 'deep', 2.1), 5.2),
+    wide: draw(218, 289, [76, 262, 142], [122, 150, 0.6], [172, 246, 25], [280, 256, 72], [334, 258, 134], pot(238, 232, 0.86), [24, 276, 0.7], ink([[-130, 60], [60, 57], [300, 60], [520, 57]], 1.5) + slab(box(196, 128, 34, 38), 'deep', 1.7), 2.3),
+    tall: draw(470, 689, [96, 566, 252], [178, 366, 1.05], [262, 566, 42], [324, 540, 116], [384, 530, 210], pot(190, 500, 1), [110, 648, 1.3], ink([[-150, 170], [60, 165], [300, 170], [600, 165]], 1.9) + slab(box(216, 300, 58, 70), 'deep', 2.1), 3.1),
   };
 };
 
@@ -82,7 +82,7 @@ const vine = (): Opening => {
   };
 };
 
-// ---------- Jehoshaphat: the singers go before the army, and their song goes over the hill ----------
+// ---------- Jehoshaphat: the singers go before the army, and their song goes up into the open sky ----------
 const song = (): Opening => {
   const sings = (x: number, y: number, h: number) => person(x, y, h, 0.3) + arm(x, y, h, [[2.2, -14.6], [5.4, -17.4], [6.4, -22]], 1.8) + arm(x, y, h, [[-2.2, -14.6], [-5, -17.4], [-5.4, -21.6]], 1.8);
   const armed = (x: number, y: number, h: number) => { const s = h / 24; const o = move(ring(3.6, -9.4, 3.8, 5, 10), x, y, s); return ink(move([[-5.4, 1], [-5, -33]], x, y, s), 1.7) + blot(move([[-5, -38], [-3.7, -33], [-6.3, -33]], x, y, s), false) + person(x, y, h) + shape('wash paper', o) + shape('wash ochre', o) + ink(o, { w: 1.6, closed: true }); };
@@ -92,8 +92,8 @@ const song = (): Opening => {
   const draw = (hills: P[], land: P[], bottom: number, army: [number, number, number][], choir: [number, number, number][], notes: P[], far: string, w: number) => [far, ink(hills, 1.5), field('ochre', land, bottom, 5), ink(land, 1.8), ...army.map((a) => armed(...a)), ...choir.map((c) => sings(...c)), thread(notes, { w, taper: 0.4, step: 5 })].join('');
   return {
     ref: '2 Chronicles 20:1-4, 20-22',
-    wide: draw([[-130, 150], [-30, 126], [70, 146], [170, 160], [260, 146], [330, 112], [400, 104], [520, 118]], [[-130, 250], [0, 246], [130, 250], [270, 252], [390, 258], [520, 254]], 289, [[-62, 256, 72], [-26, 262, 74], [12, 256, 72], [48, 262, 74], [84, 257, 72]], [[142, 262, 80], [180, 256, 78], [218, 264, 82], [258, 259, 80]], tune([146, 172], [368, 56], 7, 6, 20, 6), spears(336, 118, 15, 10, 20), 3.6),
-    tall: draw([[-150, 330], [-30, 290], [70, 320], [190, 336], [290, 300], [370, 246], [450, 230], [600, 250]], [[-150, 570], [0, 562], [130, 566], [270, 572], [390, 580], [600, 574]], 689, [[-46, 590, 124], [12, 602, 128], [70, 592, 124], [128, 604, 128]], [[208, 604, 136], [272, 594, 132], [338, 606, 138], [402, 596, 134]], tune([222, 452], [410, 96], 7, 8, 36, 0), spears(376, 262, 14, 12, 36), 5),
+    wide: draw([[-130, 150], [-30, 126], [70, 146], [170, 160], [260, 146], [330, 112], [400, 104], [520, 118]], [[-130, 250], [0, 246], [130, 250], [270, 252], [390, 258], [520, 254]], 289, [[-62, 256, 72], [-26, 262, 74], [12, 256, 72], [48, 262, 74], [84, 257, 72]], [[142, 262, 80], [180, 256, 78], [218, 264, 82], [258, 259, 80]], tune([196, 170], [168, 22], 5, 5, 20, 0), spears(336, 118, 15, 10, 20), 3.6),
+    tall: draw([[-150, 330], [-30, 290], [70, 320], [190, 336], [290, 300], [370, 246], [450, 230], [600, 250]], [[-150, 570], [0, 562], [130, 566], [270, 572], [390, 580], [600, 574]], 689, [[-46, 590, 124], [12, 602, 128], [70, 592, 124], [128, 604, 128]], [[208, 604, 136], [272, 594, 132], [338, 606, 138], [402, 596, 134]], tune([306, 446], [216, 84], 7, 8, 38, 0), spears(376, 262, 14, 12, 36), 5),
   };
 };
 
@@ -180,8 +180,8 @@ const noose = (): Opening => {
 
 // ---------- Kings, prophets, exile: the wall of the city comes undone, and its thread goes away with the captives ----------
 const undone = (): Opening => {
-  const carries = (x: number, y: number, h: number, i: number) => { const pack = move([[-9, -10], [-10, -16], [-6, -19], [-2.6, -16], [-2.6, -10]], x, y, h / 24); return (i % 2 ? shape('wash paper', pack) + shape('wash ochre', pack) + ink(pack, { w: 1.5, closed: true }) : '') + person(x, y, h, 1) + arm(x, y, h, i % 2 ? [[2.4, -14], [-0.4, -11.4], [-4, -12]] : [[2.4, -14.4], [5.4, -10], [8, -9]], 1.7); };
-  const draw = (x0: number, x1: number, foot: number, gap: number, rows: number, whole: number, slope: number, trail: P[], walk: [number, number, number][], smoke: P[][], hills: P[], bottom: number, w: number) => {
+  const carries = (x: number, y: number, h: number, dir: 1 | -1, i: number) => { const pack = move([[-9, -10], [-10, -16], [-6, -19], [-2.6, -16], [-2.6, -10]], x, y, (dir * h) / 24, h / 24); return (i % 2 ? shape('wash paper', pack) + shape('wash ochre', pack) + ink(pack, { w: 1.5, closed: true }) : '') + person(x, y, h, dir) + arm(x, y, h, move(i % 2 ? [[2.4, -14], [-0.4, -11.4], [-4, -12]] : [[2.4, -14.4], [5.4, -10], [8, -9]], 0, 0, dir, 1), 1.7); };
+  const draw = (x0: number, x1: number, foot: number, gap: number, rows: number, whole: number, slope: number, trail: P[], walk: [number, number, number, (1 | -1)?][], smoke: P[][], hills: P[], bottom: number, w: number) => {
     const end = (j: number) => (j < whole ? x1 : x1 - (j - whole + 1) * slope);
     // Each course of the wall is one row of the same thread. The upper courses are already pulled out on the right.
     const row = (j: number): P[] => { const y = foot - gap * (j + 0.6); const n = Math.round((end(j) - x0) / (gap * 0.6)); const pts = Array.from({ length: n + 1 }, (_, i): P => [x0 + ((end(j) - x0) * i) / n, y + (i % 2 ? -1 : 1) * gap * 0.2]); return j % 2 ? pts.reverse() : pts; };
@@ -190,12 +190,12 @@ const undone = (): Opening => {
     const face: P[] = [[x0 - gap * 0.5, foot], [x0 - gap * 0.5, top(rows - 1)], ...Array.from({ length: rows }, (_, k): P[] => { const j = rows - 1 - k; const r = end(j) + gap * 0.5; return [[r, top(j)], [r, j ? top(j - 1) : foot]]; }).flat()];
     const tw = gap * 3; const tx = x0 - gap * 3.4; const ty = foot - gap * (rows + 1.4);
     const tower: P[] = [[tx, foot], ...Array.from({ length: 4 }, (_, i): P[] => { const m = (tw + 8) / 7; const u = tx - 4 + m * 2 * i; return [[u, ty], [u, ty - gap * 0.6], [u + m, ty - gap * 0.6], [u + m, ty]]; }).flat(), [tx + tw, foot]];
-    return [ink(hills, 1.5), ...smoke.map((s) => shape('wash shade', s)), field('glow', [[-150, foot], [200, foot], [600, foot]], bottom, 5), floorLine(foot, 1.7), shape('wash paper', face, false), shape('wash ochre', face, false), shape('wash paper', tower, false), shape('wash ochre', tower, false), line(tower, 2.1), thread([...all, ...trail], { w, taper: 0.3, step: 4 }), ...walk.map((p, i) => carries(...p, i))].join('');
+    return [ink(hills, 1.5), ...smoke.map((s) => shape('wash shade', s)), field('glow', [[-150, foot], [200, foot], [600, foot]], bottom, 5), floorLine(foot, 1.7), shape('wash paper', face, false), shape('wash ochre', face, false), shape('wash paper', tower, false), shape('wash ochre', tower, false), line(tower, 2.1), thread([...all, ...trail], { w, taper: 0.3, step: 4 }), ...walk.map(([x, y, h, dir = 1], i) => carries(x, y, h, dir, i))].join('');
   };
   return {
     ref: '2 Kings 25:8-12; 17:6; Psalm 137:1',
     wide: draw(54, 176, 236, 17, 8, 3, 20, [[86, 74], [130, 62], [176, 92], [204, 146], [208, 206], [222, 250], [280, 268], [350, 262], [440, 268], [530, 262]], [[232, 248, 52], [262, 258, 58], [292, 248, 38], [314, 256, 58], [346, 249, 54], [376, 258, 58], [410, 250, 54], [444, 258, 57]], [[[70, 90], [60, 50], [84, 10], [70, -40], [110, -62], [140, -40], [116, 0], [126, 40], [104, 84]]], [[-130, 136], [-20, 110], [80, 126], [200, 136], [300, 108], [400, 122], [520, 100]], 289, 3.4),
-    tall: draw(96, 256, 470, 28, 10, 4, 22, [[140, 176], [190, 164], [262, 220], [318, 310], [320, 420], [344, 492], [420, 520], [396, 578], [270, 590], [150, 586], [60, 610], [90, 656], [240, 664], [420, 654], [620, 664]], [[366, 504, 84], [414, 516, 60], [330, 574, 94], [262, 582, 92], [196, 576, 62], [146, 582, 96], [180, 652, 100], [260, 658, 102], [330, 650, 66], [392, 656, 102]], [[[130, 206], [112, 140], [150, 70], [124, -20], [170, -130], [250, -130], [216, -20], [234, 80], [190, 196]]], [[-150, 330], [-20, 290], [90, 310], [230, 326], [340, 270], [440, 290], [600, 256]], 689, 4.6),
+    tall: draw(96, 256, 470, 28, 10, 4, 22, [[140, 176], [190, 164], [262, 220], [318, 310], [320, 420], [344, 492], [420, 520], [396, 578], [270, 590], [150, 586], [60, 610], [90, 656], [240, 664], [420, 654], [620, 664]], [[366, 504, 84], [414, 516, 60], [330, 574, 94, -1], [262, 582, 92, -1], [196, 576, 62, -1], [146, 582, 96, -1], [180, 652, 100], [260, 658, 102], [330, 650, 66], [392, 656, 102]], [[[130, 206], [112, 140], [150, 70], [124, -20], [170, -130], [250, -130], [216, -20], [234, 80], [190, 196]]], [[-150, 330], [-20, 290], [90, 310], [230, 326], [340, 270], [440, 290], [600, 256]], 689, 4.6),
   };
 };
 
@@ -204,17 +204,19 @@ const hidden = (): Opening => {
   const uneven = (a: number, b: number, y: number): P[] => Array.from({ length: 12 }, (_, i): P => [a + ((b - a) * i) / 11, y + (rnd(i + 5) - 0.5) * 7]);
   const cot = (x: number, y: number, s: number) => slab(move([[0, 0], [0, -26], [6, -26], [6, -15], [96, -16], [96, -8], [100, -8], [100, 0], [94, 0], [94, -7], [6, -7], [6, 0]], x, y, s), 'shade', 1.8);
   const draw = (area: [number, number, number, number], door: [number, number, number, number], floor: number, spill: P[], nurse: [number, number, number], aunt: [number, number, number], child: [number, number, number], bed: string, w: number) => {
-    const [L, R, top, low] = area; const [dx, dy, dw, dh] = door; const [x, y, h] = nurse; const s = h / 24;
+    const [L, R, top, low] = area; const [dx, dy, dw, dh] = door; const [x, y, h] = nurse; const s = h / 24; const [cx, cy, ch] = child; const c = ch / 24;
+    const blanket = move([[-5.6, 0], [-6, -8], [-4, -14.6], [0, -16], [4, -14.6], [6, -8], [6.4, 0], [0, 1]], cx, cy, c);
+    const wrapped = shape('wash paper', blanket) + shape('wash glow', blanket) + ink(blanket, { w: 1.7 * Math.sqrt(c), closed: true });
     const leaf = box(dx, dy, dw, dh);
     const frame: P[] = [spill[1], [dx - 2, dy + 1.4], [dx - 2.4, dy - dh - 3], [dx + dw + 2.4, dy - dh - 3.4], [dx + dw + 2, dy + 1.4], [dx + 3, dy + 1.8]];
-    return [shape('wash deeper', [[L, top], [R, top], ...uneven(R, L, low)], false), shape('wash deep', [[L, floor], [R, floor], ...uneven(R, L, low)], false), ink([[L, floor], [(L + R) / 2, floor + 1], [R, floor]], 1.7), shape('wash glow', [leaf[0], leaf[3], ...spill], false), shape('wash paper', leaf, false), shape('wash ochre', leaf, false), strokes([0.25, 0.5, 0.75].map((t): P[] => [[dx + dw * t, dy - 3], [dx + dw * t + 0.6, dy - dh / 2], [dx + dw * t, dy - dh + 3]]), 1.5), strokes([0.2, 0.78].map((t): P[] => [[dx + 3, dy - dh * t], [dx + dw - 4, dy - dh * t - 0.6]]), 2.6), dot(dx + dw * 0.13, dy - dh * 0.46, dw * 0.045),
+    return [shape('wash deep', [[L, top], [R, top], ...uneven(R, L, low)], false), shape('wash water', [[L, floor], [R, floor], ...uneven(R, L, low)], false), ink([[L, floor], [(L + R) / 2, floor + 1], [R, floor]], 1.7), shape('wash glow', [leaf[0], leaf[3], ...spill], false), shape('wash paper', leaf, false), shape('wash ochre', leaf, false), strokes([0.25, 0.5, 0.75].map((t): P[] => [[dx + dw * t, dy - 3], [dx + dw * t + 0.6, dy - dh / 2], [dx + dw * t, dy - dh + 3]]), 1.5), strokes([0.2, 0.78].map((t): P[] => [[dx + 3, dy - dh * t], [dx + dw - 4, dy - dh * t - 0.6]]), 2.6), dot(dx + dw * 0.13, dy - dh * 0.46, dw * 0.045),
       thread(frame.flatMap(([a, b]) => corner(a, b)), { w, taper: 0.14, step: 8 }), bed,
-      blot(move([[-8, 0], [-8, -8], [-4.4, -14.4], [0.6, -14.6], [4, -9], [10, -8], [12, 0], [0, 0.8]], x, y, s)), head(x - 1.4 * s, y - 18 * s, 3 * s), arm(x, y, h, [[1.4, -13], [6.4, -11], [9.4, -13.4]], 1.8), person(...aunt, 0.7), arm(...aunt, [[2.4, -14.6], [5.4, -17], [7.2, -19.6]], 1.8), person(...child)].join('');
+      blot(move([[-8, 0], [-8, -8], [-4.4, -14.4], [0.6, -14.6], [4, -9], [10, -8], [12, 0], [0, 0.8]], x, y, s)), head(x - 1 * s, y - 18 * s, 3 * s), wrapped, head(cx + 0.4 * c, cy - 18 * c, 3.7 * c), ink(move([[1.6, -13.2], [6.4, -12.4], [11.6, -8], [13, -5]], x, y, s), { w: 2.4 * Math.sqrt(s) }), person(...aunt, -0.8), arm(...aunt, [[-2.4, -14.6], [-6, -13.4], [-9, -14.4]], 1.9), arm(...aunt, [[-1.6, -13.4], [-5.6, -11], [-8.6, -11.4]], 1.9)].join('');
   };
   return {
     ref: '2 Kings 11:1-3',
-    wide: draw([-130, 520, -60, 289], [262, 228, 80, 152], 228, [[318, 262], [150, 266]], [92, 262, 92], [232, 254, 112], [140, 262, 48], cot(8, 236, 1), 4.4),
-    tall: draw([-150, 600, -130, 689], [262, 536, 140, 278], 536, [[350, 622], [120, 630]], [78, 624, 150], [232, 594, 192], [168, 634, 80], cot(6, 556, 1.7), 6),
+    wide: draw([-130, 520, -60, 289], [262, 228, 80, 152], 228, [[318, 262], [164, 268]], [88, 262, 100], [226, 256, 112], [120, 258, 52], cot(8, 236, 1), 4.4),
+    tall: draw([-150, 600, -130, 689], [262, 536, 140, 278], 536, [[350, 622], [170, 640]], [72, 624, 164], [232, 600, 190], [124, 618, 84], cot(6, 556, 1.7), 6),
   };
 };
 
@@ -231,8 +233,8 @@ const smoke = (): Opening => {
   };
   return {
     ref: '2 Chronicles 26:16-18',
-    wide: draw(196, 289, [32, 250, 1.1], [116, 266, 124], [[224, 202, 16, 19, 54], [232, 221, 16, 19, 57], [222, 240, 16, 19, 60], [232, 259, 16, 19, 63], [222, 278, 16, 19, 66]], [184, 274, 96], [[60, 178], [78, 152], [58, 124], [82, 94], [66, 62], [96, 36], [140, 48], [176, 26], [230, 44], [290, 22], [350, 40], [420, 16], [530, 30]], [[-60, 28, 260], [146, 24, 260], [330, 24, 260]], 4),
-    tall: draw(430, 689, [54, 560, 1.7], [158, 616, 214], [[292, 456, 16, 21, 92], [302, 500, 16, 21, 96], [291, 544, 16, 21, 100], [302, 588, 16, 21, 104], [291, 632, 16, 21, 108]], [250, 664, 154], [[72, 452], [100, 410], [62, 360], [104, 300], [70, 240], [116, 180], [90, 118], [150, 76], [220, 104], [280, 60], [350, 90], [430, 50], [620, 80]], [[-80, 44, 560], [186, 40, 560], [390, 40, 560]], 5.4),
+    wide: draw(196, 289, [32, 250, 1.1], [116, 266, 124], [[219, 204, 16, 10.2, 42], [224, 222, 16, 10.2, 44], [218, 240, 16, 10.2, 46], [223, 258, 16, 10.2, 48], [217, 276, 16, 10.2, 50]], [180, 276, 88], [[60, 178], [78, 152], [58, 124], [82, 94], [66, 62], [96, 36], [140, 48], [176, 26], [230, 44], [290, 22], [350, 40], [420, 16], [530, 30]], [[-60, 28, 260], [146, 24, 260], [330, 24, 260]], 4),
+    tall: draw(430, 689, [54, 560, 1.7], [158, 616, 214], [[288, 446, 8, 19, 62], [296, 469, 8, 19, 64], [287, 492, 8, 19, 66], [296, 515, 8, 19, 68], [286, 538, 8, 19, 70], [295, 561, 8, 19, 72], [286, 584, 8, 19, 74], [295, 607, 8, 19, 76], [285, 630, 8, 19, 78], [294, 653, 8, 19, 80]], [246, 666, 146], [[72, 452], [100, 410], [62, 360], [104, 300], [70, 240], [116, 180], [90, 118], [150, 76], [220, 104], [280, 60], [350, 90], [430, 50], [620, 80]], [[-80, 44, 560], [186, 40, 560], [390, 40, 560]], 5.4),
   };
 };
 
@@ -251,7 +253,7 @@ const snow = (): Opening => {
   };
 };
 
-// ---------- Josiah: a book found in the temple, and the cord that has come off it ----------
+// ---------- Josiah: a book found in the temple goes from hand to hand, and its cord has come off ----------
 const found = (): Opening => {
   const roll = (x: number, y: number, s: number, deg: number) => {
     const put = (pts: P[]) => move(turn(pts, deg), x, y, s);
@@ -262,35 +264,35 @@ const found = (): Opening => {
   };
   const heap = (all: [number, number, number, number, string][]) => all.map(([x, y, a, b, c]) => slab(box(x, y, a, b), c, 1.7)).join('');
   const ladder = (x: number, y: number, h: number, lean: number, wide: number) => ink([[x, y], [x + lean, y - h]], 2.4) + ink([[x + wide, y], [x + wide + lean, y - h]], 2.4) + strokes(Array.from({ length: 9 }, (_, i): P[] => { const t = (i + 0.7) / 9.4; return [[x + lean * t, y - h * t], [x + wide + lean * t, y - h * t]]; }), 1.8);
-  const draw = (floor: number, bottom: number, wall: [number, number, number, number], hole: [number, number, number, number], scroll: [number, number, number, number], cord: P[], priest: [number, number, number], scribe: [number, number, number], works: string, ray: P[], w: number) => {
-    const [L, R, a, b] = wall; const [hx, hy, hw, hh] = hole; const [sx, sy, ss, deg] = scroll;
+  const draw = (floor: number, bottom: number, wall: [number, number, number, number], scroll: [number, number, number, number], cord: P[], priest: [number, number, number], scribe: [number, number, number], works: string, w: number) => {
+    const [L, R, a, b] = wall; const [sx, sy, ss, deg] = scroll;
     const joints = `<path class="ink" d="${Array.from({ length: Math.ceil(floor / b) + 2 }, (_, j) => { const y = floor - j * b; const q = rnd(j + 3) * 2; return `M${L} ${n1(y)}L${n1((L + R) / 2)} ${n1(y + q)}L${R} ${n1(y)}v1L${n1((L + R) / 2)} ${n1(y + q + 1.3)}L${L} ${n1(y + 1)}z` + Array.from({ length: Math.floor((R - L) / a) }, (_, i) => `M${n1(L + a * (i + (j % 2 ? 0.5 : 0) + (rnd(i + j * 9) - 0.5) * 0.24))} ${n1(y)}l${n1(rnd(i + j) - 0.5)}-${b}h1.2l${n1(0.5 - rnd(i + j))} ${b}z`).join(''); }).join('')}"/>`;
     const band = move(turn([[-4, -16], [-1, -4], [-2, 8], [-4, 16]], deg), sx, sy, ss);
-    return [field('shade', [[L, -140], [R, -140]], floor, 3), joints, field('glow', [[-150, floor], [600, floor]], bottom, 5), floorLine(floor, 1.8), slab(box(hx, hy, hw, hh), 'deeper', 2.2), shape('wash glow', ray, false), works, roll(sx, sy, ss, deg), thread([...band, ...cord], { w, taper: 0.3 }), person(...priest, 0.5), arm(...priest, [[2.4, -14.6], [6.6, -15.4], [10, -18]], 1.9), arm(...priest, [[1, -13.6], [6, -12.4], [10, -14.6]], 1.9), person(...scribe, -0.5), arm(...scribe, [[-2.4, -14.6], [-6, -16], [-9, -19.6]], 1.9)].join('');
+    return [field('shade', [[L, -140], [R, -140]], floor, 3), joints, field('glow', [[-150, floor], [600, floor]], bottom, 5), floorLine(floor, 1.8), works, person(...priest, 0.5), arm(...priest, [[2.4, -14.6], [6.6, -14.4], [10.4, -15.6]], 1.9), person(...scribe, -0.5), arm(...scribe, [[-2.4, -14.6], [-6, -14.2], [-9, -15.4]], 1.9), roll(sx, sy, ss, deg), arm(...priest, [[1.6, -13], [6.4, -11.4], [11.4, -12.6], [12.6, -14.4]], 1.9), arm(...scribe, [[-1.6, -13], [-5.4, -11.2], [-9.6, -12.2], [-10.8, -14]], 1.9), thread([...band, ...cord], { w, taper: 0.3 })].join('');
   };
   return {
     ref: '2 Kings 22:3-8',
-    wide: draw(222, 289, [-130, 520, 58, 30], [140, 150, 112, 58], [196, 128, 0.78, -5], [[204, 152], [186, 172], [208, 196], [250, 190], [262, 216], [230, 242], [190, 246], [196, 272], [250, 281], [330, 279], [390, 283], [530, 276]], [92, 270, 122], [306, 268, 116], ladder(334, 230, 210, 22, 26) + heap([[20, 286, 34, 16, 'ochre'], [8, 268, 30, 15, 'shade'], [360, 252, 28, 15, 'shade'], [344, 285, 34, 15, 'ochre']]), [[140, 150], [252, 149], [288, 222], [112, 222]], 4),
-    tall: draw(500, 689, [-150, 600, 100, 52], [130, 330, 190, 110], [225, 290, 1.32, -5], [[238, 336], [206, 376], [250, 424], [308, 412], [316, 458], [280, 512], [214, 530], [206, 590], [290, 624], [360, 610], [430, 632], [500, 620]], [92, 606, 214], [372, 590, 200], ladder(360, 512, 420, 34, 44) + heap([[20, 672, 58, 28, 'ochre'], [34, 643, 48, 26, 'shade'], [180, 676, 56, 26, 'shade']]), [[130, 330], [320, 329], [374, 500], [84, 500]], 5.4),
+    wide: draw(222, 289, [-130, 520, 58, 30], [198, 194, 0.66, -4], [[202, 214], [190, 230], [214, 242], [208, 258], [186, 262], [198, 280], [250, 281], [330, 279], [390, 283], [530, 276]], [108, 270, 124], [290, 268, 118], ladder(334, 230, 210, 22, 26) + heap([[20, 286, 34, 16, 'ochre'], [8, 268, 30, 15, 'shade'], [360, 252, 28, 15, 'shade'], [344, 285, 34, 15, 'ochre']]), 4),
+    tall: draw(500, 689, [-150, 600, 100, 52], [232, 476, 1.02, -4], [[240, 510], [220, 540], [256, 566], [244, 598], [208, 606], [220, 646], [290, 656], [360, 640], [430, 632], [500, 620]], [88, 606, 218], [376, 600, 206], ladder(360, 512, 420, 34, 44) + heap([[20, 672, 58, 28, 'ochre'], [34, 643, 48, 26, 'shade'], [180, 676, 56, 26, 'shade']]), 5.4),
   };
 };
 
-// ---------- Manasseh: a chain whose last links open and run out of the window, toward the city ----------
+// ---------- Manasseh: the chain stays closed, and from his hands a prayer goes up ----------
 const chain = (): Opening => {
   const kneels = (x: number, y: number, h: number) => { const s = h / 24; return blot(move([[-9, 0], [-10, -3], [-5, -6], [-4.4, -13], [-1, -17], [2.6, -15.4], [4, -9], [6, -4], [6.6, 0]], x, y, s)) + head(x + 2.6 * s, y - 19.4 * s, 3 * s) + arm(x, y, h, [[1.4, -14], [6, -12.4], [9.4, -15]], 1.9); };
-  const draw = (area: [number, number, number, number], floor: number, win: [number, number, number, number], man: [number, number, number], links: P[], size: number, away: P[], city: string, hills: P[], w: number) => {
+  const draw = (area: [number, number, number, number], floor: number, win: [number, number, number, number], man: [number, number, number], links: P[], size: number, away: P[], hills: P[], w: number) => {
     const [L, R, top, low] = area;
     const along = curve(links, false, 1.5);
     const n = Math.floor((along.length * 1.5) / (size * 1.45));
     const spot = (i: number) => along[Math.max(0, Math.min(along.length - 1, i))];
-    const loops = Array.from({ length: n }, (_, i) => { const m = Math.round(((i + 0.5) / n) * along.length); const [p, q, o] = [spot(m), spot(m + 3), spot(m - 3)]; return thread(move(turn(ring(0, 0, size, i % 2 ? size * 0.24 : size * 0.56, 10), (Math.atan2(q[1] - o[1], q[0] - o[0]) * 180) / Math.PI), p[0], p[1]), { w: w * 0.86, closed: true, step: 4 }); }).join('');
+    const loops = Array.from({ length: n }, (_, i) => { const m = Math.round(((i + 0.5) / n) * along.length); const [p, q, o] = [spot(m), spot(m + 3), spot(m - 3)]; return ink(move(turn(ring(0, 0, size, i % 2 ? size * 0.24 : size * 0.56, 10), (Math.atan2(q[1] - o[1], q[0] - o[0]) * 180) / Math.PI), p[0], p[1]), { w: w * 0.7, closed: true, step: 4 }); }).join('');
     const opening = box(...win);
-    return [shape('wash deeper', [[L, top], [R, top], [R, floor], [L, floor]], false), field('deep', [[L, floor], [R, floor]], low, 5), ink([[L, floor], [(L + R) / 2, floor + 1], [R, floor]], 1.7), shape('wash paper', opening, false), shape('wash glow', opening, false), ink(hills, 1.5), city, edges(opening, 2.6), dot(links[0][0], links[0][1] - size, size * 0.42), loops, thread(away, { w, taper: 0.5 }), kneels(...man)].join('');
+    return [shape('wash deeper', [[L, top], [R, top], [R, floor], [L, floor]], false), field('deep', [[L, floor], [R, floor]], low, 5), ink([[L, floor], [(L + R) / 2, floor + 1], [R, floor]], 1.7), shape('wash paper', opening, false), shape('wash glow', opening, false), ink(hills, 1.5), edges(opening, 2.6), dot(links[0][0], links[0][1] - size, size * 0.42), loops, thread(away, { w, taper: 0.5 }), kneels(...man)].join('');
   };
   return {
     ref: '2 Chronicles 33:10-13',
-    wide: draw([-130, 520, -60, 289], 224, [224, 150, 136, 112], [120, 266, 116], [[30, 104], [36, 160], [52, 214], [96, 250], [136, 238], [164, 208]], 11, [[172, 198], [204, 214], [240, 212], [262, 178], [252, 144], [280, 122], [318, 118], [322, 94]], town(322, 88, 0.62), [[226, 104], [260, 96], [296, 90], [330, 87], [358, 96]], 3.8),
-    tall: draw([-150, 600, -130, 689], 520, [196, 330, 206, 220], [150, 620, 196], [[52, 250], [58, 350], [66, 460], [96, 560], [170, 584], [224, 512]], 18, [[238, 488], [290, 520], [352, 500], [360, 430], [304, 380], [286, 320], [330, 276], [350, 236], [334, 206]], town(334, 194, 0.96), [[199, 214], [240, 202], [290, 196], [350, 192], [400, 206]], 5),
+    wide: draw([-130, 520, -60, 289], 224, [224, 150, 136, 112], [120, 266, 116], [[30, 104], [36, 160], [52, 214], [96, 250], [136, 238], [164, 208]], 11, [[168, 196], [186, 178], [180, 156], [196, 138], [230, 134], [256, 116], [250, 92], [276, 76], [300, 60], [296, 48]], [[226, 104], [260, 96], [296, 90], [330, 87], [358, 96]], 3.8),
+    tall: draw([-150, 600, -130, 689], 520, [196, 330, 206, 220], [150, 620, 196], [[52, 250], [58, 350], [66, 460], [96, 560], [170, 584], [224, 512]], 18, [[230, 484], [254, 446], [238, 404], [262, 366], [300, 348], [312, 300], [280, 262], [296, 214], [336, 180], [326, 146]], [[199, 214], [240, 202], [290, 196], [350, 192], [400, 206]], 5),
   };
 };
 
