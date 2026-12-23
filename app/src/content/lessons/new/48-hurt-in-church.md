@@ -50,7 +50,7 @@ check:
       - { zh: "告诉他说出来是对的，然后马上去报警", en: "Tell him that he was right to speak, and then call the police at once" }
       - { zh: "先去问那位老师，听听他怎样解释", en: "Go and ask that teacher first, and hear how he explains it" }
     answer: 1
-    explain: { zh: "你可以对孩子说：“我相信你，这不是你的错。我要找能帮助你的人。”不要追问细节，把他说的话写下来。先去问那位老师，会使孩子更危险。", en: "You can say to the child, “I believe you. It is not your fault. I will find people who can help you.” Do not press him for details. Write down what he said. To ask the teacher first could put the child in more danger." }
+    explain: { zh: "你可以对孩子说：“我相信你，这不是你的错。我要找能帮助你的人。”不要追问细节，把他说的话写下来。先去问那位老师，会使孩子更危险。也可以找保护儿童的机构；如果报警会使孩子更危险，就先找这样的机构。", en: "You can say to the child, “I believe you. It is not your fault. I will find people who can help you.” Do not press him for details. Write down what he said. To ask the teacher first could put the child in more danger. You can also turn to a child protection agency. If calling the police could put the child in more danger, go to such an agency first." }
 sources:
   - label: { zh: "为什么马太福音 18 章不能用在虐待上（英国基督教保护机构 Thirtyone:eight）", en: "Matthew 18 and abuse (Thirtyone:eight, Christian safeguarding charity, United Kingdom)" }
     url: "https://thirtyoneeight.org/blogs/matthew-18-and-abuse"
@@ -89,8 +89,8 @@ In the days of Ezekiel some shepherds cared for themselves and ruled the sheep b
 
 ## 你不用做的事 | What you do not have to do
 
-- 你不用去见伤害你的人，也不用听他道歉。马太福音 18 章没有这样要求受害的人。<br>
-  You do not have to meet the person who hurt you, or listen to his apology. Matthew 18 does not ask this of someone who was harmed.
+- 你不用去见伤害你的人，也不用听他道歉。马太福音 18:15 讲的是弟兄之间的过犯，没有叫受虐待的人单独去见伤害他的人，那样会使他有危险。<br>
+  You do not have to meet the person who hurt you, or listen to his apology. Matthew 18:15 speaks of a wrong between brothers. It does not send someone who was abused to meet alone with the person who did it, which would put him in danger.
 - 你不用先告诉教会，再去报警。<br>
   You do not have to tell the church before you go to the police.
 - 你不用为了教会的名声不出声。<br>
@@ -103,11 +103,11 @@ To forgive takes time. Even when you have forgiven, you do not have to go back t
 
 ## 谁可以帮助你 | Who can help you
 
-现在有危险，就先到安全的地方，打报警电话。受了性侵，尽快去医院；想保留证据，先不要洗澡换衣服。还没有决定报不报警，也可以去看医生。<br>
-If you are in danger now, get to a safe place and call the police. After a sexual assault, go to a hospital as soon as you can. To keep evidence, do not wash or change your clothes first. You can see a doctor even if you have not decided about the police.
+现在有危险，就先到安全的地方，打报警电话。受了性侵，尽快去医院；想保留证据，先不要洗澡换衣服；已经洗了，也可以去医院，也可以报警。还没有决定报不报警，也可以去看医生。<br>
+If you are in danger now, get to a safe place and call the police. After a sexual assault, go to a hospital as soon as you can. To keep evidence, do not wash or change your clothes first. If you have already washed, you can still go to a hospital and to the police. You can see a doctor even if you have not decided about the police.
 
-把日期和经过写下来，留着短信。如果在你那里报警有危险，先找帮助受害者的机构，或者你信任的人。<br>
-Write down the dates and what happened, and keep the messages. If going to the police is dangerous where you live, turn first to an organization that helps victims, or to someone you trust.
+把日期和经过写下来，留着短信。如果报警或离开会使你更危险，先找帮助受害者的机构，或者你信任的人，悄悄地一起计划。<br>
+Write down the dates and what happened, and keep the messages. If going to the police or leaving could put you in more danger, turn first to an organization that helps victims, or to someone you trust, and plan quietly together.
 
 如果你不想活下去，请马上告诉身边的人，并打当地的危机热线。<br>
 If you do not want to go on living, please tell someone near you right away, and call your local crisis line.

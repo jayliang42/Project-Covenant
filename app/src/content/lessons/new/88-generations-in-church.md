@@ -50,7 +50,7 @@ check:
       - { zh: "不去，但是替他守住这个秘密", en: "Stay away, and keep the secret for him" }
       - { zh: "不去，把这件事告诉妈妈或可靠的大人", en: "Stay away, and tell her mother or an adult she can rely on" }
     answer: 2
-    explain: { zh: "叫孩子瞒着父母，这是危险的信号。小敏没有做错什么。听见这件事的大人要相信她，保护她；有人伤害了孩子，就报警。", en: "When someone tells a child to hide things from her parents, that is a sign of danger. Min has done nothing wrong. The adult who hears of it should believe her and protect her. If a child has been harmed, call the police." }
+    explain: { zh: "叫孩子瞒着父母，这是危险的信号。小敏没有做错什么。听见这件事的大人要相信她，保护她；有人伤害了孩子，就报警，或者找保护儿童的机构。", en: "When someone tells a child to hide things from her parents, that is a sign of danger. Min has done nothing wrong. The adult who hears of it should believe her and protect her. If a child has been harmed, call the police or a child protection agency." }
 ---
 
 ## 像一家人 | Like a family

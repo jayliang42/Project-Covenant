@@ -50,7 +50,7 @@ check:
       - { zh: "“你别问了，我走，当然有我的原因。”", en: "“Do not ask. I left, so of course I had my reasons.”" }
       - { zh: "“他们唱诗和讲道都不行，我早想走。”", en: "“Their singing and preaching were poor. I had long wanted to go.”" }
     answer: 0
-    explain: { zh: "第二个回答会使人猜疑，第三个不是实话。如果从前的教会真的有人伤害人，小梅可以把实情告诉需要知道的人，这不是说闲话。", en: "The second answer makes people suspicious, and the third is not true. If someone in the former church had really harmed people, Mei could tell the facts to those who need to know. That is not gossip." }
+    explain: { zh: "“你别问了”会使人猜疑那间教会。说他们唱诗和讲道都不行，这不是实话。如果从前的教会真的有人伤害人，小梅可以把实情告诉需要知道的人，这不是说闲话。", en: "“Do not ask” makes people suspicious of that church. To say that the singing and preaching were poor is not true. If someone in the former church had really harmed people, Mei could tell the facts to those who need to know. That is not gossip." }
 sources:
   - label: { zh: "什么是属灵虐待（Thirtyone:eight）", en: "Spiritual abuse (Thirtyone:eight)" }
     url: "https://thirtyoneeight.org/help-and-resources/knowledge-hub/definitions/spiritual-abuse"
@@ -82,8 +82,8 @@ You can stay, and you can leave. You can go even when nobody has done anything w
 
 ## 什么时候可以马上走 | When you can go at once
 
-有人打你、侵犯你、威胁你，或者控制你，你可以马上走，不用解释，也不用告别。是犯罪，就报警。如果在你那里报警有危险，先找帮助受害者的机构。<br>
-If someone beats, molests, threatens or controls you, you can go at once. You need not explain or say goodbye. If it is a crime, call the police. If that is dangerous where you live, turn first to an organization that helps victims.
+有人打你、侵犯你、威胁你，或者控制你，你可以马上走，不用解释，也不用告别。是犯罪，就报警。如果报警或离开会使你更危险，先找帮助受害者的机构一起计划。<br>
+If someone beats, molests, threatens or controls you, you can go at once. You need not explain or say goodbye. If it is a crime, call the police. If calling the police or leaving could put you in more danger, plan first with an organization that helps victims.
 
 那里的人若传另一个福音，你也可以走（加 1:6-7）。<br>
 If the people there preach a different gospel, you can go too (Galatians 1:6-7).

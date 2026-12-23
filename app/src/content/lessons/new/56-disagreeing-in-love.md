@@ -42,7 +42,7 @@ check:
       - { zh: "收起酒，和小文一起喝茶", en: "Put the wine away and drink tea with Wen" }
       - { zh: "给他倒一小杯，让他知道自己有自由", en: "Pour him a small glass, to show him that he is free" }
     answer: 1
-    explain: { zh: "保罗说，叫弟兄跌倒的事，不做才好。你少喝一次酒，没有失去什么；对小文来说，这一杯可能很要紧。", en: "Paul says that it is good not to do anything that makes a brother stumble. You lose nothing by going without wine for once. For Wen, this one glass may matter very much." }
+    explain: { zh: "保罗在这一节里也提到喝酒。你少喝一次酒，没有失去什么；对小文来说，这一杯可能很要紧。", en: "In this verse Paul mentions wine too. You lose nothing by going without wine for once. For Wen, this one glass may matter very much." }
   - q: { zh: "下面哪一件，像罗马书 14 章讲的饮食和日子，可以各人照自己的良心去做？", en: "Which of these is like the food and days of Romans 14, where each person may follow his own conscience?" }
     section: 4
     options:
@@ -50,7 +50,7 @@ check:
       - { zh: "有人打伤孩子，说这是家里的管教", en: "Someone injures a child and calls it family discipline" }
       - { zh: "有人圣诞节在家里放一棵树，有人不放", en: "Some put up a tree at Christmas, and some do not" }
     answer: 2
-    explain: { zh: "耶稣复活，是保罗所传福音的内容（林前 15:3-4）。打伤孩子是伤害人，要保护孩子，也要报警。放不放树，信徒可以不同，也可以彼此接纳。", en: "The resurrection belongs to the Good News that Paul preached (1 Corinthians 15:3-4). To injure a child is to do harm. Protect the child, and call the police. About a tree believers may differ, and they can accept one another." }
+    explain: { zh: "耶稣复活，是保罗所传福音的内容（林前 15:3-4）。打伤孩子是伤害人，要保护孩子，报警，或者找保护儿童的机构。放不放树，信徒可以不同，也可以彼此接纳。", en: "The resurrection belongs to the Good News that Paul preached (1 Corinthians 15:3-4). To injure a child is to do harm. Protect the child, and call the police or a child protection agency. About a tree believers may differ, and they can accept one another." }
 sources:
   - label: { zh: "《奥斯堡信条》第 9 条：论洗礼（信义宗，Book of Concord）", en: "Augsburg Confession, Article IX: Of Baptism (Lutheran, Book of Concord)" }
     url: "https://bookofconcord.org/augsburg-confession/article-ix/"
@@ -80,8 +80,8 @@ He asks, “Who are you who judge another's servant?” (Romans 14:4).
 
 ## 为别人让一步 | Giving way for someone else
 
-你有自由做的事，也可能叫别人跌倒。保罗说的跌倒，是一个人心里认为不可以，却跟着你做了，违背了自己的良心（林前 8:10-12；罗 14:23）。他说，为了这个人，你可以不做。<br>
-What you are free to do may still make another person stumble. By this Paul means that someone believes a thing to be wrong, does it because you do it, and so acts against his own conscience (1 Corinthians 8:10-12, Romans 14:23). For the sake of that person, he says, you can leave it.
+你有自由做的事，也可能叫别人跌倒。保罗说的跌倒，是一个人心里认为不可以，却跟着你做了，违背了自己的良心（林前 8:10-12；罗 14:23）。他说，为了这个人，不做才好（罗 14:21）。<br>
+What you are free to do may still make another person stumble. By this Paul means that someone believes a thing to be wrong, does it because you do it, and so acts against his own conscience (1 Corinthians 8:10-12, Romans 14:23). For the sake of that person, he says, it is good to leave it (Romans 14:21).
 
 这没有叫你样样都听最严格的人。有人只是不喜欢你的做法，你们可以好好谈。<br>
 This does not mean that the strictest person decides everything. If someone simply dislikes what you do, the two of you can talk it over.

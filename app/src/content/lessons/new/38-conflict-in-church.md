@@ -68,11 +68,11 @@ Many years later Paul wrote and asked Timothy to bring Mark, and said that Mark 
 
 ## 先分清是哪一种事 | First see what kind of thing it is
 
-说错话、忘了事、意见不同，这些是矛盾。有人打你、威胁你、侵犯你，或者骗你的钱，这是伤害，常常也是犯罪。<br>
-A wrong word, something forgotten, a difference of opinion: this is conflict. If someone beats, threatens or molests you, or cheats you of money, this is harm, and often a crime too.
+说错话、忘了事、意见不同，这些是矛盾。有人打你、威胁你、侵犯你、控制你，或者骗你的钱，这是伤害，常常也是犯罪。<br>
+A wrong word, something forgotten, a difference of opinion: this is conflict. If someone beats, threatens, molests or controls you, or cheats you of money, this is harm, and often a crime too.
 
-下面讲的步骤，不是为伤害写的。你不用去见那个人，也不用先告诉教会。先到安全的地方，告诉可靠的人；是犯罪，就报警。如果在你那里报警有危险，先找帮助受害者的机构。“在教会里受了伤怎么办？”一课讲得更多。<br>
-The steps below were not written for harm. You do not have to meet that person, and you do not have to tell the church first. Get to a safe place and tell someone reliable. If it is a crime, call the police. If that is dangerous where you live, turn first to an organization that helps victims. The lesson “What if you have been hurt in church?” says more.
+下面讲的步骤，不是为伤害写的。你不用去见那个人，也不用先告诉教会。先到安全的地方，告诉可靠的人；是犯罪，就报警。如果报警会使你更危险，先找帮助受害者的机构。“在教会里受了伤怎么办？”一课讲得更多。<br>
+The steps below were not written for harm. You do not have to meet that person, and you do not have to tell the church first. Get to a safe place and tell someone reliable. If it is a crime, call the police. If that could put you in more danger, turn first to an organization that helps victims. The lesson “What if you have been hurt in church?” says more.
 
 ## 先两个人谈 | First, the two of you
 
@@ -84,8 +84,8 @@ Speak of one definite thing, and of how you felt: “What you said that day hurt
 
 ## 谈不拢的时候 | When talking does not help
 
-他若不听，耶稣说，就另外带一两个人同去（太 18:16）。可以请两边都信任的人，他们也会听他的理由，也可能指出你的错。还是不行，就告诉教会（太 18:17）。<br>
-If he does not listen, Jesus says, take one or two others with you (Matthew 18:16). Ask people whom both of you trust. They will hear his reasons too, and they may point out a fault of yours. If that does not help either, tell the church (Matthew 18:17).
+他若不听，耶稣说，就另外带一两个人同去（太 18:16）。可以请两边都信任的人，他们也会听他的理由，也可能指出你的错。还是不行，就告诉教会（太 18:17）。这一节后半句讲到连教会也不听的人。那要由教会一起处理，你不用一个人决定。<br>
+If he does not listen, Jesus says, take one or two others with you (Matthew 18:16). Ask people whom both of you trust. They will hear his reasons too, and they may point out a fault of yours. If that does not help either, tell the church (Matthew 18:17). The rest of the verse speaks of someone who will not listen even to the church. That is for the church to deal with together, and you need not decide it alone.
 
 有时候，问题出在安排上。使徒行传 6:1-6 就记了一件这样的事，你可以读一读。<br>
 Sometimes the trouble lies in how things are arranged. Acts 6:1-6 tells of such a case, and you can read it.

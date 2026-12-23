@@ -82,8 +82,8 @@ One sentence is enough: “Lord, give Pastor Wang strength today, and a friend h
 保罗劝信徒，因带领的人所做的工，“用爱心格外尊重他们”（帖前 5:13）。你可以说一声谢谢，也可以帮忙收拾椅子。<br>
 Paul urges believers to respect those who lead them, and to “honor them in love for their work's sake” (1 Thessalonians 5:13). You can say thank you, or help to put away the chairs.
 
-保罗也说，控告长老要有两三个见证；犯罪的，要责备（提前 5:19-20）。这是教会审理控告的规矩。如果有人伤害了你，没有别的见证人，你也可以说出来，也可以直接报警。<br>
-Paul also says that an accusation against an elder needs two or three witnesses, and that those who sin are to be reproved (1 Timothy 5:19-20). This is a rule for how a church weighs an accusation. If someone has harmed you and there was no other witness, you can still speak up, and you can go straight to the police.
+保罗也说，控告长老要有两三个见证；犯罪的，要责备（提前 5:19-20）。这是教会审理控告的规矩。如果有人伤害了你，没有别的见证人，你也可以说出来，也可以直接报警。如果报警会使你更危险，先找帮助受害者的机构。<br>
+Paul also says that an accusation against an elder needs two or three witnesses, and that those who sin are to be reproved (1 Timothy 5:19-20). This is a rule for how a church weighs an accusation. If someone has harmed you and there was no other witness, you can still speak up, and you can go straight to the police. If that could put you in more danger, turn first to an organization that helps victims.
 
 ## 为掌权的人祷告 | Praying for those who govern
 

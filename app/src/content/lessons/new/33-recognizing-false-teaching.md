@@ -4,7 +4,7 @@ title:
   en: "How to recognise false teaching and harmful groups"
 summary:
   zh: "有人用耶稣的名字教导错误的事，也有团体控制人。这一课讲错误的教导有哪些记号，讲不同的教会为什么不等于异端，也讲怎样离开。"
-  en: "Some people use the name of Jesus to teach what is false, and some groups control people. This lesson names the marks of false teaching, explains why a different church is not a false one, and tells how to leave."
+  en: "Some people use the name of Jesus to teach what is false, and some groups control people. This lesson names the marks of false teaching, explains why being different does not make a church false, and tells how to leave."
 unit: church
 order: 17
 minutes: 7
@@ -105,8 +105,8 @@ So when you ask questions and check what you hear, this is no lack of faith.
   It says that some person living today is Christ come again (Matthew 24:23).
 - 不承认耶稣基督是成了肉身来的（约壹 4:2-3）；<br>
   It does not confess that Jesus Christ has come in the flesh (1 John 4:2-3).
-- 说信靠基督还不够，要加入他们、交钱，才能得救（加 1:6-7）；<br>
-  It says that trust in Christ is not enough, and that you must join them or pay to be saved (Galatians 1:6-7).
+- 说只有他们这一群人能得救，别的信徒都不能；或者说交了钱才能得救（比较加 1:6-7）；<br>
+  It says that its own members are saved and no other believers are, or that you must pay to be saved (compare Galatians 1:6-7).
 - 把一个人的新启示放在圣经以上，不准人比较。<br>
   It puts the new revelation of one person above the Bible, and does not let you compare.
 
@@ -137,8 +137,11 @@ This can happen in any denomination.
 
 ## 已经在里面了 | If you are already inside
 
-被骗不是羞耻的事，聪明的人也会被骗。你可以离开，不用当面告别。先悄悄收好证件和钱，告诉外面一个你信任的人。有人打你、关住你，就报警。如果在你那里报警有危险，先找帮助受害者的机构。<br>
-It is no shame to have been deceived, and clever people are deceived too. You can leave, and you need not say goodbye in person. First put your papers and some money in a safe place, quietly, and tell someone outside whom you trust. If someone beats you or locks you in, call the police. If that is dangerous where you live, turn first to an organization that helps victims.
+被骗不是羞耻的事，聪明的人也会被骗。你可以离开，不用先告诉他们。如果现在有危险，或者证件被拿走了，就先到安全的地方，证件以后再想办法。<br>
+It is no shame to have been deceived, and clever people are deceived too. You can leave, and you need not tell them beforehand. If you are in danger now, or they have taken your papers, get to a safe place first and see about the papers later.
+
+如果没有马上的危险，可以悄悄收好证件和钱，告诉外面一个你信任的人。有人打你、关住你，就报警。如果报警或离开会使你更危险，先找帮助受害者的机构一起计划。<br>
+If there is no immediate danger, you can quietly put your papers and some money in a safe place, and tell someone outside whom you trust. If someone beats you or locks you in, call the police. If calling the police or leaving could put you in more danger, plan first with an organization that helps victims.
 
 离开以后，也许你还会怕遭灾。怕得停不下来，可以找医生谈。<br>
 After you have left, you may still fear disaster. If the fear does not stop, you can talk to a doctor.

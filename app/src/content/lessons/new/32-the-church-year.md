@@ -46,11 +46,11 @@ check:
     pairs:
       - left: { zh: "节日可以守，但得救不靠守节", en: "Festivals may be kept, but salvation does not depend on them" }
         right: { zh: "信义宗的《奥斯堡信条》", en: "The Augsburg Confession (Lutheran)" }
-      - left: { zh: "记念主降生和复活的日子，很好", en: "It is good to keep days for the birth and resurrection of the Lord" }
+      - left: { zh: "教会凭自由记念主的降生和复活，很好", en: "It is good when churches freely keep days for the birth and resurrection of the Lord" }
         right: { zh: "改革宗的《第二瑞士信条》", en: "The Second Helvetic Confession (Reformed)" }
       - left: { zh: "圣经只吩咐守主日", en: "Scripture commands the Lord’s Day alone" }
         right: { zh: "1645 年的《公共崇拜指南》", en: "The Directory for Public Worship of 1645" }
-    explain: { zh: "后两份文件都出自改革宗传统，看法却不同。所以，看见“改革宗”这个名称，还不能知道一间教会守不守圣诞节，要问那间教会。", en: "The last two documents both come from the Reformed tradition, and yet they differ. So the word “Reformed” does not tell you whether a church keeps Christmas. You have to ask that church." }
+    explain: { zh: "《第二瑞士信条》和《公共崇拜指南》都出自改革宗传统，看法却不同。所以，看见“改革宗”这个名称，还不能知道一间教会守不守圣诞节，要问那间教会。", en: "The Second Helvetic Confession and the Directory for Public Worship both come from the Reformed tradition, and yet they differ. So the word “Reformed” does not tell you whether a church keeps Christmas. You have to ask that church." }
   - q: { zh: "阿丽刚信主。有人对她说：“你没有守大斋期，就不是真信徒。”照歌罗西书 2:16，她可以怎样回答？", en: "Li has just come to faith. Someone tells her, “You did not keep Lent, so you are not a true believer.” Going by Colossians 2:16, what could she answer?" }
     section: 5
     options:
@@ -83,7 +83,7 @@ sources:
   - label: { zh: "《第二瑞士信条》第 24 章（改革宗，CCEL）", en: "Second Helvetic Confession, chapter 24 (Reformed, CCEL)" }
     url: "https://www.ccel.org/creeds/helvetic.htm"
     kind: primary
-    supports: { zh: "教会凭基督徒的自由记念主的降生、受死、复活、升天和圣灵降临，这很好；不赞成为圣徒设立的节日", en: "It highly approves when churches in Christian liberty remember the Lord’s nativity, passion, resurrection and ascension and the sending of the Spirit; it does not approve feasts for saints" }
+    supports: { zh: "教会凭基督徒的自由记念主的降生、受死、复活、升天和圣灵降临，这很好；不赞成为圣徒设立的节日；大斋期的禁食不可强加给信徒", en: "It highly approves when churches in Christian liberty remember the Lord’s nativity, passion, resurrection and ascension and the sending of the Spirit; it does not approve feasts for saints; the fast of Lent is not to be imposed on the faithful" }
   - label: { zh: "《公共崇拜指南》附录：论日子和地方（1645 年）", en: "Directory for Public Worship, appendix on days and places (1645)" }
     url: "https://www.apuritansmind.com/westminster-standards/directory-of-publick-worship/"
     kind: primary
@@ -130,8 +130,8 @@ Christmas too falls on different days. The Greek Orthodox Church keeps it on 25 
   **Orthodox**: Lent is a time to prepare for Easter, and a time of joy.
 - **信义宗**：《奥斯堡信条》说，节日可以守，对秩序有益，但得救不靠它。<br>
   **Lutheran**: The Augsburg Confession says that festivals may be kept and are good for order, but salvation does not depend on them.
-- **改革宗**：《第二瑞士信条》赞成记念主的降生、受死和复活。<br>
-  **Reformed**: The Second Helvetic Confession approves of days for the birth, death and resurrection of the Lord.
+- **改革宗**：《第二瑞士信条》赞成教会凭自由记念主的降生、受死和复活，也说不可强迫信徒守大斋期的禁食。<br>
+  **Reformed**: The Second Helvetic Confession approves when churches freely keep days for the birth, death and resurrection of the Lord. It also says that the fast of Lent must not be imposed on believers.
 
 ## 不守的教会怎样说 | What churches that do not keep them say
 
