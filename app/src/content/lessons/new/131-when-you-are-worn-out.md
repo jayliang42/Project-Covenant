@@ -1,10 +1,10 @@
 ---
 title:
   zh: "累垮了的时候：罗腾树下的以利亚"
-  en: "When you are worn out: Elijah under the broom tree"
+  en: "When you are worn out: Elijah under the juniper tree"
 summary:
-  zh: "以利亚累垮了，在旷野求死。神没有责备他，先让他睡觉吃饭，再听他说话。这一课也讲怎样休息，什么时候看医生。"
-  en: "Elijah was worn out and asked to die in the wilderness. God did not scold him. He let him sleep and eat, and then listened to him. This lesson also speaks of rest and of when to see a doctor."
+  zh: "以利亚累垮了，在旷野求死。经文没有写神责备他。神先让他睡觉吃饭，再听他说话。这一课也讲怎样休息，什么时候看医生。"
+  en: "Elijah was worn out and asked to die in the wilderness. The text does not say that God rebuked him. God let him sleep and eat, and then listened to him. This lesson also speaks of rest and of when to see a doctor."
 unit: living-heart
 order: 10
 minutes: 7

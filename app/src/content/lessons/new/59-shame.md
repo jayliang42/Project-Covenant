@@ -78,8 +78,8 @@ Some people were beaten, sexually abused or humiliated in public, and ever since
 神向耶路撒冷应许，要对付苦待他们的人，使受羞辱的人“得称赞，有名声”（番 3:19）。<br>
 God promised Jerusalem to deal with those who mistreated its people, and to give “praise and honor” to those who had been shamed (Zephaniah 3:19).
 
-如果伤害还没有停，你可以离开。先不要让对方知道，和信得过的人或者帮助受害者的机构计划。情况紧急，先到安全的地方，马上报警。<br>
-If the harm is still going on, you may leave. Do not let that person know beforehand. Plan with someone you trust or with an organization that helps victims. In an emergency, get to a safe place first and call the police at once.
+如果伤害还没有停，你可以离开。离开的时候可能更危险，所以先不要让对方知道，和信得过的人或者帮助受害者的机构计划。情况紧急，先到安全的地方，马上报警。<br>
+If the harm is still going on, you may leave. Leaving can raise the danger, so do not let that person know beforehand. Plan with someone you trust or with an organization that helps victims. In an emergency, get to a safe place first and call the police at once.
 
 ## 神来找躲起来的人 | God looks for people who hide
 

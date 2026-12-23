@@ -86,8 +86,8 @@ We can ask ourselves too: has someone been harmed, or did things not go my way?
 
 ## 生气却不要犯罪 | Angry without sinning
 
-保罗说：“生气却不要犯罪；不可含怒到日落”（弗 4:26）。怒气一天天留在心里，会变成苦毒。保罗叫信徒把苦毒除掉（弗 4:31）。耶稣也警告人，不要向弟兄动怒，不要骂他（太 5:22）。<br>
-Paul says, “‘Be angry, and don’t sin.’ Don’t let the sun go down on your wrath” (Ephesians 4:26). Anger that stays in us day after day turns into bitterness. Paul tells believers to put bitterness away (Ephesians 4:31). Jesus too warns people about being angry with a brother and insulting him (Matthew 5:22).
+保罗说：“生气却不要犯罪；不可含怒到日落”（弗 4:26）。怒气一天天留在心里，可能变成苦毒。保罗叫信徒把苦毒除掉（弗 4:31）。耶稣也警告人，向弟兄动怒、骂弟兄，都难免受审断（太 5:22）。有的古卷写的是“无缘无故地”动怒。<br>
+Paul says, “‘Be angry, and don’t sin.’ Don’t let the sun go down on your wrath” (Ephesians 4:26). Anger that stays in us day after day can turn into bitterness. Paul tells believers to put bitterness away (Ephesians 4:31). Jesus too warns that those who are angry with a brother or insult him face judgment (Matthew 5:22). Some manuscripts say angry “without a cause”.
 
 雅各叫人“慢慢地说，慢慢地动怒”（雅 1:19）。你可以先说：“我现在很生气，等一会儿再谈。”然后走开一下。<br>
 James tells people to be “slow to speak, and slow to anger” (James 1:19). You can say, “I am angry now. Let us talk later,” and step away for a while.

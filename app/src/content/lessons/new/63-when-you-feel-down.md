@@ -34,7 +34,7 @@ check:
       - { zh: "他叫自己仰望神以后，心情马上变好了", en: "After he told himself to hope in God, he felt better at once" }
       - { zh: "他先要除去忧闷，然后才可以仰望神", en: "He had to get rid of his sadness first, and then he could hope in God" }
     answer: 0
-    explain: { zh: "这首诗的最后一节又问了一次：“我的心哪，你为何忧闷？”（诗 42:11）。诗人难过了，就把同样的话再说一遍。你也可以这样向神说。", en: "The last verse of the psalm asks once more, “Why are you in despair, my soul?” (Psalm 42:11). The writer is still sad, and he says the same thing again. You can speak to God like this too." }
+    explain: { zh: "这首诗的最后一节又问了一次：“我的心哪，你为何忧闷？”（诗 42:11）。诗人还在难过，又把同样的话说了一遍。你也可以这样向神说。", en: "The last verse of the psalm asks once more, “Why are you in despair, my soul?” (Psalm 42:11). The writer is still sad, and he says the same thing again. You can speak to God like this too." }
   - q: { zh: "阿杰的朋友心情低落，几个星期都不出门。提多去看保罗的事，可以怎样提醒阿杰？", en: "A friend of Jie has been low and has not gone out for weeks. What could the visit of Titus to Paul suggest to Jie?" }
     section: 3
     options:
