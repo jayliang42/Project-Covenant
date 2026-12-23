@@ -63,6 +63,8 @@ export const PLACE = {
   cherith: [35.591389, 32.394722] as P, // Wadi al-Yabis, the site with the most support of several
   zarephath: [35.295833, 33.4575] as P,
   jezreel: [35.327953, 32.557853] as P, // Tel Jezreel
+  // For the way home from the exile. In both lists.
+  babylon: [44.422222, 32.543333] as P,
 };
 
 /** Modern courses of the rivers, drawn by eye through a few towns that stand on them. */
