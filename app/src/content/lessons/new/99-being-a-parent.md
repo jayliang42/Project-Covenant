@@ -3,14 +3,15 @@ title:
   zh: "做父母的时候：爱、教导和交托"
   en: "When you are a parent: love, teaching, and entrusting"
 summary:
-  zh: "做父母是喜乐也是重担。圣经吩咐父母不要惹儿女的气，在日常生活里教导神的话，父母自己也需要天父的怜恤。也谈孩子长大后离开信仰时的心情。"
-  en: "Parenting is a joy and a weight. Scripture tells parents not to provoke their children and to teach God's words in daily life, and parents need the Father's compassion too. Also, the grief when grown children leave the faith."
+  zh: "做父母有喜乐，也很累。这一课讲怎样在平常的日子里教孩子，为什么不打孩子，父母做错了怎么办，也讲孩子不信的时候。"
+  en: "Being a parent brings joy, and it is tiring. This lesson tells how to teach children on ordinary days, why not to hit them, what to do when parents are wrong, and what to think when a child does not believe."
 unit: living-people
 order: 3
 minutes: 6
 status: published
 review: checked
 art: open-hands
+steps: true
 scripture:
   - ref: 申命记 6:6-7
     refEn: Deuteronomy 6:6-7
@@ -23,70 +24,80 @@ scripture:
       zh: "你们作父亲的，不要惹儿女的气，只要照着主的教训和警戒养育他们。"
       en: "You fathers, don’t provoke your children to wrath, but nurture them in the discipline and instruction of the Lord."
 reflect:
-  - { zh: "你的孩子从你每天的生活里，看到的是一个怎样的神？", en: "What kind of God do your children see in your everyday life?" }
-  - { zh: "有没有一件做父母的重担，你可以今天交给天父？", en: "Is there a parenting burden you could hand over to the heavenly Father today?" }
+  - { zh: "今天有没有一个平常的时候，你可以和孩子说几句话？", en: "Is there an ordinary moment today when you could say a few words with your child?" }
+  - { zh: "做父母的事里，有没有一件太重了，你想告诉神，也想请人帮忙？", en: "Is there something about being a parent that is too heavy, that you would like to tell God and ask someone to help with?" }
 check:
-  - q: { zh: "申命记 6 章说，父母什么时候要和儿女谈论神的话？", en: "According to Deuteronomy 6, when should parents talk about God's words with their children?" }
+  - q: { zh: "小燕白天上班，晚上很累，觉得自己没有本事教孩子认识神。照申命记 6:6-7，她可以怎样开始？", en: "Yan works all day and is tired at night. She feels that she is not able to teach her child about God. Going by Deuteronomy 6:6-7, how could she begin?" }
+    section: 2
     options:
-      - { zh: "只在每年的三个节期里谈", en: "Only at the yearly feasts" }
-      - { zh: "等孩子长大成年以后再谈", en: "After the children grow up" }
-      - { zh: "坐着、行路、躺下、起来的时候", en: "Sitting, walking, lying down, rising" }
+      - { zh: "等她把圣经读完一遍，再来教", en: "Wait until she has read the whole Bible, and then teach" }
+      - { zh: "每晚讲一个小时，孩子累了也讲", en: "Teach for an hour every night, even when the child is tired" }
+      - { zh: "送孩子上学的路上，和他说几句", en: "Say a few things to her child on the way to school" }
     answer: 2
-    explain: { zh: "申命记 6:7 说，要把这些话殷勤教训你的儿女，无论你坐在家里，行在路上，躺下，起来，都要谈论。信仰在日常生活里传下去。", en: "Deuteronomy 6:7: teach these words diligently to your children and talk of them when you sit at home, walk by the way, lie down and rise up. Faith passes on in daily life." }
-  - q: { zh: "保罗提醒作父亲的不要做什么？", en: "What does Paul warn fathers not to do?" }
+    explain: { zh: "那几节里就有“行在路上”。小燕可以说一件她想感谢神的事，也可以问孩子今天怕什么。孩子问的事她不懂，可以说：“我不知道，我们一起找找看。”", en: "The verses speak of times “when you walk by the way.” Yan can name one thing she thanks God for, or ask what her child is afraid of today. If the child asks something she cannot answer, she can say, “I don't know. Let us look together.”" }
+  - q: { zh: "孩子不肯做作业，还顶嘴。小强举起手说：“箴言说，不忍用杖打儿子的，是恨恶他。”他可以怎样做？", en: "A child refuses to do his homework and talks back. Qiang raises his hand and says, “Proverbs says that one who spares the rod hates his son.” What could he do?" }
+    section: 3
     options:
-      - { zh: "不要为儿女的事祷告", en: "Do not pray about them" }
-      - { zh: "不要惹儿女的气", en: "Do not provoke your children" }
-      - { zh: "不要和儿女多说话", en: "Do not talk much with them" }
-    answer: 1
-    explain: { zh: "以弗所书 6:4 说，你们作父亲的，不要惹儿女的气，只要照着主的教训和警戒养育他们。歌罗西书 3:21 还说，恐怕他们失了志气。", en: "Ephesians 6:4 tells fathers to raise their children in the discipline and instruction of the Lord without provoking them to anger. Colossians 3:21 adds, lest they become discouraged." }
-  - q: { zh: "这一课说，箴言 22:6“教养孩童，使他走当行的道”是什么样的话？", en: "According to this lesson, what kind of saying is Proverbs 22:6 about training a child?" }
-    options:
-      - { zh: "智慧的格言，讲一般的道理", en: "A proverb stating a general truth" }
-      - { zh: "保证每个孩子都不会离开", en: "A guarantee no child will stray" }
-      - { zh: "只是写给君王家里的话", en: "Words meant only for royal homes" }
+      - { zh: "先走开几分钟，平静了再和孩子谈", en: "Step away for a few minutes, and talk with the child when calm" }
+      - { zh: "轻轻打几下，让孩子记住这一次", en: "Give a few light blows, so that the child remembers this time" }
+      - { zh: "不打他，骂到孩子低头认错为止", en: "Leave out the blows, and scold until the child admits his fault" }
     answer: 0
-    explain: { zh: "箴言说：“教养孩童，使他走当行的道，就是到老他也不偏离”（箴 22:6）。这一课说，箴言是智慧的格言，讲的是一般的道理，不能当作每一个家庭都必然如此的保证。", en: "Proverbs says to train up a child in the way he should go, and when he is old he will not depart from it (Proverbs 22:6). The lesson says Proverbs are wise sayings about general patterns, and this one cannot be treated as a guarantee for every family." }
+    explain: { zh: "管教可以不用打。保罗叫父亲不要惹儿女的气（弗 6:4）。小强可以和孩子讲好：先做一半，休息一下，再做另一半。", en: "Discipline is possible without hitting. Paul tells fathers not to provoke their children (Ephesians 6:4). Qiang can agree on a plan with the child: do half, take a break, then do the rest." }
+  - q: { zh: "阿霞的女儿上大学以后说：“我不信了。”有人对阿霞说：“箴言 22:6 说孩子到老也不偏离，所以是你没有教好。”可以怎样回答？", en: "After going to university, Xia's daughter says, “I no longer believe.” Someone tells Xia, “Proverbs 22:6 says that a child will not depart from the way, so you must have taught her badly.” What could one answer?" }
+    section: 5
+    options:
+      - { zh: "她认了自己的错，女儿就会回来", en: "Once she admits her fault, her daughter will come back" }
+      - { zh: "箴言讲的是常理，没有说家家都一样", en: "The proverb tells what is usual, and it does not say every family is the same" }
+      - { zh: "她可以放心，箴言保证女儿会再信", en: "She can be at ease, for the proverb guarantees that her daughter will believe again" }
+    answer: 1
+    explain: { zh: "耶稣讲的那个比喻里，小儿子离开了家，故事没有说是父亲教得不好。阿霞可以照常给女儿打电话，问问她过得怎样。", en: "In the parable that Jesus told, the younger son left home, and the story does not say that his father had taught him badly. Xia can go on calling her daughter and asking how she is." }
 sources:
   - label: { zh: "儿童体罚与健康（世界卫生组织）", en: "Corporal punishment of children and health (World Health Organization)" }
     url: "https://www.who.int/news-room/fact-sheets/detail/corporal-punishment-and-health"
     kind: reference
     supports: { zh: "打孩子等体罚会伤害孩子的身体和心理健康；羞辱等非身体的惩罚也可能是残忍的", en: "Hitting and other corporal punishment harm children's physical and mental health; punishments that are not physical, such as humiliation, can also be cruel" }
+  - label: { zh: "离开施暴的人（美国妇女健康办公室）", en: "Leaving an abusive relationship (Office on Women's Health, United States)" }
+    url: "https://womenshealth.gov/relationships-and-safety/domestic-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "许多施暴的人在对方离开以后更加暴力；计划只告诉不会传话的人；帮助受害者的人可以一起作安全计划", en: "Many abusers get more violent after the victim leaves; share plans only with people who will not tell the abuser; advocates can help make a safety plan" }
 ---
 
-## 儿女是神所赐的 | Children are God's gift
+## 孩子是神托付的 | Children are entrusted by God
 
-“儿女是耶和华所赐的产业；所怀的胎是他所给的赏赐”（诗 127:3）。这节说儿女是礼物，并没有说没有儿女的人做错了什么，或者神不爱他们。孩子不属于父母自己，他们是神托付的。耶稣也说：“让小孩子到我这里来，不要禁止他们；因为在神国的，正是这样的人”（可 10:14）。<br>
-“Behold, children are a heritage of Yahweh. The fruit of the womb is his reward” (Psalm 127:3). This verse calls children a gift. It does not say that people without children did something wrong or that God does not love them. Children do not belong to their parents alone; God has entrusted them to us. Jesus also said, “Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these” (Mark 10:14).
+诗篇说，儿女是耶和华所赐的（诗 127:3）。这句话没有说，没有孩子的人做错了什么。<br>
+A psalm says that children are a gift from Yahweh (Psalm 127:3). It does not say that people without children have done something wrong.
 
-## 在日常生活里教导 | Teaching in everyday life
+有人带小孩子来见耶稣，门徒责备他们。耶稣恼怒了，说：“让小孩子到我这里来”（可 10:14）。他抱着孩子，为他们祝福（可 10:16）。<br>
+When people brought little children to Jesus, the disciples rebuked them. Jesus was indignant and said, “Allow the little children to come to me!” (Mark 10:14). He took them in his arms and blessed them (Mark 10:16).
 
-摩西对以色列人说：“我今日所吩咐你的话都要记在心上，也要殷勤教训你的儿女。无论你坐在家里，行在路上，躺下，起来，都要谈论”（申 6:6-7）。信仰的教导先要“记在心上”，然后在吃饭、走路、睡前、起床这些平常的时候自然地说出来。<br>
-Moses told Israel, “These words, which I command you today, shall be on your heart; and you shall teach them diligently to your children, and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up” (Deuteronomy 6:6-7). Teaching the faith begins in the parent's own heart and then comes out naturally at ordinary times: at meals, on walks, at bedtime, on waking.
+## 在平常的日子里教 | Teaching on ordinary days
 
-提摩太的信心“是先在你外祖母罗以和你母亲友妮基心里的”（提后 1:5）。一个家庭里真实的信仰，常常是孩子最先看到的福音。<br>
-Timothy's faith “lived first in your grandmother Lois, and your mother Eunice” (2 Timothy 1:5). Genuine faith in a home is often the first gospel a child sees.
+摩西对以色列人说，要先把神的话“记在心上”，再教给儿女，坐在家里、行在路上、躺下、起来，都可以谈（申 6:6-7）。<br>
+Moses told Israel to keep God's words on their own heart, and then to teach them to their children, talking of them at home, on the road, when lying down and when getting up (Deuteronomy 6:6-7).
 
-## 不要惹儿女的气 | Do not provoke your children
+孩子也会看你怎样待人，怎样说话。<br>
+Children also watch how you treat people and how you speak.
 
-“你们作父亲的，不要惹儿女的气，只要照着主的教训和警戒养育他们”（弗 6:4）。歌罗西书说：“不要惹儿女的气，恐怕他们失了志气”（西 3:21）。圣经里的管教是为了孩子的好处，要带着耐心和温柔。管教不等于打孩子。打骂、苛刻、羞辱和暴力都会伤害孩子，绝不是神的心意。箴言里有些话提到用杖管教孩子（例如箴 13:24）。那一节的后半句说，疼爱儿子的人会管教他。这些话不能用来为打孩子辩护。如果你小时候被打过，那不是你的错。<br>
-“You fathers, don’t provoke your children to wrath, but nurture them in the discipline and instruction of the Lord” (Ephesians 6:4). Colossians says, “Fathers, don’t provoke your children, so that they won’t be discouraged” (Colossians 3:21). Discipline in Scripture aims at the child's good and is to be given with patience and gentleness. Discipline does not mean hitting. Hitting, harshness, humiliation, and violence harm children and are never God's will. Some sayings in Proverbs mention disciplining a child with a rod (for example Proverbs 13:24). The second half of that verse says that one who loves his son disciplines him. These sayings should not be used to justify hitting a child. If you were hit as a child, it was not your fault.
+## 管教，但是不打 | Discipline without hitting
 
-如果家里有暴力或虐待，请寻求可信任的人和当地相关机构的帮助，先保护孩子的安全。<br>
-If there is violence or abuse in a home, please seek help from people you trust and from the relevant local services, and put the child's safety first.
+保罗说：“你们作父亲的，不要惹儿女的气，恐怕他们失了志气”（西 3:21）。管教是教孩子分清对错，也陪他改。打他、羞辱他，会伤害他的身体和心理。箴言 13:24 说，不忍用杖打儿子的，是恨恶他；疼爱儿子的，随时管教。基督徒对“杖”的理解不同。可是，不可以用这一节为打孩子辩护。<br>
+Paul says, “Fathers, don’t provoke your children, so that they won’t be discouraged” (Colossians 3:21). To discipline is to teach a child right from wrong and to help him change. Hitting or humiliating a child harms his body and mind. Proverbs 13:24 says that one who spares the rod hates his son, and that one who loves him is careful to discipline him. Christians understand “the rod” differently. Yet no one may use this verse to defend hitting a child.
 
-## 父母也需要天父 | Parents need the Father too
+如果家里有人打孩子，先顾孩子的安全。你可以带着孩子离开。离开时可能更危险，所以事先不要让那个人知道，和信得过的人，或者保护儿童的机构，悄悄计划。情况紧急，先带孩子到安全的地方，马上报警。<br>
+If someone at home hits a child, put the child's safety first. You may leave and take the child with you. Leaving can raise the danger, so do not let that person know beforehand. Plan quietly with someone you trust or with a child protection agency. In an emergency, get the child to a safe place first and call the police at once.
 
-“父亲怎样怜恤他的儿女，耶和华也怎样怜恤敬畏他的人”（诗 103:13）。耶稣说：“你们虽然不好，尚且知道拿好东西给儿女，何况你们在天上的父，岂不更把好东西给求他的人吗？”（太 7:11）。没有完美的父母。做错了，可以向神认罪，也可以向孩子道歉；这本身就是在教孩子什么是悔改和饶恕。<br>
-“Like a father has compassion on his children, so Yahweh has compassion on those who fear him” (Psalm 103:13). Jesus said, “If you then, being evil, know how to give good gifts to your children, how much more will your Father who is in heaven give good things to those who ask him!” (Matthew 7:11). There are no perfect parents. When we get it wrong, we can confess to God and apologise to our children; that itself teaches them what repentance and forgiveness look like.
+## 父母也会做错 | Parents are wrong too
 
-## 孩子离开信仰的时候 | When children turn away from faith
+“父亲怎样怜恤他的儿女，耶和华也怎样怜恤敬畏他的人”（诗 103:13）。下一节说，神知道我们不过是尘土。<br>
+“Like a father has compassion on his children, so Yahweh has compassion on those who fear him” (Psalm 103:13). The next verse says that God remembers that we are dust.
 
-箴言说：“教养孩童，使他走当行的道，就是到老他也不偏离”（箴 22:6）。箴言是智慧的格言，讲的是一般的道理，不能当作每一个家庭都必然如此的保证。有些孩子长大后离开了信仰，父母常常很自责。<br>
-Proverbs says, “Train up a child in the way he should go, and when he is old he will not depart from it” (Proverbs 22:6). Proverbs are wise sayings about how life generally goes, and should not be taken as a guarantee for every family. Some children turn away from the faith as adults, and parents often blame themselves.
+你可以对孩子说：“刚才我吼你，是我不对。”如果你打过孩子，或者怕自己会动手，请现在就找医生或者专业的人帮助你。太累了，也可以请人替你看一会儿孩子。<br>
+You can say to your child, “I was wrong to shout at you just now.” If you have hit your child, or are afraid that you will, please turn to a doctor or another professional now. When you are worn out, you can also ask someone to look after the child for a while.
 
-耶稣讲的浪子比喻里，父亲没有强迫儿子留下。儿子回来的时候，父亲跑去迎接他：“相离还远，他父亲看见，就动了慈心，跑去抱着他的颈项，连连与他亲嘴”（路 15:20）。父母可以继续爱孩子、为孩子祷告，把孩子交托给比我们更爱他们的天父。<br>
-In Jesus' parable of the lost son, the father did not force his son to stay, and he ran to meet him when he came back: “But while he was still far off, his father saw him, and was moved with compassion, and ran, and fell on his neck, and kissed him” (Luke 15:20). Parents can keep loving their children, keep praying for them, and entrust them to the heavenly Father who loves them more than we do.
+## 孩子信不信 | Whether a child believes
 
-“带孩子认识圣经：在家里和在教会”一课讲怎样带孩子读经，“在家里一起读经祷告”一课讲家庭灵修，“婚姻、家庭和单身”一课讲家庭生活。<br>
-The lesson on helping children know the Bible explains how to read Scripture with children, the lesson on reading and praying at home discusses family devotions, and the lesson on marriage, family, and singleness discusses family life.
+箴言 22:6 说，好好教养孩子，他到老也不偏离。箴言讲的是平常的情形。孩子长大了，信不信，要由他自己决定。<br>
+Proverbs 22:6 says that a child who is trained well will not depart from the way when he is old. Proverbs tell how things usually go. When children grow up, whether they believe is for them to decide.
+
+耶稣讲过一个父亲，他让儿子离开了家。儿子回来，“相离还远”，父亲就跑去抱住他（路 15:20）。你可以继续爱孩子，也为他祷告。<br>
+Jesus told of a father who let his son leave home. When the son came back, “while he was still far off,” the father ran and embraced him (Luke 15:20). You can go on loving your child and praying for him.
