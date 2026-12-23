@@ -3,14 +3,15 @@ title:
   zh: "盼望：灵魂的锚"
   en: "Hope: an anchor for the soul"
 summary:
-  zh: "日常说的希望常常只是但愿如此，圣经说的盼望建立在耶稣复活上，指向神应许的将来。盼望和苦难、忍耐的关系，以及失望时怎样再仰望神。"
-  en: "Everyday hope often means only “I wish.” Biblical hope rests on the resurrection and looks to God's promised future. How hope relates to suffering and patience, and how to look to God again after disappointment."
+  zh: "日常说的希望常常只是但愿如此。这一课讲信徒的盼望从哪里来，锚的比喻是什么意思，以及失望的时候可以怎样做。"
+  en: "In daily talk hope often means only “I wish”. This lesson looks at where the hope of believers comes from, what the picture of the anchor means, and what to do when hope is low."
 unit: living-suffering
 order: 5
 minutes: 7
 status: published
 review: checked
 art: anchor-hope
+steps: true
 scripture:
   - ref: 希伯来书 6:19
     refEn: Hebrews 6:19
@@ -26,62 +27,65 @@ reflect:
   - { zh: "现在有什么事让你失去盼望？你可以怎样把它带到“使人有盼望的神”面前？", en: "What is making you lose hope right now? How could you bring it to “the God of hope”?" }
   - { zh: "彼得说要准备好回答别人“你心中盼望的缘由”。如果有人问你，你会怎样回答？", en: "Peter says to be ready to give “a reason concerning the hope that is in you.” If someone asked you, what would you say?" }
 check:
-  - q: { zh: "彼得前书说，信徒“活泼的盼望”是借着什么得来的？", en: "According to 1 Peter, through what do believers have a “living hope”?" }
+  - q: { zh: "船的锚通常抛到海底。读希伯来书 6:19-20，这个“灵魂的锚”通到哪里去？", en: "A ship's anchor usually goes down to the sea floor. Read Hebrews 6:19-20. Where does this “anchor of the soul” reach?" }
+    section: 2
     options:
-      - { zh: "耶稣基督从死里复活", en: "Jesus Christ's resurrection" }
-      - { zh: "自己不断的努力", en: "Their own effort" }
-      - { zh: "今生的顺利平安", en: "A smooth life" }
+      - { zh: "幔子里面，耶稣已经进去的地方", en: "Behind the veil, where Jesus has already gone in" }
+      - { zh: "人心的深处，靠自己抓紧的地方", en: "Deep into the heart, where people hold on by themselves" }
+      - { zh: "没有风浪的海湾，平安顺利的地方", en: "A bay without storms, where all is calm and easy" }
     answer: 0
-    explain: { zh: "彼得前书 1:3 说，神照自己的大怜悯，“借耶稣基督从死里复活，重生了我们，叫我们有活泼的盼望”。盼望的根据在基督已经成就的事。", en: "1 Peter 1:3: God in his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead. Hope rests on what Christ has done." }
-  - q: { zh: "罗马书 5 章说，患难怎样一步一步生出盼望？", en: "According to Romans 5, how does suffering lead step by step to hope?" }
+    explain: { zh: "幔子后面是至圣所，指神所在的地方（来 9:3，24）。耶稣作为先锋已经进去了。所以，信徒觉得自己抓不紧的时候，这盼望仍然牢靠。", en: "Behind the veil was the Holy of Holies, which stands for the place where God is (Hebrews 9:3, 24). Jesus has gone in ahead as a forerunner. So this hope still holds when believers feel that they cannot hold on well." }
+  - q: { zh: "一位信徒说：“我还常常叹气，大概已经没有盼望了。”按罗马书 8:23-25，可以怎样回答？", en: "A believer says, “I still sigh so often. I must have lost my hope.” What answer fits Romans 8:23-25?" }
+    section: 3
     options:
-      - { zh: "患难生苦毒，苦毒生怨恨，怨恨生绝望", en: "Suffering, bitterness, resentment, despair" }
-      - { zh: "患难生信心，信心生安慰，安慰生平安", en: "Suffering, faith, comfort, peace" }
-      - { zh: "患难生忍耐，忍耐生老练，老练生盼望", en: "Suffering, perseverance, character, hope" }
-    answer: 2
-    explain: { zh: "保罗说，在患难中也欢欢喜喜，“因为知道患难生忍耐，忍耐生老练，老练生盼望”（罗 5:3-4），而且盼望不至于羞耻，因为神的爱浇灌在我们心里（5:5）。", en: "Paul says we rejoice in sufferings, knowing that suffering produces perseverance, perseverance proven character, and character hope (Romans 5:3-4), a hope that does not disappoint because God's love has been poured into our hearts (5:5)." }
-  - q: { zh: "这一课说，锚能为船做什么？", en: "According to this lesson, what does an anchor do for a ship?" }
-    options:
-      - { zh: "让船在风浪中不被冲走", en: "Keeps it from being swept away in a storm" }
-      - { zh: "叫海上的风浪完全停下来", en: "Makes the storm stop completely" }
-      - { zh: "让船在海上开得更快一些", en: "Makes the ship sail faster" }
+      - { zh: "有盼望的人也叹息，因为还在等候", en: "People with hope groan too, because they are still waiting" }
+      - { zh: "叹气说明你盼望的事不会再实现了", en: "Sighing means that what you hope for will not come now" }
+      - { zh: "先忍住不叹气，盼望才会慢慢回来", en: "First stop sighing, and then hope will slowly come back" }
     answer: 0
-    explain: { zh: "希伯来书说：“我们有这指望，如同灵魂的锚，又坚固又牢靠”（来 6:19）。这一课说，锚不能阻止风浪，它能让船在风浪中不被冲走。", en: "Hebrews says we have this hope as an anchor of the soul, sure and steadfast (Hebrews 6:19). The lesson says an anchor does not stop the storm; it keeps the ship from being swept away in it." }
+    explain: { zh: "保罗说，有圣灵的人“也是自己心里叹息”（罗 8:23），下一节就讲到盼望。所盼望的还没有看见，人就会叹息，也会等候。", en: "Paul says that those who have the Spirit “groan within ourselves” (Romans 8:23), and in the next verse he speaks of hope. What they hope for is not yet seen, so people groan, and they also wait." }
+  - q: { zh: "同事问你：“家里出了这么多事，你怎么还信神？”哪一种回答最合彼得前书 3:15 说的态度？", en: "A colleague asks, “So much has gone wrong in your family. Why do you still believe in God?” Which answer best fits the manner described in 1 Peter 3:15?" }
+    section: 5
+    options:
+      - { zh: "我也难过，不过我信耶稣已经复活了", en: "I am sad too, but I believe that Jesus has risen" }
+      - { zh: "我一点也不难过，因为信徒都有盼望", en: "I am not sad at all, because believers have hope" }
+      - { zh: "你不信耶稣，所以你不会懂我的盼望", en: "You do not believe in Jesus, so you cannot understand" }
+    answer: 0
+    explain: { zh: "彼得说要用“温柔、敬畏的心”回答。你可以承认自己难过，也说出盼望的根据。话不用多，对方想听，会再问。", en: "Peter says to answer “with humility and fear”. You can admit that you are sad and also say what your hope rests on. A few words are enough. If your colleague wants to hear more, there will be another question." }
 ---
 
-## 有根基的盼望 | A hope with a foundation
+## 盼望从哪里来 | Where hope comes from
 
-彼得说，神“借耶稣基督从死里复活，重生了我们，叫我们有活泼的盼望”（彼前 1:3）。基督徒的盼望建立在一件已经发生的事上：耶稣死了，又复活了。因为他复活了，神应许的将来也是确实的。<br>
-Peter writes that God “caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead” (1 Peter 1:3). Christian hope rests on something that has already happened: Jesus died and rose again. Because he rose, the future God has promised is sure.
+我们说“希望明天不下雨”，心里并没有把握。彼得说的盼望有根据。他说，神“借耶稣基督从死里复活，重生了我们，叫我们有活泼的盼望”（彼前 1:3）。<br>
+When we say, “I hope it will not rain tomorrow”, we are not sure at all. The hope of which Peter speaks has a ground. He says that God “caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead” (1 Peter 1:3).
 
-希伯来书说：“我们有这指望，如同灵魂的锚，又坚固又牢靠”（来 6:19）。锚不能阻止风浪。它能让船在风浪中不被冲走。<br>
-Hebrews says, “This hope we have as an anchor of the soul, a hope both sure and steadfast” (Hebrews 6:19). An anchor cannot stop a storm. It keeps the boat from being swept away in it.
+耶稣复活是已经发生的事。信徒因为这件事，等候神应许的将来。<br>
+The resurrection of Jesus has already happened. Because of it believers wait for the future that God has promised.
 
-## 盼望那看不见的 | Hoping for what is unseen
+## 灵魂的锚 | An anchor of the soul
 
-保罗说：“只是所见的盼望不是盼望……但我们若盼望那所不见的，就必忍耐等候”（罗 8:24-25）。希伯来书说：“信就是所望之事的实底，是未见之事的确据”（来 11:1）。信徒盼望的是神应许的新天新地：“神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛”（启 21:4）。<br>
-Paul writes, “Hope that is seen is not hope ... But if we hope for that which we don't see, we wait for it with patience” (Romans 8:24-25). Hebrews says, “Faith is assurance of things hoped for, proof of things not seen” (Hebrews 11:1). Believers hope for the new heaven and earth God has promised: “He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more” (Revelation 21:4).
+希伯来书说：“我们有这指望，如同灵魂的锚，又坚固又牢靠”（来 6:19）。有了锚，风浪还在，可是船不会被冲走。<br>
+Hebrews says, “This hope we have as an anchor of the soul, a hope both sure and steadfast” (Hebrews 6:19). With an anchor the storm is still there, but the ship is not swept away.
 
-## 盼望和苦难 | Hope and suffering
+请读 6:17-20，看看这盼望为什么牢靠。那里说到神的应许和誓言，也说到耶稣。<br>
+Please read 6:17-20 and see why this hope is sure. The verses speak of God's promise and oath, and of Jesus.
 
-保罗说：“患难生忍耐，忍耐生老练，老练生盼望；盼望不至于羞耻，因为所赐给我们的圣灵将神的爱浇灌在我们心里”（罗 5:3-5）。他又说：“我想，现在的苦楚若比起将来要显于我们的荣耀就不足介意了”（罗 8:18）。<br>
-Paul writes that “suffering produces perseverance; and perseverance, proven character; and proven character, hope: and hope doesn't disappoint us, because God's love has been poured into our hearts through the Holy Spirit” (Romans 5:3-5). He also says, “I consider that the sufferings of this present time are not worthy to be compared with the glory which will be revealed toward us” (Romans 8:18).
+## 还没有看见的 | What is not yet seen
 
-盼望并不表示不会难过。保罗说信徒为去世的人忧伤，但不要“像那些没有指望的人一样”（帖前 4:13）。信徒也会哭，只是哭的时候心里仍然有盼望。<br>
-Hope does not mean never grieving. Paul says believers grieve for those who have died, but not “like the rest, who have no hope” (1 Thessalonians 4:13). Believers also weep, yet with hope in their hearts as they do.
+保罗说：“我们若盼望那所不见的，就必忍耐等候”（罗 8:25）。信徒等候的是这样的日子：“神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛”（启 21:4）。<br>
+Paul says, “if we hope for that which we don't see, we wait for it with patience” (Romans 8:25). This is the day for which believers wait: “He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more” (Revelation 21:4).
 
-## 失望的时候 | When we are discouraged
+现在还有眼泪，也还有疼痛。所以，有盼望的人也会哭。<br>
+Now there are still tears, and there is still pain. So people who have hope also weep.
 
-如果你不想活下去，或者有伤害自己的念头，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。如果你长期感到没有盼望，也请找医生或专业辅导员帮助你。<br>
-If you do not want to go on living, or have thoughts of harming yourself, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room. If you have felt hopeless for a long time, please also seek help from a doctor or a professional counsellor.
+## 失望的时候 | When hope is low
 
-耶利米哀歌是在耶路撒冷被毁以后写的，作者心里非常痛苦。可是他说：“我想起这事，心里就有指望。我们不致消灭，是出于耶和华诸般的慈爱；是因他的怜悯不致断绝。每早晨，这都是新的；你的诚实极其广大！”（哀 3:21-23）。<br>
-Lamentations was written after Jerusalem's destruction, and its author was in deep anguish. Yet he says, “This I recall to my mind; therefore I have hope. It is because of Yahweh's loving kindnesses that we are not consumed, because his compassion doesn't fail. They are new every morning. Great is your faithfulness” (Lamentations 3:21-23).
+如果你不想活下去，或者有伤害自己的念头，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。如果你长期感到没有盼望，也请找医生或专业辅导员。<br>
+If you do not want to go on living, or have thoughts of harming yourself, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room. If you have felt hopeless for a long time, please also see a doctor or a professional counsellor.
 
-诗人对自己的心说话：“我的心哪，你为何忧闷？为何在我里面烦躁？应当仰望神，因我还要称赞他”（诗 42:11）。失望的时候，可以像他一样，直接说出心里的忧闷，再提醒自己神的作为。保罗为罗马的信徒祷告：“但愿使人有盼望的神，因信将诸般的喜乐、平安充满你们的心，使你们借着圣灵的能力大有盼望！”（罗 15:13）。<br>
-The psalmist speaks to his own heart: “Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him” (Psalm 42:11). When discouraged, we can do as he did: name the heaviness inside plainly, and then remind ourselves of what God has done. Paul prayed for the Roman believers, “May the God of hope fill you with all joy and peace in believing, that you may abound in hope, in the power of the Holy Spirit” (Romans 15:13).
+有一位诗人对自己说：“我的心哪，你为何忧闷？……应当仰望神，因我还要称赞他”（诗 42:11）。这句话在《诗篇》42 和 43 篇里说了三次。说过一次，忧闷还会回来，他就再说一次。<br>
+A psalmist says to himself, “Why are you in despair, my soul? ... Hope in God! For I shall still praise him” (Psalm 42:11). He says this three times in Psalms 42 and 43. After he has said it once, the heaviness comes back, and he says it again.
 
-## 说出盼望的缘由 | Giving a reason for our hope
+## 有人问起的时候 | When someone asks
 
-彼得说：“有人问你们心中盼望的缘由，就要常作准备，以温柔、敬畏的心回答各人”（彼前 3:15）。信徒的盼望会被别人看见，也可以温和地讲给别人听。“受苦的时候”一课讲到在苦难中怎样信靠神。<br>
-Peter says, “Always be ready to give an answer to everyone who asks you a reason concerning the hope that is in you, with humility and fear” (1 Peter 3:15). Believers' hope is noticed by others, and can be gently shared with them. The lesson on when suffering comes discusses trusting God in suffering.
+彼得说：“有人问你们心中盼望的缘由，就要常作准备，以温柔、敬畏的心回答各人”（彼前 3:15）。你可以先想好一两句话。如果说出信仰会使你受伤害，可以先等一等。<br>
+Peter says, “Always be ready to give an answer to everyone who asks you a reason concerning the hope that is in you, with humility and fear” (1 Peter 3:15). You can think of one or two sentences beforehand. If speaking of your faith would bring you harm, you can wait.

@@ -3,14 +3,15 @@ title:
   zh: "参加丧礼：陪伴哀哭的人，也带着盼望"
   en: "At a funeral: staying with those who mourn, and holding on to hope"
 summary:
-  zh: "朋友家里有人去世，该不该去丧礼，去了说什么？基督徒丧礼有什么不同？圣经怎样讲哀哭和盼望，以及在丧礼上怎样陪伴别人。"
-  en: "When a friend's family member dies, should we go to the funeral and what should we say? How Christian funerals differ, what Scripture says about mourning and hope, and how to stand with others."
+  zh: "朋友家里有人去世，去了丧礼说什么好？这一课讲圣经里的哀哭，基督徒告别的盼望，还有传统丧礼和丧礼以后的日子。"
+  en: "When someone in a friend's family dies, what can you say at the funeral? This lesson looks at mourning in the Bible, the hope in a Christian farewell, traditional funerals, and the time after."
 unit: living-suffering
 order: 9
 minutes: 6
 status: published
 review: checked
 art: empty-tomb
+steps: true
 scripture:
   - ref: 帖撒罗尼迦前书 4:13-14
     refEn: 1 Thessalonians 4:13-14
@@ -26,68 +27,65 @@ reflect:
   - { zh: "你参加过的丧礼里，有什么让你记得的安慰或者遗憾？", en: "At funerals you have attended, what comfort or regret do you remember?" }
   - { zh: "身边有没有最近失去亲人的人？你可以怎样陪伴他？", en: "Is there someone near you who has recently lost a loved one? How could you stay alongside them?" }
 check:
-  - q: { zh: "传道书说，往哪里去强如往宴乐的家去？", en: "According to Ecclesiastes, where is it better to go than to the house of feasting?" }
+  - q: { zh: "朋友的孩子去世了。在丧礼上，哪一句话比较好？", en: "A friend's child has died. At the funeral, which words are better?" }
+    section: 2
     options:
-      - { zh: "遭丧的家", en: "A house of mourning" }
-      - { zh: "圣殿的院子", en: "The temple courts" }
-      - { zh: "城门口的市场", en: "The city gate market" }
+      - { zh: "我很难过。我在这里陪着你。", en: "I am so sorry. I am here with you." }
+      - { zh: "别难过，你们以后还会再有。", en: "Do not be sad. You will have another." }
+      - { zh: "神更需要他，所以接他走了。", en: "God needed him more, so he took him." }
     answer: 0
-    explain: { zh: "传道书 7:2 说，往遭丧的家去，强如往宴乐的家去，因为死是众人的结局，活人也必将这事放在心上。参加丧礼提醒我们生命有限。", en: "Ecclesiastes 7:2: it is better to go to the house of mourning than the house of feasting, for death is everyone's end and the living should take it to heart. Funerals remind us life is short." }
-  - q: { zh: "保罗说，信徒为离世的人忧伤，和别人有什么不同？", en: "According to Paul, how is believers' grief different?" }
+    explain: { zh: "孩子不能用另一个孩子来代替。圣经也没有说，神因为需要一个孩子就把他接走。这样的话会叫父母更痛，也可能叫他们怕神。说一句“我很难过”，然后留在他们身边，就很好。", en: "One child cannot take the place of another. And the Bible does not say that God takes a child because he needs one. Such words add to the parents' pain and may make them afraid of God. It is good to say “I am so sorry” and then to stay near them." }
+  - q: { zh: "有人在丧礼上说：“死是好事，有信心的人应该高兴。”哥林多前书 15:26 怎样称呼死？", en: "At a funeral someone says, “Death is a good thing, and people with faith should be glad.” What does 1 Corinthians 15:26 call death?" }
+    section: 3
     options:
-      - { zh: "不像那些没有指望的人一样", en: "Not like those without hope" }
-      - { zh: "信徒遇到亲人去世根本不应该忧伤", en: "Believers should not grieve at all when someone dies" }
-      - { zh: "信徒要尽快忘记悲伤，不要再提", en: "Believers should forget the grief quickly and not speak of it" }
+      - { zh: "最后要被毁灭的仇敌", en: "The last enemy, to be abolished" }
+      - { zh: "领人回到家里的朋友", en: "A friend who leads people home" }
+      - { zh: "神赐给人的一份礼物", en: "A gift that God gives to people" }
     answer: 0
-    explain: { zh: "见帖撒罗尼迦前书 4:13-14。保罗没有说不可忧伤，他说不要像没有指望的人那样忧伤。", en: "See 1 Thessalonians 4:13-14. Paul does not forbid grief; he says not to grieve like those who have no hope." }
-  - q: { zh: "这一课建议怎样陪伴哀哭的人？", en: "How does this lesson suggest being with people who mourn?" }
+    explain: { zh: "保罗称死为仇敌，所以人为死哀哭是应当的。他也说这仇敌要被毁灭，因为基督已经复活（林前 15:20）。信徒在丧礼上可以哭，也可以唱盼望的诗歌。", en: "Paul calls death an enemy, so it is right to weep over it. He also says that this enemy will be abolished, because Christ has risen (1 Corinthians 15:20). At a funeral believers can weep, and they can also sing of hope." }
+  - q: { zh: "爷爷去世了，家里按传统办丧事。一位信徒不想上香，又不想伤家人的心。怎样做比较好？", en: "A grandfather has died, and the family holds a traditional funeral. A believer does not want to burn incense and does not want to hurt the family. What is a good way?" }
+    section: 4
     options:
-      - { zh: "简单地表达关心，少讲道理", en: "Show care simply and explain little" }
-      - { zh: "详细解释为什么会发生这事", en: "Explain in detail why it happened" }
-      - { zh: "劝他们赶快忘记，不要再哭", en: "Urge them to forget fast and stop crying" }
+      - { zh: "先私下和长辈商量，再多帮忙做事", en: "Talk with the elders in private first, and help with the work" }
+      - { zh: "到了灵堂当众说明，上香是不对的", en: "Explain in front of everyone there that incense is wrong" }
+      - { zh: "找个理由不去，免得家里人不高兴", en: "Find a reason to stay away, so that nobody is upset" }
     answer: 0
-    explain: { zh: "这一课建议：简单地表达关心，“我很难过”“我在为你们祷告”往往就够了；少讲道理，不要急着解释为什么会发生这样的事。", en: "The lesson suggests showing care simply: I'm so sorry, or I'm praying for you, is often enough. Explain little, and do not rush to say why it happened." }
+    explain: { zh: "事先私下说，长辈就不会在众人面前难堪。帮忙接待客人、守在家人身边，也能表达对爷爷的敬意。如果说出信仰会使你受伤害，可以先不说，和信得过的人商量。", en: "If you speak in private beforehand, the elders are not embarrassed in front of others. You can also honor your grandfather by receiving guests and staying close to the family. If speaking of your faith would bring you harm, you can keep it to yourself for now and talk with someone you trust." }
 ---
 
-## 圣经里的哀哭 | Mourning in Scripture
+## 圣经里的哀哭 | Mourning in the Bible
 
-撒拉死了，“亚伯拉罕为她哀恸哭号”（创 23:2）。雅各死后，约瑟和众人“大大地号咷痛哭。约瑟为他父亲哀哭了七天”（创 50:10）。扫罗和约拿单死了，大卫“撕裂衣服……而且悲哀哭号，禁食到晚上”（撒下 1:11-12）。司提反殉道以后，“有虔诚的人把司提反埋葬了，为他捶胸大哭”（徒 8:2）。在拉撒路的坟前，“耶稣哭了”（约 11:35）。<br>
-When Sarah died, “Abraham came to mourn for Sarah, and to weep for her” (Genesis 23:2). After Jacob died, Joseph and the others “lamented with a very great and severe lamentation. He mourned for his father seven days” (Genesis 50:10). When Saul and Jonathan died, David “took hold on his clothes, and tore them ... They mourned, wept, and fasted until evening” (2 Samuel 1:11-12). After Stephen was martyred, “Devout men buried Stephen and lamented greatly over him” (Acts 8:2). At Lazarus's tomb, “Jesus wept” (John 11:35).
+撒拉死了，“亚伯拉罕为她哀恸哭号”（创 23:2）。司提反为主死了，虔诚的人把他埋葬，“为他捶胸大哭”（徒 8:2）。他们都信神，也都大声哭。<br>
+When Sarah died, “Abraham came to mourn for Sarah, and to weep for her” (Genesis 23:2). When Stephen died for the Lord, devout men buried him “and lamented greatly over him” (Acts 8:2). They all believed in God, and they all wept aloud.
 
-哀哭是爱的一部分。信徒为离世的人流泪，并不表示没有信心。<br>
-Mourning is part of love. When believers weep for those who have died, it does not mean they lack faith.
+传道书说，往遭丧的家去，强如往宴乐的家去（传 7:2）。你去了，那家人就知道有人记得他们。<br>
+Ecclesiastes says that it is better to go to the house of mourning than to the house of feasting (Ecclesiastes 7:2). When you go, the family knows that someone remembers them.
 
-## 往遭丧的家去 | Going to the house of mourning
+## 说什么，做什么 | What to say and do
 
-“往遭丧的家去，强如往宴乐的家去；因为死是众人的结局，活人也必将这事放在心上”（传 7:2）。参加丧礼，是陪伴哀哭的人，也是提醒自己生命的短暂。<br>
-“It is better to go to the house of mourning than to go to the house of feasting; for that is the end of all men, and the living should take this to heart” (Ecclesiastes 7:2). Going to a funeral means staying with those who mourn, and it also reminds us how short life is.
+保罗说：“与哀哭的人要同哭”（罗 12:15）。他没有叫人去解释。话可以很短，也可以不说话。<br>
+Paul says, “Weep with those who weep” (Romans 12:15). He does not tell people to explain. Your words can be few, or you can say nothing.
 
-## 怎样陪伴 | How to stay alongside
-
-保罗说：“与哀哭的人要同哭”（罗 12:15）。约伯的朋友刚来的时候，“就同他七天七夜坐在地上，一个人也不向他说句话”（伯 2:13）。后来他们开口说了很多不合适的话（伯 42:7）。陪伴的时候，有时候安静地在场，比说很多话更好。<br>
-Paul says, “Weep with those who weep” (Romans 12:15). When Job's friends first came, “they sat down with him on the ground seven days and seven nights, and no one spoke a word to him” (Job 2:13). Later they said many unhelpful things (Job 42:7). Sometimes being quietly present is better than saying a great deal.
-
-- **简单地表达关心**：“我很难过”“我在为你们祷告”，往往就够了。<br>
-  **Express care simply**: “I'm so sorry” or “I'm praying for you” is often enough.
-- **少讲道理**：不要急着解释为什么会发生这样的事。<br>
-  **Avoid explanations**: don't rush to explain why this happened.
-- **提供实际的帮助**：送饭、接送、帮忙处理一些杂事。<br>
-  **Offer practical help**: bring meals, give rides, help with errands.
-- **丧礼以后也记得**：几个星期、几个月以后，再去问候一次，记得周年的日子。<br>
-  **Remember them after the funeral**: check in again weeks and months later, and remember the anniversary.
+你可以叫出离世的人的名字，说一件你记得的事。你也可以帮忙接送客人、准备饭菜、照看孩子。<br>
+You can say the name of the one who died and tell something you remember. You can also drive guests, prepare food, or look after the children.
 
 ## 带着盼望的告别 | A farewell with hope
 
-保罗说：“论到睡了的人，我们不愿意弟兄们不知道，恐怕你们忧伤，像那些没有指望的人一样。我们若信耶稣死而复活了，那已经在耶稣里睡了的人，神也必将他们与耶稣一同带来”（帖前 4:13-14）。耶稣说：“复活在我，生命也在我。信我的人虽然死了，也必复活”（约 11:25）。<br>
-Paul says, “we don't want you to be ignorant, brothers, concerning those who have fallen asleep, so that you don't grieve like the rest, who have no hope. For if we believe that Jesus died and rose again, even so God will bring with him those who have fallen asleep in Jesus” (1 Thessalonians 4:13-14). Jesus said, “I am the resurrection and the life. He who believes in me will still live, even if he dies” (John 11:25).
+在基督徒的追思礼拜上，人们常常唱诗、读经、祷告，也讲离世的人的事。常读的经文有耶稣对马大说的话：“复活在我，生命也在我。信我的人虽然死了，也必复活”（约 11:25）。<br>
+At a Christian memorial service people often sing, read the Bible, pray, and tell about the one who died. One passage often read is what Jesus said to Martha: “I am the resurrection and the life. He who believes in me will still live, even if he dies” (John 11:25).
 
-基督徒的追思礼拜，可以一起唱诗、读经、为家人祷告，也一起记念离世的人一生的点点滴滴。“在耶和华眼中，看圣民之死极为宝贵”（诗 116:15）。将来，神“要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛”（启 21:4）。<br>
-A Christian memorial service can include singing, Scripture reading, prayer for the family, and remembering the life of the one who has died. “Precious in Yahweh's sight is the death of his saints” (Psalm 116:15). One day God “will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more” (Revelation 21:4).
+保罗写到主再来和死人复活，然后说：“你们当用这些话彼此劝慰”（帖前 4:18）。<br>
+Paul writes of the Lord's coming and the resurrection of the dead, and then he says, “comfort one another with these words” (1 Thessalonians 4:18).
 
-## 不同习俗的丧礼 | Funerals with different customs
+## 按传统办的丧礼 | A traditional funeral
 
-有时我们参加的是家人或朋友按照传统习俗办的丧礼。可以带着尊重出席，在良心允许的范围内参与，也用行动表达对逝者和家人的敬意。“清明、春节和祭祖：信徒怎样尊敬祖先”一课详细讨论这个问题。<br>
-Sometimes we attend a funeral held according to traditional customs. We can attend with respect, take part as far as our conscience allows, and show honour to the one who died and to the family through our actions. The lesson on Qingming, New Year, and ancestral rites discusses this in detail.
+家人或朋友按传统习俗办丧礼，你可以带着尊重出席。上香、跪拜、鞠躬，哪些可以做，各教会看法不同。“清明、春节和祭祖：信徒怎样尊敬祖先”一课讲到这些看法。去以前先想好，也可以问问教会里信得过的人。<br>
+When family or friends hold a funeral by traditional customs, you can attend with respect. Churches differ on whether a believer can burn incense, kneel, or bow. The lesson on honoring ancestors presents these views. Think about it before you go, and ask someone you trust in your church if you can.
 
-如果哀伤一直很沉重，影响到生活，可以寻求牧者、辅导员或医生的帮助。“失去亲人的时候”一课也谈到这一点。<br>
-If grief stays heavy and affects daily life, consider seeking help from a pastor, counsellor, or doctor. The lesson on when someone you love dies also discusses this.
+## 丧礼以后 | After the funeral
+
+丧礼过后，客人都走了，家里就安静下来。过几个星期再去问候一次。记下离世的日子，第二年那天发一句话给他们。<br>
+After the funeral the guests leave, and the house grows quiet. Ask after the family again some weeks later. Note the date of the death, and send them a word on that day the next year.
+
+如果你自己或者你陪伴的人不想活下去，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。如果哀伤很久都很重，可以找医生或辅导员。“失去亲人的时候”一课也讲到这一点。<br>
+If you, or the person you stand by, do not want to go on living, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room. If grief stays heavy for a long time, a doctor or counsellor can help. The lesson on when someone you love dies also speaks of this.

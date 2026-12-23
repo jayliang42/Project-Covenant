@@ -3,14 +3,15 @@ title:
   zh: "照顾家人的时候：担当重担，也让别人帮你担"
   en: "When you are caring for family: bearing burdens, and letting others help"
 summary:
-  zh: "照顾生病、年老或有特殊需要的家人，是爱也是重担。路得跟随婆婆，耶稣托付母亲，叶忒罗提醒摩西不能独自担当。照顾者也要休息、求助。"
-  en: "Caring for an ill, elderly or disabled family member is love and a heavy load. Ruth stayed with Naomi, Jesus entrusted his mother, and Jethro told Moses he could not carry it alone. Carers need rest and help too."
+  zh: "照顾生病、年老或有特殊需要的家人，常常很累。这一课从叶忒罗给摩西的意见讲起，说到分担、休息和求助。"
+  en: "Caring for a family member who is ill, old, or disabled is often tiring. This lesson starts from Jethro's advice to Moses and speaks of sharing the load, resting, and asking for help."
 unit: living-suffering
 order: 4
 minutes: 6
 status: published
 review: checked
 art: open-hands
+steps: true
 scripture:
   - ref: 加拉太书 6:2
     refEn: Galatians 6:2
@@ -26,71 +27,68 @@ reflect:
   - { zh: "如果你正在照顾家人，你最需要别人在哪一方面帮你？你可以向谁开口？", en: "If you are caring for a family member, where do you most need help? Whom could you ask?" }
   - { zh: "你身边有没有正在照顾家人的人？你可以为他们做一件什么具体的事？", en: "Is there someone around you who is caring for family? What is one concrete thing you could do for them?" }
 check:
-  - q: { zh: "耶稣在十字架上把母亲托付给谁？", en: "To whom did Jesus entrust his mother from the cross?" }
+  - q: { zh: "一位女儿独自照顾中风的父亲，兄弟姐妹说：“你最细心，你来就好。”照叶忒罗的意见，她可以怎样做？", en: "A daughter cares alone for her father, who has had a stroke. Her brothers and sisters say, “You are the careful one, so you do it.” By Jethro's advice, what can she do?" }
+    section: 2
     options:
-      - { zh: "他的弟弟雅各", en: "His brother James" }
-      - { zh: "他所爱的那门徒", en: "The disciple he loved" }
-      - { zh: "门徒彼得", en: "Peter" }
-    answer: 1
-    explain: { zh: "耶稣在十字架上对母亲说：“看你的儿子”，又对他所爱的门徒说：“看你的母亲”。从此那门徒接她到自己家里（约 19:26-27）。", en: "From the cross Jesus said to his mother, “Woman, behold your son!” and to the beloved disciple, “Behold, your mother!” From then on the disciple took her into his home (John 19:26-27)." }
-  - q: { zh: "叶忒罗对摩西说了什么？", en: "What did Jethro say to Moses?" }
-    options:
-      - { zh: "这事太重，你独自一人办理不了", en: "This is too heavy for you to do alone" }
-      - { zh: "你应该再多做一些，不要偷懒", en: "You should do even more and not slack" }
-      - { zh: "你可以把百姓交给别人，自己回家去", en: "You may hand the people over and go home" }
+      - { zh: "写下要做的事，请家人每人担几样", en: "List the tasks and ask each of the family to take some" }
+      - { zh: "再忍一忍，等家人自己看出她累了", en: "Hold on until the family see for themselves that she is tired" }
+      - { zh: "把事情全都放下，叫父亲自己想办法", en: "Drop everything and let her father find his own way" }
     answer: 0
-    explain: { zh: "叶忒罗看见摩西从早到晚独自审判百姓，就说：你和这些百姓必都疲惫，因为这事太重，你独自一人办理不了（出 18:17-18），并建议他分担给别人。照顾人的人也需要帮手。", en: "Seeing Moses judging the people alone from morning to evening, Jethro said he and the people would wear out, for the work was too heavy to do alone (Exodus 18:17-18), and advised sharing it. Caregivers need help too." }
-  - q: { zh: "这一课说，与其说“有需要就告诉我”，不如怎样帮忙？", en: "According to this lesson, instead of saying let me know if you need anything, how can we help?" }
+    explain: { zh: "叶忒罗没有叫摩西不管百姓，他叫摩西把小事交给别人，大事自己办（出 18:22）。家人住得远，也可以出钱、打电话、联系医院。没有家人可以帮忙的，可以问问教会、医院或社区。", en: "Jethro did not tell Moses to leave the people. He told him to give small matters to others and to keep the great ones (Exodus 18:22). Relatives who live far away can still pay for help, make calls, or deal with the hospital. Those who have no family to help can ask a church, a hospital, or the local community." }
+  - q: { zh: "一个儿子照顾母亲，累极了，对她大声吼叫，后来很内疚。他接下来怎样做比较好？", en: "A son who cares for his mother is worn out and shouts at her. Afterwards he feels guilty. What is a good next step?" }
+    section: 4
     options:
-      - { zh: "主动提出具体时间来帮忙", en: "Offer a specific time to help" }
-      - { zh: "等对方自己开口来求助", en: "Wait for them to ask for help" }
-      - { zh: "只在网上留言问候一下", en: "Just leave a message online" }
+      - { zh: "向母亲道歉，也请人来替他几个小时", en: "Say sorry to her, and ask someone to take over for some hours" }
+      - { zh: "怪自己不孝，以后更不让别人来插手", en: "Blame himself as a bad son, and let no one else help" }
+      - { zh: "告诉自己谁都会这样，事情过去就算了", en: "Tell himself that everyone does this, and leave it at that" }
     answer: 0
-    explain: { zh: "这一课说，与其说“有需要就告诉我”，不如主动提出：“我星期六下午可以来陪他三个小时。”也要记得照顾者本人，问候被照顾的人，也问候照顾他的人。", en: "The lesson says that instead of saying let me know if you need anything, offer something specific, such as: I can come and sit with him for three hours on Saturday afternoon. Remember the caregiver too, and check on both the person cared for and the one caring." }
+    explain: { zh: "向母亲道歉，是认真对待她受的伤害。请人来替他，下一次就不容易走到这一步。一个人越累，越需要别人帮忙，这时候开口并不丢脸。", en: "When he says sorry, he takes the hurt to his mother seriously. When someone takes over for a while, it is less likely to happen again. The more tired he is, the more he needs help, and it is no shame to ask." }
+  - q: { zh: "你的朋友在家照顾生病的丈夫。哪一句话最容易让她接受帮助？", en: "Your friend looks after her sick husband at home. Which offer is easiest for her to accept?" }
+    section: 5
+    options:
+      - { zh: "星期六下午我来陪他，你出去走走好吗", en: "Shall I sit with him on Saturday afternoon, so you can go out?" }
+      - { zh: "你有什么需要尽管告诉我，千万别客气", en: "Tell me if you need anything at all, and do not be shy" }
+      - { zh: "你真了不起，换了我，一天都撑不下去", en: "You are amazing. I could not do this for one day" }
+    answer: 0
+    explain: { zh: "说“有需要就告诉我”，她还得自己想、自己开口。说出哪一天、做什么事，她只要回答好或者不好。她说不用，也没有关系，过些日子可以再问。", en: "If you say “tell me if you need anything”, she still has to think of something and ask. If you name a day and a task, she can simply say yes or no. If she says no, that is fine, and you can ask again some time later." }
 ---
 
-## 照顾是一份爱 | Caregiving is love
+## 照顾是一份爱 | To care for someone is love
 
-拿俄米失去了丈夫和两个儿子，路得没有离开她：“你往哪里去，我也往那里去；你在哪里住宿，我也在那里住宿”（得 1:16）。耶稣在十字架上，看见母亲和他所爱的门徒，就对门徒说：“看，你的母亲！”“从此，那门徒就接她到自己家里去了”（约 19:26-27）。即使在最痛苦的时候，耶稣也关心母亲以后由谁照顾。<br>
-When Naomi lost her husband and both sons, Ruth did not leave her: “where you go, I will go; and where you stay, I will stay” (Ruth 1:16). On the cross Jesus saw his mother and the disciple he loved, and said to the disciple, “Behold, your mother!” “From that hour, the disciple took her to his own home” (John 19:26-27). Even in his greatest suffering, Jesus cared about who would look after his mother.
+拿俄米失去了丈夫和两个儿子。儿媳路得对她说：“你往哪里去，我也往那里去”（得 1:16）。耶稣在十字架上，把母亲托付给他所爱的门徒，那门徒就接她到自己家里去了（约 19:26-27）。<br>
+Naomi had lost her husband and both her sons. Ruth, her daughter-in-law, said to her, “where you go, I will go” (Ruth 1:16). On the cross Jesus entrusted his mother to the disciple he loved, and that disciple took her to his own home (John 19:26-27).
 
-保罗也说，儿女和孙子孙女要“先在自己家中学着行孝，报答亲恩，因为这在神面前是可悦纳的”（提前 5:4）。<br>
-Paul also says that children and grandchildren should “learn first to show piety toward their own family and to repay their parents, for this is acceptable in the sight of God” (1 Timothy 5:4).
+如果你要照顾的人一直在伤害你，你可以请别人来照顾他。请先保护自己，也告诉信得过的人。如果现在有危险，请立刻联系当地的紧急服务。<br>
+If the person you are to care for keeps harming you, you may ask others to take over the care. Protect yourself first, and tell someone you trust. If there is danger now, contact your local emergency services at once.
 
 ## 一个人担不了 | Too heavy for one person
 
-摩西从早到晚独自为百姓断案，他的岳父叶忒罗说：“你这做的不好。你和这些百姓必都疲惫；因为这事太重，你独自一人办理不了”（出 18:17-18）。照顾家人也常常是这样：日复一日，没有休息，最后身心都累垮了。<br>
-When Moses judged the people alone from morning to evening, his father-in-law Jethro said, “The thing that you do is not good ... the thing is too heavy for you. You are not able to perform it yourself alone” (Exodus 18:17-18). Caring for family is often like this: day after day without rest, until body and spirit are worn out.
+摩西从早到晚独自为百姓断案。他的岳父叶忒罗看见了，就说：“这事太重，你独自一人办理不了”（出 18:18）。请读 18:21-23，看他出了什么主意，也看这主意对摩西和百姓各有什么好处。<br>
+Moses judged the people alone from morning to evening. His father-in-law Jethro saw it and said, “the thing is too heavy for you. You are not able to perform it yourself alone” (Exodus 18:18). Read 18:21-23. See what he advises, and what good it would do Moses and the people.
 
-保罗说：“你们各人的重担要互相担当，如此，就完全了基督的律法”（加 6:2）。照顾者需要别人一同担当，教会也有责任去帮助照顾者。<br>
-Paul says, “Bear one another's burdens, and so fulfill the law of Christ” (Galatians 6:2). Caregivers need others to share the load, and the church has a responsibility to help them.
+保罗也说：“你们各人的重担要互相担当”（加 6:2）。请人帮忙，不说明你爱得不够。<br>
+Paul also says, “Bear one another's burdens” (Galatians 6:2). To ask for help does not mean that you love too little.
 
-## 照顾者也需要安息 | Caregivers need rest too
+## 照顾的人也要休息 | Carers need rest too
 
-耶稣对忙得连吃饭都没有工夫的门徒说：“你们来，同我暗暗地到旷野地方去歇一歇”（可 6:31）。他也邀请所有劳苦的人：“凡劳苦担重担的人可以到我这里来，我就使你们得安息”（太 11:28）。“疲乏的，他赐能力；软弱的，他加力量……那等候耶和华的必重新得力”（赛 40:29, 31）。<br>
-To disciples so busy they had no time to eat, Jesus said, “You come apart into a deserted place, and rest awhile” (Mark 6:31). He invites everyone who is weary: “Come to me, all you who labor and are heavily burdened, and I will give you rest” (Matthew 11:28). “He gives power to the weak. He increases the strength of him who has no might ... those who wait for Yahweh will renew their strength” (Isaiah 40:29, 31).
+门徒忙得连吃饭也没有工夫，耶稣叫他们到旷野地方去“歇一歇”（可 6:31）。可是众人先赶到了那里（可 6:33）。照顾人的人也常常这样，刚坐下，又有事来了。<br>
+The disciples were so busy that they had no time to eat, and Jesus told them to go to a deserted place and “rest awhile” (Mark 6:31). But the crowd got there before them (Mark 6:33). It is often so for carers. They have just sat down, and something else comes up.
 
-## 几个具体的做法 | Some practical steps
+休息被打断了，就再找一次机会。睡觉、吃饭、出门走一走，都不是自私。耶稣说：“凡劳苦担重担的人可以到我这里来，我就使你们得安息”（太 11:28）。<br>
+When your rest is interrupted, look for another chance. To sleep, to eat, and to go out for a walk is not selfish. Jesus says, “Come to me, all you who labor and are heavily burdened, and I will give you rest” (Matthew 11:28).
 
-**给照顾者：**<br>
-**For caregivers:**
+## 心里难受的时候 | When it is hard inside
 
-- **开口求助**：告诉家人、教会和朋友你需要什么，例如有人陪护几个小时、帮忙送饭或接送。<br>
-  **Ask for help**: tell family, church, and friends what you need, such as a few hours of respite, help with meals, or transport.
-- **了解专业的资源**：医院、社区和专业机构往往有照护的服务和照顾者支持。<br>
-  **Learn about professional resources**: hospitals, community services, and professional agencies often offer care services and support for caregivers.
-- **留时间给自己**：睡眠、吃饭、短暂的休息和与神独处，都不是自私。<br>
-  **Make time for yourself**: sleep, meals, short breaks, and time alone with God are not selfish.
-- **承认自己的感受**：疲惫、怨气、伤心都是常见的，可以向神倾诉，也可以和信任的人或辅导员谈。如果你怕自己会伤害自己或被照顾的人，请马上找人接手，并联系医生。如果对方在伤害你，请先到安全的地方，并马上求助。如果现在有危险，请立刻联系当地的紧急服务。<br>
-  **Acknowledge your feelings**: weariness, resentment, and grief are common; you can pour them out to God and talk with someone you trust or a counsellor. If you fear you may harm yourself or the person you care for, get someone to take over right away and contact a doctor. If that person is hurting you, get to safety first and seek help right away. If there is danger now, contact your local emergency services at once.
+照顾家人的人会疲倦，会伤心，有时也会生气。你可以把这些告诉神，也可以告诉一个信得过的人。<br>
+People who care for a family member grow tired and sad, and sometimes angry. You can tell God this, and you can also tell someone you trust.
 
-**给教会和朋友：**<br>
-**For churches and friends:**
+如果你怕自己会伤害自己，或者伤害你照顾的人，请马上找人来接手，并联系医生。如果现在有危险，请立刻联系当地的紧急服务或危机热线。<br>
+If you fear that you may harm yourself or the person you care for, get someone to take over right away and contact a doctor. If there is danger now, contact your local emergency services or a crisis line at once.
 
-- **具体地帮忙**：与其说“有需要就告诉我”，不如主动提出：“我星期六下午可以来陪他三个小时。”<br>
-  **Offer specific help**: instead of saying “let me know if you need anything,” offer something concrete: “I can come and sit with him for three hours on Saturday afternoon.”
-- **记得照顾者本人**：问候被照顾的人，也问候照顾他的人。<br>
-  **Remember the caregiver too**: ask after the person being cared for, and after the one caring for them.
+## 怎样帮助照顾的人 | How to help a carer
 
-“年老的时候：神说“我仍怀搋””一课讲年老，“生病的时候：祷告，也看医生”一课讲生病，“分担服事：叶忒罗给摩西的建议”一课讲分担。<br>
-The lesson on growing old discusses old age, the lesson on illness discusses sickness, and the lesson on Jethro's advice to Moses discusses sharing the load.
+去看望病人的时候，也问候照顾他的人，问问她睡得好不好，有没有人替她。<br>
+When you visit a sick person, ask after the carer too. Ask whether she sleeps well and whether anyone takes turns with her.
+
+你可以带一顿饭去，陪病人坐两个小时，或者替她跑一趟药房。医院和社区有时也有照护服务，你可以帮她打听。<br>
+You can bring a meal, sit with the sick person for two hours, or go to the pharmacy for her. Hospitals and communities sometimes offer care services, and you can find out about them for her.
