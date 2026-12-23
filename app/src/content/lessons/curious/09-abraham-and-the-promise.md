@@ -87,11 +87,14 @@ God promised him three things: his descendants would become a great nation, they
 
 ## 数算众星，长久等待 | Counting the stars and a long wait
 
-亚伯兰出发时七十五岁（创 12:4），妻子撒莱一直没有孩子。神带他到外面看星星，说他的后裔也要这样多。亚伯兰信了，神就算他为义（创 15:6）。<br>
-Abram was seventy-five when he set out (Genesis 12:4), and his wife Sarai had no children. God took him outside to look at the stars and said his descendants would be as many. Abram believed, and God counted him righteous (Genesis 15:6).
+亚伯兰出发时七十五岁（创 12:4），妻子撒莱一直没有孩子。他到了埃及，怕人杀他，只说撒莱是他的妹妹，没有说她是妻子（创 12:10-13）。<br>
+Abram was seventy-five when he set out (Genesis 12:4), and his wife Sarai had no children. In Egypt he was afraid of being killed, so he said only that Sarai was his sister and hid that she was his wife (Genesis 12:10-13).
 
-可是等待很漫长。亚伯兰在埃及怕人杀他，只说撒莱是他的妹妹，没有说她是妻子（创 12:10-13）。他又照撒莱的主意，和使女夏甲生了以实玛利（创 16 章）。神给他改名叫亚伯拉罕以后，他在基拉耳又这样说了一次（创 20:1-2）。直到他一百岁，以撒才出生（创 21:5）。<br>
-But the wait was long. In Egypt Abram was afraid of being killed, so he said only that Sarai was his sister and hid that she was his wife (Genesis 12:10-13). Later, on Sarai's suggestion, he had a son, Ishmael, with her servant Hagar (Genesis 16). After God renamed him Abraham, he did the same again in Gerar (Genesis 20:1-2). Isaac was not born until he was a hundred (Genesis 21:5).
+后来，神带他到外面看星星，说他的后裔也要这样多。亚伯兰信了，神就算他为义（创 15:5-6）。<br>
+Later God took him outside to look at the stars and said his descendants would be as many. Abram believed, and God counted him righteous (Genesis 15:5-6).
+
+可是等待很漫长。亚伯兰照撒莱的主意，和使女夏甲生了以实玛利（创 16 章）。后来神给他改名叫亚伯拉罕，给撒莱改名叫撒拉（创 17:5, 15）。在基拉耳，亚伯拉罕又说撒拉是他的妹妹（创 20:1-2）。直到他一百岁，撒拉才生了以撒（创 21:2-5）。<br>
+But the wait was long. On Sarai's suggestion Abram had a son, Ishmael, with her servant Hagar (Genesis 16). Later God renamed him Abraham and renamed Sarai Sarah (Genesis 17:5, 15). In Gerar Abraham again said that Sarah was his sister (Genesis 20:1-2). He was a hundred when Sarah bore Isaac (Genesis 21:2-5).
 
 ## 应许传了下去 | The promise passes on
 

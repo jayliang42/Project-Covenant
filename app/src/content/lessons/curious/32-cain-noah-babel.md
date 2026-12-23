@@ -78,8 +78,8 @@ sources:
 
 ## 该隐和亚伯 | Cain and Abel
 
-亚当和夏娃离开伊甸园以后，他们的儿子该隐嫉妒弟弟亚伯。神在他动手以前就警告他，叫他制伏罪（创 4:7）。<br>
-After Adam and Eve left Eden, their son Cain grew jealous of his brother Abel. Before he acted, God warned him to rule over sin (Genesis 4:7).
+亚当和夏娃离开伊甸园以后，生了该隐和亚伯。兄弟两人都向神献供物。神看中了亚伯的供物，没有看中该隐的，该隐就大大发怒（创 4:3-5）。神在他动手以前就警告他，叫他制伏罪（创 4:7）。<br>
+After Adam and Eve left Eden, they had two sons, Cain and Abel. Both brought offerings to God. God accepted Abel's offering but not Cain's, and Cain became very angry (Genesis 4:3-5). Before he acted, God warned him to rule over sin (Genesis 4:7).
 
 该隐没有听，在田间杀了亚伯。神问他：“你兄弟亚伯在哪里？”该隐说：“我不知道！我岂是看守我兄弟的吗？”（创 4:9）。<br>
 Cain did not listen and killed Abel in the field. God asked him, “Where is Abel, your brother?” Cain said, “I don't know. Am I my brother's keeper?” (Genesis 4:9).
@@ -92,11 +92,11 @@ Once the relationship between people and God was broken, relationships between p
 几代以后，“耶和华见人在地上罪恶很大，终日所思想的尽都是恶，耶和华就后悔造人在地上，心中忧伤”（创 6:5-6）。<br>
 Generations later, “Yahweh saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of man's heart was continually only evil. Yahweh was sorry that he had made man on the earth, and it grieved him in his heart” (Genesis 6:5-6).
 
-神的回应是审判，但经文先说神“心中忧伤”。接着说：“惟有挪亚在耶和华眼前蒙恩”（创 6:8）。<br>
-God's response was judgment, but the text first says he was grieved. Then: “But Noah found favor in Yahweh's eyes” (Genesis 6:8).
+神要用洪水审判，“惟有挪亚在耶和华眼前蒙恩”（创 6:8）。神叫他造方舟，保全他一家和各样的动物。<br>
+God would judge the earth with a flood. “But Noah found favor in Yahweh's eyes” (Genesis 6:8). God told him to build an ark to save his family and every kind of animal.
 
-神叫挪亚造方舟，保全他一家和各样的动物。<br>
-God told Noah to build an ark to save his family and every kind of animal.
+洪水来了，方舟以外、陆地上的人和动物都死了（创 7:21-23）。<br>
+The flood came, and the people and land animals outside the ark died (Genesis 7:21-23).
 
 ## 神和挪亚立约 | God's covenant with Noah
 
