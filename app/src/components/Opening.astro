@@ -1,0 +1,48 @@
+---
+// The picture on the opening screen of a lesson, looked up by the lesson id (see
+// src/data/figures/openings.ts; ask hasOpening(id) first). It is decoration: the title beside it says
+// what the lesson is about, so screen readers skip it. It fills the box it is put in, and it needs
+// that box to have a height. A box wider than it is high gets the wide drawing, a higher one the tall.
+import { TALL, WIDE, openingById } from '../data/figures/openings.ts';
+
+interface Props { id: string }
+const { id } = Astro.props;
+const art = openingById(id);
+---
+<div class="opening-art" data-opening={id} aria-hidden="true">
+  <svg class="opening-wide" viewBox={`0 0 ${WIDE.w} ${WIDE.h}`} focusable="false" set:html={art.wide} />
+  <svg class="opening-tall" viewBox={`0 0 ${TALL.w} ${TALL.h}`} focusable="false" set:html={art.tall} />
+</div>
+
+<style is:global>
+  .opening-art {
+    /* The same colours as the drawings inside the lessons (Figure.astro). */
+    --fig-ink: var(--text);
+    --fig-thread: color-mix(in oklab, var(--bad) 82%, #e8501f);
+    --fig-sea: color-mix(in oklab, #3f7c93 24%, var(--bg));
+    --fig-sea-line: color-mix(in oklab, #3f7c93 58%, var(--bg));
+    --fig-ochre: color-mix(in oklab, #d99a3d 48%, var(--bg));
+    --fig-shade: color-mix(in oklab, var(--text) 15%, var(--bg));
+    container-type: size; position: relative; overflow: hidden; width: 100%; height: 100%; min-height: 250px;
+  }
+  .opening-art svg { position: absolute; inset: 0; display: block; width: 100%; height: 100%; overflow: visible; }
+  .opening-art .opening-tall { display: none; }
+  @container (max-aspect-ratio: 1/1) {
+    .opening-art .opening-wide { display: none; }
+    .opening-art .opening-tall { display: block; }
+  }
+  .opening-art .ink { fill: var(--fig-ink); }
+  .opening-art .thread { fill: var(--fig-thread); }
+  .opening-art .depth { fill: var(--fig-sea-line); }
+  .opening-art .wash.ochre { fill: var(--fig-ochre); }
+  .opening-art .wash.water { fill: var(--fig-sea); }
+  .opening-art .wash.deep { fill: color-mix(in oklab, #3f7c93 38%, var(--bg)); }
+  .opening-art .wash.deeper { fill: color-mix(in oklab, #3f7c93 54%, var(--bg)); }
+  .opening-art .wash.shade { fill: var(--fig-shade); }
+  .opening-art .wash.paper { fill: var(--bg); }
+  .opening-art .wash.glow { fill: color-mix(in oklab, #d99a3d 24%, var(--bg)); }
+  /* Salt stays white at night, with dark lines on it. */
+  .opening-art .salt .paper { fill: #f7f3ea; }
+  .opening-art .salt .shade { fill: #cdc8be; }
+  .opening-art .salt .ink { fill: #1b222c; }
+</style>
