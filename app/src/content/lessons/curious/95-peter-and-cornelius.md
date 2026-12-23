@@ -3,82 +3,96 @@ title:
   zh: "彼得和哥尼流：神不偏待人"
   en: "Peter and Cornelius: God shows no favouritism"
 summary:
-  zh: "彼得在异象中学到神所洁净的不可当作俗物，就进了罗马百夫长哥尼流的家，圣灵降在外邦人身上。福音跨过一道很深的墙。"
-  en: "Through a vision Peter learns not to call unclean what God has cleansed; he enters the house of the centurion Cornelius, and the Spirit falls on Gentiles. The gospel crosses a deep divide."
+  zh: "罗马军官哥尼流和耶稣的门徒彼得住在两个城里，各自看见一个异象。几天以后，两个人在哥尼流的家门口见面。"
+  en: "Cornelius, a Roman officer, and Peter, a disciple of Jesus, are in two different cities, and each sees a vision. A few days later the two meet at the door of Cornelius's house."
 unit: church-begins
 order: 6
 minutes: 7
 status: published
 review: checked
 art: bridge-reconcile
+steps: true
+figures:
+  - { id: two-dreams, section: 3 }
 scripture:
   - ref: 使徒行传 10:15
     refEn: Acts 10:15
     text:
       zh: "第二次有声音向他说：“神所洁净的，你不可当作俗物。”"
       en: "A voice came to him again the second time, “What God has cleansed, you must not call unclean.”"
-  - ref: 以弗所书 2:14
-    refEn: Ephesians 2:14
+  - ref: 使徒行传 10:34-35
+    refEn: Acts 10:34-35
     text:
-      zh: "因他使我们和睦（原文是因他是我们的和睦），将两下合而为一，拆毁了中间隔断的墙；"
-      en: "For he is our peace, who made both one, and broke down the middle wall of separation,"
+      zh: "彼得就开口说：“我真看出神是不偏待人。原来，各国中那敬畏主、行义的人都为主所悦纳。”"
+      en: "Peter opened his mouth and said, “Truly I perceive that God doesn’t show favoritism; but in every nation he who fears him and works righteousness is acceptable to him.”"
 reflect:
-  - { zh: "你心里有没有把哪一类人看作“俗而不洁净的”？", en: "Is there a kind of person you have quietly regarded as “unholy or unclean”?" }
-  - { zh: "彼得后来在安提阿又退缩了。你在什么场合容易因为怕人而改变做法？", en: "Peter later drew back in Antioch. In what settings are you inclined to change your behaviour out of fear of others?" }
+  - { zh: "你心里有没有把哪一类人看低，不愿意走进他们的家？", en: "Is there a kind of person you look down on, whose home you would not want to enter?" }
+  - { zh: "彼得后来在安提阿因为怕人就退缩了。你在什么场合容易因为怕人而改变做法？", en: "Later, in Antioch, Peter drew back because he was afraid of others. When are you inclined to change what you do out of fear of others?" }
 check:
-  - q: { zh: "彼得在异象中听见的声音说什么？", en: "What did the voice in Peter's vision say?" }
+  - q: { zh: "彼得在约帕看见异象，还不明白，哥尼流差来的三个人已经到了门口。圣灵叫彼得怎样做（徒 10:19-20）？", en: "Peter had seen a vision in Joppa and did not yet understand it when three men sent by Cornelius came to the gate. What did the Spirit tell him to do (Acts 10:19-20)?" }
+    section: 2
     options:
-      - { zh: "神所洁净的，你不可当作俗物", en: "What God has cleansed, do not call unclean" }
-      - { zh: "你要守住摩西的饮食条例", en: "Keep the food laws of Moses" }
-      - { zh: "你要立刻回耶路撒冷", en: "Return at once to Jerusalem" }
+      - { zh: "先去问别的使徒", en: "Ask the other apostles first" }
+      - { zh: "请哥尼流到约帕来", en: "Ask Cornelius to come to Joppa" }
+      - { zh: "和他们同去，不要疑惑", en: "Go with them and not doubt" }
+    answer: 2
+    explain: { zh: "圣灵说，这三个人是他差来的，叫彼得和他们同往，不要疑惑（徒 10:19-20）。彼得先请他们进去住了一夜（徒 10:23）。", en: "The Spirit said that he had sent these three men, and told Peter to go with them, doubting nothing (Acts 10:19-20). Peter first invited them in for the night (Acts 10:23)." }
+  - q: { zh: "彼得在哥尼流家里讲耶稣。话还没有讲完，发生了什么，使和他同来的犹太信徒都很希奇（徒 10:44-45）？", en: "Peter was speaking about Jesus in Cornelius's house. What happened before he finished, so that the Jewish believers with him were amazed (Acts 10:44-45)?" }
+    section: 3
+    options:
+      - { zh: "圣灵降在听道的外邦人身上", en: "The Holy Spirit fell on the Gentiles who were listening" }
+      - { zh: "天使站在众人中间说话", en: "An angel stood among the people and spoke" }
+      - { zh: "从天上又降下一块大布", en: "A great sheet came down from heaven again" }
     answer: 0
-    explain: { zh: "彼得看见天上缒下一块布，里面有各样不洁的动物，有声音叫他宰了吃。他说从来没有吃过俗物，那声音说：“神所洁净的，你不可当作俗物。”（徒 10:13-15）。后来他明白这是指外邦人（10:28）。", en: "Peter saw a sheet let down from heaven full of unclean animals, and a voice told him to kill and eat. He said he had never eaten anything unclean, and the voice said, “What God has cleansed, you must not call unclean” (Acts 10:13-15). He later understood it concerned Gentiles (10:28)." }
-  - q: { zh: "彼得还在讲道的时候发生了什么？", en: "What happened while Peter was still speaking?" }
-    options:
-      - { zh: "有人进来要求彼得离开", en: "Someone came in and told Peter to leave" }
-      - { zh: "圣灵降在一切听道的人身上", en: "The Holy Spirit fell on all who heard" }
-      - { zh: "哥尼流全家都跪下拜彼得", en: "Cornelius' household knelt before Peter" }
-    answer: 1
-    explain: { zh: "彼得还在说话，“圣灵降在一切听道的人身上”，跟彼得同来的犹太信徒都很惊奇，因为圣灵的恩赐也浇在外邦人身上（徒 10:44-45）。哥尼流起初确曾俯伏拜彼得，彼得拉他起来（10:25-26），那是在讲道之前。", en: "While Peter was still speaking, the Holy Spirit fell on all who heard, and the Jewish believers with him were amazed that the gift was poured out on Gentiles too (Acts 10:44-45). Cornelius had fallen at Peter's feet earlier, before the sermon, and Peter raised him up (10:25-26)." }
-  - q: { zh: "彼得在哥尼流家里说，他看出了什么？", en: "In Cornelius's house, what did Peter say he now understood?" }
-    options:
-      - { zh: "神是不偏待人", en: "God shows no partiality" }
-      - { zh: "外邦人不能得救", en: "Gentiles cannot be saved" }
-      - { zh: "犹太人比外邦人强", en: "Jews are better than Gentiles" }
-    answer: 0
-    explain: { zh: "彼得开口说：“我真看出神是不偏待人。原来，各国中那敬畏主、行义的人都为主所悦纳”（徒 10:34-35）。", en: "Peter said he now understood that God shows no partiality; in every nation anyone who fears him and does what is right is acceptable to him (Acts 10:34-35)." }
+    explain: { zh: "圣灵降在一切听道的人身上。和彼得同来的信徒希奇，因为圣灵的恩赐也浇在外邦人身上（徒 10:44-45）。外邦人就是犹太人以外的人。", en: "The Holy Spirit fell on all who heard. The believers who came with Peter were amazed that the gift of the Holy Spirit was poured out on Gentiles too (Acts 10:44-45). Gentiles are people who are not Jews." }
+  - type: order
+    q: { zh: "彼得和哥尼流怎样见了面，后来又怎样？请按先后排好。", en: "How did Peter and Cornelius come to meet, and what happened then? Put the events in order." }
+    section: 5
+    items:
+      - { zh: "天使叫哥尼流去请彼得", en: "An angel tells Cornelius to send for Peter" }
+      - { zh: "彼得看见一块大布降下", en: "Peter sees a great sheet come down" }
+      - { zh: "彼得走进哥尼流的家", en: "Peter enters Cornelius's house" }
+      - { zh: "哥尼流和亲友受洗", en: "Cornelius and his friends are baptized" }
+      - { zh: "彼得向耶路撒冷的信徒说明", en: "Peter explains it to the believers in Jerusalem" }
+    explain: { zh: "见使徒行传 10:3-5、10:11、10:25-27、10:48 和 11:2-4。彼得看见异象的时候，哥尼流的人已经快到约帕了（徒 10:9）。", en: "See Acts 10:3-5, 10:11, 10:25-27, 10:48 and 11:2-4. When Peter saw his vision, Cornelius's men were already close to Joppa (Acts 10:9)." }
 ---
 
-## 两个异象 | Two visions
+## 哥尼流看见天使 | Cornelius sees an angel
 
-在凯撒利亚，罗马百夫长哥尼流在异象中看见神的使者，天使对他说：“你的祷告和你的赒济达到神面前，已蒙记念了。现在你当打发人往约帕去，请那称呼彼得的西门来”（徒 10:4-5）。<br>
-In Caesarea, the Roman centurion Cornelius saw an angel of God in a vision, who told him, “Your prayers and your gifts to the needy have gone up for a memorial before God. Now send men to Joppa, and get Simon, who is also called Peter” (Acts 10:4-5).
+哥尼流住在凯撒利亚，是罗马军队的百夫长，就是带兵的军官（徒 10:1）。他是外邦人，就是犹太人以外的人。他和全家都敬畏神，又多多周济百姓，常常祷告（徒 10:2）。<br>
+Cornelius lived in Caesarea and was a centurion, an officer in the Roman army (Acts 10:1). He was a Gentile, that is, a person who is not a Jew. He and his whole household feared God, and he gave generously to the needy and prayed often (Acts 10:2).
 
-第二天，在约帕，“彼得约在午正，上房顶去祷告”。他在异象中看见天开了，降下一块大布，“里面有地上各样四足的走兽和昆虫，并天上的飞鸟”（徒 10:9-12）。有声音说：“彼得，起来，宰了吃！”彼得说：“主啊，这是不可的！凡俗物和不洁净的物，我从来没有吃过。”声音又说：“神所洁净的，你不可当作俗物”（徒 10:13-15）。<br>
-The next day in Joppa, “Peter went up on the housetop to pray at about noon.” In a trance he saw heaven opened and a great sheet let down, “in which were all kinds of four-footed animals of the earth, wild animals, reptiles, and birds of the sky” (Acts 10:9-12). A voice said, “Rise, Peter, kill and eat!” Peter said, “Not so, Lord; for I have never eaten anything that is common or unclean.” The voice said again, “What God has cleansed, you must not call unclean” (Acts 10:13-15).
+有一天下午，他在异象中看见神的使者。使者说，神记念他的祷告和他的周济，又叫他派人到约帕去请彼得（徒 10:3-5）。他就派了三个人去（徒 10:7-8）。<br>
+One afternoon he saw an angel of God in a vision. The angel said that God remembered his prayers and his gifts to the needy, and told him to send men to Joppa for Peter (Acts 10:3-5). He sent three men (Acts 10:7-8).
 
-## 走进外邦人的家 | Entering a Gentile's home
+## 彼得看见大布 | Peter sees a sheet
 
-彼得到了哥尼流家，对他们说：“你们知道，犹太人和别国的人亲近来往本是不合例的，但神已经指示我，无论什么人都不可看作俗而不洁净的”（徒 10:28）。彼得明白了，那个异象讲的也是人。<br>
-Peter came to Cornelius's house and said, “You yourselves know how it is an unlawful thing for a man who is a Jew to join himself or come to one of another nation, but God has shown me that I shouldn't call any man unholy or unclean” (Acts 10:28). Peter understood that the vision was about people as well as food.
+第二天中午，彼得在约帕的房顶上祷告，觉得饿了（徒 10:9-10）。他看见一块大布从天上降下，里面有各样的走兽、昆虫和飞鸟。有声音叫他宰了吃（徒 10:11-13）。<br>
+At noon the next day Peter was praying on a housetop in Joppa, and he became hungry (Acts 10:9-10). He saw a great sheet come down from heaven, with all kinds of animals, creeping things and birds in it. A voice told him to kill and eat (Acts 10:11-13).
 
-他开口说：“我真看出神是不偏待人。原来，各国中那敬畏主、行义的人都为主所悦纳”（徒 10:34-35）。然后他讲耶稣的生平、死和复活。“彼得还说这话的时候，圣灵降在一切听道的人身上。”和彼得同来的犹太信徒“见圣灵的恩赐也浇在外邦人身上，就都希奇”（徒 10:44-45）。<br>
-He said, “God doesn't show favoritism; but in every nation he who fears him and works righteousness is acceptable to him” (Acts 10:34-35). Then he told of Jesus' life, death, and resurrection. “While Peter was still speaking these words, the Holy Spirit fell on all those who heard the word.” The Jewish believers who had come with Peter “were amazed ... because the gift of the Holy Spirit was also poured out on the Gentiles” (Acts 10:44-45).
+神从前赐给以色列人条例，说明哪些动物是洁净的，可以吃（利 11:46-47）。彼得守这些条例，就说，不洁净的物他从来没有吃过（徒 10:14）。那声音说：“神所洁净的，你不可当作俗物”（徒 10:15）。这样一连三次，彼得还是不明白这是什么意思（徒 10:16-17）。<br>
+God had given Israel laws about which animals were clean and could be eaten (Leviticus 11:46-47). Peter kept these laws, and he said that he had never eaten anything unclean (Acts 10:14). The voice said, “What God has cleansed, you must not call unclean” (Acts 10:15). This happened three times, and Peter still did not know what it meant (Acts 10:16-17).
 
-## 耶路撒冷的争论 | Debate in Jerusalem
+## 门口的见面 | Meeting at the door
 
-彼得回到耶路撒冷，有人和他争辩：“你进入未受割礼之人的家和他们一同吃饭了。”彼得把事情从头讲了一遍，说：“神既然给他们恩赐，像在我们信主耶稣基督的时候给了我们一样；我是谁，能拦阻神呢？”众人听了，就归荣耀与神，说：“这样看来，神也赐恩给外邦人，叫他们悔改得生命了”（徒 11:2-18）。<br>
-When Peter returned to Jerusalem, some contended with him: “You went in to uncircumcised men, and ate with them!” Peter told the whole story and said, “If then God gave to them the same gift as us, when we believed in the Lord Jesus Christ, who was I, that I could withstand God?” When they heard this, they glorified God, saying, “Then God has also granted to the Gentiles repentance to life!” (Acts 11:2-18).
+彼得和约帕的几个信徒同去。哥尼流请了亲属和密友，在家等候（徒 10:23-24）。彼得一到，哥尼流就俯伏拜他。彼得拉他起来，说：“你起来，我也是人”（徒 10:25-26）。<br>
+Peter went, together with some believers from Joppa. Cornelius had called his relatives and close friends together and was waiting (Acts 10:23-24). When Peter arrived, Cornelius fell down and worshiped him. Peter raised him up and said, “Stand up! I myself am also a man” (Acts 10:25-26).
 
-## 彼得后来的退缩 | Peter's later retreat
+屋里聚了好些人。彼得说，犹太人和别国的人亲近来往，本是不合例的，但神已经指示他，“无论什么人都不可看作俗而不洁净的”（徒 10:27-28）。他现在明白，那异象也是在说人。<br>
+Many people had gathered inside. Peter said that it was not lawful for a Jew to associate with people of another nation, but that God had shown him not to “call any man unholy or unclean” (Acts 10:27-28). He now understood that the vision was about people too.
 
-这道墙并不容易拆。后来在安提阿，彼得本来和外邦信徒一同吃饭，可是从耶路撒冷来了一些人，“他因怕奉割礼的人，就退去与外邦人隔开了”，保罗就当面指正他（加 2:11-12）。即使是彼得，也需要一再学习。<br>
-This wall was not easily torn down. Later in Antioch, Peter had been eating with Gentile believers, but when some people arrived from Jerusalem, “he drew back and separated himself, fearing those who were of the circumcision,” and Paul confronted him to his face (Galatians 2:11-12). Even Peter had to keep learning.
+## 彼得讲耶稣 | Peter tells of Jesus
 
-## 拆毁隔断的墙 | The dividing wall broken down
+哥尼流讲了天使的事（徒 10:30-33）。彼得说，神不偏待人，各国中敬畏神、行义的人，神都悦纳（徒 10:34-35）。他又讲耶稣怎样行善、医病，怎样被杀，第三日神又叫他复活（徒 10:38-40）。<br>
+Cornelius told Peter about the angel (Acts 10:30-33). Peter said that God does not show favoritism, and that in every nation he accepts those who fear him and do what is right (Acts 10:34-35). He told how Jesus did good and healed people, how he was killed, and how God raised him on the third day (Acts 10:38-40).
 
-保罗说：基督“将两下合而为一，拆毁了中间隔断的墙”（弗 2:14）。“并不分犹太人、希腊人，自主的、为奴的，或男或女，因为你们在基督耶稣里都成为一了”（加 3:28）。“因为神不偏待人”（罗 2:11）。<br>
-Paul says Christ “made both one, and broke down the middle wall of separation” (Ephesians 2:14). “There is neither Jew nor Greek, there is neither slave nor free man, there is neither male nor female; for you are all one in Christ Jesus” (Galatians 3:28). “For there is no partiality with God” (Romans 2:11).
+彼得还在讲的时候，圣灵降在一切听道的人身上（徒 10:44）。彼得说，这些人也受了圣灵，没有人能禁止给他们施洗（徒 10:47）。他就吩咐给他们施洗（徒 10:48）。<br>
+While Peter was still speaking, the Holy Spirit fell on all who were listening (Acts 10:44). Peter said that these people too had received the Holy Spirit, and that no one could forbid them to be baptized (Acts 10:47). He gave word for them to be baptized (Acts 10:48).
 
-“还没信，可以祷告吗？”一课讲哥尼流在听福音以前的祷告，“耶路撒冷会议：外邦人要先守律法吗？”一课讲这件事以后的讨论，“彼得：跌倒又被挽回的门徒”一课讲彼得的一生。<br>
-The lesson on praying before believing discusses Cornelius's prayers before he heard the gospel, the lesson on the Jerusalem council covers the debate that followed, and the lesson on Peter tells his life story.
+## 耶路撒冷的问题 | Questions in Jerusalem
+
+彼得回到耶路撒冷，有些犹太信徒责问他，为什么进外邦人的家，和他们一同吃饭（徒 11:2-3）。彼得把事情一件一件讲给他们听（徒 11:4）。他们听了，就归荣耀与神，说神也叫外邦人悔改得生命（徒 11:18）。<br>
+When Peter came back to Jerusalem, some Jewish believers challenged him for going into the house of Gentiles and eating with them (Acts 11:2-3). Peter explained it to them step by step (Acts 11:4). When they had heard him, they glorified God and said that God had given Gentiles too repentance to life (Acts 11:18).
+
+后来在安提阿，彼得和外邦信徒一同吃饭。有些人从教会领袖雅各那里来，彼得因为害怕，就不再和外邦信徒一同吃。保罗当面说他错了（加 2:11-12）。<br>
+Later, in Antioch, Peter ate with Gentile believers. When some people came from James, a leader of the church, he was afraid and stopped eating with them. Paul told him to his face that he was wrong (Galatians 2:11-12).

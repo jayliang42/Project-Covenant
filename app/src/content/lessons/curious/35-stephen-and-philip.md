@@ -3,14 +3,15 @@ title:
   zh: "司提反和腓利：福音走出耶路撒冷"
   en: "Stephen and Philip: the gospel moves beyond Jerusalem"
 summary:
-  zh: "第一位殉道者司提反和把福音带到撒马利亚、又为衣索匹亚太监施洗的腓利。福音怎样走出耶路撒冷。"
-  en: "Stephen, the first martyr, and Philip, who brought the gospel to Samaria and baptized an Ethiopian official. How the gospel moved beyond Jerusalem."
+  zh: "司提反和腓利原来被选出来照顾寡妇的饭食。后来，一个在耶路撒冷为耶稣作见证，一个在旷野的路上遇见从远方来的官员。"
+  en: "Stephen and Philip are first chosen to see that widows are fed. Later one speaks for Jesus in Jerusalem, and the other meets an official from a distant land on a desert road."
 unit: church-begins
 order: 4
 minutes: 7
 status: published
 review: checked
 art: roman-road
+steps: true
 scripture:
   - ref: 使徒行传 8:4
     refEn: Acts 8:4
@@ -23,87 +24,83 @@ scripture:
       zh: "腓利就跑到太监那里，听见他念先知以赛亚的书，便问他说：“你所念的，你明白吗？”他说：“没有人指教我，怎能明白呢？”于是请腓利上车，与他同坐。"
       en: "Philip ran to him, and heard him reading Isaiah the prophet, and said, “Do you understand what you are reading?” He said, “How can I, unless someone explains it to me?” He begged Philip to come up and sit with him."
 reflect:
-  - { zh: "司提反临死时为杀他的人祷告。这和耶稣在十字架上说的话有什么相似？", en: "As he died, Stephen prayed for those killing him. How does that resemble what Jesus said on the cross?" }
-  - { zh: "那位官员说：“没有人指教我，怎能明白呢？”你读圣经时，有谁可以帮助你？你可以帮助谁？", en: "The official said, “How can I, unless someone explains it to me?” Who could help you read the Bible, and whom could you help?" }
+  - { zh: "说希腊话的寡妇被忽略了，有人把这件事说出来，大家就想办法。你身边有谁容易被忽略？", en: "The Greek-speaking widows were overlooked, someone said so, and the group found a way to help. Who around you is easily overlooked?" }
+  - { zh: "那位官员说：“没有人指教我，怎能明白呢？”你读圣经时，有谁可以帮助你？", en: "The official said, “How can I, unless someone explains it to me?” Who could help you when you read the Bible?" }
 check:
-  - q: { zh: "司提反被石头打死以后，耶路撒冷的信徒怎样了？", en: "What happened to the believers in Jerusalem after Stephen was stoned?" }
+  - q: { zh: "一群人在耶路撒冷城外用石头打司提反。他跪下来，为这些人向主求什么（徒 7:60）？", en: "A crowd stoned Stephen outside Jerusalem. He kneeled down. What did he ask the Lord about these people (Acts 7:60)?" }
+    section: 2
     options:
-      - { zh: "躲在耶路撒冷，暂停聚会", en: "Hid in Jerusalem and stopped meeting" }
-      - { zh: "使徒带领众人离开犹太地", en: "The apostles led everyone out of Judea" }
-      - { zh: "被逼分散，往各处传道", en: "Scattered by persecution, preaching wherever they went" }
+      - { zh: "求主马上叫他们住手", en: "To make them stop at once" }
+      - { zh: "求主把他们赶出那座城", en: "To drive them out of the city" }
+      - { zh: "求主不把这罪归于他们", en: "Not to hold this sin against them" }
     answer: 2
-    explain: { zh: "见使徒行传 8:1、4。逼迫反而让福音传得更远。", en: "See Acts 8:1, 4. Persecution carried the gospel further." }
-  - q: { zh: "腓利在路上遇见的那位官员正在读什么？", en: "What was the official Philip met on the road reading?" }
+    explain: { zh: "司提反大声喊着说：“主啊，不要将这罪归于他们！”（徒 7:60）。耶稣被钉十字架的时候也说：“父啊！赦免他们”（路 23:34）。", en: "Stephen cried with a loud voice, “Lord, don’t hold this sin against them!” (Acts 7:60). When Jesus was crucified, he too said, “Father, forgive them” (Luke 23:34)." }
+  - q: { zh: "衣索匹亚的官员念到一个人像羊被牵到宰杀之地，就问腓利，先知说的是谁。腓利怎样回答（徒 8:35）？", en: "The Ethiopian official read of someone led like a sheep to the slaughter, and he asked Philip whom the prophet meant. How did Philip answer (Acts 8:35)?" }
+    section: 4
     options:
-      - { zh: "申命记 18 章", en: "Deuteronomy 18" }
-      - { zh: "以赛亚书 53 章", en: "Isaiah 53" }
-      - { zh: "诗篇 22 篇", en: "Psalm 22" }
-    answer: 1
-    explain: { zh: "见使徒行传 8:32-35。腓利“从这经上起，对他传讲耶稣”。", en: "See Acts 8:32-35. Philip, “beginning from this Scripture, preached to him about Jesus.”" }
-  - q: { zh: "司提反临死的时候为打他的人怎样求？", en: "As he was dying, what did Stephen pray for those stoning him?" }
-    options:
-      - { zh: "求主不要将这罪归于他们", en: "Lord, do not hold this sin against them" }
-      - { zh: "求神立刻惩罚打他的人", en: "Punish them at once" }
-      - { zh: "求门徒以后为他报仇", en: "Let the disciples avenge him" }
+      - { zh: "从这段经文讲起，向他传讲耶稣", en: "He began from this passage and told him about Jesus" }
+      - { zh: "说先知讲的是自己受的苦", en: "He said that the prophet meant his own suffering" }
+      - { zh: "请他先回圣殿去问祭司", en: "He asked him to go back and ask the priests" }
     answer: 0
-    explain: { zh: "司提反临死的时候，“呼吁主说：求主耶稣接收我的灵魂！又跪下大声喊着说：主啊，不要将这罪归于他们！”（徒 7:59-60）。这一课说，这两句话很像耶稣在十字架上说的话。", en: "As he was dying, Stephen called out, Lord Jesus, receive my spirit, then knelt and cried, Lord, do not hold this sin against them (Acts 7:59-60). The lesson notes how much these words echo what Jesus said on the cross." }
+    explain: { zh: "腓利“就开口从这经上起，对他传讲耶稣”（徒 8:35）。这段经文在以赛亚书 53:7-8。", en: "Philip “opened his mouth, and beginning from this Scripture, preached to him about Jesus” (Acts 8:35). The passage is Isaiah 53:7-8." }
+  - type: order
+    q: { zh: "耶路撒冷的教会选出七个人以后，发生了这些事。请按《使徒行传》的先后排好。", en: "These things happened after the church in Jerusalem chose seven men. Put them in the order of Acts." }
+    section: 5
+    items:
+      - { zh: "有人诬告司提反", en: "Stephen is falsely accused" }
+      - { zh: "司提反被石头打死", en: "Stephen is stoned to death" }
+      - { zh: "信徒分散到各处", en: "The believers are scattered" }
+      - { zh: "撒马利亚人受洗", en: "Samaritans are baptized" }
+      - { zh: "衣索匹亚的官员受洗", en: "The Ethiopian official is baptized" }
+    explain: { zh: "见使徒行传 6:11-13、7:59-60、8:1、8:12 和 8:38。信徒是因为受逼迫才离开耶路撒冷的，他们走到哪里，就在哪里传道（徒 8:1，8:4）。", en: "See Acts 6:11-13, 7:59-60, 8:1, 8:12 and 8:38. The believers left Jerusalem because they were persecuted, and they preached wherever they went (Acts 8:1, 8:4)." }
 sources:
-  - label: { zh: "爱任纽《驳异端》卷 4 第 23 章（英译，New Advent）", en: "Irenaeus, Against Heresies 4.23 (English translation, New Advent)" }
-    url: "https://www.newadvent.org/fathers/0103423.htm"
-    kind: primary
-    supports: { zh: "太监欢喜地上路，要在衣索匹亚传扬基督的来临", en: "The eunuch went on his way rejoicing, to be the herald of Christ's coming in Ethiopia" }
-  - label: { zh: "优西比乌《教会史》第 2 卷（New Advent）", en: "Eusebius, Church History, Book 2 (New Advent)" }
-    url: "https://www.newadvent.org/fathers/250102.htm"
-    kind: primary
-    supports: { zh: "第 1 章：他是第一个回到本国传福音的人", en: "Chapter 1: he was the first to return to his own country and preach the gospel" }
   - label: { zh: "甘大基（圣经百科，Bible Gateway）", en: "Candace (Encyclopedia of the Bible, Bible Gateway)" }
     url: "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Candace"
     kind: reference
     supports: { zh: "“衣索匹亚”指苏丹北部的努比亚王国，甘大基是女王的称号", en: "“Ethiopia” means the kingdom of Nubia in northern Sudan, and Candace was the title of its queen" }
-  - label: { zh: "麦罗埃（芝加哥大学古代文化研究所博物馆）", en: "Meroe (Institute for the Study of Ancient Cultures Museum, University of Chicago)" }
-    url: "https://isac.uchicago.edu/museum-exhibits/nubia/meroe"
+  - label: { zh: "太监（圣经百科，Bible Gateway）", en: "Eunuch (Encyclopedia of the Bible, Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Eunuch"
     kind: reference
-    supports: { zh: "努比亚的统治者把这个地区叫古实", en: "Nubian rulers called the region Kush" }
+    supports: { zh: "在王宫里做事的男官员，常常受过阉割", en: "A male officer of a ruler's court or household, and often one who had been castrated" }
+  - label: { zh: "爱任纽《驳异端》卷 4 第 23 章（英译，New Advent）", en: "Irenaeus, Against Heresies 4.23 (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/0103423.htm"
+    kind: primary
+    supports: { zh: "第 2 段：官员欢喜地上路，要在衣索匹亚传扬基督的来临", en: "Paragraph 2: the official went on his way rejoicing, to be the herald of Christ's coming in Ethiopia" }
 ---
 
-## 选出来的七个人 | The seven
+## 选出七个人 | Seven are chosen
 
-耶路撒冷的教会人数越来越多，照顾寡妇的事出了问题。使徒说：“当从你们中间选出七个有好名声、被圣灵充满、智慧充足的人，我们就派他们管理这事。但我们要专心以祈祷、传道为事”（徒 6:3-4）。司提反和腓利都在这七个人里面。他们被选出来管理饭食，结果却成了传福音的人。<br>
-As the church in Jerusalem grew, problems arose in caring for widows. The apostles said, “Select from among you, brothers, seven men of good report, full of the Holy Spirit and of wisdom, whom we may appoint over this business. But we will continue steadfastly in prayer and in the ministry of the word” (Acts 6:3-4). Stephen and Philip were among the seven. Chosen to oversee food distribution, they became preachers of the gospel.
+耶路撒冷的信徒越来越多。他们天天给寡妇分饭食，说希腊话的寡妇却被忽略了，就有人发怨言（徒 6:1）。十二使徒请大家选出七个有好名声、充满圣灵和智慧的人来管这事（徒 6:2-3）。司提反和腓利都在里面（徒 6:5）。这个腓利不是十二使徒里的那一位（徒 8:1，21:8）。<br>
+The believers in Jerusalem grew in number. Food was given to widows every day, but the Greek-speaking widows were overlooked, and people complained (Acts 6:1). The twelve apostles asked everyone to choose seven men of good reputation, full of the Holy Spirit and wisdom, to take care of this (Acts 6:2-3). Stephen and Philip were among them (Acts 6:5). This Philip is a different man from the apostle Philip (Acts 8:1, 21:8).
 
-## 司提反：第一位殉道者 | Stephen: the first martyr
+## 司提反 | Stephen
 
-“司提反满得恩惠、能力，在民间行了大奇事和神迹”（徒 6:8）。有人诬告他，把他带到公会。司提反自己也是犹太人，他是在对自己的同胞说话。他在使徒行传 7 章作了一篇很长的讲论，从亚伯拉罕讲到摩西、大卫，说他们的祖先中常有人抗拒神差来的人。听的人大怒，把他拉到城外用石头打他。<br>
-“Stephen, full of faith and power, performed great wonders and signs among the people” (Acts 6:8). He was falsely accused and brought before the council. Stephen was a Jew himself, speaking to his own people. In Acts 7 he gave a long speech, from Abraham through Moses and David, and said that their ancestors had often resisted those God sent. His hearers were furious, dragged him out of the city, and stoned him.
+几个会堂里有人和司提反辩论，却说不过他（徒 6:9-10）。会堂是犹太人聚会的地方。他们找人诬告司提反，说他毁谤圣殿和摩西的律法，把他带到公会，就是犹太领袖的议会（徒 6:11-14）。<br>
+Some people from several synagogues argued with Stephen and could not answer him (Acts 6:9-10). A synagogue is a place where Jews meet. They got men to accuse him falsely of speaking against the temple and the law of Moses, and they took him to the council, the assembly of the Jewish leaders (Acts 6:11-14).
 
-他临死的时候，“呼吁主说：求主耶稣接收我的灵魂！又跪下大声喊着说：主啊，不要将这罪归于他们！”（徒 7:59-60）。这两句话很像耶稣在十字架上的话：“父啊！赦免他们”（路 23:34）和“我将我的灵魂交在你手里”（路 23:46）。<br>
-As he died, he “called out, saying, ‘Lord Jesus, receive my spirit!’ He kneeled down, and cried with a loud voice, ‘Lord, don't hold this sin against them!’” (Acts 7:59-60). These words echo Jesus on the cross: “Father, forgive them” (Luke 23:34) and “into your hands I commit my spirit” (Luke 23:46).
+司提反和他们一样是犹太人。他从祖宗亚伯拉罕讲起（徒 7:2）。他说，祖宗逼迫先知，听的人也害死了神所差的义者（徒 7:52）。众人大怒，把他推到城外，用石头打他（徒 7:54-58）。<br>
+Stephen was a Jew, as they were. He began with their ancestor Abraham (Acts 7:2). He said that their ancestors had persecuted the prophets, and that his hearers had killed the Righteous One whom God sent (Acts 7:52). The crowd was furious, drove him out of the city and stoned him (Acts 7:54-58).
 
-旁边站着一个年轻人，名叫扫罗，他“也喜悦他被害”。这个扫罗，后来就是使徒保罗。“保罗：从逼迫教会的人到使徒”一课讲他的故事。<br>
-A young man named Saul stood by, “consenting to his death.” This Saul later became the apostle Paul. The lesson on Paul tells his story.
+## 分散的人 | The scattered
 
-## 分散的人往各处传道 | The scattered preached everywhere
+司提反求主不要把这罪归于他们，说完就死了（徒 7:60）。有虔诚的人埋葬他，为他大哭（徒 8:2）。青年人扫罗喜悦他被害，后来进各家抓信徒下监（徒 7:58，8:1，8:3）。他就是后来的保罗（徒 13:9）。<br>
+Stephen asked the Lord not to hold this sin against them, and then he died (Acts 7:60). Devout men buried him and mourned loudly for him (Acts 8:2). A young man named Saul approved of his death, and later went from house to house and put believers in prison (Acts 7:58, 8:1, 8:3). He is the man later called Paul (Acts 13:9).
 
-“从这日起，耶路撒冷的教会大遭逼迫，除了使徒以外，门徒都分散在犹太和撒马利亚各处”（徒 8:1）。可是接下来说：“那些分散的人往各处去传道”（徒 8:4）。逼迫反而让福音传到了耶稣说的“犹太全地，和撒马利亚”（徒 1:8）。<br>
-“A great persecution arose against the assembly which was in Jerusalem in that day. They were all scattered abroad throughout the regions of Judea and Samaria, except for the apostles” (Acts 8:1). Yet the next lines say, “Those who were scattered abroad went around preaching the word” (Acts 8:4). Persecution carried the gospel to “all Judea and Samaria,” just as Jesus had said (Acts 1:8).
+因为受逼迫，信徒离开耶路撒冷，一路传道（徒 8:1，8:4）。腓利去了撒马利亚。犹太人和撒马利亚人向来没有来往（约 4:9）。可是那城里许多人听了他的话，大有欢喜，男女都受了洗（徒 8:5-8，8:12）。<br>
+Because of the persecution the believers left Jerusalem and preached as they went (Acts 8:1, 8:4). Philip went to Samaria. Jews and Samaritans had no dealings with each other (John 4:9). Yet many in that city listened to him with great joy, and men and women were baptized (Acts 8:5-8, 8:12).
 
-## 腓利在撒马利亚 | Philip in Samaria
+## 路上的官员 | The official on the road
 
-“腓利下撒马利亚城去，宣讲基督”（徒 8:5）。犹太人和撒马利亚人向来没有来往，可是福音跨过了这道墙，很多撒马利亚人信了，受了洗。<br>
-“Philip went down to the city of Samaria, and proclaimed to them the Christ” (Acts 8:5). Jews and Samaritans had long kept apart, but the gospel crossed that wall; many Samaritans believed and were baptized.
+主的使者叫腓利往旷野的路上去（徒 8:26）。那里有一位衣索匹亚人坐在车上。他替女王甘大基管理银库，上耶路撒冷去敬拜神，正在回家（徒 8:27-28）。圣经里的衣索匹亚在今天的苏丹北部。经文叫他“太监”，指在王宫里做事的男官员，他们常常受过阉割。<br>
+An angel of the Lord sent Philip to a desert road (Acts 8:26). An Ethiopian was there in his chariot. He was in charge of the treasury of Queen Candace, had been to Jerusalem to worship God, and was on his way home (Acts 8:27-28). The Ethiopia of the Bible lay in what is now northern Sudan. The text calls him a “eunuch,” which means a man who served at a royal court and had often been castrated.
 
-## 旷野路上的官员 | The official on the desert road
+他正在念先知以赛亚的书，腓利就跑过去，问他明白不明白。他说：“没有人指教我，怎能明白呢？”就请腓利上车同坐（徒 8:28-31）。<br>
+He was reading the prophet Isaiah. Philip ran up and asked whether he understood it. He said, “How can I, unless someone explains it to me?” and asked Philip to come up and sit with him (Acts 8:28-31).
 
-然后神的使者叫腓利往旷野的路上去。那里有一个衣索匹亚人，“是个有大权的太监，在衣索匹亚女王甘大基的手下总管银库”（徒 8:27），他上耶路撒冷礼拜，正坐在车上回家。这里的“衣索匹亚”指古代的努比亚王国（又叫古实），在今天的苏丹北部一带；“甘大基”是那里女王的称号。<br>
-Then an angel sent Philip to a desert road. There was “a man of Ethiopia, a eunuch of great authority under Candace, queen of the Ethiopians, who was over all her treasure, who had come to Jerusalem to worship” (Acts 8:27), now riding home in his chariot. “Ethiopia” here means the ancient kingdom of Nubia, also called Kush, in what is now northern Sudan, and “Candace” was a title for its queens.
+## 有什么妨碍呢？ | What stands in the way?
 
-腓利听见他在念以赛亚书，就问：“你所念的，你明白吗？”他说：“没有人指教我，怎能明白呢？”（徒 8:30-31）。他念的正是以赛亚书 53 章：“他像羊被牵到宰杀之地”。“腓利就开口从这经上起，对他传讲耶稣”（徒 8:35）。路上遇到有水的地方，他问腓利，还有什么能拦阻他受洗。受洗以后，他“就欢欢喜喜地走路”（徒 8:39）。<br>
-Philip heard him reading Isaiah and asked, “Do you understand what you are reading?” He said, “How can I, unless someone explains it to me?” (Acts 8:30-31). He was reading Isaiah 53: “He was led as a sheep to the slaughter.” “Philip opened his mouth, and beginning from this Scripture, preached to him about Jesus” (Acts 8:35). When they came to water, he asked Philip what could keep him from being baptized. After his baptism “he went on his way rejoicing” (Acts 8:39).
+腓利从这段经文讲起，向他传讲耶稣（徒 8:35）。他们来到有水的地方，官员问，有什么妨碍他受洗（徒 8:36）。腓利就给他施洗（徒 8:38）。他欢欢喜喜地继续上路（徒 8:39）。<br>
+Philip began from this passage and told him about Jesus (Acts 8:35). They came to some water, and the official asked what was keeping him from being baptized (Acts 8:36). So Philip baptized him (Acts 8:38). He went on his way rejoicing (Acts 8:39).
 
-2 世纪的爱任纽说，这位官员回去以后在衣索匹亚传讲基督的来临。4 世纪的优西比乌也记下一个说法：他是第一个回到本国传福音的人。<br>
-In the second century Irenaeus wrote that this official went home to proclaim Christ's coming in Ethiopia. In the fourth century Eusebius also recorded that he was said to be the first to go home and preach the gospel there.
-
-## 直到地极 | To the ends of the earth
-
-使徒行传 6–8 章是福音从耶路撒冷走向世界的转折点。接下来，扫罗归信，彼得到外邦人哥尼流家里，福音继续向外传开。“彼得：跌倒又被挽回的门徒”和“保罗：从逼迫教会的人到使徒”两课接着讲这个故事。<br>
-Acts 6–8 marks the turning point as the gospel moves from Jerusalem toward the world. Next come Saul's conversion and Peter's visit to the Gentile Cornelius, and the gospel keeps spreading. The lessons on Peter and Paul continue the story.
+从前的律法说，受过阉割的人不可入耶和华的会（申 23:1）。他手里的以赛亚书却写着神的应许：守神的约的太监，在神的殿中有名号，“比有儿女的更美”（赛 56:4-5）。2 世纪的爱任纽说，他回到衣索匹亚去传扬基督。<br>
+The law had said that a man who had been castrated could not enter Yahweh's assembly (Deuteronomy 23:1). Yet the book of Isaiah, which he was reading, has a promise from God: eunuchs who keep God's covenant will have in his house a name “better than of sons and of daughters” (Isaiah 56:4-5). In the second century Irenaeus wrote that he went back to Ethiopia to tell of Christ.

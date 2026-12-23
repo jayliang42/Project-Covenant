@@ -3,131 +3,125 @@ title:
   zh: "彼得：跌倒又被挽回的门徒"
   en: "Peter: the disciple who fell and was restored"
 summary:
-  zh: "渔夫彼得认出耶稣是基督，也三次不认主，复活的耶稣挽回了他，后来他成了教会的领袖。也介绍对“在这磐石上”的不同理解。"
-  en: "The fisherman Peter confessed Jesus as Christ, then denied him three times; the risen Jesus restored him to lead the church. Also explains different readings of “on this rock.”"
+  zh: "彼得原来是打鱼的，后来跟从耶稣。这一课讲他一生里的几件事，也讲基督徒对“在这磐石上”的不同理解。"
+  en: "Peter was a fisherman who became a follower of Jesus. This lesson tells several events of his life, and how Christians understand “on this rock” in different ways."
 unit: church-begins
 order: 5
 minutes: 7
 status: published
 review: checked
 art: galilee-boat
+steps: true
 scripture:
   - ref: 马太福音 16:16-18
     refEn: Matthew 16:16-18
     text:
       zh: "西门·彼得回答说：“你是基督，是永生神的儿子。”耶稣对他说：“西门·巴·约拿，你是有福的！因为这不是属血肉的指示你的，乃是我在天上的父指示的。我还告诉你，你是彼得，我要把我的教会建造在这磐石上；阴间的权柄，不能胜过他。”"
       en: "Simon Peter answered, “You are the Christ, the Son of the living God.” Jesus answered him, “Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven. I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it.”"
-  - ref: 路加福音 22:61-62
-    refEn: Luke 22:61-62
+  - ref: 彼得前书 5:2-3
+    refEn: 1 Peter 5:2-3
     text:
-      zh: "主转过身来看彼得，彼得便想起主对他所说的话：“今日鸡叫以先，你要三次不认我。”他就出去痛哭。"
-      en: "The Lord turned and looked at Peter. Then Peter remembered the Lord’s word, how he said to him, “Before the rooster crows you will deny me three times.” He went out, and wept bitterly."
-  - ref: 约翰福音 21:15-17
-    refEn: John 21:15-17
-    text:
-      zh: "他们吃完了早饭，耶稣对西门·彼得说：“约翰的儿子西门，你爱我比这些更深吗？”彼得说：“主啊，是的，你知道我爱你。”耶稣对他说：“你喂养我的小羊。”耶稣第二次又对他说：“约翰的儿子西门，你爱我吗？”彼得说：“主啊，是的，你知道我爱你。”耶稣说：“你牧养我的羊。”第三次对他说：“约翰的儿子西门，你爱我吗？”彼得因为耶稣第三次对他说“你爱我吗”，就忧愁，对耶稣说：“主啊，你是无所不知的；你知道我爱你。”耶稣说：“你喂养我的羊。”"
-      en: "So when they had eaten their breakfast, Jesus said to Simon Peter, “Simon, son of Jonah, do you love me more than these?” He said to him, “Yes, Lord; you know that I have affection for you.” He said to him, “Feed my lambs.” He said to him again a second time, “Simon, son of Jonah, do you love me?” He said to him, “Yes, Lord; you know that I have affection for you.” He said to him, “Tend my sheep.” He said to him the third time, “Simon, son of Jonah, do you have affection for me?” Peter was grieved because he asked him the third time, “Do you have affection for me?” He said to him, “Lord, you know everything. You know that I have affection for you.” Jesus said to him, “Feed my sheep.”"
+      zh: "务要牧养在你们中间神的群羊，按着神旨意照管他们；不是出于勉强，乃是出于甘心；也不是因为贪财，乃是出于乐意；也不是辖制所托付你们的，乃是作群羊的榜样。"
+      en: "Shepherd the flock of God which is among you, exercising the oversight, not under compulsion, but voluntarily, not for dishonest gain, but willingly; not as lording it over those entrusted to you, but making yourselves examples to the flock."
 reflect:
   - { zh: "彼得最勇敢的时候和最失败的时候只隔了几个小时。你在自己身上看到类似的地方吗？", en: "Peter's boldest and weakest moments were only hours apart. Do you see anything similar in yourself?" }
-  - { zh: "耶稣问了彼得三次“你爱我吗”。如果他问你，你会怎样回答？", en: "Jesus asked Peter three times, “Do you love me?” If he asked you, how would you answer?" }
+  - { zh: "耶稣问彼得爱不爱他。如果他问你，你会怎样回答？", en: "Jesus asked Peter whether he loved him. If he asked you, how would you answer?" }
 check:
-  - q: { zh: "耶稣复活以后，在提比哩亚海边三次问彼得什么？", en: "After the resurrection, what did Jesus ask Peter three times by the Sea of Tiberias?" }
+  - q: { zh: "西门彼得照耶稣的话下网，鱼装满了两只船。他俯伏在耶稣膝前说了什么（路 5:8）？", en: "Simon Peter let down his nets at Jesus' word, and the fish filled two boats. What did he say as he fell at Jesus' knees (Luke 5:8)?" }
+    section: 1
     options:
-      - { zh: "你爱我吗？", en: "Do you love me?" }
-      - { zh: "你为什么不认我？", en: "Why did you deny me?" }
-      - { zh: "你愿意跟从我吗？", en: "Will you follow me?" }
-    answer: 0
-    explain: { zh: "耶稣三次问彼得“你爱我吗”，三次托付他喂养他的羊（约 21:15-17），正对应彼得三次不认主。这是挽回，没有责罚。", en: "Jesus asked Peter three times, “Do you love me?” and three times entrusted his sheep to him (John 21:15-17), matching Peter's three denials. It was restoration, without punishment." }
-  - q: { zh: "关于马太福音 16:18“我要把我的教会建造在这磐石上”，下面哪一项准确？", en: "Which statement about Matthew 16:18, “on this rock I will build my assembly,” is accurate?" }
+      - { zh: "主啊，明天请你再来", en: "Lord, please come again tomorrow" }
+      - { zh: "主啊，离开我，我是个罪人", en: "Depart from me, for I am a sinful man, Lord" }
+      - { zh: "主啊，这些鱼都是你的", en: "Lord, all of these fish are yours" }
+    answer: 1
+    explain: { zh: "彼得看见这么多鱼，就说：“主啊，离开我，我是个罪人！”（路 5:8）。耶稣没有离开他。", en: "When Peter saw so many fish, he said, “Depart from me, for I am a sinful man, Lord” (Luke 5:8). Jesus did not leave him." }
+  - q: { zh: "彼得曾经三次说不认识耶稣。耶稣复活以后，在海边三次问他爱不爱自己。彼得每次回答以后，耶稣托付他什么（约 21:15-17）？", en: "Peter had said three times that he did not know Jesus. After Jesus rose, he asked Peter three times by the sea whether he loved him. What task did he give Peter after each answer (John 21:15-17)?" }
+    section: 3
     options:
-      - { zh: "天主教以此为教宗职分的根据，其他传统理解不同", en: "Catholics ground the papacy in it; other traditions read it differently" }
-      - { zh: "各传统都一致认为“磐石”只指彼得的信心", en: "All traditions take the “rock” as Peter's faith only" }
-      - { zh: "各传统都一致认为它确立了罗马主教的权柄", en: "All traditions see it as establishing the bishop of Rome's authority" }
+      - { zh: "喂养、牧养他的羊", en: "To feed and tend his sheep" }
+      - { zh: "把这件事记在书上", en: "To write this down in a book" }
+      - { zh: "回去做打鱼的工作", en: "To go back to his work of fishing" }
     answer: 0
-    explain: { zh: "天主教会认为“磐石”指彼得，历代教宗继承他的职分。也有人认为“磐石”指基督，或指彼得的信心。是否由此推出历代罗马主教的权柄，各传统看法不同。", en: "The Catholic Church takes the “rock” to be Peter and holds that the popes succeed to his office. Others have taken it as Christ or as Peter's faith. Whether it implies authority for later bishops of Rome is where the traditions differ." }
-  - q: { zh: "打到很多鱼以后，彼得俯伏在耶稣面前说什么？", en: "After the great catch of fish, what did Peter say as he fell at Jesus' knees?" }
-    options:
-      - { zh: "主啊，离开我，我是个罪人", en: "Go away from me, Lord; I am a sinner" }
-      - { zh: "请你作我们以色列的王", en: "Be our king over Israel" }
-      - { zh: "请你明天再帮我们打鱼", en: "Help us fish again tomorrow" }
-    answer: 0
-    explain: { zh: "这一课说，打到很多鱼以后，彼得俯伏在耶稣面前说：“主啊，离开我，我是个罪人！”（路 5:8）耶稣却叫他跟从自己，说要叫他“得人”。", en: "The lesson says that after the great catch of fish, Peter fell at Jesus' knees and said, Go away from me, Lord, for I am a sinful man (Luke 5:8). Jesus instead called him to follow and said he would catch people." }
+    explain: { zh: "耶稣说：“你喂养我的小羊”，“你牧养我的羊”，“你喂养我的羊”（约 21:15-17）。羊指跟从耶稣的人。", en: "Jesus said, “Feed my lambs,” “Tend my sheep,” and “Feed my sheep” (John 21:15-17). The sheep are the people who follow Jesus." }
+  - type: order
+    q: { zh: "彼得一生里有这些事。请按先后排好。", en: "These are events in Peter's life. Put them in order." }
+    section: 5
+    items:
+      - { zh: "撇下船，跟从耶稣", en: "He leaves his boat and follows Jesus" }
+      - { zh: "说耶稣是基督", en: "He says that Jesus is the Christ" }
+      - { zh: "在院子里说不认识耶稣", en: "In a courtyard he says that he does not know Jesus" }
+      - { zh: "和复活的耶稣在海边吃早饭", en: "He eats breakfast by the sea with the risen Jesus" }
+      - { zh: "五旬节对众人讲耶稣", en: "He speaks to the crowd at Pentecost" }
+    explain: { zh: "见路加福音 5:11、马太福音 16:16、路加福音 22:57-60、约翰福音 21:12-15 和使徒行传 2:14。", en: "See Luke 5:11, Matthew 16:16, Luke 22:57-60, John 21:12-15 and Acts 2:14." }
 sources:
-  - label: { zh: "优西比乌《教会史》第 3 卷（New Advent）", en: "Eusebius, Church History, Book 3 (New Advent)" }
-    url: "https://www.newadvent.org/fathers/250103.htm"
+  - label: { zh: "《教会宪章》第 22 节（梵二会议文件，梵蒂冈）", en: "Lumen Gentium, section 22 (Second Vatican Council, Vatican)" }
+    url: "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html"
     kind: primary
-    supports: { zh: "第 3 卷第 1 章：彼得在罗马被钉十字架", en: "Book 3, chapter 1: Peter was crucified at Rome" }
-  - label: { zh: "优西比乌《教会史》第 2 卷（New Advent）", en: "Eusebius, Church History, Book 2 (New Advent)" }
-    url: "https://www.newadvent.org/fathers/250102.htm"
+    supports: { zh: "主立西门一人为磐石；罗马教宗是彼得的继承人", en: "The Lord placed Simon alone as the rock; the Roman Pontiff is the successor of Peter" }
+  - label: { zh: "“在这磐石上我要建造我的教会”（美洲正教会问答）", en: "On this Rock I will build my church (Orthodox Church in America, Questions and Answers)" }
+    url: "https://oca.org/questions/history/on-this-rock-i-will-build-my-church"
     kind: primary
-    supports: { zh: "第 25 章：彼得在尼禄在位时被钉十字架；该犹提到梵蒂冈的纪念处", en: "Chapter 25: Peter was crucified under Nero; Caius points to a memorial at the Vatican" }
-  - label: { zh: "彼得的结局（Christian History Institute）", en: "Peter’s Fate (Christian History Institute)" }
-    url: "https://christianhistoryinstitute.org/magazine/article/ch156-peters-fate"
-    kind: reference
-    supports: { zh: "彼得在主后 64 至 67 年之间、尼禄在位时被杀", en: "Peter was killed between AD 64 and 67, during the reign of Nero" }
-  - label: { zh: "圣彼得大教堂下的使徒墓（国家地理）", en: "The tomb of the apostle beneath St. Peter's Basilica (National Geographic)" }
-    url: "https://www.nationalgeographic.com/history/article/tomb-apostle-saint-peter-basilica-vatican"
-    kind: reference
-    supports: { zh: "梵蒂冈 1968 年的宣布，以及骸骨鉴定的争论", en: "The Vatican's 1968 announcement and the debate over the bones" }
-  - label: { zh: "《教会宪章》第 3 章（梵二会议文件，Clerus.org）", en: "Lumen Gentium, chapter 3 (Second Vatican Council, Clerus.org)" }
-    url: "https://www.clerus.org/bibliaclerusonline/en/gh4.htm"
+    supports: { zh: "“磐石”指彼得承认的信仰，不指彼得本人；“彼得”和“磐石”在亚兰文和希腊文里是双关", en: "The “rock” is Peter's confession of faith and not Peter himself; the name Peter is a play on the word for rock in Aramaic and Greek" }
+  - label: { zh: "《论教宗的权力和首席地位》第 25 段（路德宗信仰文件，1537 年）", en: "Treatise on the Power and Primacy of the Pope, paragraph 25 (Lutheran confession, 1537)" }
+    url: "https://bookofconcord.org/power-and-primacy/"
     kind: primary
-    supports: { zh: "第 18 和 22 节：基督立彼得在其他使徒之上，立他为磐石；罗马教宗是彼得的继承人", en: "Sections 18 and 22: Christ placed Peter over the other apostles and made him the rock; the Roman Pontiff is his successor" }
-  - label: { zh: "奥古斯丁新约讲道第 26 篇（New Advent）", en: "Augustine, Sermon 26 on the New Testament (New Advent)" }
-    url: "https://www.newadvent.org/fathers/160326.htm"
-    kind: primary
-    supports: { zh: "“磐石”指基督", en: "The “rock” is Christ" }
-  - label: { zh: "屈梭多模马太福音讲道第 54 篇（New Advent）", en: "Chrysostom, Homily 54 on Matthew (New Advent)" }
-    url: "https://www.newadvent.org/fathers/200154.htm"
-    kind: primary
-    supports: { zh: "“磐石”指彼得所承认的信心", en: "The “rock” is the faith Peter confessed" }
+    supports: { zh: "教会建造在传讲彼得所承认的信仰这个职事上", en: "The church is built upon the ministry of the confession which Peter made" }
   - label: { zh: "IVP 新约注释：马太福音 16:17-18（Bible Gateway）", en: "IVP New Testament Commentary on Matthew 16:17-18 (Bible Gateway)" }
     url: "https://www.biblegateway.com/resources/ivp-nt/Foundational-Revelation"
     kind: reference
-    supports: { zh: "这部注释认为“磐石”指彼得，并介绍其他看法", en: "This commentary takes the “rock” to be Peter and mentions other views" }
-  - label: { zh: "从东正教角度看首席地位和会议制（莫斯科牧首区对外教会关系部）", en: "Primacy and Synodality from an Orthodox Perspective (Moscow Patriarchate, Department for External Church Relations)" }
-    url: "https://mospat.ru/en/news/50932"
+    supports: { zh: "彼得就是“磐石”，因为他在这里承认耶稣是基督；亚兰文的名字意思是磐石", en: "Peter is the “rock” because here he confesses Jesus as the Christ; his Aramaic name means rock" }
+  - label: { zh: "优西比乌《教会史》第 2 卷（New Advent）", en: "Eusebius, Church History, Book 2 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/250102.htm"
     kind: primary
-    supports: { zh: "引用牧首区文件：法规和教父传统没有提到普世首席主教的管辖权", en: "Quotes the Patriarchate's document: canons and patristic tradition do not mention the jurisdiction of a universal first hierarch" }
-  - label: { zh: "《论教宗的权力和首席地位》（路德宗信仰文件，1537 年）", en: "Treatise on the Power and Primacy of the Pope (Lutheran confession, 1537)" }
-    url: "https://bookofconcord.org/power-and-primacy/"
+    supports: { zh: "第 25 章：据记载，彼得在尼禄在位时被钉十字架", en: "Chapter 25: it is recorded that Peter was crucified under Nero" }
+  - label: { zh: "优西比乌《教会史》第 3 卷（New Advent）", en: "Eusebius, Church History, Book 3 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/250103.htm"
     kind: primary
-    supports: { zh: "否认罗马主教按神的设立高于其他主教", en: "Denies that the bishop of Rome is above other bishops by divine right" }
+    supports: { zh: "第 1 章：彼得来到罗马，头朝下被钉十字架", en: "Chapter 1: Peter came to Rome and was crucified head-downwards" }
+  - label: { zh: "彼得的结局（Christian History Institute）", en: "Peter’s Fate (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/ch156-peters-fate"
+    kind: reference
+    supports: { zh: "早期的证据都指向彼得在罗马殉道；头朝下被钉的说法不太可能", en: "The early evidence points to Peter's martyrdom in Rome; the claim that he was crucified upside down is less likely" }
 ---
 
-## 渔夫 | A fisherman
+## 打鱼的人 | A fisherman
 
-彼得原名西门，是加利利的渔夫。耶稣给他起名叫“矶法”，亚兰文的意思是“磐石”，希腊文就是“彼得”。有一次，耶稣叫他下网，他们打上来很多鱼，他就俯伏在耶稣面前说：“主啊，离开我，我是个罪人！”（路 5:8）耶稣却叫他跟从自己，说要叫他“得人”。<br>
-Peter, originally named Simon, was a fisherman from Galilee. Jesus named him Cephas, Aramaic for “rock,” which in Greek is Peter. Once, when Jesus told him to let down the nets and they caught a great many fish, he fell at Jesus' knees and said, “Depart from me, for I am a sinful man, Lord” (Luke 5:8). Jesus called him to follow and said he would catch people.
+彼得原名西门，在加利利的湖上打鱼。耶稣给他起名叫矶法，翻出来就是彼得，意思是磐石（约 1:42）。<br>
+Peter's first name was Simon, and he fished on the lake of Galilee. Jesus gave him the name Cephas, which is translated Peter and means rock (John 1:42).
 
-在十二门徒的名单里，彼得总是排在第一位。他性子急，常常第一个开口：在海上，他请耶稣叫他从水面上走过去，走了几步，见风甚大就害怕，喊着说：“主啊，救我！”（太 14:30）<br>
-Peter is always named first in the lists of the Twelve. He was impulsive and often first to speak. On the lake he asked Jesus to let him walk on the water; after a few steps he saw the wind, grew afraid, and cried, “Lord, save me!” (Matthew 14:30).
+有一次，西门整夜没有打着什么。耶稣叫他把船开到水深之处，再下网，他就照做了（路 5:4-5）。鱼装满了两只船（路 5:7）。<br>
+Once Simon had worked all night and caught nothing. Jesus told him to go out to the deep water and let down the nets again, and he did so (Luke 5:4-5). The fish filled two boats (Luke 5:7).
 
-## 认出耶稣，又不认他 | Recognising Jesus, then denying him
+## “在这磐石上” | “On this rock”
 
-耶稣问门徒：“你们说我是谁？”彼得回答：“你是基督，是永生神的儿子。”耶稣说：“我还告诉你，你是彼得，我要把我的教会建造在这磐石上”（太 16:16-18）。<br>
-Jesus asked the disciples, “Who do you say that I am?” Peter answered, “You are the Christ, the Son of the living God.” Jesus said, “I also tell you that you are Peter, and on this rock I will build my assembly” (Matthew 16:16-18).
+西门俯伏下来，说自己是个罪人（路 5:8）。耶稣叫他不要怕，说他以后要得人（路 5:10）。西门就撇下所有的，跟从了他（路 5:11）。<br>
+Simon fell down and said that he was a sinful man (Luke 5:8). Jesus told him not to be afraid and said that from now on he would be catching people (Luke 5:10). Simon left everything and followed him (Luke 5:11).
 
-最后的晚餐时，彼得说他愿意跟耶稣同死。耶稣对他说：“西门！西门！撒但想要得着你们，好筛你们像筛麦子一样；但我已经为你祈求，叫你不至于失了信心。你回头以后，要坚固你的弟兄”（路 22:31-32）。那天夜里，耶稣被捕受审，彼得在院子里三次说自己不认识耶稣。鸡叫了，“主转过身来看彼得……他就出去痛哭”（路 22:61-62）。<br>
-At the Last Supper Peter said he was ready to die with Jesus. Jesus told him, “Simon, Simon, behold, Satan asked to have all of you, that he might sift you as wheat, but I prayed for you, that your faith wouldn't fail. You, when once you have turned again, establish your brothers” (Luke 22:31-32). That night, as Jesus was arrested and tried, Peter three times denied knowing him in the courtyard. The rooster crowed, “The Lord turned and looked at Peter... He went out, and wept bitterly” (Luke 22:61-62).
+后来，彼得对耶稣说：“你是基督，是永生神的儿子”（太 16:16）。耶稣说，他要把教会建造“在这磐石上”（太 16:18）。基督徒对这句话有不同的理解：<br>
+Later Peter said to Jesus, “You are the Christ, the Son of the living God” (Matthew 16:16). Jesus said that he would build his church “on this rock” (Matthew 16:18). Christians understand these words in different ways:
 
-## 被挽回 | Restored
+- 天主教会说，磐石是彼得，罗马的教宗继承他的职分。<br>The Catholic Church says that the rock is Peter, and that the popes in Rome succeed to his office.
+- 美洲正教会说，磐石是彼得所承认的信仰。<br>The Orthodox Church in America says that the rock is the faith that Peter confessed.
+- 16 世纪的一份路德宗文件说，磐石是传讲这信仰的职事。<br>A Lutheran document of the sixteenth century says that the rock is the ministry of preaching this faith.
+- 一本现代的解经书说，磐石是彼得，因为他承认耶稣是基督。<br>A modern commentary says that the rock is Peter, because he confessed Jesus as the Christ.
 
-耶稣复活以后，在提比哩亚海边给门徒预备了早饭。吃完以后，他三次问彼得：“你爱我吗？”彼得三次说，耶稣知道他爱他。耶稣三次把羊托付给他，最后一次说：“你喂养我的羊”（约 21:15-17）。三次不认，三次托付。<br>
-After the resurrection Jesus made breakfast for the disciples by the Sea of Tiberias. Afterwards he asked Peter three times, “Do you love me?” Three times Peter said that Jesus knew he loved him. Three times Jesus gave him the care of his sheep, the last time saying, “Feed my sheep” (John 21:15-17). Three denials, three commissions.
+## 院子里的三次 | Three times in a courtyard
 
-## 教会的领袖 | A leader of the church
+最后的晚餐时，彼得说，他愿意和耶稣一同坐牢，一同死（路 22:33）。耶稣说，彼得要三次说不认识他（路 22:34）。耶稣也说，自己已经为彼得祈求，叫他不至于失了信心（路 22:32）。<br>
+At the Last Supper Peter said that he was ready to go to prison and to die with Jesus (Luke 22:33). Jesus said that Peter would deny three times that he knew him (Luke 22:34). Jesus also said that he had prayed for Peter, that his faith would not fail (Luke 22:32).
 
-五旬节那天，彼得站起来，高声对耶路撒冷的众人讲道（徒 2:14），那天约有三千人受洗。后来公会的人见彼得和约翰的胆量，“又看出他们原是没有学问的小民，就希奇，认明他们是跟过耶稣的”（徒 4:13）。新约里有两封彼得书信。在第一封里，他称自己是“作长老、作基督受苦的见证”的人，劝长老们“务要牧养在你们中间神的群羊”（彼前 5:1-2）。<br>
-On the day of Pentecost Peter stood up and preached to the crowds in Jerusalem (Acts 2:14), and about three thousand were baptised. Later the council members, seeing the boldness of Peter and John, “perceived that they were unlearned and ignorant men... They recognized that they had been with Jesus” (Acts 4:13). Two New Testament letters bear Peter's name. In the first he calls himself “a fellow elder, and a witness of the sufferings of Christ,” and urges the elders, “Shepherd the flock of God which is among you” (1 Peter 5:1-2).
+那天夜里，耶稣被抓到大祭司的宅里，彼得坐在院子里（路 22:54-55）。三个人先后认出他，他三次都说不是（路 22:56-60）。鸡叫了，耶稣转过身来看他（路 22:60-61）。彼得就出去痛哭（路 22:62）。<br>
+That night Jesus was taken to the high priest's house, and Peter sat in the courtyard (Luke 22:54-55). Three people, one after another, recognized him, and three times he denied it (Luke 22:56-60). A rooster crowed, and Jesus turned and looked at him (Luke 22:60-61). Peter went out and wept bitterly (Luke 22:62).
 
-按教会的传统，彼得在尼禄皇帝在位时在罗马殉道，可能在主后 64 至 67 年之间。4 世纪的优西比乌记下了这个传统，也引用一位更早的作者，说纪念彼得的地方在梵蒂冈。1968 年，梵蒂冈宣布找到了彼得的骸骨，但那些骸骨是不是他的，至今仍有争论。<br>
-According to church tradition, Peter was martyred in Rome under the emperor Nero, perhaps between AD 64 and 67. Eusebius recorded this tradition in the fourth century. He also quoted an earlier writer who placed Peter's memorial at the Vatican. In 1968 the Vatican announced that Peter's bones had been found, but whether they are his is still debated.
+## 海边的早饭 | Breakfast by the sea
 
-## “这磐石”是什么意思 | What “this rock” means
+耶稣被钉死，后来复活了。有一天早晨，他在海边生了炭火，请门徒吃早饭（约 21:9，21:12）。饭后，他三次问彼得爱不爱他。第三次的时候，彼得忧愁了，仍然说耶稣知道他爱他（约 21:17）。耶稣把自己的羊托付给他，又叫他跟从自己（约 21:17，21:19）。<br>
+Jesus was crucified, and he rose. One morning he had a charcoal fire by the sea and invited the disciples to breakfast (John 21:9, 21:12). After the meal he asked Peter three times whether he loved him. The third time Peter was grieved, and he still said that Jesus knew he loved him (John 21:17). Jesus put his sheep in Peter's care and told him to follow (John 21:17, 21:19).
 
-马太福音 16:18 的理解，是各传统之间的一个分歧。天主教会认为，基督把彼得立为使徒之首，历代罗马主教（教宗）继承彼得的职分。其他解经者看法不一。古代的奥古斯丁认为“磐石”指基督，屈梭多模认为指彼得承认耶稣的信心。也有现代的解经书认为指的是彼得本人。东正教和新教一般不接受罗马主教对全教会有管辖权。例如，莫斯科牧首区的一份文件说，教会的法规和教父的传统都没有提到这样的权柄。16 世纪路德宗的一份信仰文件也否认这种权柄是神所设立的。<br>
-Matthew 16:18 is one point where the traditions differ. The Catholic Church holds that Christ made Peter head of the apostles and that the bishops of Rome (the popes) succeed to Peter's office. Other interpreters differ. In the early church, Augustine took the “rock” to be Christ, and Chrysostom took it to be the faith Peter confessed. Some modern commentaries take it to be Peter himself. The Orthodox and Protestants generally do not accept that the bishop of Rome has jurisdiction over the whole church. For example, a document of the Moscow Patriarchate says that neither church canons nor the tradition of the Fathers mention such authority. A sixteenth-century Lutheran confession also denies that God established it.
+## 后来的彼得 | Peter's later years
 
-许多基督徒从彼得的故事看到：跌倒的人可以被挽回，并且被神重新使用。<br>
-Many Christians see in Peter's story that someone who falls can be restored and used by God again.
+五旬节那天，彼得站起来，在耶路撒冷对众人讲耶稣（徒 2:14，2:22）。彼得前书是以他的名写的信（彼前 1:1）。信里劝教会的长老牧养神的群羊，不要贪财，也不要辖制人，要作榜样（彼前 5:1-3）。<br>
+On the day of Pentecost Peter stood up in Jerusalem and spoke to the crowd about Jesus (Acts 2:14, 2:22). The letter 1 Peter is written in his name (1 Peter 1:1). It urges the elders of the church to shepherd God's flock as examples, without greed and without lording it over people (1 Peter 5:1-3).
+
+圣经没有记下彼得的死。4 世纪的优西比乌写道，彼得在尼禄皇帝的时候在罗马被钉十字架，而且头朝下。有历史作者认为，头朝下的说法不太可能。<br>
+The Bible does not record Peter's death. In the fourth century Eusebius wrote that Peter was crucified in Rome in the time of the emperor Nero, with his head downward. One history writer thinks that the part about his head is less likely.
