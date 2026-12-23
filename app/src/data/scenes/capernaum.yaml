@@ -1,0 +1,193 @@
+# A walk-through scene. Text for each stop, in walking order. Format and rules: app/tools/check_scenes.py.
+# `stated` is what the Bible text gives; `guess` is what the scene adds; `history` needs a source for every line.
+# Mark does not say whose house it was, so no stop calls it Peter's. Jesus and the moment of healing are not shown.
+title: { zh: "迦百农的一座房子", en: "A house in Capernaum" }
+summary: { zh: "跟着《马可福音》2:1-12 走一遍。从湖边走进村子，和四个人一起，把一个瘫痪的人抬上房顶，再从房顶缒下去。场景里没有画耶稣。", en: "Follow Mark 2:1-12. Walk from the lake into the village, and go with four people who carry a paralysed man up to the roof and let him down through it. Jesus is not shown in the scene." }
+minutes: 8
+engine: capernaum
+start: { zh: "从湖边出发", en: "Start at the lake" }
+above:
+  button: { zh: "俯瞰", en: "From above" }
+  note: { zh: "这座房子是一个模型，大小和摆法大多是推测。湖在南边。场景里没有画耶稣。点名字可以过去。", en: "This house is a model, and most of its sizes and its layout are guesses. The lake lies to the south. Jesus is not shown. Tap a name to go there." }
+stations:
+- id: shore
+  name: { zh: "湖边", en: "The shore" }
+  size: { zh: "迦百农，在加利利海边", en: "Capernaum, by the Sea of Galilee" }
+  verses: [Matthew 4:13, Luke 5:2]
+  about: { zh: "加利利海是一个湖。清早，船停在岸上，渔网正晾着。看看船有多大，再找一找后面的村子。", en: "The Sea of Galilee is a lake. It is early, the boats lie on the shore, and the nets are drying. See how large a boat is, then look for the village behind it." }
+  stated: { zh: "迦百农靠海，耶稣住在那里。圣经把它叫作“城”（可 1:33）。湖边的两只船和洗网的人，是路加在另一件事里写的", en: "Capernaum is by the sea, and Jesus lived there. The Bible calls it a city (Mark 1:33). The two boats and the fishermen washing their nets come from another story in Luke" }
+  guess: { zh: "岸的样子，岸上有哪些人，船和渔网的数目和样子，清早的光，湖和房子隔多远", en: "The look of the shore, who is on it, the number and shape of the boats and nets, the early light, and how far the lake is from the house" }
+  history:
+  - text: { zh: "1世纪的迦百农是加利利海边一个没有城墙的村子。有一种估算说，那里住着1,000到1,500人，但是人数很难确定。", en: "In the first century Capernaum was a village without walls on the shore of the Sea of Galilee. One estimate gives it 1,000 to 1,500 people, but the number is uncertain." }
+    source: { label: { zh: "格雷，2014 年", en: "Grey, 2014" }, url: "https://rsc.byu.edu/ministry-peter-chief-apostle/simon-peter-capernaum-archaeological-survey-first-century-village" }
+  - text: { zh: "1986年，加利利海的湖底泥里挖出一条约两千年前的船。留下来的部分长8.2米，宽2.3米，深1.2米。", en: "In 1986 a boat about 2,000 years old was dug out of the mud of the Sea of Galilee. What is left of it is 8.2 m long, 2.3 m wide and 1.2 m deep." }
+    source: { label: { zh: "《INA Quarterly》，1991 年", en: "INA Quarterly, 1991" }, url: "https://nauticalarch.org/wp-content/uploads/2016/01/INAQ1991-18-3.pdf" }
+  - text: { zh: "那时湖上主要用渔网打鱼。湖边的村子里出土了许多铅坠和石坠，是坠渔网用的。", en: "People on the lake fished mostly with nets. Many lead and stone weights that made the nets sink have been found in villages around the lake." }
+    source: { label: { zh: "格雷，2014 年", en: "Grey, 2014" }, url: "https://rsc.byu.edu/ministry-peter-chief-apostle/simon-peter-capernaum-archaeological-survey-first-century-village" }
+  - text: { zh: "迦百农岸边有玄武岩砌的码头，很可能到2至3世纪才修。耶稣的时候，那里大概只有几道小的石堆突堤。", en: "The basalt harbour works at Capernaum were probably built in the second or third century. In the time of Jesus the shore probably had only a few small jetties of piled stones." }
+    source: { label: { zh: "格雷，2014 年", en: "Grey, 2014" }, url: "https://rsc.byu.edu/ministry-peter-chief-apostle/simon-peter-capernaum-archaeological-survey-first-century-village" }
+  go: { zh: "走进村子", en: "Walk into the village" }
+- id: lane
+  name: { zh: "村里的巷子", en: "The lane" }
+  size: { zh: "黑色玄武岩的墙", en: "Walls of black basalt" }
+  verses: [Mark 2:1]
+  about: { zh: "人们听说耶稣在房子里，都往同一个方向赶。跟着他们走。走近看看墙：石头中间填了什么？", en: "People have heard that Jesus is in the house, and they are all hurrying the same way. Follow them. Look closely at a wall: what fills the gaps between the stones?" }
+  stated: { zh: "过了些日子，耶稣又回到迦百农；人听见他在房子里", en: "Jesus came back to Capernaum after some days, and people heard that he was in the house" }
+  guess: { zh: "巷子的宽窄和走向，路上有哪些人，他们穿什么，当时是几点钟", en: "The width and course of the lane, who is on the way, what they wear, and the time of day" }
+  history:
+  - text: { zh: "房子的墙用当地没有修整过的黑色玄武岩垒成，石缝里填小石子和泥土。", en: "The walls of the houses were built of local black basalt in its natural shape, with small pebbles and soil between the courses." }
+    source: { label: { zh: "洛弗雷达，迦百农的发掘者，1996 年", en: "Loffreda, excavator of Capernaum, 1996" }, url: "https://web.archive.org/web/19970124134506/http://www.christusrex.org/www1/ofm/sites/TScpvill.html" }
+  - text: { zh: "在已经发掘的部分，迦百农的主要街道是南北走向，和东西走向的小巷相交，把房子分成一块一块。", en: "In the excavated part of Capernaum the main streets run north to south. Small lanes cross them from east to west and divide the houses into blocks." }
+    source: { label: { zh: "洛弗雷达，迦百农的发掘者，1996 年", en: "Loffreda, excavator of Capernaum, 1996" }, url: "https://web.archive.org/web/19970124134506/http://www.christusrex.org/www1/ofm/sites/TScpvill.html" }
+  - text: { zh: "有些学者认为，1世纪的街巷没有这么整齐。路面大多是压实的泥土和小石子，旱季多尘，雨季泥泞。", en: "Some scholars think that the lanes of the first century were less regular. The surface was mostly packed dirt and pebbles, dusty in the dry season and muddy in the rains." }
+    source: { label: { zh: "格雷，2014 年", en: "Grey, 2014" }, url: "https://rsc.byu.edu/ministry-peter-chief-apostle/simon-peter-capernaum-archaeological-survey-first-century-village" }
+  - text: { zh: "今天在迦百农看到的白色石灰石会堂，比耶稣晚几百年，所以这里没有画。发掘的人认为它建于4世纪末到5世纪。", en: "The white limestone synagogue that visitors see at Capernaum today is centuries later than Jesus, so it is not shown here. Its excavators dated it to the late fourth and fifth centuries." }
+    source: { label: { zh: "洛弗雷达论会堂，1996 年", en: "Loffreda on the synagogue, 1996" }, url: "https://web.archive.org/web/19970124134525/http://www.christusrex.org/www1/ofm/sites/TScpsyn4.html" }
+  - text: { zh: "考古学家马格内斯认为，白色会堂建于6世纪上半叶，也可能更晚。", en: "The archaeologist Jodi Magness dates the white synagogue to the first half of the sixth century, or perhaps later." }
+    source: { label: { zh: "马格内斯，2024 年，第 85 页", en: "Magness, 2024, p. 85" }, url: "https://jodimagness.org/wp-content/uploads/2024/07/Ancient-Synagogues-in-Palestine.pdf" }
+  go: { zh: "走进院子", en: "Enter the courtyard" }
+- id: courtyard
+  name: { zh: "院子", en: "The courtyard" }
+  size: { zh: "几间小屋围着一个院子", en: "Small rooms around one courtyard" }
+  verses: [Mark 1:29]
+  about: { zh: "这是人群挤进来以前的院子。找一找磨石、炉灶和坛子。墙边的石阶通到哪里？", en: "This is the courtyard before the crowd comes in. Find the grinding stones, the oven and the jars. Where do the stone steps lead?" }
+  stated: { zh: "马可说耶稣在“房子里”（可 2:1），没有说是谁的房子。前一章提到西门和安得烈的家，也在迦百农（可 1:29）", en: "Mark says that Jesus was “in the house” (Mark 2:1) and does not say whose house it was. The chapter before speaks of the house of Simon and Andrew, also in Capernaum (Mark 1:29)" }
+  guess: { zh: "院子的形状，哪样东西放在哪里，有哪些人和动物，石阶在哪一边。这座房子照村里出土的房子来搭，没有当作哪一个人的家", en: "The shape of the courtyard, where each thing stands, which people and animals are there, and where the steps are. The house is modelled on houses found in the village. The scene does not say whose home it is" }
+  history:
+  - text: { zh: "迦百农的房子，通常是几间小屋围着一个大院子，从街上只有一个门进来。很可能是几家亲戚合住。", en: "A house in Capernaum was usually several small rooms around a large open courtyard, with one doorway from the street. Probably two or more related families shared it." }
+    source: { label: { zh: "洛弗雷达，迦百农的发掘者，1996 年", en: "Loffreda, excavator of Capernaum, 1996" }, url: "https://web.archive.org/web/19970124134506/http://www.christusrex.org/www1/ofm/sites/TScpvill.html" }
+  - text: { zh: "考古队发现，磨石和炉灶通常在院子里。人在这里做饭、做工，夏天大概也在这里铺席子睡觉。", en: "Excavators found grinding stones and ovens usually in the courtyard. People cooked and worked there, and in summer they probably slept there on mats." }
+    source: { label: { zh: "洛弗雷达，迦百农的发掘者，1996 年", en: "Loffreda, excavator of Capernaum, 1996" }, url: "https://web.archive.org/web/19970124134506/http://www.christusrex.org/www1/ofm/sites/TScpvill.html" }
+  - text: { zh: "迦百农的房子里出土了锅、壶、杯和碗，大多是本地做的普通陶器。考古队挖过的每座房子里都有石头做的器皿，多半是杯子，合乎犹太人洁净的规矩。", en: "The houses held cooking pots, jugs, cups and bowls, most of them plain local pottery. Every excavated house also had vessels of stone, mostly cups, which fitted Jewish purity customs." }
+    source: { label: { zh: "格雷，2014 年", en: "Grey, 2014" }, url: "https://rsc.byu.edu/ministry-peter-chief-apostle/simon-peter-capernaum-archaeological-survey-first-century-village" }
+  go: { zh: "走到屋门口", en: "Go to the door" }
+- id: door
+  name: { zh: "屋门口", en: "The door" }
+  size: { zh: "屋门朝院子开", en: "The door of the room opens onto the courtyard" }
+  verses: [Mark 2:2]
+  about: { zh: "屋里满了，门口也站满了人。耶稣在里面讲道。找一找：还有没有空隙，能让人抬着褥子进去？", en: "The room is full, and people stand packed around the door. Jesus is inside, speaking to them. Look for a gap: could anyone carry a mat through here?" }
+  stated: { zh: "聚集的人很多，连门前都没有空地；耶稣对他们讲道", en: "So many people came that there was no room left, not even around the door, and Jesus spoke the word to them" }
+  guess: { zh: "有多少人，他们站在哪里，门窗的大小和数目，门上的帘子。场景里没有画耶稣", en: "How many people there are and where they stand, the size and number of the doors and windows, and the curtain. Jesus is not shown" }
+  history:
+  - text: { zh: "从街上进院子的地方有木门，可以上锁。院子旁边的屋子大多没有留下装过门扇的痕迹，也许只挂着席子或帘子。窗开在朝院子的墙上，位置很高。", en: "The way in from the street had a wooden door that could be locked. Most rooms around the courtyard show no trace of a fixed door, so a mat or a curtain may have hung there. Windows opened towards the courtyard, high in the wall." }
+    source: { label: { zh: "格雷，2014 年", en: "Grey, 2014" }, url: "https://rsc.byu.edu/ministry-peter-chief-apostle/simon-peter-capernaum-archaeological-survey-first-century-village" }
+  go: { zh: "回头看院门", en: "Look back to the gate" }
+- id: four
+  name: { zh: "抬褥子的四个人", en: "The four with the mat" }
+  size: { zh: "四个人抬着，一个人躺着", en: "Four people carry, and one lies on the mat" }
+  verses: [Mark 2:3, Luke 5:18]
+  about: { zh: "四个人来到院门口，抬着一个瘫痪的人。从他们身后往院子里看：屋门在石阶后面。人群中间还有路过去吗？", en: "Four people have come to the gate, carrying a man who is paralysed. Look past them into the courtyard. The door of the room is behind the steps. Is there a way to it through the crowd?" }
+  stated: { zh: "他们要把这个人带到耶稣面前。两卷书都没有说他们是谁，也没有说这个人叫什么名字", en: "They wanted to bring the man to Jesus. Neither book says who they were, or gives the man's name" }
+  guess: { zh: "他们停在院门口，怎样抬褥子，五个人的样子和衣服。院门的样子，门外别的人和驴，也是推测。人们常把这四个人看作他的朋友，经文没有写明", en: "That they stop at the gate, how they hold the mat, and how the five look and dress. The look of the gate, and the other people and the donkey outside it, are guesses too. People often think of the four as his friends. The text does not say" }
+  history:
+  - text: { zh: "马可用的词指穷人睡的简单铺盖，只够一个人躺。", en: "Mark's word for the mat means a poor person's simple bed, big enough for one." }
+    source: { label: { zh: "希腊文词典，BibleHub", en: "Greek lexicons, BibleHub" }, url: "https://biblehub.com/greek/2895.htm" }
+  - text: { zh: "路加在5:19用的词意思是小床。两个词指的都是很轻、拿得走的东西。", en: "Luke's word in 5:19 means a small bed. Both words point to something light that could be carried." }
+    source: { label: { zh: "较早的注释书，BibleHub", en: "Older commentaries, BibleHub" }, url: "https://biblehub.com/commentaries/luke/5-19.htm" }
+  check:
+    q: { zh: "哪一卷书写明了抬他的有几个人？", en: "Which book says how many people carried him?" }
+    options:
+    - { zh: "马可福音", en: "Mark" }
+    - { zh: "路加福音", en: "Luke" }
+    - { zh: "两卷都写明了", en: "Both of them" }
+    answer: 0
+    explain: { zh: "马可福音 2:3 说是四个人。路加福音 5:18 只说“有人”，没有写人数。", en: "Mark 2:3 says that there were four. Luke 5:18 says “men” and gives no number." }
+  go: { zh: "跟他们上石阶", en: "Follow them up the steps" }
+- id: steps
+  name: { zh: "上房顶的石阶", en: "The steps to the roof" }
+  size: { zh: "在这个模型里，房顶离地约 2.9 米", en: "In this model the roof is about 2.9 m above the ground" }
+  verses: [Luke 5:19]
+  about: { zh: "院子里有石阶通到房顶。看看石阶有多窄。四个人怎样走，才能让褥子保持平稳？", en: "Stone steps lead from the courtyard to the roof. See how narrow they are. How do the four keep the mat level?" }
+  stated: { zh: "因为人多，他们抬不进去，就上了房顶", en: "The crowd kept them from bringing him in, so they went up to the housetop" }
+  guess: { zh: "经文没有说他们从哪里上房顶，走石阶是推测。石阶的位置、宽窄和级数，四个人怎样抬着褥子上去，也是推测", en: "The text does not say how they got up, so the steps are a guess. So are the place, the width and the number of the steps, and the way the four carry the mat" }
+  history:
+  - text: { zh: "从院子里有石阶通到房顶。发掘的人从几处楼梯推算，这些平房的高度不大会超过3米。", en: "Stone steps led from the courtyard to the roof. From several of these staircases the excavator judged that the one-storey rooms were hardly more than 3 m high." }
+    source: { label: { zh: "洛弗雷达，迦百农的发掘者，1996 年", en: "Loffreda, excavator of Capernaum, 1996" }, url: "https://web.archive.org/web/19970124134506/http://www.christusrex.org/www1/ofm/sites/TScpvill.html" }
+  - text: { zh: "村里有一座房子，院子呈“L”形，约84平方米，里面有炉灶和一道楼梯。", en: "One house in the village had an L-shaped courtyard of about 84 square metres, with fireplaces and a staircase." }
+    source: { label: { zh: "洛弗雷达论民房，1996 年", en: "Loffreda on the houses, 1996" }, url: "https://web.archive.org/web/19970124134607/http://www.christusrex.org:80/www1/ofm/sites/TScphous.html" }
+  go: { zh: "上到房顶", en: "Step onto the roof" }
+- id: roof
+  name: { zh: "房顶", en: "The roof" }
+  size: { zh: "平的房顶，人可以走上去", en: "A flat roof that people can walk on" }
+  verses: [Deuteronomy 22:8, Acts 10:9]
+  about: { zh: "房顶的一角切开了，好让你看见里面。从下往上数：木梁、树枝、芦苇、泥。要从上面打开它，先碰到的是哪一层？", en: "One corner of the roof is cut away so that you can see inside it. Count the layers from the bottom: beams, branches, reeds, earth. If you open the roof from above, which layer do you meet first?" }
+  stated: { zh: "那时的人会上房顶，彼得在另一座城的房顶上祷告过。摩西的律法吩咐人，在新房子的房顶四围安栏杆", en: "People went up on their roofs, and Peter once prayed on one in another town. The law of Moses told people to put a railing around the roof of a new house" }
+  guess: { zh: "经文没有说这座房子的房顶用什么做，泥顶是推测。每一层的厚薄，木梁的数目，撑着梁的柱子，房顶的矮边，石滚子和放在这里的别的东西，都是推测", en: "The text does not say what this roof was made of, so the earth roof is a guess. So are the thickness of each layer, the number of beams, the posts that hold them up, the low edge around the roof, and the stone roller and other things lying here" }
+  history:
+  - text: { zh: "考古学家认为，这些房顶用木梁做架子，上面铺芦苇，再抹一层泥。压平晒干以后，房顶可以用来干轻活、睡觉、存放东西和晒农产品。", en: "Archaeologists think that these roofs had wooden beams, with reeds laid over them and a layer of mud on top. Once it was smooth and dry, the roof could be used for light work, sleeping, storage and drying crops." }
+    source: { label: { zh: "格雷，2014 年", en: "Grey, 2014" }, url: "https://rsc.byu.edu/ministry-peter-chief-apostle/simon-peter-capernaum-archaeological-survey-first-century-village" }
+  - text: { zh: "另一篇介绍说，房顶铺的是交叉的树枝，有时再抹上掺了草的泥。", en: "Another account describes tree branches laid crosswise, sometimes covered with earth mixed with straw." }
+    source: { label: { zh: "Bible Odyssey，《彼得的家》", en: "Bible Odyssey, Peter's House" }, url: "https://www.bibleodyssey.org/articles/peters-house/" }
+  - text: { zh: "这样的泥顶用石滚子压平压实。在这个地区的古代遗址里，考古队找到过这样的滚子。", en: "Earth roofs of this kind were pressed smooth with a stone roller. Rollers of this kind have been found at ancient sites in the region." }
+    source: { label: { zh: "《国际标准圣经百科全书》", en: "International Standard Bible Encyclopedia" }, url: "https://www.internationalstandardbible.com/H/house.html" }
+  go: { zh: "走到洞口", en: "Go to the opening" }
+- id: opening
+  name: { zh: "房顶的洞口", en: "The opening" }
+  size: { zh: "在这个模型里约 2 × 0.85 米", en: "About 2 × 0.85 m in this model" }
+  verses: [Mark 2:4, Luke 5:19]
+  about: { zh: "马可用的希腊词意思是“挖开”，路加写的是“从瓦间”。看看洞口的两边：四个人有没有弄断木梁？", en: "The Greek word in Mark means “dug out”, and Luke writes “through the tiles”. Look along both sides of the opening: did the four have to break a beam?" }
+  stated: { zh: "他们在耶稣所在的地方拆通了房顶，把这个人连褥子缒到当中，正在耶稣面前", en: "They opened the roof where Jesus was, and let the man down on his mat into the middle, in front of Jesus" }
+  guess: { zh: "洞口开在两根梁中间，所以梁都是完整的。洞口的大小，绳子，用什么挖，挖出来的土，都是推测。这里画的泥顶合乎马可的说法。照路加的说法，房顶也可能有瓦", en: "The opening lies between two beams, so no beam is broken. Its size, the ropes, the way they dug and the heap of earth are guesses. The earth roof shown here fits the word in Mark. From Luke's words, the roof may have had tiles" }
+  history:
+  - text: { zh: "马可用的希腊词意思是“挖开”。", en: "The Greek word in Mark means “dug out”." }
+    source: { label: { zh: "希腊文词典，BibleHub", en: "Greek lexicons, BibleHub" }, url: "https://biblehub.com/greek/1846.htm" }
+  - text: { zh: "在迦百农已经发掘的1世纪民房里，没有找到瓦。有学者认为，路加照他的读者熟悉的房子来写。", en: "No roof tiles were found in the first-century houses excavated at Capernaum. Some scholars think that Luke described the kind of roof his readers knew." }
+    source: { label: { zh: "格雷，2014 年", en: "Grey, 2014" }, url: "https://rsc.byu.edu/ministry-peter-chief-apostle/simon-peter-capernaum-archaeological-survey-first-century-village" }
+  - text: { zh: "也有人认为，应当照字面理解路加说的瓦：先拿开瓦，再挖开下面的泥。", en: "Others take Luke's tiles literally: the four first took away tiles, and then dug through the mud below." }
+    source: { label: { zh: "《剑桥圣经》旧注释，BibleHub", en: "Cambridge Bible (older commentary), BibleHub" }, url: "https://biblehub.com/commentaries/luke/5-19.htm" }
+  check:
+    q: { zh: "比一比这两节经文。哪一样东西只有路加提到？", en: "Compare the two verses. Which of these does only Luke mention?" }
+    options:
+    - { zh: "褥子", en: "The mat or cot" }
+    - { zh: "很多人", en: "The crowd" }
+    - { zh: "瓦", en: "The tiles" }
+    answer: 2
+    explain: { zh: "路加福音 5:19 说“从瓦间”。马可福音 2:4 说拆通了房顶，没有提到瓦。两处都写到人多，也都写到褥子。", en: "Luke 5:19 says “through the tiles”. Mark 2:4 says that they broke up the roof, and mentions no tiles. Both tell of the crowd and of the bed he lay on." }
+  go: { zh: "下到屋里", en: "Go down into the room" }
+- id: room
+  name: { zh: "屋里", en: "Inside the room" }
+  size: { zh: "在这个模型里约 5.8 × 6.45 米", en: "About 5.8 × 6.45 m in this model" }
+  verses: [Mark 2:5, Mark 2:6, Mark 2:7, Mark 2:9]
+  about: { zh: "抬头看，光从洞口照下来。上面有几个人在往下看？耶稣先说的是赦罪。他没有说，这个人瘫痪是因为犯了罪。", en: "Look up. Light falls through the opening. How many people are looking down? Jesus speaks first of forgiveness. He does not say that the man is paralysed because he sinned." }
+  stated: { zh: "耶稣看见“他们的信心”。有几个文士坐在那里，就是教导律法的人。他们心里议论，耶稣知道，就问他们哪一样容易（可 2:8-9）", en: "Jesus saw “their faith”. Some scribes, teachers of the law, were sitting there. Jesus knew what they were thinking, and he asked them which is easier (Mark 2:8-9)" }
+  guess: { zh: "屋子的大小借自村里的一间屋子，那是4世纪末改建以后的尺寸。有多少人也是推测：在耶稣面前留出4平方米空地，其余的地方每平方米站两个人，大约65人；站四个人，大约130人。各人的位置，灯，撑着梁的柱子，也都是推测。场景里没有画耶稣，你左后方的那个角落是留给他的位置", en: "The size is borrowed from a room in the village, measured as it was after a rebuilding in the late fourth century. The number of people is a guess too. With four square metres left open in front of Jesus, there is room for about 65 with two to a square metre, or about 130 with four. Their places, the lamp, and the posts under the beams are guesses too. Jesus is not shown. The corner behind you on the left is the place kept for him" }
+  history:
+  - text: { zh: "发掘的人公布过村里一间屋子的尺寸：里面约5.8米乘6.45米，大约37平方米。这是4世纪末改建以后的尺寸，当时北墙重砌了，另外三面还是旧墙。", en: "The excavators published the size of one room in the village: 5.8 by 6.45 m inside, about 37 square metres. This is its size after a rebuilding that they date to the late fourth century. The north wall was new then, and the other three walls were the old ones." }
+    source: { label: { zh: "洛弗雷达论改建的房子，1996 年", en: "Loffreda on the rebuilt house, 1996" }, url: "https://web.archive.org/web/19970124134624/http://www.christusrex.org/www1/ofm/sites/TScpdomu.html" }
+  - text: { zh: "那时常见的一种油灯是圆身的陶灯，灯嘴用刀修成。考古队在加利利的犹太村镇里找到很多。", en: "A common oil lamp of that time was a round clay lamp with a nozzle trimmed by knife. Many have been found in Jewish settlements in Galilee." }
+    source: { label: { zh: "黎凡特陶器资料库", en: "Levantine Ceramics Project" }, url: "https://www.levantineceramics.org/wares/936-wheel-made-knife-pared-herodian-lamps" }
+  check:
+    q: { zh: "耶稣先对躺在褥子上的人说了什么？", en: "What does Jesus say first to the man on the mat?" }
+    options:
+    - { zh: "他应当起来，回家去", en: "That he should get up and go home" }
+    - { zh: "他的罪赦了", en: "That his sins are forgiven" }
+    - { zh: "房顶应当修好", en: "That the roof must be repaired" }
+    answer: 1
+    explain: { zh: "马可福音 2:5 记下了这句话。耶稣这样说的时候，那个人还躺在褥子上。", en: "Mark 2:5 gives these words. When Jesus says them, the man is still lying on his mat." }
+  go: { zh: "看看后来怎样", en: "See what happens next" }
+- id: out
+  name: { zh: "走出去", en: "The way out" }
+  size: { zh: "众人让开了一条路", en: "The people have made way" }
+  verses: [Mark 2:11, Mark 2:12]
+  about: { zh: "耶稣这样说，是要叫他们知道，“人子在地上有赦罪的权柄”（可 2:10）。“人子”是他对自己的称呼。看看洞口底下的地上：少了什么？", en: "Jesus said this so that they would know that “the Son of Man has authority on earth to forgive sins” (Mark 2:10). “The Son of Man” is his name for himself. Look at the floor under the opening: what is no longer there?" }
+  stated: { zh: "那人起来，拿着褥子，当众人面前出去了。众人都惊奇，归荣耀与神", en: "The man got up, took the mat, and went out in front of them all. They were all amazed and glorified God" }
+  guess: { zh: "众人怎样让开路，走出去的人从背后看是什么样子。耶稣和医治的那一刻都没有画。这个模型借用了一座房子的尺寸，后来的基督徒把那座房子当作彼得的家来纪念。马可没有说这件事发生在谁家", en: "How the people made way, and how the man looks from behind as he leaves. Neither Jesus nor the moment of healing is shown. The model borrows its sizes from a house that later Christians honoured as Peter's home. Mark does not say in whose house this happened" }
+  history:
+  - text: { zh: "考古队在一座八角形教堂下面找到一座民房。它大约建于公元前1世纪或更早，1世纪的时候有人住在里面。后来的基督徒把它当作彼得的家来纪念。它是不是彼得的家，没有办法证明。", en: "Under an eight-sided church excavators found a house. It was built in about the first century BC or earlier, and people lived in it in the first century AD. Later Christians honoured it as Peter's home. Whether it was his cannot be proved." }
+    source: { label: { zh: "格雷，2014 年", en: "Grey, 2014" }, url: "https://rsc.byu.edu/ministry-peter-chief-apostle/simon-peter-capernaum-archaeological-survey-first-century-village" }
+  - text: { zh: "12世纪的一本书里有一段话说，彼得的家改成了教堂，主就是在那里医好了瘫痪的人。", en: "A book of the twelfth century says that Peter's house had become a church, and that the Lord healed the paralysed man there." }
+    source: { label: { zh: "梵蒂冈新闻网", en: "Vatican News" }, url: "https://www.vaticannews.va/en/church/news/2026-08/following-in-jesus-footsteps-capernaum-the-town-of-jesus.html" }
+  - text: { zh: "这段话可能来自4世纪的朝圣者埃格里亚，但是不能确定。", en: "The passage may come from Egeria, a pilgrim of the fourth century, but this is not certain." }
+    source: { label: { zh: "马格内斯，2024 年，第 67 页", en: "Magness, 2024, p. 67" }, url: "https://jodimagness.org/wp-content/uploads/2024/07/Ancient-Synagogues-in-Palestine.pdf" }
+  check:
+    q: { zh: "这个人是从房顶进来的。照马可福音 2:12，他怎样出去？", en: "The man came in through the roof. How did he leave, according to Mark 2:12?" }
+    options:
+    - { zh: "四个人把他抬出去", en: "The four carried him out" }
+    - { zh: "又从房顶出去", en: "He went back up through the roof" }
+    - { zh: "拿着褥子，当众人面前出去", en: "He took the mat and went out in front of everyone" }
+    answer: 2
+    explain: { zh: "马可福音 2:12 说，他起来，立刻拿着褥子，当众人面前出去了。", en: "Mark 2:12 says that he arose, took up the mat at once, and went out in front of them all." }
+  go: { zh: "从头再走一遍", en: "Start again" }
+lessons:
+  curious/119-the-paralysed-man: opening
+  curious/151-a-day-in-capernaum: courtyard
