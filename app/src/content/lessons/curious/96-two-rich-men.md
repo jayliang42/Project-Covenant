@@ -34,7 +34,7 @@ check:
       - { zh: "今夜你的生命就要结束", en: "Your life will be required tonight" }
       - { zh: "你的仓房盖得还不够大", en: "Your barns are still not big enough" }
     answer: 1
-    explain: { zh: "神说：“今夜必要你的灵魂；你所预备的要归谁呢？”（路 12:20）。财主计划了许多年，却没有想到这一点。", en: "God said, “tonight your soul is required of you. The things which you have prepared—whose will they be?” (Luke 12:20). The rich man had planned for many years and had not thought of this." }
+    explain: { zh: "神说：“今夜必要你的灵魂；你所预备的要归谁呢？”（路 12:20）。财主为以后的许多年作了打算，却没有想到这一点。", en: "God said, “tonight your soul is required of you. The things which you have prepared—whose will they be?” (Luke 12:20). The rich man had made plans for many years to come and had not thought of this." }
   - q: { zh: "讨饭的拉撒路躺在财主门口，想吃他桌子上掉下来的零碎。路加福音 16:19-21 说财主对拉撒路做了什么？", en: "The beggar Lazarus lay at a rich man's gate and longed for the crumbs from his table. What does Luke 16:19-21 say that the rich man did to him?" }
     section: 3
     options:
@@ -90,7 +90,7 @@ Then both men died. Angels carried Lazarus to the side of Abraham, the ancestor 
 
 ## 亚伯拉罕的回答 | What Abraham answered
 
-财主求亚伯拉罕打发拉撒路来，用一点水凉凉他的舌头（路 16:24）。亚伯拉罕说，财主生前享过福，拉撒路受过苦，现在拉撒路得安慰，财主受痛苦（路 16:25）。他又说，他们中间有深渊，谁也过不来（路 16:26）。<br>
+财主求亚伯拉罕打发拉撒路来，用一点水凉凉他的舌头（路 16:24）。亚伯拉罕说，财主生前享过福，拉撒路受过苦，现在拉撒路得安慰，财主受痛苦（路 16:25）。他又说，他们中间有深渊，两边的人都不能过去（路 16:26）。<br>
 The rich man asked Abraham to send Lazarus with a little water to cool his tongue (Luke 16:24). Abraham said that the rich man had received good things in his life and Lazarus bad things. Now Lazarus was comforted and the rich man was in anguish (Luke 16:25). He also said that a great gulf lay between them and that no one could cross it (Luke 16:26).
 
 财主又求他打发拉撒路去警告自己的五个弟兄（路 16:27-28）。亚伯拉罕说，他们有摩西和先知的话，就是圣经（路 16:29）。他们若不听，“就是有一个从死里复活的，他们也是不听劝”（路 16:31）。<br>

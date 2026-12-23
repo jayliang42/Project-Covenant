@@ -102,5 +102,5 @@ This owner paid no one less than he had promised. No employer may use the parabl
 
 ## 白白得来的 | A free gift
 
-耶稣说，天国就好像这个王，又好像这个家主（太 18:23，20:1）。仆人还不起债，王就免了他的债。工人只做了一小时，家主给了他一天的工钱。基督徒把神这样白白给人的好处叫作“恩典”。<br>
+耶稣说，天国就好像这个王，又好像这个家主（太 18:23，20:1）。仆人还不起债，王就免了他的债。最后来的工人只做了一小时，家主给了他们一天的工钱。基督徒把神这样白白给人的好处叫作“恩典”。<br>
 Jesus said that the Kingdom of Heaven is like this king and like this landowner (Matthew 18:23, 20:1). The servant could not pay, and the king forgave him. The last workers did one hour's work, and the owner gave them a day's pay. Christians call what God freely gives in this way “grace.”

@@ -44,7 +44,7 @@ check:
       - { zh: "飞鸟来了，把种子吃光了", en: "Birds come and eat it all" }
     answer: 1
     explain: { zh: "种子发芽渐长，“那人却不晓得如何这样”（可 4:27）。耶稣用它来说神的国。被飞鸟吃掉的种子在另一个比喻里（可 4:4）。", en: "The seed springs up and grows, “though he doesn’t know how” (Mark 4:27). Jesus uses it to speak of God's Kingdom. The seed that birds eat is in another parable (Mark 4:4)." }
-  - q: { zh: "耶稣讲了藏在地里的宝贝和重价的珠子两个比喻。两个人遇见宝物以前，有什么不同（太 13:44-46）？", en: "Jesus told of a treasure hidden in a field and of a pearl of great price. What was different about the two men before they found them (Matthew 13:44-46)?" }
+  - q: { zh: "耶稣讲了藏在地里的宝贝和重价的珠子两个比喻。两个人遇见宝物以前，经文说他们有什么不同（太 13:44-46）？", en: "Jesus told of a treasure hidden in a field and of a pearl of great price. What was different about the two men before they found them (Matthew 13:44-46)?" }
     section: 5
     options:
       - { zh: "只有买卖人是在寻找", en: "Only the merchant is said to be searching" }

@@ -75,7 +75,7 @@ A lawyer wanted to test Jesus. A lawyer here is someone who knew the law of Mose
 The lawyer answered that people should love God with all their heart, “and your neighbor as yourself” (Luke 10:27). Jesus said that he had answered correctly and told him to do this (Luke 10:28).
 
 律法师又问：“谁是我的邻舍呢？”（路 10:29）。耶稣就讲了一个故事。<br>
-The lawyer asked again, “Who is my neighbor?” (Luke 10:29). Jesus then told a story.
+Then the lawyer asked, “Who is my neighbor?” (Luke 10:29). Jesus then told a story.
 
 ## 从那边过去的两个人 | Two who passed by
 
