@@ -69,8 +69,8 @@ sources:
 
 ## 腓立比城和教会 | The city and the church
 
-腓立比在马其顿，原是一座希腊人的城，后来归马其顿王腓力二世，城名就从他来。主前 42 年的腓立比战役以后，罗马人在这里安置退伍军人，它成了罗马的殖民城。使徒行传说它是“马其顿这一方的头一个城，也是罗马的驻防城”（徒 16:12）。城里的人以罗马人的身份为荣，他们控告保罗时说，他在“传我们罗马人所不可受不可行的规矩”（徒 16:21）。<br>
-Philippi was in Macedonia. It was first a Greek town and was later taken over by Philip II of Macedon, from whom it took its name. After the battle of Philippi in 42 BC, the Romans settled veterans there, and it became a Roman colony. Acts calls it “a city of Macedonia, the foremost of the district, a Roman colony” (Acts 16:12). Its people were proud of being Roman; when they accused Paul, they said he was advocating “customs which it is not lawful for us to accept or to observe, being Romans” (Acts 16:21).
+腓立比在马其顿，原是一座希腊人的城，后来归马其顿王腓力二世，城名就从他来。主前 42 年的腓立比战役以后，罗马人在这里安置退伍军人，它成了罗马的殖民城。使徒行传说它是“马其顿这一方的头一个城，也是罗马的驻防城”（徒 16:12）。控告保罗的人自称是罗马人，说他在“传我们罗马人所不可受不可行的规矩”（徒 16:21）。<br>
+Philippi was in Macedonia. It was first a Greek town and was later taken over by Philip II of Macedon, from whom it took its name. After the battle of Philippi in 42 BC, the Romans settled veterans there, and it became a Roman colony. Acts calls it “a city of Macedonia, the foremost of the district, a Roman colony” (Acts 16:12). The men who accused Paul called themselves Romans and said he was advocating “customs which it is not lawful for us to accept or to observe, being Romans” (Acts 16:21).
 
 保罗大约在主后 49 或 50 年，第二次宣教旅程时来到这里。使徒行传 16 章记了卖紫色布的吕底亚信主，保罗和西拉被打下监，“约在半夜，保罗和西拉祷告，唱诗赞美神”（徒 16:25），后来禁卒一家也信了。这是马其顿省的第一间教会。腓立比教会后来一再供给保罗，保罗说：“除了你们以外，并没有别的教会供给我”（腓 4:15）。<br>
 Paul came here about AD 49 or 50, on his second missionary journey. Acts 16 tells how Lydia, a seller of purple cloth, came to faith; how Paul and Silas were beaten and jailed, and “about midnight Paul and Silas were praying and singing hymns to God” (Acts 16:25); and how the jailer's household believed. This was the first church in the province of Macedonia. The Philippian church later supported Paul again and again; he wrote, “No assembly shared with me in the matter of giving and receiving but you only” (Philippians 4:15).

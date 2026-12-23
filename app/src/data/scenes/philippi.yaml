@@ -1,0 +1,197 @@
+# A walk-through scene. Text for each stop, in walking order. Format and rules: app/tools/check_scenes.py.
+# `stated` is what the Bible text gives; `guess` is what the scene adds; `history` needs a source for every line.
+# The slave girl, the beating, wounds and baptism are not shown. Acts 16:27 is given by its number only, because its text names a method.
+# `here` begins after Paul has called. It has a `care` note, no question and no history line. Do not add a legal reason for the jailer's thought there.
+title: { zh: "腓立比的一夜", en: "A night in Philippi" }
+summary: { zh: "跟着《使徒行传》16:11-40 走一遍。保罗和西拉来到腓立比，被人抓住，拉到广场上，当夜关在监里。从城外的大路走到河边、广场和监狱，再走到天亮以后的街上。", en: "Follow Acts 16:11-40. Paul and Silas come to Philippi, are seized and brought to the forum, and spend the night in prison. Walk from the road outside the city to the river, the forum and the prison, and then to the street in the morning." }
+minutes: 9
+engine: philippi
+start: { zh: "从大路出发", en: "Start on the road" }
+above:
+  button: { zh: "俯瞰", en: "From above" }
+  note: { zh: "山、大路、城墙和广场画的是实线，它们的位置有依据。虚线圈的意思是位置不知道：河边祷告的地方、监狱和两座房子都是这样。点名字可以过去。", en: "Firm lines show what has a known place: the hill, the road, the walls and the forum. A dashed ring means that the place is not known. The place of prayer by the river, the prison and the two houses have such a ring. Tap a name to go there." }
+stations:
+- id: city
+  name: { zh: "城外的大路", en: "The road to the city" }
+  size: { zh: "腓立比，在马其顿", en: "Philippi, in Macedonia" }
+  verses: [Acts 16:11, Acts 16:12]
+  about: { zh: "保罗在夜间的异象里看见一个马其顿人，那人求他过去帮助他们（徒 16:9）。所以他和同伴坐船过海，来到这里。看看城的四周：哪一边是山，哪一边是平地？", en: "In a vision at night Paul saw a man of Macedonia, who begged him to come over and help (Acts 16:9). So Paul and his companions crossed the sea and came here. Look around the city: on which side is the hill, and on which side is the plain?" }
+  stated: { zh: "他们从特罗亚开船，经过撒摩特喇到尼亚坡里，再来到腓立比，在城里住了几天。经文把腓立比叫作“罗马的驻防城”，意思就是罗马殖民城", en: "They sailed from Troas by way of Samothrace to Neapolis, went on to Philippi, and stayed in the city for some days. Acts calls Philippi a Roman colony" }
+  guess: { zh: "城墙和城门的样子，路上有哪些人，路面上的车辙，路边坟墓的样子和数目，下午的光。经文没有说他们从哪个门进城。尼亚坡里在东边，所以这里画的是城的东边", en: "The look of the walls and the gate, who is on the road, the wheel ruts, the look and number of the tombs, and the afternoon light. Acts does not say by which gate they came in. Neapolis lies to the east, so the scene shows the east side of the city" }
+  history:
+  - text: { zh: "罗马人修的埃格纳提亚大道穿过腓立比城，通到海边的尼亚坡里。", en: "The Via Egnatia, a Roman road, ran through the city of Philippi and on to the port of Neapolis." }
+    source: { label: { zh: "希腊文化部", en: "Greek Ministry of Culture" }, url: "https://culturalegnatia.culture.gov.gr/en/route-stops/philippoi/" }
+  - text: { zh: "公元前42年的大战以后，安东尼把腓立比改成罗马殖民城，让许多罗马移民和退伍兵住进来。", en: "After the battle of 42 BC Mark Antony made Philippi a Roman colony and settled many Roman colonists and veterans there." }
+    source: { label: { zh: "希腊文化部", en: "Greek Ministry of Culture" }, url: "https://culturalegnatia.culture.gov.gr/en/route-stops/philippoi/" }
+  - text: { zh: "腓立比的城墙长约3.5公里，修了好几次。希腊文化部的一个网页说，今天的城墙主要修于4世纪，晚于保罗。", en: "The city walls of Philippi are about 3.5 km long and were rebuilt several times. By one Greek Ministry of Culture page, their main phase dates from the fourth century AD, later than Paul." }
+    source: { label: { zh: "希腊文化部", en: "Greek Ministry of Culture" }, url: "https://culturalegnatia.culture.gov.gr/en/route-stops/philippoi/" }
+  - text: { zh: "腓立比从前叫“克里尼得斯”，意思是“泉水”，因为城边的山脚下有许多泉。城南是一大片沼泽。", en: "Philippi was once called Crenides, “springs”, because many springs rise around its hill. To the south lay a great marsh." }
+    source: { label: { zh: "Livius 古代史网站", en: "Livius, on ancient history" }, url: "https://www.livius.org/articles/battle/philippi-42-bce/" }
+  - text: { zh: "出了城的东门和西门，大道两旁都有罗马时代的坟墓。", en: "Outside both the east and the west walls, Roman tombs lined the road." }
+    source: { label: { zh: "希腊文化部", en: "Greek Ministry of Culture" }, url: "https://culturalegnatia.culture.gov.gr/en/route-stops/philippoi/" }
+  go: { zh: "到河边去", en: "Go to the river" }
+- id: river
+  name: { zh: "河边", en: "By the river" }
+  size: { zh: "在城门外。经文没有写是哪一条河", en: "Outside the city gate. Acts does not say which river it was" }
+  verses: [Acts 16:13, Acts 16:14, Acts 16:15]
+  about: { zh: "安息日，保罗和同伴出了城门，来到河边。有些妇女聚在那里，他们就对她们讲道。看看保罗和同伴：他们是站着讲，还是坐着讲？", en: "On the Sabbath Paul and his companions went out of the city gate to a riverside, and spoke to the women who had come together there. Look at Paul and his companions: do they stand or sit as they speak?" }
+  stated: { zh: "吕底亚是推雅推喇城的人，卖紫色布，素来敬拜神。主开导她的心，叫她留心听保罗的话。她和她一家领了洗，她又请他们到她家里住", en: "Lydia came from the city of Thyatira, sold purple, and worshiped God. The Lord opened her heart to listen to Paul. She and her household were baptized, and she asked them to come and stay in her house" }
+  guess: { zh: "是哪一条河，离城多远，河岸和树的样子，有多少妇女，她们穿什么，吕底亚坐在哪里", en: "Which river it was and how far from the city, the look of the bank and the trees, how many women there are, what they wear, and where Lydia sits" }
+  history:
+  - text: { zh: "经文没有写河的名字。照传统，地点在城西的一条河边。", en: "Acts does not name the river. Tradition puts the place on a river west of the city." }
+    source: { label: { zh: "HolyLandPhotos 图片资料库", en: "HolyLandPhotos archive" }, url: "https://holylandphotos.org/photos/GNMTPP10" }
+  - text: { zh: "那里纪念吕底亚的露天洗礼池是现代的，1970年代初才动工。", en: "The open-air baptistery that honours Lydia there is modern. Work on it began in the early 1970s." }
+    source: { label: { zh: "东正教时报", en: "Orthodox Times" }, url: "https://orthodoxtimes.com/lydia-the-first-european-christian/" }
+  - text: { zh: "有一位历史学家认为，那个祷告的地方大概在露天，在城门外。对犹太信仰有兴趣的人安息日在那里聚会。", en: "One historian thinks that the place of prayer was probably in the open air outside the city gate, where people drawn to the Jewish faith met on the Sabbath." }
+    source: { label: { zh: "布雷拉兹，2018 年，第 164 页", en: "Brélaz, 2018, p. 164" }, url: "https://www.sbl-site.org/wp-content/uploads/2025/05/9780884143369_txt.pdf" }
+  - text: { zh: "腓立比已知最早提到犹太会堂的碑文，刻于3到4世纪，比保罗晚得多。这不能说明保罗的时候那里没有犹太人。", en: "The earliest known inscription at Philippi that mentions a synagogue dates from the third or fourth century, long after Paul. This does not show that there were no Jews there in his time." }
+    source: { label: { zh: "哈里森，2018 年，第 43 页", en: "Harrison, 2018, p. 43" }, url: "https://www.sbl-site.org/wp-content/uploads/2025/05/9780884143369_txt.pdf" }
+  - text: { zh: "约瑟夫抄下一份法令：哈利卡纳苏斯城准许犹太人照祖先的习惯，在海边设祷告的地方。", en: "Josephus copies a decree in which the city of Halicarnassus lets Jews have their places of prayer by the sea, as their forefathers did." }
+    source: { label: { zh: "约瑟夫《犹太古史》14.10.23", en: "Josephus, Antiquities 14.10.23" }, url: "https://www.gutenberg.org/cache/epub/2848/pg2848.txt" }
+  - text: { zh: "2世纪末，帖撒罗尼迦的一个紫色染匠行会为一个推雅推喇人立了碑。推雅推喇就是吕底亚的家乡。", en: "In the late second century a guild of purple dyers at Thessalonica set up a memorial for a man from Thyatira, the home town of Lydia." }
+    source: { label: { zh: "希腊罗马社团碑文集", en: "Associations in the Greco-Roman World" }, url: "https://philipharland.com/greco-roman-associations/?p=2465" }
+  check:
+    q: { zh: "吕底亚领了洗以后，请保罗和同伴做什么？", en: "What did Lydia ask Paul and his companions to do after she was baptized?" }
+    options:
+    - { zh: "坐船回特罗亚去", en: "Sail back to Troas" }
+    - { zh: "到她家里来住", en: "Come and stay in her house" }
+    - { zh: "在河边盖一座房子", en: "Build a house by the river" }
+    answer: 1
+    explain: { zh: "使徒行传 16:15 记下了她的邀请。保罗和西拉出监以后，又到她家里去（徒 16:40）。", en: "Acts 16:15 gives her invitation. After Paul and Silas left the prison, they went to her house again (Acts 16:40)." }
+  go: { zh: "到城里的广场去", en: "Go to the forum in the city" }
+- id: forum
+  name: { zh: "城里的广场", en: "The forum" }
+  size: { zh: "铺了石地的广场，比今天看到的小", en: "A paved square, smaller than the one seen today" }
+  verses: [Acts 16:16, Acts 16:19, Acts 16:20, Acts 16:21, Acts 16:22]
+  about: { zh: "有一个使女被巫鬼所附，主人们用她占卜，赚了许多钱。保罗奉耶稣基督的名吩咐那鬼出来，鬼就出来了（徒 16:18）。经文没有说她后来怎样，这里也没有画她。她的主人们把保罗和西拉拉到广场上去见官长。看看地上那一行铜字：它有多长？", en: "A slave girl had a spirit of divination, and her masters made much money from her fortune telling. Paul commanded the spirit in the name of Jesus Christ to come out of her, and it did (Acts 16:18). Acts does not say what became of her, and she is not shown here. Her masters dragged Paul and Silas to the forum, before the magistrates. Look at the line of bronze letters in the floor: how long is it?" }
+  stated: { zh: "主人们见得利的指望没有了，就揪住保罗和西拉。他们告状的话里没有提到钱。他们先说这两个人是犹太人，又说他们骚扰这城。众人也起来攻击这两个人，官长吩咐用棍打他们。他们挨了许多棍（徒 16:23），事先没有经过审判（徒 16:37）", en: "The masters seized Paul and Silas when they saw that their hope of gain was gone. The charge they brought does not mention money. They began by saying that the two men were Jews, and said that they were disturbing the city. The crowd turned on the two men too, and the magistrates ordered them to be beaten with rods. They were given many stripes (Acts 16:23), without a trial (Acts 16:37)" }
+  guess: { zh: "广场的大小，四周的房子，官长站在哪里，围着多少人，有几个拿棍的人。那一行铜字在哪一处，朝哪一边，写的是什么，也不知道，所以画成读不出来的笔画。像有几座，是什么样子，也是推测。打人的场面没有画", en: "The size of the square, the buildings around it, where the magistrates stand, how many people there are, and how many men carry rods. The exact spot, the direction and the words of the bronze line are not known to us, so the scene draws strokes that cannot be read. The number and look of the statues are guesses too. The beating is not shown" }
+  history:
+  - text: { zh: "2世纪的罗马法学家盖尤斯写道，奴隶得到的一切财物都归主人。", en: "The Roman jurist Gaius, writing in the second century, said that whatever a slave acquired belonged to the master." }
+    source: { label: { zh: "盖尤斯《法学阶梯》，第 52 节", en: "Gaius, Institutes, section 52" }, url: "https://constitution.org/2-Authors/sps/sps01_2-1.htm" }
+  - text: { zh: "腓立比第一座成规模的广场，建于1世纪的第二个二十五年，可能是在克劳狄皇帝的时候（41至54年）。有一位历史学家说，保罗来的时候，广场才新建成不久。", en: "The first monumental forum of Philippi was built in the second quarter of the first century, perhaps under the emperor Claudius (AD 41-54). One historian says that it was brand-new when Paul came." }
+    source: { label: { zh: "布雷拉兹，2018 年，第 156 页", en: "Brélaz, 2018, p. 156" }, url: "https://www.sbl-site.org/wp-content/uploads/2025/05/9780884143369_txt.pdf" }
+  - text: { zh: "2世纪的广场，中间的空地比第一座广场的大。", en: "The open square of the second-century forum was larger than that of the first one." }
+    source: { label: { zh: "哈里森，2018 年，第 6 页", en: "Harrison, 2018, p. 6" }, url: "https://www.sbl-site.org/wp-content/uploads/2025/05/9780884143369_txt.pdf" }
+  - text: { zh: "保罗来以前不久，广场铺了石地，地面上嵌了一行铜字，长近20米，每个字母高62厘米，记念主持铺地的人。今天只剩下固定铜字的小孔。", en: "Shortly before Paul's visit the forum was paved. A line of bronze letters, nearly 20 m long and each 62 cm high, was set in the floor to record the man who had it paved. Only the holes that held the letters are left." }
+    source: { label: { zh: "布雷拉兹，2018 年，第 157 页", en: "Brélaz, 2018, p. 157" }, url: "https://www.sbl-site.org/wp-content/uploads/2025/05/9780884143369_txt.pdf" }
+  - text: { zh: "广场的东北角立着克劳狄皇帝和他亲属的像。", en: "In the north-east corner of the forum stood statues of the emperor Claudius and members of his family." }
+    source: { label: { zh: "布雷拉兹，2018 年，第 158 页", en: "Brélaz, 2018, p. 158" }, url: "https://www.sbl-site.org/wp-content/uploads/2025/05/9780884143369_txt.pdf" }
+  - text: { zh: "今天到腓立比，看得最清楚的是2世纪下半叶重建的广场，比保罗晚一百多年。", en: "The forum that visitors can make out best at Philippi today was rebuilt in the later second century, more than a hundred years after Paul." }
+    source: { label: { zh: "卡巴内斯的书评，第 477 页", en: "Review by Cabanes, p. 477" }, url: "https://sites.uclouvain.be/antclas/AC_2015_cr/Cabanes_SeveWeber.pdf" }
+  - text: { zh: "殖民城的最高官长有两位。使徒行传用一个希腊词称呼他们，一位研究腓立比的历史学家认为这个词译得准确。", en: "The highest officials of the colony were two men called duumvirs. Acts uses a Greek title for them, and a historian of Philippi judges it a proper translation." }
+    source: { label: { zh: "布雷拉兹，2018 年，第 168、170 页", en: "Brélaz, 2018, pp. 168 and 170" }, url: "https://www.sbl-site.org/wp-content/uploads/2025/05/9780884143369_txt.pdf" }
+  - text: { zh: "保罗和西拉站在广场的哪一处见官长，今天不能确定。有一位历史学家认为，也许是在广场西边的一座公家房子里。广场北边的讲台，是从2世纪的广场知道的，所以这里没有画。", en: "Where in the forum Paul and Silas stood before the magistrates is uncertain. One historian thinks that it was perhaps in a public building on the west side. The speakers' platform on the north side is known from the forum of the second century, so it is not shown here." }
+    source: { label: { zh: "布雷拉兹，2018 年，第 156、170 页", en: "Brélaz, 2018, pp. 156 and 170" }, url: "https://www.sbl-site.org/wp-content/uploads/2025/05/9780884143369_txt.pdf" }
+  - text: { zh: "在西班牙的一座罗马殖民城，公元前44年的法规让两位最高官长各有两名执棍的随从。腓立比有几名，不知道。", en: "In a Roman colony in Spain, a charter of 44 BC gave each of the two chief magistrates two lictors, the attendants who carried rods. How many there were at Philippi is not known." }
+    source: { label: { zh: "乌尔索法规，第 62 条", en: "Charter of Urso, chapter 62" }, url: "https://avalon.law.yale.edu/ancient/charter_of_urso.asp" }
+  - text: { zh: "和合本里的“差役”（徒 16:35），希腊文的意思是“执棍的人”。", en: "The “sergeants” of Acts 16:35 are “rod-bearers” in Greek, the word used for lictors." }
+    source: { label: { zh: "希腊文词典，BibleHub", en: "Greek lexicons, BibleHub" }, url: "https://biblehub.com/greek/4465.htm" }
+  go: { zh: "进监狱", en: "Enter the prison" }
+- id: midnight
+  name: { zh: "半夜的内监", en: "The inner prison at midnight" }
+  size: { zh: "经文没有写监狱的样子和大小", en: "Acts does not say what the prison looked like" }
+  verses: [Acts 16:23, Acts 16:24, Acts 16:25]
+  about: { zh: "监门都关着。保罗和西拉挨了许多棍，两脚上了木狗。他们在祷告，唱诗赞美神。把灯调亮一点，往暗处看：还有谁在听？", en: "All the doors are shut. Paul and Silas have been given many stripes, and their feet are in the stocks. They are praying and singing hymns to God. Turn up the lamp and look into the dark: who else is listening?" }
+  stated: { zh: "官长嘱咐禁卒严紧看守，禁卒就把两个人下在内监里。约在半夜，他们祷告唱诗，众囚犯侧耳而听", en: "The magistrates told the jailer to keep the two men safely, and he put them in the inner prison. About midnight they were praying and singing, and the prisoners were listening to them" }
+  guess: { zh: "这座监狱是推测出来的：墙，门，灯，木狗的形状，两个人坐着的姿势，有多少囚犯，他们关在哪里。受的伤没有画", en: "This prison is a guess: the walls, the doors, the lamp, the shape of the stocks, how the two men sit, how many other prisoners there are, and where they are kept. The wounds are not shown" }
+  dial: { zh: "把灯调亮", en: "Turn up the lamp" }
+  history:
+  - text: { zh: "罗马建筑师维特鲁威写道，国库、监狱和议事厅应当挨着广场。腓立比的监狱没有找到。", en: "The Roman architect Vitruvius wrote that the treasury, the prison and the senate house should stand next to the forum. The prison of Philippi has not been found." }
+    source: { label: { zh: "维特鲁威《建筑十书》第五书第 2 章", en: "Vitruvius, On Architecture, Book V, chapter 2" }, url: "https://www.gutenberg.org/cache/epub/20239/pg20239.txt" }
+  - text: { zh: "今天在腓立比叫作“保罗监狱”的地方，原来是罗马时代的蓄水池。中世纪在上面建了一座小教堂，墙上画了保罗的故事。", en: "The place shown at Philippi today as Paul's prison was a cistern of the Roman period. In the Middle Ages a chapel was built over it, with wall paintings of Paul's story." }
+    source: { label: { zh: "希腊文化部", en: "Greek Ministry of Culture" }, url: "https://culturalegnatia.culture.gov.gr/en/route-stops/philippoi/" }
+  - text: { zh: "203年，基督徒珀佩图阿在北非坐牢，留下一篇自述。她说从来没有见过那样的黑暗，又说那里又热又挤。", en: "Perpetua, a Christian imprisoned in North Africa in 203, left an account of it. She wrote that she had never known such darkness, and that it was hot and crowded." }
+    source: { label: { zh: "珀佩图阿的自述，第 1 章", en: "Account of Perpetua, chapter 1" }, url: "https://www.newadvent.org/fathers/0324.htm" }
+  - text: { zh: "2世纪的一篇演说练习描写公家的监狱：用大石块砌成，只从窄缝里透进一点光。", en: "A practice speech of the second century describes a public prison built of huge stone blocks, with only a faint light through narrow openings." }
+    source: { label: { zh: "莱特尼和拉森，2021 年，第 84 页", en: "Letteney and Larsen, 2021, p. 84" }, url: "https://history.washington.edu/sites/history/files/documents/research/Letteney%20and%20Larsen%20-%202021%20-%20A%20Roman%20Military%20Prison%20at%20Lambaesis.pdf" }
+  - text: { zh: "庞贝的角斗士营房里出土过一副脚枷，固定在木板上。一根横杆穿过几个环，用锁锁住。人只能躺着，或者很不舒服地坐着。", en: "Stocks were found in the gladiators' barracks at Pompeii, fastened to a board. A bar passed through rings and was locked. The men held in them could only lie down or sit uncomfortably." }
+    source: { label: { zh: "毛《庞贝》，第 163 页", en: "Mau, Pompeii, p. 163" }, url: "https://www.gutenberg.org/cache/epub/42715/pg42715.txt" }
+  - text: { zh: "使徒行传 16:24 的“木狗”，希腊文只是“木头”，没有说是什么形状。", en: "The word for “stocks” in Acts 16:24 is “wood” in Greek. It does not tell the shape." }
+    source: { label: { zh: "希腊文词典，BibleHub", en: "Greek lexicons, BibleHub" }, url: "https://biblehub.com/greek/3586.htm" }
+  - text: { zh: "囚犯常要靠亲友送吃的。琉善讲过一个故事：一个人做搬运工挣钱，供养牢里的朋友，也打点禁卒，夜里睡在监狱门口。", en: "Prisoners often depended on family and friends for food. Lucian tells a story of a man who worked as a porter to pay for his friend's needs in prison and to please the jailer, and who slept by the prison door at night." }
+    source: { label: { zh: "莱特尼和拉森，2021 年，第 83、90 页", en: "Letteney and Larsen, 2021, pp. 83 and 90" }, url: "https://history.washington.edu/sites/history/files/documents/research/Letteney%20and%20Larsen%20-%202021%20-%20A%20Roman%20Military%20Prison%20at%20Lambaesis.pdf" }
+  - text: { zh: "2世纪初，普林尼在庇推尼当总督，问皇帝图拉真，该用公家的奴隶还是用士兵看守监狱。皇帝回答：照那个行省的旧例，用公家的奴隶。腓立比的禁卒是什么身份，经文没有写。", en: "In the early second century Pliny, governor of Bithynia, asked the emperor Trajan whether public slaves or soldiers should guard the prisons. Trajan told him to keep to the custom of that province and use public slaves. Acts does not say what position the jailer of Philippi had." }
+    source: { label: { zh: "普林尼和图拉真的通信，第 30、31 封", en: "Pliny and Trajan, letters 30 and 31" }, url: "https://www.gutenberg.org/cache/epub/2811/pg2811.txt" }
+  check:
+    q: { zh: "照使徒行传 16:25，保罗和西拉唱诗的时候，谁在听？", en: "Who was listening while Paul and Silas sang, according to Acts 16:25?" }
+    options:
+    - { zh: "两位官长", en: "The two magistrates" }
+    - { zh: "使女的主人们", en: "The slave girl's masters" }
+    - { zh: "别的囚犯", en: "The other prisoners" }
+    answer: 2
+    explain: { zh: "使徒行传 16:25 说，约在半夜，众囚犯侧耳而听。", en: "Acts 16:25 says that about midnight the prisoners were listening to them." }
+  go: { zh: "地震动了（画面会晃）", en: "The ground shakes (the picture moves)" }
+- id: quake
+  name: { zh: "地震", en: "The earthquake" }
+  size: { zh: "经文没有写监狱的样子和大小", en: "Acts does not say what the prison looked like" }
+  verses: [Acts 16:26]
+  about: { zh: "忽然，地大震动，连监牢的地基都摇动了。试一试震动小的时候和大的时候。再看看每一道门：有没有一道还关着？", en: "Suddenly there is a great earthquake, and even the foundations of the prison shake. Try a weak shaking and a strong one. Then look at every door: is any of them still shut?" }
+  stated: { zh: "监门立刻全开，众囚犯的锁链也都松开了。经文没有说震动了多久，也没有提到有人受伤", en: "At once all the doors were opened, and everyone's bonds were loosened. Acts does not say how long the shaking lasted, and it does not mention that anyone was hurt" }
+  guess: { zh: "震动的样子和大小，落下来的灰，门怎样打开，囚犯原来怎样被锁着", en: "How the shaking looks and how strong it is, the falling dust, how the doors open, and how the prisoners had been bound" }
+  dial: { zh: "调震动的大小", en: "Set the strength of the shaking" }
+  history:
+  - text: { zh: "塞涅卡和保罗同时代。他在大约63年写道，头一年亚该亚和马其顿遭了灾，有城被地震震倒。这是另一次地震，比保罗到腓立比晚十多年。在使徒行传以外，我们没有找到记载公元50年前后腓立比地震的资料。", en: "Seneca, who lived at the same time as Paul, wrote in about AD 63 that disaster had struck Achaia and Macedonia the year before, and that earthquakes had overturned cities there. This was another earthquake, more than ten years after Paul was at Philippi. We found no record outside Acts of an earthquake at Philippi about AD 50." }
+    source: { label: { zh: "塞涅卡《自然问题》第六卷第 1 章和第七卷", en: "Seneca, Natural Questions, Book VI, chapter 1, and Book VII" }, url: "https://www.gutenberg.org/cache/epub/76392/pg76392.txt" }
+  go: { zh: "往下走", en: "Go on" }
+- id: here
+  name: { zh: "“我们都在这里”", en: "“We are all here”" }
+  size: { zh: "经文没有写监狱的样子和大小", en: "Acts does not say what the prison looked like" }
+  care: { zh: "这一站说到一个人想结束自己的生命，后来有人叫住了他。你可以跳过这一站。如果你也有这样的念头，请现在就告诉一个信任的人，请他陪着你，并且联系当地的紧急服务或危机热线。", en: "This stop tells of a man who wanted to end his life, and of someone who called out to him in time. You can leave this stop out. If you have such thoughts yourself, tell someone you trust now, ask that person to stay with you, and contact your local emergency services or a crisis line." }
+  verses: [Acts 16:28, Acts 16:29, Acts 16:30, Acts 16:31, Acts 16:32]
+  about: { zh: "禁卒醒来，看见监门全开，以为囚犯都逃走了，就想结束自己的生命（徒 16:27）。他想错了，人都还在。保罗大声喊：“不要伤害自己！我们都在这里。”禁卒叫人拿灯来，跑进去，战战兢兢地俯伏在保罗和西拉面前。他领他们出来，问：“二位先生，我当怎样行才可以得救？”他们把主的道讲给他和他全家听。", en: "The jailer woke, saw the prison doors open and thought that the prisoners had escaped. He was about to end his life (Acts 16:27). He was mistaken: they were all there. Paul called in a loud voice, “Don't harm yourself, for we are all here!” The jailer called for lights, ran in, and fell down trembling before Paul and Silas. He brought them out and asked, “Sirs, what must I do to be saved?” They spoke the word of the Lord to him and to all who were in his house." }
+  stated: { zh: "保罗大声呼叫，禁卒叫人拿灯来，进去俯伏在两个人面前。保罗和西拉回答了他的问题。经文没有说众囚犯为什么都没有走", en: "Paul cried out, and the jailer called for lights, went in and fell down before the two men. Paul and Silas answered his question. Acts does not say why none of the prisoners had left" }
+  guess: { zh: "有几盏灯，谁拿着灯，各人在哪里。场景从保罗喊过以后开始", en: "How many lamps there are, who carries them, and where each person is. The scene begins after Paul has called out" }
+  dial: { zh: "把灯一盏一盏拿进来", en: "Bring in the lamps, one after another" }
+  go: { zh: "到禁卒家里去", en: "Go to the jailer's house" }
+- id: house
+  name: { zh: "禁卒的家", en: "The jailer's house" }
+  size: { zh: "经文没有写这座房子的样子和位置", en: "Acts does not say what the house looked like or where it stood" }
+  verses: [Acts 16:33, Acts 16:34]
+  about: { zh: "当夜，禁卒洗了两个人的伤，他和属乎他的人都受了洗。然后他领他们上自己家里去，给他们摆上饭。从院子往上走：水盆放在哪里，饭又摆在哪里？", en: "That same night the jailer washed the wounds of the two men, and he and all his household were baptized. Then he brought them up into his house and set food before them. Go up from the yard: where is the basin, and where is the food?" }
+  stated: { zh: "先洗伤，再受洗，然后上到家里吃饭。他和全家因为信了神，都很喜乐。经文没有写家里有哪些人", en: "First came the washing, then the baptism, and then the meal up in the house. He and all his household rejoiced because they had believed in God. Acts does not say who belonged to the household" }
+  guess: { zh: "院子，水盆和水罐，楼梯，楼上的屋子，家里有多少人，桌上有什么。院子和楼上是前后两个时刻，滑块停在中间时会同时看见，所以同样的人出现两次。受洗的那一刻没有画", en: "The yard, the basin and the jar, the stairs, the upper room, how many people are in the family, and what is on the table. The yard and the upper room are two moments, one after the other. With the slider halfway you see both, so the same people appear twice. The baptism is not shown" }
+  dial: { zh: "从院子上到饭桌", en: "From the yard up to the table" }
+  history:
+  - text: { zh: "哈佛艺术博物馆有一盏那个时代的罗马陶灯，来自北非的迦太基，长约9厘米。", en: "The Harvard Art Museums have a Roman clay lamp of that period from Carthage in North Africa. It is about 9 cm long." }
+    source: { label: { zh: "哈佛艺术博物馆", en: "Harvard Art Museums" }, url: "https://harvardartmuseums.org/collections/object/175533" }
+  check:
+    q: { zh: "禁卒给保罗和西拉摆上饭以前，先为他们做了什么？", en: "What did the jailer do for Paul and Silas before he set food before them?" }
+    options:
+    - { zh: "洗了他们的伤", en: "He washed their wounds" }
+    - { zh: "送他们出了城", en: "He took them out of the city" }
+    - { zh: "替他们去见官长", en: "He went to the magistrates for them" }
+    answer: 0
+    explain: { zh: "使徒行传 16:33 说到洗伤，16:34 说到摆饭。先前，他把他们的两脚上了木狗（徒 16:24）。", en: "Acts 16:33 tells of the washing, and 16:34 of the meal. Earlier he had fastened their feet in the stocks (Acts 16:24)." }
+  go: { zh: "等到天亮", en: "Wait for the morning" }
+- id: morning
+  name: { zh: "天亮以后", en: "In the morning" }
+  size: { zh: "从监狱到吕底亚的家，经文没有写怎么走", en: "Acts does not describe the way from the prison to Lydia's house" }
+  verses: [Acts 16:35, Acts 16:37, Acts 16:38, Acts 16:39, Acts 16:40]
+  about: { zh: "天亮了，官长打发差役来说，可以释放那两个人。保罗不肯这样走。他要官长自己来领他们出去。看看监狱门口：是谁来了？", en: "When it was day, the magistrates sent word that the two men could go. Paul would not leave in that way. He wanted the magistrates to come themselves and bring them out. Look at the door of the prison: who has come?" }
+  stated: { zh: "官长听见他们是罗马人，就害怕了。他们来劝保罗和西拉，领他们出监，请他们离开那城。两个人先到吕底亚家里，见了弟兄们，劝慰他们，然后才走", en: "The magistrates were afraid when they heard that the two were Romans. They came and begged them, brought them out, and asked them to leave the city. The two men first went to Lydia's house, saw the brothers and encouraged them, and then left" }
+  guess: { zh: "街道，监狱的门，吕底亚家的门，街上有哪些人，街上掉下来的碎瓦，灰色的晨光。这里把两座房子画在一条街上，好让你走过去", en: "The street, the door of the prison, the door of Lydia's house, who is in the street, the broken roof tiles in the street, and the grey morning light. The scene puts both buildings on one street so that you can walk from one to the other" }
+  history:
+  - text: { zh: "有一位历史学家认为，保罗说得合乎罗马法：没有审判，不可以打罗马公民，也不可以把他下监。", en: "One historian judges that Paul was right in Roman law. A Roman citizen could not be beaten or put in prison without a trial." }
+    source: { label: { zh: "布雷拉兹，2018 年，第 172 页", en: "Brélaz, 2018, p. 172" }, url: "https://www.sbl-site.org/wp-content/uploads/2025/05/9780884143369_txt.pdf" }
+  - text: { zh: "334年，一个从波尔多来的朝圣者从耶路撒冷回去，路过腓立比，记下这是保罗和西拉坐过牢的城。", en: "In 334 a pilgrim from Bordeaux passed through Philippi on the way back from Jerusalem and noted it as the city where Paul and Silas had been in prison." }
+    source: { label: { zh: "里佐斯论腓立比", en: "Rizos on Philippi" }, url: "https://ora.ox.ac.uk/objects/uuid:ed5cbb78-172f-4c3f-994b-45f47e2f5c73/files/rdj52w474s" }
+  check:
+    q: { zh: "保罗要谁来领他们出监？", en: "Who did Paul say should come and bring them out of prison?" }
+    options:
+    - { zh: "吕底亚和她一家", en: "Lydia and her household" }
+    - { zh: "官长自己", en: "The magistrates themselves" }
+    - { zh: "使女的主人们", en: "The slave girl's masters" }
+    answer: 1
+    explain: { zh: "使徒行传 16:37 记下了保罗的话。他说，他们是罗马人，没有定罪就在众人面前挨了打。", en: "Acts 16:37 gives Paul's words. He said that they were Romans and had been beaten in public without a trial." }
+  go: { zh: "从头再走一遍", en: "Start again" }
+lessons:
+  curious/71-philippi: city
+  deeper/513-acts-16: city
+  deeper/12-pauls-cities: city
+  deeper/70-guide-philippians: city
+  curious/45-early-believers: river
+  deeper/412-god-fearers: river
+  new/46-singing-together: midnight
+  deeper/312-the-song-thread: midnight
+  deeper/403-roman-citizenship: morning

@@ -1,0 +1,7 @@
+---
+// The slider of a stop in a walk-through scene.
+import Bi from './Bi.astro';
+interface Props { at: number; text: { zh: string; en: string } }
+const { at, text } = Astro.props;
+---
+<label class="dial only-3d" data-at={at} hidden><span><Bi text={text} /></span><input type="range" min="0" max="1" step="0.01" value="0" /></label>

@@ -1,8 +1,9 @@
 // The page around a walk-through scene: stops, quiz, text version. The 3D itself is in ./scenes/.
 import type { SceneOptions } from './scenes/tabernacle.js';
+import { spread, stopAfter, stopBefore } from './scene-steps';
 
 /** What every engine gives the page; each engine has its own stop names. Some scenes have a slider at some stops. */
-type SceneController = Omit<import('./scenes/tabernacle.js').SceneController, 'project'> & { project(name: string): { x: number; y: number; visible: boolean }; setDial?(value: number): void };
+type SceneController = Omit<import('./scenes/tabernacle.js').SceneController, 'project'> & { project(name: string): { x: number; y: number; visible: boolean; r?: number }; setDial?(value: number): void };
 
 type Engine = (canvas: HTMLCanvasElement, o: SceneOptions & { onDial?: (value: number) => void }) => SceneController;
 const engines: Record<string, () => Promise<Engine>> = {
@@ -11,6 +12,7 @@ const engines: Record<string, () => Promise<Engine>> = {
   noah: () => import('./scenes/noah.js').then((m) => m.mountNoah as unknown as Engine),
   temple: () => import('./scenes/temple.js').then((m) => m.mountTemple as unknown as Engine),
   capernaum: () => import('./scenes/capernaum.js').then((m) => m.mountCapernaum as unknown as Engine),
+  philippi: () => import('./scenes/philippi.js').then((m) => m.mountPhilippi as unknown as Engine),
 };
 
 const body = document.body;
@@ -22,6 +24,11 @@ const fade = $('#fade');
 let scene: SceneController | undefined;
 let current = -1;
 let above = false;
+/** Stops that the reader passed with the button of a note, and notes that have been on the screen. */
+const leftOut = new Set<number>();
+const seen = new Set<number>();
+/** Until when “Go on” waits, because a note has just come on the screen. */
+let pause = 0;
 
 for (const ask of all<HTMLElement>('.ask')) {
   const right = Number(ask.dataset.answer);
@@ -71,7 +78,9 @@ function openStop(i: number) {
   $('.stops').scrollTop = 0;
   all('.next').forEach((b) => (b.hidden = Number(b.dataset.from) !== i));
   all('.dial').forEach((d) => (d.hidden = Number(d.dataset.at) !== i));
-  $('#prev').style.visibility = i > 0 ? 'visible' : 'hidden';
+  all('.care-next').forEach((n) => (n.hidden = Number(n.dataset.from) !== i)); // the note before a hard stop
+  leftOut.delete(i);
+  $('#prev').style.visibility = stopBefore(i, leftOut) >= 0 ? 'visible' : 'hidden';
   all('.dots button').forEach((b, k) => b.setAttribute('aria-current', String(k === i)));
   history.replaceState(null, '', `#${stops[i].dataset.stop}`);
 }
@@ -90,6 +99,45 @@ function go(to: number) {
   else move();
 }
 
+/** The note at the end of the open card, as long as its button has not been on the screen. */
+function unseenNote() {
+  const note = all('.care-next').find((n) => !n.hidden);
+  if (!note || seen.has(current)) return;
+  const box = $('.stops').getBoundingClientRect();
+  const button = (note.querySelector('.skip') ?? note).getBoundingClientRect();
+  if (button.top < box.top - 1 || button.bottom > box.bottom + 1) return note;
+  seen.add(current);
+}
+
+/**
+ * Goes to the next stop. When a note stands before it, a press shows the note first, from its beginning,
+ * and on a low screen the next press shows the button that leaves the stop out. Only then it goes on.
+ */
+function forward() {
+  if (performance.now() < pause) return; // the second half of a double tap
+  const note = unseenNote();
+  if (!note) return go(stopAfter(current, leftOut));
+  const list = $('.stops');
+  const box = list.getBoundingClientRect();
+  const at = note.getBoundingClientRect();
+  const button = (note.querySelector('.skip') ?? note).getBoundingClientRect();
+  const begun = at.top < box.top + Math.min(40, box.height * 0.3);
+  const top = Math.min(list.scrollHeight - list.clientHeight, list.scrollTop + (begun ? button.bottom - box.bottom + 10 : at.top - box.top - 10));
+  if (Math.abs(top - list.scrollTop) < 2) seen.add(current); // it cannot come nearer
+  list.scrollTo({ top, behavior: calm ? 'auto' : 'smooth' });
+  note.focus({ preventScroll: true });
+  pause = performance.now() + 700;
+}
+const back = () => go(stopBefore(current, leftOut));
+/** Leaves out the stop with the note, and goes on to the one after it. */
+function skip(to: number) {
+  leftOut.add(to - 1);
+  go(to);
+}
+
+/** How far the names on a narrow screen are moved, and for which picture. While the reader drags the map, the last moves are kept. */
+const laid = { key: '', done: '', moves: [] as number[] };
+
 /**
  * Names for the view from above. They stand beside the row of objects, on the side where the object is,
  * and a line runs from each name to a dot on its object. A wide screen shows the row lying down.
@@ -100,7 +148,7 @@ function place() {
   const names = all<HTMLButtonElement>('.labels button').flatMap((b) => {
     const p = scene!.project(b.dataset.label!);
     b.hidden = !p?.visible;
-    return p?.visible ? [{ b, x: p.x, y: p.y, along: wide ? p.x : p.y, across: wide ? p.y : p.x, size: wide ? b.offsetWidth : 36, at: 0, side: 0 }] : [];
+    return p?.visible ? [{ b, x: p.x, y: p.y, along: wide ? p.x : p.y, across: wide ? p.y : p.x, size: wide ? b.offsetWidth : b.offsetHeight, r: p.r ?? 4, at: 0, side: 0 }] : [];
   });
   names.sort((m, n) => m.along - n.along);
   const middle = names.map((n) => n.across).sort((m, n) => m - n)[Math.floor(names.length / 2)] ?? 0;
@@ -111,6 +159,7 @@ function place() {
     last = n.side;
   }
   let lines = '';
+  const put: { n: (typeof names)[number]; box: { x: number; y: number; w: number; h: number } }[] = [];
   for (const side of [-1, 1]) {
     const row = names.filter((n) => n.side === side);
     let edge = -Infinity;
@@ -131,11 +180,28 @@ function place() {
       const w = n.b.offsetWidth;
       const x = wide ? at : Math.max(4, Math.min(innerWidth - w - 4, side < 0 ? near - w : near));
       const y = wide ? (side < 0 ? near - 36 : near) : at;
-      n.b.style.transform = `translate(${x}px, ${y}px)`;
-      const ex = wide ? x + w / 2 : side < 0 ? x + w : x;
-      const ey = wide ? (side < 0 ? y + 36 : y) : y + 18;
-      lines += `<path d="M${ex} ${ey}L${n.x} ${n.y}"/><circle cx="${n.x}" cy="${n.y}" r="4"/>`;
+      put.push({ n, box: { x, y, w, h: n.b.offsetHeight } });
     }
+  }
+  if (!wide) {
+    // On a narrow screen the two rows can meet, and a name can cover a place.
+    put.sort((a, b) => a.box.y - b.box.y);
+    const boxes = put.map((p) => p.box);
+    const spots = put.map(({ n }) => ({ x: n.x, y: n.y, r: n.r + 3 }));
+    const key = [innerHeight, ...boxes.flatMap((b) => [b.x, b.y, b.w, b.h]), ...spots.flatMap((s) => [s.x, s.y])].map(Math.round).join();
+    if (key === laid.key && key !== laid.done) {
+      laid.moves = spread(boxes, spots, 62, innerHeight - noteRoom()).map((b, i) => b.y - boxes[i].y);
+      laid.done = key;
+    }
+    laid.key = key;
+    put.forEach((p, i) => (p.box.y += laid.moves[i] ?? 0));
+  }
+  for (const { n, box } of put) {
+    n.b.style.transform = `translate(${box.x}px, ${box.y}px)`;
+    // The line starts at the middle of the edge that looks at the place.
+    const ex = wide || (n.x > box.x && n.x < box.x + box.w) ? box.x + box.w / 2 : n.x > box.x ? box.x + box.w : box.x;
+    const ey = ex === box.x + box.w / 2 ? (n.y > box.y ? box.y + box.h : box.y) : box.y + box.h / 2;
+    lines += `<path d="M${ex} ${ey}L${n.x} ${n.y}"/><circle cx="${n.x}" cy="${n.y}" r="4"/>`;
   }
   $('.labels svg').innerHTML = lines;
   requestAnimationFrame(place);
@@ -176,8 +242,9 @@ function textOnly(e?: unknown) {
 }
 
 $('#start').addEventListener('click', () => go(0));
-$('#prev').addEventListener('click', () => go(current - 1));
-all('.next').forEach((b) => b.addEventListener('click', () => go(current + 1)));
+$('#prev').addEventListener('click', back);
+all('.next').forEach((b) => b.addEventListener('click', forward));
+all('.skip').forEach((b) => b.addEventListener('click', () => skip(stops.findIndex((s) => s.dataset.stop === b.dataset.skip))));
 all('[data-goto]').forEach((b) => b.addEventListener('click', () => go(Number(b.dataset.goto))));
 $('#above').addEventListener('click', () =>
   cut(() => {
@@ -214,8 +281,8 @@ addEventListener('hashchange', () => {
 addEventListener('keydown', (e) => {
   if (body.dataset.mode !== '3d' || above) return;
   if ((e.target as HTMLElement).matches?.('input')) return; // the arrows move the slider
-  if (e.key === 'ArrowRight') go(current + 1);
-  if (e.key === 'ArrowLeft' && current > 0) go(current - 1);
+  if (e.key === 'ArrowRight') forward();
+  if (e.key === 'ArrowLeft' && stopBefore(current, leftOut) >= 0) back();
 });
 
 const gl = document.createElement('canvas').getContext('webgl2');

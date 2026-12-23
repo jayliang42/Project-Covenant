@@ -59,6 +59,25 @@ const { slug } = Astro.props;
   <path fill="#6d2f2b" d="M0 180v-44c4-16 24-16 28 0l6 44z" /><path fill="#c49a5a" d="M34 180l-2-38c4-15 23-15 27 0l5 38z" /><path fill="#3d5674" d="M66 180l-1-30c4-13 21-13 24 0l6 30z" /><path fill="#7c7a45" d="M320 180v-46c-5-16-25-16-29 0l-6 46z" /><path fill="#d8cdb4" d="M286 180l2-36c-4-15-23-15-27 0l-5 36z" /><path fill="#8a4a2c" d="M254 180l1-28c-4-13-21-13-24 0l-6 28z" />
   <g fill="#1f1411"><circle cx="14" cy="122" r="10" /><circle cx="45" cy="129" r="9" /><circle cx="77" cy="139" r="8" /><circle cx="305" cy="120" r="10" /><circle cx="275" cy="131" r="9" /><circle cx="243" cy="141" r="8" /></g>
 </svg>
+) : slug === 'philippi' ? (
+<svg class="scene-poster" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <radialGradient id="ph-room" cx=".46" cy=".3" r=".72"><stop offset="0" stop-color="#a4602c" /><stop offset=".34" stop-color="#5b3018" /><stop offset="1" stop-color="#120a08" /></radialGradient>
+    <radialGradient id="ph-glow"><stop offset="0" stop-color="#ffdc96" /><stop offset=".25" stop-color="#ffab4e" stop-opacity=".7" /><stop offset="1" stop-color="#ff8a2c" stop-opacity="0" /></radialGradient>
+    <linearGradient id="ph-night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101f4a" /><stop offset="1" stop-color="#3a5590" /></linearGradient>
+    <linearGradient id="ph-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a4826" /><stop offset="1" stop-color="#190e0a" /></linearGradient>
+  </defs>
+  <path fill="url(#ph-room)" d="M0 0h320v180H0z" />
+  <path fill="none" stroke="#1d100a" stroke-opacity=".7" stroke-width="1.6" d="M0 30h230M0 60h230M0 90h230M0 118h230M40 0v30M118 0v30M196 0v30M12 30v30M84 30v30M160 30v30M50 60v30M128 60v30M206 60v30M20 90v28M92 90v28M172 90v28" />
+  <path fill="#24130c" d="M0 0h320v9H0z" />
+  <path fill="#0b0706" d="M232 20h66v104h-66z" /><path fill="url(#ph-night)" d="M242 28h38v96h-38z" /><path fill="#e4ecff" d="M251 40h1.6v1.6H251zM268 36h1.4v1.4H268zM262 52h1.6v1.6H262zM274 60h1.2v1.2H274z" /><path fill="#4a2a17" d="M280 26l24-10v124l-24-14z" /><path fill="#1c1210" d="M282 44l20-6v6l-20 6zM282 92l20 3v6l-20-3z" />
+  <path fill="url(#ph-floor)" d="M0 124h320v56H0z" /><path fill="#5b78b4" fill-opacity=".3" d="M242 124h38l-26 40h-60z" />
+  <path fill="none" stroke="#160c08" stroke-opacity=".6" stroke-width="1.4" d="M0 140h320M0 160h320M60 124l-24 56M130 124l-8 56M200 124l12 56" />
+  <circle cx="146" cy="48" r="58" fill="url(#ph-glow)" /><path fill="none" stroke="#160c08" stroke-width="1.4" d="M146 9v32M146 24l-8 26M146 24l7 26" /><path fill="#8a4a2a" d="M130 51h26l-4 7h-17z" /><path fill="#ffe9b4" d="M156 51c-5-6-1-10 1-17 4 7 7 11 3 17z" />
+  <path fill="#c9b48a" d="M42 146l5-46c4-13 22-13 26 0l7 46z" /><path fill="#7f4334" d="M41 146l5-46c3-9 10-11 16-9l-6 55z" /><circle cx="61" cy="82" r="9" fill="#4a3c33" /><path fill="#b07a55" d="M62 77c6 0 8 3 7 9l-6 3z" />
+  <path fill="#a97c45" d="M88 142l4-42c4-13 21-13 25 0l6 42z" /><path fill="#46627a" d="M87 142l4-42c3-9 9-11 15-9l-6 51z" /><circle cx="105" cy="83" r="8.6" fill="#2b1f18" /><path fill="#b07a55" d="M106 78c6 0 7 3 6 9l-5 2z" />
+  <path fill="#54301f" d="M22 160h112v9H22z" /><path fill="#2a160d" d="M40 160a6 6 0 0 0 12 0zM62 160a6 6 0 0 0 12 0zM90 160a6 6 0 0 0 12 0zM112 160a6 6 0 0 0 12 0z" />
+</svg>
 ) : slug === 'temple' ? (
 <svg class="scene-poster" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
   <defs>

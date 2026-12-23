@@ -12,7 +12,8 @@ const DIR = ['src/data/scenes', 'app/src/data/scenes'].map((p) => resolve(proces
  * @typedef {{ id: string, name: Text, place?: Text, size: Text, about: Text, stated: Text, guess: Text, go: Text,
  *   verses: { ref: string, refEn: string, zh: string, en: string }[],
  *   history: { text: Text, source: { label: Text, url: string } }[],
- *   check?: { q: Text, options: Text[], answer: number, explain: Text } }} Station
+ *   check?: { q: Text, options: Text[], answer: number, explain: Text },
+ *   care?: Text, dial?: Text }} Station
  * @typedef {{ slug: string, title: Text, summary: Text, minutes: number, engine: string,
  *   start: Text, above: { button: Text, note: Text }, night?: boolean,
  *   stations: Station[], lessons?: Record<string, string> }} Scene
@@ -26,11 +27,36 @@ const balanced = (t) => {
   if (close > open && t.endsWith('”')) return t.slice(0, -1);
   return t;
 };
-/** @param {string} ref */
-const quoted = (ref) => {
-  const v = verse(ref);
-  return { ...v, zh: balanced(v.zh), en: balanced(v.en) };
+/** Opening quotation marks that a text does not close (negative: closing marks too many). @param {string} t */
+const unclosed = (t) => t.split('“').length - t.split('”').length;
+/**
+ * The verses of one stop. When a speech runs on from one verse into the very next, both keep their marks.
+ * @param {string[]} refs
+ */
+const quoted = (refs) => {
+  const list = refs.map((ref) => verse(ref));
+  /** The verse at `i` opens a speech that the very next one closes. @param {'zh' | 'en'} lang @param {number} i */
+  const runsOn = (lang, i) => {
+    const [a, b] = [list[i], list[i + 1]];
+    if (!a || !b || unclosed(a[lang]) <= 0 || unclosed(b[lang]) >= 0) return false;
+    const [bookA, verseA] = a.refEn.split(':');
+    const [bookB, verseB] = b.refEn.split(':');
+    return bookA === bookB && Number(verseB) === Number(verseA) + 1;
+  };
+  /** @param {'zh' | 'en'} lang @param {number} i */
+  const text = (lang, i) => {
+    const goesOn = runsOn(lang, i) || runsOn(lang, i - 1);
+    return goesOn ? list[i][lang] : balanced(list[i][lang]);
+  };
+  return list.map((v, i) => ({ ...v, zh: text('zh', i), en: text('en', i) }));
 };
+
+/**
+ * `care` is a note before a hard stop, written for the stop itself: “这一站…”, “This stop…”.
+ * The card of the stop before shows the same note with “下一站…”, “The next stop…”.
+ * @param {Text} care @returns {Text}
+ */
+export const careBefore = (care) => ({ zh: care.zh.replace(/^这一站/, '下一站'), en: care.en.replace(/^This stop/, 'The next stop') });
 
 /** @type {Scene[] | undefined} */
 let scenes;
@@ -41,7 +67,7 @@ export function loadScenes() {
     .sort()
     .map((f) => {
       const raw = parse(readFileSync(resolve(String(DIR), f), 'utf8'));
-      return { ...raw, slug: f.replace(/\.yaml$/, ''), stations: raw.stations.map((/** @type {any} */ s) => ({ ...s, history: s.history || [], verses: s.verses.map(quoted) })) };
+      return { ...raw, slug: f.replace(/\.yaml$/, ''), stations: raw.stations.map((/** @type {any} */ s) => ({ ...s, history: s.history || [], verses: quoted(s.verses) })) };
     });
   return /** @type {Scene[]} */ (scenes);
 }
