@@ -3,14 +3,15 @@ title:
   zh: "用诗篇祷告"
   en: "Praying the Psalms"
 summary:
-  zh: "不知道怎样祷告时，可以借用诗篇：赞美、感谢、哀求、认罪，还有要到几时的呼喊。读一篇诗篇，再用自己的话祷告出来。"
-  en: "When you don't know how to pray, borrow the Psalms: praise, thanks, pleas, confession, even the cry of how long. Read a psalm, then pray it back in your own words."
+  zh: "不知道怎样祷告时，可以借用诗篇的话：高兴、害怕、做错了事、心里很苦的时候，都有可以借的句子。这一课也讲求神报应的诗，并请你试着念一句。"
+  en: "When you do not know how to pray, you can borrow words from the Psalms: for joy, for fear, for guilt and for sorrow. This lesson also looks at psalms that ask for justice, and invites you to try one line."
 unit: daily-practice
 order: 1
 minutes: 7
 status: published
 review: checked
 art: lyre-dawn
+steps: true
 scripture:
   - ref: 诗篇 62:8
     refEn: Psalm 62:8
@@ -23,82 +24,81 @@ scripture:
       zh: "（大卫的诗，交与伶长。）耶和华啊，你忘记我要到几时呢？要到永远吗？你掩面不顾我要到几时呢？"
       en: "How long, Yahweh? Will you forget me forever? How long will you hide your face from me?"
 reflect:
-  - { zh: "下面几种诗篇里，哪一种最接近你现在的心情：赞美、感谢、哀求、认罪、信靠？", en: "Which kind of psalm is closest to how you feel right now: praise, thanksgiving, lament, confession, or trust?" }
-  - { zh: "选一篇诗篇，用自己的话把其中一节祷告出来。", en: "Choose a psalm and pray one verse of it back to God in your own words." }
+  - { zh: "这一课引用的诗篇里，哪一句最接近你现在的心情？", en: "Which line from the Psalms in this lesson is closest to how you feel right now?" }
+  - { zh: "有没有一件事，你一直不敢照实告诉神？诗篇里有没有相近的话？", en: "Is there something you have not dared to tell God as it is? Is there something like it in the Psalms?" }
 check:
-  - q: { zh: "耶稣在十字架上引用了哪一篇诗篇的话？", en: "Which psalm did Jesus quote on the cross?" }
+  - q: { zh: "有人对刚信主的小方说：“照着书念的祷告不算，要用自己的话才行。”从马太福音 27:46 和诗篇 22:1 看，可以怎样回答？", en: "Someone tells Fang, a new believer, “Reading a prayer from a book does not count. You have to use your own words.” What could one answer from Matthew 27:46 and Psalm 22:1?" }
+    section: 1
     options:
-      - { zh: "诗篇 22 篇", en: "Psalm 22" }
-      - { zh: "诗篇 23 篇", en: "Psalm 23" }
-      - { zh: "诗篇 51 篇", en: "Psalm 51" }
+      - { zh: "耶稣受苦的时候，也用了诗篇里现成的话", en: "When Jesus suffered, he too used words that were already in a psalm" }
+      - { zh: "新信徒可以照着念，信久了就不该再念", en: "New believers may read prayers, and should stop after some years" }
+      - { zh: "先照着念一遍，再用自己的话说才算数", en: "Read it first, and then it counts once you say it in your own words" }
     answer: 0
-    explain: { zh: "见马太福音 27:46。路加福音 23:46 记载他又用诗篇 31:5 的话祷告：“我将我的灵魂交在你手里。”", en: "See Matthew 27:46. Luke 23:46 records that he also prayed in the words of Psalm 31:5: “Into your hands I commit my spirit.”" }
-  - q: { zh: "诗篇 13 篇从“要到几时呢”开始，结尾是什么？", en: "Psalm 13 begins with “How long?” How does it end?" }
+    explain: { zh: "诗篇 22 篇是很早以前的人写下的。耶稣把里面的话变成自己的呼喊。借来的话和自己的话，都可以用来祷告。", en: "Psalm 22 was written long before, and Jesus made its words his own cry. You can pray with borrowed words and with your own." }
+  - q: { zh: "小梅的妈妈上个月去世了。朋友说：“诗篇的结尾都是赞美，你祷告也要用赞美来结束。”从诗篇 88 篇看，可以怎样回答？", en: "Mei's mother died last month. A friend says, “The psalms end in praise, so your prayer should end in praise too.” What could one answer from Psalm 88?" }
+    section: 2
     options:
-      - { zh: "诗人说神已经永远忘记了他，不会回来", en: "God has forgotten him forever and will not return" }
-      - { zh: "我倚靠你的慈爱，我的心因你的救恩快乐", en: "I trust in your love; my heart rejoices in your salvation" }
-      - { zh: "诗人放弃祷告，从此再也不求神了", en: "The psalmist gives up praying and never asks God again" }
+      - { zh: "她可以等悲伤过去，再开始祷告", en: "She can wait until the grief has passed and then begin to pray" }
+      - { zh: "她可以说完悲伤就停，这也是祷告", en: "She can tell God her grief and stop there, and that is prayer too" }
+      - { zh: "她可以赞美一句，祷告才算完整", en: "She can add one line of praise, so that the prayer is complete" }
     answer: 1
-    explain: { zh: "见诗篇 13:5。哀歌常常从诉苦开始，转向信靠。", en: "See Psalm 13:5. Laments often begin with complaint and turn toward trust." }
-  - q: { zh: "这一课建议用诗篇祷告时，读到触动你的一节以后做什么？", en: "When praying the Psalms, what does this lesson suggest doing with a verse that touches you?" }
+    explain: { zh: "诗篇 88 篇的诗人觉得神掩面不顾他，却仍然早晨向神呼求（诗 88:13-14）。如果悲伤一直很重，小梅也可以找医生或者辅导的人谈。", en: "The writer of Psalm 88 feels that God hides his face from him, and he still calls to God in the morning (Psalm 88:13-14). If the grief stays heavy, Mei can also talk to a doctor or a counsellor." }
+  - q: { zh: "同事骗走了小强的钱。小强读了诗篇 94 篇，又读了罗马书 12:19。他怎样做，和这两处经文最相合？", en: "A colleague cheated Qiang out of his money. Qiang has read Psalm 94 and Romans 12:19. What would fit these two passages best?" }
+    section: 3
     options:
-      - { zh: "用自己的话把它祷告出来", en: "Pray it in your own words" }
-      - { zh: "一次读完整卷诗篇才算数", en: "Read the whole book or it doesn't count" }
-      - { zh: "只默读，不可以读出声音", en: "Read silently and never aloud" }
-    answer: 0
-    explain: { zh: "这一课建议：选一篇诗篇，慢慢读，留意哪一节触动你，再用自己的话祷告出来。例如读到“耶和华是我的牧者”，可以说：“主啊，你是我的牧者。”不必一次读完，一节、两节就够了。", en: "The lesson suggests choosing a psalm, reading slowly, noticing which verse touches you, and praying it in your own words. For example, after reading that the LORD is my shepherd, you can say, Lord, you are my shepherd. One or two verses are enough." }
+      - { zh: "把这首诗发给同事，叫他害怕神的报应", en: "Send the psalm to the colleague, to make him afraid of God's judgment" }
+      - { zh: "对自己说不该生气，以后不再提这件事", en: "Tell himself not to be angry, and never mention the matter again" }
+      - { zh: "把怒气告诉神，再带着证据去警察那里", en: "Tell God about his anger, and take the evidence to the police" }
+    answer: 2
+    explain: { zh: "诗篇 94 篇的话是对神说的，诗人没有拿它去吓人。保罗在下一章又说，掌权的人是神的用人，刑罚作恶的（罗 13:4）。所以报警和自己去报复是两回事。", en: "The words of Psalm 94 are spoken to God, and the writer does not use them to threaten anyone. In the next chapter Paul says that those in authority are God's servants who punish evildoers (Romans 13:4). So going to the police is different from taking revenge." }
 sources:
   - label: { zh: "朋霍费尔《团契生活》和《圣经的祷告书》（朋霍费尔全集第 5 卷，Fortress Press）", en: "Bonhoeffer, Life Together and Prayerbook of the Bible (Dietrich Bonhoeffer Works, vol. 5, Fortress Press)" }
     url: "https://fortresspress.com/store/productgroup/469/Life-Together-and-Prayerbook-of-the-Bible"
     kind: reference
     supports: { zh: "《圣经的祷告书》是朋霍费尔对诗篇的神学解读", en: "Prayerbook of the Bible is Bonhoeffer's theological interpretation of the Psalms" }
-  - label: { zh: "朋霍费尔（维基百科）", en: "Dietrich Bonhoeffer (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Dietrich_Bonhoeffer"
 ---
 
-## 借用圣经里的祷告 | Borrowing the Bible's prayers
+## 借用现成的话 | Borrowing words
 
-很多人刚开始祷告时，不知道说什么。诗篇是圣经里的一本祷告书，有一百五十篇，是几百年间以色列人祷告和歌唱的话。我们可以借用这些话，学着祷告。德国神学家朋霍费尔写过一本小书《圣经的祷告书》（*Prayerbook of the Bible*），专门讲诗篇对基督徒祷告的重要。<br>
-Many people starting to pray don't know what to say. The Psalms are a prayer book within the Bible: 150 psalms of prayer and song from Israel over several centuries. We can borrow these words and learn to pray. The German theologian Dietrich Bonhoeffer wrote a short book, *Prayerbook of the Bible*, on the importance of the Psalms for Christian prayer.
+有时候你想祷告，却不知道说什么。诗篇有一百五十篇，里面有许多祷告，你可以借来用。诗篇 62:8 叫人在神面前“倾心吐意”，就是把心里的话都说出来。<br>
+Sometimes you want to pray and do not know what to say. There are 150 psalms, and many of them are prayers that you can borrow. Psalm 62:8 tells people to pour out their hearts before God, that is, to tell him all that is in them.
 
-诗篇说：“在他面前倾心吐意；神是我们的避难所”（诗 62:8）。诗篇教我们把整个心，包括喜乐和痛苦，都带到神面前。<br>
-The psalm says, “Pour out your heart before him. God is a refuge for us” (Psalm 62:8). The Psalms teach us to bring our whole heart, joy and pain alike, to God.
+耶稣在十字架上大声喊着说：“我的神！我的神！为什么离弃我？”（太 27:46）。诗篇 22 篇的开头就是这句话。<br>
+On the cross Jesus cried out, “My God, my God, why have you forsaken me?” (Matthew 27:46). Psalm 22 begins with these words.
 
-## 几种不同的祷告 | Different kinds of prayer
+德国神学家朋霍费尔写过一本讲诗篇的小书，书名叫《圣经的祷告书》。<br>
+The German theologian Dietrich Bonhoeffer wrote a short book on the Psalms and called it *Prayerbook of the Bible*.
 
-- **赞美**：“我的心哪，你要称颂耶和华！凡在我里面的，也要称颂他的圣名！”（诗 103:1）。<br>
-  **Praise**: “Praise Yahweh, my soul! All that is within me, praise his holy name!” (Psalm 103:1).
-- **哀求**：“耶和华啊，你忘记我要到几时呢？要到永远吗？”（诗 13:1）。<br>
-  **Lament**: “How long, Yahweh? Will you forget me forever?” (Psalm 13:1).
-- **认罪**：“神啊，求你为我造清洁的心，使我里面重新有正直的灵”（诗 51:10）。<br>
-  **Confession**: “Create in me a clean heart, O God. Renew a right spirit within me” (Psalm 51:10).
-- **省察**：“神啊，求你鉴察我，知道我的心思……引导我走永生的道路”（诗 139:23-24）。<br>
-  **Self-examination**: “Search me, God, and know my heart ... and lead me in the everlasting way” (Psalm 139:23-24).
-- **对自己的心说话**：“我的心哪，你为何忧闷？为何在我里面烦躁？应当仰望神”（诗 42:5）。<br>
-  **Speaking to one's own soul**: “Why are you in despair, my soul? Why are you disturbed within me? Hope in God!” (Psalm 42:5).
-- **信靠**：“我必安然躺下睡觉，因为独有你耶和华使我安然居住”（诗 4:8）。这是很适合睡前读的一节。<br>
-  **Trust**: “In peace I will both lay myself down and sleep, for you, Yahweh alone, make me live in safety” (Psalm 4:8). A good verse to read before sleep.
+## 各种心情都有 | Words for many feelings
 
-## 哀歌也是祷告 | Lament is prayer too
+- **高兴的时候**：“我的心哪，你要称颂耶和华！”（诗 103:1）。<br>
+  **In joy**: “Praise Yahweh, my soul!” (Psalm 103:1).
+- **做错了事**：“神啊，求你为我造清洁的心”（诗 51:10）。<br>
+  **After doing wrong**: “Create in me a clean heart, O God” (Psalm 51:10).
+- **睡觉以前**：“我必安然躺下睡觉”（诗 4:8）。<br>
+  **Before sleep**: “In peace I will both lay myself down and sleep” (Psalm 4:8).
+- **很苦的时候**：“耶和华啊，你忘记我要到几时呢？”（诗 13:1）。<br>
+  **In sorrow**: “How long, Yahweh? Will you forget me forever?” (Psalm 13:1).
 
-诗篇里有很多哀歌。诗篇 13 篇开头一连问了四次“要到几时呢”，结尾却说：“但我倚靠你的慈爱；我的心因你的救恩快乐”（诗 13:5）。哀歌让我们知道，可以带着问题和痛苦来到神面前，不必假装一切都好。<br>
-The Psalms contain many laments. Psalm 13 opens by asking “How long?” four times, yet it ends, “But I trust in your loving kindness. My heart rejoices in your salvation” (Psalm 13:5). Laments show that we can come to God with our questions and pain, without pretending all is well.
+诗篇 13 篇的结尾说，诗人仍旧倚靠神的慈爱（诗 13:5）。诗篇 88 篇的最后一句，说的还是黑暗（诗 88:18）。两首都收在圣经里。<br>
+At the end of Psalm 13 the writer still trusts in God's love (Psalm 13:5). The last line of Psalm 88 still speaks of darkness (Psalm 88:18). Both are in the Bible.
 
-## 耶稣也用诗篇祷告 | Jesus prayed the Psalms
+## 求神报应的诗 | Psalms that ask God to repay
 
-耶稣在十字架上大声喊着说：“以利！以利！拉马撒巴各大尼？”就是说：“我的神！我的神！为什么离弃我？”（太 27:46）。这是诗篇 22 篇的第一句。他断气之前又说：“父啊！我将我的灵魂交在你手里”（路 23:46），这是诗篇 31:5 的话。在最痛苦的时候，耶稣用的是诗篇的话。<br>
-On the cross Jesus cried with a loud voice, “Eli, Eli, lima sabachthani?” That is, “My God, my God, why have you forsaken me?” (Matthew 27:46). This is the first line of Psalm 22. Before he breathed his last he said, “Father, into your hands I commit my spirit!” (Luke 23:46), words from Psalm 31:5. In his greatest agony, Jesus prayed the words of the Psalms.
+有的诗里有很大的怒气。诗篇 94 篇的诗人看见恶人杀害寡妇和孤儿，就求神使他们“受应得的报应”（诗 94:2、6）。<br>
+Some psalms are full of anger. The writer of Psalm 94 sees the wicked murder widows and orphans, and he asks God to “pay back the proud what they deserve” (Psalm 94:2, 6).
 
-## 一个简单的方法 | A simple method
+他把这件事交给神来审判。保罗也说，不要自己伸冤（罗 12:19）。你也可以把怒气照实告诉神。如果有人正在伤害你，请告诉信得过的人；情况紧急，就报警。<br>
+He leaves the judgment to God. Paul too says not to take revenge yourselves (Romans 12:19). You can tell God about your anger just as it is. If someone is harming you now, tell a person you trust, and in an emergency call the police.
 
-1. **选一篇诗篇。** 可以从诗篇 23、103、139 或 13 篇开始，也可以每天按顺序读一篇。<br>
-   **Choose a psalm.** Start with Psalm 23, 103, 139, or 13, or read one each day in order.
-2. **慢慢读，最好读出声。** 留意哪一节特别触动你。<br>
-   **Read it slowly, preferably aloud.** Notice which verse stands out to you.
-3. **用自己的话祷告出来。** 例如读到“耶和华是我的牧者”，可以说：“主啊，你是我的牧者。今天我在工作上很担心，求你带领我。”<br>
-   **Pray it back in your own words.** For example, after reading “Yahweh is my shepherd,” you might say, “Lord, you are my shepherd. I'm anxious about work today; please lead me.”
-4. **不必一次读完。** 一节、两节就够了。<br>
-   **You need not finish it all at once.** A verse or two is enough.
+## 现在念一句 | Read one line now
 
-保罗说：“当……把基督的道理丰丰富富地存在心里……用诗章、颂词、灵歌，彼此教导，互相劝戒”（西 3:16）。诗篇也可以和别人一起读、一起唱。“怎样祷告：从耶稣教的主祷文开始”一课介绍了另一种学习祷告的方法。<br>
-Paul says, “Let the word of Christ dwell in you richly; in all wisdom teaching and admonishing one another with psalms, hymns, and spiritual songs” (Colossians 3:16). The Psalms can also be read and sung with others. The lesson “How to pray, starting with the Lord's Prayer” introduces another way of learning to pray.
+1. 从下面选一句。现在觉得孤单或者害怕：“你与我同在”（诗 23:4）。想求神帮助：“求你看顾我，应允我！”（诗 13:3）。<br>
+   Choose one of these. If you feel alone or afraid: “you are with me” (Psalm 23:4). If you want to ask for help: “Behold, and answer me” (Psalm 13:3).
+2. 慢慢念一遍，出不出声都可以。<br>
+   Read it slowly, aloud or silently.
+3. 想说的话，就加一句自己的，例如：“神啊，你与我同在。明天我要面试，心里很怕。”<br>
+   If you like, add a sentence of your own, such as, “God, you are with me. I have an interview tomorrow, and I am afraid.”
+
+没有话要加，念到这里就好。以后可以先读诗篇 23 篇或者 103 篇，一次读几节。<br>
+If you have nothing to add, stop there. Another day you could read Psalm 23 or 103, a few verses at a time.

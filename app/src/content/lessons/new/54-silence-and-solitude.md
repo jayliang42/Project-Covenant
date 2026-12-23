@@ -3,14 +3,15 @@ title:
   zh: "安静和独处：在神面前静下来"
   en: "Silence and solitude: becoming still before God"
 summary:
-  zh: "耶稣常离开人群独自祷告。在到处是声音和信息的时代，安静和独处变得很难。圣经怎样讲在神面前安静，以及初学者的简单做法。"
-  en: "Jesus often withdrew to pray alone. In an age of noise and messages, silence and solitude are hard. What Scripture says about being still before God, and simple ways for beginners to start."
+  zh: "耶稣有时离开人群，独自祷告。这一课讲在神面前安静是什么意思，怎样看待安静时心里的念头，也写给一安静下来就难受的人。"
+  en: "Jesus sometimes left the crowds to pray alone. This lesson explains what it means to be quiet before God, how to treat the thoughts that come in the quiet, and what to do if quiet is hard for you."
 unit: daily-practice
 order: 7
 minutes: 6
 status: published
 review: checked
 art: secret-room
+steps: true
 scripture:
   - ref: 诗篇 62:5
     refEn: Psalm 62:5
@@ -23,73 +24,71 @@ scripture:
       zh: "但耶稣的名声越发传扬出去。有极多的人聚集来听道，也指望医治他们的病。耶稣却退到旷野去祷告。"
       en: "But the report concerning him spread much more, and great multitudes came together to hear, and to be healed by him of their infirmities. But he withdrew himself into the desert, and prayed."
 reflect:
-  - { zh: "你上一次安静超过十分钟、不看手机、不做任何事，是什么时候？", en: "When did you last spend more than ten minutes in quiet, without your phone or any task?" }
-  - { zh: "安静下来的时候，你心里最先浮现的是什么？你可以怎样把它带到神面前？", en: "When you become quiet, what rises first in your heart? How could you bring it to God?" }
+  - { zh: "一天里，你在什么时候、什么地方最容易安静下来？", en: "When and where in your day is it easiest for you to be quiet?" }
+  - { zh: "安静让你觉得舒服，还是难受？你想怎样把这一点告诉神？", en: "Does quiet feel good to you, or hard? How would you like to tell God about it?" }
 check:
-  - q: { zh: "耶稣的名声传开、人越来越多的时候，他做了什么？", en: "What did Jesus do as his fame spread and the crowds grew?" }
+  - q: { zh: "小周每天照顾病人，累得吃不下饭。有人说：“还有人等着你，你去休息就是自私。”从马可福音 6:31 看，可以怎样回答？", en: "Zhou cares for sick people every day and is too tired to eat. Someone says, “People are waiting for you. It is selfish to rest.” What could one answer from Mark 6:31?" }
+    section: 1
     options:
-      - { zh: "一直留在人群中，从不休息", en: "Stayed with the crowds without rest" }
-      - { zh: "回到拿撒勒做木匠", en: "Went back to carpentry in Nazareth" }
-      - { zh: "退到旷野去祷告", en: "Withdrew to the wilderness to pray" }
+      - { zh: "还有人来找门徒，耶稣就叫他们去歇一歇", en: "People were still coming when Jesus told the disciples to rest" }
+      - { zh: "耶稣等众人都走了，才让门徒去歇一歇", en: "Jesus let the disciples rest after everyone had gone home" }
+      - { zh: "耶稣叫门徒先祷告，祷告了就不会累", en: "Jesus told the disciples to pray, so that they would not be tired" }
+    answer: 0
+    explain: { zh: "马可说，那时来往的人多，门徒连吃饭的工夫也没有。后来众人先跑到了那里，耶稣仍然怜悯他们（可 6:33-34）。耶稣看见众人的需要，也看见门徒累了。", en: "Mark says that so many people were coming and going that the disciples had no time to eat. Later the crowd got there first, and Jesus had compassion on them (Mark 6:33-34). He saw the needs of the crowd, and he saw that the disciples were tired." }
+  - q: { zh: "小高安静祷告的时候，忽然想到：“明天辞职，搬到外地去。”他觉得这是神的命令。他怎样做比较稳妥？", en: "While Gao is praying quietly, a thought comes to him: “Quit your job tomorrow and move away.” He feels that this is an order from God. What would be a wise thing to do?" }
+    section: 3
+    options:
+      - { zh: "马上照着做，免得以后忘了这个感动", en: "Do it at once, before the feeling fades" }
+      - { zh: "先不急着做，和信得过的人一起商量", en: "Wait, and talk it over with people he trusts" }
+      - { zh: "再安静几次，念头还在就照着去辞职", en: "Be quiet a few more times, and quit if the thought is still there" }
+    answer: 1
+    explain: { zh: "箴言说：“不先商议，所谋无效；谋士众多，所谋乃成”（箴 15:22）。换工作是可以考虑的事。慢一点，问清楚，不会得罪神。", en: "Proverbs says, “Where there is no counsel, plans fail; but in a multitude of counselors they are established” (Proverbs 15:22). A new job is something he can think about. Taking time and asking questions does not offend God." }
+  - q: { zh: "小玲小时候受过伤害。她一个人安静坐着，就心跳得很快，好像又回到从前。她怎样祷告比较合适？", en: "Ling was harmed as a child. When she sits alone in the quiet, her heart races and she feels as if she were back there. What way of praying might suit her?" }
+    section: 4
+    options:
+      - { zh: "每天坐久一点，把难受的感觉忍过去", en: "Sit a little longer each day until the feeling passes" }
+      - { zh: "先找出自己的罪，认了罪就不再害怕", en: "Look for her sins first, and the fear will go once she confesses" }
+      - { zh: "停下来，换成走路时或和朋友一起祷告", en: "Stop, and pray while walking or together with a friend" }
     answer: 2
-    explain: { zh: "路加福音 5:15-16 说，耶稣的名声越发传扬，有极多的人来听道、求医，耶稣却退到旷野去祷告。人很多的时候，他仍然退去祷告。", en: "Luke 5:15-16: as the news spread and crowds came to hear and be healed, Jesus withdrew to the wilderness and prayed. Even when the crowds were large, he still withdrew to pray." }
-  - q: { zh: "以利亚在何烈山上，耶和华怎样向他说话？", en: "On Mount Horeb, how did Yahweh speak to Elijah?" }
-    options:
-      - { zh: "烈风、地震、火以后，微小的声音", en: "After wind, quake and fire, a quiet voice" }
-      - { zh: "在那山崩石碎的大烈风之中", en: "In the rock-shattering wind" }
-      - { zh: "在后来的地震和火焰之中", en: "In the earthquake and the fire that followed" }
-    answer: 0
-    explain: { zh: "列王纪上 19:11-12 说，耶和华从那里经过，有烈风大作、崩山碎石，耶和华却不在风中；风后地震，也不在其中；地震后有火，也不在火中；火后有微小的声音。这一次，神在安静中向以利亚说话。", en: "1 Kings 19:11-12: a great wind tore the mountains, but Yahweh was not in the wind; then an earthquake and a fire, but he was not in them; after the fire came a still small voice. This time God spoke to Elijah in quiet." }
-  - q: { zh: "诗篇 131 篇用什么比喻在神面前的安静？", en: "What picture does Psalm 131 use for being quiet before God?" }
-    options:
-      - { zh: "断过奶的孩子在母亲怀中", en: "A weaned child with its mother" }
-      - { zh: "在沙漠中独行的旅人", en: "A traveler alone in a desert" }
-      - { zh: "在山顶守望的哨兵", en: "A watchman on a mountaintop" }
-    answer: 0
-    explain: { zh: "诗人说：“我的心平稳安静，好像断过奶的孩子在他母亲的怀中”（诗 131:2）。这一课说，安静是在神面前安歇，好像孩子在母亲怀里。", en: "The psalmist says he has calmed and quieted his soul like a weaned child with its mother (Psalm 131:2). The lesson says quiet is resting before God, like a child in its mother's arms." }
+    explain: { zh: "诗篇里也有人发声哀告神（诗 142:1），祷告不一定要安静。受过伤害的人这样反应，不是她的错。有医生和辅导人员专门帮助这样的人。", en: "Someone in the Psalms also cries to God aloud (Psalm 142:1), and prayer does not have to be silent. It is not her fault that she reacts like this. There are doctors and counsellors who help people with such experiences." }
 ---
 
-## 耶稣怎样独处 | How Jesus withdrew
+## 耶稣离开人群 | Jesus left the crowds
 
-耶稣的工作很忙。可是马可说：“次日早晨，天未亮的时候，耶稣起来，到旷野地方去，在那里祷告”（可 1:35）。路加说，人越来越多的时候，“耶稣却退到旷野去祷告”（路 5:16）。喂饱五千人以后，“他就独自上山去祷告。到了晚上，只有他一人在那里”（太 14:23）。<br>
-Jesus' work was busy. Yet Mark says, “Early in the morning, while it was still dark, he rose up and went out, and departed into a deserted place, and prayed there” (Mark 1:35). Luke says that as the crowds grew, “he withdrew himself into the desert, and prayed” (Luke 5:16). After feeding the five thousand, “he went up into the mountain by himself to pray. When evening had come, he was there alone” (Matthew 14:23).
+很多人来听耶稣讲道，也求他医病。他却“退到旷野去祷告”（路 5:15-16）。<br>
+Many people came to hear Jesus and to be healed. But he “withdrew himself into the desert, and prayed” (Luke 5:15-16).
 
-门徒忙得连吃饭的时间都没有，耶稣对他们说：“你们来，同我暗暗地到旷野地方去歇一歇”（可 6:31）。<br>
-When the disciples were so busy they had no time even to eat, Jesus said to them, “You come apart into a deserted place, and rest awhile” (Mark 6:31).
+有一次，来往的人很多，门徒没有时间吃饭。耶稣对他们说：“你们来，同我暗暗地到旷野地方去歇一歇”（可 6:31）。<br>
+Once so many people were coming and going that the disciples had no time to eat. Jesus told them, “You come apart into a deserted place, and rest awhile” (Mark 6:31).
 
 ## 在神面前安静 | Quiet before God
 
-诗人说：“我的心哪，你当默默无声，专等候神，因为我的盼望是从他而来”（诗 62:5）。耶利米哀歌说：“人仰望耶和华，静默等候他的救恩，这原是好的”（哀 3:26）。犹大人想靠马匹和埃及帮助的时候，神借以赛亚说：“你们得力在乎平静安稳”（赛 30:15）。<br>
-The psalmist says, “My soul, wait in silence for God alone, for my expectation is from him” (Psalm 62:5). Lamentations says, “It is good that a man should hope and quietly wait for the salvation of Yahweh” (Lamentations 3:26). When Judah wanted to rely on horses and on Egypt for help, God said through Isaiah, “Your strength will be in quietness and in confidence” (Isaiah 30:15).
+诗篇 62 篇的诗人正被人攻击，有人用谎话害他（诗 62:3-4）。他对自己说：“我的心哪，你当默默无声，专等候神”（诗 62:5）。他周围不平静，他就把心转向神。<br>
+The writer of Psalm 62 is under attack, and people harm him with lies (Psalm 62:3-4). He says to himself, “My soul, wait in silence for God alone” (Psalm 62:5). There is no peace around him, and he turns his heart to God.
 
-传道书提醒：“你在神面前不可冒失开口，也不可心急发言……所以你的言语要寡少”（传 5:2）。祷告包括说话，也可以是在神面前安静地听。<br>
-Ecclesiastes reminds us, “Don't be rash with your mouth, and don't let your heart be hasty to utter anything before God ... Therefore let your words be few” (Ecclesiastes 5:2). Prayer includes speaking, and it can also be listening quietly before God.
+另一位诗人说，他的心平稳安静，像断过奶的孩子在母亲怀里（诗 131:2）。<br>
+Another psalm says that the writer's soul is quiet, like a weaned child with his mother (Psalm 131:2).
 
-## 微小的声音 | A still small voice
+## 心里的念头 | Thoughts in the quiet
 
-以利亚在何烈山上，“有烈风大作，崩山碎石，耶和华却不在风中；风后地震，耶和华却不在其中；地震后有火，耶和华也不在火中；火后有微小的声音”（王上 19:11-12）。这是神对一位先知做的一件事，圣经没有应许每个安静下来的人都会听见声音。神借着圣经对我们说话（提后 3:16），安静能帮助我们留心他的话。安静时没有听见什么，也很正常。<br>
-On Mount Horeb, “a great and strong wind tore the mountains ... but Yahweh was not in the wind. After the wind there was an earthquake; but Yahweh was not in the earthquake. After the earthquake a fire passed; but Yahweh was not in the fire. After the fire, there was a still small voice” (1 Kings 19:11-12). This is one event with one prophet. Scripture does not promise that everyone who becomes quiet will hear a voice. God speaks to us through Scripture (2 Timothy 3:16), and quiet helps us attend to his words. It is normal to hear nothing in the quiet.
+有一次，先知以利亚在山上听见“微小的声音”，神在那里对他说话（王上 19:12-13）。这是以利亚的经历。经文没有说，每个安静下来的人都会听见神的声音。什么也没有听见，很平常。<br>
+Once, on a mountain, the prophet Elijah heard “a still small voice,” and God spoke to him there (1 Kings 19:12-13). This happened to Elijah. The text does not say that everyone who becomes quiet will hear God's voice. It is quite normal to hear nothing.
 
-诗人说：“我的心平稳安静，好像断过奶的孩子在他母亲的怀中”（诗 131:2）。安静是在神面前安歇，好像孩子在母亲怀里。<br>
-The psalmist says, “Surely I have stilled and quieted my soul, like a weaned child with his mother” (Psalm 131:2). Stillness is resting before God, like a child in its mother's arms.
+安静的时候，心里会冒出各种念头。一个念头在安静时出现，不等于它就是神的话。<br>
+In the quiet all kinds of thoughts come up. Do not take a thought for the word of God just because it came in the quiet.
 
-## 简单的开始 | A simple start
+## 安静让你难受的时候 | When quiet is hard
 
-- **从几分钟开始**：找一个安静的地方，关上门（太 6:6），把手机放在别处。先安静五分钟。<br>
-  **Start with a few minutes**: find a quiet place, shut the door (Matthew 6:6), and put your phone elsewhere. Begin with five minutes of quiet.
-- **用一句经文**：慢慢读一句短的经文，例如“我的心哪，你当默默无声，专等候神”，然后安静地想它。<br>
-  **Use one verse**: slowly read a short verse, such as “My soul, wait in silence for God alone,” then reflect on it quietly.
-- **心思走神时不用着急**：想到别的事，可以把它交给神，再回到经文上。<br>
-  **Don't worry when your mind wanders**: when other thoughts come, hand them to God and return to the verse.
-- **找一个固定的时间**：例如早上起来、午饭后，或者睡觉前。<br>
-  **Find a regular time**: for example on waking, after lunch, or before bed.
-- **偶尔多一些时间**：有时可以安排半天，到公园或者安静的地方散步、祷告。<br>
-  **Occasionally take longer**: sometimes set aside half a day to walk and pray in a park or another quiet place.
+有人一安静，害怕或者从前受伤害的事就涌上来。你可以停下来，睁开眼睛，开灯，走一走，或者打电话给信任的人。停下来不说明你信心小。常常这样，请找医生。<br>
+For some people, fear or memories of being harmed come up as soon as it is quiet. You can stop. Open your eyes, turn on a light, walk about, or phone someone you trust. Stopping does not mean that your faith is small. If this happens often, please see a doctor.
 
-## 独处和孤单 | Solitude and loneliness
+如果你听见别人听不见的声音，也请告诉信任的人，去看医生。声音叫你伤害自己或别人，请马上告诉一个你信任的人，并联系当地的紧急服务。<br>
+If you hear voices that others do not hear, please tell someone you trust and see a doctor. If a voice tells you to harm yourself or others, tell someone you trust right away and contact your local emergency services.
 
-独处是为了在神面前安静，之后再回到人群中。耶稣独自祷告以后，又回到门徒和众人中间。有时候，安静下来，心里的难过或担忧会浮上来。可以把这些告诉神，也可以告诉信任的人。如果你本来就常常一个人、觉得很孤单，那么你更需要的可能是和别人在一起。“朋友：圣经怎样讲友谊”一课讲到这一点。<br>
-Solitude is for being quiet before God and then returning to others. After praying alone, Jesus went back to his disciples and the crowds. Sometimes, when we become quiet, sadness or worry rises to the surface. Tell God about it, and tell someone you trust. If you are already alone much of the time and feel lonely, what you may need more is time with other people. The lesson on friendship discusses this.
+## 现在安静一分钟 | One quiet minute now
 
-“默想和背诵经文”一课和“用诗篇祷告”一课提供更多在安静中亲近神的方法。<br>
-The lessons on meditating on and memorising Scripture and on praying the Psalms offer more ways to draw near to God in quiet.
+愿意的话，现在试一分钟。眼睛睁着或闭着都可以。先说：“神啊，我在这里。”然后慢慢呼吸，听听周围的声音。想到别的事也没有关系。随时可以停。<br>
+If you like, try one minute now, with your eyes open or closed. First say, “God, I am here.” Then breathe slowly and listen to the sounds around you. It does not matter if you think of other things. You can stop at any moment.
+
+耶稣祷告以后，又回到人中间（路 5:16-17）。如果你常常觉得孤单，约一个人见面也许对你更有帮助。<br>
+After praying, Jesus went back to people (Luke 5:16-17). If you often feel lonely, it may help you more to meet someone.

@@ -103,5 +103,5 @@ Churches differ on how to confess sins. Catholics confess to a priest in a sacra
 有人感到羞耻，是因为别人伤害了他。这不需要他悔改，错在伤害他的人。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
 Some people feel shame because someone else has hurt them. They have nothing to repent of in this, and the fault lies with the one who hurt them. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help.
 
-如果你一直陷在自责里，影响到吃饭、睡觉，请找信任的人谈谈，也请寻求专业的帮助。如果你想伤害自己，或者觉得活不下去，请现在就告诉身边的人，或者马上联系当地的紧急服务。不要一个人扛着。<br>
-If you are stuck in self-blame and it affects your eating or sleeping, please talk with someone you trust, and seek professional help as well. If you want to hurt yourself, or feel you cannot go on living, tell someone near you now or contact your local emergency services at once. Do not carry this alone.
+如果你一直陷在自责里，影响到吃饭、睡觉，请找信任的人谈谈，也请寻求专业的帮助。如果你想伤害自己，或者觉得活不下去，请现在就告诉一个你信任的人，或者马上联系当地的紧急服务。不要一个人扛着。<br>
+If you are stuck in self-blame and it affects your eating or sleeping, please talk with someone you trust, and seek professional help as well. If you want to hurt yourself, or feel you cannot go on living, tell someone you trust now or contact your local emergency services at once. Do not carry this alone.

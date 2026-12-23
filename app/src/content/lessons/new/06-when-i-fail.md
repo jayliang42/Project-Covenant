@@ -97,8 +97,8 @@ If that person is afraid of you or does not want to see you, do not go to them. 
 有时候错的是别人，却有人叫你觉得都怪你。那不是你的罪，不用为它认罪。<br>
 Sometimes another person did the wrong, and someone makes you feel that it was all your fault. That is not your sin, and you do not need to confess it.
 
-也有时候，你已经认了罪，心里的责备还是停不下来。这时候可以找医生或心理咨询师，这不说明你的信心小。如果你有伤害自己的念头，请现在就告诉身边的人，或者马上联系当地的紧急服务或危机热线。“已经认罪了，心里还是不安的时候”一课会多讲这两种情形。<br>
-At other times you have confessed, and the blame inside you still does not stop. Then you can see a doctor or a counselor, and this does not mean that your faith is weak. If you have thoughts of harming yourself, tell someone near you now, or contact your local emergency services or a crisis line right away. The lesson “When guilt lingers after confession” says more about both.
+也有时候，你已经认了罪，心里的责备还是停不下来。这时候可以找医生或心理咨询师，这不说明你的信心小。如果你有伤害自己的念头，请现在就告诉一个你信任的人，或者马上联系当地的紧急服务或危机热线。“已经认罪了，心里还是不安的时候”一课会多讲这两种情形。<br>
+At other times you have confessed, and the blame inside you still does not stop. Then you can see a doctor or a counselor, and this does not mean that your faith is weak. If you have thoughts of harming yourself, tell someone you trust now, or contact your local emergency services or a crisis line right away. The lesson “When guilt lingers after confession” says more about both.
 
 这个星期，你可以用一句话，把一件做错的事告诉神。不做也可以。<br>
 This week you can tell God, in one sentence, about one thing you did wrong. You can also leave it.
