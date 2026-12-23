@@ -46,7 +46,7 @@ check:
       - { zh: "不再用这一卷古抄本", en: "Stop using this old scroll" }
       - { zh: "拿别的古抄本来比较", en: "Compare it with other old copies" }
     answer: 2
-    explain: { zh: "旧约的古代希腊文译本也没有这几句话。“草必枯干，花必凋残”在这里出现两次，所以有人认为，抄写的人看错了地方，跳过了几句。也有人认为短的更早，那几句是后来加的解释。这个问题还没有定论。", en: "The ancient Greek translation of the Old Testament does not have these words either. “The grass withers, the flower fades” stands here twice, so some think that the copyist lost his place and skipped a few lines. Others think that the shorter form is older and that the words are an explanation added later. The question is still open." }
+    explain: { zh: "旧约的古代希腊文译本也没有这几句话。“草必枯干，花必凋残”在这里出现两次，所以有人认为，抄写的人看错了地方，跳过了几句。也有人认为短的更早，那几句是后来加的解释。这个问题还没有定论。", en: "The ancient Greek translation of the Old Testament does not have these words either. “The grass withers, the flower fades” stands here twice, so some think that the copyist lost his place and skipped some words. Others think that the shorter form is older and that the words are an explanation added later. The question is still open." }
   - q: { zh: "耶稣对门徒说到“摩西的律法、先知的书，和诗篇”（路 24:44）。今天翻开圣经，这些书在哪里？", en: "Jesus spoke to his disciples of “the law of Moses, the prophets, and the psalms” (Luke 24:44). Where are these books in a Bible today?" }
     section: 3
     options:

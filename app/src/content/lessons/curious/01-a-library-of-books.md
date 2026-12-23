@@ -78,7 +78,7 @@ sources:
 
 ## 一个封面，许多卷书 | One cover, many books
 
-圣经拿在手里是一本书，里面却有许多卷书。英文的 Bible 来自希腊文 *biblia*，意思就是“书”。有的一卷很长，有的只有一章，例如《约翰二书》。<br>
+圣经拿在手里是一本书，里面却有许多卷书。英文的 Bible 来自希腊文 *biblia*，意思是“许多卷书”。有的一卷很长，有的只有一章，例如《约翰二书》。<br>
 The Bible is one book in your hand, but there are many books inside it. The English name comes from the Greek *biblia*, which means “books.” Some of them are long, and some have only one chapter, such as 2 John.
 
 写书的人过着很不一样的生活。阿摩司是牧人（摩 1:1），尼希米替王管酒（尼 1:11），保罗会做帐棚（徒 18:3）。基督徒相信，神的灵感动这些人，叫他们说出神的话（彼后 1:21）。<br>

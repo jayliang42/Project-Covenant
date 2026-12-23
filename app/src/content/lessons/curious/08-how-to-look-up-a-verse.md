@@ -104,7 +104,7 @@ Now take a Bible, on paper or on your phone. First find the name of the book in 
 ## 看看前后几节 | Read the verses around it
 
 章和节的编号是后来加的。分章的人很可能是英国教会的领袖兰顿，他在 1228 年去世。新约今天的分节，最早见于 1551 年印的一本新约。<br>
-The numbers were added later. The chapters were probably made by Stephen Langton, a church leader in England who died in 1228. The verses used in the New Testament today first appeared in one printed in 1551.
+The numbers were added later. The chapters were probably made by Stephen Langton, a church leader in England who died in 1228. The verse numbers used in the New Testament today first appeared in a New Testament printed in 1551.
 
 编号让人很快找到一句话，也可能把一段话切开。所以找到一节以后，再看看它前后几节。<br>
 The numbers help you find a sentence quickly, but they can also cut a passage apart. So when you have found a verse, read the few verses before and after it too.

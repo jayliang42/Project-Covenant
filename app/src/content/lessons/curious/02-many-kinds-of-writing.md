@@ -77,7 +77,7 @@ further:
 You read several kinds of writing every day: messages, news, recipes, song lyrics. You read each kind in a different way. When a singer says “my heart is broken,” no one calls an ambulance.
 
 圣经里也有好几种文字。先看清楚是哪一种，就比较容易读懂。<br>
-The Bible holds several kinds of writing too. When you first see which kind it is, it is easier to understand.
+The Bible holds several kinds of writing too. First see which kind it is, and then it is easier to understand.
 
 ## 故事 | Stories
 
