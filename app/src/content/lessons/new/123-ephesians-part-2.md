@@ -34,7 +34,7 @@ check:
       - { zh: "她可以放下报复，也可以不让他回来", en: "She can give up revenge, and she can also refuse to let him come back" }
       - { zh: "她要等到心里不再害怕，才可以拒绝他", en: "She has to wait until she is no longer afraid before she refuses him" }
     answer: 1
-    explain: { zh: "4:31 就在同一段，叫人除掉忿怒和恶毒。写信的人没有提自己该改的事。她可以把信拿给信得过的人或帮助受害者的机构看；如果他威胁她，可以报警。", en: "4:31, in the same passage, tells people to put away wrath and malice. The man does not mention what he himself has to change. She can show the letter to someone she trusts or to an organization that helps victims. If he threatens her, she can call the police." }
+    explain: { zh: "4:31 就在同一段，叫人除掉忿怒和恶毒。写信的人没有提自己该改的事。她可以把信拿给信得过的人或帮助受害者的机构看。被拒绝以后，他有可能更凶，所以她可以先和他们想好怎样保持安全，再回答他。情况紧急，就报警。", en: "4:31, in the same passage, tells people to put away wrath and malice. The man does not mention what he himself has to change. She can show the letter to someone she trusts or to an organization that helps victims. He may become more violent when she refuses, so she can first plan with them how to stay safe, and then answer him. In an emergency, she should call the police." }
   - type: match
     q: { zh: "以弗所书 5:21–6:9 里，保罗对谁说了什么？", en: "In Ephesians 5:21–6:9, what does Paul say, and to whom?" }
     section: 3
@@ -95,13 +95,13 @@ Churches differ on how couples are to live by these verses today. The lesson on 
 这些话没有给任何人打骂或控制别人的权利，也没有叫你留在伤害你的人身边，或者不说出来。你受到伤害，不是你的错。<br>
 These words give nobody the right to beat, insult or control another person. They do not tell you to stay with someone who harms you, or to keep silent. It is not your fault that you are being harmed.
 
-请悄悄告诉一个信得过的人，或者帮助受害者的机构，和他们一起计划，先不要让对方知道。情况紧急，就报警。“彼得前书（二）：在苦难中行善（2:11–5:14）”一课也讲到这件事。<br>
-Please quietly tell someone you trust, or an organization that helps victims, and plan together with them. Do not let the other person know yet. In an emergency, call the police. The lesson 1 Peter (2) also speaks of this.
+请悄悄告诉一个信得过的人，或者帮助受害者的机构，和他们一起计划，先不要让对方知道。你离开、拒绝或报警以后，对方有时会更凶，所以先想好安全的去处。情况紧急，就马上报警。“彼得前书（二）：在苦难中行善（2:11–5:14）”一课也讲到这件事。<br>
+Please quietly tell someone you trust, or an organization that helps victims, and plan together with them. Do not let the other person know yet. After you leave, refuse or go to the police, that person may become more violent, so plan a safe place to go first. In an emergency, call the police at once. The lesson 1 Peter (2) also speaks of this.
 
 ## 6:10-24：神的军装 | 6:10-24: The armor of God
 
 保罗请他们穿戴神所赐的全副军装，抵挡魔鬼的诡计（弗 6:11）。请看 6:12，这场争战不是对谁。然后看 6:14-17，军装一共有哪几件。你可以把它们画出来，在每一件旁边写上它的意思。<br>
-Paul asks them to put on the whole armor of God and to stand against the devil (Ephesians 6:11). In 6:12 see against whom this struggle is not. Then find all the pieces of armor in 6:14-17. You could draw them and write beside each one what it stands for.
+Paul asks them to put on the whole armor of God and to stand against the devil's schemes (Ephesians 6:11). In 6:12 see against whom this struggle is not. Then find all the pieces of armor in 6:14-17. You could draw them and write beside each one what it stands for.
 
 最后保罗请他们为他祷告。他带着锁链，看看他求的是什么（弗 6:19-20）。<br>
 At the end Paul asks them to pray for him. He is in chains. See what he asks for (Ephesians 6:19-20).

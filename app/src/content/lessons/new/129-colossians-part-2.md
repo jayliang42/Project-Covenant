@@ -51,6 +51,11 @@ check:
       - { zh: "和气地说她爱这个家，也说明她信的是什么", en: "Say kindly that she loves the family, and explain what she believes" }
     answer: 2
     explain: { zh: "4:6 说，这样就知道“该怎样回答各人”。母亲心里也许是害怕失去她。如果她还想不出怎样说，可以先说：“让我想一想再告诉你。”", en: "4:6 speaks of knowing “how you ought to answer each one”. Her mother may be afraid of losing her. If she does not yet know what to say, she can answer, “Let me think about it, and I will tell you.”" }
+sources:
+  - label: { zh: "离开施暴的人（美国妇女健康办公室，英文）", en: "Leaving an abusive relationship (Office on Women's Health, United States)" }
+    url: "https://womenshealth.gov/relationships-and-safety/partner-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "许多施暴的人在对方离开以后更加暴力；对方知道你想离开，可能不安全；安全计划可以帮助人", en: "Many abusers get more violent after the victim leaves; it may be unsafe if the abuser learns of the plan; a safety plan can help" }
 ---
 
 ## 3:1-4：上面的事 | 3:1-4: The things above
@@ -74,16 +79,19 @@ See the kinds of people named in 3:11. In Christ there is also no difference bet
 
 ## 3:18-21：在家里 | 3:18-21: At home
 
-保罗叫妻子顺服丈夫，也对丈夫说：“要爱你们的妻子，不可苦待她们”（西 3:19）。他叫儿女听从父母。请看 3:21，父亲为什么不要惹儿女的气。夫妻今天怎样活出这几节，教会的看法不同。<br>
-Paul tells wives to be subject to their husbands, and he tells husbands, “love your wives, and don’t be bitter against them” (Colossians 3:19). He tells children to obey their parents. In 3:21 see why fathers are not to provoke their children. Churches differ on how couples are to live by these verses today.
+保罗叫妻子顺服丈夫，也对丈夫说：“要爱你们的妻子，不可苦待她们”（西 3:19）。请看 3:21，父亲为什么不要惹儿女的气。夫妻今天怎样活出这几节，教会的看法不同。<br>
+Paul tells wives to be subject to their husbands, and he tells husbands, “love your wives, and don’t be bitter against them” (Colossians 3:19). In 3:21 see why fathers are not to provoke their children. Churches differ on how couples are to live by these verses today.
 
-这几节没有叫人忍受打骂。如果家里有人伤害你，请悄悄告诉一个信得过的人，和他一起计划。情况紧急，就报警。<br>
-These verses do not tell anyone to put up with beating and abuse. If someone at home is harming you, please quietly tell a person you trust, and plan together. In an emergency, call the police.
+这几节没有叫人忍受打骂。如果家里有人伤害你，请悄悄告诉信得过的人，或者帮助受害者的机构。和他们一起计划，先不要让对方知道。离开或报警以后，对方有时会更凶，所以先想好安全的去处。情况紧急，就马上报警。<br>
+These verses do not tell anyone to put up with beating and abuse. If someone at home is harming you, please quietly tell a person you trust, or an organization that helps victims. Plan together with them, and do not let the other person know yet. After you leave or go to the police, that person may become more violent, so plan a safe place to go first. In an emergency, call the police at once.
 
 ## 3:22–4:1：仆人和主人 | 3:22–4:1: Servants and masters
 
 这里的仆人是奴隶。保罗叫他们听从主人，从心里做事，因为他们所事奉的是主基督（西 3:22-24）。他对主人也有吩咐。请看 3:25 和 4:1，不公平的人会怎样，主人该怎样待仆人。<br>
 The servants here are slaves. Paul tells them to obey their masters and to work from the heart, because the one they serve is the Lord Christ (Colossians 3:22-24). He also has something to say to masters. In 3:25 and 4:1 see what comes to people who do wrong, and how masters are to treat their servants.
+
+这几节也没有叫今天的人留在打人或扣住人的老板那里。“听从”不是留下来的理由，你可以悄悄找人帮忙，安全地离开。<br>
+These verses do not tell anyone today to stay with an employer who beats workers or will not let them go. “Obey” is no reason to stay. You may leave, and you can quietly find someone to help you do so safely.
 
 “圣经支持奴隶制吗？”一课讲到奴隶制，“工作和学业也是事奉”一课讲到今天的工作。<br>
 The lesson on the Bible and slavery speaks of slavery, and the lesson on work and study speaks of work today.

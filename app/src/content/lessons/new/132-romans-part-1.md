@@ -103,11 +103,11 @@ To be justified means to be made righteous, or to be counted righteous, before G
 
 ## 几个教会怎样讲称义 | How several churches explain it
 
-这些教会都说，称义出于神的恩典，借着基督，人赚不来。讲法各有不同：<br>
-These churches all say that justification comes from God's grace, through Christ, and that people cannot earn it. They explain it differently:
+几个教会的文件这样讲称义：<br>
+This is how the documents of several churches explain justification:
 
-- **天主教**：称义包括赦罪，也包括人里面的更新。<br>
-  **Catholic**: justification includes forgiveness of sins and also the renewal of the inner person.
+- **天主教**：《天主教教理》说，称义包括赦罪，也包括人里面的更新。<br>
+  **Catholic**: the Catechism says that justification includes forgiveness of sins and also the renewal of the inner person.
 - **东正教**：《多西修斯信条》说，人称义借着以爱行事的信心，就是信心和行为。<br>
   **Orthodox**: the Confession of Dositheus says that people are justified through faith that works through love, that is, through faith and works.
 - **路德宗**：《奥格斯堡信条》说，人因基督的缘故，借着信心白白称义。<br>
