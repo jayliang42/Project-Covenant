@@ -79,7 +79,7 @@ sources:
   - label: { zh: "新约导论第 2 讲（Dale Martin，耶鲁公开课）", en: "Introduction to the New Testament, lecture 2 (Dale Martin, Open Yale Courses)" }
     url: "https://oyc.yale.edu/religious-studies/rlst-152/lecture-2"
     kind: reference
-    supports: { zh: "保罗的书信从主后 50 年左右开始；耶稣大约在 30 年被钉十字架", en: "Paul’s letters begin about AD 50; Jesus was crucified around the year 30" }
+    supports: { zh: "保罗的书信从主后 50 年左右开始；耶稣大约在 30 年被钉十字架；马可福音写在耶稣死后约四十年", en: "Paul’s letters begin about AD 50; Jesus was crucified around the year 30; Mark was written about forty years after his death" }
 ---
 
 ## 一顿叫人议论的饭 | A meal that made people talk
@@ -92,27 +92,35 @@ Jesus answers, “Those who are healthy have no need for a physician, but those 
 
 ## 不信他的人怎样写 | What outsiders wrote
 
-他是犹太人，来自加利利的拿撒勒，作过木匠（马可福音 6:3），大约主后 30 年在耶路撒冷被钉十字架。<br>
-He was a Jew from Nazareth in Galilee. He had worked as a carpenter (Mark 6:3). About AD 30 he was crucified in Jerusalem.
+福音书说，他是犹太人，来自加利利的拿撒勒，作过木匠（马可福音 6:3）。大约主后 30 年，他在耶路撒冷被钉十字架。<br>
+The Gospels say that he was a Jew from Nazareth in Galilee. He had worked as a carpenter (Mark 6:3). About AD 30 he was crucified in Jerusalem.
 
-罗马史家塔西佗看不起基督徒，也写到彼拉多处死了他。犹太史家约瑟夫提到，他有个兄弟名叫雅各。耶稣这个人活过，信不信教的学者大多都接受。<br>
-The Roman historian Tacitus despised Christians, and he too writes that Pilate had him put to death. The Jewish historian Josephus mentions that he had a brother named James. Most scholars, religious or not, accept that Jesus lived.
+教外的人也写到他。罗马史家塔西佗看不起基督徒，他写到，巡抚彼拉多处死了基督。犹太史家约瑟夫提到，耶稣有个兄弟名叫雅各。耶稣这个人活过，信不信教的学者大多都接受。<br>
+People outside the church wrote of him too. The Roman historian Tacitus despised Christians, and he writes that the governor Pilate had Christ put to death. The Jewish historian Josephus mentions that Jesus had a brother named James. Most scholars, religious or not, accept that Jesus lived.
 
 ## “你们说我是谁？” | “Who do you say that I am?”
 
 有人抬来一个瘫痪的人。耶稣对他说，他的罪赦了。旁边的人心里想：“除了神以外，谁能赦罪呢？”（马可福音 2:7）后来，耶稣问跟随他的人：“你们说我是谁？”（马可福音 8:29）<br>
 Some people carried a paralyzed man to Jesus. Jesus told him that his sins were forgiven. Others who sat there thought, “Who can forgive sins but God alone?” (Mark 2:7). Later Jesus asked those who followed him, “But who do you say that I am?” (Mark 8:29).
 
-他说话像是带着神的权柄，却说自己来是要服事人（马可福音 10:45）。很多基督徒被他吸引，就是因为这两样在一个人身上。<br>
-He spoke as if with the authority of God, and yet he said that he had come to serve (Mark 10:45). To find both in one man is what draws many Christians to him.
+基督徒从这里听出，他带着神的权柄说话。他又说，自己来是要服事人（马可福音 10:45）。这两样在一个人身上，吸引了很多基督徒。<br>
+Christians hear in this that he spoke with the authority of God. He also said that he had come to serve (Mark 10:45). To find both in one man is what draws many Christians to him.
 
 ## 会不会是传说 | Could it be a legend?
 
-不信基督教的学者叶尔曼说，耶稣没有自称是神，他大概相信自己要在神的国里作王。“我与父原为一”（约翰福音 10:30）这样的话，只在最晚的约翰福音里。马可福音也写在约四十年以后。书里还记着，耶稣说：“除了神一位之外，再没有良善的”（马可福音 10:18）。<br>
-Bart Ehrman, a scholar who is not a Christian, says that Jesus did not call himself God, and that he probably expected to be king in God's kingdom. Words such as “I and the Father are one” (John 10:30) stand only in John, the latest Gospel. Mark too was written about forty years after the events. It also records that Jesus said, “No one is good except one—God” (Mark 10:18).
+不信基督教的学者叶尔曼说，耶稣没有自称是神，他大概相信自己要在神的国里作王。“我与父原为一”（约翰福音 10:30）这样的话，只在最晚的约翰福音里。很多学者认为，马可福音也写在约四十年以后。书里还记着，有人称他是良善的夫子，他反问：“你为什么称我是良善的？除了神一位之外，再没有良善的”（马可福音 10:18）。<br>
+Bart Ehrman, a scholar who is not a Christian, says that Jesus did not call himself God, and that he probably expected to be king in God's kingdom. Words such as “I and the Father are one” (John 10:30) stand only in John, the latest Gospel. Many scholars think that Mark too was written about forty years after the events. It also records that when a man called Jesus a good teacher, he asked back, “Why do you call me good? No one is good except one—God” (Mark 10:18).
 
-基督徒回答，赦罪的事在马可福音里已经有了。保罗的书信更早，他也见过彼得和雅各。你也可以想：耶稣会不会真诚地弄错了？<br>
-Christians answer that the forgiving of sins already stands in Mark. Paul's letters are earlier still, and he had met Peter and James. You may also wonder whether Jesus was sincere and mistaken.
+基督徒回答，赦罪的事在马可福音里已经有了。保罗的书信更早，他也见过彼得和雅各。“良善”那句话是反问，耶稣没有说自己不良善。<br>
+Christians answer that the forgiving of sins already stands in Mark. Paul's letters are earlier still, and he had met Peter and James. The words about “good” are a question, and Jesus did not say that he was not good.
 
-他的死本来可以是故事的结尾，可是事情没有停在那里。<br>
-His death could have been the end of the story, but things did not stop there.
+## 他会不会弄错了 | Could he have been mistaken?
+
+有人认为，耶稣很真诚，可是弄错了。他说：“这世代还没有过去，这些事都要成就”（马可福音 13:30）。马可福音 9:1 也有相近的话。听起来，结局很快就要来。<br>
+Some think that Jesus was sincere and mistaken. He said, “this generation will not pass away until all these things happen” (Mark 13:30), and there is a similar saying in Mark 9:1. It sounds as if the end was near.
+
+很多基督徒认为，“这些事”主要指圣殿被毁，那在公元 70 年，就在那一代人之内。耶稣也说，那日子他不知道（马可福音 13:32）。“读马可福音 13 章：要警醒”那一课讲得更细。<br>
+Many Christians think that “these things” are mainly about the fall of the temple, which came in AD 70, within that generation. Jesus also said that even he did not know the day (Mark 13:32). The lesson “Reading Mark 13: watch” says more about this.
+
+耶稣死了以后，事情没有停下来。<br>
+After Jesus died, things did not stop there.

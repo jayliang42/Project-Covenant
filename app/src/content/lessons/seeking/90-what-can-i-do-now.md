@@ -4,7 +4,7 @@ title:
   en: "What next step could I take?"
 summary:
   zh: "你不用今天作决定。这一课给你三件可以试的事：用十个晚上读一卷福音书，说一句实话的祷告，找一个人谈谈。"
-  en: "You do not have to decide today. This lesson offers three things you could try: read a Gospel in ten evenings, say one plain prayer, and talk with someone."
+  en: "You do not have to decide today. This lesson offers three things you could try: read a Gospel in ten evenings, say one prayer that is just what you mean, and talk with someone."
 unit: zero
 order: 10
 minutes: 5
@@ -27,7 +27,7 @@ reflect:
   - { zh: "如果耶稣问你想要什么，你会怎样回答？", en: "If Jesus asked you what you are looking for, what would you say?" }
   - { zh: "走到这里，哪一个问题对你最要紧？", en: "At this point, which question matters most to you?" }
 check:
-  - q: { zh: "两个人跟在耶稣后面，还不认识他（约翰福音 1:38-39）。耶稣先做了什么？", en: "Two men follow Jesus and do not know him yet (John 1:38-39). What does Jesus do first?" }
+  - q: { zh: "两个人听老师说起耶稣，就跟在他后面走（约翰福音 1:37-39）。耶稣先做了什么？", en: "Two men hear their teacher speak of Jesus and walk behind him (John 1:37-39). What does Jesus do first?" }
     section: 1
     options:
       - { zh: "问他们相信什么，再决定见不见", en: "He asks what they believe, to decide whether to see them" }
@@ -40,17 +40,17 @@ check:
     options:
       - { zh: "这证明没有神，他不用再想了", en: "It proves that there is no God, and he can stop thinking" }
       - { zh: "这证明他不诚心，应该重说一遍", en: "It proves that he was not sincere and should say it again" }
-      - { zh: "他说了实话，以后还可以再看再问", en: "He said what was true, and he can go on asking" }
+      - { zh: "他说了实话，以后还可以再看再问", en: "He said what he meant, and he can go on looking and asking" }
     answer: 2
     explain: { zh: "一次没有感觉，两边都证明不了。很多信神多年的人，祷告时也常常没有特别的感觉。", en: "Feeling nothing once proves neither side. Many people who have believed for years often feel nothing special when they pray." }
-  - q: { zh: "有人请小叶参加读经小组。第一次去，带领的人叫大家交一笔钱，又说不要把聚会的事告诉家人。小叶可以怎样做？", en: "Someone invites Ye to a group that reads the Bible. The first time, the leader asks everyone for a sum of money and says not to tell their families about the meeting. What can Ye do?" }
+  - q: { zh: "有人请小叶参加读经小组。第一次去，大家很热情，饭也好吃。最后带领的人叫每个人交一笔钱，又说不要把聚会的事告诉家人，没有讲为什么。小叶可以怎样做？", en: "Someone invites Ye to a group that reads the Bible. The first time, people are warm and the food is good. At the end the leader asks everyone for a sum of money and says not to tell their families about the meeting, without saying why. What can Ye do?" }
     section: 4
     options:
       - { zh: "离开，再找一个可以自由发问的地方", en: "Leave, and look for a place where one can ask freely" }
       - { zh: "先交钱，免得别人觉得自己没有诚意", en: "Pay first, so that nobody doubts that Ye is serious" }
       - { zh: "留下来，等听完全部课程以后再说", en: "Stay, and think about it when the course is over" }
     answer: 0
-    explain: { zh: "催人交钱、要人瞒着家人，是危险的记号。有的地方信徒聚会有危险，他们也会请你小心，但会说明原因，也让你随时离开。", en: "To press people for money and to have them hide things from their families are signs of danger. In some places believers are at risk when they meet. They too may ask you to be careful, but they will give the reason and let you leave at any time." }
+    explain: { zh: "人热情，饭好吃，都是好事。可是催人交钱、要人瞒着家人，是危险的记号。有的地方信徒聚会有危险，他们也会请你小心，但会说明原因，也让你随时离开。", en: "Warm people and good food are welcome. But to press people for money and to have them hide things from their families are signs of danger. In some places believers are at risk when they meet. They too may ask you to be careful, but they will give the reason and let you leave at any time." }
 sources:
   - label: { zh: "夏尔·德·富科生平（富科属灵家庭网站，法文）", en: "Life of Charles de Foucauld (site of his spiritual family, in French)" }
     url: "https://www.charlesdefoucauld.org/docs/fr_biographie_charles_foucauld.pdf"
@@ -64,11 +64,11 @@ sources:
 
 ## “你们来看” | “Come, and see”
 
-有一天，两个人跟在耶稣后面走，还不认识他。耶稣转过身来，问：“你们要什么？”（约翰福音 1:38）他们问他住在哪里。他说：“你们来看”（约翰福音 1:39）。那天他们就和他住在一起。<br>
-One day two men walked behind Jesus and did not know him yet. Jesus turned round and asked, “What are you looking for?” (John 1:38). They asked where he was staying. He said, “Come, and see” (John 1:39). That day they stayed with him.
+有两个人听老师施洗约翰说起耶稣，就跟在他后面走（约翰福音 1:37）。耶稣转过身来，问：“你们要什么？”（约翰福音 1:38）他们问他住在哪里。他说：“你们来看”（约翰福音 1:39）。那天他们就和他住在一起。<br>
+Two men heard their teacher, John the Baptist, speak of Jesus, and they walked behind him (John 1:37). Jesus turned round and asked, “What are you looking for?” (John 1:38). They asked where he was staying. He said, “Come, and see” (John 1:39). That day they stayed with him.
 
-你也可以这样开始：先来看看。<br>
-You can begin in the same way: come and have a look.
+你现在也听说了他的一些事。你也可以先来看看。<br>
+You too have now heard some things about him. You too can come and have a look.
 
 ## 十个晚上，读一卷书 | One book in ten evenings
 
@@ -86,7 +86,7 @@ Each evening ask yourself: What did he do? How did people react? What do I not u
 你也可以读约翰福音。作者直接说，他写书是要叫人信（约翰福音 20:31）。知道这一点，再自己判断。<br>
 You could also read John's Gospel. Its author says openly that he writes so that people may believe (John 20:31). Keep this in mind, and judge for yourself.
 
-## 对神说一句实话 | One plain sentence to God
+## 对神说一句实话 | One sentence to God, just as you mean it
 
 法国人富科从前是军官。1886 年，他还不信，却到教堂里反复说一句话：“神啊，如果你存在，求你让我认识你。”后来他信了。别人的经历不一定和他一样。<br>
 Charles de Foucauld, a Frenchman, had been an officer. In 1886 he did not believe, and yet he went into churches and repeated one sentence: “My God, if you exist, let me know you.” Later he came to believe. For others it may go differently.
@@ -96,11 +96,14 @@ If you like, you can say something like this too, in your own words and in any p
 
 ## 找一个人谈谈 | Talk with someone
 
-找一个信耶稣、也听得进不同意见的人，把你最难的问题带去。有的教会开“启发课程”，大家吃饭，听一段短讲，再自由讨论。<br>
-Find someone who believes in Jesus and can listen to other views, and bring your hardest question. Some churches offer a course called Alpha, with a meal, a short talk and an open discussion.
+找一个信耶稣、也听得进不同意见的人，把你最难的问题带去。有的教会开免费的“启发课程”，大家吃饭，听一段短讲，再自由讨论。<br>
+Find someone who believes in Jesus and can listen to other views, and bring your hardest question. Some churches offer a free course called Alpha, with a meal, a short talk and an open discussion.
 
-如果在你那里，这样的事会带来危险，就先自己读，留意手机上的记录，只告诉你信得过的人。没有人可以要求你冒险。<br>
-If this could bring you danger where you live, read alone at first, take care what your phone records, and tell only people you trust. Nobody may demand that you take a risk.
+如果有人催你交钱，不让你提问，或者要你瞒着家人又不说原因，你就可以离开。<br>
+If anyone presses you for money, does not let you ask questions, or wants you to hide things from your family without giving a reason, you can leave.
+
+如果在你那里，这样的事会带来危险，先等一等也没有关系，连读也可以等。想读的时候，可以先自己读；手机可能会记下你看过什么，别人也许会看到。只告诉你信得过的人。没有人可以要求你冒险。<br>
+If this could bring you danger where you live, it is all right to wait, and even the reading can wait. When you want to read, you can read alone at first. Your phone may keep a record of what you have opened, and others may see it. Tell only people you trust. Nobody may demand that you take a risk.
 
 ## 可以先放着 | You may leave it open
 
