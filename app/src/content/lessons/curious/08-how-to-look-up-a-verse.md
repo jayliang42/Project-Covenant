@@ -45,13 +45,13 @@ check:
       - { left: { zh: "创 6–9", en: "Gen 6–9" }, right: { zh: "连着的四章", en: "Four chapters in a row" } }
       - { left: { zh: "约 1:2", en: "John 1:2" }, right: { zh: "《约翰福音》的一节", en: "One verse in the Gospel of John" } }
       - { left: { zh: "约叁 1:2", en: "3 John 1:2" }, right: { zh: "《约翰三书》的一节", en: "One verse in the Third Letter of John" } }
-    explain: { zh: "看见冒号，后面就是节。没有冒号，说的是整章。书名里有“叁”，指的是同名的第三封信。", en: "When there is a colon, verses follow it. Without a colon, whole chapters are meant. The 3 in front of the name means the third letter with that name." }
+    explain: { zh: "看见冒号，后面就是节。没有冒号，说的常是整章。只有一章的书卷例外，例如“犹 3”是《犹大书》第 3 节。书名里有“叁”，指的是同名的第三封信。", en: "When there is a colon, verses follow it. Without a colon, whole chapters are usually meant. Books with only one chapter are an exception: Jude 3 means verse 3 of Jude. The 3 in front of the name means the third letter with that name." }
   - q: { zh: "请翻开《马可福音》，找到 1:35。那天早晨，天还没有亮，耶稣做了什么？", en: "Open the Gospel of Mark and find 1:35. What did Jesus do that morning while it was still dark?" }
     section: 3
     options:
       - { zh: "到旷野地方去祷告", en: "He went to a deserted place and prayed" }
       - { zh: "到海边上了一只船", en: "He went to the sea and got into a boat" }
-      - { zh: "到会堂里教训众人", en: "He went to the synagogue and taught" }
+      - { zh: "到犹太人聚会的会堂里教训人", en: "He went to the synagogue, where Jews met, and taught" }
     answer: 0
     explain: { zh: "可 1:35 说，天未亮的时候，耶稣起来，到旷野地方去，在那里祷告。他在会堂教训人是前一天的事（可 1:21），上船教训人在后面（可 4:1）。", en: "Mark 1:35 says that while it was still dark Jesus got up, went out to a deserted place and prayed there. He taught in the synagogue the day before (Mark 1:21), and he taught from a boat later (Mark 4:1)." }
   - q: { zh: "保罗在腓立比书 4:13 说，他靠着那加给他力量的，凡事都能做。请读前面的 4:11-12。他正在讲什么？", en: "In Philippians 4:13 Paul says that he can do all things through the one who strengthens him. Read the verses before it, 4:11-12. What is he speaking about?" }
@@ -103,14 +103,14 @@ Now take a Bible, on paper or on your phone. First find the name of the book in 
 
 ## 看看前后几节 | Read the verses around it
 
-章和节的编号是后来加的。分章的人很可能是英国的大主教兰顿，他在 1228 年去世。新约今天的分节，最早见于 1551 年印的一本新约。<br>
-The numbers were added later. The chapters were probably made by Stephen Langton, an English archbishop who died in 1228. The verses used in the New Testament today first appeared in one printed in 1551.
+章和节的编号是后来加的。分章的人很可能是英国教会的领袖兰顿，他在 1228 年去世。新约今天的分节，最早见于 1551 年印的一本新约。<br>
+The numbers were added later. The chapters were probably made by Stephen Langton, a church leader in England who died in 1228. The verses used in the New Testament today first appeared in one printed in 1551.
 
 编号让人很快找到一句话，也可能把一段话切开。所以找到一节以后，再看看它前后几节。<br>
 The numbers help you find a sentence quickly, but they can also cut a passage apart. So when you have found a verse, read the few verses before and after it too.
 
 圣经讲到庇哩亚这座城里的人，他们听了保罗讲道，就天天查考圣经，看他说的对不对（徒 17:11）。你听见别人说“圣经说……”，也可以这样查。<br>
-The Bible tells of people in the city of Berea who heard Paul speak and then examined the Scriptures every day to see whether what he said was so (Acts 17:11). When someone tells you “the Bible says ...,” you can check it in the same way.
+The Bible tells of people in the city of Berea who heard Paul speak and then examined the Scriptures, their holy writings, every day to see whether what he said was so (Acts 17:11). When someone tells you “the Bible says ...,” you can check it in the same way.
 
 ## 从哪一卷开始 | Which book to start with
 

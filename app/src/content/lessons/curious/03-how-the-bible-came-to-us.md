@@ -28,8 +28,8 @@ scripture:
 reflect:
   - zh: 圣经经过许多人抄写、比较和翻译，才传到今天。知道这一点，你对它有什么新的看法？
     en: Many people copied, compared and translated the Bible before it reached us. How does knowing this change the way you see it?
-  - zh: 对一卷两千年前的书，你最想知道哪一件事？
-    en: What would you most like to know about a book that is two thousand years old?
+  - zh: 对一本这么古老的书，你最想知道哪一件事？
+    en: What would you most like to know about a book this old?
 check:
   - q: { zh: "先知耶利米请巴录把神的话写在书卷上，约雅敬王却把书卷烧了。耶利米接着做了什么（耶 36:32）？", en: "The prophet Jeremiah had Baruch write God's words on a scroll, but King Jehoiakim burned it. What did Jeremiah do next (Jeremiah 36:32)?" }
     section: 1
@@ -39,14 +39,14 @@ check:
       - { zh: "到王宫去，求王赔他一卷", en: "He went to the palace to ask for a new scroll" }
     answer: 1
     explain: { zh: "神叫耶利米再取一卷（耶 36:28）。巴录写下烧掉的那一卷上的一切话，另外又添了许多类似的话（耶 36:32）。", en: "God told Jeremiah to take another scroll (Jeremiah 36:28). Baruch wrote down all the words of the burned scroll, and many similar words were added (Jeremiah 36:32)." }
-  - q: { zh: "在一卷很古老的《以赛亚书》里，40:7 原来抄得比较短，后来有人补上了几句。研究的人想知道哪一种更早，可以怎样做？", en: "In a very old scroll of Isaiah, 40:7 was first copied in a shorter form, and someone later added more words. How can scholars try to find out which form is older?" }
+  - q: { zh: "在死海边找到的《以赛亚书》古卷里，40:7-8 有几句话，先抄的人没有写，后来有人补在那一行的上面。研究的人想知道哪一种更早，可以怎样做？", en: "In the old scroll of Isaiah found by the Dead Sea, the first copyist did not write some of the words of 40:7-8, and someone later added them above the line. How can scholars try to find out which form is older?" }
     section: 2
     options:
       - { zh: "选字数最多的那一种", en: "Choose the form with the most words" }
       - { zh: "不再用这一卷古抄本", en: "Stop using this old scroll" }
       - { zh: "拿别的古抄本来比较", en: "Compare it with other old copies" }
     answer: 2
-    explain: { zh: "这一处，古代的希腊文译本也比较短。有人认为抄写的人漏掉了几句，也有人认为长的那几句是后来加的解释。学者到今天还没有一致的看法。", en: "The ancient Greek translation is shorter here too. Some think that the copyist skipped the words, and others think that the longer text is an explanation added later. Scholars still do not agree." }
+    explain: { zh: "旧约的古代希腊文译本也没有这几句话。“草必枯干，花必凋残”在这里出现两次，所以有人认为，抄写的人看错了地方，跳过了几句。也有人认为短的更早，那几句是后来加的解释。这个问题还没有定论。", en: "The ancient Greek translation of the Old Testament does not have these words either. “The grass withers, the flower fades” stands here twice, so some think that the copyist lost his place and skipped a few lines. Others think that the shorter form is older and that the words are an explanation added later. The question is still open." }
   - q: { zh: "耶稣对门徒说到“摩西的律法、先知的书，和诗篇”（路 24:44）。今天翻开圣经，这些书在哪里？", en: "Jesus spoke to his disciples of “the law of Moses, the prophets, and the psalms” (Luke 24:44). Where are these books in a Bible today?" }
     section: 3
     options:
@@ -82,10 +82,11 @@ sources:
     supports: { zh: "1947 年在昆兰发现，约抄于公元前 100 年，包含全部 66 章；比此前所知最早的圣经抄本早约一千年，用字和中世纪抄本很接近", en: "Found at Qumran in 1947, copied about 100 BC, with all 66 chapters; about a thousand years older than the oldest biblical manuscripts known before, and close in wording to medieval copies" }
   - label: { zh: "大以赛亚书卷（维基百科）", en: "Isaiah Scroll (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Isaiah_Scroll"
-    supports: { zh: "书卷在死海西北岸附近的山洞里发现；40:7 原来较短，和古希腊文译本一致，后来的抄写者补上较长的文字", en: "The scroll was found in a cave near the northwest shore of the Dead Sea; 40:7 was first shorter, as in the ancient Greek translation, and a later scribe added the longer text" }
-  - label: { zh: "“大以赛亚书卷和它受损的底本”（《更新美国标准版》网站，2025）", en: "“The Great Isaiah Scroll and Its Damaged Exemplar” (Updated American Standard Version site, 2025)" }
-    url: "https://uasvbible.org/2025/08/20/the-great-isaiah-scroll-and-its-damaged-exemplar-reassessing-textual-omissions-in-1qisa%e1%b5%83/"
-    supports: { zh: "对以赛亚书 40:7 的两种解释：后来加的解释，或者抄写时漏掉；这一处没有定论", en: "Two explanations of Isaiah 40:7: a later explanatory note, or words skipped in copying; the case remains open" }
+    supports: { zh: "书卷在死海西北岸附近的山洞里发现", en: "The scroll was found in a cave near the northwest shore of the Dead Sea" }
+  - label: { zh: "M. van der Vorm-Croughs，《以赛亚书的古希腊文译本》（圣经文学学会出版社，2014），第 484、505 页", en: "M. van der Vorm-Croughs, The Old Greek of Isaiah (SBL Press, 2014), pp. 484 and 505" }
+    url: "https://www.sbl-site.org/wp-content/uploads/2024/11/OldGreekofIsiah_VanDerVorm_SBL.pdf"
+    kind: reference
+    supports: { zh: "以赛亚书 40:7-8：古卷先抄的人和希腊文译本都缺少同样的一段话，后来另一个人把它补在那一行的上面；一种解释是抄写时跳过了，另一种解释是短的更早，长的话是后来加的注解", en: "Isaiah 40:7-8: the first scribe of the scroll and the Greek translation both lack the same words, and a second hand added them above the line; one explanation is that they were skipped in copying, another that the shorter text is older and a note was added later" }
   - label: { zh: "Jacob Edson，“新教、天主教和东正教的圣经为什么不同？”（Bible Gateway）", en: "Jacob Edson, “Why Are Protestant, Catholic, and Orthodox Bibles Different?” (Bible Gateway)" }
     url: "https://www.biblegateway.com/learn/bible-101/choosing-a-bible/protestant-catholic-orthodox-bibles/"
     supports: { zh: "书目是逐渐形成的；新约 27 卷几乎所有教会都相同；新教 66 卷，天主教 73 卷，东正教各教会不同", en: "The lists developed gradually; nearly all churches share the 27 New Testament books; Protestant Bibles have 66 books, Catholic Bibles 73, and Orthodox totals vary" }
@@ -115,37 +116,37 @@ sources:
 最早的圣经是用手写的。旧约大部分用希伯来文写成，新约用希腊文写成。<br>
 The Bible was first written by hand. Most of the Old Testament was written in Hebrew, and the New Testament was written in Greek.
 
-旧约里有一个写书卷的故事。先知耶利米一句一句地说，巴录把话写在书卷上（耶 36:4）。约雅敬王听人念了几段，就把书卷割破，扔进火里烧掉（耶 36:23）。<br>
-The Old Testament tells how one scroll was written. The prophet Jeremiah spoke, and Baruch wrote the words on a scroll (Jeremiah 36:4). King Jehoiakim listened to a few columns, cut up the scroll and burned it in the fire (Jeremiah 36:23).
+旧约里有一个写书卷的故事。书卷是长长的一条，可以卷起来。先知耶利米口述，巴录把话写在书卷上（耶 36:4）。约雅敬王听人念了几段，就把书卷割破，扔进火里烧掉（耶 36:23）。<br>
+The Old Testament tells how one scroll was written. A scroll is a long strip that can be rolled up. The prophet Jeremiah spoke, and Baruch wrote the words on a scroll (Jeremiah 36:4). King Jehoiakim listened to a few columns, cut up the scroll and burned it in the fire (Jeremiah 36:23).
 
 ## 一份一份地抄 | Copied one by one
 
-书卷会旧，也会破，所以要有人再抄。1947 年，在死海边的山洞里发现了一卷《以赛亚书》。它大约是两千一百年前抄的，比当时所知最早的希伯来文圣经抄本早了约一千年。它的文字和后来的抄本很接近。<br>
-Scrolls wear out and tear, so people had to copy them again. In 1947 a scroll of Isaiah was found in a cave by the Dead Sea. It was copied about 2,100 years ago, about a thousand years earlier than the oldest copies of the Hebrew Bible known until then. Its wording is close to that of the later copies.
+书卷会旧，也会破，所以要有人再抄。1947 年，在死海边的山洞里发现了一卷《以赛亚书》，这是旧约里的一卷书。它大约是两千一百年前抄的，比当时所知最早的希伯来文圣经抄本早了约一千年。它的文字和后来的抄本很接近。<br>
+Scrolls wear out and tear, so people had to copy them again. In 1947 a scroll of Isaiah, a book of the Old Testament, was found in a cave by the Dead Sea. It was copied about 2,100 years ago, about a thousand years earlier than the oldest copies of the Hebrew Bible known until then. Its wording is close to that of the later copies.
 
 抄写的人有时会漏字，后来的人有时会补字。<br>
 Copyists sometimes left words out, and people after them sometimes added words.
 
 ## 哪些书算在里面 | Which books belong
 
-圣经的书目是慢慢形成的。367 年，埃及的主教亚他那修写了一封信，列出新约的 27 卷。今天几乎所有的教会都用这 27 卷。<br>
-The list of books took shape over time. In 367 Athanasius, a bishop in Egypt, wrote a letter that named the 27 books of the New Testament. Nearly all churches use these 27 today.
+圣经的书目是慢慢形成的。367 年，埃及的主教亚他那修写了一封信（主教是管理许多教会的领袖），列出新约的 27 卷。今天几乎所有的教会都用这 27 卷。<br>
+The list of books took shape over time. In 367 Athanasius, a bishop in Egypt (a leader over many churches), wrote a letter that named the 27 books of the New Testament. Nearly all churches use these 27 today.
 
 旧约的书目，各教会不完全一样。天主教圣经的旧约比新教多七卷，东正教各教会的卷数也有不同。<br>
 For the Old Testament the churches' lists differ. Catholic Bibles have seven more books there than Protestant ones, and the number varies among Orthodox churches.
 
 ## 译成听得懂的话 | In words people understand
 
-以斯拉的时候，有人念律法书给百姓听，又讲明意思，使他们明白（尼 8:8）。翻译圣经的人也想让人听得懂。<br>
-In the days of Ezra the book of the law was read to the people, and its meaning was explained so that they understood (Nehemiah 8:8). Those who translate the Bible also want people to understand it.
+旧约里讲到，有人念律法书给百姓听，又讲明意思，使他们明白（尼 8:8）。翻译圣经的人也想让人听得懂。<br>
+The Old Testament tells how the book of the law was read to the people, and its meaning was explained so that they understood (Nehemiah 8:8). Those who translate the Bible also want people to understand it.
 
-大约在 1455 年，谷登堡在德国用活字印出圣经，从此不必每一本都用手抄。中文的和合本在 1919 年出版。本应用的中文经文就用这个译本。<br>
-In about 1455 Gutenberg printed the Bible in Germany with movable type, and after that not every copy had to be written by hand. The Chinese Union Version was published in 1919. This app uses it for the Chinese verses.
+大约在 1455 年，谷登堡在德国用活字印出圣经，从此不必每一本都用手抄。中文圣经译本“和合本”在 1919 年出版。本应用的中文经文就用这个译本。<br>
+In about 1455 Gutenberg printed the Bible in Germany with movable type, and after that not every copy had to be written by hand. The Chinese Union Version, a translation of the Bible, was published in 1919. This app uses it for the Chinese verses.
 
 ## 知道的和不知道的 | What we know and do not know
 
-我们有许多古抄本，可以互相比较。新约作者亲手写的原稿早已失传。有些书没有写明作者，例如《希伯来书》。<br>
-We have many old copies, and they can be compared. The pages that the New Testament writers wrote themselves were lost long ago. Some books do not name their writer, such as Hebrews.
+我们有许多古抄本，可以互相比较。新约各书的原稿早已失传。有些书没有写明作者，例如《希伯来书》。<br>
+We have many old copies, and they can be compared. The originals of the New Testament books were lost long ago. Some books do not name their writer, such as Hebrews.
 
-有几处经文，古抄本并不一致。早期的希腊文抄本没有约翰福音 7:53–8:11，有的圣经会在这里加一个注。你可以翻开自己的圣经找找看。<br>
-In some places the old copies do not agree. The early Greek copies do not have John 7:53–8:11, and some Bibles put a note there. You can open your own Bible and look for it.
+有几处经文，古抄本并不一致。早期的希腊文抄本没有约翰福音 7:53–8:11（一个女人被带到耶稣面前的故事），有的圣经会在这里加一个注。下一课教你怎样查，到时可以找找看。<br>
+In some places the old copies do not agree. The early Greek copies do not have John 7:53–8:11 (the story of a woman who was brought to Jesus), and some Bibles put a note there. The next lesson shows you how to look it up, and then you can try to find it.

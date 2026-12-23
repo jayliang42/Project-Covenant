@@ -43,7 +43,7 @@ check:
       - { zh: "朋友替你还债，不要你还", en: "A friend pays your debt and asks nothing back" }
     answer: 2
     explain: { zh: "保罗说，做工的人得工钱，不算恩典，是他应该得的（罗 4:4）。朋友替你还债，是白白给你的。", en: "Paul says that when someone works, the pay is not counted as grace, because it is owed (Romans 4:4). A friend who pays your debt gives you something for nothing." }
-  - q: { zh: "施洗约翰叫人悔改。收税的人来问他：“我们当做什么呢？”约翰怎样回答（路 3:12-13）？", en: "John the Baptist called people to repent. Some tax collectors asked him, “what must we do?” How did John answer (Luke 3:12-13)?" }
+  - q: { zh: "先知施洗约翰叫人悔改。收税的人来问他：“我们当做什么呢？”约翰怎样回答（路 3:12-13）？", en: "The prophet John the Baptist called people to repent. Some tax collectors asked him, “what must we do?” How did John answer (Luke 3:12-13)?" }
     section: 3
     options:
       - { zh: "只收规定的数目，不要多收", en: "Collect the set amount and no more" }
@@ -76,6 +76,10 @@ sources:
     url: "https://www.jewishencyclopedia.com/articles/1383-amen"
     kind: reference
     supports: { zh: "用在祷告的结尾或别的场合，表示肯定、赞同或愿望；会众用它来回应", en: "Used at the end of a prayer or elsewhere to express affirmation, approval or desire; the people used it as a response" }
+  - label: { zh: "“哈利路亚”（《犹太百科全书》）", en: "“Halleluiah” (Jewish Encyclopedia)" }
+    url: "https://www.jewishencyclopedia.com/articles/7110-hallelujah"
+    kind: reference
+    supports: { zh: "意思是“你们要赞美主”，其中神的名字缩短成头两个字母；它在《诗篇》里几乎都出现在一篇的开头或结尾", en: "It means “Praise ye the Lord,” with God's name shortened to its first two letters; in the Psalms it stands almost always at the beginning or end of a psalm" }
   - label: { zh: "“和散那”（《犹太百科全书》）", en: "“Hosanna” (Jewish Encyclopedia)" }
     url: "https://www.jewishencyclopedia.com/articles/7893-hosanna"
     kind: reference
@@ -84,27 +88,27 @@ sources:
 
 ## 一个消息 | A piece of news
 
-**福音**是“好消息”。这个消息讲神借着耶稣做了什么。耶稣开始传道的时候，叫人“信福音”（可 1:15）。<br>
-**Gospel** means “good news.” This news tells what God has done through Jesus. When Jesus began to preach, he told people to “believe in the Good News” (Mark 1:15).
+**福音**是“好消息”。这个消息讲神借着耶稣做了什么。耶稣开始传道的时候说，神的国近了，叫人“信福音”（可 1:15）。“神的国”是说神作王。<br>
+**Gospel** means “good news.” This news tells what God has done through Jesus. When Jesus began to preach, he said that God's Kingdom was near and told people to “believe in the Good News” (Mark 1:15). “God's Kingdom” means that God rules as king.
 
-**基督**是希腊文，意思是“受膏的”。希伯来文的说法是**弥赛亚**。古时候以色列人立王，有人把油倒在他头上（撒上 10:1），这叫膏他。“耶稣基督”的意思是，耶稣是神所立的那一位。<br>
-**Christ** is a Greek word that means “anointed.” The Hebrew word is **Messiah**. When Israel was given a king in ancient times, oil was poured on his head (1 Samuel 10:1), and this is called anointing. “Jesus Christ” means that Jesus is the one whom God has appointed.
+**基督**来自希腊文，意思是“受膏的”。弥赛亚来自希伯来文，意思一样。古时候以色列人立王，有人把油倒在他头上（撒上 10:1），这叫膏他。“耶稣基督”的意思是，耶稣是神所立的那一位。<br>
+**Christ** comes from a Greek word that means “anointed.” Messiah comes from Hebrew and means the same. When Israel was given a king in ancient times, oil was poured on his head (1 Samuel 10:1), and this is called anointing. “Jesus Christ” means that Jesus is the one whom God has appointed.
 
 ## 需要和礼物 | A need and a gift
 
 **罪**这个字，容易让人想到犯法坐牢。圣经里的罪更广：知道该行善，却不去行，也是罪（雅 4:17）。保罗说，世人都犯了罪（罗 3:23）。如果有人伤害了你，那是他的错，错不在你。<br>
 The word **sin** may make people think of crime and prison. In the Bible it is wider: when people know the good they should do and do not do it, that is sin too (James 4:17). Paul says that all have sinned (Romans 3:23). If someone has hurt you, the fault is theirs, not yours.
 
-**得救**就是被救出来。有一次在大风浪里，门徒喊着求耶稣救他们（太 8:25）。圣经也说，神救人脱离罪（太 1:21）。这是神的**恩典**，人不能靠自己的行为得到（弗 2:8-9）。<br>
-To be **saved** is to be rescued. Once, in a great storm, the disciples cried out to Jesus to save them (Matthew 8:25). The Bible also says that God saves people from their sins (Matthew 1:21). This is God's **grace**, and people cannot get it by their own works (Ephesians 2:8-9).
+**得救**就是被救出来。有一次在大风浪里，门徒喊着求耶稣救他们（太 8:25）。圣经也说，耶稣要把自己的百姓从罪里救出来（太 1:21）。**恩典**是神白白给人的礼物，人不能靠自己的行为得到（弗 2:8-9）。<br>
+To be **saved** is to be rescued. Once, in a great storm, the disciples cried out to Jesus to save them (Matthew 8:25). The Bible also says that Jesus will save his people from their sins (Matthew 1:21). **Grace** is God's free gift, and people cannot get it by their own works (Ephesians 2:8-9).
 
 ## 转过来，信靠神 | Turning and trusting
 
 **悔改**是转过来归向神，做的事也跟着改变（徒 26:20）。耶稣讲过一个离家的小儿子，他花光了一切，就起身回到父亲那里（路 15:20）。<br>
 To **repent** is to turn to God, and what a person does changes as well (Acts 26:20). Jesus told of a younger son who left home, spent everything, and then got up and went back to his father (Luke 15:20).
 
-**信**是相信神所说的，并且把自己交给他。亚伯拉罕听了神的话就出发，那时他还不知道要往哪里去（来 11:8）。<br>
-**Faith** is to believe what God says and to entrust yourself to him. When Abraham heard God's call he set out, and he did not yet know where he was going (Hebrews 11:8).
+**信**是相信神所说的，并且把自己交给他。以色列人的祖先亚伯拉罕听了神的话就出发，还不知道要往哪里去（来 11:8）。<br>
+**Faith** is to believe what God says and to entrust yourself to him. When Abraham, the forefather of Israel, heard God's call, he set out and did not yet know where he was going (Hebrews 11:8).
 
 把这些词连起来，基督徒这样说自己所信的：人都犯了**罪**，神出于**恩典**差来**基督**，他为人死，又复活。这就是**福音**，人**悔改**、**信**他，就**得救**。<br>
 Christians use these words together to say what they believe: all people have **sinned**, and out of **grace** God sent the **Christ**, who died for people and rose again. This is the **gospel**, and those who **repent** and have **faith** in him are **saved**.

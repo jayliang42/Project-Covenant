@@ -32,7 +32,7 @@ check:
       - { zh: "法官替一座城定出规矩", en: "A judge laying down rules for a city" }
     answer: 1
     explain: { zh: "他说，这些事有人从起初亲眼看见，又传了下来（路 1:1-2）。他考察以后写成一卷书，要让收信的提阿非罗知道，所学的都是确实的（路 1:3-4）。", en: "He says that eyewitnesses from the beginning had passed these things on (Luke 1:1-2). He looked into them and wrote a book so that his reader, Theophilus, would know that what he had learned was certain (Luke 1:3-4)." }
-  - q: { zh: "圣经的旧约讲耶稣降生以前的事，新约讲耶稣和最早跟随他的人。下面哪一件事，要到新约里去找？", en: "In the Bible, the Old Testament tells of the time before Jesus was born, and the New Testament tells of Jesus and his first followers. Which of these would you look for in the New Testament?" }
+  - q: { zh: "圣经分成旧约和新约。下面哪一件事，要到新约里去找？", en: "The Bible has an Old Testament and a New Testament. Which of these would you look for in the New Testament?" }
     section: 2
     options:
       - { zh: "摩西带以色列人离开埃及", en: "Moses leads the Israelites out of Egypt" }
@@ -70,7 +70,7 @@ sources:
   - label: { zh: "“圣经”（《天主教百科全书》，New Advent）", en: "“The Bible” (Catholic Encyclopedia, New Advent)" }
     url: "https://www.newadvent.org/cathen/02543a.htm"
     kind: reference
-    supports: { zh: "“Bible”这个名称来自希腊文 biblia，意思是“那些书卷”", en: "The name “Bible” comes from the Greek biblia, “the books”" }
+    supports: { zh: "“Bible”这个名称来自希腊文 biblia，意思是“那些书”", en: "The name “Bible” comes from the Greek biblia, “the books”" }
   - label: { zh: "Jacob Edson，“新教、天主教和东正教的圣经为什么不同？”（Bible Gateway）", en: "Jacob Edson, “Why Are Protestant, Catholic, and Orthodox Bibles Different?” (Bible Gateway)" }
     url: "https://www.biblegateway.com/learn/bible-101/choosing-a-bible/protestant-catholic-orthodox-bibles/"
     supports: { zh: "多数新教圣经有 66 卷，天主教圣经有 73 卷，东正教的总数各教会不同；犹太人的圣经和新教旧约内容相同", en: "Most Protestant Bibles have 66 books and Catholic Bibles 73, and Orthodox totals vary by church; the Jewish Bible has the same contents as the Protestant Old Testament" }
@@ -78,7 +78,7 @@ sources:
 
 ## 一个封面，许多卷书 | One cover, many books
 
-圣经拿在手里是一本书，里面却有许多卷书。英文的 Bible 来自希腊文 *biblia*，意思就是“书卷”。有的一卷很长，有的只有一章，例如《约翰二书》。<br>
+圣经拿在手里是一本书，里面却有许多卷书。英文的 Bible 来自希腊文 *biblia*，意思就是“书”。有的一卷很长，有的只有一章，例如《约翰二书》。<br>
 The Bible is one book in your hand, but there are many books inside it. The English name comes from the Greek *biblia*, which means “books.” Some of them are long, and some have only one chapter, such as 2 John.
 
 写书的人过着很不一样的生活。阿摩司是牧人（摩 1:1），尼希米替王管酒（尼 1:11），保罗会做帐棚（徒 18:3）。基督徒相信，神的灵感动这些人，叫他们说出神的话（彼后 1:21）。<br>
@@ -92,21 +92,21 @@ The words in brackets tell you where to find this in the Bible. A lesson in this
 圣经分成两大部分，好像两个书架，叫旧约和新约。“约”是双方郑重立下的约定。圣经讲到神和人立约，耶稣也说到“新约”（路 22:20）。<br>
 The Bible has two main parts, like two shelves, called the Old Testament and the New Testament. “Testament” here means a covenant, a solemn agreement between two sides. The Bible tells how God made covenants with people, and Jesus too spoke of “the new covenant” (Luke 22:20).
 
-旧约讲耶稣降生以前的事，大部分讲以色列人和神的故事。这些书卷也是犹太人的圣经。新约讲耶稣，也讲最早跟随他的人。<br>
-The Old Testament tells of the time before Jesus was born, mostly the story of the people of Israel and God. These books are also the Bible of the Jewish people. The New Testament tells of Jesus and of his first followers.
+旧约讲耶稣降生以前的事，大部分讲神和以色列人的故事，以色列人是古时候的一个民族。新约讲耶稣，也讲最早跟随他的人。<br>
+The Old Testament tells of the time before Jesus was born, mostly the story of God and the people of Israel, a nation of long ago. The New Testament tells of Jesus and of his first followers.
 
 ## 书架上的小格 | Smaller shelves
 
 基督徒的圣经里，旧约有四格：律法书、历史书、诗歌智慧书和先知书。律法书讲世界的开头，也讲神给以色列人的诫命。先知是替神说话的人。<br>
 In Christian Bibles the Old Testament has four smaller shelves: books of the law, books of history, poetry and wisdom, and the prophets. The books of the law tell how the world began and give God's commandments to Israel. A prophet is a person who speaks for God.
 
-新约也有四格：福音书、使徒行传、书信和启示录。“福音”是好消息，四卷福音书讲耶稣的生平。《使徒行传》讲门徒怎样把好消息传开。《启示录》写下约翰看见的景象。<br>
-The New Testament has four as well: the Gospels, Acts, the letters, and Revelation. “Gospel” means good news, and the four Gospels tell of the life of Jesus. Acts tells how his disciples spread the good news. Revelation records what a man named John was shown.
+新约也有四格：福音书、使徒行传、书信和启示录。“福音”是好消息，四卷福音书讲耶稣的生平。最早跟随耶稣的人叫门徒，《使徒行传》讲他们怎样把好消息传开。《启示录》写下约翰看见的景象。<br>
+The New Testament has four as well: the Gospels, Acts, the letters, and Revelation. “Gospel” means good news, and the four Gospels tell of the life of Jesus. Acts tells how his first followers, called disciples, spread the good news. Revelation records what a man named John was shown.
 
 ## 有几卷，从哪里读起 | How many, and where to begin
 
-新教的圣经有 66 卷：旧约 39 卷，新约 27 卷。天主教的圣经有 73 卷，东正教各教会的卷数不完全相同。<br>
-Protestant Bibles have 66 books: 39 in the Old Testament and 27 in the New. Catholic Bibles have 73, and the number varies among Orthodox churches.
+基督徒分属不同的教会，例如新教、天主教和东正教。新教的圣经有 66 卷：旧约 39 卷，新约 27 卷。犹太人的圣经和新教的旧约内容相同。天主教的圣经有 73 卷，东正教各教会的卷数不完全相同。<br>
+Christians belong to different churches, such as the Protestant, Catholic and Orthodox churches. Protestant Bibles have 66 books: 39 in the Old Testament and 27 in the New. The Jewish Bible has the same contents as the Protestant Old Testament. Catholic Bibles have 73, and the number varies among Orthodox churches.
 
 你不用从第一页读到最后一页。想先认识耶稣，可以读《马可福音》，它是四卷福音书里最短的。想看故事怎样开始，可以读《创世记》。<br>
 You do not have to read from the first page to the last. To meet Jesus first, read the Gospel of Mark, the shortest of the four Gospels. To see how the story begins, read Genesis.

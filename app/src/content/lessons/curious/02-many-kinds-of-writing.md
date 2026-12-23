@@ -29,7 +29,7 @@ reflect:
   - zh: 故事、诗歌、格言和书信，你平时最喜欢读哪一种？
     en: Stories, poems, wise sayings or letters. Which do you most enjoy reading?
 check:
-  - q: { zh: "《诗篇》里有人写道：“愿大水拍手”，又愿众山一同欢呼（诗 98:8）。他在做什么？", en: "A writer in the Psalms says, “Let the rivers clap their hands,” and wants the mountains to sing for joy (Psalm 98:8). What is he doing?" }
+  - q: { zh: "圣经里有人写道：“愿大水拍手”，又愿众山一同欢呼（诗 98:8）。他在做什么？", en: "A writer in the Bible says, “Let the rivers clap their hands,” and wants the mountains to sing for joy (Psalm 98:8). What is he doing?" }
     section: 1
     options:
       - { zh: "用诗的话说出他的欢喜", en: "Telling his joy in the words of a poem" }
@@ -100,13 +100,13 @@ A wise saying tells what usually happens in life, and there are exceptions. Job 
 先知是替神说话的人。他们责备欺压穷人的人（摩 8:4），也讲到将来的盼望（摩 9:14）。<br>
 A prophet is a person who speaks for God. The prophets rebuked those who crushed the poor (Amos 8:4), and they also spoke of hope to come (Amos 9:14).
 
-有的书写下异象，就是神让人看见的景象。里面的东西常常代表别的东西，有时书里自己会解释。约翰看见七个灯台，灯台代表七个教会（启 1:20）。<br>
-Some books record visions, which are things that God lets a person see. What appears in them often stands for something else, and sometimes the book itself explains it. John saw seven lampstands, and they stand for seven churches (Revelation 1:20).
+有的书写下异象，就是神让人看见的景象。里面的东西常常代表别的东西，有时书里自己会解释。在《启示录》里，一个名叫约翰的人看见七个灯台，它们代表七个教会，就是七个地方的信徒（启 1:20）。<br>
+Some books record visions, which are things that God lets a person see. What appears in them often stands for something else, and sometimes the book itself explains it. In Revelation a man named John saw seven lampstands, and they stand for seven churches, the groups of believers in seven places (Revelation 1:20).
 
 ## 福音书和书信 | Gospels and letters
 
 四卷福音书讲耶稣做了什么，说了什么，也讲他的死和复活。同一件事，几卷书的讲法有时不同，可以放在一起读。<br>
-The four Gospels tell what Jesus did and said, and they tell of his death and resurrection. They sometimes tell the same event in different ways, and you can read them side by side.
+The four Gospels tell what Jesus did and said, and they tell how he died and rose again. They sometimes tell the same event in different ways, and you can read them side by side.
 
 书信是写给一群人或一个人的信。读信的时候，先问三件事：谁写的？写给谁？为什么写？<br>
 The letters were written to a group of people or to one person. When you read a letter, first ask three things: who wrote it? To whom? Why?
