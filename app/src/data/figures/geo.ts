@@ -1,0 +1,94 @@
+// The ground of the maps: coast and lakes from data/maps (Natural Earth, simplified), and the place
+// points the library's own maps use (OpenBible.info). See Maps/README.md and CREDITS.md.
+import { existsSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { ink, nib, type P } from './pen.ts';
+
+function load(name: string) {
+  const file = ['../data/maps', 'data/maps'].map((d) => resolve(process.cwd(), d, name)).find((f) => existsSync(f));
+  if (!file) throw new Error(`Drawings: data/maps/${name} is missing. Run the build from the app folder of the repository.`);
+  return JSON.parse(readFileSync(file, 'utf8'));
+}
+type Polygons = P[][][];
+const wide: { land: Polygons; lakes: Polygons } = load('natural-earth-batch2.json');
+const fine: { land: Polygons; lakes: Polygons } = load('natural-earth-subset.json');
+const known: Record<string, { lon: number; lat: number }> = load('batch2-places.json').places;
+
+const own = (key: string): P => {
+  if (!known[key]) throw new Error(`Drawings: no place "${key}" in data/maps/batch2-places.json`);
+  return [known[key].lon, known[key].lat];
+};
+/** Longitude and latitude. The second group comes from the same OpenBible.info point list as the first. */
+export const PLACE = {
+  ur: own('Ur'), haran: own('Haran'), shechem: own('Shechem'), bethel: own('Bethel 1'), hebron: own('Hebron'),
+  egypt: own('Egypt'), beersheba: own('Beersheba'), kadesh: own('Kadesh-barnea'),
+  peniel: [35.70287, 32.184373] as P,
+  zoar: [35.419061, 30.926523] as P,
+  shur: [33.247, 30.2354] as P,
+};
+
+/** Modern courses of the rivers, drawn by eye through a few towns that stand on them. */
+const RIVERS: Record<string, P[]> = {
+  euphrates: [[38.7, 38.6], [38.6, 37.5], [37.95, 37.0], [38.05, 36.1], [39.0, 35.92], [40.15, 35.33], [41.0, 34.4], [42.4, 34.1], [43.3, 33.43], [44.3, 32.6], [45.28, 31.32], [46.25, 31.04], [47.43, 31.0], [48.0, 30.5], [48.5, 30.0]],
+  tigris: [[39.6, 38.5], [40.23, 37.91], [41.4, 37.6], [42.18, 37.32], [43.13, 36.34], [43.4, 35.4], [43.7, 34.6], [44.4, 33.33], [45.83, 32.5], [47.15, 31.84], [47.43, 31.0]],
+  nile: [[31.2, 28.0], [31.1, 29.0], [31.25, 30.0], [31.1, 30.2], [30.75, 30.8], [30.4, 31.4]],
+  nileEast: [[31.1, 30.2], [31.35, 30.9], [31.8, 31.45]],
+  jordan: [[35.62, 33.1], [35.6, 32.88]],
+  jordanLower: [[35.57, 32.71], [35.58, 32.5], [35.54, 32.35], [35.57, 32.2], [35.53, 32.05], [35.55, 31.9], [35.54, 31.76]],
+  jabbok: [[35.95, 32.2], [35.85, 32.15], [35.7, 32.19], [35.6, 32.13], [35.55, 32.1]],
+};
+
+export interface Sheet { x: number; y: number; w: number; h: number; west: number; east: number; south: number; north: number; to: (p: P) => P }
+/** A map sheet: put the width and the box on the page, get back a way to place points. */
+export function sheet(x: number, y: number, w: number, west: number, east: number, south: number, north: number): Sheet {
+  const cos = Math.cos((((south + north) / 2) * Math.PI) / 180);
+  const k = w / ((east - west) * cos);
+  return { x, y, w, h: (north - south) * k, west, east, south, north, to: ([lon, lat]) => [x + (lon - west) * cos * k, y + (north - lat) * k] };
+}
+
+function clip(ring: P[], s: Sheet, pad: number): P[] {
+  const lon = pad * (s.east - s.west);
+  const lat = pad * (s.north - s.south);
+  const edges: [0 | 1, number, boolean][] = [[0, s.west - lon, true], [0, s.east + lon, false], [1, s.south - lat, true], [1, s.north + lat, false]];
+  let out = ring;
+  for (const [axis, edge, above] of edges) {
+    const from = out;
+    out = [];
+    const inside = (p: P) => (above ? p[axis] >= edge : p[axis] <= edge);
+    from.forEach((p, i) => {
+      const q = from[(i + from.length - 1) % from.length];
+      if (inside(p) !== inside(q)) {
+        const f = (edge - q[axis]) / (p[axis] - q[axis]);
+        out.push([q[0] + f * (p[0] - q[0]), q[1] + f * (p[1] - q[1])]);
+      }
+      if (inside(p)) out.push(p);
+    });
+  }
+  return out;
+}
+
+/** Drops points closer than `gap` units to the one before, so the coast keeps an even hand. */
+const thin = (pts: P[], gap: number) => pts.filter(((last: P | undefined) => (p: P) => {
+  if (last && Math.hypot(p[0] - last[0], p[1] - last[1]) < gap) return false;
+  last = p;
+  return true;
+})(undefined));
+
+/** Sea, land, lakes and rivers inside a sheet, with the ruled water lines of an old engraved map. */
+export function ground(id: string, s: Sheet, { detail = false, rivers = [] as string[], gap = 2.2 } = {}): string {
+  const data = detail ? fine : wide;
+  const shapes = (list: Polygons) => list
+    .map((poly) => thin(clip(poly[0], s, 0.12).map(s.to), gap))
+    .filter((r) => r.length > 3)
+    .map((r) => 'M' + r.map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join('L') + 'Z')
+    .join('');
+  const land = shapes(data.land);
+  // Only the two old lakes of the Jordan valley; the others on the base map are modern reservoirs.
+  const lakes = shapes(data.lakes.filter(([[[lon, lat]]]) => lon > 35.3 && lon < 35.7 && lat > 31 && lat < 33));
+  const [x, y, X, Y] = [s.x, s.y, s.x + s.w, s.y + s.h];
+  // Four strokes for the edge of the sheet, each running a little past the corner.
+  const frame = [ink([[x - 3, y], [x + s.w / 2, y - 0.7], [X + 4, y + 0.4]], 1.5), ink([[X, y - 4], [X + 0.6, y + s.h / 2], [X - 0.3, Y + 3]], 1.5), ink([[X + 3, Y], [x + s.w / 2, Y + 0.7], [x - 4, Y - 0.3]], 1.5), ink([[x, Y + 4], [x - 0.5, y + s.h / 2], [x + 0.3, y - 3]], 1.5)].join('');
+  const rules = [15, 9.6, 4.8].map((w) => `<path class="shore" stroke-width="${w + 1.3}" d="${land}"/><path class="shore-gap" stroke-width="${w}" d="${land}"/>`).join('');
+  return `<clipPath id="${id}"><rect x="${x}" y="${y}" width="${s.w}" height="${s.h.toFixed(1)}"/></clipPath>
+<g clip-path="url(#${id})"><rect class="sea" x="${x}" y="${y}" width="${s.w}" height="${s.h.toFixed(1)}"/>${rules}<path class="land" d="${land}"/><path class="coast" d="${land}"/><path class="lake" d="${lakes}"/>${rivers.map((r) => `<path class="river" d="${nib(RIVERS[r].map(s.to), { w: 2, taper: 0.6 })}"/>`).join('')}</g>${frame}`;
+}
