@@ -1,6 +1,275 @@
 ---
-// One original drawing (a map, a timeline or a family tree), looked up by its id in src/data/figures.
+// One original drawing (a map, a family tree or a picture scroll), looked up by its id in src/data/figures.
+// The art is drawn by code when the site is built. Words are HTML on top of it, so they follow the
+// language setting and keep their size on a narrow screen. The list under a drawing says everything
+// the drawing shows: it is there for screen readers and without JavaScript. With JavaScript the
+// drawing becomes a walk, one stop at a time.
+import Bi from './Bi.astro';
+import T from './T.astro';
+import { figureById, refZh, type Ref } from '../data/figures/index.ts';
+import { lifeEnd, lifeLine, takenLine, takenRise } from '../data/figures/scrolls.ts';
+import { refPath } from '../lib/bible';
+import { passageUrl, url } from '../lib/content';
+
 interface Props { id: string }
 const { id } = Astro.props;
+const fig = figureById(id);
+const href = (ref: Ref) => { const p = refPath(ref); return p ? url(p) : passageUrl(ref); };
+const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
 ---
-<figure class="lesson-figure" data-figure={id}></figure>
+<figure class:list={['lesson-figure', `fig-${fig.kind}`]} data-figure={id} aria-labelledby={`fig-${id}`}>
+  <figcaption>
+    <strong class="fig-title" id={`fig-${id}`}><Bi text={fig.title} /></strong>
+    <span class="fig-lead"><Bi text={fig.lead} /></span>
+  </figcaption>
+
+  {fig.kind === 'sheet' && (
+    <div class="fig-stage" style={`aspect-ratio:${fig.w}/${fig.h}`}>
+      <svg viewBox={`0 0 ${fig.w} ${fig.h}`} aria-hidden="true" focusable="false" set:html={fig.art} />
+      {fig.labels.map((l) => {
+        const at = `left:${pct(l.x, fig.w)};top:${pct(l.y, fig.h)}`;
+        const cls = ['fig-label', `side-${l.side || 'r'}`, `is-${l.kind || 'place'}`, l.knot && 'has-knot', l.unsure && 'is-unsure', l.narrow && 'is-narrow'];
+        return l.facts
+          ? <a class:list={cls} style={at} href={`#fig-${id}-${l.facts[0]}`} data-facts={l.facts.join(' ')}>{l.knot && <span class="fig-knot">{l.facts.join('·')}</span>}<span class="fig-word"><Bi text={l.text} /></span></a>
+          : <span class:list={cls} style={at} aria-hidden="true"><span class="fig-word"><Bi text={l.text} /></span></span>;
+      })}
+    </div>
+    <div class="fig-walk" hidden>
+      <button type="button" data-fig-prev><span aria-hidden="true">←</span><span class="visually-hidden"><T zh="上一站" en="Previous" /></span></button>
+      <span class="fig-count" data-fig-count></span>
+      <button type="button" data-fig-next><Bi text={fig.next} /> <span aria-hidden="true">→</span></button>
+    </div>
+    <p class="visually-hidden" role="status" data-fig-status></p>
+    <p class="fig-hint" hidden><Bi text={fig.walk} /></p>
+    <ol class="fig-facts">
+      {fig.facts.map((f, i) => (
+        <li id={`fig-${id}-${i + 1}`} value={i + 1}>
+          <span class="fig-num" aria-hidden="true">{i + 1}</span>
+          <div>
+            <strong><Bi text={f.name} /></strong>
+            <span class="fig-text"><Bi text={f.text} /></span>
+            <span class="fig-refs">{f.refs.map((r) => <a href={href(r)}><Bi text={{ zh: refZh(r), en: r.replace('-', '–') }} /></a>)}</span>
+          </div>
+        </li>
+      ))}
+    </ol>
+  )}
+
+  {fig.kind === 'scroll' && (
+    <ol class:list={['fig-scenes', `lay-${fig.layout}`]}>
+      {fig.scenes.map((s, i) => (
+        <li>
+          <div class="fig-scene-art">
+            <svg viewBox={`0 0 ${fig.w} ${fig.h}`} aria-hidden="true" focusable="false" set:html={s.art} />
+          </div>
+          <div class="fig-scene-words">
+            <strong class="fig-scene-name"><span class="fig-num">{i + 1}</span><span><Bi text={s.name} /></span></strong>
+            <span class="fig-text"><Bi text={s.text} /></span>
+            <span class="fig-refs">{s.refs.map((r) => <a href={href(r)}><Bi text={{ zh: refZh(r), en: r.replace('-', '–') }} /></a>)}</span>
+          </div>
+        </li>
+      ))}
+    </ol>
+  )}
+
+  {fig.kind === 'lives' && (
+    <ol class="fig-lives">
+      {fig.lives.map((l, i) => (
+        <li class:list={{ taken: l.taken }}>
+          <strong><Bi text={l.name} /></strong>
+          <span class="fig-years"><Bi text={{ zh: `${l.years} 岁`, en: `${l.years} years` }} /></span>
+          <span class="fig-life" style={`width:${pct(l.years, fig.max)}`} aria-hidden="true">
+            <svg class="fig-life-line" viewBox="0 0 300 14" preserveAspectRatio="none" focusable="false" set:html={l.taken ? takenLine() : lifeLine(i)} />
+            <span class="fig-life-son" style={`left:${pct(l.sonAt, l.years)}`}></span>
+            {l.taken
+              ? <svg class="fig-life-rise" viewBox="0 0 72 56" focusable="false" set:html={takenRise()} />
+              : <svg class="fig-life-end" viewBox="0 0 4 14" focusable="false" set:html={lifeEnd()} />}
+          </span>
+          <span class="fig-son"><Bi text={l.son} /></span>
+          <span class="fig-died"><Bi text={l.end} /></span>
+          <span class="visually-hidden">{l.refs.map((r) => <Bi text={{ zh: refZh(r), en: r }} />)}</span>
+        </li>
+      ))}
+    </ol>
+  )}
+
+  {(fig.note || fig.mapCredit) && (
+    <p class="fig-note">
+      {fig.note && <span class="fig-note-line"><Bi text={fig.note} /></span>}
+      {fig.mapCredit && <span class="fig-note-line"><Bi text={{ zh: '海岸和湖用今天的轮廓，已简化。底图：Natural Earth。地点坐标：OpenBible.info，', en: 'Coasts and lakes are today’s, simplified. Base map: Natural Earth. Place points: OpenBible.info,' }} /> <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></span>}
+    </p>
+  )}
+</figure>
+
+<style is:global>
+  .lesson-figure {
+    --fig-ink: var(--text);
+    --fig-thread: color-mix(in oklab, var(--bad) 82%, #e8501f);
+    --fig-sheet: color-mix(in oklab, var(--surface-2) 62%, var(--surface));
+    --fig-sea: color-mix(in oklab, #3f7c93 24%, var(--bg));
+    --fig-sea-line: color-mix(in oklab, #3f7c93 58%, var(--bg));
+    --fig-sea-word: color-mix(in oklab, #2f6d85 62%, var(--text));
+    --fig-ochre: color-mix(in oklab, #d99a3d 48%, var(--bg));
+    --fig-shade: color-mix(in oklab, var(--text) 15%, var(--bg));
+    margin: 1.6em auto 2em; padding: 0; max-width: 30rem; color: var(--text);
+    font-size: 0.94rem; line-height: 1.6;
+  }
+  .lesson-figure svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .lesson-figure .ink { fill: var(--fig-ink); }
+  .lesson-figure .door { fill: #1b1713; stroke: var(--fig-ink); stroke-width: 1; }
+  .lesson-figure .thread { fill: var(--fig-thread); }
+  .lesson-figure .wash.ochre { fill: var(--fig-ochre); }
+  .lesson-figure .wash.water, .lesson-figure .sea, .lesson-figure .lake { fill: var(--fig-sea); }
+  .lesson-figure .wash.shade { fill: var(--fig-shade); }
+  .lesson-figure .wash.paper { fill: var(--surface); }
+  .lesson-figure .land { fill: var(--fig-sheet); }
+  .lesson-figure .coast { fill: none; stroke: var(--fig-ink); stroke-width: 1.3; stroke-linejoin: round; }
+  .lesson-figure .lake { stroke: var(--fig-ink); stroke-width: 1.1; stroke-linejoin: round; }
+  .lesson-figure .shore, .lesson-figure .shore-gap { fill: none; stroke-linejoin: round; }
+  .lesson-figure .shore { stroke: var(--fig-sea-line); }
+  .lesson-figure .shore-gap { stroke: var(--fig-sea); }
+  .lesson-figure .river { fill: var(--fig-sea-line); }
+  .lesson-figure .unsure { fill: color-mix(in srgb, var(--surface) 55%, transparent); stroke: var(--fig-ink); stroke-width: 1.4; stroke-dasharray: 5 4; stroke-linecap: round; }
+
+  .lesson-figure figcaption { margin: 0 0 14px; }
+  .lesson-figure .fig-title { display: block; font-family: var(--font-serif); font-size: 1.32rem; font-weight: 650; line-height: 1.35; }
+  .lesson-figure .fig-lead { display: block; margin-top: 4px; color: var(--muted); }
+  html[data-lang-mode="both"] .lesson-figure .bi-en { margin-top: 0; font-size: max(12px, 0.88em); }
+  html[data-lang-mode="both"] .lesson-figure .fig-title .bi-en { font-size: 0.78em; }
+  .lesson-figure .is-narrow .fig-word { max-width: 5.6em; }
+
+  /* ---------- words on a sheet ---------- */
+  .lesson-figure .fig-stage { position: relative; width: 100%; container-type: inline-size; }
+  .lesson-figure .fig-stage > svg { position: absolute; inset: 0; height: 100%; }
+  .lesson-figure .fig-label { position: absolute; width: 0; height: 0; text-decoration: none; color: var(--fig-ink); }
+  .lesson-figure .fig-word {
+    position: absolute; width: max-content; max-width: 9.5em; padding: 0 3px; border-radius: 4px;
+    font-family: var(--font-serif); font-size: clamp(14px, min(0.9rem, 4.9cqw), 17px); font-weight: 700; line-height: 1.12;
+  }
+  /* A paper-coloured edge keeps a word clear of the lines under it. */
+  .lesson-figure .has-knot .fig-word, .lesson-figure .is-land .fig-word { text-shadow: 0 0 2px var(--fig-sheet), 1.5px 0 1px var(--fig-sheet), -1.5px 0 1px var(--fig-sheet), 0 1.5px 1px var(--fig-sheet), 0 -1.5px 1px var(--fig-sheet), 2px 2px 2px var(--fig-sheet), -2px -2px 2px var(--fig-sheet), 2px -2px 2px var(--fig-sheet), -2px 2px 2px var(--fig-sheet); }
+  html[data-lang-mode="en"] .lesson-figure .fig-word { font-size: clamp(13px, min(0.84rem, 4.5cqw), 16px); }
+  html[data-lang-mode="both"] .lesson-figure .fig-word .bi-en { font-family: var(--font-serif); font-size: 12px; font-weight: 500; color: inherit; line-height: 1.1; }
+  .lesson-figure .side-r .fig-word { left: 13px; top: 0; transform: translateY(-50%); }
+  .lesson-figure .side-l .fig-word { right: 13px; top: 0; transform: translateY(-50%); text-align: right; }
+  .lesson-figure .side-t .fig-word { left: 0; bottom: 12px; transform: translateX(-50%); text-align: center; }
+  .lesson-figure .side-b .fig-word { left: 0; top: 13px; transform: translateX(-50%); text-align: center; }
+  .lesson-figure .side-c .fig-word { left: 0; top: 0; transform: translate(-50%, -50%); text-align: center; }
+  .lesson-figure .is-water .fig-word { color: var(--fig-sea-word); font-style: italic; font-weight: 600; font-size: 13px; }
+  html[data-lang-mode="en"] .lesson-figure .is-water .fig-word { font-size: 12.5px; }
+  .lesson-figure .is-land .fig-word, .lesson-figure .is-note .fig-word { font-weight: 500; font-size: 13px; }
+  .lesson-figure .is-person .fig-word { padding: 4px 2px; }
+  .lesson-figure .fig-knot {
+    position: absolute; left: 0; top: 0; transform: translate(-50%, -50%); min-width: 22px; height: 22px; padding: 0 5px;
+    border: 1.8px solid var(--fig-ink); border-radius: 11px 12px 10px 12px; background: var(--surface); color: var(--fig-ink);
+    display: grid; place-items: center; font: 700 12.5px/1 var(--font); white-space: nowrap;
+  }
+  .lesson-figure .is-unsure .fig-knot { border-style: dashed; }
+  /* A finger needs more room than the knot itself. */
+  .lesson-figure a.fig-label .fig-knot::after { content: ""; position: absolute; inset: -9px; }
+  .lesson-figure a.fig-label:is(:hover, :focus-visible) .fig-word { text-decoration: underline; text-underline-offset: 3px; }
+  .lesson-figure a.fig-label:focus-visible { outline: none; }
+  .lesson-figure a.fig-label:focus-visible .fig-word { outline: 3px solid color-mix(in srgb, var(--fig-thread) 60%, transparent); outline-offset: 1px; }
+  .lesson-figure a.fig-label.is-now .fig-knot { background: var(--fig-thread); border-color: var(--fig-thread); border-style: solid; color: var(--bg); }
+  .lesson-figure a.fig-label.is-now .fig-word { color: var(--fig-thread); }
+  .lesson-figure a.is-person.is-now .fig-word { color: var(--fig-ink); text-decoration: underline 3px var(--fig-thread); text-underline-offset: 3px; }
+  .lesson-figure [data-step] { transition: opacity 0.25s; }
+  .lesson-figure.is-walking [data-step].is-ahead { opacity: 0.22; }
+  @media (prefers-reduced-motion: reduce) { .lesson-figure [data-step] { transition: none; } }
+
+  /* ---------- the walk and its list ---------- */
+  .lesson-figure .fig-walk:not([hidden]) { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 12px; }
+  .lesson-figure .fig-walk button { min-width: 44px; min-height: 44px; padding: 6px 16px; border: 1.8px solid var(--fig-ink); border-radius: 23px 21px 24px 20px; background: transparent; color: var(--fig-ink); font: 650 0.92rem/1.25 var(--font); cursor: pointer; }
+  .lesson-figure .fig-walk [data-fig-next] { background: var(--fig-ink); color: var(--bg); }
+  html[data-lang-mode="both"] .lesson-figure .fig-walk .bi-en { display: inline; color: inherit; margin-left: 0.4em; }
+  .lesson-figure .fig-walk button:disabled { opacity: 0.3; cursor: default; }
+  .lesson-figure .fig-count { font-variant-numeric: tabular-nums; color: var(--muted); }
+  .lesson-figure .fig-hint { margin: 12px 0 0; color: var(--muted); }
+  .lesson-figure ol { list-style: none; margin: 0; padding: 0; }
+  .lesson-figure .fig-facts { margin-top: 14px; }
+  .lesson-figure .fig-facts li { display: grid; grid-template-columns: 30px 1fr; margin: 0 0 12px; scroll-margin-top: calc(var(--topbar-h) + 12px); }
+  .lesson-figure .fig-num { font: 700 1.05rem/1.5 var(--font-serif); color: var(--fig-thread); }
+  .lesson-figure li strong { display: block; font-family: var(--font-serif); font-size: 1.08rem; line-height: 1.4; }
+  .lesson-figure .fig-text { display: block; }
+  .lesson-figure .fig-refs { display: flex; flex-wrap: wrap; gap: 2px 14px; margin-top: 2px; font-size: 0.86rem; }
+  .lesson-figure .fig-refs a { color: var(--accent-text); text-underline-offset: 3px; padding: 3px 0; }
+  html[data-lang-mode="both"] .lesson-figure .fig-refs .bi-en { display: inline; color: inherit; margin-left: 0.5em; }
+  .lesson-figure.is-live .fig-facts li:not(.is-now) { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+  .lesson-figure.is-live .fig-facts { position: relative; }
+  .lesson-figure.is-live .fig-facts li.is-now { margin: 0; }
+
+  /* ---------- picture scrolls ---------- */
+  .lesson-figure li .fig-scene-name { display: flex; align-items: baseline; gap: 10px; }
+  .lesson-figure .fig-scenes li { margin: 0; }
+  .lesson-figure .lay-beside li { display: grid; grid-template-columns: 34% 1fr; gap: 0 16px; }
+  .lesson-figure .lay-beside .fig-scene-art { display: flex; flex-direction: column; }
+  .lesson-figure .lay-beside .fig-scene-art::after { content: ""; flex: 1; width: 3px; min-height: 8px; margin: -1px auto; background: var(--fig-thread); }
+  .lesson-figure .lay-beside li:last-child .fig-scene-art::after { background: none; }
+  .lesson-figure .lay-beside .fig-scene-words { padding: 8px 0 22px; }
+  .lesson-figure .lay-under .fig-scene-art { overflow: hidden; }
+  .lesson-figure .lay-under .fig-scene-words { padding: 8px 0 20px; }
+
+  /* ---------- lives ---------- */
+  .lesson-figure .fig-lives li { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 0 12px; margin: 0 0 13px; padding-right: 6px; }
+  .lesson-figure .fig-lives strong { font-size: 1.05rem; line-height: 1.3; }
+  .lesson-figure .fig-years { font-variant-numeric: tabular-nums; line-height: 1.3; justify-self: end; white-space: nowrap; }
+  html[data-lang-mode="both"] .lesson-figure .fig-lives :is(strong, .fig-years) .bi-en { display: inline; margin-left: 0.4em; }
+  .lesson-figure .fig-life { grid-column: 1 / -1; position: relative; display: block; height: 16px; }
+  .lesson-figure .fig-life-line { position: absolute; inset: 1px 0 auto; height: 14px !important; }
+  .lesson-figure .fig-life-end { position: absolute; right: -2px; top: 0; width: 5px !important; height: 16px !important; }
+  .lesson-figure .fig-life-rise { position: absolute; left: calc(100% - 1px); bottom: 1px; width: 72px !important; height: 56px !important; }
+  .lesson-figure .fig-life-son { position: absolute; top: 3px; width: 10px; height: 10px; margin-left: -5px; border: 1.8px solid var(--fig-ink); border-radius: 50%; background: var(--bg); }
+  .lesson-figure .fig-son, .lesson-figure .fig-died { font-size: 0.82rem; line-height: 1.4; color: var(--muted); }
+  .lesson-figure .fig-died { text-align: right; max-width: 11em; }
+  .lesson-figure .taken { padding-top: 8px; }
+  .lesson-figure .taken :is(strong, .fig-years, .fig-died) { color: var(--fig-thread); }
+  .lesson-figure .taken .fig-life-son { border-color: var(--fig-thread); }
+
+  .lesson-figure .fig-note { margin: 16px 0 0; padding-top: 10px; border-top: 1px solid var(--line); font-size: 0.8rem; line-height: 1.55; color: var(--muted); }
+  .lesson-figure .fig-note-line { display: block; }
+  .lesson-figure .fig-note-line + .fig-note-line { margin-top: 6px; }
+  .lesson-figure .fig-note a { color: inherit; }
+</style>
+
+<script>
+  // The walk: one fact at a time, with the road drawn as far as that stop. Without this script the
+  // whole drawing and the whole list are on the page.
+  for (const fig of document.querySelectorAll<HTMLElement>('.lesson-figure.fig-sheet')) {
+    const walk = fig.querySelector<HTMLElement>('.fig-walk')!;
+    const hint = fig.querySelector<HTMLElement>('.fig-hint')!;
+    const items = [...fig.querySelectorAll<HTMLElement>('.fig-facts > li')];
+    const labels = [...fig.querySelectorAll<HTMLAnchorElement>('a.fig-label')];
+    const prev = fig.querySelector<HTMLButtonElement>('[data-fig-prev]')!;
+    const next = fig.querySelector<HTMLButtonElement>('[data-fig-next]')!;
+    const count = fig.querySelector<HTMLElement>('[data-fig-count]')!;
+    const status = fig.querySelector<HTMLElement>('[data-fig-status]')!;
+    const factsOf = (a: HTMLElement) => a.dataset.facts!.split(' ').map(Number);
+    let now = 0; // 0 is the whole drawing
+    const show = (n: number) => {
+      now = n;
+      fig.classList.toggle('is-walking', n > 0);
+      items.forEach((li, i) => {
+        li.classList.toggle('is-now', i + 1 === n);
+        li.querySelectorAll('a').forEach((a) => (a.tabIndex = i + 1 === n ? 0 : -1));
+      });
+      labels.forEach((a) => a.classList.toggle('is-now', factsOf(a).includes(n)));
+      fig.querySelectorAll<SVGElement>('[data-step]').forEach((g) => g.classList.toggle('is-ahead', Number(g.dataset.step) > n));
+      hint.hidden = n > 0;
+      prev.disabled = n === 0;
+      next.disabled = n === items.length;
+      count.textContent = n ? `${n} / ${items.length}` : '';
+      status.textContent = n ? items[n - 1].innerText : '';
+    };
+    labels.forEach((a) => a.addEventListener('click', (e) => {
+      e.preventDefault();
+      // A place visited twice opens its first visit, then its second.
+      const facts = factsOf(a);
+      show(facts[(facts.indexOf(now) + 1) % facts.length]);
+    }));
+    prev.addEventListener('click', () => show(now - 1));
+    next.addEventListener('click', () => show(now + 1));
+    fig.classList.add('is-live');
+    walk.hidden = false;
+    show(0);
+  }
+</script>
