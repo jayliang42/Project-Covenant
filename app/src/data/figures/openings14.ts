@@ -12,7 +12,7 @@ const seated = (x: number, y: number, h: number, dir: 1 | -1, bow = 0) => { cons
 /** Someone who sits on the ground with the knees up; `bow` brings the head down towards the knees. */
 const low = (x: number, y: number, h: number, dir: 1 | -1, bow: number) => { const s = h / 24; return blot(move([[-7, 0.4], [-7.4, -4], [-5.8, -10], [-2.4 + bow * 0.3, -13], [1.4 + bow * 0.4, -11.8], [3, -8.6], [6, -9.4], [8, -8.4], [10.6, -1], [10, 0.6]], x, y, dir * s, s)) + head(x + dir * (-1 + bow) * s, y - (16.2 - bow * 0.45) * s, 3 * s); };
 /** A small lamp with its flame, about 14 units wide at s = 1; (x, y) is where it stands. */
-const lampAt = (x: number, y: number, s: number) => `<g class="salt">${solid(move([[-7, -5], [6, -5.4], [10, -6.6], [6, 0], [-4, 0]], x, y, s), 'paper', 1.5, true)}${solid(move([[-2, -6], [-1.6, -10], [1.4, -15], [4, -10], [3.4, -6]], x, y, s), 'paper', 1.3, true)}</g>`;
+export const lampAt = (x: number, y: number, s: number) => `<g class="salt">${solid(move([[-7, -5], [6, -5.4], [10, -6.6], [6, 0], [-4, 0]], x, y, s), 'paper', 1.5, true)}${solid(move([[-2, -6], [-1.6, -10], [1.4, -15], [4, -10], [3.4, -6]], x, y, s), 'paper', 1.3, true)}</g>`;
 
 // ---------- John 1: Philip has come along the road and finds Nathanael, who sits under a fig tree ----------
 const underTheFig = (): Opening => {
