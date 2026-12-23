@@ -24,10 +24,10 @@ sources:
     url: "https://bookofconcord.org/augsburg-confession/article-xii/"
     kind: primary
     supports: { zh: "称义的人可能失去圣灵；跌倒后悔改的人得赦免", en: "The justified can lose the Holy Spirit; those who fall and repent are forgiven" }
-  - label: { zh: "教义常见问题（路德宗密苏里会）", en: "FAQs about Doctrine (Lutheran Church–Missouri Synod)" }
-    url: "https://lcms.org/faqs/doctrine"
+  - label: { zh: "《施马加登信条》第三部分第 3 条：论悔改（英译，Book of Concord）", en: "Smalcald Articles, Part III, Article III: Of Repentance (English translation, Book of Concord)" }
+    url: "https://bookofconcord.org/smalcald-articles/iii/of-repentance/"
     kind: primary
-    supports: { zh: "真信徒可能离开信心，也可以被挽回", en: "A true believer can fall from faith and can be restored" }
+    supports: { zh: "第 43 节：圣徒若像大卫那样陷入公开的罪，信心和圣灵就离开了他们", en: "Section 43: when holy people fall into open sin, as David did, faith and the Holy Spirit have departed from them" }
   - label: { zh: "希伯来书 6:4-6：离弃信仰（美国东正教会）", en: "Hebrews 6:4-6: Falling Away from the Faith (Orthodox Church in America)" }
     url: "https://www.oca.org/questions/scripture/hebrews-64-6-falling-away-from-the-faith"
     kind: primary
@@ -94,8 +94,8 @@ In 1610 the Dutch Remonstrants (later often called Arminians) issued five articl
 
 ## 信义宗、东正教和浸信会 | Lutherans, Orthodox, and Baptists
 
-- **信义宗**：真信徒也可能离开信心，失去救恩；悔改归回的人必蒙赦免，神的应许安慰一切信靠基督的人。<br>
-  **Lutheran**: A true believer can fall from faith and lose salvation. Those who return in repentance are forgiven, and God's promises comfort all who trust in Christ.
+- **信义宗**：真信徒也可能陷入罪中，失去信心和圣灵；悔改归回的人必蒙赦免，神的应许安慰一切信靠基督的人。<br>
+  **Lutheran**: A true believer can fall into sin and lose faith and the Holy Spirit. Those who return in repentance are forgiven, and God's promises comfort all who trust in Christ.
 - **东正教**：受过洗的人可能背弃基督，但他若悔改，就可以借着祷告和认罪，回到基督和教会里。<br>
   **Orthodox**: A baptized person can turn away from Christ, but one who repents can return to Christ and the church through prayer and confession.
 - **浸信会**：各教会看法不一。美南浸信会相信真信徒必恒忍到底；自由意志浸信会相信，信徒可能不再信靠基督，因而失去救恩。<br>

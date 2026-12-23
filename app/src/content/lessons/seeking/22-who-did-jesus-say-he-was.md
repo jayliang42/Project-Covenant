@@ -63,7 +63,7 @@ sources:
   - label: { zh: "评估 C. S. 路易斯的“骗子、疯子或主”推理（Logos）", en: "Evaluating C. S. Lewis' “Liar, Lunatic, or Lord” Trilemma (Logos)" }
     url: "https://www.logos.com/grow/evaluating-c-s-lewis-liar-lunatic-or-lord-trilemma/"
   - label: { zh: "Larry Hurtado：最早期基督教对耶稣的敬拜（Bible and Interpretation）", en: "Larry Hurtado, Devotion to Jesus in Earliest Christianity: Recent Scholarly Developments (Bible and Interpretation)" }
-    url: "https://bibleinterp.arizona.edu/node/3088"
+    url: "https://bibleinterp.arizona.edu/articles/Devotion_to_Jesus"
 ---
 
 ## 一个常见的看法 | A common view

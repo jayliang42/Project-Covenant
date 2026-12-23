@@ -49,9 +49,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Hudson_Taylor"
   - label: { zh: "戴德生（波士顿大学宣教士传记）", en: "Taylor, James Hudson (Boston University, missionary biography)" }
     url: "https://www.bu.edu/missiology/missionary-biography/t-u-v/taylor-j-hudson-1832-1905"
-  - label: { zh: "中国内地会档案说明（伦敦大学亚非学院图书馆）", en: "China Inland Mission archive, administrative history (SOAS Library)" }
-    url: "https://library.soas.ac.uk/Record/CIM.03"
-    supports: { zh: "1901 年退出管理工作，1903 年正式辞职，由何斯德接任", en: "Retired from administration in 1901; formally resigned in favour of D. E. Hoste in 1903" }
+  - label: { zh: "中国内地会档案说明（伦敦档案目录 AIM25）", en: "China Inland Mission archive, administrative history (AIM25, archives in London)" }
+    url: "https://atom.aim25.com/index.php/china-inland-mission-overseas-missionary-fellowship-2"
+    kind: reference
+    supports: { zh: "1903 年正式辞职，由何斯德接任", en: "Formally resigned in favour of D. E. Hoste in 1903" }
   - label: { zh: "何斯德（Christianity Today，2023 年）", en: "Dixon Hoste (Christianity Today, 2023)" }
     url: "https://christianitytoday.com/2023/03/dixon-hoste-china-inland-mission-prayer"
     supports: { zh: "1901 年 1 月，戴德生确认何斯德代理总主任", en: "Taylor confirmed Hoste as acting general director in January 1901" }
@@ -111,8 +112,8 @@ Writing about what he suffered for the gospel, Paul said, “But we have this tr
 
 ## 晚年和影响 | Later years and influence
 
-戴德生在英国的布道工作，使施达德家的三兄弟归信基督。其中查理·施达德后来和其他几位剑桥大学的信徒一起去了中国，被称为“剑桥七杰”。何斯德在 1900 到 1901 年间开始代理总主任。戴德生 1901 年退出差会的管理工作，后来正式辞职（资料说是 1902 年或 1903 年）。戴德生 1905 年 6 月 3 日在湖南长沙去世，享年七十三岁，葬在镇江，在玛利亚的旁边。<br>
-Taylor's evangelistic work in England led three of the Studd brothers to faith in Christ. One of them, Charles Studd, later went to China with other Cambridge converts, a group known as the Cambridge Seven. D. E. Hoste became acting general director in 1900 or 1901. Taylor gave up the administration of the mission in 1901 and formally resigned later; sources give 1902 or 1903. Taylor died in Changsha, Hunan, on 3 June 1905, aged seventy-three, and was buried in Zhenjiang beside Maria.
+戴德生在英国的布道工作，使施达德家的三兄弟归信基督。其中查理·施达德后来和其他几位剑桥大学的信徒一起去了中国，被称为“剑桥七杰”。何斯德在 1900 到 1901 年间开始代理总主任。戴德生后来正式辞职（资料说是 1902 年或 1903 年）。戴德生 1905 年 6 月 3 日在湖南长沙去世，享年七十三岁，葬在镇江，在玛利亚的旁边。<br>
+Taylor's evangelistic work in England led three of the Studd brothers to faith in Christ. One of them, Charles Studd, later went to China with other Cambridge converts, a group known as the Cambridge Seven. D. E. Hoste became acting general director in 1900 or 1901. Taylor formally resigned later; sources give 1902 or 1903. Taylor died in Changsha, Hunan, on 3 June 1905, aged seventy-three, and was buried in Zhenjiang beside Maria.
 
 据波士顿大学的传记资料，到 1905 年，内地会在中国十八个省有 825 位宣教士、三百多个宣教站、五百多位中国同工和两万五千名信徒。福音在中国传开，靠的也是这些中国同工和信徒。<br>
 According to a Boston University biography, by 1905 the mission had 825 missionaries in all eighteen provinces, more than 300 stations, more than 500 Chinese helpers, and 25,000 Christian converts. The spread of the gospel in China also depended on these Chinese co-workers and believers.

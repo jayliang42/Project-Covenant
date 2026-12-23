@@ -20,7 +20,6 @@ Each row says what to do, where, and how to tell it is done. “Done when” mus
 | No. / 编号 | Work / 工作 | Done when / 做完的标准 | Progress / 进度 |
 | --- | --- | --- | --- |
 | B3 | Write the six recommended reading lists from the December design. Every book goes through `.claude/skills/verify-source/SKILL.md`. / 写十二月设计里的六份推荐书单。每本书都照 `.claude/skills/verify-source/SKILL.md` 核对。 | Six pages are merged, and each book has a claim record marked `confirmed`. / 六个页面已合并，每本书都有一条标为 `confirmed` 的记录。 | None yet. / 还没开始。 |
-| B8 | Check every lesson marked as having a hard spot: the note must speak about the difficulty that the lesson itself raises. / 检查每一课标出的难点：说明里讲的，要正是这一课里的难处。 | Every such lesson has been read for this, and the result is in `agent-reviews.md`. / 每一课都为这件事读过，结果记进 `agent-reviews.md`。 | None yet. / 还没开始。 |
 
 <a id="waiting"></a>
 ## Waiting for the Maintainer | 等维护者决定
@@ -48,5 +47,6 @@ An agent does not start these. It may add the options and what each would cost, 
 | 2026-12 | B5: every lesson in the second tier (guides, church history, background; 154 lessons) has been reviewed. / B5：第二档（导读、教会历史、背景）共 154 课都审完了。 |
 | 2026-12 | B6: every lesson in the third tier (chapter readings, stories, daily life; 726 lessons) has been reviewed. / B6：第三档（逐章读经、故事、初信生活）共 726 课都审完了。 |
 | 2026-12 | B7: the reviewer can read glossary entries and word cards, and all 159 entries have been reviewed. / B7：审的 agent 能审词汇表和词语卡，159 条都审完了。 |
+| 2026-12 | B8: in the 296 lessons whose text points to the hard spot, the note now covers what the text promises. / B8：正文指向“难点”的 296 课，难点讲的都和正文说的一致。 |
 
 [Back to the review plan | 返回审阅计划](../../app/REVIEW_PLAN.md)

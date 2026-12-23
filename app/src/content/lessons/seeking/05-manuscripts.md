@@ -57,16 +57,17 @@ further:
     path: Bible_Timeline/66卷接收史深度审计_CAT_USE_COM_LEC_VER.md
     why: { zh: "逐卷核查 66 卷书在早期教父书目、礼仪诵读、注释和古代译本中的记录。", en: "Checks all 66 books against patristic lists, liturgical readings, commentaries, and ancient translations." }
 sources:
-  - label: { zh: "约翰福音残片 P52（曼彻斯特大学约翰·赖兰兹图书馆）", en: "The St John Fragment, P52 (John Rylands Library, University of Manchester)" }
-    url: "https://www.library.manchester.ac.uk/rylands/visit/visitor-information/explore/st-john-fragment"
+  - label: { zh: "再谈 P52 的年代（《新约研究》期刊，剑桥大学出版社，英文摘要）", en: "Palaeography, Precision and Publicity: Further Thoughts on P.Ryl. iii.457 (P52) (New Testament Studies, Cambridge University Press, abstract)" }
+    url: "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/palaeography-precision-and-publicity-further-thoughts-on-pryliii457-p52/1D4E56BF0E9D4DDDA313D0C2754E2F28"
     kind: reference
-    supports: { zh: "P52 正反面抄着约翰福音 18 章的几节；常定在 2 世纪，也有学者认为接近主后 200 年", en: "P52 holds a few verses of John 18 on each side; usually dated to the second century, with some placing it nearer AD 200" }
+    supports: { zh: "P52 是约翰福音的残片，收藏在赖兰兹图书馆；常说的“约 125 年”只根据字迹，可能的年代延伸到 3 世纪", en: "P52 is a fragment of John in the Rylands collection; the usual date of about 125 rests on handwriting alone, and the possible range extends into the third century" }
   - label: { zh: "西奈抄本项目：抄本的意义（含全部照片）", en: "Codex Sinaiticus Project: significance of the codex (with full images)" }
     url: "https://codexsinaiticus.org/en/codex/significance.aspx"
     kind: primary
     supports: { zh: "西奈抄本是 4 世纪的抄本，网上可以看到全部照片", en: "Codex Sinaiticus is a fourth-century manuscript, and all its pages can be viewed online" }
   - label: { zh: "赖兰兹图书馆纸草 P52（维基百科）", en: "Rylands Library Papyrus P52 (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Rylands_Library_Papyrus_P52"
+    supports: { zh: "正反面抄着约翰福音 18 章的几节；1920 年在埃及买到，1935 年发表；提出过的年代有 100–150 年和 125–175 年", en: "A few verses of John 18 on its two sides; bought in Egypt in 1920 and published in 1935; proposed dates of 100–150 and 125–175" }
   - label: { zh: "西奈抄本（维基百科）", en: "Codex Sinaiticus (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Codex_Sinaiticus"
   - label: { zh: "异文的数量和性质（Mark D. Roberts）", en: "The quantity and quality of textual variants (Mark D. Roberts)" }

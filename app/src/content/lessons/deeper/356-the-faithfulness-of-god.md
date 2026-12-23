@@ -41,10 +41,10 @@ check:
     answer: 1
     explain: { zh: "约翰一书 1:9 说：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。”赦免的根据是神的信实和公义。", en: "1 John 1:9: “If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness.” Forgiveness rests on God's faithfulness and righteousness." }
 sources:
-  - label: { zh: "《改革宗研读本圣经》提摩太后书 2:13 注释", en: "Reformation Study Bible, note on 2 Timothy 2:13" }
-    url: "https://biblegateway.com/resources/reformation-study-bible/2Tim.2.13"
+  - label: { zh: "莱肯讲提摩太后书 1:13–2:13，收在卡森编的《Entrusted with the Gospel》（The Gospel Coalition，PDF）", en: "Philip Ryken on 2 Timothy 1:13–2:13, in Entrusted with the Gospel, ed. D. A. Carson (The Gospel Coalition, PDF)" }
+    url: "https://media.thegospelcoalition.org/wp-content/uploads/2024/01/08231204/EntrustedWithTheGospel.pdf"
     kind: reference
-    supports: { zh: "读作安慰：得救最终靠基督的信实", en: "Read as assurance: salvation rests in the end on Christ's faithfulness" }
+    supports: { zh: "第 46–47 页，读作安慰：“失信”指信徒的失败，神仍然信实", en: "Pages 46–47, read as comfort: being “faithless” means believers' failures, and God is still faithful" }
   - label: { zh: "提摩太后书 2:13 的多家注释（Bible Hub）", en: "Commentaries on 2 Timothy 2:13 (Bible Hub)" }
     url: "https://biblehub.com/commentaries/2_timothy/2-13.htm"
     kind: reference
@@ -63,8 +63,8 @@ Balaam said, “God is not a man, that he should lie, nor a son of man, that he 
 
 ## 我们失信，他仍可信 | When we are faithless, he remains faithful
 
-神的信实不靠我们的表现。保罗说：“我们纵然失信，他仍是可信的，因为他不能背乎自己。”（提后 2:13）。前一节也有警告：“我们若不认他，他也必不认我们”（提后 2:12）。对这两节怎样连在一起，基督徒有不同的理解。有人把第 13 节读作安慰：我们得救最终靠基督的信实，改革宗的研读本圣经就这样解释。也有人把它读作警告：神说过的话都算数，第 12 节的警告也一样。两种读法都认为，神不会违背自己说过的话。约翰说：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。”（约壹 1:9）。神赦免认罪的人，因为他向他的应许是信实的。“已经认罪了，心里还是不安的时候”一课讲到这一点。<br>
-God's faithfulness does not depend on our performance. Paul says, “If we are faithless, he remains faithful; for he can’t deny himself” (2 Timothy 2:13). The verse before it gives a warning: “If we deny him, he also will deny us” (2 Timothy 2:12). Christians understand differently how the two verses fit together. Some read verse 13 as comfort: our salvation rests in the end on Christ's faithfulness, as the Reformation Study Bible explains it. Others read it as a warning: God stands by everything he has said, including the warning in verse 12. Both readings agree that God does not go back on his word. John says, “If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness” (1 John 1:9). God forgives those who confess because he is faithful to his promise. The lesson on still feeling uneasy after confessing discusses this.
+神的信实不靠我们的表现。保罗说：“我们纵然失信，他仍是可信的，因为他不能背乎自己。”（提后 2:13）。前一节也有警告：“我们若不认他，他也必不认我们”（提后 2:12）。对这两节怎样连在一起，基督徒有不同的理解。有人把第 13 节读作安慰：信徒有失败的时候，神仍然信实，牧师莱肯（Philip Ryken）就这样解释。也有人把它读作警告：神说过的话都算数，第 12 节的警告也一样。两种读法都认为，神不会违背自己说过的话。约翰说：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。”（约壹 1:9）。神赦免认罪的人，因为他向他的应许是信实的。“已经认罪了，心里还是不安的时候”一课讲到这一点。<br>
+God's faithfulness does not depend on our performance. Paul says, “If we are faithless, he remains faithful; for he can’t deny himself” (2 Timothy 2:13). The verse before it gives a warning: “If we deny him, he also will deny us” (2 Timothy 2:12). Christians understand differently how the two verses fit together. Some read verse 13 as comfort: believers fail at times, and God is still faithful, as the pastor Philip Ryken explains it. Others read it as a warning: God stands by everything he has said, including the warning in verse 12. Both readings agree that God does not go back on his word. John says, “If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness” (1 John 1:9). God forgives those who confess because he is faithful to his promise. The lesson on still feeling uneasy after confessing discusses this.
 
 ## 在试探中 | In temptation
 
