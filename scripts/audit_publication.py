@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import functools
 import hashlib
 import re
 import subprocess
@@ -309,18 +310,26 @@ def git_paths() -> list[Path]:
     )
 
 
+@functools.lru_cache(maxsize=None)
+def line_rule_ids(line: str) -> tuple[str, ...]:
+    """Every rule one line breaks, in rule order.
+
+    The answer depends on the line alone, so it is kept: Git history repeats the
+    same lines in version after version of a file, about a hundred times each.
+    """
+    rule_ids = [rule_id for rule_id, pattern in CONTENT_RULES if pattern.search(line)]
+    for match in CHINESE_ID_CANDIDATE.finditer(line):
+        if valid_chinese_resident_id(match.group(0)):
+            rule_ids.append("CHINESE_RESIDENT_ID_NUMBER")
+    return tuple(rule_ids)
+
+
 def scan_text(location: str, text: str) -> list[Finding]:
-    findings: list[Finding] = []
-    for line_number, line in enumerate(text.splitlines(), start=1):
-        for rule_id, pattern in CONTENT_RULES:
-            if pattern.search(line):
-                findings.append(Finding(rule_id, location, line_number))
-        for match in CHINESE_ID_CANDIDATE.finditer(line):
-            if valid_chinese_resident_id(match.group(0)):
-                findings.append(
-                    Finding("CHINESE_RESIDENT_ID_NUMBER", location, line_number)
-                )
-    return findings
+    return [
+        Finding(rule_id, location, line_number)
+        for line_number, line in enumerate(text.splitlines(), start=1)
+        for rule_id in line_rule_ids(line)
+    ]
 
 
 def valid_chinese_resident_id(value: str) -> bool:
@@ -541,6 +550,84 @@ def is_safe_git_email(email: str, approved_owner: str | None = None) -> bool:
     return re.fullmatch(pattern, folded) is not None
 
 
+class GitObjects:
+    """Read many Git objects through one `git cat-file --batch` process."""
+
+    def __enter__(self) -> GitObjects:
+        self.process = subprocess.Popen(
+            ["git", "cat-file", "--batch"],
+            cwd=ROOT,
+            stdin=subprocess.PIPE,
+            stdout=subprocess.PIPE,
+        )
+        return self
+
+    def __exit__(self, *_: object) -> None:
+        self.process.stdin.close()
+        self.process.stdout.close()
+        self.process.wait()
+
+    def read(self, object_id: str, expected_type: str) -> bytes:
+        self.process.stdin.write(object_id.encode("ascii") + b"\n")
+        self.process.stdin.flush()
+        header = self.process.stdout.readline().split()
+        if len(header) != 3 or header[1] != expected_type.encode("ascii"):
+            raise RuntimeError(f"cannot read Git {expected_type} {object_id}")
+        size = int(header[2])
+        data = self.process.stdout.read(size + 1)
+        if len(data) != size + 1:
+            raise RuntimeError(f"Git {expected_type} {object_id} was cut short")
+        return data[:-1]
+
+
+def historical_blobs(objects: GitObjects, root_trees: list[str]) -> dict[str, set[str]]:
+    """Every blob in the given trees, with every path it was stored under.
+
+    A folder that did not change between commits is the same tree object, so each
+    pair of folder path and tree is read once.
+    """
+    blobs: dict[str, set[str]] = {}
+    seen: set[tuple[bytes, str]] = set()
+    waiting = [(b"", tree) for tree in root_trees]
+    while waiting:
+        prefix, tree = waiting.pop()
+        if (prefix, tree) in seen:
+            continue
+        seen.add((prefix, tree))
+        raw = objects.read(tree, "tree")
+        id_length = len(tree) // 2
+        position = 0
+        while position < len(raw):
+            name_end = raw.index(b"\0", position)
+            mode, name = raw[position:name_end].split(b" ", 1)
+            position = name_end + 1 + id_length
+            object_id = raw[name_end + 1 : position].hex()
+            if mode == b"40000":
+                waiting.append((prefix + name + b"/", object_id))
+            elif mode != b"160000":  # a submodule entry names a commit, not a blob
+                path = (prefix + name).decode("utf-8", "replace")
+                blobs.setdefault(object_id, set()).add(path)
+    return blobs
+
+
+def commit_records(commits: list[str], pretty: str) -> list[str]:
+    """One formatted record for each commit, in the given order."""
+    if not commits:
+        return []
+    output = subprocess.run(
+        ["git", "log", "--no-walk=unsorted", "--stdin", f"--format=%x00%H%n{pretty}"],
+        cwd=ROOT,
+        check=True,
+        capture_output=True,
+        text=True,
+        input="\n".join(commits) + "\n",
+    ).stdout
+    records = [record.partition("\n") for record in output.split("\0")[1:]]
+    if [record[0] for record in records] != commits:
+        raise RuntimeError("git log did not return every commit")
+    return [record[2] for record in records]
+
+
 def history_findings(
     approved_remote_owner: str | None = None,
 ) -> tuple[int, list[Finding], list[Finding]]:
@@ -552,23 +639,18 @@ def history_findings(
         text=True,
     )
     commits = [line for line in commits_result.stdout.splitlines() if line]
-    blobs: dict[str, set[str]] = {}
-    for commit in commits:
-        tree = subprocess.run(
-            ["git", "ls-tree", "-r", "-z", "--full-tree", commit],
-            cwd=ROOT,
-            check=True,
-            capture_output=True,
-        ).stdout
-        for record in tree.split(b"\0"):
-            if not record or b"\t" not in record:
-                continue
-            metadata, raw_path = record.split(b"\t", 1)
-            fields = metadata.split()
-            if len(fields) == 3 and fields[1] == b"blob":
-                object_id = fields[2].decode("ascii")
-                path = raw_path.decode("utf-8", "replace")
-                blobs.setdefault(object_id, set()).add(path)
+    root_trees = [record.strip() for record in commit_records(commits, "%T")]
+    with GitObjects() as objects:
+        return _history_findings(approved_remote_owner, commits, root_trees, objects)
+
+
+def _history_findings(
+    approved_remote_owner: str | None,
+    commits: list[str],
+    root_trees: list[str],
+    objects: GitObjects,
+) -> tuple[int, list[Finding], list[Finding]]:
+    blobs = historical_blobs(objects, root_trees)
 
     content_findings: list[Finding] = []
     scanned_blobs = 0
@@ -579,12 +661,7 @@ def history_findings(
             content_findings.extend(
                 scan_text(f"history-path-sha256:{short_hash(path)}", path)
             )
-        raw = subprocess.run(
-            ["git", "cat-file", "blob", object_id],
-            cwd=ROOT,
-            check=True,
-            capture_output=True,
-        ).stdout
+        raw = objects.read(object_id, "blob")
         asset_paths = [path for path in paths if publication_assets.is_asset_path(path)]
         if len(asset_paths) == len(paths):
             try:
@@ -621,14 +698,7 @@ def history_findings(
         label = f"history-blob:{object_id[:12]}"
         content_findings.extend(scan_text(label, text))
 
-    for commit in commits:
-        message = subprocess.run(
-            ["git", "show", "-s", "--format=%B", commit],
-            cwd=ROOT,
-            check=True,
-            capture_output=True,
-            text=True,
-        ).stdout
+    for commit, message in zip(commits, commit_records(commits, "%B"), strict=True):
         content_findings.extend(
             scan_text(f"history-commit-message:{commit[:12]}", message)
         )
