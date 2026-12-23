@@ -121,10 +121,6 @@
    "The man said, “I heard your voice in the garden, and I was afraid, because I was naked; so I hid myself.”",
    "他说：「我在园中听见你的声音，我就害怕；因为我赤身露体，我便藏了。」"
   ],
-  "Genesis 3:12": [
-   "The man said, “The woman whom you gave to be with me, she gave me fruit from the tree, and I ate it.”",
-   "那人说：「你所赐给我、与我同居的女人，她把那树上的果子给我，我就吃了。」"
-  ],
   "Genesis 3:15": [
    "I will put hostility between you and the woman, and between your offspring and her offspring. He will bruise your head, and you will bruise his heel.”",
    "我又要叫你和女人彼此为仇；你的后裔和女人的后裔也彼此为仇。女人的后裔要伤你的头；你要伤他的脚跟。"
@@ -1701,10 +1697,6 @@
    "He said, “Behold, I make a covenant: before all your people I will do marvels, such as have not been worked in all the earth, nor in any nation; and all the people among whom you are shall see the work of Yahweh; for it is an awesome thing that I do with you.",
    "耶和华说：「我要立约，要在百姓面前行奇妙的事，是在遍地万国中所未曾行的。在你四围的外邦人就要看见耶和华的作为，因我向你所行的是可畏惧的事。"
   ],
-  "Exodus 34:28": [
-   "He was there with Yahweh forty days and forty nights; he neither ate bread, nor drank water. He wrote on the tablets the words of the covenant, the ten commandments.",
-   "摩西在耶和华那里四十昼夜，也不吃饭也不喝水。耶和华将这约的话，就是十条诫，写在两块版上。"
-  ],
   "Exodus 35:25": [
    "All the women who were wise-hearted spun with their hands, and brought that which they had spun: the blue, the purple, the scarlet, and the fine linen.",
    "凡心中有智慧的妇女亲手纺线，把所纺的蓝色、紫色、朱红色线，和细麻都拿了来。"
@@ -1888,10 +1880,6 @@
   "Numbers 3:13": [
    "for all the firstborn are mine. On the day that I struck down all the firstborn in the land of Egypt I made holy to me all the firstborn in Israel, both man and animal. They shall be mine. I am Yahweh.”",
    "因为凡头生的是我的；我在埃及地击杀一切头生的那日就把以色列中一切头生的，连人带牲畜都分别为圣归我；他们定要属我。我是耶和华。」"
-  ],
-  "Numbers 5:7": [
-   "then he shall confess his sin which he has done; and he shall make restitution for his guilt in full, add to it the fifth part of it, and give it to him in respect of whom he has been guilty.",
-   "他要承认所犯的罪，将所亏负人的，如数赔还，另外加上五分之一，也归与所亏负的人。"
   ],
   "Numbers 6:24": [
    "‘Yahweh bless you, and keep you.",
@@ -2192,18 +2180,6 @@
   "Deuteronomy 8:10": [
    "You shall eat and be full, and you shall bless Yahweh your God for the good land which he has given you.",
    "你吃得饱足，就要称颂耶和华─你的神，因他将那美地赐给你了。」"
-  ],
-  "Deuteronomy 8:12": [
-   "lest, when you have eaten and are full, and have built fine houses and lived in them;",
-   "恐怕你吃得饱足，建造美好的房屋居住，"
-  ],
-  "Deuteronomy 8:13": [
-   "and when your herds and your flocks multiply, and your silver and your gold is multiplied, and all that you have is multiplied;",
-   "你的牛羊加多，你的金银增添，并你所有的全都加增，"
-  ],
-  "Deuteronomy 8:14": [
-   "then your heart might be lifted up, and you forget Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage;",
-   "你就心高气傲，忘记耶和华─你的神，就是将你从埃及地为奴之家领出来的，"
   ],
   "Deuteronomy 8:15": [
    "who led you through the great and terrible wilderness, with venomous snakes and scorpions, and thirsty ground where there was no water; who poured water for you out of the rock of flint;",
@@ -2981,14 +2957,6 @@
    "The women sang to one another as they played, and said, “Saul has slain his thousands, and David his ten thousands.”",
    "众妇女舞蹈唱和，说：「扫罗杀死千千，大卫杀死万万。」"
   ],
-  "I Samuel 18:8": [
-   "Saul was very angry, and this saying displeased him. He said, “They have creditd David with ten thousands, and they have only credited me with thousands. What can he have more but the kingdom?”",
-   "扫罗甚发怒，不喜悦这话，就说：「将万万归大卫，千千归我，只剩下王位没有给他了。」"
-  ],
-  "I Samuel 18:9": [
-   "Saul watched David from that day and forward.",
-   "从这日起，扫罗就怒视大卫。"
-  ],
   "I Samuel 23:15": [
    "David saw that Saul had come out to seek his life. David was in the wilderness of Ziph in the wood.",
    "大卫知道扫罗出来寻索他的命。那时，他住在西弗旷野的树林里；"
@@ -3096,6 +3064,14 @@
   "II Samuel 12:7": [
    "Nathan said to David, “You are the man. This is what Yahweh, the God of Israel, says: ‘I anointed you king over Israel, and I delivered you out of the hand of Saul.",
    "拿单对大卫说：「你就是那人！耶和华─以色列的神如此说：『我膏你作以色列的王，救你脱离扫罗的手。"
+  ],
+  "II Samuel 12:8": [
+   "I gave you your master’s house, and your master’s wives into your bosom, and gave you the house of Israel and of Judah; and if that would have been too little, I would have added to you many more such things.",
+   "我将你主人的家业赐给你，将你主人的妻交在你怀里，又将以色列和犹大家赐给你；你若还以为不足，我早就加倍地赐给你。"
+  ],
+  "II Samuel 12:9": [
+   "Why have you despised Yahweh’s word, to do that which is evil in his sight? You have struck Uriah the Hittite with the sword, and have taken his wife to be your wife, and have slain him with the sword of the children of Ammon.",
+   "你为什么藐视耶和华的命令，行他眼中看为恶的事呢？你借亚扪人的刀杀害赫人乌利亚，又娶了他的妻为妻。"
   ],
   "II Samuel 12:13": [
    "David said to Nathan, “I have sinned against Yahweh.” Nathan said to David, “Yahweh also has put away your sin. You will not die.",
@@ -3772,10 +3748,6 @@
   "II Chronicles 24:20": [
    "The Spirit of God came on Zechariah the son of Jehoiada the priest; and he stood above the people, and said to them, “God says, ‘Why do you disobey Yahweh’s commandments, so that you can’t prosper? Because you have forsaken Yahweh, he has also forsaken you.’ ”",
    "那时，神的灵感动祭司耶何耶大的儿子撒迦利亚，他就站在上面对民说：「神如此说：你们为何干犯耶和华的诫命，以致不得亨通呢？因为你们离弃耶和华，所以他也离弃你们。」"
-  ],
-  "II Chronicles 26:15": [
-   "In Jerusalem, he made devices, invented by skillful men, to be on the towers and on the battlements, with which to shoot arrows and great stones. His name spread far abroad, because he was marvelously helped until he was strong.",
-   "又在耶路撒冷使巧匠做机器，安在城楼和角楼上，用以射箭发石。乌西雅的名声传到远方；因为他得了非常的帮助，甚是强盛。"
   ],
   "II Chronicles 26:16": [
    "But when he was strong, his heart was lifted up, so that he did corruptly, and he trespassed against Yahweh his God; for he went into Yahweh’s temple to burn incense on the altar of incense.",
@@ -4721,6 +4693,10 @@
    "until I entered God’s sanctuary, and considered their latter end.",
    "等我进了神的圣所，思想他们的结局。"
   ],
+  "Psalms 73:23": [
+   "Nevertheless, I am continually with you. You have held my right hand.",
+   "然而，我常与你同在；你搀着我的右手。"
+  ],
   "Psalms 73:25": [
    "Whom do I have in heaven? There is no one on earth whom I desire besides you.",
    "除你以外，在天上我有谁呢？除你以外，在地上我也没有所爱慕的。"
@@ -5153,10 +5129,6 @@
    "It is good for me that I have been afflicted, that I may learn your statutes.",
    "我受苦是与我有益，为要使我学习你的律例。"
   ],
-  "Psalms 119:97": [
-   "How I love your law! It is my meditation all day.",
-   "我何等爱慕你的律法，终日不住地思想。"
-  ],
   "Psalms 119:105": [
    "Your word is a lamp to my feet, and a light for my path.",
    "你的话是我脚前的灯，是我路上的光。"
@@ -5325,10 +5297,6 @@
    "Let my prayer be set before you like incense; the lifting up of my hands like the evening sacrifice.",
    "愿我的祷告如香陈列在你面前！愿我举手祈求，如献晚祭！"
   ],
-  "Psalms 141:5": [
-   "Let the righteous strike me, it is kindness; let him reprove me, it is like oil on the head; don’t let my head refuse it; Yet my prayer is always against evil deeds.",
-   "任凭义人击打我，这算为仁慈；任凭他责备我，这算为头上的膏油；我的头不要躲闪。正在他们行恶的时候，我仍要祈祷。"
-  ],
   "Psalms 142:1": [
    "I cry with my voice to Yahweh. With my voice, I ask Yahweh for mercy.",
    "（大卫在洞里作的训诲诗，乃是祈祷。）我发声哀告耶和华，发声恳求耶和华。"
@@ -5445,22 +5413,6 @@
    "Go to the ant, you sluggard. Consider her ways, and be wise;",
    "懒惰人哪，你去察看蚂蚁的动作就可得智慧。"
   ],
-  "Proverbs 6:7": [
-   "which having no chief, overseer, or ruler,",
-   "蚂蚁没有元帅，没有官长，没有君王，"
-  ],
-  "Proverbs 6:8": [
-   "provides her bread in the summer, and gathers her food in the harvest.",
-   "尚且在夏天预备食物，在收割时聚敛粮食。"
-  ],
-  "Proverbs 6:10": [
-   "A little sleep, a little slumber, a little folding of the hands to sleep:",
-   "再睡片时，打盹片时，抱着手躺卧片时，"
-  ],
-  "Proverbs 6:11": [
-   "so your poverty will come as a robber, and your scarcity as an armed man.",
-   "你的贫穷就必如强盗速来，你的缺乏仿佛拿兵器的人来到。"
-  ],
   "Proverbs 6:16": [
    "There are six things which Yahweh hates; yes, seven which are an abomination to him:",
    "耶和华所恨恶的有六样，连他心所憎恶的共有七样："
@@ -5489,14 +5441,6 @@
    "then I was the craftsman by his side. I was a delight day by day, always rejoicing before him,",
    "那时，我在他那里为工师，日日为他所喜爱，常常在他面前踊跃，"
   ],
-  "Proverbs 9:8": [
-   "Don’t reprove a scoffer, lest he hate you. Reprove a wise person, and he will love you.",
-   "不要责备亵慢人，恐怕他恨你；要责备智慧人，他必爱你。"
-  ],
-  "Proverbs 9:9": [
-   "Instruct a wise person, and he will be still wiser. Teach a righteous person, and he will increase in learning.",
-   "教导智慧人，他就越发有智慧；指示义人，他就增长学问。"
-  ],
   "Proverbs 10:4": [
    "He becomes poor who works with a lazy hand, but the hand of the diligent brings wealth.",
    "手懒的，要受贫穷；手勤的，却要富足。"
@@ -5520,6 +5464,10 @@
   "Proverbs 12:10": [
    "A righteous man respects the life of his animal, but the tender mercies of the wicked are cruel.",
    "义人顾惜他牲畜的命；恶人的怜悯也是残忍。"
+  ],
+  "Proverbs 12:18": [
+   "There is one who speaks rashly like the piercing of a sword, but the tongue of the wise heals.",
+   "说话浮躁的，如刀刺人；智慧人的舌头却为医人的良药。"
   ],
   "Proverbs 12:22": [
    "Lying lips are an abomination to Yahweh, but those who do the truth are his delight.",
@@ -5633,10 +5581,6 @@
    "The king’s heart is in Yahweh’s hand like the watercourses. He turns it wherever he desires.",
    "王的心在耶和华手中，好像陇沟的水随意流转。"
   ],
-  "Proverbs 21:5": [
-   "The plans of the diligent surely lead to profit; and everyone who is hasty surely rushes to poverty.",
-   "殷勤筹划的，足致丰裕；行事急躁的，都必缺乏。"
-  ],
   "Proverbs 22:3": [
    "A prudent man sees danger and hides himself; but the simple pass on, and suffer for it.",
    "通达人见祸藏躲；愚蒙人前往受害。"
@@ -5680,10 +5624,6 @@
   "Proverbs 23:30": [
    "Those who stay long at the wine; those who go to seek out mixed wine.",
    "就是那流连饮酒、常去寻找调和酒的人。"
-  ],
-  "Proverbs 24:16": [
-   "for a righteous man falls seven times and rises up again; but the wicked are overthrown by calamity.",
-   "因为，义人虽七次跌倒，仍必兴起；恶人却被祸患倾倒。"
   ],
   "Proverbs 24:17": [
    "Don’t rejoice when your enemy falls. Don’t let your heart be glad when he is overthrown,",
@@ -5733,17 +5673,9 @@
    "A faithful man is rich with blessings; but one who is eager to be rich will not go unpunished.",
    "诚实人必多得福；想要急速发财的，不免受罚。"
   ],
-  "Proverbs 29:25": [
-   "The fear of man proves to be a snare, but whoever puts his trust in Yahweh is kept safe.",
-   "惧怕人的，陷入网罗；惟有倚靠耶和华的，必得安稳。"
-  ],
   "Proverbs 30:8": [
    "Remove far from me falsehood and lies. Give me neither poverty nor riches. Feed me with the food that is needful for me,",
    "求你使虚假和谎言远离我；使我也不贫穷也不富足；赐给我需用的饮食，"
-  ],
-  "Proverbs 30:9": [
-   "lest I be full, deny you, and say, ‘Who is Yahweh?’ or lest I be poor, and steal, and so dishonor the name of my God.",
-   "恐怕我饱足不认你，说：耶和华是谁呢？又恐怕我贫穷就偷窃，以致亵渎我神的名。"
   ],
   "Proverbs 31:8": [
    "Open your mouth for the mute, in the cause of all who are left desolate.",
@@ -5804,10 +5736,6 @@
   "Ecclesiastes 3:20": [
    "All go to one place. All are from the dust, and all turn to dust again.",
    "都归一处，都是出于尘土，也都归于尘土。"
-  ],
-  "Ecclesiastes 4:4": [
-   "Then I saw all the labor and achievement that is the envy of a man’s neighbor. This also is vanity and a striving after wind.",
-   "我又见人为一切的劳碌和各样灵巧的工作就被邻舍嫉妒。这也是虚空，也是捕风。"
   ],
   "Ecclesiastes 4:9": [
    "Two are better than one, because they have a good reward for their labor.",
@@ -7193,10 +7121,6 @@
    "Indeed, he struggled with the angel, and prevailed; he wept, and made supplication to him. He found him at Bethel, and there he spoke with us,",
    "与天使较力，并且得胜，哭泣恳求，在伯特利遇见耶和华。耶和华─万军之神在那里晓谕我们以色列人；耶和华是他可记念的名。"
   ],
-  "Hosea 13:6": [
-   "According to their pasture, so were they filled; they were filled, and their heart was exalted. Therefore they have forgotten me.",
-   "这些民照我所赐的食物得了饱足；既得饱足，心就高傲，忘记了我。"
-  ],
   "Hosea 14:4": [
    "“I will heal their waywardness. I will love them freely; for my anger is turned away from him.",
    "我必医治他们背道的病，甘心爱他们；因为我的怒气向他们转消。"
@@ -7376,10 +7300,6 @@
   "Jonah 2:9": [
    "But I will sacrifice to you with the voice of thanksgiving. I will pay that which I have vowed. Salvation belongs to Yahweh.”",
    "但我必用感谢的声音献祭与你。我所许的愿，我必偿还。救恩出于耶和华。"
-  ],
-  "Jonah 3:1": [
-   "Yahweh’s word came to Jonah the second time, saying,",
-   "耶和华的话二次临到约拿说："
   ],
   "Jonah 3:4": [
    "Jonah began to enter into the city a day’s journey, and he cried out, and said, “In forty days, Nineveh will be overthrown!”",
@@ -7929,14 +7849,6 @@
    "“Don’t think that I came to destroy the law or the prophets. I didn’t come to destroy, but to fulfill.",
    "「莫想我来要废掉律法和先知。我来不是要废掉，乃是要成全。"
   ],
-  "Matthew 5:21": [
-   "“You have heard that it was said to the ancient ones, ‘You shall not murder;’ and ‘Whoever murders will be in danger of the judgment.’",
-   "「你们听见有吩咐古人的话，说：『不可杀人』；又说：『凡杀人的难免受审判。』"
-  ],
-  "Matthew 5:22": [
-   "But I tell you that everyone who is angry with his brother without a cause will be in danger of the judgment. Whoever says to his brother, ‘Raca!’ will be in danger of the council. Whoever says, ‘You fool!’ will be in danger of the fire of Gehenna.",
-   "只是我告诉你们，凡（有古卷在凡字下加：无缘无故地）向弟兄动怒的，难免受审断；凡骂弟兄是拉加的，难免公会的审断；凡骂弟兄是魔利的，难免地狱的火。"
-  ],
   "Matthew 5:23": [
    "“If therefore you are offering your gift at the altar, and there remember that your brother has anything against you,",
    "所以，你在祭坛上献礼物的时候，若想起弟兄向你怀怨，"
@@ -8068,10 +7980,6 @@
   "Matthew 6:22": [
    "“The lamp of the body is the eye. If therefore your eye is sound, your whole body will be full of light.",
    "「眼睛就是身上的灯。你的眼睛若瞭亮，全身就光明；"
-  ],
-  "Matthew 6:24": [
-   "“No one can serve two masters, for either he will hate the one and love the other; or else he will be devoted to one and despise the other. You can’t serve both God and Mammon.",
-   "「一个人不能事奉两个主；不是恶这个、爱那个，就是重这个、轻那个。你们不能又事奉神，又事奉玛门（玛门：财利的意思）。」"
   ],
   "Matthew 6:25": [
    "Therefore I tell you, don’t be anxious for your life: what you will eat, or what you will drink; nor yet for your body, what you will wear. Isn’t life more than food, and the body more than clothing?",
@@ -10425,6 +10333,10 @@
    "As they went on their way, he entered into a certain village, and a certain woman named Martha received him into her house.",
    "他们走路的时候，耶稣进了一个村庄。有一个女人，名叫马大，接他到自己家里。"
   ],
+  "Luke 10:39": [
+   "She had a sister called Mary, who also sat at Jesus’ feet, and heard his word.",
+   "她有一个妹子，名叫马利亚，在耶稣脚前坐着听他的道。"
+  ],
   "Luke 10:40": [
    "But Martha was distracted with much serving, and she came up to him, and said, “Lord, don’t you care that my sister left me to serve alone? Ask her therefore to help me.”",
    "马大伺候的事多，心里忙乱，就进前来，说：「主啊，我的妹子留下我一个人伺候，你不在意吗？请吩咐她来帮助我。」"
@@ -10473,17 +10385,9 @@
    "He said to them, “Beware! Keep yourselves from covetousness, for a man’s life doesn’t consist of the abundance of the things which he possesses.”",
    "于是对众人说：「你们要谨慎自守，免去一切的贪心，因为人的生命不在乎家道丰富。」"
   ],
-  "Luke 12:19": [
-   "I will tell my soul, “Soul, you have many goods laid up for many years. Take your ease, eat, drink, and be merry.” ’",
-   "然后要对我的灵魂说：灵魂哪，你有许多财物积存，可作多年的费用，只管安安逸逸地吃喝快乐吧！』"
-  ],
   "Luke 12:20": [
    "“But God said to him, ‘You foolish one, tonight your soul is required of you. The things which you have prepared—whose will they be?’",
    "神却对他说：『无知的人哪，今夜必要你的灵魂；你所预备的要归谁呢？』"
-  ],
-  "Luke 12:21": [
-   "So is he who lays up treasure for himself, and is not rich toward God.”",
-   "凡为自己积财，在神面前却不富足的，也是这样。」"
   ],
   "Luke 12:35": [
    "“Let your waist be dressed and your lamps burning.",
@@ -12032,6 +11936,14 @@
   "John 21:17": [
    "He said to him the third time, “Simon, son of Jonah, do you have affection for me?” Peter was grieved because he asked him the third time, “Do you have affection for me?” He said to him, “Lord, you know everything. You know that I have affection for you.” Jesus said to him, “Feed my sheep.",
    "第三次对他说：「约翰的儿子西门，你爱我吗？」彼得因为耶稣第三次对他说「你爱我吗」，就忧愁，对耶稣说：「主啊，你是无所不知的；你知道我爱你。」耶稣说：「你喂养我的羊。"
+  ],
+  "John 21:18": [
+   "Most certainly I tell you, when you were young, you dressed yourself and walked where you wanted to. But when you are old, you will stretch out your hands, and another will dress you and carry you where you don’t want to go.”",
+   "我实实在在地告诉你，你年少的时候，自己束上带子，随意往来；但年老的时候，你要伸出手来，别人要把你束上，带你到不愿意去的地方。」"
+  ],
+  "John 21:19": [
+   "Now he said this, signifying by what kind of death he would glorify God. When he had said this, he said to him, “Follow me.”",
+   "（耶稣说这话是指着彼得要怎样死，荣耀神。）说了这话，就对他说：「你跟从我吧！」"
   ],
   "John 21:20": [
    "Then Peter, turning around, saw a disciple following. This was the disciple whom Jesus loved, the one who had also leaned on Jesus’ breast at the supper and asked, “Lord, who is going to betray you?”",
@@ -13857,10 +13769,6 @@
    "Here, moreover, it is required of stewards that they be found faithful.",
    "所求于管家的，是要他有忠心。"
   ],
-  "I Corinthians 4:3": [
-   "But with me it is a very small thing that I should be judged by you, or by man’s judgment. Yes, I don’t judge my own self.",
-   "我被你们论断，或被别人论断，我都以为极小的事；连我自己也不论断自己。"
-  ],
   "I Corinthians 4:4": [
    "For I know nothing against myself. Yet I am not justified by this, but he who judges me is the Lord.",
    "我虽不觉得自己有错，却也不能因此得以称义；但判断我的乃是主。"
@@ -14816,10 +14724,6 @@
   "Galatians 6:2": [
    "Bear one another’s burdens, and so fulfill the law of Christ.",
    "你们各人的重担要互相担当，如此，就完全了基督的律法。"
-  ],
-  "Galatians 6:4": [
-   "But let each man examine his own work, and then he will have reason to boast in himself, and not in someone else.",
-   "各人应当察验自己的行为；这样，他所夸的就专在自己，不在别人了，"
   ],
   "Galatians 6:7": [
    "Don’t be deceived. God is not mocked, for whatever a man sows, that he will also reap.",
@@ -16693,10 +16597,6 @@
    "But if you have bitter jealousy and selfish ambition in your heart, don’t boast and don’t lie against the truth.",
    "你们心里若怀着苦毒的嫉妒和纷争，就不可自夸，也不可说谎话抵挡真道。"
   ],
-  "James 3:16": [
-   "For where jealousy and selfish ambition are, there is confusion and every evil deed.",
-   "在何处有嫉妒、纷争，就在何处有扰乱和各样的坏事。"
-  ],
   "James 3:17": [
    "But the wisdom that is from above is first pure, then peaceful, gentle, reasonable, full of mercy and good fruits, without partiality, and without hypocrisy.",
    "惟独从上头来的智慧，先是清洁，后是和平，温良柔顺，满有怜悯，多结善果，没有偏见，没有假冒。"
@@ -17252,10 +17152,6 @@
   "I John 4:20": [
    "If a man says, “I love God,” and hates his brother, he is a liar; for he who doesn’t love his brother whom he has seen, how can he love God whom he has not seen?",
    "人若说「我爱神」，却恨他的弟兄，就是说谎话的；不爱他所看见的弟兄，就不能爱没有看见的神（有古卷：怎能爱没有看见的神呢）。"
-  ],
-  "I John 5:3": [
-   "For this is loving God, that we keep his commandments. His commandments are not grievous.",
-   "我们遵守神的诫命，这就是爱他了，并且他的诫命不是难守的。"
   ],
   "I John 5:4": [
    "For whatever is born of God overcomes the world. This is the victory that has overcome the world: your faith.",

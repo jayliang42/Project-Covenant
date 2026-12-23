@@ -3,14 +3,15 @@ title:
   zh: "嫉妒的时候：看见别人比我好"
   en: "When envy rises: seeing others doing better than me"
 summary:
-  zh: "别人考得好、先升职、生活顺利，心里就不是滋味。该隐、约瑟的哥哥们和扫罗的例子，嫉妒会把人带到哪里，以及怎样走出来。"
-  en: "When others do better, get promoted or seem to have it easy, envy stirs. Cain, Joseph's brothers and Saul show where envy leads, and how to find a way out."
+  zh: "别人有好消息，你心里却发酸。这一课看扫罗和约拿单、该隐和一位诗人，也讲怎样为别人高兴，怎样陪难过的人。"
+  en: "Someone has good news, and it hurts you. This lesson looks at Saul and Jonathan, at Cain and at a poet, and tells how to be glad with others and how to stay with those who are sad."
 unit: living
 order: 8
 minutes: 6
 status: published
 review: checked
 art: open-hands
+steps: true
 scripture:
   - ref: 箴言 14:30
     refEn: Proverbs 14:30
@@ -23,70 +24,75 @@ scripture:
       zh: "与喜乐的人要同乐；与哀哭的人要同哭。"
       en: "Rejoice with those who rejoice. Weep with those who weep."
 reflect:
-  - { zh: "最近有没有谁的好消息让你心里不舒服？你可以怎样把这份感受老实地告诉神？", en: "Has someone's good news recently made you uncomfortable? How could you bring that feeling plainly to God?" }
-  - { zh: "耶稣对彼得说：“与你何干？你跟从我吧！”这句话对你现在的比较有什么提醒？", en: "Jesus told Peter, “What is that to you? You follow me.” What does this say to the comparisons you are making now?" }
+  - { zh: "最近谁的好消息叫你心里不舒服？你可以把这件事告诉神。", en: "Whose good news has made you feel uneasy lately? You can tell God about it." }
+  - { zh: "你心里最盼望、却还没有得到的是什么？", en: "What do you long for most and do not have yet?" }
 check:
-  - q: { zh: "扫罗听见妇女们唱“扫罗杀死千千，大卫杀死万万”以后怎样？", en: "What did Saul do after hearing the women sing, “Saul has slain his thousands, and David his ten thousands”?" }
+  - q: { zh: "扫罗王嫉妒大卫。王的儿子约拿单，本来可以接着作王。早在妇女们唱那首歌以前，他是怎样待大卫的（撒上 18:3-4）？", en: "King Saul envied David. Saul's son Jonathan could have been the next king. How had he treated David before the women sang that song (1 Samuel 18:3-4)?" }
+    section: 1
     options:
-      - { zh: "立刻把王位让给大卫", en: "Gave David the throne" }
-      - { zh: "从这日起就怒视大卫", en: "Eyed David with suspicion from that day" }
-      - { zh: "为大卫的胜利高兴", en: "Rejoiced at David's success" }
+      - { zh: "他劝父亲不要让大卫再带兵", en: "He urged his father to take the soldiers from David" }
+      - { zh: "他躲开大卫，免得心里难受", en: "He kept away from David so that it would not hurt" }
+      - { zh: "他把自己的外袍和弓给大卫", en: "He gave David his own robe and his bow" }
+    answer: 2
+    explain: { zh: "约拿单和父亲看见的是同一个大卫，心里却不一样。后来他到树林里去，对大卫说，你必作王，不要惧怕（撒上 23:16-17）。", en: "Jonathan and his father saw the same David, and their hearts were different. Later he went to David in the woods and told him not to be afraid, for he would be king (1 Samuel 23:16-17)." }
+  - q: { zh: "小刘嫉妒升职的同事，想在群里说他的坏话，还没有说。他想：“我已经和该隐一样坏了。”从创世记 4:6-8 的先后看，可以怎样回答他？", en: "Liu envies a colleague who was promoted. He wants to write something bad about him in the group chat, and has not done so yet. He thinks, “I am already as bad as Cain.” Going by the order of events in Genesis 4:6-8, what could one tell him?" }
+    section: 2
+    options:
+      - { zh: "你现在还可以停下来，不照嫉妒去做", en: "You can still stop now and not do what envy wants" }
+      - { zh: "心里有了嫉妒，做不做都没有分别了", en: "Once envy is there, it makes no difference what you do" }
+      - { zh: "把坏话说出来，心里的嫉妒就会消失", en: "Say the bad thing, and the envy will go away" }
+    answer: 0
+    explain: { zh: "神警告该隐的时候，该隐还没有伤人。他可以选另一条路。小刘可以先关掉手机，把心里的话告诉神。", en: "When God warned Cain, he had not yet harmed anyone. He could have chosen another way. Liu can put the phone away for now and tell God what is in his heart." }
+  - q: { zh: "小组里有人宣布怀孕了。阿丽盼孩子盼了很多年，听了眼泪就下来。小组怎样做，最合乎罗马书 12:15？", en: "Someone in the small group says that she is expecting a baby. Li has longed for a child for many years, and tears come to her eyes. What could the group do that fits Romans 12:15 best?" }
+    section: 4
+    options:
+      - { zh: "劝阿丽快点笑一笑，不要叫别人扫兴", en: "Urge Li to smile soon, so that nobody's joy is spoiled" }
+      - { zh: "替怀孕的人高兴，也有人陪着阿丽哭", en: "Be glad with the mother-to-be, and have someone weep with Li" }
+      - { zh: "以后不许再提孩子，免得有人难过", en: "Never let anyone speak of children again, so that nobody is sad" }
     answer: 1
-    explain: { zh: "妇女们唱“扫罗杀死千千，大卫杀死万万”，扫罗甚发怒，说：只剩下王位没有给他了。从这日起扫罗就怒视大卫（撒上 18:7-9）。嫉妒从比较开始。", en: "When women sang that Saul had slain thousands and David tens of thousands, Saul was angry and said only the kingdom was left for David. From that day Saul eyed David (1 Samuel 18:7-9). Envy begins with comparison." }
-  - q: { zh: "彼得问“这人将来如何”，耶稣怎样回答？", en: "When Peter asked, “What about this man?” how did Jesus answer?" }
-    options:
-      - { zh: "与你何干？你跟从我吧！", en: "What is that to you? Follow me!" }
-      - { zh: "他将来会比你更好", en: "He will do better than you" }
-      - { zh: "你要和他比一比", en: "Compare yourself to him" }
-    answer: 0
-    explain: { zh: "耶稣告诉彼得他将来怎样死，彼得看见约翰，就问：主啊，这人将来如何？耶稣说：我若要他等到我来的时候，与你何干？你跟从我吧（约 21:21-22）。", en: "After Jesus told Peter how he would die, Peter saw John and asked, “Lord, what about this man?” Jesus said, “If I desire that he stay until I come, what is that to you? You follow me” (John 21:21-22)." }
-  - q: { zh: "箴言 14:30 怎样说嫉妒？", en: "What does Proverbs 14:30 say about envy?" }
-    options:
-      - { zh: "嫉妒是骨中的朽烂", en: "Envy is rottenness to the bones" }
-      - { zh: "嫉妒能叫人更加努力", en: "Envy makes people work harder" }
-      - { zh: "嫉妒是人之常情，无伤大雅", en: "Envy is only natural and does no harm" }
-    answer: 0
-    explain: { zh: "箴言说：“心中安静是肉体的生命；嫉妒是骨中的朽烂”（箴 14:30）。这一课说，嫉妒伤害自己，也伤害别人。", en: "Proverbs says a calm heart gives life to the body, but envy rots the bones (Proverbs 14:30). The lesson says envy harms both ourselves and others." }
+    explain: { zh: "保罗把两件事写在一句话里：同乐，也同哭。阿丽难过，不表示她嫉妒。她可以先回家，过些日子再祝贺朋友。", en: "Paul puts both into one sentence: rejoice with some, weep with others. That Li is sad does not mean that she is envious. She may go home first and congratulate her friend some other day." }
 ---
 
-## 嫉妒从比较开始 | Envy begins with comparison
+## 同一首歌 | The same song
 
-嫉妒常常从比较开始：别人有的我没有，别人得到的称赞比我多。社交媒体让人更容易比较。“知足：不再和别人比”一课讲了比较的问题，这一课专门讲比较以后心里生出来的嫉妒。<br>
-Envy often begins with comparison: others have what I lack, others receive more praise than I do. Social media makes comparison easy. The lesson on contentment addresses comparison; this lesson focuses on the envy that can grow out of it.
+大卫打了胜仗，妇女们唱：“扫罗杀死千千，大卫杀死万万”（撒上 18:7）。扫罗王听了就发怒，从这日起怒视大卫（撒上 18:8-9）。后来他叫人杀大卫（撒上 19:1）。扫罗的儿子约拿单却很爱大卫（撒上 18:3）。<br>
+David won a battle, and the women sang, “Saul has slain his thousands, and David his ten thousands” (1 Samuel 18:7). King Saul was angry when he heard it, and from that day he watched David (1 Samuel 18:8-9). Later he told his servants to kill him (1 Samuel 19:1). But Saul's son Jonathan loved David dearly (1 Samuel 18:3).
 
-## 圣经里的嫉妒 | Envy in the Bible
+嫉妒常常这样开始：别人得了称赞，我们就觉得自己被拿走了什么。<br>
+Envy often begins like this. Someone else is praised, and we feel that something has been taken from us.
 
-该隐看见神看中亚伯的供物，就发怒变了脸色。神对他说：“你若行得好，岂不蒙悦纳？你若行得不好，罪就伏在门前。它必恋慕你，你却要制伏它。”（创 4:7）。神提醒发怒的该隐，罪就在门前，他要制伏它；该隐没有听，后来杀了弟弟。<br>
-When Cain saw that God accepted Abel's offering, he was angry and his face fell. God said to him, “If you do well, won’t it be lifted up? If you don’t do well, sin crouches at the door. Its desire is for you, but you are to rule over it” (Genesis 4:7). God warned the angry Cain that sin was at the door and that he must rule over it; Cain did not listen, and later killed his brother.
+## 神先对该隐说话 | God speaks to Cain first
 
-约瑟的哥哥们“见父亲爱约瑟过于爱他们，就恨约瑟，不与他说和睦的话”（创 37:4），“他哥哥们都嫉妒他”（创 37:11），后来把他卖了。扫罗听见妇女们唱“扫罗杀死千千，大卫杀死万万”，就甚发怒，说：“将万万归大卫，千千归我，只剩下王位没有给他了。”“从这日起，扫罗就怒视大卫”（撒上 18:7-9）。“约瑟：被卖的弟弟和神的安排”一课讲了约瑟的故事。<br>
-Joseph's brothers “saw that their father loved him more than all his brothers, and they hated him, and couldn’t speak peaceably to him” (Genesis 37:4); “His brothers envied him” (Genesis 37:11), and later sold him. When Saul heard the women sing, “Saul has slain his thousands, and David his ten thousands,” he was very angry and said that only the kingdom was left for David to have, and “Saul watched David from that day and forward” (1 Samuel 18:7-9). The lesson on Joseph tells his story.
+该隐和弟弟亚伯都向神献上供物。神看中了亚伯的，没有看中该隐的，该隐就发怒（创 4:3-5）。神问他为什么发怒，又说，罪伏在门前，“你却要制伏它”（创 4:6-7）。该隐没有听，把弟弟杀了（创 4:8）。<br>
+Cain and his brother Abel both brought an offering to God. God looked with favour on Abel's and not on Cain's, and Cain was angry (Genesis 4:3-5). God asked him why he was angry and said that sin was crouching at the door, “but you are to rule over it” (Genesis 4:6-7). Cain did not listen, and he killed his brother (Genesis 4:8).
 
-## 嫉妒伤害自己，也伤害别人 | Envy harms us and others
+箴言说，嫉妒是“骨中的朽烂”（箴 14:30）。它也伤害嫉妒的人自己。<br>
+Proverbs says that “envy rots the bones” (Proverbs 14:30). It also harms the one who envies.
 
-箴言说：“心中安静是肉体的生命；嫉妒是骨中的朽烂”（箴 14:30）。雅各说：“在何处有嫉妒、纷争，就在何处有扰乱和各样的坏事”（雅 3:16）。嫉妒让人睡不好、吃不香，也会让人说别人的坏话、拆别人的台。<br>
-Proverbs says, “The life of the body is a heart at peace, but envy rots the bones” (Proverbs 14:30). James says, “For where jealousy and selfish ambition are, there is confusion and every evil deed” (James 3:16). Envy robs us of rest and peace, and it can lead us to speak badly of others or undermine them.
+## 诗人把它说出来 | A poet says it aloud
 
-## 诗篇 73 篇的诗人 | The writer of Psalm 73
+诗篇 73 篇的诗人对神说，他看见恶人享平安，就心怀不平，差一点滑倒（诗 73:2-3）。他也说：“我常与你同在；你搀着我的右手”（诗 73:23）。<br>
+The poet of Psalm 73 tells God that he envied the wicked when he saw how well they lived, and that he nearly slipped (Psalm 73:2-3). He also says, “I am continually with you. You have held my right hand” (Psalm 73:23).
 
-诗人坦白说：“我的脚几乎失闪；我的脚险些滑跌。我见恶人和狂傲人享平安就心怀不平”（诗 73:2-3）。转折发生在“等我进了神的圣所，思想他们的结局”（诗 73:17）。最后他说：“除你以外，在天上我有谁呢？除你以外，在地上我也没有所爱慕的”（诗 73:25）。“读诗篇 73 篇：等我进了神的圣所”一课细读这篇诗。<br>
-The psalmist admits, “my feet were almost gone. My steps had nearly slipped. For I was envious of the arrogant, when I saw the prosperity of the wicked” (Psalm 73:2-3). The turning point came “until I entered God’s sanctuary, and considered their latter end” (Psalm 73:17). In the end he says, “Whom do I have in heaven? There is no one on earth whom I desire besides you” (Psalm 73:25). The lesson on Psalm 73 reads this psalm closely.
+你也可以对神说：“我嫉妒他，我很难受。”<br>
+You too can say to God, “I envy him, and it hurts.”
 
-## “与你何干？你跟从我吧！” | “What is that to you? You follow me.”
+## “你跟从我吧” | “You follow me”
 
-复活的耶稣告诉彼得将来要受苦，彼得看见约翰，就问：“主啊，这人将来如何？”耶稣说：“我若要他等到我来的时候，与你何干？你跟从我吧！”（约 21:21-22）。神给每个人的道路不一样，我们要专心走自己的路。<br>
-The risen Jesus told Peter he would suffer, and Peter, seeing John, asked, “Lord, what about this man?” Jesus said, “If I desire that he stay until I come, what is that to you? You follow me” (John 21:21-22). God gives each person a different path, and we are called to follow on our own.
+复活的耶稣告诉彼得，他将来要怎样死。彼得看见另一个门徒，就问：“主啊，这人将来如何？”耶稣说：“与你何干？你跟从我吧！”（约 21:18-22）。<br>
+The risen Jesus told Peter how he would die. Peter saw another disciple and asked, “Lord, what about this man?” Jesus answered, “what is that to you? You follow me” (John 21:18-22).
 
-在葡萄园工人的比喻里，主人对抱怨的人说：“我的东西难道不可随我的意思用吗？因为我作好人，你就红了眼吗？”（太 20:15）。嫉妒有时是在埋怨神对别人太好。“葡萄园的工人和不饶恕人的仆人：两个讲恩典的比喻”一课读了这个比喻。<br>
-In the parable of the vineyard workers, the owner says to those who grumble, “Isn’t it lawful for me to do what I want to with what I own? Or is your eye evil, because I am good?” (Matthew 20:15). Envy is sometimes a complaint that God has been too generous to someone else. The lesson on two parables of grace reads this parable.
+耶稣没有告诉彼得，谁的路更好走。他叫彼得跟着他走自己的路。<br>
+Jesus did not tell Peter whose road would be easier. He called Peter to follow him on his own road.
 
-## 学习与喜乐的人同乐 | Learning to rejoice with those who rejoice
+## 可以这样开始 | A way to begin
 
-- 承认自己的嫉妒，告诉神。诗篇 73 篇的诗人就是这样做的。<br>
-  Admit your envy and tell God about it, as the writer of Psalm 73 did.
-- 为让你嫉妒的人祷告，求神祝福他。<br>
-  Pray for the person you envy, and ask God to bless them.
-- 数算神给你的恩典。“感恩：不可忘记他的一切恩惠”一课可以帮助你。<br>
-  Count the grace God has given you. The lesson on thanksgiving can help.
-- 练习保罗说的：“与喜乐的人要同乐”（罗 12:15）。“爱是不嫉妒”（林前 13:4）。<br>
-  Practise what Paul says: “Rejoice with those who rejoice” (Romans 12:15). “Love doesn’t envy” (1 Corinthians 13:4).
+- 先不看那个叫你难受的页面，也不说那个人的坏话。<br>
+  For now, do not look at the page that hurts you, and do not speak badly of that person.
+- 为那个人祷告一句。说不出来，过几天再试。<br>
+  Pray one sentence for that person. If you cannot, try again in a few days.
+- 听见好消息，说一句“恭喜”就够了。<br>
+  When you hear good news, a simple “congratulations” is enough.
+
+如果别人得到的，正是你失去的或者盼了很久的，你会难过。这不是罪。可以找一个信任的人，陪你哭一会儿。如果你一直吃不下、睡不好，请去看医生。<br>
+If someone else receives what you have lost or have long hoped for, you will be sad. This is no sin. You can ask someone you trust to sit with you while you weep. If you keep eating or sleeping badly, please see a doctor.
