@@ -84,8 +84,8 @@ sources:
 创世记说：“人要离开父母，与妻子连合，二人成为一体”（创 2:24）。结了婚，仍然可以孝敬父母。一个实际的建议：家里的大事，夫妻一起商量。<br>
 Genesis says, “a man will leave his father and his mother, and will join with his wife, and they will be one flesh” (Genesis 2:24). Married people can still honor their parents. A practical suggestion: talk over the big decisions of the home together.
 
-玛拉基称妻子为“你盟约的妻”（玛 2:14）。盟约是郑重的约定。历史上，各教会都看婚姻为一男一女终身的盟约。今天有些教会的看法不同，“性伦理：教会共同的教导和今天的分歧”一课有介绍。<br>
-Malachi calls a wife “the wife of your covenant” (Malachi 2:14). A covenant is a solemn agreement. In history the churches have seen marriage as a lifelong covenant between a man and a woman. Some churches hold different views today, and the lesson “Sexual ethics: common teaching and today's disagreements” describes them.
+玛拉基称妻子为“你盟约的妻”（玛 2:14）。盟约是郑重的约定。历史上，各教会都看婚姻为一男一女终身的盟约。今天很多教会仍然这样教导，也有些教会为同性伴侣证婚，“性伦理：教会共同的教导和今天的分歧”一课有介绍。<br>
+Malachi calls a wife “the wife of your covenant” (Malachi 2:14). A covenant is a solemn agreement. In history the churches have seen marriage as a lifelong covenant between a man and a woman. Many churches still teach this today, and some now marry same-sex couples. The lesson “Sexual ethics: common teaching and today's disagreements” describes these views.
 
 ## 夫妻彼此相待 | How husband and wife treat each other
 

@@ -46,7 +46,7 @@ check:
   - q: { zh: "朋友对阿德说：“圣经说你一家都必得救。你的家人还不信，是你信心不够。”读了使徒行传 16:31-34，阿德可以怎样想？", en: "A friend tells De, “The Bible says that your whole household will be saved. Your family still does not believe, so your faith is too small.” After reading Acts 16:31-34, how could De think about it?" }
     section: 5
     options:
-      - { zh: "禁卒的家人也听了道，他们自己信了神", en: "The jailer's family heard the word too, and believed in God themselves" }
+      - { zh: "禁卒的家人也听了道，和他一起喜乐", en: "The jailer's family heard the word too, and rejoiced with him" }
       - { zh: "禁卒的信心够大，家人不信也得了救", en: "The jailer's faith was so great that his family was saved without believing" }
       - { zh: "家人还不信，是因为他祷告得不够久", en: "His family does not believe yet, because he has not prayed long enough" }
     answer: 0

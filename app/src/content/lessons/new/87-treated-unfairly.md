@@ -75,8 +75,8 @@ Joseph did not hide the wrong. He told a man who was about to be released that h
 彼得说，耶稣“被骂不还口”，把自己交托给按公义审判的神（彼前 2:23）。可是耶稣受审的时候，有差役打他，他说：“我若说的不是，你可以指证那不是；我若说的是，你为什么打我呢？”（约 18:23）。<br>
 Peter says that “when he was cursed, he didn’t curse back,” and that Jesus entrusted himself to God, who judges righteously (1 Peter 2:23). Yet when an officer struck him at his trial, Jesus said, “If I have spoken evil, testify of the evil; but if well, why do you beat me?” (John 18:23).
 
-彼得那段话是写给仆人的，他们的主人有的很凶（彼前 2:18）。他没有叫能离开的人留下来受苦。<br>
-Peter wrote those words to servants, and some of their masters were harsh (1 Peter 2:18). He did not tell people who can leave to stay and suffer.
+彼得那段话是写给仆人的。他叫他们顺服主人，连凶的主人也要顺服（彼前 2:18）。他没有叫能离开的人留下来受苦。<br>
+Peter wrote those words to servants. He told them to submit to their masters, even to harsh ones (1 Peter 2:18). He did not tell people who can leave to stay and suffer.
 
 ## 投诉、证据和法律 | Complaints, evidence and the law
 
