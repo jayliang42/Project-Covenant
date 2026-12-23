@@ -1,20 +1,7 @@
 // The opening pictures from Joseph to Ruth. The rules are at the top of openings.ts.
-import { at, curve, dot, ink as penInk, nib, stitches, thread as penThread, wash, type P } from './pen.ts';
+import { at, curve, dot, nib, stitches, wash, type P } from './pen.ts';
 import { house, lamb, star, tent } from './motifs.ts';
-import { arm, blot, corner, crowd, field, head, move, n1, person, rnd, shape, strokes, type Opening } from './openings-kit.ts';
-
-// A long line needs fewer points than a short one. This keeps the pages small.
-const span = (pts: P[]) => pts.reduce((sum, p, i) => (i ? sum + Math.hypot(p[0] - pts[i - 1][0], p[1] - pts[i - 1][1]) : 0), 0);
-const ink = (pts: P[], o: NonNullable<Parameters<typeof penInk>[1]> = {}) => penInk(pts, { step: span(pts) > 150 ? 8 : 4, ...(typeof o === 'number' ? { w: o } : o) });
-const thread: typeof penThread = (pts, o = {}) => penThread(pts, { step: span(pts) > 260 ? 6 : 3, ...o });
-const turn = (pts: P[], deg: number): P[] => { const a = (deg * Math.PI) / 180; return pts.map(([x, y]) => [x * Math.cos(a) - y * Math.sin(a), x * Math.sin(a) + y * Math.cos(a)]); };
-const ring = (x: number, y: number, rx: number, ry: number, n = 12): P[] => Array.from({ length: n }, (_, i): P => [x + Math.cos((i / n) * Math.PI * 2) * rx, y + Math.sin((i / n) * Math.PI * 2) * ry]);
-/** Straight edges with sharp corners, as one closed pen line. */
-const edges = (pts: P[], w: number) => ink([...pts, pts[0]].flatMap(([x, y]) => corner(x, y)), { w, step: 9, taper: 0.1 });
-
-/** An open pen line with sharp corners. */
-const line = (pts: P[], w: number) => ink(pts.flatMap(([x, y]) => corner(x, y)), { w, step: 9, taper: 0.1 });
-const moon = (x: number, y: number, r: number) => `<g class="salt">${shape('wash paper', ring(x, y, r, r))}</g>`;
+import { arm, beast, blot, corner, crowd, edges, field, head, ink, line, moon, move, n1, person, ring, rnd, shape, strokes, thread, turn, type Opening } from './openings-kit.ts';
 
 // ---------- Joseph: an empty pit, his coat left at the top, and the rope that will take him to Egypt ----------
 const pit = (): Opening => {
@@ -310,16 +297,6 @@ const river = (): Opening => {
 
 // ---------- Balaam: the donkey will not move, and the seer sees nothing in front of her ----------
 const donkey = (): Opening => {
-  const beast = (x: number, y: number, s: number) => {
-    const put = (pts: P[]) => move(pts, x, y, s);
-    const body = put([[62, -72], [59, -64], [52, -66], [44, -74], [37, -72], [32, -58], [27, -42], [16, -31], [-4, -28], [-24, -31], [-38, -36], [-45, -48], [-40, -60], [-28, -65], [-8, -61], [10, -61], [20, -70], [27, -84], [35, -93], [45, -92], [54, -82]]);
-    const legs: P[][] = [[[-36, -40], [-30, -24], [-33, -13], [-26, 0]], [[-26, -36], [-18, -22], [-20, -12], [-13, 1]], [[17, -36], [27, -19], [37, 1]], [[25, -42], [37, -22], [48, 0]]];
-    const limb = (l: P[]) => { const wide = [6, 4.2, 3.2, 3]; const o = put([...l.map(([a, b], i): P => [a - wide[i + 4 - l.length], b]), ...l.map(([a, b], i): P => [a + wide[i + 4 - l.length], b]).reverse()]); return shape('wash paper', o, true, 4) + shape('wash shade', o, true, 4) + ink(o, { w: 1.6 * Math.sqrt(s), closed: true }); };
-    const ear = (a: number, b: number, deg: number) => { const o = put(turn([[0, 0], [-5, -11], [-3, -24], [1, -30], [5, -22], [5, -9]], deg).map(([u, v]): P => [u + a, v + b])); return shape('wash paper', o) + shape('wash shade', o) + ink(o, { w: 1.6 * Math.sqrt(s), closed: true }); };
-    return ear(40, -91, 16) + legs.map(limb).join('') + shape('wash paper', body) + wash('shade', body, true, [1.4, 1]) + ink(body, { w: 1.9 * Math.sqrt(s), closed: true }) + ear(34, -90, -8)
-      + dot(...put([[47, -84]])[0], 1.9 * s) + strokes([[[21, -72], [15, -77]], [[24, -79], [18, -85]], [[17, -66], [10, -70]], [[-43, -56], [-53, -46], [-52, -30]], [[-53, -31], [-56, -24]], [[-52, -31], [-50, -23]]].map((l) => put(l as P[])), 1.7 * Math.sqrt(s))
-      + ink(put([[-22, -65], [-16, -52], [0, -50], [8, -61]]), 1.5);
-  };
   const rider = (x: number, y: number, s: number) => {
     const put = (pts: P[]) => move(pts, x, y, s);
     return blot(put([[-16, -58], [-18, -76], [-13, -92], [-6, -98], [0, -92], [3, -78], [6, -66], [13, -52], [17, -36], [23, -31], [21, -28], [10, -29], [3, -46], [-4, -56]])) + head(...put([[-5, -108]])[0], 8 * s) + ink(put([[-4, -90], [8, -84], [15, -90]]), 3.4 * s) + ink(put([[-12, -90], [-24, -98], [-32, -110]]), 3.4 * s) + ink(put([[-20, -132], [-32, -111], [-48, -84]]), 2.4 * s);

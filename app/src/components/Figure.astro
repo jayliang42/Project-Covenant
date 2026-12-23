@@ -203,6 +203,10 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     display: grid; place-items: center; font: 700 12.5px/1 var(--font); white-space: nowrap;
   }
   .lesson-figure .is-unsure .fig-knot { border-style: dashed; }
+  /* A word that opens nothing never takes a tap meant for a place beside it. */
+  .lesson-figure span.fig-label { pointer-events: none; }
+  /* Names in two languages need the ground that these small pictures stand on. */
+  html[data-lang-mode="both"] .lesson-figure .map-extra { display: none; }
   /* A finger needs more room than the knot itself. */
   .lesson-figure a.fig-label .fig-knot::after { content: ""; position: absolute; inset: -11px; }
   /* The same for a name. Names that stand close together share the room between them. */

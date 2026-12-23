@@ -19,7 +19,7 @@ function texts(v: unknown): Text[] {
 }
 
 /** Drawings of the second batch. */
-const LATER = ['joseph-road', 'exodus-road', 'wilderness-road', 'into-canaan', 'ruth-road'];
+const LATER = ['joseph-road', 'exodus-road', 'wilderness-road', 'into-canaan', 'ruth-road', 'david-runs', 'kingdom-splits'];
 
 test('the drawings are there, each with its own id', () => {
   const ids = FIGURES.map((f) => f.id);
