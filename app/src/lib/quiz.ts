@@ -19,6 +19,8 @@ export interface RawQuestion {
   verse?: string;
   blank?: Text;
   explain?: Text;
+  /** In a lesson with `steps: true`: the `## ` section this question follows. */
+  section?: number;
 }
 
 export interface ScriptureBlock { ref: string; refEn: string; text?: Text }
@@ -106,9 +108,12 @@ export function shuffled(n: number, random: () => number = Math.random): number[
   return order;
 }
 
-/** A short code that changes whenever a lesson's questions change. Old review records are dropped when it differs. */
+/**
+ * A short code that changes whenever a lesson's questions change. Old review records are dropped when it differs.
+ * `section` is left out: moving a question to another place in the lesson does not change the question.
+ */
 export function quizVersion(questions: RawQuestion[]): string {
-  const s = JSON.stringify(questions);
+  const s = JSON.stringify(questions.map(({ section, ...q }) => q));
   let h = 2166136261;
   for (let i = 0; i < s.length; i++) {
     h ^= s.charCodeAt(i);

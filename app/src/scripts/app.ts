@@ -4,6 +4,7 @@ import * as store from './store';
 import type { LangMode, State } from './store';
 import { gradeChoice, gradeMatch, gradeOrder, shuffled } from '../lib/quiz';
 import { setupTrainer } from './trainer';
+import { moveStep, revealStep, setupLessonSteps } from './lesson-steps';
 
 type Text = { zh: string; en?: string };
 interface LessonInfo { id: string; title: Text; summary?: Text; unit: string; minutes: number; url: string; questions: number; version: string }
@@ -747,8 +748,13 @@ function setupOffline() {
 }
 
 function setupReadAloud() {
-  const btn = document.querySelector<HTMLButtonElement>('[data-read-aloud]');
-  if (!btn || !('speechSynthesis' in window)) return;
+  if (!('speechSynthesis' in window)) return;
+  // A lesson page has one button for the whole lesson. The step view adds one for the current step.
+  $$<HTMLButtonElement>('[data-read-aloud]').forEach(readAloudButton);
+}
+
+function readAloudButton(btn: HTMLButtonElement) {
+  const oneStep = btn.dataset.readAloud === 'step';
   btn.hidden = false;
   btn.setAttribute('aria-pressed', 'false');
   const stop = () => {
@@ -757,9 +763,12 @@ function setupReadAloud() {
   };
   btn.addEventListener('click', () => {
     if (btn.getAttribute('aria-pressed') === 'true') return stop();
+    document.dispatchEvent(new Event('read-aloud-stop')); // the other button may still be reading
     const en = store.get().settings.lang === 'en';
     const want = en ? 'en' : 'zh';
-    const parts = $$('.lesson h1, .scripture blockquote, .prose h2, .prose p, .prose li')
+    const scope = oneStep ? '.step.is-now ' : '';
+    const pick = ['.lesson h1', '.scripture blockquote', '.prose h2', '.prose p', '.prose li', ...(oneStep ? ['.lead', '.quiz-q', '.quiz [data-option]', '.quiz [data-item]', '.quiz-left', '.hard-spot p'] : [])];
+    const parts = $$(pick.map((x) => scope + x).join(', '))
       .map((el) => {
         const seg = $$(`[data-lang="${want}"]`, el);
         return (seg.length ? seg.map((s) => s.textContent || '').join(' ') : $$('[data-lang]', el).length ? '' : el.textContent || '').trim();
@@ -775,6 +784,9 @@ function setupReadAloud() {
     });
   });
   window.addEventListener('pagehide', stop);
+  document.addEventListener('read-aloud-stop', () => {
+    if (btn.getAttribute('aria-pressed') === 'true') stop();
+  });
 }
 
 function setupPlans() {
@@ -930,6 +942,9 @@ function setupKeyboard() {
         en: ['显示语言：English', 'Language: English'],
       };
       toast(msg[nextLang][0], msg[nextLang][1]);
+    } else if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && moveStep(e.key === 'ArrowLeft' ? -1 : 1)) {
+      // In the step view the arrows turn the page; past the first or last step they change lesson, as below.
+      e.preventDefault();
     } else if (e.key === 'ArrowLeft' || e.key === '[') {
       const prev = document.querySelector<HTMLAnchorElement>('[data-prev-lesson]');
       if (prev) window.location.href = prev.href;
@@ -940,12 +955,16 @@ function setupKeyboard() {
       const note = document.querySelector<HTMLTextAreaElement>('[data-lesson-note]');
       if (note) {
         e.preventDefault();
+        revealStep(note);
         note.focus();
         note.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }
     } else if (e.key === 'c' || e.key === 'C') {
       const btn = document.querySelector<HTMLButtonElement>('[data-complete]');
-      if (btn) btn.click();
+      if (btn) {
+        revealStep(btn);
+        btn.click();
+      }
     }
   });
 }
@@ -984,6 +1003,7 @@ setupOffline();
 setupReadAloud();
 setupLesson();
 setupQuizzes();
+setupLessonSteps();
 setupMe();
 setupKeyboard();
 // The iOS and Android apps add the daily review reminder; the website never loads the plugin.
