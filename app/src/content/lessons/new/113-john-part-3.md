@@ -32,7 +32,7 @@ check:
       - { zh: "你应该早一点找我", en: "You should have come sooner" }
       - { zh: "复活在我，生命也在我", en: "I am the resurrection and the life" }
     answer: 2
-    explain: { zh: "耶稣对马大说：复活在我，生命也在我；信我的人，虽然死了，也必复活（约 11:25）。说完这话，他在坟前哭了，又叫拉撒路出来。", en: "Jesus told Martha, I am the resurrection and the life; whoever believes in me will live, even though he dies (John 11:25). Then he wept at the tomb and called Lazarus out." }
+    explain: { zh: "耶稣对马大说：复活在我，生命也在我；信我的人，虽然死了，也必复活（约 11:25）。后来他看见马利亚和众人哭，也哭了，然后到坟墓前叫拉撒路出来。", en: "Jesus told Martha, I am the resurrection and the life; whoever believes in me will live, even though he dies (John 11:25). Later he saw Mary and the others weeping, and he wept. Then he went to the tomb and called Lazarus out." }
   - q: { zh: "耶稣说他是葡萄树，门徒是什么？", en: "Jesus said he is the vine. What are the disciples?" }
     options:
       - { zh: "枝子", en: "The branches" }
@@ -73,7 +73,7 @@ On the evening before the Passover, Jesus got up and washed his disciples' feet,
 ## 你们心里不要忧愁 | Don't let your heart be troubled
 
 耶稣快要离开门徒，就安慰他们：“你们心里不要忧愁；你们信神，也当信我。在我父的家里有许多住处”（约 14:1-2）。多马问路，耶稣说：“我就是道路、真理、生命；若不借着我，没有人能到父那里去。”（约 14:6）。他又应许差保惠师圣灵来（约 14:16-17），并说：“我留下平安给你们；我将我的平安赐给你们。我所赐的，不像世人所赐的。”（约 14:27）。“读约翰福音 14 章：你们心里不要忧愁”一课细读这一章。<br>
-About to leave his disciples, Jesus comforted them: “Don’t let your heart be troubled. Believe in God. Believe also in me. In my Father’s house are many homes” (John 14:1-2). When Thomas asked about the way, Jesus said, “I am the way, the truth, and the life. No one comes to the Father, except through me” (John 14:6). He promised to send the Counselor, the Holy Spirit (John 14:16-17), and said, “Peace I leave with you. My peace I give to you” (John 14:27). The lesson on John 14 reads this chapter closely.
+About to leave his disciples, Jesus comforted them: “Don’t let your heart be troubled. Believe in God. Believe also in me. In my Father’s house are many homes” (John 14:1-2). When Thomas asked about the way, Jesus said, “I am the way, the truth, and the life. No one comes to the Father, except through me” (John 14:6). He promised to send the Counselor, the Holy Spirit (John 14:16-17), and said, “Peace I leave with you. My peace I give to you; not as the world gives, I give to you” (John 14:27). The lesson on John 14 reads this chapter closely.
 
 ## 葡萄树和枝子 | The vine and the branches
 

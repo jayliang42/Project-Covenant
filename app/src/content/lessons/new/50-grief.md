@@ -77,6 +77,9 @@ For many believers the most painful question is: my loved one did not believe, s
 
 ## 怎样度过哀伤 | Walking through grief
 
+如果你开始想要伤害自己，或者觉得活不下去，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。如果哀伤很重，或者持续很久，或者让你无法正常生活，也请找医生或专业辅导员帮助你。<br>
+If you begin to think of harming yourself, or feel you cannot go on living, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room. If your grief is very heavy, lasts a long time, or keeps you from daily life, please also seek help from a doctor or a professional counsellor.
+
 - 哀伤没有固定的时间表。有的日子好一些，有的日子会突然很难过，这都很正常。<br>
   Grief keeps no fixed timetable. Some days are easier, and some days the pain returns suddenly; this is normal.
 - 让别人陪伴你。保罗说：“与哀哭的人要同哭”（罗 12:15）。可以告诉教会里信任的人你需要什么。<br>
@@ -85,9 +88,6 @@ For many believers the most painful question is: my loved one did not believe, s
   Care for your body: try to eat and rest regularly, and move about.
 - 纪念逝去的人：可以讲他的故事、整理照片，也可以在家人一起时感谢神赐给你们和他在一起的日子。“清明、春节和祭祖：信徒怎样尊敬祖先”一课讲到怎样纪念先人。<br>
   Remember the one who died: tell their story, sort through photos, or give thanks together as a family for the time God gave you with them. The lesson on honouring ancestors discusses remembering those who have died.
-
-如果哀伤很重、持续很久，让你无法正常生活，或者你开始想要伤害自己，请马上告诉信任的人，并寻求专业的帮助。<br>
-If your grief is very heavy, lasts a long time, keeps you from daily life, or you begin to think of harming yourself, please tell someone you trust right away and seek professional help.
 
 “扎根成长”路径里的“陪伴受苦的人”一课讲到怎样陪伴正在哀伤的人。<br>
 The lesson on walking with those who suffer, in the Going deeper path, discusses how to accompany people who are grieving.

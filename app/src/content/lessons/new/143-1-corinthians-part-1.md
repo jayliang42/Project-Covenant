@@ -47,12 +47,21 @@ check:
       - { zh: "按带领人分成几个小教会", en: "Split into small churches by leader" }
     answer: 0
     explain: { zh: "保罗说：“弟兄们，我借我们主耶稣基督的名劝你们都说一样的话。你们中间也不可分党，只要一心一意，彼此相合。”（林前 1:10）", en: "Paul appeals to them in the name of our Lord Jesus Christ to agree with one another, to have no divisions among them, and to be united in the same mind (1 Corinthians 1:10)." }
+sources:
+  - label: { zh: "斯特拉波《地理学》8.6.20（H. L. Jones 英译，Perseus）", en: "Strabo, Geography 8.6.20 (translated by H. L. Jones, Perseus)" }
+    url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0198:book=8:chapter=6:section=20"
+    kind: primary
+    supports: { zh: "哥林多因贸易而富裕，有两个港口，商人在这里卸货", en: "Corinth was wealthy through trade, had two harbors, and merchants landed their cargoes there" }
+  - label: { zh: "保萨尼阿斯《希腊志》2.2–2.5（W. H. S. Jones 英译，Theoi）", en: "Pausanias, Description of Greece 2.2–2.5 (translated by W. H. S. Jones, Theoi)" }
+    url: "https://www.theoi.com/Text/Pausanias2A.html"
+    kind: primary
+    supports: { zh: "记下哥林多城里和卫城上的许多神庙", en: "Describes many temples in the city of Corinth and on its acropolis" }
 ---
 
 ## 写给哥林多的信 | A letter to Corinth
 
-哥林多是希腊南部一座繁荣的港口城市，来往的商人多，各种神庙也多。保罗在那里住了一年零六个月，建立了教会（徒 18:11）。后来他听说教会出了问题，又收到他们的来信，就写了这封信。他称他们是“在基督耶稣里成圣、蒙召作圣徒的”（林前 1:2），虽然他们问题很多，保罗仍然先为他们感谢神（林前 1:4）。“哥林多：不要怕，只管讲，在这城里我有许多的百姓”一课讲了这个教会是怎样开始的，“逐卷导读：哥林多前书”一课介绍了整卷书。<br>
-Corinth was a prosperous port city in southern Greece, full of traveling merchants and many temples. Paul stayed there a year and six months and founded the church (Acts 18:11). Later he heard that the church had problems and also received a letter from them, so he wrote this letter. He calls them “sanctified in Christ Jesus, called saints” (1 Corinthians 1:2), and though they had many problems, Paul begins by thanking God for them (1 Corinthians 1:4). The lesson on Corinth tells how this church began, and the book guide to 1 Corinthians introduces the whole letter.
+哥林多是希腊南部一座富裕的贸易城市，有两个港口，来往的商人多，各种神庙也多。保罗在那里住了一年零六个月，建立了教会（徒 18:11）。后来他听说教会出了问题，又收到他们的来信，就写了这封信。他称他们是“在基督耶稣里成圣、蒙召作圣徒的”（林前 1:2），虽然他们问题很多，保罗仍然先为他们感谢神（林前 1:4）。“哥林多：不要怕，只管讲，在这城里我有许多的百姓”一课讲了这个教会是怎样开始的，“逐卷导读：哥林多前书”一课介绍了整卷书。<br>
+Corinth was a wealthy trading city in southern Greece, with two harbors, many traveling merchants, and many temples. Paul stayed there a year and six months and founded the church (Acts 18:11). Later he heard that the church had problems and also received a letter from them, so he wrote this letter. He calls them “sanctified in Christ Jesus, called saints” (1 Corinthians 1:2), and though they had many problems, Paul begins by thanking God for them (1 Corinthians 1:4). The lesson on Corinth tells how this church began, and the book guide to 1 Corinthians introduces the whole letter.
 
 ## 不可分党 | No divisions
 
@@ -71,10 +80,10 @@ A man in the church was living with his father's wife, and the church had done n
 
 ## 告状和身体 | Lawsuits and the body
 
-信徒之间有纠纷，竟然告到外邦人的法庭。保罗说：“你们彼此告状，这已经是你们的大错了。为什么不情愿受欺呢？为什么不情愿吃亏呢？”（林前 6:7）。他提醒他们从前的样子：“但如今你们奉主耶稣基督的名，并借着我们神的灵，已经洗净，成圣，称义了。”（林前 6:11）。有人以为身体的事无关紧要，保罗说：“岂不知你们的身子就是圣灵的殿吗？……你们是重价买来的。所以，要在你们的身子上荣耀神。”（林前 6:19-20）。“打官司：信徒可以上法庭吗？”和“身体是圣灵的殿：照顾身体，也不被外貌捆绑”两课谈了这些。<br>
-Believers with disputes were taking each other to pagan courts. Paul says, “Therefore it is already altogether a defect in you, that you have lawsuits one with another. Why not rather be wronged? Why not rather be defrauded?” (1 Corinthians 6:7). He reminds them of what they once were: “but you were washed. But you were sanctified. But you were justified in the name of the Lord Jesus, and in the Spirit of our God” (1 Corinthians 6:11). Some thought bodily matters were unimportant; Paul says, “Or don’t you know that your body is a temple of the Holy Spirit who is in you, whom you have from God? You are not your own, for you were bought with a price” (1 Corinthians 6:19-20). The lessons on going to court and on caring for the body discuss these things.
+信徒之间有纠纷，竟然告到外邦人的法庭。保罗说：“你们彼此告状，这已经是你们的大错了。为什么不情愿受欺呢？为什么不情愿吃亏呢？”（林前 6:7）。保罗在这里讲的是信徒之间日常的纠纷（林前 6:2-4）。他没有叫受虐待或遭遇犯罪的人保持沉默。如果有人伤害你，那不是你的错；你可以先到安全的地方，向可信任的人求助，也可以报警。如果你现在有危险，请马上联系当地的紧急服务。他提醒他们从前的样子：“但如今你们奉主耶稣基督的名，并借着我们神的灵，已经洗净，成圣，称义了。”（林前 6:11）。有人以为身体的事无关紧要，保罗说：“岂不知你们的身子就是圣灵的殿吗？……你们是重价买来的。所以，要在你们的身子上荣耀神。”（林前 6:19-20）。“打官司：信徒可以上法庭吗？”和“身体是圣灵的殿：照顾身体，也不被外貌捆绑”两课谈了这些。<br>
+Believers with disputes were taking each other to pagan courts. Paul says, “Therefore it is already altogether a defect in you, that you have lawsuits one with another. Why not rather be wronged? Why not rather be defrauded?” (1 Corinthians 6:7). Paul is speaking here of everyday disputes between believers (1 Corinthians 6:2-4). He does not tell anyone who is abused or is the victim of a crime to keep silent. If someone harms you, it is not your fault; you may get to safety first, seek help from people you trust, and go to the police. If you are in danger now, contact your local emergency services right away. He reminds them of what they once were: “but you were washed. But you were sanctified. But you were justified in the name of the Lord Jesus, and in the Spirit of our God” (1 Corinthians 6:11). Some thought bodily matters were unimportant; Paul says, “Or don’t you know that your body is a temple of the Holy Spirit who is in you, whom you have from God? You are not your own, for you were bought with a price” (1 Corinthians 6:19-20). The lessons on going to court and on caring for the body discuss these things.
 
 ## 婚姻和单身 | Marriage and singleness
 
-第 7 章回答他们来信问的事。保罗肯定婚姻，教导夫妻要彼此尽本分（林前 7:3-4）；他也看重单身，说：“我愿意众人像我一样；只是各人领受神的恩赐，一个是这样，一个是那样。”（林前 7:7）。结婚和单身都可以事奉神。他又说：“只要照主所分给各人的，和神所召各人的而行。”（林前 7:17）。“婚姻、家庭和单身”一课谈了这些，“哥林多前书（二）：爱心造就人，基督已经复活（8–16 章）”一课接着读这封信的后半部分。<br>
-Chapter 7 answers questions from their letter. Paul affirms marriage and teaches husbands and wives to give each other what is due (1 Corinthians 7:3-4); he also values singleness, saying, “Yet I wish that all men were like me. However each man has his own gift from God, one of this kind, and another of that kind” (1 Corinthians 7:7). Both married and single people can serve God. He also says, “Only, as the Lord has distributed to each man, as God has called each, so let him walk” (1 Corinthians 7:17). The lesson on marriage, family, and singleness discusses these things, and the next lesson reads the second half of the letter.
+第 7 章回答他们来信问的事。保罗肯定婚姻，教导夫妻在性生活上要彼此尽本分（林前 7:3-4）。这本分是双方的，保罗也说夫妻要“两相情愿”（林前 7:5），所以谁也不可以用这段话强迫配偶。他也看重单身，说：“我愿意众人像我一样；只是各人领受神的恩赐，一个是这样，一个是那样。”（林前 7:7）。结婚和单身都可以事奉神。他又说：“只要照主所分给各人的，和神所召各人的而行。”（林前 7:17）。“婚姻、家庭和单身”一课谈了这些，“哥林多前书（二）：爱心造就人，基督已经复活（8–16 章）”一课接着读这封信的后半部分。<br>
+Chapter 7 answers questions from their letter. Paul affirms marriage and teaches husbands and wives to give each other what is due in their sexual life (1 Corinthians 7:3-4). This duty is mutual, and Paul speaks of husband and wife deciding “by consent” (1 Corinthians 7:5), so no one may use these words to force a spouse. He also values singleness, saying, “Yet I wish that all men were like me. However each man has his own gift from God, one of this kind, and another of that kind” (1 Corinthians 7:7). Both married and single people can serve God. He also says, “Only, as the Lord has distributed to each man, as God has called each, so let him walk” (1 Corinthians 7:17). The lesson on marriage, family, and singleness discusses these things, and the next lesson reads the second half of the letter.

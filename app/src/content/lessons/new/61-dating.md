@@ -56,8 +56,8 @@ check:
 
 ## 在主里面 | In the Lord
 
-保罗讲到寡妇再嫁时说：“只是要嫁这在主里面的人”（林前 7:39）。他也说：“你们和不信的原不相配，不要同负一轭”（林后 6:14）。一起跟随耶稣，会影响一个家庭的方向、价值观和怎样养育孩子。<br>
-Speaking of a widow's remarriage, Paul says she may marry “only in the Lord” (1 Corinthians 7:39). He also says, “Don't be unequally yoked with unbelievers” (2 Corinthians 6:14). Following Jesus together shapes a household's direction, values, and how children are raised.
+保罗讲到寡妇再嫁时说：“只是要嫁这在主里面的人”（林前 7:39）。他在另一处谈到和不信的人的关系，说：“你们和不信的原不相配，不要同负一轭”（林后 6:14）。很多教会把这节也用在婚姻上。一起跟随耶稣，会影响一个家庭的方向、价值观和怎样养育孩子。<br>
+Speaking of a widow's remarriage, Paul says she may marry “only in the Lord” (1 Corinthians 7:39). Elsewhere, writing about ties with unbelievers in general, he says, “Don't be unequally yoked with unbelievers” (2 Corinthians 6:14). Many churches apply this verse to marriage as well. Following Jesus together shapes a household's direction, values, and how children are raised.
 
 如果你已经和不信主的人结婚，圣经并不要你离开（林前 7:12-13）。“婚姻、家庭和单身”一课里有一段讲到配偶还没有信主的情况。<br>
 If you are already married to someone who does not believe, Scripture does not ask you to leave (1 Corinthians 7:12-13). The lesson on marriage, family, and singleness has a section on when a spouse does not yet believe.
@@ -69,11 +69,14 @@ If you are already married to someone who does not believe, Scripture does not a
 
 ## 尊重和圣洁 | Respect and purity
 
-“神的旨意就是要你们成为圣洁，远避淫行；要你们各人晓得怎样用圣洁、尊贵守着自己的身体”（帖前 4:3-4）。雅歌几次嘱咐：“不要惊动、不要叫醒我所亲爱的，等他自己情愿”（歌 2:7）。<br>
-“This is the will of God: your sanctification, that you abstain from sexual immorality, that each one of you know how to control his own body in sanctification and honor” (1 Thessalonians 4:3-4). The Song of Songs repeatedly urges, “that you not stir up, nor awaken love, until it so desires” (Song of Songs 2:7).
+“神的旨意就是要你们成为圣洁，远避淫行；要你们各人晓得怎样用圣洁、尊贵守着自己的身体”（帖前 4:3-4）。雅歌几次嘱咐：“不要惊动、不要叫醒我所亲爱的，等他自己情愿”（歌 2:7）。和合本的小字说，这句或译“不要激动爱情，等它自发”，意思是不要催促爱情。<br>
+“This is the will of God: your sanctification, that you abstain from sexual immorality, that each one of you know how to control his own body in sanctification and honor” (1 Thessalonians 4:3-4). The Song of Songs repeatedly urges, “that you not stir up, nor awaken love, until it so desires” (Song of Songs 2:7), which means not to rush love. The Chinese Union Version reads “my beloved” here and gives “love” in a note.
 
 “爱人不可虚假……恭敬人，要彼此推让”（罗 12:9-10）。保罗也说：“各人不要单顾自己的事，也要顾别人的事”（腓 2:4）。尊重对方的意愿、界线和信仰，是爱的一部分。<br>
 “Let love be without hypocrisy ... in honor preferring one another” (Romans 12:9-10). Paul also says, “each of you not just looking to his own things, but each of you also to the things of others” (Philippians 2:4). Respecting the other person's wishes, boundaries, and faith is part of love.
+
+如果一段关系里有控制、威胁、暴力，或者对方逼你做你不愿意做的事，这不是健康的关系，也不是你的错。请告诉一个信任的人，并寻求帮助。如果你现在有危险，请马上联系当地的紧急服务。<br>
+If a relationship involves control, threats, violence, or pressure to do what you do not want to do, it is not a healthy relationship, and it is not your fault. Please tell someone you trust and seek help. If you are in danger now, contact your local emergency services right away.
 
 ## 一些实际的建议 | Some practical suggestions
 
@@ -88,8 +91,5 @@ If you are already married to someone who does not believe, Scripture does not a
 
 ## 单身也是恩赐 | Singleness is a gift too
 
-保罗说：“各人领受神的恩赐，一个是这样，一个是那样”（林前 7:7）。单身的人在教会里一样是完整的、有价值的成员，不需要因为还没有对象而觉得自己不够好。<br>
-Paul says, “each man has his own gift from God, one of this kind, and another of that kind” (1 Corinthians 7:7). Single people are full and valued members of the church, and they need not feel less because they have no partner yet.
-
-如果一段关系里有控制、威胁、暴力，或者对方逼你做你不愿意做的事，这不是健康的关系。请告诉一个信任的人，并寻求帮助。<br>
-If a relationship involves control, threats, violence, or pressure to do what you do not want to do, it is not a healthy relationship. Please tell someone you trust and seek help.
+保罗说：“各人领受神的恩赐，一个是这样，一个是那样”（林前 7:7）。单身的人在教会里一样是完整的、有价值的成员，不需要因为单身而觉得自己不够好。<br>
+Paul says, “each man has his own gift from God, one of this kind, and another of that kind” (1 Corinthians 7:7). Single people are full and valued members of the church, and they need not feel less because they are single.

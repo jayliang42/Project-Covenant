@@ -37,7 +37,7 @@ check:
       - { zh: "人子必须受许多的苦，被杀，过三天复活", en: "That the Son of Man must suffer many things, be killed, and after three days rise again" }
       - { zh: "门徒从此不会再遇到难处", en: "That the disciples will have no more hardship" }
     answer: 1
-    explain: { zh: "这是马可福音 8:31。彼得不能接受，就劝耶稣，耶稣责备了他。当时的人期待的基督是得胜的君王，耶稣说的基督要先受苦。", en: "This is Mark 8:31. Peter cannot accept it and rebukes Jesus, and Jesus rebukes him. People then expected a conquering king as the Christ, and the Christ Jesus describes must first suffer." }
+    explain: { zh: "这是马可福音 8:31。彼得不能接受，就劝耶稣，耶稣责备了他（8:32-33）。耶稣说的基督要先受苦。", en: "This is Mark 8:31. Peter cannot accept it and rebukes Jesus, and Jesus rebukes him (8:32-33). The Christ Jesus describes must first suffer." }
   - q: { zh: "马可福音 10:45 说人子来是为了什么？", en: "According to Mark 10:45, why did the Son of Man come?" }
     options:
       - { zh: "赶走罗马人，恢复以色列国", en: "To drive out Rome and restore Israel" }
@@ -82,8 +82,8 @@ The structure of this section is clear. Jesus foretells his suffering and resurr
 
 ## 跟从他意味着什么 | What following him means
 
-耶稣说：“若有人要跟从我，就当舍己，背起他的十字架来跟从我”（可 8:34）。在当时，背十字架的人是走向刑场的人。耶稣的意思是，跟从他的人要把自己的主权交出来。<br>
-Jesus says, “Whoever wants to come after me, let him deny himself, and take up his cross, and follow me” (Mark 8:34). In that time a person carrying a cross was walking to execution. Jesus means that those who follow him hand over the right to rule their own lives.
+耶稣说：“若有人要跟从我，就当舍己，背起他的十字架来跟从我”（可 8:34）。在当时，背十字架的人是走向刑场的人。耶稣的意思是，跟从他的人要把自己的主权交给他。这不是叫人忍受虐待，也不是叫人受别人控制。如果有人伤害你，可以先到安全的地方，并向可信任的人和有关部门求助。<br>
+Jesus says, “Whoever wants to come after me, let him deny himself, and take up his cross, and follow me” (Mark 8:34). In that time a person carrying a cross was walking to execution. Jesus means that those who follow him hand the rule of their lives to him. This does not ask anyone to put up with abuse or to be controlled by another person. If someone is hurting you, you may get to safety first and seek help from people you trust and from the authorities.
 
 他接着说：“凡要救自己生命的，必丧掉生命；凡为我和福音丧掉生命的，必救了生命”（可 8:35）。这句话听起来很重。它同时是一个应许：把生命交给他的人，会得着生命。<br>
 He goes on, “whoever wants to save his life will lose it; and whoever will lose his life for my sake and the sake of the Good News will save it” (Mark 8:35). The saying is heavy. It is also a promise: those who give their lives to him will find life.
@@ -96,8 +96,8 @@ Six days after the first prediction, Jesus takes three disciples up a high mount
 这一段还有一位父亲的祷告，很多信徒都觉得亲切：“我信！但我信不足，求主帮助”（可 9:24）。<br>
 This section also contains a father's prayer that many believers recognise as their own: “I believe. Help my unbelief!” (Mark 9:24).
 
-这一段的开头和结尾各有一个瞎子得医治的故事（8:22-26；10:46-52）。中间的门徒一直“看不见”耶稣要走的路。最后那位瞎子巴底买得了医治，“就在路上跟随耶稣”（可 10:52）。马可用这样的安排告诉读者：人需要耶稣开眼睛，才能看清他是谁、跟他走。<br>
-The section opens and closes with the healing of a blind man (8:22-26; 10:46-52). In between, the disciples keep failing to “see” the road Jesus must take. At the end the blind man Bartimaeus is healed and “followed Jesus on the way” (Mark 10:52). By this arrangement Mark tells the reader that people need Jesus to open their eyes before they can see who he is and follow him.
+这一段的前面和结尾各有一个瞎子得医治的故事（8:22-26；10:46-52）。中间的门徒一直“看不见”耶稣要走的路。最后那位瞎子巴底买得了医治，“就在路上跟随耶稣”（可 10:52）。马可用这样的安排告诉读者：人需要耶稣开眼睛，才能看清他是谁、跟他走。<br>
+A blind man is healed just before this section begins, and another at its end (8:22-26; 10:46-52). In between, the disciples keep failing to “see” the road Jesus must take. At the end the blind man Bartimaeus is healed and “followed Jesus on the way” (Mark 10:52). By this arrangement Mark tells the reader that people need Jesus to open their eyes before they can see who he is and follow him.
 
 这一周请读马可福音 8:27–10:52，大约需要 15 分钟。<br>
 This week, read Mark 8:27–10:52. It takes about 15 minutes.

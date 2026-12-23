@@ -37,7 +37,7 @@ check:
       - { zh: "按着摩西的律法，哪些人才算是邻舍", en: "Who counts as a neighbor under Moses' law" }
       - { zh: "那几个强盗被抓到以后应当受什么惩罚", en: "How the robbers should be punished once caught" }
     answer: 0
-    explain: { zh: "律法师问“谁是我的邻舍”，想划一条界线。耶稣讲完故事，反过来问谁作了邻舍，然后说：“你去照样行吧”（路 10:37）。", en: "The lawyer asked “Who is my neighbor?” hoping to draw a line. After the story Jesus turned it around, asking who acted as a neighbor, and said, “Go and do likewise” (Luke 10:37)." }
+    explain: { zh: "律法师想显明自己有理，就问“谁是我的邻舍”。耶稣讲完故事，反过来问谁作了邻舍，然后说：“你去照样行吧”（路 10:37）。", en: "The lawyer, wanting to justify himself, asked “Who is my neighbor?” After the story Jesus turned it around, asking who acted as a neighbor, and said, “Go and do likewise” (Luke 10:37)." }
   - q: { zh: "雅各书 2:15-16 用什么例子说明空口的爱没有用？", en: "What example does James 2:15-16 use to show that love in words alone is useless?" }
     options:
       - { zh: "只说“愿你们吃饱”，却不给需用的", en: "Saying “be fed” but giving nothing" }
@@ -53,14 +53,16 @@ check:
     answer: 0
     explain: { zh: "这一课说，旧约常把孤儿、寡妇、寄居的人和穷人放在一起说。弥迦概括说：“他向你所要的是什么呢？只要你行公义，好怜悯，存谦卑的心，与你的神同行”（弥 6:8）。", en: "The lesson says the Old Testament often speaks of orphans, widows, foreigners and the poor together. Micah sums it up: God requires us to do justice, love mercy and walk humbly with our God (Micah 6:8)." }
 sources:
-  - label: { zh: "尤利安致阿萨修斯的信（约 362 年，Roman Letters）", en: "Julian to Arsacius, c. 362 (Roman Letters)" }
-    url: "https://romanletters.org/letters/julian_emperor/22"
+  - label: { zh: "索佐门《教会史》5.16，收录尤利安致阿萨修斯的信（维基文库）", en: "Sozomen, Church History 5.16, which preserves Julian's letter to Arsacius (Wikisource)" }
+    url: "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_II/Sozomen/Book_V/Chapter_16"
+    kind: primary
+    supports: { zh: "尤利安在信中说，对陌生人的善待和对死者的敬重帮助了基督教传开，又说加利利人也照顾他那一边的穷人", en: "Julian writes that kindness to strangers and respect for the dead helped Christianity spread, and that the Galileans also provide for the needy on his side" }
 ---
 
 ## 谁是我的邻舍 | Who is my neighbour?
 
-一位律法师问耶稣，怎样才能承受永生。他自己回答说，要尽心爱神，又要“爱人如己”。他接着问：“谁是我的邻舍呢？”（路 10:29）。他想知道，爱的范围到哪里为止。<br>
-A lawyer asked Jesus how to inherit eternal life. He answered his own question: love God with all your heart, and “love your neighbor as yourself.” Then he asked, “Who is my neighbor?” (Luke 10:29). He wanted to know where the circle of love could stop.
+一位律法师问耶稣，怎样才能承受永生。他自己回答说，要尽心爱神，又要“爱人如己”。他接着问：“谁是我的邻舍呢？”（路 10:29）。路加说，他想显明自己有理。他的问题好像在问：爱的范围到哪里为止？<br>
+A lawyer asked Jesus how to inherit eternal life. He answered his own question: love God with all your heart, and “love your neighbor as yourself.” Then he asked, “Who is my neighbor?” (Luke 10:29). Luke says he wanted to justify himself. His question seems to ask where the circle of love could stop.
 
 耶稣讲了一个故事：一个人被强盗打伤，丢在路边。祭司和利未人看见了，都从另一边走过去。一个撒玛利亚人路过，动了慈心，给他裹伤，把他带到店里，还付了钱。耶稣问：“这三个人哪一个是落在强盗手中的邻舍呢？”律法师说：“是怜悯他的。”耶稣说：“你去照样行吧”（路 10:36-37）。<br>
 Jesus told a story. A man was beaten by robbers and left by the road. A priest and a Levite saw him and passed by on the other side. A Samaritan came by, was moved with compassion, bandaged him, took him to an inn, and paid for his care. Jesus asked, “Which of these three do you think seemed to be a neighbor to him who fell among the robbers?” The lawyer said, “He who showed mercy on him.” Jesus said, “Go and do likewise” (Luke 10:36-37).
@@ -81,8 +83,8 @@ James says that if a brother or sister lacks clothing and food and you only say,
 
 ## 早期教会的做法 | What the early church did
 
-早期教会把照顾穷人当作信仰的一部分。保罗说：“有了机会就当向众人行善，向信徒一家的人更当这样”（加 6:10）。到了 4 世纪，连反对基督教的罗马皇帝尤利安都在信里抱怨，基督徒“不但养活他们自己的穷人，也养活我们的穷人”。他认为，基督徒对陌生人的善待是他们的信仰传开的原因之一。“扎根成长”路径里讲罗马帝国中早期基督徒的一课有更多介绍。<br>
-The early church treated care for the poor as part of the faith. Paul wrote, “As we have opportunity, let's do what is good toward all men, and especially toward those who are of the household of the faith” (Galatians 6:10). By the fourth century even the emperor Julian, an opponent of Christianity, complained in a letter that the Christians “feed not only their own poor but ours as well.” He believed their kindness to strangers was one reason their faith spread. The lesson on early Christians in the Roman Empire, in the Going Deeper path, says more.
+早期教会把照顾穷人当作信仰的一部分。保罗说：“有了机会就当向众人行善，向信徒一家的人更当这样”（加 6:10）。到了 4 世纪，连反对基督教的罗马皇帝尤利安都在信里抱怨，基督徒不但供应他们自己缺乏的人，也供应跟从罗马传统宗教的人。他认为，基督徒对陌生人的善待是他们的信仰传开的原因之一。“扎根成长”路径里讲罗马帝国中早期基督徒的一课有更多介绍。<br>
+The early church treated care for the poor as part of the faith. Paul wrote, “As we have opportunity, let's do what is good toward all men, and especially toward those who are of the household of the faith” (Galatians 6:10). By the fourth century even the emperor Julian, an opponent of Christianity, complained in a letter that the Christians “provide not only for those of their own party who are in want, but also for those who hold with us.” He believed their kindness to strangers was one reason their faith spread. The lesson on early Christians in the Roman Empire, in the Going Deeper path, says more.
 
 ## 从小事开始 | Starting small
 

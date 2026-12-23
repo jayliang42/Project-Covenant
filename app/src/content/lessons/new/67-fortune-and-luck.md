@@ -70,8 +70,8 @@ Scripture forbids these practices because they turn people's trust away from God
 诗人说：“我终身的事在你手中”（诗 31:15）。“你所定的日子，我尚未度一日，你都写在你的册上了”（诗 139:16）。“人心筹算自己的道路；惟耶和华指引他的脚步”（箴 16:9）。“签放在怀里，定事由耶和华”（箴 16:33）。<br>
 The psalmist says, “My times are in your hand” (Psalm 31:15). “In your book they were all written, the days that were ordained for me, when as yet there were none of them” (Psalm 139:16). “A man's heart plans his course, but Yahweh directs his steps” (Proverbs 16:9). “The lot is cast into the lap, but its every decision is from Yahweh” (Proverbs 16:33).
 
-基督徒相信的，是一位认识我们、爱我们的天父，这和冷冰冰的“命”不一样。耶稣说，若不是父许可，一只麻雀也不会掉在地上，“就是你们的头发也都被数过了。所以，不要惧怕，你们比许多麻雀还贵重！”（太 10:29-31）。“爱里没有惧怕”（约壹 4:18）。<br>
-Christians trust a heavenly Father who knows and loves us, which is different from an impersonal “fate.” Jesus said that not one sparrow falls to the ground apart from the Father's will, and “You are of more value than many sparrows” (Matthew 10:29-31). “There is no fear in love” (1 John 4:18).
+基督徒相信的，是一位认识我们、爱我们的天父，这和冷冰冰的“命”不一样。耶稣说，若不是父许可，一只麻雀也不会掉在地上，“就是你们的头发也都被数过了。所以，不要惧怕，你们比许多麻雀还贵重！”（太 10:29-31）。<br>
+Christians trust a heavenly Father who knows and loves us, which is different from an impersonal “fate.” Jesus said that not one sparrow falls to the ground apart from the Father's will, and “the very hairs of your head are all numbered. Therefore don't be afraid. You are of more value than many sparrows” (Matthew 10:29-31).
 
 ## 计划未来的时候 | When planning ahead
 

@@ -32,11 +32,11 @@ check:
     explain: { zh: "天父看重真实的信心和关系，不看重表演和重复的话。", en: "The Father values real trust and relationship, and does not value performance or empty repetition." }
   - q: { zh: "按这一课，主祷文后半段教我们为哪三件事祷告？", en: "According to this lesson, what three things does the second half of the Lord's Prayer teach us to pray for?" }
     options:
-      - { zh: "日用的饮食、饶恕与和好、胜过试探", en: "Daily bread, forgiveness and reconciliation, strength in temptation" }
+      - { zh: "日用的饮食、饶恕、胜过试探", en: "Daily bread, forgiveness, strength in temptation" }
       - { zh: "身体健康、工作顺利、家人平安", en: "Good health, success at work, a safe family" }
       - { zh: "教会兴旺、国家太平、天下和平", en: "A growing church, a peaceful country, world peace" }
     answer: 0
-    explain: { zh: "耶稣先教我们仰望神：神的名、神的国、神的旨意。后半段才为三件具体的事祷告：日用的饮食，饶恕与和好，在试探中得蒙保守。", en: "Jesus first teaches us to look to God: his name, his kingdom, his will. Only then does the prayer turn to three needs: daily bread, forgiveness and reconciliation, and protection in temptation." }
+    explain: { zh: "耶稣先教我们仰望神：神的名、神的国、神的旨意。后半段才为三件具体的事祷告：日用的饮食，饶恕，在试探中得蒙保守。", en: "Jesus first teaches us to look to God: his name, his kingdom, his will. Only then does the prayer turn to three needs: daily bread, forgiveness, and protection in temptation." }
   - q: { zh: "按这一课，《十二使徒遗训》教导信徒每天念主祷文几次？", en: "According to this lesson, how many times a day did the Didache teach believers to pray the Lord's Prayer?" }
     options:
       - { zh: "三次", en: "Three times" }
@@ -64,11 +64,11 @@ sources:
 
 ## 门徒也问过怎样祷告 | The disciples also asked how to pray
 
-如果你觉得“我不会祷告，不知道说什么”，很多人和你一样。耶稣的门徒跟了他很久，有一天也来请求他：“求主教导我们祷告。”<br>
-If you feel you do not know how to pray or what to say, many people feel the same. Jesus' disciples had followed him a long time when one day they too asked him, "Lord, teach us to pray."
+如果你觉得“我不会祷告，不知道说什么”，很多人和你一样。耶稣的门徒跟了他很久，有一天也来请求他：“求主教导我们祷告”（路 11:1）。<br>
+If you feel you do not know how to pray or what to say, many people feel the same. Jesus' disciples had followed him a long time when one day they too asked him, "Lord, teach us to pray" (Luke 11:1).
 
-耶稣的回答就是<strong>《主祷文》</strong>（马太福音 6:9-13；路加福音 11:2-4）。可以逐字诵读，也可以把它当作祷告的提纲，按它的方向用自己的话祷告。<br>
-Jesus answered with the **Lord's Prayer** (Matthew 6:9–13; Luke 11:2–4). You can pray it word for word, or use it as an outline and pray along its lines in your own words.
+耶稣的回答就是<strong>《主祷文》</strong>（路 11:2-4；太 6:9-13 也记了这篇祷文）。可以逐字诵读，也可以把它当作祷告的提纲，按它的方向用自己的话祷告。<br>
+Jesus answered with the **Lord's Prayer** (Luke 11:2–4; Matthew 6:9–13 also records it). You can pray it word for word, or use it as an outline and pray along its lines in your own words.
 
 ## “我们在天上的父” | "Our Father in heaven"
 
@@ -92,8 +92,8 @@ Then Jesus teaches us to pray for three concrete things:
 
 1. **日用的饮食**：今天的工作、家庭、生计、体力，都可以交托给神。<br>
    **Daily bread**: Today's work, family, livelihood, and strength can all be entrusted to God.
-2. **饶恕与和好**：“免我们的债，如同我们免了人的债。”承认自己的亏欠，也求神给我们力量，放下对别人的苦毒。<br>
-   **Forgiveness and reconciliation**: "Forgive us our debts, as we also forgive our debtors." We admit our own wrongs, and ask God for strength to let go of bitterness toward others.
+2. **饶恕**：“免我们的债，如同我们免了人的债。”承认自己的亏欠，也求神给我们力量，放下对别人的苦毒。饶恕不要求你回到伤害你的人身边。<br>
+   **Forgiveness**: "Forgive us our debts, as we also forgive our debtors." We admit our own wrongs, and ask God for strength to let go of bitterness toward others. Forgiving does not require you to go back to someone who harms you.
 3. **胜过试探，得蒙保守**：求神在我们软弱和受诱惑的时候保守我们的心。<br>
    **Strength in temptation, and protection**: We ask God to guard our hearts when we are weak and tempted.
 

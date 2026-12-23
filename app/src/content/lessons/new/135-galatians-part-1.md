@@ -32,7 +32,7 @@ check:
       - { zh: "这么快离开恩典，去从别的福音", en: "They turned quickly to another gospel" }
       - { zh: "他们聚会的时候不肯一起唱诗", en: "They would not sing together when they met" }
     answer: 1
-    explain: { zh: "保罗说，我希奇你们这么快离开那借着基督之恩召你们的，去从别的福音；那并不是福音（加 1:6-7）。有人要外邦信徒受割礼、守律法才能得救。", en: "Paul marveled that they were so quickly deserting the one who called them in grace for a different gospel, which is no gospel (Galatians 1:6-7). Some taught that Gentile believers must be circumcised and keep the law." }
+    explain: { zh: "保罗说，我希奇你们这么快离开那借着基督之恩召你们的，去从别的福音；那并不是福音（加 1:6-7）。有人教导外邦信徒必须受割礼、守律法，才算完全。", en: "Paul marveled that they were so quickly deserting the one who called them in grace for a different gospel, which is no gospel (Galatians 1:6-7). Some taught that Gentile believers must be circumcised and keep the law to be complete." }
   - q: { zh: "保罗说，律法像什么，引我们到基督那里？", en: "What does Paul compare the law to, as it brings us to Christ?" }
     options:
       - { zh: "一份地契", en: "A title deed" }
@@ -61,8 +61,8 @@ Paul says that he once “persecuted the assembly of God and ravaged it,” “B
 
 ## 在安提阿当面抵挡彼得 | Opposing Peter in Antioch
 
-第 2 章记下，耶路撒冷的教会柱石向保罗行相交之礼；后来彼得在安提阿因为怕人，退去不和外邦信徒一同吃饭，保罗就当面抵挡他。保罗说明：人称义是因信耶稣基督，不是因行律法（加 2:16）。这一章以名句结束：“我已经与基督同钉十字架，现在活着的不再是我，乃是基督在我里面活着”（加 2:20）。“读加拉太书 2 章：当面抵挡彼得，与基督同钉十字架”一课细读了这一章。<br>
-Chapter 2 records that the pillars of the Jerusalem church gave Paul the right hand of fellowship; later in Antioch, Peter drew back from eating with Gentile believers out of fear, and Paul opposed him to his face. Paul explains that a person is justified through faith in Jesus Christ, apart from works of the law (Galatians 2:16). The chapter ends with the famous words, “I have been crucified with Christ, and it is no longer I who live, but Christ lives in me” (Galatians 2:20). The lesson on Galatians 2 reads this chapter closely.
+第 2 章记下，耶路撒冷的教会柱石向保罗行相交之礼；后来彼得在安提阿因为怕人，退去不和外邦信徒一同吃饭，保罗就当面抵挡他。保罗说明：人称义是因信耶稣基督，不是因行律法（加 2:16）。这一章快结束的时候有一句名言：“我已经与基督同钉十字架，现在活着的不再是我，乃是基督在我里面活着”（加 2:20）。“读加拉太书 2 章：当面抵挡彼得，与基督同钉十字架”一课细读了这一章。<br>
+Chapter 2 records that the pillars of the Jerusalem church gave Paul the right hand of fellowship; later in Antioch, Peter drew back from eating with Gentile believers out of fear, and Paul opposed him to his face. Paul explains that a person is justified through faith in Jesus Christ, apart from works of the law (Galatians 2:16). Near the end of the chapter come the famous words, “I have been crucified with Christ, and it is no longer I who live, but Christ lives in me” (Galatians 2:20). The lesson on Galatians 2 reads this chapter closely.
 
 ## 靠圣灵入门 | Begun by the Spirit
 

@@ -40,7 +40,7 @@ check:
       - { zh: "说话越大声，越能说服家人", en: "The louder you speak, the more family are persuaded" }
     answer: 1
     explain: { zh: "歌罗西书 4:6 说，你们的言语要常常带着和气，好像用盐调和，就可知道该怎样回答各人。在家里谈信仰，和气比争辩更有帮助。", en: "Colossians 4:6: let your speech always be gracious, seasoned with salt, so you know how to answer each person. At home, kindness helps more than argument." }
-  - q: { zh: "这一课说，家人往往更看重我们的什么？", en: "According to this lesson, what do family members often notice more?" }
+  - q: { zh: "这一课说，家人往往更留意我们的什么？", en: "According to this lesson, what do family members often notice more?" }
     options:
       - { zh: "我们怎样生活", en: "How we live" }
       - { zh: "我们读了多少书", en: "How much we have read" }
@@ -71,10 +71,10 @@ Scripture commands us to honor our parents. Coming to faith does not mean giving
 
 ## 耐心地为家人祷告 | Praying patiently for your family
 
-保罗和西拉对禁卒说：“当信主耶稣，你和你一家都必得救。”接着“他们就把主的道讲给他和他全家的人听”（徒 16:31-32）。许多解经者认为，这句话是邀请全家都来信，不是保证家人会自动得救。我们不能替家人信，却可以长久地为他们祷告，把他们交在神手里。有些人为家人祷告了许多年，才看见改变；也有人一直没有看见。无论怎样，神比我们更爱他们。“为别人祷告”一课谈了怎样代祷。<br>
-Paul and Silas told the jailer, “Believe in the Lord Jesus Christ, and you will be saved, you and your household.” Then “They spoke the word of the Lord to him, and to all who were in his house” (Acts 16:31-32). Many interpreters understand this as an invitation for the whole household to believe, and no guarantee that family members are saved automatically. We cannot believe on our family's behalf, but we can pray for them for a long time and entrust them to God. Some people pray for their families for many years before seeing change; others never see it. Either way, God loves them more than we do. The lesson on praying for others discusses intercession.
+保罗和西拉对禁卒说：“当信主耶稣，你和你一家都必得救。”接着“他们就把主的道讲给他和他全家的人听”（徒 16:31-32）。他们向全家的人讲道，所以这句话可以理解为邀请全家都来信。它没有保证家人会自动得救。我们不能替家人信，却可以长久地为他们祷告，把他们交在神手里。有些人为家人祷告了许多年，才看见改变；也有人一直没有看见。无论怎样，神比我们更爱他们。“为别人祷告”一课谈了怎样代祷。<br>
+Paul and Silas told the jailer, “Believe in the Lord Jesus Christ, and you will be saved, you and your household.” Then “They spoke the word of the Lord to him, and to all who were in his house” (Acts 16:31-32). They spoke the word to everyone in the house, so the promise can be read as an invitation for the whole household to believe. It does not guarantee that family members are saved automatically. We cannot believe on our family's behalf, but we can pray for them for a long time and entrust them to God. Some people pray for their families for many years before seeing change; others never see it. Either way, God loves them more than we do. The lesson on praying for others discusses intercession.
 
 ## 如果反对变成伤害 | If opposition turns into harm
 
-大多数家人的反对出于担心，会随着时间缓和。可是如果家人的反对变成了威胁、暴力、限制你的人身自由，或者长期的辱骂，你需要先保护自己的安全，可以向信任的人、教会的带领者以及有关部门求助。尊敬家人，不等于要忍受伤害。“因为信仰被人取笑的时候”一课也许能陪伴你。<br>
-Most family opposition comes from worry and softens over time. But if a family's opposition turns into threats, violence, restrictions on your freedom, or ongoing verbal abuse, you need to protect your safety first and can seek help from people you trust, church leaders, and the proper authorities. Honoring your family does not mean enduring harm. The lesson on being mocked for your faith may keep you company.
+很多家人的反对出于担心，有些会随着时间缓和。可是如果家人的反对变成了威胁、暴力、限制你的人身自由，或者长期的辱骂，你需要先保护自己的安全，可以向信任的人、教会的带领者以及有关部门求助。如果你现在有危险，请马上联系当地的紧急服务。尊敬家人，不等于要忍受伤害。“因为信仰被人取笑的时候”一课也许能陪伴你。<br>
+Much family opposition comes from worry, and some of it softens over time. But if a family's opposition turns into threats, violence, restrictions on your freedom, or ongoing verbal abuse, you need to protect your safety first and can seek help from people you trust, church leaders, and the proper authorities. If you are in danger now, contact your local emergency services right away. Honoring your family does not mean enduring harm. The lesson on being mocked for your faith may keep you company.

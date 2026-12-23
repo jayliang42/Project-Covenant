@@ -42,7 +42,7 @@ check:
     options:
       - { zh: "所有现存的古抄本都一样有这一段", en: "Every ancient manuscript contains it" }
       - { zh: "这一段是 20 世纪的英文译者加进去的", en: "English translators added it in the twentieth century" }
-      - { zh: "最早的两部全本希腊文抄本没有这一段", en: "The two earliest complete Greek manuscripts lack it" }
+      - { zh: "最早的两部完整希腊文抄本没有这一段", en: "The two earliest complete Greek manuscripts of Mark lack it" }
     answer: 2
     explain: { zh: "4 世纪的西奈抄本和梵蒂冈抄本都停在 16:8。绝大多数较晚的抄本有这一段。耶稣复活这件事，四福音和保罗书信都有记载，不依赖这几节。", en: "Codex Sinaiticus and Codex Vaticanus, both from the 4th century, stop at 16:8. The great majority of later manuscripts include the passage. The resurrection itself is attested in all four Gospels and in Paul's letters and does not depend on these verses." }
   - q: { zh: "空坟墓那里穿白袍的少年人，叫妇女们去告诉谁？", en: "At the empty tomb, whom did the young man in white tell the women to tell?" }
@@ -62,6 +62,16 @@ further:
 sources:
   - label: { zh: "《马可福音 16:9-20 是原有的吗？》（The Gospel Coalition）", en: "Was Mark 16:9–20 Originally Part of Mark's Gospel? (The Gospel Coalition)" }
     url: "https://thegospelcoalition.org/article/was-mark-16-9-20-originally-mark-gospel"
+    kind: reference
+    supports: { zh: "现存抄本绝大多数有 9-20 节；优西比乌的说法；ESV、NIV 和 CSB 的注", en: "The great majority of surviving manuscripts contain verses 9-20; Eusebius's statement; the notes in the ESV, NIV, and CSB" }
+  - label: { zh: "彼得·黑德《反对马可福音长结尾的理由》（Text & Canon Institute，2022）", en: "Peter M. Head, A Case against the Longer Ending of Mark (Text & Canon Institute, 2022)" }
+    url: "https://textandcanon.org/a-case-against-the-longer-ending-of-mark/"
+    kind: reference
+    supports: { zh: "最早的两部完整希腊文《马可福音》抄本到 16:8 结束；多数注释书的看法；9-20 节与其他福音书相近", en: "The two earliest complete Greek manuscripts of Mark end at 16:8; the view of most commentaries; the parallels between verses 9-20 and the other Gospels" }
+  - label: { zh: "斯纳普《支持马可福音长结尾的理由》（Text & Canon Institute，2022）", en: "James Snapp Jr., A Case for the Longer Ending of Mark (Text & Canon Institute, 2022)" }
+    url: "https://textandcanon.org/a-case-for-the-longer-ending-of-mark/"
+    kind: reference
+    supports: { zh: "主张 16:9-20 是原有的结尾", en: "Argues that 16:9-20 is the original ending" }
 ---
 
 ## 最后的晚餐和客西马尼 | The last supper and Gethsemane
@@ -96,11 +106,11 @@ He adds, “go, tell his disciples and Peter” (Mark 16:7). Peter has just deni
 
 ## 关于 16:9-20 | About Mark 16:9-20
 
-你的圣经在 16:8 之后可能有括号或注脚。原因是这样的：现存最早的两部希腊文全本抄本，就是 4 世纪的西奈抄本和梵蒂冈抄本，都在 16:8 结束：“她们……什么也不告诉人，因为她们害怕”（可 16:8）。4 世纪的优西比乌也说，他见到的准确抄本大多在这里结束。绝大多数较晚的抄本有 16:9-20。<br>
-Your Bible may have brackets or a footnote after 16:8. The reason is this. The two earliest surviving complete Greek manuscripts, Codex Sinaiticus and Codex Vaticanus from the 4th century, both end at 16:8: “They said nothing to anyone; for they were afraid” (Mark 16:8). Eusebius, also in the 4th century, says that the accurate copies he knew mostly ended here. The great majority of later manuscripts include 16:9-20.
+你的圣经在 16:8 之后可能有括号或注脚。原因是这样的：现存最早的两部完整的希腊文《马可福音》抄本，就是 4 世纪的西奈抄本和梵蒂冈抄本，都在 16:8 结束：“她们……什么也不告诉人，因为她们害怕”（可 16:8）。4 世纪的优西比乌也说，准确的抄本在这里结束，几乎所有的抄本都是这样。绝大多数较晚的抄本有 16:9-20。<br>
+Your Bible may have brackets or a footnote after 16:8. The reason is this. The two earliest surviving complete Greek manuscripts of Mark, Codex Sinaiticus and Codex Vaticanus from the 4th century, both end at 16:8: “They said nothing to anyone; for they were afraid” (Mark 16:8). Eusebius, also in the 4th century, says that the accurate copies end here, and that nearly all the copies do. The great majority of later manuscripts include 16:9-20.
 
-学者的看法不一。多数学者认为 9-20 节是后人补上的，内容取自其他福音书和《使徒行传》里的记载。也有学者主张它是原有的。多数现代译本保留这段经文，同时加注说明。<br>
-Scholars differ. Most think verses 9-20 were added later, drawing on accounts in the other Gospels and Acts. Some argue that the passage is original. Most modern translations keep the passage and add a note.
+学者的看法不一。据研究新约抄本的学者黑德说，许多经文鉴别学者和近年几乎所有的马可福音注释书都认为，马可的原文到 16:8 为止，9-20 节是后来加上的。这几节的内容和其他福音书的记载相近。也有人主张它是原有的，例如斯纳普。有些现代英文译本（如 ESV、NIV 和 CSB）保留这段经文，同时加注说明。<br>
+Scholars differ. Peter Head, who studies New Testament manuscripts, reports that many textual critics and nearly all recent commentaries on Mark hold that Mark's own text ended at 16:8 and that verses 9-20 were added later. The content of these verses is close to accounts in the other Gospels. Others, such as James Snapp, argue that the passage is original. Some modern English translations, such as the ESV, NIV, and CSB, keep the passage and add a note.
 
 这并不影响复活这件事本身。16:1-8 已经宣告耶稣复活了，另外三卷福音书和保罗的书信（例如林前 15:3-8）也都有记载。<br>
 None of this affects the resurrection itself. Mark 16:1-8 already announces that Jesus has risen, and the other three Gospels and Paul's letters (for example 1 Corinthians 15:3-8) record it as well.

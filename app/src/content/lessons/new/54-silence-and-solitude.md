@@ -32,14 +32,14 @@ check:
       - { zh: "回到拿撒勒做木匠", en: "Went back to carpentry in Nazareth" }
       - { zh: "退到旷野去祷告", en: "Withdrew to the wilderness to pray" }
     answer: 2
-    explain: { zh: "路加福音 5:15-16 说，耶稣的名声越发传扬，有极多的人来听道、求医，耶稣却退到旷野去祷告。越忙的时候，他越要和父独处。", en: "Luke 5:15-16: as the news spread and crowds came to hear and be healed, Jesus withdrew to the wilderness and prayed. The busier he was, the more he sought time alone with the Father." }
-  - q: { zh: "以利亚在何烈山上，耶和华在哪里向他说话？", en: "On Mount Horeb, how did Yahweh speak to Elijah?" }
+    explain: { zh: "路加福音 5:15-16 说，耶稣的名声越发传扬，有极多的人来听道、求医，耶稣却退到旷野去祷告。人很多的时候，他仍然退去祷告。", en: "Luke 5:15-16: as the news spread and crowds came to hear and be healed, Jesus withdrew to the wilderness and prayed. Even when the crowds were large, he still withdrew to pray." }
+  - q: { zh: "以利亚在何烈山上，耶和华怎样向他说话？", en: "On Mount Horeb, how did Yahweh speak to Elijah?" }
     options:
       - { zh: "烈风、地震、火以后，微小的声音", en: "After wind, quake and fire, a quiet voice" }
       - { zh: "在那山崩石碎的大烈风之中", en: "In the rock-shattering wind" }
       - { zh: "在后来的地震和火焰之中", en: "In the earthquake and the fire that followed" }
     answer: 0
-    explain: { zh: "列王纪上 19:11-12 说，耶和华从那里经过，有烈风大作、崩山碎石，耶和华却不在风中；风后地震，也不在其中；地震后有火，也不在火中；火后有微小的声音。神常在安静中说话。", en: "1 Kings 19:11-12: a great wind tore the mountains, but Yahweh was not in the wind; then an earthquake and a fire, but he was not in them; after the fire came a still small voice. God often speaks in quiet." }
+    explain: { zh: "列王纪上 19:11-12 说，耶和华从那里经过，有烈风大作、崩山碎石，耶和华却不在风中；风后地震，也不在其中；地震后有火，也不在火中；火后有微小的声音。这一次，神在安静中向以利亚说话。", en: "1 Kings 19:11-12: a great wind tore the mountains, but Yahweh was not in the wind; then an earthquake and a fire, but he was not in them; after the fire came a still small voice. This time God spoke to Elijah in quiet." }
   - q: { zh: "诗篇 131 篇用什么比喻在神面前的安静？", en: "What picture does Psalm 131 use for being quiet before God?" }
     options:
       - { zh: "断过奶的孩子在母亲怀中", en: "A weaned child with its mother" }
@@ -59,16 +59,16 @@ When the disciples were so busy they had no time even to eat, Jesus said to them
 
 ## 在神面前安静 | Quiet before God
 
-诗人说：“我的心哪，你当默默无声，专等候神，因为我的盼望是从他而来”（诗 62:5）。耶利米哀歌说：“人仰望耶和华，静默等候他的救恩，这原是好的”（哀 3:26）。神借以赛亚说：“你们得力在乎平静安稳”（赛 30:15）。<br>
-The psalmist says, “My soul, wait in silence for God alone, for my expectation is from him” (Psalm 62:5). Lamentations says, “It is good that a man should hope and quietly wait for the salvation of Yahweh” (Lamentations 3:26). Through Isaiah God says, “Your strength will be in quietness and in confidence” (Isaiah 30:15).
+诗人说：“我的心哪，你当默默无声，专等候神，因为我的盼望是从他而来”（诗 62:5）。耶利米哀歌说：“人仰望耶和华，静默等候他的救恩，这原是好的”（哀 3:26）。犹大人想靠马匹和埃及帮助的时候，神借以赛亚说：“你们得力在乎平静安稳”（赛 30:15）。<br>
+The psalmist says, “My soul, wait in silence for God alone, for my expectation is from him” (Psalm 62:5). Lamentations says, “It is good that a man should hope and quietly wait for the salvation of Yahweh” (Lamentations 3:26). When Judah wanted to rely on horses and on Egypt for help, God said through Isaiah, “Your strength will be in quietness and in confidence” (Isaiah 30:15).
 
 传道书提醒：“你在神面前不可冒失开口，也不可心急发言……所以你的言语要寡少”（传 5:2）。祷告包括说话，也可以是在神面前安静地听。<br>
 Ecclesiastes reminds us, “Don't be rash with your mouth, and don't let your heart be hasty to utter anything before God ... Therefore let your words be few” (Ecclesiastes 5:2). Prayer includes speaking, and it can also be listening quietly before God.
 
 ## 微小的声音 | A still small voice
 
-以利亚在何烈山上，“有烈风大作，崩山碎石，耶和华却不在风中；风后地震，耶和华却不在其中；地震后有火，耶和华也不在火中；火后有微小的声音”（王上 19:11-12）。在很多声音里，人不容易听见神。<br>
-On Mount Horeb, “a great and strong wind tore the mountains ... but Yahweh was not in the wind. After the wind there was an earthquake; but Yahweh was not in the earthquake. After the earthquake a fire passed; but Yahweh was not in the fire. After the fire, there was a still small voice” (1 Kings 19:11-12). Amid many voices, it is hard to hear God.
+以利亚在何烈山上，“有烈风大作，崩山碎石，耶和华却不在风中；风后地震，耶和华却不在其中；地震后有火，耶和华也不在火中；火后有微小的声音”（王上 19:11-12）。这是神对一位先知做的一件事，圣经没有应许每个安静下来的人都会听见声音。神借着圣经对我们说话（提后 3:16），安静能帮助我们留心他的话。安静时没有听见什么，也很正常。<br>
+On Mount Horeb, “a great and strong wind tore the mountains ... but Yahweh was not in the wind. After the wind there was an earthquake; but Yahweh was not in the earthquake. After the earthquake a fire passed; but Yahweh was not in the fire. After the fire, there was a still small voice” (1 Kings 19:11-12). This is one event with one prophet. Scripture does not promise that everyone who becomes quiet will hear a voice. God speaks to us through Scripture (2 Timothy 3:16), and quiet helps us attend to his words. It is normal to hear nothing in the quiet.
 
 诗人说：“我的心平稳安静，好像断过奶的孩子在他母亲的怀中”（诗 131:2）。安静是在神面前安歇，好像孩子在母亲怀里。<br>
 The psalmist says, “Surely I have stilled and quieted my soul, like a weaned child with his mother” (Psalm 131:2). Stillness is resting before God, like a child in its mother's arms.

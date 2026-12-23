@@ -59,11 +59,11 @@ Paul says, “‘All things are lawful for me,’ but I will not be brought unde
 
 ## 眼睛和心思 | Eyes and mind
 
-耶稣说：“眼睛就是身上的灯。你的眼睛若瞭亮，全身就光明”（太 6:22）。诗人说：“邪僻的事，我都不摆在我眼前”（诗 101:3）。箴言说：“你要保守你心，胜过保守一切，因为一生的果效是由心发出”（箴 4:23）。<br>
-Jesus said, “The lamp of the body is the eye. If therefore your eye is sound, your whole body will be full of light” (Matthew 6:22). The psalmist says, “I will set no vile thing before my eyes” (Psalm 101:3). Proverbs says, “Keep your heart with all diligence, for out of it is the wellspring of life” (Proverbs 4:23).
+耶稣说：“眼睛就是身上的灯。你的眼睛若瞭亮，全身就光明”（太 6:22）。这句话的上下文讲的是钱财和人心的方向（太 6:19-24），它也提醒我们留意自己注目什么。诗人说：“邪僻的事，我都不摆在我眼前”（诗 101:3）。箴言说：“你要保守你心，胜过保守一切，因为一生的果效是由心发出”（箴 4:23）。<br>
+Jesus said, “The lamp of the body is the eye. If therefore your eye is sound, your whole body will be full of light” (Matthew 6:22). In context the saying is about wealth and where the heart is set (Matthew 6:19-24); it also reminds us to notice what we fix our eyes on. The psalmist says, “I will set no vile thing before my eyes” (Psalm 101:3). Proverbs says, “Keep your heart with all diligence, for out of it is the wellspring of life” (Proverbs 4:23).
 
-网上很容易接触到色情内容。耶稣严肃地讲到用眼睛犯罪（太 5:28-29）。如果你在这方面挣扎，请不要独自躲藏。可以告诉一位可信任的成熟信徒，请他为你祷告、和你一起想办法，例如使用过滤软件，或者晚上不把手机带进卧室。<br>
-Pornography is easy to find online. Jesus spoke seriously about sinning with the eyes (Matthew 5:28-29). If you struggle here, please do not hide alone. Tell a trusted, mature believer, ask them to pray with you and help you find practical steps, such as filtering software or keeping your phone out of the bedroom at night.
+网上很容易接触到色情内容。耶稣严肃地讲到用眼睛犯罪（太 5:28-29）。如果你在这方面挣扎，请不要独自躲藏。可以告诉一位可信任的成熟信徒，请他为你祷告、和你一起想办法，例如使用过滤软件，或者晚上不把手机带进卧室。如果自己一直停不下来，也可以找医生或专业辅导员帮助你。<br>
+Pornography is easy to find online. Jesus spoke seriously about sinning with the eyes (Matthew 5:28-29). If you struggle here, please do not hide alone. Tell a trusted, mature believer, ask them to pray with you and help you find practical steps, such as filtering software or keeping your phone out of the bedroom at night. If you cannot stop, a doctor or a professional counsellor can also help.
 
 保罗说：“凡是真实的、可敬的、公义的、清洁的、可爱的、有美名的……这些事你们都要思念”（腓 4:8）。这句话可以帮助我们选择看什么、关注什么人。<br>
 Paul says, “whatever things are true, whatever things are honorable, whatever things are just, whatever things are pure, whatever things are lovely, whatever things are of good report ... think about these things” (Philippians 4:8). This verse can help us choose what to watch and whom to follow.

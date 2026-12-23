@@ -67,8 +67,8 @@ Today the risen Jesus “lives forever to make intercession” (Hebrews 7:25). P
 
 ## 为谁祷告 | Whom to pray for
 
-保罗说：“第一要为万人恳求、祷告、代求、祝谢”（提前 2:1）。可以为家人、朋友、教会的弟兄姊妹、同学同事、病人，也为还不认识耶稣的人祷告。耶稣还说：“要爱你们的仇敌，为那逼迫你们的祷告”（太 5:44）。为一个伤害过你的人祷告，可以成为饶恕的开始。<br>
-Paul says that “first of all ... petitions, prayers, intercessions, and givings of thanks be made for all men” (1 Timothy 2:1). You can pray for family, friends, brothers and sisters in church, classmates and colleagues, the sick, and those who do not yet know Jesus. Jesus also said, “love your enemies ... and pray for those who mistreat you and persecute you” (Matthew 5:44). Praying for someone who has hurt you can be where forgiveness begins.
+保罗说：“第一要为万人恳求、祷告、代求、祝谢”（提前 2:1）。可以为家人、朋友、教会的弟兄姊妹、同学同事、病人，也为还不认识耶稣的人祷告。耶稣还说：“要爱你们的仇敌，为那逼迫你们的祷告”（太 5:44）。为一个伤害过你的人祷告，可以成为饶恕的开始。这可以慢慢来，也不等于要留在受伤害的处境里。如果有人正在虐待你，那不是你的错；请先到安全的地方，向可信任的人和有关部门求助。<br>
+Paul says that “first of all ... petitions, prayers, intercessions, and givings of thanks be made for all men” (1 Timothy 2:1). You can pray for family, friends, brothers and sisters in church, classmates and colleagues, the sick, and those who do not yet know Jesus. Jesus also said, “love your enemies ... and pray for those who mistreat you and persecute you” (Matthew 5:44). Praying for someone who has hurt you can be where forgiveness begins. This can take time, and it does not mean staying where you are being harmed. If someone is abusing you, it is not your fault; get to safety first, and seek help from people you trust and from the authorities.
 
 ## 一些简单的做法 | Some simple ways to do it
 

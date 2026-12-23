@@ -42,9 +42,9 @@ check:
     options:
       - { zh: "告诉组里别的朋友，让大家在聚会中一起为他祷告", en: "Tell other friends in the group so everyone can pray" }
       - { zh: "当作没有听见，以后在任何情况下都不再提", en: "Pretend not to have heard and never mention it again under any circumstances" }
-      - { zh: "保密；若有人会受伤害，请带领者和负责同工一起处理", en: "Keep it confidential; if someone may be harmed, involve leaders" }
+      - { zh: "保密；若有人会受伤害，先顾安全并求助", en: "Keep it confidential; if someone may be harmed, get help" }
     answer: 2
-    explain: { zh: "保密能让人放心说真话。但保密有限度，遇到安全问题要先顾安全。", en: "Confidentiality lets people speak truthfully. But it has limits: where safety is at stake, safety comes first." }
+    explain: { zh: "保密能让人放心说真话。但保密有限度。有人可能会受伤害时，先顾安全，联系当地的紧急服务或有关部门，也告诉可信任的人。", en: "Confidentiality lets people speak truthfully. But it has limits. When someone may be harmed, safety comes first: contact local emergency services or the authorities, and tell someone you trust." }
   - q: { zh: "传道书 4 章说两个人总比一个人好，原因之一是什么？", en: "Ecclesiastes 4 says two are better than one. What is one reason?" }
     options:
       - { zh: "跌倒的时候，可以扶起同伴", en: "If one falls, the other can lift him up" }
@@ -84,8 +84,8 @@ Small groups vary from church to church. Common parts include:
   **Read the passage beforehand.** You will get more out of the discussion.
 - **多听，也愿意说**。不要一个人讲太久，也不要一直不开口。<br>
   **Listen, and be willing to speak.** Don't talk too long, and don't stay silent all the time.
-- **保密**。组员分享的私事，不要在别处转述。但如果有人可能会受伤害，要请带领者和教会负责的同工一起处理。<br>
-  **Keep confidences.** Don't repeat what members share in private. But if someone may be harmed, involve the leader and responsible church leaders.
+- **保密**。组员分享的私事，不要在别处转述。但如果有人可能会受伤害，例如有人受虐待，或者有人想伤害自己，就先顾安全：马上联系当地的紧急服务或有关部门，也告诉可信任的带领者。如果伤害人的就是带领者，请向教会以外的人求助。为了安全去求助，没有违背保密。<br>
+  **Keep confidences.** Don't repeat what members share in private. But if someone may be harmed, for example if there is abuse or someone is thinking of hurting themselves, safety comes first: contact local emergency services or the authorities right away, and tell a leader you trust. If the leader is the one causing harm, go to someone outside the church. Getting help for safety's sake does not break confidence.
 - **接纳不同的人**。小组里会有不同年龄、背景和看法的人。保罗说：“你们要彼此接纳，如同基督接纳你们一样”（罗 15:7）。<br>
   **Welcome different people.** A group will include people of different ages, backgrounds, and views. Paul says, “accept one another, even as Christ also accepted you” (Romans 15:7).
 

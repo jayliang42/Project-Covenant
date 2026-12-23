@@ -71,10 +71,10 @@ If what you regret hurt someone, you can admit it, apologize, and where appropri
 
 ## 神能补还 | God can restore
 
-神对以色列说：“那些年所吃的，我要补还你们。”（珥 2:25）。约瑟被哥哥们卖了，多年以后他对他们说：“从前你们的意思是要害我，但神的意思原是好的”（创 50:20）。这并不表示过去的错不要紧，它的意思是，神能在破碎的地方做新的事。“约瑟：被卖的弟弟和神的安排”一课讲了约瑟的故事。<br>
+神对以色列说：“就是蝗虫、蝻子、蚂蚱、剪虫，那些年所吃的，我要补还你们。”（珥 2:25）。约瑟被哥哥们卖了，多年以后他对他们说：“从前你们的意思是要害我，但神的意思原是好的”（创 50:20）。这并不表示过去的错不要紧，它的意思是，神能在破碎的地方做新的事。“约瑟：被卖的弟弟和神的安排”一课讲了约瑟的故事。<br>
 God told Israel, “I will restore to you the years that the swarming locust has eaten” (Joel 2:25). Joseph's brothers sold him, and years later he told them, “As for you, you meant evil against me, but God meant it for good” (Genesis 50:20). This does not mean past wrongs do not matter; it means God can do something new in broken places. The lesson on Joseph tells his story.
 
 ## 忘记背后，努力面前 | Forgetting what is behind
 
-保罗曾经逼迫教会，可是他说：“我只有一件事，就是忘记背后，努力面前的，向着标竿直跑”（腓 3:13-14）。忘记背后，并不表示假装过去没有发生，它的意思是不再让过去捆绑今天。如果后悔让你长期睡不着、吃不下，或者让你觉得活着没有意思，请不要一个人扛着，可以找牧者、可信任的人或专业辅导谈谈；如果有伤害自己的念头，请立刻联系当地的紧急求助电话。“羞耻感：神怎样遮盖和医治”一课也许对你有帮助。<br>
+保罗曾经逼迫教会，可是他说：“我只有一件事，就是忘记背后，努力面前的，向着标竿直跑”（腓 3:13-14）。忘记背后，并不表示假装过去没有发生，它的意思是不再让过去捆绑今天。如果后悔让你长期睡不着、吃不下，或者让你觉得活着没有意思，请不要一个人扛着，可以找牧者、可信任的人或专业辅导谈谈；如果有伤害自己的念头，请立刻联系当地的紧急求助电话或危机热线。“羞耻感：神怎样遮盖和医治”一课也许对你有帮助。<br>
 Paul had once persecuted the church, yet he wrote, “but one thing I do: forgetting the things which are behind, and stretching forward to the things which are before, I press on toward the goal” (Philippians 3:13-14). Forgetting what is behind does not mean pretending the past never happened; it means no longer letting the past bind today. If regret keeps you from sleeping or eating for a long time, or makes you feel that life is not worth living, please do not carry it alone: talk with a pastor, someone you trust, or a professional counselor; if you have thoughts of harming yourself, contact your local emergency or crisis line right away. The lesson on shame may also help you.

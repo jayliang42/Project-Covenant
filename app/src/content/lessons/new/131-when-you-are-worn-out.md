@@ -32,7 +32,7 @@ check:
       - { zh: "严厉地责备他信心小、胆子小", en: "Sternly rebuked his small faith and fear" }
       - { zh: "叫他立刻起来回去工作", en: "Told him to get up and go back to work at once" }
     answer: 0
-    explain: { zh: "以利亚在罗腾树下求死，然后睡着了。天使拍醒他，他看见有炭火烧的饼和一瓶水，吃了又睡；天使第二次叫他起来吃（王上 19:5-7）。神先照顾他的身体。若你也累到不想活，请尽快和可信任的人或当地危机热线联系。", en: "Elijah asked to die and slept. An angel woke him to find bread and water; he ate and slept again, and the angel fed him a second time (1 Kings 19:5-7). God cared for his body first. If you are so worn out you do not want to live, please contact someone you trust or a local crisis line soon." }
+    explain: { zh: "以利亚在罗腾树下求死，然后睡着了。天使拍醒他，他看见有炭火烧的饼和一瓶水，吃了又睡；天使第二次叫他起来吃（王上 19:5-7）。神先照顾他的身体。若你也累到不想活，请马上和可信任的人或当地危机热线联系。", en: "Elijah asked to die and slept. An angel woke him to find bread and water; he ate and slept again, and the angel fed him a second time (1 Kings 19:5-7). God cared for his body first. If you are so worn out you do not want to live, please contact someone you trust or a local crisis line right away." }
   - q: { zh: "耶稣对忙得连吃饭都没有工夫的门徒说什么？", en: "What did Jesus say to the disciples who had no time even to eat?" }
     options:
       - { zh: "趁着人多，我们再多做一点工", en: "Let us work more while the crowds come" }
@@ -51,8 +51,8 @@ check:
 
 ## 大胜利以后的崩溃 | Collapse after a great victory
 
-以利亚在迦密山上看见神降火，可是王后耶洗别一威胁要杀他，他就逃命，独自走进旷野，来到一棵罗腾树下，“就坐在那里求死”，说：“耶和华啊，罢了！求你取我的性命，因为我不胜于我的列祖。”（王上 19:4）。疲惫常常在忙碌和压力过后出现，连先知也会累垮。如果你也常常有不想活下去的念头，请马上告诉信任的人，或者联系当地的心理危机热线或医疗机构；你的生命很宝贵。“以利亚：迦密山上的火和微小的声音”一课讲了以利亚的故事。<br>
-Elijah had seen God send fire on Mount Carmel, yet when Queen Jezebel threatened to kill him, he fled for his life, went alone into the wilderness, and sat down under a juniper tree. “Then he requested for himself that he might die,” and said, “It is enough. Now, O Yahweh, take away my life; for I am not better than my fathers” (1 Kings 19:4). Exhaustion often comes after busyness and pressure, and even a prophet can collapse. If you too often have thoughts of not wanting to live, please tell someone you trust right away, or contact a local crisis line or medical service; your life is precious. The lesson on Elijah tells his story.
+以利亚在迦密山上看见神降火，可是王后耶洗别一威胁要杀他，他就逃命，独自走进旷野，来到一棵罗腾树下，“就坐在那里求死”，说：“耶和华啊，罢了！求你取我的性命，因为我不胜于我的列祖。”（王上 19:4）。疲惫常常在忙碌和压力过后出现，连先知也会累垮。如果你有不想活下去的念头，哪怕只有一次，请马上告诉信任的人，或者联系当地的心理危机热线或医疗机构；你的生命很宝贵。“以利亚：迦密山上的火和微小的声音”一课讲了以利亚的故事。<br>
+Elijah had seen God send fire on Mount Carmel, yet when Queen Jezebel threatened to kill him, he fled for his life, went alone into the wilderness, and sat down under a juniper tree. “Then he requested for himself that he might die,” and said, “It is enough. Now, O Yahweh, take away my life; for I am not better than my fathers” (1 Kings 19:4). Exhaustion often comes after busyness and pressure, and even a prophet can collapse. If you have thoughts of not wanting to live, even once, please tell someone you trust right away, or contact a local crisis line or medical service; your life is precious. The lesson on Elijah tells his story.
 
 ## 神先让他睡觉吃饭 | God first let him sleep and eat
 
@@ -61,8 +61,8 @@ God did not rebuke Elijah or immediately give him a new task. “He lay down and
 
 ## 微小的声音 | A still small voice
 
-以利亚到了何烈山，神叫他站在山上。有烈风、地震、火，“耶和华却不在风中”，“耶和华却不在其中”，“耶和华也不在火中”；“火后有微小的声音。”（王上 19:11-12）。神没有用惊天动地的方式，他在安静中向以利亚说话，问他：“以利亚啊，你在这里做什么？”（王上 19:13）。神让以利亚说出心里的话，又告诉他：他并不孤单，以色列中还有七千人没有向巴力屈膝（王上 19:18），并且给他一位同工以利沙（王上 19:16）。“安静和独处：在神面前静下来”一课讲了在安静中亲近神。<br>
-At Mount Horeb, God told Elijah to stand on the mountain. There was a strong wind, an earthquake, and a fire, “but Yahweh was not in the wind,” nor in the earthquake, nor in the fire; “After the fire, there was a still small voice” (1 Kings 19:11-12). God did not speak in a spectacular way; he spoke to Elijah in quiet and asked him, “What are you doing here, Elijah?” (1 Kings 19:13). God let Elijah pour out his heart, then told him he was not alone: seven thousand in Israel had not bowed to Baal (1 Kings 19:18), and he gave him a co-worker, Elisha (1 Kings 19:16). The lesson on silence and solitude discusses drawing near to God in quiet.
+以利亚到了何烈山，神叫他站在山上。有烈风、地震、火，“耶和华却不在风中”，“耶和华却不在其中”，“耶和华也不在火中”；“火后有微小的声音。”（王上 19:11-12）。神没有用惊天动地的方式，他在安静中向以利亚说话，问他：“以利亚啊，你在这里做什么？”（王上 19:13）。神让以利亚说出心里的话，又告诉他：他并不孤单，以色列中还有七千人没有向巴力屈膝（王上 19:18），并且叫他膏以利沙接续他作先知（王上 19:16）。“安静和独处：在神面前静下来”一课讲了在安静中亲近神。<br>
+At Mount Horeb, God told Elijah to stand on the mountain. There was a strong wind, an earthquake, and a fire, “but Yahweh was not in the wind,” nor in the earthquake, nor in the fire; “After the fire, there was a still small voice” (1 Kings 19:11-12). God did not speak in a spectacular way; he spoke to Elijah in quiet and asked him, “What are you doing here, Elijah?” (1 Kings 19:13). God let Elijah pour out his heart, then told him he was not alone: seven thousand in Israel had not bowed to Baal (1 Kings 19:18), and told him to anoint Elisha to follow him as prophet (1 Kings 19:16). The lesson on silence and solitude discusses drawing near to God in quiet.
 
 ## 耶稣请累的人来 | Jesus invites the weary
 

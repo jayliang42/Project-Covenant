@@ -113,8 +113,8 @@ The Old Testament law required Israelites to give a tenth of their produce. Chur
 - **东正教**：美国东正教会说明，教会从来没有正式要求十一奉献。有些堂区鼓励信徒这样做，教会更看重的是信徒出于感恩，把最先的一份献给神。<br>
   **Orthodox**: The Orthodox Church in America explains that it has never officially required tithing. Some parishes encourage it, and the church gives more weight to believers offering the first portion to God out of gratitude.
 
-Barna 在 2021 年做的一项调查发现，美国牧师当中约有三分之一把十分之一作为会众奉献的标准。可见这个问题在教会里并没有一致的答案。<br>
-A Barna survey carried out in 2021 found that about a third of U.S. pastors use the tenth as the giving standard for their congregation. The question plainly has no single answer across the churches.
+Barna 在 2022 年发表的调查结果显示，美国牧师当中约有三分之一把十分之一作为会众奉献的标准。可见这个问题在教会里并没有一致的答案。<br>
+Barna survey findings published in 2022 show that about a third of U.S. pastors use the tenth as the giving standard for their congregation. The question plainly has no single answer across the churches.
 
-如果你刚开始学习奉献，可以先定一个比例，按时给，过一段时间再重新考虑。也可以问问你的教会是怎样教导的。<br>
-If you are just beginning to give, you might settle on a percentage, give it regularly, and review it after a while. You can also ask how your own church teaches on this.
+如果你刚开始学习奉献，可以先定一个比例，按时给，过一段时间再重新考虑。保罗说，奉献蒙悦纳，“乃是照他所有的，并不是照他所无的”，他也不要给的人受累（林后 8:12-13）。如果你现在连基本生活都有困难，不必为给得少或暂时不能给而内疚，也可以请教会帮助你。你也可以问问你的教会是怎样教导的。<br>
+If you are just beginning to give, you might settle on a percentage, give it regularly, and review it after a while. Paul says a gift is acceptable “according to what you have, not according to what you don’t have,” and he does not want the givers to be distressed (2 Corinthians 8:12-13). If you are struggling to meet basic needs, you need not feel guilty for giving little, or for giving nothing for now, and you can ask your church for help. You can also ask how your own church teaches on this.

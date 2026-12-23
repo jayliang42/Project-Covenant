@@ -51,6 +51,15 @@ further:
   - label: { zh: "仆人式带领（双语讲道研读笔记）", en: "Servant Leadership (Bilingual Study)" }
     path: Bilingual_Notes/2026-01-25_Sunday_Servant_Leadership.md
     why: { zh: "从耶稣洗脚的榜样讲怎样服事和带领。", en: "Draws on Jesus washing feet to show how to serve and lead." }
+sources:
+  - label: { zh: "神迹的恩赐与停止论（Thomas Schreiner，福音联盟）", en: "The Miraculous Gifts and the Question of Cessationism (Thomas Schreiner, The Gospel Coalition)" }
+    url: "https://www.thegospelcoalition.org/essay/miraculous-gifts-question-cessationism/"
+    kind: reference
+    supports: { zh: "福音派对神迹的恩赐今天是否继续有不同看法；作者认为已经停止", en: "Evangelicals dispute whether the miraculous gifts continue today; the author argues that they have ceased" }
+  - label: { zh: "神召会《基本真理宣言》", en: "Assemblies of God Statement of Fundamental Truths" }
+    url: "https://www.creeds.net/Misc/AOGtruths.pdf"
+    kind: primary
+    supports: { zh: "第 7、8、12 条：信徒今天仍可寻求圣灵的洗和恩赐，说方言是圣灵的洗的记号；医治是信徒的权利", en: "Articles 7, 8, and 12: believers today are to seek the baptism in the Spirit and its gifts, with tongues as its sign; healing is the privilege of believers" }
 ---
 
 ## 恩赐是什么 | What gifts are
@@ -65,8 +74,8 @@ The New Testament mentions many gifts. They can be grouped roughly like this:
   **Gifts of speaking**: teaching, encouraging, telling others the gospel, leading Bible studies.
 - **服务的恩赐**：执事、施舍、治理、怜悯人（罗 12:6-8），还有各种实际的帮助。<br>
   **Gifts of serving**: serving, giving, leading, and showing mercy (Romans 12:6–8), along with all kinds of practical help.
-- **其他恩赐**：新约也提到医病、说方言、翻方言等（林前 12:8-10）。这些恩赐今天怎样运作，不同教会传统的看法不一样。<br>
-  **Other gifts**: The New Testament also mentions healing, speaking in tongues, and interpreting tongues (1 Corinthians 12:8–10). Church traditions differ on how these gifts work today.
+- **其他恩赐**：新约也提到医病、说方言、翻方言等（林前 12:8-10）。这些恩赐今天是否仍然赐下、怎样运作，不同教会传统的看法不一样。<br>
+  **Other gifts**: The New Testament also mentions healing, speaking in tongues, and interpreting tongues (1 Corinthians 12:8–10). Church traditions differ on whether these gifts are still given today and on how they work.
 
 ## 怎样找到自己可以服事的地方 | Finding a place to serve
 
@@ -88,7 +97,7 @@ Paul says, “The eye can’t tell the hand, ‘I have no need for you’” (1 
 耶稣给门徒洗脚以后说：“我给你们作了榜样，叫你们照着我向你们所做的去做”（约 13:15）。他还说：“你们中间，谁愿为大，就必作你们的用人”（可 10:43）。<br>
 After washing his disciples' feet Jesus said, “I have given you an example, that you should also do as I have done to you” (John 13:15). He also said, “Whoever wants to become great among you shall be your servant” (Mark 10:43).
 
-保罗在讲恩赐的两章中间，放了讲爱的一章。他说，一个人就算能说万人的方言，“却没有爱，我就成了鸣的锣，响的钹一般”（林前 13:1）。<br>
+保罗在讲恩赐的两章中间，放了讲爱的一章。他说，一个人就算能说万人的方言和天使的话语，“却没有爱，我就成了鸣的锣，响的钹一般”（林前 13:1）。<br>
 Between his two chapters on gifts, Paul put a chapter on love. He says that even if someone speaks with the languages of men and angels, “but don’t have love, I have become sounding brass, or a clanging cymbal” (1 Corinthians 13:1).
 
 服事也要注意休息。不要一下子答应太多，弄得自己筋疲力尽。服事要能做得长久，可以和其他人轮流分担。<br>
