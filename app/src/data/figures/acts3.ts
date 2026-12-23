@@ -50,17 +50,17 @@ export function michmash(): Sheet {
     labels: [
       word(78, 60, '山峰', 'a crag', 1), word(142, 220, '在下面等', 'waiting below', 2), word(196, 150, '往上的路', 'the way up', 3),
       word(186, 196, '手', 'hands', 4), word(196, 150, '脚', 'feet', 5), word(180, 190, '拿兵器的人', 'the armor bearer', 6), word(232, 40, '上面', 'the top', 7),
-      { x: 32, y: 172, text: t('迦巴', 'Geba'), side: 'c', kind: 'note' }, { x: 288, y: 172, text: t('密抹', 'Michmash'), side: 'c', kind: 'note' },
+      { x: 32, y: 172, text: t('朝迦巴', 'towards Geba'), side: 'c', kind: 'note', narrow: true }, { x: 281, y: 172, text: t('朝密抹', 'towards Michmash'), side: 'c', kind: 'note', narrow: true },
     ],
     walk: t('跟着他们爬上去', 'Climb with them'),
     title: t('两座山峰中间', 'Between two crags'),
     lead: t('约拿单和替他拿兵器的少年人，要过到非利士人的防营那里去。防营在上面。', 'Jonathan and the young man who carries his armor want to go over to the Philistine garrison. It is up above.'),
     note: t('经文没有写山峰有多高，也没有说明哪个名字是哪一座。图上的样子是示意。“用手用脚”出自希伯来文，和合本只写“爬上去”（撒上 14:13）。', 'The text does not say how high the crags were, or which name belongs to which. The drawing only gives an idea. “On his hands and on his feet” is in the Hebrew text; the Chinese Union Version says only that he climbed (1 Samuel 14:13).'),
     facts: [
-      { name: t('播薛和西尼', 'Bozez and Seneh'), text: t('隘口两边各有一个山峰，一名播薛，一名西尼。一峰与密抹相对，一峰与迦巴相对。', 'There is a crag on each side of the pass. One is called Bozez, the other Seneh. One faces Michmash, the other faces Geba.'), refs: ['1 Samuel 14:4-5'], ask: t('看隘口', 'Look at the pass'), mark: '∧' },
-      { name: t('不上去', 'Stay below'), text: t('他们先定一个记号。防兵若说：“你们站住，等我们到你们那里去”，他们就不上去。', 'They agree on a sign. If the men say, “Wait until we come to you!” the two will not go up.'), refs: ['1 Samuel 14:9'], ask: t('怎样定记号？', 'What is the sign?'), mark: '‖' },
+      { name: t('播薛和西尼', 'Bozez and Seneh'), text: t('隘口两边各有一个山峰，叫播薛和西尼。北边的与密抹相对，南边的与迦巴相对。', 'A crag stands on each side of the pass: Bozez and Seneh. The one on the north faces Michmash, the one on the south Geba.'), refs: ['1 Samuel 14:4-5'], ask: t('看隘口', 'Look at the pass'), mark: '∧' },
+      { name: t('不上去', 'Stay below'), text: t('约拿单先定一个记号。防兵若说：“你们站住，等我们到你们那里去”，他们就不上去。', 'Jonathan sets a sign. If the men say, “Wait until we come to you!” the two will not go up.'), refs: ['1 Samuel 14:8-9'], ask: t('怎样定记号？', 'What is the sign?'), mark: '‖' },
       { name: t('上去', 'Go up'), text: t('防兵若说：“你们上到我们这里来”，他们就上去。那就表示耶和华把敌人交在他们手里了。', 'If the men say, “Come up to us!” they will go up. It will mean that Yahweh has given the enemy into their hand.'), refs: ['1 Samuel 14:10'], ask: t('另一句呢？', 'The other answer?'), mark: '↑' },
-      { name: t('用手', 'Hands'), text: t('约拿单往上爬。他用手攀。', 'Jonathan climbs. He uses his hands.'), refs: ['1 Samuel 14:13'], ask: t('用手攀', 'Reach up'), mark: '·' },
+      { name: t('用手', 'Hands'), text: t('防兵叫他们上去。约拿单就往上爬，用手攀。', 'The men call them up. So Jonathan climbs, and he uses his hands.'), refs: ['1 Samuel 14:12-13'], ask: t('用手攀', 'Reach up'), mark: '·' },
       { name: t('用脚', 'Feet'), text: t('他也用脚蹬。', 'He uses his feet too.'), refs: ['1 Samuel 14:13'], ask: t('用脚蹬', 'Push up'), mark: '·' },
       { name: t('两个人', 'The two of them'), text: t('拿兵器的人跟随他。他说过：“我必跟随你，与你同心。”', 'His armor bearer comes after him. He had said, “I am with you according to your heart.”'), refs: ['1 Samuel 14:13', '1 Samuel 14:7'], ask: t('回头看', 'Look back'), mark: '·' },
       { name: t('到了上面', 'At the top'), text: t('约拿单到了防营，拿兵器的人在他后面。', 'Jonathan reaches the garrison, and his armor bearer is behind him.'), refs: ['1 Samuel 14:13'], ask: t('再往上', 'Higher'), mark: '·' },
@@ -130,14 +130,14 @@ export function gear(): Sheet {
     walk: t('看他们带着什么', 'See what they carry'),
     title: t('两个人带的东西', 'What the two men carry'),
     lead: t('歌利亚带着什么？大卫带着什么？一样一样来看。', 'What does Goliath carry? What does David carry? Look at one thing after another.'),
-    note: t('图照希伯来文的“六肘零一虎口”画。希腊文译本、一份昆兰抄本和约瑟夫写的是四肘零一虎口（见 NET 圣经的脚注）。舍客勒的重量不能准确换算。NIV 圣经的脚注把铠甲算作约 58 公斤，枪头约 6.9 公斤。别人的身高，经文没有写。', 'The drawing follows the Hebrew text, “six cubits and a span.” The old Greek translation, a scroll from Qumran and Josephus have four cubits and a span (see the footnote in the NET Bible). Shekels cannot be converted exactly. The footnotes of the NIV make the coat about 58 kg and the spear’s head about 6.9 kg. The text does not give the height of the others.'),
+    note: t('图照希伯来文的“六肘零一虎口”画。希腊文译本、一份昆兰抄本和约瑟夫写的是四肘零一虎口（见 NET 圣经的脚注）。舍客勒的重量不能准确换算。NIV 圣经的脚注把铠甲算作约 58 公斤，枪头约 6.9 公斤。别人的身高，经文没有写。歌利亚还有一把刀，经文后面才提到（撒上 17:45、51）。', 'The drawing follows the Hebrew text, “six cubits and a span.” The old Greek translation, a scroll from Qumran and Josephus have four cubits and a span (see the footnote in the NET Bible). Shekels cannot be converted exactly. The footnotes of the NIV make the coat about 58 kg and the spear’s head about 6.9 kg. The text does not give the height of the others. Goliath also has a sword, which the text mentions later (1 Samuel 17:45, 51).'),
     facts: [
       { name: t('歌利亚', 'Goliath'), text: t('歌利亚是迦特人，从非利士营中出来讨战。他身高六肘零一虎口。', 'Goliath of Gath comes out of the Philistine camp as their champion. He is six cubits and a span tall.'), refs: ['1 Samuel 17:4'], ask: t('他有多高？', 'How tall is he?') },
       { name: t('铜盔和铠甲', 'Helmet and coat of mail'), text: t('他头戴铜盔，身穿铠甲。甲重五千舍客勒。', 'He has a bronze helmet and a coat of mail. The coat weighs five thousand shekels.'), refs: ['1 Samuel 17:5'], ask: t('他穿什么？', 'What does he wear?') },
       { name: t('铜护膝和铜戟', 'Shin armor and javelin'), text: t('他腿上有铜护膝，两肩之中背负铜戟。', 'He has bronze armor on his shins and a bronze javelin between his shoulders.'), refs: ['1 Samuel 17:6'], ask: t('还有呢？', 'What else?') },
       { name: t('枪', 'Spear'), text: t('枪杆粗如织布的机轴，铁枪头重六百舍客勒。', 'The staff of his spear is like a weaver’s beam. Its iron head weighs six hundred shekels.'), refs: ['1 Samuel 17:7'], ask: t('还有呢？', 'What else?') },
       { name: t('盾牌', 'Shield'), text: t('有一个拿盾牌的人在他前面走。', 'A man goes in front of him and carries his shield.'), refs: ['1 Samuel 17:7'], ask: t('还有呢？', 'What else?') },
-      { name: t('扫罗的战衣', 'Saul’s armor'), text: t('扫罗把自己的战衣给大卫穿上，又给他铜盔和铠甲。大卫把刀跨在战衣外。', 'Saul dresses David in his own clothing, with a bronze helmet and a coat of mail. David straps on a sword.'), refs: ['1 Samuel 17:38-39'], ask: t('大卫呢？', 'And David?') },
+      { name: t('扫罗的战衣', 'Saul’s armor'), text: t('扫罗把自己的战衣给大卫穿上，又给他铜盔和铠甲。大卫把刀跨在战衣外。', 'Saul dresses David in his own clothing, with a bronze helmet and a coat of mail. David straps a sword on over it.'), refs: ['1 Samuel 17:38-39'], ask: t('大卫呢？', 'And David?') },
       { name: t('都摘脱了', 'All taken off'), text: t('大卫没有穿惯，穿着不能走。他就摘脱了。', 'David has not tested them and can’t go in them. He takes them off.'), refs: ['1 Samuel 17:39'], ask: t('能走吗？', 'Can he walk?') },
       { name: t('杖和五块石子', 'A staff and five stones'), text: t('他手中拿杖。他在溪中挑选五块光滑石子，放在牧人的囊里。', 'He takes his staff. He chooses five smooth stones from the brook and puts them in his shepherd’s bag.'), refs: ['1 Samuel 17:40'], ask: t('他拿什么？', 'What does he take?') },
       { name: t('机弦', 'A sling'), text: t('他手中拿着甩石的机弦，去迎那非利士人。', 'With his sling in his hand he goes to meet the Philistine.'), refs: ['1 Samuel 17:40'], ask: t('还有呢？', 'What else?') },
@@ -197,7 +197,7 @@ export function job(): Sheet {
     const who = side === 'c' ? '' : side === 'l' ? again(s.who === 'elihu' ? 'a3-up' : 'a3-sit', 18, y + 26, 1.05) : again('a3-job', 300, y + 26, 1.05);
     parts.push(step(s.fact, lines + who));
     if (side === 'c') labels.push({ x: 160, y: y - 42, text: NAMES.poem, side: 'c', bare: true, facts: [s.fact] });
-    else if (side === 'l' || s.fact === 2 || s.fact === 7) labels.push({ x: side === 'l' ? 174 : 146, y: y + 16, text: t(`${NAMES[s.who].zh} ${range(s.from, s.to)}`, `${NAMES[s.who].en} ${range(s.from, s.to)}`), side: side === 'l' ? 'r' : 'l', kind: 'note', facts: [s.fact] });
+    else labels.push({ x: side === 'l' ? 174 : 146, y: y + 16, text: t(`${NAMES[s.who].zh} ${range(s.from, s.to)}`, `${NAMES[s.who].en} ${range(s.from, s.to)}`), side: side === 'l' ? 'r' : 'l', kind: 'note', facts: [s.fact] });
     y += Math.max(side === 'l' ? 50 : 32, n * LINE + 4) + (side === 'l' ? 7 : 13);
   }
   // The thread goes down between the speakers and leans towards the one who is silent.
@@ -236,7 +236,7 @@ export function job(): Sheet {
     walk: t('一章一章往下看', 'Go down the chapters'),
     title: t('约伯要等多久？', 'How long does Job wait?'),
     lead: t('约伯记有 42 章，大部分是人说的话。约伯求神回答他。你也来等一等。', 'The book of Job has 42 chapters, and most of it is people talking. Job asks God to answer him. Wait with him.'),
-    note: t(`图上一行字大约是 ${PER_LINE} 节经文。左边是朋友和以利户的话，右边是约伯的话。第 28 章的诗没有写明换了人说话，所以画在中间。旋风的大小和节数无关。`, `One line of writing stands for about ${PER_LINE} verses. The words of the friends and Elihu are on the left, Job’s on the right. The text names no new speaker for the poem in chapter 28, so it stands in the middle. The size of the whirlwind does not count verses.`),
+    note: t(`图上一行字大约是 ${PER_LINE} 节经文。左边是朋友和以利户的话，右边是约伯的话。第 28 章的诗没有写明换了人说话，所以画在中间。旋风的大小和节数无关。第 1 到 2 章里，神对撒但说话。`, `One line of writing stands for about ${PER_LINE} verses. The words of the friends and Elihu are on the left, Job’s on the right. The text names no new speaker for the poem in chapter 28, so it stands in the middle. The size of the whirlwind does not count verses. In chapters 1 and 2 God speaks to Satan.`),
     facts: [
       not('约伯失去儿女，全身长了毒疮。三个朋友来了，同他坐在地上七天七夜，不说一句话。', 'Job loses his children, and painful sores cover him. Three friends come and sit on the ground with him for seven days and nights. No one speaks.', '开头', 'The opening', '1–2', '翻开这卷书', 'Open the book', 'Job 1:18-19', 'Job 2:7-13'),
       not('约伯先开口。他咒诅自己的生日。', 'Job speaks first. He curses the day of his birth.', '约伯开口', 'Job speaks', '3', '然后呢？', 'And then?', 'Job 3:1'),
@@ -245,8 +245,8 @@ export function job(): Sheet {
       not('还没有。以利法说了一章，比勒达只说了几句。琐法没有再说话。', 'Not yet. Eliphaz speaks for a chapter, and Bildad says only a little. Zophar does not speak again.', '第三轮', 'The third round', '22–27', ...wait, 'Job 22-27'),
       not('还没有。这里有一首诗，它问：“智慧有何处可寻？”', 'Not yet. Here is a poem. It asks, “But where will wisdom be found?”', '智慧的诗', 'A poem on wisdom', '28', ...wait, 'Job 28:12'),
       not('还没有。约伯又说了三章。他愿全能者回答他。然后，“约伯的话说完了”。', 'Not yet. Job speaks for three more chapters. He wants the Almighty to answer him. Then “the words of Job are ended.”', '约伯说完了', 'Job has finished', '29–31', ...wait, 'Job 31:35-40'),
-      not('还没有。年轻的以利户一直等着。现在他说话，一连说到第 37 章。', 'Not yet. Elihu is younger and has been waiting. Now he speaks, and goes on to chapter 37.', '以利户', 'Elihu', '32–37', ...wait, 'Job 32:4-6'),
-      not('从第 3 章到第 37 章，都是人在说话。这时，耶和华从旋风中回答约伯。', 'From chapter 3 to chapter 37 people have been talking. Then Yahweh answers Job out of the whirlwind.', '耶和华回答', 'Yahweh answers', '38–41', ...wait, 'Job 38:1'),
+      not('还没有。年轻的以利户一直等着。现在他说话，一连说到第 37 章。', 'Not yet. Elihu is younger and has been waiting. Now he speaks, and goes on to chapter 37.', '以利户', 'Elihu', '32–37', ...wait, 'Job 32-37'),
+      not('第 3 到 37 章都是人在说话。这时，耶和华从旋风中回答约伯。约伯只回答了几句。', 'In chapters 3 to 37 people talk. Then Yahweh answers Job out of the whirlwind. Job says only a few words in reply.', '耶和华回答', 'Yahweh answers', '38–41', ...wait, 'Job 38:1', 'Job 40:3-5'),
       not('约伯回答耶和华。后来他又活了一百四十年，得见他的儿孙，直到四代。', 'Job answers Yahweh. After that he lives a hundred and forty years and sees his sons and his sons’ sons, to four generations.', '结尾', 'The end', '42', '后来呢？', 'And then?', 'Job 42:1', 'Job 42:16'),
     ],
   };

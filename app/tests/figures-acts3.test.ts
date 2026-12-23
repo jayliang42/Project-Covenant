@@ -48,5 +48,5 @@ test('the climb at Michmash is not numbered and leaves out what the order questi
   const f = sheet('michmash-pass');
   for (const x of f.facts) assert.doesNotMatch(x.mark!, /\d/);
   assert.ok(!f.labels.some((l) => l.knot));
-  assert.doesNotMatch(JSON.stringify(f.facts), /14:1[12]|洞穴|caves|holes/);
+  assert.doesNotMatch(JSON.stringify(f.facts), /14:11|洞穴|caves|holes/);
 });
