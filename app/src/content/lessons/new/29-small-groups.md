@@ -3,14 +3,15 @@ title:
   zh: "小组和团契：在几个人中间成长"
   en: "Small groups and fellowship: growing among a few"
 summary:
-  zh: "主日人多，难以彼此深入认识。小组为什么有帮助，一次小组聚会通常做什么，以及怎样投入。"
-  en: "Sunday crowds make deep friendship hard. Why small groups help, what a typical meeting involves, and how to take part."
+  zh: "几个人的小组通常做什么？你要讲多少自己的事？听到别人的事怎么办？如果小组被人用来控制组员，可以怎样离开？"
+  en: "What does a small group usually do? How much do you have to tell about yourself? What about things others tell you? And how can you leave if a group is being used to control people?"
 unit: church
 order: 14
 minutes: 6
 status: published
 review: checked
 art: table-fellowship
+steps: true
 scripture:
   - ref: 使徒行传 2:46-47
     refEn: Acts 2:46-47
@@ -28,66 +29,83 @@ scripture:
       zh: "两个人总比一个人好，因为二人劳碌同得美好的果效。若是跌倒，这人可以扶起他的同伴；若是孤身跌倒，没有别人扶起他来，这人就有祸了。"
       en: "Two are better than one, because they have a good reward for their labor. For if they fall, the one will lift up his fellow; but woe to him who is alone when he falls, and doesn’t have another to lift him up."
 reflect:
-  - { zh: "你的教会里有没有小组或团契？是什么让你还没有参加，或者让你一直参加？", en: "Does your church have small groups or fellowships? What has kept you from joining, or kept you going?" }
-  - { zh: "“你们各人的重担要互相担当。”这周你可以帮谁担一点重担？可以请谁帮你？", en: "“Bear one another's burdens.” Whose burden could you help carry this week? Whom could you ask for help?" }
+  - { zh: "你有难处的时候，会先告诉哪一两个人？你为什么信得过他们？", en: "When you are in trouble, which one or two people would you tell first? Why do you trust them?" }
+  - { zh: "在小组里，哪些事你愿意讲，哪些事你想留给自己？", en: "In a small group, what would you be willing to tell, and what would you keep to yourself?" }
 check:
-  - q: { zh: "最早的信徒除了在殿里聚会以外，还在哪里聚会？", en: "Besides meeting in the temple, where else did the first believers gather?" }
+  - q: { zh: "组长引用雅各书 5:16 的“彼此认罪”，要每个组员把所有的罪向他一个人报告，他都记下来。这样用经文，问题在哪里？", en: "A leader quotes “Confess your offenses to one another” (James 5:16). He tells each member to report every sin to him alone, and he writes it all down. What is wrong with this use of the verse?" }
+    section: 3
     options:
-      - { zh: "只在各城的犹太会堂里，安息日聚会", en: "Only in the synagogues of each town on the Sabbath" }
-      - { zh: "在城门外河边一个祷告的地方", en: "At a place of prayer by the river outside the gate" }
-      - { zh: "在家中擘饼，存着欢喜诚实的心用饭", en: "Breaking bread in homes with glad hearts" }
+      - { zh: "雅各叫人自己记下罪，不要请别人来记", en: "James tells people to write down their own sins, not to let others do it" }
+      - { zh: "雅各说的是彼此认罪代求，不是单向交代", en: "James speaks of confessing and praying for each other, not of one-way reports" }
+      - { zh: "雅各这句话说的是病人，健康的人不用听", en: "James is speaking to the sick here, so healthy people can ignore it" }
+    answer: 1
+    explain: { zh: "“彼此”是两边都做的事，后面接着“互相代求”。经文没有说要把一切告诉组长，也没有说要留下记录。有的教会有向牧者或神父认罪的做法，那里也不应该拿听到的事来控制人。", en: "“One another” goes both ways, and the verse goes on, “pray for one another.” It does not say that everything must be told to a leader, or that a record should be kept. Some churches have confession to a pastor or priest, and there too, what is heard should not be used to control people." }
+  - q: { zh: "小组散会后，阿梅悄悄告诉你，丈夫常打她和孩子。先做哪一件比较好？", en: "After the group, Mei tells you quietly that her husband often beats her and the children. What is a good first step?" }
+    section: 4
+    options:
+      - { zh: "告诉全组的人，请大家今晚一起祷告", en: "Tell the whole group, and ask them all to pray tonight" }
+      - { zh: "去问她丈夫，听一听他自己怎样说", en: "Go to her husband and hear what he has to say" }
+      - { zh: "陪她找保护妇女儿童的机构商量安全", en: "Help her talk to a group that protects women and children" }
     answer: 2
-    explain: { zh: "使徒行传 2:46 说他们“天天同心合意恒切地在殿里，且在家中擘饼”。大聚会和家中的小聚会两样都有。", en: "Acts 2:46 says, “Day by day, continuing steadfastly with one accord in the temple, and breaking bread at home.” They had both large gatherings and small ones in homes." }
-  - q: { zh: "小组里有人分享了很私人的事，你应该怎样做？", en: "If someone in the group shares something very personal, what should you do?" }
+    explain: { zh: "消息传出去，或者有人去问她丈夫，她和孩子可能更危险。孩子在受伤害，这件事要让能保护孩子的人知道，你也要告诉阿梅你会这样做。如果危险就在眼前，先帮他们到安全的地方。", en: "If word gets out, or someone questions her husband, she and the children may be in more danger. The children are being harmed, so people who can protect them need to know, and you should tell Mei that you will do this. If the danger is immediate, first help them get to a safe place." }
+  - q: { zh: "组长要小程交出手机给他检查，还要他报告谁不来聚会。小程觉得不对。他可以怎样做？", en: "A group leader wants Cheng to hand over his phone to be checked, and to report who misses meetings. Cheng feels that this is wrong. What can he do?" }
+    section: 5
     options:
-      - { zh: "告诉组里别的朋友，让大家在聚会中一起为他祷告", en: "Tell other friends in the group so everyone can pray" }
-      - { zh: "当作没有听见，以后在任何情况下都不再提", en: "Pretend not to have heard and never mention it again under any circumstances" }
-      - { zh: "保密；若有人会受伤害，先顾安全并求助", en: "Keep it confidential; if someone may be harmed, get help" }
-    answer: 2
-    explain: { zh: "保密能让人放心说真话。但保密有限度。有人可能会受伤害时，先顾安全，联系当地的紧急服务或有关部门，也告诉可信任的人。", en: "Confidentiality lets people speak truthfully. But it has limits. When someone may be harmed, safety comes first: contact local emergency services or the authorities, and tell someone you trust." }
-  - q: { zh: "传道书 4 章说两个人总比一个人好，原因之一是什么？", en: "Ecclesiastes 4 says two are better than one. What is one reason?" }
-    options:
-      - { zh: "跌倒的时候，可以扶起同伴", en: "If one falls, the other can lift him up" }
-      - { zh: "两个人可以分到更多财物", en: "Two people can get more possessions" }
-      - { zh: "吵架的时候有人可以作证", en: "Someone can be a witness in a quarrel" }
+      - { zh: "不交手机，不再去，告诉组外可靠的人", en: "Keep his phone, stop going, and tell someone reliable outside the group" }
+      - { zh: "先照做几个月，看组长以后会不会改变", en: "Do as he is told for some months, and see whether the leader changes" }
+      - { zh: "等组长同意他离开，才停止参加聚会", en: "Go on attending until the leader agrees to let him leave" }
     answer: 0
-    explain: { zh: "这一课说，在几个人中间，人比较容易说出真实的困难。传道书说：“两个人总比一个人好……若是跌倒，这人可以扶起他的同伴”（传 4:9-10）。", en: "The lesson says people find it easier to share real struggles among a few people. Ecclesiastes says two are better than one, for if one falls, the other can lift up his companion (Ecclesiastes 4:9-10)." }
+    explain: { zh: "查手机、叫组员互相报告，是在控制人。小程不需要组长准许就可以离开。如果组长威胁过他，他可以不解释，先和组外的人商量怎样安全地离开。", en: "Checking phones and making members report on each other are ways to control people. Cheng needs no permission from the leader to go. If the leader has threatened him, he can give no explanation, and first plan with someone outside the group how to leave safely." }
+sources:
+  - label: { zh: "英国循道公会：给带领者的建议", en: "The Methodist Church in Britain: Advice for leaders" }
+    url: "https://www.methodist.org.uk/for-churches/evangelism-and-growth/deepen-your-discipleship/start-your-discipleship-journey/on-the-way/on-the-way-running-a-pilot-group/advice-for-leaders/"
+    kind: reference
+    supports: { zh: "小组里讲的事不传出去，有人的安全受到威胁时例外；不要答应保守秘密；不要逼人发言", en: "What is shared stays in the group, except in safeguarding situations; do not promise secrecy; never pressure anyone to speak" }
+  - label: { zh: "thirtyone:eight：属灵虐待", en: "thirtyone:eight: Spiritual abuse" }
+    url: "https://thirtyoneeight.org/help-and-resources/knowledge-hub/definitions/spiritual-abuse"
+    kind: reference
+    supports: { zh: "控制人的做法包括：逼人认罪、要人保密、逼人奉献、使人和别人隔开、用“神会惩罚”来威胁", en: "Signs of coercion and control include requiring confession of sins, demanding secrecy, pressure to give money, isolating people, and threatening divine consequences" }
 ---
 
-## 为什么需要小组 | Why small groups
+## 为什么几个人在一起 | Why a few people meet
 
-使徒行传说，最早的信徒“天天同心合意恒切地在殿里，且在家中擘饼，存着欢喜、诚实的心用饭”（徒 2:46）。他们有在圣殿里的大聚会，也有在家里的小聚会。保罗的书信里也常提到“在他们家中的教会”，例如罗马书 16:5。<br>
-Acts says the first believers continued “day by day... with one accord in the temple, and breaking bread at home,” and “took their food with gladness and singleness of heart” (Acts 2:46). They had large gatherings in the temple and small ones in homes. Paul's letters often mention “the assembly that is in their house” (for example Romans 16:5).
+最早的信徒在圣殿里聚会，也在家里一起吃饭（徒 2:46）。<br>
+The first believers met in the temple, and they also ate together in their homes (Acts 2:46).
 
-在几个人中间，人比较容易说出真实的困难，也比较容易被注意到。传道书说：“两个人总比一个人好……若是跌倒，这人可以扶起他的同伴；若是孤身跌倒，没有别人扶起他来，这人就有祸了”（传 4:9-10）。新约里有很多“彼此”的吩咐：彼此相爱、彼此接纳（罗 15:7）、互相担当重担（加 6:2）、彼此认罪、互相代求（雅 5:16）。这些在小组里最容易做到。<br>
-Among a few people it is easier to share real struggles and easier to be noticed. Ecclesiastes says, “Two are better than one... if they fall, the one will lift up his fellow; but woe to him who is alone when he falls, and doesn't have another to lift him up” (Ecclesiastes 4:9-10). The New Testament has many “one another” commands: love one another, accept one another (Romans 15:7), bear one another's burdens (Galatians 6:2), confess to one another and pray for one another (James 5:16). These are easiest to practise in a small group.
+传道书说，两个人在一起，一个跌倒了，另一个可以扶他起来（传 4:9-10）。<br>
+Ecclesiastes says that when two are together and one falls, the other can lift him up (Ecclesiastes 4:9-10).
 
-## 一次小组聚会通常做什么 | What usually happens at a meeting
+## 通常做什么 | What usually happens
 
-各教会的小组形式不同，常见的有这几部分：<br>
-Small groups vary from church to church. Common parts include:
+常见的是一起喝茶，读一段圣经，谈一谈，再为彼此祷告。有人生病或者搬家，大家去帮忙。<br>
+Often people drink tea, read a passage of the Bible, talk about it, and pray for each other. When someone is ill or moving house, they help.
 
-- **吃饭或喝茶**，轻松地聊聊这一周。<br>
-  **A meal or tea**, chatting about the week.
-- **一起读一段经文**，按“观察、解释、应用”的方法讨论。<br>
-  **Reading a passage together**, discussing it with observation, interpretation, and application.
-- **分享和代祷**：说说近况和需要，彼此祷告。<br>
-  **Sharing and prayer**: talking about how things are and what is needed, and praying for one another.
-- **实际的关心**：有人生病、搬家、找工作时一起帮忙。<br>
-  **Practical care**: helping when someone is ill, moving house, or looking for work.
+你可以先去一两次，只听不说。不想读出声，不想祷告，说一声“今天我听就好”。这个小组不合适，可以换一个。<br>
+You can go once or twice and just listen. If you do not want to read aloud or pray, say, “I will just listen today.” If the group does not suit you, you can try another.
 
-## 怎样做一个好组员 | How to be a good group member
+## 讲多少，由你决定 | You decide how much to tell
 
-- **固定参加**。偶尔去一次很难建立关系。<br>
-  **Come regularly.** It is hard to build relationships by turning up now and then.
-- **预先读经文**。讨论时会有更多收获。<br>
-  **Read the passage beforehand.** You will get more out of the discussion.
-- **多听，也愿意说**。不要一个人讲太久，也不要一直不开口。<br>
-  **Listen, and be willing to speak.** Don't talk too long, and don't stay silent all the time.
-- **保密**。组员分享的私事，不要在别处转述。但如果有人可能会受伤害，例如有人受虐待，或者有人想伤害自己，就先顾安全：马上联系当地的紧急服务或有关部门，也告诉可信任的带领者。如果伤害人的就是带领者，请向教会以外的人求助。为了安全去求助，没有违背保密。<br>
-  **Keep confidences.** Don't repeat what members share in private. But if someone may be harmed, for example if there is abuse or someone is thinking of hurting themselves, safety comes first: contact local emergency services or the authorities right away, and tell a leader you trust. If the leader is the one causing harm, go to someone outside the church. Getting help for safety's sake does not break confidence.
-- **接纳不同的人**。小组里会有不同年龄、背景和看法的人。保罗说：“你们要彼此接纳，如同基督接纳你们一样”（罗 15:7）。<br>
-  **Welcome different people.** A group will include people of different ages, backgrounds, and views. Paul says, “accept one another, even as Christ also accepted you” (Romans 15:7).
+保罗说：“你们各人的重担要互相担当”（加 6:2）。<br>
+Paul says, “Bear one another’s burdens” (Galatians 6:2).
 
-如果以后你被邀请带领小组，“扎根成长”路径里有几课讲怎样带查经、怎样处理小组里的难处。<br>
-If you are later asked to lead a group, the Going Deeper path has lessons on leading a Bible study and handling hard moments in a group.
+雅各叫信徒彼此认罪，互相代求（雅 5:16）。他没有说要在全组面前讲，也没有说每件事都要讲。你可以只告诉一个信得过的人。<br>
+James tells believers to confess their sins to one another and to pray for one another (James 5:16). He does not say that it must be before the whole group, or that everything must be told. You can tell just one person whom you trust.
+
+## 替人保密，也有例外 | Keeping confidences, and the exceptions
+
+别人在小组里讲的事，不要传出去，也不要当作代祷消息告诉别人。<br>
+Do not pass on what people say in the group, and do not share it with others as a prayer request.
+
+有人正在受伤害，或者想结束自己的生命，就要找能保护他的人。受伤害的是成年人，又没有眼前的危险，先问他想怎样做，再一起找人。受伤害的是孩子，就告诉保护孩子的机构；当地没有这样的机构，或者联系它不安全，就找信得过、懂得保护孩子的人。告诉别人以前，尽量先让受伤害的人知道。<br>
+If someone is being harmed, or is thinking of ending his life, find people who can protect him. If an adult is being harmed and there is no immediate danger, first ask what he or she wants to do, and then look for help together. If a child is being harmed, tell an organization that protects children. If there is none where you live, or if it is not safe to contact it, go to someone you trust who knows how to protect children. Where you can, let the person who is being harmed know before you tell anyone else.
+
+危险就在眼前，联系当地的紧急服务。在报警会带来危险的地方，先找信得过的人，或者帮助受害者的机构。想结束生命的人，不要让他一个人待着。不要惊动那个可能伤害人的人。<br>
+If the danger is immediate, contact the local emergency services. Where calling the police brings danger, first turn to someone you trust, or to an organization that helps victims. Do not leave someone alone who is thinking of ending his life. Do not alert the person who may be doing the harm.
+
+## 小组被用来控制人 | When a group is used to control people
+
+带领的人问你下次来不来，这很平常。可是，如果他要你说出所有的罪，查你的手机，逼你给钱，替你决定工作和婚姻，不许你告诉外人，或者说你离开就会受神惩罚，这就是控制。<br>
+It is normal for a leader to ask whether you are coming next time. But a leader is controlling people if he demands to hear all your sins, checks your phone, presses you for money, or decides about your work and marriage for you. It is also control if he forbids you to tell outsiders, or says that God will punish you if you leave.
+
+你可以不再去，不用等他准许。告诉组外可靠的人，把他发来的信息留一份在他看不到的地方。如果带领的人查你的手机，就和组外的那个人见面谈，或者用别人的电话联系。不要去和带领的人对质。如果离开会有危险，先悄悄安排，再走。“怎样分辨异端和有害的团体”“在教会里受了伤怎么办？”两课讲得更多。<br>
+You may stop going without waiting for his permission. Tell someone reliable outside the group, and keep a copy of his messages where he cannot see it. If the leader checks your phone, meet that person outside the group face to face, or use someone else's phone to reach them. Do not confront the leader. If leaving is dangerous, plan it quietly before you go. The lessons “How to recognise false teaching and harmful groups” and “What if you have been hurt in church?” say more.

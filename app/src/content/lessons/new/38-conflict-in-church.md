@@ -3,14 +3,15 @@ title:
   zh: "教会里有矛盾的时候"
   en: "When there is conflict in the church"
 summary:
-  zh: "连保罗和巴拿巴也曾起争论而分开。耶稣在马太福音 18 章教的步骤：先私下谈，再请人帮忙，还不行就告诉教会；遇到伤害和虐待时先顾安全。"
-  en: "Even Paul and Barnabas quarrelled and parted. The steps Jesus taught in Matthew 18: talk privately first, then ask for help, then tell the church; when there is harm or abuse, safety comes first."
+  zh: "连使徒也起过争论。这一课先分清矛盾和伤害，再看马太福音 18 章：怎样先两个人谈，谈不拢的时候怎样请人帮忙。"
+  en: "Even apostles disagreed sharply. This lesson first tells conflict from harm. Then it looks at Matthew 18: how two people talk first, and how to ask for help when that does not work."
 unit: church
 order: 18
 minutes: 7
 status: published
 review: checked
 art: bridge-reconcile
+steps: true
 scripture:
   - ref: 马太福音 18:15
     refEn: Matthew 18:15
@@ -23,80 +24,76 @@ scripture:
       zh: "若是能行，总要尽力与众人和睦。"
       en: "If it is possible, as much as it is up to you, be at peace with all men."
 reflect:
-  - { zh: "你现在和教会里的哪一个人有没说开的心结？第一步可以做什么？", en: "Is there anyone at church with whom you have an unresolved tension? What could be a first step?" }
-  - { zh: "雅各说要“快快地听，慢慢地说”。下次和人意见不合时，你可以怎样先听？", en: "James says to be “swift to hear, slow to speak.” Next time you disagree with someone, how could you listen first?" }
+  - { zh: "最近有没有一句话，你听了心里难过？你想怎样对那个人说？", en: "Has someone said something lately that hurt you? How would you like to tell that person?" }
+  - { zh: "你和人意见不合的时候，容易先说，还是先听？", en: "When you disagree with someone, do you tend to speak first or to listen first?" }
 check:
-  - q: { zh: "按马太福音 18 章，弟兄得罪你的时候，第一步是什么？", en: "According to Matthew 18, what is the first step when a brother sins against you?" }
+  - q: { zh: "教会的一个带领人侵犯了小雅。有人对她说：“照马太福音 18 章，你要先单独去和他谈。”小雅怎样做比较安全？", en: "A leader in the church has molested Ya. Someone tells her, “According to Matthew 18 you must first go and talk with him alone.” What would be safer for Ya?" }
+    section: 2
     options:
-      - { zh: "趁只有两个人的时候，去跟他说", en: "Go and tell him privately" }
-      - { zh: "先去告诉教会里其他弟兄姊妹", en: "First tell other members of the church" }
-      - { zh: "在网上向众人公开说出来", en: "Post it online for everyone to see" }
-    answer: 0
-    explain: { zh: "见马太福音 18:15。如果对方不听，再带一两个人同去（太 18:16）。", en: "See Matthew 18:15. If they will not listen, take one or two others along (Matthew 18:16)." }
-  - q: { zh: "如果有人在教会里受到虐待或人身威胁，应该怎样做？", en: "If someone in the church is being abused or physically threatened, what should be done?" }
+      - { zh: "请一位朋友陪着，一起去和他谈一次", en: "Ask a friend to come along and talk with him once" }
+      - { zh: "不去见他，告诉可靠的人，并且报警", en: "Not meet him, tell someone reliable, and call the police" }
+      - { zh: "先告诉教会，等教会查完再决定报不报警", en: "Tell the church first, and decide about the police when it has finished" }
+    answer: 1
+    explain: { zh: "侵犯人是犯罪，小雅不用等教会查完。如果报警会使她更危险，先找帮助受害者的机构。马太福音 18:15 讲的是弟兄之间的过犯，没有叫受害的人去见伤害他的人。在同一章里，耶稣严厉地警告使小子跌倒的人（太 18:6）。", en: "To molest someone is a crime, and Ya need not wait for the church to finish. If calling the police could put her in more danger, she can turn first to an organization that helps victims. Matthew 18:15 speaks of a wrong between brothers. It does not send a victim to the person who did the harm. In the same chapter Jesus sternly warns anyone who makes a little one stumble (Matthew 18:6)." }
+  - q: { zh: "开会的时候，老李三次打断小陈的话，小陈很难受。照马太福音 18:15，小陈可以先怎样做？", en: "In a meeting Li cut Chen short three times, and Chen was hurt. Going by Matthew 18:15, what could Chen do first?" }
+    section: 3
     options:
-      - { zh: "先顾安全，联系紧急服务并求助", en: "Get safe, contact emergency services, get help" }
-      - { zh: "只要求受害的人私下和对方和好", en: "Ask the victim to reconcile privately" }
-      - { zh: "不告诉任何人，自己默默忍下去", en: "Tell no one and endure it" }
-    answer: 0
-    explain: { zh: "马太福音 18 章的步骤是为一般的得罪和误会准备的。遇到虐待和危险，先保护人的安全。如果伤害人的就是牧者或带领的人，就告诉教会以外可信任的人。", en: "The steps in Matthew 18 are meant for ordinary offences and misunderstandings. Where there is abuse or danger, protecting people comes first. If a pastor or leader is the one causing harm, tell someone you trust outside the church." }
-  - q: { zh: "保罗和巴拿巴为马可起了争论以后，保罗和马可的关系后来怎样？", en: "After Paul and Barnabas argued over Mark, what later happened between Paul and Mark?" }
+      - { zh: "在群里把这件事写出来，请大家评理", en: "Write about it in the group chat and let everyone judge" }
+      - { zh: "请牧师下次讲道的时候，提醒一下老李", en: "Ask the pastor to give Li a hint in the next sermon" }
+      - { zh: "散会以后找老李，说说自己当时的感受", en: "Look for Li after the meeting and say how it felt" }
+    answer: 2
+    explain: { zh: "老李也许没有留意到自己打断了人。小陈先对他说，他就有机会解释，也有机会道歉，不用在众人面前难堪。", en: "Perhaps Li did not notice that he had cut someone short. When Chen speaks to him first, Li has the chance to explain and to apologize, without being shamed in front of others." }
+  - q: { zh: "耶路撒冷的教会里，说希腊话的寡妇在每天的供给上被忽略了，有人发怨言。使徒怎样处理（徒 6:1-6）？", en: "In the church in Jerusalem the Greek-speaking widows were neglected when food was given out each day, and there were complaints. What did the apostles do (Acts 6:1-6)?" }
+    section: 4
     options:
-      - { zh: "后来修复了", en: "It was mended" }
-      - { zh: "一生再也没有来往", en: "They never spoke again" }
-      - { zh: "马可后来离开了信仰", en: "Mark later left the faith" }
+      - { zh: "请大家选出七个人，专门管理这件事", en: "They had the people choose seven men to take charge of it" }
+      - { zh: "叫发怨言的人先悔改，再来说这件事", en: "They told those who complained to repent before speaking of it" }
+      - { zh: "自己放下传道的事，天天去管理饭食", en: "They gave up preaching and served the food themselves each day" }
     answer: 0
-    explain: { zh: "保罗和巴拿巴为了要不要带马可同去，起了争论，甚至彼此分开（徒 15:39）。这一课说，保罗和马可的关系后来也修复了。保罗晚年写信说：“你来的时候，要把马可带来，因为他在传道的事上于我有益处”（提后 4:11）。", en: "Paul and Barnabas disagreed so sharply over taking Mark that they parted ways (Acts 15:39). The lesson says Paul and Mark's relationship was later mended. Late in life Paul wrote asking Timothy to bring Mark, because he was useful for the ministry (2 Timothy 4:11)." }
+    explain: { zh: "使徒听了怨言，没有责备发怨言的人。他们看见安排上有缺欠，就改了安排。有的矛盾，也是这样解决的。", en: "The apostles listened, and they did not scold those who complained. They saw that the arrangement was at fault, and they changed it. Some conflicts are settled in this way." }
+sources:
+  - label: { zh: "为什么马太福音 18 章不能用在虐待上（英国基督教保护机构 Thirtyone:eight）", en: "Matthew 18 and abuse (Thirtyone:eight, Christian safeguarding charity, United Kingdom)" }
+    url: "https://thirtyoneeight.org/blogs/matthew-18-and-abuse"
+    kind: reference
+    supports: { zh: "马太福音 18 章的步骤适合日常的分歧；用在虐待上，会叫受害人单独去见伤害他的人，使他处在危险里；也有人用这一章叫受害人不出声", en: "The steps of Matthew 18 suit everyday disagreements; applied to abuse they send the victim alone to the person who did the harm and put him at risk; the chapter has also been used to silence victims" }
 ---
 
-## 连使徒也有矛盾 | Even apostles had conflicts
+## 使徒也争论过 | Apostles disagreed too
 
-保罗和巴拿巴一起传福音，后来为了要不要带马可同去，“二人起了争论，甚至彼此分开”（徒 15:39）。保罗在腓立比书里劝两位一同做工的姊妹“要在主里同心”，又请别人帮助她们（腓 4:2-3）。圣经没有隐藏教会里的矛盾。<br>
-Paul and Barnabas preached the gospel together, but over whether to take Mark with them, “the contention grew so sharp that they separated from each other” (Acts 15:39). In Philippians Paul urged two women who had worked alongside him “to think the same way in the Lord,” and asked someone else to help them (Philippians 4:2-3). The Bible does not hide conflict in the church.
+保罗和巴拿巴要再出门传道。巴拿巴想带马可去，保罗不同意，因为马可从前半路离开了他们。两个人争论得很厉害，就分开了（徒 15:36-40）。路加没有说谁对。<br>
+Paul and Barnabas wanted to set out again. Barnabas wished to take Mark along. Paul did not agree, because Mark had once left them on the way. They argued so sharply that they parted (Acts 15:36-40). Luke does not say who was right.
 
-保罗和马可的关系后来也修复了。保罗晚年写信说：“你来的时候，要把马可带来，因为他在传道的事上于我有益处”（提后 4:11）。<br>
-Paul's relationship with Mark was later restored. Near the end of his life Paul wrote, “Take Mark, and bring him with you, for he is useful to me for service” (2 Timothy 4:11).
+许多年以后，保罗写信请提摩太把马可带来，说马可对他有帮助（提后 4:11）。<br>
+Many years later Paul wrote and asked Timothy to bring Mark, and said that Mark was useful to him (2 Timothy 4:11).
 
-## 耶稣教的步骤 | The steps Jesus taught
+## 先分清是哪一种事 | First see what kind of thing it is
 
-耶稣说：“倘若你的弟兄得罪你，你就去，趁着只有他和你在一处的时候，指出他的错来。他若听你，你便得了你的弟兄；他若不听，你就另外带一两个人同去”（太 18:15-16）。<br>
-Jesus said, “If your brother sins against you, go, show him his fault between you and him alone. If he listens to you, you have gained back your brother. But if he doesn't listen, take one or two more with you” (Matthew 18:15-16).
+说错话、忘了事、意见不同，这些是矛盾。有人打你、威胁你、侵犯你、控制你，或者骗你的钱，这是伤害，常常也是犯罪。<br>
+A wrong word, something forgotten, a difference of opinion: this is conflict. If someone beats, threatens, molests or controls you, or cheats you of money, this is harm, and often a crime too.
 
-这些步骤是为一般的得罪和误会准备的。如果有人虐待或威胁你，那不是你的错，不要单独去见他。请先看下面“伤害和虐待：先顾安全”一节。<br>
-These steps are for ordinary offences and misunderstandings. If someone is abusing or threatening you, it is not your fault, and you should not go to them alone. Read the section “Harm and abuse: safety first” below before anything else.
+下面讲的步骤，不是为伤害写的。你不用去见那个人，也不用先告诉教会。先到安全的地方，告诉可靠的人；是犯罪，就报警。如果报警会使你更危险，先找帮助受害者的机构。“在教会里受了伤怎么办？”一课讲得更多。<br>
+The steps below were not written for harm. You do not have to meet that person, and you do not have to tell the church first. Get to a safe place and tell someone reliable. If it is a crime, call the police. If that could put you in more danger, turn first to an organization that helps victims. The lesson “What if you have been hurt in church?” says more.
 
-- **先私下谈。** 不要先告诉别人，也不要在群组或网上说。很多误会面对面说开就解决了。<br>
-  **Talk privately first.** Don't tell others first, and don't raise it in a group chat or online. Many misunderstandings clear up once they are talked through face to face.
-- **目的是“得了你的弟兄”。** 去谈是为了和好，谁赢谁输并不重要。<br>
-  **The goal is to “gain back your brother.”** You go to be reconciled; winning the argument is beside the point.
-- **需要时请一两个人帮忙。** 如果私下谈不通，可以请一两位双方都信任、成熟的弟兄姊妹或牧者一起谈。<br>
-  **Ask one or two others to help if needed.** If talking privately does not work, ask one or two mature believers or a pastor whom both sides trust to join the conversation.
-- **还是谈不通，就告诉教会。** 耶稣说：“若是不听他们，就告诉教会”（太 18:17）。<br>
-  **If that does not work either, tell the church.** Jesus said, “If he refuses to listen to them, tell it to the assembly” (Matthew 18:17).
+## 先两个人谈 | First, the two of you
 
-耶稣也提醒：如果想起别人对你有意见，就要主动去和好。“先去同弟兄和好，然后来献礼物”（太 5:24）。和好不一定要等对方先来。<br>
-Jesus also said that if you remember someone has something against you, you should take the first step: “First be reconciled to your brother, and then come and offer your gift” (Matthew 5:24). Reconciliation need not wait for the other person to come first.
+耶稣说，弟兄得罪你，你就去，“趁着只有他和你在一处的时候，指出他的错来”（太 18:15）。这样，别人不会先听见，他也容易听进去。<br>
+Jesus says that if your brother sins against you, go, “show him his fault between you and him alone” (Matthew 18:15). Then others do not hear of it first, and it is easier for him to listen.
 
-## 怎样说话 | How to speak
+说一件具体的事，也说你的感受：“那天你说的话，我听了很难过。”然后听他讲。雅各说：“快快地听，慢慢地说”（雅 1:19）。<br>
+Speak of one definite thing, and of how you felt: “What you said that day hurt me.” Then let him speak. James says to be “swift to hear, slow to speak” (James 1:19).
 
-- “快快地听，慢慢地说，慢慢地动怒”（雅 1:19）。先听清楚对方的意思，再说自己的感受。<br>
-  “Be swift to hear, slow to speak, and slow to anger” (James 1:19). Listen to what the other person means before saying how you feel.
-- “回答柔和，使怒消退；言语暴戾，触动怒气”（箴 15:1）。说“那天的事让我很难过”，比说“你总是这样”更容易谈下去。<br>
-  “A gentle answer turns away wrath, but a harsh word stirs up anger” (Proverbs 15:1). Saying “What happened that day hurt me” keeps a conversation going better than “You always do this.”
-- “生气却不要犯罪；不可含怒到日落”（弗 4:26）。生气是正常的，但不要让怒气一直留着。<br>
-  “Be angry, and don't sin. Don't let the sun go down on your wrath” (Ephesians 4:26). Anger is normal, but don't let it linger.
+## 谈不拢的时候 | When talking does not help
 
-## 不是每件事都要谈 | Not everything needs a conversation
+他若不听，耶稣说，就另外带一两个人同去（太 18:16）。可以请两边都信任的人，他们也会听他的理由，也可能指出你的错。还是不行，就告诉教会（太 18:17）。这一节后半句说，他若是连教会也不听，“就看他像外邦人和税吏一样”。怎样照这句话做，你不用一个人决定，可以和教会商量。<br>
+If he does not listen, Jesus says, take one or two others with you (Matthew 18:16). Ask people whom both of you trust. They will hear his reasons too, and they may point out a fault of yours. If that does not help either, tell the church (Matthew 18:17). The rest of the verse says that if he will not listen even to the church, “let him be to you as a Gentile or a tax collector.” You need not decide alone how to act on these words. You can talk it over with the church.
 
-有些小事，可以选择包容：“倘若这人与那人有嫌隙，总要彼此包容，彼此饶恕”（西 3:13）。如果一件事过去了就不再放在心上，就不必一定去谈。如果它一直让你心里有疙瘩，或者影响了你们的关系，那就值得去谈。“饶恕得罪我的人”一课讲到饶恕和和好的关系。<br>
-Some small things can simply be borne: “bearing with one another, and forgiving each other, if any man has a complaint against any” (Colossians 3:13). If you can let something go and no longer dwell on it, you need not raise it. If it keeps troubling you or is affecting the relationship, it is worth talking about. The lesson “Forgiving those who wrong me” discusses how forgiveness and reconciliation relate.
+有时候，问题出在安排上。使徒行传 6:1-6 就记了一件这样的事，你可以读一读。<br>
+Sometimes the trouble lies in how things are arranged. Acts 6:1-6 tells of such a case, and you can read it.
 
-## 伤害和虐待：先顾安全 | Harm and abuse: safety first
+## 若是能行 | If it is possible
 
-马太福音 18 章的步骤，是为一般的得罪和误会准备的。如果有人受到虐待、人身威胁，或者有人可能伤害自己或别人，情况就不同了。这时要先顾安全，及时联系当地的紧急服务和有关部门，并告诉教会负责的牧者。如果伤害人的就是牧者或带领的人，请告诉教会以外可信任的人。不要要求受害的人单独去面对伤害他的人。保罗说：“若是能行，总要尽力与众人和睦”（罗 12:18）。有时候，为了安全，和睦需要保持距离。<br>
-The steps in Matthew 18 are meant for ordinary offences and misunderstandings. Things are different when someone is being abused or physically threatened, or when someone may harm themselves or others. Then safety comes first: contact local emergency services and the relevant authorities promptly, and tell the responsible pastor. If the pastor or a leader is the one causing harm, tell someone you trust outside the church instead. Do not ask a person who has been harmed to face the one who harmed them alone. Paul says, “If it is possible, as much as it is up to you, be at peace with all men” (Romans 12:18). Sometimes, for the sake of safety, peace requires keeping one's distance.
+有些小事，你可以放下（箴 19:11）。如果是你得罪了人，你可以先去道歉（太 5:23-24）。<br>
+Some small things you can let go (Proverbs 19:11). If you have wronged someone, you can go first and apologize (Matthew 5:23-24).
 
-## 竭力保守合一 | Working to keep unity
-
-保罗劝信徒：“用和平彼此联络，竭力保守圣灵所赐合而为一的心”（弗 4:3）。“竭力”说明合一不会自动出现，需要彼此用心。<br>
-Paul urges believers to be “eager to keep the unity of the Spirit in the bond of peace” (Ephesians 4:3). That word “eager” shows that unity does not happen on its own; it takes effort on both sides.
+保罗说：“若是能行，总要尽力与众人和睦”（罗 12:18）。和睦要靠两边。你尽了力，对方还是不肯，你可以客气地保持距离。<br>
+Paul says, “If it is possible, as much as it is up to you, be at peace with all men” (Romans 12:18). Peace takes both sides. If you have done what you can and the other is still not willing, you can keep a polite distance.
