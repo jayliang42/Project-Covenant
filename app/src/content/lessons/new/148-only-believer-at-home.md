@@ -34,7 +34,7 @@ check:
       - { zh: "为了安全先不说，她仍然是耶稣的门徒", en: "She can stay silent for safety, and she is still a disciple of Jesus" }
       - { zh: "她可以先不信，等长大以后再重新信", en: "She can stop believing for now, and begin again when she is grown" }
     answer: 1
-    explain: { zh: "耶稣说过，不认他的人，他也不认（太 10:33）。有人因此很害怕。在同一章里，耶稣也叫受逼迫的门徒逃到别的城去（太 10:23）。彼得因为害怕，三次不认他，他后来还是接纳了彼得（约 21:15-17）。小雨可以把父亲的话告诉一个信得过的大人，或者保护儿童的机构。", en: "Jesus said that he will deny whoever denies him (Matthew 10:33), and this frightens some people. In the same chapter Jesus tells persecuted disciples to flee to another town (Matthew 10:23). Peter denied him three times out of fear, and later Jesus received him again (John 21:15-17). Yu can tell an adult she trusts, or a child protection agency, what her father said." }
+    explain: { zh: "耶稣说过，不认他的人，他也不认（太 10:33）。有人因此很害怕。为了安全先不说，和不认他是两回事：小雨没有丢弃耶稣。在同一章里，耶稣也叫受逼迫的门徒逃到别的城去（太 10:23）。连因为害怕而三次不认他的彼得，他后来也接纳了（约 21:15-17）。小雨可以把父亲的话告诉一个信得过的大人，或者保护儿童的机构。", en: "Jesus said that he will deny whoever denies him (Matthew 10:33), and this frightens some people. To stay silent for safety is not the same as disowning him: Yu has not turned her back on Jesus. In the same chapter Jesus tells persecuted disciples to flee to another town (Matthew 10:23). Even Peter, who did deny him three times out of fear, was later taken back (John 21:15-17). Yu can tell an adult she trusts, or a child protection agency, what her father said." }
   - q: { zh: "妈妈哭着对小林说：“你信了耶稣，就不要这个家了。”妈妈没有伤害过他。他怎样做比较好？", en: "Lin's mother says in tears, “Now that you believe in Jesus, you want nothing more to do with this family.” She has never harmed him. What would be good for him to do?" }
     section: 3
     options:
@@ -83,8 +83,8 @@ If telling them would mean being beaten or losing your home, you can wait. Josep
 家人不信，日子还是一起过。你可以照常帮忙做饭，问问他们今天怎样。发了脾气，就道歉。保罗说，说话要“常常带着和气”（西 4:6）。<br>
 Even when your family does not believe, you share daily life. You can help with the cooking as before and ask how their day was. If you lose your temper, apologize. Paul says, “Let your speech always be with grace” (Colossians 4:6).
 
-他们问起，你就回答。他们不想听，就不要在饭桌上讲道。他们叫你做违背信仰的事，你可以说：“这件事我不能做，别的我来帮忙。”<br>
-When they ask, answer. When they do not want to listen, do not preach at the dinner table. If they ask you to do something against your faith, you can say, “I can't do this, but let me help with the rest.”
+他们问起，你就回答。他们不想听，就不要在饭桌上讲道。他们叫你做违背信仰的事，你可以说：“这件事我不能做，别的我来帮忙。”如果这样说会挨打，或者没有地方住，你可以等一等，少说一些。神知道你。<br>
+When they ask, answer. When they do not want to listen, do not preach at the dinner table. If they ask you to do something against your faith, you can say, “I can't do this, but let me help with the rest.” If saying it could mean being beaten or losing your home, you can wait and say less. God knows you.
 
 ## 家人伤害你的时候 | When your family hurts you
 

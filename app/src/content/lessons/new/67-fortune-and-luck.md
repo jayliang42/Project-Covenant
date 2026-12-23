@@ -90,5 +90,5 @@ The lesson “Making decisions: seeking God's leading” says more.
 可以先谢谢他们，再说：“我信耶稣，我会为这件事祷告。”有些事可以照他们的意思做，自己不把它看成吉凶。有些事你良心不安，就客气地不参加。不要取笑他们，别人信的神，也不要拿来开玩笑。<br>
 You can thank them first and then say, “I believe in Jesus, and I will pray about this.” In some things you can do as they wish, without seeing good or bad luck in it. When something troubles your conscience, politely stay out of it. Do not laugh at them, and do not make jokes about the gods that others worship.
 
-如果拒绝会使你挨打，或者没有地方住，先顾安全。“清明、春节和祭祖：信徒怎样尊敬祖先”一课讲到这样的处境。<br>
-If refusing could mean being beaten or losing your home, put safety first. The lesson “Qingming, New Year, and ancestral rites: how believers honour their ancestors” speaks of such situations.
+如果拒绝会使你挨打，或者没有地方住，先顾安全。你可以少说一些，和信得过的人悄悄计划。情况紧急，先到安全的地方，马上报警。“清明、春节和祭祖：信徒怎样尊敬祖先”一课讲到这样的处境。<br>
+If refusing could mean being beaten or losing your home, put safety first. You can say less, and plan quietly with someone you trust. In an emergency, get to a safe place first and call the police at once. The lesson “Qingming, New Year, and ancestral rites: how believers honour their ancestors” speaks of such situations.

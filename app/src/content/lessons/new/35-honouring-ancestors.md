@@ -60,10 +60,6 @@ sources:
     url: "https://sliturgy-old.catholic.org.tw/I/1-39-1.pdf"
     kind: primary
     supports: { zh: "第二条：不得把祖先视为神明；第四条：上香、献花、鞠躬等礼仪；第六条：1974 年核准", en: "Article 2: ancestors must not be regarded as gods; Article 4: incense, flowers and bowing; Article 6: approved in 1974" }
-  - label: { zh: "艾迪生《中国的祭祖与基督教》（1925）第 4 章（Project Canterbury）", en: "James Thayer Addison, Chinese Ancestor Worship (1925), chapter 4 (Project Canterbury)" }
-    url: "https://anglicanhistory.org/asia/china/addison_ancestor1925/04.html"
-    kind: reference
-    supports: { zh: "1907 年上海宣教百年大会关于祭祖和孝道的决议", en: "The resolutions of the 1907 Centenary Missionary Conference in Shanghai on ancestor worship and filial piety" }
   - label: { zh: "《福音派神学评论》第 8 卷第 2 期（1984 年），第 165 页编者的话", en: "Evangelical Review of Theology 8:2 (1984), editorial, p. 165" }
     url: "https://theology.worldea.org/wp-content/uploads/2020/12/ERT-08-2.pdf"
     kind: reference
@@ -101,8 +97,8 @@ Some people fear that offended ancestors will bring disaster. Paul says that nei
 
 - **天主教**：教廷在 1704 年到 1742 年几次禁止祭祖的礼仪，1939 年准许在遗像、牌位前鞠躬。1974 年台湾的礼规准许上香、献花、鞠躬，也写明不可把祖先当作神明。<br>
   **Catholic**: Rome banned the rites several times between 1704 and 1742, and in 1939 it allowed bowing before pictures and tablets. Norms approved in Taiwan in 1974 allow incense, flowers and bowing, and say that ancestors must not be regarded as gods.
-- **新教**：1907 年，新教宣教士在上海开会，不接受祭拜祖先，同时看重孝道，建议修坟，或者用先人的名义办学校。1983 年，一些福音派信徒在台北开会，有人主张用别的方式纪念，有人连扫墓也不赞成。<br>
-  **Protestant**: In 1907 Protestant missionaries met in Shanghai. They did not accept ancestor worship, held filial piety in honor, and suggested tending graves or founding schools in memory of the dead. In 1983 some evangelicals met in Taipei. Some argued for other ways of remembering, and others objected even to sweeping the graves.
+- **新教**：1983 年，一些福音派信徒在台北开会，都认为敬拜祖先违背圣经。有人主张用别的方式纪念，有人连扫墓也不赞成。<br>
+  **Protestant**: In 1983 some evangelicals met in Taipei. All of them held that worshiping ancestors is contrary to the Bible. Some argued for other ways of remembering, and others objected even to sweeping the graves.
 
 所以，也请问问你自己的教会。<br>
 So please ask your own church too.
@@ -114,8 +110,8 @@ If your family can talk about it, speak up a few days before: “I miss Grandpa 
 
 ## 不能拒绝的时候 | When you cannot refuse
 
-有人还小，有人靠家人生活，拒绝了会挨打，或者没有地方住。先顾安全，不用硬顶。<br>
-Some are young, and some depend on their family. Refusing could mean being beaten or losing their home. Put safety first. You do not have to stand your ground.
+有人还小，有人靠家人生活，拒绝了会挨打，或者没有地方住。先顾安全，不用硬顶。你可以等一等，少说一些。神知道你。<br>
+Some are young, and some depend on their family. Refusing could mean being beaten or losing their home. Put safety first. You do not have to stand your ground. You can wait and say less. God knows you.
 
 外邦人乃缦信了神，仍然要搀着主人进庙，自己也屈身。他请求神饶恕这件事。以利沙说：“你可以平平安安地回去！”（王下 5:18-19）。<br>
 Naaman, a foreigner, came to believe in God. He still had to support his master in a temple and bow there himself, and he asked God to pardon this. Elisha said to him, “Go in peace” (2 Kings 5:18-19).

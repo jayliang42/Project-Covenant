@@ -50,7 +50,7 @@ check:
       - { zh: "神已经赦免他，所以不用再赔了", en: "God has forgiven him, so he need not pay any longer" }
       - { zh: "他应当天天想着这事，不许自己笑", en: "He should think of it every day, and never let himself laugh" }
     answer: 0
-    explain: { zh: "撒该遇见耶稣以后，也说要加倍还给他讹诈过的人（路 19:8）。保罗说“忘记背后”以前，刚刚提到自己逼迫过教会（腓 3:6）。他没有假装那件事没有发生。", en: "After Zacchaeus met Jesus, he too said that he would repay those he had cheated, and more than he had taken (Luke 19:8). Just before Paul speaks of forgetting what is behind, he mentions that he had persecuted the church (Philippians 3:6). He does not pretend that it never happened." }
+    explain: { zh: "撒该遇见耶稣以后，也说，他讹诈了谁，就还谁四倍（路 19:8）。保罗说“忘记背后”以前，刚刚提到自己逼迫过教会（腓 3:6）。他没有假装那件事没有发生。", en: "After Zacchaeus met Jesus, he too said that he would pay back four times as much to anyone he had cheated (Luke 19:8). Just before Paul speaks of forgetting what is behind, he mentions that he had persecuted the church (Philippians 3:6). He does not pretend that it never happened." }
 ---
 
 ## 哪一种后悔 | What kind of regret

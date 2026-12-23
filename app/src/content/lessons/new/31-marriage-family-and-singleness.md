@@ -39,7 +39,7 @@ check:
       - { zh: "保罗叫丈夫先说明，然后由他决定", en: "Paul tells the husband to explain first, and then to decide" }
       - { zh: "保罗叫丈夫爱妻子，肯为她舍己", en: "Paul tells the husband to love his wife and to give himself for her" }
     answer: 2
-    explain: { zh: "各教会对“顺服”怎样应用，看法不同。这一章没有叫丈夫控制妻子的钱。箴言 31:16 里那位能干的妻子，自己就买了田地。", en: "Churches differ on how “submit” applies. The chapter does not tell a husband to control his wife's money. The capable wife of Proverbs 31:16 buys a field herself." }
+    explain: { zh: "这一章没有叫丈夫控制妻子的钱，也没有叫妻子不要问。箴言 31:16 里那位能干的妻子，自己就买了田地。", en: "The chapter does not tell a husband to control his wife's money, or a wife not to ask. The capable wife of Proverbs 31:16 buys a field herself." }
   - q: { zh: "阿珍的丈夫待她很好，却不信主。有人对她说：“你们信的不一样，应当离婚。”照哥林多前书 7:12-14，可以怎样回答？", en: "Zhen's husband is good to her, and he does not believe. Someone tells her, “You do not share a faith, so you should divorce.” What could one answer from 1 Corinthians 7:12-14?" }
     section: 3
     options:
@@ -69,20 +69,28 @@ sources:
     url: "https://womenshealth.gov/relationships-and-safety/domestic-violence/leaving-abusive-relationship"
     kind: reference
     supports: { zh: "许多施暴的人在对方离开以后更加暴力；计划只告诉不会传话的人；帮助受害者的人可以一起作安全计划", en: "Many abusers get more violent after the victim leaves; share plans only with people who will not tell the abuser; advocates can help make a safety plan" }
+  - label: { zh: "《天主教教理》1643–1651：婚姻的善与要求（梵蒂冈）", en: "Catechism of the Catholic Church 1643–1651: the goods and requirements of conjugal love (Vatican)" }
+    url: "https://www.vatican.va/archive/ENG0015/__P55.HTM"
+    kind: primary
+    supports: { zh: "天主教对婚姻的教导", en: "Catholic teaching on marriage" }
+  - label: { zh: "离婚与再婚（美国东正教会）", en: "Divorce and Remarriage (Orthodox Church in America)" }
+    url: "https://oca.org/questions/sacramentmarriage/divorce-and-remarriage"
+    kind: primary
+    supports: { zh: "东正教对婚姻的教导", en: "Orthodox teaching on marriage" }
 ---
 
 ## 二人成为一体 | Two become one
 
-创世记说：“人要离开父母，与妻子连合，二人成为一体”（创 2:24）。结了婚，仍然可以孝敬父母。家里的大事，由夫妻两个人一起决定。<br>
-Genesis says, “a man will leave his father and his mother, and will join with his wife, and they will be one flesh” (Genesis 2:24). Married people can still honor their parents. Husband and wife make the big decisions of the home together.
+创世记说：“人要离开父母，与妻子连合，二人成为一体”（创 2:24）。结了婚，仍然可以孝敬父母。一个实际的建议：家里的大事，夫妻一起商量。<br>
+Genesis says, “a man will leave his father and his mother, and will join with his wife, and they will be one flesh” (Genesis 2:24). Married people can still honor their parents. A practical suggestion: talk over the big decisions of the home together.
 
-玛拉基称妻子为“你盟约的妻”（玛 2:14）。盟约是郑重的约定。各大传统历来把婚姻看作一男一女终身的盟约。<br>
-Malachi calls a wife “the wife of your covenant” (Malachi 2:14). A covenant is a solemn agreement. The major traditions have historically seen marriage as a lifelong covenant between a man and a woman.
+玛拉基称妻子为“你盟约的妻”（玛 2:14）。盟约是郑重的约定。历史上，各教会都看婚姻为一男一女终身的盟约。今天有些教会的看法不同，“性伦理：教会共同的教导和今天的分歧”一课有介绍。<br>
+Malachi calls a wife “the wife of your covenant” (Malachi 2:14). A covenant is a solemn agreement. In history the churches have seen marriage as a lifelong covenant between a man and a woman. Some churches hold different views today, and the lesson “Sexual ethics: common teaching and today's disagreements” describes them.
 
 ## 夫妻彼此相待 | How husband and wife treat each other
 
-保罗先说“彼此顺服”（弗 5:21），再对妻子说话，然后叫丈夫爱妻子，“正如基督爱教会，为教会舍己”（弗 5:25）。他也说，丈夫不可苦待妻子（西 3:19）。<br>
-Paul first writes of “subjecting yourselves to one another” (Ephesians 5:21). Then he speaks to wives, and he tells husbands to love their wives, “even as Christ also loved the assembly, and gave himself up for it” (Ephesians 5:25). He also says that husbands should not be bitter against their wives (Colossians 3:19).
+保罗先说“彼此顺服”（弗 5:21），再叫妻子顺服丈夫（弗 5:22-24），又叫丈夫爱妻子，“正如基督爱教会，为教会舍己”（弗 5:25）。各教会对这一段的理解不同。不管怎样理解，都不可以用它来打人，或者不准人说话。保罗也说，丈夫不可苦待妻子（西 3:19）。<br>
+Paul first writes of “subjecting yourselves to one another” (Ephesians 5:21). Then he tells wives to submit to their husbands (Ephesians 5:22-24), and he tells husbands to love their wives, “even as Christ also loved the assembly, and gave himself up for it” (Ephesians 5:25). Churches understand this passage differently. However it is understood, no one may use it to beat or silence anyone. Paul also says that husbands should not be bitter against their wives (Colossians 3:19).
 
 日常有争执，可以先听对方说完。谈不好，可以找牧者或者婚姻辅导员。<br>
 In everyday quarrels, you can first hear each other out. If talking does not help, you can go to a pastor or a marriage counselor.

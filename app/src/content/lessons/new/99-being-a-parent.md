@@ -42,7 +42,7 @@ check:
       - { zh: "轻轻打几下，让孩子记住这一次", en: "Give a few light blows, so that the child remembers this time" }
       - { zh: "不打他，骂到孩子低头认错为止", en: "Leave out the blows, and scold until the child admits his fault" }
     answer: 0
-    explain: { zh: "箴言 13:24 的后半句说，疼爱儿子的，随时管教。保罗也叫父亲不要惹儿女的气（弗 6:4）。小强可以和孩子讲好：先做一半，休息一下，再做另一半。", en: "The second half of Proverbs 13:24 says that one who loves his son is careful to discipline him. Paul also tells fathers not to provoke their children (Ephesians 6:4). Qiang can agree on a plan with the child: do half, take a break, then do the rest." }
+    explain: { zh: "管教可以不用打。保罗叫父亲不要惹儿女的气（弗 6:4）。小强可以和孩子讲好：先做一半，休息一下，再做另一半。", en: "Discipline is possible without hitting. Paul tells fathers not to provoke their children (Ephesians 6:4). Qiang can agree on a plan with the child: do half, take a break, then do the rest." }
   - q: { zh: "阿霞的女儿上大学以后说：“我不信了。”有人对阿霞说：“箴言 22:6 说孩子到老也不偏离，所以是你没有教好。”可以怎样回答？", en: "After going to university, Xia's daughter says, “I no longer believe.” Someone tells Xia, “Proverbs 22:6 says that a child will not depart from the way, so you must have taught her badly.” What could one answer?" }
     section: 5
     options:
@@ -80,11 +80,11 @@ Children also watch how you treat people and how you speak.
 
 ## 管教，但是不打 | Discipline without hitting
 
-保罗说：“你们作父亲的，不要惹儿女的气，恐怕他们失了志气”（西 3:21）。管教是教孩子分清对错，也陪他改。打他、羞辱他，会伤害他的身体和心理。箴言 13:24 提到杖，不可以拿来为打孩子辩护。<br>
-Paul says, “Fathers, don’t provoke your children, so that they won’t be discouraged” (Colossians 3:21). To discipline is to teach a child right from wrong and to help him change. Hitting or humiliating a child harms his body and mind. Proverbs 13:24 mentions a rod, and it must not be used to defend hitting children.
+保罗说：“你们作父亲的，不要惹儿女的气，恐怕他们失了志气”（西 3:21）。管教是教孩子分清对错，也陪他改。打他、羞辱他，会伤害他的身体和心理。箴言 13:24 说，不忍用杖打儿子的，是恨恶他；疼爱儿子的，随时管教。基督徒对“杖”的理解不同。可是，不可以用这一节为打孩子辩护。<br>
+Paul says, “Fathers, don’t provoke your children, so that they won’t be discouraged” (Colossians 3:21). To discipline is to teach a child right from wrong and to help him change. Hitting or humiliating a child harms his body and mind. Proverbs 13:24 says that one who spares the rod hates his son, and that one who loves him is careful to discipline him. Christians understand “the rod” differently. Yet no one may use this verse to defend hitting a child.
 
-如果家里有人打孩子，先顾孩子的安全，去找保护儿童的机构；情况紧急，马上报警。你想带孩子离开，事先不要让那个人知道，因为离开时可能更危险。<br>
-If someone at home hits a child, put the child's safety first and turn to a child protection agency. In an emergency, call the police at once. If you want to leave with the child, do not let that person know beforehand, because leaving can raise the danger.
+如果家里有人打孩子，先顾孩子的安全。离开时可能更危险，所以事先不要让那个人知道，和信得过的人，或者保护儿童的机构，悄悄计划。情况紧急，先带孩子到安全的地方，马上报警。<br>
+If someone at home hits a child, put the child's safety first. Leaving can raise the danger, so do not let that person know beforehand. Plan quietly with someone you trust or with a child protection agency. In an emergency, get the child to a safe place first and call the police at once.
 
 ## 父母也会做错 | Parents are wrong too
 

@@ -42,7 +42,7 @@ check:
       - { zh: "相爱的人要彼此顺服，她应当答应他", en: "People in love should submit to each other, so she should agree" }
       - { zh: "先发一张，再请他答应不给别人看", en: "She can send one, and then ask him to promise not to show it" }
     answer: 0
-    explain: { zh: "保罗说，在这样的事上不可欺负人，主必追究。如果照片已经发出去了，那也不是她活该。她可以留下聊天记录，告诉信得过的人，也可以报警。", en: "Paul says that no one should wrong another in this matter, and that the Lord calls people to account for it. If a photo has already been sent, she still does not deserve to be hurt. She can keep the messages, tell someone she trusts, and go to the police." }
+    explain: { zh: "保罗说，在这样的事上不可欺负人，主必追究。如果照片已经发出去，他拿来威胁她，那是他做错了，错不在她。她不要给钱，也不要再发照片。留着信息，告诉一个信得过的人，和他一起去报警。", en: "Paul says that no one should wrong another in this matter, and that the Lord calls people to account for it. If a photo has already been sent and he uses it to threaten her, this is wrong and not her fault. She should send no money and no more photos. She can keep the messages, tell someone she trusts, and go to the police together with that person." }
   - q: { zh: "阿珊三十五岁，没有对象。姑姑说：“再不结婚，你这辈子就不完整了。”照哥林多前书 7:7，阿珊可以怎样想？", en: "Shan is thirty-five and has no partner. Her aunt says, “If you do not marry soon, your life will never be complete.” Going by 1 Corinthians 7:7, how could Shan think about it?" }
     section: 5
     options:
@@ -72,16 +72,16 @@ We cannot see another person's heart, so it takes time to know someone. How does
 
 ## 在主里面 | In the Lord
 
-保罗说，寡妇可以再嫁，“只是要嫁这在主里面的人”（林前 7:39）。他又说：“你们和不信的原不相配，不要同负一轭”（林后 6:14），那一段接着讲的是偶像。许多教会把这两处都用在婚姻上，劝信徒和信徒结婚。<br>
-Paul says that a widow may marry again, “only in the Lord” (1 Corinthians 7:39). He also writes, “Don’t be unequally yoked with unbelievers” (2 Corinthians 6:14), and that passage goes on to speak of idols. Many churches apply both to marriage and advise believers to marry believers.
+保罗说，寡妇可以再嫁，“只是要嫁这在主里面的人”（林前 7:39）。他又说：“你们和不信的原不相配，不要同负一轭”（林后 6:14），那一段接着讲的是偶像。你去的教会可能把这两处都用在婚姻上，劝信徒和信徒结婚，你可以问一问。<br>
+Paul says that a widow may marry again, “only in the Lord” (1 Corinthians 7:39). He also writes, “Don’t be unequally yoked with unbelievers” (2 Corinthians 6:14), and that passage goes on to speak of idols. The church you visit may apply both to marriage and advise believers to marry believers. You can ask it.
 
 你喜欢的人不信主，可以和信得过的信徒谈谈。不要叫他为了结婚假装相信。如果你们已经结了婚，他也情愿同住，保罗说不要因此离弃他（林前 7:12-14）。<br>
 If the person you love does not believe, you can talk it over with a believer you trust. Do not make that person pretend to believe in order to marry you. If you are already married and your husband or wife is content to live with you, Paul says not to leave for that reason (1 Corinthians 7:12-14).
 
 ## 尊重对方 | Respecting each other
 
-保罗叫信徒远避淫行，又说，不要在这事上欺负人（帖前 4:3-6）。罗马书也说，爱人不可虚假，要彼此恭敬（罗 12:9-10）。许多教会教导，性关系属于婚姻。<br>
-Paul tells believers to keep away from sexual immorality, and not to wrong anyone in this matter (1 Thessalonians 4:3-6). Romans also says to love without hypocrisy and to honor one another (Romans 12:9-10). Many churches teach that sexual relations belong in marriage.
+保罗叫信徒远避淫行，又说，不要在这事上欺负人（帖前 4:3-6）。罗马书也说，爱人不可虚假，要彼此恭敬（罗 12:9-10）。你去的教会可能教导，性关系属于婚姻，也可以问一问。<br>
+Paul tells believers to keep away from sexual immorality, and not to wrong anyone in this matter (1 Thessalonians 4:3-6). Romans also says to love without hypocrisy and to honor one another (Romans 12:9-10). The church you visit may teach that sexual relations belong in marriage. You can ask about that too.
 
 亲吻、拍照这些事，都要两个人愿意。人害怕了、喝醉了，或者不敢出声，都不算愿意。答应过一次，以后也可以说“不”。<br>
 Kissing, taking photos and the like need the consent of both. A person who is afraid, drunk, or too scared to speak has not consented. Someone who agreed once can still say no later.
@@ -93,6 +93,12 @@ Someone may forbid you to see your friends, check your phone, threaten you or hi
 
 离开的时候可能更危险，所以事先不要告诉他，也不要单独去见他。和信得过的人，或者帮助受害者的机构，悄悄计划。情况紧急，先到安全的地方，马上报警。<br>
 Leaving can raise the danger, so say nothing beforehand to the person who does this, and do not meet that person alone. Plan quietly with someone you trust or with an organization that helps victims. In an emergency, get to a safe place first and call the police at once.
+
+有人拿你的照片威胁你，是他做错了，错不在你。不要给钱，也不要再发照片。留着信息，告诉信得过的人，一起去报警。<br>
+If someone threatens you with your photos, this is wrong and not your fault. Send no money and no more photos. Keep the messages, tell someone you trust, and go to the police together.
+
+如果你不想活下去，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+If you do not want to go on living, tell someone you trust now, and contact your local emergency services or a crisis line right away.
 
 ## 从前的事，单身的日子 | The past, and being single
 

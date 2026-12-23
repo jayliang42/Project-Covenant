@@ -83,8 +83,8 @@ Peter wrote those words to servants, and some of their masters were harsh (1 Pet
 有人要鞭打保罗，保罗问，没有定罪就鞭打罗马人，合不合法（徒 22:25）。后来他又上告到凯撒那里（徒 25:11）。<br>
 When Paul was about to be whipped, he asked whether it was lawful to whip a Roman who had not been found guilty (Acts 22:25). Later he appealed to Caesar (Acts 25:11).
 
-你也可以写下日期和经过，留着合同和信息，放在安全的地方。然后去找工会、劳动部门、学校，或者懂法律的人。怕对方报复，就先问他们怎样做比较安全。<br>
-You too can write down the dates and what happened, and keep contracts and messages in a safe place. Then you can go to a trade union, the labor office, the school, or someone who knows the law. If you fear that the other side will retaliate, first ask them how to go about it safely.
+你也可以写下日期和经过，留着合同和信息，放在安全的地方。然后去找工会、劳动部门、学校，或者懂法律的人。怕对方报复，就先问工会或者懂法律的人，怎样做比较安全，不要去问对方。<br>
+You too can write down the dates and what happened, and keep contracts and messages in a safe place. Then you can go to a trade union, the labor office, the school, or someone who knows the law. If you fear that the other side will retaliate, first ask the union or a legal adviser how to go about it safely. Do not ask the other side.
 
 ## 不报复 | Without revenge
 

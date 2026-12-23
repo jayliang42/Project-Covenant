@@ -83,8 +83,8 @@ Caring for old people is tiring. You can talk with your brothers and sisters abo
 
 ## 意见不同，住得远 | When you disagree or live far away
 
-工作、婚姻和信仰，父母可能不赞成你的决定。你可以听他们说完，再说明自己的想法，不用骂，也不用骗。<br>
-Your parents may not agree with your decisions about work, marriage or faith. You can hear them out and then explain what you think, without insults and without deceiving them.
+工作、婚姻和信仰，父母可能不赞成你的决定。你可以听他们说完，再说明自己的想法，不用骂，也不用骗。如果说出来会挨打，或者没有地方住，你可以等一等，少说一些。神知道你。<br>
+Your parents may not agree with your decisions about work, marriage or faith. You can hear them out and then explain what you think, without insults and without deceiving them. If saying it could mean being beaten or losing your home, you can wait and say less. God knows you.
 
 住得远，可以打电话，问问他们今天吃了什么，看过医生没有。<br>
 If you live far away, you can call and ask what they ate today and whether they have seen the doctor.
