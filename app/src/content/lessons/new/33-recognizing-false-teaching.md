@@ -3,14 +3,15 @@ title:
   zh: "怎样分辨异端和有害的团体"
   en: "How to recognise false teaching and harmful groups"
 summary:
-  zh: "有些团体否认耶稣是神，或说某人是新的救主，或控制成员、切断亲情、索取钱财。圣经怎样教人分辨，以及怎样保护自己。"
-  en: "Some groups deny Jesus' divinity, proclaim a new savior, or control members, cut family ties and demand money. How Scripture teaches discernment, and how to protect yourself."
+  zh: "有人用耶稣的名字教导错误的事，也有团体控制人。这一课讲错误的教导有哪些记号，讲不同的教会为什么不等于异端，也讲怎样离开。"
+  en: "Some people use the name of Jesus to teach what is false, and some groups control people. This lesson names the marks of false teaching, explains why being different does not make a church false, and tells how to leave."
 unit: church
 order: 17
 minutes: 7
 status: published
 review: checked
 art: signpost
+steps: true
 scripture:
   - ref: 约翰一书 4:1-3
     refEn: 1 John 4:1-3
@@ -28,84 +29,122 @@ scripture:
       zh: "你们要防备假先知。他们到你们这里来，外面披着羊皮，里面却是残暴的狼。凭着他们的果子，就可以认出他们来。荆棘上岂能摘葡萄呢？蒺藜里岂能摘无花果呢？"
       en: "Beware of false prophets, who come to you in sheep’s clothing, but inwardly are ravening wolves. By their fruits you will know them. Do you gather grapes from thorns, or figs from thistles?"
 reflect:
-  - { zh: "如果有人对你说“只有我们这里才有真理”，你会问他哪几个问题？", en: "If someone told you “only we have the truth,” what questions would you ask?" }
-  - { zh: "你可以和教会里哪位信得过的人，一起讨论你听到的新教导？", en: "Whom in your church could you trust to talk over new teaching you hear?" }
+  - { zh: "如果有人对你说“只有我们这里才有真理”，你会问他什么？", en: "If someone told you, “Only we have the truth,” what would you ask?" }
+  - { zh: "你听到新的教导，可以和谁一起查圣经？", en: "When you hear a new teaching, with whom could you look into the Bible?" }
 check:
-  - q: { zh: "约翰一书 4 章给的一个分辨标准是什么？", en: "What is one test given in 1 John 4?" }
+  - q: { zh: "网上有人对小吴说：“基督已经回来了，就在我们城里。只有我们的老师能带你见他。”照马太福音 24:26-27，小吴可以怎样想？", en: "Someone writes to Wu online, “Christ has already come back. He is here in our city, and only our teacher can take you to him.” Going by Matthew 24:26-27, how could Wu think about this?" }
+    section: 2
     options:
-      - { zh: "参加聚会的人数是不是很多", en: "Whether many people attend its meetings" }
-      - { zh: "有没有在众人面前行出许多神迹奇事", en: "Whether many signs and wonders happen in public" }
-      - { zh: "是否承认耶稣基督是成了肉身来的", en: "Whether it confesses Jesus Christ came in the flesh" }
-    answer: 2
-    explain: { zh: "关于耶稣是谁的教导，是分辨的基本标准。耶稣也说要“凭着他们的果子”认出假先知（太 7:16）。", en: "Teaching about who Jesus is provides the basic test. Jesus also said false prophets are known “by their fruits” (Matthew 7:16)." }
-  - q: { zh: "下面哪一项是有害团体常见的警告信号？", en: "Which of these is a common warning sign of a harmful group?" }
+      - { zh: "先去看一次，也许他真的回来了", en: "I will go and look once, since he may really have come back" }
+      - { zh: "不用去，耶稣来的时候人人看得见", en: "I need not go. When Jesus comes, everyone will see it" }
+      - { zh: "先问他们，那位老师行过什么神迹", en: "I will first ask what miracles that teacher has done" }
+    answer: 1
+    explain: { zh: "耶稣说，他来的时候，好像闪电从东边直照到西边。他也预先说，假基督会显大神迹（太 24:24）。所以，神迹不能证明那个人是基督。", en: "Jesus says that his coming will be like lightning, which flashes from the east and is seen even to the west. He also says beforehand that false christs will show great signs (Matthew 24:24). So a miracle does not prove that someone is Christ." }
+  - q: { zh: "阿芳去朋友的教会，看见圣像，闻到香，大家一直站着。她心里想：“这一定是异端。”她先弄清楚哪一件事，最有帮助？", en: "Fang visits the church of a friend. She sees icons, smells incense, and everyone stands the whole time. She thinks, “This must be a false teaching.” What would help her most to find out first?" }
+    section: 3
     options:
-      - { zh: "鼓励成员在家里自己读圣经", en: "Encourages reading the Bible at home" }
-      - { zh: "欢迎成员随时提出问题和质疑", en: "Welcomes questions and doubts" }
-      - { zh: "要求断绝家人朋友，不许向外求证", en: "Demands cutting off family and forbids outside checking" }
-    answer: 2
-    explain: { zh: "健康的教会欢迎人查证，像庇哩亚人一样“天天考查圣经”（徒 17:11）。", en: "Healthy churches welcome checking, like the Bereans who examined “the Scriptures daily” (Acts 17:11)." }
-  - q: { zh: "庇哩亚人为什么被称赞？", en: "Why are the Bereans commended?" }
-    options:
-      - { zh: "天天考查圣经，查证所听的道", en: "They checked the Scriptures daily" }
-      - { zh: "听见什么新道理都马上相信", en: "They believed every new teaching at once" }
-      - { zh: "从来不和别人讨论信仰", en: "They never discussed faith with anyone" }
+      - { zh: "他们说耶稣是谁，他做了什么", en: "Who they say Jesus is, and what he has done" }
+      - { zh: "他们的聚会和我的教会像不像", en: "Whether their service is like the one in my church" }
+      - { zh: "他们有多少人，房子有多少年", en: "How many people they have, and how old the building is" }
     answer: 0
-    explain: { zh: "这一课说，健康的教会会欢迎人查证。庇哩亚人“天天考查圣经，要晓得这道是与不是”（徒 17:11），这是被称赞的。", en: "The lesson says a healthy church welcomes people checking what they hear. The Bereans examined the Scriptures daily to see whether these things were so (Acts 17:11), and they are commended for it." }
+    explain: { zh: "约翰叫人看的，是怎样讲耶稣（约壹 4:2）。圣像、香和站着，是敬拜的做法，许多东正教会都这样。阿芳可以请朋友解释给她听。", en: "John tells people to look at what is said of Jesus (1 John 4:2). Icons, incense and standing are ways of worship, and many Orthodox churches have them. Fang can ask her friend to explain them." }
+  - q: { zh: "小林的弟弟搬进一个团体，很少回家。团体对他说，外面的人都要害他。小林怎样做比较好？", en: "Lin’s brother has moved in with a group and seldom comes home. The group tells him that everyone outside wants to harm him. What would be good for Lin to do?" }
+    section: 5
+    options:
+      - { zh: "常常问候他，告诉他随时可以回家", en: "Keep in touch, and tell him that he can come home at any time" }
+      - { zh: "告诉他，不离开就不要再打电话来", en: "Tell him not to call again until he has left the group" }
+      - { zh: "自己也加入，好从里面劝他出来", en: "Join the group too, so as to talk him out of it from the inside" }
+    answer: 0
+    explain: { zh: "断了来往，弟弟就更难回头，也更容易相信团体说的话。小林不用每次都争论。如果弟弟被打、被关起来，或者有人骗他的钱，小林可以报警，或者找帮助受害者的机构。", en: "If contact breaks off, it is harder for the brother to come back, and easier for him to believe what the group says. Lin need not argue each time. If his brother is beaten, locked in or cheated of his money, Lin can call the police or an organization that helps victims." }
 further:
   - label: { zh: "使徒信经", en: "The Apostles' Creed" }
     path: Bible_Timeline/Apostles_Creed_Bilingual.md
     why: { zh: "历代教会共同承认的基本信仰，可以用来对照。", en: "The basic faith confessed by the church through the ages, useful for comparison." }
+sources:
+  - label: { zh: "《天主教教理》第 195 条（梵蒂冈）", en: "Catechism of the Catholic Church, 195 (Vatican)" }
+    url: "https://www.vatican.va/archive/ENG0015/__P14.HTM"
+    kind: primary
+    supports: { zh: "《尼西亚信经》今天仍是东方和西方各大教会共同的信经", en: "The Nicene Creed remains common to all the great Churches of East and West" }
+  - label: { zh: "《信德的象征：尼西亚信经》（美国东正教会）", en: "The Symbol of Faith: Nicene Creed (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/nicene-creed"
+    kind: primary
+    supports: { zh: "东正教会用《尼西亚信经》承认信仰", en: "The Orthodox Church confesses its faith with the Nicene Creed" }
+  - label: { zh: "《尼西亚信经》（信义宗，Book of Concord）", en: "Nicene Creed (Lutheran, Book of Concord)" }
+    url: "https://bookofconcord.org/ecumenical-creeds/nicene-creed/"
+    kind: primary
+    supports: { zh: "信义宗的信条书收入《尼西亚信经》", en: "The Lutheran confessions include the Nicene Creed" }
+  - label: { zh: "《威斯敏斯特信条》第 8 章：论中保基督（改革宗，CCEL）", en: "Westminster Confession, chapter 8: Of Christ the Mediator (Reformed, CCEL)" }
+    url: "https://www.ccel.org/ccel/anonymous/westminster3.i.viii.html"
+    kind: primary
+    supports: { zh: "神的儿子是真神，取了人性，受死，复活", en: "The Son of God is very God, took man’s nature, died and rose" }
+  - label: { zh: "《浸信会信仰与信息》2000 年版第 2 条（美南浸信会）", en: "Baptist Faith and Message 2000, Article II (Southern Baptist Convention)" }
+    url: "https://bfm.sbc.net/bfm2000/"
+    kind: primary
+    supports: { zh: "基督是神永远的儿子，完全的神，完全的人；他死了，又从死里复活", en: "Christ is the eternal Son of God, fully God, fully man; he died and was raised from the dead" }
+  - label: { zh: "《神召会章程》：基本真理第 3 条（美国，2021）", en: "Constitution of the Assemblies of God: Fundamental Truths, 3 (United States, 2021)" }
+    url: "https://ag.org/-/media/AGORG/Downloads/Constitution-and-Bylaws/2021-Constitution-and-Bylaws.pdf"
+    kind: primary
+    supports: { zh: "主耶稣基督是神；他为人受死，身体复活", en: "The deity of the Lord Jesus Christ; his death for people and his bodily resurrection" }
+  - label: { zh: "什么是属灵虐待（Thirtyone:eight）", en: "Spiritual abuse (Thirtyone:eight)" }
+    url: "https://thirtyoneeight.org/help-and-resources/knowledge-hub/definitions/spiritual-abuse"
+    kind: reference
+    supports: { zh: "用宗教的名义控制人、逼人给钱或过度服事；任何宗派都可能发生；受害人常常不再信任教会", en: "Controlling people in the name of religion, pressing them to give money or to serve more than they can; it can happen in any denomination; victims often lose trust in faith communities" }
 ---
 
-## 圣经早就提醒 | The Bible warned early
+## 可以查一查 | You may check
 
-新约多次提醒信徒防备错误的教导。耶稣说：“你们要防备假先知。他们到你们这里来，外面披着羊皮，里面却是残暴的狼。凭着他们的果子，就可以认出他们来”（太 7:15-16）。保罗说，即使是“天上来的使者”，若传另一个福音，也不可接受（加 1:8）。约翰说：“一切的灵，你们不可都信，总要试验那些灵是出于神的不是”（约壹 4:1）。<br>
-The New Testament repeatedly warns believers about false teaching. Jesus said, “Beware of false prophets, who come to you in sheep's clothing, but inwardly are ravening wolves. By their fruits you will know them” (Matthew 7:15-16). Paul says that even if “an angel from heaven” should preach a different gospel, it must not be accepted (Galatians 1:8). John says, “don't believe every spirit, but test the spirits, whether they are of God” (1 John 4:1).
+约翰说，一切的灵不可都信，“总要试验那些灵是出于神的不是”（约壹 4:1）。保罗到庇哩亚讲道，那里的人甘心听，也天天查圣经，看他说得对不对（徒 17:11）。<br>
+John says not to believe every spirit, “but test the spirits, whether they are of God” (1 John 4:1). When Paul preached in Berea, the people listened gladly, and they searched the Scriptures daily to see whether he was right (Acts 17:11).
 
-## 看教导：耶稣是谁 | Look at the teaching: who is Jesus?
+所以，你听了以后发问、去查，这不是没有信心。<br>
+So when you ask questions and check what you hear, this is no lack of faith.
 
-各传统在很多事上有分歧，但历代教会共同承认的基本信仰，例如使徒信经和尼西亚信经所说的，可以作为对照：<br>
-The traditions differ on many things, but the basic faith confessed by the church through the ages, as in the Apostles' Creed and the Nicene Creed, can serve as a reference:
+## 错误教导的记号 | Marks of false teaching
 
-- 有没有否认耶稣是神，或者否认他成了人？“凡灵认耶稣基督是成了肉身来的，就是出于神的”（约壹 4:2）。<br>
-  Does it deny that Jesus is God, or that he became human? “Every spirit who confesses that Jesus Christ has come in the flesh is of God” (1 John 4:2).
-- 有没有说某个现代的人是“再来的基督”、新的救主，或者唯一能解开圣经的人？<br>
-  Does it claim that some modern person is the returned Christ, a new saviour, or the only one who can unlock the Bible?
-- 有没有把某个人的“新启示”放在圣经之上？<br>
-  Does it place someone's “new revelation” above Scripture?
-- 有没有说得救要靠加入他们的团体、交钱，或者遵守他们特别的规条，把基督的恩典放在一边？<br>
-  Does it say salvation depends on joining their group, paying money, or keeping their special rules, setting Christ's grace aside?
+- 说今天的某一个人就是再来的基督（太 24:23）；<br>
+  It says that some person living today is Christ come again (Matthew 24:23).
+- 不承认耶稣基督是成了肉身来的（约壹 4:2-3）；<br>
+  It does not confess that Jesus Christ has come in the flesh (1 John 4:2-3).
+- 说只有他们这一群人能得救，别的信徒都不能；或者说交了钱才能得救（比较加 1:6-7）；<br>
+  It says that its own members are saved and no other believers are, or that you must pay to be saved (compare Galatians 1:6-7).
+- 把一个人的新启示放在圣经以上，不准人比较。<br>
+  It puts the new revelation of one person above the Bible, and does not let you compare.
 
-## 看果子：团体怎样对待人 | Look at the fruit: how the group treats people
+## 不同的教会 | Churches that differ
 
-彼得说，假师傅“因有贪心，要用捏造的言语在你们身上取利”（彼后 2:3）。有害的团体常有这些信号：<br>
-Peter warns of false teachers who will exploit people “in covetousness... with deceptive words” (2 Peter 2:3). Harmful groups often show these signs:
+天主教、东正教、信义宗、改革宗、浸信会和神召会，在洗礼、圣餐、带领的人和敬拜上差别很大。可是它们的信经或信仰说明都承认：耶稣是神的儿子，成了人，受死，又复活了。<br>
+Catholic, Orthodox, Lutheran, Reformed, Baptist and Assemblies of God churches differ widely on baptism, communion, leaders and worship. Yet their creeds or statements of faith all confess that Jesus is the Son of God, that he became man, died, and rose again.
 
-- 要求成员断绝和家人、朋友、原来教会的联系。<br>
-  Requiring members to cut off contact with family, friends, and their former church.
-- 不许成员提问、不许向外人求证，说“外面的人都被迷惑了”。<br>
-  Forbidding questions or outside checking, saying “everyone outside is deceived.”
-- 用恐惧控制人，例如说离开就会受咒诅、遭灾祸。<br>
-  Controlling people by fear, for example saying that leaving will bring a curse or disaster.
-- 要求大量的金钱或财产。<br>
-  Demanding large sums of money or property.
-- 领袖不受任何监督，生活不透明。<br>
-  Leaders answerable to no one, with lives hidden from view.
+一间教会和你的不一样，先不要叫它“异端”。你可以请他们把自己的信仰说明给你看。<br>
+When a church is different from yours, do not call it a false teaching at once. You can ask to see its own statement of faith.
 
-健康的教会会欢迎人查证。庇哩亚人“天天考查圣经，要晓得这道是与不是”（徒 17:11），这是被称赞的。<br>
-A healthy church welcomes checking. The Bereans were commended for “examining the Scriptures daily to see whether these things were so” (Acts 17:11).
+## 团体怎样待人 | How a group treats people
 
-## 遇到的时候怎样做 | What to do
+耶稣说：“凭着他们的果子，就可以认出他们来”（太 7:16）。有的团体，话听起来不错，却伤害人。例如：<br>
+Jesus says, “By their fruits you will know them” (Matthew 7:16). Some groups sound right and still harm people. For example:
 
-- **不急着答应**，先回去自己读经，和教会里信得过的牧者或朋友讨论。<br>
-  **Don't agree in a hurry.** Go back and read the Bible yourself, and talk it over with a pastor or friend you trust in your church.
-- **不要单独去参加不认识的聚会**，特别是要求保密、不许告诉家人的聚会。<br>
-  **Don't go alone to unfamiliar gatherings**, especially ones that require secrecy or forbid you to tell your family.
-- **如果家人或朋友已经卷进去**，保持联系，用爱和耐心对待，不要只是争论。需要时寻求有经验的人帮助。<br>
-  **If a family member or friend is already involved**, stay in touch and show love and patience, rather than only arguing. Seek help from experienced people when needed.
-- **如果遇到威胁、强迫或钱财上的欺诈**，先顾安全，可以向当地有关部门求助。<br>
-  **If there are threats, coercion, or financial fraud**, put safety first and seek help from the relevant local authorities.
+- 拿走你的证件、手机或工资；<br>
+  they take your papers, your phone or your wages;
+- 叫你说出从前的罪，后来用它威胁你；<br>
+  they have you tell your past sins, and later threaten you with them;
+- 替你决定和谁结婚，和谁来往；<br>
+  they decide whom you marry and whom you see;
+- 说你一离开，就会遭灾。<br>
+  they say that disaster will strike as soon as you leave.
 
-耶稣说：“你们必晓得真理，真理必叫你们得以自由”（约 8:32）。真理不需要靠控制和恐惧来维持。<br>
-Jesus said, “You will know the truth, and the truth will make you free” (John 8:32). Truth does not need control and fear to sustain it.
+这样的事，在任何宗派都可能发生。<br>
+This can happen in any denomination.
+
+## 已经在里面了 | If you are already inside
+
+被骗不是羞耻的事，聪明的人也会被骗。你可以离开，不用先告诉他们。<br>
+It is no shame to have been deceived, and clever people are deceived too. You can leave, and you need not tell them beforehand.
+
+如果现在有危险，或者有人打你、关住你，就报警；能走，就先到安全的地方。证件被拿走了，也可以先走，以后再补。如果报警或离开会使你更危险，先找帮助受害者的机构一起计划。<br>
+If you are in danger now, or someone beats you or locks you in, call the police, and if you can leave, get to a safe place first. If they have taken your papers, you can still go first and replace the papers later. If calling the police or leaving could put you in more danger, plan first with an organization that helps victims.
+
+没有马上的危险，可以悄悄收好证件和钱，告诉外面一个你信任的人。<br>
+If there is no immediate danger, you can quietly put your papers and some money in a safe place, and tell someone outside whom you trust.
+
+离开以后，你也许还怕遭灾。怕得停不下来，可以找医生谈。<br>
+After you have left, you may still fear disaster. If the fear does not stop, you can talk to a doctor.
