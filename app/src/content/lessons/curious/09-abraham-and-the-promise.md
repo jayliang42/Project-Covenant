@@ -90,11 +90,8 @@ God promised him three things: his descendants would become a great nation, they
 亚伯兰出发时七十五岁（创 12:4），妻子撒莱一直没有孩子。神带他到外面看星星，说他的后裔也要这样多。亚伯兰信了，神就算他为义（创 15:6）。<br>
 Abram was seventy-five when he set out (Genesis 12:4), and his wife Sarai had no children. God took him outside to look at the stars and said his descendants would be as many. Abram believed, and God counted him righteous (Genesis 15:6).
 
-可是等待很漫长。亚伯兰两次在外地谎称妻子是妹妹（创 12，20 章），又照撒莱的主意和使女夏甲生了以实玛利（创 16 章）。直到亚伯拉罕一百岁，以撒才出生（创 21:5）。<br>
-But the wait was long. Twice in foreign lands Abram claimed his wife was his sister (Genesis 12 and 20), and on Sarai's suggestion he had a son, Ishmael, with her servant Hagar (Genesis 16). Isaac was not born until Abraham was a hundred (Genesis 21:5).
-
-《创世记》写了亚伯拉罕几岁的时候发生了什么，没有写那是哪一年。<br>
-Genesis tells how old Abraham was when some of these things happened. It does not say which year it was.
+可是等待很漫长。亚伯兰在埃及怕人杀他，只说撒莱是他的妹妹，没有说她是妻子（创 12:10-13）。他又照撒莱的主意，和使女夏甲生了以实玛利（创 16 章）。神给他改名叫亚伯拉罕以后，他在基拉耳又这样说了一次（创 20:1-2）。直到他一百岁，以撒才出生（创 21:5）。<br>
+But the wait was long. In Egypt Abram was afraid of being killed, so he said only that Sarai was his sister and hid that she was his wife (Genesis 12:10-13). Later, on Sarai's suggestion, he had a son, Ishmael, with her servant Hagar (Genesis 16). After God renamed him Abraham, he did the same again in Gerar (Genesis 20:1-2). Isaac was not born until he was a hundred (Genesis 21:5).
 
 ## 应许传了下去 | The promise passes on
 

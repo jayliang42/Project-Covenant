@@ -12,6 +12,8 @@ status: published
 review: checked
 art: garden-thorn
 steps: true
+figures:
+  - { id: broken-bonds, section: 4 }
 scripture:
   - ref: 创世记 3:8-10
     refEn: Genesis 3:8-10
@@ -94,28 +96,25 @@ In ancient Near Eastern ideas about kingship, the king was seen as the "image" a
 
 ## 信任破裂以后 | After trust breaks
 
-《创世记》第 3 章讲这一切是怎么坏的：人不再信任神的良善，想自己作主，自己定义善恶。人与神之间的信任一断，四种关系跟着受损：<br>
-Genesis 3 tells how things went wrong: humans stopped trusting God's goodness and wanted to rule themselves and define good and evil on their own. Once trust with God broke, four relationships were damaged with it:
+《创世记》第 3 章讲这一切是怎么坏的：人不再信任神的良善，想自己定义善恶。四种关系跟着受损：<br>
+Genesis 3 tells how things went wrong: humans stopped trusting God's goodness and wanted to define good and evil on their own. Four relationships were damaged with it:
 
 1. **人与神**：原来坦然同行，现在害怕，躲在树丛后面。<br>
    **With God**: Open fellowship turned into fear and hiding among the trees.
 2. **人与自己**：心里有了羞耻、空虚和防备。<br>
    **Within the self**: Shame, emptiness, and defensiveness set in.
-3. **人与人**：亚当马上把责任推给夏娃。到下一章（创 4），该隐杀了亲弟弟亚伯。<br>
-   **Between people**: Adam at once blamed Eve. In the next chapter (Genesis 4), Cain killed his own brother Abel.
+3. **人与人**：亚当马上把责任推给夏娃。<br>
+   **Between people**: Adam at once blamed Eve.
 4. **人与大地**：劳动成了汗流满面的重担，地里长出荆棘。<br>
    **With the earth**: Work became sweat and burden, and the ground grew thorns.
 
 ## 神来找人 | God comes looking
 
-人听见神在园中行走，就躲了起来（创 3:8）。神对他们说的第一句话是<strong>“你在哪里？”</strong>，是在找人。<br>
-The humans heard God walking in the garden and hid (Genesis 3:8). His first words to them were **"Where are you?"** He was looking for them.
+人听见神在园中行走，就躲了起来。神对他们说的第一句话是<strong>“你在哪里？”</strong>，是在找人（创 3:8-9）。<br>
+The humans heard God walking in the garden and hid. His first words to them were **"Where are you?"** He was looking for them (Genesis 3:8-9).
 
-神又对蛇说，女人的后裔要伤它的头，它要伤他的脚跟（创 3:15）。这句话有不同的读法。许多基督徒认为它指向耶稣，《天主教教理》说这是第一次预告弥赛亚。<br>
-God also told the serpent that the woman's offspring would bruise its head, and that it would bruise his heel (Genesis 3:15). People read this verse in different ways. Many Christians think it points to Jesus, and the Catechism of the Catholic Church calls it the first announcement of the Messiah.
-
-中世纪的犹太解经家大卫·金希（David Kimhi）认为，它讲的是蛇和人类彼此为敌。<br>
-The medieval Jewish commentator David Kimhi took it to be about hostility between snakes and humankind.
+神又对蛇说，女人的后裔要伤它的头，它要伤他的脚跟（创 3:15）。许多基督徒认为这句话指向耶稣，《天主教教理》说这是第一次预告弥赛亚。中世纪的犹太解经家大卫·金希（David Kimhi）认为，它讲的是蛇和人类彼此为敌。<br>
+God also told the serpent that the woman's offspring would bruise its head, and that it would bruise his heel (Genesis 3:15). Many Christians think this points to Jesus, and the Catechism of the Catholic Church calls it the first announcement of the Messiah. The medieval Jewish commentator David Kimhi took it to be about hostility between snakes and humankind.
 
 基督徒读圣经后面的故事，看见神一步步把躲藏的人找回来。<br>
 As Christians read it, the rest of the Bible tells how God, step by step, brings back the people who hid.

@@ -12,6 +12,8 @@ status: published
 review: checked
 art: abraham-stars
 steps: true
+figures:
+  - { id: sodom-count, section: 4 }
 scripture:
   - ref: 创世记 18:25
     refEn: Genesis 18:25
@@ -59,17 +61,14 @@ check:
 
 ## 帐棚门口的客人 | Visitors at the tent door
 
-“耶和华在幔利橡树那里向亚伯拉罕显现出来。那时正热，亚伯拉罕坐在帐棚门口，举目观看，见有三个人在对面站着。”亚伯拉罕跑去迎接他们，预备饼和牛犊款待他们（创 18:1-8）。<br>
-“Yahweh appeared to him by the oaks of Mamre, as he sat in the tent door in the heat of the day. He lifted up his eyes and looked, and saw that three men stood near him.” Abraham ran to meet them and prepared bread and a calf for them (Genesis 18:1-8).
+耶和华在幔利橡树那里向亚伯拉罕显现。天正热，他坐在帐棚门口，看见三个人站在对面，就跑去迎接，预备饼和牛犊款待他们（创 18:1-8）。<br>
+Yahweh appeared to Abraham by the oaks of Mamre. In the heat of the day he sat at his tent door and saw three men standing nearby. He ran to meet them and prepared bread and a calf for them (Genesis 18:1-8).
 
 客人说，明年这时候撒拉必生一个儿子。撒拉在帐棚里暗笑，神说：“耶和华岂有难成的事吗？”（创 18:14）。<br>
 The visitors said that by the same time next year Sarah would have a son. Sarah laughed inside the tent, and the Lord said, “Is anything too hard for Yahweh?” (Genesis 18:14).
 
-客人要往所多玛去。神说：“我所要做的事岂可瞒着亚伯拉罕呢？”神眷顾亚伯拉罕，“为要叫他吩咐他的众子和他的眷属遵守我的道，秉公行义”（创 18:17-19）。<br>
-The visitors set out toward Sodom. The Lord said, “Will I hide from Abraham what I do?” He had chosen Abraham “that he may command his children and his household after him, that they may keep the way of Yahweh, to do righteousness and justice” (Genesis 18:17-19).
-
-神又说：“所多玛和蛾摩拉的罪恶甚重，声闻于我。我现在要下去，察看他们所行的”（创 18:20-21）。<br>
-The Lord said, “Because the cry of Sodom and Gomorrah is great, and because their sin is very grievous, I will go down now, and see” (Genesis 18:20-21).
+客人要往所多玛去。神说，他要做的事不瞒着亚伯拉罕，因为亚伯拉罕要吩咐子孙和家人秉公行义。所多玛和蛾摩拉的罪恶甚重，神要下去察看（创 18:17-21）。<br>
+The visitors set out toward Sodom. God said that he would not hide his plan from Abraham, because Abraham was to teach his children and household to do what is right and just. The sin of Sodom and Gomorrah was very grievous, and God would go down to see (Genesis 18:17-21).
 
 ## 审判全地的主 | The Judge of all the earth
 
@@ -86,16 +85,19 @@ Finally Abraham said, “Oh don't let the Lord be angry, and I will speak just o
 
 ## 罗得被领出来 | Lot is brought out
 
-后来，所多玛城里连十个义人也没有。可是天使拉着亚伯拉罕的侄子罗得和他家人的手，“因为耶和华怜恤罗得”，把他们领出城外（创 19:16）。“当神毁灭平原诸城的时候，他记念亚伯拉罕……就打发罗得从倾覆之中出来”（创 19:29）。<br>
-In the end not even ten righteous people were found in Sodom. Yet the angels took the hands of Abraham's nephew Lot and his family, “Yahweh being merciful to him,” and brought them out of the city (Genesis 19:16). “When God destroyed the cities of the plain, God remembered Abraham, and sent Lot out of the middle of the overthrow” (Genesis 19:29).
+后来，所多玛城里连十个义人也没有。可是耶和华怜恤亚伯拉罕的侄子罗得，天使就拉着他和家人的手，把他们领出城外（创 19:16）。<br>
+In the end not even ten righteous people were found in Sodom. Yet Yahweh was merciful to Abraham's nephew Lot, and the angels took him and his family by the hand and brought them out of the city (Genesis 19:16).
+
+经文说：“当神毁灭平原诸城的时候，他记念亚伯拉罕”，就打发罗得出来（创 19:29）。<br>
+The text says, “When God destroyed the cities of the plain, God remembered Abraham,” and sent Lot out (Genesis 19:29).
 
 罗得的妻子却回头看，耶稣后来提醒人：“你们要回想罗得的妻子”（路 17:32）。<br>
 Lot's wife looked back, and Jesus later warned, “Remember Lot's wife!” (Luke 17:32).
 
 ## 为别人求情 | Pleading for others
 
-亚伯拉罕为一个不属于自己的城求情。摩西也曾在神面前为犯罪的百姓恳求（出 32:11）。保罗说：“第一要为万人恳求、祷告、代求、祝谢”（提前 2:1）。“义人祈祷所发的力量是大有功效的”（雅 5:16）。今天，耶稣自己“长远活着，替他们祈求”（来 7:25）。<br>
-Abraham pleaded for a city that was not his own. Moses too pleaded with God for a people who had sinned (Exodus 32:11). Paul says, “first of all, that petitions, prayers, intercessions, and givings of thanks be made for all men” (1 Timothy 2:1). “The insistent prayer of a righteous person is powerfully effective” (James 5:16). Today Jesus himself “lives forever to make intercession for them” (Hebrews 7:25).
+亚伯拉罕为一个不属于自己的城求情。摩西也为犯罪的百姓恳求（出 32:11）。保罗劝信徒为万人祷告（提前 2:1）。今天，耶稣自己“长远活着，替他们祈求”（来 7:25）。<br>
+Abraham pleaded for a city that was not his own. Moses too pleaded for a people who had sinned (Exodus 32:11). Paul urged believers to pray for all people (1 Timothy 2:1). Today Jesus himself “lives forever to make intercession for them” (Hebrews 7:25).
 
 亚伯拉罕的问题也是很多人的问题：神的审判公平吗？这个故事显示，神愿意听人真诚的提问，他的审判是公义的，他也乐意施怜悯。<br>
 Abraham's question is the question of many: is God's judgment fair? This story shows that God listens to sincere questions, that his judgment is just, and that he delights to show mercy.
