@@ -1,7 +1,7 @@
 // The opening pictures of the path for new believers (new), unit "letter": 1 and 2 Corinthians, Galatians, 1 Thessalonians, 2 Timothy and Hebrews.
 // The rules are at the top of openings.ts. God and Jesus are not drawn, and no picture answers a question of its lesson.
 import { curve, type P } from './pen.ts';
-import { blot, box, corner, ink, line, move, ring, rnd, runner, shape, slab, strokes, thread, tufts, turn, type Opening } from './openings-kit.ts';
+import { blot, box, corner, ink, line, move, ring, rnd, shape, slab, strokes, thread, tufts, turn, type Opening } from './openings-kit.ts';
 import { flat, slimmed } from './openings7.ts';
 import { path, tree } from './openings13.ts';
 import { face, far, folds, on, reach, shoulder, soft, stands, strides, type At, type Side } from './openings19.ts';
@@ -71,7 +71,7 @@ const oneIsHungry = (): Opening => {
   };
 };
 
-// ---------- 2 Corinthians 4: on a shelf stands one plain clay jar; it has a crack from the rim down, and light shows in the crack; the thread is the cord round its neck ----------
+// ---------- 2 Corinthians 4: on a shelf stands one plain clay jar; the rim is chipped, and from there a crack runs down through the neck and opens a little; the thread is the cord round its neck ----------
 const clayVessel = (): Opening => {
   const draw = (X: Pair, [sy, sl, sr]: Spot, bottom: number, sunny: P[], [x, y, s]: Spot, k: number, w: number) => { const put = (o: P[]) => move(o, x, y, s);
     return [flat('water', ...X, -140, bottom - 40), field2('water', X, bottom), shape('wash glow', sunny, false),
@@ -79,8 +79,9 @@ const clayVessel = (): Opening => {
       ...[-1, 1].map((d) => soft(put([[d * 18, -150], [d * 36, -151], [d * 53, -141], [d * 57, -120], [d * 47, -96], [d * 38, -100], [d * 46, -120], [d * 43, -136], [d * 34, -141], [d * 18, -140]]), 'ochre', 2.3, 5)),
       soft(put([[-26, 0], [-42, -22], [-54, -58], [-50, -92], [-32, -118], [-20, -130], [-20, -150], [-28, -164], ...corner(-28, -166), [0, -160], ...corner(28, -166), [28, -164], [20, -150], [20, -130], [32, -118], [50, -92], [54, -58], [42, -22], [26, 0]]), 'ochre', 2.6, 7), soft(put(ring(0, -165, 28, 6.4, 16)), 'deeper', 2.1, 5),
       folds([put([[-44, -50], [-42, -34], [-34, -16]]), put([[-49, -76], [-49, -64]])], 1.8),
-      // The crack, wide enough to see in.
-      lit(slab(put([[4, -127], [8, -116], [5, -108], [12, -100], [14, -91], [10, -84], [17, -74], [16, -66], [21, -57], [15, -62], [10, -70], [11, -75], [2, -84], [6, -92], [1, -101], [-2, -108], [2, -116]]), 'paper', 1.5)), folds([put([[21, -57], [20, -48], [27, -38], [25, -30]]), put([[14, -91], [26, -92], [33, -84]]), put([[2, -84], [-8, -78], [-10, -68], [-20, -60]]), put([[17, -74], [27, -72]])], 2.2),
+      // A chip in the rim, and the crack that starts there. It is only a line in the neck and opens a little in the belly.
+      soft(put([...corner(2, -160.6), [5, -155], [9, -150], [12, -154], ...corner(18, -161.6), [10, -160]]), 'deeper', 1.8, 3), slab(put([[9.6, -151], [7.4, -142], [10, -131], [7.8, -120], [11.6, -109], [11, -99], [17, -88], [15.6, -77], [21.6, -66], [18.6, -55], [20.6, -38], [16, -54], [18, -65], [12, -76], [13, -87], [7.4, -98], [8.4, -108], [5.4, -120], [8, -131], [6, -142]]), 'glow', 1.6),
+      folds([put([[20, -38], [16, -28], [19, -17], [15, -9]]), put([[7, -108], [-4, -103], [-11, -93], [-23, -89], [-29, -79]]), put([[-11, -93], [-13, -83], [-9, -76]]), put([[17.6, -86], [28, -83], [35, -73], [44, -71]]), put([[16, -52], [5, -45], [2, -34], [-9, -27]])], 2.1),
       ...[-137, -143].map((v) => thread(put([[-20.4, v], [0, v + 5], [20.4, v]]), { w, taper: 0 }))].join(''); };
   const field2 = (cls: string, X: Pair, bottom: number) => shape(`wash ${cls}`, [[X[0], bottom - 44], [X[1], bottom - 44], ...curve([[X[1], bottom], [300, bottom - 3], [180, bottom + 3], [60, bottom - 2], [X[0], bottom]], false, 8)], false);
   return {
@@ -100,8 +101,7 @@ const heDrewBack = (): Opening => {
       bowl(...t([[-58, -57]])[0], 0.62 * ts, 'deeper'), jar(...t([[-28, -64]])[0], 0.66 * ts, 'deeper'), bread(...t([[12, -56]])[0], 0.72 * ts), bowl(...t([[76, -55]])[0], 0.72 * ts, 'deeper', bread(...t([[76, -66]])[0], 0.44 * ts)), soft(t([[38, -54], [37, -61], [45, -67], [54, -65], [51, -61], [56, -58], [53, -53], [45, -51]]), 'ochre', 1.8, 4),
       hand(back2, -1, [[2.8, -14], [5, -11.6], [4, -10.2]], 44, -1),
       stool(...left), sits(near, 1, 'water'), wound(near, 'deeper', 0.7), hand(near, 1, [[1.8, -14.4], [4.8, -11.6], [8, -12]], 0, 1),
-      stool(gx, gy, gs, 'shade'), soft(move([[-24, -31], [-22, -40], [0, -43], [22, -40], [24, -31], [0, -28]], gx, gy, gs), 'deeper', 1.9, 5), thread(move([[-23, -33], [0, -30.6], [23, -33]], gx, gy, gs), { w, taper: 0 }),
-      strokes([[-2, 3], [2, 5]].map(([u, v]): P[] => move([[-46, v], [-34 + u, v - 1]], gx, gy, gs)), 1.6 * k)].join(''); };
+      stool(gx, gy, gs, 'shade'), soft(move([[-24, -31], [-22, -40], [0, -43], [22, -40], [24, -31], [0, -28]], gx, gy, gs), 'deeper', 1.9, 5), thread(move([[-23, -33], [0, -30.6], [23, -33]], gx, gy, gs), { w, taper: 0 })].join(''); };
   return {
     ref: 'Galatians 2:12',
     wide: draw(WIDE_X, 206, 289, [264, 112, 78, 60], [178, 266, 1], [[58, 272, 146], [126, 262, 150], [196, 262, 150]], [54, 272, 1.1], [338, 276, 1.14], 1, 4.2),
@@ -118,13 +118,13 @@ const nineFruits = (): Opening => {
     // Each fruit hangs by its short stalk right under the branch.
     const under = (a: number) => { const i = low.findIndex(([u]) => u >= a); return low[i < 0 ? n : i][1]; };
     return [flat('day', ...X, -140, ground + 4), far('water', hills, ground + 6), level('ochre', X, ground, bottom), tufts(grass, k), soft(trunk, 'shade', 2.3, 8),
-      ...leaves.filter((_, i) => i % 2 === 0).map((l) => leaf(...l)), ...['paper', 'shade'].map((c) => shape(`wash ${c}`, [...free(up), ...free(low).reverse()], false)), ink([...free(up), ...free(low).reverse()], { w: 2.1, step: 9 }), ...fruits.map(([a, r, cls]) => fruit(a, under(a) + r * 1.32, r, cls)), ...leaves.filter((_, i) => i % 2).map((l) => leaf(...l)),
+      ...leaves.filter((_, i) => i % 2 === 0).map((l) => leaf(...l)), ...['paper', 'shade'].map((c) => shape(`wash ${c}`, [...free(up), ...free(low).reverse()], false)), ink([...free(up), ...free(low).reverse()], { w: 2.1, step: 9 }), ...fruits.map(([a, r, cls]) => { const f = fruit(a, under(a) + r * 1.32, r, cls); return cls === 'ochre' ? f : lit(f); }), ...leaves.filter((_, i) => i % 2).map((l) => leaf(...l)),
       // A forked prop carries the branch.
       slab([[px - 5 * k, pb], [px - 5 * k, py + 26 * k], [px - 17 * k, py - 8 * k], [px - 10 * k, py - 10 * k], [px, py + 12 * k], [px + 10 * k, py - 10 * k], [px + 17 * k, py - 8 * k], [px + 5 * k, py + 26 * k], [px + 5 * k, pb]], 'glow', 1.9), ...[-3, 2, 7].map((v) => thread([[px - 13 * k, py + v * k], [px, py + (v + 4) * k], [px + 13 * k, py + v * k]], { w, taper: 0 }))].join(''); };
   return {
     ref: 'Galatians 5:22-23',
-    wide: draw(WIDE_X, [[-130, 176], [-10, 154], [100, 172], [230, 142], [360, 166], [520, 148]], 218, 289, [[-60, -140], [22, -140], [26, -20], [22, 60], [28, 130], [38, 200], [58, 262], [-10, 268], [-60, 262]], [[4, 100], [70, 86], [140, 82], [220, 92], [300, 84], [386, 60]], [15, 3], 25, [[56, 21, 'ochre'], [106, 23, 'ochre'], [154, 21, 'ochre'], [198, 19, 'ochre'], [262, 17, 'glow'], [298, 15, 'glow'], [330, 12, 'glow'], [357, 9, 'water'], [380, 7, 'water']], [[60, 76, 1.2, -72], [82, 96, 1.1, 24], [116, 72, 1.2, -58], [132, 94, 1.1, 40], [170, 76, 1.1, -78], [180, 96, 1, 30], [246, 84, 1, -66], [282, 90, 0.9, 40], [306, 78, 0.95, -70], [326, 76, 0.8, -62], [346, 70, 0.8, -60], [386, 60, 0.7, -20]], [230, 84, 272], [[96, 268], [300, 262], [350, 240]], 1, 3.6),
-    tall: draw(TALL_X, [[-150, 440], [0, 404], [120, 432], [260, 388], [600, 412]], 500, 689, [[-80, -140], [36, -140], [40, 80], [32, 220], [42, 380], [60, 520], [92, 640], [-10, 652], [-80, 640]], [[10, 240], [90, 216], [170, 210], [250, 224], [340, 210], [444, 168]], [23, 4], 38, [[74, 27, 'ochre'], [128, 28, 'ochre'], [182, 25, 'ochre'], [230, 20, 'ochre'], [308, 23, 'glow'], [350, 18, 'glow'], [384, 14, 'glow'], [411, 11, 'water'], [434, 8, 'water']], [[70, 200, 1.9, -72], [112, 232, 1.7, 30], [140, 192, 1.9, -58], [180, 226, 1.6, 40], [204, 198, 1.7, -78], [292, 208, 1.6, -60], [330, 204, 1.4, -66], [360, 192, 1.5, -70], [388, 184, 1.2, -62], [410, 174, 1.3, -60], [444, 168, 1.1, -30]], [268, 214, 640], [[130, 640], [350, 630], [410, 560]], 1.6, 5.4),
+    wide: draw(WIDE_X, [[-130, 176], [-10, 154], [100, 172], [230, 142], [360, 166], [520, 148]], 218, 289, [[-60, -140], [22, -140], [26, -20], [22, 60], [28, 130], [38, 200], [58, 262], [-10, 268], [-60, 262]], [[4, 100], [70, 86], [140, 82], [220, 92], [300, 84], [386, 60]], [15, 3], 25, [[56, 21, 'ochre'], [106, 23, 'ochre'], [154, 21, 'ochre'], [198, 19, 'ochre'], [262, 17, 'shade'], [298, 15, 'shade'], [330, 12, 'shade'], [357, 9, 'shade'], [380, 7, 'shade']], [[60, 76, 1.2, -72], [82, 96, 1.1, 24], [116, 72, 1.2, -58], [132, 94, 1.1, 40], [170, 76, 1.1, -78], [180, 96, 1, 30], [246, 84, 1, -66], [282, 90, 0.9, 40], [306, 78, 0.95, -70], [326, 76, 0.8, -62], [346, 70, 0.8, -60], [386, 60, 0.7, -20]], [230, 84, 272], [[96, 268], [300, 262], [350, 240]], 1, 3.6),
+    tall: draw(TALL_X, [[-150, 440], [0, 404], [120, 432], [260, 388], [600, 412]], 500, 689, [[-80, -140], [36, -140], [40, 80], [32, 220], [42, 380], [60, 520], [92, 640], [-10, 652], [-80, 640]], [[10, 240], [90, 216], [170, 210], [250, 224], [340, 210], [444, 168]], [23, 4], 38, [[74, 27, 'ochre'], [128, 28, 'ochre'], [182, 25, 'ochre'], [230, 20, 'ochre'], [308, 23, 'shade'], [350, 18, 'shade'], [384, 14, 'shade'], [411, 11, 'shade'], [434, 8, 'shade']], [[70, 200, 1.9, -72], [112, 232, 1.7, 30], [140, 192, 1.9, -58], [180, 226, 1.6, 40], [204, 198, 1.7, -78], [292, 208, 1.6, -60], [330, 204, 1.4, -66], [360, 192, 1.5, -70], [388, 184, 1.2, -62], [410, 174, 1.3, -60], [444, 168, 1.1, -30]], [268, 214, 640], [[130, 640], [350, 630], [410, 560]], 1.6, 5.4),
   };
 };
 
@@ -150,23 +150,24 @@ const sentAwayByNight = (): Opening => {
   };
 };
 
-// ---------- 2 Timothy 4: at Troas a cloak hangs on a peg, and beside it on a bench lie rolled books and a pile of parchments; the thread ties up the parchments ----------
+// ---------- 2 Timothy 4: at Troas a cloak hangs on a peg, and on a bench beside it are an open scroll, a closed one and a pile of parchments; the thread ties up the parchments ----------
 const cloakAndBooks = (): Opening => {
   const draw = (X: Pair, floor: number, bottom: number, win: Rect, [x, y, s]: Spot, cloak: Spot, k: number, w: number) => { const put = (o: P[]) => move(o, x, y, s); const c = (o: P[]) => move(o, ...cloak);
-    const roll = (a: number, b: number, l: number, r: number, cls: string) => lit(soft(put([[a, b - r], [a + l, b - r - 0.6], [a + l + r * 0.4, b], [a + l, b + r], [a, b + r]]), cls, 1.9, 6) + soft(put(ring(a, b, r * 0.62, r, 12)), cls === 'paper' ? 'shade' : 'paper', 1.8, 5)) + soft(put([[a - 11, b - 2.4], [a, b - 2.8], [a + 1.6, b], [a, b + 2.8], [a - 11, b + 2.4], [a - 13, b]]), 'ochre', 1.6, 4) + soft(put([[a + l + r * 0.3, b - 2.6], [a + l + 12, b - 2.4], [a + l + 14, b], [a + l + 12, b + 2.4], [a + l + r * 0.3, b + 2.6]]), 'ochre', 1.6, 4) + lit(folds([put([[a + 7, b + r * 0.42], [a + l * 0.5, b + r * 0.36], [a + l + r * 0.2, b + r * 0.42]])], 1.5 * k));
+    /** A roll of l long on its rod, with a knob at each end; it lies, or it stands upright. */
+    const roll = (a: number, b: number, l: number, r: number, cls: string, up = false) => { const q = (o: P[]) => put(o.map(([u, v]): P => (up ? [a + v, b - u] : [a + u, b + v]))); return soft(q([[-17, 0], [-14, -3.8], [-10.6, -1.8], [0, -1.8], [l, -1.8], [l + 10.6, -1.8], [l + 14, -3.8], [l + 17, 0], [l + 14, 3.8], [l + 10.6, 1.8], [0, 1.8], [-10.6, 1.8], [-14, 3.8]]), 'shade', 1.6, 3) + slab(q([[0, -r], [l, -r], [l, r], [0, r]]), cls, 1.9); };
     return [flat('water', ...X, -140, floor + 4), view(...win, k, true), level('ochre', X, floor, bottom),
       strokes([put([[-16, -58], [-20, 0]]), put([[152, -58], [156, 0]])], 9 * s), strokes([put([[-18, -24], [154, -24]])], 5 * s), slab(put([[-32, -70], [168, -70], [168, -57], [-32, -57]]), 'glow', 2.2),
-      // The scrolls: two below and one on top.
-      roll(-8, -82, 72, 11.6, 'paper'), roll(0, -105, 62, 11.6, 'paper'),
+      // Two scrolls: one stands open against the wall, with writing on the sheet between its rolls, and a closed one lies in front of it.
+      lit(slab(put([[4, -128], [66, -128], [66, -86], [4, -86]]), 'paper', 1.9) + strokes([[-121, 0.4], [-114, 0.62], [-107, 0.3], [-100, 0.55], [-93, 0.7]].flatMap(([v, cut]): P[][] => [put([[16, v], [16 + 38 * cut, v]]), put([[20 + 38 * cut, v], [54, v]])]), 2.1 * k)), roll(4, -84, 46, 5, 'glow', true), roll(66, -84, 46, 7, 'glow', true), roll(-2, -76, 58, 5.6, 'ochre'),
       // The parchments: flat sheets, one on the other.
-      lit([0, 1, 2, 3, 4].map((i) => slab(put([[92 + (i % 2) * 3, -71 - i * 5], [154 - (i % 3) * 2, -71 - i * 5], [154 - (i % 3) * 2, -76 - i * 5], [92 + (i % 2) * 3, -76 - i * 5]]), i % 2 ? 'shade' : 'paper', 1.6)).join('') + slab(put([[94, -96], [108, -112], [160, -112], [152, -96]]), 'paper', 1.8)), thread(put([[120, -71], [120, -96], [132, -112]]), { w, taper: 0 }), thread(put([[98, -101], [156, -102]]), { w, taper: 0 }),
+      lit([0, 1, 2, 3, 4].map((i) => slab(put([[92 + (i % 2) * 3, -71 - i * 5], [154 - (i % 3) * 2, -71 - i * 5], [154 - (i % 3) * 2, -76 - i * 5], [92 + (i % 2) * 3, -76 - i * 5]]), i % 2 ? 'shade' : 'paper', 1.6)).join('') + slab(put([[94, -96], [108, -112], [160, -112], [152, -96]]), 'paper', 1.8) + strokes([[107, -107.5, 12], [138, -107.5, 13], [101, -99, 13], [131, -99, 15]].map(([a, b, l]): P[] => put([[a, b], [a + l, b]])), 1.7 * k)), thread(put([[120, -71], [120, -96], [132, -112]]), { w, taper: 0 }), thread(put([[97, -103.4], [156, -104]]), { w, taper: 0 }),
       // The cloak hangs on a peg: it has no sleeves, a clasp holds it at the neck, and it is open in front, so that its lining shows.
-      slab(c([[-34, -4], [34, -4], [34, 6], [-34, 6]]), 'ochre', 1.9), soft(c([[-15, 14], [0, 10], [15, 14], [26, 60], [30, 178], [0, 184], [-30, 178], [-26, 60]]), 'glow', 1.9, 7), folds([c([[-6, 70], [-7, 176]]), c([[7, 70], [9, 176]])], 1.5),
-      ...([1, -1] as Side[]).map((d) => soft(c([[0, 30], [8, 25], [13, 13], [20, 10], [38, 20], [52, 48], [64, 104], [72, 176], [62, 190], [50, 183], [38, 192], [25, 185], [18, 120], [10, 66]].map(([a, b]): P => [a * d, b])), 'deeper', 2.3, 6) + folds([c([[28 * d, 34], [36 * d, 90], [38 * d, 178]]), c([[42 * d, 50], [52 * d, 110], [57 * d, 176]]), c([[20 * d, 28], [22 * d, 60]])], 1.7)),
+      slab(c([[-34, -4], [34, -4], [34, 6], [-34, 6]]), 'ochre', 1.9), soft(c([[-15, 14], [0, 10], [15, 14], [22, 60], [24, 176], [0, 180], [-24, 176], [-22, 60]]), 'night', 1.9, 7),
+      ...([1, -1] as Side[]).map((d) => soft(c([[0, 30], [8, 25], [13, 13], [20, 10], [38, 20], [52, 48], [64, 104], [72, 176], [62, 190], [50, 183], [38, 192], [24, 187], [13, 182], [8, 120], [5, 66]].map(([a, b]): P => [a * d, b])), 'deeper', 2.3, 6) + folds([c([[28 * d, 34], [36 * d, 90], [38 * d, 178]]), c([[42 * d, 50], [52 * d, 110], [57 * d, 176]]), c([[20 * d, 28], [22 * d, 60]])], 1.7)),
       soft(c([[-20, 11], [-12, 4], [0, 2], [12, 4], [20, 11], [14, 25], [0, 32], [-14, 25]]), 'deeper', 2.1, 5), folds([c([[-12, 12], [0, 20], [12, 12]])], 1.6), soft(c(ring(0, 33, 7, 7, 10)), 'ochre', 1.9, 4), blot(c([[-3, -8], [3, -8], [3, 6], [-3, 6]]), false)].join(''); };
   return {
     ref: '2 Timothy 4:13',
-    wide: draw(WIDE_X, 212, 289, [236, 104, 100, 66], [196, 268, 1.1], [88, 42, 1.06], 1, 4),
+    wide: draw(WIDE_X, 212, 289, [236, 90, 100, 62], [196, 268, 1.1], [88, 42, 1.06], 1, 4),
     tall: draw(TALL_X, 480, 689, [262, 290, 140, 130], [230, 620, 1.28], [110, 236, 1.42], 1.5, 5.6),
   };
 };
@@ -205,7 +206,7 @@ const firstTent = (): Opening => {
       ...arms.map((r) => { const top = -122; const o: P[] = [[-r, top], [-r, top + 18], [-r * 0.78, top + 18 + r * 0.72], [0, top + 22 + r * 1.06], [r * 0.78, top + 18 + r * 0.72], [r, top + 18], [r, top]]; return ink(l(o), { w: rod + 3.4, taper: 0 }) + lit(ink(l(o), { w: rod, taper: 0 }).replace('class="ink"', 'class="wash glow"')); }), slab(l([[-3.6, -122], [3.6, -122], [3.6, -12], [18, -7], [22, 0], [-22, 0], [-18, -7], [-3.6, -12]]), 'glow', 1.8), soft(l(ring(0, -42, 7, 4.6, 10)), 'glow', 1.7, 4), soft(l(ring(0, -28, 7, 4.6, 10)), 'glow', 1.7, 4),
       ...[-47, -31, -15, 0, 15, 31, 47].map((u) => `<g data-c="lamp">${soft(l([[u - 7, -129], [u + 7, -129], [u + 4, -121], [u - 4, -121]]), 'glow', 1.6, 4)}${flame(...l([[u, -128]])[0], 0.92 * ls)}</g>`),
       // The table with two rows of six loaves.
-      strokes([t([[-54, -56], [-54, 0]]), t([[54, -56], [54, 0]])], 6.4 * ts), slab(t([[-54, -88], [54, -88], [66, -58], [-66, -58]]), 'deeper', 2), slab(t([[-66, -58], [66, -58], [66, -46], [-66, -46]]), 'glow', 1.9), ...[[-76, 17.4, 0.5], [-61, 20, 0.58]].flatMap(([v, gap, c]) => Array.from({ length: 6 }, (_, i) => `<g data-c="loaf">${soft(t([[-17, 0], [-15, -10], [-6, -15], [6, -15], [15, -10], [17, 0], [0, 3]].map(([p, q]): P => [(i - 2.5) * gap + p * c, v + q * c])), 'glow', 1.6, 4)}</g>`))].join(''); };
+      strokes([t([[-54, -56], [-54, 0]]), t([[54, -56], [54, 0]])], 6.4 * ts), slab(t([[-54, -88], [54, -88], [66, -58], [-66, -58]]), 'deeper', 2), slab(t([[-66, -58], [66, -58], [66, -46], [-66, -46]]), 'glow', 1.9), ...[[-75, 16.6, 0.62], [-61, 19.6, 0.72]].flatMap(([v, gap, c]) => Array.from({ length: 6 }, (_, i) => `<g data-c="loaf">${soft(t([[-17, -3], [-13, -7.6], [0, -9.4], [13, -7.6], [17, -3], [13, 0.6], [0, 2], [-13, 0.6]].map(([p, q]): P => [(i - 2.5) * gap + p * c, v + q * c])), 'glow', 1.6, 9)}${folds([t([[-9, -2.6], [8, -5.4]].map(([p, q]): P => [(i - 2.5) * gap + p * c, v + q * c]))], 1.4)}</g>`))].join(''); };
   return {
     ref: 'Hebrews 9:2-3',
     wide: draw(WIDE_X, [36, 354, 14], 214, 289, [122, 268, 1.36], [272, 268, 1.1], 1, 4),
@@ -213,15 +214,17 @@ const firstTent = (): Opening => {
   };
 };
 
-// ---------- Hebrews 12: beside a running track a heavy pack has been left, and far ahead one runs on without it; the thread is the cord round the pack ----------
+// ---------- Hebrews 12: beside a running track a heavy sack has been left, and far ahead one runs on without it; the thread is the cord that ties the sack ----------
 const layAsideTheWeight = (): Opening => {
+  /** Someone in full stride to the right: the front knee is high and the back leg is stretched out. */
+  const sprints = (a: At) => { const put = on(a); const s = a[2] / 24; const limb = (o: P[], w: number) => ink(put(o), { w: w * s, taper: 0.08 }); return limb([[0.4, -14.6], [-3.6, -12], [-6.4, -13.6]], 1.6) + limb([[-0.4, -9], [-5.4, -5.6], [-10.6, -2.4]], 2.4) + limb([[-10.8, -3], [-10.4, -0.6], [-8.8, 0.4]], 1.7) + limb([[0.8, -9], [5.4, -8.8], [7, -7.4], [7, -5], [6.8, -2.8]], 2.3) + limb([[6.4, -2.6], [9.6, -2.6]], 1.7) + soft(put([[-3.4, -7.6], [-1.6, -12], [0, -16], [2.4, -17.4], [4.4, -15.4], [4, -11], [4.4, -7], [0, -6.6]]), 'glow', 1.6, 3) + limb([[2.8, -14.8], [5.2, -11.6], [9, -13.6]], 1.6) + face(a, 4.6, -20.8); };
   const draw = (X: Pair, hills: P[], ground: number, bottom: number, near: P[], off: P[], posts: Spot[], man: Spot, [x, y, s]: Spot, trees: Spot[], grass: Pair[], k: number, w: number) => { const put = (o: P[]) => move(o, x, y, s); const mix = (u: number): P[] => near.map(([a, b], i): P => [a + (off[i][0] - a) * u, b + (off[i][1] - b) * u]);
     return [flat('day', ...X, -140, ground + 4), far('water', hills, ground + 6), ...trees.map((o) => tree(...o)), level('ochre', X, ground, bottom), tufts(grass, k), path('glow', near, off), ...[0.25, 0.5, 0.75].map((u) => ink(mix(u), { w: 1.5 * k })),
-      ...posts.map(([a, b, c]) => slab(move([[-5, 0], [-5, -52], [5, -52], [5, 0]], a, b, c), 'shade', 1.8) + soft(move([[-6, -51], [-4, -60], [0, -63], [4, -60], [6, -51]], a, b, c), 'shade', 1.7, 4)), runner(...man, 1),
-      // A pack that was carried on the back: its two straps lie loose, and it sags under its weight.
-      ...[-1, 1].map((d) => soft(put([[d * 20, -64], [d * 34, -84], [d * 58, -80], [d * 76, -48], [d * 78, -16], [d * 62, 2], [d * 50, -2], [d * 66, -20], [d * 66, -44], [d * 52, -68], [d * 38, -70], [d * 28, -58]]), 'shade', 1.9, 6)),
-      soft(put([[-54, 2], [-62, -20], [-56, -52], [-42, -76], [-20, -88], [4, -86], [28, -90], [46, -74], [56, -48], [62, -18], [52, 3], [20, 6], [-20, 5]]), 'deeper', 2.5, 7), folds([[[-44, -58], [-50, -34], [-46, -16]], [[44, -60], [50, -36], [44, -18]], [[-10, -76], [-4, -66]], [[-14, -12], [-4, -4], [8, -6]], [[8, -30], [14, -22]]].map((o) => put(o as P[])), 1.9),
-      thread(put([[-27, -86], [-30, -44], [-26, 5]]), { w, taper: 0 }), thread(put([[27, -89], [31, -44], [26, 6]]), { w, taper: 0 }), thread(put([[-60, -40], [0, -33], [59, -40]]), { w, taper: 0 })].join(''); };
+      ...posts.map(([a, b, c]) => slab(move([[-5, 0], [-5, -52], [5, -52], [5, 0]], a, b, c), 'shade', 1.8) + soft(move([[-6, -51], [-4, -60], [0, -63], [4, -60], [6, -51]], a, b, c), 'shade', 1.7, 4)), sprints(man),
+      // A sack full of hard, uneven things leans to one side; the strap to carry it lies on the ground.
+      soft(put([[34, -68], [60, -62], [76, -42], [78, -18], [68, 2], [46, 9], [26, 7], [26, 2], [44, 3], [62, -3], [71, -19], [69, -39], [56, -55], [34, -61]]), 'ochre', 1.7, 5),
+      soft(put([[18, -72], [2, -73], [-14, -62], [-30, -61], [-42, -48], [-52, -42], [-57, -24], [-64, -12], [-58, 1], [-38, 4], [-16, 2], [8, 5], [32, 3], [46, 3], [55, -9], [51, -24], [54, -38], [46, -52], [42, -64]]), 'deeper', 2.5, 5), soft(put([[17, -71], [19, -82], [14, -93], [25, -97], [35, -104], [44, -96], [57, -93], [50, -81], [43, -64], [30, -65]]), 'deeper', 2.2, 5), slab(put([[-22, -36], [-2, -41], [3, -21], [-17, -16]]), 'shade', 1.6),
+      folds([[[20, -66], [10, -52], [8, -40]], [[30, -62], [30, -48], [36, -38]], [[39, -60], [44, -48]], [[-42, -46], [-34, -36], [-36, -26]], [[-56, -20], [-46, -16], [-42, -6]], [[20, -4], [24, -14], [34, -18]], ...[[-24, -31, -19, -32.6], [-23, -23, -17, -24.6], [-13, -41, -12, -35], [-7, -21.4, -6, -15.6], [-1, -32, 4, -33.4]].map(([a, b, c, d]): P[] => [[a, b], [c, d]]), [[30, -94], [31, -82]], [[42, -91], [38, -80]]].map((o) => put(o as P[])), 2), ...[[17, -75, 45, -69], [18, -70, 43, -64]].map(([a, b, c, d]) => thread(put([[a, b], [(a + c) / 2, (b + d) / 2 + 4], [c, d]]), { w, taper: 0 }))].join(''); };
   return {
     ref: 'Hebrews 12:1',
     wide: draw(WIDE_X, [[-130, 100], [-20, 76], [90, 96], [220, 70], [350, 90], [520, 74]], 128, 289, [[212, 300], [190, 254], [196, 216], [238, 186], [330, 168], [520, 160]], [[-40, 300], [-10, 252], [44, 206], [122, 172], [250, 146], [520, 136]], [[150, 170, 0.7], [366, 143, 0.46]], [300, 164, 54], [296, 268, 0.9], [[40, 136, 0.56]], [[20, 186], [226, 276]], 1, 4),
