@@ -3,100 +3,112 @@ title:
   zh: "不信神也能做好人吗？"
   en: "Can people be good without God?"
 summary:
-  zh: "很多不信神的人善良助人。分开讨论三个问题：不信神的人能否行善，善的标准从哪里来，做好人够不够，介绍圣经和哲学上的不同看法。"
-  en: "Many unbelievers are kind and generous. Three separate questions: can unbelievers do good, where does the standard of good come from, and is being good enough? Biblical and philosophical views."
+  zh: "很多不信神的人善良、诚实。这一课看圣经怎样讲他们，看天主教和长老会怎样讲他们做的善事，也看善的标准从哪里来。"
+  en: "Many people who do not believe in God are kind and truthful. This lesson looks at what the Bible says of them, at what Catholics and Presbyterians have said about their good deeds, and at where the standard of good comes from."
 unit: hard-questions
 order: 20
-minutes: 8
+minutes: 6
 status: published
 review: checked
 art: weighing-evidence
+steps: true
 scripture:
   - ref: 罗马书 2:14-15
     refEn: Romans 2:14-15
     text:
-      zh: "没有律法的外邦人若顺着本性行律法上的事，他们虽然没有律法，自己就是自己的律法。这是显出律法的功用刻在他们心里，他们是非之心同作见证，并且他们的思念互相较量，或以为是，或以为非。）"
-      en: "(for when Gentiles who don’t have the law do by nature the things of the law, these, not having the law, are a law to themselves, in that they show the work of the law written in their hearts, their conscience testifying with them, and their thoughts among themselves accusing or else excusing them)"
-  - ref: 以弗所书 2:8-10
-    refEn: Ephesians 2:8-10
+      zh: "没有律法的外邦人若顺着本性行律法上的事，他们虽然没有律法，自己就是自己的律法。这是显出律法的功用刻在他们心里，他们是非之心同作见证，并且他们的思念互相较量，或以为是，或以为非。"
+      en: "For when Gentiles who don’t have the law do by nature the things of the law, these, not having the law, are a law to themselves, in that they show the work of the law written in their hearts, their conscience testifying with them, and their thoughts among themselves accusing or else excusing them."
+  - ref: 以弗所书 2:8-9
+    refEn: Ephesians 2:8-9
     text:
-      zh: "你们得救是本乎恩，也因着信；这并不是出于自己，乃是神所赐的；也不是出于行为，免得有人自夸。我们原是他的工作，在基督耶稣里造成的，为要叫我们行善，就是神所预备叫我们行的。"
-      en: "for by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them."
+      zh: "你们得救是本乎恩，也因着信；这并不是出于自己，乃是神所赐的；也不是出于行为，免得有人自夸。"
+      en: "for by grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast."
 reflect:
   - { zh: "你认识哪些不信神、却很善良的人？你觉得他们的善良从哪里来？", en: "Which kind people do you know who do not believe in God? Where do you think their goodness comes from?" }
-  - { zh: "法利赛人觉得自己比别人好，税吏只求神可怜他。你更像哪一个？", en: "The Pharisee thought he was better than others; the tax collector only asked for mercy. Which are you more like?" }
+  - { zh: "天主教和长老会的两种回答，哪一种更让你想问下去？说不清也可以。", en: "Of the Catholic and the Presbyterian answers, which one makes you want to ask more? It is fine if you cannot say." }
 check:
-  - q: { zh: "保罗在罗马书 2 章怎样说没有律法的外邦人？", en: "What does Paul say in Romans 2 about Gentiles who do not have the law?" }
+  - q: { zh: "《诗篇》14 篇说没有一个人行善。保罗在罗马书 3:9-12 引用这首诗。照他的话，这首诗讲的是谁？", en: "Psalm 14 says that there is no one who does good. Paul quotes this psalm in Romans 3:9-12. According to him, whom does it speak of?" }
+    section: 2
     options:
-      - { zh: "他们根本不需要神的帮助，也能完全行善", en: "They do not need God and can do good perfectly" }
-      - { zh: "有时顺着本性行律法的事，律法刻在心里", en: "They sometimes do by nature what the law requires; it is written on their hearts" }
-      - { zh: "他们完全不能分辨是非善恶，也没有良心", en: "They cannot tell right from wrong and have no conscience" }
+      - { zh: "说没有神的人，不包括信徒", en: "Those who deny God, and no believers" }
+      - { zh: "外邦人，不包括犹太人", en: "Gentiles, and no Jews" }
+      - { zh: "所有的人，也包括他自己", en: "Everyone, and himself as well" }
+    answer: 2
+    explain: { zh: "保罗问：“我们比他们强吗？决不是的！”他说，犹太人和希腊人都在罪恶之下（罗 3:9）。保罗自己是犹太人，所以这话也包括他。", en: "Paul asks, “Are we better than they? No, in no way.” He says that Jews and Greeks are all under sin (Romans 3:9). Paul was a Jew himself, so his words include him too." }
+  - q: { zh: "有人问：如果神命令人残忍，残忍就成了善吗？哲学家奥尔斯顿说，神自己就是善的标准。照他的看法，应当怎样回答？", en: "Someone asks: if God commanded cruelty, would cruelty become good? The philosopher William Alston says that God himself is the standard of goodness. How would one answer on his view?" }
+    section: 4
+    options:
+      - { zh: "会，因为神规定什么，什么就是善", en: "Yes, because whatever God commands is good" }
+      - { zh: "不会，因为神照自己的良善行事", en: "No, because God acts out of his own goodness" }
+      - { zh: "不会，因为神要服从更高的标准", en: "No, because God must obey a higher standard" }
     answer: 1
-    explain: { zh: "见罗马书 2:14-15。保罗接着在 3:23 说“世人都犯了罪”。", en: "See Romans 2:14-15. Paul goes on to say in 3:23 that “all have sinned.”" }
-  - q: { zh: "游叙弗伦难题问的是什么？", en: "What does the Euthyphro dilemma ask?" }
+    explain: { zh: "奥尔斯顿说，神不用去查一个在他以外的标准，也不随意规定善。神的品格必然是良善的，他照着这品格行事。反对的人觉得，这样还没有完全回答问题。", en: "Alston says that God does not look up a standard outside himself, and does not decide at will what is good. God's character is necessarily good, and he acts from it. Critics feel that this does not fully answer the question." }
+  - q: { zh: "耶稣讲过法利赛人和税吏祷告的比喻。照路加福音 18:9，耶稣是讲给什么人听的？", en: "Jesus told a parable of a Pharisee and a tax collector at prayer. According to Luke 18:9, to whom did Jesus tell it?" }
+    section: 5
     options:
-      - { zh: "虔诚是因本身虔诚被众神喜爱，还是因被众神喜爱才虔诚", en: "Is the pious loved by the gods because it is pious, or pious because loved?" }
-      - { zh: "人死了以后灵魂到底会去哪里，将来有没有审判", en: "Where people go after death and whether a judgment is coming" }
-      - { zh: "神是否存在，人能不能单单用理性一步步来证明", en: "Whether God exists and whether reason alone can prove it" }
+      - { zh: "自以为是义人、藐视别人的人", en: "People sure of their own goodness, who despised others" }
+      - { zh: "从来不祷告、也不信神的人", en: "People who never prayed and did not believe in God" }
+      - { zh: "做过坏事、不敢进圣殿的人", en: "People who had done wrong and dared not come in" }
     answer: 0
-    explain: { zh: "这是柏拉图的对话录《游叙弗伦》里苏格拉底提出的问题。", en: "Socrates poses this question in Plato's dialogue Euthyphro." }
-  - q: { zh: "这一课说，不信神的人能不能行善？", en: "According to this lesson, can people who do not believe in God do good?" }
-    options:
-      - { zh: "能，律法的功用刻在人心里", en: "Yes; the work of the law is written on human hearts" }
-      - { zh: "不能，只有基督徒会做好事", en: "No; only Christians do good" }
-      - { zh: "只有读过圣经的人才能行善", en: "Only people who have read the Bible can do good" }
-    answer: 0
-    explain: { zh: "这一课说，圣经并不说只有基督徒才会做好事。保罗说，没有律法的外邦人顺着本性行律法上的事，“这是显出律法的功用刻在他们心里”（罗 2:15）。", en: "The lesson says the Bible does not claim only Christians do good. Paul says that Gentiles without the law who do by nature what it requires show that the work of the law is written on their hearts (Romans 2:14-15)." }
+    explain: { zh: "路加福音 18:9 说，有些人仗着自己是义人，藐视别人，耶稣就向他们讲了这个比喻。所以，信神的人也不能用自己的善行来轻看别人。", en: "Luke 18:9 says that Jesus told this parable to people who were convinced of their own righteousness and despised others. So people who believe in God may not use their good deeds to look down on anyone either." }
 sources:
-  - label: { zh: "柏拉图《游叙弗伦》（Jowett 英译，古腾堡计划）", en: "Plato, Euthyphro (Jowett translation, Project Gutenberg)" }
-    url: "https://www.gutenberg.org/ebooks/1642"
+  - label: { zh: "特兰托会议第六次会议（1547，Papal Encyclicals Online）", en: "Council of Trent, sixth session (1547, Papal Encyclicals Online)" }
+    url: "https://www.papalencyclicals.net/councils/trent/sixth-session.htm"
     kind: primary
-    supports: { zh: "苏格拉底问：虔诚的事是因为虔诚才被众神喜爱，还是因为被众神喜爱才算虔诚", en: "Socrates' question whether the pious is loved by the gods because it is pious, or pious because it is loved" }
-  - label: { zh: "游叙弗伦难题（维基百科）", en: "Euthyphro dilemma (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Euthyphro_dilemma"
-  - label: { zh: "普遍恩典（维基百科）", en: "Common grace (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Common_grace"
+    supports: { zh: "论称义的法规第 1 条：没有神的恩典，人不能靠自己的行为称义；第 7 条：称义以前所做的事不都是罪；第 7 章：称义是罪得赦免，也是里面的人成圣、更新", en: "Canons on justification: canon 1, no one is justified by his own works without the grace of God; canon 7, works done before justification are not all sins; chapter 7, justification is the forgiveness of sins and also the renewal of the inward person" }
+  - label: { zh: "《威斯敏斯特信条》第 16 章第 7 条（正统长老会）", en: "Westminster Confession of Faith, chapter 16, section 7 (Orthodox Presbyterian Church)" }
+    url: "https://opc.org/wcf.html"
+    kind: primary
+    supports: { zh: "没有重生的人所做的善事对自己和别人有益处，但不出于信心，也不为神的荣耀，所以是罪；不做这些事，罪更重", en: "Good deeds of the unregenerate are of use to themselves and others, but do not come from faith or aim at God's glory, and so are sinful; to neglect them is more sinful" }
+  - label: { zh: "《阿姆斯特丹宣言》2022（国际人文主义组织）", en: "Amsterdam Declaration 2022 (Humanists International)" }
+    url: "https://humanists.international/what-is-humanism/the-amsterdam-declaration/"
+    kind: primary
+    supports: { zh: "道德是人本来就有的，根据是生命会受苦、也能活得好；它不需要人以外的来源", en: "Morality is inherent to the human condition, grounded in the ability of living things to suffer and flourish, and needs no source outside of humanity" }
+  - label: { zh: "神命论（《互联网哲学百科》）", en: "Divine Command Theory (Internet Encyclopedia of Philosophy)" }
+    url: "https://iep.utm.edu/divine-command-theory/"
+    kind: reference
+    supports: { zh: "善是不是神随意规定的；奥尔斯顿的回答，以及有人仍然觉得这样的标准是随意的", en: "Whether goodness is whatever God commands; Alston's answer, and the objection that such a standard still seems arbitrary" }
 ---
 
-## 问题一：不信神的人能不能行善？ | Question 1: Can unbelievers do good?
+## 善良的陌生人 | Kind strangers
 
-能。圣经并不说只有基督徒才会做好事。保罗说：“没有律法的外邦人若顺着本性行律法上的事……这是显出律法的功用刻在他们心里，他们是非之心同作见证”（罗 2:14-15）。每个人都是照着神的形像造的，都有良心。<br>
-Yes. The Bible does not say that only Christians can do good. Paul writes that “when Gentiles who don't have the law do by nature the things of the law ... they show the work of the law written in their hearts, their conscience testifying with them” (Romans 2:14-15). Every person is made in God's image and has a conscience.
+保罗坐的船有一次在马耳他岛外撞坏了。天下着雨，又冷，岛上的人生火接待了船上所有的人（徒 28:1-2）。这些岛民不是基督徒。<br>
+Once a ship that carried Paul was wrecked off the island of Malta. It was raining and cold, and the people of the island lit a fire and welcomed everyone from the ship (Acts 28:1-2). These islanders were not Christians.
 
-神也善待所有的人：“耶和华善待万民；他的慈悲覆庇他一切所造的”（诗 145:9）。新教神学家，特别是改革宗的神学家，把这称为神的“普遍恩典”：神让所有人，无论信不信，都能享受很多美好的事，也能行出很多善事。<br>
-God is also good to all people: “Yahweh is good to all. His tender mercies are over all his works” (Psalm 145:9). Protestant theologians, especially in the Reformed tradition, call this God's “common grace”: God lets all people, believers or not, enjoy many good things and do much good.
+保罗在一封信里写道，有些外邦人，就是犹太人以外的人，没有律法，却顺着本性做律法要求的事。这显出律法的功用“刻在他们心里”（罗 2:14-15）。许多基督徒因此说，不信神的人也有良心，也能行善。<br>
+In a letter Paul wrote of Gentiles, that is, people who are not Jews. They do not have the law, and yet some do by nature what it asks. This shows the work of the law “written in their hearts” (Romans 2:14-15). So many Christians say that people who do not believe in God have a conscience too, and can do good.
 
-所以，基督徒不应该看不起不信的人，也应该坦然承认，有些不信的人比一些基督徒更诚实、更善良。<br>
-So Christians should not look down on unbelievers, and should frankly admit that some unbelievers are more truthful and kind than some Christians.
+## 一句难听的话 | Hard words
 
-## 问题二：“善”的标准从哪里来？ | Question 2: Where does the standard of “good” come from?
+《诗篇》14 篇却说，心里说没有神的人是愚顽人，又说他们邪恶，没有一个人行善（诗 14:1）。<br>
+Yet Psalm 14 calls the one who says in his heart that there is no God a fool. It says that such people are corrupt, and that no one does good (Psalm 14:1).
 
-这是一个哲学问题。古希腊哲学家柏拉图在《游叙弗伦》里记载苏格拉底问：“虔诚的事是因为它虔诚而被众神喜爱，还是因为被众神喜爱才算虔诚？”这被称为“游叙弗伦难题”。如果善是神随意规定的，善好像就很任意；如果神也要服从一个在他以外的善，神好像就不是最高的。<br>
-This is a philosophical question. In Plato's dialogue Euthyphro, Socrates asked, “Is the pious loved by the gods because it is pious, or is it pious because it is loved by the gods?” This is called the Euthyphro dilemma. If goodness is whatever God arbitrarily commands, it seems arbitrary; if God must conform to a goodness outside himself, God seems not to be ultimate.
+## 善事算什么 | What are good deeds worth?
 
-不同的人有不同的回答：<br>
-People answer differently:
+保罗读这首诗，把人人都算在内（罗 3:9-12）。所以谁也不可以拿它轻看不信神的人。那么，他们做的善事在神面前算什么？<br>
+When Paul reads this psalm, he counts everyone in (Romans 3:9-12). So nobody may use it to look down on people who do not believe. What, then, are their good deeds worth before God?
 
-- 奥古斯丁、安瑟伦、阿奎那等人的回答是：两边都不选。神既不是服从一个外在的道德标准，也不是随意发明道德；神自己的本性就是善的标准。耶稣说：“除了神一位之外，再没有良善的”（可 10:18）；约翰说：“神就是爱”（约壹 4:8）。<br>
-  Augustine, Anselm, and Aquinas answered by rejecting both horns: God neither conforms to an outside moral order nor invents it; his own nature is the standard of goodness. Jesus said, “No one is good except one—God” (Mark 10:18); John writes, “God is love” (1 John 4:8).
-- 哲学家 Wes Morriston 等人批评这个回答，认为难题会在“神的本性”上重新出现。<br>
-  The philosopher Wes Morriston and others criticize this answer, arguing that the dilemma reappears at the level of God's nature.
-- 也有不信神的哲学家认为，道德可以不依靠神而成立；还有一些人，例如哲学家 Alexander Rosenberg，认为根本没有客观的道德真理。<br>
-  Some nontheist philosophers argue that morality can stand without God; others, such as the philosopher Alexander Rosenberg, argue that there are no objective moral truths at all.
+1547 年，天主教的特兰托会议说，人称义以前做的事，包括不信的人做的事，不都是罪。可是没有神的恩典，谁也不能靠自己的行为称义。照它的说法，称义是罪得赦免，人也被更新，成为义人。有人问：既然是善事，为什么还不够？<br>
+In 1547 the Catholic Council of Trent said that what people do before they are justified is not all sin. This covers what unbelievers do as well. Yet without God's grace no one can be justified by his own works. By the council's account, to be justified is to have one's sins forgiven and also to be made new and righteous. Some ask: if these deeds are good, why are they not enough?
 
-所以，“不信神的人能不能做好人”和“没有神的话，善恶的标准从哪里来”，是两个不同的问题。第一个问题，圣经的回答是能；第二个问题，哲学家至今还在讨论。“有神吗？可以从哪里开始想这个问题”一课讲到人心里的道德直觉这条路标。<br>
-So “Can people who don't believe in God be good?” and “Without God, where does the standard of right and wrong come from?” are different questions. To the first, the Bible answers yes; the second philosophers are still debating. The lesson on whether God exists discusses the moral sense within us as one signpost.
+长老会的《威斯敏斯特信条》说，心没有被神更新的人，包括不信的人，做的善事对自己和别人都有益处。可是这些事不出于信心，也不为神的荣耀，所以仍然是罪；不去做，罪更重。有人问：冒险救一个孩子，怎么能算罪？<br>
+The Westminster Confession, used by Presbyterians, speaks of people whose hearts God has not made new, and this includes unbelievers. It says that their good deeds are of use to themselves and to others. But these deeds do not come from faith or aim at God's glory, and so they are still sin; to leave them undone is a greater sin. Some ask: how can it be sin to risk one's life for a child?
 
-## 问题三：做一个好人够不够？ | Question 3: Is being a good person enough?
+## 标准从哪里来 | Where does the standard come from?
 
-耶稣讲过一个比喻：一个法利赛人在圣殿里祷告说：“神啊，我感谢你，我不像别人……我一个礼拜禁食两次，凡我所得的都捐上十分之一。”一个税吏“远远地站着，连举目望天也不敢，只捶着胸说：神啊，开恩可怜我这个罪人！”耶稣说：“这人回家去比那人倒算为义了”（路 18:11-14）。<br>
-Jesus told a parable: a Pharisee prayed in the temple, “God, I thank you that I am not like the rest of men ... I fast twice a week. I give tithes of all that I get.” A tax collector, “standing far away, wouldn't even lift up his eyes to heaven, but beat his breast, saying, ‘God, be merciful to me, a sinner!’” Jesus said, “This man went down to his house justified rather than the other” (Luke 18:11-14).
+国际人文主义组织在 2022 年说，道德是人本来就有的，因为生命会受苦，也能活得好，不需要人以外的来源。有些基督徒问：如果标准只从人来，对和错会跟着人的看法变吗？<br>
+In 2022 Humanists International said that morality belongs to being human, because living things can suffer and can flourish, and that it needs no source outside humanity. Some Christians ask: if the standard comes only from people, do right and wrong change when people change their minds?
 
-圣经说，和别人比，我们可能算是好人；可是在神面前，“世人都犯了罪，亏缺了神的荣耀”（罗 3:23）。耶稣也说：“你们若善待那善待你们的人，有什么可酬谢的呢？就是罪人也是这样行”（路 6:33）。<br>
-The Bible says that compared with others we may seem good, but before God, “all have sinned, and fall short of the glory of God” (Romans 3:23). Jesus also said, “If you do good to those who do good to you, what credit is that to you? For even sinners do the same” (Luke 6:33).
+基督徒也要回答一个问题：善是神随意规定的吗？哲学家奥尔斯顿说，不是，神自己就是善的标准。反对的人说，拿某一位作标准，仍然像是随意的。<br>
+Christians have a question to answer too: is good simply whatever God decides? The philosopher William Alston said no: God himself is the standard of goodness. Critics say that to take one particular being as the standard still looks arbitrary.
 
-保罗说得更重：“没有行善的，连一个也没有”（罗 3:12）。前面说过，保罗也承认外邦人会行律法上的事。罗马书 3 章讲的是人在神面前的光景：犹太人和希腊人“都在罪恶之下”（罗 3:9），没有人能靠行为在神面前称义（罗 3:20）。人能做善事，可是没有人的善事足以使他在神面前成为义人。<br>
-Paul puts it more strongly: “There is no one who does good, no, not so much as one” (Romans 3:12). As we saw, Paul also grants that Gentiles do things the law requires. Romans 3 is about where people stand before God: Jews and Greeks “are all under sin” (Romans 3:9), and no one can be justified before God by works (Romans 3:20). People can do good things, but no one's good deeds are enough to make that person righteous before God.
+## 好人够不够 | Is being good enough?
 
-所以，在神面前，比较谁更好并没有用。保罗说：“你们得救是本乎恩，也因着信；这并不是出于自己，乃是神所赐的；也不是出于行为，免得有人自夸”（弗 2:8-9）。行善是得救的结果：“我们原是他的工作，在基督耶稣里造成的，为要叫我们行善”（弗 2:10）。“恩典：为什么得救不能靠自己挣？”一课讲到恩典。<br>
-So before God, comparing who is better gets us nowhere. Paul writes, “By grace you have been saved through faith, and that not of yourselves; it is the gift of God, not of works, that no one would boast” (Ephesians 2:8-9). Good works are the fruit of salvation: “We are his workmanship, created in Christ Jesus for good works” (Ephesians 2:10). The lesson on grace discusses this further.
+耶稣讲过一个比喻。两个人在圣殿祷告。法利赛人看重守律法，他感谢神，因为自己不像别人那样坏。税吏是收税的人，他只求神可怜他这个罪人。耶稣说，被神算为义的是税吏（路 18:10-14）。<br>
+Jesus told a parable. Two men prayed in the temple: a Pharisee, who took great care to keep the law, and a tax collector. The Pharisee thanked God that he was not as bad as other people. The tax collector only asked God to have mercy on him, a sinner. Jesus said that it was the tax collector who was counted righteous by God (Luke 18:10-14).
+
+基督徒相信，人被神接纳是靠恩典，也借着信耶稣（弗 2:8），不靠比别人好。没有信的好人会怎样，基督徒的看法不一样。如果你总觉得自己不够好，这个比喻没有叫你先变好。<br>
+Christians believe that God accepts people by grace, through faith in Jesus (Ephesians 2:8), and that being better than others does not earn it. They differ on what happens to good people who did not believe. If you always feel that you are not good enough, this parable does not tell you to become better first.
+
+如果你想到一位已经去世的好人，谁也不能告诉你，他现在在哪里。<br>
+If you are thinking of a good person who has died, nobody can tell you where he or she is now.

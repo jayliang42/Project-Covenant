@@ -12,6 +12,7 @@ status: published
 review: checked
 art: wanderer-home
 steps: true
+figures: [{ id: vineyard-day, section: 3 }]
 scripture:
   - ref: 以弗所书 2:8-9
     refEn: Ephesians 2:8-9

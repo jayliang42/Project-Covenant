@@ -3,98 +3,115 @@ title:
   zh: "耶稣长什么样？"
   en: "What did Jesus look like?"
 summary:
-  zh: "四福音没有描写耶稣的长相。学者根据一世纪犹太人遗骨等推测他的样子，最早的画像是年轻无须的，后来各地常照自己的样子画耶稣。"
-  en: "The Gospels never describe Jesus' looks. Scholars estimate them from first-century remains; the earliest images show a beardless youth, and later Christians often painted him like themselves."
+  zh: "福音书没有描写耶稣的长相，现在也不知道有他在世时的画像。这一课看学者能说什么，最早的画像是什么样子，也看白皮肤的耶稣像从哪里来。"
+  en: "The Gospels do not describe Jesus, and no picture from his lifetime is known. This lesson looks at what scholars can say, at the earliest images, and at where pictures of a white Jesus come from."
 unit: history
 order: 9
 minutes: 6
 status: published
 review: checked
 art: john-signs
+steps: true
 scripture:
-  - ref: 以赛亚书 53:2
-    refEn: Isaiah 53:2
+  - ref: 约翰福音 4:9
+    refEn: John 4:9
     text:
-      zh: "他在耶和华面前生长如嫩芽，像根出于干地。他无佳形美容；我们看见他的时候，也无美貌使我们羡慕他。"
-      en: "For he grew up before him as a tender plant, and as a root out of dry ground. He has no good looks or majesty. When we see him, there is no beauty that we should desire him."
-  - ref: 彼得前书 1:8
-    refEn: 1 Peter 1:8
-    text:
-      zh: "你们虽然没有见过他，却是爱他；如今虽不得看见，却因信他就有说不出来、满有荣光的大喜乐；"
-      en: "whom, not having known, you love. In him, though now you don’t see him, yet believing, you rejoice greatly with joy that is unspeakable and full of glory,"
+      zh: "撒马利亚的妇人对他说：“你既是犹太人，怎么向我一个撒马利亚妇人要水喝呢？”原来犹太人和撒马利亚人没有来往。"
+      en: "The Samaritan woman therefore said to him, “How is it that you, being a Jew, ask for a drink from me, a Samaritan woman?” (For Jews have no dealings with Samaritans.)"
 reflect:
-  - { zh: "你心里的耶稣是什么样子？这个印象是从哪里来的？", en: "How do you picture Jesus? Where did that picture come from?" }
-  - { zh: "福音书没有记下耶稣的长相，却记下了他说的话和做的事。这对你读福音书有什么提醒？", en: "The Gospels do not record Jesus' appearance, yet they record his words and deeds. What does this suggest about how you read them?" }
+  - { zh: "说到耶稣，你心里先出现什么样子？这个样子是从哪里来的？", en: "When you think of Jesus, what do you see first? Where does that picture come from?" }
+  - { zh: "如果你从小看到的耶稣像，长得和你完全不同，或者很像你，这会影响你怎样看他吗？", en: "If every picture of Jesus you saw as a child looked nothing like you, or very much like you, would that affect how you see him?" }
 check:
-  - q: { zh: "四福音有没有描写耶稣的长相？", en: "Do the four Gospels describe Jesus' appearance?" }
+  - q: { zh: "犹大带人来抓耶稣，约好用亲嘴作暗号（可 14:44）。从这个暗号可以推出什么？", en: "When Judas brought men to seize Jesus, they agreed on a kiss as the sign (Mark 14:44). What can we infer from this sign?" }
+    section: 1
     options:
-      - { zh: "没有，只提到他衣裳的䍁子这类细节", en: "No; they mention only details such as the fringe of his garment" }
-      - { zh: "有，详细写了他的身高、发色和相貌", en: "Yes, they give his height, hair colour and features" }
-      - { zh: "有，说他是金发蓝眼、个子很高", en: "Yes, they say he was tall with fair hair and blue eyes" }
+      - { zh: "他们需要有人指出哪一个是耶稣", en: "The men needed someone to point Jesus out" }
+      - { zh: "耶稣长得和他的门徒一模一样", en: "Jesus looked exactly like his disciples" }
+      - { zh: "耶稣那天晚上把自己的脸遮住了", en: "Jesus had covered his face that night" }
     answer: 0
-    explain: { zh: "四福音没有描写耶稣的外貌，只提到人摸他衣裳的䍁子（太 14:36；路 8:44）。", en: "The Gospels do not describe Jesus' looks; they mention people touching the fringe of his garment (Matthew 14:36; Luke 8:44)." }
-  - q: { zh: "最早的耶稣画像大多是什么样子？", en: "What did the earliest images of Jesus mostly look like?" }
+    explain: { zh: "来的人要靠暗号才知道该抓谁。原因可能是他的样子不特别，也可能是天黑，或者他们从来没有见过他。经文没有说明。", en: "The men needed a sign to know whom to seize. Perhaps he did not stand out, perhaps it was too dark, or perhaps they had never seen him. The text does not say." }
+  - q: { zh: "2001 年，尼夫用当地找到的一个头骨，做了一个加利利人的像。这个人像能让我们看到什么？", en: "In 2001 Richard Neave made a model of a Galilean man, working from a skull found in the region. What can this model show us?" }
+    section: 2
     options:
-      - { zh: "年轻、没有胡子", en: "A young man without a beard" }
-      - { zh: "长胡子的老人", en: "An old man with a long beard" }
-      - { zh: "戴王冠的君王", en: "A king wearing a crown" }
-    answer: 0
-    explain: { zh: "罗马地下墓穴里早期的画像，大多把耶稣画成没有胡子的年轻人；到了 6 世纪，有胡子的样子在东方成为通常的画法，西方则两种画法都有。", en: "Early images in the Roman catacombs mostly show Jesus as a young man without a beard; by the sixth century the bearded image was usual in the East, while the West used both types." }
-  - q: { zh: "以赛亚书 53:2 怎样描写受苦的仆人的外貌？", en: "How does Isaiah 53:2 describe the suffering servant's appearance?" }
+      - { zh: "耶稣本人的脸，误差不会很大", en: "The face of Jesus himself, with little error" }
+      - { zh: "那一带的一个人可能长什么样", en: "What a man of that region may have looked like" }
+      - { zh: "耶稣的门徒彼得的脸是什么样", en: "What the face of his disciple Peter was like" }
+    answer: 1
+    explain: { zh: "头骨是另一个人的。尼夫自己也没有说这是耶稣的脸，他想让人记得耶稣是那个时代、那个地方的人。", en: "The skull belonged to somebody else. Neave did not claim that this was the face of Jesus. It was meant to remind people that Jesus was a man of his time and place." }
+  - q: { zh: "1957 年有人问：世上多数人不是白人，神为什么让耶稣是白人？回答以前，为什么要先查一查“耶稣是白人”这一点？", en: "In 1957 someone asked why God had made Jesus white, when most people in the world are not white. Before answering, why should one first check the point that Jesus was white?" }
+    section: 5
     options:
-      - { zh: "无佳形美容，也无美貌使人羡慕", en: "No form or majesty, no beauty that we should desire him" }
-      - { zh: "脸面明亮如日头，衣裳洁白如光", en: "A face shining like the sun and clothes white as light" }
-      - { zh: "头与发皆白，如白羊毛，如雪", en: "Head and hair white as wool, like snow" }
+      - { zh: "这一点没有根据，却被当成了事实", en: "It was taken as a fact, but no evidence supports it" }
+      - { zh: "圣经不准人谈论耶稣是什么肤色", en: "The Bible forbids people to speak about his color" }
+      - { zh: "历史上从来没有过耶稣这样一个人", en: "No such person as Jesus ever lived in history" }
     answer: 0
-    explain: { zh: "以赛亚书说那位受苦的仆人“无佳形美容；我们看见他的时候，也无美貌使我们羡慕他”（赛 53:2）。另外两项出自登山变像（太 17:2）和启示录（启 1:14）。", en: "Isaiah says the suffering servant had no form or majesty, no beauty that we should desire him (Isaiah 53:2). The other two options come from the transfiguration (Matthew 17:2) and from Revelation 1:14." }
+    explain: { zh: "没有资料说耶稣是白人。他是加利利的犹太人，学者认为他多半是棕色眼睛、棕色皮肤。", en: "No source says that Jesus was white. He was a Jew from Galilee, and scholars think that he most likely had brown eyes and brown skin." }
 sources:
-  - label: { zh: "德尔图良《论基督的肉身》（英译，New Advent）", en: "Tertullian, On the Flesh of Christ (English translation, New Advent)" }
-    url: "https://www.newadvent.org/fathers/0315.htm"
+  - label: { zh: "耶稣究竟长什么样？（Joan Taylor，伦敦国王学院；BBC，2015）", en: "What did Jesus really look like? (Joan Taylor, King's College London; BBC, 2015)" }
+    url: "https://www.bbc.com/news/magazine-35120965"
+    kind: reference
+    supports: { zh: "短发、短胡子、及膝的短袍；尼夫用当地的头骨做的加利利人像，他没有说这是耶稣的脸；像宙斯的长发耶稣；杜拉欧罗普斯的早期画像", en: "Short hair, a short beard, a knee-length tunic; Neave's model of a Galilean man from a skull of the region, which he did not claim to be the face of Jesus; the long-haired Jesus modelled on Zeus; the early paintings from Dura-Europos" }
+  - label: { zh: "耶稣怎样变得像欧洲白人（Anna Swartwood House，南卡罗来纳大学，2020）", en: "The long history of how Jesus came to resemble a white European (Anna Swartwood House, University of South Carolina, 2020)" }
+    url: "https://sc.edu/uofsc/posts/2020/07/conversation_white_jesus.php"
+    kind: reference
+    supports: { zh: "没有在世时的画像；多半是棕色眼睛和皮肤；萨尔曼 1940 年的画；埃塞俄比亚和印度样貌的耶稣像；殖民地里白人耶稣像巩固了等级", en: "No images from his lifetime; probably brown eyes and skin; Sallman's picture of 1940; images with Ethiopian and Indian features; in colonies a white Jesus reinforced a caste system" }
+  - label: { zh: "基督医治瘫子的壁画（纽约大学古代世界研究所，耶鲁大学美术馆藏）", en: "Wall Painting of Christ Healing the Paralytic (Institute for the Study of the Ancient World, NYU; Yale University Art Gallery)" }
+    url: "https://isaw.nyu.edu/exhibitions/edge-of-empires/highlights/christ-healing-paralytic"
+    kind: reference
+    supports: { zh: "杜拉欧罗普斯，约 232 年；可以看图", en: "Dura-Europos, about 232; with a photograph" }
+  - label: { zh: "耶鲁美术馆的壁画（耶鲁新闻，2016）", en: "Paintings at the Yale Art Gallery (Yale News, 2016)" }
+    url: "https://news.yale.edu/2016/02/12/yale-art-gallery-painting-might-be-oldest-known-image-virgin-mary"
+    kind: reference
+    supports: { zh: "壁画约在 240 年，其中有已知最早的几幅耶稣像", en: "The paintings date to about 240 and include some of the earliest known depictions of Jesus" }
+  - label: { zh: "基督教人物绢画，敦煌（大英博物馆，Google 艺术与文化）", en: "A Christian figure, silk painting from Dunhuang (British Museum, on Google Arts & Culture)" }
+    url: "https://artsandculture.google.com/asset/-QGWZfdPB41FAA"
+    kind: reference
+    supports: { zh: "九世纪；头饰上有十字架；手势和菩萨画像相同", en: "Ninth century; a cross in the headdress; the hand held as in paintings of bodhisattvas" }
+  - label: { zh: "画耶稣的人（The Conversation，2019）", en: "The man who painted Jesus (The Conversation, 2019)" }
+    url: "https://theconversation.com/the-man-who-painted-jesus-116253"
+    supports: { zh: "萨尔曼的《基督头像》卖出约五亿份", en: "Sallman's Head of Christ went on to sell some 500 million copies" }
+  - label: { zh: "马丁·路德·金“生活建议”专栏，1957 年 10 月（斯坦福大学金研究所）", en: "Martin Luther King, Jr., “Advice for Living”, October 1957 (King Institute, Stanford University)" }
+    url: "https://kinginstitute.stanford.edu/king-papers/documents/advice-living-2"
     kind: primary
-    supports: { zh: "第 15 章把以赛亚书 53 章“无佳形美容”用在基督身上", en: "Chapter 15 applies Isaiah 53, “no form nor comeliness,” to Christ" }
-  - label: { zh: "耶稣的种族和外貌（维基百科）", en: "Race and appearance of Jesus (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Race_and_appearance_of_Jesus"
-  - label: { zh: "耶稣的形象（维基百科）", en: "Depiction of Jesus (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Depiction_of_Jesus"
-    supports: { zh: "有胡子的画法 6 世纪在东方成为通常的画法，西方有几百年两种画法并存", en: "The bearded type was usual in the East by the sixth century; the West used both types for several centuries" }
+    supports: { zh: "读者的问题和金的回答；注释记着另一位读者的追问，金没有回答", en: "The reader's question and King's answer; the note records the follow-up question of another reader, to which King did not reply" }
+  - label: { zh: "《威斯敏斯特大要理问答》第 109 问（正统长老会）", en: "Westminster Larger Catechism, question 109 (Orthodox Presbyterian Church)" }
+    url: "https://opc.org/lc.html"
+    kind: primary
+    supports: { zh: "不可制作三位一体的神任何一位的像", en: "Forbids making any representation of any of the three persons of God" }
 ---
 
 ## 福音书没有写 | The Gospels do not say
 
-四福音写了耶稣在哪里出生、说了什么话、做了什么事、怎样死、怎样复活，却没有描写他的长相。福音书里和他的外表有关的细节很少，例如有人求“摸他的衣裳䍁子”（太 14:36）。律法吩咐以色列人“世世代代在衣服边上做䍁子”（民 15:38），耶稣也照着犹太人的习惯穿衣。<br>
-The Gospels tell where Jesus was born, what he said and did, how he died, and how he rose, yet they never describe his appearance. They give very few details about how he looked; for example, people begged “that they might just touch the fringe of his garment” (Matthew 14:36). The law told Israel to “make themselves fringes on the borders of their garments throughout their generations” (Numbers 15:38), and Jesus dressed as a Jew of his time.
+福音书讲耶稣说了什么、做了什么，没有讲他的身高、脸和头发。一位撒马利亚妇人听他开口要水，就知道他是犹太人（约 4:9）。他被抓的那天晚上，犹大用亲嘴作暗号，让来的人知道是哪一个（可 14:44）。<br>
+The Gospels tell what Jesus said and did. They do not describe his height, his face or his hair. A Samaritan woman whom he asked for water knew that he was a Jew (John 4:9). On the night he was seized, Judas used a kiss to show the men which one he was (Mark 14:44).
 
-在登山变像的时候，耶稣“脸面明亮如日头，衣裳洁白如光”（太 17:2）。启示录里约翰看见的人子“头与发皆白，如白羊毛，如雪”（启 1:14）。一般认为，这两处讲的是耶稣荣耀的样子，不是他在地上平常的长相。<br>
-At the transfiguration Jesus' “face shone like the sun, and his garments became as white as the light” (Matthew 17:2). In Revelation, John saw the Son of Man, whose “head and his hair were white as white wool, like snow” (Revelation 1:14). These passages are usually read as describing Jesus in glory, apart from his ordinary earthly appearance.
+## 学者能说什么 | What scholars can say
 
-## 以赛亚书 53 章 | Isaiah 53
+现在不知道有他在世时的画像。艺术史学者豪斯（Anna Swartwood House）说，他多半和当时加利利的犹太人一样，有棕色的眼睛和皮肤。<br>
+No picture from his lifetime is known. The art historian Anna Swartwood House says that he likely had the brown eyes and skin of other Jews from Galilee.
 
-以赛亚书说那位受苦的仆人“无佳形美容；我们看见他的时候，也无美貌使我们羡慕他”（赛 53:2）。早期的教父游斯丁、德尔图良等人把这节经文用在耶稣身上，也有人把它当作对耶稣外貌的描写。另一些读者认为，这节经文讲的是仆人受苦、被人厌弃的样子，不能拿来推算耶稣的长相。<br>
-Isaiah says the suffering servant “has no good looks or majesty. When we see him, there is no beauty that we should desire him” (Isaiah 53:2). Early writers such as Justin Martyr and Tertullian applied this verse to Jesus, and some have taken it as a description of his physical appearance. Other readers take the verse as describing the servant's suffering and rejection, which cannot be used to reconstruct Jesus' looks.
+历史学者泰勒（Joan Taylor）推想他头发不长，可能有短胡子，穿到膝盖的短袍。2001 年，尼夫（Richard Neave）用那一带找到的一个头骨，做了一个加利利人的像。<br>
+The historian Joan Taylor thinks that his hair was not long, that he may have had a short beard, and that he wore a tunic to the knees. In 2001 Richard Neave made a model of a Galilean man, working from a skull found in the region.
 
-## 学者的推测 | What scholars estimate
+## 最早的画像 | The earliest pictures
 
-学者根据一世纪犹太地区的遗骨研究，推测那时犹太男子平均身高大约 1.65 米，头发是棕色或黑色，皮肤是橄榄色或棕色，眼睛是棕色。学者琼·泰勒认为，耶稣大概也是这样。有学者推测他留短发和胡子，身材像加利利乡下做工的人一样精瘦。<br>
-From studies of first-century Judean skeletal remains, scholars estimate that Judean men averaged about 1.65 metres (5 feet 5 inches) in height, with brown or black hair, olive-brown skin, and brown eyes. The scholar Joan Taylor concludes that Jesus probably looked much the same. Some scholars suggest he had short hair and a beard and the lean build of a rural Galilean labourer.
+现在知道的最早的画像里，有几幅画在今天叙利亚的杜拉欧罗普斯，时间在 232 到 240 年前后，离耶稣约二百年。画里的他是短头发，没有胡子。后来的人把他画成天上的君王，长头发和大胡子像希腊的神宙斯。今天常见的样子就是这样来的。<br>
+Some of the earliest known were painted at Dura-Europos, in today's Syria, around 232 to 240, about two hundred years after Jesus. He has short hair and no beard. Later artists painted him as king of heaven, with long hair and a full beard like the Greek god Zeus. The look we know today comes from there.
 
-2001 年，一部纪录片请法医专家理查德·尼夫根据一个一世纪犹太人的头骨，复原了一张脸。泰勒认为这样的复原“相当带有推测性”。这些研究只能告诉我们当时一般人的样子，无法还原耶稣本人的相貌。<br>
-In 2001 a documentary had the forensic specialist Richard Neave reconstruct a face from a first-century Jewish skull. Taylor called such reconstructions “quite speculative.” Studies like these can show what ordinary people of the time looked like; they cannot recover Jesus' own face.
+各地的人也常照自己的样子画他，例如埃塞俄比亚和印度。敦煌有一幅九世纪的绢画，画着一位基督教人物，头饰上有十字架，手势和菩萨画像一样。他是不是耶稣，还不能确定。<br>
+People in many places have also painted him like themselves, in Ethiopia and India for example. From Dunhuang in China comes a ninth-century painting on silk of a Christian figure with a cross in his headdress, his hand held as in paintings of bodhisattvas. Whether he is Jesus is not certain.
 
-## 画里的耶稣 | Jesus in art
+## 白皮肤的耶稣 | The white Jesus
 
-现存最早的基督教艺术，出现在 2 世纪末到 4 世纪初罗马的地下墓穴里。早期最常见的画面是好牧人，一个没有胡子的年轻人在聚集羊群，当时大概不被看作耶稣本人的肖像。早期的耶稣像大多没有胡子；到了 6 世纪，东方教会通常把他画成有胡子的样子；西方教会在此后几百年里，两种画法都用。<br>
-The earliest surviving Christian art comes from Roman catacombs of the late second to early fourth centuries. The most common early image was the Good Shepherd, a beardless youth gathering sheep, which was probably not understood as a portrait of the historical Jesus at the time. Early images of Jesus mostly show him without a beard; by the sixth century painters in the East usually gave him a beard, while painters in the West went on using both types for several hundred years.
+1940 年，美国人萨尔曼（Warner Sallman）画了一幅浅色头发、浅色眼睛的耶稣，后来卖出约五亿份。这样的画没有历史根据，也伤过人。豪斯写道，在拉丁美洲的殖民地，白皮肤的耶稣像巩固了一种等级，肤色深的人在下面。<br>
+In 1940 the American Warner Sallman painted a Jesus with light hair and light eyes, and about 500 million copies were later sold. Such pictures have no basis in history, and they have done harm. House writes that in colonial Latin America images of a white Jesus reinforced a system of rank, with darker-skinned people below.
 
-后来，中国、中亚和其他地方的传统，常常把耶稣画成当地人的样子。敦煌莫高窟有一幅 9 世纪东方教会的画。埃塞俄比亚教会也把耶稣和圣经人物画成埃塞俄比亚人的样子。<br>
-Later, traditions in China, Central Asia, and elsewhere often painted Jesus with the appearance of the local people. A ninth-century Church of the East painting survives from the Mogao caves at Dunhuang. The Ethiopian church likewise depicts Jesus and other biblical figures with the Ethiopian appearance of its members.
+## 金怎样回答 | How King answered
 
-## 认识他，不靠外貌 | Knowing him apart from his looks
+1957 年，有人问马丁·路德·金：世上多数人不是白人，神为什么让耶稣是白人？金说，肤色没有什么要紧，耶稣重要，在于他对神的独特意识，也在于他愿意让自己的意思顺服神的意思。耶稣的皮肤如果是黑的，他不会更重要；他的皮肤是白的，他也没有因此不重要。看来金也把耶稣当作白人。另一位读者写信问，他这样认定有什么根据。金没有回答。<br>
+In 1957 someone asked Martin Luther King, Jr. why God had made Jesus white, when most people in the world are not white. King said that skin color is of little or no consequence, and that Jesus was significant for his unique awareness of God and his willingness to surrender his will to God's will. Jesus would not have been more significant if his skin had been black, and he was not less significant because it was white. So King, it seems, also took Jesus to be white. Another reader wrote to ask what basis he had for this. King did not reply.
 
-神对撒母耳说：“人是看外貌；耶和华是看内心”（撒上 16:7）。彼得写信给从来没有见过耶稣的人：“你们虽然没有见过他，却是爱他”（彼前 1:8）。耶稣对多马说：“那没有看见就信的有福了”（约 20:29）。<br>
-God told Samuel, “man looks at the outward appearance, but Yahweh looks at the heart” (1 Samuel 16:7). Peter wrote to people who had never seen Jesus, “whom, not having known, you love” (1 Peter 1:8). Jesus told Thomas, “Blessed are those who have not seen, and have believed” (John 20:29).
+## 没有一幅是他的样子 | No picture is his likeness
 
-启示录看见将来有“从各国、各族、各民、各方来的”人站在羔羊面前（启 7:9）。各地的人照自己的样子画耶稣，也表达了一个盼望：他是为所有的人来的。<br>
-Revelation sees a multitude “out of every nation and of all tribes, peoples, and languages” standing before the Lamb (Revelation 7:9). When people everywhere paint Jesus in their own likeness, they also express a hope that he came for everyone.
-
-“耶稣是谁：一个历史人物，还是更多？”一课讲历史上的耶稣，“福音最早来到中国：从唐朝景教到利玛窦（635–1807）”一课讲东方教会来到中国的历史。<br>
-The lesson on who Jesus is as a historical figure looks at the historical Jesus, and the lesson on the gospel's first arrival in China tells how the Church of the East reached China.
+所以，看到一幅耶稣像，可以问：这是谁画的，为什么这样画？有的教会不画耶稣，许多教会画。许多基督徒说，耶稣是为所有的人来的，所以各地的人都可以画他。可是没有哪一幅能说“这就是他”，也没有哪一种肤色的人因此离神更近。<br>
+So when you see a picture of Jesus, you can ask who painted it, and why in this way. Some churches make no pictures of Jesus, and many do. Many Christians say that Jesus came for all people, so people everywhere may paint him. But no picture can claim to be his likeness, and no picture brings people of one skin color nearer to God.

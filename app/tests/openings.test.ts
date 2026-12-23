@@ -10,7 +10,7 @@ const both = arts.flatMap((a) => [{ id: `${a.id} wide`, art: a.wide, box: WIDE }
 const count = (art: string, what: RegExp) => [...art.matchAll(what)].length;
 
 test('the opening pictures belong to lessons that exist', () => {
-  assert.equal(OPENING_IDS.length, 193);
+  assert.equal(OPENING_IDS.length, 251);
   for (const id of OPENING_IDS) assert.ok(existsSync(new URL(`../src/content/lessons/${id}.md`, import.meta.url)), id);
   assert.ok(hasOpening('curious/52-hagar'));
   for (const id of ['curious/no-such-lesson', '52-hagar', 'toString', '']) assert.equal(hasOpening(id), false, id);
@@ -47,10 +47,34 @@ test('the counts agree with Genesis 18:24-32 and 24:10', () => {
 
 test('the pictures from Joseph on are smaller, and their counts agree with the text', () => {
   const later = arts.slice(arts.findIndex((a) => a.id === 'curious/29-joseph'));
-  assert.equal(later.length, 183);
+  assert.equal(later.length, 241);
   for (const a of later) assert.ok(a.wide.length + a.tall.length < 100_000, `${a.id}: ${a.wide.length + a.tall.length}`);
   // Matthew 10:29: two sparrows for one coin.
   for (const { id, art } of both) if (id.includes('63-does-god-care')) assert.equal(count(art, /data-c="sparrow"/g), 2, id);
+  // Matthew 10:29: "Not one of them falls": here there is one sparrow, on a roof.
+  for (const { id, art } of both) if (id.includes('16-hell-and-judgment')) assert.equal(count(art, /data-c="sparrow"/g), 1, id);
+  // Genesis 18:22 and 19:1: two of the three visitors go on to Sodom, and Abraham still stands there.
+  for (const { id, art } of both) if (id.includes('44-those-who-never-heard')) assert.equal(count(art, /data-c="goes"/g), 2, id);
+  // John 21:2: seven disciples are in the boat.
+  for (const { id, art } of both) if (id.includes('39-the-unforgivable-sin')) assert.equal(count(art, /data-c="fisher"/g), 7, id);
+  // John 20:24-25: Thomas and the other disciples. Without Judas and Thomas ten of the twelve are left.
+  for (const { id, art } of both) if (id.includes('27-can-miracles')) assert.deepEqual([count(art, /data-c="disciple"/g), count(art, /data-c="thomas"/g)], [10, 1], id);
+  // Galatians 1:18-19: Paul stays with Peter, and of the other apostles he sees only James.
+  for (const { id, art } of both) if (id.includes('53-did-jesus-exist')) assert.deepEqual([count(art, /data-c="talks"/g), count(art, /data-c="james"/g)], [2, 1], id);
+  // John 11:19: Martha and Mary, with their friends round them.
+  for (const { id, art } of both) if (id.includes('25-what-happens-after')) assert.equal(count(art, /data-c="sister"/g), 2, id);
+  // Leviticus 5:7: two turtledoves or two young pigeons. Numbers 27:1: five daughters of Zelophehad. 1 Samuel 1:4: Peninnah has sons and daughters, so at least four children eat.
+  for (const { id, art } of both) if (id.includes('38-why-animal')) assert.equal(count(art, /data-c="dove"/g), 2, id);
+  for (const { id, art } of both) if (id.includes('64-how-does-the-bible-see')) assert.equal(count(art, /data-c="sister"/g), 5, id);
+  for (const { id, art } of both) if (id.includes('47-polygamy')) assert.equal(count(art, /data-c="child"/g), 4, id);
+  // Acts 15:39-40: Barnabas and Mark go by sea, Paul and Silas by land. Matthew 11:29: the yoke is for two animals, and two graze beside it.
+  for (const { id, art } of both) if (id.includes('26-why-so-many')) assert.deepEqual([count(art, /data-c="by-sea"/g), count(art, /data-c="by-land"/g)], [2, 2], id);
+  for (const { id, art } of both) if (id.includes('18-will-i-lose')) assert.equal(count(art, /data-c="ox"/g), 2, id);
+  // Acts 2:5-11: visitors from many lands; the wide and the tall picture show the same seven.
+  for (const { id, art } of both) if (id.includes('24-is-christianity-western')) assert.equal(count(art, /data-c="visitor"/g), 7, id);
+  // Matthew 28:16: the eleven disciples; two of them stand apart. The lesson on ancient books sets four books side by side.
+  for (const { id, art } of both) if (id.includes('09-did-jesus-rise')) assert.equal(count(art, /data-c="eleven"/g), 11, id);
+  for (const { id, art } of both) if (id.includes('20-the-bible-and-other')) assert.equal(count(art, /data-c="book"/g), 4, id);
   // Joshua 4:3: twelve stones.
   for (const { id, art } of both) if (id.includes('159-joshua')) assert.equal(count(art, /data-c="stone"/g), 12, id);
   for (const { id, art } of both) {

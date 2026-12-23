@@ -3,82 +3,102 @@ title:
   zh: "神既然能医治，为什么没有医好每一个人？"
   en: "If God can heal, why doesn't he heal everyone?"
 summary:
-  zh: "耶稣医好许多人，可是许多信徒迫切祷告，病还是没好。圣经里也有没被医好的人，连保罗的同工也是。圣经怎样讲医治、软弱和将来的盼望。"
-  en: "Jesus healed many, yet many believers pray hard and the illness remains. Scripture records people not healed, even Paul's co-workers. What the Bible says about healing, weakness and future hope."
+  zh: "福音书说耶稣医好过许多病人。今天有人求了很久，病还在。这一课看经文怎样讲医治和信心，也说明哪些事基督徒不知道。"
+  en: "The Gospels say that Jesus healed many sick people. Today some people pray for a long time and are still ill. This lesson looks at what the texts say about healing and faith, and at what Christians do not know."
 unit: hard-questions
 order: 23
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: jars-of-clay
+steps: true
 scripture:
-  - ref: 哥林多后书 12:9
-    refEn: 2 Corinthians 12:9
+  - ref: 约翰福音 5:5-6
+    refEn: John 5:5-6
     text:
-      zh: "他对我说：“我的恩典够你用的，因为我的能力是在人的软弱上显得完全。”所以，我更喜欢夸自己的软弱，好叫基督的能力覆庇我。"
-      en: "He has said to me, “My grace is sufficient for you, for my power is made perfect in weakness.” Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me."
-  - ref: 启示录 21:4
-    refEn: Revelation 21:4
+      zh: "在那里有一个人，病了三十八年。耶稣看见他躺着，知道他病了许久，就问他说：“你要痊愈吗？”"
+      en: "A certain man was there who had been sick for thirty-eight years. When Jesus saw him lying there, and knew that he had been sick for a long time, he asked him, “Do you want to be made well?”"
+  - ref: 罗马书 8:23
+    refEn: Romans 8:23
     text:
-      zh: "神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛，因为以前的事都过去了。”"
-      en: "He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more. The first things have passed away.”"
+      zh: "不但如此，就是我们这有圣灵初结果子的，也是自己心里叹息，等候得着儿子的名分，乃是我们的身体得赎。"
+      en: "Not only so, but ourselves also, who have the first fruits of the Spirit, even we ourselves groan within ourselves, waiting for adoption, the redemption of our body."
 reflect:
-  - { zh: "你认识的人里，有没有很多人为他祷告、却没有得医治的？那件事让你怎样看神？", en: "Do you know someone many prayed for who was not healed? What did that do to the way you see God?" }
-  - { zh: "保罗三次求主挪去那根刺，神的回答是“我的恩典够你用的”。这样的回答对你有什么意义？", en: "Paul asked three times for the thorn to be removed, and God answered, “My grace is sufficient for you.” What does an answer like that mean to you?" }
+  - { zh: "你或者你认识的人，有没有求过医治？后来怎样？不想说也可以。", en: "Have you, or someone you know, prayed for healing? What happened? You need not say." }
+  - { zh: "生病的时候，别人说的哪句话让你好受一些？哪句话让你更难受？", en: "When you were ill, which words from others helped? Which words made it worse?" }
 check:
-  - q: { zh: "保罗三次求主挪去身上的刺，主怎样回答？", en: "When Paul asked three times for the thorn to be removed, how did the Lord answer?" }
+  - q: { zh: "在毕士大池边，耶稣医好了一个病了三十八年的人。约翰福音 5:13 怎样讲这个人？", en: "At the pool of Bethesda Jesus healed a man who had been ill for thirty-eight years. What does John 5:13 say about this man?" }
+    section: 1
     options:
-      - { zh: "我的恩典够你用的", en: "My grace is sufficient for you" }
-      - { zh: "你的信心还不够", en: "Your faith is too small" }
-      - { zh: "这是你犯罪的结果", en: "This is your sin's result" }
-    answer: 0
-    explain: { zh: "保罗三次求主挪去那根刺，主说：我的恩典够你用的，因为我的能力是在人的软弱上显得完全（林后 12:8-9）。连保罗这样的使徒，也没有得到他所求的。", en: "Paul asked three times for the thorn to go. The Lord said his grace was sufficient, his power made perfect in weakness (2 Corinthians 12:8-9). Even an apostle did not receive what he asked for." }
-  - q: { zh: "门徒问生来瞎眼的人是谁犯了罪，耶稣怎样回答？", en: "When the disciples asked who sinned that a man was born blind, how did Jesus answer?" }
+      - { zh: "他一直相信自己那天会好", en: "He had always believed he would be healed" }
+      - { zh: "他不知道医好他的人是谁", en: "He did not know who had healed him" }
+      - { zh: "他比别的病人祷告得更久", en: "He had prayed longer than the others" }
+    answer: 1
+    explain: { zh: "约翰写道，那医好的人不知道是谁（约 5:13）。经文没有说他先有了信心，也没有说为什么是他。后来耶稣对他说：“不要再犯罪，恐怕你遭遇的更加利害”（约 5:14）。这句话不容易读，可是经文没有说他从前的病是惩罚。", en: "John writes that the man who was healed did not know who it was (John 5:13). The text does not say that he had faith first, and it does not say why it was he. Later Jesus told him, “Sin no more, so that nothing worse happens to you” (John 5:14). This is hard to read, but the text does not say that his illness had been a punishment." }
+  - q: { zh: "有人对一位病人说：“你没有好，是因为信得不够。”下面哪一句合乎福音书的记载？", en: "Someone tells a sick person, “You are not well because you do not believe enough.” Which statement fits the Gospels?" }
+    section: 2
     options:
-      - { zh: "要在他身上显出神的作为", en: "So God's works might be shown in him" }
-      - { zh: "是他父母犯了罪，报应在他身上", en: "His parents' sin was punished in him" }
-      - { zh: "是他自己在母腹中犯了罪", en: "He sinned in the womb" }
-    answer: 0
-    explain: { zh: "门徒问这人生来瞎眼是谁犯了罪。耶稣说，也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来（约 9:2-3）。疾病不一定是某个人犯罪的结果。", en: "The disciples asked whose sin caused the man's blindness. Jesus said neither his nor his parents', but that God's works might be revealed in him (John 9:2-3). Illness is not necessarily the result of someone's sin." }
-  - q: { zh: "保罗离开米利都的时候，哪一位同工还病着？", en: "Which co-worker was still ill when Paul left Miletus?" }
+      - { zh: "耶稣医好的人，都先有很大的信心", en: "All whom Jesus healed had great faith first" }
+      - { zh: "福音书里的医治，从来不提到信心", en: "Healing in the Gospels never has to do with faith" }
+      - { zh: "耶稣没有这样责备来求他的病人", en: "Jesus did not say this to the sick who came to him" }
+    answer: 2
+    explain: { zh: "耶稣称赞过一个女人的信（可 5:34），也医好过还不认识他的人（约 5:13）。福音书没有记他对来求的病人说：“你信得不够，所以不医你。”", en: "Jesus praised one woman's faith (Mark 5:34), and he also healed a man who did not yet know him (John 5:13). The Gospels record no case where he told a sick person who came to him, “You do not believe enough, so I will not heal you.”" }
+  - q: { zh: "保罗的同工提摩太屡次患病。保罗在提摩太前书 5:23 写信劝他做什么？", en: "Timothy, who worked with Paul, was often ill. What does Paul advise him to do in 1 Timothy 5:23?" }
+    section: 3
     options:
-      - { zh: "特罗非摩，留在米利都", en: "Trophimus, left sick at Miletus" }
-      - { zh: "路加，留在罗马城里", en: "Luke, left sick at Rome" }
-      - { zh: "西拉，留在腓立比城", en: "Silas, left sick at Philippi" }
+      - { zh: "用一点酒，帮助他的胃", en: "Take a little wine for his stomach" }
+      - { zh: "多多禁食，直到病好", en: "Fast often until he is well" }
+      - { zh: "找出自己隐藏的罪", en: "Look for some hidden sin of his" }
     answer: 0
-    explain: { zh: "保罗说：“特罗非摩病了，我就留他在米利都”（提后 4:20）。他也劝提摩太因为“胃口不清，屡次患病”，可以稍微用点酒（提前 5:23）。这一课用这些例子说明，圣经里也有没有马上得医治的人。", en: "Paul writes that he left Trophimus sick at Miletus (2 Timothy 4:20), and he advised Timothy to take a little wine for his stomach and frequent illnesses (1 Timothy 5:23). The lesson uses these to show that the Bible also records people who were not healed at once." }
+    explain: { zh: "保罗劝他稍微用点酒，因为他胃口不清（提前 5:23）。保罗用一个日常的办法帮助他，没有说他信心小，也没有说他犯了罪。", en: "Paul tells him to use a little wine because of his stomach (1 Timothy 5:23). He offers an everyday remedy, and he does not say that Timothy lacks faith or has sinned." }
+sources:
+  - label: { zh: "雅各书 5:15 翻译注释（联合圣经公会，TIPs）", en: "Translation commentary on James 5:15 (United Bible Societies, TIPs)" }
+    url: "https://tips.translation.bible/story/translation-commentary-on-james-515/"
+    kind: reference
+    supports: { zh: "这里的信心是长老的信心，不是病人的信心；“叫他起来”很可能指病人从床上起来，恢复健康，不指将来的复活", en: "Faith here is the faith of the elders, not of the sick person; “raise him up” most likely means raising the sick person from the bed to health, and cannot mean the resurrection" }
+  - label: { zh: "我们怎样看神的医治（神召会 Influence 杂志）", en: "What We Believe About Divine Healing (Influence, Assemblies of God)" }
+    url: "https://influencemagazine.com/en/Practice/What-We-Believe-About-Divine-Healing"
+    kind: reference
+    supports: { zh: "神的医治属于每个跟随基督的人；求医治要有信心，但信心不是要凑够数目的钱；可以寻求医疗帮助；不能只因为一个人没有得医治，就说他做错了什么", en: "Divine healing belongs to every Christ follower; faith is needed, but it is not a currency that must add up; people may seek medical help; never suggest that a person is doing something wrong simply because he or she has not received healing" }
 ---
 
-## 耶稣医好了许多人 | Jesus healed many
+## 水池旁边的一个人 | One man beside the pool
 
-耶稣“走遍加利利，在各会堂里教训人，传天国的福音，医治百姓各样的病症”（太 4:23）。诗篇说神“医治你的一切疾病”（诗 103:3）。教会也一直为病人祷告；雅各说，病了的人可以请教会的长老来为他祷告（雅 5:14-15）。基督徒相信神今天仍然可以医治人，也有人作见证说自己得了医治。“生病的时候：祷告，也看医生”一课讲了生病时可以怎样做。<br>
-Jesus “went about in all Galilee, teaching in their synagogues, preaching the Good News of the Kingdom, and healing every disease and every sickness among the people” (Matthew 4:23). The psalm says God “heals all your diseases” (Psalm 103:3). The church has always prayed for the sick; James says that those who are ill may call the elders of the church to pray over them (James 5:14-15). Christians believe that God can still heal today, and some people testify that they have been healed. The lesson on being ill discusses what you can do when you are sick.
+耶路撒冷有一个水池，旁边躺着许多病人。耶稣问其中一个人要不要痊愈。那人病了三十八年。耶稣叫他起来走，他就好了（约 5:2-9）。<br>
+In Jerusalem there was a pool, and many sick people lay beside it. Jesus asked one of them whether he wanted to be made well. The man had been ill for thirty-eight years. Jesus told him to get up and walk, and he was well (John 5:2-9).
 
-## 圣经里也有没有马上得医治的人 | Scripture also records people who were not healed at once
+别的病人那天怎样了？约翰没有写。为什么是这一个人，他也没有说明。<br>
+What about the other sick people that day? John does not say. Nor does he explain why it was this man.
 
-保罗身上有“一根刺”，他说：“为这事，我三次求过主，叫这刺离开我。”主的回答是：“我的恩典够你用的，因为我的能力是在人的软弱上显得完全。”（林后 12:8-9）。这根刺是什么，经文没有说，解经家有不同的猜测。“读哥林多后书 12 章：我的恩典够你用的”一课细读这段经文。<br>
-Paul had “a thorn in the flesh,” and he says, “Concerning this thing, I begged the Lord three times that it might depart from me.” The Lord's answer was, “My grace is sufficient for you, for my power is made perfect in weakness” (2 Corinthians 12:8-9). The text does not say what the thorn was, and interpreters have made different guesses. The lesson on 2 Corinthians 12 reads this passage closely.
+## 那么信心呢 | What about faith?
 
-保罗的同工也有生病的：“特罗非摩病了，我就留他在米利都”（提后 4:20）；保罗劝提摩太因为“胃口不清，屡次患病”，可以稍微用点酒（提前 5:23）；以巴弗提病得几乎要死，后来神怜恤他（腓 2:27）。保罗第一次在加拉太传福音，也是“因为身体有疾病”（加 4:13）。圣经没有说这些人是因为信心不够才生病。<br>
-Paul's co-workers were sick too: “I left Trophimus at Miletus sick” (2 Timothy 4:20); Paul advised Timothy to use a little wine “for your stomach’s sake and your frequent infirmities” (1 Timothy 5:23); Epaphroditus was ill nearly to death before God had mercy on him (Philippians 2:27). Paul first preached in Galatia “because of weakness in the flesh” (Galatians 4:13). Scripture does not say these people were ill because their faith was lacking.
+如果有人说，你的病没有好是因为信心太小，请不要把这句话背在身上。<br>
+If someone has told you that you are still ill because your faith is too small, please do not carry those words with you.
 
-## 不要归咎于信心不够 | Do not blame a lack of faith
+福音书也有难读的地方。耶稣对一个女人说：“你的信救了你”（可 5:34）。他也对两个瞎子说：“照着你们的信给你们成全了吧”（太 9:29）。在他的家乡，许多人厌弃他，不信他，他在那里就“不得行什么异能”，只治好了几个病人（可 6:3-6）。<br>
+The Gospels also have hard passages. Jesus told one woman, “your faith has made you well” (Mark 5:34). He told two blind men, “According to your faith be it done to you” (Matthew 9:29). In his home town many people took offense at him and did not believe, and “He could do no mighty work there”, except that he healed a few sick people (Mark 6:3-6).
 
-有时人会说：没有得医治，是因为你信心不够，或是你犯了什么罪。门徒也这样问过：“拉比，这人生来是瞎眼的，是谁犯了罪？”耶稣说：“也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来。”（约 9:2-3）。圣经没有说每一次疾病都是因为罪或信心小。对生病的人说这样的话，常常会加重他们的痛苦。“陪伴受苦的人：探访、倾听和关怀”一课讲了怎样陪伴病人。<br>
-People sometimes say: you were not healed because your faith was too small, or because of some sin. The disciples asked something like this: “Rabbi, who sinned, this man or his parents, that he was born blind?” Jesus answered, “This man didn’t sin, nor did his parents” (John 9:2-3), and said this had happened so that the works of God might be revealed in him. Scripture does not say every illness is caused by sin or weak faith. Saying such things to the sick often deepens their pain. The lesson on caring for those who suffer discusses how to be with people who are ill.
+可是水池旁边的那个人，连医好他的是谁都不知道（约 5:13）。家乡那一处，讲的是许多人不接受耶稣，没有讲到一个来求医治、却没有好的病人。<br>
+Yet the man beside the pool did not even know who had healed him (John 5:13). The passage about the home town is about many people who did not accept Jesus. It does not speak of a sick person who came to ask for healing and was not healed.
 
-雅各书有一句话说得很肯定：“出于信心的祈祷要救那病人，主必叫他起来”（雅 5:15）。有的信徒照着去祷告，病却没有好，所以这句话读起来很难。雅各没有说，病没有好就证明病人信心不够。这个应许怎样应验，基督徒有不同的理解。<br>
-James makes a strong statement: “the prayer of faith will heal him who is sick, and the Lord will raise him up” (James 5:15). Some believers have prayed as James says and the illness has remained, so this verse is hard to read. James does not say that remaining ill proves the sick person lacked faith. Christians understand in different ways how this promise is fulfilled.
+## 雅各的应许 | The promise in James
 
-基督徒对“医治的恩赐今天怎样运行”有不同的看法。“属灵恩赐今天还有吗？方言、预言和医病”一课介绍了几种看法。<br>
-Christians hold different views on how gifts of healing operate today. The lesson on whether spiritual gifts continue introduces several of them.
+雅各书说，病了的人可以请教会的长老来祷告，又说：“出于信心的祈祷要救那病人，主必叫他起来”（雅 5:14-15）。一份译经注释说，这里的信心是长老的信心，不是病人的信心；“叫他起来”是从床上起来，恢复健康。雅各接着说：“他若犯了罪，也必蒙赦免。”他用了“若”字，没有说病人都犯了罪。有人照着做了，病却没有好。这些话对他们很难。<br>
+James says that a sick person may ask the elders of the church to come and pray, and he adds, “the prayer of faith will heal him who is sick, and the Lord will raise him up” (James 5:14-15). A commentary for Bible translators says that this is the faith of the elders, not of the sick person, and that “raise him up” means getting up from the bed, well again. James goes on, “If he has committed sins, he will be forgiven.” He says “if”, and does not say that every sick person has sinned. Some people have done as James says, and the illness stayed. For them these words are hard.
 
-## 现在叹息，将来完全 | Groaning now, made whole later
+神召会相信，神的医治是给每个信徒的。他们说，求医治要有信心，但是神不会等信心够了数才肯医治。他们也说，不可以因为一个人没有好，就说他做错了什么。<br>
+The Assemblies of God believe that healing from God is for every believer. They say that those who seek healing need faith, but that God does not wait until their faith adds up to enough. They also say that nobody should suggest that a person is doing something wrong because he or she has not been healed.
 
-保罗说，一切受造之物“一同叹息，劳苦，直到如今”，我们也在“等候得着儿子的名分，乃是我们的身体得赎”（罗 8:22-23）。现在的身体还会生病、衰老，“外体虽然毁坏，内心却一天新似一天”（林后 4:16）。耶稣医病是将来的预告：到那一天，“神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛”（启 21:4）。“身体的复活：读哥林多前书 15 章”一课讲了将来的盼望。<br>
-Paul says the whole creation “groans and travails in pain together until now,” and we too are “waiting for adoption, the redemption of our body” (Romans 8:22-23). Our bodies still get sick and grow old: “though our outward man is decaying, yet our inward man is renewed day by day” (2 Corinthians 4:16). Jesus' healings are a preview of what is coming: on that day, “He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more” (Revelation 21:4). The lesson on the resurrection of the body discusses this hope.
+保罗自己生过病（加 4:13）。他的同工提摩太也屡次患病，保罗在信里给了他一个很平常的劝告（提前 5:23）。<br>
+Paul himself was ill at one time (Galatians 4:13). Timothy, who worked with him, was often ill too, and Paul gave him some very ordinary advice in a letter (1 Timothy 5:23).
 
-## 在等候中 | While we wait
+## 基督徒不知道的 | What Christians do not know
 
-我们可以继续为病人祷告，也看医生、接受治疗；可以把失望和困惑告诉神，也可以在软弱中经历神的恩典。如果你或家人正在长期患病，愿你不要独自承受，请让教会和身边的人知道，一起陪伴你。<br>
-We can keep praying for the sick, and also see doctors and receive treatment; we can bring our disappointment and confusion to God, and we can know his grace in our weakness. If you or someone in your family has a long-term illness, may you not carry it alone; let your church and those around you know, so they can walk with you.
+为什么一个人好了，另一个人没有好？基督徒不知道。谁也不能替神说出你生病的原因。<br>
+Why does one person get well and another not? Christians do not know. Nobody can speak for God and tell you why you are ill.
+
+保罗说，信徒也在“叹息”，等候身体得赎，就是将来身体不再衰败（罗 8:23）。这是基督徒的盼望。有这个盼望的人，今天仍然会痛，也会累。<br>
+Paul says that believers too “groan” as they wait for the redemption of their bodies, when the body will no longer decay (Romans 8:23). This is what Christians hope for. People who have this hope still feel pain today, and they still get tired.
+
+如果你或家人长期患病，愿你不要独自承受。请让身边的人知道，也请照医生的话治疗，不要停药。<br>
+If you or someone in your family has a long-term illness, may you not carry it alone. Let the people around you know. Please also follow your doctor's treatment, and do not stop your medicine.
