@@ -77,8 +77,8 @@ sources:
 
 ## 最早的一段话 | The earliest text
 
-讲到耶稣复活的文字，留到今天的，最早是保罗的信。这封信写在耶稣死后大约二十五年。保罗列出耶稣向谁显现：矶法（就是彼得）、雅各、五百多人，最后是他自己（林前 15:3-8）。他说这消息是他“领受”来的，就是别人传给他的；讲他自己的那一句，是他加上的。他也在耶路撒冷见过彼得和雅各（加 1:18-19）。<br>
-The oldest surviving writing about the resurrection of Jesus is in the letters of Paul. This letter was written about twenty-five years after Jesus died. Paul lists those to whom Jesus appeared: Cephas (that is, Peter), James, more than five hundred people, and last of all himself (1 Corinthians 15:3-8). He says that he “received” this message, which means that others had passed it on to him; the words about himself are his own. He had also met Peter and James in Jerusalem (Galatians 1:18-19).
+讲到耶稣复活的文字，留到今天的，最早是保罗的信。其中的哥林多前书写在耶稣死后大约二十五年。保罗列出耶稣向谁显现：矶法（就是彼得）、雅各、五百多人，最后是他自己（林前 15:3-8）。他说这消息是他“领受”来的，就是别人传给他的；讲他自己的那一句，是他加上的。他也在耶路撒冷见过彼得和雅各（加 1:18-19）。<br>
+The oldest surviving writing about the resurrection of Jesus is in the letters of Paul. One of them, 1 Corinthians, was written about twenty-five years after Jesus died. Paul lists those to whom Jesus appeared: Cephas (that is, Peter), James, more than five hundred people, and last of all himself (1 Corinthians 15:3-8). He says that he “received” this message, which means that others had passed it on to him; the words about himself are his own. He had also met Peter and James in Jerusalem (Galatians 1:18-19).
 
 信的原件没有留下来。抄本 P46 抄于 200 年前后，你可以在网上看它的照片。<br>
 The letter that Paul sent has not survived. The copy called P46 was made around AD 200, and you can look at photographs of it online.
@@ -98,8 +98,8 @@ Craig and Ehrman differ on whether the tomb was empty. Craig says that in the Go
 马太记下当时的一个说法：门徒偷走了尸体（太 28:12-15）。叶尔曼的解释是，有些跟随者看见了异象。他又说，福音书写得晚，细节也对不上。例如马可说妇女什么也不告诉人（可 16:8），马太说她们跑去告诉门徒（太 28:8）。<br>
 Matthew records what some said at the time: the disciples stole the body (Matthew 28:12-15). Ehrman's explanation is that some followers saw visions. He adds that the Gospels were written late and that their details do not fit together. Mark, for example, says that the women told no one (Mark 16:8), and Matthew says that they ran to tell the disciples (Matthew 28:8).
 
-克雷格回答说，看见耶稣的人里，有两个原来不信：一个是耶稣的弟弟雅各（约 7:5），保罗写到耶稣也向他显现（林前 15:7）；一个是保罗自己，他从前逼迫教会（林前 15:8-9）。<br>
-Craig replies that two of those who saw Jesus had not believed before: Jesus' brother James (John 7:5), to whom, Paul writes, Jesus also appeared (1 Corinthians 15:7), and Paul himself, who had persecuted the church (1 Corinthians 15:8-9).
+克雷格说，看见耶稣的人里，有两个原来不信：一个是耶稣的兄弟雅各（约 7:5），保罗写到耶稣也向他显现（林前 15:7）；一个是保罗自己，他从前逼迫教会（林前 15:8-9）。<br>
+Craig says that two of those who saw Jesus had not believed before: Jesus' brother James (John 7:5), to whom, Paul writes, Jesus also appeared (1 Corinthians 15:7), and Paul himself, who had persecuted the church (1 Corinthians 15:8-9).
 
 ## 历史走到哪里 | Where history stops
 

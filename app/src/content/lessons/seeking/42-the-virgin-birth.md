@@ -94,8 +94,8 @@ No other book of the New Testament plainly speaks of this. Paul says only that G
 马太说，这事应验了先知的话：“必有童女怀孕生子”（太 1:23）。这话在以赛亚书 7 章，是对犹大王亚哈斯说的。那时有两个王来攻打他。<br>
 Matthew says that this fulfilled the words of a prophet: “the virgin shall be with child, and shall give birth to a son” (Matthew 1:23). The words are in Isaiah 7, where they were spoken to Ahaz, king of Judah, at a time when two other kings were attacking him.
 
-希伯来文的词 almah 指年轻女子，没有特别说她是童女。古代的希腊文译本用了 parthenos，通常指童女，马太引用的就是这个词。二世纪有一本书记下犹太人特来弗的话：经上说的是年轻女子，讲的是希西家王。今天的犹太译本也译作“年轻女子”。<br>
-The Hebrew word almah means a young woman and does not specifically say that she is a virgin. The ancient Greek translation has parthenos, which usually means virgin, and this is the word that Matthew quotes. A book from the second century reports the answer of a Jew called Trypho: the text says “young woman”, and it is about King Hezekiah. A Jewish translation of today also has “young woman”.
+希伯来文的词 almah 指年轻女子，没有特别说她是童女。古代的希腊文译本用了 parthenos，通常指童女，马太引用的就是这个词。二世纪的基督徒游斯丁记下犹太人特来弗的话：经上说的是年轻女子，讲的是希西家王。今天的犹太译本也译作“年轻女子”。<br>
+The Hebrew word almah means a young woman and does not specifically say that she is a virgin. The ancient Greek translation has parthenos, which usually means virgin, and this is the word that Matthew quotes. Justin, a Christian writer of the second century, reports the answer of a Jew called Trypho: the text says “young woman”, and it is about King Hezekiah. A Jewish translation of today also has “young woman”.
 
 ## 历史能查到什么 | What history can find out
 

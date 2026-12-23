@@ -40,7 +40,7 @@ check:
     options:
       - { zh: "耶稣在世的时候说过自己是神", en: "That Jesus said during his life that he was God" }
       - { zh: "那时各地的基督徒信的都一样", en: "That Christians everywhere believed the same then" }
-      - { zh: "尼西亚会议以前就有人这样敬拜他", en: "That some worshiped him so before the Council of Nicaea" }
+      - { zh: "尼西亚会议以前就有人敬拜耶稣", en: "That some worshiped Jesus before the Council of Nicaea" }
     answer: 2
     explain: { zh: "尼西亚会议在 325 年，比这封信晚两百多年。这封信只讲到一个地区的基督徒，也没有说耶稣自己讲过什么。", en: "The Council of Nicaea met in 325, more than two hundred years after this letter. The letter speaks only of Christians in one region, and it does not say what Jesus himself had said." }
   - q: { zh: "学者赫塔多和邓雅各对早期的基督徒看法不同。下面哪一点两个人都会接受？", en: "The scholars Larry Hurtado and James Dunn see the first Christians differently. Which of these would both accept?" }

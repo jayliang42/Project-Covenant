@@ -48,7 +48,7 @@ check:
     options:
       - { zh: "耶稣复活这件事已经得到证明", en: "That the resurrection of Jesus has been proved" }
       - { zh: "古代别的神话都没有什么价值", en: "That the other ancient myths have no value" }
-      - { zh: "这个说法是从别处来的", en: "That the claim came from somewhere else" }
+      - { zh: "这个说法另有起因", en: "That the claim began in some other way" }
     answer: 2
     explain: { zh: "“从哪里来”和“是不是真事”是两个问题。一个说法没有抄别人，也可能是弄错了；一个故事和别的故事相像，也可能真有其事。", en: "“Where does it come from?” and “Did it happen?” are two questions. A claim that was not copied can still be mistaken, and a story that resembles others can still be true." }
 sources:
