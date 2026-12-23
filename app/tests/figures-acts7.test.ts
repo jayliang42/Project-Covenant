@@ -44,5 +44,5 @@ test('five loaves, two fish, five thousand marks and twelve baskets', () => {
     assert.equal(f.art.match(new RegExp(`id="a7-${n}-0" d="([^"]*)"`))![1].split('h.01').length - 1, n);
   }
   assert.equal([...f.art.matchAll(/href="#a7-basket"/g)].length, 12);
-  assert.match(f.note!.en, /do not describe how the bread became enough/);
+  assert.doesNotMatch(words('loaves-count'), /变得够吃|became enough/);
 });
