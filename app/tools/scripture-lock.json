@@ -2593,10 +2593,6 @@
    "You shall answer and say before Yahweh your God, “My father was a Syrian ready to perish. He went down into Egypt, and lived there, few in number. There he became a great, mighty, and populous nation.",
    "你要在耶和华─你神面前说：『我祖原是一个将亡的亚兰人，下到埃及寄居。他人口稀少，在那里却成了又大又强、人数很多的国民。"
   ],
-  "Deuteronomy 28:48": [
-   "therefore you will serve your enemies whom Yahweh sends against you, in hunger, in thirst, in nakedness, and in lack of all things. He will put an iron yoke on your neck until he has destroyed you.",
-   "所以你必在饥饿、干渴、赤露、缺乏之中事奉耶和华所打发来攻击你的仇敌。他必把铁轭加在你的颈项上，直到将你灭绝。"
-  ],
   "Deuteronomy 29:29": [
    "The secret things belong to Yahweh our God; but the things that are revealed belong to us and to our children forever, that we may do all the words of this law.",
    "「隐秘的事是属耶和华─我们神的；惟有明显的事是永远属我们和我们子孙的，好叫我们遵行这律法上的一切话。」"
@@ -7117,6 +7113,10 @@
    "I, Yahweh, am its keeper. I will water it every moment. Lest anyone damage it, I will keep it night and day.",
    "我─耶和华是看守葡萄园的；我必时刻浇灌，昼夜看守，免得有人损害。"
   ],
+  "Isaiah 27:6": [
+   "In days to come, Jacob will take root. Israel will blossom and bud. They will fill the surface of the world with fruit.",
+   "将来雅各要扎根，以色列要发芽开花；他们的果实必充满世界。"
+  ],
   "Isaiah 27:13": [
    "It will happen in that day that a great trumpet will be blown; and those who were ready to perish in the land of Assyria, and those who were outcasts in the land of Egypt, shall come; and they will worship Yahweh in the holy mountain at Jerusalem.",
    "当那日，必大发角声，在亚述地将要灭亡的，并在埃及地被赶散的，都要来，他们就在耶路撒冷圣山上敬拜耶和华。"
@@ -7384,6 +7384,10 @@
   "Isaiah 51:22": [
    "Your Lord Yahweh, your God who pleads the cause of his people, says, “Behold, I have taken out of your hand the cup of staggering, even the bowl of the cup of my wrath. You will not drink it any more.",
    "你的主耶和华─就是为他百姓辨屈的神如此说：看哪，我已将那使人东倒西歪的杯，就是我忿怒的爵，从你手中接过来；你必不致再喝。"
+  ],
+  "Isaiah 51:23": [
+   "I will put it into the hand of those who afflict you, who have said to your soul, ‘Bow down, that we may walk over you;’ and you have laid your back as the ground, like a street to those who walk over.”",
+   "我必将这杯递在苦待你的人手中；他们曾对你说：你屈身，由我们践踏过去吧！你便以背为地，好像街市，任人经过。"
   ],
   "Isaiah 52:7": [
    "How beautiful on the mountains are the feet of him who brings good news, who publishes peace, who brings good news, who proclaims salvation, who says to Zion, “Your God reigns!”",
@@ -7684,6 +7688,10 @@
   "Jeremiah 23:1": [
    "“Woe to the shepherds who destroy and scatter the sheep of my pasture!” says Yahweh.",
    "耶和华说：「那些残害、赶散我草场之羊的牧人有祸了！」"
+  ],
+  "Jeremiah 23:5": [
+   "“Behold, the days come,” says Yahweh, “that I will raise to David a righteous Branch, and he will reign as king and deal wisely, and will execute justice and righteousness in the land.",
+   "耶和华说：「日子将到，我要给大卫兴起一个公义的苗裔；他必掌王权，行事有智慧，在地上施行公平和公义。"
   ],
   "Jeremiah 23:16": [
    "Yahweh of Armies says, “Don’t listen to the words of the prophets who prophesy to you. They teach you vanity. They speak a vision of their own heart, and not out of the mouth of Yahweh.",
@@ -8740,6 +8748,10 @@
   "Haggai 1:6": [
    "You have sown much, and bring in little. You eat, but you don’t have enough. You drink, but you aren’t filled with drink. You clothe yourselves, but no one is warm, and he who earns wages earns wages to put them into a bag with holes in it.”",
    "你们撒的种多，收的却少；你们吃，却不得饱；喝，却不得足；穿衣服，却不得暖；得工钱的，将工钱装在破漏的囊中。」"
+  ],
+  "Haggai 2:3": [
+   "‘Who is left among you who saw this house in its former glory? How do you see it now? Isn’t it in your eyes as nothing?",
+   "你们中间存留的，有谁见过这殿从前的荣耀呢？现在你们看着如何？岂不在眼中看如无有吗？」"
   ],
   "Haggai 2:4": [
    "Yet now be strong, Zerubbabel,’ says Yahweh. ‘Be strong, Joshua, son of Jehozadak, the high priest. Be strong, all you people of the land,’ says Yahweh, ‘and work, for I am with you,’ says Yahweh of Armies.",
@@ -16197,6 +16209,14 @@
    "See then the goodness and severity of God. Toward those who fell, severity; but toward you, goodness, if you continue in his goodness; otherwise you also will be cut off.",
    "可见，神的恩慈和严厉向那跌倒的人是严厉的，向你是有恩慈的，只要你长久在他的恩慈里；不然，你也要被砍下来。"
   ],
+  "Romans 11:26": [
+   "and so all Israel will be saved. Even as it is written, “There will come out of Zion the Deliverer, and he will turn away ungodliness from Jacob.",
+   "于是以色列全家都要得救。如经上所记：必有一位救主从锡安出来，要消除雅各家的一切罪恶；"
+  ],
+  "Romans 11:28": [
+   "Concerning the Good News, they are enemies for your sake. But concerning the election, they are beloved for the fathers’ sake.",
+   "就着福音说，他们为你们的缘故是仇敌；就着拣选说，他们为列祖的缘故是蒙爱的。"
+  ],
   "Romans 11:29": [
    "For the gifts and the calling of God are irrevocable.",
    "因为神的恩赐和选召是没有后悔的。"
@@ -17588,10 +17608,6 @@
   "Galatians 6:7": [
    "Don’t be deceived. God is not mocked, for whatever a man sows, that he will also reap.",
    "不要自欺，神是轻慢不得的。人种的是什么，收的也是什么。"
-  ],
-  "Galatians 6:8": [
-   "For he who sows to his own flesh will from the flesh reap corruption. But he who sows to the Spirit will from the Spirit reap eternal life.",
-   "顺着情欲撒种的，必从情欲收败坏；顺着圣灵撒种的，必从圣灵收永生。"
   ],
   "Galatians 6:9": [
    "Let’s not be weary in doing good, for we will reap in due season, if we don’t give up.",

@@ -3,8 +3,8 @@ title:
   zh: "葡萄树的主线：从“葡萄园之歌”到“我是真葡萄树”"
   en: "The vine thread: from “the song of the vineyard” to “I am the true vine”"
 summary:
-  zh: "从以赛亚的葡萄园之歌、从埃及挪出的葡萄树，到耶稣自称真葡萄树。神怎样栽种他的子民，又在基督里使他们结果子。"
-  en: "From Isaiah’s song of the vineyard and the vine brought out of Egypt to Jesus calling himself the true vine. How God plants his people and makes them fruitful in Christ."
+  zh: "从以赛亚的葡萄园之歌、从埃及挪出的葡萄树，到耶稣自称真葡萄树。神怎样栽种和看守以色列，耶稣又怎样叫门徒常在他里面结果子。"
+  en: "From Isaiah’s song of the vineyard and the vine brought out of Egypt to Jesus calling himself the true vine. How God planted and keeps Israel, and how Jesus tells his disciples to bear fruit by remaining in him."
 unit: images-2
 order: 6
 minutes: 8
@@ -73,8 +73,8 @@ Jesus' first sign was turning water into wine at a wedding in Cana. The ruler of
 最后的晚餐以后，耶稣说：“我是真葡萄树，我父是栽培的人。凡属我不结果子的枝子，他就剪去；凡结果子的，他就修理干净，使枝子结果子更多”（约 15:1-2）。以色列曾被称为神栽种的葡萄树，耶稣说他自己是“真葡萄树”。<br>
 After the Last Supper Jesus said, “I am the true vine, and my Father is the farmer. Every branch in me that doesn't bear fruit, he takes away. Every branch that bears fruit, he prunes, that it may bear more fruit” (John 15:1-2). Israel had been called the vine God planted, and Jesus calls himself “the true vine.”
 
-“我是葡萄树，你们是枝子。常在我里面的，我也常在他里面，这人就多结果子；因为离了我，你们就不能做什么”（约 15:5）。神在以赛亚的葡萄园里找不到的好果子，要在连于基督的枝子上结出来。<br>
-“I am the vine. You are the branches. He who remains in me and I in him bears much fruit, for apart from me you can do nothing” (John 15:5). The good fruit God looked for in Isaiah's vineyard is to grow on branches joined to Christ.
+“我是葡萄树，你们是枝子。常在我里面的，我也常在他里面，这人就多结果子；因为离了我，你们就不能做什么”（约 15:5）。很多基督徒把这话和以赛亚的葡萄园连起来读：神期望好果子，耶稣说，常在他里面的人就多结果子。神对以色列也仍有应许：“以色列要发芽开花；他们的果实必充满世界”（赛 27:6）。<br>
+“I am the vine. You are the branches. He who remains in me and I in him bears much fruit, for apart from me you can do nothing” (John 15:5). Many Christians connect this with Isaiah's vineyard: God looks for good fruit, and Jesus says that those who remain in him bear much fruit. God's promise to Israel also stands: “Israel will blossom and bud. They will fill the surface of the world with fruit” (Isaiah 27:6).
 
 ## 收割 | The harvest
 

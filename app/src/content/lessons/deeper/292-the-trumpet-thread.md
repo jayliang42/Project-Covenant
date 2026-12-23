@@ -32,7 +32,7 @@ check:
       - { zh: "七月十五日，住棚节", en: "The fifteenth of the seventh month, Booths" }
       - { zh: "七月初十日，赎罪日", en: "The tenth of the seventh month, the Day of Atonement" }
     answer: 2
-    explain: { zh: "利未记 25:9-10 说，第五十年的七月初十日，就是赎罪日，要在遍地发出角声，宣告自由，各人要归自己的产业。赎罪以后宣告自由，次序值得留意。", en: "Leviticus 25:9-10: in the fiftieth year, on the tenth day of the seventh month, the Day of Atonement, the trumpet sounds throughout the land proclaiming liberty, and each returns to his property. Liberty is proclaimed after atonement." }
+    explain: { zh: "利未记 25:9-10 说，第五十年的七月初十日，就是赎罪日，要在遍地发出角声，宣告自由，各人要归自己的产业。宣告自由的日子就是赎罪日。", en: "Leviticus 25:9-10: in the fiftieth year, on the tenth day of the seventh month, the Day of Atonement, the trumpet sounds throughout the land proclaiming liberty, and each returns to his property. Liberty is proclaimed on the Day of Atonement itself." }
   - q: { zh: "保罗说，号筒末次吹响的时候会发生什么？", en: "According to Paul, what happens at the last trumpet?" }
     options:
       - { zh: "耶路撒冷的城墙倒塌，列国上来朝拜", en: "Jerusalem's walls fall and the nations come up" }
@@ -44,8 +44,8 @@ check:
 
 ## 角和号 | Horn and trumpet
 
-和合本把两种乐器分得很清楚：一种叫“角”，一种叫“号”。神吩咐摩西：“你要用银子做两枝号，都要锤出来的，用以招聚会众，并叫众营起行”（民 10:2）。英文 WEB 译本两种都译作 trumpet。“圣经里的音乐：琴、鼓、号和歌唱”一课介绍了这些乐器。<br>
-The Chinese Union Version clearly distinguishes two instruments, translated in Chinese as “horn” and “trumpet.” God told Moses, “Make two trumpets of silver. You shall make them of beaten work. You shall use them for the calling of the congregation, and for the journeying of the camps” (Numbers 10:2). The WEB uses “trumpet” for both. The lesson on music in the Bible introduces these instruments.
+和合本把两种乐器分得很清楚：一种叫“角”，一种叫“号”。神吩咐摩西：“你要用银子做两枝号，都要锤出来的，用以招聚会众，并叫众营起行”（民 10:2）。在这一课引用的经文里，英文 WEB 译本两种都译作 trumpet。“圣经里的音乐：琴、鼓、号和歌唱”一课介绍了这些乐器。<br>
+The Chinese Union Version clearly distinguishes two instruments, translated in Chinese as “horn” and “trumpet.” God told Moses, “Make two trumpets of silver. You shall make them of beaten work. You shall use them for the calling of the congregation, and for the journeying of the camps” (Numbers 10:2). In the verses quoted in this lesson, the WEB uses “trumpet” for both. The lesson on music in the Bible introduces these instruments.
 
 ## 神降临的角声 | The trumpet when God came down
 
@@ -86,8 +86,8 @@ Jesus said, “Therefore when you do merciful deeds, don’t sound a trumpet bef
 耶稣说，人子来的时候，“他要差遣使者，用号筒的大声，将他的选民……都招聚了来”（太 24:31）。保罗说：“就在一霎时，眨眼之间，号筒末次吹响的时候。因号筒要响，死人要复活成为不朽坏的，我们也要改变”（林前 15:52）。“因为主必亲自从天降临，有呼叫的声音和天使长的声音，又有神的号吹响；那在基督里死了的人必先复活”（帖前 4:16）。<br>
 Jesus said that when the Son of Man comes, “He will send out his angels with a great sound of a trumpet, and they will gather together his chosen ones” (Matthew 24:31). Paul says, “in a moment, in the twinkling of an eye, at the last trumpet. For the trumpet will sound and the dead will be raised incorruptible, and we will be changed” (1 Corinthians 15:52). “For the Lord himself will descend from heaven with a shout, with the voice of the archangel and with God’s trumpet. The dead in Christ will rise first” (1 Thessalonians 4:16).
 
-启示录里，“第七位天使吹号，天上就有大声音说：世上的国成了我主和主基督的国；他要作王，直到永永远远”（启 11:15）。从西奈山到这里，角声一直宣告：神来了。<br>
-In Revelation, “The seventh angel sounded, and great voices in heaven followed, saying,” “The kingdom of the world has become the Kingdom of our Lord, and of his Christ. He will reign forever and ever!” (Revelation 11:15). From Sinai to here, the trumpet keeps announcing that God is coming.
+启示录里，“第七位天使吹号，天上就有大声音说：世上的国成了我主和主基督的国；他要作王，直到永永远远”（启 11:15）。从西奈山到这里，角声好几次和神的来临连在一起。<br>
+In Revelation, “The seventh angel sounded, and great voices in heaven followed, saying,” “The kingdom of the world has become the Kingdom of our Lord, and of his Christ. He will reign forever and ever!” (Revelation 11:15). From Sinai to here, the trumpet is several times linked with God's coming.
 
 “读帖撒罗尼迦前书 4 章：不要像没有指望的人一样忧伤”一课和“身体的复活：读哥林多前书 15 章”一课讲主再来和复活。<br>
 The lessons on 1 Thessalonians 4 and on the resurrection of the body discuss the Lord's return and the resurrection.

@@ -44,8 +44,8 @@ check:
 
 ## 要有光 | Let there be light
 
-圣经第一次记载神说话，是：“要有光”，就有了光（创 1:3）。光是神创造的第一样东西。从这里开始，光在圣经里常代表神的同在、生命、真理和良善，黑暗常代表混乱、罪和死亡。<br>
-The first words God speaks in the Bible are “Let there be light,” and there was light (Genesis 1:3). Light is the first thing God creates. From here on, light in Scripture often stands for God's presence, life, truth, and goodness, while darkness often stands for chaos, sin, and death.
+圣经第一次记载神说话，是：“要有光”，就有了光（创 1:3）。在这一章里，光是神第一样说有就有的。从这里开始，光在圣经里常代表神的同在、生命、真理和良善，黑暗常代表混乱、罪和死亡。<br>
+The first words God speaks in the Bible are “Let there be light,” and there was light (Genesis 1:3). Light is the first thing in this chapter that God calls into being by speaking. From here on, light in Scripture often stands for God's presence, life, truth, and goodness, while darkness often stands for chaos, sin, and death.
 
 ## 旷野的火柱 | The pillar of fire
 

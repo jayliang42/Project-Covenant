@@ -40,6 +40,35 @@ check:
       - { zh: "谁愿意服事就可以马上上任", en: "Anyone willing may start at once" }
     answer: 1
     explain: { zh: "提摩太前书 3:10 说：“这等人也要先受试验，若没有可责之处，然后叫他们作执事。”品格要先在生活里被看见，然后才委任。", en: "1 Timothy 3:10: “Let them also first be tested; then let them serve if they are blameless.” Character should be seen in life before appointment." }
+sources:
+  - label: { zh: "福音联盟：怎样报告传道人的过犯（英文）", en: "The Gospel Coalition: How to report ministerial misconduct" }
+    url: "https://thegospelcoalition.org/article/report-ministerial-misconduct"
+    kind: reference
+    supports: { zh: "只有一个见证人时仍然应当报告；触犯法律的事也要向政府部门报告", en: "A matter with a single witness should still be reported; crimes are reported to the civil authorities too" }
+  - label: { zh: "英格兰教会：报告虐待时联系谁（英文）", en: "Church of England: Who to contact to report abuse" }
+    url: "https://www.churchofengland.org/safeguarding/reporting-abuse"
+    kind: reference
+    supports: { zh: "孩子受虐待时联系警方或地方政府，弱势的成年人受伤害时联系地方政府；有立即的危险时联系紧急服务", en: "Report child abuse to the police or local authority, and harm to vulnerable adults to the local authority; call emergency services in immediate danger" }
+  - label: { zh: "英格兰教会欧洲教区：有疑虑时怎么做（英文）", en: "Church of England Diocese in Europe: What to do if you have concerns" }
+    url: "https://www.europe.anglican.org/resources/72-what-do-if-you-have-concerns"
+    kind: reference
+    supports: { zh: "不要联系被指的人；负责人自己被指时，不向他报告", en: "Do not contact the person accused; do not report to a leader who is the one accused" }
+  - label: { zh: "thirtyone:eight（基督教安全保护机构）：怎样回应虐待的指控（英文）", en: "thirtyone:eight (Christian safeguarding charity): How to respond to an allegation of abuse" }
+    url: "https://thirtyoneeight.org/help-and-resources/help-guides/how-to-respond-to-an-allegation-of-abuse"
+    kind: reference
+    supports: { zh: "不答应保密，说明可能要让别人知道；过早告诉别人，可能惊动被指的人", en: "Do not promise secrecy; explain that others may need to know; telling others too early may alert the alleged abuser" }
+  - label: { zh: "英国国民保健署：被强奸或性侵以后的帮助（英文）", en: "NHS: Help after rape and sexual assault" }
+    url: "https://www.nhs.uk/live-well/sexual-health/help-after-rape-and-sexual-assault/"
+    kind: reference
+    supports: { zh: "是否报警由受害的成年人决定，身边的人尊重他的决定；担心孩子时要告诉专业人员", en: "The person harmed decides whether to report to the police, and others respect that; tell a professional if you are worried about a child" }
+  - label: { zh: "英国社会照护卓越研究所：保护成年人时怎样分享信息（英文）", en: "Social Care Institute for Excellence: Sharing information when safeguarding adults" }
+    url: "https://www.scie.org.uk/safeguarding/adults/practice/sharing-information/"
+    kind: reference
+    supports: { zh: "在哪些情况下，成年人不同意也可以告诉有关部门：例如情况紧急、孩子或别人也有危险、他没有能力作决定", en: "When information may be shared without an adult's consent: for example an emergency, risk to children or others, or lack of capacity to decide" }
+  - label: { zh: "富勒青年研究所：年轻人说出受虐待时（英文）", en: "Fuller Youth Institute: When a young person discloses abuse" }
+    url: "https://fulleryouthinstitute.org/blog/when-a-young-person-discloses-abuse"
+    kind: reference
+    supports: { zh: "带领者的责任是报告，不负责调查或判断是否可信", en: "Leaders report; they do not investigate or decide whether a report is credible" }
 ---
 
 ## 一份以品格为主的清单 | A list mostly about character
@@ -64,5 +93,18 @@ Peter urges elders to “Shepherd the flock of God which is among you,” withou
 
 ## 谨慎自己 | Watch yourself
 
-保罗说：“你要谨慎自己和自己的教训，要在这些事上恒心”（提前 4:16）。带领的人也会软弱、跌倒。好的教会会让带领者有人同行、有人问责：不让一个人单独管钱，不让一个人说了算，带领者自己也有可以说真话的朋友。如果有人指控带领者，保罗说：“控告长老的呈子，非有两三个见证就不要收。”（提前 5:19）。这保护了带领者不被随便诬告；同时，确实有过犯的，也不能因为他是带领者就被放过（提前 5:20）。涉及伤害孩子或弱势者的事，教会要依法报告，优先保护受害的人。“保护孩子和弱势的人：让教会成为安全的地方”和“带领的人也会累：休息、界限和求助”两课谈了这些。<br>
-Paul says, “Pay attention to yourself and to your teaching. Continue in these things” (1 Timothy 4:16). Leaders too can be weak and fall. A healthy church gives its leaders companions and accountability: no single person handles the money alone, no single person has the final say, and leaders have friends who will tell them the truth. If someone accuses a leader, Paul says, “Don’t receive an accusation against an elder, except at the word of two or three witnesses” (1 Timothy 5:19). This protects leaders from careless false accusations; at the same time, a leader who has in fact sinned must not be excused because of his position (1 Timothy 5:20). In matters involving harm to children or vulnerable people, the church must report as the law requires and put the protection of those harmed first. The lessons on keeping children and vulnerable people safe and on when leaders are tired discuss these things.
+保罗说：“你要谨慎自己和自己的教训，要在这些事上恒心”（提前 4:16）。带领的人也会软弱、跌倒。好的教会会让带领者有人同行、有人问责：不让一个人单独管钱，不让一个人不受监督地作决定，带领者自己也有可以说真话的朋友。如果有人指控带领者，保罗说：“控告长老的呈子，非有两三个见证就不要收。”（提前 5:19）。这保护了带领者不被随便诬告；同时，确实有过犯的，也不能因为他是带领者就被放过（提前 5:20）。<br>
+Paul says, “Pay attention to yourself and to your teaching. Continue in these things” (1 Timothy 4:16). Leaders too can be weak and fall. A healthy church gives its leaders companions and accountability: no single person handles the money alone, no one makes decisions without oversight, and leaders have friends who will tell them the truth. If someone accuses a leader, Paul says, “Don’t receive an accusation against an elder, except at the word of two or three witnesses” (1 Timothy 5:19). This protects leaders from careless false accusations; at the same time, a leader who has in fact sinned must not be excused because of his position (1 Timothy 5:20).
+
+保罗在这里讲的是教会怎样处理对长老的控告。不可用这节经文拒绝一个说自己受了虐待的人，无论他是孩子还是成年人。<br>
+Paul is speaking here about how a church handles a charge against an elder. This verse must never be used to turn away a person who reports abuse, whether that person is a child or an adult.
+
+- 即使只有一个人说出虐待、性侵或暴力，也要认真对待，先保护他。有立即的危险时，马上联系紧急服务。<br>
+  Take a report of abuse, sexual assault, or violence seriously even when it comes from one person, and protect that person first. If the danger is immediate, call emergency services at once.
+- 受害的是孩子或弱势的成年人时，向警方或保护机构报告，不能只在教会内部处理。受害的是其他成年人时，陪他联系专门的机构。是否报警由他决定，你要支持他。如果有立即的危险，马上联系紧急服务；如果孩子或弱势的成年人也有危险，就要报告，并且告诉他你会这样做。各地法律不同，请遵守你所在地的法律。<br>
+  When a child or vulnerable adult is harmed, report it to the police or the protection service; do not handle it only inside the church. When another adult is harmed, support them in contacting a specialist service. Whether to go to the police is their decision, and your part is to support them. If the danger is immediate, call emergency services at once. If a child or vulnerable adult is also at risk, report it, and tell them that you will do so. Laws differ, so follow the law where you live.
+- 如果被指的人是带领者，要越过他，到教会以外去报告或求助。不要答应保密，不要自己调查，也不要找他对质。<br>
+  If the one accused is a leader, go past that leader and report or seek help outside the church. Do not promise secrecy, do not investigate it yourself, and do not confront the accused.
+
+“保护孩子和弱势的人：让教会成为安全的地方”和“带领的人也会累：休息、界限和求助”两课谈了这些。<br>
+The lessons on keeping children and vulnerable people safe and on when leaders are tired discuss these things.

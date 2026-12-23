@@ -89,8 +89,8 @@ After Peter confessed Jesus as the Christ, Jesus said, “you are Peter, and on 
   **Peter himself**: Catholics hold that the church is founded on Peter and his successors; some Protestants also see Peter himself as the rock, while rejecting the idea of succession.
 - **彼得的认信**：有些新教群体认为“磐石”是彼得承认耶稣是基督的那句话。<br>
   **Peter's confession**: some Protestant groups take the rock to be Peter's confession that Jesus is the Christ.
-- **基督本身**：路德宗的传统把磐石理解为对耶稣是基督的传讲和事工。<br>
-  **Christ**: the Lutheran tradition understands the rock as the preaching and ministry of Jesus as the Christ.
+- **传讲这认信的职事**：路德宗的传统把磐石理解为传讲“耶稣是基督”的职事。<br>
+  **The ministry of that confession**: the Lutheran tradition takes the rock to be the ministry of preaching that Jesus is the Christ.
 
 ## 活石 | Living stones
 

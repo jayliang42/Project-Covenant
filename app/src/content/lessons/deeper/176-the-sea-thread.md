@@ -3,8 +3,8 @@ title:
   zh: "海的主线：从“渊面黑暗”到“海也不再有了”"
   en: "The sea thread: from “darkness on the surface of the deep” to “the sea is no more”"
 summary:
-  zh: "海在圣经里常代表混乱和危险，神却分开红海、平静风浪，新天新地里不再有海。神怎样胜过令人害怕的力量。"
-  en: "In Scripture the sea often stands for chaos and danger, yet God parts the sea, calms storms, and in the new creation there is no more sea. How God overcomes what we fear."
+  zh: "海在圣经里常是危险的地方，神却分开红海、平静风浪，新天新地里不再有海。神怎样胜过令人害怕的力量。"
+  en: "In Scripture the sea is often a place of danger, yet God parts the sea, calms storms, and in the new creation there is no more sea. How God overcomes what we fear."
 unit: images-2
 order: 8
 minutes: 8
@@ -26,20 +26,20 @@ reflect:
   - { zh: "你生命里有什么像翻腾的海一样，让你觉得无法掌控？", en: "What in your life feels like a churning sea, beyond your control?" }
   - { zh: "门徒问：“这到底是谁，连风和海也听从他了？”你会怎样回答？", en: "The disciples asked, “Who then is this, that even the wind and the sea obey him?” How would you answer?" }
 check:
-  - q: { zh: "神对海说了什么，为它定了界限？", en: "What did God say to the sea when he set its limits?" }
+  - q: { zh: "约伯记 38 章里，神对海说了什么，为它定了界限？", en: "In Job 38, what did God say to the sea when he set its limits?" }
     options:
       - { zh: "你要退去，让旱地露出", en: "Withdraw, and let dry land appear" }
       - { zh: "你要平静，不可再翻腾", en: "Be still, and rage no more" }
       - { zh: "你只可到这里，不可越过", en: "Here you may come, but no further" }
     answer: 2
-    explain: { zh: "神从旋风中对约伯说，他为海定界限，安门和闩，说：“你只可到这里，不可越过；你狂傲的浪要到此止住”（伯 38:8-11）。在古代近东，海常象征混乱，经文说神掌管它。", en: "From the whirlwind God told Job he set bounds for the sea with doors and bars, saying, “You may come here, but no further. Your proud waves shall be stopped here” (Job 38:8-11). In the ancient Near East the sea often symbolized chaos; Scripture says God rules it." }
+    explain: { zh: "神从旋风中对约伯说，他为海定界限，安门和闩，说：“你只可到这里，不可越过；你狂傲的浪要到此止住”（伯 38:8-11）。经文说神掌管海。", en: "From the whirlwind God told Job he set bounds for the sea with doors and bars, saying, “You may come here, but no further. Your proud waves shall be stopped here” (Job 38:8-11). The passage says that God rules the sea." }
   - q: { zh: "启示录 21 章说，新天新地里什么不再有了？", en: "According to Revelation 21, what is no more in the new heaven and new earth?" }
     options:
-      - { zh: "圣殿", en: "The temple" }
+      - { zh: "列国", en: "The nations" }
       - { zh: "海", en: "The sea" }
-      - { zh: "夜", en: "The night" }
+      - { zh: "城门", en: "The city gates" }
     answer: 1
-    explain: { zh: "启示录 21:1 说：“我又看见一个新天新地；因为先前的天地已经过去了，海也不再有了。”后面又说那城不用日月光照（21:23），城内没有殿（21:22）。不再有海，象征混乱和分隔不再存在。", en: "Revelation 21:1: “I saw a new heaven and a new earth: for the first heaven and the first earth have passed away, and the sea is no more.” Later the city needs no sun (21:23) and has no temple (21:22). No more sea pictures the end of chaos and separation." }
+    explain: { zh: "启示录 21:1 说：“我又看见一个新天新地；因为先前的天地已经过去了，海也不再有了。”同一章说，列国要在城的光里行走，城门总不关闭（21:24-25）。有人认为，这表示混乱也不再有了。", en: "Revelation 21:1: “I saw a new heaven and a new earth: for the first heaven and the first earth have passed away, and the sea is no more.” The same chapter says that the nations will walk in the city's light and that its gates will not be shut (21:24-25). Some read the missing sea as a picture of the end of chaos." }
 ---
 
 ## 起初的深渊 | The first deep
@@ -67,8 +67,8 @@ In a vision Daniel saw “the four winds of the sky broke out on the great sea. 
 
 ## 连风和海也听从他 | Even the wind and the sea obey him
 
-门徒是打鱼的人，在加利利海上遇到暴风，害怕得叫醒耶稣。耶稣醒了，斥责风，向海说：“住了吧！静了吧！”“风就止住，大大地平静了”（可 4:39）。门徒彼此说：“这到底是谁，连风和海也听从他了”（可 4:41）。诗篇说只有神能平静海浪，现在耶稣做了这件事。<br>
-The disciples were fishermen, yet when a storm struck on the Sea of Galilee they were terrified and woke Jesus. He awoke, rebuked the wind, and said to the sea, “Peace! Be still!” “The wind ceased, and there was a great calm” (Mark 4:39). The disciples said to one another, “Who then is this, that even the wind and the sea obey him?” (Mark 4:41). The Psalms say that God calms the sea, and now Jesus did just that.
+门徒中有几位是打鱼的。他们在加利利海上遇到暴风，害怕得叫醒耶稣。耶稣醒了，斥责风，向海说：“住了吧！静了吧！”“风就止住，大大地平静了”（可 4:39）。门徒彼此说：“这到底是谁，连风和海也听从他了”（可 4:41）。诗篇说神使海浪平静，现在耶稣做了这件事。<br>
+Some of the disciples were fishermen, yet when a storm struck on the Sea of Galilee they were terrified and woke Jesus. He awoke, rebuked the wind, and said to the sea, “Peace! Be still!” “The wind ceased, and there was a great calm” (Mark 4:39). The disciples said to one another, “Who then is this, that even the wind and the sea obey him?” (Mark 4:41). The Psalms say that God calms the sea, and now Jesus did just that.
 
 另一次，门徒在夜里逆风摇橹，耶稣“就在海面上走，往他们那里去”，对他们说：“你们放心！是我，不要怕！”（可 6:48-50）。<br>
 Another time, as the disciples strained at the oars against the wind at night, Jesus came to them “walking on the sea” and said, “Cheer up! It is I! Don't be afraid” (Mark 6:48-50).

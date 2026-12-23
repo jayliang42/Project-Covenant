@@ -49,8 +49,8 @@ When Cain killed his brother Abel, Yahweh said, “What have you done? The voice
 
 ## 门框上的血 | Blood on the doorposts
 
-在埃及的最后一夜，神吩咐以色列人把羔羊的血涂在门框上：“这血要在你们所住的房屋上作记号；我一见这血，就越过你们去”（出 12:13）。血成了保护的记号。<br>
-On the last night in Egypt, God told Israel to put the lamb's blood on their doorposts: “The blood shall be to you for a token on the houses where you are. When I see the blood, I will pass over you” (Exodus 12:13). The blood became a sign of protection.
+神吩咐以色列人，在离开埃及以前的最后一夜，把羔羊的血涂在门框上：“这血要在你们所住的房屋上作记号；我一见这血，就越过你们去”（出 12:13）。血成了保护的记号。<br>
+God told Israel to put the lamb's blood on their doorposts on their last night in Egypt: “The blood shall be to you for a token on the houses where you are. When I see the blood, I will pass over you” (Exodus 12:13). The blood became a sign of protection.
 
 ## 立约的血 | The blood of the covenant
 
