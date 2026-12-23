@@ -196,7 +196,7 @@ check:
 ```
 
 - Order: use only an order the passage itself states. Do not ask for an order the reader would have to infer. The reader is right only when every item is in place.<br>排序题只取经文里写明的先后，不考要靠推测的顺序。每一项都排对才算对。
-- Match: keep each right-hand item short, because it is shown in a drop-down list.<br>配对题右边的每一项要短，因为它显示在下拉列表里。
+- Match: keep each right-hand item short, because it is shown on a small card, and in some places in a drop-down list.<br>配对题右边的每一项要短，因为它显示在小卡片上，有些地方显示在下拉列表里。
 - Cloze: the scripture block must have its `text`. Take out a word or phrase that carries the point of the verse.<br>填空题指向的经文块必须有 `text`。挖掉的应当是这节经文里要紧的词。
 - `q` may be left out for these three types; the page then shows a standard instruction.<br>这三种题可以不写 `q`，页面会显示一句通用的说明。
 
