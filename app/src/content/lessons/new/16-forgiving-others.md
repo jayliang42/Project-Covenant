@@ -117,8 +117,8 @@ Leaving can raise the danger, so do not let that person know beforehand. Plan qu
 
 ## 需要时间 | It takes time
 
-比喻里的仆人一口回绝了求他的人。你还在疼，还说不出“我饶恕”，这和他做的事不一样。圣经没有写饶恕要多快，别人也不可以催你。<br>
-The servant in the parable flatly refused a man who was begging him. If you are still in pain and cannot yet say “I forgive,” that is different from what he did. The Bible does not say how fast forgiving has to be, and others may not hurry you.
+比喻里的仆人一口回绝了求他的人。你还在疼，还说不出“我饶恕”，这和他做的事不一样。耶稣叫人在祷告的时候饶恕人（可 11:25）。圣经没有给伤得很深的人定下期限，别人也不可以催你。<br>
+The servant in the parable flatly refused a man who was begging him. If you are still in pain and cannot yet say “I forgive,” that is different from what he did. Jesus tells people to forgive when they pray (Mark 11:25). The Bible sets no timetable for someone who is badly hurt, and others may not hurry you.
 
-诗人问神：“要到几时呢？”（诗 13:1）。你也可以这样问，或者说：“神啊，我现在做不到，求你帮助我。”伤得很深，可以找医生或心理咨询师。<br>
-The psalmist asks God, “How long?” (Psalm 13:1). You can ask this too, or say, “God, I cannot do it now. Please help me.” If the wound is deep, you can see a doctor or a counselor.
+你可以把饶恕的心愿和怒气都带到神面前。诗人问神：“要到几时呢？”（诗 13:1）。你也可以说：“神啊，我现在做不到，求你帮助我。”你也可以找医生或心理咨询师。如果你不想活下去，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+You can bring both your wish to forgive and your anger to God. The psalmist asks God, “How long?” (Psalm 13:1). You can also say, “God, I cannot do it now. Please help me.” You can see a doctor or a counselor too. If you do not want to go on living, tell someone you trust now, and contact your local emergency services or a crisis line right away.

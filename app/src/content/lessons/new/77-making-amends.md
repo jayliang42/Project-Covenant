@@ -42,7 +42,7 @@ check:
       - { zh: "请朋友吃顿饭，先不提相机的事", en: "Treat his friend to a meal and not mention the camera yet" }
       - { zh: "为朋友祷告，求神补上他的损失", en: "Pray for his friend, and ask God to make up the loss" }
     answer: 0
-    explain: { zh: "撒该说这话以前，耶稣已经说要住在他家里（路 19:5）。撒该没有用钱买耶稣的恩惠。他欢喜地接待了耶稣，也想到了被他讹诈的人。", en: "Before Zacchaeus said this, Jesus had already told him that he would stay at his house (Luke 19:5). Zacchaeus did not buy this kindness with money. He received Jesus joyfully, and he also thought of the people he had cheated." }
+    explain: { zh: "朋友应当知道实情，也应当得回他的损失。民数记 5:7 叫人承认，也叫人赔还；撒该也说要还给被他讹诈的人。只请吃饭，或者只祷告，朋友还是不知道相机坏了。", en: "The friend has a right to the truth and to his money. Numbers 5:7 tells people to confess and to repay, and Zacchaeus too said that he would pay back those he had cheated. After a meal or a prayer alone, the friend still does not know that the camera is broken." }
   - q: { zh: "老周从前打过前妻。她搬走了，请他不要再联系。老周信主以后，很想为这事道歉。他怎样做比较好？", en: "Zhou used to beat his former wife. She has moved away and asked him not to contact her. Now he believes in Jesus and wants very much to apologize. What would be good to do?" }
     section: 4
     options:

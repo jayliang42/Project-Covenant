@@ -99,5 +99,5 @@ You do not have to put up with it, and you may leave. Leaving can raise the dang
 保罗说：“如今，那些在基督耶稣里的就不定罪了”（罗 8:1）。你做错了一件事，不说明你整个人都不好。<br>
 Paul says, “There is therefore now no condemnation to those who are in Christ Jesus” (Romans 8:1). If you did one thing wrong, that does not mean that all of you is bad.
 
-一句批评让你很久吃不下、睡不着，可以找信得过的人或者医生谈。<br>
-If a criticism keeps you from eating or sleeping for a long time, you can talk with someone you trust or with a doctor.
+一句批评让你很久吃不下、睡不着，可以找信得过的人或者医生谈。如果你不想活下去，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+If a criticism keeps you from eating or sleeping for a long time, you can talk with someone you trust or with a doctor. If you do not want to go on living, tell someone you trust now, and contact your local emergency services or a crisis line right away.

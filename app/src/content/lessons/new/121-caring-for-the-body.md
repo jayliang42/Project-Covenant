@@ -34,15 +34,15 @@ check:
       - { zh: "保罗是说，身体健康的人才是圣灵的殿", en: "Paul means that only healthy people are a temple of the Holy Spirit" }
       - { zh: "保罗在讲逃避淫行，他没有讲到体重", en: "Paul is speaking about fleeing sexual immorality, and does not mention weight" }
     answer: 2
-    explain: { zh: "体重受很多事影响，外人看不出来。保罗在同一封信里说，身上看起来软弱的肢体是不可少的（林前 12:22）。小芳不需要为体重认罪。", en: "Many things affect a person's weight, and others cannot see them. In the same letter Paul says that the weaker parts of the body are needed (1 Corinthians 12:22). Fang does not need to confess her weight." }
-  - q: { zh: "小吴照顾生病的母亲，三个月没有睡好。他说：“我觉得离神很远。”从列王纪上 19:4-7 看，怎样帮助他比较好？", en: "Wu has been caring for his sick mother and has not slept well for three months. He says, “I feel far from God.” Going by 1 Kings 19:4-7, how could one help him?" }
+    explain: { zh: "体重受很多事影响，外人看不出来。小芳不需要为体重认罪。如果她担心自己的健康，可以和医生谈。", en: "Many things affect a person's weight, and others cannot see them. Fang does not need to confess her weight. If she is worried about her health, she can talk with a doctor." }
+  - q: { zh: "小吴发烧了，还是要去教会帮忙。他说：“信徒不可以停下来。”从马可福音 6:30-31 看，可以怎样回答？", en: "Wu has a fever and still wants to go and help at church. He says, “A believer may not stop.” What could one answer from Mark 6:30-31?" }
     section: 3
     options:
-      - { zh: "替他照顾一晚，让他吃饭睡觉", en: "Take over for one night, so that he can eat and sleep" }
-      - { zh: "劝他早起一小时，多读几章圣经", en: "Advise him to get up an hour earlier and read more of the Bible" }
-      - { zh: "告诉他，别人比他更累也没有抱怨", en: "Tell him that others are more tired and do not complain" }
+      - { zh: "耶稣叫门徒去歇一歇，他也可以休息", en: "Jesus told his disciples to rest, and he may rest too" }
+      - { zh: "耶稣叫门徒把事做完，然后才可以歇", en: "Jesus told his disciples to finish the work and rest after that" }
+      - { zh: "耶稣叫门徒歇一歇，因为他们做错了事", en: "Jesus told his disciples to rest because they had done wrong" }
     answer: 0
-    explain: { zh: "天使没有责备以利亚，给了他饼和水，还说前面的路对他太远了。人累坏了，常常会觉得什么都远了，也包括神。", en: "The angel did not rebuke Elijah. He gave him bread and water, and said that the journey was too great for him. When people are worn out, everything can seem far away, and God too." }
+    explain: { zh: "门徒刚传道回来，还有许多人来来往往，耶稣就叫他们去休息。小吴可以请别人替他一次。烧一直不退，就去看医生。", en: "The disciples had just come back from preaching, and many people were still coming and going, when Jesus told them to rest. Wu can ask someone to take his place this time. If the fever does not go down, he should see a doctor." }
   - q: { zh: "阿静很怕吃饭，瘦了很多，常常头晕。她请朋友为她祷告，说自己不用看医生。朋友怎样做比较好？", en: "Jing is very afraid of eating. She has lost a lot of weight and is often dizzy. She asks a friend to pray for her and says that she needs no doctor. What would be good for the friend to do?" }
     section: 5
     options:
@@ -60,6 +60,10 @@ sources:
     url: "https://www.nhs.uk/conditions/alcohol-use-disorder/"
     kind: reference
     supports: { zh: "依赖酒精的人突然停酒可能很危险，要先找医生", en: "Stopping suddenly can be very dangerous for someone who is dependent on alcohol; get medical help first" }
+  - label: { zh: "受到性侵以后怎样求助（英国国民保健署）", en: "Help after rape and sexual assault (NHS, United Kingdom)" }
+    url: "https://www.nhs.uk/live-well/sexual-health/help-after-rape-and-sexual-assault/"
+    kind: reference
+    supports: { zh: "受伤、可能怀孕或感染，都应当看医生；还没有决定报不报警，也可以先检查", en: "Get medical help for injuries and because of the risk of pregnancy or infection; an examination is possible before deciding about the police" }
 ---
 
 ## 身体是好的 | The body is good
@@ -75,13 +79,16 @@ Paul says that Christ will change our body to be like his glorious body (Philipp
 哥林多有人和娼妓来往。保罗叫他们逃避淫行（林前 6:15-18），又说：“你们的身子就是圣灵的殿”，是神用重价买来的，所以要用身子荣耀神（林前 6:19-20）。<br>
 In Corinth some went to prostitutes. Paul told them to flee sexual immorality (1 Corinthians 6:15-18). He said, “your body is a temple of the Holy Spirit,” that they were bought with a price, and that they should glorify God in their body (1 Corinthians 6:19-20).
 
-如果有人侵犯过你，你的身体没有因此变脏，做错事的是那个人。<br>
-If someone has sexually assaulted you, your body has not become unclean by it. The one who did it is in the wrong.
+如果有人侵犯过你，你的身体没有因此变脏，做错事的是那个人。你可以告诉信得过的人，看医生，找帮助受害者的机构，也可以报警。<br>
+If someone has sexually assaulted you, your body has not become unclean by it. The one who did it is in the wrong. You can tell someone you trust, see a doctor, turn to an organization that helps victims, and go to the police.
 
 ## 吃饭和睡觉 | Eating and sleeping
 
-先知以利亚逃命，走了一天，坐在树下求死，然后睡着了。天使拍醒他，叫他起来吃。他吃了又睡，天使再来叫他吃（王上 19:3-7）。门徒忙得没有工夫吃饭，耶稣也叫他们去歇一歇（可 6:31）。<br>
-The prophet Elijah fled for his life. After a day's journey he sat down under a tree, asked to die, and fell asleep. An angel touched him and told him to get up and eat. He ate and slept again, and the angel came once more and told him to eat (1 Kings 19:3-7). When the disciples were too busy to eat, Jesus told them to rest awhile (Mark 6:31).
+门徒传道回来，来往的人很多，他们连吃饭也没有工夫。耶稣叫他们到安静的地方去“歇一歇”（可 6:30-31）。<br>
+The disciples came back from preaching, and so many people came and went that they had no time even to eat. Jesus told them to come to a quiet place and “rest awhile” (Mark 6:30-31).
+
+先知以利亚累得求死的时候，神先让他睡觉吃饭，“累垮了的时候”一课讲了他的故事（王上 19:4-8）。<br>
+When the prophet Elijah was so worn out that he asked to die, God first let him sleep and eat. The lesson “When you are worn out” tells his story (1 Kings 19:4-8).
 
 如果你也不想活了，请马上告诉你信任的人，并打当地的危机热线或急救电话。<br>
 If you too do not want to go on living, please tell someone you trust right away, and call your local crisis line or emergency number.
@@ -96,8 +103,8 @@ It is no sin to be ill or disabled, heavy or thin. People look at the outward ap
 
 ## 需要帮助的时候 | When you need help
 
-有人很怕吃饭，有人吃起来停不住，有人为体重天天责怪自己。这可能是饮食失调，请找医生。现在有或者从前有过饮食失调，不要为了减肥或禁食少吃，先问医生。<br>
-Some people are very afraid of eating, some cannot stop once they begin, and some blame themselves every day for their weight. This may be an eating disorder, so please see a doctor. If you have or have had an eating disorder, do not eat less in order to lose weight or to fast. Ask a doctor first.
+有人很怕吃饭，有人吃起来停不住，有人为体重天天责怪自己。这可能是饮食失调，请找医生。现在有或者从前有过饮食失调，不要为了减肥或禁食少吃。<br>
+Some people are very afraid of eating, some cannot stop once they begin, and some blame themselves every day for their weight. This may be an eating disorder, so please see a doctor. If you have or have had an eating disorder, do not eat less in order to lose weight or to fast.
 
-离不开酒、药物或赌博，也可以找医生或戒瘾的机构。依赖酒精的人突然停酒可能很危险，要先问医生。求助不丢脸，也不说明你的信心小。<br>
-If you cannot get away from alcohol, drugs or gambling, you can also turn to a doctor or an addiction service. For someone who is dependent on alcohol it can be dangerous to stop suddenly, so ask a doctor first. There is no shame in asking for help, and it does not mean that your faith is weak.
+离不开酒、药物或赌博，也可以找医生或戒瘾的机构。依赖酒精的人突然停酒可能很危险，要先问医生。医生开的药，也不要自己停或者改，先问医生。求助不丢脸，也不说明你的信心小。<br>
+If you cannot get away from alcohol, drugs or gambling, you can also turn to a doctor or an addiction service. For someone who is dependent on alcohol it can be dangerous to stop suddenly, so ask a doctor first. Do not stop or change prescribed medicine on your own either. Ask your doctor first. There is no shame in asking for help, and it does not mean that your faith is weak.

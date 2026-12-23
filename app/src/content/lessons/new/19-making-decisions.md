@@ -32,7 +32,7 @@ reflect:
   - { zh: "你现在面对的一个决定是什么？圣经对它有没有明确的教导？", en: "What is one decision you are facing now? Does the Bible give clear teaching on it?" }
   - { zh: "你做重要的决定以前，会找谁商量？", en: "Whom do you talk to before an important decision?" }
 check:
-  - q: { zh: "有家公司请小何去上班，工作里包括开假发票。小何祷告以后，心里很平安。从以弗所书 4:25 看，可以怎样想？", en: "A company offers He a job that includes writing false invoices. After praying, He feels at peace. How could he think about it in the light of Ephesians 4:25?" }
+  - q: { zh: "有家公司请小陈去上班，工作里包括开假发票。小陈祷告以后，心里很平安。从以弗所书 4:25 看，可以怎样想？", en: "A company offers Chen a job that includes writing false invoices. After praying, Chen feels at peace. How could he think about it in the light of Ephesians 4:25?" }
     section: 1
     options:
       - { zh: "心里平安，说明神允许他去", en: "His peace shows that God allows him to go" }
@@ -51,11 +51,11 @@ check:
   - q: { zh: "阿杰祷告了，也请教了人，然后换了工作。三个月后，新公司关了门。他想：“我一定听错了神的话。”从箴言 3:5-6 看，可以怎样回答？", en: "Jie prayed, asked for advice, and changed jobs. Three months later the new company closed. He thinks, “I must have misheard God.” What could one answer from Proverbs 3:5-6?" }
     section: 5
     options:
-      - { zh: "信靠神的人，路上也可能遇到难处", en: "Those who trust God may also meet trouble on the way" }
+      - { zh: "这两节叫人信靠神，没有说事事顺利", en: "The verses call people to trust God, and do not say that all goes well" }
       - { zh: "他祷告得不够久，神才没有指引他", en: "He did not pray long enough, and so God did not guide him" }
       - { zh: "公司关了门，说明他当时不应该换", en: "The company closed, which shows that he should not have moved" }
     answer: 0
-    explain: { zh: "这两节叫人仰赖神，没有说明公司为什么关门。阿杰可以难过，也可以再求智慧，看下一步怎样走。", en: "The two verses call people to trust God. They do not explain why a company closes. Jie may be sad, and he can ask for wisdom again and look at the next step." }
+    explain: { zh: "箴言 3:5-6 叫人专心仰赖神，说他必指引人的路。这里没有提到路上没有难处。保罗认定神叫他去马其顿，到了那里却挨打、下监（徒 16:10、22-24）。阿杰可以难过，也可以再求智慧。", en: "Proverbs 3:5-6 tells people to trust God with all their heart, and says that he will direct their way. It does not say that there will be no trouble on it. Paul concluded that God had called him to Macedonia, and there he was beaten and put in prison (Acts 16:10, 22-24). Jie may be sad, and he can ask for wisdom again." }
 further:
   - label: { zh: "读经工具箱", en: "Bible Reading Toolkit" }
     path: Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md
@@ -122,8 +122,8 @@ Some people in the Bible received visions. The Bible does not promise them to ev
 
 ## 决定以后 | After you decide
 
-箴言叫人在所行的事上都要认定神，“他必指引你的路”（箴 3:6）。<br>
-Proverbs tells people to acknowledge God in all their ways, “and he will make your paths straight” (Proverbs 3:6).
+箴言叫人“专心仰赖耶和华”，在所行的事上都要认定他，“他必指引你的路”（箴 3:5-6）。<br>
+Proverbs tells people, “Trust in Yahweh with all your heart,” and to acknowledge him in all their ways, “and he will make your paths straight” (Proverbs 3:5-6).
 
 后来觉得选得不好，可以改，也可以请人帮忙。选错学校或工作，不等于犯罪。如果你怕选错，怕得什么也决定不了，可以找信得过的人或心理咨询师谈。<br>
 If the choice later seems a poor one, you can change it, and you can ask for help. To pick the wrong school or job is not in itself a sin. If you are so afraid of a wrong choice that you cannot decide anything, you can talk with someone you trust or with a counselor.

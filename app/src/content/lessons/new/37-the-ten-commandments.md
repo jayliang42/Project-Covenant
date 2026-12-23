@@ -42,7 +42,7 @@ check:
       - { zh: "朋友的教会少了一条，只有九条诫命", en: "The friend's church has left one out and has nine commandments" }
       - { zh: "朋友的圣经里，十诫的次序不一样", en: "In the friend's Bible the commandments stand in another order" }
     answer: 0
-    explain: { zh: "天主教把别的神和偶像算在第一诫里，所以后面的数目就小一个。和别人谈十诫的时候，说出内容比说号码清楚。", en: "Catholics count other gods and idols together in the first commandment, so the numbers after it are one lower. When you talk about the commandments with others, it is clearer to say the words than the number." }
+    explain: { zh: "天主教把别的神和偶像算在第一诫里，所以从“不可妄称神的名”到“不可作假见证”，数目都小一个。不可贪恋分成了第九和第十诫。和别人谈十诫的时候，说出内容比说号码清楚。", en: "Catholics count other gods and idols together in the first commandment, so from “do not misuse God's name” to “do not give false testimony” each number is one lower. “Do not covet” becomes the ninth and the tenth. When you talk about the commandments with others, it is clearer to say the words than the number." }
   - q: { zh: "大伟的父亲爱赌钱，叫大伟去替他借钱。大伟不肯，父亲就打他，说：“十诫叫你孝敬父母！”可以怎样看？", en: "Dawei's father gambles, and tells Dawei to borrow money for him. Dawei refuses, and his father hits him and says, “The commandments tell you to honor your parents!” How could one see this?" }
     section: 4
     options:

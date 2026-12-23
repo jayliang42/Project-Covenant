@@ -42,7 +42,7 @@ check:
       - { zh: "说错在威胁她的人，陪她去找可靠的大人", en: "Say that the one who threatens her does wrong, and go with her to a reliable adult" }
       - { zh: "劝她先向神认罪，等心里平安了再说", en: "Advise her to confess to God first, and to wait until she feels at peace" }
     answer: 1
-    explain: { zh: "这样的事一个人担不起。保罗叫人把重担互相担当（加 6:2）。可靠的大人可以和她一起保存信息，一起报警。", en: "This is too much for one person to carry. Paul tells people to bear one another's burdens (Galatians 6:2). A reliable adult can help her keep the messages and go with her to the police." }
+    explain: { zh: "小敏不用给钱，也不要再发照片。保罗叫人把重担互相担当（加 6:2）。可靠的大人可以和她一起保存信息，一起报警，她就不用一个人面对。", en: "Min need not pay, and she should send no more photos. Paul tells people to bear one another's burdens (Galatians 6:2). A reliable adult can help her keep the messages and go with her to the police, so that she does not face this alone." }
   - q: { zh: "群里有人发来一张截图，说一位老师偷了钱，叫大家转发。小卫不知道是不是真的。怎样做和以弗所书 4:29 比较相合？", en: "Someone posts a screenshot in a group chat. It says that a teacher has stolen money, and asks everyone to pass it on. Wei does not know whether it is true. What would fit Ephesians 4:29?" }
     section: 4
     options:
@@ -77,8 +77,8 @@ Pornography is easy to find online. Jesus says that a man who gazes at a woman t
 你还没有成年，有人给你看这样的图像，或者向你要照片，错在他。请告诉信得过的大人。<br>
 If you are not yet an adult and someone shows you such images or asks you for photos, that person does wrong. Please tell an adult you trust.
 
-有人拿你的照片威胁你，那是犯罪，罪不在你。留着信息，告诉信得过的人，去报警。如果你怕得不想活了，马上告诉你信任的人，并打当地的危机热线。<br>
-If someone threatens you with your photos, that is a crime, and the guilt is not yours. Keep the messages, tell someone you trust, and go to the police. If you are so afraid that you do not want to go on living, tell someone you trust right away, and call your local crisis line.
+有人拿你的照片威胁你，是他做错了，错不在你。不要给钱，也不要再发照片。留着信息，和一个可靠的成年人一起去报警。如果你怕得不想活了，马上告诉你信任的人，并打当地的危机热线。<br>
+If someone threatens you with your photos, this is wrong and not your fault. Send no money and no more photos. Keep the messages, and go to the police together with a reliable adult. If you are so afraid that you do not want to go on living, tell someone you trust right away, and call your local crisis line.
 
 ## 在网上说话 | Words online
 
