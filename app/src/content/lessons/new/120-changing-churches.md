@@ -3,14 +3,15 @@ title:
   zh: "想换教会的时候：留下、离开，和怎样好好地离开"
   en: "When you think about changing churches: staying, leaving, and leaving well"
 summary:
-  zh: "搬家、矛盾、不合口味，或遇到错误的教导和不当的对待：什么时候该留下，什么时候可以离开，又怎样好好地离开。"
-  en: "Moving, conflict, preferences, or false teaching and mistreatment: when to stay, when leaving is right, and how to leave well."
+  zh: "有人因为搬家换教会，有人因为受伤，有人想了很久还不能决定。这一课讲可以问自己什么，什么时候可以马上走，也讲怎样好好告别。"
+  en: "Some change churches because they move, some because they were hurt, and some think for a long time and cannot decide. This lesson says what you can ask yourself, when you can go at once, and how to say goodbye well."
 unit: church
 order: 22
 minutes: 6
 status: published
 review: checked
 art: voices-together
+steps: true
 scripture:
   - ref: 以弗所书 4:2-3
     refEn: Ephesians 4:2-3
@@ -23,67 +24,85 @@ scripture:
       zh: "若是能行，总要尽力与众人和睦。"
       en: "If it is possible, as much as it is up to you, be at peace with all men."
 reflect:
-  - { zh: "如果你正在考虑离开现在的教会，原因是什么？哪些是可以一起面对的难处，哪些是严重的问题？", en: "If you are thinking of leaving your church, what are the reasons? Which are difficulties you could face together, and which are serious problems?" }
-  - { zh: "保罗和巴拿巴分开以后，保罗后来又说马可“于我有益处”。你和谁之间，需要这样的和好？", en: "After Paul and Barnabas parted, Paul later said Mark was “useful to me.” With whom might you need that kind of reconciliation?" }
+  - { zh: "如果你在想换教会，你想离开的是什么？你想找到的又是什么？", en: "If you are thinking of changing churches, what do you want to leave, and what do you want to find?" }
+  - { zh: "从前的教会里，有哪一件事或哪一个人，你想为他感谢神？想不到，也没有关系。", en: "Is there something or someone in your former church for which you want to thank God? It is all right if nothing comes to mind." }
 check:
-  - q: { zh: "以弗所书 4:2-3 劝信徒竭力保守什么？", en: "According to Ephesians 4:2-3, what should believers be eager to keep?" }
+  - q: { zh: "百基拉和亚居拉搬过几次家。照哥林多前书 16:19 和罗马书 16:5，他们到了新的地方，做了什么？", en: "Priscilla and Aquila moved several times. According to 1 Corinthians 16:19 and Romans 16:5, what did they do in a new place?" }
+    section: 1
     options:
-      - { zh: "圣灵所赐合而为一的心", en: "The unity the Spirit gives" }
-      - { zh: "自己喜欢的聚会方式", en: "One's preferred style" }
-      - { zh: "自己在会中的面子", en: "One's own reputation" }
-    answer: 0
-    explain: { zh: "以弗所书 4:2-3 说，凡事谦虚、温柔、忍耐，用爱心互相宽容，用和平彼此联络，竭力保守圣灵所赐合而为一的心。就算换教会，也要尽量和平地离开。", en: "Ephesians 4:2-3: with humility, gentleness and patience, bearing with one another in love, make every effort to keep the unity of the Spirit in the bond of peace. Even when changing churches, leave in peace if possible." }
-  - q: { zh: "约翰三书里的丢特腓做了什么？", en: "What did Diotrephes do in 3 John?" }
+      - { zh: "劝当地的信徒离开原来的教会", en: "They urged the believers there to leave their church" }
+      - { zh: "让信徒在他们家里聚会", en: "They let believers meet in their home" }
+      - { zh: "等着搬回去，不和别人来往", en: "They waited to move back and kept to themselves" }
+    answer: 1
+    explain: { zh: "在以弗所和罗马，他们家里都有教会。你搬了家，也可以从小事开始：请一位信徒来喝茶，或者去别人家里的小组。", en: "Both in Ephesus and in Rome a church met in their home. When you have moved, you can start small too: ask a believer in for tea, or go to a small group in someone’s home." }
+  - q: { zh: "带领人拿着阿良的工资，又不准他回家。阿良说要走，带领人说：“你离开我们，就是离开神。”想到约翰三书 9-10 节，阿良可以怎样想？", en: "A leader keeps Liang’s wages and does not let him go home. When Liang says that he will leave, the leader tells him, “If you leave us, you leave God.” With 3 John 9-10 in mind, how could Liang think about it?" }
+    section: 3
     options:
-      - { zh: "谦卑地接待所有来访的弟兄和客旅", en: "Welcomed all visiting brothers and strangers humbly" }
-      - { zh: "为了保护教会，在逼迫中舍命", en: "Gave his life protecting the church under persecution" }
-      - { zh: "好为首，把接待弟兄的人赶出教会", en: "Loved to be first and expelled those who welcomed brothers" }
+      - { zh: "我先留下，求神慢慢改变这个带领人", en: "I will stay for now and ask God to change this leader in time" }
+      - { zh: "我走了就没有神，所以只好忍耐下去", en: "Without them I have no God, so I must go on bearing it" }
+      - { zh: "带领人也会作恶，我走了，神仍看顾我", en: "Leaders can do evil too. When I go, God still cares for me" }
     answer: 2
-    explain: { zh: "约翰三书 9-10 节说，丢特腓好为首，不接待使徒，用恶言妄论他们，自己不接待弟兄，有人愿意接待，他就禁止，并且把那人赶出教会。这是滥用权力的例子。", en: "3 John 9-10: Diotrephes loved to be first, refused the apostles, slandered them, would not welcome the brothers, stopped those who wanted to, and put them out of the church. It is an example of abused authority." }
-  - q: { zh: "因为搬家离开一间教会以后，这一课劝人怎样做？", en: "After leaving a church because of a move, what does this lesson urge?" }
+    explain: { zh: "丢特腓也在教会里带头，约翰却说他所行的是错的。阿良可以走，不用得到谁的同意。工资和自由的事，可以找警察，或者找帮助工人的机构。", en: "Diotrephes too took the lead in a church, and John says that what he did was wrong. Liang can go, and he needs nobody’s permission. About his wages and his freedom he can turn to the police, or to an organization that helps workers." }
+  - q: { zh: "小梅搬了家，路太远，就换了教会。从前的教会对她很好。有人问她：“那间教会是不是有问题？”哪一个回答最真实？", en: "Mei moved, the way was too long, and she changed churches. Her former church had been good to her. Someone asks, “Was something wrong with that church?” Which answer is the most truthful?" }
+    section: 4
     options:
-      - { zh: "尽快找到新的教会", en: "Find a new church soon" }
-      - { zh: "先在家休息几年再说", en: "Rest at home for a few years first" }
-      - { zh: "从此只在网上听道", en: "Only listen to sermons online from now on" }
+      - { zh: "“没有，是路太远了，我很感谢他们。”", en: "“No, it was too far away. I am very thankful to them.”" }
+      - { zh: "“你别问了，我走，当然有我的原因。”", en: "“Do not ask. I left, so of course I had my reasons.”" }
+      - { zh: "“他们唱诗和讲道都不行，我早想走。”", en: "“Their singing and preaching were poor. I had long wanted to go.”" }
     answer: 0
-    explain: { zh: "这一课说，因为搬家等一般原因离开以后，要尽快找到新的教会。希伯来书说：“你们不可停止聚会，好像那些停止惯了的人，倒要彼此劝勉”（来 10:25）。因为受了伤害才离开的人，可以慢慢来。", en: "The lesson says that after leaving for an ordinary reason such as a move, you should find a new church soon. Hebrews says not to give up meeting together, as some are in the habit of doing, and to encourage one another (Hebrews 10:25). A person who left because of harm can take their time." }
+    explain: { zh: "第二个回答会使人猜疑，第三个不是实话。如果从前的教会真的有人伤害人，小梅可以把实情告诉需要知道的人，这不是说闲话。", en: "The second answer makes people suspicious, and the third is not true. If someone in the former church had really harmed people, Mei could tell the facts to those who need to know. That is not gossip." }
+sources:
+  - label: { zh: "什么是属灵虐待（Thirtyone:eight）", en: "Spiritual abuse (Thirtyone:eight)" }
+    url: "https://thirtyoneeight.org/help-and-resources/knowledge-hub/definitions/spiritual-abuse"
+    kind: reference
+    supports: { zh: "用宗教的名义控制人、逼人给钱或过度服事；任何宗派都可能发生；受害人常常不再信任教会", en: "Controlling people in the name of religion, pressing them to give money or to serve more than they can; it can happen in any denomination; victims often lose trust in faith communities" }
 ---
 
-## 先停一停 | Pause first
+## 信徒也会搬家 | Believers move too
 
-想换教会的原因很多：搬家、工作调动、孩子需要合适的主日学，这些都很自然。可是如果是因为和人有矛盾、不喜欢某种风格，先不要急着走。圣经劝我们：“凡事谦虚、温柔、忍耐，用爱心互相宽容，用和平彼此联络，竭力保守圣灵所赐合而为一的心。”（弗 4:2-3）。又说：“若是能行，总要尽力与众人和睦。”（罗 12:18）。没有完美的教会，每一间教会都由需要恩典的人组成。“教会里有矛盾的时候”一课讲了怎样面对冲突。<br>
-There are many reasons to think about changing churches: a move, a new job, children needing a suitable Sunday school; these are natural. But if the reason is a conflict with someone or dislike of a certain style, don't rush to leave. Scripture urges us to live “with all lowliness and humility, with patience, bearing with one another in love, being eager to keep the unity of the Spirit in the bond of peace” (Ephesians 4:2-3), and, “If it is possible, as much as it is up to you, be at peace with all men” (Romans 12:18). There is no perfect church; every church is made of people who need grace. The lesson on conflict in church discusses how to face disagreements.
+百基拉和亚居拉离开罗马，到了哥林多，遇见保罗（徒 18:1-3）。后来他们去了以弗所（徒 18:18-19），以后又在罗马（罗 16:3-5）。<br>
+Priscilla and Aquila left Rome, came to Corinth, and met Paul (Acts 18:1-3). Later they went to Ephesus (Acts 18:18-19), and after that they were in Rome again (Romans 16:3-5).
 
-## 次要的事和严重的问题 | Secondary matters and serious problems
+今天，人换教会有许多原因：搬家，路太远，孩子的需要，听不懂那里的语言，教导不同，受了伤。换教会，不说明你对神不忠心。<br>
+People change churches for many reasons today: a move, a long way, the needs of the children, a language they do not understand, different teaching, or being hurt. Changing churches does not mean that you are unfaithful to God.
 
-音乐的风格、聚会的时间、讲道的长短、对一些次要问题的看法，这些通常属于可以彼此包容的事。“在次要的事上意见不同：罗马书 14 章”一课讲了这一点。可是有些情况比较严重：<br>
-Music style, meeting times, sermon length, and views on secondary questions are usually matters where we can bear with one another. The lesson on disagreeing over secondary matters discusses this. Some situations, though, are more serious:
+## 可以问自己什么 | What you can ask yourself
 
-- 教导离开了福音。保罗写信给加拉太人：“我希奇你们这么快离开那借着基督之恩召你们的，去从别的福音。”（加 1:6）。“怎样分辨异端和有害的团体”一课讲了怎样分辨。<br>
-  The teaching has departed from the gospel. Paul wrote to the Galatians, “I marvel that you are so quickly deserting him who called you in the grace of Christ to a different ‘good news’” (Galatians 1:6). The lesson on recognizing false teaching explains how to discern this.
-- 带领的人辖制、控制人。约翰提到一个叫丢特腓的人，“好为首”，“用恶言妄论我们”，还“将接待弟兄的人赶出教会”（约叁 9-10）。彼得劝长老不要辖制所托付的人，要作群羊的榜样（彼前 5:3）。<br>
-  Leaders domineer and control people. John mentions Diotrephes, “who loves to be first among them,” who was “unjustly accusing us with wicked words” and “throws out of the assembly” those who welcomed the brothers (3 John 9-10). Peter urges elders to be examples to the flock rather than lording it over those entrusted to them (1 Peter 5:3).
-- 你或你的家人受到伤害，或者有安全上的担心。这时离开、寻求帮助是正确的，不要因为“不可分裂”而默默忍受。如果你现在有危险，请马上联系当地的紧急服务。“在教会里受了伤怎么办？”一课讲了怎样寻求帮助。<br>
-  You or your family are being harmed, or there are safety concerns. Then leaving and seeking help is right; do not endure in silence for the sake of “unity.” If you are in danger now, contact your local emergency services right away. The lesson on being hurt in church discusses how to get help.
+- 我想离开什么？想找到什么？<br>
+  What do I want to leave, and what do I want to find?
+- 这件事我说过没有？说出来安全吗？<br>
+  Have I spoken about it? Would it be safe to do so?
+- 如果那件事改了，我会想留下吗？<br>
+  If that one thing changed, would I want to stay?
+- 谁可以陪我想一想（箴 15:22）？<br>
+  Who can think it through with me (Proverbs 15:22)?
 
-## 怎样做决定 | How to decide
+你可以留下，也可以离开。没有人做错什么，你也可以走。<br>
+You can stay, and you can leave. You can go even when nobody has done anything wrong.
 
-- 在神面前祷告，问自己主要的原因是什么。<br>
-  Pray before God and ask yourself what the real reasons are.
-- 找几位成熟、可信的人商量：“不先商议，所谋无效；谋士众多，所谋乃成。”（箴 15:22）。<br>
-  Talk with a few mature, trustworthy people: “Where there is no counsel, plans fail; but in a multitude of counselors they are established” (Proverbs 15:22).
-- 如果安全，可以先和牧者或带领的人谈一谈，说明你的担心。<br>
-  If it is safe, talk with the pastor or leaders first and explain your concerns.
+## 什么时候可以马上走 | When you can go at once
 
-## 好好地离开 | Leaving well
+有人打你、侵犯你、威胁你，或者控制你，你可以马上走，不用解释，也不用告别。是犯罪，就报警。如果在你那里报警有危险，先找帮助受害者的机构。<br>
+If someone beats, molests, threatens or controls you, you can go at once. You need not explain or say goodbye. If it is a crime, call the police. If that is dangerous where you live, turn first to an organization that helps victims.
 
-如果决定离开，尽量好好地离开：向带领的人说明，感谢这间教会给你的帮助；不要在背后拉人、传话，制造分裂（林前 1:10）；能饶恕的就饶恕（西 3:13）。如果你受到伤害或控制，那不是你的错，你不必当面向他们说明，先顾安全。把伤害告诉能帮助你的人或有关部门，不算传话。<br>
-If you decide to leave, try to leave well: explain to the leaders and thank the church for how it helped you; don't recruit others or spread gossip behind people's backs, creating division (1 Corinthians 1:10); forgive where you can (Colossians 3:13). If you were harmed or controlled, it is not your fault; you do not have to explain to them in person, and your safety comes first. Telling people who can help, or the authorities, about harm is not gossip.
+那里的人若传另一个福音，你也可以走（加 1:6-7）。<br>
+If the people there preach a different gospel, you can go too (Galatians 1:6-7).
 
-保罗和巴拿巴曾经因为马可“起了争论，甚至彼此分开”（徒 15:39），可是多年以后，保罗写信说：“要把马可带来，因为他在传道……的事上于我有益处。”（提后 4:11）。分开以后，仍然可以和好。<br>
-Paul and Barnabas once had such sharp contention over Mark “that they separated from each other” (Acts 15:39), yet years later Paul wrote, “Take Mark, and bring him with you, for he is useful to me for service” (2 Timothy 4:11). Even after parting, reconciliation is possible.
+约翰写到丢特腓：他好为首，把接待弟兄的人赶出教会（约叁 9-10）。被这样的人赶出去，不等于被神丢弃。<br>
+John writes of Diotrephes, who loved to be first and threw people out of the church because they welcomed the brothers (3 John 9-10). To be thrown out by such a man does not mean to be rejected by God.
 
-## 不要停在外面太久 | Don't stay outside too long
+## 怎样告别 | How to say goodbye
 
-如果你是因为受了伤害才离开，可以慢慢来，先和信任的基督徒朋友保持联系。如果是因为搬家或别的一般原因离开，就尽快找到新的教会。希伯来书说：“你们不可停止聚会，好像那些停止惯了的人，倒要彼此劝勉”（来 10:25）。一个人长期在外面，很容易冷淡下来。“怎样找一间教会，并在那里扎根”一课讲了怎样找教会。<br>
-If you left because you were harmed, you can take your time, and stay in touch with Christian friends you trust. If you left because of a move or another ordinary reason, find a new church as soon as you can. Hebrews speaks of “not forsaking our own assembling together” (Hebrews 10:25). Staying away for a long time makes it easy to grow cold. The lesson on finding a church explains how to find one.
+如果没有危险，你可以告诉带领的人你要走，谢谢帮助过你的人，把手上的事交给别人。<br>
+If there is no danger, you can tell the leaders that you are going, thank those who helped you, and hand your tasks on to others.
+
+别人问起，就说实话，也可以说：“我现在不想多讲。”你会难过，这很自然。保罗离开以弗所的长老，大家都哭了（徒 20:37）。<br>
+When people ask, tell the truth. You can also say, “I would rather not say more now.” You may be sad, and that is natural. When Paul took leave of the elders from Ephesus, they all wept (Acts 20:37).
+
+## 到了新的地方 | In the new place
+
+你可以慢慢来，受了伤的人更不用急。可以先坐在后面，听一段时间。从前教会里的朋友，仍然可以是你的朋友。<br>
+You can take your time, and if you were hurt there is no hurry at all. You can sit at the back and listen for a while. Your friends from the former church can still be your friends.
+
+保罗写信给罗马的信徒，请他们接待非比（罗 16:1-2）。你也可以请从前的教会写一封介绍信；没有信，也可以去。“怎样找一间教会，并在那里扎根”一课讲怎样找教会。<br>
+Paul wrote to the believers in Rome and asked them to welcome Phoebe (Romans 16:1-2). You too can ask your former church for a letter of introduction, and you can go without one. The lesson “How to find a church and put down roots” tells how to look for a church.

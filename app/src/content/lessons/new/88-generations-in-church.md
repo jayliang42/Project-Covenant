@@ -3,14 +3,15 @@ title:
   zh: "教会是一个大家庭：老年人和年轻人一起"
   en: "The church as a family: old and young together"
 summary:
-  zh: "耶稣说遵行神旨意的就是他的家人，保罗劝提摩太待老年人如父母、少年人如弟兄。圣经怎样描述教会里不同年龄的人彼此尊重、彼此学习。"
-  en: "Jesus called those who do God's will his family, and Paul told Timothy to treat older people as parents and younger ones as siblings. How Scripture pictures generations respecting and learning from one another."
+  zh: "教会里有老人、青年和孩子。这一课看圣经怎样讲他们彼此尊重、彼此学习，也讲怎样保护孩子和年轻人。"
+  en: "A church has old people, young people and children. This lesson looks at how the Bible speaks of their respect for one another and what they learn from one another, and at how to keep children and young people safe."
 unit: church
 order: 15
 minutes: 6
 status: published
 review: checked
 art: reading-generations
+steps: true
 scripture:
   - ref: 提摩太前书 5:1-2
     refEn: 1 Timothy 5:1-2
@@ -23,65 +24,71 @@ scripture:
       zh: "这代要对那代颂赞你的作为，也要传扬你的大能。"
       en: "One generation will commend your works to another, and will declare your mighty acts."
 reflect:
-  - { zh: "你的教会里，有没有一位和你年龄差别很大的弟兄姊妹？你可以怎样认识他？", en: "Is there a brother or sister in your church who is much older or younger than you? How could you get to know them?" }
-  - { zh: "你从年长的信徒身上学到过什么？你又可以把什么传给比你年轻的人？", en: "What have you learned from older believers? What could you pass on to those younger than you?" }
+  - { zh: "教会里有没有一位和你年龄差得很多的人？你想问他什么？", en: "Is there someone in your church who is much older or younger than you? What would you like to ask that person?" }
+  - { zh: "有没有一位年长或年轻的人，帮助过你信主？", en: "Has an older or a younger person helped you in coming to faith?" }
 check:
-  - q: { zh: "保罗教提摩太怎样对待老年人？", en: "How did Paul tell Timothy to treat an older man?" }
+  - q: { zh: "诗篇 71:18 的诗人头发白了，还求神不要离弃他。照这一节，他还想做什么？", en: "The poet of Psalm 71:18 has gray hair and asks God not to forsake him. According to this verse, what does he still want to do?" }
+    section: 2
     options:
-      - { zh: "当众严厉地责备他", en: "Rebuke him harshly in public" }
-      - { zh: "让他退下，不再服事", en: "Have him step aside" }
-      - { zh: "劝他如同劝父亲", en: "Appeal to him as a father" }
+      - { zh: "回到年轻的时候，再有力气", en: "To be young again and have his strength back" }
+      - { zh: "把神的能力讲给下一代听", en: "To tell the next generation of God’s strength" }
+      - { zh: "把家里的产业分给儿女", en: "To divide the family property among his children" }
+    answer: 1
+    explain: { zh: "他从年幼就受神的教导（诗 71:17），所以有许多事可以讲。你可以问一位年长的信徒：这些年，神怎样帮助过你？", en: "God has taught him from his youth (Psalm 71:17), so he has much to tell. You could ask an older believer, “How has God helped you over the years?”" }
+  - q: { zh: "老陈六十五岁，刚刚信主。带查经的小伙子二十四岁。有人对老陈说：“他那么年轻，你听他做什么？”照提摩太前书 4:12，可以怎样想？", en: "Chen is sixty-five and has just come to faith. The young man who leads the Bible study is twenty-four. Someone says to Chen, “He is so young. Why listen to him?” Going by 1 Timothy 4:12, how could Chen think about it?" }
+    section: 3
+    options:
+      - { zh: "他应当等到自己老了，再来带别人", en: "The young man should wait until he is old before he leads others" }
+      - { zh: "他信得比我久，所以我不该开口发问", en: "He has believed longer than I have, so I should not ask questions" }
+      - { zh: "我看他的言语和行为，不拿年龄轻看他", en: "I look at his words and his conduct, and do not despise his age" }
     answer: 2
-    explain: { zh: "保罗对提摩太说，不可严厉地责备老年人，只要劝他如同父亲；劝少年人如同弟兄，劝老年妇女如同母亲，劝少年妇女如同姊妹（提前 5:1-2）。教会像一个家。", en: "Paul told Timothy to appeal to an older man as a father instead of rebuking him harshly, and to treat younger men as brothers, older women as mothers, younger women as sisters (1 Timothy 5:1-2). The church is like a family." }
-  - q: { zh: "保罗对年轻的提摩太说什么？", en: "What did Paul tell the young Timothy?" }
+    explain: { zh: "保罗叫提摩太在言语、行为、爱心、信心、清洁上作榜样。这些事，不论年纪都看得出来。老陈活了六十五年，也有许多事可以讲给这位小伙子听。", en: "Paul tells Timothy to be an example in word, in his way of life, in love, in faith and in purity. These can be seen at any age. Chen has lived for sixty-five years, and he too has much to tell the young man." }
+  - q: { zh: "一位年长的同工叫十三岁的小敏单独去他家，又说：“这是我们的秘密，别告诉你妈妈。”小敏可以怎样做？", en: "An older church worker asks Min, who is thirteen, to come to his home alone. He says, “This is our secret. Do not tell your mother.” What can Min do?" }
+    section: 5
     options:
-      - { zh: "等你年纪大了、有经验了再开始服事", en: "Wait until you are older and experienced before serving" }
-      - { zh: "年轻人在教会里只需要听，不必开口", en: "Young people in church should only listen, not speak" }
-      - { zh: "不可叫人小看你年轻，要作信徒的榜样", en: "Let no one despise your youth; be an example" }
+      - { zh: "去一次，免得显得不尊敬年长的人", en: "Go once, so as not to seem disrespectful to an older person" }
+      - { zh: "不去，但是替他守住这个秘密", en: "Stay away, and keep the secret for him" }
+      - { zh: "不去，把这件事告诉妈妈或可靠的大人", en: "Stay away, and tell her mother or an adult she can rely on" }
     answer: 2
-    explain: { zh: "保罗对提摩太说，不可叫人小看你年轻，总要在言语、行为、爱心、信心、清洁上，都作信徒的榜样（提前 4:12）。年轻人也可以带领和服事。", en: "Paul told Timothy to let no one look down on his youth and to be an example to believers in word, conduct, love, faith and purity (1 Timothy 4:12). The young can lead and serve too." }
-  - q: { zh: "诗篇 145:4 说，这代要对那代做什么？", en: "According to Psalm 145:4, what should one generation do for the next?" }
-    options:
-      - { zh: "颂赞神的作为，传扬他的大能", en: "Praise God's works and tell of his power" }
-      - { zh: "把家产一代一代传下去", en: "Pass down the family property" }
-      - { zh: "只讲自己这一代的成就", en: "Speak only of its own achievements" }
-    answer: 0
-    explain: { zh: "诗篇说：“这代要对那代颂赞你的作为，也要传扬你的大能”（诗 145:4）。这一课建议请年长的信徒讲讲神在他们生命中的作为。", en: "The psalm says one generation shall praise God's works to another and declare his mighty acts (Psalm 145:4). The lesson suggests inviting older believers to tell what God has done in their lives." }
+    explain: { zh: "叫孩子瞒着父母，这是危险的信号。小敏没有做错什么。听见这件事的大人要相信她，保护她；有人伤害了孩子，就报警。", en: "When someone tells a child to hide things from her parents, that is a sign of danger. Min has done nothing wrong. The adult who hears of it should believe her and protect her. If a child has been harmed, call the police." }
 ---
 
-## 神的家 | God's household
+## 像一家人 | Like a family
 
-有人告诉耶稣，他的母亲和弟兄在外面找他。耶稣“就四面观看那周围坐着的人”，说：“看哪，我的母亲，我的弟兄。凡遵行神旨意的人就是我的弟兄姊妹和母亲了。”（可 3:34-35）。在耶稣的家里，不同年龄的人成了一家人。<br>
-When Jesus was told that his mother and brothers were outside looking for him, he was “Looking around at those who sat around him,” and said, “Behold, my mother and my brothers! For whoever does the will of God is my brother, my sister, and mother” (Mark 3:34-35). In Jesus' household, people of all ages become one family.
+耶稣的母亲和弟兄在外边找他。耶稣看着围坐的人说，凡遵行神旨意的人，就是他的弟兄姊妹和母亲（可 3:31-35）。<br>
+The mother and brothers of Jesus were outside, looking for him. Jesus looked at the people who sat around him, and said that whoever does the will of God is his brother, his sister and his mother (Mark 3:31-35).
 
-保罗教提摩太怎样对待教会里的人：“不可严责老年人，只要劝他如同父亲；劝少年人如同弟兄；劝老年妇女如同母亲；劝少年妇女如同姊妹；总要清清洁洁的”（提前 5:1-2）。<br>
-Paul taught Timothy how to treat people in the church: “Don't rebuke an older man, but exhort him as a father; the younger men as brothers; the elder women as mothers; the younger as sisters, in all purity” (1 Timothy 5:1-2).
+你家里的人还是你的家人。保罗说，寡妇的儿女和孙辈，要先在自己家中学着行孝（提前 5:4）。他又叫提摩太劝老年人如同父亲，劝少年人如同弟兄（提前 5:1）。<br>
+Your family at home is still your family. Paul says that the children and grandchildren of a widow should first learn to care for their own family (1 Timothy 5:4). He also tells Timothy to speak to an older man as to a father, and to younger men as to brothers (1 Timothy 5:1).
 
-## 尊敬年长的人 | Honouring the old
+## 年长的人 | Older people
 
-“在白发的人面前，你要站起来；也要尊敬老人，又要敬畏你的神”（利 19:32）。“白发是荣耀的冠冕，在公义的道上必能得着”（箴 16:31）。彼得也说：“你们年幼的，也要顺服年长的。就是你们众人也都要以谦卑束腰，彼此顺服”（彼前 5:5）。这段经文前面讲的是带领教会的长老（彼前 5:1-4），所以这里“年长的”也可能指他们。<br>
-“You shall rise up before the gray head and honor the face of the elderly; and you shall fear your God” (Leviticus 19:32). “Gray hair is a crown of glory. It is attained by a life of righteousness” (Proverbs 16:31). Peter also says, “you younger ones, be subject to the elder. Yes, all of you clothe yourselves with humility, to subject yourselves to one another” (1 Peter 5:5). The verses before this speak of the elders who lead the church (1 Peter 5:1-4), so “the elder” here may also mean them.
+摩西的律法说：“在白发的人面前，你要站起来”（利 19:32）。诗篇 71 篇的诗人头发白了，还求神不要离弃他（诗 71:18）。<br>
+The law of Moses says, “You shall rise up before the gray head” (Leviticus 19:32). The poet of Psalm 71 has gray hair, and he asks God not to forsake him (Psalm 71:18).
 
-## 不可小看年轻人 | Do not look down on the young
+有的老人听不清楚，也看不清屏幕上的字。你可以坐在他旁边，指给他看唱到哪里。<br>
+Some older people cannot hear well or read the words on the screen. You can sit beside one of them and point to the place in the song.
 
-保罗对年轻的提摩太说：“不可叫人小看你年轻，总要在言语、行为、爱心、信心、清洁上，都作信徒的榜样”（提前 4:12）。五旬节那天，彼得引用约珥的预言：“你们的儿女要说预言；你们的少年人要见异象；老年人要做异梦”（徒 2:17）。神的灵同时浇灌在年轻人和老年人身上。<br>
-Paul told the young Timothy, “Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity” (1 Timothy 4:12). At Pentecost Peter quoted Joel's prophecy: “Your sons and your daughters will prophesy. Your young men will see visions. Your old men will dream dreams” (Acts 2:17). God's Spirit is poured out on young and old alike.
+## 年轻的人 | Younger people
 
-## 一代传一代 | From one generation to the next
+保罗对提摩太说：“不可叫人小看你年轻”（提前 4:12）。<br>
+Paul tells Timothy, “Let no man despise your youth” (1 Timothy 4:12).
 
-“这代要对那代颂赞你的作为，也要传扬你的大能”（诗 145:4）。年老的诗人祷告：“神啊，我到年老发白的时候，求你不要离弃我！等我将你的能力指示下代”（诗 71:18）。保罗也吩咐年长的妇女“用善道教训人”，又要提多在一切事上“显出善行的榜样”（多 2:3, 7）。<br>
-“One generation will commend your works to another, and will declare your mighty acts” (Psalm 145:4). An old psalmist prayed, “even when I am old and gray-haired, God, don't forsake me, until I have declared your strength to the next generation” (Psalm 71:18). Paul also urged older women to be “teachers of that which is good,” and told Titus to be “an example of good works” in all things (Titus 2:3, 7).
+撒母耳还是孩子的时候，夜里听见神叫他，却以为是老祭司以利。以利明白了，就教他怎样回答（撒上 3:8-9）。第二天，以利听这孩子把神的话讲给他听（撒上 3:18）。<br>
+When Samuel was a child, he heard God call him at night, and he thought that it was the old priest Eli. Eli understood, and taught him how to answer (1 Samuel 3:8-9). The next day Eli listened as the child told him what God had said (1 Samuel 3:18).
 
-## 几个具体的做法 | Some practical steps
+## 看法不一样的时候 | When they see things differently
 
-- **认识一个不同年龄的人**：聚会后和一位年长或年轻的弟兄姊妹聊聊，问问他信主的经历。<br>
-  **Get to know someone of another age**: after the service, talk with an older or younger believer and ask how they came to faith.
-- **请长辈分享**：请年长的信徒讲讲神在他们生命中的作为。<br>
-  **Invite elders to share**: ask older believers to tell what God has done in their lives.
-- **让年轻人参与服事**：给年轻人机会读经、带诗歌、服事，也耐心地陪伴他们。<br>
-  **Let the young serve**: give younger people chances to read Scripture, lead songs, and serve, and walk patiently with them.
-- **一起祷告**：在小组里，让不同年龄的人彼此代祷。<br>
-  **Pray together**: in small groups, let people of different ages pray for one another.
+老人和年轻人喜欢的诗歌可能不一样，有时连说的话也不一样。彼得叫年幼的顺服年长的，接着又叫众人“都要以谦卑束腰，彼此顺服”（彼前 5:5）。<br>
+Old and young may like different songs, and sometimes they do not even speak the same language. Peter tells the younger to be subject to the elder. Then he tells all of them to “clothe yourselves with humility, to subject yourselves to one another” (1 Peter 5:5).
 
-“小组和团契：在几个人中间成长”一课讲小组，“陪伴一位初信的人：一对一的门徒训练”一课讲怎样陪伴别人成长，“孝敬父母：成年以后怎样尊敬和照顾父母”一课讲孝敬父母。<br>
-The lesson on small groups discusses growing together, the lesson on walking with a new believer explains one-to-one discipleship, and the lesson on honouring parents discusses caring for our own parents.
+所以，两边都要听，也都可以让一步。<br>
+So both sides need to listen, and both can give way.
+
+## 彼此保护 | Keeping one another safe
+
+保罗叫提摩太待年轻的姊妹如同姊妹，“总要清清洁洁的”（提前 5:2）。<br>
+Paul tells Timothy to treat the younger women as sisters, “in all purity” (1 Timothy 5:2).
+
+尊敬年长的人，没有叫你样样听从。有人碰你的身体，使你不舒服，或者叫你做不对的事，你可以拒绝，可以走开，也可以告诉别人。教会里有孩子的活动，最好有两个以上可靠的大人在场。<br>
+To honor older people does not mean to obey them in everything. If someone touches you in a way that troubles you, or tells you to do something wrong, you can refuse, walk away, and tell others. When a church holds activities for children, it is best to have at least two reliable adults present.

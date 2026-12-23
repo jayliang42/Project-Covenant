@@ -3,14 +3,15 @@ title:
   zh: "在次要的事上意见不同：罗马书 14 章"
   en: "Disagreeing on secondary matters: Romans 14"
 summary:
-  zh: "能不能喝酒、哪天聚会、过不过某些节日，信徒常有不同看法。读罗马书 14 章和哥林多前书 8 章，看保罗怎样教人在次要的事上彼此接纳。"
-  en: "Believers disagree on drinking, which day to gather or which festivals to keep. Reading Romans 14 and 1 Corinthians 8 to see how Paul taught acceptance on secondary matters."
+  zh: "罗马的信徒为吃什么、守哪一天起了分歧。这一课看保罗怎样叫他们彼此接纳，也看哪些事不能当作次要的事。"
+  en: "Believers in Rome disagreed about what to eat and which days to keep. This lesson looks at how Paul told them to accept one another, and at what must not be treated as a secondary matter."
 unit: church
 order: 20
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: bridge-reconcile
+steps: true
 scripture:
   - ref: 罗马书 15:7
     refEn: Romans 15:7
@@ -23,59 +24,80 @@ scripture:
       zh: "所以，我们务要追求和睦的事与彼此建立德行的事。"
       en: "So then, let’s follow after things which make for peace, and things by which we may build one another up."
 reflect:
-  - { zh: "你和别的信徒在哪些事上看法不同？那是根本的信仰，还是次要的事？", en: "On what matters do you disagree with other believers? Are they core beliefs or secondary matters?" }
-  - { zh: "你有没有因为自己的自由，让别人跌倒的时候？", en: "Has your freedom ever caused someone else to stumble?" }
+  - { zh: "你和别的信徒在哪一件事上看法不同？你能不能说出他的理由？", en: "On what matter do you and another believer disagree? Can you give his reasons?" }
+  - { zh: "有没有一件你可以做的事，你愿意为了别人先不做？", en: "Is there something you are free to do that you would leave undone for the sake of someone else?" }
 check:
-  - q: { zh: "罗马书 14:3 说吃的人和不吃的人应该怎样对待彼此？", en: "According to Romans 14:3, how should those who eat and those who don't treat each other?" }
+  - q: { zh: "阿明吃饭时喝一点酒，阿强一滴也不喝。阿强说：“他喝酒，就不是真信徒。”罗马书 14:3-4 会怎样提醒阿强？", en: "Ming drinks a little wine with his meal, and Qiang drinks none at all. Qiang says, “He drinks, so he is no true believer.” How would Romans 14:3-4 remind Qiang?" }
+    section: 2
     options:
-      - { zh: "不吃肉的人要离开那个教会", en: "Those who abstain from meat must leave the church" }
-      - { zh: "互不轻看、互不论断，因为神已收纳他", en: "Neither despise nor judge; God has received him" }
-      - { zh: "教会里所有人都必须吃一样的东西", en: "Everyone in the church must eat the same" }
-    answer: 1
-    explain: { zh: "罗马书 14:3 说，吃的人不可轻看不吃的人，不吃的人不可论断吃的人，因为神已经收纳他了。在不是根本的问题上，信徒可以有不同的做法，仍然彼此接纳。", en: "Romans 14:3: the one who eats should not despise the one who does not, and the one who abstains should not judge the one who eats, for God has received him. On secondary matters believers may differ and still accept one another." }
-  - q: { zh: "保罗说知识和爱心有什么分别？", en: "How does Paul contrast knowledge and love?" }
-    options:
-      - { zh: "知识比爱心更加重要，要先求知识", en: "Knowledge matters more than love; seek it first" }
-      - { zh: "知识和爱心彼此没有关系，各管各的", en: "Knowledge and love are unrelated and separate" }
-      - { zh: "知识叫人自高自大，爱心能造就人", en: "Knowledge puffs up; love builds up" }
-    answer: 2
-    explain: { zh: "保罗在讨论祭偶像之物时说，知识是叫人自高自大，惟有爱心能造就人（林前 8:1）。在争论里，对的知识也要用爱来使用。", en: "Discussing food offered to idols, Paul wrote that knowledge puffs up, but love builds up (1 Corinthians 8:1). Even correct knowledge must be used in love." }
-  - q: { zh: "保罗说，神的国在乎什么？", en: "According to Paul, what is the kingdom of God about?" }
-    options:
-      - { zh: "公义、和平，并圣灵中的喜乐", en: "Righteousness, peace and joy in the Holy Spirit" }
-      - { zh: "该吃什么、不该吃什么的规矩", en: "Rules about what to eat and not eat" }
-      - { zh: "该守哪一天、不守哪一天", en: "Which days to keep and which not" }
+      - { zh: "神已经接纳阿明，他有自己的主人", en: "God has accepted Ming, and Ming has his own Lord" }
+      - { zh: "只要没有人看见，阿明就可以喝", en: "Ming may drink as long as nobody sees it" }
+      - { zh: "喝不喝酒，要由教会投票来决定", en: "The church should vote on whether people may drink" }
     answer: 0
-    explain: { zh: "保罗说神的国在乎“公义、和平，并圣灵中的喜乐”（罗 14:17）。这一课说，罗马书 14 章讲的是饮食和日子这一类的事，福音的根本不在其中。", en: "Paul says the kingdom of God is about righteousness, peace and joy in the Holy Spirit (Romans 14:17). The lesson says Romans 14 deals with matters like food and days, which are outside the core of the gospel." }
+    explain: { zh: "保罗对两边都有话说。阿明也要留意，不可看不起阿强，觉得他太拘谨。保罗在别处说，不要醉酒（弗 5:18），两个人都要听。", en: "Paul has a word for both sides. Ming too must take care not to look down on Qiang as too strict. Elsewhere Paul says not to be drunk (Ephesians 5:18), and that is for both of them." }
+  - q: { zh: "小文正在戒酒，来你家吃饭。你平时吃饭喝一点酒。照罗马书 14:21，你可以怎样做？", en: "Wen is giving up alcohol and comes to your home for a meal. You usually have a little wine with your food. Going by Romans 14:21, what could you do?" }
+    section: 3
+    options:
+      - { zh: "照平时一样喝，因为食物都是洁净的", en: "Drink as usual, because all food is clean" }
+      - { zh: "收起酒，和小文一起喝茶", en: "Put the wine away and drink tea with Wen" }
+      - { zh: "给他倒一小杯，让他知道自己有自由", en: "Pour him a small glass, to show him that he is free" }
+    answer: 1
+    explain: { zh: "保罗说，叫弟兄跌倒的事，不做才好。你少喝一次酒，没有失去什么；对小文来说，这一杯可能很要紧。", en: "Paul says that it is good not to do anything that makes a brother stumble. You lose nothing by going without wine for once. For Wen, this one glass may matter very much." }
+  - q: { zh: "下面哪一件，像罗马书 14 章讲的饮食和日子，可以各人照自己的良心去做？", en: "Which of these is like the food and days of Romans 14, where each person may follow his own conscience?" }
+    section: 4
+    options:
+      - { zh: "有人教导说，耶稣没有从死里复活", en: "Someone teaches that Jesus did not rise from the dead" }
+      - { zh: "有人打伤孩子，说这是家里的管教", en: "Someone injures a child and calls it family discipline" }
+      - { zh: "有人圣诞节在家里放一棵树，有人不放", en: "Some put up a tree at Christmas, and some do not" }
+    answer: 2
+    explain: { zh: "耶稣复活，是保罗所传福音的内容（林前 15:3-4）。打伤孩子是伤害人，要保护孩子，也要报警。放不放树，信徒可以不同，也可以彼此接纳。", en: "The resurrection belongs to the Good News that Paul preached (1 Corinthians 15:3-4). To injure a child is to do harm. Protect the child, and call the police. About a tree believers may differ, and they can accept one another." }
+sources:
+  - label: { zh: "《奥斯堡信条》第 9 条：论洗礼（信义宗，Book of Concord）", en: "Augsburg Confession, Article IX: Of Baptism (Lutheran, Book of Concord)" }
+    url: "https://bookofconcord.org/augsburg-confession/article-ix/"
+    kind: primary
+    supports: { zh: "孩子应当受洗", en: "Children are to be baptized" }
+  - label: { zh: "《浸信会信仰与信息》2000 年版第 7 条（美南浸信会）", en: "Baptist Faith and Message 2000, Article VII (Southern Baptist Convention)" }
+    url: "https://bfm.sbc.net/bfm2000/"
+    kind: primary
+    supports: { zh: "洗礼是信徒受的浸礼", en: "Baptism is the immersion of a believer" }
 ---
 
-## 罗马教会的分歧 | Disagreements in the Roman church
+## 罗马的信徒为什么争 | What they disagreed about in Rome
 
-“信心软弱的，你们要接纳，但不要辩论所疑惑的事。有人信百物都可吃；但那软弱的，只吃蔬菜。吃的人不可轻看不吃的人；不吃的人不可论断吃的人；因为神已经收纳他了”（罗 14:1-3）。<br>
-“Now accept one who is weak in faith, but not for disputes over opinions. One man has faith to eat all things, but he who is weak eats only vegetables. Don't let him who eats despise him who doesn't eat. Don't let him who doesn't eat judge him who eats, for God has accepted him” (Romans 14:1-3).
+罗马的信徒里，有人什么都吃，有人只吃蔬菜；有人看重某一天，有人看每天都一样（罗 14:2、5）。两边都是为主这样做（罗 14:6）。<br>
+Among the believers in Rome some ate everything, and some ate only vegetables. Some valued one day more, and some valued every day alike (Romans 14:2, 5). Both sides did so for the Lord (Romans 14:6).
 
-“有人看这日比那日强；有人看日日都是一样。只是各人心里要意见坚定”（罗 14:5）。保罗没有要求每个人在这些事上看法一样。他要求的是彼此接纳。<br>
-“One man esteems one day as more important. Another esteems every day alike. Let each man be fully assured in his own mind” (Romans 14:5). Paul did not require everyone to agree on these matters. He required them to accept one another.
+保罗没有叫一边去学另一边。他说：“各人心里要意见坚定”（罗 14:5）。<br>
+Paul does not tell one side to copy the other. He says, “Let each man be fully assured in his own mind” (Romans 14:5).
 
-## 不轻看，也不论断 | Neither despise nor judge
+## 轻看和论断 | Despising and judging
 
-保罗指出两种危险：觉得自己更自由的人，容易轻看别人；觉得自己更谨慎的人，容易论断别人。“你这个人，为什么论断弟兄呢？又为什么轻看弟兄呢？因我们都要站在神的台前”（罗 14:10）。<br>
-Paul names two dangers: those who feel freer tend to despise others, and those who feel more careful tend to judge others. “But you, why do you judge your brother? Or you again, why do you despise your brother? For we will all stand before the judgment seat” (Romans 14:10).
+保罗看见两种危险。什么都吃的人，容易看不起别人，觉得他们拘谨。不吃的人，容易论断别人，觉得他们不敬虔。两样保罗都不许（罗 14:3）。<br>
+Paul sees two dangers. Those who eat everything easily look down on the others as too strict. Those who do not eat easily judge the others as ungodly. Paul allows neither (Romans 14:3).
 
-## 自由和爱 | Freedom and love
+他问：“你是谁，竟论断别人的仆人呢？”（罗 14:4）<br>
+He asks, “Who are you who judge another's servant?” (Romans 14:4).
 
-保罗说：“我们不可再彼此论断，宁可定意谁也不给弟兄放下绊脚跌人之物”（罗 14:13）。在哥林多，有人觉得吃祭过偶像的肉没有关系。保罗说：“知识是叫人自高自大，惟有爱心能造就人”（林前 8:1）。“只是你们要谨慎，恐怕你们这自由竟成了那软弱人的绊脚石”（林前 8:9）。<br>
-Paul says, “let's not judge one another any more, but judge this rather, that no man put a stumbling block in his brother's way” (Romans 14:13). In Corinth some felt that eating meat offered to idols did not matter. Paul says, “Knowledge puffs up, but love builds up” (1 Corinthians 8:1). “But be careful that by no means does this liberty of yours become a stumbling block to the weak” (1 Corinthians 8:9).
+## 为别人让一步 | Giving way for someone else
 
-“凡事都可行，但不都有益处。凡事都可行，但不都造就人”（林前 10:23）。保罗也提醒：“凡不出于信心的都是罪”（罗 14:23）。不要勉强别人违背自己的良心。<br>
-“‘All things are lawful for me,’ but not all things are profitable. ‘All things are lawful for me,’ but not all things build up” (1 Corinthians 10:23). Paul also warns, “whatever is not of faith is sin” (Romans 14:23). Do not press others to act against their conscience.
+你有自由做的事，也可能叫别人跌倒。保罗说的跌倒，是一个人心里认为不可以，却跟着你做了，违背了自己的良心（林前 8:10-12；罗 14:23）。他说，为了这个人，你可以不做。<br>
+What you are free to do may still make another person stumble. By this Paul means that someone believes a thing to be wrong, does it because you do it, and so acts against his own conscience (1 Corinthians 8:10-12, Romans 14:23). For the sake of that person, he says, you can leave it.
 
-## 什么是次要的事 | What counts as secondary
+这没有叫你样样都听最严格的人。有人只是不喜欢你的做法，你们可以好好谈。<br>
+This does not mean that the strictest person decides everything. If someone simply dislikes what you do, the two of you can talk it over.
 
-保罗说神的国在乎“公义、和平，并圣灵中的喜乐”（罗 14:17）。罗马书 14 章讲的是饮食和日子这一类的事。福音的根本，例如耶稣是谁、他的死和复活、因信称义，是保罗在别处坚持的（林前 15:3-4；加 1:8）。分辨哪些是根本、哪些是次要，需要智慧，也需要和教会一起学习。“怎样分辨异端和有害的团体”一课讲到根本的信仰，“喝酒：节制还是禁戒？”和“安息日和主日”两课讲到两个常见的分歧。<br>
-Paul says God's kingdom is a matter of “righteousness, peace, and joy in the Holy Spirit” (Romans 14:17). Romans 14 deals with matters like food and days. The heart of the gospel, such as who Jesus is, his death and resurrection, and justification by faith, is something Paul insists on elsewhere (1 Corinthians 15:3-4; Galatians 1:8). Telling core from secondary takes wisdom and learning together with the church. The lesson on recognising false teaching covers core beliefs, and the lessons on alcohol and on the Sabbath and the Lord's Day discuss two common disagreements.
+## 哪些事不在里面 | What does not belong here
 
-## 彼此接纳 | Accept one another
+保罗没有把所有的事都当作次要的。基督为我们的罪死了，又复活了，这是他传的福音（林前 15:3-4）。打人、骗钱、看不起穷人，也不能说成“看法不同”。<br>
+Paul does not treat everything as secondary. That Christ died for our sins and was raised is the Good News that he preached (1 Corinthians 15:3-4). Nor can beating people, cheating them or despising the poor be called “a difference of opinion.”
 
-“所以，你们要彼此接纳，如同基督接纳你们一样，使荣耀归与神”（罗 15:7）。“我们务要追求和睦的事与彼此建立德行的事”（罗 14:19）。保罗也说：“用爱心互相宽容，用和平彼此联络，竭力保守圣灵所赐合而为一的心”（弗 4:2-3）。“教会里有矛盾的时候”一课讲到怎样处理冲突。<br>
-“Therefore accept one another, even as Christ also accepted you, to the glory of God” (Romans 15:7). “Let's follow after things which make for peace, and things by which we may build one another up” (Romans 14:19). Paul also says, “bearing with one another in love, being eager to keep the unity of the Spirit in the bond of peace” (Ephesians 4:2-3). The lesson on conflict in the church discusses handling disputes.
+有的事，各教会看得轻重不同。例如，信义宗给婴孩施洗，浸信会不给，两边都很看重自己的理由。你可以问教会怎样想。<br>
+On some matters churches differ about how much weight they carry. Lutherans baptize infants and Baptists do not, for example, and both sides take their reasons seriously. You can ask your church what it thinks.
+
+## 怎样谈 | How to talk about it
+
+先请对方说他的理由，再用你的话说一遍，问他：“我说得对吗？”他说对了，你再讲你的看法。<br>
+First ask the other person for his reasons. Then say them in your own words, and ask, “Have I got that right?” When he says yes, tell him what you think.
+
+谈完了，你们也许还是不同。保罗说：“你们要彼此接纳，如同基督接纳你们一样”（罗 15:7）。你们仍然可以一起祷告，一起吃饭。<br>
+Afterwards you may still differ. Paul says, “accept one another, even as Christ also accepted you” (Romans 15:7). You can still pray together and eat together.
