@@ -5,7 +5,7 @@ import { spread, stopAfter, stopBefore } from './scene-steps';
 /** What every engine gives the page; each engine has its own stop names. Some scenes have a slider at some stops. */
 type SceneController = Omit<import('./scenes/tabernacle.js').SceneController, 'project'> & { project(name: string): { x: number; y: number; visible: boolean; r?: number }; setDial?(value: number): void };
 
-type Engine = (canvas: HTMLCanvasElement, o: SceneOptions & { onDial?: (value: number) => void }) => SceneController;
+type Engine = (canvas: HTMLCanvasElement, o: SceneOptions & { onDial?: (value: number) => void }) => Promise<SceneController>;
 const engines: Record<string, () => Promise<Engine>> = {
   tabernacle: () => import('./scenes/tabernacle.js').then((m) => m.mountTabernacle as Engine),
   shipwreck: () => import('./scenes/shipwreck.js').then((m) => m.mountShipwreck as unknown as Engine),
@@ -209,15 +209,21 @@ function place() {
 
 const stopFromHash = () => stops.findIndex((s) => `#${s.dataset.stop}` === location.hash);
 
+let started = false;
 async function start() {
+  started = true;
   body.dataset.mode = '3d';
+  body.dataset.has3d = ''; // the text version can be opened while the scene is being built
   show('open');
+  const slow = setTimeout(() => ($('.slow').hidden = false), 6000);
   try {
     const mount = await engines[body.dataset.engine!]();
-    scene = mount($<HTMLCanvasElement>('#gl'), {
+    scene = await mount($<HTMLCanvasElement>('#gl'), {
       quality: 'auto',
       reducedMotion: calm,
       onReady: () => {
+        clearTimeout(slow);
+        $('.slow').hidden = true;
         $<HTMLButtonElement>('#start').disabled = false;
         const i = stopFromHash();
         if (i >= 0) go(i);
@@ -225,9 +231,10 @@ async function start() {
       onDial: (v) => all<HTMLInputElement>('.dial input').forEach((d) => (d.value = String(v))),
       onError: textOnly,
     });
-    body.dataset.has3d = '';
     inset();
+    if (body.dataset.mode === 'text') scene.pause(); // the reader has opened the text version meanwhile
   } catch (e) {
+    clearTimeout(slow);
     textOnly(e);
   }
 }
@@ -263,7 +270,8 @@ $('#mode').addEventListener('click', () => {
   const text = body.dataset.mode === '3d';
   body.dataset.mode = text ? 'text' : '3d';
   if (text) scene?.pause();
-  else scene?.resume();
+  else if (started) scene?.resume();
+  else void start();
   scrollTo(0, 0);
 });
 $('[data-exit]').addEventListener('click', (e) => {
@@ -287,6 +295,12 @@ addEventListener('keydown', (e) => {
 
 const gl = document.createElement('canvas').getContext('webgl2');
 if (gl) {
+  const info = gl.getExtension('WEBGL_debug_renderer_info');
+  const byProcessor = /swiftshader|llvmpipe|software|basic render/i.test(String(gl.getParameter(info ? info.UNMASKED_RENDERER_WEBGL : gl.RENDERER)));
   gl.getExtension('WEBGL_lose_context')?.loseContext();
-  void start();
+  if (byProcessor) {
+    // Without a graphics chip the scene takes minutes. The text version comes first; the reader may still ask for 3D.
+    body.dataset.has3d = '';
+    $('.no-chip').hidden = false;
+  } else void start();
 } else textOnly('no WebGL 2');

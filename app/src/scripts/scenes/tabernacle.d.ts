@@ -34,4 +34,4 @@ export interface SceneController {
 }
 
 /** Throws (after calling onError) when the browser has no WebGL. */
-export function mountTabernacle(canvas: HTMLCanvasElement, options?: SceneOptions): SceneController;
+export function mountTabernacle(canvas: HTMLCanvasElement, options?: SceneOptions): Promise<SceneController>;

@@ -20,4 +20,4 @@ export type SceneController = Omit<Controller, 'project'> & {
 };
 
 /** Throws (after calling onError) when the browser has no WebGL. */
-export function mountCapernaum(canvas: HTMLCanvasElement, options?: SceneOptions): SceneController;
+export function mountCapernaum(canvas: HTMLCanvasElement, options?: SceneOptions): Promise<SceneController>;
