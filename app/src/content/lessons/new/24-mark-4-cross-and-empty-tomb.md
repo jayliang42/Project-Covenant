@@ -3,14 +3,15 @@ title:
   zh: "马可福音（四）：十字架和空坟墓（14–16 章）"
   en: "Mark (4): The cross and the empty tomb (chapters 14–16)"
 summary:
-  zh: "最后的晚餐、客西马尼、受审、钉十字架、复活。本课带你读《马可福音》的结尾，并说明 16:9-20 这段经文在古抄本里的情况。"
-  en: "The last supper, Gethsemane, the trials, the crucifixion, and the resurrection. This lesson guides you through the end of Mark and explains the manuscript evidence for Mark 16:9-20."
+  zh: "这一课陪你读马可福音的最后三章：最后的晚餐、客西马尼、受审、十字架和空坟墓。最后也说明，为什么有的圣经在 16:8 后面加了注。"
+  en: "This lesson goes with you through the last three chapters of Mark: the last supper, Gethsemane, the trial, the cross and the empty tomb. It also explains why some Bibles have a note after 16:8."
 unit: gospel
 order: 4
-minutes: 9
+minutes: 7
 status: published
 review: checked
 art: empty-tomb
+steps: true
 scripture:
   - ref: 马可福音 14:22-24
     refEn: Mark 14:22-24
@@ -28,30 +29,46 @@ scripture:
       zh: "那少年人对她们说：“不要惊恐！你们寻找那钉十字架的拿撒勒人耶稣，他已经复活了，不在这里。请看安放他的地方。你们可以去告诉他的门徒和彼得，说：‘他在你们以先往加利利去。在那里你们要见他，正如他从前所告诉你们的。’”她们就出来，从坟墓那里逃跑，又发抖又惊奇，什么也不告诉人，因为她们害怕。"
       en: "He said to them, “Don’t be amazed. You seek Jesus, the Nazarene, who has been crucified. He has risen. He is not here. Behold, the place where they laid him! But go, tell his disciples and Peter, ‘He goes before you into Galilee. There you will see him, as he said to you.’ ” They went out, and fled from the tomb, for trembling and astonishment had come on them. They said nothing to anyone; for they were afraid."
 reflect:
-  - { zh: "门徒都逃走了，彼得三次不认主。天使却特别说“告诉他的门徒和彼得”。这句话对失败过的人说明什么？", en: "The disciples all fled and Peter denied Jesus three times. Yet the messenger says, “tell his disciples and Peter.” What does that say to someone who has failed?" }
-  - { zh: "读完整卷《马可福音》，你会怎样回答第一课的问题：这到底是谁？", en: "Having read the whole of Mark, how would you answer the question from the first lesson: who then is this?" }
+  - { zh: "门徒都逃走了，彼得三次不认主。坟墓里的少年人却特别说“告诉他的门徒和彼得”。这句话对失败过的人说明什么？", en: "The disciples all fled, and Peter denied Jesus three times. Yet the young man in the tomb says, “tell his disciples and Peter.” What does that say to someone who has failed?" }
+  - { zh: "读完整卷马可福音，你会怎样回答门徒在船上问的那句话：这到底是谁？", en: "Now that you have read all of Mark, how would you answer the question that the disciples asked in the boat: who then is this?" }
 check:
-  - q: { zh: "耶稣断气的时候，圣殿里发生了什么？", en: "What happened in the temple when Jesus breathed his last?" }
+  - q: { zh: "吃过晚饭，耶稣说，门徒都要跌倒。接着他说，自己复活以后要做什么（可 14:28）？", en: "After the supper Jesus said that all the disciples would stumble. What did he say he would do after he was raised (Mark 14:28)?" }
+    section: 1
     options:
-      - { zh: "殿里的幔子从上到下裂为两半", en: "The veil of the temple was torn in two from top to bottom" }
-      - { zh: "殿里的祭司当时就停止了献祭", en: "The temple priests stopped the sacrifices at once" }
-      - { zh: "圣殿的大门在众人面前自己关上了", en: "The great temple doors shut by themselves before everyone" }
-    answer: 0
-    explain: { zh: "幔子把至圣所和外面隔开。幔子裂开，表明借着耶稣的死，通到神面前的路打开了（参看来 10:19-20）。", en: "The veil separated the Most Holy Place from the rest. Its tearing shows that through Jesus' death the way into God's presence has been opened (compare Hebrews 10:19-20)." }
-  - q: { zh: "关于马可福音 16:9-20，下面哪一项准确？", en: "Which statement about Mark 16:9-20 is accurate?" }
-    options:
-      - { zh: "所有现存的古抄本都一样有这一段", en: "Every ancient manuscript contains it" }
-      - { zh: "这一段是 20 世纪的英文译者加进去的", en: "English translators added it in the twentieth century" }
-      - { zh: "最早的两部完整希腊文抄本没有这一段", en: "The two earliest complete Greek manuscripts of Mark lack it" }
+      - { zh: "在圣殿里和他们见面", en: "Meet them in the temple" }
+      - { zh: "先问他们为什么逃走", en: "First ask them why they fled" }
+      - { zh: "比他们先到加利利去", en: "Go before them into Galilee" }
     answer: 2
-    explain: { zh: "4 世纪的西奈抄本和梵蒂冈抄本都停在 16:8。绝大多数较晚的抄本有这一段。耶稣复活这件事，四福音和保罗书信都有记载，不依赖这几节。", en: "Codex Sinaiticus and Codex Vaticanus, both from the 4th century, stop at 16:8. The great majority of later manuscripts include the passage. The resurrection itself is attested in all four Gospels and in Paul's letters and does not depend on these verses." }
-  - q: { zh: "空坟墓那里穿白袍的少年人，叫妇女们去告诉谁？", en: "At the empty tomb, whom did the young man in white tell the women to tell?" }
+    explain: { zh: "门徒还没有逃走，耶稣就已经讲到以后再见面。空坟墓里的少年人后来又提起这句话（可 16:7）。", en: "Before the disciples have fled, Jesus already speaks of meeting them again. The young man in the empty tomb later repeats these words (Mark 16:7)." }
+  - q: { zh: "祭司长把耶稣交给彼拉多。按马可福音，彼拉多看出他们为什么这样做（可 15:10）？", en: "The chief priests handed Jesus over to Pilate. According to Mark, what did Pilate see as their reason (Mark 15:10)?" }
+    section: 2
     options:
-      - { zh: "他的门徒和彼得", en: "His disciples and Peter" }
-      - { zh: "大祭司和公会", en: "The high priest and the council" }
-      - { zh: "彼拉多和兵丁", en: "Pilate and the soldiers" }
+      - { zh: "因为他们嫉妒耶稣", en: "They envied Jesus" }
+      - { zh: "因为耶稣不肯纳税", en: "Jesus refused to pay taxes" }
+      - { zh: "因为耶稣带人作乱", en: "Jesus had led a revolt" }
     answer: 0
-    explain: { zh: "那少年人说：“你们可以去告诉他的门徒和彼得”（可 16:7）。这一课说，彼得刚刚三次不认主，这里特别提到他的名字。", en: "The young man said to go and tell his disciples and Peter (Mark 16:7). The lesson says Peter had just denied Jesus three times, and here he is named." }
+    explain: { zh: "和作乱杀人的人关在一起的是巴拉巴（可 15:7）。彼拉多问，耶稣做了什么恶事。众人没有回答，只是喊得更大声（可 15:14）。他还是下令把耶稣钉十字架，为要叫众人喜悦（可 15:15）。", en: "It was Barabbas who lay in prison with men who had killed in a revolt (Mark 15:7). Pilate asks what evil Jesus has done. The crowd does not answer and shouts louder (Mark 15:14). To please the crowd, he still orders the crucifixion (Mark 15:15)." }
+  - type: match
+    q: { zh: "耶稣钉十字架的那一天，这些人在马可福音 15 章里做了什么？", en: "What do these people do in Mark 15 on the day when Jesus is crucified?" }
+    section: 3
+    pairs:
+      - left: { zh: "古利奈人西门", en: "Simon of Cyrene" }
+        right: { zh: "被迫背耶稣的十字架", en: "Is made to carry the cross of Jesus" }
+      - left: { zh: "罗马的百夫长", en: "The Roman centurion" }
+        right: { zh: "说这人真是神的儿子", en: "Says that this man was the Son of God" }
+      - left: { zh: "从加利利来的妇女", en: "The women from Galilee" }
+        right: { zh: "远远地观看", en: "Watch from far away" }
+      - left: { zh: "亚利马太的约瑟", en: "Joseph of Arimathaea" }
+        right: { zh: "求彼拉多把身体给他", en: "Asks Pilate for the body" }
+    explain: { zh: "见马可福音 15:21、15:39、15:40-41 和 15:43。约瑟是一位议员。马可说他“放胆”进去见彼拉多。讲到十字架和安葬的时候，马可没有提到十二个门徒。", en: "See Mark 15:21, 15:39, 15:40-41 and 15:43. Joseph was a member of the council. Mark says that he went in to Pilate “boldly”. In the account of the cross and the burial, Mark does not mention the twelve disciples." }
+  - q: { zh: "朋友说：“马可福音 16:9-20 是后来加的，可见耶稣复活也是后来加的。”你可以怎样回答？", en: "A friend says, “Mark 16:9-20 was added later, so the resurrection was added later too.” How could you answer?" }
+    section: 5
+    options:
+      - { zh: "各种抄本的结尾都一样，没有加过什么", en: "All manuscripts end alike, and nothing was added" }
+      - { zh: "16:6 已经说他复活了，那是前面的经文", en: "16:6 already says that he has risen, in the earlier text" }
+      - { zh: "马可没有写到复活，别的书才写到", en: "Mark says nothing about it, but other books do" }
+    answer: 1
+    explain: { zh: "到 16:8 结束的抄本，也有 16:6 这句话：“他已经复活了”。保罗的信也讲到复活（林前 15:3-8）。有些学者认为，9-20 节原来就在书里。", en: "The manuscripts that end at 16:8 also have the words of 16:6, “He has risen.” Paul writes of the resurrection too (1 Corinthians 15:3-8). Some scholars hold that verses 9-20 were part of the book from the start." }
 further:
   - label: { zh: "复活与早期见证", en: "The Resurrection and Early Testimony" }
     path: Bible_Timeline/复活与早期见证_文本史与历史研究边界.md
@@ -60,60 +77,64 @@ further:
     path: Bible_Timeline/How_the_Bible_Came_to_Us_Bilingual.md
     why: { zh: "了解抄本之间为什么会有差异，以及学者怎样比对。", en: "Explains why manuscripts differ and how scholars compare them." }
 sources:
-  - label: { zh: "《马可福音 16:9-20 是原有的吗？》（The Gospel Coalition）", en: "Was Mark 16:9–20 Originally Part of Mark's Gospel? (The Gospel Coalition)" }
-    url: "https://thegospelcoalition.org/article/was-mark-16-9-20-originally-mark-gospel"
+  - label: { zh: "《我们的时代》宣言全文（梵蒂冈，1965）", en: "Nostra Aetate, full text (Vatican, 1965)" }
+    url: "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html"
+    kind: primary
+    supports: { zh: "第 4 节：耶稣受难时所发生的事不能归咎于当时所有的犹太人，也不能归咎于今天的犹太人", en: "Section 4: what happened in the passion cannot be charged against all Jews then alive, nor against Jews today" }
+  - label: { zh: "历史上的反犹主义：从早期教会到 1400 年（美国大屠杀纪念馆）", en: "Antisemitism in History: From the Early Church to 1400 (United States Holocaust Memorial Museum)" }
+    url: "https://encyclopedia.ushmm.org/content/en/article/antisemitism-in-history-from-the-early-church-to-1400"
     kind: reference
-    supports: { zh: "现存抄本绝大多数有 9-20 节；优西比乌的说法；ESV、NIV 和 CSB 的注", en: "The great majority of surviving manuscripts contain verses 9-20; Eusebius's statement; the notes in the ESV, NIV, and CSB" }
+    supports: { zh: "几百年里，教会教导人说犹太人要为耶稣的死负责；犹太人因此受仇恨和暴力", en: "For centuries the Church taught that Jews were responsible for Jesus’ death; Jews suffered hatred and violence" }
+  - label: { zh: "马可福音 16:9 的文本注释（NET 圣经，Bible Gateway）", en: "Text note on Mark 16:9 (NET Bible, Bible Gateway)" }
+    url: "https://www.biblegateway.com/passage/?search=Mark+16%3A8-9&version=NET"
+    kind: reference
+    supports: { zh: "《西奈抄本》和《梵蒂冈抄本》到 16:8 结束；多数抄本有 16:9-20；今天通常把 16:8 看作这卷书的末一节", en: "Sinaiticus and Vaticanus end at 16:8; most manuscripts have 16:9-20; today 16:8 is usually regarded as the last verse of the book" }
   - label: { zh: "彼得·黑德《反对马可福音长结尾的理由》（Text & Canon Institute，2022）", en: "Peter M. Head, A Case against the Longer Ending of Mark (Text & Canon Institute, 2022)" }
     url: "https://textandcanon.org/a-case-against-the-longer-ending-of-mark/"
     kind: reference
-    supports: { zh: "最早的两部完整希腊文《马可福音》抄本到 16:8 结束；多数注释书的看法；9-20 节与其他福音书相近", en: "The two earliest complete Greek manuscripts of Mark end at 16:8; the view of most commentaries; the parallels between verses 9-20 and the other Gospels" }
+    supports: { zh: "两部四世纪抄本到 16:8 结束；9-20 节与其他福音书有许多相同的内容", en: "The two fourth-century manuscripts end at 16:8; verses 9-20 have much in common with the other Gospels" }
   - label: { zh: "斯纳普《支持马可福音长结尾的理由》（Text & Canon Institute，2022）", en: "James Snapp Jr., A Case for the Longer Ending of Mark (Text & Canon Institute, 2022)" }
     url: "https://textandcanon.org/a-case-for-the-longer-ending-of-mark/"
-    kind: reference
+    kind: primary
     supports: { zh: "主张 16:9-20 是原有的结尾", en: "Argues that 16:9-20 is the original ending" }
 ---
 
-## 最后的晚餐和客西马尼 | The last supper and Gethsemane
+## 第一份：14:1-52 | Part 1: 14:1-52
 
-逾越节的晚上，耶稣和门徒一起吃饭。他拿起饼来说：“你们拿着吃，这是我的身体。”又拿起杯来说：“这是我立约的血，为多人流出来的”（可 14:22-24）。逾越节纪念神救以色列人出埃及，耶稣在这一天说明了自己的死是为了什么。<br>
-On the night of Passover Jesus eats with the disciples. He takes bread and says, “Take, eat. This is my body.” He takes the cup and says, “This is my blood of the new covenant, which is poured out for many” (Mark 14:22-24). Passover remembers God rescuing Israel from Egypt, and on this day Jesus explains what his own death is for.
+最后三章可以分四次读。这里写到出卖、受审和死刑。读累了，就停下来。<br>
+You can read the last three chapters in four parts. They tell of betrayal, a trial and an execution. When it becomes too much, stop.
 
-饭后，他们到了客西马尼园。耶稣心里非常忧伤，祷告说：“阿爸！父啊！在你凡事都能；求你将这杯撤去。然而，不要从我的意思，只要从你的意思”（可 14:36）。他说出了自己的愿望，然后顺服了父。<br>
-After the meal they go to the garden of Gethsemane. Jesus is in great distress and prays, “Abba, Father, all things are possible to you. Please remove this cup from me. However, not what I desire, but what you desire” (Mark 14:36). He states his own wish and then submits to the Father.
+逾越节记念神救以色列人出埃及。在这个节期的晚饭上，耶稣递给门徒饼和杯，说明自己的死是为了多人（可 14:22-24）。饭后他在客西马尼祷告：“不要从我的意思，只要从你的意思”（可 14:36）。这是耶稣对父说的话。没有人可以用它叫你忍受别人的伤害。<br>
+Passover remembers how God rescued Israel from Egypt. At the supper of this feast Jesus gives the disciples bread and a cup, and says that his death is for many (Mark 14:22-24). Afterwards he prays in Gethsemane: “not what I desire, but what you desire” (Mark 14:36). Jesus says this to his Father. Nobody may use it to make you put up with harm from others.
 
-犹大带人来捉拿耶稣，门徒都离开他逃走了（14:50）。彼得远远地跟到大祭司的院子里，在鸡叫两遍以前三次说不认得他（14:66-72）。<br>
-Judas arrives with men to arrest Jesus, and the disciples all leave him and flee (14:50). Peter follows at a distance into the high priest's courtyard, and before the rooster crows twice he says three times that he does not know him (14:66-72).
+## 第二份：14:53–15:20 | Part 2: 14:53–15:20
 
-## 受审和钉十字架 | The trials and the crucifixion
+留意做事的是哪些人。大祭司和公会，就是当时的议会，定耶稣有罪（可 14:64）。罗马巡抚彼拉多下令钉十字架（可 15:15）。戏弄他的是罗马的兵丁（可 15:16-20）。喊叫的是那天早晨在场的众人，祭司长挑唆了他们（可 15:11）。<br>
+Notice who does what. The high priest and the council of that time condemn Jesus (Mark 14:64). Pilate, the Roman governor, orders the crucifixion (Mark 15:15). Roman soldiers mock him (Mark 15:16-20). Those who shout are the crowd present that morning, stirred up by the chief priests (Mark 15:11).
 
-大祭司问耶稣：“你是那当称颂者的儿子基督不是？”耶稣说：“我是”（14:61-62）。公会就定他该死。罗马巡抚彼拉多查不出他有什么罪，却为了讨众人的喜欢，把他交给人钉十字架（15:15）。<br>
-The high priest asks Jesus, “Are you the Christ, the Son of the Blessed?” Jesus says, “I am” (14:61-62). The council condemns him as deserving death. The Roman governor Pilate finds no crime in him, yet to please the crowd he hands him over to be crucified (15:15).
+后来几百年里，教会教导人说，所有犹太人都要为耶稣的死负责。许多犹太人因此受仇恨和暴力。这种教导是错的。<br>
+Later, for centuries, the church taught that all Jews were responsible for the death of Jesus. Because of this many Jews suffered hatred and violence. This teaching was wrong.
 
-从正午到下午三点，遍地都黑暗了。耶稣大声喊着说：“我的神！我的神！为什么离弃我？”（可 15:34）这是《诗篇》22 篇的第一句。然后他大声喊叫，气就断了。<br>
-From noon until three in the afternoon darkness covers the whole land. Jesus cries out with a loud voice, “My God, my God, why have you forsaken me?” (Mark 15:34). This is the first line of Psalm 22. Then he cries out loudly and breathes his last.
+## 第三份：15:21-47 | Part 3: 15:21-47
 
-这时发生了两件事。“殿里的幔子从上到下裂为两半。”站在对面的罗马百夫长说：“这人真是神的儿子！”（可 15:38-39）全书第一句话称耶稣为“神的儿子”，到了这里，第一次有人亲口这样说，说的人是一个外邦军官，地点是在十字架下。<br>
-Two things happen at that moment. “The veil of the temple was torn in two from the top to the bottom.” The Roman centurion standing opposite says, “Truly this man was the Son of God!” (Mark 15:38-39). The first sentence of the book calls Jesus “the Son of God.” Here, for the first time, a human being says so aloud. The speaker is a Gentile officer, and the place is the foot of the cross.
+耶稣喊着说：“我的神！我的神！为什么离弃我？”（可 15:34）这是诗篇 22 篇的第一句。读完这一份，可以接着读那篇诗篇。<br>
+Jesus cries out, “My God, my God, why have you forsaken me?” (Mark 15:34). These are the first words of Psalm 22. After this part you can go on to read that psalm.
 
-## 空坟墓 | The empty tomb
+耶稣断气的时候，殿里的幔子裂为两半（可 15:38）。希伯来书用幔子讲到，人借着耶稣可以进到神面前（来 10:19-20）。留意这一天谁站在旁边，谁来帮忙。<br>
+When Jesus dies, the veil of the temple is torn in two (Mark 15:38). Hebrews uses the veil to say that people can come to God through Jesus (Hebrews 10:19-20). Notice who stands by on this day, and who comes to help.
 
-安息日过后的清早，几位妇女带着香膏到坟墓那里，看见石头已经滚开。一位穿白袍的少年人对她们说：“你们寻找那钉十字架的拿撒勒人耶稣，他已经复活了，不在这里”（可 16:6）。<br>
-Early on the morning after the Sabbath, several women bring spices to the tomb and find the stone already rolled away. A young man in a white robe says to them, “You seek Jesus, the Nazarene, who has been crucified. He has risen. He is not here” (Mark 16:6).
+## 第四份：16:1-8 | Part 4: 16:1-8
 
-他又说：“你们可以去告诉他的门徒和彼得”（可 16:7）。彼得刚刚三次不认主，这里特别提到他的名字。<br>
-He adds, “go, tell his disciples and Peter” (Mark 16:7). Peter has just denied the Lord three times, and he is mentioned here by name.
+三个妇女清早来膏耶稣的身体。坟墓里一个穿白袍的少年人对她们说：“他已经复活了，不在这里”（可 16:6）。他叫她们去告诉“他的门徒和彼得”（可 16:7）。彼得几天前刚说过，他不认得耶稣（可 14:71）。<br>
+Early in the morning three women come to anoint the body of Jesus. In the tomb a young man in a white robe tells them, “He has risen. He is not here” (Mark 16:6). He sends them to “his disciples and Peter” (Mark 16:7). A few days before, Peter had said that he did not know Jesus (Mark 14:71).
 
-## 关于 16:9-20 | About Mark 16:9-20
+16:8 说，她们害怕，什么也不告诉人。同一个时刻，马太这样写：她们急忙离开坟墓，又害怕又欢喜，跑去告诉门徒（太 28:8）。<br>
+16:8 says that they were afraid and told nobody. Matthew tells of the same moment in this way: they left the tomb quickly, with fear and great joy, and ran to tell the disciples (Matthew 28:8).
 
-你的圣经在 16:8 之后可能有括号或注脚。原因是这样的：现存最早的两部完整的希腊文《马可福音》抄本，就是 4 世纪的西奈抄本和梵蒂冈抄本，都在 16:8 结束：“她们……什么也不告诉人，因为她们害怕”（可 16:8）。4 世纪的优西比乌也说，准确的抄本在这里结束，几乎所有的抄本都是这样。绝大多数较晚的抄本有 16:9-20。<br>
-Your Bible may have brackets or a footnote after 16:8. The reason is this. The two earliest surviving complete Greek manuscripts of Mark, Codex Sinaiticus and Codex Vaticanus from the 4th century, both end at 16:8: “They said nothing to anyone; for they were afraid” (Mark 16:8). Eusebius, also in the 4th century, says that the accurate copies end here, and that nearly all the copies do. The great majority of later manuscripts include 16:9-20.
+## 16:8 以后 | After 16:8
 
-学者的看法不一。据研究新约抄本的学者黑德说，许多经文鉴别学者和近年几乎所有的马可福音注释书都认为，马可的原文到 16:8 为止，9-20 节是后来加上的。这几节的内容和其他福音书的记载相近。也有人主张它是原有的，例如斯纳普。有些现代英文译本（如 ESV、NIV 和 CSB）保留这段经文，同时加注说明。<br>
-Scholars differ. Peter Head, who studies New Testament manuscripts, reports that many textual critics and nearly all recent commentaries on Mark hold that Mark's own text ended at 16:8 and that verses 9-20 were added later. The content of these verses is close to accounts in the other Gospels. Others, such as James Snapp, argue that the passage is original. Some modern English translations, such as the ESV, NIV, and CSB, keep the passage and add a note.
+你的圣经在这里可能有括号或一条注。两部四世纪的抄本到 16:8 就结束了。后来的多数抄本和《和合本》有 16:9-20。今天许多学者认为，这十二节是后来的人加上的；也有学者认为是原有的。<br>
+Your Bible may have brackets or a note here. Two manuscripts of the fourth century end at 16:8. Most later manuscripts and the Chinese Union Version have 16:9-20. Many scholars today think that these twelve verses were added later. Some think that they were there from the start.
 
-这并不影响复活这件事本身。16:1-8 已经宣告耶稣复活了，另外三卷福音书和保罗的书信（例如林前 15:3-8）也都有记载。<br>
-None of this affects the resurrection itself. Mark 16:1-8 already announces that Jesus has risen, and the other three Gospels and Paul's letters (for example 1 Corinthians 15:3-8) record it as well.
-
-这一周请读马可福音 14–16 章，大约需要 20 分钟。读完以后，你就从头到尾读完了一卷福音书。<br>
-This week, read Mark 14–16. It takes about 20 minutes. When you finish, you will have read one Gospel from beginning to end.
+你不用为这条注害怕。这几节里的事，大多在别的福音书和使徒行传里也有。请不要照 16:18 去试着拿蛇，或者喝有毒的东西。这一节也说，手按病人，病人就必好了。如果有人没有好起来，请不要断定是谁的信心不够。<br>
+You need not be afraid of this note. Most of what these verses tell is also found in the other Gospels and in Acts. Please do not try to pick up snakes or drink poison because of 16:18. The same verse says that the sick will recover when hands are laid on them. If someone does not get well, please do not conclude that somebody's faith was too weak.

@@ -3,14 +3,15 @@ title:
   zh: "约翰福音（三）：复活在我，彼此相爱，我留下平安（11–17 章）"
   en: "John (3): I am the resurrection; love one another; my peace I give you (chapters 11–17)"
 summary:
-  zh: "约翰福音 11–17 章：拉撒路复活、香膏、进耶路撒冷、洗脚、彼此相爱、葡萄树，以及耶稣临别的祷告。"
-  en: "John 11–17: Lazarus raised, the anointing, entry into Jerusalem, footwashing, the command to love, the vine, and Jesus' farewell prayer."
+  zh: "约翰福音 11 到 17 章：拉撒路，最后的晚餐，耶稣对门徒说的临别的话，还有他的祷告。这一课分五份陪你读。"
+  en: "John 11 to 17: Lazarus, the last supper, the words of farewell that Jesus speaks to his disciples, and his prayer. This lesson goes with you through them in five parts."
 unit: john
 order: 3
-minutes: 9
+minutes: 7
 status: published
 review: checked
 art: bread-cup
+steps: true
 scripture:
   - ref: 约翰福音 11:25-26
     refEn: John 11:25-26
@@ -23,64 +24,85 @@ scripture:
       zh: "我赐给你们一条新命令，乃是叫你们彼此相爱；我怎样爱你们，你们也要怎样相爱。你们若有彼此相爱的心，众人因此就认出你们是我的门徒了。”"
       en: "A new commandment I give to you, that you love one another. Just as I have loved you, you also love one another. By this everyone will know that you are my disciples, if you have love for one another.”"
 reflect:
-  - { zh: "耶稣明知道要叫拉撒路复活，还是哭了。这对你在悲伤时怎样看耶稣有什么帮助？", en: "Jesus wept even though he knew he would raise Lazarus. How does this help you see Jesus when you grieve?" }
-  - { zh: "“你们若有彼此相爱的心，众人因此就认出你们是我的门徒了。”在你的教会或小组里，别人能看见这样的爱吗？", en: "“By this everyone will know that you are my disciples, if you have love for one another.” Can others see this love in your church or group?" }
+  - { zh: "拉撒路死了，耶稣和他的姐妹一起哭了（约 11:33-35）。你难过的时候，这件事对你说了什么？", en: "Lazarus had died, and Jesus wept with those who mourned (John 11:33-35). What does this say to you when you are sad?" }
+  - { zh: "在最后的晚餐上，门徒把不懂的地方问出来。你想问耶稣什么？", en: "At the last supper the disciples asked about what they did not understand. What would you like to ask Jesus?" }
 check:
-  - q: { zh: "耶稣在拉撒路的事上对马大说了什么？", en: "What did Jesus say to Martha about Lazarus?" }
+  - q: { zh: "拉撒路死了。耶稣对马大说，信他的人虽然死了，也必复活。他问：“你信这话吗？”（约 11:26）马大怎样回答（约 11:27）？", en: "Lazarus had died. Jesus told Martha that whoever believes in him will live, even if he dies. He asked, “Do you believe this?” (John 11:26). How did Martha answer (John 11:27)?" }
+    section: 1
     options:
-      - { zh: "人死了就什么都没有了", en: "Death ends everything" }
-      - { zh: "你应该早一点找我", en: "You should have come sooner" }
-      - { zh: "复活在我，生命也在我", en: "I am the resurrection and the life" }
+      - { zh: "她信耶稣是基督，是神的儿子", en: "That he is the Christ, the Son of God" }
+      - { zh: "她要先看见兄弟从坟墓出来", en: "That she must first see her brother alive" }
+      - { zh: "她要先进屋去问妹妹马利亚", en: "That she must first ask her sister Mary" }
+    answer: 0
+    explain: { zh: "那时拉撒路还在坟墓里。约翰说他写这卷书，是要叫读者信耶稣是基督，是神的儿子（约 20:31）。马大在这里说的，正是这句话。", en: "Lazarus was still in the tomb. John says he wrote this book so that its readers may believe that Jesus is the Christ, the Son of God (John 20:31). These are the words that Martha says here." }
+  - q: { zh: "几个希腊人想见耶稣。耶稣说，一粒麦子落在地里死了，就结出许多子粒来（约 12:24）。读到 12:33，他在讲什么？", en: "Some Greeks wanted to see Jesus. Jesus said that a grain of wheat which falls into the earth and dies bears much fruit (John 12:24). Reading on to 12:33, what is he speaking about?" }
+    section: 2
+    options:
+      - { zh: "种地的人要耐心等收成", en: "Farmers who must wait for the harvest" }
+      - { zh: "希腊人应该回去种麦子", en: "Greeks who should go home and sow" }
+      - { zh: "他的死要使许多人得生命", en: "His death, which will give life to many" }
     answer: 2
-    explain: { zh: "耶稣对马大说：复活在我，生命也在我；信我的人，虽然死了，也必复活（约 11:25）。后来他看见马利亚和众人哭，也哭了，然后到坟墓前叫拉撒路出来。", en: "Jesus told Martha, I am the resurrection and the life; whoever believes in me will live, even though he dies (John 11:25). Later he saw Mary and the others weeping, and he wept. Then he went to the tomb and called Lazarus out." }
-  - q: { zh: "耶稣说他是葡萄树，门徒是什么？", en: "Jesus said he is the vine. What are the disciples?" }
+    explain: { zh: "耶稣说，他若被举起来，就要吸引万人来归他（约 12:32）。约翰解释，这是讲他要怎样死（约 12:33）。希腊人来求见，耶稣就说时候到了（约 12:23）。", en: "Jesus says that when he is lifted up, he will draw all people to himself (John 12:32). John explains that this is about how he would die (John 12:33). When the Greeks ask for him, Jesus says that the time has come (John 12:23)." }
+  - type: match
+    q: { zh: "最后的晚餐上，门徒对耶稣说了不少话。约翰福音 13 到 14 章里，这些话是谁说的？", en: "At the last supper the disciples say many things to Jesus. Who says each of these in John 13 and 14?" }
+    section: 3
+    pairs:
+      - left: { zh: "“主往哪里去？”", en: "“Lord, where are you going?”" }
+        right: { zh: "彼得", en: "Peter" }
+      - left: { zh: "“怎么知道那条路呢？”", en: "“How can we know the way?”" }
+        right: { zh: "多马", en: "Thomas" }
+      - left: { zh: "“求主将父显给我们看”", en: "“Lord, show us the Father”" }
+        right: { zh: "腓力", en: "Philip" }
+    explain: { zh: "见约翰福音 13:36、14:5 和 14:8。门徒把不懂的说出来，耶稣一个一个地回答。他还说，圣灵会叫他们想起他的话（约 14:26）。", en: "See John 13:36, 14:5 and 14:8. The disciples say what they do not understand, and Jesus answers one after another. He also says that the Holy Spirit will remind them of his words (John 14:26)." }
+  - q: { zh: "耶稣在被捕以前为门徒祷告。他说，他也为另外一些人祈求。那是谁（约 17:20）？", en: "Before his arrest Jesus prayed for his disciples. He said that he also prayed for some others. Who were they (John 17:20)?" }
+    section: 5
     options:
-      - { zh: "枝子", en: "The branches" }
-      - { zh: "园丁", en: "The gardener" }
-      - { zh: "果子", en: "The fruit" }
+      - { zh: "听了门徒的话而信他的人", en: "Those who believe through the disciples’ word" }
+      - { zh: "将要来捉拿他的那些兵丁", en: "The soldiers who are about to arrest him" }
+      - { zh: "在圣殿里和他争论过的人", en: "Those who argued with him in the temple" }
     answer: 0
-    explain: { zh: "耶稣说：我是葡萄树，你们是枝子；常在我里面的，我也常在他里面，这人就多结果子，因为离了我，你们就不能做什么（约 15:5）。父是栽培的人（15:1）。", en: "Jesus said, I am the vine, you are the branches; whoever remains in me bears much fruit, for apart from me you can do nothing (John 15:5). The Father is the gardener (15:1)." }
-  - q: { zh: "耶稣说，一粒麦子若是落在地里死了，会怎样？", en: "Jesus said that if a grain of wheat falls into the earth and dies, what happens?" }
-    options:
-      - { zh: "就结出许多子粒来", en: "It bears much fruit" }
-      - { zh: "就永远消失不见了", en: "It is gone for good" }
-      - { zh: "就长成一棵大树", en: "It grows into a tall tree" }
-    answer: 0
-    explain: { zh: "耶稣说：“一粒麦子不落在地里死了，仍旧是一粒，若是死了，就结出许多子粒来。”（约 12:24）", en: "Jesus said that a grain of wheat stays a single grain unless it falls into the earth and dies; if it dies, it bears much fruit (John 12:24)." }
+    explain: { zh: "门徒讲的，后来写了下来，传到今天。所以许多基督徒读到这一节就说，耶稣那天晚上也为他们祷告了。耶稣求父使这些人合而为一（约 17:21）。", en: "What the disciples told was later written down and has come to us. So many Christians say, when they read this verse, that Jesus prayed for them too that evening. He asks the Father that these people may be one (John 17:21)." }
 ---
 
-## 拉撒路：复活在我 | Lazarus: I am the resurrection
+## 第 11 章：拉撒路 | Chapter 11: Lazarus
 
-拉撒路死了四天，耶稣才到伯大尼。他对马大说：“复活在我，生命也在我。信我的人虽然死了，也必复活；凡活着信我的人必永远不死。你信这话吗？”（约 11:25-26）。看见马利亚和众人哭，“耶稣哭了”（约 11:35）。然后他在坟前大声呼叫：“拉撒路出来！”那死人就出来了（约 11:43-44）。“拉撒路：耶稣哭了，又叫死人出来”一课读了这一章。<br>
-Lazarus had been dead four days when Jesus came to Bethany. He told Martha, “I am the resurrection and the life. He who believes in me will still live, even if he dies. Whoever lives and believes in me will never die. Do you believe this?” (John 11:25-26). Seeing Mary and the others weeping, “Jesus wept” (John 11:35). Then at the tomb he cried out, “Lazarus, come out!” and the dead man came out (John 11:43-44). The lesson on Lazarus reads this chapter.
+请读第 11 到第 17 章，分成五份，每一份大约五到十分钟。<br>
+Please read chapters 11 to 17 in five parts of about five to ten minutes each.
 
-这件事以后，祭司长和法利赛人就商议要杀耶稣（约 11:53）。<br>
-After this, the chief priests and Pharisees plotted to kill Jesus (John 11:53).
+第 11 章里，两姐妹的兄弟死了。如果你也刚刚失去亲人，可以慢慢读，也可以先跳过这一章。姐妹两个都对耶稣说：“你若早在这里，我兄弟必不死”（约 11:21、32）。耶稣没有责备她们。<br>
+In chapter 11 the brother of two sisters has died. If you have just lost someone too, you can read slowly, or leave this chapter for later. Both sisters say to Jesus that if he had been there, their brother would not have died (John 11:21, 32). Jesus does not scold them.
 
-## 香膏和棕树枝 | Perfume and palm branches
+有好些犹太人来安慰她们（约 11:19）。末了，商议要杀耶稣的，是祭司长和法利赛人（约 11:47、53）。<br>
+Many Jews have come to comfort them (John 11:19). At the end it is the chief priests and the Pharisees who plan to kill Jesus (John 11:47, 53).
 
-在伯大尼的筵席上，马利亚拿香膏抹耶稣的脚，又用头发擦，“屋里就满了膏的香气”（约 12:3）。第二天，众人“拿着棕树枝出去迎接他”，喊着“和散那！”（约 12:13）。“耶稣的最后一周：从进城到空坟墓”一课讲了这一周。<br>
-At a dinner in Bethany, Mary anointed Jesus' feet with perfume and wiped them with her hair, and “The house was filled with the fragrance of the ointment” (John 12:3). The next day the crowds “took the branches of the palm trees and went out to meet him,” crying, “Hosanna!” (John 12:13). The lesson on Jesus' last week covers this week.
+## 第 12 章：时候到了 | Chapter 12: The time has come
 
-耶稣说：“一粒麦子不落在地里死了，仍旧是一粒，若是死了，就结出许多子粒来。”（约 12:24）。又说：“我若从地上被举起来，就要吸引万人来归我。”（约 12:32）。他说的是自己将要怎样死。<br>
-Jesus said, “unless a grain of wheat falls into the earth and dies, it remains by itself alone. But if it dies, it bears much fruit” (John 12:24). And, “And I, if I am lifted up from the earth, will draw all people to myself” (John 12:32). He was speaking of how he would die.
+在伯大尼的筵席上，约翰写的是马利亚用香膏抹耶稣的脚（约 12:3）。马可写的是一个女人把香膏浇在他头上，没有写她的名字（可 14:3）。<br>
+At the supper in Bethany, John tells how Mary anoints the feet of Jesus (John 12:3). Mark tells of a woman who pours ointment on his head, and he does not give her name (Mark 14:3).
 
-## 洗脚和新命令 | Foot washing and the new commandment
+12:25 说到恨恶自己的生命。这是一种很重的说法，讲的是把跟从耶稣放在前头。它没有叫你恨自己，也没有叫你伤害自己。<br>
+12:25 speaks of hating one's life in this world. This is a strong way of saying that following Jesus comes first. It does not tell you to hate yourself or to harm yourself.
 
-逾越节以前的晚上，耶稣起来为门徒洗脚，说：“我给你们作了榜样，叫你们照着我向你们所做的去做。”（约 13:15）。他又说：“我赐给你们一条新命令，乃是叫你们彼此相爱；我怎样爱你们，你们也要怎样相爱。你们若有彼此相爱的心，众人因此就认出你们是我的门徒了。”（约 13:34-35）。“耶稣为门徒洗脚：“我给你们作了榜样””一课读了这件事。<br>
-On the evening before the Passover, Jesus got up and washed his disciples' feet, saying, “For I have given you an example, that you should also do as I have done to you” (John 13:15). He also said, “A new commandment I give to you, that you love one another. Just as I have loved you, you also love one another. By this everyone will know that you are my disciples, if you have love for one another” (John 13:34-35). The lesson on Jesus washing the disciples' feet reads this story.
+## 第 13、14 章：晚餐上的话 | Chapters 13 and 14: Words at the supper
 
-## 你们心里不要忧愁 | Don't let your heart be troubled
+从第 13 章到第 19 章，约翰只讲一个晚上和第二天的事。马可写晚餐上的饼和杯，约翰写耶稣洗门徒的脚。<br>
+From chapter 13 to chapter 19 John tells of a single evening and the next day. Mark tells of the bread and the cup at the supper. John tells how Jesus washes the feet of the disciples.
 
-耶稣快要离开门徒，就安慰他们：“你们心里不要忧愁；你们信神，也当信我。在我父的家里有许多住处”（约 14:1-2）。多马问路，耶稣说：“我就是道路、真理、生命；若不借着我，没有人能到父那里去。”（约 14:6）。他又应许差保惠师圣灵来（约 14:16-17），并说：“我留下平安给你们；我将我的平安赐给你们。我所赐的，不像世人所赐的。”（约 14:27）。“读约翰福音 14 章：你们心里不要忧愁”一课细读这一章。<br>
-About to leave his disciples, Jesus comforted them: “Don’t let your heart be troubled. Believe in God. Believe also in me. In my Father’s house are many homes” (John 14:1-2). When Thomas asked about the way, Jesus said, “I am the way, the truth, and the life. No one comes to the Father, except through me” (John 14:6). He promised to send the Counselor, the Holy Spirit (John 14:16-17), and said, “Peace I leave with you. My peace I give to you; not as the world gives, I give to you” (John 14:27). The lesson on John 14 reads this chapter closely.
+耶稣要走了，门徒心里忧愁。留意他们问了些什么。耶稣答应赐给他们“保惠师”，就是圣灵。这个词的意思是来帮助、安慰的那一位（约 14:16、26）。<br>
+Jesus is going away, and the disciples are sad. Notice what they ask. Jesus promises them the “Counselor”, the Holy Spirit. The word means someone who comes to help and to comfort (John 14:16, 26).
 
-## 葡萄树和枝子 | The vine and the branches
+## 第 15、16 章：葡萄树 | Chapters 15 and 16: The vine
 
-“我是葡萄树，你们是枝子。常在我里面的，我也常在他里面，这人就多结果子；因为离了我，你们就不能做什么。”（约 15:5）。“人为朋友舍命，人的爱心没有比这个大的。”（约 15:13）。耶稣也坦白告诉门徒：“在世上，你们有苦难；但你们可以放心，我已经胜了世界。”（约 16:33）。“读约翰福音 15 章：我是葡萄树，你们是枝子”一课细读第 15 章。<br>
-“I am the vine. You are the branches. He who remains in me and I in him bears much fruit, for apart from me you can do nothing” (John 15:5). “Greater love has no one than this, that someone lay down his life for his friends” (John 15:13). Jesus also told his disciples plainly, “In the world you have trouble; but cheer up! I have overcome the world” (John 16:33). The lesson on John 15 reads that chapter closely.
+“常在我里面”（约 15:4），就是像枝子连着葡萄树一样，一直靠着他。读到 15:6 的时候，有人会害怕。同一段话里，耶稣也说：“我爱你们，正如父爱我一样”（约 15:9）。<br>
+“Remain in me” (John 15:4) means to stay close to him and to depend on him, as a branch stays on the vine. 15:6 frightens some people. In the same talk Jesus also says, “Even as the Father has loved me, I also have loved you” (John 15:9).
 
-## 耶稣的祷告 | Jesus' prayer
+耶稣答应门徒，奉他的名所求的，他必成就（约 14:13-14，参看 15:7）。如果你求过，却没有得着，请不要断定是信心不够。耶稣自己也求过父撤去苦杯，后来还是接受了（可 14:36，约 18:11）。<br>
+Jesus promises the disciples that he will do what they ask in his name (John 14:13-14; see also 15:7). If you have asked and not received, please do not conclude that your faith was too weak. Jesus himself asked his Father to take away the cup of suffering, and in the end he accepted it (Mark 14:36, John 18:11).
 
-第 17 章是耶稣在被捕以前的长篇祷告。他说：“认识你─独一的真神，并且认识你所差来的耶稣基督，这就是永生。”（约 17:3）。他为门徒祷告，也为“那些因他们的话信我的人”祷告（约 17:20），求父“使他们都合而为一”（约 17:21）。读到这里，可以记得耶稣也为今天的你祷告过。“读约翰福音 17 章：耶稣为门徒，也为我们祷告”一课细读这一章，“约翰福音（二）：生命的粮，世界的光，好牧人（5–10 章）”一课读了前一部分。<br>
-Chapter 17 is Jesus' long prayer before his arrest. He says, “This is eternal life, that they should know you, the only true God, and him whom you sent, Jesus Christ” (John 17:3). He prays for his disciples, and also for “those also who will believe in me through their word” (John 17:20), asking “that they may all be one” (John 17:21). As you read, remember that Jesus prayed for you too. The lesson on John 17 reads this chapter closely, and the lesson on John, part 2, covers the previous section.
+耶稣也说：“在世上，你们有苦难；但你们可以放心，我已经胜了世界”（约 16:33）。<br>
+Jesus also says, “In the world you have trouble; but cheer up! I have overcome the world” (John 16:33).
+
+## 第 17 章：耶稣的祷告 | Chapter 17: The prayer of Jesus
+
+这一章从头到尾是耶稣的祷告。你可以小声地念出来，听他怎样对父说话。他先讲到自己，再为门徒祈求，然后为更多的人祈求。留意他为他们求什么（约 17:11、15、17、21）。<br>
+This whole chapter is a prayer of Jesus. You can read it aloud quietly, and hear how he speaks to his Father. He speaks of himself first, then asks for the disciples, and then for more people. Notice what he asks for them (John 17:11, 15, 17, 21).
