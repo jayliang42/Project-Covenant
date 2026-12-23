@@ -3,110 +3,115 @@ title:
   zh: "已经认罪了，心里还是不安的时候"
   en: "When guilt lingers after confession"
 summary:
-  zh: "已经认罪道歉，心里却一遍遍责备自己。分辨两种忧愁，看神怎样对待已经认了的罪，以及耶稣怎样三次问彼得，让跌倒的门徒重新起来。"
-  en: "We have confessed and apologised, yet keep accusing ourselves. Two kinds of sorrow, what God does with confessed sin, and how Jesus questioned Peter three times to restore a fallen disciple."
+  zh: "认了罪，心里还是不安。这一课分开三种内疚：为自己做错的事，别人加给你的，还有一直停不下来的，也讲各可以怎样做。"
+  en: "You have confessed, and you are still uneasy. This lesson tells apart three kinds of guilt: for what you did, guilt that others put on you, and guilt that does not stop. It says what you can do with each."
 unit: daily
 order: 5
 minutes: 6
 status: published
 review: checked
 art: open-cage
+steps: true
 scripture:
   - ref: 约翰一书 3:19-20
     refEn: 1 John 3:19-20
     text:
       zh: "从此就知道我们是属真理的，并且我们的心在神面前可以安稳。我们的心若责备我们，神比我们的心大，一切事没有不知道的。"
       en: "And by this we know that we are of the truth, and persuade our hearts before him, because if our heart condemns us, God is greater than our heart, and knows all things."
-  - ref: 罗马书 8:1
-    refEn: Romans 8:1
+  - ref: 以赛亚书 43:25
+    refEn: Isaiah 43:25
     text:
-      zh: "如今，那些在基督耶稣里的就不定罪了。"
-      en: "There is therefore now no condemnation to those who are in Christ Jesus, who don’t walk according to the flesh, but according to the Spirit."
+      zh: "惟有我为自己的缘故涂抹你的过犯；我也不记念你的罪恶。"
+      en: "I, even I, am he who blots out your transgressions for my own sake; and I will not remember your sins."
 reflect:
-  - { zh: "有没有一件你已经认过的罪，还常常回来责备你？试着把以赛亚书 43:25 读出来，放在这件事上。", en: "Is there a sin you have already confessed that keeps coming back to accuse you? Try reading Isaiah 43:25 aloud over it." }
-  - { zh: "你心里的忧愁，更像是让你转向神的忧愁，还是让你离开神、只盯着自己的忧愁？", en: "Is the sorrow in your heart the kind that turns you toward God, or the kind that turns you away from him and fixes your eyes on yourself?" }
+  - { zh: "你心里的内疚，更像这一课讲的哪一种？说不清也可以。", en: "Which kind of guilt in this lesson is most like yours? It is fine if you cannot tell." }
+  - { zh: "如果朋友为一件不是他做的事责备自己，你会对他说什么？", en: "If a friend blamed himself for something he did not do, what would you say to him?" }
 check:
-  - q: { zh: "约翰一书说，我们的心若责备我们，怎么样？", en: "According to 1 John, what is true if our heart condemns us?" }
+  - q: { zh: "一对父母的孩子生下来就有病。有人对他们说：“一定是你们犯了什么罪。”约翰福音 9:2-3 里，耶稣怎样回答这样的想法？", en: "A child was born with an illness. Someone tells the parents, “You must have committed some sin.” In John 9:2-3, how does Jesus answer this idea?" }
+    section: 2
     options:
-      - { zh: "我们要先好好惩罚自己，然后才能被赦免", en: "We must punish ourselves first" }
-      - { zh: "神比我们的心大，一切事没有不知道的", en: "God is greater than our heart and knows all" }
-      - { zh: "我们从此就不能再到神面前来了", en: "We can never again come before God" }
-    answer: 1
-    explain: { zh: "约翰一书 3:20 说，我们的心若责备我们，神比我们的心大，一切事没有不知道的。罪疚感不是最后的判决，神的判断比我们的感觉大。若罪疚感长期压着你，也可以找牧者或辅导人员谈谈。", en: "1 John 3:20: if our heart condemns us, God is greater than our heart and knows all things. Guilt feelings are not the final verdict; God's judgment is greater than our feelings. If guilt weighs on you for a long time, consider talking with a pastor or counselor." }
-  - q: { zh: "彼得三次不认主以后，复活的耶稣怎样对待他？", en: "After Peter denied him three times, how did the risen Jesus treat him?" }
-    options:
-      - { zh: "叫他离开门徒的群体", en: "Sent him away" }
-      - { zh: "要他先禁食悔改四十天", en: "Made him fast forty days" }
-      - { zh: "三次问他，托付他喂养主的羊", en: "Asked him three times and entrusted his sheep" }
-    answer: 2
-    explain: { zh: "彼得三次不认主。复活的耶稣三次问他“你爱我吗”，每次都托付他喂养主的羊（约 21:15-17）。耶稣没有回避失败，也把使命重新交给他。", en: "Peter denied Jesus three times. The risen Jesus asked him three times whether he loved him, and each time entrusted him with his sheep (John 21:15-17). Jesus faced the failure and restored his calling." }
-  - q: { zh: "这一课说，神“不记念”我们的罪是什么意思？", en: "According to this lesson, what does it mean that God “remembers our sins no more”?" }
-    options:
-      - { zh: "不再拿这罪和我们算账", en: "He no longer holds the sin against us" }
-      - { zh: "神的记性不好，想不起来了", en: "God's memory is poor and he forgets" }
-      - { zh: "罪本来就没有什么要紧的", en: "Sin never mattered much anyway" }
+      - { zh: "他说病不是因为这个人或父母犯了罪", en: "He says that neither the man nor his parents had sinned to cause it" }
+      - { zh: "他说父母要先认罪，孩子才能得医治", en: "He says that the parents must confess before the child can be healed" }
+      - { zh: "他说犯罪的是孩子自己，父母没有错", en: "He says that the child himself had sinned and the parents had not" }
     answer: 0
-    explain: { zh: "神说：“惟有我为自己的缘故涂抹你的过犯；我也不记念你的罪恶”（赛 43:25）。这一课说，神说他“不记念”，意思是他不再拿这罪来和我们算账。我们自己可能还会想起，但想起来的时候，可以记得神已经怎样处理了它。", en: "God says he blots out our transgressions for his own sake and will not remember our sins (Isaiah 43:25). The lesson says this means he no longer holds the sin against us. We may still recall it, and when we do, we can remember how God has already dealt with it." }
+    explain: { zh: "门徒问，那个人生来瞎眼，是谁犯了罪。耶稣说，不是这人，也不是他父母（约 9:3）。所以不可拿孩子的病去定父母的罪，也不可这样定自己的罪。", en: "The disciples asked whose sin had made the man blind from birth. Jesus said that it was neither his nor his parents' (John 9:3). So no one may use a child's illness to condemn the parents, and parents need not condemn themselves in this way." }
+  - q: { zh: "约翰写道：“我们的心若责备我们，神比我们的心大，一切事没有不知道的”（约壹 3:20）。一个人认了罪，心里仍然责备自己。从这句话可以知道什么？", en: "John writes, “if our heart condemns us, God is greater than our heart, and knows all things” (1 John 3:20). Someone has confessed, and his heart still blames him. What can he learn from this?" }
+    section: 3
+    options:
+      - { zh: "心里有责备，说明还有没认的罪", en: "Blame in the heart shows a sin not yet confessed" }
+      - { zh: "最后作判断的是神，不是他的感觉", en: "The final judgment is God's, and his feeling does not decide it" }
+      - { zh: "神什么都知道，所以他更应该害怕", en: "God knows everything, so he should fear all the more" }
+    answer: 1
+    explain: { zh: "前一节说，信徒的心在神面前可以安稳（约壹 3:19）。神也知道他已经认了罪。", en: "The verse before speaks of believers whose hearts can be at rest before God (1 John 3:19). God also knows that this person has confessed." }
+  - type: match
+    q: { zh: "三个人都说自己很内疚。哪一步适合谁？", en: "Three people all say that they feel guilty. Which step fits each of them?" }
+    section: 4
+    pairs:
+      - { left: { zh: "他拿了店里的钱，还没有告诉人", en: "He took money from the shop and has told no one" }, right: { zh: "说实话，把钱还回去", en: "Tell the truth and pay it back" } }
+      - { left: { zh: "丈夫打她，还说都是她的错", en: "Her husband beats her and says that it is all her fault" }, right: { zh: "这不是她的罪，找安全的人帮助", en: "It is not her sin; find safe people who help" } }
+      - { left: { zh: "一件旧事，他天天认罪，睡不着觉", en: "He confesses the same old thing every day and cannot sleep" }, right: { zh: "找医生或心理咨询师谈", en: "Talk with a doctor or a counselor" } }
+    explain: { zh: "心里的感觉可能很像，来由却不同。挨打的人需要的是安全，她没有罪要认。遇到紧急的危险，请报警。", en: "The feeling may be much the same, and yet it comes from different places. The woman who is beaten needs safety, and she has nothing to confess here. In an emergency, call the police." }
+sources:
+  - label: { zh: "什么是强迫症和宗教顾虑（国际强迫症基金会）", en: "What is OCD & Scrupulosity? (International OCD Foundation)" }
+    url: "https://iocdf.org/faith-ocd/what-is-ocd-scrupulosity/"
+    kind: reference
+    supports: { zh: "过多地认罪、反复向宗教领袖和亲人求保证，是这种强迫症的表现；可以治疗，也可以请宗教领袖配合", en: "Excessive confession and repeatedly seeking reassurance from religious leaders and loved ones are compulsions; it can be treated, and faith leaders may be consulted" }
+  - label: { zh: "抑郁症（美国国家精神卫生研究所）", en: "Depression (National Institute of Mental Health)" }
+    url: "https://www.nimh.nih.gov/health/publications/depression"
+    kind: reference
+    supports: { zh: "内疚、觉得自己没有价值是抑郁症的一种症状；多数患者能从治疗得到帮助", en: "Feelings of guilt or worthlessness are among the symptoms; most people with depression benefit from treatment" }
+  - label: { zh: "为什么有人留在受虐待的关系里（美国全国家庭暴力热线）", en: "Why People Stay (National Domestic Violence Hotline, United States)" }
+    url: "https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/"
+    kind: reference
+    supports: { zh: "离开施暴的人，常常是最危险的时候", en: "Leaving is often the most dangerous time for survivors of abuse" }
+  - label: { zh: "离开施暴的人（美国妇女健康办公室）", en: "Leaving an abusive relationship (Office on Women's Health, United States)" }
+    url: "https://womenshealth.gov/relationships-and-safety/domestic-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "许多施暴的人在对方离开以后更加暴力；帮助受害者的人可以一起作安全计划", en: "Many abusers get more violent after the victim leaves; advocates can help make a safety plan" }
 ---
 
-## 两种忧愁 | Two kinds of sorrow
+## 为自己做错的事 | Guilt for what you did
 
-保罗说：“因为依着神的意思忧愁，就生出没有后悔的懊悔来，以致得救；但世俗的忧愁是叫人死”（林后 7:10）。<br>
-Paul says, “For godly sorrow produces repentance to salvation, which brings no regret. But the sorrow of the world produces death” (2 Corinthians 7:10).
+哥林多的信徒读了保罗的信，心里忧愁，就悔改了。保罗把这叫作“依着神的意思忧愁”（林后 7:9-10）。这样的内疚叫人去认罪、道歉、弥补。<br>
+The believers in Corinth read a letter from Paul, were grieved, and repented. Paul calls this “godly sorrow” (2 Corinthians 7:9-10). Such guilt leads people to confess, to apologize and to repair what they can.
 
-依着神意思的忧愁，会让人转向神、认罪、改正，然后继续往前走。世俗的忧愁不会把人带到神面前。保罗看的是这两种忧愁把人带到哪里，他没有说难过的感觉会持续多久。<br>
-Godly sorrow turns a person toward God, to confess, to make things right, and then to walk on. The sorrow of the world does not bring a person to God. Paul looks at where each sorrow leads, and he does not say how long the feeling lasts.
+做了这些以后，你可能还会难过一阵。这不表示神没有赦免你。<br>
+After you have done this, you may still feel sad for a while. It does not mean that God has not forgiven you.
 
-认罪以后难过的感觉还在，不表示神没有赦免你，也不表示你的忧愁是世俗的忧愁。有时这是抑郁或焦虑的表现，可以找人帮助。如果你有伤害自己的念头，请现在就告诉身边的人，或者马上联系当地的紧急服务或危机热线。<br>
-If you still feel bad after confessing, it does not mean that God has not forgiven you or that yours is the sorrow of the world. Sometimes it is a sign of depression or anxiety, and you can ask for help. If you have thoughts of harming yourself, tell someone near you now or contact your local emergency services or a crisis line right away.
+如果你有伤害自己的念头，请现在就告诉身边的人，或者马上联系当地的紧急服务或危机热线。<br>
+If you have thoughts of harming yourself, tell someone near you now, or contact your local emergency services or a crisis line right away.
 
-有些罪疚感是为了不是你的错的事，例如别人伤害了你。那不是你的罪，你不需要为它认罪。<br>
-Some guilt is about things that were not your fault, such as harm someone did to you. That is not your sin, and you do not need to confess it.
+## 别人加给你的 | Guilt that others put on you
 
-## 神怎样对待已经认了的罪 | What God does with confessed sin
+挨打的人听见：“是你惹的。”被侵犯的人听见：“是你不小心。”生病的人听见：“你一定犯了罪。”<br>
+Someone who was beaten is told, “You provoked it.” Someone who was assaulted is told, “You were careless.” Someone who is ill is told, “You must have sinned.”
 
-圣经用好几幅图画来说神的赦免：<br>
-Scripture uses several pictures for God's forgiveness:
+说这些话的人，把别人的错或者一场病都怪到你身上。别人做的恶事不是你的罪，你不用为它认罪。生了病，也不说明你犯了什么罪。你可以告诉一位信任的人，也可以报警。<br>
+People who say this blame you for what others did, or for an illness. The evil that someone else did is not your sin, and you do not need to confess it. To be ill does not show that you have sinned. You can tell someone you trust, and you can go to the police.
 
-- “东离西有多远，他叫我们的过犯离我们也有多远！”（诗 103:12）。<br>
-  “As far as the east is from the west, so far has he removed our transgressions from us” (Psalm 103:12).
-- “惟有我为自己的缘故涂抹你的过犯；我也不记念你的罪恶”（赛 43:25）。<br>
-  “I, even I, am he who blots out your transgressions for my own sake; and I will not remember your sins” (Isaiah 43:25).
-- “又将我们的一切罪投于深海”（弥 7:19）。<br>
-  The prophet says to God, “you will cast all their sins into the depths of the sea” (Micah 7:19).
+如果打你的人和你住在一起，你想离开，可以先悄悄找帮助受害者的机构商量，因为离开的时候可能更危险。<br>
+If the person who beats you lives with you and you want to leave, first plan it quietly with an organization that helps victims, because leaving can raise the danger.
 
-神说他“不记念”，意思是他不再拿这罪来和我们算账。我们自己可能还会想起，但想起来的时候，可以记得神已经怎样处理了它。<br>
-When God says he will “not remember,” he means he will no longer hold the sin against us. We may still recall it, and when we do, we can remember what God has already done with it.
+## 认了还停不下来 | Guilt that does not stop
 
-## 神比我们的心大 | God is greater than our heart
+有人认过罪，也道了歉，心里却天天控告自己。约翰说，我们的心若责备我们，“神比我们的心大”（约壹 3:20）。神也对他的百姓说：“我也不记念你的罪恶”（赛 43:25）。意思是，他不再拿这罪和他们算账。<br>
+Some people have confessed and apologized, and still their heart accuses them every day. John says that if our heart condemns us, “God is greater than our heart” (1 John 3:20). God also says to his people, “I will not remember your sins” (Isaiah 43:25). He means that he no longer holds these sins against them.
 
-“我们的心若责备我们，神比我们的心大，一切事没有不知道的”（约壹 3:20）。我们的心会控告我们，但最后的判断在神那里。保罗也问：“谁能控告神所拣选的人呢？”（罗 8:33）。他的回答是：基督已经死了，又复活了，“现今在神的右边，也替我们祈求”（罗 8:34）。<br>
-“If our heart condemns us, God is greater than our heart, and knows all things” (1 John 3:20). Our heart may accuse us, but the final verdict belongs to God. Paul also asks, “Who could bring a charge against God’s chosen ones?” (Romans 8:33). His answer is that Christ died and was raised, and is now “at the right hand of God, who also makes intercession for us” (Romans 8:34).
+## 什么时候找人帮助 | When to ask for help
 
-所以，“如今，那些在基督耶稣里的就不定罪了”（罗 8:1）。<br>
-So, “There is therefore now no condemnation to those who are in Christ Jesus” (Romans 8:1).
+如果你为同一件事一遍遍认罪，反复问人神有没有赦免你，只能安心一会儿，这可能是一种强迫症。如果你一直觉得内疚，觉得自己没有用，这也可能是抑郁症。<br>
+You may confess the same thing again and again, and keep asking people whether God has forgiven you, and it calms you only for a moment. This may be a form of obsessive-compulsive disorder. Or you may feel guilty and worthless all the time. This can also be a sign of depression.
 
-## 耶稣怎样让彼得重新起来 | How Jesus restored Peter
+这两种病都可以治疗。得了病，不说明你的信心小。请找医生或心理咨询师，也可以请信任的牧者陪着你。<br>
+Both illnesses can be treated. To be ill does not mean that your faith is weak. Please see a doctor or a counselor. You can also ask a pastor you trust to stand by you.
 
-彼得三次不认主。耶稣复活以后，在加利利海边三次问他：“约翰的儿子西门，你爱我吗？”第三次问的时候，彼得忧愁，说：“主啊，你是无所不知的；你知道我爱你。”耶稣说：“你喂养我的羊”（约 21:17）。<br>
-Peter denied Jesus three times. After the resurrection, by the Sea of Galilee, Jesus asked him three times whether he loved him. The third time he asked, “Simon, son of Jonah, do you have affection for me?” Peter was grieved and said, “Lord, you know everything. You know that I have affection for you.” Jesus said to him, “Feed my sheep” (John 21:17).
+如果想伤害自己，请不要等，马上联系当地的紧急服务或危机热线。<br>
+If you want to harm yourself, please do not wait. Contact your local emergency services or a crisis line right away.
 
-耶稣没有假装那件事没有发生过，彼得也确实难过。但这次谈话的结果，是耶稣重新把服事托付给他。赦免以后，神还要用我们。<br>
-Jesus did not pretend the denial had never happened, and Peter did grieve. Yet the conversation ended with Jesus entrusting him with service again. After forgiving us, God still means to use us.
+## 说一次就够 | Once is enough
 
-## 几个实际的做法 | Some practical steps
+保罗说，基督耶稣死了，又复活了，现在替我们祈求（罗 8:34）。旧事再回来的时候，你可以对神说：“这件事我已经告诉你了，谢谢你赦免我。”说一次就够，不必说到心里平静为止。<br>
+Paul says that Christ Jesus died and was raised, and that he now prays for us (Romans 8:34). When the old matter comes back, you can say to God, “I have already told you this. Thank you for forgiving me.” Once is enough. You do not have to repeat it until you feel calm.
 
-- **说具体的话**：向神认罪时，把事情说清楚，然后读一段讲赦免的经文，例如约翰一书 1:9。<br>
-  **Be specific**: when you confess to God, name the matter plainly, then read a passage about forgiveness, such as 1 John 1:9.
-- **该弥补的去弥补**：如果伤害了别人，能道歉、能补偿的，就去做。<br>
-  **Make amends where you can**: if you have hurt someone, apologise and repair what you can.
-- **找一个可信任的人说**：雅各书说：“你们要彼此认罪，互相代求”（雅 5:16）。听到另一个信徒为你祷告，会有帮助。<br>
-  **Tell someone you trust**: James says, “Confess your offenses to one another, and pray for one another” (James 5:16). Hearing another believer pray for you can help.
-- **控告再来时，回到经文**：同一件罪，不必每次都重新向神承认。可以对神说：“这件事我已经交给你了，谢谢你赦免我。”<br>
-  **When the accusation returns, go back to Scripture**: there is no need to confess the same sin over and over. You can say to God, “I have already given this to you; thank you for forgiving me.”
-
-如果罪疚感一直反复出现，让你睡不着、没法正常生活，请和牧者谈谈，也可以寻求医生或心理辅导的帮助。如果有伤害自己的念头，请马上联系当地的紧急服务或危机热线，并告诉身边可信任的人。<br>
-If guilt keeps returning so that you cannot sleep or carry on with daily life, please talk with a pastor, and consider seeking help from a doctor or counsellor. If you have thoughts of harming yourself, please contact local emergency services or a crisis line right away, and tell someone you trust nearby.
-
-“信主以后又犯错了，怎么办？”一课讲怎样认罪，“羞耻感：神怎样遮盖和医治”一课讲羞耻感，“我得罪了别人：认错、道歉和弥补”一课讲怎样向人弥补。<br>
-The lesson on failing after coming to faith explains how to confess, the lesson on shame discusses shame, and the lesson on making amends explains how to put things right with others.
+这个星期，你可以把心里的内疚告诉一个信任的人。如果你已经为同一件事问过人很多次，可以改为约一位医生或心理咨询师。还没有准备好，也可以不说。<br>
+This week you can tell one person you trust about your guilt. If you have already asked people about the same thing many times, you can make an appointment with a doctor or a counselor instead. If you are not ready, you can leave it.
