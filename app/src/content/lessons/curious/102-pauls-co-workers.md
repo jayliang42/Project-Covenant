@@ -3,96 +3,83 @@ title:
   zh: "保罗身边的同工：以巴弗提、以巴弗、阿尼色弗、马可和底马"
   en: "Paul's co-workers: Epaphroditus, Epaphras, Onesiphorus, Mark, and Demas"
 summary:
-  zh: "保罗书信末尾的一串名字：以巴弗提、以巴弗、阿尼色弗、马可和底马。这些很少被讲的人，显出福音事工是许多人一起做成的。"
-  en: "The names at the end of Paul's letters: Epaphroditus, Epaphras, Onesiphorus, Mark and Demas. These rarely told stories show the gospel work was carried by many hands."
+  zh: "保罗书信里的五个名字：以巴弗提、以巴弗、阿尼色弗、马可和底马。经文写到他们的几句话，让我们看见保罗身边的人做了什么。"
+  en: "Five names in Paul's letters: Epaphroditus, Epaphras, Onesiphorus, Mark and Demas. A few lines about each of them show what the people around Paul did."
 unit: story-end
 order: 10
 minutes: 6
 status: published
 review: checked
 art: shared-yoke
+steps: true
 scripture:
   - ref: 腓立比书 2:29-30
     refEn: Philippians 2:29-30
     text:
       zh: "故此，你们要在主里欢欢乐乐地接待他，而且要尊重这样的人；因他为做基督的工夫，几乎至死，不顾性命，要补足你们供给我的不及之处。"
       en: "Receive him therefore in the Lord with all joy, and hold such people in honor, because for the work of Christ he came near to death, risking his life to supply that which was lacking in your service toward me."
-  - ref: 提摩太后书 4:11
-    refEn: 2 Timothy 4:11
-    text:
-      zh: "独有路加在我这里。你来的时候，要把马可带来，因为他在传道（或译：服事我）的事上于我有益处。"
-      en: "Only Luke is with me. Take Mark, and bring him with you, for he is useful to me for service."
 reflect:
-  - { zh: "这些同工大多没有留下很多事迹。你在教会或团契里，可以做哪些不显眼、却能帮助别人的事？", en: "Most of these co-workers left few recorded deeds. What unnoticed but helpful things could you do in your church or fellowship?" }
-  - { zh: "马可曾经半路离开，后来又被看为有用。你身边有没有曾经失败、需要再给机会的人？", en: "Mark once turned back, yet was later counted useful. Is there someone near you who has failed and needs another chance?" }
+  - { zh: "这几个人做的事，有送东西、祷告、探望囚犯。哪一件你觉得最难做？", en: "These people carried a gift, prayed, and visited a prisoner. Which of these do you think is hardest to do?" }
+  - { zh: "马可曾经半路离开，后来保罗又请他来。你有没有得到过这样的第二次机会？", en: "Mark once left partway, and later Paul asked for him again. Have you ever been given a second chance like this?" }
 check:
-  - q: { zh: "以巴弗提为什么几乎病死？", en: "Why did Epaphroditus nearly die?" }
+  - q: { zh: "以巴弗提在保罗那里病得几乎要死。保罗说，他为什么很难过（腓 2:26）？", en: "Epaphroditus nearly died of an illness while he was with Paul. Why, according to Paul, was he very troubled (Philippians 2:26)?" }
+    section: 1
     options:
-      - { zh: "在腓立比城里被众人用石头打", en: "He was stoned by a crowd in the city of Philippi" }
-      - { zh: "为做基督的工夫，冒着性命服事保罗", en: "He risked his life in Christ's work, serving Paul" }
-      - { zh: "在海上遇难，在深海里漂流了一昼夜", en: "He was shipwrecked and adrift in the deep a night and a day" }
-    answer: 1
-    explain: { zh: "以巴弗提是腓立比教会派去服事坐监的保罗的人。保罗说他“为做基督的工夫，几乎至死，不顾性命，要补足你们供给我的不及之处”（腓 2:30）。海上遇难和被石头打都是保罗自己的经历（林后 11:25）。", en: "Epaphroditus was sent by the Philippian church to serve Paul in prison. Paul says he came close to death for the work of Christ, risking his life to supply what they could not (Philippians 2:30). Shipwreck and stoning were Paul's own experiences (2 Corinthians 11:25)." }
-  - q: { zh: "保罗在提摩太后书里为什么要提摩太把马可带来？", en: "In 2 Timothy, why did Paul ask Timothy to bring Mark?" }
-    options:
-      - { zh: "马可要把福音书的稿子带来", en: "Mark was to bring his Gospel manuscript" }
-      - { zh: "马可要接替提摩太在以弗所", en: "Mark was to replace Timothy in Ephesus" }
-      - { zh: "他在传道的事上于保罗有益处", en: "He was useful to Paul in ministry" }
+      - { zh: "腓立比人不肯再送供给来", en: "The Philippians would send no more gifts" }
+      - { zh: "他没有把信带到腓立比", en: "He had failed to bring a letter to Philippi" }
+      - { zh: "腓立比人听见他病了", en: "The Philippians had heard that he was sick" }
     answer: 2
-    explain: { zh: "保罗当年因马可中途离开，不肯再带他（徒 15:37-39）；多年以后却写信说：“你来的时候要把马可带来，因为他在传道的事上于我有益处”（提后 4:11）。破裂的关系得到了修复。", en: "Paul once refused to take Mark after he left mid-journey (Acts 15:37-39); years later he wrote, “Take Mark, and bring him with you, for he is useful to me for service” (2 Timothy 4:11). The broken relationship had been mended." }
-  - q: { zh: "保罗说，以巴弗常为歌罗西人做什么？", en: "According to Paul, what did Epaphras keep doing for the Colossians?" }
+    explain: { zh: "以巴弗提想念腓立比人，又因为他们听见他病了，就很难过（腓 2:26）。保罗打发他回去，叫他们再见到他就喜乐（腓 2:28）。", en: "Epaphroditus longed for the Philippians and was troubled because they had heard that he was sick (Philippians 2:26). Paul sent him home so that they would rejoice to see him again (Philippians 2:28)." }
+  - q: { zh: "马可曾在半路离开保罗，保罗后来不肯再带他。多年以后，保罗在给提摩太的信里怎样说马可（提后 4:11）？", en: "Mark once left Paul partway, and Paul would not take him along again. Years later, what did Paul write to Timothy about Mark (2 Timothy 4:11)?" }
+    section: 3
     options:
-      - { zh: "在祷告中为他们竭力祈求", en: "Struggling for them in prayer" }
-      - { zh: "替他们收集各地的捐款", en: "Collecting gifts for them" }
-      - { zh: "替他们写了好几封信", en: "Writing several letters for them" }
-    answer: 0
-    explain: { zh: "保罗说以巴弗“在祷告之间，常为你们竭力地祈求，愿你们在神一切的旨意上得以完全，信心充足，能站立得稳”（西 4:12）。这一课说，他的工作，很多是在祷告里做的。", en: "Paul says Epaphras was always struggling for them in his prayers, that they might stand mature and fully assured in all the will of God (Colossians 4:12). The lesson says much of his work was done in prayer." }
+      - { zh: "要防备他，他又离开了", en: "Beware of him; he has left again" }
+      - { zh: "要把他带来，他有益处", en: "Bring him; he is useful" }
+      - { zh: "要叫他留在巴拿巴那里", en: "Tell him to stay with Barnabas" }
+    answer: 1
+    explain: { zh: "保罗请提摩太来的时候把马可带来，因为马可在传道的事上于他有益处（提后 4:11）。", en: "Paul asked Timothy to bring Mark with him when he came, because Mark was useful to him for service (2 Timothy 4:11)." }
+  - type: match
+    q: { zh: "保罗书信里的这几个人，谁配哪件事？", en: "Which of these people in Paul's letters goes with which event?" }
+    section: 4
+    pairs:
+      - { left: { zh: "以巴弗提", en: "Epaphroditus" }, right: { zh: "把腓立比教会的供给带给保罗", en: "Brought Paul the gift of the church at Philippi" } }
+      - { left: { zh: "以巴弗", en: "Epaphras" }, right: { zh: "常为歌罗西人竭力祈求", en: "Was always striving in prayer for the Colossians" } }
+      - { left: { zh: "阿尼色弗", en: "Onesiphorus" }, right: { zh: "在罗马找到了戴锁链的保罗", en: "Found Paul, who was in chains, in Rome" } }
+      - { left: { zh: "底马", en: "Demas" }, right: { zh: "离开保罗，往帖撒罗尼迦去", en: "Left Paul and went to Thessalonica" } }
+    explain: { zh: "见腓立比书 4:18，歌罗西书 4:12，提摩太后书 1:16-17 和 4:10。以巴弗提和以巴弗的名字很像，他们是两个人：一个从腓立比来，一个是歌罗西人。", en: "See Philippians 4:18, Colossians 4:12, and 2 Timothy 1:16-17 and 4:10. Epaphroditus and Epaphras have similar names, but they are two men: one came from Philippi, and the other was from Colossae." }
 ---
 
-## 名单背后的人 | The people behind the lists
+## 送供给的以巴弗提 | Epaphroditus, who brought a gift
 
-保罗在腓利门书末尾写道：“与我同工的马可、亚里达古、底马、路加也都问你安”（门 1:24）。这样的名单在书信里很常见。保罗的事工，离不开这些同工。<br>
-At the end of Philemon Paul writes, “as do Mark, Aristarchus, Demas, and Luke, my fellow workers” (Philemon 1:24). Lists like this are common in the letters. Paul's work depended on these co-workers.
+保罗为基督受捆锁的时候，腓立比的教会差以巴弗提把供给带给他（腓 1:13；4:18）。保罗称以巴弗提为兄弟，说他与自己一同做工，一同当兵（腓 2:25）。<br>
+While Paul was in chains for Christ, the church at Philippi sent Epaphroditus to bring him a gift (Philippians 1:13; 4:18). Paul calls Epaphroditus his brother, fellow worker and fellow soldier (Philippians 2:25).
 
-## 以巴弗提：几乎病死的送信人 | Epaphroditus: the messenger who nearly died
+以巴弗提在那里病了，几乎要死，“然而神怜恤他”（腓 2:27）。保罗说，他为做基督的工夫不顾性命，所以请腓立比人欢喜地接待他，尊重这样的人（腓 2:29-30）。<br>
+There Epaphroditus fell ill and nearly died, “but God had mercy on him” (Philippians 2:27). Paul says that he risked his life for the work of Christ, and asks the Philippians to welcome him with joy and to honor such people (Philippians 2:29-30).
 
-腓立比教会差以巴弗提把供给带给坐监的保罗。保罗称他是“我的兄弟，与我一同做工，一同当兵，是你们所差遣的，也是供给我需用的”（腓 2:25）。以巴弗提在那里“实在是病了，几乎要死；然而神怜恤他”（腓 2:27）。他听说腓立比人知道他病了，就为他们挂心。<br>
-The Philippian church sent Epaphroditus to bring a gift to Paul in prison. Paul calls him “my brother, fellow worker, fellow soldier, and your apostle and servant of my need” (Philippians 2:25). Epaphroditus “was sick, nearly to death, but God had mercy on him” (Philippians 2:27). Hearing that the Philippians knew of his illness, he was troubled for their sake.
+## 祷告的和探监的 | One who prayed and one who visited
 
-保罗打发他回去，说：“你们要在主里欢欢乐乐地接待他，而且要尊重这样的人；因他为做基督的工夫，几乎至死，不顾性命”（腓 2:29-30）。<br>
-Paul sent him home, saying, “Receive him therefore in the Lord with all joy, and hold such people in honor, because for the work of Christ he came near to death, risking his life” (Philippians 2:29-30).
+以巴弗是歌罗西人（西 4:12）。歌罗西人听见的福音，是从他学的（西 1:5-7）。他和保罗在一起的时候，常为他们竭力祈求，愿他们站立得稳（西 4:12）。<br>
+Epaphras was from Colossae (Colossians 4:12). The Colossians had learned the gospel from him (Colossians 1:5-7). While he was with Paul, he was always striving for them in prayer, that they might stand firm (Colossians 4:12).
 
-## 以巴弗：为教会竭力祷告 | Epaphras: striving in prayer
+保罗在提摩太后书里说，亚细亚的人都离弃了他（提后 1:15）。阿尼色弗却屡次使他畅快，不以他的锁链为耻。阿尼色弗到了罗马，就殷勤地找保罗，并且找着了（提后 1:16-17）。以弗所就在亚细亚（启 1:4、11）。<br>
+In 2 Timothy Paul says that all who were in Asia had turned away from him (2 Timothy 1:15). Yet Onesiphorus often refreshed him and was not ashamed of his chain. When Onesiphorus was in Rome, he searched hard for Paul and found him (2 Timothy 1:16-17). Ephesus was in Asia (Revelation 1:4, 11).
 
-以巴弗是歌罗西人。保罗说：“他在祷告之间，常为你们竭力地祈求，愿你们在神一切的旨意上得以完全，信心充足，能站立得稳。他为你们和老底嘉并希拉坡里的弟兄多多地劳苦”（西 4:12-13）。他的工作，很多是在祷告里做的。<br>
-Epaphras came from Colossae. Paul says he is “always striving for you in his prayers, that you may stand perfect and complete in all the will of God. For I testify about him that he has great zeal for you, and for those in Laodicea, and for those in Hierapolis” (Colossians 4:12-13). Much of his work was done in prayer.
+## 半路离开的马可 | Mark, who left partway
 
-## 阿尼色弗：不以锁链为耻 | Onesiphorus: unashamed of the chains
+马可又叫约翰。他曾和保罗、巴拿巴一同出去，到了旁非利亚就离开他们，回耶路撒冷去（徒 13:13；15:37-38）。经文没有说原因。<br>
+Mark was also called John. He set out with Paul and Barnabas, but in Pamphylia he left them and went back to Jerusalem (Acts 13:13; 15:37-38). The text does not say why.
 
-保罗在提摩太后书里说，在亚细亚的众人都离弃了他（提后 1:15）。他又写道：“愿主怜悯阿尼色弗一家的人；因他屡次使我畅快，不以我的锁链为耻”。阿尼色弗在罗马“殷勤地找我，并且找着了”（提后 1:16-17）。在一座大城里寻找一个囚犯，需要时间，也需要勇气。<br>
-In 2 Timothy Paul says that all those in Asia had turned away from him (2 Timothy 1:15). He then wrote, “May the Lord grant mercy to the house of Onesiphorus, for he often refreshed me, and was not ashamed of my chain.” In Rome, Onesiphorus “sought me diligently and found me” (2 Timothy 1:16-17). Searching a great city for a prisoner took time and courage.
+后来巴拿巴想再带马可同去，保罗不同意。两个人起了争论，彼此分开。巴拿巴带着马可去了塞浦路斯，保罗带着西拉走了另一条路（徒 15:37-40）。<br>
+Later Barnabas wanted to take Mark along again, and Paul did not agree. The two argued so sharply that they parted. Barnabas took Mark and sailed to Cyprus, and Paul chose Silas and went another way (Acts 15:37-40).
 
-## 马可：离开以后又回来 | Mark: turning back, then returning
+## 回来的和离开的 | One came back, one went away
 
-马可曾经跟保罗和巴拿巴出去，却在旁非利亚离开了。后来巴拿巴要再带他同去，“保罗因为马可从前在旁非利亚离开他们，不和他们同去做工，就以为不可带他去。于是二人起了争论，甚至彼此分开”（徒 15:38-39）。<br>
-Mark once set out with Paul and Barnabas but left them in Pamphylia. Later Barnabas wanted to take him again, “But Paul didn't think that it was a good idea to take with them someone who had withdrawn from them in Pamphylia, and didn't go with them to do the work. Then the contention grew so sharp that they separated from each other” (Acts 15:38-39).
+马可的名字后来又和保罗连在一起。歌罗西书和腓利门书替他问安，保罗称他为同工（西 4:10；门 1:24）。经文没有写他们两个人怎样和好。<br>
+Later Mark's name stands beside Paul's again. Colossians and Philemon pass on his greetings, and Paul calls him a fellow worker (Colossians 4:10; Philemon 1:24). The text does not tell how the two men made peace.
 
-多年以后，马可又出现在保罗的同工名单里（门 1:24）。保罗在提摩太后书里说：“你来的时候，要把马可带来”，因为马可“于我有益处”（提后 4:11）。一个曾经半路离开的人，后来成了有用的同工。<br>
-Years later, Mark appears again among Paul's fellow workers (Philemon 1:24). In 2 Timothy Paul writes, “Take Mark, and bring him with you, for he is useful to me for service” (2 Timothy 4:11). A man who had once turned back became a useful co-worker.
+同一处问安里也有底马（西 4:14；门 1:24）。到了提摩太后书，保罗写道，底马“贪爱现今的世界，就离弃我往帖撒罗尼迦去了”（提后 4:10）。圣经没有再写底马后来怎样。<br>
+Demas is in the same greetings (Colossians 4:14; Philemon 1:24). Then in 2 Timothy Paul writes, “Demas left me, having loved this present world, and went to Thessalonica” (2 Timothy 4:10). The Bible does not say what became of Demas after that.
 
-## 底马：贪爱现今的世界 | Demas: loving this present world
-
-底马也曾在保罗的同工名单里（门 1:24）。可是在提摩太后书，保罗写道：“因为底马贪爱现今的世界，就离弃我往帖撒罗尼迦去了”（提后 4:10）。马可是先离开、后回来；底马是先同工、后离开。<br>
-Demas too was once listed among Paul's fellow workers (Philemon 1:24). But in 2 Timothy Paul writes, “Demas left me, having loved this present world, and went to Thessalonica” (2 Timothy 4:10). Mark left and later returned; Demas served and later left.
-
-## 我们可以学到什么 | What we can learn
-
-- **不显眼的服事也重要**：送供给、为人祷告、去探望坐监的人，这些都被保罗记在心里。<br>
-  **Unnoticed service matters**: bringing a gift, praying for others, visiting a prisoner; Paul remembered all of these.
-- **失败的人可以重新开始**：马可的故事给人盼望。<br>
-  **People who fail can begin again**: Mark's story gives hope.
-- **开始得好，也要走到底**：底马的故事是一个提醒。<br>
-  **Starting well calls for finishing well**: Demas's story is a warning.
-
-“早期教会里的普通人：多加、吕底亚、百基拉和亚居拉”一课介绍更多早期信徒，“巴拿巴：劝慰子”一课讲巴拿巴和马可。<br>
-The lesson on ordinary people in the early church introduces more early believers, and the lesson on Barnabas tells more about Barnabas and Mark.
+保罗写这封信的时候，身边只有路加。他请提摩太赶紧到他那里去（提后 4:9-11）。<br>
+When Paul wrote this letter, only Luke was with him. He asked Timothy to come to him soon (2 Timothy 4:9-11).

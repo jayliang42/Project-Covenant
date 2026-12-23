@@ -3,14 +3,16 @@ title:
   zh: "保罗到罗马：风暴、船难和一个敞开的结尾"
   en: "Paul to Rome: storm, shipwreck, and an open ending"
 summary:
-  zh: "保罗以囚犯的身份去罗马，经过风暴和船难，最后在罗马放胆传讲神国的道。使徒行传敞开的结尾。"
-  en: "Paul travels to Rome as a prisoner, through storm and shipwreck, and ends up preaching God's kingdom boldly there. The open ending of Acts."
+  zh: "保罗以囚犯的身份坐船去罗马，在海上遇到狂风。使徒行传最后两章讲这次航行，也讲他到罗马以后的两年。"
+  en: "Paul sails for Rome as a prisoner and meets a violent storm at sea. The last two chapters of Acts tell of this voyage and of his two years in Rome."
 unit: story-end
 order: 13
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: paul-ship
+steps: true
+figures: [{ id: rome-voyage, section: 5 }]
 scripture:
   - ref: 使徒行传 27:25
     refEn: Acts 27:25
@@ -26,65 +28,78 @@ reflect:
   - { zh: "保罗想去罗马，最后却是戴着锁链去的。你有没有经历过，神用意想不到的方式成就一件事？", en: "Paul wanted to go to Rome, and he went in chains. Have you seen God fulfil something in an unexpected way?" }
   - { zh: "在风暴中，保罗对船上的人说“可以放心”。在你的“风暴”里，哪一句神的话能让你放心？", en: "In the storm, Paul told those on board to “cheer up.” In your own storm, what word of God helps you take heart?" }
 check:
-  - q: { zh: "保罗为什么作为囚犯被送到罗马？", en: "Why was Paul sent to Rome as a prisoner?" }
+  - q: { zh: "保罗警告大家，这时候开船会伤到船，也会伤到人。百夫长为什么没有听他的话（徒 27:11）？", en: "Paul warned that sailing on would bring damage and loss of life. Why did the centurion not listen to him (Acts 27:11)?" }
+    section: 2
     options:
-      - { zh: "他上告于凯撒", en: "He appealed to Caesar" }
-      - { zh: "他在耶路撒冷被判了死罪", en: "He was sentenced to death in Jerusalem" }
-      - { zh: "罗马皇帝下令传他去受审", en: "The emperor summoned him for trial" }
+      - { zh: "凯撒命令他在冬天以前赶到罗马", en: "Caesar had ordered him to reach Rome before winter" }
+      - { zh: "他更信掌船的人和船主", en: "He trusted the ship's master and owner more" }
+      - { zh: "他以为保罗想找机会逃走", en: "He thought that Paul was looking for a way to escape" }
+    answer: 1
+    explain: { zh: "百夫长更信掌船的人和船主（徒 27:11）。那海口又不便过冬，船上多半的人都说要开船（徒 27:12）。", en: "The centurion trusted the ship's master and owner more than Paul (Acts 27:11). The harbor was also unsuitable for the winter, and the majority wanted to sail on (Acts 27:12)." }
+  - q: { zh: "去罗马的船在狂风里漂流，众人没有了得救的指望。保罗站起来，说他们会失去什么（徒 27:22）？", en: "The ship bound for Rome was driven by the storm, and those on board had lost all hope. Paul stood up. What did he say that they would lose (Acts 27:22)?" }
+    section: 3
+    options:
+      - { zh: "只失去这条船，人都平安", en: "Only the ship; no one would die" }
+      - { zh: "失去船和船上的囚犯", en: "The ship and the prisoners on it" }
+      - { zh: "失去船和不听劝的人", en: "The ship and those who had not listened" }
     answer: 0
-    explain: { zh: "保罗在非斯都面前说：“我要上告于凯撒”，非斯都回答：“你既上告于凯撒，可以往凯撒那里去”（徒 25:11-12）。他在耶路撒冷没有被定罪，后来亚基帕王也说他若没有上告就可以释放（徒 26:32）。", en: "Before Festus Paul said, “I appeal to Caesar,” and Festus replied, “To Caesar you shall go” (Acts 25:11-12). He had not been condemned in Jerusalem, and King Agrippa later said he could have been freed had he not appealed (Acts 26:32)." }
-  - q: { zh: "船在米利大岛破了以后，船上的人怎样？", en: "After the ship broke apart off Malta, what happened to those on board?" }
+    explain: { zh: "保罗说，他们的性命一个也不会失丧，只失丧这条船（徒 27:22）。神的使者告诉他，同船的人，神都赐给他了（徒 27:23-24）。", en: "Paul said that no life would be lost, only the ship (Acts 27:22). An angel of God had told him that God had granted him all who sailed with him (Acts 27:23-24)." }
+  - type: order
+    q: { zh: "保罗坐船去罗马，在海上遇到风暴。这几件事谁先谁后？", en: "Paul sailed for Rome and met a storm at sea. Put these events in order." }
+    section: 4
+    items:
+      - { zh: "保罗劝众人不要再往前行船", en: "Paul advises the others not to sail on" }
+      - { zh: "狂风从岛上扑下来，船被刮走", en: "A stormy wind beats down from the island and drives the ship away" }
+      - { zh: "众人把货物抛在海里", en: "They throw the cargo overboard" }
+      - { zh: "保罗在众人面前拿饼祝谢，擘开吃", en: "Paul takes bread, gives thanks before them all and eats" }
+      - { zh: "船搁浅，众人都上了岸", en: "The ship runs aground, and all reach the shore" }
+    explain: { zh: "见使徒行传 27:9-10、27:14-15、27:18、27:35 和 27:41-44。从开始漂流到吃饭的那天早晨，已经是第十四天（徒 27:33）。", en: "See Acts 27:9-10, 27:14-15, 27:18, 27:35 and 27:41-44. By the morning of that meal it was the fourteenth day (Acts 27:33)." }
+  - q: { zh: "保罗到罗马，是要在凯撒面前受审。使徒行传有没有写审判的结果（徒 28:30-31）？", en: "Paul came to Rome to be tried before Caesar. Does Acts tell how the trial ended (Acts 28:30-31)?" }
+    section: 5
     options:
-      - { zh: "一半的人被浪冲走了", en: "Half were swept away by the waves" }
-      - { zh: "兵丁杀了所有的囚犯", en: "The soldiers killed all the prisoners" }
-      - { zh: "众人都得了救，上了岸", en: "Everyone reached land safely" }
+      - { zh: "写了，凯撒把他释放了", en: "Yes, Caesar set him free" }
+      - { zh: "写了，凯撒定了他的罪", en: "Yes, Caesar condemned him" }
+      - { zh: "没有写，只写到他住了两年", en: "No, it ends with his two years there" }
     answer: 2
-    explain: { zh: "兵丁本想杀囚犯，免得他们逃走，百夫长要救保罗，拦阻了他们；会游水的跳下水，其余的用板子或船上的碎木，“这样，众人都得了救，上了岸”（徒 27:42-44），正像保罗先前转达的神的应许（徒 27:22-24）。", en: "The soldiers planned to kill the prisoners lest they escape, but the centurion, wanting to save Paul, stopped them; swimmers jumped in and the rest used planks, “so they all escaped safely to the land” (Acts 27:42-44), as Paul had relayed God's promise (Acts 27:22-24)." }
-  - q: { zh: "使徒行传以什么画面结束？", en: "With what scene does the book of Acts end?" }
-    options:
-      - { zh: "保罗放胆传道，没有人禁止", en: "Paul preaching boldly, unhindered" }
-      - { zh: "保罗被处死，教会解散", en: "Paul executed and the church scattered" }
-      - { zh: "保罗被释放，回到大数", en: "Paul released and back in Tarsus" }
-    answer: 0
-    explain: { zh: "使徒行传这样结束：“保罗在自己所租的房子里住了足足两年。凡来见他的人，他全都接待，放胆传讲神国的道，将主耶稣基督的事教导人，并没有人禁止”（徒 28:30-31）。这一课说，书的最后一个画面，是福音继续被传开。", en: "Acts ends with Paul living two whole years in his own rented house, welcoming all who came, proclaiming the kingdom of God and teaching about the Lord Jesus Christ with all boldness and without hindrance (Acts 28:30-31). The lesson says the book's last picture is the gospel still going out." }
+    explain: { zh: "使徒行传最后写的是，保罗住了两年，放胆传讲神国的道，并没有人禁止（徒 28:30-31）。书里没有写审判，也没有写他后来怎样。", en: "The last thing in Acts is that Paul stayed two years and preached God's Kingdom boldly, without hindrance (Acts 28:30-31). The book tells neither of a trial nor of what became of him." }
 ---
 
-## 想去罗马 | Wanting to go to Rome
+## 戴着锁链去罗马 | To Rome in chains
 
-保罗在以弗所的时候说：“我到了那里以后，也必须往罗马去看看”（徒 19:21）。他写信给罗马的信徒：“情愿尽我的力量，将福音也传给你们在罗马的人”（罗 1:15）。<br>
-While in Ephesus Paul said, “After I have been there, I must also see Rome” (Acts 19:21). He wrote to the believers in Rome, “as much as is in me, I am eager to preach the Good News to you also who are in Rome” (Romans 1:15).
+保罗早就想去罗马（徒 19:21；罗 1:13）。后来他在耶路撒冷被捕。主夜里对他说，他也必在罗马作见证（徒 23:11）。<br>
+Paul had long wanted to go to Rome (Acts 19:21; Romans 1:13). Then he was arrested in Jerusalem. One night the Lord told him that he must testify at Rome too (Acts 23:11).
 
-他先去耶路撒冷。朋友们劝他不要去，他说自己“就是死在耶路撒冷也是愿意的”（徒 21:13）。在耶路撒冷，他在圣殿里被人围打，被罗马的千夫长带走。第二天，他被带到公会受审。当夜，“主站在保罗旁边，说：放心吧！你怎样在耶路撒冷为我作见证，也必怎样在罗马为我作见证”（徒 23:11）。<br>
-First he went to Jerusalem. Friends begged him not to go. He said he was ready even “to die at Jerusalem for the name of the Lord Jesus” (Acts 21:13). In Jerusalem he was attacked in the temple and taken into custody by the Roman commander. The next day he was brought before the council, and the following night “the Lord stood by him and said, ‘Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome’” (Acts 23:11).
+过了两年多，他要求由凯撒审判，凯撒就是罗马的皇帝。巡抚非斯都便定意送他去罗马（徒 24:27；25:11-12）。他和别的囚犯一同交给百夫长犹流，上了船（徒 27:1-2）。<br>
+More than two years later he asked to be judged by Caesar, the Roman emperor. So the governor Festus decided to send him to Rome (Acts 24:27; 25:11-12). With other prisoners he was handed over to a centurion named Julius, and they went on board (Acts 27:1-2).
 
-## 一次又一次受审 | Trial after trial
+## 在克里特的争论 | A dispute at Crete
 
-保罗在凯撒利亚被关了两年。他在巡抚腓力斯面前“讲论公义、节制，和将来的审判。腓力斯甚觉恐惧，说：你暂且去吧，等我得便再叫你来”（徒 24:25）。新巡抚非斯都接任以后，保罗说：“我要上告于凯撒”（徒 25:11）。他也在亚基帕王面前申辩（徒 26 章）。<br>
-Paul was held in Caesarea for two years. Before the governor Felix, “he reasoned about righteousness, self-control, and the judgment to come. Felix was terrified, and answered, ‘Go your way for this time, and when it is convenient for me, I will summon you’” (Acts 24:25). When Festus took over as governor, Paul said, “I appeal to Caesar!” (Acts 25:11). He also made his defence before King Agrippa (Acts 26).
+船走得很慢，到了克里特岛的佳澳（徒 27:7-8）。这时候行船已经危险。保罗对众人说，再走下去，货物、船和人都要受损（徒 27:9-10）。<br>
+The ship went slowly and came to Fair Havens on the island of Crete (Acts 27:7-8). By now sailing was dangerous. Paul told them that if they went on, there would be loss of cargo, ship and lives (Acts 27:9-10).
 
-## 风暴和船难 | Storm and shipwreck
+## 十几天的狂风 | Two weeks of storm
 
-保罗和其他囚犯坐船去意大利。在海上，他们遇到狂风。“太阳和星辰多日不显露，又有狂风大浪催逼，我们得救的指望就都绝了”（徒 27:20）。<br>
-Paul and other prisoners sailed for Italy. At sea they were caught in a violent storm. “When neither sun nor stars shone on us for many days, and no small storm pressed on us, all hope that we would be saved was now taken away” (Acts 27:20).
+他们还是开了船。不久，狂风从岛上扑下来，船敌不住，只好随风漂去（徒 27:13-15）。众人把货物和船上的器具抛进海里（徒 27:18-19）。多日看不见太阳和星星，他们得救的指望“就都绝了”（徒 27:20）。<br>
+They sailed on all the same. Before long a stormy wind beat down from the island. The ship could not face it and was driven along (Acts 27:13-15). They threw the cargo and the ship's tackle into the sea (Acts 27:18-19). For many days they saw neither sun nor stars, and “all hope that we would be saved was now taken away” (Acts 27:20).
 
-保罗站起来说，神的使者夜里对他说：“保罗，不要害怕，你必定站在凯撒面前，并且与你同船的人，神都赐给你了。”“所以众位可以放心，我信神他怎样对我说，事情也要怎样成就”（徒 27:24-25）。天快亮的时候，他劝大家吃饭，“就拿着饼，在众人面前祝谢了神，擘开吃”（徒 27:35）。<br>
-Paul stood up and said that an angel of God had told him in the night, “Don't be afraid, Paul. You must stand before Caesar. Behold, God has granted you all those who sail with you.” “Therefore, sirs, cheer up! For I believe God, that it will be just as it has been spoken to me” (Acts 27:24-25). Near dawn he urged everyone to eat. Then he “had taken bread, he gave thanks to God in the presence of all, then he broke it and began to eat” (Acts 27:35).
+那时众人已经很久没有吃东西。保罗站到他们中间说话（徒 27:21）。<br>
+By then they had gone a long time without food. Paul stood up among them and spoke (Acts 27:21).
 
-船搁浅撞碎了。有人游水，有人抓着板子，“这样，众人都得了救，上了岸”（徒 27:44）。他们到的是米利大岛。“土人看待我们，有非常的情分；因为当时下雨，天气又冷，就生火接待我们众人”（徒 28:2）。<br>
-The ship ran aground and broke up. Some swam and some held on to planks: “So they all escaped safely to the land” (Acts 27:44). The island was Malta. “The natives showed us uncommon kindness; for they kindled a fire and received us all, because of the present rain and because of the cold” (Acts 28:2).
+## 众人都上了岸 | All reach the shore
 
-## 到了罗马 | Arriving in Rome
+保罗说，神的使者告诉他，他必定站在凯撒面前（徒 27:23-24）。到了第十四天，他劝众人吃饭，自己先拿着饼感谢神，擘开吃。众人就放下心，也吃了（徒 27:33-36）。<br>
+Paul said that an angel of God had told him that he must stand before Caesar (Acts 27:23-24). On the fourteenth day he urged them all to eat. He took bread, gave thanks to God, broke it and ate. Then they took heart and ate too (Acts 27:33-36).
 
-快到罗马的时候，那里的信徒到亚比乌市和三馆迎接他们。“保罗见了他们，就感谢神，放心壮胆”（徒 28:15）。<br>
-As they neared Rome, believers from the city came out to meet them at the Market of Appius and the Three Taverns. “When Paul saw them, he thanked God and took courage” (Acts 28:15).
+船搁了浅，船尾被浪打坏。兵丁怕囚犯逃走，想杀他们。百夫长要救保罗，就不准（徒 27:41-43）。船上二百七十六个人都上了岸（徒 27:37、44）。那岛名叫马耳他。岛上的人生火接待他们（徒 28:1-2）。<br>
+The ship ran aground, and the waves broke up the stern. The soldiers wanted to kill the prisoners so that none would escape. The centurion wanted to save Paul and stopped them (Acts 27:41-43). All two hundred and seventy-six people on board reached the shore (Acts 27:37, 44). The island was Malta. The people there lit a fire and took them in (Acts 28:1-2).
 
-使徒行传这样结束：“保罗在自己所租的房子里住了足足两年。凡来见他的人，他全都接待，放胆传讲神国的道，将主耶稣基督的事教导人，并没有人禁止”（徒 28:30-31）。<br>
-Acts ends this way: “Paul stayed two whole years in his own rented house and received all who were coming to him, preaching God's Kingdom, and teaching the things concerning the Lord Jesus Christ with all boldness, without hindrance” (Acts 28:30-31).
+这应许是给那条船上的人的。圣经没有说，每个在海上遇险的人都会这样得救。<br>
+This promise was for the people on that ship. The Bible does not say that everyone in danger at sea will be saved like this.
 
-## 一个敞开的结尾 | An open ending
+## 在罗马的两年 | Two years in Rome
 
-使徒行传没有记载保罗后来的结局。书的最后一个画面，是福音继续被传开。保罗在腓立比书里写道：“我所遭遇的事更是叫福音兴旺，以致我受的捆锁在御营全军和其余的人中，已经显明是为基督的缘故”（腓 1:12-13）。<br>
-Acts does not record what finally became of Paul. Its last picture is the gospel still going out. In Philippians Paul wrote, “the things which happened to me have turned out rather to the progress of the Good News, so that it became evident to the whole palace guard, and to all the rest, that my bonds are in Christ” (Philippians 1:12-13).
+过了三个月，他们换了一条船，再往罗马去（徒 28:11-14）。罗马的信徒听见消息，就出城来迎接。保罗见了他们，“就感谢神，放心壮胆”（徒 28:15）。<br>
+After three months they took another ship and went on towards Rome (Acts 28:11-14). The believers in Rome heard the news and came out to meet them. When Paul saw them, “he thanked God and took courage” (Acts 28:15).
 
-“保罗：从逼迫教会的人到使徒”一课讲到保罗的前半生，“新约里的几个希律”一课讲到亚基帕王，“扎根成长”路径里有使徒行传的逐卷导读。<br>
-The lesson on Paul covers the earlier part of his life, the lesson on the Herods of the New Testament discusses King Agrippa, and the Going deeper path has a book guide to Acts.
+保罗可以自己住，有一个兵看守他（徒 28:16）。他在租的房子里住了两年，凡来见他的人，他都接待，并且放胆讲神的国和主耶稣（徒 28:30-31）。<br>
+Paul was allowed to live by himself, with a soldier guarding him (Acts 28:16). For two years he lived in a rented house and welcomed all who came to see him. He spoke boldly about God's Kingdom and the Lord Jesus (Acts 28:30-31).

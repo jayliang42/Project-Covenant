@@ -3,86 +3,95 @@ title:
   zh: "保罗在耶路撒冷被捕：“放心吧！”和一个报信的外甥"
   en: "Paul arrested in Jerusalem: “Cheer up!” and a nephew who brought word"
 summary:
-  zh: "保罗明知会被捆绑仍上耶路撒冷，在圣殿被捉拿，主夜里对他说要放心，他的外甥揭穿了谋杀的埋伏。危险中的保守。"
-  en: "Paul goes to Jerusalem knowing chains await, is seized in the temple, hears the Lord tell him to take courage, and his nephew exposes an ambush. God's keeping in danger."
+  zh: "保罗在圣殿里被拿住，被关进罗马人的营楼。主夜里叫他放心。后来他的外甥听到一个杀人的计划，就来报信。"
+  en: "Paul is seized in the temple and held in the Roman barracks. At night the Lord tells him to take heart. Then his nephew hears of a plan to kill him and brings a warning."
 unit: story-end
 order: 11
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: exile-road
+steps: true
 scripture:
   - ref: 使徒行传 23:11
     refEn: Acts 23:11
     text:
       zh: "当夜，主站在保罗旁边，说：“放心吧！你怎样在耶路撒冷为我作见证，也必怎样在罗马为我作见证。”"
       en: "The following night, the Lord stood by him and said, “Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome.”"
-  - ref: 使徒行传 23:16
-    refEn: Acts 23:16
-    text:
-      zh: "保罗的外甥听见他们设下埋伏，就来到营楼里告诉保罗。"
-      en: "But Paul’s sister’s son heard they were lying in wait, and he came and entered into the barracks and told Paul."
 reflect:
-  - { zh: "朋友们流泪劝保罗，最后只说“愿主的旨意成就”。你爱的人要走一条艰难的路时，你会怎样对待他的决定？", en: "Paul's friends pleaded with tears and at last said, “The Lord’s will be done.” When someone you love chooses a hard road, how do you treat their decision?" }
-  - { zh: "保罗的外甥是一个名字都没有留下的年轻人，神却用了他。你觉得自己做的小事，在神手里可能有什么用处？", en: "Paul's nephew is a young man whose name is not even recorded, yet God used him. How might the small things you do be useful in God's hands?" }
+  - { zh: "朋友们流泪劝保罗，最后说“愿主的旨意成就”。你爱的人做了一个你不赞成的决定，你会怎样对待他？", en: "Paul's friends pleaded with tears and at last said, “The Lord’s will be done.” When someone you love makes a decision you do not agree with, how do you treat them?" }
+  - { zh: "保罗的外甥听到消息，就说了出来。你有没有因为别人肯说出来而得到帮助？", en: "Paul's nephew heard something and spoke up. Have you ever been helped because someone was willing to speak up?" }
 check:
-  - q: { zh: "当夜主对保罗说了什么？", en: "What did the Lord say to Paul that night?" }
+  - q: { zh: "亚迦布预言保罗会在耶路撒冷被捆绑，朋友们都哭着劝保罗不要去。保罗怎样回答（徒 21:13）？", en: "Agabus foretold that Paul would be bound in Jerusalem, and Paul's friends wept and begged him not to go. What did Paul answer (Acts 21:13)?" }
+    section: 1
     options:
-      - { zh: "你要在公会面前为我殉道，不必害怕", en: "You will die for me before the council; do not fear" }
-      - { zh: "放心吧！你也必在罗马为我作见证", en: "Take courage; you must also testify in Rome" }
-      - { zh: "你要立刻离开耶路撒冷，躲到别处", en: "Leave Jerusalem at once and hide elsewhere" }
+      - { zh: "他要等亚迦布再求问主一次", en: "He would wait for Agabus to ask the Lord again" }
+      - { zh: "他为主的名，死在那里也愿意", en: "He was ready even to die there for the Lord's name" }
+      - { zh: "他要在夜里进城，不让人知道", en: "He would enter the city by night, unseen" }
     answer: 1
-    explain: { zh: "保罗在公会前受审后被带回营楼。“当夜，主站在保罗旁边，说：‘放心吧！你怎样在耶路撒冷为我作见证，也必怎样在罗马为我作见证’”（徒 23:11）。后来的一切危险都没有拦阻这个应许。", en: "After Paul's hearing before the council, he was taken back to the barracks. That night the Lord stood by him and said, “Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome” (Acts 23:11). No later danger stopped that promise." }
-  - q: { zh: "谁把四十多人埋伏的消息告诉了保罗？", en: "Who told Paul about the ambush of more than forty men?" }
+    explain: { zh: "保罗说，他们这样痛哭，使他心碎；他为主耶稣的名，被捆绑、死在耶路撒冷都愿意（徒 21:13）。朋友们劝不动他，就说：“愿主的旨意成就”（徒 21:14）。", en: "Paul said that their weeping was breaking his heart, and that he was ready to be bound and even to die at Jerusalem for the name of the Lord Jesus (Acts 21:13). When he would not be persuaded, they said, “The Lord’s will be done” (Acts 21:14)." }
+  - q: { zh: "有人喊着说，保罗把希腊人带进了圣殿。经文说，他们为什么这样以为（徒 21:29）？", en: "Some people shouted that Paul had brought Greeks into the temple. According to the text, why did they think so (Acts 21:29)?" }
+    section: 2
     options:
-      - { zh: "保罗的外甥", en: "Paul's nephew" }
-      - { zh: "千夫长吕西亚", en: "The commander Lysias" }
-      - { zh: "一位同情保罗的法利赛人", en: "A Pharisee sympathetic to Paul" }
+      - { zh: "看见过一个以弗所人同保罗在城里", en: "They had seen an Ephesian with Paul in the city" }
+      - { zh: "看见一个以弗所人从圣殿里走出来", en: "They had seen an Ephesian come out of the temple" }
+      - { zh: "听见保罗在圣殿里说希腊话", en: "They had heard Paul speak Greek in the temple" }
     answer: 0
-    explain: { zh: "四十多个犹太人起誓不吃不喝，要埋伏杀保罗。“保罗的外甥听见他们设下埋伏，就来到营楼里告诉保罗”（徒 23:16），又被带去告诉千夫长，千夫长当夜派兵护送保罗到凯撒利亚。", en: "More than forty men vowed not to eat or drink until they killed Paul. Paul's sister's son heard of the ambush and came into the barracks to tell Paul (Acts 23:16), then told the commander, who sent Paul under guard to Caesarea that night." }
-  - q: { zh: "先知亚迦布怎样表明保罗在耶路撒冷要被捆绑？", en: "How did the prophet Agabus show that Paul would be bound in Jerusalem?" }
-    options:
-      - { zh: "用保罗的腰带捆自己的手脚", en: "He tied his own hands and feet with Paul's belt" }
-      - { zh: "把保罗的外衣撕成两半", en: "He tore Paul's cloak in two" }
-      - { zh: "在沙地上画了一座监牢", en: "He drew a prison in the sand" }
-    answer: 0
-    explain: { zh: "这一课说，先知亚迦布“就拿保罗的腰带捆上自己的手脚”，说犹太人在耶路撒冷要这样捆绑这腰带的主人（徒 21:10-11）。", en: "The lesson says the prophet Agabus took Paul's belt and tied his own hands and feet, saying the Jews in Jerusalem would bind the owner of this belt in the same way (Acts 21:10-11)." }
+    explain: { zh: "他们看见过以弗所人特罗非摩同保罗在城里，就以为保罗带他进了殿（徒 21:29）。经文没有说有人看见特罗非摩在殿里。", en: "They had seen Trophimus the Ephesian with Paul in the city, and they supposed that Paul had brought him into the temple (Acts 21:29). The text does not say that anyone saw Trophimus there." }
+  - type: order
+    q: { zh: "保罗在耶路撒冷前后的几件事，请按先后排好。", en: "Put these events around Paul's time in Jerusalem in order." }
+    section: 5
+    items:
+      - { zh: "亚迦布用保罗的腰带捆自己的手脚", en: "Agabus ties his own feet and hands with Paul's belt" }
+      - { zh: "众人在圣殿里拿住保罗", en: "The crowd seizes Paul in the temple" }
+      - { zh: "主夜里站在保罗旁边，叫他放心", en: "The Lord stands by Paul at night and tells him to cheer up" }
+      - { zh: "保罗的外甥来到营楼报信", en: "Paul's nephew comes to the barracks with a warning" }
+      - { zh: "兵丁连夜护送保罗出城", en: "Soldiers take Paul out of the city by night" }
+    explain: { zh: "见使徒行传 21:11、21:30、23:11、23:16 和 23:31。主对保罗说，他也必在罗马作见证；第二天就有人起誓要杀他（徒 23:11-12）。", en: "See Acts 21:11, 21:30, 23:11, 23:16 and 23:31. The Lord told Paul that he must testify at Rome too, and the very next day men swore to kill him (Acts 23:11-12)." }
 ---
 
 ## 亚迦布的腰带 | Agabus and the belt
 
-保罗往耶路撒冷去，在凯撒利亚停留的时候，“有一个先知，名叫亚迦布，从犹太下来，到了我们这里，就拿保罗的腰带捆上自己的手脚”，说犹太人在耶路撒冷要这样捆绑这腰带的主人（徒 21:10-11）。<br>
-On his way to Jerusalem, while Paul was staying at Caesarea, “a certain prophet named Agabus came down from Judea. Coming to us and taking Paul’s belt, he bound his own feet and hands,” and said that the Jews at Jerusalem would bind the owner of the belt in this way (Acts 21:10-11).
+保罗往耶路撒冷去，路上住在凯撒利亚（徒 21:8）。先知亚迦布来了，用保罗的腰带捆上自己的手脚，说圣灵说，这腰带的主人要在耶路撒冷这样被捆绑，交在外邦人手里（徒 21:10-11）。<br>
+Paul was on his way to Jerusalem and stayed at Caesarea (Acts 21:8). The prophet Agabus came, took Paul's belt and tied his own feet and hands. He said that the Holy Spirit had told him that the owner of this belt would be bound like this in Jerusalem and handed over to the Gentiles (Acts 21:10-11).
 
-同行的人和当地的信徒都哭着劝他不要去。保罗说，他为主耶稣的名，被捆绑、甚至死在耶路撒冷也是愿意的（徒 21:13）。“保罗既不听劝，我们便住了口，只说”：“愿主的旨意成就”（徒 21:14）。<br>
-His companions and the local believers wept and begged him not to go. Paul said he was ready to be bound, and even to die in Jerusalem, for the name of the Lord Jesus (Acts 21:13). “When he would not be persuaded, we ceased, saying,” “The Lord’s will be done” (Acts 21:14).
+同行的人和当地的信徒都哭着劝保罗不要去（徒 21:12-13）。<br>
+Paul's companions and the believers there wept and begged him not to go (Acts 21:12-13).
 
-## 在圣殿里被拿住 | Seized in the temple
+## 圣殿里的骚动 | Uproar in the temple
 
-保罗到了耶路撒冷，在圣殿里被人认出来。“合城都震动，百姓一齐跑来，拿住保罗，拉他出殿，殿门立刻都关了”（徒 21:30）。他们正要杀他，罗马的千夫长带兵赶到，把他救了出来（徒 21:31-32）。“耶稣时代的圣殿：外院、栏杆和所罗门的廊下”一课介绍了这座圣殿。<br>
-When Paul reached Jerusalem, he was recognised in the temple. “All the city was moved and the people ran together. They seized Paul and dragged him out of the temple. Immediately the doors were shut” (Acts 21:30). As they were trying to kill him, the Roman commander arrived with soldiers and rescued him (Acts 21:31-32). The lesson on the temple in Jesus' day describes this temple.
+保罗还是去了。他在圣殿里的时候，一些从亚细亚来的犹太人看见他，就煽动众人拿住他（徒 21:27）。他们喊着说，他到处教训人反对律法，又带希腊人进殿（徒 21:28）。<br>
+Paul went on. While he was in the temple, some Jews from Asia saw him, stirred up the crowd and seized him (Acts 21:27). They shouted that he taught people everywhere against the law, and that he had brought Greeks into the temple (Acts 21:28).
 
-保罗请求向百姓说话。他站在台阶上，用希伯来话讲述自己怎样遇见了主（徒 21:40–22:21）。众人一直听到他说主差他往外邦人那里去，就高声喊：“这样的人，从世上除掉他吧！他是不当活着的。”（徒 22:22）。<br>
-Paul asked to speak to the people. Standing on the stairs, he told them in Hebrew how he had met the Lord (Acts 21:40–22:21). They listened until he said the Lord had sent him to the Gentiles; then they shouted, “Rid the earth of this fellow, for he isn’t fit to live!” (Acts 22:22).
+众人把保罗拉出殿，想要杀他。罗马的千夫长带兵跑下来，他们才住手（徒 21:30-32）。<br>
+The crowd dragged Paul out of the temple and tried to kill him. They stopped when the Roman commander ran down with soldiers (Acts 21:30-32).
 
-## “放心吧！” | “Cheer up!”
+动手的是这一群人。保罗自己也是犹太人（徒 22:3），犹太人里信耶稣的也有许多（徒 21:20）。<br>
+It was this crowd that attacked him. Paul himself was a Jew (Acts 22:3), and many Jews believed in Jesus (Acts 21:20).
 
-保罗被带到公会受审，场面一片混乱，千夫长怕保罗被扯碎，又把他带回营楼（徒 23:10）。<br>
-Paul was brought before the council, where the hearing fell into chaos; afraid that Paul would be torn apart, the commander took him back into the barracks (Acts 23:10).
+## 营楼里的一夜 | A night in the barracks
 
-“当夜，主站在保罗旁边，说”：“放心吧！你怎样在耶路撒冷为我作见证，也必怎样在罗马为我作见证。”（徒 23:11）。保罗多年想去罗马（罗 1:13-15）；现在，他被关在营楼里，主亲自应许他会去。<br>
-“The following night, the Lord stood by him and said,” “Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome” (Acts 23:11). Paul had long wanted to go to Rome (Romans 1:13-15); now, while he was held in the barracks, the Lord himself promised that he would.
+保罗站在台阶上，向百姓讲自己怎样遇见耶稣。听到主差他往外邦人那里去，众人又喊着要除掉他（徒 21:40；22:6-8、21-22）。<br>
+Standing on the stairs, Paul told the people how he had met Jesus. When they heard that the Lord was sending him to the Gentiles, they shouted again to be rid of him (Acts 21:40; 22:6-8, 21-22).
 
-## 四十多人的埋伏 | An ambush of more than forty men
+第二天，保罗站在公会面前，公会就是犹太人的议会。那里有人说：“我们看不出这人有什么恶处”（徒 22:30；23:9）。争吵越来越大，千夫长怕保罗被扯碎，就叫兵丁把他带回营楼（徒 23:10）。<br>
+The next day Paul stood before the council, the governing body of the Jews. Some there said, “We find no evil in this man” (Acts 22:30; 23:9). The argument grew, and the commander, afraid that Paul would be torn apart, had soldiers bring him back to the barracks (Acts 23:10).
 
-第二天，“犹太人同谋起誓”，不先杀了保罗就不吃不喝，“这样同心起誓的有四十多人”（徒 23:12-13）。他们打算请公会把保罗带下来，在半路埋伏杀他。<br>
-The next day, “some of the Jews banded together, and bound themselves under a curse, saying that they would neither eat nor drink until they had killed Paul. There were more than forty people who had made this conspiracy” (Acts 23:12-13). They planned to have the council bring Paul down and to kill him on the way.
+当夜，主站在保罗旁边，说：“放心吧！你怎样在耶路撒冷为我作见证，也必怎样在罗马为我作见证”（徒 23:11）。<br>
+That night the Lord stood by Paul and said, “Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome” (Acts 23:11).
 
-“保罗的外甥听见他们设下埋伏，就来到营楼里告诉保罗”（徒 23:16）。保罗请百夫长带这少年人去见千夫长，千夫长听完，当夜就派了步兵、马兵和长枪手，把保罗护送到凯撒利亚的巡抚腓力斯那里（徒 23:17-24）。<br>
-“But Paul’s sister’s son heard they were lying in wait, and he came and entered into the barracks and told Paul” (Acts 23:16). Paul asked a centurion to take the young man to the commander, and after hearing him, the commander sent Paul that very night under an escort of soldiers, horsemen, and spearmen to Felix the governor at Caesarea (Acts 23:17-24).
+## 四十多个人起誓 | More than forty men take an oath
 
-主应许“你也必在罗马为我作见证”，这应许是借着一个年轻人的几句话、一个罗马军官的决定来保守的。圣经连这个外甥的名字都没有记下。<br>
-The Lord had promised, “you must testify also at Rome,” and that promise was kept through a few words from a young man and a Roman officer's decision. Scripture does not even record the nephew's name.
+天亮以后，四十多个犹太人起誓，不先杀保罗就不吃不喝（徒 23:12-13）。他们去见祭司长和长老，要公会请千夫长再把保罗带下来，假装要细查他的事。他们预备在路上杀他（徒 23:14-15）。<br>
+When it was day, more than forty Jewish men swore neither to eat nor to drink until they had killed Paul (Acts 23:12-13). They went to the chief priests and the elders. The council was to ask the commander to bring Paul down again, as if to look into his case more closely. The men were ready to kill him on the way (Acts 23:14-15).
 
-“保罗在亚基帕王面前：讲自己遇见基督的经过”一课接着讲保罗在凯撒利亚的经历，“百夫长：新约里的罗马军官”一课介绍了护送他的那些军官。<br>
-The lesson on Paul before King Agrippa continues with Paul's time in Caesarea, and the lesson on centurions introduces the kind of officers who escorted him.
+## 外甥来报信 | The nephew's warning
+
+保罗的外甥听见了这个计划，就到营楼里告诉保罗。保罗请一个百夫长带他去见千夫长（徒 23:16-18）。千夫长拉着他的手，走到一旁，听他把事情说完（徒 23:19-21）。经文没有写这个少年人的名字。<br>
+Paul's nephew heard of the plan, went into the barracks and told Paul. Paul asked a centurion to take him to the commander (Acts 23:16-18). The commander took him by the hand, went aside with him and heard him out (Acts 23:19-21). The text does not give the young man's name.
+
+当夜，千夫长派了四百七十个兵，把保罗送往凯撒利亚，交给巡抚腓力斯（徒 23:23-24、31-33）。<br>
+That night the commander sent Paul off with four hundred and seventy soldiers to Felix, the governor, at Caesarea (Acts 23:23-24, 31-33).
+
+保罗愿意冒险，是他自己的决定。这个故事没有叫别人留在危险里。如果有人威胁要伤害你或别人，请先到安全的地方，告诉信任的人，并且报警。如果不敢找警察，请找律师或独立的援助机构。<br>
+It was Paul's own decision to take the risk. This story does not tell other people to stay in danger. If someone threatens to hurt you or another person, get to safety first, tell someone you trust, and call the police. If you are afraid to go to the police, turn to a lawyer or an independent support organization.
