@@ -68,6 +68,9 @@ The drawings in `app/src/data/figures/` are original. Their maps reuse the Natur
 The places on the map of Elijah's road also come from [OpenBible.info](https://www.openbible.info/geo/) under CC BY 4.0, except Zarephath, which uses the coordinates in the Wikipedia article on [Sarepta](https://en.wikipedia.org/wiki/Sarepta). The brook Cherith is Wadi al-Yabis, the first of the sites listed on OpenBible.info's [page on Cherith](https://www.openbible.info/geo/ancient/aa7bee8/cherith), and its mark stands a little way up the brook. Mount Carmel is marked by hand on the known ridge. The stop in the wilderness was set by hand.<br>
 以利亚图上的地点也取自 [OpenBible.info](https://www.openbible.info/geo/)，授权是 CC BY 4.0。撒勒法用的是维基百科[萨雷普塔条目](https://en.wikipedia.org/wiki/Sarepta)给出的坐标。基立溪用的是雅比斯谷（Wadi al-Yabis），也就是 OpenBible.info 的[基立溪页面](https://www.openbible.info/geo/ancient/aa7bee8/cherith)列出的第一个地点，标记放在溪谷稍微往上的地方。迦密山的标记是手工放在那道山岭上的。旷野那一站是手工放的。
 
+On the map of the way home from Babylon, Babylon and Jerusalem are points from [OpenBible.info](https://www.openbible.info/geo/) under CC BY 4.0. The mark for the river Ahava and the roads are placed by hand. The road round the desert and its length of about 900 miles follow the usual view given in the Wikipedia article on [Ezra 7](https://en.wikipedia.org/wiki/Ezra_7). The straight distance was worked out from the two points.<br>
+从巴比伦回家的图上，巴比伦和耶路撒冷取自 [OpenBible.info](https://www.openbible.info/geo/)，授权是 CC BY 4.0。亚哈瓦河的标记和路线是手工放的。绕开沙漠的路和它的长度（约 900 英里），照维基百科[以斯拉记第 7 章条目](https://en.wikipedia.org/wiki/Ezra_7)介绍的通常看法。直线距离是用这两个点算出来的。
+
 <a id="artworks"></a>
 ## Public-Domain Artworks | 公有领域画作
 
