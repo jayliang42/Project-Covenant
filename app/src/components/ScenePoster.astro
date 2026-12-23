@@ -40,6 +40,25 @@ const { slug } = Astro.props;
   <path fill="#2f6b74" d="M0 142c34-24 66-26 100-6s58 16 92-4 86-22 128 2v46H0z" /><path fill="none" stroke="#dcefe6" stroke-width="3" stroke-linecap="round" d="M52 126c20-3 34 4 50 12M196 132c22-12 44-16 68-12" />
   <path fill="#123643" d="M0 164c50-18 90-10 140 0s110 6 180-10v26H0z" />
 </svg>
+) : slug === 'capernaum' ? (
+<svg class="scene-poster" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="cp-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6cae" /><stop offset="1" stop-color="#a9cde6" /></linearGradient>
+    <linearGradient id="cp-ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe9b8" stop-opacity=".85" /><stop offset="1" stop-color="#ffdf9e" stop-opacity=".12" /></linearGradient>
+    <radialGradient id="cp-room" cx=".5" cy=".55" r=".75"><stop offset="0" stop-color="#5a3f2a" /><stop offset="1" stop-color="#17100f" /></radialGradient>
+  </defs>
+  <path fill="url(#cp-room)" d="M0 0h320v180H0z" />
+  <path fill="#3b2519" d="M0 0h320v46L212 60H108L0 46z" /><path fill="none" stroke="#6b4526" stroke-width="3" d="M0 10l110 22M0 24l110 14M0 38l108 10M320 10L210 32M320 24L210 38M320 38l-108 10" />
+  <path fill="#7a4d29" d="M78 0h18l22 60h-10zM224 0h18l-30 60h-10z" />
+  <path fill="url(#cp-sky)" d="M98 0h124l-20 54h-84z" /><path fill="#b9783f" d="M118 54h84l-3 6h-78z" />
+  <path fill="#7d8b4a" d="M96 4c12-4 22 0 26 10l6 14-6 3-8-10-8 12z" /><path fill="#e0dccb" d="M112 34c8-3 15 0 17 7l2 9h-16z" /><path fill="#dda23c" d="M224 4c-12-4-22 0-26 10l-6 14 6 3 8-10 8 12z" /><path fill="#3d6391" d="M208 34c-8-3-15 0-17 7l-2 9h16z" />
+  <g fill="#2c1a14"><circle cx="128" cy="13" r="6.5" /><circle cx="130" cy="38" r="5" /><circle cx="192" cy="13" r="6.5" /><circle cx="190" cy="38" r="5" /></g>
+  <path fill="url(#cp-ray)" d="M120 58h80l24 122H92z" />
+  <path fill="none" stroke="#d9b98a" stroke-width="1.6" d="M128 30l-16 88M192 30l16 88M131 48l-6 58M189 48l6 58" />
+  <path fill="#e9dcc0" d="M124 106h72l14 13H110z" /><path fill="#9c6f3c" d="M110 119h100v5H110z" /><path fill="#c9b186" d="M136 105c4-8 38-9 46 0l3 8h-52z" /><path fill="#a55a49" d="M146 101c9-4 20-3 25 0l3 12h-26z" /><circle cx="188" cy="107" r="5.5" fill="#3a2219" />
+  <path fill="#6d2f2b" d="M0 180v-44c4-16 24-16 28 0l6 44z" /><path fill="#c49a5a" d="M34 180l-2-38c4-15 23-15 27 0l5 38z" /><path fill="#3d5674" d="M66 180l-1-30c4-13 21-13 24 0l6 30z" /><path fill="#7c7a45" d="M320 180v-46c-5-16-25-16-29 0l-6 46z" /><path fill="#d8cdb4" d="M286 180l2-36c-4-15-23-15-27 0l-5 36z" /><path fill="#8a4a2c" d="M254 180l1-28c-4-13-21-13-24 0l-6 28z" />
+  <g fill="#1f1411"><circle cx="14" cy="122" r="10" /><circle cx="45" cy="129" r="9" /><circle cx="77" cy="139" r="8" /><circle cx="305" cy="120" r="10" /><circle cx="275" cy="131" r="9" /><circle cx="243" cy="141" r="8" /></g>
+</svg>
 ) : slug === 'temple' ? (
 <svg class="scene-poster" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
   <defs>

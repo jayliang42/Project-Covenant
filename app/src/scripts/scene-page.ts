@@ -1,15 +1,16 @@
 // The page around a walk-through scene: stops, quiz, text version. The 3D itself is in ./scenes/.
 import type { SceneOptions } from './scenes/tabernacle.js';
 
-/** What every engine gives the page; each engine has its own stop names. */
-type SceneController = Omit<import('./scenes/tabernacle.js').SceneController, 'project'> & { project(name: string): { x: number; y: number; visible: boolean } };
+/** What every engine gives the page; each engine has its own stop names. Some scenes have a slider at some stops. */
+type SceneController = Omit<import('./scenes/tabernacle.js').SceneController, 'project'> & { project(name: string): { x: number; y: number; visible: boolean }; setDial?(value: number): void };
 
-type Engine = (canvas: HTMLCanvasElement, o: SceneOptions) => SceneController;
+type Engine = (canvas: HTMLCanvasElement, o: SceneOptions & { onDial?: (value: number) => void }) => SceneController;
 const engines: Record<string, () => Promise<Engine>> = {
   tabernacle: () => import('./scenes/tabernacle.js').then((m) => m.mountTabernacle as Engine),
   shipwreck: () => import('./scenes/shipwreck.js').then((m) => m.mountShipwreck as unknown as Engine),
   noah: () => import('./scenes/noah.js').then((m) => m.mountNoah as unknown as Engine),
   temple: () => import('./scenes/temple.js').then((m) => m.mountTemple as unknown as Engine),
+  capernaum: () => import('./scenes/capernaum.js').then((m) => m.mountCapernaum as unknown as Engine),
 };
 
 const body = document.body;
@@ -69,6 +70,7 @@ function openStop(i: number) {
   stops.forEach((s, k) => s.toggleAttribute('data-on', k === i));
   $('.stops').scrollTop = 0;
   all('.next').forEach((b) => (b.hidden = Number(b.dataset.from) !== i));
+  all('.dial').forEach((d) => (d.hidden = Number(d.dataset.at) !== i));
   $('#prev').style.visibility = i > 0 ? 'visible' : 'hidden';
   all('.dots button').forEach((b, k) => b.setAttribute('aria-current', String(k === i)));
   history.replaceState(null, '', `#${stops[i].dataset.stop}`);
@@ -154,6 +156,7 @@ async function start() {
         const i = stopFromHash();
         if (i >= 0) go(i);
       },
+      onDial: (v) => all<HTMLInputElement>('.dial input').forEach((d) => (d.value = String(v))),
       onError: textOnly,
     });
     body.dataset.has3d = '';
@@ -188,6 +191,7 @@ $('#night').addEventListener('click', () => {
   $('#night').setAttribute('aria-pressed', String(on));
   scene?.setTime(on ? 1 : 0);
 });
+all<HTMLInputElement>('.dial input').forEach((d) => d.addEventListener('input', () => scene?.setDial?.(Number(d.value))));
 $('#mode').addEventListener('click', () => {
   const text = body.dataset.mode === '3d';
   body.dataset.mode = text ? 'text' : '3d';
@@ -209,6 +213,7 @@ addEventListener('hashchange', () => {
 });
 addEventListener('keydown', (e) => {
   if (body.dataset.mode !== '3d' || above) return;
+  if ((e.target as HTMLElement).matches?.('input')) return; // the arrows move the slider
   if (e.key === 'ArrowRight') go(current + 1);
   if (e.key === 'ArrowLeft' && current > 0) go(current - 1);
 });
