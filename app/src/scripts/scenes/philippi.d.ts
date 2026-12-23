@@ -25,4 +25,4 @@ export type SceneController = Omit<Controller, 'project'> & {
 export function quakeRise(seconds: number, rest: number): number;
 
 /** Throws (after calling onError) when the browser has no WebGL. */
-export function mountPhilippi(canvas: HTMLCanvasElement, options?: SceneOptions): SceneController;
+export function mountPhilippi(canvas: HTMLCanvasElement, options?: SceneOptions): Promise<SceneController>;
