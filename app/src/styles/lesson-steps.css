@@ -13,14 +13,20 @@
 /* The heading above a question already gives its number. */
 .step .quiz-n { display: none; }
 @media (max-width: 760px) { .lesson:has(.step) .book-chip { min-height: 44px; } }
-.step-switch { margin: -8px 0 28px; }
+/* The way back to the step view stays in reach while the reader scrolls through the whole lesson. */
+.step-switch { position: sticky; bottom: calc(var(--tabbar-h) + var(--safe-bottom) + 12px); z-index: 14; margin: 0; text-align: center; pointer-events: none; }
+.step-switch .btn { pointer-events: auto; box-shadow: 0 4px 18px rgb(0 0 0 / 28%); }
+@media (min-width: 1024px) { .step-switch { bottom: 20px; } }
 .step { scroll-margin-top: calc(var(--topbar-h) + var(--safe-top) + 12px); }
 @media print {
   .step-switch, .step .quiz-tools .btn, .step .quiz-retry, .step .quiz-pair select, .step .fig-walk, .step section:has(> .reflect-note):not(:has(.question-group)), .step .fig-hint { display: none !important; }
   .step :is(.quiz-options button, .quiz-order button):is(.correct, .wrong, .moved) { border-color: #999; }
-  .step .quiz, .step .lesson-figure, .step .scripture li, .step .hard-spot, .step .lesson-words dl > * { break-inside: avoid; }
-  .step :is(h1, h2, h3, figcaption, .block-title) { break-after: avoid; }
+  .step .quiz, .step .scripture li, .step .lesson-figure :is(.fig-stage, li), .step .hard-spot, .step .lesson-words dl > * { break-inside: avoid; }
+  /* A heading stays in one piece, both languages, together with what follows it. */
+  .step :is(h1, h2, h3, figcaption, .block-title), .step .prose:has(> h2:only-child) { break-inside: avoid; break-after: avoid; }
   .step .block-title:has(+ .quiz) + .quiz { break-before: avoid; }
+  /* A tall drawing is made narrower, so that it goes on one page. */
+  .step .lesson-figure .fig-stage { width: fit-content; contain-intrinsic-inline-size: 360px; max-width: 100%; max-height: 17cm; margin-inline: auto; }
   .step .quiz-order button { border: 1px solid #999; background: none; }
   /* A match question on paper: an empty line for each item, and the cards below. */
   .step .pair-slot { display: block; min-height: 2.2em; border: 0; border-bottom: 1px solid #999; background: none; color: inherit; font: inherit; text-align: left; }
@@ -152,6 +158,11 @@
     .block-title::after, .block-title .icon { display: none; }
     .lesson-figure:empty { display: none; }
     .step > .lesson-figure { width: 100%; margin-top: 0; }
+    /* A drawing has its own screen. Its caption is the heading, so that the map and its arrows fit between the bars. */
+    .step[data-step="figure"].is-now { padding-block: 6px 16px; }
+    .step .fig-title:focus { outline: none; }
+    /* The drawing's script scrolls only when its words are really behind a bar. */
+    .step[data-step="figure"] .fig-tool { scroll-margin-bottom: calc(var(--bar-h) + var(--safe-bottom) + 4px); }
 
     /* ---------- opening ---------- */
     .step[data-step="open"].is-now { padding-top: 0; padding-bottom: 32px; }
@@ -277,6 +288,8 @@
     .step .hard-q { font-size: 1.2rem; }
 
     .step .source-kind { font-size: 0.8rem; }
+    .step .sources ul { gap: 0; padding: 0; list-style: none; }
+    .step .sources li > a { display: inline-block; min-width: 44px; min-height: 44px; padding: 11px 0; box-sizing: border-box; }
     &[data-lang-mode="both"] .step :is(.further-why, .sources) .bi-en { font-size: 0.8rem; }
 
     /* ---------- finish ---------- */
@@ -337,15 +350,6 @@
       .step[data-step="open"] :is(.lesson-art, .lesson-opening) { order: 2; margin: 0; width: 100%; max-height: 70vh; }
       .step[data-step="open"].is-now:has(.lesson-opening) { padding-block: 0; padding-right: 0; }
       .step[data-step="open"] .lesson-opening { width: 100%; height: calc(100dvh - var(--top-h) - 72px); min-height: 520px; max-height: 900px; }
-      .step[data-step="open"] .step-switch { grid-column: 1 / -1; order: 3; }
-    }
-    @media (min-width: 1180px) {
-      /* One drawing on a wide screen stands beside the text. */
-      .step.is-now:has(> .lesson-figure):not(:has(> .lesson-figure ~ .lesson-figure)) {
-        display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 28rem); grid-template-rows: auto 1fr; column-gap: 56px; justify-content: center;
-        > .lesson-figure { grid-column: 2; grid-row: 1 / -1; margin: 0; }
-        > .prose { grid-column: 1; margin-inline: 0; font-size: 1.14rem; }
-      }
     }
     @media (max-width: 360px) {
       .step-tools { gap: 2px 12px; font-size: 0.8rem; }

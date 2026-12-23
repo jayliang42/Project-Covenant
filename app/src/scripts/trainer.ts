@@ -5,6 +5,7 @@
 import * as store from './store';
 import type { Grade, Mode } from './store';
 import { quizHtml, type Question } from '../lib/quiz';
+import { setupTapping } from './tap-match';
 
 type Text = { zh: string; en?: string };
 export interface TrainerLesson { id: string; title: Text; unit: string; url: string }
@@ -366,6 +367,7 @@ export async function setupTrainer(d: TrainerDeps) {
       </div>
     </article>`;
     stage.querySelector<HTMLElement>('.trainer-ask')?.focus({ preventScroll: true });
+    if (stage.getBoundingClientRect().top < 0) stage.scrollIntoView(); // the last card was scrolled down
     stage.querySelector('[data-reveal]')?.addEventListener('click', reveal);
     stopSpeaking();
     if (store.kindOf(item.key) === 'v' && modeOf(item.key) === 'listen') {
@@ -386,6 +388,7 @@ export async function setupTrainer(d: TrainerDeps) {
     bindGrades(item);
     if (!f.reveal) {
       d.setupQuizzes(stage);
+      stage.querySelectorAll<HTMLElement>('[data-quiz]').forEach(setupTapping);
       stage.querySelector('[data-quiz]')?.addEventListener('quiz-answered', (e) => {
         revealed = true;
         stage.querySelector('.trainer-after')?.removeAttribute('hidden');

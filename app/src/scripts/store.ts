@@ -37,6 +37,8 @@ export interface SavedVerse { ref: string; refEn: string; zh: string; en?: strin
 export interface Answer {
   /** Right at the first try. */
   first: boolean;
+  /** The first answer, when it was wrong. */
+  wrong?: number[];
   /** Option, order or matches chosen last. Missing while the second try is still open. */
   pick?: number[];
 }

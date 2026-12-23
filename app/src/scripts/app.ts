@@ -417,65 +417,72 @@ function setupLesson() {
 }
 
 // ---------- quick check ----------
-/** What a question type needs: check an answer, and draw a finished one (also after a reload). */
-interface Quiz {
-  /** The reader gave an answer. `pick` says which; `hint` is shown when there is one more try. */
-  submit: (pick: number[], right: boolean, hint: string) => 'again' | 'done';
+/** What each question type does with an answer. An answer is a list of numbers: see `Answer.pick` in store.ts. */
+interface QuizKind {
+  /** What to say before the second try. */
+  hint: (pick: number[]) => string;
+  /** Get ready for the second try: keep what was right, show what was wrong. */
+  again: (pick: number[]) => void;
+  /** Show the finished question. */
+  settle: (pick: number[]) => void;
 }
-type Settle = (pick: number[]) => void;
+type Submit = (pick: number[]) => void;
 
-function setupQuizzes(root: ParentNode = document) {
+export function setupQuizzes(root: ParentNode = document) {
   $$('[data-quiz]', root).forEach((quiz) => {
     if (quiz.dataset.ready) return;
     quiz.dataset.ready = '1';
-    const { lesson = '', qi } = quiz.dataset;
+    const { lesson = '', qi, type = 'choice' } = quiz.dataset;
     // In a lesson with a step view the answers are kept, and a wrong answer gets one more try.
     const article = quiz.closest<HTMLElement>('[data-steps]');
     const version = article?.dataset.quizVersion;
     const keep = (a: store.Answer) => {
       if (article && qi !== undefined) store.saveAnswer(lesson, Number(qi), a, version);
     };
-    let firstTry = true;
-    let settle: Settle = () => undefined;
-    const close = (pick: number[], right: boolean, restored = false) => {
+    let wrong: number[] | undefined; // the first answer, when it was not right
+    const retry = (pick: number[]) => {
+      wrong = pick;
+      quiz.classList.add('try-again');
+      const note = Object.assign(document.createElement('p'), { className: 'quiz-retry', innerHTML: kind.hint(pick), tabIndex: -1 });
+      note.dataset.quizRetry = '';
+      quiz.querySelector('[data-quiz-result]')?.before(note);
+      kind.again(pick);
+    };
+    const close = (pick: number[]) => {
+      const right = isRight(quiz, pick);
       quiz.dataset.pick = pick.join(',');
-      settle(pick);
+      kind.settle(pick);
       quiz.querySelector('[data-quiz-retry]')?.remove();
       quiz.classList.remove('try-again');
       quiz.classList.add(right ? 'answered-right' : 'answered-wrong');
-      quiz.classList.toggle('first-try', right && firstTry);
-      if (right && !firstTry) quiz.querySelector('.right-msg')!.innerHTML = ui('这次对了。', 'Right this time.');
+      quiz.classList.toggle('first-try', right && !wrong);
+      if (right && wrong) quiz.querySelector('.right-msg')!.innerHTML = ui('这次对了。', 'Right this time.');
       quiz.querySelector('[data-quiz-result]')?.removeAttribute('hidden');
-      quiz.dispatchEvent(new CustomEvent('quiz-answered', { detail: { right, restored } }));
+      quiz.dispatchEvent(new CustomEvent('quiz-answered', { detail: { right } }));
     };
-    const submit: Quiz['submit'] = (pick, right, hint) => {
+    const submit: Submit = (pick) => {
+      const right = isRight(quiz, pick);
       // Only the first answer counts for the daily review.
-      if (firstTry && lesson && qi !== undefined && !quiz.dataset.recorded) {
+      if (!wrong && lesson && qi !== undefined && !quiz.dataset.recorded) {
         quiz.dataset.recorded = '1';
         if (!article || store.get().reading[lesson]?.again !== version) store.recordQuiz(lesson, Number(qi), right);
       }
-      if (!right && firstTry && article && canRetry(quiz) && document.documentElement.dataset.lessonView === 'steps') {
-        firstTry = false;
-        keep({ first: false });
-        quiz.classList.add('try-again');
-        const note = Object.assign(document.createElement('p'), { className: 'quiz-retry', innerHTML: hint, tabIndex: -1 });
-        note.dataset.quizRetry = '';
-        quiz.querySelector('[data-quiz-result]')?.before(note);
+      if (!right && !wrong && article && canRetry(quiz) && document.documentElement.dataset.lessonView === 'steps') {
+        keep({ first: false, wrong: pick });
+        retry(pick);
         quiz.dispatchEvent(new CustomEvent('quiz-retry'));
-        return 'again';
+        return;
       }
-      keep({ first: right && firstTry, pick });
-      close(pick, right);
-      return 'done';
+      keep({ first: right && !wrong, pick, ...(wrong && { wrong }) });
+      close(pick);
     };
-    const type = quiz.dataset.type || 'choice';
-    settle = (type === 'order' ? setupOrder : type === 'match' ? setupMatch : setupChoice)(quiz, { submit });
+    const kind = (type === 'order' ? setupOrder : type === 'match' ? setupMatch : setupChoice)(quiz, submit);
     const before = article && qi !== undefined ? store.answersOf(lesson, version)[qi] : undefined;
-    if (before) {
-      quiz.dataset.recorded = '1';
-      firstTry = before.first;
-      if (before.pick) close(before.pick, isRight(quiz, before.pick), true);
-    }
+    if (!before) return;
+    quiz.dataset.recorded = '1';
+    if (before.wrong) retry(before.wrong);
+    else if (!before.first) wrong = [];
+    if (before.pick) close(before.pick);
   });
 }
 
@@ -489,21 +496,19 @@ function isRight(quiz: HTMLElement, pick: number[]) {
   return gradeChoice(pick[0], Number(quiz.dataset.answer));
 }
 
-function setupChoice(quiz: HTMLElement, { submit }: Quiz): Settle {
+function setupChoice(quiz: HTMLElement, submit: Submit): QuizKind {
   const answer = Number(quiz.dataset.answer);
   const options = $$<HTMLButtonElement>('[data-option]', quiz);
   // Shuffle the display order so the position of the right answer carries no hint.
   const holder = options[0]?.parentElement;
   if (holder && options.every((o) => o.parentElement === holder)) shuffled(options.length).forEach((i) => holder.appendChild(options[i]));
-  options.forEach((opt) =>
-    opt.addEventListener('click', () => {
-      const i = Number(opt.dataset.option);
-      if (submit([i], gradeChoice(i, answer), ui('不对。再选一次。', 'Not quite. Choose once more.')) === 'done') return;
-      opt.classList.add('wrong');
-      opt.disabled = true;
-    }),
-  );
-  return ([pick]) => {
+  options.forEach((opt) => opt.addEventListener('click', () => submit([Number(opt.dataset.option)])));
+  const again = ([pick]: number[]) => {
+    const opt = options.find((o) => Number(o.dataset.option) === pick);
+    opt?.classList.add('wrong');
+    if (opt) opt.disabled = true;
+  };
+  const settle = ([pick]: number[]) => {
     options.forEach((o) => {
       const i = Number(o.dataset.option);
       o.disabled = true;
@@ -512,6 +517,7 @@ function setupChoice(quiz: HTMLElement, { submit }: Quiz): Settle {
     });
     if (quiz.dataset.type === 'cloze') fillGap(quiz, options.find((o) => Number(o.dataset.option) === answer));
   };
+  return { hint: () => ui('不对。再选一次。', 'Not quite. Choose once more.'), again, settle };
 }
 
 /** Put the right words into the gap of a verse. */
@@ -527,7 +533,7 @@ function fillGap(quiz: HTMLElement, answer?: HTMLElement) {
 }
 
 // Order: the reader taps the items one by one; each tap takes the next number. Nothing is checked until the button is pressed.
-function setupOrder(quiz: HTMLElement, { submit }: Quiz): Settle {
+function setupOrder(quiz: HTMLElement, submit: Submit): QuizKind {
   const list = quiz.querySelector<HTMLElement>('.quiz-order')!;
   const rows = $$<HTMLLIElement>('li', list);
   const buttons = rows.map((li) => li.querySelector<HTMLButtonElement>('[data-item]')!);
@@ -557,17 +563,21 @@ function setupOrder(quiz: HTMLElement, { submit }: Quiz): Settle {
     picked.pop();
     paint();
   });
-  check.addEventListener('click', () => {
-    const kept = picked.findIndex((v, i) => v !== i);
-    const hint = kept > 0
-      ? ui(`前 ${kept} 项对了。从第 ${kept + 1} 项起再排一次。`, `${kept === 1 ? 'Number 1 is' : `The first ${kept} are`} right. Try again from number ${kept + 1}.`)
+  check.addEventListener('click', () => submit(picked));
+  /** How many items from the start are in the right place. */
+  const kept = (pick: number[]) => Math.max(0, pick.findIndex((v, i) => v !== i));
+  const hint = (pick: number[]) => {
+    const n = kept(pick);
+    return n
+      ? ui(`前 ${n} 项对了。从第 ${n + 1} 项起再排一次。`, `${n === 1 ? 'Number 1 is' : `The first ${n} are`} right. Try again from number ${n + 1}.`)
       : ui('第 1 项不对。再排一次。', 'Number 1 is not right yet. Try the order once more.');
-    if (submit(picked, gradeOrder(picked, rows.length), hint) === 'done') return;
-    picked = picked.slice(0, Math.max(0, kept));
+  };
+  const again = (pick: number[]) => {
+    picked = pick.slice(0, kept(pick));
     paint();
-  });
+  };
   paint();
-  return (pick) => {
+  const settle = (pick: number[]) => {
     buttons.forEach((b, item) => {
       const at = pick.indexOf(item);
       b.disabled = true;
@@ -579,10 +589,11 @@ function setupOrder(quiz: HTMLElement, { submit }: Quiz): Settle {
     rows.forEach((li) => list.appendChild(li)); // show the right order
     undo.hidden = check.hidden = true;
   };
+  return { hint, again, settle };
 }
 
 // Match: one drop-down list for each item on the left.
-function setupMatch(quiz: HTMLElement, { submit }: Quiz): Settle {
+function setupMatch(quiz: HTMLElement, submit: Submit): QuizKind {
   const selects = $$<HTMLSelectElement>('select[data-left]', quiz);
   const check = quiz.querySelector<HTMLButtonElement>('[data-quiz-check]')!;
   const lang = () => document.documentElement.dataset.langMode || 'zh';
@@ -605,18 +616,19 @@ function setupMatch(quiz: HTMLElement, { submit }: Quiz): Settle {
     );
   label();
   store.subscribe(label);
-  check.addEventListener('click', () => {
-    const chosen = selects.map((x) => Number(x.value));
+  check.addEventListener('click', () => submit(selects.map((x) => Number(x.value))));
+  const hint = (chosen: number[]) => {
     const good = chosen.filter((v, i) => v === i).length;
-    const hint = ui(`配对了 ${good} 个。把空出来的再配一次。`, `${good} matched. Fill the empty ones once more.`);
-    if (submit(chosen, gradeMatch(chosen, selects.length), hint) === 'done') return;
+    return ui(`配对了 ${good} 个。把空出来的再配一次。`, `${good} matched. Fill the empty ones once more.`);
+  };
+  const again = (chosen: number[]) => {
     selects.forEach((sel, i) => {
-      if (chosen[i] === i) sel.disabled = true;
-      else sel.value = '';
+      sel.disabled = chosen[i] === i;
+      sel.value = sel.disabled ? String(i) : '';
     });
     selects[0].dispatchEvent(new Event('change'));
-  });
-  return (chosen) => {
+  };
+  const settle = (chosen: number[]) => {
     selects.forEach((sel, i) => {
       sel.closest('.quiz-pair')?.classList.add(chosen[i] === i ? 'correct' : 'wrong');
       sel.value = String(i);
@@ -624,6 +636,7 @@ function setupMatch(quiz: HTMLElement, { submit }: Quiz): Settle {
     });
     check.hidden = true;
   };
+  return { hint, again, settle };
 }
 
 
@@ -860,7 +873,7 @@ function readAloudButton(btn: HTMLButtonElement) {
     const en = store.get().settings.lang === 'en';
     const want = en ? 'en' : 'zh';
     const scope = oneStep ? '.step.is-now ' : '';
-    const pick = ['.lesson h1', '.scripture blockquote', '.prose h2', '.prose p', '.prose li', ...(oneStep ? ['.lead', '.quiz-q', '.quiz [data-option]', '.quiz [data-item]', '.quiz-left', '.hard-spot p'] : [])];
+    const pick = ['.lesson h1', '.scripture blockquote', '.prose h2', '.prose p', '.prose li', ...(oneStep ? ['.lead', '.fig-title', '.fig-panel.is-now .fig-text', '.quiz-q', '.quiz [data-option]', '.quiz [data-item]', '.quiz-left', '.hard-spot p'] : [])];
     const parts = $$(pick.map((x) => scope + x).join(', '))
       .map((el) => {
         const seg = $$(`[data-lang="${want}"]`, el);
@@ -1062,6 +1075,16 @@ function setupKeyboard() {
   });
 }
 
+/** The next unread lesson after the one finished last: in the same course, or else further on in its path. */
+function lessonAfter(s: State) {
+  const last = Object.entries(s.completed).sort((a, b) => String(b[1]).localeCompare(String(a[1])))[0]?.[0];
+  const track = data.tracks.find((t) => t.lessons.some((l) => l.id === last));
+  if (!track) return undefined;
+  const at = track.lessons.findIndex((l) => l.id === last);
+  const open = track.lessons.slice(at + 1).filter((l) => !s.completed[l.id]);
+  return open.find((l) => l.unit === track.lessons[at].unit) || open[0];
+}
+
 /** Home: one link back to the lesson left half-read. */
 function renderHalfRead(s: State) {
   const link = document.querySelector<HTMLAnchorElement>('[data-half-read]');
@@ -1071,6 +1094,16 @@ function renderHalfRead(s: State) {
   // The card for the reader's own path already goes to the same place.
   const track = trackById(s.track);
   link.hidden = !lesson || Boolean(track && nextIn(track, s)?.id === id);
+  const first = document.querySelector<HTMLElement>('[data-first-lesson]');
+  // No path chosen, and the reader has finished a lesson: offer the one after it.
+  const after = !lesson && !track ? lessonAfter(s) : undefined;
+  if (first) first.hidden = Boolean(after);
+  if (after) {
+    link.hidden = false;
+    link.href = after.url;
+    link.innerHTML = `<span>${ui('下一课', 'Next lesson')}</span><strong>${bi(after.title)}</strong><small>${ui(`约 ${after.minutes} 分钟`, `${after.minutes} min`)}</small>`;
+    return;
+  }
   if (!lesson || link.hidden) return;
   const n = store.resumeStep(id, s) + 1;
   link.href = `${lesson.url}#step-${n}`;

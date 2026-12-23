@@ -87,7 +87,7 @@ const lessons = defineCollection({
     check: z.array(question).default([]),
     /** Read the lesson one section at a time, with a question after a section. */
     steps: z.boolean().default(false),
-    /** Drawings from src/data/figures, each shown with the nth `##` section (1 = the first). */
+    /** Drawings from src/data/figures, each shown after the text of the nth `##` section (1 = the first), on its own screen in the step view. */
     figures: z.array(z.object({ id: z.string(), section: z.number().int().min(1) })).default([]),
     further: z
       .array(z.object({ label: text, path: z.string(), why: text.optional() }))

@@ -42,6 +42,11 @@ test('each question follows its section and keeps its index in check', () => {
   ]);
 });
 
+test('a drawing is its own screen, after the text of its section and before the questions', () => {
+  const plan = planSteps(2, [{ section: 1 }, { section: 2 }], false, [{ section: 2 }, { section: 1 }, { section: 2 }]);
+  assert.deepEqual(plan.map((s) => `${s.kind} ${s.at ?? ''}`.trim()), ['open', 'section 1', 'figure 1', 'question 0', 'section 2', 'figure 0', 'figure 2', 'question 1', 'more', 'finish']);
+});
+
 test('a lesson without passages has no passage screen', () => {
   assert.deepEqual(planSteps(1, [], false).map((s) => s.kind), ['open', 'section', 'more', 'finish']);
 });

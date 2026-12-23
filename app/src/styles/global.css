@@ -868,6 +868,7 @@ a.term:hover { text-decoration-style: solid; }
 
 /* Daily review as a trainer: one card at a time (/review/). */
 .trainer { margin: 8px 0 28px; }
+[data-trainer-stage] { scroll-margin-top: calc(var(--topbar-h) + var(--safe-top) + 8px); }
 .trainer-card {
   background: var(--surface); border: 1px solid var(--line-soft); border-radius: var(--radius);
   padding: 20px 20px 18px; display: flex; flex-direction: column; gap: 12px; box-shadow: var(--shadow);
@@ -882,6 +883,25 @@ a.term:hover { text-decoration-style: solid; }
 .trainer-back { border-top: 1px solid var(--line-soft); padding-top: 12px; }
 .trainer-back p { margin: 0 0 8px; }
 .trainer-card .quiz { border: 0; padding: 0; margin: 0; background: none; }
+.trainer-ask.visually-hidden { margin: -1px; }
+/* Matching by tapping cards, the same as in the step view of a lesson (src/scripts/tap-match.ts). */
+.trainer .quiz-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 10px; padding: 0; background: none; }
+.trainer .quiz-pair select { display: none; }
+.trainer :is(.pair-slot, .pair-card) { display: block; min-height: 46px; padding: 8px 12px; border: 1.5px solid var(--line); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font: inherit; line-height: 1.35; text-align: left; cursor: pointer; }
+.trainer .pair-slot { width: 100%; }
+.trainer .pair-slot:not(.filled) { border-style: dashed; }
+.trainer .pair-slot.open { border: 2.5px solid var(--accent-text); }
+.trainer .pair-slot:disabled { cursor: default; opacity: 1; }
+.trainer .pair-slot s { display: block; font-size: 0.86em; }
+.trainer .quiz-pair:is(.correct, .wrong) { border: 0; }
+.trainer .quiz-pair.correct .pair-slot { border-color: var(--good); background: color-mix(in srgb, var(--good) 13%, transparent); }
+.trainer .pair-pool { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: 8px; }
+.trainer .pair-tray { position: sticky; bottom: calc(var(--tabbar-h) + var(--safe-bottom)); z-index: 5; margin-top: 12px; padding: 10px 0; border-top: 1px solid var(--line); background: var(--surface); }
+.trainer .pair-tray.empty, .trainer .pair-tray .btn:disabled, .trainer .pair-tray:has(.pair-pool[hidden]) .step-how { display: none; }
+.trainer .pair-pool + .quiz-tools { margin-top: 0; }
+.trainer .step-how { margin: 0 0 8px; font-size: 0.94rem; color: var(--muted); }
+@media (min-width: 1024px) { .trainer .pair-tray { bottom: 0; } }
+.review-how summary { min-height: 44px; padding: 10px 0; cursor: pointer; }
 .trainer-actions { display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
 .trainer-reveal { align-self: stretch; min-height: 48px; }
 .trainer-after { display: flex; flex-direction: column; gap: 10px; }

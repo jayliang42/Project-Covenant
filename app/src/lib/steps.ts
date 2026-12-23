@@ -2,8 +2,8 @@
 // and how the rendered body is cut into its `## ` sections.
 // No DOM and no Astro here: the build, the browser and the tests all import this file.
 
-export type StepKind = 'open' | 'passage' | 'section' | 'question' | 'more' | 'finish';
-/** One screen. `at` is the section number (1-based) for a section, or the index in `check` for a question. */
+export type StepKind = 'open' | 'passage' | 'section' | 'figure' | 'question' | 'more' | 'finish';
+/** One screen. `at` is the section number (1-based) for a section, or the index in `figures` or `check`. */
 export interface Step { kind: StepKind; at?: number }
 
 /** How many `## ` headings a Markdown body has. Lines inside a fenced code block do not count. */
@@ -41,13 +41,17 @@ export function sectionProblems(count: number, check: { section?: number }[], fi
   ];
 }
 
-/** Every screen of a lesson in reading order. A question without `section` comes after the last section. */
-export function planSteps(sections: number, check: { section?: number }[], hasPassage: boolean): Step[] {
+/**
+ * Every screen of a lesson in reading order: the text of a section, its drawings, its questions.
+ * A question without `section` comes after the last section.
+ */
+export function planSteps(sections: number, check: { section?: number }[], hasPassage: boolean, figures: { section: number }[] = []): Step[] {
   const steps: Step[] = [{ kind: 'open' }];
   if (hasPassage) steps.push({ kind: 'passage' });
   const ask = (section?: number) => check.forEach((q, at) => { if (q.section === section) steps.push({ kind: 'question', at }); });
   for (let s = 1; s <= sections; s++) {
     steps.push({ kind: 'section', at: s });
+    figures.forEach((f, at) => { if (f.section === s) steps.push({ kind: 'figure', at }); });
     ask(s);
   }
   ask(undefined);

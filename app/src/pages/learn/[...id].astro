@@ -111,7 +111,7 @@ import { hasOpening } from '../../data/figures/openings';
 import { thread, type P } from '../../data/figures/pen';
 import { countSections, planSteps, splitSections } from '../../lib/steps';
 const hasPassage = d.scripture.length > 0 || Boolean(sceneLink || d.before || fullText || body?.intro.trim());
-const plan = body ? planSteps(body.sections.length, d.check, hasPassage) : [];
+const plan = body ? planSteps(body.sections.length, d.check, hasPassage, d.figures) : [];
 /** Screen number of the first step of a kind, for the wrappers below. */
 const nOf = (kind: string) => plan.findIndex((x) => x.kind === kind) + 1;
 const asked = plan.filter((x) => x.kind === 'question').map((x) => x.at!);
@@ -122,7 +122,7 @@ const keepVerse = steps ? d.scripture.find((s) => s.text) : undefined;
 const knots = asked.map((qi, i): { qi: number; at: P } => ({ qi, at: [18 + (324 * i) / Math.max(1, asked.length - 1), i % 2 ? 40 : 18] }));
 const scoreThread = knots.length ? thread([[0, 34], ...knots.map((k) => k.at), [360, 26]]) : '';
 const askOf = (qi: number) => (['order', 'match'].includes(d.check[qi].type) ? 'task' : 'quick');
-const middle = plan.map((x, i) => ({ ...x, n: i + 1 })).filter((x) => x.kind === 'section' || x.kind === 'question');
+const middle = plan.map((x, i) => ({ ...x, n: i + 1 })).filter((x) => ['section', 'figure', 'question'].includes(x.kind));
 const quizOf = (qi: number, n: number) =>
   quizHtml(prepare(d.check[qi], d.scripture), {
     n,
@@ -184,7 +184,6 @@ const quizOf = (qi: number, n: number) =>
     {opening
       ? <div class="lesson-opening"><Opening id={lesson.id} /></div>
       : d.art && <img class="lesson-art" src={artUrl(d.art)} alt="" />}
-    {steps && <p class="step-switch"><button type="button" class="btn" data-view-steps hidden><T zh="一步一步读" en="Read step by step" /></button></p>}
     </LessonStep>
 
     {(!steps || hasPassage) && <LessonStep on={steps} n={nOf('passage')} kind="passage">
@@ -242,8 +241,13 @@ const quizOf = (qi: number, n: number) =>
       ? (
         <LessonStep on n={x.n} kind="section">
           <div class="prose" set:html={body.sections[x.at! - 1].heading} />
-          {d.figures.filter((f) => f.section === x.at).map((f) => <Figure id={f.id} />)}
           <div class="prose" set:html={body.sections[x.at! - 1].body} />
+        </LessonStep>
+      )
+      : x.kind === 'figure'
+      ? (
+        <LessonStep on n={x.n} kind="figure">
+          <Figure id={d.figures[x.at!].id} />
         </LessonStep>
       )
       : (
@@ -476,5 +480,6 @@ const quizOf = (qi: number, n: number) =>
         </button>
       </div>
     )}
+    {steps && <p class="step-switch"><button type="button" class="btn btn-primary" data-view-steps hidden><T zh="一步一步读" en="Read step by step" /></button></p>}
   </article>
 </AppLayout>
