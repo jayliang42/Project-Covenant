@@ -1,6 +1,6 @@
 // The opening pictures from Samuel and Saul to Job. The rules are at the top of openings.ts.
 import { at, curve, nib, wash, type P } from './pen.ts';
-import { jar, lamb, oak, star, tent } from './motifs.ts';
+import { lamb, oak, star, tent } from './motifs.ts';
 import { arm, beast, blot, corner, edges, field, head, ink, line, moon, move, n1, person, ring, rnd, shape, strokes, thread, turn, type Opening } from './openings-kit.ts';
 
 /** The same person further away, in grey. */
@@ -67,9 +67,9 @@ const sling = (): Opening => {
   return {
     ref: '1 Samuel 17:3-7, 40-49',
     wide: [ink([[-130, 138], [-40, 104], [40, 128], [130, 168], [220, 176], [300, 150], [400, 98], [520, 82]], 1.5), at(12, 118, tent(), 0.5), at(376, 110, tent(), 0.46), wash('water', [[-130, 214], [-20, 220], [60, 212], [150, 222], [262, 214], [262, 226], [150, 236], [60, 226], [-20, 234], [-130, 228]]),
-      field('ochre', [[-130, 262], [-20, 256], [90, 252], [200, 258], [310, 266], [420, 262], [520, 264]], 289, 4), ink([[-130, 262], [-20, 256], [90, 252], [200, 258], [310, 266], [420, 262], [520, 264]], 1.8), slings(76, 252, 48, [100, 150], 66, 3.8), giant(338, 276, 166), bearer(248, 270, 92)].join(''),
-    tall: [ink([[-150, 300], [-40, 246], [50, 288], [140, 340], [230, 350], [330, 306], [440, 250], [600, 230]], 1.9), at(24, 278, tent(), 0.8), at(74, 300, tent(), 0.66), at(406, 272, tent(), 0.7), wash('water', [[-150, 486], [-20, 494], [80, 482], [200, 496], [360, 484], [600, 494], [600, 512], [360, 504], [200, 516], [80, 502], [-20, 514], [-150, 506]]),
-      field('ochre', [[-150, 598], [-20, 590], [90, 584], [210, 592], [330, 606], [450, 600], [600, 604]], 689, 4), ink([[-150, 598], [-20, 590], [90, 584], [210, 592], [330, 606], [450, 600], [600, 604]], 2.1), slings(78, 584, 80, [116, 410], 92, 5), giant(370, 632, 300), bearer(222, 620, 164)].join(''),
+      field('ochre', [[-130, 262], [-20, 256], [90, 252], [200, 258], [310, 266], [420, 262], [520, 264]], 289, 4), ink([[-130, 262], [-20, 256], [90, 252], [200, 258], [310, 266], [420, 262], [520, 264]], 1.8), slings(74, 253, 70, [100, 122], 62, 3.8), giant(338, 276, 166), bearer(248, 270, 92)].join(''),
+    tall: [ink([[-150, 300], [-40, 246], [50, 288], [140, 340], [230, 350], [330, 306], [440, 250], [600, 230]], 1.9), at(24, 278, tent(), 0.8), at(406, 272, tent(), 0.7), wash('water', [[-150, 486], [-20, 494], [80, 482], [200, 496], [360, 484], [600, 494], [600, 512], [360, 504], [200, 516], [80, 502], [-20, 514], [-150, 506]]),
+      field('ochre', [[-150, 598], [-20, 590], [90, 584], [210, 592], [330, 606], [450, 600], [600, 604]], 689, 4), ink([[-150, 598], [-20, 590], [90, 584], [210, 592], [330, 606], [450, 600], [600, 604]], 2.1), slings(78, 586, 125, [124, 372], 88, 5), giant(370, 632, 300), bearer(222, 620, 164)].join(''),
   };
 };
 
@@ -81,9 +81,10 @@ const arrow = (): Opening => {
     const [x, y, h] = bow;
     const s = h / 24;
     const tip = flight[flight.length - 1];
-    const shaft = move(turn([[-30, 0], [0, 0]], fall), tip[0], tip[1], s * 0.42);
-    const fly = [[-30, 0], [-24, 0]].flatMap(([a]): P[][] => [move(turn([[a, 0], [a - 6, -5]], fall), tip[0], tip[1], s * 0.42), move(turn([[a, 0], [a - 6, 5]], fall), tip[0], tip[1], s * 0.42)]);
-    return [field('glow', hills, floor, 5), ink(hills, 1.5), city, tufts, thread(flight.slice(0, -1).concat([shaft[0]]), { w, taper: 0.5 }), ink(shaft, 2.4), strokes(fly, 1.6),
+    const shaft = move(turn([[-32, 0], [1, 0]], fall), tip[0], tip[1], s * 0.5);
+    const fly = [-31, -28, -25].flatMap((a): P[][] => [move(turn([[a, 0], [a - 4, -4]], fall), tip[0], tip[1], s * 0.5), move(turn([[a, 0], [a - 4, 4]], fall), tip[0], tip[1], s * 0.5)]);
+    const point = move(turn([[14, 0], [-2, -5.4], [0.6, 0], [-2, 5.4]], fall), tip[0], tip[1], s * 0.5);
+    return [field('glow', hills, floor, 5), ink(hills, 1.5), city, tufts, thread(flight.slice(0, -1).concat([shaft[0]]), { w, taper: 0.5 }), ink(shaft, { w: 2.2, taper: 0.1 }), strokes(fly, 1.4), blot(point, false),
       person(x, y, h), arm(x, y, h, [[2.4, -14.6], [7, -15.6], [11.4, -17]], 1.8), arm(x, y, h, [[1, -14.4], [4.6, -12.6], [6, -14.6]], 1.8), ink(move([[7.6, -26.6], [12, -22.6], [12.8, -17.6], [11.6, -12.2], [7, -8.6]], x, y, s), 2), ink(move([[7.6, -26.6], [7.3, -17.6], [7, -8.6]], x, y, s), 0.9),
       boy, hidden, shape('wash paper', rock), shape('wash shade', rock), ink(rock, { w: 2.1, closed: true }), strokes([[rock[2], [rock[2][0] + 5, rock[2][1] + 16], [rock[2][0] + 1, rock[2][1] + 30]], [rock[3], [rock[3][0] - 6, rock[3][1] + 20]]], 1.4)].join('');
   };
@@ -103,16 +104,20 @@ const asleep = (): Opening => {
   const lying = (x: number, y: number, l: number, deg: number) => { const [a, b, c] = move(turn([[-l * 0.5, 0], [0, l * 0.03], [l * 0.26, 0]], deg), x, y); const [u, v] = move(turn([[l * 0.46, 0]], deg), x, y)[0]; const r = n1(l * 0.13); return nib([a, b, c], { w: l * 0.3, taper: 0.35, step: 6 }) + `M${n1(u - Number(r))} ${n1(v)}a${r} ${r} 0 1 0 ${n1(Number(r) * 2)} 0a${r} ${r} 0 1 0 ${n1(Number(r) * -2)} 0z`; };
   const draw = (c: P, squash: number, rows: number[], gaps: number[], l: number, hill: P[], out: P[], two: string, bed: number, box: [number, number, number, number], line0: number, sky: string, w: number) => {
     const spot = (r: number, deg: number): P => [c[0] + Math.cos((deg * Math.PI) / 180) * r, c[1] + Math.sin((deg * Math.PI) / 180) * r * squash];
-    const men = rows.flatMap((r, k) => { const n = Math.floor((Math.PI * r * (1 + squash)) / (l * 1.3)); return Array.from({ length: n }, (_, i) => gaps[k] + 360 / n / 2 + (360 / n) * i + 0).filter((d) => { const off = Math.abs(((d - gaps[k] + 540) % 360) - 180); return (off * Math.PI * r) / 180 > l * (k ? 0.62 : 0.95); }).map((d, i) => { const [x, y] = spot(r, d); return lying(x, y, l, d + 90 + (rnd(i + k * 40) - 0.5) * 44 + (rnd(i + k * 13) > 0.5 ? 180 : 0)); }); });
     // Along the lane between two rows, from one gap to the next.
     const lane = (r: number, from: number, to: number): P[] => { const n = Math.max(2, Math.round(Math.abs(to - from) / 26)); return Array.from({ length: n + 1 }, (_, i) => spot(r, from + ((to - from) * i) / n)); };
     const mid = rows.slice(1).map((r, i) => (r + rows[i]) / 2);
-    const way = [spot(rows[0] * 0.42, gaps[0]), ...mid.flatMap((r, i) => lane(r, gaps[i], gaps[i + 1])), spot(rows[rows.length - 1] + l * 0.7, gaps[gaps.length - 1]), ...out];
+    const way = [spot(rows[0] * 0.8, gaps[0]), ...mid.flatMap((r, i) => lane(r, gaps[i], gaps[i + 1])), spot(rows[rows.length - 1] + l * 0.7, gaps[gaps.length - 1]), ...out];
+    // A sleeper leaves room for the way: no part of anyone comes near the line.
+    const track = curve(way, false, 4);
+    const clear = (x: number, y: number, deg: number) => [-0.5, 0, 0.26, 0.46].some((t) => { const [u, v] = move(turn([[l * t, 0]], deg), x, y)[0]; return track.some(([a, b]) => Math.hypot(a - u, b - v) < l * 0.24 + w); }) ? '' : lying(x, y, l, deg);
+    const men = rows.flatMap((r, k) => { const n = Math.floor((Math.PI * r * (1 + squash)) / (l * 1.3)); return Array.from({ length: n }, (_, i) => gaps[k] + 360 / n / 2 + (360 / n) * i + 0).filter((d) => { const off = Math.abs(((d - gaps[k] + 540) % 360) - 180); return (off * Math.PI * r) / 180 > l * (k ? 0.62 : 0.95); })
+      .map((d, i) => { const [x, y] = spot(r, d); return clear(x, y, d + 90 + (rnd(i + k * 40) - 0.5) * 44 + (rnd(i + k * 13) > 0.5 ? 180 : 0)); }); });
     const mat = move([[-bed * 0.7, -bed * 0.3], [bed * 0.7, -bed * 0.26], [bed * 0.72, bed * 0.3], [-bed * 0.7, bed * 0.28]], c[0], c[1]);
     const [L, R, top, bottom] = box;
     return [shape('wash deep', [[L, top], [R, top], [R, bottom - 40], [L, bottom - 40]].map(([x, y]): P => [x, Math.min(y, line0)]), false), sky, field('shade', [[L, line0], [(L + R) / 2, line0 - 3], [R, line0]], bottom, 6), ink([[L, line0], [(L + R) / 2, line0 - 3], [R, line0]], 1.5), shape('wash paper', hill), shape('wash ochre', hill), ink(hill.slice(0, 7), 1.8), shape('wash ochre', mat, false), edges(mat, 1.4), `<path class="ink" d="${men.join('')}${lying(c[0], c[1], bed, 180)}"/>`, thread(way, { w, taper: 0.3 }), two].join('');
   };
-  const carries = (x: number, y: number, h: number) => person(x, y, h) + arm(x, y, h, [[2.4, -14.4], [6, -13], [8, -15]], 1.8) + arm(x, y, h, [[8, 1], [8, -28]], 1.2) + blot(move([[8, -34], [9.6, -28.6], [6.4, -28.6]], x, y, h / 24), false) + arm(x, y, h, [[-2.4, -14.4], [-6, -12.4], [-7.6, -10]], 1.8) + at(x - (9.6 * h) / 24, y - (4 * h) / 24, jar(), h / 100);
+  const carries = (x: number, y: number, h: number) => person(x, y, h) + arm(x, y, h, [[2.4, -14.4], [6, -13], [8, -15]], 1.8) + arm(x, y, h, [[8, 1], [8, -28]], 1.2) + blot(move([[8, -34], [9.6, -28.6], [6.4, -28.6]], x, y, h / 24), false) + arm(x, y, h, [[-2.4, -14.4], [-6, -12.4], [-7.6, -10]], 1.8) + blot(move([[-1.6, 0], [-3.4, -2.6], [-3.6, -5.4], [-1.8, -7.6], [-1.9, -9.6], [1.9, -9.6], [1.8, -7.6], [3.6, -5.4], [3.4, -2.6], [1.6, 0]], x - (9 * h) / 24, y - (1.4 * h) / 24, h / 24)) + ink(ring(x - (9 * h) / 24, y - (10.6 * h) / 24, (2 * h) / 24, (1.6 * h) / 24, 8), { w: 1.3, closed: true });
   return {
     ref: '1 Samuel 26:5-16',
     wide: draw([150, 170], 0.72, [44, 82, 120], [190, 40, -34], 26, [[236, 70], [270, 62], [300, 44], [340, 36], [400, 38], [460, 26], [540, 30], [540, 92], [440, 88], [340, 82], [270, 80]], [[276, 92], [292, 68], [318, 50]], carries(338, 52, 34) + person(368, 53, 32), 34, [-130, 520, -60, 289], 62, moon(60, 22, 11) + [[14, 14, 2], [104, 36, 2.4], [142, 10, 2], [196, 28, 2.4], [240, 6, 2], [-40, 30, 2.4], [-90, 4, 2], [430, 4, 2.2], [290, 18, 2]].map(([a, b, c]) => star(a, b, c)).join(''), 3.4),
@@ -122,7 +127,8 @@ const asleep = (): Opening => {
 
 // ---------- Abigail: the march comes down the mountain, meets her, and turns round ----------
 const turned = (): Opening => {
-  const armed = (x: number, y: number, h: number) => person(x, y, h, -0.6) + arm(x, y, h, [[-2, -14.4], [-5.4, -14], [-7, -17]], 1.8) + arm(x, y, h, [[-6.4, -15.6], [-10.4, -25]], 1.9);
+  /** A man who walks to the left, his arm down and his sword in its place at the hip. */
+  const armed = (x: number, y: number, h: number) => person(x, y, h, -0.6) + arm(x, y, h, [[-2, -14.4], [-5, -11], [-4.6, -7.4]], 1.8) + arm(x, y, h, [[2, -10], [5.4, -6], [8.8, -1.6]], 1.6) + (h > 34 ? arm(x, y, h, [[2.6, -5.8], [5.6, -8.4]], 1.4) : '');
   const gifts = (x: number, y: number, s: number) => {
     const put = (pts: P[]) => move(pts, x, y, s);
     const skin = (a: number) => { const o = put(([[-7, 0], [-8, -9], [-4, -16], [-1.6, -21], [2, -21], [4, -16], [8, -8], [7, 0]] as P[]).map(([u, v]): P => [u + a, v])); return shape('wash paper', o) + shape('wash shade', o) + ink(o, { w: 1.6, closed: true }); };
@@ -133,7 +139,7 @@ const turned = (): Opening => {
   return {
     ref: '1 Samuel 25:18-35',
     wide: draw([[-130, 120], [-40, 92], [40, 116], [120, 84], [210, 96]], [[-130, 192], [-20, 186], [80, 170], [170, 128], [250, 78], [340, 48], [430, 42], [520, 30]], 289, [[520, 56], [430, 72], [376, 78], [344, 108], [300, 116], [276, 148], [234, 158], [204, 186]], [[182, 212], [192, 236], [230, 240], [290, 226], [350, 236], [430, 226], [520, 232]],
-      [[386, 80, 25], [366, 90, 26], [350, 108, 28], [328, 114, 30], [306, 120, 32], [288, 140, 34], [268, 154, 37], [244, 160, 40], [408, 75, 24], [430, 72, 23]], armed(208, 196, 54) + bows(144, 214, 50, 1) + beast(38, 208, 0.5) + beast(66, 262, 0.72) + gifts(142, 276, 0.8), 3.8),
+      [[386, 80, 25], [366, 90, 26], [339, 111, 29], [306, 120, 32], [288, 140, 34], [268, 154, 37], [244, 160, 40], [410, 75, 24]], armed(208, 196, 54) + bows(144, 214, 50, 1) + beast(38, 208, 0.5) + beast(66, 262, 0.72) + gifts(142, 276, 0.8), 3.8),
     tall: draw([[-150, 300], [-40, 236], [50, 280], [150, 220], [240, 240]], [[-150, 470], [-20, 456], [80, 410], [160, 320], [240, 214], [330, 146], [440, 116], [600, 90]], 689, [[600, 140], [470, 160], [380, 180], [396, 244], [340, 280], [296, 300], [310, 364], [262, 400], [232, 440]], [[204, 490], [220, 528], [280, 532], [360, 508], [440, 524], [600, 516]],
       [[440, 168, 38], [408, 172, 40], [382, 190, 42], [396, 226, 45], [388, 256, 48], [352, 280, 51], [302, 326, 57], [306, 374, 62], [266, 404, 68]], armed(236, 462, 94) + bows(142, 498, 84, 1) + beast(44, 580, 0.72) + beast(110, 660, 1) + gifts(262, 660, 1.4), 5.2),
   };
@@ -242,20 +248,19 @@ const news = (): Opening => {
 
 // ---------- Solomon: straight up the six steps to the throne, and then away to another hill ----------
 const throne = (): Opening => {
-  /** A lion that sits: the mane is a dark ruff round a light face. */
+  /** A lion that stands on its four legs: the mane is a dark ruff round a light face. */
   const lion = (x: number, y: number, s: number, dir: 1 | -1) => {
     const put = (pts: P[]) => move(pts, x, y, dir * s, s);
-    const body = put([[-8, 0], [-9.4, -4], [-7.6, -9], [-3, -13], [3, -13], [4.6, -7], [4.6, -1.4], [7, -0.2], [1.6, 0.2], [0.4, -4], [-2, 0]]);
-    const ruff = put(Array.from({ length: 18 }, (_, i): P => { const a = (i / 18) * Math.PI * 2; const k = i % 2 ? 7.4 : 6; return [2.6 + Math.cos(a) * k, -15 + Math.sin(a) * k]; }));
-    const face = put([[1, -18.4], [4.6, -18.6], [7, -16], [9.6, -14.6], [9, -12.4], [5.4, -11.4], [1.8, -12.4], [0.2, -15.4]]);
-    return `<g data-c="lion">${ink(put([[-7.4, -1.4], [-12, -2], [-13, -8], [-10.6, -12]]), 1.5 * Math.sqrt(s))}${shape('wash paper', body, true, 4)}${shape('wash ochre', body, true, 4)}${ink(body, { w: 1.4 * Math.sqrt(s), closed: true })}${blot(ruff, false)}${shape('wash paper', face, true, 3)}${shape('wash ochre', face, true, 3)}</g>`;
+    const body = put([[-12, -13.8], [-5, -14.8], [3, -15.4], [7.4, -12], [8, -6], [8.6, 0], [5.6, 0], [5, -6], [3.8, -6], [3, 0], [0, 0], [0.8, -7.2], [-5, -7.2], [-6, 0], [-9, 0], [-8.6, -6], [-9.8, -6], [-10.8, 0], [-13.8, 0], [-13, -8]]);
+    const ruff = put(Array.from({ length: 18 }, (_, i): P => { const a = (i / 18) * Math.PI * 2; const k = i % 2 ? 6.6 : 5.4; return [6.6 + Math.cos(a) * k, -16 + Math.sin(a) * k]; }));
+    const face = put([[5.2, -19], [8.4, -19.2], [10.6, -17], [13, -15.8], [12.4, -13.6], [9.2, -12.8], [6, -13.6], [4.4, -16.2]]);
+    return `<g data-c="lion">${ink(put([[-12, -13], [-15.6, -11], [-16.4, -5.6], [-18, -4]]), 1.7 * Math.sqrt(s))}${shape('wash paper', body, false)}${shape('wash ochre', body, false)}${edges(body, 1.4)}${blot(ruff, false)}${shape('wash paper', face, true, 4)}${shape('wash ochre', face, true, 4)}</g>`;
   };
-  const draw = (x: number, foot: number, rise: number, half: [number, number], hills: P[], place: [number, number, number], away: P[], k: number, w: number) => {
+  const draw = (x: number, foot: number, rise: number, half: [number, number], hills: P[], place: [number, number, number], away: P[], k: number, s: number, w: number) => {
     const wide = (i: number) => half[0] + ((half[1] - half[0]) * i) / 5;
     const steps = Array.from({ length: 6 }, (_, i) => { const y = foot - i * rise; const o: P[] = [[x - wide(i), y], [x - wide(i), y - rise], [x + wide(i), y - rise], [x + wide(i), y]]; return shape('wash paper', o, false) + shape(`wash ${i % 2 ? 'glow' : 'shade'}`, o, false) + edges(o, 1.7); }).join('');
     const top = foot - 6 * rise;
-    const s = (rise / 17) * 0.8;
-    const beasts = Array.from({ length: 6 }, (_, i) => lion(x - wide(i) + 10 * s, foot - (i + 1) * rise, s, 1) + lion(x + wide(i) - 10 * s, foot - (i + 1) * rise, s, -1)).join('');
+    const beasts = Array.from({ length: 6 }, (_, i) => lion(x - wide(i) + 11 * s, foot - (i + 1) * rise, s, -1) + lion(x + wide(i) - 11 * s, foot - (i + 1) * rise, s, 1)).join('');
     const put = (pts: P[]) => move(pts, x, top, k);
     const back = put([[-20, 0], [-20, -52], [-17, -64], [-9, -72], [0, -75], [9, -72], [17, -64], [20, -52], [20, 0]]);
     const arms = put([[-24, 0], [-24, -24], [-16, -24], [-16, -14], [16, -14], [16, -24], [24, -24], [24, 0]]);
@@ -263,12 +268,12 @@ const throne = (): Opening => {
     const h = 46 * k;
     return [ink(hills, 1.5), blot(move([[-15, 0], [-13, -11], [-7, -11], [-6.4, -18], [6.4, -18], [7, -11], [13, -11], [15, 0]], px, py, ps), false), strokes([move([[-2, -20], [-5, -28], [0, -35]], px, py, ps), move([[3, -20], [6, -27], [4, -33]], px, py, ps)], 1.4), steps,
       shape('wash ochre', back, false), ink(back, 2.1), thread([[x, foot + rise * 1.5], ...Array.from({ length: 6 }, (_, i): P => [x + (rnd(i + 2) - 0.5) * 2, foot - (i + 0.5) * rise]), [x, top - 6 * k]], { w, taper: 0.1 }), blot(move([[-7, -11], [-7, -20], [-3.4, -27], [3.4, -27], [7, -20], [7, -11], [9, 0], [-9, 0]], x, top - 3 * k, k)), head(x, top - 37 * k, 5.6 * k * (h / (46 * k))),
-      shape('wash ochre', arms, false), line(arms, 1.9), thread(away, { w, taper: 0.35 }), beasts, lion(x - 34 * k, top, s, 1), lion(x + 34 * k, top, s, -1)].join('');
+      shape('wash ochre', arms, false), line(arms, 1.9), thread(away, { w, taper: 0.35 }), beasts, lion(x - 24 * k - 17 * s, top, s, -1), lion(x + 24 * k + 17 * s, top, s, 1)].join('');
   };
   return {
     ref: '1 Kings 10:18-20; 11:1-8',
-    wide: draw(152, 274, 19, [140, 62], [[-130, 128], [-20, 106], [60, 116], [160, 98], [250, 112], [310, 86], [346, 76], [390, 90], [520, 112]], [346, 77, 0.9], [[176, 142], [206, 126], [224, 96], [254, 88], [272, 110], [300, 116], [322, 98], [334, 82]], 0.98, 5.4),
-    tall: draw(206, 642, 38, [188, 96], [[-150, 260], [-20, 220], [70, 238], [190, 206], [290, 224], [350, 176], [388, 160], [440, 180], [600, 220]], [388, 162, 1.5], [[250, 384], [306, 356], [324, 296], [294, 256], [316, 222], [356, 216], [370, 176]], 1.7, 8),
+    wide: draw(152, 274, 19, [142, 70], [[-130, 128], [-20, 106], [60, 116], [160, 98], [250, 112], [310, 86], [346, 76], [390, 90], [520, 112]], [346, 77, 0.9], [[176, 142], [206, 126], [224, 96], [254, 88], [272, 110], [300, 116], [322, 98], [334, 82]], 0.98, 0.72, 5.4),
+    tall: draw(206, 642, 38, [190, 118], [[-150, 260], [-20, 220], [70, 238], [190, 206], [290, 224], [350, 176], [388, 160], [440, 180], [600, 220]], [388, 162, 1.5], [[250, 384], [306, 356], [324, 296], [294, 256], [316, 222], [356, 216], [370, 176]], 1.7, 1.12, 8),
   };
 };
 
@@ -310,17 +315,21 @@ const garment = (): Opening => {
 // ---------- Asa: the wall that closed the road is carried away, stone by stone ----------
 const ramah = (): Opening => {
   const stone = (x: number, y: number, a: number, b: number, tone: 'ochre' | 'shade' | 'paper') => { const o: P[] = [[x, y], [x + 0.8, y - b], [x + a, y - b - 0.6], [x + a - 0.6, y]]; return shape(`wash ${tone}`, o, false) + edges(o, 1.6); };
-  const carries = (x: number, y: number, h: number, dir: 1 | -1) => { const s = h / 24; return person(x, y, h, dir * 0.5) + arm(x, y, h, [[dir * 2.2, -14.6], [dir * 4.4, -18], [dir * 3.4, -23.6]], 1.8) + arm(x, y, h, [[dir * -2.2, -14.6], [dir * -4.4, -18], [dir * -3.4, -23.6]], 1.8) + stone(x - 6 * s, y - 24 * s, 12 * s, 6.4 * s, 'shade'); };
-  const beam = (x: number, y: number, h: number) => { const s = h / 24; const o = move([[-12, -17.6], [36, -18.8], [36, -14.8], [-12, -13.6]], x, y, s); return shape('wash ochre', o, false) + edges(o, 1.7) + person(x, y, h, -0.4) + person(x + 24 * s, y - 2, h * 0.98, -0.4); };
-  const draw = (L: number, R: number, foot: number, size: [number, number], rows: number, gap: [number, number], hills: P[], bottom: number, road: P[], people: string, w: number) => {
+  /** Someone who walks away with long steps, to the left or to the right. */
+  const walks = (x: number, y: number, h: number, dir: 1 | -1) => { const s = h / 24; return blot(move([[-10.6, -3.4], [-9.6, -0.8], [-6.4, -2.6], [-1, -6.4], [2, -5.8], [4.2, -3.4], [4, 0], [8.4, 0.2], [8, -1.6], [6.6, -2.2], [6.8, -5.6], [4.8, -9], [5.4, -14.6], [3.6, -17.4], [0.4, -15.6], [-2.4, -9]], x, y, dir * s, s)) + head(x + dir * 4 * s, y - 20.2 * s, 3 * s); };
+  const carries = (x: number, y: number, h: number, dir: 1 | -1) => { const s = h / 24; return walks(x, y, h, dir) + arm(x, y, h, [[dir * 4.6, -14.6], [dir * 7.6, -18], [dir * 7, -23.6]], 1.8) + arm(x, y, h, [[dir * 0.6, -14.6], [dir * -1, -18], [dir * 0.6, -23.6]], 1.8) + stone(x + dir * 4 * s - 6 * s, y - 23.6 * s, 12 * s, 6.4 * s, 'shade'); };
+  const beam = (x: number, y: number, h: number) => { const s = h / 24; const o = move([[-14, -17.6], [38, -18.8], [38, -14.8], [-14, -13.6]], x, y, s); return shape('wash ochre', o, false) + edges(o, 1.7) + walks(x, y, h, -1) + walks(x + 24 * s, y - 2, h * 0.98, -1); };
+  /** Houses and a tower of the town behind the wall. */
+  const homes = (all: [number, number, number, number, 'ochre' | 'shade'][], foot: number) => all.map(([x, a, b, k, tone]) => { const o: P[] = [[x, foot], [x + 0.8, foot - b], [x + a, foot - b - 0.8], [x + a, foot]]; const w: P[] = [[x + a * 0.36, foot - b + a * 0.62], [x + a * 0.36, foot - b + a * 0.26], [x + a * 0.62, foot - b + a * 0.26], [x + a * 0.62, foot - b + a * 0.62]]; return shape('wash paper', o, false) + shape(`wash ${tone}`, o, false) + edges(o, 1.7) + ink([[x - 3 * k, foot - b], [x + a + 3 * k, foot - b - 1]], 2.6) + blot(w, false); }).join('');
+  const draw = (L: number, R: number, foot: number, size: [number, number], rows: number, gap: [number, number], hills: P[], bottom: number, road: P[], people: string, town: string, w: number) => {
     const [a, b] = size;
     const wall = Array.from({ length: rows }, (_, j) => { let out = ''; for (let x = L - (j % 2) * a * 0.5, i = 0; x < R; i++) { const l = a * (0.82 + rnd(i + j * 23) * 0.36); const more = (j * a) * 0.52 + rnd(i + j * 5) * a * 0.3; if (x + l < gap[0] - more || x > gap[1] + more) out += stone(x, foot - j * b, l - 1, b - 1, (['paper', 'shade', 'ochre', 'shade', 'paper'] as const)[Math.floor(rnd(i * 3 + j * 7) * 5)]); x += l; } return out; }).join('');
-    return [ink(hills, 1.5), field('glow', [[L, foot], [(L + R) / 2, foot + 1], [R, foot]], bottom, 5), wall, thread(road, { w, taper: 0.45 }), people].join('');
+    return [ink(hills, 1.5), field('glow', [[L, foot], [(L + R) / 2, foot + 1], [R, foot]], bottom, 5), town, wall, thread(road, { w, taper: 0.45 }), people].join('');
   };
   return {
     ref: '1 Kings 15:17-22; 2 Chronicles 16:1-9',
-    wide: draw(-130, 520, 178, [47, 25], 4, [178, 226], [[-130, 92], [-20, 66], [70, 84], [170, 54], [260, 72], [370, 46], [520, 62]], 289, [[232, 330], [216, 284], [170, 262], [160, 232], [198, 208], [208, 180], [200, 150], [214, 122], [238, 104], [228, 86], [212, 68]], carries(84, 236, 44, -1) + carries(272, 236, 44, 1) + beam(24, 288, 46) + carries(322, 276, 52, 1) + stone(340, 206, 30, 15, 'shade') + stone(362, 206, 26, 15, 'ochre') + stone(350, 190, 28, 14, 'paper'), 4),
-    tall: draw(-150, 600, 392, [82, 44], 5, [192, 268], [[-150, 176], [-20, 132], [90, 160], [210, 104], [320, 136], [440, 92], [600, 120]], 689, [[262, 780], [256, 690], [214, 620], [186, 550], [214, 486], [232, 400], [220, 330], [240, 270], [278, 220], [262, 170], [236, 122]], carries(76, 516, 82, -1) + carries(334, 506, 78, 1) + beam(40, 650, 84) + carries(344, 640, 96, 1), 5.4),
+    wide: draw(-130, 520, 178, [56, 29], 3, [178, 226], [[-130, 92], [-20, 66], [70, 84], [170, 54], [260, 72], [370, 46], [520, 62]], 289, [[232, 330], [216, 284], [170, 262], [160, 232], [198, 208], [208, 180], [200, 150], [214, 122], [238, 104], [228, 86], [212, 68]], carries(106, 238, 46, -1) + carries(286, 238, 46, 1) + beam(28, 286, 50) + carries(338, 284, 56, 1), homes([[62, 40, 128, 1, 'ochre'], [118, 38, 100, 1, 'shade'], [150, 34, 74, 1, 'ochre'], [240, 36, 80, 1, 'shade'], [270, 46, 106, 1, 'ochre'], [330, 36, 122, 1, 'shade']], 178), 4),
+    tall: draw(-150, 600, 392, [92, 50], 4, [208, 254], [[-150, 176], [-20, 132], [90, 160], [210, 104], [320, 136], [440, 92], [600, 120]], 689, [[262, 780], [256, 690], [214, 620], [186, 550], [214, 486], [232, 400], [220, 330], [240, 270], [278, 220], [262, 170], [236, 122]], carries(84, 508, 84, -1) + carries(330, 506, 84, 1) + beam(40, 650, 84) + carries(356, 646, 104, 1), homes([[20, 60, 252, 1.5, 'ochre'], [92, 52, 176, 1.5, 'shade'], [152, 42, 118, 1.5, 'ochre'], [262, 48, 128, 1.5, 'shade'], [316, 64, 190, 1.5, 'ochre'], [390, 54, 238, 1.5, 'shade']], 392), 5.4),
   };
 };
 
@@ -329,14 +338,18 @@ const storm = (): Opening => {
   const draw = (foot: P, top: P, r0: number, r1: number, turns: number, flat: number, tail: P[], cloud: P[], sky: number, ash: P[], man: [number, number, number], bits: P[][], land: P[], w: number) => {
     const n = Math.round(turns * 14);
     const whirl = Array.from({ length: n + 1 }, (_, i): P => { const t = i / n; const a = Math.PI * 2 * turns * t + 0.4; const r = r0 + (r1 - r0) * t ** 1.35; const c = [foot[0] + (top[0] - foot[0]) * t + Math.sin(t * 5) * r0 * 1.2, foot[1] + (top[1] - foot[1]) * t]; return [c[0] + Math.cos(a) * r, c[1] + Math.sin(a) * r * flat]; });
-    const [x, y, h] = man;
-    return [shape('wash deep', [[cloud[0][0], sky], ...curve(cloud, false, 8), [cloud[cloud.length - 1][0], sky]], false), ink(land, 1.7), shape('wash shade', [...curve(ash, false, 5), ash[0]], false), ink(ash, 1.7), strokes(bits, 1.6), thread([...whirl, ...tail], { w, taper: 0.4 }), person(x, y, h, 0.4)].join('');
+    const [x, y, h] = man; const k = h / 58;
+    // The ashes in front of him, so that he sits among them.
+    const heap = move([[-38, 4], [-26, -4], [-12, -3], [4, -8], [18, -4], [30, -4], [42, 4], [26, 9], [-20, 9]], x, y, k);
+    return [shape('wash deep', [[cloud[0][0], sky], ...curve(cloud, false, 8), [cloud[cloud.length - 1][0], sky]], false), ink(land, 1.7), shape('wash shade', [...curve(ash, false, 5), ash[0]], false), ink(ash, 1.7), strokes(bits, 1.6), thread([...whirl, ...tail], { w, taper: 0.4 }), sits(x, y, h), shape('wash paper', heap), shape('wash shade', heap), ink(heap.slice(0, 7), 1.6)].join('');
   };
+  /** Someone who sits on the ground with the knees up, turned to the right. */
+  const sits = (x: number, y: number, h: number) => { const s = h / 24; return blot(move([[-7, 0], [-7, -7], [-4, -13.4], [0, -14.4], [2.6, -9.4], [6.6, -10.4], [9.4, -5], [11, 0], [0, 0.8]], x, y, s)) + head(x + 0.6 * s, y - 17.8 * s, 3.1 * s) + arm(x, y, h, [[0.6, -12.6], [5, -8.6], [9, -8]], 1.8); };
   const flakes = (all: P[], s: number): P[][] => all.map(([x, y], i) => [[x, y], [x + 5 * s, y - (2 + rnd(i) * 3) * s], [x + 10 * s, y - (1 - rnd(i + 9) * 4) * s]]);
   return {
     ref: 'Job 2:8; 38:1-3; 42:1-6',
-    wide: draw([232, 252], [256, 34], 9, 128, 6.69, 0.24, [[340, 0], [440, -14], [540, -50]], [[-130, 46], [-60, 62], [0, 50], [70, 66], [140, 46], [220, 58], [300, 44], [380, 64], [450, 48], [520, 58]], -60, [[20, 262], [44, 250], [80, 242], [116, 246], [150, 262]], [86, 246, 42], flakes([[166, 236], [186, 214], [150, 206], [282, 236], [300, 212], [178, 178], [314, 256], [330, 188]], 1), [[-130, 262], [40, 264], [240, 261], [520, 264]], 3.8),
-    tall: draw([266, 602], [240, 110], 14, 178, 8.69, 0.24, [[380, 60], [500, 30], [640, -40]], [[-150, 96], [-60, 124], [20, 100], [120, 130], [220, 100], [320, 126], [420, 98], [520, 124], [600, 104]], -130, [[10, 630], [46, 608], [96, 596], [150, 602], [196, 630]], [100, 602, 74], flakes([[196, 560], [180, 510], [344, 580], [360, 530], [150, 460], [350, 470], [390, 610], [120, 520]], 1.7), [[-150, 630], [60, 633], [300, 629], [600, 632]], 5.2),
+    wide: draw([232, 252], [256, 34], 9, 128, 6.69, 0.24, [[340, 0], [440, -14], [540, -50]], [[-130, 46], [-60, 62], [0, 50], [70, 66], [140, 46], [220, 58], [300, 44], [380, 64], [450, 48], [520, 58]], -60, [[20, 262], [44, 250], [80, 242], [116, 246], [150, 262]], [82, 250, 58], flakes([[166, 236], [186, 214], [150, 206], [282, 236], [300, 212], [178, 178], [314, 256], [330, 188]], 1), [[-130, 262], [40, 264], [240, 261], [520, 264]], 3.8),
+    tall: draw([266, 602], [240, 110], 14, 178, 8.69, 0.24, [[380, 60], [500, 30], [640, -40]], [[-150, 96], [-60, 124], [20, 100], [120, 130], [220, 100], [320, 126], [420, 98], [520, 124], [600, 104]], -130, [[10, 630], [46, 608], [96, 596], [150, 602], [196, 630]], [100, 610, 104], flakes([[196, 560], [180, 510], [344, 580], [360, 530], [150, 460], [350, 470], [390, 610], [120, 520]], 1.7), [[-150, 630], [60, 633], [300, 629], [600, 632]], 5.2),
   };
 };
 
