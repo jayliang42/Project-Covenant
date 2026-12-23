@@ -55,7 +55,7 @@ sources:
   - label: { zh: "特兰托会议第六次会议（1547，Papal Encyclicals Online）", en: "Council of Trent, sixth session (1547, Papal Encyclicals Online)" }
     url: "https://www.papalencyclicals.net/councils/trent/sixth-session.htm"
     kind: primary
-    supports: { zh: "论称义的法规第 1 条：没有神的恩典，人不能靠自己的行为称义；第 7 条：称义以前所做的事不都是罪", en: "Canons on justification: canon 1, no one is justified by his own works without the grace of God; canon 7, works done before justification are not all sins" }
+    supports: { zh: "论称义的法规第 1 条：没有神的恩典，人不能靠自己的行为称义；第 7 条：称义以前所做的事不都是罪；第 7 章：称义是罪得赦免，也是里面的人成圣、更新", en: "Canons on justification: canon 1, no one is justified by his own works without the grace of God; canon 7, works done before justification are not all sins; chapter 7, justification is the forgiveness of sins and also the renewal of the inward person" }
   - label: { zh: "《威斯敏斯特信条》第 16 章第 7 条（正统长老会）", en: "Westminster Confession of Faith, chapter 16, section 7 (Orthodox Presbyterian Church)" }
     url: "https://opc.org/wcf.html"
     kind: primary
@@ -72,31 +72,31 @@ sources:
 
 ## 善良的陌生人 | Kind strangers
 
-保罗坐的船有一次在马耳他岛外撞坏了。天下着雨，又冷，岛上的人生火接待了船上所有的人（徒 28:1-2）。这些岛民不是基督徒，后来还以为保罗是个神（徒 28:6）。<br>
-Once a ship that carried Paul was wrecked off the island of Malta. It was raining and cold, and the people of the island lit a fire and welcomed everyone from the ship (Acts 28:1-2). These islanders were not Christians, and later they even took Paul for a god (Acts 28:6).
+保罗坐的船有一次在马耳他岛外撞坏了。天下着雨，又冷，岛上的人生火接待了船上所有的人（徒 28:1-2）。这些岛民不是基督徒。<br>
+Once a ship that carried Paul was wrecked off the island of Malta. It was raining and cold, and the people of the island lit a fire and welcomed everyone from the ship (Acts 28:1-2). These islanders were not Christians.
 
 保罗在一封信里写道，有些外邦人，就是犹太人以外的人，没有律法，却顺着本性做律法要求的事。这显出律法的功用“刻在他们心里”（罗 2:14-15）。许多基督徒因此说，不信神的人也有良心，也能行善。<br>
 In a letter Paul wrote of Gentiles, that is, people who are not Jews. They do not have the law, and yet some do by nature what it asks. This shows the work of the law “written in their hearts” (Romans 2:14-15). So many Christians say that people who do not believe in God have a conscience too, and can do good.
 
 ## 一句难听的话 | Hard words
 
-《诗篇》14 篇却说，心里说没有神的人是愚顽人，没有一个人行善（诗 14:1）。你如果不信神，读到这里可能觉得受了侮辱。<br>
-Yet Psalm 14 calls the one who says in his heart that there is no God a fool, and says that no one does good (Psalm 14:1). If you do not believe in God, you may feel insulted when you read this.
+《诗篇》14 篇却说，心里说没有神的人是愚顽人，又说他们邪恶，没有一个人行善（诗 14:1）。你如果不信神，读到这里可能觉得受了侮辱。<br>
+Yet Psalm 14 calls the one who says in his heart that there is no God a fool. It says that such people are corrupt, and that no one does good (Psalm 14:1). If you do not believe in God, you may feel insulted when you read this.
 
 ## 善事算什么 | What are good deeds worth?
 
 保罗读这首诗，把人人都算在内（罗 3:9-12）。所以谁也不可以拿它轻看不信神的人。那么，他们做的善事在神面前算什么？基督徒的回答不一样。<br>
 When Paul reads this psalm, he counts everyone in (Romans 3:9-12). So nobody may use it to look down on people who do not believe. What, then, are their good deeds worth before God? Christians answer differently.
 
-1547 年，天主教的特兰托会议说，人称义以前做的事不都是罪；可是没有神的恩典，谁也不能靠自己的行为称义。称义就是被神算为义。有人问：既然是善事，为什么还不够？<br>
-In 1547 the Catholic Council of Trent said that what people do before they are justified is not all sin; yet without God's grace no one can be justified by his own works. To be justified is to be counted righteous by God. Some ask: if these deeds are good, why are they not enough?
+1547 年，天主教的特兰托会议说，人称义以前做的事，包括不信的人做的事，不都是罪。可是没有神的恩典，谁也不能靠自己的行为称义。照它的说法，称义是罪得赦免，人也被更新，成为义人。有人问：既然是善事，为什么还不够？<br>
+In 1547 the Catholic Council of Trent said that what people do before they are justified is not all sin. This covers what unbelievers do as well. Yet without God's grace no one can be justified by his own works. By the council's account, to be justified is to have one's sins forgiven and also to be made new and righteous. Some ask: if these deeds are good, why are they not enough?
 
-长老会的《威斯敏斯特信条》说，不信的人做的善事对自己和别人都有益处。可是这些事不出于信心，也不为神的荣耀，所以仍然是罪；不去做，罪更重。有人问：冒险救一个孩子，怎么能算罪？<br>
-The Westminster Confession, used by Presbyterians, says that the good deeds of unbelievers are of use to themselves and to others. But they do not come from faith or aim at God's glory, and so they are still sin; to leave them undone is a greater sin. Some ask: how can it be sin to risk one's life for a child?
+长老会的《威斯敏斯特信条》说，心没有被神更新的人，包括不信的人，做的善事对自己和别人都有益处。可是这些事不出于信心，也不为神的荣耀，所以仍然是罪；不去做，罪更重。有人问：冒险救一个孩子，怎么能算罪？<br>
+The Westminster Confession, used by Presbyterians, speaks of people whose hearts God has not made new, and this includes unbelievers. It says that their good deeds are of use to themselves and to others. But these deeds do not come from faith or aim at God's glory, and so they are still sin; to leave them undone is a greater sin. Some ask: how can it be sin to risk one's life for a child?
 
 ## 标准从哪里来 | Where does the standard come from?
 
-国际人文主义组织在 2022 年说，道德是人本来就有的，因为生命会受苦，也能活得好。它不需要人以外的来源。有些基督徒问：如果标准只从人来，人的看法变了，对和错也跟着变吗？<br>
+国际人文主义组织在 2022 年说，道德是人本来就有的，因为生命会受苦，也能活得好。它不需要人以外的来源。有些基督徒问：如果标准只从人来，对和错会跟着人的看法变吗？<br>
 In 2022 Humanists International said that morality belongs to being human, because living things can suffer and can flourish. It needs no source outside humanity. Some Christians ask: if the standard comes only from people, do right and wrong change when people change their minds?
 
 基督徒也要回答一个问题：善是神随意规定的吗？哲学家奥尔斯顿说，不是，神自己就是善的标准。反对的人说，拿某一位作标准，仍然像是随意的。<br>
@@ -104,11 +104,11 @@ Christians have a question to answer too: is good simply whatever God decides? T
 
 ## 好人够不够 | Is being good enough?
 
-耶稣讲过一个比喻。两个人在圣殿祷告，一个是看重守律法的法利赛人，一个是税吏，就是收税的人。法利赛人感谢神，因为自己不像别人那样坏。税吏只求神可怜他这个罪人。耶稣说，被神算为义的是税吏（路 18:10-14）。<br>
+耶稣讲过一个比喻。两个人在圣殿祷告。法利赛人看重守律法，他感谢神，因为自己不像别人那样坏。税吏是收税的人，他只求神可怜他这个罪人。耶稣说，被神算为义的是税吏（路 18:10-14）。<br>
 Jesus told a parable. Two men prayed in the temple: a Pharisee, who took great care to keep the law, and a tax collector. The Pharisee thanked God that he was not as bad as other people. The tax collector only asked God to have mercy on him, a sinner. Jesus said that it was the tax collector who was counted righteous by God (Luke 18:10-14).
 
-基督徒因此相信，人被神接纳是靠恩典，不靠比别人好。如果你总觉得自己不够好，这个比喻没有叫你先变好。<br>
-So Christians believe that God accepts people by grace, and that being better than others does not earn it. If you always feel that you are not good enough, this parable does not tell you to become better first.
+基督徒相信，人被神接纳是靠恩典，也借着信耶稣（弗 2:8），不靠比别人好。没有信的好人会怎样，基督徒的看法不一样。如果你总觉得自己不够好，这个比喻没有叫你先变好。<br>
+Christians believe that God accepts people by grace, through faith in Jesus (Ephesians 2:8), and that being better than others does not earn it. They differ on what happens to good people who did not believe. If you always feel that you are not good enough, this parable does not tell you to become better first.
 
 如果你想到一位已经去世的好人，谁也不能告诉你，他现在在哪里。<br>
 If you are thinking of a good person who has died, nobody can tell you where he or she is now.

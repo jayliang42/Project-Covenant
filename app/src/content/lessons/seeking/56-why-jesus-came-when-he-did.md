@@ -44,8 +44,8 @@ check:
       - left: { zh: "《致丢格那妥书》", en: "The Epistle to Diognetus" }
         right: { zh: "让人先看清靠自己不行", en: "People first had to see that their own deeds were not enough" }
       - left: { zh: "奥古斯丁", en: "Augustine" }
-        right: { zh: "基督知道从前的人不肯信", en: "Christ knew that people would not believe" }
-    explain: { zh: "三个回答都是后人的推想，圣经没有这样说明。每一个回答都留下一个难处：早些时候的人为什么要等，或者为什么要替别人学这一课。", en: "All three are later attempts to find a reason, and the Bible does not give these explanations. Each leaves a difficulty: why earlier people had to wait, or why they had to learn this lesson for the sake of others." }
+        right: { zh: "基督知道没听到的人不会信", en: "Christ knew that those who did not hear would not believe" }
+    explain: { zh: "三个回答都是后人的推想。《致丢格那妥书》的想法和保罗的一些话相近（罗 3:25），可是圣经没有说，这就是神等待的原因。", en: "All three are later attempts to find a reason. The thought in Diognetus is close to some words of Paul (Romans 3:25), but the Bible does not say that this is why God waited." }
   - q: { zh: "保罗在路司得城说，神从前任凭各民族走自己的路，却也为自己留下了证据。他举的例子是什么（徒 14:17）？", en: "In the town of Lystra Paul said that God had let the nations go their own ways, and yet had left evidence of himself. What example did he give (Acts 14:17)?" }
     section: 4
     options:
@@ -66,7 +66,7 @@ sources:
   - label: { zh: "俄利根《驳塞尔修斯》第 4 卷第 7-8 章（New Advent）", en: "Origen, Against Celsus, book 4, chapters 7-8 (New Advent)" }
     url: "https://www.newadvent.org/fathers/04164.htm"
     kind: primary
-    supports: { zh: "塞尔修斯的问题：过了这么久，神才想起使人过正直的生活，从前却不管吗？", en: "Celsus' question: after so long a time, did God only now think of making people live righteous lives, and neglect it before?" }
+    supports: { zh: "塞尔修斯的问题：过了这么久，神才想起使人过正直的生活，从前却不管吗？俄利根的回答：神一直愿意人过正直的生活，每一代都有圣洁的人成为神的朋友和先知", en: "Celsus' question: after so long a time, did God only now think of making people live righteous lives, and neglect it before? Origen's answer: God always wished it, and in every generation made holy souls his friends and prophets" }
   - label: { zh: "俄利根《驳塞尔修斯》第 2 卷第 30 章（New Advent）", en: "Origen, Against Celsus, book 2, chapter 30 (New Advent)" }
     url: "https://www.newadvent.org/fathers/04162.htm"
     kind: primary
@@ -78,7 +78,7 @@ sources:
   - label: { zh: "奥古斯丁第 102 封信第 8-15 节（New Advent）", en: "Augustine, Letter 102, sections 8-15 (New Advent)" }
     url: "https://www.newadvent.org/fathers/1102102.htm"
     kind: primary
-    supports: { zh: "基督预先知道从前的人不会相信；从人类开始就有人信他，别的民族里可能也有", en: "Christ foreknew that people of earlier ages would not believe; yet from the beginning there were some who believed in him, perhaps among other nations too" }
+    supports: { zh: "基督预先知道，在福音没有传到的时代和地方，人不会相信；没有得着救恩的人是不配得的；从人类开始就有人信基督，别的民族里可能也有", en: "Christ foreknew that people in the ages and places where the gospel was not preached would not believe; whoever lacked salvation was not worthy of it; yet from the beginning there were some who believed in him, perhaps among other nations too" }
 ---
 
 ## 很早就有人问 | An old question
@@ -96,22 +96,22 @@ Paul uses a picture. While an heir is a child, stewards look after him until the
 
 ## 三个古代的回答 | Three ancient answers
 
-基督徒作者俄利根回答塞尔修斯说，罗马皇帝奥古斯都把许多民族合在一个国家里，战争少了，使徒就容易到各地传讲。可是罗马以外还有许多人，他们要等得更久。<br>
-The Christian writer Origen answered Celsus: the emperor Augustus had joined many peoples in one empire, there was less war, and so the apostles could more easily carry the message abroad. Yet there were many people outside the empire, and they had to wait longer.
+基督徒作者俄利根回答塞尔修斯说，神从来没有不管人，每一代都有圣洁的人成为神的朋友和先知。他在另一处说，罗马皇帝奥古斯都把许多民族合在一个国家里，战争少了，使徒就容易到各地传讲。可是罗马以外还有许多人，他们要等得更久。<br>
+The Christian writer Origen answered Celsus that God had never stopped caring for people, and that in every generation holy people became God's friends and prophets. In another place he said that the emperor Augustus had joined many peoples in one empire, there was less war, and so the apostles could more easily carry the message abroad. Yet there were many people outside the empire, and they had to wait longer.
 
 《致丢格那妥书》说，神一直忍耐，让人先看清楚，靠自己的行为得不着生命。读的人会问：那些没有等到的人呢？<br>
 The Epistle to Diognetus says that God was patient, so that people would first see that they could not gain life by their own deeds. Readers may ask: what about those who did not live to see it?
 
-奥古斯丁说，基督预先知道，从前的人不会相信他。这一点，人没有办法查证。<br>
-Augustine said that Christ knew beforehand that people of earlier times would not believe in him. People have no way to check this.
+奥古斯丁说，没有听到福音的人，基督预先知道他们不会相信。他还说，没有得着救恩的人是不配得的。这一点，人没有办法查证，许多人也觉得这话很难接受。<br>
+Augustine said of those who never heard the gospel that Christ knew beforehand that they would not believe. He also said that whoever did not receive salvation was not worthy of it. People have no way to check this, and many find it hard to accept.
 
 ## 耶稣以前的人 | People before Jesus
 
 《希伯来书》称赞亚伯、挪亚和亚伯拉罕的信心。他们没有得着神所应许的，只“从远处望见”（来 11:13）。奥古斯丁也说，从人类开始就有人信基督，别的民族里可能也有，只是名字没有写下来。<br>
 Hebrews praises the faith of Abel, Noah and Abraham. They did not receive what God had promised, and only saw it “from afar” (Hebrews 11:13). Augustine also said that from the beginning of humankind some had believed in Christ, perhaps among other nations too, though their names were not written down.
 
-对别的民族，保罗在路司得城说，神从前任凭他们走自己的路，却也为自己留下了证据（徒 14:16-17）。<br>
-Of the other nations Paul said, in the town of Lystra, that God had let them go their own ways, and yet had left evidence of himself (Acts 14:16-17).
+对别的民族，保罗在路司得城说，神从前任凭他们走自己的路，却也为自己留下了证据（徒 14:16-17）。他在雅典又说，世人蒙昧无知的时候，神并不监察，如今却吩咐各处的人都要悔改（徒 17:30）。神会怎样审判早已去世的人，他没有说明。<br>
+Of the other nations Paul said, in the town of Lystra, that God had let them go their own ways, and yet had left evidence of himself (Acts 14:16-17). In Athens he also said that God overlooked the times of ignorance, and now commands people everywhere to repent (Acts 17:30). How God will judge those who died long before, he did not explain.
 
 ## 还不知道的 | What we do not know
 

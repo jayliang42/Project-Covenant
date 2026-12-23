@@ -66,8 +66,8 @@ sources:
 基督徒常常把下面几个人当作信心的榜样，他们的故事却让人吃惊。<br>
 Christians often hold up the following people as examples of faith, and yet their stories come as a surprise.
 
-亚伯拉罕怕别人杀他，就叫妻子只说是他的妹子。她因此被带进埃及王的宫里（创 12:11-15）。后来他又做了一次这样的事（创 20:2）。<br>
-Abraham was afraid of being killed, so he told his wife to say only that she was his sister. Because of this she was taken into the house of the king of Egypt (Genesis 12:11-15). Later he did the same kind of thing again (Genesis 20:2).
+亚伯拉罕怕别人杀他，就叫妻子只说是他的妹子。她因此被带进埃及王的宫里（创 12:11-15）。<br>
+Abraham was afraid of being killed, so he told his wife to say only that she was his sister. Because of this she was taken into the house of the king of Egypt (Genesis 12:11-15).
 
 彼得说，他愿意和耶稣一同死。当天夜里，他三次说不认识耶稣（路 22:33-34、54-61）。<br>
 Peter said that he was ready to die with Jesus. That same night he said three times that he did not know him (Luke 22:33-34, 54-61).
@@ -77,19 +77,22 @@ Peter said that he was ready to die with Jesus. That same night he said three ti
 下面第二段提到一个孩子的死，你可以跳过那一段。<br>
 The second paragraph below mentions the death of a child, and you may skip that paragraph.
 
-大卫看见乌利亚的妻子拔示巴，就差人把她接来，和她同房。经文没有说她愿不愿意。她怀了孕，大卫就写信叫元帅设法使乌利亚死在战场上（撒下 11:2-17）。经文说，大卫所做的，神“甚不喜悦”（撒下 11:27）。<br>
-David saw Bathsheba, the wife of Uriah. He sent for her and slept with her. The text does not say whether she was willing. When she was pregnant, David wrote to his commander to see to it that Uriah died in battle (2 Samuel 11:2-17). The text says that what David had done “displeased Yahweh” (2 Samuel 11:27).
+大卫看见乌利亚的妻子拔示巴，就差人把她接来，和她同房。经文没有说她愿不愿意。差人去接的是王，后来先知只责备大卫，没有责备她（撒下 12:1-9）。她怀了孕，大卫就写信叫元帅设法使乌利亚死在战场上（撒下 11:2-17）。经文说，大卫所做的，神“甚不喜悦”（撒下 11:27）。<br>
+David saw Bathsheba, the wife of Uriah. He sent for her and slept with her. The text does not say whether she was willing. It was the king who sent for her, and later the prophet blamed David and did not blame her (2 Samuel 12:1-9). When she was pregnant, David wrote to his commander to see to it that Uriah died in battle (2 Samuel 11:2-17). The text says that what David had done “displeased Yahweh” (2 Samuel 11:27).
 
-经文又说，神击打他们的孩子，孩子病死了（撒下 12:14-18）。孩子没有做错什么，这很难读。谁也不能拿它来说明，别的孩子为什么离开。<br>
-The text also says that God struck their child, and the child fell ill and died (2 Samuel 12:14-18). The child had done nothing wrong, and this is hard to read. Nobody can use it to explain why other children die.
+经文又说，因为大卫做的事，神击打他们的孩子，孩子病死了（撒下 12:14-18）。孩子没有做错什么，这很难读。它讲的是大卫一家，谁也不能拿它来说明，别的孩子为什么离开。如果你失去过孩子，请不要由此以为，那是因为你做错了什么。<br>
+The text also says that because of what David had done God struck their child, and the child fell ill and died (2 Samuel 12:14-18). The child had done nothing wrong, and this is hard to read. It speaks of David's family, and nobody can use it to explain why other children die. If you have lost a child, please do not conclude from it that this happened because of something you did.
 
 ## 没有加上评语 | No comment added
 
-有些事，经文只是记下来。士师耶弗他许了一个愿，得胜以后就照着愿对待自己的女儿（士 11:30-39）。有人认为他把女儿献为燔祭，有人认为女儿终身不嫁。经文没有说他做得对不对。《希伯来书》后来称赞有信心的人，提到耶弗他，没有提他的女儿（来 11:32）。<br>
-Some things the text simply records. Jephthah, a leader of Israel, made a vow, and after his victory he did to his daughter what he had vowed (Judges 11:30-39). Some think that he offered her as a burnt offering, and others that she never married. The text does not say whether he did right. Later Hebrews praises people of faith and names Jephthah, and does not mention his daughter (Hebrews 11:32).
+有些事，经文只是记下来，没有说对不对。下面一段提到一个女儿可能被父亲献为祭，你可以跳过那一段。<br>
+Some things the text simply records, and does not say whether they were right. The next paragraph tells of a daughter who may have been sacrificed by her father, and you may skip that paragraph.
 
-许多基督徒说，记下来不等于赞成。批评的人说，既然称赞他，也应当提到她。<br>
-Many Christians say that to record something is not to approve it. Critics say that whoever praises him should mention her as well.
+以色列的首领耶弗他向神许愿说，他得胜回家时，谁先出门迎接他，谁就归给神：“我也必将他献上为燔祭”（士 11:31）。出来的是他的独生女儿，他就照着愿对待她（士 11:34-39）。有人认为他真的献了她，有人认为女儿是终身不嫁。<br>
+Jephthah, a leader of Israel, vowed that whatever first came out of his house to meet him, when he came home victorious, would belong to God: “I will offer it up for a burnt offering” (Judges 11:31). His only daughter came out, and he did to her what he had vowed (Judges 11:34-39). Some think that he did offer her, and others that she never married.
+
+许多基督徒说，记下来不等于赞成。可是《希伯来书》称赞有信心的人，提到这位父亲耶弗他，没有提他的女儿（来 11:32）。批评的人说，也应当提到她。<br>
+Many Christians say that to record something is not to approve it. Yet when Hebrews praises people of faith, it names this father, Jephthah, and does not mention his daughter (Hebrews 11:32). Critics say that she should be mentioned as well.
 
 ## 为什么写下来 | Why was it written down?
 

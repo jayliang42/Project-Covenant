@@ -66,7 +66,7 @@ sources:
   - label: { zh: "路易斯怎样读错了咒诅诗（瓦克斯，福音联盟，2023）", en: "Trevin Wax, What C. S. Lewis Got Wrong About the Cursing Psalms (The Gospel Coalition, 2023)" }
     url: "https://www.thegospelcoalition.org/blogs/trevin-wax/cs-lewis-cursing-psalms/"
     kind: primary
-    supports: { zh: "路易斯认为这种恨不可赞成；瓦克斯说，耶稣和使徒引用这些诗，并不难为情，今天仍要这样祷告，自己不动手报复，也盼望恶人悔改", en: "Lewis held that this hatred cannot be approved; Wax replies that Jesus and the apostles quote these psalms without embarrassment, and that we should still pray them, without taking vengeance ourselves and in the hope that evildoers repent" }
+    supports: { zh: "路易斯认为这种恨不可赞成；瓦克斯说，耶稣和使徒引用这些诗，并不难为情，今天仍要这样祷告，求神施行公义，自己不动手报复，也盼望恶人悔改", en: "Lewis held that this hatred cannot be approved; Wax replies that Jesus and the apostles quote these psalms without embarrassment, and that we should still pray them and ask God to do justice, without taking vengeance ourselves and in the hope that evildoers repent" }
 ---
 
 ## 有人说了出来 | Someone said it aloud
@@ -85,24 +85,24 @@ The second paragraph below mentions the killing of infants, and you may skip tha
 巴比伦人毁了耶路撒冷，把许多人掳走。《诗篇》137 篇说，他们坐在河边哭，掳掠他们的人还要他们唱歌取乐（诗 137:1-3）。<br>
 The Babylonians destroyed Jerusalem and carried many people off. Psalm 137 says that they sat by the rivers and wept, and their captors demanded cheerful songs (Psalm 137:1-3).
 
-诗的结尾对巴比伦说：“拿你的婴孩摔在磐石上的，那人便为有福”（诗 137:9）。前一句说，要照巴比伦待他们的样子报复（诗 137:8）。古代的奥古斯丁说，婴孩指刚生出来的恶念。可是这首诗讲的是一场真的战争。这一课不替这句话辩解。谁也不可以伤害孩子。<br>
-At its end the psalm says to Babylon, “Happy shall he be, who takes and dashes your little ones against the rock” (Psalm 137:9). The line before it speaks of paying Babylon back for what it did to them (Psalm 137:8). Augustine, long ago, said that the little ones are evil desires just born. But this psalm speaks of a real war. This lesson does not excuse the line. Nobody may harm a child.
+诗的结尾对巴比伦说：“拿你的婴孩摔在磐石上的，那人便为有福”（诗 137:9）。前一句说，要照巴比伦待他们的样子报复（诗 137:8）。古代的奥古斯丁说，婴孩指刚生出来的恶念。可是这首诗讲的是一场真的战争。在《以赛亚书》里，神也借先知说，巴比伦的婴孩必被摔碎（赛 13:16）。这一课不替这些话辩解。谁也不可以伤害孩子。<br>
+At its end the psalm says to Babylon, “Happy shall he be, who takes and dashes your little ones against the rock” (Psalm 137:9). The line before it speaks of paying Babylon back for what it did to them (Psalm 137:8). Augustine, long ago, said that the little ones are evil desires just born. But this psalm speaks of a real war. In Isaiah God too says, through the prophet, that the infants of Babylon will be dashed in pieces (Isaiah 13:16). This lesson does not excuse these words. Nobody may harm a child.
 
 ## 基督徒怎样读 | How Christians read them
 
 作家路易斯说，这些诗里的恨不可以赞成。但是它们提醒人，世上有恶，神恨恶它。<br>
 The writer C. S. Lewis said that the hatred in these psalms cannot be approved. But they remind us that there is evil in the world, and that God hates it.
 
-作者瓦克斯不同意。他说，耶稣和使徒引用过这类诗，并不难为情，所以今天仍然可以这样祷告：求神拦住恶人，自己不去报复，也盼望恶人悔改。有人会问：《诗篇》109 篇没有求神使那人悔改，这还是原来的意思吗？<br>
-Trevin Wax, an American writer, disagrees. He says that Jesus and the apostles quoted psalms of this kind without embarrassment. So people can still pray like this today: ask God to stop evildoers, take no revenge themselves, and hope that the evildoers repent. One may ask: Psalm 109 does not pray for the man to repent, so is this still what it meant?
+美国作者瓦克斯不同意。他说，耶稣和使徒引用过这类诗，并不难为情，所以今天仍然应当这样祷告：求神施行公义，拦住恶人；自己不去报复，也盼望恶人悔改。有人会问：《诗篇》109 篇没有求神使那人悔改，这还是原来的意思吗？<br>
+Trevin Wax, an American writer, disagrees. He says that Jesus and the apostles quoted psalms of this kind without embarrassment. So people should still pray like this today: ask God to do justice and to stop evildoers, take no revenge themselves, and hope that the evildoers repent. One may ask: Psalm 109 does not pray for the man to repent, so is this still what it meant?
 
 ## 新约里的两种话 | Two kinds of words in the New Testament
 
 耶稣说：“要爱你们的仇敌，为那逼迫你们的祷告”（太 5:44）。保罗说，要祝福，不可咒诅（罗 12:14）。<br>
 Jesus said, “love your enemies”, and told his followers to pray for those who persecute them (Matthew 5:44). Paul said to bless and not to curse (Romans 12:14).
 
-《启示录》里，为信仰被杀的人却大声问神，要等到几时才给他们伸冤（启 6:9-10）。两种话都在新约里。<br>
-Yet in Revelation people who were killed for their faith cry out to God and ask how long it will be until he avenges them (Revelation 6:9-10). Both stand in the New Testament.
+《启示录》里，为信仰被杀的人却大声问神，要等到几时才给他们伸冤（启 6:9-10）。<br>
+Yet in Revelation people who were killed for their faith cry out to God and ask how long it will be until he avenges them (Revelation 6:9-10).
 
 ## 如果你正在恨 | If you feel hatred now
 
@@ -112,5 +112,8 @@ You can tell God about your hatred just as it is. Saying it to God and taking re
 爱仇敌，不等于回到伤害你的人身边。你可以报警。饶恕不饶恕，什么时候饶恕，由你自己决定。<br>
 Loving an enemy does not mean going back to the person who hurt you. You can go to the police. Whether you forgive, and when, is for you to decide.
 
-如果现在有人伤害你，这不是你的错。情况紧急，请马上报警。离开他的时候可能更危险，所以不紧急的话，先和救助机构悄悄商量怎样离开。如果你很想伤害他或者自己，请先和他分开，马上告诉信任的人，或者联系当地的紧急服务或危机热线。<br>
-If someone is hurting you now, it is not your fault. In an emergency, call the police at once. The time of leaving him can be more dangerous, so if it is not an emergency, first plan quietly with an aid organization how to leave. If you feel a strong urge to harm that person or yourself, first get away from him. Tell someone you trust right away, or contact local emergency services or a crisis line.
+如果现在有人伤害你，这不是你的错。情况紧急，请马上报警。离开他的时候可能更危险，所以不紧急的话，先和救助机构悄悄商量怎样离开。<br>
+If someone is hurting you now, it is not your fault. In an emergency, call the police at once. The time of leaving him can be more dangerous, so if it is not an emergency, first plan quietly with an aid organization how to leave.
+
+如果你很想伤害别人，先不要靠近他，离开能伤人的东西，也告诉一个信任的人。如果你想伤害自己，不要一个人待着，找一个信任的人陪你，离开能伤害自己的东西。这两种情况，都请马上联系当地的紧急服务或危机热线。<br>
+If you feel a strong urge to harm someone, keep your distance from that person and from anything you could use to hurt him, and tell someone you trust. If you think of harming yourself, do not stay alone. Ask someone you trust to be with you, and move away from anything you could use to hurt yourself. In both cases contact local emergency services or a crisis line right away.
