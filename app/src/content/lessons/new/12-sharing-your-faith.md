@@ -50,7 +50,7 @@ check:
       - { zh: "她可以先不说，耶稣也叫门徒躲开逼迫", en: "She may wait, since Jesus also told his disciples to flee persecution" }
       - { zh: "她应该停止信耶稣，免得家里天天吵架", en: "She should stop believing in Jesus, so that there is peace at home" }
     answer: 1
-    explain: { zh: "耶稣叫门徒灵巧像蛇，受逼迫就逃到别的城去（太 10:16，23）。彼得说为义受苦的人有福（彼前 3:14），没有叫人去找苦受。小雪可以找一个可靠、不会传话的人，商量怎样保护自己。", en: "Jesus told his disciples to be wise as serpents, and to flee to another town when they were persecuted (Matthew 10:16, 23). Peter calls those who suffer for what is right blessed (1 Peter 3:14), and he does not tell anyone to look for suffering. Xue can look for a reliable person who will not pass things on, and plan with that person how to stay safe." }
+    explain: { zh: "耶稣叫门徒灵巧像蛇，驯良像鸽子，受逼迫就逃到别的城去（太 10:16，23）。彼得说为义受苦的人有福（彼前 3:14），没有叫人去找苦受。小雪可以找一个可靠、不会传话的人，或者帮助受害者的机构，商量怎样保护自己。", en: "Jesus told his disciples to be wise as serpents and harmless as doves, and to flee to another town when they were persecuted (Matthew 10:16, 23). Peter calls those who suffer for what is right blessed (1 Peter 3:14), and he does not tell anyone to look for suffering. Xue can look for a reliable person who will not pass things on, or an organization that helps victims, and plan with them how to stay safe." }
 further:
   - label: { zh: "盐、光与山上之城（双语讲道研读笔记）", en: "Salt, Light, and a City on a Hill (Bilingual Study)" }
     path: Bilingual_Notes/2026-03-29_Sunday_Salt_Light_and_City_on_a_Hill.md
@@ -86,16 +86,19 @@ If he does not want to talk about it, change the subject. Take special care with
 
 ## 说出来有危险的时候 | When it is dangerous to speak
 
-在有些家庭和地方，说出来会挨打、丢工作，或者被抓。你可以先不说。以斯帖听末底改的话，没有告诉人自己是哪一族（斯 2:10）。耶稣叫门徒灵巧像蛇，受逼迫就逃（太 10:16，23）。<br>
-In some families and places, people who speak are beaten, lose their work, or are arrested. You may say nothing for now. Esther followed Mordecai's advice and did not tell people which nation she came from (Esther 2:10). Jesus told his disciples to be wise as serpents, and to flee when they were persecuted (Matthew 10:16, 23).
+在有些家庭和地方，说出来会挨打、丢工作，或者被抓。你可以先不说。以斯帖听末底改的话，没有告诉人自己是哪一族（斯 2:10）。耶稣叫门徒灵巧像蛇，驯良像鸽子，受逼迫就逃（太 10:16，23）。<br>
+In some families and places, people who speak are beaten, lose their work, or are arrested. You may say nothing for now. Esther followed Mordecai's advice and did not tell people which nation she came from (Esther 2:10). Jesus told his disciples to be wise as serpents and harmless as doves, and to flee when they were persecuted (Matthew 10:16, 23).
 
-他也警告人不要在人面前不认他（太 10:33）。没有开口，还不是不认他。有人逼问你的时候该怎么办，可以先和可靠的信徒谈。<br>
-He also warned people not to deny him before others (Matthew 10:33). To keep silent is not yet to deny him. You can talk beforehand with a reliable believer about what to do if someone presses you with questions.
+他也警告人不要在人面前不认他（太 10:33）。这一节没有说，暂时不开口就是不认他。有人逼问你的时候该怎么办，可以先和可靠的信徒谈。<br>
+He also warned people not to deny him before others (Matthew 10:33). This verse does not say that keeping silent for a time is the same as denying him. You can talk beforehand with a reliable believer about what to do if someone presses you with questions.
+
+有人打你或者威胁你，先到安全的地方，再找信得过的人，或者帮助受害者的机构。如果报警不会给你带来危险，就报警。<br>
+If someone beats or threatens you, first get to a safe place, then turn to someone you trust or to an organization that helps victims. Call the police if doing so does not put you in danger.
 
 ## 害怕过，或者说错了 | If you were afraid, or said it badly
 
-彼得因为害怕，三次说不认识耶稣，后来痛哭（路 22:61-62）。耶稣复活以后去见他，又把羊托付给他（约 21:15-17）。<br>
-Peter was afraid. Three times he said that he did not know Jesus, and afterwards he wept bitterly (Luke 22:61-62). After Jesus rose, he met Peter and gave his sheep into Peter's care again (John 21:15-17).
+彼得因为害怕，三次说不认识耶稣，后来痛哭（路 22:61-62）。耶稣复活以后去见他，把自己的羊托付给他（约 21:15-17）。<br>
+Peter was afraid. Three times he said that he did not know Jesus, and afterwards he wept bitterly (Luke 22:61-62). After Jesus rose, he met Peter and gave his sheep into Peter's care (John 21:15-17).
 
 保罗说：“我栽种了，亚波罗浇灌了，惟有神叫他生长”（林前 3:6）。朋友信不信，不由你决定，也不用数有几个人因为你信了。你可以为他祷告，继续作他的朋友。<br>
 Paul says, “I planted. Apollos watered. But God gave the increase” (1 Corinthians 3:6). You do not decide whether your friend believes, and there is no need to count how many people have believed through you. You can pray for him and go on being his friend.

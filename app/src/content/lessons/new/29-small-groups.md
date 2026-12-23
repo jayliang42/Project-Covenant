@@ -69,8 +69,8 @@ sources:
 
 ## 为什么几个人在一起 | Why a few people meet
 
-最早的信徒在圣殿里聚会，也在家里一起吃饭（徒 2:46）。保罗也问候一个在别人家里聚会的教会（罗 16:5）。<br>
-The first believers met in the temple, and they also ate together in their homes (Acts 2:46). Paul also sends greetings to a church that met in a home (Romans 16:5).
+最早的信徒在圣殿里聚会，也在家里一起吃饭（徒 2:46）。<br>
+The first believers met in the temple, and they also ate together in their homes (Acts 2:46).
 
 传道书说，两个人在一起，一个跌倒了，另一个可以扶他起来（传 4:9-10）。人少的时候，谁没有来，谁心里难过，比较容易看出来。<br>
 Ecclesiastes says that when two are together and one falls, the other can lift him up (Ecclesiastes 4:9-10). When there are only a few, it is easier to notice who is missing and who is sad.
@@ -96,13 +96,16 @@ James tells believers to confess their sins to one another and to pray for one a
 别人在小组里讲的事，不要传出去，也不要当作代祷消息告诉别人。<br>
 Do not pass on what people say in the group, and do not share it with others as a prayer request.
 
-有人正在受伤害，或者想结束自己的生命，就要找能保护他的人。危险就在眼前，联系当地的紧急服务。在报警会带来危险的地方，先找信得过的人，或者帮助受害者的机构。想结束生命的人，不要让他一个人待着。不要惊动那个可能伤害人的人。<br>
-If someone is being harmed, or is thinking of ending his life, find people who can protect him. If the danger is immediate, contact the local emergency services. Where calling the police brings danger, first turn to someone you trust, or to an organization that helps victims. Do not leave someone alone who is thinking of ending his life. Do not alert the person who may be doing the harm.
+有人正在受伤害，或者想结束自己的生命，就要找能保护他的人。受伤害的是成年人，又没有眼前的危险，先问他想怎样做，再一起找人。受伤害的是孩子，就告诉保护孩子的机构。告诉别人以前，尽量先让受伤害的人知道。<br>
+If someone is being harmed, or is thinking of ending his life, find people who can protect him. If an adult is being harmed and there is no immediate danger, first ask what he or she wants to do, and then look for help together. If a child is being harmed, tell an organization that protects children. Where you can, let the person who is being harmed know before you tell anyone else.
+
+危险就在眼前，联系当地的紧急服务。在报警会带来危险的地方，先找信得过的人，或者帮助受害者的机构。想结束生命的人，不要让他一个人待着。不要惊动那个可能伤害人的人。<br>
+If the danger is immediate, contact the local emergency services. Where calling the police brings danger, first turn to someone you trust, or to an organization that helps victims. Do not leave someone alone who is thinking of ending his life. Do not alert the person who may be doing the harm.
 
 ## 小组被用来控制人 | When a group is used to control people
 
 带领的人问你下次来不来，这很平常。可是，如果他要你说出所有的罪，查你的手机，逼你给钱，替你决定工作和婚姻，不许你告诉外人，或者说你离开就会受神惩罚，这就是控制。<br>
 It is normal for a leader to ask whether you are coming next time. But a leader is controlling people if he demands to hear all your sins, checks your phone, presses you for money, or decides about your work and marriage for you. It is also control if he forbids you to tell outsiders, or says that God will punish you if you leave.
 
-你可以不再去，不用等他准许。告诉组外可靠的人，留着他发来的信息。如果离开会有危险，先悄悄安排，再走。“怎样分辨异端和有害的团体”“在教会里受了伤怎么办？”两课讲得更多。<br>
-You may stop going without waiting for his permission. Tell someone reliable outside the group, and keep the messages he has sent. If leaving is dangerous, plan it quietly before you go. The lessons “How to recognise false teaching and harmful groups” and “What if you have been hurt in church?” say more.
+你可以不再去，不用等他准许。告诉组外可靠的人，把他发来的信息留一份在他看不到的地方。如果他查你的手机，就当面说，或者用别人的电话。如果离开会有危险，先悄悄安排，再走。“怎样分辨异端和有害的团体”“在教会里受了伤怎么办？”两课讲得更多。<br>
+You may stop going without waiting for his permission. Tell someone reliable outside the group, and keep a copy of his messages where he cannot see it. If he checks your phone, speak in person or use someone else's phone. If leaving is dangerous, plan it quietly before you go. The lessons “How to recognise false teaching and harmful groups” and “What if you have been hurt in church?” say more.

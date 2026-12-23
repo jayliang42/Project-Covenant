@@ -59,7 +59,7 @@ sources:
   - label: { zh: "美国正教会：乐器", en: "Orthodox Church in America: Musical Instruments" }
     url: "https://www.oca.org/questions/parishlife/musical-instruments"
     kind: primary
-    supports: { zh: "正教会的传统是在教堂里不用乐器；美国有些正教堂用管风琴", en: "The tradition of the Orthodox Church is to have no musical instruments in church; some Orthodox parishes in the US have organs" }
+    supports: { zh: "正教会的传统是在教堂里不用乐器；美国有些正教堂用管风琴，是近来才有的做法", en: "The tradition of the Orthodox Church is to have no musical instruments in church; the organs in some Orthodox parishes in the US are a recent innovation" }
   - label: { zh: "北美改革宗长老会：信念", en: "Reformed Presbyterian Church of North America: Convictions" }
     url: "https://reformedpresbyterian.org/convictions"
     kind: primary
@@ -67,7 +67,7 @@ sources:
   - label: { zh: "神召会历史资料中心：《赞美之歌》", en: "Flower Pentecostal Heritage Center: Melodies of Praise" }
     url: "https://ifphc.wordpress.com/2017/02/02/melodies-of-praise-60th-anniversary-of-a-favorite-assemblies-of-god-songbook/"
     kind: primary
-    supports: { zh: "多数五旬节派信徒接受在敬拜中用乐器；神召会 1957 年的诗歌本有乐器配谱", en: "Most Pentecostals embraced instruments in worship; the 1957 Assemblies of God songbook had arrangements for instruments" }
+    supports: { zh: "美国神召会 1957 年的诗歌本有乐器配谱", en: "The 1957 songbook of the Assemblies of God in the United States had arrangements for instruments" }
 ---
 
 ## 圣经里的人唱歌 | People in the Bible sing
@@ -95,12 +95,12 @@ A proverb says that singing songs to someone with a heavy heart is like taking a
 
 - 天主教的罗马礼仪看重额我略圣歌和管风琴，也给各民族的音乐留位置。<br>
   The Roman liturgy of the Catholic Church values Gregorian chant and the pipe organ, and also has a place for the music of different peoples.
-- 正教会的传统是只用人声；美国有些正教堂也用管风琴。<br>
-  The tradition of the Orthodox Church is to use voices alone, though some Orthodox parishes in the United States have an organ.
+- 美国正教会说，正教会的传统是在教堂里只用人声；美国有些正教堂用管风琴，是近来才有的做法。<br>
+  The Orthodox Church in America says that the Orthodox tradition is to use voices alone in church, and that the organs in some parishes in the United States are a recent development.
 - 有的改革宗教会只唱诗篇，不用乐器。<br>
   Some Reformed churches sing only the Psalms, without instruments.
-- 多数五旬节派信徒接受在聚会里用乐器。<br>
-  Most Pentecostals accept the use of instruments in their services.
+- 美国的神召会（五旬节派）1957 年的诗歌本，配有乐器的乐谱。<br>
+  The songbook of the Assemblies of God in the United States (Pentecostal) from 1957 had arrangements for instruments.
 
 别的教会各有自己的做法。诗篇 150 篇提到角、琴、鼓和箫。这些教会对它怎样用在今天的聚会里，看法不同。<br>
 Other churches have their own ways. Psalm 150 names trumpets, harps, tambourines, and flutes. These churches differ on how it applies to their services today.

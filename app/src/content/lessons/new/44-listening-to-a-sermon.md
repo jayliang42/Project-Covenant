@@ -104,8 +104,8 @@ So you can open the Bible at home and look at the verses before and after. If yo
 
 ## 听了害怕的时候 | When a sermon frightens you
 
-圣经有的话使人看见自己做错了，也叫人回到神那里去。可是如果有人在台上说，你生病是因为信心小，叫你停药，或者说不捐钱就会遭灾，你不用照着做。先问医生，或者另一位你信任的信徒。<br>
-Some words of the Bible show us that we have done wrong, and call us back to God. But if someone in the pulpit says that you are ill because your faith is small, tells you to stop your medicine, or says that disaster will come if you do not give money, you do not have to do it. Ask your doctor, or another believer whom you trust.
+圣经有的话使人看见自己做错了，也叫人回到神那里去。可是如果有人在台上说，你生病是因为信心小，叫你停药，或者说不捐钱就会遭灾，你不用照着做。药照常吃，想改就先问医生。别的事，可以问另一位你信任的信徒。<br>
+Some words of the Bible show us that we have done wrong, and call us back to God. But if someone in the pulpit says that you are ill because your faith is small, tells you to stop your medicine, or says that disaster will come if you do not give money, you do not have to do it. Go on taking your medicine, and ask your doctor before you change anything. About the other things you can ask another believer whom you trust.
 
 一直害怕，停不下来，也可以请人帮助。“怎样分辨异端和有害的团体”一课讲到更多的信号。<br>
 If the fear does not stop, it is right to ask for help. The lesson “How to recognise false teaching and harmful groups” names more signs.

@@ -43,7 +43,7 @@ check:
       - { zh: "说饭后有人讲耶稣，问他愿不愿意来", en: "Say there is a talk about Jesus, and ask if he would like to come" }
     answer: 2
     explain: { zh: "同事知道有什么，才能自己决定来不来。如果他到了才发现有人讲道，可能觉得受骗，以后也不容易再相信小范。", en: "The colleague can decide only if he knows what will happen. If he finds out on arrival that there is a talk, he may feel tricked and find it harder to trust Fan again." }
-  - q: { zh: "娜娜的家人不许她接触基督徒。她请小孙带她去一个在家里聚会的小组。小孙先做什么比较好？", en: "Nana's family forbids her any contact with Christians. She asks Sun to take her to a group that meets in a home. What would be good for Sun to do first?" }
+  - q: { zh: "娜娜二十六岁，和家人同住，家人不许她接触基督徒。她请小孙带她去一个在家里聚会的小组。小孙先做什么比较好？", en: "Nana is twenty-six and lives with her family, who forbid her any contact with Christians. She asks Sun to take her to a group that meets in a home. What would be good for Sun to do first?" }
     section: 5
     options:
       - { zh: "问过小组，也和娜娜想想她安不安全", en: "Ask the group, and think with Nana about her safety" }
