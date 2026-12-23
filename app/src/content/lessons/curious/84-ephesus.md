@@ -68,16 +68,16 @@ sources:
 以弗所在今天的土耳其。城里有女神亚底米的大庙，列为古代世界七大奇迹之一。<br>
 Ephesus lay in what is now Turkey. It had a great temple of the goddess Artemis, counted among the Seven Wonders of the ancient world.
 
-保罗先在会堂里讲了三个月（徒 19:8）。有些人心里刚硬，不肯相信，当众毁谤这道。保罗就带门徒离开，每天在推喇奴的学房里和人讨论（徒 19:9）。这样过了两年，住在亚细亚那一带的犹太人和希腊人都听见了主的道（徒 19:10）。<br>
-Paul first spoke in the synagogue for three months (Acts 19:8). Some were hardened, would not believe, and spoke evil of the Way in public. Paul left with the disciples and reasoned with people every day in the school of Tyrannus (Acts 19:9). This went on for two years, and both Jews and Greeks in the region called Asia heard the word of the Lord (Acts 19:10).
+保罗先在会堂里讲了三个月（徒 19:8）。有些人心里刚硬，不肯相信，当众毁谤保罗所传的道。保罗就带门徒离开，每天在推喇奴的学房里和人讨论（徒 19:9）。这样过了两年，住在亚细亚那一带的犹太人和希腊人都听见了主的道（徒 19:10）。<br>
+Paul first spoke in the synagogue for three months (Acts 19:8). Some were hardened, would not believe, and spoke evil in public of the Way, the faith that Paul taught. Paul left with the disciples and reasoned with people every day in the school of Tyrannus (Acts 19:9). This went on for two years, and both Jews and Greeks in the region called Asia heard the word of the Lord (Acts 19:10).
 
 ## 借用耶稣的名 | Using Jesus' name
 
 有几个犹太人到各处念咒赶鬼，他们是士基瓦的儿子。他们擅自用耶稣的名赶鬼（徒 19:13-14）。恶鬼回答：“耶稣我认识，保罗我也知道。你们却是谁呢？”（徒 19:15）。被鬼附的人打伤了他们，他们就逃走了（徒 19:16）。城里的人都惧怕，尊主耶稣的名为大（徒 19:17）。<br>
 Some Jews went from place to place driving out spirits; they were sons of a man named Sceva. They took it on themselves to use Jesus' name (Acts 19:13-14). The evil spirit answered, “Jesus I know, and Paul I know, but who are you?” (Acts 19:15). The man with the spirit wounded them, and they fled (Acts 19:16). The people of the city were afraid, and the name of the Lord Jesus was honored (Acts 19:17).
 
-今天有人生病，或者心里很困扰，请不要当作“被鬼附”，先陪他去看医生。<br>
-Today, when someone is ill or in great distress of mind, please do not treat it as possession by a spirit. Go with them to a doctor first.
+今天有人生病，或者心里很困扰，请不要当作“被鬼附”，先陪他去看医生。如果是你自己听见声音或很困扰，请告诉信任的人，也去看医生。<br>
+Today, when someone is ill or in great distress of mind, please do not treat it as possession by a spirit. Go with them to a doctor first. If you yourself hear voices or are in distress, tell someone you trust and see a doctor.
 
 ## 烧掉自己的书 | They burned their own books
 
@@ -89,8 +89,8 @@ The books they burned were their own. The text does not tell anyone to destroy o
 
 ## 戏园里的喊声 | Shouting in the theater
 
-银匠底米丢对同行说，保罗讲人手所做的不是神，他们的生意和亚底米的庙都有危险（徒 19:26-27）。众人听了大怒，拿住保罗的两个同伴，拥进戏园（徒 19:28-29）。大半的人不知道为什么聚集（徒 19:32）。<br>
-The silversmith Demetrius told the craftsmen that Paul said gods made by hands are no gods, and that their trade and the temple of Artemis were in danger (Acts 19:26-27). The people were furious. They seized two of Paul's companions and rushed into the theater (Acts 19:28-29). Most of them did not know why they had come together (Acts 19:32).
+银匠底米丢对同行说，保罗讲人手所做的不是神（徒 19:26）。他说，他们的生意和亚底米的庙都有危险（徒 19:27）。众人听了大怒，拿住保罗的两个同伴，拥进戏园（徒 19:28-29）。大半的人不知道为什么聚集（徒 19:32）。<br>
+The silversmith Demetrius told the craftsmen that Paul said gods made by hands are no gods (Acts 19:26). He said that their trade and the temple of Artemis were in danger (Acts 19:27). The people were furious. They seized two of Paul's companions and rushed into the theater (Acts 19:28-29). Most of them did not know why they had come together (Acts 19:32).
 
 有一个犹太人亚历山大想对众人说话。他们认出他是犹太人，就一同喊：“大哉！以弗所人的亚底米啊。”喊了约两小时（徒 19:33-34）。<br>
 A Jew named Alexander wanted to speak to the people. When they saw that he was a Jew, they all shouted together, “Great is Artemis of the Ephesians!” for about two hours (Acts 19:33-34).

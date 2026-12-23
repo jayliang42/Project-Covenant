@@ -68,7 +68,7 @@ Paul explained that the Christ had to suffer and rise from the dead, and that Je
 ## 耶孙家的门口 | At Jason's house
 
 有些不信的犹太人心里嫉妒，就找来市井匪类，聚成一群，在城里闹起来。他们闯进耶孙的家，要找保罗和西拉（徒 17:5）。<br>
-Some of the Jews who did not believe were jealous. They found some wicked men from the marketplace, gathered a crowd, and set the city in an uproar. They attacked Jason's house, looking for Paul and Silas (Acts 17:5).
+Some of the Jews who did not believe were jealous, as many Bibles say. They found some wicked men from the marketplace, gathered a crowd, and set the city in an uproar. They attacked Jason's house, looking for Paul and Silas (Acts 17:5).
 
 他们找不到这两个人，就把耶孙和几个信徒拉到地方官那里，说耶孙收留了“那搅乱天下的”人（徒 17:6-7），又说这些人违背罗马皇帝凯撒的命令（徒 17:7）。<br>
 They did not find the two men, so they dragged Jason and some other believers before the city rulers. They said that Jason had taken in men “who have turned the world upside down” (Acts 17:6-7), and that these men acted against the decrees of Caesar, the Roman emperor (Acts 17:7).

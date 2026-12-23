@@ -30,7 +30,7 @@ check:
   - q: { zh: "在特罗亚，少年人犹推古从三层楼的窗台掉下去，扶起来已经死了。保罗下去抱着他，对众人说了什么（徒 20:10）？", en: "At Troas young Eutychus fell from a third-floor window and was taken up dead. Paul went down and embraced him. What did he say to the people (Acts 20:10)?" }
     section: 1
     options:
-      - { zh: "不应当让他坐在窗台上", en: "He should not have sat in the window" }
+      - { zh: "请大家先回家休息", en: "Everyone should go home and rest" }
       - { zh: "以后聚会不可以到半夜", en: "You must not meet so late again" }
       - { zh: "不要发慌，他还有生命", en: "Do not be troubled; his life is in him" }
     answer: 2

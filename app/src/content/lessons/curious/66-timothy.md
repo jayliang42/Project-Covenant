@@ -69,8 +69,8 @@ sources:
 
 ## 路司得的门徒 | A disciple in Lystra
 
-保罗来到路司得，在那里遇见一个门徒，名叫提摩太。他的母亲是信主的犹太人，父亲是希腊人（徒 16:1）。路司得和以哥念的信徒都称赞他（徒 16:2）。保罗就要带他一同去（徒 16:3）。<br>
-Paul came to Lystra and met a disciple there named Timothy. His mother was a Jewish believer, and his father was Greek (Acts 16:1). The believers in Lystra and Iconium spoke well of him (Acts 16:2). Paul wanted to take Timothy along with him (Acts 16:3).
+使徒保罗到各地传讲耶稣。他来到路司得，在那里遇见一个门徒，名叫提摩太。他的母亲是信主的犹太人，父亲是希腊人（徒 16:1）。路司得和以哥念的信徒都称赞他（徒 16:2）。保罗就要带他一同去（徒 16:3）。<br>
+The apostle Paul went from place to place telling people about Jesus. He came to Lystra and met a disciple there named Timothy. His mother was a Jewish believer, and his father was Greek (Acts 16:1). The believers in Lystra and Iconium spoke well of him (Acts 16:2). Paul wanted to take Timothy along with him (Acts 16:3).
 
 ## 外祖母和母亲 | A grandmother and a mother
 
@@ -104,5 +104,5 @@ In 2 Timothy, Paul is a prisoner (2 Timothy 1:8). He remembers Timothy's tears a
 保罗嘱咐他，把所听见的教训“交托那忠心能教导别人的人”（提后 2:2）。这样，教训就一个接一个传下去。<br>
 Paul tells him to take the teaching he has heard and “commit the same things to faithful men, who will be able to teach others also” (2 Timothy 2:2). In this way the teaching passes from one to the next.
 
-这封信开头写明是保罗写的（提后 1:1）。许多学者认为，信出于跟随保罗的人，里面可能有保罗自己写的片段。<br>
-The letter opens in Paul's name (2 Timothy 1:1). Many scholars think that it comes from followers of Paul and may contain pieces that Paul himself wrote.
+这封信开头写明是保罗写的（提后 1:1）。许多学者认为，信出于跟随保罗的人，里面可能有保罗自己写的片段。也有人认为，整封信是保罗自己写的。<br>
+The letter opens in Paul's name (2 Timothy 1:1). Many scholars think that it comes from followers of Paul and may contain pieces that Paul himself wrote. Others hold that Paul himself wrote the whole letter.

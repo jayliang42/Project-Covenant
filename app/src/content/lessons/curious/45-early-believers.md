@@ -55,11 +55,11 @@ check:
     q: { zh: "这几位早期教会的信徒各做了什么？请配对。", en: "What did each of these believers in the early church do? Match them." }
     section: 5
     pairs:
-      - { left: { zh: "多加", en: "Dorcas" }, right: { zh: "给寡妇做衣裳", en: "Made clothes for widows" } }
+      - { left: { zh: "多加", en: "Dorcas" }, right: { zh: "做里衣外衣，多施赒济", en: "Made clothes and helped people in need" } }
       - { left: { zh: "吕底亚", en: "Lydia" }, right: { zh: "请保罗一行人到家里住", en: "Took Paul and his companions into her home" } }
       - { left: { zh: "百基拉和亚居拉", en: "Priscilla and Aquila" }, right: { zh: "给亚波罗讲解神的道", en: "Explained the way of God to Apollos" } }
       - { left: { zh: "巴拿巴", en: "Barnabas" }, right: { zh: "卖了田地，把钱交给使徒", en: "Sold a field and gave the money to the apostles" } }
-    explain: { zh: "依次见使徒行传 9:39、16:15、18:26 和 4:36-37。他们做的事不同，使徒行传都记了下来。", en: "See Acts 9:39, 16:15, 18:26 and 4:36-37. They did different things, and Acts records them all." }
+    explain: { zh: "依次见使徒行传 9:36-39、16:15、18:26 和 4:36-37。他们做的事不同，使徒行传都记了下来。", en: "See Acts 9:36-39, 16:15, 18:26 and 4:36-37. They did different things, and Acts records them all." }
 ---
 
 ## 约帕的多加 | Dorcas of Joppa
@@ -77,24 +77,24 @@ Lydia came from the city of Thyatira and sold purple cloth in Philippi. The Lord
 
 ## 百基拉和亚居拉 | Priscilla and Aquila
 
-亚居拉是犹太人。皇帝革老丢命犹太人都离开罗马，他和妻子百基拉就来到哥林多（徒 18:1-2）。他们做帐棚，保罗和他们同住，一起做工（徒 18:3）。<br>
-Aquila was a Jew. When the emperor Claudius ordered all Jews to leave Rome, he and his wife Priscilla came to Corinth (Acts 18:1-2). They were tentmakers, and Paul stayed and worked with them (Acts 18:3).
+亚居拉是犹太人。皇帝革老丢命犹太人都离开罗马，亚居拉和妻子百基拉就来到哥林多（徒 18:1-2）。他们做帐棚，保罗和他们同住，一起做工（徒 18:3）。<br>
+Aquila was a Jew. When the emperor Claudius ordered all Jews to leave Rome, Aquila and his wife Priscilla came to Corinth (Acts 18:1-2). They were tentmakers, and Paul stayed and worked with them (Acts 18:3).
 
 后来在以弗所，夫妻二人听见亚波罗讲道，就把他接来，把神的道给他讲解得更详细（徒 18:26）。信徒也在他们家里聚会（林前 16:19）。保罗说，他们为他冒过生命的危险（罗 16:4）。<br>
 Later, in Ephesus, the two of them heard Apollos preach. They took him aside and explained the way of God to him more accurately (Acts 18:26). Believers also met in their house (1 Corinthians 16:19). Paul said that they had risked their lives for him (Romans 16:4).
 
 ## 巴拿巴，劝慰子 | Barnabas, Son of Encouragement
 
-巴拿巴本名约瑟，生在塞浦路斯。使徒叫他巴拿巴，意思是劝慰子（徒 4:36）。他卖了田地，把钱交给使徒（徒 4:37），分给有需要的人（徒 4:35）。<br>
-Barnabas was first called Joseph (Joses in some Bibles), and his family was from Cyprus. The apostles called him Barnabas, which means Son of Encouragement (Acts 4:36). He sold a field and gave the money to the apostles (Acts 4:37), and it went to people in need (Acts 4:35).
+巴拿巴本名约瑟，是塞浦路斯人。使徒叫他巴拿巴，意思是劝慰子（徒 4:36）。他卖了田地，把钱交给使徒（徒 4:37），分给有需要的人（徒 4:35）。<br>
+Barnabas was first called Joseph (Joses in some Bibles), and he was a man of Cyprus. The apostles called him Barnabas, which means Son of Encouragement (Acts 4:36). He sold a field and gave the money to the apostles (Acts 4:37), and it went to people in need (Acts 4:35).
 
-扫罗信主以后来到耶路撒冷，想和门徒来往。门徒都怕他，不信他是门徒（徒 9:26）。<br>
-After Saul came to faith, he went to Jerusalem and tried to join the disciples. They were all afraid of him and did not believe that he was a disciple (Acts 9:26).
+扫罗就是保罗，他从前逼迫信徒。他信主以后来到耶路撒冷，想和门徒来往。门徒都怕他，不信他是门徒（徒 9:26）。<br>
+Saul, also called Paul, had persecuted the believers. After he came to faith, he went to Jerusalem and tried to join the disciples. They were all afraid of him and did not believe that he was a disciple (Acts 9:26).
 
 ## 非比和阿尼西谋 | Phoebe and Onesimus
 
 保罗向罗马的信徒举荐非比。和合本称她为坚革哩教会的“女执事”（罗 16:1），本课用的英文译本译作“仆人”。她帮助过许多人，也帮助过保罗（罗 16:2）。<br>
 Paul commended Phoebe to the believers in Rome. The English version used here calls her “a servant of the assembly that is at Cenchreae” (Romans 16:1), and the Chinese Union Version calls her a “deaconess.” She had helped many people, Paul among them (Romans 16:2).
 
-阿尼西谋是腓利门的奴仆，在保罗坐监的时候信了主（门 10）。保罗请腓利门接纳他，当他是“亲爱的兄弟”，不再当他是奴仆（门 16-17）。<br>
+阿尼西谋是腓利门的奴仆。保罗坐监的时候，带他信了主（门 10）。保罗请腓利门接纳他，当他是“亲爱的兄弟”，不再当他是奴仆（门 16-17）。<br>
 Onesimus was Philemon's slave, and he came to faith through Paul, who was in prison (Philemon 10). Paul asked Philemon to receive him as “a beloved brother” and no longer as a slave (Philemon 16-17).

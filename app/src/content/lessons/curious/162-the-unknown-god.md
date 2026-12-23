@@ -44,7 +44,7 @@ check:
       - { zh: "只有雅典人是神所生的", en: "The Athenians alone are God's offspring" }
       - { zh: "神不像人雕刻的金银石", en: "God is not like carved gold, silver or stone" }
     answer: 2
-    explain: { zh: "保罗说，我们既是神所生的，就不当以为神像人雕刻的金、银、石（徒 17:29）。他用听众认得的话，说出自己和他们不同的看法。", en: "Paul said that since we are God's offspring, we ought not to think that God is like gold, silver or stone carved by people (Acts 17:29). He used words his hearers knew to say where he disagreed with them." }
+    explain: { zh: "保罗说，我们既是神所生的，就不当以为，神好像人雕刻的金、银、石一样（徒 17:29）。他用听众认得的话，说出自己和他们不同的看法。", en: "Paul said that since we are God's offspring, we ought not to think that God is like gold, silver or stone carved by people (Acts 17:29). He used words his hearers knew to say where he disagreed with them." }
   - type: order
     q: { zh: "保罗在雅典的亚略巴古讲话，一步一步讲下去。请按先后排好。", en: "Paul spoke step by step at the Areopagus in Athens. Put the steps in order." }
     section: 4
@@ -54,7 +54,7 @@ check:
       - { zh: "神离我们各人不远", en: "God is not far from each of us" }
       - { zh: "神吩咐各处的人悔改", en: "God commands people everywhere to repent" }
       - { zh: "神叫一个人从死里复活", en: "God raised a man from the dead" }
-    explain: { zh: "见使徒行传 17:23、17:24、17:27、17:30 和 17:31。保罗从听众知道的事开始，最后讲到他们没有听过的事。", en: "See Acts 17:23, 17:24, 17:27, 17:30 and 17:31. Paul began with something his hearers knew and ended with something new to them." }
+    explain: { zh: "见使徒行传 17:23、17:24、17:27、17:30 和 17:31。保罗从听众知道的事开始，最后讲到对他们来说很新的事，就是耶稣从死里复活。", en: "See Acts 17:23, 17:24, 17:27, 17:30 and 17:31. Paul began with something his hearers knew and ended with something new to them: Jesus was raised from the dead." }
 ---
 
 ## 在雅典等人 | Waiting in Athens
@@ -67,8 +67,8 @@ Paul came to Athens first and waited there for Silas and Timothy (Acts 17:15-16)
 有两派哲学家来和保罗讨论，就是伊壁鸠鲁派和斯多亚派。有人说他胡言乱语。有人说他似乎在传外邦的神，因为他传讲耶稣和复活（徒 17:18）。<br>
 Philosophers of two schools, the Epicureans and the Stoics, talked with Paul. Some said that he was babbling. Others said that he seemed to be telling of foreign gods, because he preached Jesus and the resurrection (Acts 17:18).
 
-他们把他带到亚略巴古，说：“你所讲的这新道，我们也可以知道吗？”（徒 17:19）。他们愿意知道这些事是什么意思（徒 17:20）。<br>
-They brought him to the Areopagus and said, “May we know what this new teaching is, which you are speaking about?” (Acts 17:19). They wanted to know what these things meant (Acts 17:20).
+他们把他带到雅典城里的亚略巴古，说：“你所讲的这新道，我们也可以知道吗？”（徒 17:19）。他们愿意知道这些事是什么意思（徒 17:20）。<br>
+They brought him to a place in Athens called the Areopagus and said, “May we know what this new teaching is, which you are speaking about?” (Acts 17:19). They wanted to know what these things meant (Acts 17:20).
 
 ## 从一座坛讲起 | He began with an altar
 
@@ -80,16 +80,16 @@ This God made the world and everything in it, and he does not live in temples ma
 
 ## 他离我们各人不远 | He is not far from each of us
 
-保罗说，神从一个本源造出万族的人（徒 17:26），要人寻求他，“其实他离我们各人不远”（徒 17:27）。保罗又引用他们诗人的话，说人都是神所生的（徒 17:28）。所以，人不应当以为神像雕刻出来的金、银、石（徒 17:29）。<br>
-Paul said that God made all nations from one beginning (Acts 17:26) so that people would seek him, “though he is not far from each one of us” (Acts 17:27). He also quoted some of their poets, who said that people are God's offspring (Acts 17:28). So people should not think that God is like carved gold, silver or stone (Acts 17:29).
+保罗说，神从一个本源造出万族的人（徒 17:26）。神要人寻求他，“其实他离我们各人不远”（徒 17:27）。保罗又引用他们诗人的话，说人都是神所生的（徒 17:28）。所以，人不应当以为，神好像雕刻出来的金、银、石一样（徒 17:29）。<br>
+Paul said that God made all nations from one beginning (Acts 17:26). God wanted people to seek him, “though he is not far from each one of us” (Acts 17:27). He also quoted some of their poets, who said that people are God's offspring (Acts 17:28). So people should not think that God is like carved gold, silver or stone (Acts 17:29).
 
 保罗尊重地对他们说话，也说出他和他们不同的地方。<br>
 Paul spoke to them with respect, and he also said where he disagreed.
 
 ## 三种回答 | Three answers
 
-保罗最后说，神如今吩咐各处的人都要悔改（徒 17:30）。神定了日子，要借着他所设立的人按公义审判天下，又叫这人从死里复活，作为凭据（徒 17:31）。<br>
-At the end Paul said that God now commands people everywhere to repent (Acts 17:30). God has set a day when he will judge the world in righteousness through the man he has appointed, and he raised this man from the dead as assurance (Acts 17:31).
+保罗最后说，神如今吩咐各处的人都要悔改（徒 17:30）。神定了日子，要借着他所设立的人按公义审判天下。神又叫这人从死里复活，作为凭据（徒 17:31）。保罗说的就是耶稣（徒 17:18）。<br>
+At the end Paul said that God now commands people everywhere to repent (Acts 17:30). God has set a day when he will judge the world in righteousness through the man he has appointed. He raised this man from the dead as assurance (Acts 17:31). Paul meant Jesus (Acts 17:18).
 
 听见从死里复活的话，有人讥诮，也有人说：“我们再听你讲这个吧！”（徒 17:32）。保罗就从他们当中出去了（徒 17:33）。有几个人信了，其中有亚略巴古的官丢尼修，还有一个名叫大马哩的妇人（徒 17:34）。<br>
-When they heard of the resurrection of the dead, some mocked, and others said, “We want to hear you again concerning this” (Acts 17:32). Then Paul went out from among them (Acts 17:33). Some believed, among them Dionysius, called the Areopagite, and a woman named Damaris (Acts 17:34).
+When they heard of the resurrection of the dead, some mocked, and others said, “We want to hear you again concerning this” (Acts 17:32). Then Paul went out from among them (Acts 17:33). Some believed, among them Dionysius, an official of the Areopagus, and a woman named Damaris (Acts 17:34).

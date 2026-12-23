@@ -65,8 +65,8 @@ When you are stumped, you might respond like this:
 
 ## 百基拉和亚居拉 | Priscilla and Aquila
 
-亚波罗“最能讲解圣经”，“心里火热，将耶稣的事详细讲论教训人；只是他单晓得约翰的洗礼。”（徒 18:24-25）。百基拉、亚居拉听见了，没有当众纠正他，“就接他来，将神的道给他讲解更加详细。”（徒 18:26）。亚波罗也愿意受教，后来大大帮助了信徒（徒 18:27-28）。带领的人可以学百基拉和亚居拉，私下温和地补充；也可以学亚波罗，被别人指正的时候虚心接受。“亚波罗：有口才、也肯受教的传道人”一课讲了亚波罗的故事。<br>
-Apollos was “mighty in the Scriptures” and, “being fervent in spirit, he spoke and taught accurately the things concerning Jesus, although he knew only the baptism of John” (Acts 18:24-25). When Priscilla and Aquila heard him, they did not correct him in public; “they took him aside, and explained to him the way of God more accurately” (Acts 18:26). Apollos was willing to learn, and later he helped the believers a great deal (Acts 18:27-28). Leaders can learn from Priscilla and Aquila to fill in gaps privately and gently, and from Apollos to receive correction humbly. The lesson on Apollos tells his story.
+亚波罗“最能讲解圣经”，“心里火热，将耶稣的事详细讲论教训人；只是他单晓得约翰的洗礼。”（徒 18:24-25）。百基拉、亚居拉听见了，没有当众纠正他，“就接他来，将神的道给他讲解更加详细。”（徒 18:26）。经文没有写亚波罗怎样回答，只写他后来大大帮助了信徒（徒 18:27-28）。带领的人可以学百基拉和亚居拉，私下温和地补充。自己被别人指正的时候，也可以虚心地听。“亚波罗：有口才的传道人”一课讲了亚波罗的故事。<br>
+Apollos was “mighty in the Scriptures” and, “being fervent in spirit, he spoke and taught accurately the things concerning Jesus, although he knew only the baptism of John” (Acts 18:24-25). When Priscilla and Aquila heard him, they did not correct him in public; “they took him aside, and explained to him the way of God more accurately” (Acts 18:26). The text does not tell how Apollos answered. It tells that he later helped the believers a great deal (Acts 18:27-28). Leaders can learn from Priscilla and Aquila to fill in gaps privately and gently. When someone corrects them, they too can listen humbly. The lesson on Apollos tells his story.
 
 ## 清楚的事和有不同看法的事 | Clear matters and disputed matters
 

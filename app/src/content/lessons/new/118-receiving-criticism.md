@@ -39,7 +39,7 @@ check:
       - { zh: "接他来，将神的道讲解得更详细", en: "Took him aside and explained more accurately" }
       - { zh: "在会堂里当着众人指责他讲错了", en: "Rebuked him in front of everyone for getting it wrong" }
     answer: 1
-    explain: { zh: "百基拉、亚居拉听了亚波罗讲道，就接他来，将神的道给他讲解更加详细（徒 18:26）。他们私下纠正，亚波罗也虚心接受，后来大有帮助。", en: "Priscilla and Aquila heard Apollos, took him aside and explained the way of God more accurately (Acts 18:26). They corrected him privately, he received it, and he became a great help." }
+    explain: { zh: "百基拉、亚居拉听了亚波罗讲道，就接他来，将神的道给他讲解更加详细（徒 18:26）。他们是私下讲给他听的。经文没有写亚波罗怎样回答，只写他后来大大帮助了信徒（徒 18:27-28）。", en: "Priscilla and Aquila heard Apollos, took him aside and explained the way of God more accurately (Acts 18:26). They spoke with him in private. The text does not tell how he answered; it tells that he later helped the believers a great deal (Acts 18:27-28)." }
   - q: { zh: "这一课引用雅各书，说被批评的时候要怎样？", en: "Which words from James does this lesson give for when we are criticized?" }
     options:
       - { zh: "快快地听，慢慢地说，慢慢地动怒", en: "Quick to hear, slow to speak, slow to anger" }
@@ -61,8 +61,8 @@ Proverbs repeatedly praises those who accept advice: “Whoever loves correction
 
 ## 两个肯受教的人 | Two people who listened
 
-先知拿单指出大卫的罪，大卫是王，本来可以不听，他却说：“我得罪耶和华了！”（撒下 12:13）。“你就是那人！”拿单、大卫和诗篇 51 篇”一课讲了这件事。亚波罗是有学问、有口才的传道人，百基拉、亚居拉听见他讲道，“就接他来，将神的道给他讲解更加详细。”（徒 18:26）。亚波罗接受了，后来更有力地帮助了信徒（徒 18:27-28）。注意百基拉和亚居拉是私下接他来讲的，这也是给批评人的人的一个榜样。“亚波罗：有口才、也肯受教的传道人”一课讲了他的故事。<br>
-When the prophet Nathan exposed David's sin, David was king and could have refused to listen; instead he said, “I have sinned against Yahweh” (2 Samuel 12:13). The lesson on Nathan and David tells this story. Apollos was a learned and eloquent preacher. When Priscilla and Aquila heard him, “they took him aside, and explained to him the way of God more accurately” (Acts 18:26). Apollos accepted it and went on to be a great help to the believers (Acts 18:27-28). Notice that Priscilla and Aquila spoke with him in private, an example for those who need to correct others. The lesson on Apollos tells his story.
+先知拿单指出大卫的罪，大卫是王，本来可以不听，他却说：“我得罪耶和华了！”（撒下 12:13）。“‘你就是那人！’拿单、大卫和诗篇 51 篇”一课讲了这件事。亚波罗是有学问、有口才的传道人，百基拉、亚居拉听见他讲道，“就接他来，将神的道给他讲解更加详细。”（徒 18:26）。经文没有写他怎样回答，只写他后来大大帮助了信徒（徒 18:27-28）。注意百基拉和亚居拉是私下接他来讲的，这也是给批评人的人的一个榜样。“亚波罗：有口才的传道人”一课讲了他的故事。<br>
+When the prophet Nathan exposed David's sin, David was king and could have refused to listen; instead he said, “I have sinned against Yahweh” (2 Samuel 12:13). The lesson on Nathan and David tells this story. Apollos was a learned and eloquent preacher. When Priscilla and Aquila heard him, “they took him aside, and explained to him the way of God more accurately” (Acts 18:26). The text does not tell how he answered; it tells that he later helped the believers a great deal (Acts 18:27-28). Notice that Priscilla and Aquila spoke with him in private, an example for those who need to correct others. The lesson on Apollos tells his story.
 
 ## 听的时候可以怎样做 | What to do while listening
 

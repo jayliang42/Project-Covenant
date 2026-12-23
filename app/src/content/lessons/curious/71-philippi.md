@@ -47,7 +47,7 @@ check:
     section: 4
     options:
       - { zh: "洗他们的伤，给他们吃饭", en: "Washed their wounds and fed them" }
-      - { zh: "叫官长当夜就来认错", en: "Made the magistrates come at once" }
+      - { zh: "叫官长当夜就来认错", en: "Made the magistrates come and apologize that night" }
       - { zh: "带他们连夜逃出那座城", en: "Helped them flee the city by night" }
     answer: 0
     explain: { zh: "禁卒洗他们的伤，领他们到自己家里，给他们摆上饭（徒 16:33-34）。先前，他把他们的两脚上了木狗（徒 16:24）。", en: "The jailer washed their wounds, brought them into his house and set food before them (Acts 16:33-34). Earlier he had fastened their feet in the stocks (Acts 16:24)." }
@@ -56,7 +56,7 @@ check:
     section: 5
     items:
       - { zh: "在河边对妇女讲道", en: "They speak to the women by the river" }
-      - { zh: "奉耶稣的名叫鬼离开使女", en: "The spirit leaves the slave girl" }
+      - { zh: "奉耶稣的名叫鬼离开使女", en: "In Jesus' name Paul sends the spirit out of the girl" }
       - { zh: "挨了棍打，被关进监牢", en: "They are beaten and put in prison" }
       - { zh: "地震使监门全开", en: "An earthquake opens the prison doors" }
       - { zh: "官长来请他们离开", en: "The magistrates come and ask them to leave" }
@@ -65,19 +65,22 @@ check:
 
 ## 河边的吕底亚 | Lydia by the river
 
-保罗在夜间看见异象，有一个马其顿人求他过去帮助他们（徒 16:9）。保罗和同伴就坐船去马其顿，来到腓立比（徒 16:10-12）。<br>
-One night Paul saw a vision: a man of Macedonia was begging him to come over and help them (Acts 16:9). Paul and his companions sailed for Macedonia and came to Philippi (Acts 16:10-12).
+保罗在夜间看见异象，有一个马其顿人求他过去帮助他们（徒 16:9）。保罗和西拉等同伴就坐船去马其顿，来到腓立比（徒 16:10-12）。<br>
+One night Paul saw a vision: a man of Macedonia was begging him to come over and help them (Acts 16:9). Paul, Silas and their companions sailed for Macedonia and came to Philippi (Acts 16:10-12).
 
 安息日，他们在城外的河边对聚会的妇女讲道（徒 16:13）。卖紫色布的吕底亚在那里，她素来敬拜神。主开导她的心，她就留心听（徒 16:14）。她和一家都领了洗（徒 16:15）。<br>
 On the Sabbath they spoke to the women who had gathered by the river outside the city (Acts 16:13). Lydia, a seller of purple cloth who worshiped God, was there. The Lord opened her heart, and she listened (Acts 16:14). She and her household were baptized (Acts 16:15).
 
 ## 被利用的使女 | A slave girl used for money
 
-有一个使女被巫鬼所附。她的主人们用她占卜，得了许多钱（徒 16:16）。她一连多日跟着保罗他们喊叫，保罗心中厌烦，就奉耶稣基督的名吩咐那鬼出来，鬼就出来了（徒 16:17-18）。经文没有写她的名字，也没有说她后来怎样。<br>
-There was a slave girl who had a spirit of divination. Her masters used her fortune telling to make much money (Acts 16:16). For many days she followed Paul and his companions, crying out. Paul was greatly annoyed and commanded the spirit in the name of Jesus Christ to come out, and it did (Acts 16:17-18). The text does not give her name or say what became of her.
+有一个使女被巫鬼所附。她的主人们用她占卜，得了许多钱（徒 16:16）。她一连多日跟着保罗他们喊叫。保罗心中厌烦，就奉耶稣基督的名叫那鬼出来，鬼就出来了（徒 16:17-18）。经文没有说她后来怎样。<br>
+There was a slave girl who had a spirit of divination. Her masters used her fortune telling to make much money (Acts 16:16). For many days she followed Paul and his companions, crying out. Paul was greatly annoyed and commanded the spirit in the name of Jesus Christ to come out, and it did (Acts 16:17-18). The text does not say what became of her.
 
-如果有人控制你、伤害你，或者逼你为他赚钱，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或找帮助受害者的机构。如果现在就有危险，请马上打当地的紧急电话。<br>
-If someone controls you, hurts you, or forces you to earn money for them, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or an organization that helps victims. If you are in danger now, call your local emergency number at once.
+今天有人听见别人听不见的声音，或者心里很困扰，请不要当作“被鬼附”。如果是你自己，请告诉信任的人，也去看医生。<br>
+Today, when someone hears voices or is in great distress of mind, please do not treat it as possession by a spirit. If this is you, tell someone you trust and see a doctor.
+
+如果有人控制你、伤害你，或者逼你为他赚钱，这不是你的错。如果能安全离开，请先到安全的地方。如果不能，请先悄悄告诉信任的人，或者联系警察或帮助受害者的机构。现在有危险，就马上打当地的紧急电话。<br>
+If someone controls you, hurts you, or forces you to earn money for them, it is not your fault. If you can leave safely, go to a safe place. If you cannot, quietly tell someone you trust, or contact the police or an organization that helps victims. If you are in danger now, call your local emergency number at once.
 
 ## 没有审问就挨打 | Beaten without a trial
 
@@ -100,8 +103,8 @@ The jailer asked them what he must do to be saved. They said, “Believe in the 
 
 ## 天亮以后 | After daybreak
 
-天亮了，官长叫人释放保罗和西拉（徒 16:35）。保罗说，他们是罗马人，没有定罪就当众挨了打，官长应当自己来领他们出去（徒 16:37）。官长害怕了，就来劝他们，请他们离开那城（徒 16:38-39）。<br>
-At daybreak the magistrates sent word to release Paul and Silas (Acts 16:35). Paul said that they were Romans and had been beaten in public without a trial, so the magistrates should come themselves and lead them out (Acts 16:37). The magistrates were afraid. They came, pleaded with them, and asked them to leave the city (Acts 16:38-39).
+天亮了，官长叫人释放保罗和西拉（徒 16:35）。保罗说，他们有罗马公民的身份，没有定罪就当众挨了打。他要官长自己来领他们出去（徒 16:37）。官长害怕了，就来劝他们，请他们离开那城（徒 16:38-39）。<br>
+At daybreak the magistrates sent word to release Paul and Silas (Acts 16:35). Paul said that they were Roman citizens and had been beaten in public without a trial. He wanted the magistrates to come themselves and lead them out (Acts 16:37). The magistrates were afraid. They came, pleaded with them, and asked them to leave the city (Acts 16:38-39).
 
 二人先到吕底亚家里，见了弟兄们，劝慰他们，然后才走（徒 16:40）。<br>
 The two went first to Lydia's house, saw the believers there and encouraged them, and then left (Acts 16:40).

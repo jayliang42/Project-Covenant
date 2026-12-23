@@ -73,8 +73,8 @@ Every Sabbath Paul reasoned in the synagogue and tried to persuade Jews and Gree
 
 ## 会堂旁边的家 | The house next to the synagogue
 
-西拉和提摩太从马其顿来了。保罗向犹太人证明，耶稣是基督（徒 18:5）。有些人抗拒他，说毁谤的话，保罗就说，从今以后他要往外邦人那里去（徒 18:6）。外邦人就是犹太人以外的人。<br>
-Silas and Timothy came from Macedonia. Paul testified to the Jews that Jesus was the Christ (Acts 18:5). When some opposed him and spoke evil, he said that from now on he would go to the Gentiles (Acts 18:6). Gentiles are people who are not Jews.
+保罗的同伴西拉和提摩太从马其顿来了。保罗向犹太人证明，耶稣是基督（徒 18:5）。有些人抗拒他，说毁谤的话，保罗就说，从今以后他要往外邦人那里去（徒 18:6）。外邦人就是犹太人以外的人。<br>
+Paul's companions Silas and Timothy came from Macedonia. Paul testified to the Jews that Jesus was the Christ (Acts 18:5). When some opposed him and spoke evil, he said that from now on he would go to the Gentiles (Acts 18:6). Gentiles are people who are not Jews.
 
 保罗搬到一个敬拜神的人家里，这家就在会堂旁边（徒 18:7）。管会堂的基利司布和全家都信了主，还有许多哥林多人信了，受了洗（徒 18:8）。保罗后来到了以弗所，又进会堂和犹太人讨论（徒 18:19）。<br>
 Paul moved to the house of a man who worshiped God, right beside the synagogue (Acts 18:7). Crispus, the ruler of the synagogue, believed in the Lord with his whole household, and many other Corinthians believed and were baptized (Acts 18:8). Later, in Ephesus, Paul again went into the synagogue to reason with the Jews (Acts 18:19).
@@ -84,7 +84,7 @@ Paul moved to the house of a man who worshiped God, right beside the synagogue (
 夜间，主对保罗说：“不要怕，只管讲，不要闭口，有我与你同在”（徒 18:9-10）。主说，没有人会下手害他，因为在这城里主有许多百姓（徒 18:10）。保罗后来承认，他在哥林多又软弱，又惧怕（林前 2:3）。<br>
 One night the Lord said to Paul, “Don’t be afraid, but speak and don’t be silent; for I am with you” (Acts 18:9-10). The Lord said that no one would harm him, because he had many people in this city (Acts 18:10). Paul later admitted that he had been weak and afraid in Corinth (1 Corinthians 2:3).
 
-这是主在哥林多对保罗说的话。保罗在别的城受过伤，例如在腓立比，他挨过棍打（徒 16:22-23）。<br>
+主这句话说的是保罗在哥林多的日子。保罗在别的城受过伤，例如在腓立比，他挨过棍打（徒 16:22-23）。<br>
 The Lord said this to Paul about Corinth. In other cities Paul was hurt; in Philippi, for example, he was beaten with rods (Acts 16:22-23).
 
 ## 被拉到公堂 | Taken to court
@@ -94,8 +94,8 @@ Gallio was then proconsul of Achaia, the Roman governor of that province. The Je
 
 ## 公堂前挨打的人 | A man beaten before the court
 
-迦流不肯审这件事，叫他们离开公堂（徒 18:15-16）。众人就揪住管会堂的所提尼，在公堂前打他，迦流却不管（徒 18:17）。经文没有说所提尼做错了什么。<br>
-Gallio would not judge the case and sent them out of the court (Acts 18:15-16). Then the crowd seized Sosthenes, the ruler of the synagogue, and beat him in front of the court, and Gallio did not care (Acts 18:17). The text does not say that Sosthenes had done anything wrong.
+迦流不肯审这件事，叫他们离开公堂（徒 18:15-16）。众人（有的译本作“希腊人”）就揪住管会堂的所提尼，在公堂前打他，迦流却不管（徒 18:17）。经文没有说所提尼做错了什么。<br>
+Gallio would not judge the case and sent them out of the court (Acts 18:15-16). Then the crowd (“all the Greeks” in the English version used here) seized Sosthenes, the ruler of the synagogue, and beat him in front of the court, and Gallio did not care (Acts 18:17). The text does not say that Sosthenes had done anything wrong.
 
 保罗后来写信给哥林多人，提到一位“兄弟所提尼”（林前 1:1）。圣经没有说这是不是同一个人。<br>
 When Paul later wrote to the Corinthians, he mentioned “our brother Sosthenes” (1 Corinthians 1:1). The Bible does not say whether this was the same man.

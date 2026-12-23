@@ -1,7 +1,7 @@
 ---
 title:
-  zh: "亚波罗：有口才、也肯受教的传道人"
-  en: "Apollos: an eloquent preacher who was willing to learn"
+  zh: "亚波罗：有口才的传道人"
+  en: "Apollos: an eloquent preacher"
 summary:
   zh: "亚波罗熟悉圣经，却只知道约翰的洗礼。百基拉和亚居拉给他讲解得更详细。后来他到了哥林多，保罗在信里几次提到他。"
   en: "Apollos knows the Scriptures but only John's baptism. Priscilla and Aquila explain more to him. Later he goes to Corinth, and Paul mentions him several times in his letters."
@@ -59,8 +59,8 @@ check:
 犹太人亚波罗生在亚历山大，后来到了以弗所。他有口才，也很懂圣经（徒 18:24）。他心里火热，详细讲论耶稣的事，“只是他单晓得约翰的洗礼”（徒 18:25）。<br>
 Apollos was a Jew born in Alexandria, and he came to Ephesus. He was eloquent and knew the Scriptures well (Acts 18:24). He was full of zeal and taught carefully about Jesus, “although he knew only the baptism of John” (Acts 18:25).
 
-约翰的洗礼是悔改的洗。约翰叫人相信在他以后来的那一位，就是耶稣（徒 19:4）。<br>
-John's baptism was a baptism of repentance. John told people to believe in the one who would come after him, that is, Jesus (Acts 19:4).
+这里的约翰是施洗约翰。他的洗礼是悔改的洗。约翰叫人相信在他以后来的那一位，就是耶稣（徒 19:4）。<br>
+This is John the Baptist. His baptism was a baptism of repentance. John told people to believe in the one who would come after him, that is, Jesus (Acts 19:4).
 
 ## 接他来，给他讲解 | They took him aside and explained
 
@@ -88,8 +88,8 @@ Paul asked, “Who then is Apollos, and who is Paul, but servants through whom y
 
 ## 保罗怎样待亚波罗 | How Paul treated Apollos
 
-保罗称亚波罗为兄弟，再三劝他和别的弟兄同到哥林多去。亚波罗那时不愿意去，说有机会再去（林前 16:12）。保罗把这件事照实告诉哥林多人。<br>
-Paul called Apollos a brother and strongly urged him to go to Corinth with the others. Apollos did not want to go then. He would go when he had the opportunity (1 Corinthians 16:12). Paul told the Corinthians this openly.
+保罗称亚波罗为兄弟，再三劝他和别的弟兄同到哥林多去。亚波罗那时不愿意去。保罗说，他有了机会就会去（林前 16:12）。保罗把这件事照实告诉哥林多人。<br>
+Paul called Apollos a brother and strongly urged him to go to Corinth with the others. Apollos did not want to go then. Paul said that he would go when he had the opportunity (1 Corinthians 16:12). Paul told the Corinthians this openly.
 
 提多书里也提到亚波罗。保罗吩咐提多给他送行，叫他没有缺乏（多 3:13）。<br>
 Apollos also appears in the letter to Titus. Paul told Titus to help him on his journey, so that he would lack nothing (Titus 3:13).
