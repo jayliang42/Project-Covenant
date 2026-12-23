@@ -8,30 +8,30 @@ import { path, sun, tree } from './openings13.ts';
 import { stars, strewn } from './openings15.ts';
 import { scarf } from './openings17.ts';
 
-type At = [number, number, number];
-type Side = 1 | -1;
+export type At = [number, number, number];
+export type Side = 1 | -1;
 /** A soft shape in colour. The colours cover what lies under them, so it needs no paper below, and that keeps the page small. */
-const soft = (o: P[], cls: string, w = 1.9, step = 8) => shape(`wash ${cls}`, o, true, step) + ink(o, { w, closed: true, step });
-const solid = (o: P[], cls: string, w = 1.9, smooth = false) => (smooth ? soft(o, cls, w) : shape(`wash ${cls}`, o, false) + edges(o, w));
+export const soft = (o: P[], cls: string, w = 1.9, step = 8) => shape(`wash ${cls}`, o, true, step) + ink(o, { w, closed: true, step });
+export const solid = (o: P[], cls: string, w = 1.9, smooth = false) => (smooth ? soft(o, cls, w) : shape(`wash ${cls}`, o, false) + edges(o, w));
 /** A strip of land. The one in openings13.ts lays paper under it with straight edges, and that shows as a sliver where the land curves down. */
-const far = (cls: string, top: P[], bottom: number) => field(cls, top, bottom, 5) + ink(top, 1.5);
+export const far = (cls: string, top: P[], bottom: number) => field(cls, top, bottom, 5) + ink(top, 1.5);
 /** Many short strokes in one path, with fewer points than strokes(), for the pictures that have the most of them. */
-const folds = (all: P[][], w: number) => `<path class="ink" d="${all.map((s) => nib(s, { w, step: 13 })).join('')}"/>`;
+export const folds = (all: P[][], w: number) => `<path class="ink" d="${all.map((s) => nib(s, { w, step: 13 })).join('')}"/>`;
 /** Points on a person of h units who stands on (x, y); dir -1 turns them round. */
-const on = ([x, y, h]: At, dir: Side = 1) => (pts: P[]) => move(pts, x, y, (dir * h) / 24, h / 24);
+export const on = ([x, y, h]: At, dir: Side = 1) => (pts: P[]) => move(pts, x, y, (dir * h) / 24, h / 24);
 /** An arm with its hand, on such a person. */
-const shoulder = (a: At, dir: Side, u: number, v: number, w = 2.2) => { const [x, y] = on(a, dir)([[u, v]])[0]; const k = (w * a[2]) / 48; return blot(ring(x, y, k, k, 9)); };
+export const shoulder = (a: At, dir: Side, u: number, v: number, w = 2.2) => { const [x, y] = on(a, dir)([[u, v]])[0]; const k = (w * a[2]) / 48; return blot(ring(x, y, k, k, 9)); };
 /** An arm without a hand. */
-const sleeve = (a: At, dir: Side, pts: P[], w = 2.1) => shoulder(a, dir, ...pts[0], w) + ink(on(a, dir)(pts), { w: (w * a[2]) / 24, taper: 0.05 });
-const reach = (a: At, dir: Side, pts: P[], w = 2.2) => { const put = on(a, dir); const s = a[2] / 24; const [u, v] = put([pts[pts.length - 1]])[0]; return shoulder(a, dir, ...pts[0], w) + ink(put(pts), { w: w * s, taper: 0.05 }) + blot(ring(u, v, 1.4 * s, 1.25 * s, 9)); };
+export const sleeve = (a: At, dir: Side, pts: P[], w = 2.1) => shoulder(a, dir, ...pts[0], w) + ink(on(a, dir)(pts), { w: (w * a[2]) / 24, taper: 0.05 });
+export const reach = (a: At, dir: Side, pts: P[], w = 2.2) => { const put = on(a, dir); const s = a[2] / 24; const [u, v] = put([pts[pts.length - 1]])[0]; return shoulder(a, dir, ...pts[0], w) + ink(put(pts), { w: w * s, taper: 0.05 }) + blot(ring(u, v, 1.4 * s, 1.25 * s, 9)); };
 /** The same with a hand drawn as a shape: an open palm, or a finger that points. */
-const palm = (a: At, dir: Side, pts: P[], hand: P[], w = 2.2) => shoulder(a, dir, ...pts[0], w) + ink(on(a, dir)(pts), { w: (w * a[2]) / 24, taper: 0.05 }) + blot(on(a, dir)(hand));
-const face = (a: At, u: number, v: number) => head(a[0] + (u * a[2]) / 24, a[1] + (v * a[2]) / 24, (3 * a[2]) / 24);
+export const palm = (a: At, dir: Side, pts: P[], hand: P[], w = 2.2) => shoulder(a, dir, ...pts[0], w) + ink(on(a, dir)(pts), { w: (w * a[2]) / 24, taper: 0.05 }) + blot(on(a, dir)(hand));
+export const face = (a: At, u: number, v: number) => head(a[0] + (u * a[2]) / 24, a[1] + (v * a[2]) / 24, (3 * a[2]) / 24);
 /** Someone who stands in a long robe: dark ink, or a colour with folds. */
-const stands = (a: At, cls = '', lean = 0, o: P[] = [[-4.8, 0], [-4.2, -8], [-3.5 + lean * 0.5, -15], [-1.4 + lean, -17.5], [1.6 + lean, -17.5], [3.5 + lean * 0.5, -15], [4.2, -8], [5, 0], [0, 0.8]]) => { const put = on(a); return (cls ? soft(put(o), cls, 2) + strokes([put([[-1.6, -8], [-2.2, -1]]), put([[1.6, -8], [2.2, -1]])], 1.3) : blot(put(o))) + face(a, 0.2 + lean * 1.2, -20.6); };
+export const stands = (a: At, cls = '', lean = 0, o: P[] = [[-4.8, 0], [-4.2, -8], [-3.5 + lean * 0.5, -15], [-1.4 + lean, -17.5], [1.6 + lean, -17.5], [3.5 + lean * 0.5, -15], [4.2, -8], [5, 0], [0, 0.8]]) => { const put = on(a); return (cls ? soft(put(o), cls, 2) + strokes([put([[-1.6, -8], [-2.2, -1]]), put([[1.6, -8], [2.2, -1]])], 1.3) : blot(put(o))) + face(a, 0.2 + lean * 1.2, -20.6); };
 /** Someone who walks, to the right (dir 1) or to the left; `up` lifts the front foot onto a step. */
-const strides = (a: At, dir: Side, cls = '', lean = 1, up = 0) => { const put = on(a, dir); const s = a[2] / 24; const robe = put([[-5.6, -2.4], [-4.5, -8], [-3.2, -15], [0.4 + lean * 0.3, -17.6], [3.4 + lean * 0.3, -15.2], [4.4, -8], [5.4, -2.6 - up * 0.7], [0, -1.8]]); return strokes([put([[-2, -4], [-4, -0.5], [-2, 0.2]]), put([[2, -4 - up * 0.5], [3.8, -0.2 - up], [6, 0.2 - up]])], 2 * s) + (cls ? soft(robe, cls, 2) + strokes([put([[-1.6, -9], [-2.4, -3.4]]), put([[1.8, -9], [2.4, -3.6]])], 1.3) : blot(robe)) + face(a, dir * lean, -20.7); };
-const rock = (x: number, y: number, s: number, cls = 'shade') => solid(move([[-12, 1], [-9, -8], [1, -11], [10, -7], [13, 1]], x, y, s), cls, 1.6, true);
+export const strides = (a: At, dir: Side, cls = '', lean = 1, up = 0) => { const put = on(a, dir); const s = a[2] / 24; const robe = put([[-5.6, -2.4], [-4.5, -8], [-3.2, -15], [0.4 + lean * 0.3, -17.6], [3.4 + lean * 0.3, -15.2], [4.4, -8], [5.4, -2.6 - up * 0.7], [0, -1.8]]); return strokes([put([[-2, -4], [-4, -0.5], [-2, 0.2]]), put([[2, -4 - up * 0.5], [3.8, -0.2 - up], [6, 0.2 - up]])], 2 * s) + (cls ? soft(robe, cls, 2) + strokes([put([[-1.6, -9], [-2.4, -3.4]]), put([[1.8, -9], [2.4, -3.6]])], 1.3) : blot(robe)) + face(a, dir * lean, -20.7); };
+export const rock = (x: number, y: number, s: number, cls = 'shade') => solid(move([[-12, 1], [-9, -8], [1, -11], [10, -7], [13, 1]], x, y, s), cls, 1.6, true);
 
 // ---------- Matthew 26: at night under an old olive tree a sword lies in its sheath; the thread is the cord wound round the hilt and the sheath, so that it stays there ----------
 const inItsPlace = (): Opening => {
