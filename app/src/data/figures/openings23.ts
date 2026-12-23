@@ -8,8 +8,10 @@ import { path, sun, tree } from './openings13.ts';
 import { face, far, folds, on, reach, soft, stands, strides, type At, type Side } from './openings19.ts';
 import { TALL_X, WIDE_X, block, flame, house, lamp, rests, scroll, sits, sky, veil, wound } from './openings22.ts';
 
+/** Somebody who kneels upright; dir 1 looks to the right. */
+export const kneels = (a: At, cls: string, dir: Side = 1) => { const put = on(a, dir); return strokes([put([[-7, -1.2], [-10.6, -0.4]])], a[2] / 11) + soft(put([[-8.6, 0], [-8.4, -3.4], [-5, -6.4], [-4.4, -12], [-2.4, -16], [1, -17], [4, -14.8], [4.8, -9], [5.4, -4], [6, 0]]), cls, 2) + folds([put([[-1.4, -9], [-3.8, -4.4], [-4.4, -1.4]]), put([[2, -8], [2.6, -1.6]])], 1.4) + face(a, 1.2 * dir, -20.2); };
 /** A flat loaf, about 40 units wide. */
-const loaf = (x: number, y: number, s: number) => soft(ring(x, y, 20 * s, 11 * s, 11), 'ochre', 1.7, 6) + folds([-8, 0, 8].map((u): P[] => [[x + (u - 2) * s, y - 5 * s], [x + (u + 2) * s, y + 1 * s]]), 1.4);
+export const loaf = (x: number, y: number, s: number) => soft(ring(x, y, 20 * s, 11 * s, 11), 'ochre', 1.7, 6) + folds([-8, 0, 8].map((u): P[] => [[x + (u - 2) * s, y - 5 * s], [x + (u + 2) * s, y + 1 * s]]), 1.4);
 /** A low stool; a person of h units who sits on it is 7 units above the floor. */
 const stool = ([x, y, h]: At, dir: Side) => { const s = h / 24; const put = (o: P[]) => move(o, x, y, dir * s, s); return strokes([put([[-4.4, -5], [-5, 0]]), put([[1.6, -5], [2.2, 0]])], 0.9 * s) + slab(put([[-6, -4.4], [-6, -6], [3.4, -6], [3.4, -4.4]]), 'ochre', 1.8); };
 
@@ -83,8 +85,6 @@ const loisAndEunice = (): Opening => {
 const oneCameBack = (): Opening => {
   const small = (a: At, cls: string) => { const put = on(a); return `<g data-c="nine">${folds([put([[-1.6, -4], [-3.4, 0], [-5.4, 0]]), put([[1.6, -4], [3.4, -0.4], [1.8, 0]])], a[2] / 13)}${soft(put([[-5, -2.4], [-4, -14], [-1.2, -17.4], [2.6, -14.4], [5.2, -2.4]]), cls, 1.4, 6)}${face(a, -1.4, -20)}</g>`; };
   const robes = ['water', 'shade', 'deeper', 'glow'];
-  /** Somebody who kneels upright and looks to the right. */
-  const kneels = (a: At, cls: string) => { const put = on(a); return strokes([put([[-7, -1.2], [-10.6, -0.4]])], a[2] / 11) + soft(put([[-8.6, 0], [-8.4, -3.4], [-5, -6.4], [-4.4, -12], [-2.4, -16], [1, -17], [4, -14.8], [4.8, -9], [5.4, -4], [6, 0]]), cls, 2) + folds([put([[-1.4, -9], [-3.8, -4.4], [-4.4, -1.4]]), put([[2, -8], [2.6, -1.6]])], 1.4) + face(a, 1.2, -20.2); };
   const draw = ([L, R]: [number, number], hills: P[], ground: P[], bottom: number, homes: [number, number, number, number, string][], road: [P[], P[]], hidden: At[], nine: At[], one: At, roll: [number, number, number], trees: [number, number, number][], grass: [number, number][], k: number, w: number) => { const put = (o: P[]) => move(o, ...roll);
     return [flat('glow', L, R, -140, ground[0][1] + 8), far('water', hills, bottom), far('ochre', ground, bottom), ...hidden.map((a, i) => small(a, robes[i + 2])), ...homes.map((o) => house(...o)), path('paper', ...road), ...trees.map(([x, y, s], i) => tree(x, y, s, i + 5)), tufts(grass, k), ...nine.map((a, i) => small(a, robes[i % 4])),
       soft(put([...corner(-26, 0), [-31, -9], ...corner(-26, -18), ...corner(24, -18), ...corner(24, 0)]), 'water', 1.9, 6), soft(ring(...put([[24, -9]])[0], 6 * roll[2], 9 * roll[2], 10), 'glow', 1.7, 5), thread(put([[-4, -18], [-1.6, -9], [-4, 0]]), { w, taper: 0 }),
