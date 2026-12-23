@@ -79,8 +79,8 @@ Paul says that Christ will change our body to be like his glorious body (Philipp
 哥林多有人和娼妓来往。保罗叫他们逃避淫行（林前 6:15-18），又说：“你们的身子就是圣灵的殿”，是神用重价买来的，所以要用身子荣耀神（林前 6:19-20）。<br>
 In Corinth some went to prostitutes. Paul told them to flee sexual immorality (1 Corinthians 6:15-18). He said, “your body is a temple of the Holy Spirit,” that they were bought with a price, and that they should glorify God in their body (1 Corinthians 6:19-20).
 
-如果有人侵犯过你，你的身体没有因此变脏，做错事的是那个人。你可以告诉信得过的人，看医生，找帮助受害者的机构，也可以报警。<br>
-If someone has sexually assaulted you, your body has not become unclean by it. The one who did it is in the wrong. You can tell someone you trust, see a doctor, turn to an organization that helps victims, and go to the police.
+如果有人侵犯过你，你的身体没有因此变脏，做错事的是那个人。你可以告诉信得过的人，看医生，找帮助受害者的机构，也可以报警。如果事情刚发生，请尽快看医生，因为可能受伤、怀孕或感染。还没有决定报不报警，也可以先检查。<br>
+If someone has sexually assaulted you, your body has not become unclean by it. The one who did it is in the wrong. You can tell someone you trust, see a doctor, turn to an organization that helps victims, and go to the police. If it happened recently, see a doctor as soon as you can, because of possible injury, pregnancy or infection. You can be examined before you decide about the police.
 
 ## 吃饭和睡觉 | Eating and sleeping
 

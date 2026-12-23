@@ -50,7 +50,7 @@ check:
       - { zh: "他在贬低她、控制她，她可以找人帮助", en: "He is belittling and controlling her, and she can get help" }
       - { zh: "她可以多解释几次，让他明白她不笨", en: "She can explain a few more times, so that he sees she is not stupid" }
     answer: 1
-    explain: { zh: "箴言也说：“说话浮躁的，如刀刺人；智慧人的舌头却为医人的良药”（箴 12:18）。如果小玉想离开他，可以先悄悄和信得过的人计划。", en: "Proverbs also says, “There is one who speaks rashly like the piercing of a sword, but the tongue of the wise heals” (Proverbs 12:18). If Yu wants to leave him, she can first plan quietly with someone she trusts." }
+    explain: { zh: "箴言 12:1 讲的是能帮人改正的责备。天天骂人、不准人见朋友，都不是这种责备。箴言也说：“说话浮躁的，如刀刺人；智慧人的舌头却为医人的良药”（箴 12:18）。如果小玉想离开他，可以先悄悄和信得过的人计划。", en: "Proverbs 12:1 speaks of correction that helps a person to change. Daily insults and keeping her from her friends are not that. Proverbs also says, “There is one who speaks rashly like the piercing of a sword, but the tongue of the wise heals” (Proverbs 12:18). If Yu wants to leave him, she can first plan quietly with someone she trusts." }
 sources:
   - label: { zh: "为什么有人留在受虐待的关系里（美国全国家庭暴力热线）", en: "Why People Stay (National Domestic Violence Hotline, United States)" }
     url: "https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/"

@@ -116,8 +116,8 @@ Jewish tradition counts “I am Yahweh your God” as the first word, and other 
 一句“不可”，也让人想到可以做什么。保罗叫从前偷窃的人亲手做工，好帮助有缺少的人（弗 4:28）。<br>
 A “do not” can also make us think of what to do. Paul tells the person who used to steal to work with his own hands, so that he can help those in need (Ephesians 4:28).
 
-孝敬父母，包括奉养他们。有人找借口不奉养父母，耶稣就责备他们（可 7:9-13）。父母叫你做坏事，你可以不做。父母打你、侵犯你，那不是你的错。你可以找信得过的人求助，可以离开，也可以报警，这不违背诫命。保罗也叫父亲不要惹儿女的气（弗 6:4）。<br>
-Honoring parents includes supporting them. Jesus rebuked people who found an excuse not to support theirs (Mark 7:9-13). If your parents tell you to do wrong, you may refuse. If they beat or molest you, it is not your fault. You may turn to someone you trust, leave, and go to the police, and this does not break the commandment. Paul also tells fathers not to provoke their children to anger (Ephesians 6:4).
+孝敬父母，包括奉养他们。有人定了规矩，让人可以不奉养父母，耶稣就责备他们（可 7:9-13）。父母叫你做坏事，你可以不做。父母打你、侵犯你，那不是你的错。你可以找信得过的人求助，可以离开，也可以报警，这不违背诫命。保罗也叫父亲不要惹儿女的气（弗 6:4）。<br>
+Honoring parents includes supporting them. Jesus rebuked people whose rule let a person stop supporting his parents (Mark 7:9-13). If your parents tell you to do wrong, you may refuse. If they beat or molest you, it is not your fault. You may turn to someone you trust, leave, and go to the police, and this does not break the commandment. Paul also tells fathers not to provoke their children to anger (Ephesians 6:4).
 
 ## 耶稣怎样总结 | How Jesus summed them up
 

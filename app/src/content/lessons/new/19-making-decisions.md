@@ -55,7 +55,7 @@ check:
       - { zh: "他祷告得不够久，神才没有指引他", en: "He did not pray long enough, and so God did not guide him" }
       - { zh: "公司关了门，说明他当时不应该换", en: "The company closed, which shows that he should not have moved" }
     answer: 0
-    explain: { zh: "箴言 3:5-6 叫人专心仰赖神，说他必指引人的路。这里没有提到路上没有难处。保罗认定神叫他去马其顿，到了那里却挨打、下监（徒 16:10、22-24）。阿杰可以难过，也可以再求智慧。", en: "Proverbs 3:5-6 tells people to trust God with all their heart, and says that he will direct their way. It does not say that there will be no trouble on it. Paul concluded that God had called him to Macedonia, and there he was beaten and put in prison (Acts 16:10, 22-24). Jie may be sad, and he can ask for wisdom again." }
+    explain: { zh: "箴言 3:5-6 叫人专心仰赖神，说他必指引人的路。这里没有提到路上没有难处。保罗认定神叫他去马其顿，到了那里却挨打、下监（徒 16:10、22-24）。阿杰可以难过，也可以再求智慧。", en: "Proverbs 3:5-6 tells people to trust God with all their heart, and says that he will make their paths straight. It does not say that there will be no trouble on them. Paul concluded that God had called him to Macedonia, and there he was beaten and put in prison (Acts 16:10, 22-24). Jie may be sad, and he can ask for wisdom again." }
 further:
   - label: { zh: "读经工具箱", en: "Bible Reading Toolkit" }
     path: Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md
@@ -98,7 +98,7 @@ The Bible does not say which school to attend, which job to take or which city t
 - 求智慧。雅各说，神“厚赐与众人、也不斥责人”（雅 1:5）。心里还不清楚，正可以来求。<br>
   Ask for wisdom. James says that God “gives to all liberally and without reproach” (James 1:5). When things are not yet clear to you, you can come and ask.
 - 请教人。“谋士众多，所谋乃成”（箴 15:22）。<br>
-  Ask others. “In a multitude of counselors they are established” (Proverbs 15:22).
+  Ask others. “Where there is no counsel, plans fail; but in a multitude of counselors they are established” (Proverbs 15:22).
 - 看实际的情形：钱够不够，身体怎样，家人会受什么影响。<br>
   Look at the facts: your money, your health, and what it would mean for your family.
 
