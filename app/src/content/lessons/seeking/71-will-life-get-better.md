@@ -3,79 +3,85 @@ title:
   zh: "信了耶稣，日子就会顺利吗？"
   en: "If I believe in Jesus, will life go smoothly?"
 summary:
-  zh: "有人说信耶稣病会好、生意会顺，也有人看见基督徒一样受苦就说信仰没用。耶稣说在世上有苦难，但他已经胜了世界。圣经应许了什么，没有应许什么。"
-  en: "Some say faith brings health and prosperity; others see Christians suffer and call it useless. Jesus said we will have trouble, but he has overcome the world. What Scripture promises and what it does not."
+  zh: "有人说，信了耶稣，病就会好，生意就会顺。这一课看耶稣和保罗怎样讲难处，也看圣经应许了什么，没有应许什么。"
+  en: "Some say that if you believe in Jesus, your illness will go and your business will do well. This lesson looks at what Jesus and Paul said about hardship, and at what the Bible promises and does not promise."
 unit: invitation
 order: 10
-minutes: 6
+minutes: 5
 status: published
 review: checked
 art: anchor-hope
+steps: true
 scripture:
   - ref: 约翰福音 16:33
     refEn: John 16:33
     text:
-      zh: "我将这些事告诉你们，是要叫你们在我里面有平安。在世上，你们有苦难；但你们可以放心，我已经胜了世界。”"
-      en: "I have told you these things, that in me you may have peace. In the world you have trouble; but cheer up! I have overcome the world.”"
-  - ref: 马太福音 7:24-25
-    refEn: Matthew 7:24-25
-    text:
-      zh: "“所以，凡听见我这话就去行的，好比一个聪明人，把房子盖在磐石上；雨淋，水冲，风吹，撞着那房子，房子总不倒塌，因为根基立在磐石上。"
-      en: "“Everyone therefore who hears these words of mine, and does them, I will liken him to a wise man, who built his house on a rock. The rain came down, the floods came, and the winds blew, and beat on that house; and it didn’t fall, for it was founded on the rock."
+      zh: "我将这些事告诉你们，是要叫你们在我里面有平安。在世上，你们有苦难；但你们可以放心，我已经胜了世界。"
+      en: "I have told you these things, that in me you may have peace. In the world you have trouble; but cheer up! I have overcome the world."
 reflect:
-  - { zh: "如果信耶稣不能保证日子顺利，你还想认识他吗？为什么？", en: "If believing in Jesus does not guarantee a smooth life, would you still want to know him? Why?" }
-  - { zh: "耶稣说房子盖在磐石上，风雨来了也不倒塌。你现在的生活建在什么根基上？", en: "Jesus said a house built on rock stands firm in the storm. What foundation is your life built on now?" }
+  - { zh: "你听过别人说信耶稣有什么好处？你怎样看？", en: "What benefits of believing in Jesus have you heard people mention? What do you make of them?" }
+  - { zh: "在难处里，什么人或什么事帮助过你？说“我不知道”也可以。", en: "Who or what has helped you in hard times? “I do not know” is a fine answer." }
 check:
-  - q: { zh: "耶稣说，在世上信他的人会有什么？", en: "What did Jesus say his followers would have in the world?" }
+  - q: { zh: "耶稣讲过两座房子：听了他的话就去行的人，把房子盖在磐石上；听了不去行的人，把房子盖在沙土上。哪座房子遇到了大风大雨（太 7:24-27）？", en: "Jesus spoke of two houses. Those who hear his words and do them build on rock. Those who hear and do not do them build on sand. Which house met the storm (Matthew 7:24-27)?" }
+    section: 2
     options:
-      - { zh: "苦难，但在他里面有平安", en: "Trouble, but peace in him" }
-      - { zh: "信了以后永远不会有难处", en: "Never any trouble once you believe" }
-      - { zh: "信了以后一定会发财致富", en: "Certain wealth once you believe" }
+      - { zh: "只有沙土上的房子", en: "Only the house on the sand" }
+      - { zh: "只有磐石上的房子", en: "Only the house on the rock" }
+      - { zh: "两座房子都遇到了", en: "Both of the houses" }
+    answer: 2
+    explain: { zh: "耶稣讲两座房子，都说“雨淋，水冲，风吹”（太 7:25，27）。磐石上的没有倒塌，沙土上的倒塌了。听从耶稣的人也会遇到风雨。", en: "Of both houses Jesus said that the rain came down, the floods came, and the winds blew (Matthew 7:25, 27). The one on the rock did not fall, and the one on the sand did. Those who follow his words meet storms too." }
+  - q: { zh: "保罗身上有一样痛苦，他叫它“一根刺”。他三次求主叫它离开。主怎样回答他（林后 12:8-9）？", en: "Paul had a suffering that he called “a thorn in the flesh.” Three times he begged the Lord to take it away. How did the Lord answer him (2 Corinthians 12:8-9)?" }
+    section: 3
+    options:
+      - { zh: "“我的恩典够你用的”", en: "“My grace is sufficient for you”" }
+      - { zh: "“你的信心还不够大”", en: "“Your faith is not yet great enough”" }
+      - { zh: "“这根刺明天就离开你”", en: "“Tomorrow the thorn will leave you”" }
     answer: 0
-    explain: { zh: "耶稣说，我将这些事告诉你们，是要叫你们在我里面有平安；在世上你们有苦难，但你们可以放心，我已经胜了世界（约 16:33）。他没有应许没有苦难，应许的是同在和得胜。", en: "Jesus said he told them these things so that in him they may have peace; in the world they will have trouble, but take heart, he has overcome the world (John 16:33). He promised presence and victory, not a trouble-free life." }
-  - q: { zh: "在耶稣的比喻里，盖在磐石上的房子遇到风雨会怎样？", en: "In Jesus' parable, what happens to the house built on rock when the storm comes?" }
+    explain: { zh: "主说：“我的恩典够你用的”（林后 12:9）。他没有说保罗信得不够，保罗也没有说刺离开了。", en: "The Lord said, “My grace is sufficient for you” (2 Corinthians 12:9). He did not say that Paul had too little faith, and Paul does not say that the thorn went away." }
+  - q: { zh: "保罗说：“我们晓得万事都互相效力，叫爱神的人得益处”（罗 8:28）。下面哪一句是这节经文没有说的？", en: "Paul says, “We know that all things work together for good for those who love God” (Romans 8:28). Which of these does the verse not say?" }
+    section: 4
     options:
-      - { zh: "房子还是被风雨冲倒了", en: "The house fell" }
-      - { zh: "风雨照样来，房子却不倒塌", en: "The storm came; the house stood" }
-      - { zh: "风雨根本不会临到那房子", en: "No storm came" }
+      - { zh: "这话是对爱神的人说的", en: "It speaks of those who love God" }
+      - { zh: "每件事本身都是好事", en: "Every event is good in itself" }
+      - { zh: "许多事合起来使人得益处", en: "Things work together for their good" }
     answer: 1
-    explain: { zh: "耶稣说，听了他的话就去行的，好比聪明人把房子盖在磐石上；雨淋、水冲、风吹，撞着那房子，房子总不倒塌（太 7:24-25）。两座房子都遇到风雨，差别在根基。", en: "Jesus said whoever hears and does his words is like a wise man who built on rock; rain, floods and wind beat on the house, and it did not fall (Matthew 7:24-25). Both houses faced storms; the difference was the foundation." }
-  - q: { zh: "这一课怎样解释罗马书 8:28 的“万事都互相效力”？", en: "How does this lesson explain Romans 8:28, that all things work together?" }
-    options:
-      - { zh: "神能在其中做工，叫人得益处", en: "God can work in all of it for good" }
-      - { zh: "发生的每件事本身都是好事", en: "Everything that happens is good in itself" }
-      - { zh: "爱神的人不会遇到任何坏事", en: "Nothing bad ever happens to those who love God" }
-    answer: 0
-    explain: { zh: "这一课说，“我们晓得万事都互相效力，叫爱神的人得益处”（罗 8:28）这句话并没有说每件事本身都好，它说的是神能在其中做工。", en: "The lesson says Romans 8:28 does not claim that every event is good in itself; it says God can work in all of it for the good of those who love him." }
+    explain: { zh: "这节经文说万事“互相效力”，没有说每件事本身都好。同一章里，保罗也讲到患难、饥饿和危险（罗 8:35）。所以，没有人应该对受苦的人说：“这其实是好事。”", en: "The verse says that all things “work together.” It does not say that every event is good in itself. In the same chapter Paul also names oppression, famine and peril (Romans 8:35). So no one should tell a suffering person, “This is really a good thing.”" }
 ---
 
-## 一个常见的期待 | A common expectation
+## 有人这样说 | What some people say
 
-很多人第一次接触基督教时，会听到这样的话：信了耶稣，病会好，事业会顺。也有人带着这种期待信了，后来遇到难处，就失望离开。圣经确实记载神医治人、供应人，也鼓励人向神祈求。但如果有人说“只要信得够，就一定健康富足”，这并不是圣经的教导。“成功神学：信心会带来健康和财富吗？”一课详细讨论了这种说法。<br>
-Many people first meeting Christianity hear something like this: believe in Jesus and your illness will be healed and your career will prosper. Some come to faith with that expectation, then meet hardship and leave disappointed. Scripture does record God healing and providing, and it encourages people to ask God for help. But the claim that enough faith guarantees health and wealth is not what Scripture teaches. The lesson on the prosperity gospel discusses this claim in detail.
+你也许听人说过：信了耶稣，病就会好，生意就会顺。圣经里确实有神医治人的故事，圣经也鼓励人向神祈求。可是，耶稣对门徒说：“在世上，你们有苦难；但你们可以放心，我已经胜了世界”（约 16:33）。<br>
+You may have heard people say that if you believe in Jesus, your illness will go and your business will do well. The Bible does tell of God healing people, and it encourages people to ask God for help. Yet Jesus told his disciples, “In the world you have trouble; but cheer up! I have overcome the world” (John 16:33).
 
-## 耶稣说的是实话 | Jesus told the truth
+## 两座房子 | Two houses
 
-耶稣没有向门徒隐瞒难处：“在世上，你们有苦难；但你们可以放心，我已经胜了世界。”（约 16:33）。保罗和巴拿巴劝门徒说：“我们进入神的国，必须经历许多艰难。”（徒 14:22）。耶稣讲的比喻里，盖在磐石上的房子和盖在沙土上的房子，都遇到了“雨淋，水冲，风吹”；不同的是，盖在磐石上的“房子总不倒塌”（太 7:24-27）。<br>
-Jesus did not hide hardship from his disciples: “In the world you have trouble; but cheer up! I have overcome the world” (John 16:33). Paul and Barnabas told the disciples “that through many afflictions we must enter into God’s Kingdom” (Acts 14:22). In Jesus' parable, the house on the rock and the house on the sand both face the rain, the floods, and the wind; the difference is that the house on the rock “didn’t fall” (Matthew 7:24-27).
+耶稣又讲了一个比喻。一个人把房子盖在磐石上，另一个人把房子盖在沙土上。听了耶稣的话就去行的，好像第一个人；听了不去行的，好像第二个人（太 7:24-27）。<br>
+Jesus also told a parable. One man built his house on rock, and another built his on sand. Those who hear the words of Jesus and do them are like the first man, and those who hear and do not do them are like the second (Matthew 7:24-27).
 
-## 那么，有什么不一样？ | So what is different?
+## 保罗的一根刺 | Paul's thorn
 
-- 不是一个人走：“我虽然行过死荫的幽谷，也不怕遭害，因为你与我同在”（诗 23:4）。神应许：“我总不撇下你，也不丢弃你。”（来 13:5）。<br>
-  We do not walk alone: “Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me” (Psalm 23:4). God promises, “I will in no way leave you, neither will I in any way forsake you” (Hebrews 13:5).
-- 压不垮：“我们四面受敌，却不被困住；心里作难，却不至失望；遭逼迫，却不被丢弃；打倒了，却不至死亡。”（林后 4:8-9）。<br>
-  We are not crushed: “We are pressed on every side, yet not crushed; perplexed, yet not to despair; pursued, yet not forsaken; struck down, yet not destroyed” (2 Corinthians 4:8-9).
-- 难处也有意义：“我们晓得万事都互相效力，叫爱神的人得益处”（罗 8:28）。这句话并没有说每件事本身都好，它说的是神能在其中做工。<br>
-  Hardship can have meaning: “We know that all things work together for good for those who love God” (Romans 8:28). This does not mean every event is good in itself; it means God can work within it.
-- 有永远的盼望：今生的难处不是故事的结局。“故事的结局：新天新地”一课讲了这个盼望。<br>
-  There is an eternal hope: the troubles of this life are not the end of the story. The lesson on the new heaven and new earth describes this hope.
+保罗走过许多地方，向人讲耶稣。他身上有一样痛苦，他叫它“一根刺”（林后 12:7）。他没有说明那是什么。他三次求主叫这刺离开（林后 12:8）。<br>
+Paul travelled to many places and told people about Jesus. He had a suffering that he called “a thorn in the flesh” (2 Corinthians 12:7). He did not explain what it was. Three times he begged the Lord to take it away (2 Corinthians 12:8).
 
-## 信仰确实会改变生活 | Faith does change life
+保罗的同伴特罗非摩也病过，保罗就把他留在米利都（提后 4:20）。所以，生病或贫穷不能证明一个人信心小。如果你病了，请照常看医生，照常吃药。<br>
+Trophimus, a companion of Paul, was ill too, and Paul left him at Miletus (2 Timothy 4:20). So illness or poverty is no proof that a person has little faith. If you are ill, go on seeing your doctor and taking your medicine.
 
-信耶稣以后，很多人的生活确实有了改变：心里有平安，罪得赦免，有了教会这个家，生活有了方向。“若有人在基督里，他就是新造的人，旧事已过，都变成新的了。”（林后 5:17）。耶稣说：“我来了，是要叫羊……得生命，并且得的更丰盛。”（约 10:10）。这种丰盛首先是和神的关系，也会慢慢影响一个人的品格、家庭和工作。<br>
-After coming to faith, many people's lives do change: they have peace of heart, forgiveness of sins, a family in the church, and direction in life. “Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new” (2 Corinthians 5:17). Jesus said, “I came that they may have life, and may have it abundantly” (John 10:10). This abundance is first of all a relationship with God, and over time it shapes a person's character, family, and work.
+## 圣经应许了什么 | What the Bible promises
 
-## 不必假装没事 | No need to pretend
+圣经没有应许信的人一定健康、富有。基督徒看重的是另外几个应许：<br>
+The Bible does not promise that believers will surely be healthy or rich. Christians hold on to other promises:
 
-基督徒遇到难处，可以难过、哭泣、向神发问；圣经里的诗篇和约伯记都是这样的祷告。教会里的人也一样会生病、失业、失去亲人，这不说明信仰是假的。“跟随耶稣意味着什么？还没准备好怎么办？”一课讲了跟随耶稣要付的代价。<br>
-Christians facing hardship may grieve, weep, and question God; the Psalms and Job are full of such prayers. People in the church fall ill, lose jobs, and lose loved ones too, and that does not show that faith is false. The lesson on what it means to follow Jesus discusses the cost of following him.
+- 神与他们同在：“我总不撇下你，也不丢弃你”（来 13:5）。<br>
+  God is with them: “I will in no way leave you, neither will I in any way forsake you” (Hebrews 13:5).
+- 没有什么能叫他们与神的爱隔绝（罗 8:38-39）。<br>
+  Nothing can separate them from God's love (Romans 8:38-39).
+- 将来不再有死亡、悲哀和疼痛（启 21:4）。<br>
+  One day there will be no more death, mourning or pain (Revelation 21:4).
+
+## 难过的时候 | When you are sad
+
+信的人也会难过。耶稣的朋友拉撒路死了，耶稣也哭了（约 11:14，35）。你不用假装没事。<br>
+People who believe are sad at times too. When his friend Lazarus died, Jesus wept (John 11:14, 35). You do not have to pretend that all is well.
+
+如果你正在难处里，可以告诉一个信任的人。如果你觉得活不下去，请马上拨打当地的急救电话或危机热线，并请一个人留在你身边。<br>
+If you are going through a hard time, you can tell someone you trust. If you feel that you cannot go on living, call your local emergency number or a crisis line now, and ask someone to stay with you.

@@ -3,80 +3,87 @@ title:
   zh: "还有很多问题没想通，可以先信吗？"
   en: "I still have many unanswered questions. Can I believe anyway?"
 summary:
-  zh: "等所有问题想清楚再决定信不信？有些问题信了多年的人也还在想。那位求主帮助他信不足的父亲，以及彼得在不明白中仍跟随。"
-  en: "Wait until every question is settled? Some remain open even for longtime believers. The father who asked Jesus to help his unbelief, and Peter following without understanding everything."
+  zh: "是不是要等所有的问题都有了答案，才可以信？这一课看福音书里一位父亲、几个门徒和彼得，看他们对耶稣说了什么。"
+  en: "Must every question be answered before a person can believe? This lesson looks at a father, some disciples, and Peter in the Gospels, and at what they said to Jesus."
 unit: invitation
 order: 11
-minutes: 6
+minutes: 5
 status: published
 review: checked
 art: stepping-stones
+steps: true
 scripture:
-  - ref: 马可福音 9:24
-    refEn: Mark 9:24
+  - ref: 哥林多前书 13:12
+    refEn: 1 Corinthians 13:12
     text:
-      zh: "孩子的父亲立时喊着说（有古卷：立时流泪地喊着说）：“我信！但我信不足，求主帮助。”"
-      en: "Immediately the father of the child cried out with tears, “I believe. Help my unbelief!”"
-  - ref: 约翰福音 6:68
-    refEn: John 6:68
-    text:
-      zh: "西门•彼得回答说：“主啊，你有永生之道，我们还归从谁呢？"
-      en: "Simon Peter answered him, “Lord, to whom would we go? You have the words of eternal life."
+      zh: "我们如今仿佛对着镜子观看，模糊不清，到那时就要面对面了。我如今所知道的有限，到那时就全知道，如同主知道我一样。"
+      en: "For now we see in a mirror, dimly, but then face to face. Now I know in part, but then I will know fully, even as I was also fully known."
 reflect:
-  - { zh: "你现在最大的一个疑问是什么？试着把它写下来。如果你愿意，也可以把它直接说给神听。", en: "What is your biggest question now? Try writing it down. If you are willing, you could also say it straight to God." }
-  - { zh: "你对耶稣已经知道、也愿意相信的是什么？从那里开始，可以迈出哪一步？", en: "What do you already know about Jesus and are willing to trust? From there, what step could you take?" }
+  - { zh: "你现在最大的一个疑问是什么？可以试着把它写下来。", en: "What is your biggest question now? You could try writing it down." }
+  - { zh: "关于耶稣，有没有哪一点你已经觉得可信？说“没有”或“我不知道”也可以。", en: "Is there anything about Jesus that already seems trustworthy to you? “No” and “I do not know” are fine answers." }
 check:
-  - q: { zh: "那位父亲对耶稣说了什么？", en: "What did the father say to Jesus?" }
+  - q: { zh: "一位父亲求耶稣帮助他的儿子，喊着说：“我信！但我信不足，求主帮助。”耶稣接着做了什么（可 9:25-27）？", en: "A father asked Jesus to help his son and cried out, “I believe. Help my unbelief!” What did Jesus do next (Mark 9:25-27)?" }
+    section: 1
     options:
-      - { zh: "我不信，除非你先医好他", en: "I won't believe unless you heal him" }
-      - { zh: "我信！但我信不足，求主帮助", en: "I believe; help my unbelief" }
-      - { zh: "等我全部想清楚了再信", en: "I will believe when I understand" }
+      - { zh: "叫父亲先把信心补足", en: "Told the father to gain more faith first" }
+      - { zh: "医好了他的儿子", en: "Healed his son" }
+      - { zh: "转过去问别的门徒", en: "Turned to question the other disciples" }
     answer: 1
-    explain: { zh: "孩子的父亲求耶稣帮助，耶稣说在信的人凡事都能。父亲立时喊着说：我信！但我信不足，求主帮助（可 9:23-24）。耶稣接着医好了孩子。带着疑问的信心也可以带到耶稣面前。", en: "The boy's father asked for help; Jesus said all things are possible to one who believes. The father cried out, I believe; help my unbelief (Mark 9:23-24). Jesus healed the boy. Faith with doubts can be brought to Jesus." }
-  - q: { zh: "马太福音 28 章说，门徒见了复活的耶稣，是不是每个人都没有疑惑了？", en: "According to Matthew 28, when the disciples saw the risen Jesus, did all their doubts disappear?" }
+    explain: { zh: "耶稣把污鬼赶出去，拉着孩子的手扶他起来（可 9:25-27）。他没有叫父亲先回去把信心补足。", en: "Jesus drove out the spirit, took the boy by the hand and raised him up (Mark 9:25-27). He did not send the father away to gain more faith first." }
+  - q: { zh: "门徒在加利利的山上看见复活的耶稣，就拜他，“然而还有人疑惑”（太 28:17）。耶稣接着怎样做（太 28:18-20）？", en: "On a mountain in Galilee the disciples saw the risen Jesus and bowed down to him, “but some doubted” (Matthew 28:17). What did Jesus do then (Matthew 28:18-20)?" }
+    section: 2
     options:
-      - { zh: "他们都离开那座山，回家去了", en: "They all left the mountain and went home" }
-      - { zh: "没有，他们拜他，然而还有人疑惑", en: "No; they worshiped, but some doubted" }
-      - { zh: "是，所有人那时都完全确定了", en: "Yes, by then every one was certain" }
-    answer: 1
-    explain: { zh: "马太福音 28:17 说，他们见了耶稣就拜他，然而还有人疑惑。耶稣接着把大使命交给所有的人（28:18-20），没有先排除疑惑的人。", en: "Matthew 28:17: when they saw him they worshiped, but some doubted. Jesus then gave the Great Commission to them all (28:18-20) without first excluding the doubters." }
-  - q: { zh: "许多人离开耶稣的时候，彼得怎样回答？", en: "When many people left Jesus, how did Peter answer?" }
+      - { zh: "叫疑惑的人先离开那座山", en: "Told those who doubted to leave the mountain" }
+      - { zh: "等到没有人疑惑才开口", en: "Waited to speak until no one doubted" }
+      - { zh: "差他们出去，说要与他们同在", en: "Sent them out and said he would be with them" }
+    answer: 2
+    explain: { zh: "耶稣差他们到万民中去，又说：“我就常与你们同在”（太 28:19-20）。马太没有说他把疑惑的人分开。", en: "Jesus sent them to all nations and said, “I am with you always” (Matthew 28:19-20). Matthew does not say that he set the doubters apart." }
+  - q: { zh: "许多跟随耶稣的人走了。耶稣问十二个门徒：“你们也要去吗？”彼得说了什么理由留下来（约 6:68）？", en: "Many who had followed Jesus left. Jesus asked the twelve, “You don’t also want to go away, do you?” What reason did Peter give for staying (John 6:68)?" }
+    section: 3
     options:
-      - { zh: "主啊，你有永生之道，我们还归从谁呢", en: "Lord, you have the words of eternal life; to whom would we go?" }
-      - { zh: "我们也要离开，等想通了再回来", en: "We will leave too and come back once we understand" }
-      - { zh: "我们留下，因为你行的神迹最多", en: "We will stay because you do the most miracles" }
+      - { zh: "耶稣有永生之道", en: "Jesus has the words of eternal life" }
+      - { zh: "难懂的话都已经听懂了", en: "They now understood every hard saying" }
+      - { zh: "离开的人很快会回来", en: "Those who left would soon be back" }
     answer: 0
-    explain: { zh: "耶稣问十二个门徒：“你们也要去吗？”彼得回答：“主啊，你有永生之道，我们还归从谁呢？”（约 6:67-68）。这一课说，不是每个问题都要先有答案。", en: "Jesus asked the Twelve whether they would leave too, and Peter answered that Jesus had the words of eternal life, so to whom would they go (John 6:67-68). The lesson says not every question has to be answered first." }
+    explain: { zh: "彼得说：“主啊，你有永生之道，我们还归从谁呢？”（约 6:68）。他没有说自己什么都明白了。", en: "Peter said, “Lord, to whom would we go? You have the words of eternal life” (John 6:68). He did not say that he understood everything." }
 ---
 
-## 信不足的父亲 | A father with little faith
+## 一位父亲的话 | What a father said
 
-一位父亲带着被邪灵折磨的儿子来见耶稣，他说：“你若能做什么，求你怜悯我们，帮助我们。”耶稣对他说：“你若能信，在信的人，凡事都能。”这位父亲喊着说：“我信！但我信不足，求主帮助”（可 9:22-24）。<br>
-A father brought his son, who was tormented by an evil spirit, to Jesus and said, “if you can do anything, have compassion on us, and help us.” Jesus said to him, “If you can believe, all things are possible to him who believes.” The father cried out, “I believe. Help my unbelief!” (Mark 9:22-24).
+一位父亲带儿子来见耶稣。孩子从小受很大的苦（可 9:20-21）。耶稣的门徒帮不了他（可 9:18）。父亲说：“你若能做什么，求你怜悯我们，帮助我们”（可 9:22）。<br>
+A father brought his son to Jesus. The boy had suffered terribly since he was small (Mark 9:20-21). The disciples of Jesus had not been able to help him (Mark 9:18). The father said, “if you can do anything, have compassion on us, and help us” (Mark 9:22).
 
-耶稣没有叫他先把信心补足再来。他医好了孩子。这位父亲带着不完全的信，来到耶稣面前，就够了。<br>
-Jesus did not tell him to come back once his faith was complete. He healed the boy. This father came to Jesus with imperfect faith, and that was enough.
+耶稣说：“在信的人，凡事都能”（可 9:23）。父亲立时喊着说：“我信！但我信不足，求主帮助”（可 9:24）。<br>
+Jesus said, “all things are possible to him who believes” (Mark 9:23). At once the father cried out, “I believe. Help my unbelief!” (Mark 9:24).
 
-## 门徒也有疑惑 | The disciples doubted too
+## 门徒也有疑惑 | Disciples had doubts too
 
-多马说，除非亲眼看见、亲手摸到，他总不信。耶稣没有丢下他，来到他面前，请他伸过指头来摸自己的手（约 20:25-27）。复活以后，门徒在山上“见了耶稣就拜他，然而还有人疑惑”（太 28:17）。耶稣接着把大使命交给了他们所有的人。<br>
-Thomas said that unless he saw and touched, he would not believe. Jesus did not leave him behind; he came to Thomas and invited him to touch his hands (John 20:25-27). After the resurrection, on the mountain, “they bowed down to him, but some doubted” (Matthew 28:17). Jesus then gave the great commission to all of them.
+耶稣帮助了这位父亲和他的儿子。这段经文没有说，生病的人只要信得够，就一定会好。<br>
+Jesus helped this father and his son. The passage does not say that anyone who is ill will surely get well if they believe enough.
 
-## 不是每个问题都要先有答案 | Not every question must be answered first
+福音书说，后来耶稣从死里复活了，门徒多马起初没有看见他。多马说，除非看见并摸到他手上的钉痕，否则总不信（约 20:25）。八天以后，耶稣来了，让他看自己的手，又对他说：“不要疑惑，总要信”（约 20:26-27）。<br>
+The Gospels say that Jesus later rose from the dead. At first the disciple Thomas had not seen him. Thomas said that he would not believe unless he saw and touched the marks of the nails in his hands (John 20:25). Eight days later Jesus came, showed him his hands and said, “Don’t be unbelieving, but believing” (John 20:26-27).
 
-有很多人跟随耶稣一段时间以后离开了。耶稣问十二个门徒：“你们也要去吗？”彼得回答：“主啊，你有永生之道，我们还归从谁呢？”（约 6:67-68）。彼得那时还有很多不明白的事，可是他知道，耶稣说的话里有生命。<br>
-Many who had followed Jesus for a time went away. Jesus asked the twelve, “You don’t also want to go away, do you?” Peter answered, “Lord, to whom would we go? You have the words of eternal life” (John 6:67-68). Peter still did not understand many things, yet he knew that Jesus' words held life.
+门徒又在加利利的一座山上看见耶稣。他们拜他，“然而还有人疑惑”（太 28:16-17）。<br>
+The disciples also saw Jesus on a mountain in Galilee. They bowed down to him, “but some doubted” (Matthew 28:16-17).
 
-圣经说：“隐秘的事是属耶和华─我们神的；惟有明显的事是永远属我们和我们子孙的”（申 29:29）。保罗也承认：“我如今所知道的有限，到那时就全知道”（林前 13:12）。信了很多年的基督徒，也还有想不通的问题。<br>
-Scripture says, “The secret things belong to Yahweh our God; but the things that are revealed belong to us and to our children forever” (Deuteronomy 29:29). Paul also admits, “Now I know in part, but then I will know fully” (1 Corinthians 13:12). Christians who have believed for many years still have questions they cannot resolve.
+## “你们也要去吗？” | “You don’t also want to go away, do you?”
 
-## 问题和信心可以一起走 | Questions and faith can walk together
+耶稣还在各处教导人的时候，有一次许多跟随他的人说：“这话甚难，谁能听呢？”（约 6:60）。他们就离开了，不再和他同行（约 6:66）。耶稣问十二个门徒：“你们也要去吗？”（约 6:67）。<br>
+Once, while Jesus was still teaching from place to place, many of his followers said, “This is a hard saying! Who can listen to it?” (John 6:60). They left and walked with him no more (John 6:66). Jesus asked the twelve, “You don’t also want to go away, do you?” (John 6:67).
 
-信心不是假装没有问题。信心是在已经看见的证据和认识的基础上，把自己交托给耶稣，同时继续寻找答案。有些问题是信仰的根基，比如耶稣是否复活，值得先认真地查考；有些问题可以在跟随耶稣的路上慢慢明白。<br>
-Faith does not pretend there are no questions. Faith entrusts oneself to Jesus on the basis of the evidence and understanding one already has, while continuing to seek answers. Some questions are foundational, such as whether Jesus rose from the dead, and are worth examining carefully first; others can become clearer along the way of following him.
+## 知道一部分 | Knowing in part
 
-耶稣说：“人若立志遵着他的旨意行，就必晓得这教训或是出于神，或是我凭着自己说的”（约 7:17）。有些事，是在跟随的路上才明白的。<br>
-Jesus said, “If anyone desires to do his will, he will know about the teaching, whether it is from God, or if I am speaking from myself” (John 7:17). Some things become clear only on the road of following.
+彼得因为信得过耶稣的话，就留下了（约 6:68-69）。基督徒说的“信”，就是这样信靠耶稣，把自己交托给他。保罗也写道：“我如今所知道的有限”（林前 13:12）。<br>
+Peter stayed because he trusted what Jesus said (John 6:68-69). This is what Christians mean by faith: trusting Jesus and placing oneself in his hands. Paul too wrote, “Now I know in part” (1 Corinthians 13:12).
 
-““信”是什么意思？”一课讲信心，“耶稣真的复活了吗？历史学家怎样看证据”一课讨论复活的证据，“还没信，可以祷告吗？”一课讲还在寻找的时候怎样祷告。<br>
-The lesson on what it means to believe discusses faith, the lesson on whether Jesus really rose discusses the evidence for the resurrection, and the lesson on praying before believing discusses how to pray while still searching.
+有的问题值得先查考，例如耶稣有没有复活。保罗说，基督若没有复活，信他就是徒然的（林前 15:17）。有的问题，人信了多年也还没有答案。<br>
+Some questions are worth looking into first, such as whether Jesus rose. Paul said that if Christ has not been raised, faith in him is vain (1 Corinthians 15:17). Other questions stay open for people who have believed for many years.
+
+## 带着问题往前走 | Going on with your questions
+
+你可以把问题写下来，一次查一个。你也可以读一卷福音书，看耶稣怎样回答来问他的人。你还可以问一位信任的基督徒，他可能也会说“我不知道”。<br>
+You can write your questions down and look into them one at a time. You can read a Gospel and see how Jesus answered those who came with questions. You can also ask a Christian you trust, who may say “I do not know” as well.
+
+你可以现在信，也可以再想一想。没有人可以因为你有疑问就看不起你。<br>
+You can believe now, or think about it longer. No one may look down on you for having questions.
