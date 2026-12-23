@@ -3,14 +3,15 @@ title:
   zh: "彼此劝勉：怎样坚固别人"
   en: "Encouraging one another: how to strengthen others"
 summary:
-  zh: "新约多次吩咐信徒彼此劝勉、互相建立，约拿单和巴拿巴都是会劝勉人的人。怎样用话语和行动坚固别人。"
-  en: "The New Testament often calls believers to encourage and build one another up, as Jonathan and Barnabas did. How to strengthen others in word and deed."
+  zh: "新约叫信徒彼此劝勉。这一课看巴拿巴和阿尼色弗怎样做，讲夸奖和奉承有什么分别，也讲对伤心的人可以说什么。"
+  en: "The New Testament tells believers to encourage one another. This lesson looks at what Barnabas and Onesiphorus did, tells praise from flattery, and speaks of what to say to someone who grieves."
 unit: living-people
 order: 8
 minutes: 6
 status: published
 review: checked
 art: voices-together
+steps: true
 scripture:
   - ref: 帖撒罗尼迦前书 5:11
     refEn: 1 Thessalonians 5:11
@@ -23,80 +24,76 @@ scripture:
       zh: "污秽的言语一句不可出口，只要随事说造就人的好话，叫听见的人得益处。"
       en: "Let no corrupt speech proceed out of your mouth, but only what is good for building others up as the need may be, that it may give grace to those who hear."
 reflect:
-  - { zh: "回想一次别人的一句话坚固了你。那句话是什么？为什么对你有帮助？", en: "Think of a time when someone's words strengthened you. What did they say, and why did it help?" }
-  - { zh: "这个星期，你可以给谁一句“造就人的好话”？", en: "This week, to whom could you give a word that builds up?" }
+  - { zh: "别人说过的哪一句话帮助过你？为什么有帮助？", en: "What has someone said that helped you? Why did it help?" }
+  - { zh: "这个星期，你看见谁做了一件好事？你可以怎样告诉他？", en: "Whom have you seen do something good this week? How could you tell this person?" }
 check:
-  - q: { zh: "巴拿巴这个名字是什么意思？", en: "What does the name Barnabas mean?" }
+  - q: { zh: "阿兴找了三个月工作都没有找到，心里很灰心。朋友对他说：“你就是懒。”从帖撒罗尼迦前书 5:14 看，问题在哪里？", en: "Xing has looked for work for three months without success, and he has lost heart. A friend tells him, “You are just lazy.” What is the problem, going by 1 Thessalonians 5:14?" }
+    section: 1
     options:
-      - { zh: "雷子", en: "Son of thunder" }
-      - { zh: "磐石", en: "Rock" }
-      - { zh: "劝慰子", en: "Son of encouragement" }
-    answer: 2
-    explain: { zh: "使徒行传 4:36 说，有一个利未人，名叫约瑟，使徒称他为巴拿巴（巴拿巴翻出来就是劝慰子）。后来他接纳刚信主的扫罗，也给马可第二次机会。“雷子”是雅各和约翰的称号（可 3:17）。", en: "Acts 4:36: a Levite named Joseph was called Barnabas by the apostles, meaning Son of Encouragement. He later welcomed the newly converted Saul and gave Mark a second chance. “Sons of thunder” was James and John's name (Mark 3:17)." }
-  - q: { zh: "希伯来书为什么说要“天天彼此相劝”？", en: "Why does Hebrews say to “exhort one another day by day”?" }
-    options:
-      - { zh: "为了让每次聚会的时间更长", en: "To make each meeting last longer" }
-      - { zh: "为了在众人面前显出谁最属灵", en: "To show everyone who is most spiritual" }
-      - { zh: "免得有人被罪迷惑，心里刚硬", en: "Lest anyone be hardened by sin's deceit" }
-    answer: 2
-    explain: { zh: "希伯来书 3:13 说，总要趁着还有今日，天天彼此相劝，免得你们中间有人被罪迷惑，心里就刚硬了。彼此鼓励是保护。", en: "Hebrews 3:13: exhort one another daily, while it is called today, so that none of you is hardened by the deceitfulness of sin. Encouragement protects us." }
-  - q: { zh: "约拿单在旷野见大卫时做了什么？", en: "What did Jonathan do when he went to see David in the wilderness?" }
-    options:
-      - { zh: "使他倚靠神得以坚固", en: "Strengthened his trust in God" }
-      - { zh: "劝他回宫向扫罗认错", en: "Urged him to go back and apologize to Saul" }
-      - { zh: "给他带去兵器和粮食", en: "Brought him weapons and food" }
+      - { zh: "阿兴灰了心，需要的是勉励，朋友却责备他", en: "Xing has lost heart and needs encouragement, and his friend rebukes him" }
+      - { zh: "朋友责备得还不够，灰心的人要听重一点的话", en: "The rebuke is too mild, because people who lose heart need harder words" }
+      - { zh: "朋友不该开口，灰心的人最好自己慢慢想通", en: "The friend should say nothing, and let him work it out by himself" }
     answer: 0
-    explain: { zh: "撒母耳记上 23:16 说，约拿单往树林里去见大卫，“使他倚靠神得以坚固”。这一课用他说明，劝勉是帮助对方倚靠神。", en: "1 Samuel 23:16 says Jonathan went to David in the woods and strengthened his hand in God. The lesson uses him to show that encouragement helps another person rely on God." }
+    explain: { zh: "朋友可以先问阿兴这三个月是怎样过的，再问他要不要一起看看招工的消息。没有找到工作，不说明一个人懒。", en: "The friend could first ask Xing what these three months have been like, and then offer to look at job notices with him. Being without work does not show that a person is lazy." }
+  - q: { zh: "小李第一次在会上做报告，讲得有点乱，但是表格准备得很仔细。下面哪一句比较像造就人的好话？", en: "Li gives her first report at a meeting. Her talk is a little confused, and her charts have been prepared with care. Which of these sounds most like words that build someone up?" }
+    section: 3
+    options:
+      - { zh: "“你讲得太完美了，这里没有人比得上你！”", en: "“You were perfect! Nobody here can compare with you!”" }
+      - { zh: "“你的表格很清楚，我一看就明白了那些数字。”", en: "“Your charts are clear. I understood the figures at once.”" }
+      - { zh: "“你讲得这么好，明天的班就请你替我上吧！”", en: "“You did so well! So please take my shift tomorrow!”" }
+    answer: 1
+    explain: { zh: "这一句说的是真事，也说得具体。如果小李问怎样可以讲得更好，朋友可以告诉她，次序再清楚一点就更好。", en: "This sentence is true, and it is specific. If Li asks how she could do better, a friend can tell her that a clearer order would help." }
+  - q: { zh: "朋友的妈妈上星期去世了。你去看他，先说哪一句比较好？", en: "Your friend's mother died last week. You go to see him. Which of these would be good to say first?" }
+    section: 4
+    options:
+      - { zh: "“别太难过了，凡事都有神的美意。”", en: "“Don't be too sad. God has a good purpose in everything.”" }
+      - { zh: "“她不再受苦了，你应当为她高兴。”", en: "“She no longer suffers. You should be glad for her.”" }
+      - { zh: "“我很难过。我带了饭来，陪你坐坐。”", en: "“I am so sorry. I brought some food, and I will sit with you.”" }
+    answer: 2
+    explain: { zh: "耶稣去看拉撒路的坟墓时，看见人哭，他也哭了（约 11:33-35）。你说错了话，可以道歉，再继续陪他。过了几个星期，也可以再去看他。", en: "When Jesus went to see the tomb of Lazarus, he saw people weeping, and he wept too (John 11:33-35). If you say the wrong thing, you can apologize and stay with him. After some weeks you can visit him again." }
+sources:
+  - label: { zh: "世界卫生组织：你认识的人可能在考虑自杀吗？（英文 PDF）", en: "World Health Organization: Do you know someone who may be considering suicide? (PDF)" }
+    url: "https://cdn.who.int/media/docs/default-source/campaigns-and-initiatives/world-mental-health-day/2021/4_suicide_for_friend_family_members_2021.pdf"
+    kind: reference
+    supports: { zh: "可以直接问；有立即的危险时不让他一个人待着，联系紧急服务或危机热线", en: "Asking is safe; in immediate danger do not leave the person alone, and contact emergency services or a crisis line" }
 ---
 
-## 劝勉是什么 | What encouragement is
+## 不同的人，不同的需要 | Different people, different needs
 
-保罗写信给帖撒罗尼迦的信徒：“所以，你们该彼此劝慰，互相建立，正如你们素常所行的”（帖前 5:11）。和合本这里的“劝慰”“劝勉”“相劝”，英文 WEB 译本多作 exhort，意思包括安慰、鼓励，也包括提醒。<br>
-Paul wrote to the believers in Thessalonica, “Therefore exhort one another, and build each other up, even as you also do” (1 Thessalonians 5:11). Where the Chinese Union Version speaks of comforting, urging, or encouraging one another, the WEB often uses “exhort”; the idea covers comfort and encouragement, and also reminding one another.
+保罗说：“你们该彼此劝慰，互相建立”（帖前 5:11）。接着他讲到几种人：不守规矩的，要警戒；灰心的，要勉励；软弱的，要扶助；对众人都要忍耐（帖前 5:14）。<br>
+Paul says, “exhort one another, and build each other up” (1 Thessalonians 5:11). Then he names several kinds of people: warn those who are disorderly, encourage those who have lost heart, support the weak, and be patient with all (1 Thessalonians 5:14).
 
-劝勉的目的是“建立”人，像盖房子一样，让对方在信心上站得更稳。<br>
-The aim of encouragement is to “build up,” like building a house, so that the other person stands more firmly in faith.
+所以劝勉别人以前，先看看他现在怎么样，听他说。<br>
+So before you encourage someone, look at how he is now, and listen to him.
 
-## 为什么要天天劝勉 | Why encourage every day
+## 两个帮助保罗的人 | Two men who helped Paul
 
-希伯来书说：“总要趁着还有今日，天天彼此相劝，免得你们中间有人被罪迷惑，心里就刚硬了”（来 3:13）。人的心会慢慢变硬，常常自己察觉不到。身边有人关心、提醒，就不容易越走越远。<br>
-Hebrews says to “exhort one another day by day,” “lest any one of you be hardened by the deceitfulness of sin” (Hebrews 3:13). A heart can harden slowly, often without our noticing. When others care for us and remind us, we are less likely to drift away.
+扫罗从前逼迫信徒。他信了主，到了耶路撒冷，门徒都怕他。巴拿巴接待他，带他去见使徒，替他说明（徒 9:26-27）。<br>
+Saul had persecuted believers. When he had come to faith and arrived in Jerusalem, the disciples were all afraid of him. Barnabas took him to the apostles and spoke for him (Acts 9:26-27).
 
-希伯来书也说：“又要彼此相顾，激发爱心，勉励行善”（来 10:24）。劝勉需要先“相顾”，也就是留心看见对方。<br>
-Hebrews also says, “Let’s consider how to provoke one another to love and good works” (Hebrews 10:24). Encouragement begins with “considering” one another, that is, paying attention to the other person.
+后来扫罗，就是保罗，在罗马被锁链锁着。阿尼色弗不以这锁链为耻，殷勤地找他，并且找着了（提后 1:16-17）。<br>
+Later Saul, also called Paul, was in chains in Rome. Onesiphorus was not ashamed of these chains. He searched for Paul diligently, and found him (2 Timothy 1:16-17).
 
-箴言说：“人心忧虑，屈而不伸；一句良言，使心欢乐”（箴 12:25）。一句话的分量，有时比我们想的重。<br>
-Proverbs says, “Anxiety in a man’s heart weighs it down, but a kind word makes it glad” (Proverbs 12:25). A single word can carry more weight than we think.
+## 夸奖和奉承 | Praise and flattery
 
-## 圣经里会劝勉人的人 | People in Scripture who encouraged others
+箴言说，奉承邻舍的人，是在他脚前设网罗（箴 29:5）。保罗也说，他“从来没有用过谄媚的话”（帖前 2:5）。奉承的人说好听的话，常常是想得到什么。<br>
+Proverbs says that a man who flatters his neighbor spreads a net for his feet (Proverbs 29:5). Paul too says that he and his companions never used “words of flattery” (1 Thessalonians 2:5). People who flatter say pleasant things, often because they want something.
 
-**约拿单**：大卫被扫罗追杀，躲在旷野。“扫罗的儿子约拿单起身，往那树林里去见大卫，使他倚靠神得以坚固”（撒上 23:16）。约拿单没有只说安慰的话，他帮助大卫倚靠神。<br>
-**Jonathan**: When David was hunted by Saul and hiding in the wilderness, “Jonathan, Saul’s son, arose, and went to David into the woods, and strengthened his hand in God” (1 Samuel 23:16). Jonathan did more than offer comforting words; he helped David lean on God.
+保罗请信徒说“造就人的好话，叫听见的人得益处”（弗 4:29）。你看见一个人做了什么好事，就告诉他你看见了。<br>
+Paul asks believers to say “what is good for building others up” (Ephesians 4:29). When you have seen a person do something good, tell him that you saw it.
 
-**巴拿巴**：他的名字“翻出来就是劝慰子”（徒 4:36）。扫罗信主以后到了耶路撒冷，门徒都怕他。“惟有巴拿巴接待他，领去见使徒”，为他说明他怎样遇见主（徒 9:27）。“巴拿巴：劝慰子”一课讲了他的故事。<br>
-**Barnabas**: His name means “Son of Encouragement” (Acts 4:36). When Saul came to Jerusalem after his conversion, the disciples were all afraid of him. “But Barnabas took him and brought him to the apostles,” and told them how Saul had met the Lord (Acts 9:27). The lesson on Barnabas tells his story.
+## 对伤心的人 | With someone who grieves
 
-**阿尼色弗**：保罗在罗马坐监的时候，阿尼色弗“屡次使我畅快，不以我的锁链为耻，反倒在罗马的时候，殷勤地找我，并且找着了”（提后 1:16-17）。劝勉有时候就是去探望一个被人忘记的人。<br>
-**Onesiphorus**: When Paul was in prison in Rome, Onesiphorus “often refreshed me,” and, unashamed of Paul's chains, sought him out diligently in Rome and found him (2 Timothy 1:16-17). Sometimes encouragement means visiting someone others have forgotten.
+箴言说，对伤心的人唱歌，就像冷天脱掉衣服（箴 25:20）。保罗说：“与哀哭的人要同哭”（罗 12:15）。<br>
+Proverbs says that singing songs to a heavy heart is like taking off a garment in cold weather (Proverbs 25:20). Paul says, “Weep with those who weep” (Romans 12:15).
 
-保罗自己也需要被劝勉。他写信给罗马的信徒说，他盼望见他们，“因你与我彼此的信心，就可以同得安慰”（罗 1:12）。劝勉是双向的。<br>
-Paul himself needed encouragement. He wrote to the believers in Rome that he longed to see them, “that I with you may be encouraged in you, each of us by the other’s faith, both yours and mine” (Romans 1:12). Encouragement goes both ways.
+不用解释事情为什么发生，也不用催他快点好起来。你不知道说什么，可以告诉他：“我不知道说什么，可是我在这里。”<br>
+You do not have to explain why it happened, and you need not hurry him to feel better. If you do not know what to say, you can tell him, “I do not know what to say, but I am here.”
 
-## 在日常生活里怎样做 | How to practise it
+## 你自己累了的时候 | When you are tired yourself
 
-- 说具体的话：告诉对方你看见他做了什么、在哪里看见神的恩典。<br>
-  Be specific: tell the person what you saw them do, and where you saw God's grace at work.
-- 先听再说：了解对方的处境，不急着给答案。<br>
-  Listen before speaking: understand their situation, and don't rush to give answers.
-- 指向神：像约拿单一样，帮助对方倚靠神，也可以和他一起读一段经文、一起祷告。<br>
-  Point to God: like Jonathan, help them lean on God; you can read a passage or pray together.
-- 发一条短信、打一个电话、去探望：劝勉不一定要很长。<br>
-  Send a short message, make a call, pay a visit: encouragement need not be long.
-- 需要提醒的时候，用温柔的态度说，目的是建立对方。<br>
-  When a reminder is needed, speak gently, with the aim of building the person up.
+保罗盼望见到罗马的信徒，好和他们“同得安慰”（罗 1:12）。所以你也可以让别人来劝勉你。你累的时候，不用装作高兴。<br>
+Paul hoped to see the believers in Rome, so that he and they might be encouraged together (Romans 1:12). So you too can let others encourage you. When you are tired, you do not have to pretend to be cheerful.
 
-如果对方正处在严重的痛苦里，比如有伤害自己的念头，劝勉的话不能代替专业的帮助。请陪他一起联系医生、辅导者或当地的危机热线。<br>
-If someone is in serious distress, for example with thoughts of harming themselves, encouraging words cannot replace professional help. Please stay with them and help them contact a doctor, a counsellor, or a local crisis line.
-
-“说话的伦理：诚实、传闲话和舌头”一课讲说话，“朋友：圣经怎样讲友谊”一课讲友谊，“为别人祷告”一课讲怎样为人代求。<br>
-The lesson on the ethics of speech discusses our words, the lesson on friendship discusses friends, and the lesson on praying for others explains intercession.
+有人说他不想活了，单靠劝勉的话不够。不要让他一个人待着，和他一起联系当地的紧急服务或危机热线。如果这个人是你，请现在就告诉一个你信任的人，也马上联系他们。<br>
+If someone says that he does not want to live, words of encouragement are not enough. Do not leave him alone, and contact the local emergency services or a crisis line together with him. If you are that person, tell someone you trust now, and contact them right away.

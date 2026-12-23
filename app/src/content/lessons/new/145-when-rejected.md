@@ -3,14 +3,15 @@ title:
   zh: "被拒绝的时候：“我父母离弃我，耶和华必收留我”"
   en: "When you are rejected: “When my father and my mother forsake me, then Yahweh will take me up”"
 summary:
-  zh: "求职被拒、感情被拒、被排斥或冷落，会让人怀疑自己的价值。利亚、夏甲和耶稣都经历过被拒绝，神却收留人。"
-  en: "Rejection in jobs, love, friendships or family can make us doubt our worth. Leah, Hagar and Jesus himself knew rejection, yet God takes us in."
+  zh: "求职、感情、家人和教会都可能拒绝我们。这一课读利亚和一个被赶出去的人，讲神怎样看他们，也讲被拒绝以后可以怎样做。"
+  en: "An employer, someone we love, family or a church may turn us away. This lesson reads about Leah and about a man who was thrown out, tells how God saw them, and what we can do after a rejection."
 unit: living-people
 order: 13
 minutes: 6
 status: published
 review: checked
 art: wanderer-home
+steps: true
 scripture:
   - ref: 诗篇 27:10
     refEn: Psalm 27:10
@@ -23,53 +24,72 @@ scripture:
       zh: "耶和华靠近伤心的人，拯救灵性痛悔的人。"
       en: "Yahweh is near to those who have a broken heart, and saves those who have a crushed spirit."
 reflect:
-  - { zh: "最近一次被拒绝，你心里对自己说了什么？那些话和神对你说的话一样吗？", en: "The last time you were rejected, what did you tell yourself? Do those words match what God says about you?" }
-  - { zh: "身边有没有一个觉得被排斥的人，你可以怎样接纳他？", en: "Is there someone around you who feels left out? How could you welcome them?" }
+  - { zh: "上一次被拒绝，你对自己说了什么？你会这样对朋友说吗？", en: "The last time you were rejected, what did you tell yourself? Would you say that to a friend?" }
+  - { zh: "你身边有没有一个被冷落的人？你可以怎样对待他？", en: "Is there someone near you who is left out? How could you treat this person?" }
 check:
-  - q: { zh: "夏甲在旷野里怎样称呼对她说话的耶和华？", en: "What did Hagar call Yahweh, who spoke to her in the wilderness?" }
+  - q: { zh: "丈夫冷落小云。她想：“我要是再瘦一点，再能干一点，他就会爱我，神也会看重我。”利亚的事可以怎样提醒她？", en: "Yun's husband is cold to her. She thinks, “If I were thinner and more capable, he would love me, and God would value me too.” What could Leah's story tell her?" }
+    section: 1
     options:
-      - { zh: "审判人的神", en: "The God who judges" }
-      - { zh: "遥远的神", en: "The distant God" }
-      - { zh: "看顾人的神", en: "The God who sees" }
+      - { zh: "利亚生了三个儿子，雅各就爱她胜过拉结了", en: "After Leah had three sons, Jacob loved her more than Rachel" }
+      - { zh: "利亚先要叫丈夫喜欢她，然后神才看见了她", en: "Leah first had to win her husband's love, and then God saw her" }
+      - { zh: "利亚还没有得到丈夫的爱，神已经看见了她", en: "God had seen Leah already, when she did not have her husband's love" }
     answer: 2
-    explain: { zh: "夏甲被撒莱苦待，逃到旷野，耶和华的使者在水泉旁遇见她。夏甲就称那对她说话的耶和华为看顾人的神（创 16:13）。被人拒绝的时候，神仍然看见。", en: "Mistreated by Sarai, Hagar fled into the wilderness, where the angel of Yahweh found her by a spring. She called Yahweh who spoke to her “a God who sees” (Genesis 16:13). When rejected, we are still seen by God." }
-  - q: { zh: "以赛亚书 53 章怎样描写那受苦的仆人？", en: "How does Isaiah 53 describe the suffering servant?" }
+    explain: { zh: "雅各偏心，是雅各的问题。那时利亚还没有生孩子，神就看见了。小云可以把难过告诉神，也可以找信得过的人或辅导员谈。", en: "That Jacob had a favorite was Jacob's fault. God saw Leah before she had any children. Yun can tell God how sad she is, and she can talk with someone she trusts or with a counselor." }
+  - q: { zh: "小平信了耶稣，父亲叫他搬出去，说：“连你的神也不会要你。”从约翰福音 9:34-35 看，可以怎样回答？", en: "Ping has come to believe in Jesus, and his father tells him to move out. He says, “Not even your God will want you.” What could one answer from John 9:34-35?" }
+    section: 3
     options:
-      - { zh: "被藐视，被人厌弃", en: "Despised and rejected" }
-      - { zh: "人人都欢迎他", en: "Welcomed by all" }
-      - { zh: "住在王宫里", en: "Living in a palace" }
+      - { zh: "领袖们把那个人赶出去以后，耶稣找到了他", en: "After the leaders had thrown the man out, Jesus found him" }
+      - { zh: "那个人向领袖道了歉以后，耶稣才愿意去见他", en: "After the man had apologized to the leaders, Jesus was willing to see him" }
+      - { zh: "那个人的父母一直护着他，所以耶稣才去找他", en: "The man's parents had stood by him, and so Jesus looked for him" }
     answer: 0
-    explain: { zh: "以赛亚书 53:3 说，他被藐视，被人厌弃，多受痛苦，常经忧患。新约把这段经文用在耶稣身上（徒 8:32-35）。耶稣懂得被拒绝的滋味。", en: "Isaiah 53:3: he was despised and rejected by men, a man of suffering acquainted with grief. The New Testament applies this to Jesus (Acts 8:32-35). Jesus knows rejection." }
-  - q: { zh: "利亚生第四个儿子的时候说了什么？", en: "What did Leah say when her fourth son was born?" }
+    explain: { zh: "小平今晚需要一个安全的地方住，可以先找亲戚或信得过的朋友。以后他还可以给父亲打电话。如果父亲会打他，就不要一个人回去。", en: "Ping needs a safe place to sleep tonight. He can first turn to a relative or a friend he trusts. Later he can still phone his father. If his father might beat him, he should not go back alone." }
+  - q: { zh: "阿伦向一个同事表白，她说不愿意。阿伦想：“真爱不会放弃。”他怎样做比较好？", en: "Lun has told a colleague that he loves her, and she has said no. He thinks, “Real love does not give up.” What would be a good thing for him to do?" }
+    section: 4
     options:
-      - { zh: "这回我要赞美耶和华", en: "This time I will praise the LORD" }
-      - { zh: "这回丈夫必定爱我", en: "This time my husband will surely love me" }
-      - { zh: "这回我要离开这个家", en: "This time I will leave this home" }
-    answer: 0
-    explain: { zh: "雅各爱拉结，冷落了利亚。利亚给头几个儿子起名，都盼望丈夫爱她；生第四个儿子时，她说：“这回我要赞美耶和华”（创 29:35）。", en: "Jacob loved Rachel and neglected Leah. Leah named her first sons hoping her husband would love her; when her fourth son was born, she said she would praise the LORD this time (Genesis 29:35)." }
+      - { zh: "每天给她送早饭，让她慢慢看见他的真心", en: "Bring her breakfast every day, so that she comes to see how sincere he is" }
+      - { zh: "不再问她，和她照常工作，把难过告诉朋友", en: "Not ask her again, work with her as before, and tell a friend how sad he is" }
+      - { zh: "请她说清楚自己哪里不好，改了以后再问她", en: "Ask her to say what is wrong with him, change it, and then ask her again" }
+    answer: 1
+    explain: { zh: "保罗说，爱不求自己的益处（林前 13:5）。她已经回答了，不用再说明理由。阿伦会难过一阵子，这很平常。", en: "Paul says that love does not seek its own way (1 Corinthians 13:5). She has given her answer, and she owes him no reasons. Lun will be sad for a while, and that is quite normal." }
 ---
 
-## 被拒绝的痛 | The pain of rejection
+## 利亚盼望的爱 | The love that Leah hoped for
 
-被拒绝的方式有很多：投了很多份简历都没有回音，表白被拒，朋友聚会不再叫你，家人对你冷淡，甚至因为信仰被人疏远。被拒绝以后，人常常开始怀疑：“是不是我不够好？”这种痛是真实的，不必假装不在乎。“我的价值从哪里来？”一课谈了人的价值。<br>
-Rejection comes in many forms: sending out many applications with no reply, being turned down by someone you love, no longer being invited when friends gather, coldness from family, or being shunned because of your faith. After a rejection, people often begin to wonder, “Am I not good enough?” This pain is real, and there is no need to pretend you do not care. The lesson on where our worth comes from discusses human worth.
+利亚的父亲使计，把她嫁给了雅各。雅各爱的是她妹妹拉结（创 29:25-30）。“耶和华见利亚失宠”（创 29:31），就使她生育。<br>
+Leah's father tricked Jacob into marrying her. Jacob loved her sister Rachel (Genesis 29:25-30). “Yahweh saw that Leah was hated” (Genesis 29:31), and gave her children.
 
-## 神看见被冷落的人 | God sees those who are overlooked
+生第一个儿子时，利亚说丈夫必爱她。生第二个时，她说耶和华听见她失宠。生第三个时，她说丈夫必与她联合（创 29:32-34）。生第四个时，她说：“这回我要赞美耶和华”（创 29:35）。这一章没有说雅各后来爱她。<br>
+When the first son was born, Leah said that her husband would now love her. At the second, she said that Yahweh had heard that she was hated. At the third, she said that her husband would now be joined to her (Genesis 29:32-34). When the fourth was born, she said, “This time I will praise Yahweh” (Genesis 29:35). This chapter does not say that Jacob came to love her.
 
-雅各爱拉结，冷落了利亚，“耶和华见利亚失宠”（创 29:31）。利亚给头几个儿子起名，都盼望丈夫爱她；生第四个儿子时，她说：“这回我要赞美耶和华”（创 29:35）。夏甲被撒莱苦待，逃到旷野，神的使者在水泉旁找到她；她称那对她说话的耶和华为“看顾人的神”（创 16:13）。人可能看不见你，神看见。“利亚和拉结：一个家里的两姐妹”和“夏甲：看顾人的神”两课讲了她们的故事。<br>
-Jacob loved Rachel and neglected Leah, and “Yahweh saw that Leah was hated” (Genesis 29:31). Leah named her first sons in the hope that her husband would love her; at the birth of her fourth son she said, “This time I will praise Yahweh” (Genesis 29:35). Hagar, mistreated by Sarai, fled into the wilderness, and the angel of the LORD found her by a spring; she called Yahweh, who spoke to her, “You are a God who sees” (Genesis 16:13). People may overlook you; God sees you. The lessons on Leah and Rachel and on Hagar tell their stories.
+## 匠人不要的石头 | The stone the builders did not want
 
-## 耶稣也被人厌弃 | Jesus was rejected too
+耶稣也被拒绝过。家乡的人把他赶出城，要把他推下山崖（路 4:29）。<br>
+Jesus was rejected too. The people of his hometown threw him out of the city and wanted to push him off a cliff (Luke 4:29).
 
-以赛亚描写那受苦的仆人：“他被藐视，被人厌弃；多受痛苦，常经忧患。”（赛 53:3）。约翰说：“他到自己的地方来，自己的人倒不接待他。”（约 1:11）。耶稣被家乡的人赶出城，被门徒离弃，被众人要求钉十字架。你被拒绝的时候，耶稣明白那种滋味。彼得说，耶稣是“活石，固然是被人所弃的，却是被神所拣选、所宝贵的”（彼前 2:4）。<br>
-Isaiah describes the suffering servant: “He was despised and rejected by men, a man of suffering and acquainted with disease” (Isaiah 53:3). John says, “He came to his own, and those who were his own didn’t receive him” (John 1:11). Jesus was driven out of his hometown, deserted by his disciples, and the crowd demanded his crucifixion. When you are rejected, Jesus knows what it feels like. Peter calls Jesus “a living stone,” rejected by people yet “chosen by God, precious” (1 Peter 2:4).
+彼得把耶稣比作一块石头，说他“被人所弃”，却是“被神所拣选、所宝贵的”（彼前 2:4）。盖房子的匠人不要这块石头，它却作了房角的头块石头（彼前 2:7）。<br>
+Peter compares Jesus to a stone, “rejected indeed by men, but chosen by God, precious” (1 Peter 2:4). The builders did not want this stone, and it became the chief cornerstone (1 Peter 2:7).
 
-## 向神倾诉 | Pouring out your heart to God
+## 被赶出去的人 | The man who was thrown out
 
-诗人说：“我父母离弃我，耶和华必收留我。”（诗 27:10）。“耶和华靠近伤心的人，拯救灵性痛悔的人。”（诗 34:18）。被拒绝以后，可以把伤心、愤怒、羞愧都告诉神。神说：“妇人焉能忘记她吃奶的婴孩……即或有忘记的，我却不忘记你。看哪，我将你铭刻在我掌上”（赛 49:15-16）。“想抱怨的时候：发怨言和向神倾诉有什么分别？”一课谈了怎样向神倾诉。<br>
-The psalmist says, “When my father and my mother forsake me, then Yahweh will take me up” (Psalm 27:10). “Yahweh is near to those who have a broken heart, and saves those who have a crushed spirit” (Psalm 34:18). After being rejected, you can tell God about your hurt, anger, and shame. God says, “Can a woman forget her nursing child, that she should not have compassion on the son of her womb? Yes, these may forget, yet I will not forget you! Behold, I have engraved you on the palms of my hands” (Isaiah 49:15-16). The lesson on complaining and lament discusses how to pour out your heart to God.
+耶稣医好了一个生来瞎眼的人。宗教领袖盘问他，他的父母害怕，不敢替他说话（约 9:20-22）。领袖们把他赶出去了。耶稣听说了，就找到他，和他说话（约 9:34-37）。<br>
+Jesus healed a man who had been born blind. The religious leaders questioned the man, and his parents were afraid to speak for him (John 9:20-22). The leaders threw him out. Jesus heard of it, found him and talked with him (John 9:34-37).
 
-## 不让拒绝决定你是谁 | Don't let rejection define you
+诗篇说：“我父母离弃我，耶和华必收留我”（诗 27:10）。家人因为你信耶稣不要你，不说明你做错了什么。<br>
+A psalm says, “When my father and my mother forsake me, then Yahweh will take me up” (Psalm 27:10). If your family turn you away because you believe in Jesus, it does not mean that you did something wrong.
 
-一次被拒绝，不等于你这个人没有价值。“凡接待他的，就是信他名的人，他就赐他们权柄作神的儿女。”（约 1:12）。没有什么“能叫我们与神的爱隔绝”（罗 8:39）。如果是求职这类事，可以想一想有没有需要改进的地方。家人离弃你，或者有人因为信仰疏远你，不表示你做错了什么。可以向信得过的朋友倾诉，再继续往前走。如果被拒绝的痛让你长时间吃不下、睡不好，或觉得活着没有意义，请找信得过的人谈，也可以寻求专业辅导的帮助。如果你有伤害自己的念头，请现在就告诉身边的人，或者马上联系当地的紧急服务或危机热线。“孤单的时候”一课谈了相关的事，“离家在外：在异乡跟随耶稣”一课接着谈另一种处境。<br>
-Being rejected once does not mean that you have no worth. “But as many as received him, to them he gave the right to become God’s children, to those who believe in his name” (John 1:12). Nothing “will be able to separate us from God’s love which is in Christ Jesus our Lord” (Romans 8:39). With something like a job application, you can think about whether there is anything to improve. If family turn away from you, or people shun you for your faith, it does not mean you did something wrong. You can talk with a trusted friend and keep going. If the pain of rejection leaves you unable to eat or sleep for a long time, or makes you feel that life has no meaning, please talk with someone you trust, and consider seeking help from a professional counselor. If you have thoughts of harming yourself, tell someone near you now, or contact your local emergency services or a crisis line right away. The lesson on loneliness discusses related matters, and the lesson on living far from home takes up another situation.
+## 被拒绝以后 | After a rejection
+
+- **工作**：公司挑的是做这一份工的人。你可以请朋友帮你看看简历，再去试别的地方。<br>
+  **Work**: a company is choosing someone for one particular job. You can ask a friend to look at your application, and then try elsewhere.
+- **感情**：对方说不愿意，就接受。不要一直发信息，不要跟着对方，也不要到对方住的地方或上班的地方去等。<br>
+  **Love**: when someone says no, accept it. Do not keep sending messages, do not follow the person, and do not go and wait where he or she lives or works.
+- **教会**：一间教会冷落你，你可以去看看别的教会。有人在那里伤害了你，“在教会里受了伤怎么办？”一课讲得更多。<br>
+  **Church**: if one church gives you the cold shoulder, you can visit another. If someone there has harmed you, the lesson “What if you have been hurt in church?” says more.
+
+## 伤心的时候 | When your heart is broken
+
+“耶和华靠近伤心的人”（诗 34:18）。你可以哭，也可以对神说：“他们不要我，我很难过。”今天不用决定你是一个怎样的人。<br>
+“Yahweh is near to those who have a broken heart” (Psalm 34:18). You may cry, and you can tell God, “They do not want me, and it hurts.” You do not have to decide today what kind of person you are.
+
+如果你长时间吃不下、睡不好，请去看医生。如果你有伤害自己的念头，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。没有人可以说，也可以直接联系他们。<br>
+If you cannot eat or sleep well for a long time, please see a doctor. If you have thoughts of harming yourself, tell someone you trust now, and contact your local emergency services or a crisis line right away. If there is no one you can tell, you can contact them directly.
