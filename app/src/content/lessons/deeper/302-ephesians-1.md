@@ -11,6 +11,31 @@ minutes: 8
 status: published
 review: checked
 art: abraham-stars
+sources:
+  - label: { zh: "《威斯敏斯特信条》第 3 章（CCEL）", en: "Westminster Confession, chapter 3 (CCEL)" }
+    url: "https://www.ccel.org/ccel/anonymous/westminster3.i.iii.html"
+    kind: primary
+    supports: { zh: "改革宗：神在创世以前拣选人，不以预见的信心或善行为条件", en: "Reformed: God chose people before the foundation of the world, without foreseen faith or works as a condition" }
+  - label: { zh: "《抗辩文》（1610）第 1 条（沙夫编，CCEL）", en: "The Remonstrance (1610), article I (ed. Schaff, CCEL)" }
+    url: "https://www.ccel.org/ccel/schaff/creeds3.iv.xv.html"
+    kind: primary
+    supports: { zh: "阿民念派：神定意在基督里拯救那些靠圣灵的恩典相信他儿子的人", en: "Arminian: God determined to save in Christ those who, through the grace of the Holy Spirit, believe in his Son" }
+  - label: { zh: "约翰·卫斯理，讲道 58：论预定（CCEL）", en: "John Wesley, Sermon 58: On Predestination (CCEL)" }
+    url: "https://www.ccel.org/ccel/wesley/sermons.vi.v.html"
+    kind: primary
+    supports: { zh: "神预先知道各国中谁会相信", en: "God foreknew those in every nation who would believe" }
+  - label: { zh: "《天主教教理》600 条（梵蒂冈）", en: "Catechism of the Catholic Church, 600 (Vatican)" }
+    url: "https://www.vatican.va/archive/ENG0015/__P1O.HTM"
+    kind: primary
+    supports: { zh: "神预定的计划把每个人对恩典的自由回应包括在内", en: "God's plan of predestination includes each person's free response to his grace" }
+  - label: { zh: "《多西修斯信条》（1672，耶路撒冷会议）第 3 条（CRI/Voice）", en: "Confession of Dositheus (1672, Synod of Jerusalem), decree 3 (CRI/Voice)" }
+    url: "https://www.crivoice.org/creeddositheus.html"
+    kind: primary
+    supports: { zh: "东正教：神预先知道人怎样使用自由意志，并照此预定", en: "Orthodox: God foreknew how people would use their free will and predestined accordingly" }
+  - label: { zh: "Leslie J. Crawford，《以弗所书 1:3–4 与拣选的性质》，《大师神学院学报》11.1（2000）", en: "Leslie J. Crawford on Ephesians 1:3–4 and election, The Master's Seminary Journal 11.1 (2000)" }
+    url: "https://tms.edu/wp-content/uploads/2021/09/tmsj11e.pdf"
+    kind: reference
+    supports: { zh: "介绍群体拣选的看法，说它越来越多人接受；作者自己主张个人的拣选", en: "Describes the corporate view as increasingly popular; the author himself argues for individual election" }
 scripture:
   - ref: 以弗所书 1:3
     refEn: Ephesians 1:3
@@ -22,7 +47,7 @@ scripture:
     text:
       zh: "并且照明你们心中的眼睛，使你们知道他的恩召有何等指望，他在圣徒中得的基业有何等丰盛的荣耀；"
       en: "having the eyes of your hearts enlightened, that you may know what is the hope of his calling, and what are the riches of the glory of his inheritance in the saints,"
-before: { zh: "以弗所书大约写于保罗被囚的时候，收信的是小亚细亚一带的信徒，其中许多是外邦人。全书前三章讲神做了什么，后三章讲信徒怎样生活。读第 1 章的时候，留意“在基督里”“在他里面”一共出现了多少次。", en: "Ephesians was probably written while Paul was a prisoner, to believers in Asia Minor, many of them Gentiles. Chapters 1 to 3 tell what God has done; chapters 4 to 6 tell how believers are to live. As you read chapter 1, count how often “in Christ” or “in him” appears." }
+before: { zh: "以弗所书大约写于保罗被囚的时候，收信的是以弗所的信徒，保罗在 2:11 称他们为外邦人。全书前三章讲神做了什么，后三章讲信徒怎样生活。读第 1 章的时候，留意“在基督里”“在他里面”一共出现了多少次。", en: "Ephesians was probably written while Paul was a prisoner, to believers at Ephesus, whom he addresses as Gentiles in 2:11. Chapters 1 to 3 tell what God has done; chapters 4 to 6 tell how believers are to live. As you read chapter 1, count how often “in Christ” or “in him” appears." }
 study:
   observe:
     - { zh: "第 3 到 14 节里，哪些事是父神做的，哪些和基督有关，哪些和圣灵有关？", en: "In verses 3 to 14, which acts belong to the Father, which are tied to Christ, and which to the Spirit?" }
@@ -35,7 +60,7 @@ study:
     - { zh: "保罗求神让读者“知道”三件事（18–19 节）。你最需要更清楚知道的是哪一件？", en: "Paul asks that his readers may know three things (verses 18–19). Which do you most need to know more clearly?" }
 hard:
   q: { zh: "“拣选”和“预定”是什么意思？", en: "What do “chose” and “predestined” mean?" }
-  a: { zh: "基督徒主要有三种读法。改革宗传统认为，神在永恒里拣选了具体的人，这是他们相信的原因。阿民念和卫斯理传统认为，神预先知道谁会相信，并拣选在基督里的人。还有一些解经者强调，这里说的是神拣选了一个群体，就是在基督里的教会，个人因信进入其中。三种读法都认为得救出于恩典，都认为这段话是用来赞美的。保罗没有用它回答“谁没有被拣选”。", en: "Christians read this in three main ways. The Reformed tradition holds that God chose particular people in eternity, and that this is why they believe. The Arminian and Wesleyan traditions hold that God foreknew who would believe and chose those who are in Christ. Other interpreters stress that the text speaks of a people, the church in Christ, which a person enters by faith. All three agree that salvation is by grace and that the passage is given for praise. Paul does not use it to answer who was left out." }
+  a: { zh: "基督徒有几种读法。改革宗的《威斯敏斯特信条》说，神在创立世界以前拣选了一些人，这拣选不以预见的信心为条件。阿民念和卫斯理的传统说，神定意拯救那些靠圣灵的恩典相信基督的人，也预先知道谁会相信。《天主教教理》说，神预定的计划把每个人对恩典的自由回应包括在内。东正教 1672 年的耶路撒冷会议说，神预先知道人怎样使用自由意志，并照此预定。还有一些解经者认为，这里说的是神拣选了一个群体，就是在基督里的教会。保罗在这一章里用这些话赞美神的恩典（6 节），没有用它回答“谁没有被拣选”。", en: "Christians read this in several ways. The Reformed Westminster Confession says that God chose some people before the foundation of the world, and that foreseen faith was not a condition. The Arminian and Wesleyan traditions say that God determined to save those who, through the grace of the Holy Spirit, believe in Christ, and that he foreknew who would believe. The Catechism of the Catholic Church says that God's plan of predestination includes each person's free response to his grace. The Orthodox synod held at Jerusalem in 1672 said that God foreknew how people would use their free will and predestined accordingly. Other interpreters hold that the text speaks of God choosing a people, the church in Christ. In this chapter Paul uses these words to praise God's grace (verse 6), and he does not use them to answer who was left out." }
 check:
   - q: { zh: "第 3 到 14 节反复出现的一句话是什么？", en: "Which phrase keeps returning in verses 3 to 14?" }
     options:
@@ -74,8 +99,8 @@ Paul says he is an apostle “through the will of God,” and he calls his reade
 
 ## 父的拣选（3–6 节） | The Father chooses (verses 3–6)
 
-第 3 节是全段的总题：神“在基督里”赐下了各样属灵的福气。4 到 6 节先讲父所做的事，用了两个动词：“拣选”和“预定”。拣选的时间是“创立世界以前”，目的是叫我们在他面前成为圣洁。预定的内容是叫我们得儿子的名分。保罗说，神这样做是因为爱，是照他自己所喜悦的。这一小段以称赞神的恩典结束（6 节）。拣选和预定怎样理解，基督徒有不同的读法，本课的“难点”列出了主要的三种。<br>
-Verse 3 states the theme of the whole passage: God has given every spiritual blessing “in Christ.” Verses 4 to 6 speak first of what the Father has done, with two verbs: he chose and he predestined. The choosing was “before the foundation of the world,” and its purpose is that we would be holy before him. What he predestined is our adoption as children. Paul says God did this out of love and according to his own good pleasure. This part ends with praise of God's grace (verse 6). Christians read choosing and predestining in different ways, and the hard spot in this lesson sets out the three main ones.
+第 3 节是全段的总题：神“在基督里”赐下了各样属灵的福气。4 到 6 节先讲父所做的事，用了两个动词：“拣选”和“预定”。拣选的时间是“创立世界以前”，目的是叫我们在他面前成为圣洁。预定的内容是叫我们得儿子的名分。保罗说，神这样做是因为爱，是照他自己所喜悦的。这一小段以称赞神的恩典结束（6 节）。拣选和预定怎样理解，基督徒有不同的读法，本课的“难点”列出了其中几种。<br>
+Verse 3 states the theme of the whole passage: God has given every spiritual blessing “in Christ.” Verses 4 to 6 speak first of what the Father has done, with two verbs: he chose and he predestined. The choosing was “before the foundation of the world,” and its purpose is that we would be holy before him. What he predestined is our adoption as children. Paul says God did this out of love and according to his own good pleasure. This part ends with praise of God's grace (verse 6). Christians read choosing and predestining in different ways, and the hard spot in this lesson sets out several of them.
 
 ## 子的救赎（7–12 节） | The Son redeems (verses 7–12)
 

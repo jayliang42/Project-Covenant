@@ -39,14 +39,14 @@ check:
       - { zh: "因为他是天上最有能力的天使", en: "Because he is the mightiest angel in heaven" }
       - { zh: "因为他是大卫家族的长子", en: "Because he is the firstborn of David's family" }
     answer: 0
-    explain: { zh: "长老说犹大支派中的狮子得胜了，约翰转身却看见一只像是被杀过的羔羊。众人唱新歌：“你配拿书卷……因为你曾被杀，用自己的血从各族、各方、各民、各国中买了人来，叫他们归于神”（启 5:9）。", en: "An elder announced that the Lion of Judah had overcome, yet John turned and saw a Lamb looking as if it had been slain. They sang a new song: “You are worthy to take the book... for you were killed, and bought us for God with your blood out of every tribe, language, people, and nation” (Revelation 5:9)." }
-  - q: { zh: "长老说“犹大支派中的狮子”得胜了，约翰转过来看见的是什么？", en: "The elder spoke of the Lion of the tribe of Judah. What did John see when he turned?" }
+    explain: { zh: "长老说犹大支派中的狮子得胜了，约翰看见的却是一只像是被杀过的羔羊。众人唱新歌：“你配拿书卷……因为你曾被杀，用自己的血从各族、各方、各民、各国中买了人来，叫他们归于神”（启 5:9）。", en: "An elder announced that the Lion of Judah had overcome, yet John saw a Lamb looking as if it had been slain. They sang a new song: “You are worthy to take the book... for you were killed, and bought us for God with your blood out of every tribe, language, people, and nation” (Revelation 5:9)." }
+  - q: { zh: "长老说“犹大支派中的狮子”得胜了，约翰接着看见的是什么？", en: "The elder spoke of the Lion of the tribe of Judah. What did John see next?" }
     options:
       - { zh: "一只像是被杀过的羔羊", en: "A Lamb that looked as if it had been slain" }
       - { zh: "一头威武的狮子", en: "A mighty lion" }
       - { zh: "一位骑白马的勇士", en: "A warrior on a white horse" }
     answer: 0
-    explain: { zh: "长老说：“不要哭！看哪，犹大支派中的狮子，大卫的根，他已得胜，能以展开那书卷”（启 5:5）。约翰转过来，看见的却是一只像是被杀过的羔羊站立着（启 5:6）。", en: "The elder said, Weep no more; the Lion of the tribe of Judah, the Root of David, has conquered, so that he can open the scroll (Revelation 5:5). When John turned, he saw a Lamb standing, as though it had been slain (Revelation 5:6)." }
+    explain: { zh: "长老说：“不要哭！看哪，犹大支派中的狮子，大卫的根，他已得胜，能以展开那书卷”（启 5:5）。约翰看见的却是一只像是被杀过的羔羊站立着（启 5:6）。", en: "The elder said, Weep no more; the Lion of the tribe of Judah, the Root of David, has conquered, so that he can open the scroll (Revelation 5:5). John then saw a Lamb standing, as though it had been slain (Revelation 5:6)." }
 ---
 
 ## 天上有门开了 | A door opened in heaven
@@ -66,8 +66,8 @@ In the right hand of the one on the throne was a scroll “sealed shut with seve
 
 ## 狮子和羔羊 | The Lion and the Lamb
 
-长老对他说：“不要哭！看哪，犹大支派中的狮子，大卫的根，他已得胜，能以展开那书卷”（启 5:5）。约翰转过来，看见的却是“羔羊站立，像是被杀过的”（启 5:6）。他听见的是得胜的狮子，看见的是被杀的羔羊。耶稣得胜的方式，是为人舍命。施洗约翰曾指着耶稣说：“看哪，神的羔羊，除去世人罪孽的！”（约 1:29）。<br>
-The elder said to him, “Don't weep. Behold, the Lion who is of the tribe of Judah, the Root of David, has overcome: he who opens the book” (Revelation 5:5). John turned and saw “a Lamb standing, as though it had been slain” (Revelation 5:6). He heard of a conquering Lion and saw a slain Lamb. Jesus conquered by giving his life. John the Baptist once pointed to Jesus and said, “Behold, the Lamb of God, who takes away the sin of the world!” (John 1:29).
+长老对他说：“不要哭！看哪，犹大支派中的狮子，大卫的根，他已得胜，能以展开那书卷”（启 5:5）。约翰看见的却是“羔羊站立，像是被杀过的”（启 5:6）。他听见的是得胜的狮子，看见的是被杀的羔羊。耶稣得胜的方式，是为人舍命。施洗约翰曾指着耶稣说：“看哪，神的羔羊，除去世人罪孽的！”（约 1:29）。<br>
+The elder said to him, “Don't weep. Behold, the Lion who is of the tribe of Judah, the Root of David, has overcome: he who opens the book” (Revelation 5:5). John then saw “a Lamb standing, as though it had been slain” (Revelation 5:6). He heard of a conquering Lion and saw a slain Lamb. Jesus conquered by giving his life. John the Baptist once pointed to Jesus and said, “Behold, the Lamb of God, who takes away the sin of the world!” (John 1:29).
 
 ## 新歌 | A new song
 

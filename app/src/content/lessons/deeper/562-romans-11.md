@@ -11,6 +11,11 @@ minutes: 9
 status: published
 review: checked
 art: branching-tree
+sources:
+  - label: { zh: "加尔文《罗马书注释》11:25–27（英译文，CCEL）", en: "John Calvin, Commentary on Romans 11:25–27 (English translation, CCEL)" }
+    url: "https://ccel.org/ccel/calvin/calcom38/calcom38.xv.vi.html"
+    kind: primary
+    supports: { zh: "加尔文认为“以色列全家”指神全体的百姓，包括犹太人和外邦人", en: "Calvin takes “all Israel” to mean all the people of God, Jews and Gentiles together" }
 scripture:
   - ref: 罗马书 11:17-18
     refEn: Romans 11:17-18
@@ -35,7 +40,7 @@ study:
     - { zh: "33–36 节是保罗讲完难题以后的反应。你遇到想不通的事，最后通常停在哪里？", en: "Verses 33–36 are Paul's response after working through a hard question. Where do you usually come to rest when you cannot work something out?" }
 hard:
   q: { zh: "第 26 节“以色列全家都要得救”是什么意思？", en: "What does verse 26 mean by “all Israel will be saved”?" }
-  a: { zh: "主要有三种读法。第一种认为“以色列全家”指将来某个时候，犹太民族中有大量的人归向基督；这是今天较多解经者的看法。第二种认为指历世历代蒙拣选的犹太人的总和，就是第 5 节所说的余数。第三种认为指神全体的百姓，包括信主的犹太人和外邦人，加尔文持这种看法。三种读法都同意两件事：得救的路只有一条，就是因信基督（23 节）；外邦信徒没有任何理由轻看犹太人。教会历史上曾有人以信仰的名义敌视犹太人，这一章正是反对这种态度的经文：保罗说他们“为列祖的缘故是蒙爱的”（28 节）。", en: "There are three main readings. The first takes “all Israel” to mean that at some future time a great number of the Jewish people will turn to Christ; more interpreters hold this today. The second takes it as the sum of elect Jews through all ages, the remnant of verse 5. The third takes it as the whole people of God, believing Jews and Gentiles together; Calvin held this view. All three agree on two things: there is one way of salvation, through faith in Christ (verse 23), and Gentile believers have no ground whatever for looking down on Jewish people. In church history some have shown hostility to Jews in the name of faith, and this chapter stands against that attitude: Paul says they “are beloved for the fathers’ sake” (verse 28)." }
+  a: { zh: "主要有三种读法。第一种认为“以色列全家”指将来某个时候，犹太民族中有大量的人归向基督。第二种认为指历世历代蒙拣选的犹太人的总和，就是第 5 节所说的余数。第三种认为指神全体的百姓，包括信主的犹太人和外邦人，加尔文持这种看法。三种读法都同意两件事：得救的路只有一条，就是因信基督（23 节）；外邦信徒没有任何理由轻看犹太人。教会历史上曾有人以信仰的名义敌视犹太人，这一章正是反对这种态度的经文：第 28 节就着福音称不信的以色列人为“仇敌”，同一节又说他们“为列祖的缘故是蒙爱的”。保罗写这话，是要外邦信徒存谦卑的心。", en: "There are three main readings. The first takes “all Israel” to mean that at some future time a great number of the Jewish people will turn to Christ. The second takes it as the sum of elect Jews through all ages, the remnant of verse 5. The third takes it as the whole people of God, believing Jews and Gentiles together; Calvin held this view. All three agree on two things: there is one way of salvation, through faith in Christ (verse 23), and Gentile believers have no ground whatever for looking down on Jewish people. In church history some have shown hostility to Jews in the name of faith, and this chapter stands against that attitude: verse 28 calls unbelieving Israel “enemies” with regard to the gospel, and the same verse says they “are beloved for the fathers’ sake.” Paul writes this to keep Gentile believers humble." }
 check:
   - q: { zh: "神弃绝了他的百姓吗？保罗举了哪两个证据（1–5 节）？", en: "Has God rejected his people? What two pieces of evidence does Paul give (verses 1–5)?" }
     options:
@@ -84,8 +89,8 @@ This part is addressed directly to Gentile believers. Some of the original branc
 
 ## 这奥秘（25–32 节） | This mystery (verses 25–32)
 
-保罗把他要外邦信徒知道的事称为奥秘，免得他们自以为聪明。以色列人有几分是硬心的，等到外邦人的数目添满了，于是以色列全家都要得救（25–26 节）。“以色列全家”指什么，解经者有几种看法，本课的“难点”作了说明。保罗的根据是神的信实：神的恩赐和选召是没有后悔的（29 节）。30 到 32 节把整件事归结在怜悯上。外邦人从前不顺服，如今蒙了怜悯。以色列人现在不顺服，也要蒙怜悯。神将众人都圈在不顺服之中，特意要怜悯众人（32 节）。到头来没有一个人能说自己是配得的。<br>
-Paul calls what he wants Gentile believers to know a mystery, so that they will not be wise in their own conceits. A partial hardening has happened to Israel until the fullness of the Gentiles has come in, and so all Israel will be saved (verses 25–26). Interpreters hold several views of what “all Israel” means, and the hard spot in this lesson explains them. Paul's ground is God's faithfulness: the gifts and the calling of God are irrevocable (verse 29). Verses 30 to 32 gather the whole matter up in mercy. The Gentiles were once disobedient and have now obtained mercy. Israel is now disobedient and will also obtain mercy. God has shut up all to disobedience, that he might have mercy on all (verse 32). In the end no one can claim to have deserved it.
+保罗把他要外邦信徒知道的事称为奥秘，免得他们自以为聪明。以色列人有几分是硬心的，等到外邦人的数目添满了，于是以色列全家都要得救（25–26 节）。“以色列全家”指什么，解经者有几种看法，本课的“难点”作了说明。第 28 节把两句话放在一起。就着福音说，不信的以色列人是“仇敌”，因为他们没有接受福音，救恩因此临到外邦人。就着拣选说，他们为列祖的缘故是蒙爱的。所以“仇敌”这个词不能用来敌视犹太人。保罗的根据是神的信实：神的恩赐和选召是没有后悔的（29 节）。30 到 32 节把整件事归结在怜悯上。外邦人从前不顺服，如今蒙了怜悯。如今不顺服的以色列人，也可以因着神向外邦人所施的怜悯蒙怜悯（31 节）。神将众人都圈在不顺服之中，特意要怜悯众人（32 节）。到头来没有一个人能说自己是配得的。<br>
+Paul calls what he wants Gentile believers to know a mystery, so that they will not be wise in their own conceits. A partial hardening has happened to Israel until the fullness of the Gentiles has come in, and so all Israel will be saved (verses 25–26). Interpreters hold several views of what “all Israel” means, and the hard spot in this lesson explains them. Verse 28 puts two statements together. Concerning the gospel, the Israelites who do not believe are “enemies,” because they have not received it, and salvation has come to the Gentiles through this. Concerning the election, they are beloved for the fathers' sake. So the word “enemies” gives no ground for hostility to Jewish people. Paul's ground is God's faithfulness: the gifts and the calling of God are irrevocable (verse 29). Verses 30 to 32 gather the whole matter up in mercy. The Gentiles were once disobedient and have now obtained mercy. Those in Israel who are now disobedient may also obtain mercy, by the mercy shown to the Gentiles (verse 31). God has shut up all to disobedience, that he might have mercy on all (verse 32). In the end no one can claim to have deserved it.
 
 ## 颂赞（33–36 节） | Doxology (verses 33–36)
 

@@ -47,6 +47,15 @@ check:
       - { zh: "他是犹大王派来的探子", en: "He was a spy sent by Judah's king" }
     answer: 0
     explain: { zh: "亚哈说还有一个人，是音拉的儿子米该雅，“只是我恨他；因为他指着我所说的预言，不说吉语，单说凶言。”（王上 22:8）。这一课说，亚哈不想知道真相，只想听人说他会赢。", en: "Ahab said there was one more man, Micaiah son of Imlah, but he hated him, because he never prophesied good concerning him, only evil (1 Kings 22:8). The lesson says Ahab did not want the truth; he only wanted to hear that he would win." }
+sources:
+  - label: { zh: "列王纪上 22 章注释（Jamieson、Fausset 与 Brown，Bible Study Tools）", en: "Commentary on 1 Kings 22 (Jamieson, Fausset and Brown, Bible Study Tools)" }
+    url: "https://www.biblestudytools.com/commentaries/jamieson-fausset-brown/1-kings/1-kings-22.html"
+    kind: reference
+    supports: { zh: "异象借用地上君王朝廷的画面，不该照字面解释；神的吩咐只是容许说谎的灵", en: "The vision borrows the picture of an earthly king's court and is not literal; the command is only a permission to the lying spirit" }
+  - label: { zh: "Richard L. Mayhue，“假先知和迷惑人的灵”（《The Master's Seminary Journal》4/2，1993）", en: "Richard L. Mayhue, “False Prophets and the Deceiving Spirit” (The Master's Seminary Journal 4/2, 1993)" }
+    url: "https://tms.edu/wp-content/uploads/2021/09/tmsj4e.pdf"
+    kind: reference
+    supports: { zh: "异象包含神和撒但之间真实的相遇，这灵是撒但；神容许了这事", en: "The vision includes a real encounter between God and Satan, who is the spirit; God permitted the deception" }
 ---
 
 ## 四百个先知 | Four hundred prophets
@@ -66,8 +75,11 @@ The messenger sent to call Micaiah told him, “See now, the prophets declare go
 
 ## 如同没有牧人的羊 | Like sheep without a shepherd
 
-米该雅先照着众先知的话说了一遍，王听出来不对，要他说实话。米该雅就说：“我看见以色列众民散在山上，如同没有牧人的羊群一般。”（王上 22:16-17）。意思是王要阵亡，百姓要失去带领他们的人。米该雅又讲到他看见的异象：耶和华坐在宝座上，有一个灵要在众先知口中说谎言，引诱亚哈出战（王上 22:19-23）。这段异象很难懂，解经的人有不同看法：有人认为这是用天上议会的画面说明，神任凭一心想听谎言的亚哈去听谎言；也有人强调，神借着米该雅把真相清清楚楚地告诉了亚哈，亚哈仍然可以选择不去。<br>
-Micaiah first repeated what the other prophets said; the king sensed something was wrong and demanded the truth. Then Micaiah said, “I saw all Israel scattered on the mountains, as sheep that have no shepherd” (1 Kings 22:16-17), meaning the king would die and the people would lose their leader. Micaiah also described a vision: Yahweh on his throne, and a spirit who would speak lies through the prophets to lure Ahab into battle (1 Kings 22:19-23). This vision is hard to understand, and interpreters differ: some see it as a picture of the heavenly council showing that God gave Ahab over to the lies he was determined to hear; others stress that through Micaiah God told Ahab the plain truth, so that Ahab could still choose not to go.
+米该雅先照着众先知的话说了一遍，王听出来不对，要他说实话。米该雅就说：“我看见以色列众民散在山上，如同没有牧人的羊群一般。”（王上 22:16-17）。意思是王要阵亡，百姓要失去带领他们的人。米该雅又讲到他看见的异象：耶和华坐在宝座上，问谁去引诱亚哈出战。有一个灵说，他愿意去，在众先知口中说谎言。耶和华就叫他去（王上 22:19-23）。<br>
+Micaiah first repeated what the other prophets said; the king sensed something was wrong and demanded the truth. Then Micaiah said, “I saw all Israel scattered on the mountains, as sheep that have no shepherd” (1 Kings 22:16-17), meaning the king would die and the people would lose their leader. Micaiah also described a vision. Yahweh sat on his throne and asked who would entice Ahab into battle. A spirit offered to go and speak lies through the prophets, and Yahweh told him to go (1 Kings 22:19-23).
+
+这段异象很难懂，因为差这灵去的是耶和华。基督徒解经的人有不同看法。有人认为，异象借用了地上君王朝廷的画面，意思是神容许这灵说谎。也有人认为，异象讲的是真实发生的事，这灵就是撒但，神容许他迷惑众先知。米该雅把这一切当面告诉了亚哈，亚哈还是去打仗了。<br>
+This vision is hard to understand, because Yahweh is the one who sends the spirit. Christian interpreters differ. Some think that the vision borrows the picture of an earthly king's court, and that it means God allowed the spirit to lie. Others think that the vision shows something that really happened, that the spirit is Satan, and that God allowed him to deceive the prophets. Micaiah told Ahab all of this to his face, and Ahab still went to battle.
 
 ## 说实话的代价 | The cost of telling the truth
 

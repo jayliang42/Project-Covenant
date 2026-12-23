@@ -45,7 +45,7 @@ check:
       - { zh: "一位改信犹太教的祭司", en: "A priest converted to Judaism" }
       - { zh: "一位希腊的哲学教师", en: "A Greek philosophy teacher" }
     answer: 0
-    explain: { zh: "哥尼流是该撒利亚意大利营的百夫长，“他是个虔诚人，他和全家都敬畏神，多多赒济百姓，常常祷告神”（徒 10:1-2）。他没有受割礼，是外邦人，所以彼得进他的家是件大事。", en: "Cornelius was a centurion of the Italian cohort in Caesarea, “a devout man, and one who feared God with all his house,” giving generously and praying always (Acts 10:1-2). He was an uncircumcised Gentile, so Peter entering his house was a turning point." }
+    explain: { zh: "哥尼流是凯撒利亚意大利营的百夫长，“他是个虔诚人，他和全家都敬畏神，多多赒济百姓，常常祷告神”（徒 10:1-2）。他没有受割礼，是外邦人，所以彼得进他的家是件大事。", en: "Cornelius was a centurion of the Italian cohort in Caesarea, “a devout man, and one who feared God with all his house,” giving generously and praying always (Acts 10:1-2). He was an uncircumcised Gentile, so Peter entering his house was a turning point." }
   - q: { zh: "保罗在彼西底的安提阿讲道时，称呼哪两群听众？", en: "When Paul preached in Pisidian Antioch, which two groups did he address?" }
     options:
       - { zh: "以色列人和一切敬畏神的人", en: "Israelites and all who fear God" }

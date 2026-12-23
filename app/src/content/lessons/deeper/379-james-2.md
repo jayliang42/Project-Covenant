@@ -26,7 +26,7 @@ before: { zh: "第 1 章结尾说要行道，不要单单听道。第 2 章举�
 study:
   observe:
     - { zh: "2–4 节描写的场景里，富人和穷人各得到什么待遇？", en: "In the scene of verses 2–4, how are the rich man and the poor man each treated?" }
-    - { zh: "14–26 节里，雅各举了哪三个例子说明没有行为的信心？", en: "Which three examples in verses 14–26 illustrate faith without works?" }
+    - { zh: "14–26 节里，雅各举了哪些例子？哪些说明没有行为的信心，哪些说明有行为的信心？", en: "What examples does James give in verses 14–26? Which show faith without works, and which show faith with works?" }
   interpret:
     - { zh: "第 19 节说“鬼魔也信，却是战惊”。鬼魔的“信”缺了什么？", en: "Verse 19 says the demons believe and shudder. What is missing from the demons' “faith”?" }
     - { zh: "第 13 节说“怜悯原是向审判夸胜”。这是什么意思？", en: "What does verse 13 mean: “mercy triumphs over judgment”?" }
@@ -35,7 +35,24 @@ study:
     - { zh: "你所信的，在这一周有什么具体的“行为”可以显出来？", en: "What concrete deed this week could show what you believe?" }
 hard:
   q: { zh: "雅各说“人称义是因着行为，不是单因着信”（24 节），保罗说“人称义是因着信，不在乎遵行律法”（罗 3:28）。两人矛盾吗？", en: "James says a person is justified by works and not by faith only (verse 24); Paul says a person is justified by faith apart from works of the law (Romans 3:28). Do they contradict each other?" }
-  a: { zh: "历史上有人认为两者矛盾，马丁·路德一度对雅各书评价不高。多数解经者认为两人用词的意思不同：保罗说的“行为”是“律法的行为”，指靠守律法换取接纳；雅各说的“行为”是信心结出的爱的行动。保罗说的“信”是投靠基督的信；雅各批评的“信”是只有头脑同意、像鬼魔那样的信（19 节）。保罗自己也说“使人生发仁爱的信心才有功效”（加 5:6），并说信徒是“为要叫我们行善”而造成的（弗 2:10）。两人一起说明：人因信得救，真实的信必然活出来。", en: "Some have seen a contradiction, and Martin Luther at one time thought little of James. Most interpreters hold that the two use words differently: Paul's “works” are “works of the law,” keeping the law to earn acceptance; James's “works” are acts of love that faith produces. Paul's “faith” is trust in Christ; the “faith” James criticizes is mere mental assent, like the demons' (verse 19). Paul himself speaks of “faith working through love” (Galatians 5:6) and says believers were created for good works (Ephesians 2:10). Together they say that people are saved through faith, and living faith shows itself in life." }
+  a: { zh: "马丁·路德认为雅各书和保罗的话相反，称它为“稻草书信”，不过他也说过它是一本好书。先看两人各在说什么。保罗说的是“遵行律法”，就是做摩西律法所要求的事；雅各举的行为是供给缺衣缺食的人、献以撒、接待使者。雅各批评的“信”只承认神只有一位，像鬼魔那样（19 节）；保罗看重的是“使人生发仁爱的信心”（加 5:6）。至于第 24 节怎样和保罗的话连起来，各传统的说明不同。许多新教徒说，人单单借着信心称义，而这样的信心总会带出行为；威斯敏斯特信条就这样讲。天主教说，人称义以后，信心和善行同工，人在义上继续增长；特伦托会议在这里引用了第 24 节。东正教的多西修斯信条说，人称义是借着以爱行事的信心，就是借着信心和行为。几方都接受雅各的结论：没有行为的信心是死的（26 节）。", en: "Martin Luther judged that James went against Paul and called the letter an “epistle of straw,” though he also called it a good book. Look first at what each writer is speaking about. Paul speaks of “the works of the law,” doing what the law of Moses requires; the works James names are supplying people who lack clothing and food, offering Isaac, and receiving the messengers. The “faith” James criticizes only grants that God is one, as the demons do (verse 19); what Paul values is “faith working through love” (Galatians 5:6). Traditions differ on how verse 24 fits with Paul's words. Many Protestants say that people are justified through faith alone, and that such faith always brings works with it; the Westminster Confession puts it this way. Catholics say that after people are justified, faith and good works act together and they go on increasing in righteousness; the Council of Trent cites verse 24 here. The Orthodox Confession of Dositheus says that people are justified through faith that works through love, that is, through faith and works. All of them accept James's conclusion: faith without works is dead (verse 26)." }
+sources:
+  - label: { zh: "Martin Foord：《“稻草书信”：路德与雅各书》（Themelios 45.2，英文）", en: "Martin Foord, The Epistle of Straw: Reflections on Luther and the Epistle of James (Themelios 45.2)" }
+    url: "https://www.thegospelcoalition.org/themelios/article/the-epistle-of-straw-reflections-on-luther-and-the-epistle-of-james/"
+    kind: reference
+    supports: { zh: "路德认为雅各书和保罗相反，称它为“稻草书信”，也说过它是一本好书", en: "Luther judged James to be against Paul and called it an epistle of straw, and he also called it a good book" }
+  - label: { zh: "威斯敏斯特信条（正统长老会，英文）", en: "The Westminster Confession of Faith (Orthodox Presbyterian Church)" }
+    url: "https://opc.org/wcf.html"
+    kind: primary
+    supports: { zh: "第 11 章第 2 条：信心是称义唯一的凭借，这信心总有别的恩典同在，不是死的", en: "Chapter 11.2: faith is the alone instrument of justification, it is always accompanied by other graces, and it is no dead faith" }
+  - label: { zh: "特伦托会议第六次会期：论称义（Papal Encyclicals Online，英译）", en: "Council of Trent, Sixth Session, on Justification (Papal Encyclicals Online, English translation)" }
+    url: "https://www.papalencyclicals.net/councils/trent/sixth-session.htm"
+    kind: primary
+    supports: { zh: "第 10 章：信心和善行同工，人在所领受的义上增长，并引用雅 2:24", en: "Chapter 10: with faith and good works working together, people increase in the justice they have received; James 2:24 is cited" }
+  - label: { zh: "多西修斯信条（东正教，1672 年，英译）", en: "Confession of Dositheus (Eastern Orthodox, 1672, English translation)" }
+    url: "https://www.crivoice.org/creeddositheus.html"
+    kind: primary
+    supports: { zh: "第 13 条：人称义是借着以爱行事的信心，就是借着信心和行为", en: "Decree 13: a person is justified through faith which works through love, that is, through faith and works" }
 check:
   - q: { zh: "聚会里的人怎样待那穿华美衣服的和那穷人（2–3 节）？", en: "How did people at the meeting treat the well-dressed man and the poor man (verses 2–3)?" }
     options:
@@ -84,5 +101,5 @@ Next James raises a question: if a man says he has faith and has no works, can t
 
 ## 亚伯拉罕和喇合（20–26 节） | Abraham and Rahab (verses 20–26)
 
-雅各用两个人来证明。头一个是祖宗亚伯拉罕，他把儿子以撒献在坛上（21 节）。雅各说，信心是与他的行为并行，而且信心因着行为才得成全（22 节）。这就应验了创世记 15:6 的话：亚伯拉罕信神，这就算为他的义（23 节）。创世记 15 章在先，献以撒在 22 章。许多年前神算他为义的那个信，在献以撒的事上显出来是真的。第二个是喇合，她接待使者，又放他们从别的路上出去（25 节）。一个是以色列的祖宗，一个是迦南的妓女，雅各特意选了相距最远的两个人。两个人的信都使他们付了代价去行。第 24 节说人称义是因着行为，不是单因着信，这话和保罗的话是什么关系，本课的“难点”有说明。最后一个比方作结：身体没有灵魂是死的，信心没有行为也是死的（26 节）。<br>
-James proves the point with two people. The first is Abraham our father, who offered up Isaac his son on the altar (verse 21). James says faith worked with his works, and by works faith was perfected (verse 22). So the words of Genesis 15:6 were fulfilled: Abraham believed God, and it was accounted to him as righteousness (verse 23). Genesis 15 comes first, and the offering of Isaac is in chapter 22. The faith that God counted as righteousness many years before was shown to be real in the offering of Isaac. The second is Rahab, who received the messengers and sent them out another way (verse 25). One is the ancestor of Israel and the other a Canaanite prostitute; James deliberately chose two people as far apart as possible. In both, faith led them to act at a cost. Verse 24 says a person is justified by works and not by faith alone, and the hard spot in this lesson explains how this relates to Paul's words. A final comparison closes the chapter: as the body apart from the spirit is dead, even so faith apart from works is dead (verse 26).
+雅各用两个人来证明。头一个是祖宗亚伯拉罕，他把儿子以撒献在坛上（21 节）。雅各说，信心是与他的行为并行，而且信心因着行为才得成全（22 节）。这就应验了创世记 15:6 的话：亚伯拉罕信神，这就算为他的义（23 节）。创世记 15 章在先，献以撒在 22 章。许多年前亚伯拉罕信了神，到献以撒的时候，他照着这信去行。第二个是喇合，她接待使者，又放他们从别的路上出去（25 节）。一个是以色列的祖宗，一个是迦南的妓女，两个人的身份相差很远。两个人的信都使他们付了代价去行。第 24 节说人称义是因着行为，不是单因着信，这话和保罗的话是什么关系，本课的“难点”有说明。最后一个比方作结：身体没有灵魂是死的，信心没有行为也是死的（26 节）。<br>
+James proves the point with two people. The first is Abraham our father, who offered up Isaac his son on the altar (verse 21). James says faith worked with his works, and by works faith was perfected (verse 22). So the words of Genesis 15:6 were fulfilled: Abraham believed God, and it was accounted to him as righteousness (verse 23). Genesis 15 comes first, and the offering of Isaac is in chapter 22. Abraham had believed God many years before, and in offering Isaac he acted on that faith. The second is Rahab, who received the messengers and sent them out another way (verse 25). One is the ancestor of Israel and the other a Canaanite prostitute; the two are very far apart in standing. In both, faith led them to act at a cost. Verse 24 says a person is justified by works and not by faith alone, and the hard spot in this lesson explains how this relates to Paul's words. A final comparison closes the chapter: as the body apart from the spirit is dead, even so faith apart from works is dead (verse 26).

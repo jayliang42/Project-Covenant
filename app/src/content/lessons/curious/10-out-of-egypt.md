@@ -54,6 +54,11 @@ further:
   - label: { zh: "摩西五经：历史背景与证据边界", en: "Pentateuch: Historical Background and Evidence Boundaries" }
     path: Bible_Timeline/摩西五经_历史背景与证据边界.md
     why: { zh: "介绍出埃及年代的几种学术看法，以及考古材料能说明到什么程度。", en: "Sets out the main scholarly views on the date of the exodus and how far the archaeological evidence goes." }
+sources:
+  - label: { zh: "出埃及的年代（Biblical Archaeology Society）", en: "Dating the Exodus (Biblical Archaeology Society)" }
+    url: "https://library.biblicalarchaeology.org/sidebar/dating-the-exodus/"
+    kind: reference
+    supports: { zh: "主前 15 世纪的早期说、主前 13 世纪的晚期说，以及不定年代的看法", en: "The early date in the 15th century BC, the late date in the 13th century BC, and the no-date view" }
 ---
 
 ## 从一家人到一个民族 | From one family to a people
@@ -69,7 +74,7 @@ The text says, “God heard their groaning, and God remembered his covenant with
 摩西是一个被法老的女儿救起、在王宫里长大的以色列人。他长大后杀了一个欺负以色列人的埃及人，逃到旷野，放了多年的羊。神在燃烧的荆棘中向他显现，差他回埃及带百姓出来。摩西问神叫什么名字，神说：“我是自有永有的”（出 3:14）。<br>
 Moses was an Israelite rescued by Pharaoh's daughter and raised in the palace. As an adult he killed an Egyptian who was beating an Israelite, fled to the wilderness, and spent many years as a shepherd. God appeared to him in a burning bush and sent him back to Egypt to bring the people out. When Moses asked God's name, God said, “I AM WHO I AM” (Exodus 3:14).
 
-法老不肯放人，埃及遭遇了十次灾殃。最后一灾临到前，神吩咐以色列每家杀一只羊羔，把血涂在门框上，当晚吃羊羔、无酵饼和苦菜。神说：“我一见这血，就越过你们去”（出 12:13）。“逾越节”这个名字就是从这里来的。以色列人到今天仍然每年守这个节，记念那一夜。<br>
+法老不肯放人，埃及遭遇了十次灾殃。最后一灾临到前，神吩咐以色列每家杀一只羊羔，把血涂在门框上，当晚吃羊羔、无酵饼和苦菜。神说：“我一见这血，就越过你们去”（出 12:13）。“逾越节”这个名字就是从这里来的。犹太家庭到今天仍然每年守这个节，记念那一夜。<br>
 Pharaoh refused to let the people go, and ten plagues struck Egypt. Before the last one, God told each Israelite household to kill a lamb, put its blood on the doorframe, and eat the lamb that night with unleavened bread and bitter herbs. God said, “When I see the blood, I will pass over you” (Exodus 12:13). This is where the name Passover comes from. Jewish families still keep the feast every year to remember that night.
 
 以色列人出了埃及，被埃及的军队追到海边。摩西对百姓说：“不要惧怕，只管站住！看耶和华今天向你们所要施行的救恩”（出 14:13）。海水分开，百姓走干地过去了。<br>
@@ -88,5 +93,5 @@ The order matters. God rescued them first and then told them how to live as his 
 以色列人很快就开始抱怨，还造了一只金牛犊来拜（出 32 章）。到了应许之地的边上，他们又因为害怕不肯进去。结果这一代人在旷野飘流了四十年（民 14:33）。神仍然每天供应他们吗哪，在会幕里住在他们中间。<br>
 The Israelites soon began to complain, and they even made a golden calf to worship (Exodus 32). At the edge of the promised land, they were afraid and refused to go in. As a result, that generation wandered in the wilderness for forty years (Numbers 14:33). God still gave them manna every day and lived among them in the tabernacle.
 
-新约常用出埃及来讲耶稣。耶稣在逾越节期间被钉十字架，保罗称他是“我们逾越节的羔羊”（林前 5:7）。出埃及的确切年代，学者有不同看法，主要有主前 15 世纪和主前 13 世纪两种。<br>
-The New Testament often uses the exodus to speak about Jesus. Jesus was crucified at Passover time, and Paul calls him “Christ, our Passover” (1 Corinthians 5:7). Scholars disagree about the exact date of the exodus. The two main views place it in the 15th or the 13th century BC.
+新约常用出埃及来讲耶稣。耶稣在逾越节期间被钉十字架，保罗称他是“我们逾越节的羔羊”（林前 5:7）。出埃及的确切年代，学者有不同看法，主要的两种年代是主前 15 世纪和主前 13 世纪；也有学者认为，出埃及不是一件能定出年代的事。<br>
+The New Testament often uses the exodus to speak about Jesus. Jesus was crucified at Passover time, and Paul calls him “Christ, our Passover” (1 Corinthians 5:7). Scholars disagree about the exact date of the exodus. The two main datings place it in the 15th or the 13th century BC; some scholars think it is not an event that can be dated.

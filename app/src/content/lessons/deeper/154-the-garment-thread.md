@@ -65,7 +65,7 @@ The prophets also used clothing to describe the human condition. Isaiah says, �
 浪子回家，父亲说：“把那上好的袍子快拿出来给他穿”（路 15:22）。在娶亲筵席的比喻里，王看见一个人“没有穿礼服”（太 22:11-12）。一个患血漏的妇人说：“我只摸他的衣裳，就必痊愈”（可 5:28）。<br>
 When the lost son came home, the father said, “Bring out the best robe, and put it on him” (Luke 15:22). In the parable of the wedding feast, the king saw a man “who didn't have on wedding clothing” (Matthew 22:11-12). A woman who had been bleeding said, “If I just touch his clothes, I will be made well” (Mark 5:28).
 
-耶稣受难的时候，兵丁“给他脱了衣服，穿上一件朱红色袍子”嘲弄他（太 27:28）。钉十字架以后，他们分了他的衣服，又为那件“上下一片织成的”里衣拈阄。约翰说，这应验了经上的话：“他们分了我的外衣，为我的里衣拈阄”（约 19:23-24；诗 22:18）。耶稣被剥去衣服，赤身挂在十字架上。<br>
+耶稣受难的时候，兵丁“给他脱了衣服，穿上一件朱红色袍子”嘲弄他（太 27:28）。钉十字架以后，他们分了他的衣服，又为那件“上下一片织成的”里衣拈阄。约翰说，这应验了经上的话：“他们分了我的外衣，为我的里衣拈阄”（约 19:23-24；诗 22:18）。耶稣被剥去衣服，挂在十字架上。<br>
 During his passion, soldiers “stripped him, and put a scarlet robe on him” to mock him (Matthew 27:28). After the crucifixion they divided his garments and cast lots for the tunic “woven from the top throughout.” John says this fulfilled the Scripture, “They parted my garments among them. For my cloak they cast lots” (John 19:23-24; Psalm 22:18). Jesus was stripped and hung on the cross.
 
 ## 披戴基督 | Putting on Christ

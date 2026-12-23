@@ -52,7 +52,7 @@ check:
 ## 约西亚时代的先知 | A prophet in Josiah's day
 
 “当犹大王亚们的儿子约西亚在位的时候，耶和华的话临到希西家的玄孙……西番雅”（番 1:1）。约西亚是一位带领百姓归向神的王。西番雅的信息说明，百姓中间仍然有很多问题。<br>
-“Yahweh's word which came to Zephaniah ... the son of Hezekiah, in the days of Josiah, the son of Amon, king of Judah” (Zephaniah 1:1). Josiah was a king who led the people back to God. Zephaniah's message shows there were still many problems among the people.
+“Yahweh's word which came to Zephaniah, the son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hezekiah, in the days of Josiah, the son of Amon, king of Judah” (Zephaniah 1:1). Josiah was a king who led the people back to God. Zephaniah's message shows there were still many problems among the people.
 
 ## 觉得神不会做什么的人 | Those who think God will do nothing
 

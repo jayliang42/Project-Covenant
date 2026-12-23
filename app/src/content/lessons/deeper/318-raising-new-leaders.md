@@ -44,8 +44,8 @@ check:
 
 ## 先在身边 | First, being with
 
-马可说，耶稣“设立十二个人，要他们常和自己同在，也要差他们去传道”（可 3:14）。先是同在，然后才差遣。门徒跟着耶稣走路、吃饭、看他怎样对待人，后来耶稣又差他们两个两个地出去（路 10:1）。培养人，常常从一起生活、一起做事开始。<br>
-Mark says Jesus “appointed twelve, that they might be with him, and that he might send them out to preach” (Mark 3:14). First being with him, then being sent. The disciples walked with Jesus, ate with him, and watched how he treated people; later he sent them out two by two (Luke 10:1). Raising people up often begins with sharing life and work together.
+马可说，耶稣“设立十二个人，要他们常和自己同在，也要差他们去传道”（可 3:14）。先是同在，然后才差遣。门徒跟着耶稣走路、吃饭、看他怎样对待人，后来耶稣又差他们两个两个地出去（可 6:7）。培养人，常常从一起生活、一起做事开始。<br>
+Mark says Jesus “appointed twelve, that they might be with him, and that he might send them out to preach” (Mark 3:14). First being with him, then being sent. The disciples walked with Jesus, ate with him, and watched how he treated people; later he sent them out two by two (Mark 6:7). Raising people up often begins with sharing life and work together.
 
 ## 摩西和约书亚 | Moses and Joshua
 
@@ -78,7 +78,7 @@ Paul wrote, “The things which you have heard from me among many witnesses, com
   Afterward, review together: what went well and what could be better next time, with plenty of encouragement.
 - 选人看品格，先看是否忠心，不单看能力。<br>
   Choose people for their character, faithfulness first, and not ability alone.
-- 交接要清楚、公开，像摩西在会众面前嘱咐约书亚。教会立人的时候也常常祷告交托（徒 14:23）。<br>
-  Make handovers clear and public, as Moses commissioned Joshua before the congregation. When the church appointed leaders, it prayed and entrusted them to the Lord (Acts 14:23).
+- 交接要清楚、公开，像摩西在会众面前嘱咐约书亚。保罗和巴拿巴在各教会选立长老的时候，也禁食祷告，把他们交托给主（徒 14:23）。<br>
+  Make handovers clear and public, as Moses commissioned Joshua before the congregation. When Paul and Barnabas appointed elders in the churches, they prayed with fasting and entrusted them to the Lord (Acts 14:23).
 - 不要等到自己累垮了才找人。“分担服事：叶忒罗给摩西的建议”一课和“带领的人也会累：休息、界限和求助”一课都讲到这一点。<br>
   Do not wait until you are worn out to find someone. The lessons on sharing the load and on tired leaders both discuss this.

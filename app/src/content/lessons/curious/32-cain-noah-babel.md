@@ -48,10 +48,10 @@ check:
     answer: 0
     explain: { zh: "洪水以后，人又聚在一起说：“来吧！我们要建造一座城和一座塔，塔顶通天，为要传扬我们的名，免得我们分散在全地上”（创 11:4）。", en: "After the flood people gathered and said, Come, let us build a city and a tower with its top in the heavens, to make a name for ourselves, so we will not be scattered over the earth (Genesis 11:4)." }
 sources:
-  - label: { zh: "洪水泥板，《吉尔伽美什史诗》第十一块（大英博物馆 K.3375）", en: "The Flood Tablet, Gilgamesh tablet 11 (British Museum K.3375)" }
-    url: "https://www.britishmuseum.org/collection/object/W_K-3375"
-    kind: primary
-    supports: { zh: "第十一块泥板讲众神发洪水，乌特纳皮什蒂姆受警告造船得救，并放出鸟去探看", en: "Tablet 11 tells of the gods' flood, Utnapishtim warned to build a boat, and the birds he sent out" }
+  - label: { zh: "楔形文字：宗教（《考古》杂志，2016 年 5/6 月号）", en: "Cuneiform: Religion (Archaeology magazine, May/June 2016)" }
+    url: "https://archaeology.org/issues/online/collection/cuneiform-religion"
+    kind: reference
+    supports: { zh: "泥版在尼尼微出土；1872 年大英博物馆的乔治·史密斯译出；它是《吉尔伽美什史诗》第十一块，讲众神发洪水，一个人受警告造船得救", en: "The tablet was found at Nineveh; George Smith of the British Museum translated it in 1872; it is tablet 11 of the Epic of Gilgamesh, in which the gods send a flood and one man is warned to build a boat" }
   - label: { zh: "吉尔伽美什洪水神话（维基百科）", en: "Gilgamesh flood myth (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Gilgamesh_flood_myth"
   - label: { zh: "巴别塔（维基百科）", en: "Tower of Babel (Wikipedia)" }

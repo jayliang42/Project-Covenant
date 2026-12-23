@@ -64,7 +64,7 @@ check:
       - { zh: "自己的身体还很强健", en: "His own body was still strong" }
       - { zh: "撒拉有把握能够生育", en: "Sarah was sure she could bear a child" }
     answer: 0
-    explain: { zh: "他想到了自己和撒拉的情形，信心却不软弱。他仰望神的应许，满心相信神所应许的必能做成。", en: "He considered his own state and Sarah's, and his faith did not weaken. He looked to God's promise, fully assured that God was able to perform what he had promised." }
+    explain: { zh: "他自己和撒拉的身体都没有指望，他的信心却不软弱。他仰望神的应许，满心相信神所应许的必能做成。", en: "His own body and Sarah's gave no ground for hope, and his faith did not weaken. He looked to God's promise, fully assured that God was able to perform what he had promised." }
 ---
 
 ## 亚伯拉罕信神（1–8 节） | Abraham believed God (verses 1–8)
@@ -84,8 +84,8 @@ God promised Abraham and his offspring that he would be heir of the world, and t
 
 ## 亚伯拉罕的信是什么样的（17–22 节） | What Abraham's faith was like (verses 17–22)
 
-保罗接着描写这信。他所信的是那叫死人复活、使无变为有的神（17 节）。他的处境是无可指望的：自己将近百岁，身体如同已死，撒拉的生育也已经断绝（19 节）。他没有装作看不见这些。经文说他“想到”了，信心却没有软弱。他看着应许，将荣耀归给神，满心相信神所应许的必能做成（20–21 节）。照这里的话，信心是看准了那位应许的神是谁，并不是凭空的乐观。所以这就算为他的义（22 节）。创世记也记下了亚伯拉罕的软弱，例如 16 章夏甲的事。保罗在这里说的是他一生的方向。<br>
-Paul goes on to describe this faith. The one he believed is the God who gives life to the dead and calls the things that are not as though they were (verse 17). His situation was beyond hope: he was about a hundred years old, his body as good as dead, and Sarah's womb was dead too (verse 19). He did not pretend not to see this. The text says he considered it, and his faith did not weaken. He looked to the promise, gave glory to God, and was fully assured that what God had promised he was able to perform (verses 20–21). By this account faith is a settled view of who the promising God is, and it is no baseless optimism. Therefore it was counted to him as righteousness (verse 22). Genesis also records Abraham's weaknesses, such as the matter of Hagar in chapter 16. What Paul speaks of here is the direction of his whole life.
+保罗接着描写这信。他所信的是那叫死人复活、使无变为有的神（17 节）。他的处境是无可指望的：自己将近百岁，身体如同已死，撒拉的生育也已经断绝（19 节）。经文把这两件事都写了出来，又说他的信心不软弱。和合本说他“想到”自己的身体如同已死，有的英文译本说他“没有顾念”自己的身体。他看着应许，将荣耀归给神，满心相信神所应许的必能做成（20–21 节）。照这里的话，信心是看准了那位应许的神是谁，并不是凭空的乐观。所以这就算为他的义（22 节）。创世记也记下了亚伯拉罕的软弱，例如 16 章夏甲的事。可以这样理解：保罗看的是他一生的方向。<br>
+Paul goes on to describe this faith. The one he believed is the God who gives life to the dead and calls the things that are not as though they were (verse 17). His situation was beyond hope: he was about a hundred years old, his body as good as dead, and Sarah's womb was dead too (verse 19). The text names both facts and says that he was not weakened in faith. The World English Bible says he “didn’t consider his own body,” while the Chinese Union Version says that he did think of it. He looked to the promise, gave glory to God, and was fully assured that what God had promised he was able to perform (verses 20–21). By this account faith is a settled view of who the promising God is, and it is no baseless optimism. Therefore it was counted to him as righteousness (verse 22). Genesis also records Abraham's weaknesses, such as the matter of Hagar in chapter 16. One way to understand this is that Paul has the direction of his whole life in view.
 
 ## 也是为我们写的（23–25 节） | Written for our sake also (verses 23–25)
 

@@ -35,7 +35,7 @@ study:
     - { zh: "第 20 节说神能成就的，超过我们所求所想。你在哪件事上把神想得太小了？", en: "Verse 20 says God can do far more than we ask or think. In what matter have you thought of God as too small?" }
 hard:
   q: { zh: "“叫神一切所充满的，充满了你们”是什么意思？", en: "What does “filled with all the fullness of God” mean?" }
-  a: { zh: "这句话的意思是让信徒被神的同在和品格充满，长成神要他们成为的样子。受造的人不会变成神。许多解经者把它和 4:13 连起来读，那里说教会要长大成人，“满有基督长成的身量”。保罗求的是一个过程，并且是为整个群体求的。", en: "The words speak of believers being filled with God's presence and character, growing into what he means them to be. Creatures do not become God. Many interpreters read it with 4:13, where the church grows up to “the measure of the stature of the fullness of Christ.” Paul is asking for a process, and for the whole community." }
+  a: { zh: "这句话的意思是让信徒被神的同在和品格充满，长成神要他们成为的样子。受造的人不会变成神。这句话可以和 4:13 连起来读，那里说教会要长大成人，“满有基督长成的身量”。保罗求的是一个过程，并且是为整个群体求的。", en: "The words speak of believers being filled with God's presence and character, growing into what he means them to be. Creatures do not become God. It can be read together with 4:13, where the church grows up to “the measure of the stature of the fullness of Christ.” Paul is asking for a process, and for the whole community." }
 check:
   - q: { zh: "保罗说的“奥秘”，内容是什么？", en: "What is the “mystery” Paul speaks of?" }
     options:

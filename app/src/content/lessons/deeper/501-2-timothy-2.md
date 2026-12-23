@@ -35,7 +35,7 @@ study:
     - { zh: "你最近有没有卷入“愚拙无学问的辩论”（23 节）？下一次可以怎样不同？", en: "Have you lately been drawn into foolish and ignorant disputes (verse 23)? What could you do differently next time?" }
 hard:
   q: { zh: "“我们若不认他，他也必不认我们”（12 节）是说信徒可能失去救恩吗？", en: "Does “if we deny him, he also will deny us” (verse 12) mean believers can lose salvation?" }
-  a: { zh: "这节经文和第 13 节放在一起读。有的传统认为，这里警告的是持续、彻底地离弃基督，这样的人确实会被基督不认；有的传统认为，属基督的人最终不会这样离弃，警告是神保守信徒的方法之一。彼得三次不认主，后来却被挽回（约 21），所以一次跌倒和最终的离弃不同。两种读法都同意：这警告要认真听，第 13 节的应许也是真的，神的信实不靠我们的表现。", en: "Read this verse with verse 13. Some traditions hold that it warns against persistent, complete denial of Christ, and that those who so deny him will be denied; others hold that those who belong to Christ will not finally fall away, and that the warning is one means by which God keeps them. Peter denied the Lord three times and was restored (John 21), so a fall differs from final apostasy. Both readings agree that the warning must be heeded and that the promise of verse 13 stands: God's faithfulness does not depend on our performance." }
+  a: { zh: "这节经文和第 13 节放在一起读。有的传统认为，信徒有可能离弃基督，失去救恩，许多阿民念派信徒这样教导。有的传统认为，神必保守属他的人到底，他们最终不会离弃，改革宗的《多特信条》和美南浸信会的信仰告白都这样说。彼得三次不认主，后来却被挽回（约 21），所以一次跌倒和最终的离弃不同。第 13 节也有两种读法。有人把它读作应许：人不忠信，基督仍然信实。也有人把它读作警告的延续：基督必照他所说的行。照哪一种读法，第 12 节的警告都要认真听，基督都是信实的。", en: "Read this verse with verse 13. Some traditions hold that a believer can turn from Christ and lose salvation, as many Arminians teach. Others hold that God keeps his own to the end, so that they will not finally fall away; the Reformed Canons of Dort and the Southern Baptist statement of faith say this. Peter denied the Lord three times and was restored (John 21), so a fall differs from final apostasy. Verse 13 is read in two ways as well. Some read it as a promise: when people are unfaithful, Christ remains faithful. Others read it as continuing the warning: Christ will do what he has said. On either reading the warning of verse 12 must be heeded, and Christ is faithful." }
 check:
   - q: { zh: "提摩太从保罗听见的，要交托给谁（2 节）？", en: "To whom is Timothy to commit what he heard from Paul (verse 2)?" }
     options:
@@ -68,6 +68,23 @@ check:
       - { zh: "从此不再理会，由他们留在网罗里", en: "Ignore them and leave them in the snare" }
     answer: 0
     explain: { zh: "主的仆人不可争竞，要用温柔劝戒那抵挡的人，或者神给他们悔改的心，可以明白真道。", en: "The Lord's servant must not quarrel and is to correct opponents in gentleness; perhaps God may give them repentance leading to knowledge of the truth." }
+sources:
+  - label: { zh: "《多特信条》第五项（CCEL，沙夫《基督教信条》第三卷，英文）", en: "The Canons of Dort, fifth head of doctrine (CCEL, Schaff, Creeds of Christendom III)" }
+    url: "https://www.ccel.org/ccel/schaff/creeds3.iv.xvi.html"
+    kind: primary
+    supports: { zh: "神保守真信徒到底，不容他们完全失落", en: "God preserves true believers to the end and does not let them fall away totally" }
+  - label: { zh: "救恩中的保障（福音派阿民念派协会，英文）", en: "The FACTS of Salvation: Security in Christ (Society of Evangelical Arminians)" }
+    url: "https://evangelicalarminians.org/the-facts-of-salvation-s-security-in-christ/"
+    kind: primary
+    supports: { zh: "阿民念派传统上认为真信徒可能离弃对基督的信心，失去救恩；阿民念派内部也有不同看法", en: "Arminians have traditionally believed that true believers can forsake faith in Christ and forfeit salvation; Arminians also differ among themselves" }
+  - label: { zh: "《浸信会信仰与信息》第 5 条（美南浸信会）", en: "The Baptist Faith and Message, Article V (Southern Baptist Convention)" }
+    url: "https://bfm.sbc.net/bfm2000/"
+    kind: primary
+    supports: { zh: "神所接纳的人不会从恩典中跌落，必坚持到底", en: "Those whom God has accepted will never fall away and will persevere to the end" }
+  - label: { zh: "Arichea 和 Hatton：提摩太后书 2:13 翻译注释（联合圣经公会，TIPs）", en: "Arichea and Hatton, Translation commentary on 2 Timothy 2:13 (UBS handbook, TIPs)" }
+    url: "https://tips.translation.bible/story/translation-commentary-on-2-timothy-213/"
+    kind: reference
+    supports: { zh: "2:13 的两种读法：基督对信徒信实，或基督照他的公义审判", en: "Two readings of 2:13: Christ is faithful to believers, or Christ is true to his justice and judges" }
 ---
 
 ## 交托下去，忍受苦难（1–7 节） | Hand it on and endure hardship (verses 1–7)
@@ -77,8 +94,8 @@ The last chapter ended with many turning away from Paul. Paul goes on to tell Ti
 
 ## 记念耶稣基督（8–13 节） | Remember Jesus Christ (verses 8–13)
 
-忍耐的力量从哪里来？保罗说，你要记念耶稣基督，他是大卫的后裔，从死里复活（8 节）。他是应许的王，又是胜过死的主。保罗为这福音受苦难，甚至被捆绑，像犯人一样，然而神的道却不被捆绑（9 节）。传的人可以被关起来，道关不住。他凡事忍耐，是为了选民也可以得着救恩（10 节）。接着是一段“可信的话”，四个“若”字句。若与基督同死，也必与他同活。若能忍耐，也必和他一同作王。若不认他，他也必不认我们。我们纵然失信，他仍是可信的，因为他不能背乎自己（11–13 节）。前两句是应许，第三句是警告，第四句把一切落在基督自己的信实上。第 12 节的警告怎样理解，本课的“难点”有说明。<br>
-Where does the strength to endure come from? Paul says: remember Jesus Christ, of the offspring of David, risen from the dead (verse 8). He is the promised king and the Lord who overcame death. For this gospel Paul suffers hardship to the point of chains, as a criminal, and yet God's word is not chained (verse 9). The preacher can be locked up, and the word cannot. He endures all things so that the chosen also may obtain salvation (verse 10). Then comes a “faithful saying” in four “if” lines. If we died with him, we will also live with him. If we endure, we will also reign with him. If we deny him, he also will deny us. If we are faithless, he remains faithful, for he cannot deny himself (verses 11–13). The first two are promises, the third is a warning, and the fourth rests everything on Christ's own faithfulness. The hard spot in this lesson explains how the warning in verse 12 is understood.
+忍耐的力量从哪里来？保罗说，你要记念耶稣基督，他是大卫的后裔，从死里复活（8 节）。他是应许的王，又是胜过死的主。保罗为这福音受苦难，甚至被捆绑，像犯人一样，然而神的道却不被捆绑（9 节）。传的人可以被关起来，道关不住。他凡事忍耐，是为了选民也可以得着救恩（10 节）。接着是一段“可信的话”，四个“若”字句。若与基督同死，也必与他同活。若能忍耐，也必和他一同作王。若不认他，他也必不认我们。我们纵然失信，他仍是可信的，因为他不能背乎自己（11–13 节）。前两句是应许，第三句是警告，第四句讲基督自己的信实。第 12、13 节怎样理解，本课的“难点”介绍了几种看法。<br>
+Where does the strength to endure come from? Paul says: remember Jesus Christ, of the offspring of David, risen from the dead (verse 8). He is the promised king and the Lord who overcame death. For this gospel Paul suffers hardship to the point of chains, as a criminal, and yet God's word is not chained (verse 9). The preacher can be locked up, and the word cannot. He endures all things so that the chosen also may obtain salvation (verse 10). Then comes a “faithful saying” in four “if” lines. If we died with him, we will also live with him. If we endure, we will also reign with him. If we deny him, he also will deny us. If we are faithless, he remains faithful, for he cannot deny himself (verses 11–13). The first two are promises, the third is a warning, and the fourth speaks of Christ's own faithfulness. The hard spot in this lesson sets out several views of verses 12 and 13.
 
 ## 无愧的工人（14–19 节） | A workman unashamed (verses 14–19)
 

@@ -44,12 +44,12 @@ check:
       - { zh: "神使基督成为我们的智慧", en: "God made Christ our wisdom" }
       - { zh: "基督比希腊哲学家更有学问", en: "Christ was more learned than the philosophers" }
     answer: 1
-    explain: { zh: "保罗说基督“总是神的能力，神的智慧”，神使他“成为我们的智慧、公义、圣洁、救赎”（林前 1:24, 30），又说“所积蓄的一切智慧知识都在他里面藏着”（西 2:3）。智慧书里的智慧在基督身上有了位格。", en: "Paul calls Christ the power of God and the wisdom of God, made to us wisdom, righteousness, sanctification and redemption (1 Corinthians 1:24, 30), and says all the treasures of wisdom and knowledge are hidden in him (Colossians 2:3). The wisdom of the wisdom books takes personal form in Christ." }
+    explain: { zh: "保罗说基督“总是神的能力，神的智慧”，神使他“成为我们的智慧、公义、圣洁、救赎”（林前 1:24, 30），又说“所积蓄的一切智慧知识都在他里面藏着”（西 2:3）。所以很多基督徒读智慧书里的智慧时，会想到基督。犹太传统后来把智慧等同于妥拉（神的教导）。", en: "Paul calls Christ the power of God and the wisdom of God, made to us wisdom, righteousness, sanctification and redemption (1 Corinthians 1:24, 30), and says all the treasures of wisdom and knowledge are hidden in him (Colossians 2:3). Many Christians therefore read the wisdom of the wisdom books as pointing to Christ. Jewish tradition came to equate wisdom with the Torah." }
 sources:
   - label: { zh: "“箴言 8 章：智慧的特质”（Lawrence H. Schiffman 编，Center for Online Judaic Studies）", en: "“Proverbs 8: The Character of Wisdom” (ed. Lawrence H. Schiffman, Center for Online Judaic Studies)" }
     url: "https://cojs.org/?p=7305"
     kind: reference
-    supports: { zh: "箴言 8 章把智慧拟人化为一位呼喊的女子", en: "Proverbs 8 personifies wisdom as a woman who calls out" }
+    supports: { zh: "箴言 8 章把智慧拟人化为一位呼喊的女子；犹太传统后来把智慧等同于妥拉", en: "Proverbs 8 personifies wisdom as a woman who calls out; Jewish tradition came to equate wisdom with the Torah" }
   - label: { zh: "智慧（索菲亚）（维基百科）", en: "Sophia (wisdom) (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Sophia_(wisdom)"
 ---

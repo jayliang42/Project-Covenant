@@ -44,8 +44,8 @@ check:
 
 ## 唱诗也是教导 | Singing is also teaching
 
-保罗说，要“用诗章、颂词、灵歌，彼此教导，互相劝戒，心被恩感，歌颂神”（西 3:16）；又说要“用诗章、颂词、灵歌彼此对说”（弗 5:19）。一起唱诗，是向神歌唱，也是彼此提醒神是怎样的神。人常常记得诗歌的歌词，比记得讲道还久，所以选歌就是在选择要把什么话放进大家心里。“为什么唱诗：一起歌唱的信仰”一课讲了唱诗的意义。<br>
-Paul speaks of “teaching and admonishing one another with psalms, hymns, and spiritual songs, singing with grace in your heart to the Lord” (Colossians 3:16), and of “speaking to one another in psalms, hymns, and spiritual songs” (Ephesians 5:19). Singing together is singing to God and also reminding one another who God is. People often remember song lyrics longer than sermons, so choosing songs means choosing what words to place in people's hearts. The lesson on singing together explains why we sing.
+保罗说，要“用诗章、颂词、灵歌，彼此教导，互相劝戒，心被恩感，歌颂神”（西 3:16）；又说要“用诗章、颂词、灵歌彼此对说”（弗 5:19）。一起唱诗，是向神歌唱，也是彼此提醒神是怎样的神。一首诗歌的歌词，大家会一遍一遍地唱，所以选歌就是在选择要把什么话放进大家心里。“为什么唱诗：一起歌唱的信仰”一课讲了唱诗的意义。<br>
+Paul speaks of “teaching and admonishing one another with psalms, hymns, and spiritual songs, singing with grace in your heart to the Lord” (Colossians 3:16), and of “speaking to one another in psalms, hymns, and spiritual songs” (Ephesians 5:19). Singing together is singing to God and also reminding one another who God is. A group sings the words of a song again and again, so choosing songs means choosing what words to place in people's hearts. The lesson on singing together explains why we sing.
 
 ## 选歌的几个问题 | Questions for choosing songs
 

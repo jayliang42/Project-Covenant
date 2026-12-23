@@ -4,7 +4,7 @@ title:
   en: "Reading Hebrews 4: entering God's rest, and coming boldly to the throne of grace"
 summary:
   zh: "进入神安息的应许还留着，所以要竭力进入。神的道是活泼的，能辨明心思。我们有一位体恤软弱的大祭司，可以坦然来到施恩的宝座前。"
-  en: "The promise of entering God's rest remains, and so we are to give diligence to enter it and not follow the example of disobedience. God's word is living and discerns the heart. We have a high priest who feels for our weaknesses and may come boldly to the throne of grace."
+  en: "The promise of entering God's rest remains, and so we are to give diligence to enter it and not follow the example of disobedience. God's word is living and discerns the heart. We have a high priest who feels for our weaknesses, so we may come boldly to the throne of grace."
 unit: read-hebrews-james
 order: 2
 minutes: 7
@@ -35,7 +35,7 @@ study:
     - { zh: "你有什么软弱，要带到施恩的宝座前？", en: "What weakness do you need to bring to the throne of grace?" }
 hard:
   q: { zh: "第 15 节说耶稣“也曾凡事受过试探，与我们一样，只是他没有犯罪”。如果他不会犯罪，他受的试探是真的吗？", en: "Verse 15 says Jesus was tempted in every way as we are, yet without sin. If he could not sin, was his temptation real?" }
-  a: { zh: "这是神学上讨论很久的问题。有的人说基督“能够不犯罪”，有的人说他“不能犯罪”，两种看法都认为他实际上没有犯罪。许多神学家指出，试探是否真实，要看所受的压力：没有屈服的人，经历的试探反而最完整，因为他承受了试探的全部力量，直到最后。所以这位大祭司“能体恤我们的软弱”。", en: "Theologians have long discussed this. Some say Christ was able not to sin; others that he was not able to sin; both hold that he did not in fact sin. Many point out that the reality of temptation lies in the pressure endured: one who never yields bears the full force of temptation to the end, and so knows it most completely. This is why the high priest can sympathize with our weaknesses." }
+  a: { zh: "这封信说他受的试探是真的：他“被试探而受苦”，所以能搭救被试探的人（2:18）。第 15 节同时说他没有犯罪。至于他能不能犯罪，这一节没有说。可以这样想：一个人屈服了，试探的压力就到此为止；没有屈服的人，要把这压力一直承受到底。耶稣没有屈服，所以他知道试探有多重。这位大祭司因此能体恤我们的软弱。", en: "The letter says that his temptation was real: he “suffered being tempted,” and so he is able to help those who are tempted (2:18). Verse 15 says at the same time that he did not sin. It does not say whether he could have sinned. One way to think of it is this: when a person gives in, the pressure of the temptation ends there; a person who does not give in has to bear it to the end. Jesus did not give in, and so he knows how heavy temptation is. This is why the high priest can feel for our weaknesses." }
 check:
   - q: { zh: "旷野那一代人听见的道为什么与他们无益（2 节）？", en: "Why did the word heard by the wilderness generation not profit them (verse 2)?" }
     options:

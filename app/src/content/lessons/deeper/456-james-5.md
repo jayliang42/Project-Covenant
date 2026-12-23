@@ -29,13 +29,34 @@ study:
     - { zh: "13–16 节里，受苦的、喜乐的、有病的各应当怎样？", en: "In verses 13–16, what should the suffering, the cheerful, and the sick each do?" }
   interpret:
     - { zh: "雅各举约伯为忍耐的榜样（11 节）。约伯书里的约伯常常抱怨，为什么还被称为忍耐？", en: "James holds up Job as an example of endurance (verse 11). In the book of Job, Job often complains. Why is he called patient?" }
-    - { zh: "第 16 节说“你们要彼此认罪，互相代求”。这和医治有什么关系？", en: "Verse 16 says to confess sins to one another and pray for one another. How does this relate to healing?" }
+    - { zh: "第 15 节说“他若犯了罪”，第 16 节说“你们要彼此认罪，互相代求”。这个“若”字对认罪和医治的关系说明了什么？", en: "Verse 15 says “if he has committed sins,” and verse 16 says to confess sins and pray for one another. What does the “if” tell us about how confession relates to healing?" }
   apply:
     - { zh: "你的消费和工作中，有没有间接亏欠了别人的工钱或权益？", en: "In your spending or work, do you indirectly withhold someone's wages or rights?" }
     - { zh: "有没有一位信任的人，你可以和他彼此认罪、互相代求？", en: "Is there a trusted person with whom you could confess and pray for one another?" }
 hard:
   q: { zh: "14–15 节说请长老抹油祷告，“出于信心的祈祷要救那病人”。如果病人没有好，是信心不够吗？", en: "Verses 14–15 say elders should anoint and pray, and “the prayer of faith will heal him who is sick.” If the person is not healed, was faith lacking?" }
-  a: { zh: "各传统对这段话的做法不同：天主教的病人傅油圣事、许多教会的长老为病人祷告，都以它为根据。圣经没有说每一次祷告后病都会好：保罗留下特罗非摩病了（提后 4:20），保罗自己身上的刺也没有挪去（林后 12:7-9）。“救”在原文也可以指神的拯救和扶起。把没有得医治归咎于病人的信心，会给受苦的人加上重担；雅各没有这个意思。祷告和就医并不冲突。", en: "Traditions practise this differently: the Catholic sacrament of anointing of the sick and elders' prayer for the sick in many churches both draw on it. Scripture does not say every prayer brings recovery: Paul left Trophimus sick (2 Timothy 4:20), and his own thorn was not removed (2 Corinthians 12:7-9). “Save” can also mean God's rescue and raising up. Blaming the sick person's faith when healing does not come lays a heavy burden on those who suffer, and is no part of James's meaning. Prayer and medical care do not conflict." }
+  a: { zh: "不能这样说。圣经没有说每一次祷告后病都会好：保罗留下特罗非摩病了（提后 4:20），保罗自己身上的刺也没有挪去（林后 12:7-9）。第 15 节说“他若犯了罪”，这个“若”字表明，生病不一定是因为犯罪（参约 9:3）。所以不要把没有好转归咎于病人的信心，也不要叫病人去找自己犯了什么罪。第 15 节的“救”这个动词，新约里有时指身体康复，也常指脱离罪和死；本课列出的翻译注释认为，在这里指的是身体得医治。许多教会照这段经文为病人抹油祷告：天主教和东正教把它当作圣事，圣公会和弟兄会（Church of the Brethren）等教会也有这样的做法。请人祷告和看病可以同时进行；有病的人应当照常就医，按医生的话治疗。", en: "No, that does not follow. Scripture does not say every prayer brings recovery: Paul left Trophimus sick (2 Timothy 4:20), and his own thorn was not removed (2 Corinthians 12:7-9). Verse 15 says “if he has committed sins,” and the “if” shows that illness need not come from sin (compare John 9:3). So do not blame a sick person's faith when recovery does not come, and do not send the sick to search for a sin that caused it. The verb behind “heal” in verse 15 sometimes means recovery of health in the New Testament, and it often means being saved from sin and death; the translation commentary listed in this lesson takes it here to mean physical healing. Many churches anoint and pray for the sick on the basis of this passage: Catholics and Orthodox treat it as a sacrament, and churches such as the Episcopal Church and the Church of the Brethren also practise it. Prayer and medical care go together; a sick person should keep seeing a doctor and follow the treatment given." }
+sources:
+  - label: { zh: "《天主教教理》1500–1513 条（梵蒂冈，英文）", en: "Catechism of the Catholic Church 1500–1513 (Vatican)" }
+    url: "https://www.vatican.va/archive/ENG0015/__P4K.HTM"
+    kind: primary
+    supports: { zh: "第 1510 条：天主教以雅 5:14–15 为病人傅油圣事的根据", en: "Section 1510: the Catholic Church bases the anointing of the sick on James 5:14–15" }
+  - label: { zh: "病人傅油圣事（美国东正教会，英文）", en: "Holy Unction (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-unction"
+    kind: reference
+    supports: { zh: "东正教的傅油圣事引用雅 5:14–16；身体得医治并不总是神的旨意", en: "The Orthodox sacrament of unction cites James 5:14–16; physical healing is not always God's will" }
+  - label: { zh: "《公祷书》（1979）：探访病人礼文（美国圣公会，英文）", en: "Book of Common Prayer (1979), Ministration to the Sick (Episcopal Church)" }
+    url: "https://www.bcponline.org/PastoralOffices/ministration_to_the_sick.html"
+    kind: primary
+    supports: { zh: "圣公会为病人抹油祷告的礼文，经课是雅 5:14–16", en: "The Episcopal rite for anointing the sick, with James 5:14–16 as a reading" }
+  - label: { zh: "抹油（弟兄会 Church of the Brethren，英文 PDF）", en: "Anointing (Church of the Brethren, PDF)" }
+    url: "https://www.brethren.org/discipleshipmin/wp-content/uploads/sites/19/2020/10/ordinance-annointing.pdf"
+    kind: primary
+    supports: { zh: "弟兄会照雅 5:13–16 为病人抹油祷告", en: "The Church of the Brethren anoints and prays for the sick on the basis of James 5:13–16" }
+  - label: { zh: "雅各书 5:15 翻译注释（联合圣经公会，TIPs，英文）", en: "Translation commentary on James 5:15 (TIPs, United Bible Societies)" }
+    url: "https://tips.translation.bible/story/translation-commentary-on-james-515/"
+    kind: reference
+    supports: { zh: "“救”这个动词在新约里常指脱离罪和死，有时指身体康复；在第 15 节指身体得医治；第 15 节说罪和病可能有关，但不是必然有关", en: "The verb “save” often refers in the New Testament to deliverance from sin and death and sometimes to recovery of health, which is its sense in verse 15; the verse allows a possible but not inevitable link between sin and sickness" }
 check:
   - q: { zh: "雅各责备富足人对工人做了什么（4 节）？", en: "What does James rebuke the rich for doing to their workers (verse 4)?" }
     options:
@@ -82,8 +103,8 @@ The last chapter ended with those who trade for profit, and this one turns to th
 
 ## 祷告（13–18 节） | Prayer (verses 13–18)
 
-这封信从试炼开始，以祷告结束。雅各把各种境况都引到神面前。受苦的该祷告，喜乐的该歌颂（13 节）。有病的该请教会的长老来，他们奉主的名用油抹他，为他祷告（14 节）。出于信心的祈祷要救那病人，主必叫他起来（15 节）。病人没有好是不是信心不够，本课的“难点”有说明。雅各又说，要彼此认罪，互相代求（16 节）。祷告的事不限于长老，是众人彼此做的。义人祈祷所发的力量是大有功效的。他举以利亚为例，并且特意说，以利亚与我们是一样性情的人（17 节）。列王纪上 17 到 18 章记着，他祷告，雨就不下，他又祷告，天就降下雨来。雅各提他，是要读者知道，祷告有功效并不限于特别的人。<br>
-This letter began with trials and ends with prayer. James brings every condition before God. Is anyone suffering? Let him pray. Is any cheerful? Let him sing praises (verse 13). Is any sick? Let him call for the elders of the assembly, and let them pray over him, anointing him with oil in the name of the Lord (verse 14). The prayer of faith will heal him who is sick, and the Lord will raise him up (verse 15). The hard spot in this lesson explains whether a lack of healing means a lack of faith. James also says to confess sins to one another and pray for one another (verse 16). Prayer is not confined to the elders; it is what all do for each other. The insistent prayer of a righteous person is powerfully effective. He gives Elijah as an example and takes care to say that Elijah was a man with a nature like ours (verse 17). 1 Kings 17 and 18 record that he prayed and it did not rain, and he prayed again and the sky gave rain. James mentions him so that the readers will know that effective prayer is not limited to special people.
+这封信从试炼开始，以祷告结束。雅各把各种境况都引到神面前。受苦的该祷告，喜乐的该歌颂（13 节）。有病的该请教会的长老来，他们奉主的名用油抹他，为他祷告（14 节）。出于信心的祈祷要救那病人，主必叫他起来；他若犯了罪，也必蒙赦免（15 节）。生病是不是因为犯了罪，病人没有好是不是信心不够，本课的“难点”有说明。雅各又说，要彼此认罪，互相代求（16 节）。祷告的事不限于长老，是众人彼此做的。义人祈祷所发的力量是大有功效的。他举以利亚为例，并且特意说，以利亚与我们是一样性情的人（17 节）。他祷告，雨就不下，他又祷告，天就降下雨来（17–18 节）。列王纪上 17 到 18 章记着这场旱灾和后来的大雨。雅各提他，是要读者知道，祷告有功效并不限于特别的人。<br>
+This letter began with trials and ends with prayer. James brings every condition before God. Is anyone suffering? Let him pray. Is any cheerful? Let him sing praises (verse 13). Is any sick? Let him call for the elders of the assembly, and let them pray over him, anointing him with oil in the name of the Lord (verse 14). The prayer of faith will heal him who is sick, and the Lord will raise him up; if he has committed sins, he will be forgiven (verse 15). The hard spot in this lesson explains whether illness comes from sin, and whether a lack of healing means a lack of faith. James also says to confess sins to one another and pray for one another (verse 16). Prayer is not confined to the elders; it is what all do for each other. The insistent prayer of a righteous person is powerfully effective. He gives Elijah as an example and takes care to say that Elijah was a man with a nature like ours (verse 17). He prayed and it did not rain, and he prayed again and the sky gave rain (verses 17–18). 1 Kings 17 and 18 record the drought and the great rain that ended it. James mentions him so that the readers will know that effective prayer is not limited to special people.
 
 ## 使失迷的人回转（19–20 节） | Turning back the one who strays (verses 19–20)
 

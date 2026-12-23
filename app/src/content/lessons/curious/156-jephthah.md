@@ -47,6 +47,15 @@ check:
       - { zh: "没有给任何人带来影响", en: "It affected no one" }
     answer: 0
     explain: { zh: "这一课说，解经者对结局有不同的理解；无论哪种理解，这个誓言都是轻率的，给一个无辜的女儿带来很大的痛苦。", en: "The lesson says interpreters understand the ending differently, but on any reading the vow was rash and brought great pain to an innocent daughter." }
+sources:
+  - label: { zh: "约瑟夫《犹太古史》第 5 卷第 7 章（基督教经典电子图书馆）", en: "Josephus, Antiquities of the Jews, Book 5, chapter 7 (Christian Classics Ethereal Library)" }
+    url: "https://www.ccel.org/ccel/josephus/complete.ii.vi.vii.html"
+    kind: primary
+    supports: { zh: "耶弗他把女儿献为燔祭；这样的献祭不合律法，神也不喜悦（5.7.10）", en: "Jephthah sacrificed his daughter as a burnt offering, which was neither conformable to the law nor acceptable to God (5.7.10)" }
+  - label: { zh: "凯尔与德里慈《旧约注释》：士师记 11 章（Bible Hub）", en: "Keil and Delitzsch, Commentary on the Old Testament: Judges 11 (Bible Hub)" }
+    url: "https://biblehub.com/commentaries/kad/judges/11.htm"
+    kind: reference
+    supports: { zh: "列出两种理解：早期拉比和教父大多认为女儿被献为燔祭；金希等人认为她终身不嫁，在圣所服事。作者赞成后一种，并引利未记 27 章", en: "Sets out both readings: most early rabbis and church fathers held that she was sacrificed; Kimchi and others held that she was dedicated to the sanctuary, unmarried. The authors favour the second and cite Leviticus 27" }
 ---
 
 ## 被赶出家门的人 | The one driven from home
@@ -61,18 +70,18 @@ Jephthah first sent messengers to reason with the Ammonite king, retelling Israe
 
 ## 出来迎接他的女儿 | The daughter who came out
 
-耶和华使耶弗他打败了亚扪人。他回到米斯巴的家，“不料，他女儿拿着鼓跳舞出来迎接他，是他独生的，此外无儿无女。”（士 11:34）。耶弗他撕裂衣服，说：“哀哉！我的女儿啊，你使我甚是愁苦，叫我作难了；因为我已经向耶和华开口许愿，不能挽回。”（士 11:35）。女儿请求父亲容她和同伴到山上两个月，为自己终为处女哀哭。两个月以后，“父亲就照所许的愿向她行了。女儿终身没有亲近男子。”（士 11:39）。以色列的女子每年为她哀哭四天（士 11:40）。经文记下了她的名字以外的一切：她的勇气、她的哀哭，和别人对她的记念。<br>
-Yahweh gave Jephthah victory over the Ammonites. He came home to Mizpah, “and behold, his daughter came out to meet him with tambourines and with dances. She was his only child. Besides her he had neither son nor daughter” (Judges 11:34). Jephthah tore his clothes and cried, “Alas, my daughter!” He said that he had opened his mouth to Yahweh and could not go back (Judges 11:35). His daughter asked to go with her companions to the mountains for two months to mourn that she would never marry. After two months, “she returned to her father, who did with her according to his vow which he had vowed. She was a virgin” (Judges 11:39). The daughters of Israel mourned her four days each year (Judges 11:40). The text records everything about her except her name: her courage, her grief, and how others remembered her.
+耶和华使耶弗他打败了亚扪人。他回到米斯巴的家，“不料，他女儿拿着鼓跳舞出来迎接他，是他独生的，此外无儿无女。”（士 11:34）。耶弗他撕裂衣服，说：“哀哉！我的女儿啊，你使我甚是愁苦，叫我作难了；因为我已经向耶和华开口许愿，不能挽回。”（士 11:35）。女儿请求父亲容她和同伴到山上两个月，为自己终为处女哀哭。两个月以后，“父亲就照所许的愿向她行了。女儿终身没有亲近男子。”（士 11:39）。以色列的女子每年为她哀哭四天（士 11:40）。经文没有写她的名字。经文记下了她对父亲的回答、她的哀哭，和别人对她的记念。<br>
+Yahweh gave Jephthah victory over the Ammonites. He came home to Mizpah, “and behold, his daughter came out to meet him with tambourines and with dances. She was his only child. Besides her he had neither son nor daughter” (Judges 11:34). Jephthah tore his clothes and cried, “Alas, my daughter!” He said that he had opened his mouth to Yahweh and could not go back (Judges 11:35). His daughter asked to go with her companions to the mountains for two months to mourn that she would never marry. After two months, “she returned to her father, who did with her according to his vow which he had vowed. She was a virgin” (Judges 11:39). The daughters of Israel mourned her four days each year (Judges 11:40). The text never names her. It records her answer to her father, her grief, and how others remembered her.
 
 ## 结局的几种理解 | Several readings of the ending
 
 “父亲就照所许的愿向她行了”到底是什么意思，解经者有不同看法：<br>
 Interpreters disagree about what “did with her according to his vow” means:
 
-- 许多古今解经者认为，耶弗他真的把女儿献为燔祭。律法明明禁止这样的事，神憎恶人“将自己的儿女用火焚烧”（申 12:31），所以这是一件可怕的恶事，经文照实记下来，并不表示神赞成。<br>
-  Many interpreters, ancient and modern, think Jephthah did offer his daughter as a burnt offering. The law plainly forbade such a thing; God hates it when people “burn their sons and their daughters in the fire” (Deuteronomy 12:31). On this reading it was a terrible evil, recorded as it happened, without God's approval.
-- 也有解经者认为，他是把女儿终身献给耶和华，让她不出嫁，在圣所服事。他们指出，经文强调的是“终为处女”和“终身没有亲近男子”。另外，利未记 27 章有许愿献人、可以按价赎回的规定。<br>
-  Other interpreters think he dedicated his daughter to Yahweh for life, so that she remained unmarried and served at the sanctuary. They point out that the text stresses her virginity and that she never knew a man. They also note that Leviticus 27 has rules for persons vowed to Yahweh being redeemed at a set price.
+- 早期的犹太拉比和教会教父大多认为，耶弗他真的把女儿献为燔祭。犹太史家约瑟夫也这样写，并说这样的献祭不合律法，神也不喜悦。律法明明禁止这样的事，神憎恶人“将自己的儿女用火焚烧”（申 12:31），所以这是一件可怕的恶事，经文照实记下来，并不表示神赞成。<br>
+  Most early rabbis and church fathers thought that Jephthah did offer his daughter as a burnt offering. The Jewish historian Josephus says so too, and adds that the offering was against the law and did not please God. The law plainly forbade such a thing; God hates it when people “burn their sons and their daughters in the fire” (Deuteronomy 12:31). On this reading it was a terrible evil, recorded as it happened, without God's approval.
+- 中世纪的犹太解经家大卫·金希（David Kimchi）等人认为，他是把女儿终身献给耶和华，让她不出嫁，在圣所服事。旧约注释家凯尔和德里慈（Keil and Delitzsch）也赞成这种看法。赞成的人指出，经文强调的是“终为处女”和“终身没有亲近男子”。另外，利未记 27 章有许愿献人、可以按价赎回的规定。<br>
+  In the Middle Ages, David Kimchi and some other Jewish interpreters held that he dedicated his daughter to Yahweh for life, so that she remained unmarried and served at the sanctuary. The Old Testament commentators Keil and Delitzsch agreed. Those who hold this view point out that the text stresses her virginity and that she never knew a man. They also note that Leviticus 27 has rules for persons vowed to Yahweh being redeemed at a set price.
 
 无论哪种理解，这个誓言都是轻率的，给一个无辜的女儿带来很大的痛苦。如果你在家里受到伤害，或者知道有孩子正在受伤害，请告诉信任的人，或者寻求有关机构的帮助。<br>
 On either reading, the vow was rash and brought great suffering on an innocent daughter. If you are being harmed at home, or know of a child who is, please tell someone you trust or seek help from the appropriate authorities.

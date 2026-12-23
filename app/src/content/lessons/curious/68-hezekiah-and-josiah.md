@@ -30,7 +30,7 @@ check:
     options:
       - { zh: "把信展开在耶和华面前祷告", en: "Spread the letter before Yahweh and prayed" }
       - { zh: "派使者到埃及求救兵", en: "Sent envoys to Egypt for help" }
-      - { zh: "把殿里的金银送给亚述王", en: "Sent the temple's gold to Assyria" }
+      - { zh: "把信烧掉，不让百姓知道", en: "Burned the letter and hid it from the people" }
     answer: 0
     explain: { zh: "希西家接过亚述王的恐吓信，“就上耶和华的殿，将书信在耶和华面前展开”，求神拯救，好叫天下万国都知道惟有耶和华是神（王下 19:14-19）。他早先确实曾把金银送给亚述王（王下 18:15-16），这次却转向祷告。", en: "Hezekiah received the threatening letter, “went up to Yahweh’s house, and spread it before Yahweh,” praying for deliverance so all kingdoms would know Yahweh alone is God (2 Kings 19:14-19). Earlier he had sent silver and gold to Assyria (2 Kings 18:15-16); this time he turned to prayer." }
   - q: { zh: "约西亚听见殿里找到的律法书上的话，有什么反应？", en: "How did Josiah respond when he heard the book of the law found in the temple?" }
@@ -63,8 +63,8 @@ sources:
 
 ## 展开在耶和华面前的信 | A letter spread before Yahweh
 
-“希西家王十四年，亚述王西拿基立上来攻击犹大的一切坚固城，将城攻取”（王下 18:13）。亚述王写信恐吓希西家。“希西家从使者手里接过书信来，看完了，就上耶和华的殿，将书信在耶和华面前展开。”他祷告说：“耶和华我们的神啊，现在求你救我们脱离亚述王的手，使天下万国都知道惟独你耶和华是神！”（王下 19:14-19）。先知以赛亚带来神的回答（赛 37:21）。列王纪说，耶和华的使者击杀了亚述营中的人，西拿基立就回到尼尼微（王下 19:35-36）。<br>
-“Now in the fourteenth year of king Hezekiah, Sennacherib king of Assyria came up against all the fortified cities of Judah, and took them” (2 Kings 18:13). The Assyrian king sent a letter to intimidate Hezekiah. “Hezekiah received the letter from the hand of the messengers and read it. Then Hezekiah went up to Yahweh's house, and spread it before Yahweh.” He prayed, “Now therefore, Yahweh our God, save us, I beg you, out of his hand, that all the kingdoms of the earth may know that you, Yahweh, are God alone” (2 Kings 19:14-19). The prophet Isaiah brought God's answer (Isaiah 37:21). Kings records that Yahweh's angel struck the Assyrian camp, and Sennacherib returned to Nineveh (2 Kings 19:35-36).
+“希西家王十四年，亚述王西拿基立上来攻击犹大的一切坚固城，将城攻取”（王下 18:13）。希西家先求和，把殿里和王宫里的银子都给了亚述王，又刮下殿门上的金子送去（王下 18:14-16）。后来亚述王又写信恐吓他。“希西家从使者手里接过书信来，看完了，就上耶和华的殿，将书信在耶和华面前展开。”他祷告说：“耶和华我们的神啊，现在求你救我们脱离亚述王的手，使天下万国都知道惟独你耶和华是神！”（王下 19:14-19）。先知以赛亚带来神的回答（赛 37:21）。列王纪说，耶和华的使者击杀了亚述营中的人，西拿基立就回到尼尼微（王下 19:35-36）。<br>
+“Now in the fourteenth year of king Hezekiah, Sennacherib king of Assyria came up against all the fortified cities of Judah, and took them” (2 Kings 18:13). Hezekiah first asked for peace. He gave the Assyrian king all the silver in the temple and the palace, and he cut the gold from the temple doors and sent it too (2 Kings 18:14-16). Later the Assyrian king sent a letter to intimidate him. “Hezekiah received the letter from the hand of the messengers and read it. Then Hezekiah went up to Yahweh's house, and spread it before Yahweh.” He prayed, “Now therefore, Yahweh our God, save us, I beg you, out of his hand, that all the kingdoms of the earth may know that you, Yahweh, are God alone” (2 Kings 19:14-19). The prophet Isaiah brought God's answer (Isaiah 37:21). Kings records that Yahweh's angel struck the Assyrian camp, and Sennacherib returned to Nineveh (2 Kings 19:35-36).
 
 亚述这一边也留下了记录。西拿基立的年鉴刻在几个泥制的棱柱上，现藏于大英博物馆、芝加哥和耶路撒冷的以色列博物馆。年鉴说他攻取了希西家的 46 座坚固城，把希西家困在耶路撒冷，“像笼中的鸟”，希西家后来向他进贡。年鉴没有说他攻下了耶路撒冷。“历史与考古能说明什么、不能说明什么”一课谈到怎样看待这类证据。<br>
 The Assyrian side also left a record. Sennacherib's annals are inscribed on several clay prisms now held in the British Museum, in Chicago, and in the Israel Museum in Jerusalem. They say he took 46 of Hezekiah's fortified cities and shut Hezekiah up in Jerusalem “like a caged bird,” and that Hezekiah later paid him tribute. The annals do not claim that he captured Jerusalem. The lesson on what history and archaeology can and cannot show discusses how to weigh such evidence.
@@ -79,7 +79,7 @@ When Hezekiah was ill, he prayed to God with tears, and God said, “I have hear
 “约西亚登基的时候年八岁，在耶路撒冷作王三十一年……行耶和华眼中看为正的事，行他祖大卫一切所行的，不偏左右”（王下 22:1-2）。修殿的时候，大祭司说：“我在耶和华殿里得了律法书”（王下 22:8）。“王听见律法书上的话，便撕裂衣服”（王下 22:11）。神对他说：“你便心里敬服，在我面前自卑，撕裂衣服，向我哭泣，因此我应允了你”（王下 22:19）。<br>
 “Josiah was eight years old when he began to reign, and he reigned thirty-one years in Jerusalem ... He did that which was right in Yahweh's eyes, and walked in all the way of David his father, and didn't turn away to the right hand or to the left” (2 Kings 22:1-2). During the temple repairs the high priest said, “I have found the book of the law in Yahweh's house” (2 Kings 22:8). “When the king had heard the words of the book of the law, he tore his clothes” (2 Kings 22:11). God told him, “because your heart was tender, and you humbled yourself before Yahweh ... and have torn your clothes, and wept before me; I also have heard you” (2 Kings 22:19).
 
-约西亚召集全国的人，“把耶和华殿里所得的约书念给他们听”，在耶和华面前立约，“要尽心尽性地顺从耶和华”（王下 23:2-3）。他守的逾越节，是“自从士师治理以色列人……直到如今”都没有守过的（王下 23:22）。<br>
+约西亚召集全国的人，“把耶和华殿里所得的约书念给他们听”，在耶和华面前立约，“要尽心尽性地顺从耶和华”（王下 23:2-3）。经文讲到他守的逾越节，说：“自从士师治理以色列人……直到如今，实在没有守过这样的逾越节”（王下 23:22）。<br>
 Josiah gathered the whole nation “and he read in their hearing all the words of the book of the covenant which was found in Yahweh's house,” and made a covenant before Yahweh “to walk after Yahweh ... with all his heart, and all his soul” (2 Kings 23:2-3). The Passover he kept had not been kept like that “from the days of the judges who judged Israel” (2 Kings 23:22).
 
 ## 改革的局限 | The limits of reform

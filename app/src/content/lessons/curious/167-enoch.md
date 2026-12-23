@@ -3,8 +3,8 @@ title:
   zh: "以诺：与神同行，神将他取去"
   en: "Enoch: he walked with God, and God took him"
 summary:
-  zh: "创世记 5 章的家谱里人人都“死了”，只有以诺与神同行，神将他取去。与神同行在今天是什么意思。"
-  en: "In the genealogy of Genesis 5 everyone dies, except Enoch, who walked with God and was taken. What walking with God means today."
+  zh: "创世记 5 章的家谱一再说“就死了”，讲到以诺却不一样：他与神同行，神将他取去。与神同行在今天是什么意思。"
+  en: "The genealogy of Genesis 5 keeps saying “then he died,” but Enoch's record is different: he walked with God, and God took him. What walking with God means today."
 unit: story-beginnings
 order: 4
 minutes: 5
@@ -32,7 +32,7 @@ check:
       - { zh: "他与神同行，神将他取去", en: "He walked with God, and God took him" }
       - { zh: "他活到九百六十九岁才死", en: "He lived to nine hundred sixty-nine" }
     answer: 1
-    explain: { zh: "创世记 5 章的家谱一再说“就死了”，只有以诺例外：“以诺与神同行，神将他取去，他就不在世了”（创 5:24）。活到九百六十九岁的是他儿子玛土撒拉；以诺城是该隐为儿子以诺建的（4:17），那是另一个以诺。", en: "The genealogy of Genesis 5 keeps saying “then he died,” except for Enoch: “Enoch walked with God, and he was not found, for God took him” (Genesis 5:24). His son Methuselah lived 969 years; the city of Enoch was built by Cain for a different Enoch, his son (4:17)." }
+    explain: { zh: "创世记 5 章的家谱一再说“就死了”，讲到以诺却不一样：“以诺与神同行，神将他取去，他就不在世了”（创 5:24）。活到九百六十九岁的是他儿子玛土撒拉；以诺城是该隐为儿子以诺建的（4:17），那是另一个以诺。", en: "The genealogy of Genesis 5 keeps saying “then he died,” but the record of Enoch is different: “Enoch walked with God, and he was not found, for God took him” (Genesis 5:24). His son Methuselah lived 969 years; the city of Enoch was built by Cain for a different Enoch, his son (4:17)." }
   - q: { zh: "希伯来书说，人没有什么就不能得神的喜悦？", en: "According to Hebrews, without what is it impossible to please God?" }
     options:
       - { zh: "信", en: "Faith" }
@@ -47,6 +47,19 @@ check:
       - { zh: "为什么一定要一起走路", en: "Why must people walk together?" }
     answer: 0
     explain: { zh: "这一课说，“与神同行”好像两个人一起走路，一路说话。先知阿摩司问：“二人若不同心，岂能同行呢？”（摩 3:3）", en: "The lesson says walking with God is like two people walking and talking along the way. The prophet Amos asks whether two can walk together unless they are agreed (Amos 3:3)." }
+sources:
+  - label: { zh: "《犹大书》引言（美国天主教主教团）", en: "Introduction to the Letter of Jude (United States Conference of Catholic Bishops)" }
+    url: "https://bible.usccb.org/bible/jude/0"
+    kind: reference
+    supports: { zh: "犹大书 14-15 节引用《以诺书》，这是一部正典以外的犹太作品", en: "Jude 14-15 quotes the Book of Enoch, a Jewish work outside the canon" }
+  - label: { zh: "《以诺一书》是什么，犹大为什么引用它（福音联盟，新教）", en: "What Is 1 Enoch and Why Does Jude Quote It? (The Gospel Coalition, Protestant)" }
+    url: "https://www.thegospelcoalition.org/article/enoch-why-jude-quote/"
+    kind: reference
+    supports: { zh: "《以诺书》是古代犹太作品，犹大书引用了它，它不在正典里；引用它是为了说明审判，不表示把它当作圣经", en: "1 Enoch is an ancient Jewish writing that Jude quotes, and it is not in the canon; quoting it to describe the judgment does not make it Scripture" }
+  - label: { zh: "《以诺书》第 1 章（R. H. Charles 英译，CCEL）", en: "1 Enoch, chapter 1 (translated by R. H. Charles, CCEL)" }
+    url: "https://ccel.org/c/charles/otpseudepig/enoch/ENOCH_1.HTM"
+    kind: primary
+    supports: { zh: "第 1 章第 9 节有犹大书 14-15 节引用的话", en: "Chapter 1, verse 9 has the words quoted in Jude 14-15" }
 ---
 
 ## 一长串“就死了” | A long list of “then he died”
@@ -66,8 +79,8 @@ Hebrews says, “By faith, Enoch was taken away, so that he wouldn’t see death
 
 ## 犹大书里的以诺 | Enoch in Jude
 
-犹大书说：“亚当的七世孙以诺，曾预言这些人”，说主要带着千万圣者降临，施行审判（犹 14-15）。许多学者指出，这段话也见于一本叫《以诺书》的古代犹太作品，这本书不在新教和天主教的正典里。不同传统对犹大书为什么引用它有不同的理解。<br>
-Jude says, “About these also Enoch, the seventh from Adam, prophesied,” that the Lord would come with ten thousands of his holy ones to execute judgment (Jude 14-15). Many scholars note that these words also appear in an ancient Jewish work called 1 Enoch, which is not part of the Protestant or Catholic canon. Different traditions understand in different ways why Jude quotes it.
+犹大书说：“亚当的七世孙以诺，曾预言这些人”，说主要带着千万圣者降临，施行审判（犹 14-15）。学者指出，这段话也见于一本叫《以诺书》的古代犹太作品，这本书不在新教和天主教的正典里。有一位新教作者认为，犹大引用这段话来说明审判，这不表示他把《以诺书》当作圣经。<br>
+Jude says, “About these also Enoch, the seventh from Adam, prophesied,” that the Lord would come with ten thousands of his holy ones to execute judgment (Jude 14-15). Scholars note that these words also appear in an ancient Jewish work called 1 Enoch, which is not part of the Protestant or Catholic canon. One Protestant writer holds that Jude quotes the words to describe the judgment, and that this does not mean he regarded 1 Enoch as Scripture.
 
 ## 今天与神同行 | Walking with God today
 

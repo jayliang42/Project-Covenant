@@ -33,10 +33,10 @@ check:
       - { zh: "分别善恶树", en: "The tree of knowledge of good and evil" }
     answer: 1
     explain: { zh: "神把人赶出伊甸园，在园子东边安设基路伯和四面转动发火焰的剑，“要把守生命树的道路”（创 3:24）。启示录结尾，生命树又出现在新耶路撒冷（启 22:2）。", en: "God drove the man out and placed cherubim and a flaming sword east of the garden “to guard the way to the tree of life” (Genesis 3:24). At Revelation's close the tree of life reappears in the New Jerusalem (Revelation 22:2)." }
-  - q: { zh: "在使徒行传里，最早的信徒常被称为什么？", en: "In Acts, what were the first believers often called?" }
+  - q: { zh: "使徒行传 9:2 怎样称呼扫罗要去捉拿的人？", en: "What does Acts 9:2 call the people Saul went to arrest?" }
     options:
       - { zh: "拿撒勒教派", en: "The Nazarene sect" }
-      - { zh: "门徒", en: "Disciples" }
+      - { zh: "光明之子", en: "Children of light" }
       - { zh: "信奉这道的人", en: "Those of the Way" }
     answer: 2
     explain: { zh: "在使徒行传里，早期信徒被称为“信奉这道的人”（徒 9:2; 19:23; 24:14）。保罗在腓力斯面前说，他是按着人所称为异端的道事奉神。“基督徒”这个称呼是后来在安提阿开始的（11:26）。", en: "In Acts the early believers are called people of “the Way” (Acts 9:2; 19:23; 24:14); Paul told Felix he served God according to the Way. The name “Christians” began later in Antioch (11:26)." }
@@ -44,8 +44,8 @@ check:
 
 ## 被把守的道路 | A guarded way
 
-人犯罪以后，神把他赶出伊甸园，“又在伊甸园的东边安设基路伯和四面转动发火焰的剑，要把守生命树的道路”（创 3:24）。圣经的故事从一条被关上的路开始。<br>
-After the man sinned, God drove him out of Eden, “and he placed cherubim at the east of the garden of Eden, and a flaming sword which turned every way, to guard the way to the tree of life” (Genesis 3:24). The story of Scripture begins with a way that has been shut.
+人犯罪以后，神把他赶出伊甸园，“又在伊甸园的东边安设基路伯和四面转动发火焰的剑，要把守生命树的道路”（创 3:24）。在圣经的开头几章，就有一条路被关上了。<br>
+After the man sinned, God drove him out of Eden, “and he placed cherubim at the east of the garden of Eden, and a flaming sword which turned every way, to guard the way to the tree of life” (Genesis 3:24). Within the Bible's first chapters, a way is shut.
 
 ## 两条道路 | Two ways
 
@@ -60,18 +60,18 @@ In the Sermon on the Mount Jesus also said, “Enter in by the narrow gate; for 
 神借耶利米说：“你们当站在路上察看，访问古道，哪是善道，便行在其间；这样，你们心里必得安息。”可是“他们却说：我们不行在其间”（耶 6:16）。<br>
 Through Jeremiah God said, “Stand in the ways and see, and ask for the old paths, ‘Where is the good way?’ and walk in it, and you will find rest for your souls.” Yet “they said, ‘We will not walk in it.’” (Jeremiah 6:16).
 
-诗人求神的话照亮他的路：“你的话是我脚前的灯，是我路上的光”（诗 119:105）。以赛亚也应许，百姓或向左或向右，“必听见后边有声音说”：“这是正路，要行在其间。”（赛 30:21）。<br>
-The psalmist asks God's word to light his path: “Your word is a lamp to my feet, and a light for my path” (Psalm 119:105). Isaiah promises that whether the people turn right or left, “your ears will hear a voice behind you, saying,” “This is the way. Walk in it” (Isaiah 30:21).
+诗人说，神的话照亮他的路：“你的话是我脚前的灯，是我路上的光”（诗 119:105）。以赛亚也应许，百姓或向左或向右，“必听见后边有声音说”：“这是正路，要行在其间。”（赛 30:21）。<br>
+The psalmist says that God's word lights his path: “Your word is a lamp to my feet, and a light for my path” (Psalm 119:105). Isaiah promises that whether the people turn right or left, “your ears will hear a voice behind you, saying,” “This is the way. Walk in it” (Isaiah 30:21).
 
 ## 在旷野预备耶和华的路 | Preparing the way in the wilderness
 
-以赛亚书 40 章说：“在旷野预备耶和华的路……在沙漠地修平我们神的道”（赛 40:3）。神要亲自走过旷野，带他的百姓回家。马可福音一开头就引用这段话，说施洗约翰就是那位“预备主的道”的人（可 1:2-3）。<br>
+以赛亚书 40 章说：“在旷野预备耶和华的路……在沙漠地修平我们神的道”（赛 40:3）。神要亲自走过旷野，带他的百姓回家。马可福音一开头就引用这段话，说施洗约翰就是那个在旷野呼喊“预备主的道”的人（可 1:2-3）。<br>
 Isaiah 40 says, “Prepare the way of Yahweh in the wilderness! Make a level highway in the desert for our God” (Isaiah 40:3). God himself would come through the wilderness to bring his people home. Mark opens by quoting this passage, presenting John the Baptist as the one who says, “Make ready the way of the Lord!” (Mark 1:2-3).
 
 ## “我就是道路” | “I am the way”
 
-耶稣对门徒说：“我就是道路、真理、生命；若不借着我，没有人能到父那里去”（约 14:6）。在伊甸园被关上的路，耶稣说他自己就是到父那里去的路。希伯来书也说，耶稣借着自己的身体，“给我们开了一条又新又活的路”（来 10:20）。<br>
-Jesus told his disciples, “I am the way, the truth, and the life. No one comes to the Father, except through me” (John 14:6). The way that was shut in Eden, Jesus says, is himself: the way to the Father. Hebrews also says that through his flesh Jesus opened “a new and living way” (Hebrews 10:20).
+耶稣对门徒说：“我就是道路、真理、生命；若不借着我，没有人能到父那里去”（约 14:6）。耶稣说，他自己就是到父那里去的路。有些基督徒读到这里，会想起伊甸园那条被把守的路；约翰福音没有明说这个联系。希伯来书也说，耶稣借着自己的身体，“给我们开了一条又新又活的路”（来 10:20）。<br>
+Jesus told his disciples, “I am the way, the truth, and the life. No one comes to the Father, except through me” (John 14:6). Jesus says that he himself is the way to the Father. Some Christians are reminded here of the guarded way in Eden; John does not state this link. Hebrews also says that through his flesh Jesus opened “a new and living way” (Hebrews 10:20).
 
 ## “信奉这道的人” | Those “of the Way”
 

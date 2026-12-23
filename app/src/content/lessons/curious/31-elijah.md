@@ -48,6 +48,10 @@ check:
     answer: 0
     explain: { zh: "以利亚对百姓说：“你们心持两意要到几时呢？若耶和华是神，就当顺从耶和华；若巴力是神，就当顺从巴力”（王上 18:21）。", en: "Elijah said to the people, How long will you waver between two opinions? If the LORD is God, follow him; if Baal, follow him (1 Kings 18:21)." }
 sources:
+  - label: { zh: "“巴力”（Neal H. Walls，《宗教百科全书》，Encyclopedia.com）", en: "“Baal” (Neal H. Walls, Encyclopedia of Religion, on Encyclopedia.com)" }
+    url: "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/baal"
+    kind: reference
+    supports: { zh: "巴力在迦南宗教里是风暴和丰饶之神，他的雨水使地有出产", en: "In Canaanite religion Baal was a god of storms and fertility whose rains made the earth fruitful" }
   - label: { zh: "库尔赫石碑（主前 853 年，网上犹太研究中心）", en: "The Kurkh Stele, 853 BCE (Center for Online Judaic Studies)" }
     url: "https://cojs.org/?p=6525"
     kind: primary
@@ -58,8 +62,8 @@ sources:
 
 ## 亚哈王的时代 | In the days of King Ahab
 
-以色列分裂成南北两国以后，北国有一位王叫亚哈。圣经说他“行耶和华眼中看为恶的事，比他以前的列王更甚”（王上 16:30）。他娶了西顿的公主耶洗别，在国中推广敬拜巴力。巴力是迦南人的神，人们相信他掌管雨水和丰收。<br>
-After Israel split into two kingdoms, the northern kingdom had a king named Ahab. The Bible says he “did that which was evil in Yahweh's sight above all that were before him” (1 Kings 16:30). He married Jezebel, a princess of Sidon, and promoted the worship of Baal across the land. Baal was a Canaanite god believed to control rain and harvest.
+以色列分裂成南北两国以后，北国有一位王叫亚哈。圣经说他“行耶和华眼中看为恶的事，比他以前的列王更甚”（王上 16:30）。他娶了西顿的公主耶洗别，在国中推广敬拜巴力。巴力是迦南人的神，人们相信他掌管风暴和雨水，使土地有出产。<br>
+After Israel split into two kingdoms, the northern kingdom had a king named Ahab. The Bible says he “did that which was evil in Yahweh's sight above all that were before him” (1 Kings 16:30). He married Jezebel, a princess of Sidon, and promoted the worship of Baal across the land. Baal was a Canaanite god. People believed that he controlled storms and rain and made the land fruitful.
 
 亚哈在圣经以外也留下了名字。亚述王撒缦以色三世的一块石碑记载了他在主前 9 世纪中叶的一场战役，敌方的联军里有“以色列人亚哈”的两千辆战车。这块石碑现藏大英博物馆。也有学者对这个名字是否就是圣经里的亚哈有不同看法。<br>
 Ahab's name also appears outside the Bible. A stela of the Assyrian king Shalmaneser III records a battle in the mid-ninth century BC in which the opposing coalition included 2,000 chariots of “Ahab the Israelite.” The stela is now in the British Museum. Some scholars dispute whether the name refers to the biblical Ahab.
@@ -79,8 +83,11 @@ Each side prepared a bull on an altar without lighting a fire, to see which god 
 
 ## 罗腾树下 | Under the juniper tree
 
-接下来的事很出人意料。耶洗别扬言要杀以利亚，他就逃到旷野，“坐在那里求死，说：耶和华啊，罢了！求你取我的性命”（王上 19:4）。刚刚经历了大胜利的先知，忽然灰心到想死。<br>
-What happened next is surprising. When Jezebel threatened to kill him, Elijah fled into the wilderness, “sat down under a juniper tree. Then he requested for himself that he might die, and said, ‘It is enough. Now, O Yahweh, take away my life’” (1 Kings 19:4). The prophet who had just seen a great victory was suddenly so discouraged that he wanted to die.
+经文接着说，以利亚下令拿住巴力的先知，把他们杀了（王上 18:40）。耶洗别听说这事，就扬言要杀以利亚（王上 19:1-2）。<br>
+The text then says that Elijah had the prophets of Baal seized and killed (1 Kings 18:40). When Jezebel heard of it, she threatened to kill Elijah (1 Kings 19:1-2).
+
+接下来的事很出人意料。以利亚逃到旷野，“坐在那里求死，说：耶和华啊，罢了！求你取我的性命”（王上 19:4）。刚刚经历了大胜利的先知，忽然灰心到想死。<br>
+What happened next is surprising. Elijah fled into the wilderness, “sat down under a juniper tree. Then he requested for himself that he might die, and said, ‘It is enough. Now, O Yahweh, take away my life’” (1 Kings 19:4). The prophet who had just seen a great victory was suddenly so discouraged that he wanted to die.
 
 神没有责备他。天使拍醒他，说：“起来吃吧！”他吃了又睡。天使第二次来，说：“起来吃吧！因为你当走的路甚远”（王上 19:5-7）。神先照顾他的身体。<br>
 God did not scold him. An angel woke him and said, “Arise and eat!” He ate and slept again. The angel came a second time: “Arise and eat, because the journey is too great for you” (1 Kings 19:5-7). God cared for his body first.

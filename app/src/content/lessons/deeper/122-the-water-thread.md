@@ -44,7 +44,7 @@ sources:
   - label: { zh: "《密西拿·住棚节》4:9（Sefaria）", en: "Mishnah Sukkah 4:9 (Sefaria)" }
     url: "https://www.sefaria.org/api/texts/Mishnah_Sukkah.4.9?lang=bi"
     kind: primary
-    supports: { zh: "住棚节浇水礼的水，是用金瓶从西罗亚池取来的", en: "The water for the Sukkot libation was drawn from the Pool of Siloam in a golden jug" }
+    supports: { zh: "住棚节的浇水礼有七天，水是用金瓶从西罗亚池取来的", en: "The Sukkot water libation was held on seven days, and its water was drawn from the Pool of Siloam in a golden jug" }
   - label: { zh: "住棚节取水的喜乐（维基百科）", en: "Simchat Beit HaShoeivah (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Simchat_Beit_HaShoeivah"
 ---
@@ -88,10 +88,10 @@ In a vision Ezekiel saw that “waters flowed out from under the threshold of th
 耶稣在井旁对撒马利亚妇人说：“凡喝这水的还要再渴；人若喝我所赐的水就永远不渴。我所赐的水要在他里头成为泉源，直涌到永生”（约 4:13-14）。<br>
 At a well Jesus told a Samaritan woman, “Everyone who drinks of this water will thirst again, but whoever drinks of the water that I will give him will never thirst again; but the water that I will give him will become in him a well of water springing up to eternal life” (John 4:13-14).
 
-后来在住棚节，“节期的末日，就是最大之日，耶稣站着高声说：人若渴了，可以到我这里来喝”（约 7:37）。约翰解释说：“耶稣这话是指着信他之人要受圣灵说的”（约 7:39）。据米示拿记载，第二圣殿时期，住棚节每天早晨都有浇水的仪式，水是从西罗亚池取来、送上圣殿的。很多解经家认为，耶稣在这个节期说这话，和这个仪式有关。“圣经里的节期：以色列人一年怎样过”一课讲到住棚节。<br>
-Later, at the Feast of Tabernacles, “on the last and greatest day of the feast, Jesus stood and cried out, ‘If anyone is thirsty, let him come to me and drink!’” (John 7:37). John explains, “He said this about the Spirit, which those believing in him were to receive” (John 7:39). According to the Mishnah, in the Second Temple period a water libation took place every morning of the feast, with water drawn from the Pool of Siloam and carried up to the temple. Many interpreters think Jesus' words at this feast relate to that ceremony. The lesson on the feasts of the Bible covers the Feast of Tabernacles.
+后来在住棚节，“节期的末日，就是最大之日，耶稣站着高声说：人若渴了，可以到我这里来喝”（约 7:37）。约翰解释说：“耶稣这话是指着信他之人要受圣灵说的”（约 7:39）。据米示拿记载，第二圣殿时期，住棚节有七天举行浇水的仪式，水是从西罗亚池取来、送上圣殿的。耶稣在这个节期说这话，可能和这个仪式有关。“圣经里的节期：以色列人一年怎样过”一课讲到住棚节。<br>
+Later, at the Feast of Tabernacles, “on the last and greatest day of the feast, Jesus stood and cried out, ‘If anyone is thirsty, let him come to me and drink!’” (John 7:37). John explains, “He said this about the Spirit, which those believing in him were to receive” (John 7:39). According to the Mishnah, in the Second Temple period a water libation took place on seven days of the feast, with water drawn from the Pool of Siloam and carried up to the temple. Jesus' words at this feast may relate to that ceremony. The lesson on the feasts of the Bible covers the Feast of Tabernacles.
 
 ## 生命水的河 | The river of the water of life
 
-圣经最后一章回到起初的画面。天使指示约翰“一道生命水的河，明亮如水晶，从神和羔羊的宝座流出来”（启 22:1）。伊甸的河、以西结看见的河，在这里汇合。圣经最后的邀请也是关于水的：“口渴的人也当来；愿意的，都可以白白取生命的水喝”（启 22:17）。<br>
-The Bible's last chapter returns to the opening picture. The angel showed John “a river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb” (Revelation 22:1). The river of Eden and the river Ezekiel saw come together here. The Bible's final invitation is also about water: “He who is thirsty, let him come. He who desires, let him take the water of life freely” (Revelation 22:17).
+圣经最后一章回到起初的画面。天使指示约翰“一道生命水的河，明亮如水晶，从神和羔羊的宝座流出来”（启 22:1）。很多基督徒读到这里，会想起伊甸的河和以西结看见的河。圣经最后的邀请也是关于水的：“口渴的人也当来；愿意的，都可以白白取生命的水喝”（启 22:17）。<br>
+The Bible's last chapter returns to the opening picture. The angel showed John “a river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb” (Revelation 22:1). Many Christians are reminded here of the river of Eden and the river Ezekiel saw. The Bible's final invitation is also about water: “He who is thirsty, let him come. He who desires, let him take the water of life freely” (Revelation 22:17).

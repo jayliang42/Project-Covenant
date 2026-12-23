@@ -3,8 +3,8 @@ title:
   zh: "读提摩太前书 6 章：敬虔加上知足的心便是大利"
   en: "Reading 1 Timothy 6: godliness with contentment is great gain"
 summary:
-  zh: "保罗讲仆人怎样待主人，又说有人把敬虔当得利的门路。敬虔加上知足便是大利，贪财是万恶之根。提摩太要打美好的仗，富足的人要倚靠神。"
-  en: "Paul speaks of how servants treat masters, and of people who take godliness as a way to gain. Godliness with contentment is great gain, and the love of money is a root of all kinds of evil. He charges Timothy to fight the good fight and the rich to rely on God."
+  zh: "保罗讲作奴隶的信徒怎样待主人，也说有人用敬虔谋利。敬虔加上知足便是大利，贪财是万恶之根。提摩太要打美好的仗，富足的人要倚靠神。"
+  en: "Paul speaks of how believers who are slaves treat their masters, and of people who take godliness as a way to gain. Godliness with contentment is great gain, and the love of money is a root of all kinds of evil. He charges Timothy to fight the good fight and the rich to rely on God."
 unit: read-pastoral
 order: 6
 minutes: 7
@@ -22,7 +22,7 @@ scripture:
     text:
       zh: "但你这属神的人要逃避这些事，追求公义、敬虔、信心、爱心、忍耐、温柔。你要为真道打那美好的仗，持定永生。你为此被召，也在许多见证人面前，已经作了那美好的见证。"
       en: "But you, man of God, flee these things, and follow after righteousness, godliness, faith, love, perseverance, and gentleness. Fight the good fight of faith. Take hold of the eternal life to which you were called, and you confessed the good confession in the sight of many witnesses."
-before: { zh: "这是提摩太前书的最后一章。错误教导的人有一个特点：把信仰当成赚钱的路。全章有四段：1–2 节仆人，3–10 节知足和贪财，11–16 节对提摩太的嘱咐，17–21 节对富足人的吩咐。读的时候比较 6–10 节和 17–19 节：一段讲想要发财的人，一段讲已经富足的人。", en: "This is the last chapter of 1 Timothy. One mark of the false teachers is treating faith as a way to make money. There are four parts: servants in verses 1–2, contentment and the love of money in verses 3–10, a charge to Timothy in verses 11–16, and instructions for the rich in verses 17–21. Compare verses 6–10 with 17–19: one speaks to those who want to be rich, the other to those already rich." }
+before: { zh: "这是提摩太前书的最后一章。错误教导的人有一个特点：把信仰当成赚钱的路。全章有四段：1–2 节作仆人的，3–10 节知足和贪财，11–16 节对提摩太的嘱咐，17–21 节对富足人的吩咐。读的时候比较 6–10 节和 17–19 节：一段讲想要发财的人，一段讲已经富足的人。", en: "This is the last chapter of 1 Timothy. One mark of the false teachers is treating faith as a way to make money. There are four parts: bondservants in verses 1–2, contentment and the love of money in verses 3–10, a charge to Timothy in verses 11–16, and instructions for the rich in verses 17–21. Compare verses 6–10 with 17–19: one speaks to those who want to be rich, the other to those already rich." }
 study:
   observe:
     - { zh: "第 9–10 节说想要发财的人会落在哪些地方？", en: "Into what do those who want to be rich fall, according to verses 9–10?" }
@@ -35,7 +35,7 @@ study:
     - { zh: "按世界的标准，你可能就是第 17 节说的“今世富足的人”。你的钱怎样“行善，在好事上富足”？", en: "By world standards you may be among the rich of verse 17. How does your money do good and become rich in good works?" }
 hard:
   q: { zh: "1–2 节叫作仆人的尊敬主人。保罗是在支持奴隶制吗？", en: "Verses 1–2 tell slaves to honor their masters. Is Paul endorsing slavery?" }
-  a: { zh: "保罗写信的时候，奴隶制是罗马社会的普遍制度，人口中有很大一部分是奴隶。保罗的劝勉是给身在其中的信徒的，目的是“免得神的名和道理被人亵渎”（1 节）。他在别处说，奴仆若能得自由，“就求自由更好”（林前 7:21），又把拐卖人口的列在罪人中间（提前 1:10），还请腓利门把阿尼西谋当作弟兄接纳。后来的基督徒正是从圣经里人人按神形像被造、在基督里同为一家的教导出发，推动了废奴。今天各教会都拒绝奴隶制。", en: "When Paul wrote, slavery was a standard institution of Roman society, and a large share of the population were slaves. His instructions are for believers living within it, so that God's name and teaching are not blasphemed (verse 1). Elsewhere he says that a slave who can gain freedom should take it (1 Corinthians 7:21), lists slave traders among sinners (1 Timothy 1:10), and asks Philemon to receive Onesimus as a brother. Later Christians drew on the biblical teaching that all bear God's image and are one family in Christ in working to abolish slavery. Churches today reject slavery." }
+  a: { zh: "这两节没有称赞奴隶制，也没有谴责它，只告诉作奴隶的信徒怎样行。奴隶制是严重的恶。那时奴隶是主人的财产。一位学者估计，全罗马帝国的人口里至少大约十分之一是奴隶，意大利的比例更高。保罗在别处说，奴仆若能得自由，“就求自由更好”（林前 7:21）。他把抢人口的列在犯罪的人中间（提前 1:10），又请腓利门接纳阿尼西谋，不再当他是奴仆（门 16）。后来有基督徒用提前 6:1–2 为奴隶制辩护，这是错的。也有基督徒引用圣经反对奴隶制，例如 1688 年北美日耳曼敦的几位贵格会信徒，还有卫斯理。美南浸信会在 1995 年承认，他们的前辈有许多人为蓄奴辩护，并且公开弃绝了奴隶制。这两节不要求任何人忍受虐待。今天被人奴役、强迫做工或虐待的人，可以离开，也可以求助和报警。", en: "These two verses neither praise slavery nor condemn it. They tell believers who were slaves how to act. Slavery is a grave wrong. At that time slaves were their masters' property. One scholar estimates that at least about a tenth of the people in the Roman Empire were slaves, with a higher share in Italy. Elsewhere Paul says that a slave who can gain freedom should take it (1 Corinthians 7:21). He lists slave traders among those who do evil (1 Timothy 1:10), and he asks Philemon to receive Onesimus no longer as a slave (Philemon 16). Later some Christians used 1 Timothy 6:1–2 to defend slavery, and that was wrong. Other Christians quoted the Bible against slavery, among them a few Quakers in Germantown, Pennsylvania, in 1688, and John Wesley. In 1995 the Southern Baptist Convention acknowledged that many of its forebears had defended slaveholding, and it repudiated slavery. These verses require no one to accept abuse. Anyone today who is enslaved, forced to work or abused may leave, seek help and call the police." }
 check:
   - q: { zh: "保罗说那些传异教的人把敬虔当作什么（5 节）？", en: "What do the false teachers take godliness to be (verse 5)?" }
     options:
@@ -65,12 +65,37 @@ check:
       - { zh: "教会里别的富足人的帮助", en: "The help of other rich church members" }
     answer: 0
     explain: { zh: "不要自高，也不要倚靠无定的钱财，只要倚靠那厚赐百物给我们享受的神，又要在好事上富足。", en: "Do not be arrogant or set your hope on uncertain riches, and set it on God who richly provides everything to enjoy, and be rich in good works." }
+sources:
+  - label: { zh: "Denny Burk：保罗赞成奴隶制吗？（Crossway，2024）", en: "Denny Burk, Did Paul Endorse Slavery? (Crossway, 2024)" }
+    url: "https://www.crossway.org/articles/did-paul-endorse-slavery-1-timothy-6"
+    kind: reference
+    supports: { zh: "6:1 的“仆人”指奴隶；罗马世界的奴隶是主人的财产；这两节没有对奴隶制作道德评价", en: "The “bondservants” of 6:1 were slaves; slaves in the Roman world were their masters' property; these verses offer no moral evaluation of slavery" }
+  - label: { zh: "Walter Scheidel：早期罗马帝国奴隶来源的估算（《罗马研究杂志》，1997）", en: "Walter Scheidel, Quantifying the Sources of Slaves in the Early Roman Empire (Journal of Roman Studies, 1997)" }
+    url: "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/quantifying-the-sources-of-slaves-in-the-early-roman-empire/C0981C8851D925FD1019FF93985F23AF"
+    kind: reference
+    supports: { zh: "注释里估计全帝国的奴隶占百分之十，并说这更像是下限；意大利的比例更高", en: "A note estimates slaves at 10 per cent of the Empire and calls this rather a lower limit; the proportion in Italy was higher" }
+  - label: { zh: "Thornton Stringfellow：《从圣经和统计为奴隶制辩护》（Documenting the American South）", en: "Thornton Stringfellow, Scriptural and Statistical Views in Favor of Slavery (Documenting the American South)" }
+    url: "https://docsouth.unc.edu/church/string/string.html"
+    kind: primary
+    supports: { zh: "19 世纪有人引用提摩太前书 6:1–5 为奴隶制辩护（第 46–49 页）", en: "A 19th-century use of 1 Timothy 6:1–5 to defend slavery (pages 46–49)" }
+  - label: { zh: "日耳曼敦贵格会反对奴隶制的请愿书（美国国家公园管理局，英文）", en: "Germantown Quaker Petition Against Slavery (U.S. National Park Service)" }
+    url: "https://www.nps.gov/articles/quakerpetition.htm"
+    kind: reference
+    supports: { zh: "1688 年四位贵格会信徒根据圣经的金律写请愿书，反对奴隶制", en: "In 1688 four Quakers based a petition against slavery on the Bible's Golden Rule" }
+  - label: { zh: "约翰·卫斯理《论奴隶制》（古腾堡计划，英文）", en: "John Wesley, Thoughts upon Slavery (Project Gutenberg)" }
+    url: "https://www.gutenberg.org/ebooks/68144.txt.utf-8"
+    kind: primary
+    supports: { zh: "卫斯理完全否定蓄奴，并引用圣经的话劝人释放奴隶", en: "Wesley rejects all slaveholding and uses words of Scripture to urge that slaves be set free" }
+  - label: { zh: "美南浸信会 1995 年关于种族和好的决议", en: "Southern Baptist Convention, Resolution on Racial Reconciliation (1995)" }
+    url: "https://www.sbc.net/resource-library/resolutions/resolution-on-racial-reconciliation-on-the-150th-anniversary-of-the-southern-baptist-convention/"
+    kind: primary
+    supports: { zh: "承认许多前辈为蓄奴的权利辩护，并弃绝奴隶制", en: "Acknowledges that many forebears defended the right to own slaves, and repudiates slavery" }
 ---
 
 ## 仆人和主人（1–2 节） | Servants and masters (verses 1–2)
 
-上一章讲教会里的寡妇和长老，这里讲到在轭下作仆人的。他们当以自己的主人配受十分的恭敬，理由是免得神的名和道理被人亵渎（1 节）。主人若也是信徒，仆人不可因为彼此是弟兄就轻看他，要加意服事（2 节）。保罗关心的是外人怎样看这道。这两节和奴隶制的关系，本课的“难点”有说明。<br>
-The last chapter dealt with widows and elders in the church, and this one comes to those who are servants under the yoke. They are to count their own masters worthy of all honor, and the reason is that the name of God and the doctrine not be blasphemed (verse 1). If the master is also a believer, the servant is not to despise him because they are brothers and is to serve him all the more (verse 2). Paul's concern is how outsiders regard this teaching. The hard spot in this lesson explains how these two verses relate to slavery.
+上一章讲教会里的寡妇和长老，这里讲到在轭下作仆人的，也就是奴隶。他们当以自己的主人配受十分的恭敬，理由是免得神的名和道理被人亵渎（1 节）。主人若也是信徒，仆人不可因为彼此是弟兄就轻看他，要加意服事（2 节）。第 1 节给的理由是外人怎样看这道，第 2 节给的理由是得益处的主人也是信道蒙爱的。他没有说奴隶制是对的，这里也没有对主人的吩咐。以弗所书 6:9 叫主人不要威吓仆人。这两节和奴隶制的关系，本课的“难点”有说明。<br>
+The last chapter dealt with widows and elders in the church, and this one comes to bondservants under the yoke, that is, slaves. They are to count their own masters worthy of all honor, and the reason is that the name of God and the doctrine not be blasphemed (verse 1). If the master is also a believer, the servant is not to despise him because they are brothers and is to serve him all the more (verse 2). The reason in verse 1 is how outsiders regard this teaching, and the reason in verse 2 is that the masters who benefit are believing and beloved. He does not say that slavery is right, and he gives no instruction to masters here. Ephesians 6:9 tells masters to give up threatening. The hard spot in this lesson explains how these two verses relate to slavery.
 
 ## 敬虔和知足（3–10 节） | Godliness and contentment (verses 3–10)
 
@@ -79,8 +104,8 @@ Paul returns to the subject with which the letter began, those who teach a diffe
 
 ## 属神的人（11–16 节） | The man of God (verses 11–16)
 
-保罗转向提摩太，称他为“属神的人”，给他四个动词：逃避这些事，追求公义、敬虔、信心、爱心、忍耐、温柔，为真道打那美好的仗，持定永生（11–12 节）。有要躲开的，有要追赶的，有要争战的，有要抓住的。提摩太蒙召的时候曾在许多见证人面前作过美好的见证。保罗在神面前，并在向本丢彼拉多作过美好见证的基督耶稣面前嘱咐他，要守这命令，毫不玷污，直到主耶稣基督显现（13–14 节）。耶稣在彼拉多面前没有退缩，提摩太要学的就是这个。说到主的显现，保罗又一次转成颂赞：那可称颂、独有权能的万王之王、万主之主，独一不死，住在人不能靠近的光里，是人未曾看见、也是不能看见的（15–16 节）。贪财的人眼里只有看得见的东西，保罗叫提摩太看那看不见的一位。<br>
-Paul turns to Timothy, calls him “man of God,” and gives him four verbs: flee these things; follow after righteousness, godliness, faith, love, perseverance and gentleness; fight the good fight of faith; take hold of the eternal life (verses 11–12). There is something to run from, something to pursue, something to fight for and something to grasp. When Timothy was called he confessed the good confession in the sight of many witnesses. Paul charges him before God, and before Christ Jesus who testified the good confession before Pontius Pilate, to keep the commandment without spot until the appearing of our Lord Jesus Christ (verses 13–14). Jesus did not draw back before Pilate, and this is what Timothy is to learn. At the mention of the Lord's appearing Paul once more turns to praise: the blessed and only Ruler, the King of kings and Lord of lords, who alone has immortality, dwelling in unapproachable light, whom no man has seen nor can see (verses 15–16). The lover of money has eyes only for what can be seen, and Paul directs Timothy to the one who cannot be seen.
+保罗转向提摩太，称他为“属神的人”，给他四个动词：逃避这些事，追求公义、敬虔、信心、爱心、忍耐、温柔，为真道打那美好的仗，持定永生（11–12 节）。有要躲开的，有要追赶的，有要争战的，有要抓住的。提摩太为此蒙召，也曾在许多见证人面前作过美好的见证。保罗在神面前，并在向本丢彼拉多作过美好见证的基督耶稣面前嘱咐他，要守这命令，毫不玷污，直到主耶稣基督显现（13–14 节）。耶稣在彼拉多面前没有退缩，提摩太要学的就是这个。说到主的显现，保罗又一次转成颂赞：那可称颂、独有权能的万王之王、万主之主，独一不死，住在人不能靠近的光里，是人未曾看见、也是不能看见的（15–16 节）。贪财的人眼里只有看得见的东西，保罗叫提摩太看那看不见的一位。<br>
+Paul turns to Timothy, calls him “man of God,” and gives him four verbs: flee these things; follow after righteousness, godliness, faith, love, perseverance and gentleness; fight the good fight of faith; take hold of the eternal life (verses 11–12). There is something to run from, something to pursue, something to fight for and something to grasp. Timothy was called to this, and he confessed the good confession in the sight of many witnesses. Paul charges him before God, and before Christ Jesus who testified the good confession before Pontius Pilate, to keep the commandment without spot until the appearing of our Lord Jesus Christ (verses 13–14). Jesus did not draw back before Pilate, and this is what Timothy is to learn. At the mention of the Lord's appearing Paul once more turns to praise: the blessed and only Ruler, the King of kings and Lord of lords, who alone has immortality, dwelling in unapproachable light, whom no man has seen nor can see (verses 15–16). The lover of money has eyes only for what can be seen, and Paul directs Timothy to the one who cannot be seen.
 
 ## 嘱咐富足的人（17–21 节） | A charge to the rich (verses 17–21)
 

@@ -35,14 +35,36 @@ check:
     explain: { zh: "见提摩太后书 1:5。保罗也说提摩太“从小明白圣经”（提后 3:15）。", en: "See 2 Timothy 1:5. Paul also says Timothy had known the Scriptures “from infancy” (2 Timothy 3:15)." }
   - q: { zh: "教会的儿童活动，安全上最基本的一条做法是什么？", en: "What is one of the most basic safety practices for church children's activities?" }
     options:
-      - { zh: "至少有两位经过教会审核的成年人在场", en: "At least two adults, vetted by the church, are present" }
+      - { zh: "至少有两位经过审查的成年人在场", en: "At least two adults who have been checked are present" }
       - { zh: "任何愿意帮忙的人都可以单独带孩子", en: "Anyone willing to help may take children alone" }
       - { zh: "活动的安排不需要让父母知道", en: "Parents need not be told how activities are arranged" }
     answer: 0
-    explain: { zh: "很多教会的保护儿童规定都要求至少两位经过审核的成年人在场，线上活动也一样。", en: "Many churches' safeguarding policies require at least two vetted adults present, online as well as in person." }
+    explain: { zh: "保护儿童的机构建议至少有两位成年人在场，并且按他们的工作做审查。", en: "Child-protection guidance recommends at least two adults present, with checks that fit the work they do." }
 sources:
-  - label: { zh: "苏格兰教会保护指南：管理和降低风险", en: "Church of Scotland safeguarding handbook: managing and reducing risk" }
-    url: "https://www.churchofscotland.org.uk/about-us/safeguarding-service/safeguarding-handbook/chapter-5-safeguarding-in-practice/managing-and-reducing-risk"
+  - label: { zh: "NSPCC（英国防止虐待儿童协会）：建议的成人与儿童比例（英文）", en: "NSPCC Learning: Recommended adult to child ratios" }
+    url: "https://learning.nspcc.org.uk/safeguarding-child-protection/recommended-adult-to-child-ratios"
+    kind: reference
+    supports: { zh: "至少两位成年人在场；按工作性质做审查；孩子越小，需要的成年人越多；活动前评估风险", en: "At least two adults present; checks that fit the work; more adults for younger children; a risk assessment of planned activities" }
+  - label: { zh: "NSPCC：评估安全风险（英文）", en: "NSPCC Learning: Assessing safeguarding risks" }
+    url: "https://learning.nspcc.org.uk/safeguarding-child-protection/assessing-safeguarding-risks"
+    kind: reference
+    supports: { zh: "记下怎样处理各项风险；指定负责的人；线上的环境也要评估", en: "Note how each risk is managed; name a person responsible; assess online settings too" }
+  - label: { zh: "英国循道会：管理儿童活动的安全做法（英文 PDF）", en: "Methodist Church in Britain: Safer working practice when managing children's activities (PDF)" }
+    url: "https://media.methodist.org.uk/media/documents/appendix-2_safer_working_practice_when_managing_childrens_activities_july_2023_MgRi18J.pdf"
+    kind: reference
+    supports: { zh: "教会的儿童活动至少有两位成年人在场，并按年龄安排人数", en: "At least two adults at any church children's activity, with ratios by age" }
+  - label: { zh: "NSPCC（英国防止虐待儿童协会）：识别和回应虐待（英文）", en: "NSPCC Learning: Recognising and responding to abuse" }
+    url: "https://learning.nspcc.org.uk/child-abuse-and-neglect/recognising-and-responding-to-abuse"
+    kind: reference
+    supports: { zh: "向警方或儿童保护机构报告；有立即的危险时报警；不把孩子说的话告诉被指的人", en: "Report to the police or child protection services; call the police in immediate danger; do not tell the person accused" }
+  - label: { zh: "英格兰教会欧洲教区：有疑虑时怎么做（英文）", en: "Church of England Diocese in Europe: What to do if you have concerns" }
+    url: "https://www.europe.anglican.org/resources/72-what-do-if-you-have-concerns"
+    kind: reference
+    supports: { zh: "不要联系被指的人；负责人自己被指时，不向他报告", en: "Do not contact the person accused; do not report to a leader who is the one accused" }
+  - label: { zh: "富勒青年研究所：年轻人说出受虐待时（英文）", en: "Fuller Youth Institute: When a young person discloses abuse" }
+    url: "https://fulleryouthinstitute.org/blog/when-a-young-person-discloses-abuse"
+    kind: reference
+    supports: { zh: "有些秘密不能保守；带领者的责任是报告，不负责调查", en: "Some secrets cannot be kept; leaders report and do not investigate" }
 ---
 
 ## 把神的作为讲给下一代 | Telling the next generation
@@ -75,7 +97,7 @@ Here are some common approaches, to be adapted to each child:
   **Young children**: tell short Bible stories with pictures; sing simple songs together; pray in a sentence or two, for example thanking God for food and family.
 - **小学年龄**：按顺序读一卷书里的故事，例如创世记或马可福音；读完问三个问题：发生了什么？这告诉我们神是怎样的？我可以怎样回应？可以一起背一节短的经文。<br>
   **Primary-school age**: read the stories of one book in order, such as Genesis or Mark; afterwards ask three questions: What happened? What does this tell us about God? How can I respond? Memorize a short verse together.
-- **青少年**：让他们自己读一段，然后一起讨论；欢迎他们提出疑问，不要急着给答案；可以一起读“寻求”路径里讲大问题的课。<br>
+- **青少年**：让他们自己读一段，然后一起讨论；欢迎他们提出疑问，不要急着给答案；可以一起读“认真思考信仰”路径里讲大问题的课。<br>
   **Teenagers**: let them read a passage on their own and then discuss it together; welcome their doubts without rushing to answers; you might read the Seeking path's lessons on the big questions together.
 
 撒母耳小时候在圣殿里听见神呼唤，以利教他回答：“请说，仆人敬听！”（撒上 3:10）。帮助孩子安静下来听神的话，是很重要的一步。“在家里一起读经祷告”一课讲到家庭里的读经和祷告。<br>
@@ -83,15 +105,26 @@ When the boy Samuel heard God calling in the temple, Eli taught him to answer, �
 
 ## 教会儿童事工的安全规定 | Safety in church children's ministry
 
-耶稣对伤害孩子的人发出最严厉的警告。教会接待孩子，就有责任保护他们。很多教会的保护儿童规定包括：<br>
-Jesus gave his sternest warning to those who harm children. A church that welcomes children is responsible for protecting them. Many churches' safeguarding policies include:
+耶稣严厉地警告使小子跌倒的人，伤害孩子的人也应当听见这个警告。教会接待孩子，就有责任保护他们。保护儿童的机构建议的做法包括：<br>
+Jesus sternly warned those who cause little ones to stumble, and anyone who harms a child should hear that warning. A church that welcomes children is responsible for protecting them. Practices that child-protection guidance recommends include:
 
-- 儿童活动时，至少有两位经过教会审核的成年人在场，线上活动也一样。<br>
-  At least two adults, vetted by the church, present at children's activities, online as well as in person.
+- 儿童活动时，至少有两位成年人在场，并且按他们的工作做背景审查。<br>
+  At least two adults present at children's activities, with background checks that fit the work they do.
 - 按孩子的年龄安排足够的成年人，年龄越小，每位成年人照顾的孩子越少。<br>
   Enough adults for the children's ages, with fewer children per adult for younger age groups.
-- 活动前做风险评估，写下需要的防护措施和负责的人。<br>
-  A risk assessment before activities, recording the safeguards needed and who is responsible for them.
+- 活动前评估风险，线上活动也要评估。写下怎样处理每一项风险，并指定一位负责安全保护的人。<br>
+  A risk assessment before activities, including online ones. Write down how each risk will be managed, and name a person responsible for safeguarding.
 
-如果你在教会里发现孩子可能受到伤害，或者有孩子告诉你他受到伤害，请认真对待，按照教会的保护规定报告负责的同工，必要时联系当地的有关部门。<br>
-If you notice that a child in the church may be at risk of harm, or a child tells you they have been harmed, take it seriously, report it to the designated person under the church's safeguarding policy, and contact the relevant local authorities when needed.
+如果你发现孩子可能受到伤害，或者有孩子告诉你他受到伤害，请这样做：<br>
+If you notice that a child may be at risk of harm, or a child tells you they have been harmed, do the following:
+
+- 孩子正处在危险中时，马上联系紧急服务。<br>
+  If the child is in immediate danger, call emergency services at once.
+- 认真听，不要责怪孩子，也不要答应替他保守秘密。告诉他，你会找能保护他的人。<br>
+  Listen carefully, do not blame the child, and do not promise to keep it secret. Tell the child that you will contact people who can protect them.
+- 向警方或当地的儿童保护机构报告，也告诉教会里负责安全保护的人。只在教会内部处理是不够的。各地法律不同，请遵守你所在地的法律。<br>
+  Report it to the police or the local child protection service, and also tell the person responsible for safeguarding in the church. Handling it only inside the church is not enough. Laws differ, so follow the law where you live.
+- 如果被指的人是教会的带领者，不要向他报告，要越过他，直接找警方或儿童保护机构。<br>
+  If the one accused is a church leader, do not report to that person. Go past them, straight to the police or child protection service.
+- 不要自己调查，也不要找被指的人对质。<br>
+  Do not investigate it yourself, and do not confront the person accused.

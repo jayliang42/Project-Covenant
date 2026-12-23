@@ -59,8 +59,8 @@ At that time David was hiding from Saul, and his men had protected Nabal's sheph
 
 ## 大卫的怒气 | David's anger
 
-大卫听了，对跟随他的人说：“你们各人都要带上刀！”“跟随大卫上去的约有四百人”（撒上 25:13）。这时的大卫，正要做一件后来会后悔的事。<br>
-When David heard this, he said to his men, “Every man put on his sword!” “About four hundred men followed David” (1 Samuel 25:13). David was about to do something he would later regret.
+大卫听了，对跟随他的人说：“你们各人都要带上刀！”“跟随大卫上去的约有四百人”（撒上 25:13）。大卫起誓，要在天亮以前杀尽拿八家里所有的男丁（撒上 25:22）。羞辱他的只有拿八一个人。<br>
+When David heard this, he said to his men, “Every man put on his sword!” “About four hundred men followed David” (1 Samuel 25:13). David swore to kill every male in Nabal's household before morning (1 Samuel 25:22). Only Nabal had insulted him.
 
 ## 亚比该的行动 | Abigail acts
 
@@ -83,8 +83,8 @@ Later, when Nabal had sobered up and heard what had happened, “his heart died 
 “回答柔和，使怒消退；言语暴戾，触动怒气”（箴 15:1）。“你们各人要快快地听，慢慢地说，慢慢地动怒，因为人的怒气并不成就神的义”（雅 1:19-20）。神说：“伸冤在我，我必报应”（罗 12:19）。耶稣说：“使人和睦的人有福了！因为他们必称为神的儿子”（太 5:9）。<br>
 “A gentle answer turns away wrath, but a harsh word stirs up anger” (Proverbs 15:1). “let every man be swift to hear, slow to speak, and slow to anger; for the anger of man doesn't produce the righteousness of God” (James 1:19-20). God says, “Vengeance belongs to me; I will repay” (Romans 12:19). Jesus said, “Blessed are the peacemakers, for they shall be called children of God” (Matthew 5:9).
 
-大卫在气头上差一点犯大错，亚比该的智慧和勇气拦阻了他；大卫也有谦卑的心，肯听人劝。<br>
-In his anger David nearly made a grave mistake, and Abigail's wisdom and courage stopped him; David, for his part, was humble enough to listen.
+大卫在气头上差一点杀了许多没有得罪他的人，亚比该的智慧和勇气拦阻了他；大卫也有谦卑的心，肯听人劝。<br>
+In his anger David nearly killed many people who had done him no wrong, and Abigail's wisdom and courage stopped him; David, for his part, was humble enough to listen.
 
 “生气的时候”一课讲怎样面对怒气，“大卫和约拿单：立约的友谊”一课讲大卫逃避扫罗的那段日子。<br>
 The lesson on anger discusses how to handle anger, and the lesson on David and Jonathan covers the years when David was fleeing from Saul.

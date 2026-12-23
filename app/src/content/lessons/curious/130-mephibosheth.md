@@ -59,8 +59,8 @@ His grandfather and father died on the same day, and the king's grandson became 
 
 ## “扫罗家还有剩下的人没有？” | “Is there yet any who is left of Saul’s house?”
 
-大卫作王以后，问：“扫罗家还有剩下的人没有？我要因约拿单的缘故向他施恩。”（撒下 9:1）。当时，新王常常会除掉前朝的后代。大卫却要寻找扫罗家的人，向他施恩。<br>
-After David became king, he asked, “Is there yet any who is left of Saul’s house, that I may show him kindness for Jonathan’s sake?” (2 Samuel 9:1). A new king might well have removed the descendants of the old royal house. David instead sought out someone from Saul's house to show him kindness.
+大卫作王以后，问：“扫罗家还有剩下的人没有？我要因约拿单的缘故向他施恩。”（撒下 9:1）。新王有可能除掉前朝的后代，后来巴沙就这样做了（王上 15:29）。大卫却要寻找扫罗家的人，向他施恩。<br>
+After David became king, he asked, “Is there yet any who is left of Saul’s house, that I may show him kindness for Jonathan’s sake?” (2 Samuel 9:1). A new king might kill the descendants of the old royal house, as Baasha later did (1 Kings 15:29). David instead sought out someone from Saul's house to show him kindness.
 
 他这样做，是因为从前和约拿单立的约。约拿单曾求大卫，在他死后也永不可向他的家绝了恩惠（撒上 20:14-15）。“大卫和约拿单：立约的友谊”一课讲了这个约。大卫说：“我要照神的慈爱恩待他。”（撒下 9:3）。<br>
 He did this because of his covenant with Jonathan. Jonathan had asked David never to cut off his kindness from his house, even after Jonathan was gone (1 Samuel 20:14-15). The lesson on David and Jonathan tells of this covenant. David said he wanted to “show the kindness of God to him” (2 Samuel 9:3).

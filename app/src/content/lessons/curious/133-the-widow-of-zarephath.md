@@ -70,7 +70,7 @@ Elijah met her at the city gate and asked her for water and bread. She said, “
 以利亚说：“不要惧怕！可以照你所说的去做吧！只要先为我做一个小饼拿来给我，然后为你和你的儿子做饼。”他传达神的应许：“坛内的面必不减少，瓶里的油必不缺短，直到耶和华使雨降在地上的日子。”（王上 17:13-14）。<br>
 Elijah said, “Don’t be afraid. Go and do as you have said; but make me a little cake from it first, and bring it out to me, and afterward make some for you and for your son.” He passed on God's promise: “The jar of meal will not run out, and the jar of oil will not fail, until the day that Yahweh sends rain on the earth” (1 Kings 17:13-14).
 
-“妇人就照以利亚的话去行”（王上 17:15）。“坛内的面果不减少，瓶里的油也不缺短，正如耶和华借以利亚所说的话”（王上 17:16）。神没有一次给她满仓的粮食；每天只够一天，天天都够。<br>
+“妇人就照以利亚的话去行”（王上 17:15）。“坛内的面果不减少，瓶里的油也不缺短，正如耶和华借以利亚所说的话”（王上 17:16）。神没有一次给她满仓的粮食，可是天天都够吃。<br>
 “She went and did according to the saying of Elijah” (1 Kings 17:15). “The jar of meal didn’t run out, and the jar of oil didn’t fail, according to Yahweh’s word, which he spoke by Elijah” (1 Kings 17:16). God did not give her a full storehouse all at once; there was enough for each day, every day.
 
 ## 孩子死了 | The boy dies
@@ -83,6 +83,9 @@ Elijah did not understand either. He carried the boy upstairs and cried to Yahwe
 
 以利亚把孩子交给他母亲，说：“看哪，你的儿子活了！”妇人说：“现在我知道你是神人，耶和华借你口所说的话是真的。”（王上 17:23-24）。<br>
 Elijah delivered the child to his mother and said, “Behold, your son lives.” The woman said, “Now I know that you are a man of God, and that Yahweh’s word in your mouth is truth” (1 Kings 17:23-24).
+
+经文没有说，孩子的死是因为母亲的罪。今天许多父母失去了孩子，没有看见这样的神迹。这不表示他们有罪，也不表示他们信心不够。如果你也失去了孩子，可以慢慢哀伤，也可以请信任的人陪你。“失去亲人的时候”一课讲到哀伤。<br>
+The text does not say that the boy died because of his mother's sin. Many parents today have lost a child and have not seen a miracle like this. That does not mean that they sinned or that they lacked faith. If you have lost a child, you can take time to grieve, and you can ask someone you trust to be with you. The lesson “When someone you love dies” speaks about grief.
 
 ## 耶稣提到她 | Jesus remembered her
 

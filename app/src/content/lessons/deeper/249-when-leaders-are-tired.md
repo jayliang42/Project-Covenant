@@ -39,7 +39,7 @@ check:
       - { zh: "要收的庄稼多，作工的人少", en: "The harvest is plentiful, but the workers are few" }
       - { zh: "你们要儆醒祷告，免得入了迷惑", en: "Watch and pray lest you enter temptation" }
     answer: 0
-    explain: { zh: "门徒回来报告所做的事，来往的人多，他们连吃饭也没有工夫。耶稣说：“你们来，同我暗暗地到旷野地方去歇一歇”（可 6:31）。“你们给他们吃吧”是紧接着在喂饱五千人时说的。", en: "The apostles returned to report, and so many came and went that they had no time to eat. Jesus said, “You come apart into a deserted place, and rest awhile” (Mark 6:31). “You give them something to eat” came right after, at the feeding of the five thousand." }
+    explain: { zh: "门徒回来报告所做的事，来往的人多，他们连吃饭也没有工夫。耶稣说：“你们来，同我暗暗地到旷野地方去歇一歇”（可 6:31）。", en: "The apostles returned to report, and so many came and went that they had no time to eat. Jesus said, “You come apart into a deserted place, and rest awhile” (Mark 6:31)." }
 ---
 
 ## 以利亚：先睡觉，再吃饭 | Elijah: first sleep, then food
@@ -69,8 +69,8 @@ When the disciples returned and reported all they had done, Jesus said, “You c
 
 - **定下休息的时间**：一周留出一天，一天留出一段时间，不安排服事。<br>
   **Set times of rest**: keep one day a week, and a part of each day, free of ministry commitments.
-- **学会说“这件事我做不了”**：承认自己有界限，也是诚实的表现，和属灵并不冲突。<br>
-  **Learn to say “I can’t take this on”**: having limits is a matter of integrity, and no failure of spirituality.
+- **学会说“这件事我做不了”**：承认自己有界限，是诚实的一部分，和属灵并不冲突。<br>
+  **Learn to say “I can’t take this on”**: telling people that you have limits is part of being truthful, and it does not conflict with being spiritual.
 - **把服事分出去**：培养别人一起带领，让他们也有机会成长。<br>
   **Share the ministry**: train others to lead alongside you, and give them room to grow.
 - **找一个可以说真话的人**：带领者也需要有人为他祷告、听他说心里的话。<br>

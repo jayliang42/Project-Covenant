@@ -24,7 +24,7 @@ scripture:
       en: "but those who wait for Yahweh will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint."
 reflect:
   - { zh: "诗人说“我要投靠在你翅膀的荫下，等到灾害过去”。你现在需要在哪件事上投靠神？", en: "The psalmist says, “in the shadow of your wings, I will take refuge, until disaster has passed.” In what matter do you need to take refuge in God now?" }
-  - { zh: "耶稣说“我多次愿意聚集你的儿女……只是你们不愿意”。有没有什么让你不愿意来到他的翅膀底下？", en: "Jesus said, “How often I would have gathered your children together ... and you would not!” Is anything keeping you from coming under his wings?" }
+  - { zh: "耶稣为耶路撒冷哀叹，说他多次愿意聚集那里的儿女，“好像母鸡把小鸡聚集在翅膀底下”。读到这个图画，你有什么感受？", en: "Jesus lamented over Jerusalem and said how often he would have gathered her children, “even as a hen gathers her chicks under her wings.” How do you feel when you read this picture?" }
 check:
   - q: { zh: "神说他怎样把以色列人从埃及带出来？", en: "How did God say he brought Israel out of Egypt?" }
     options:
@@ -40,6 +40,11 @@ check:
       - { zh: "拿俄米的家族", en: "Naomi's family" }
     answer: 1
     explain: { zh: "波阿斯对路得说：“愿耶和华照你所行的赏赐你。你来投靠耶和华以色列神的翅膀下，愿你满得他的赏赐”（得 2:12）。后来路得请波阿斯用衣襟遮盖她，“衣襟”和“翅膀”在希伯来文是同一个字（3:9）。", en: "Boaz said to Ruth, may Yahweh repay her work, “under whose wings you have come to take refuge” (Ruth 2:12). Later Ruth asked Boaz to spread his garment over her; “garment corner” and “wings” are the same Hebrew word (3:9)." }
+sources:
+  - label: { zh: "kanaph 词条（BDB 希伯来文词典等，Bible Hub）", en: "Entry for kanaph (Brown-Driver-Briggs and others, Bible Hub)" }
+    url: "https://biblehub.com/hebrew/3671.htm"
+    kind: reference
+    supports: { zh: "路得记 2:12 的“翅膀”和 3:9 的“衣襟”在希伯来文是同一个字", en: "“Wings” in Ruth 2:12 and “garment corner” in 3:9 are the same Hebrew word" }
 ---
 
 ## 鹰的翅膀 | Eagles' wings
@@ -65,19 +70,19 @@ In the tabernacle, two cherubim stood on the mercy seat of the ark, and they wer
 
 ## 如鹰展翅上腾 | Mounting up like eagles
 
-以赛亚对疲乏的百姓说：“但那等候耶和华的必重新得力。他们必如鹰展翅上腾；他们奔跑却不困倦，行走却不疲乏”（赛 40:31）。神的翅膀保护人，也把力量赐给软弱的人。<br>
-Isaiah told a weary people, “but those who wait for Yahweh will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint” (Isaiah 40:31). God's wings protect, and they also give strength to the weak.
+以赛亚对疲乏的百姓说：“但那等候耶和华的必重新得力。他们必如鹰展翅上腾；他们奔跑却不困倦，行走却不疲乏”（赛 40:31）。在这一节里，展翅上腾的是等候耶和华的人；他们的力量是神赐的。<br>
+Isaiah told a weary people, “but those who wait for Yahweh will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint” (Isaiah 40:31). In this verse it is those who wait for Yahweh who mount up with wings; their strength comes from God.
 
 旧约的最后一卷书说：“但向你们敬畏我名的人必有公义的日头出现，其光线……有医治之能”（玛 4:2）。和合本在“光线”后面注明，原文是“翅膀”；英文 WEB 译本就译作“翅膀”。<br>
 The last book of the Old Testament says, “But to you who fear my name shall the sun of righteousness arise with healing in its wings” (Malachi 4:2). The Chinese Union Version translates this as the sun's “rays,” noting that the original word is “wings”; the WEB translates it as “wings.”
 
 ## 母鸡的翅膀 | A hen's wings
 
-耶稣在耶路撒冷哀叹：“我多次愿意聚集你的儿女，好像母鸡把小鸡聚集在翅膀底下，只是你们不愿意”（太 23:37）。旧约里神是展翅的鹰，在这里耶稣用的是一只母鸡的图画：不显得强大，却愿意张开翅膀保护小鸡。<br>
-Jesus lamented over Jerusalem: “How often I would have gathered your children together, even as a hen gathers her chicks under her wings, and you would not!” (Matthew 23:37). In the Old Testament God is a soaring eagle; here Jesus uses the picture of a hen: not mighty in appearance, yet willing to spread her wings to shelter her chicks.
+耶稣在耶路撒冷哀叹：“我多次愿意聚集你的儿女，好像母鸡把小鸡聚集在翅膀底下，只是你们不愿意”（太 23:37）。旧约有时把神比作展翅的鹰，在这里耶稣用的是一只母鸡的图画：不显得强大，却愿意张开翅膀保护小鸡。<br>
+Jesus lamented over Jerusalem: “How often I would have gathered your children together, even as a hen gathers her chicks under her wings, and you would not!” (Matthew 23:37). The Old Testament sometimes compares God to an eagle spreading its wings; here Jesus uses the picture of a hen: not mighty in appearance, yet willing to spread her wings to shelter her chicks.
 
-神的翅膀一直张开着；需要的是人愿意来投靠。<br>
-God's wings are always open; what is needed is a willingness to come and take refuge.
+诗篇 57 篇的诗人在灾害还没有过去的时候，就投靠在神翅膀的荫下。我们在困难中，也可以这样向神祷告。<br>
+The writer of Psalm 57 took refuge in the shadow of God's wings while the disaster had not yet passed. In our own trouble we too can pray to God like this.
 
 “读诗篇 91 篇：住在至高者隐密处的”一课和“读以赛亚书 40 章：你们要安慰，安慰我的百姓”一课读这条线上的两段重要经文。<br>
 The lessons on Psalm 91 and Isaiah 40 read two key passages on this thread.

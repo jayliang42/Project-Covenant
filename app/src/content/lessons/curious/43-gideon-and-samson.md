@@ -78,8 +78,8 @@ After the victory the people wanted Gideon as king. He said, “Yahweh shall rul
 参孙出生以前，天使对他的母亲说，这孩子“一出胎就归神作拿细耳人。他必起首拯救以色列人脱离非利士人的手”（士 13:5）。神赐他极大的力气。可是他常常任性，被自己的欲望牵着走。最后他把力气的秘密告诉了大利拉：“若剃了我的头发，我的力气就离开我”（士 16:17）。他被非利士人抓住，弄瞎了眼睛。<br>
 Before Samson was born, an angel told his mother that the child “shall be a Nazirite to God from the womb. He shall begin to save Israel out of the hand of the Philistines” (Judges 13:5). God gave him great strength. Yet he was often headstrong, led by his own desires. At last he told Delilah the secret of his strength: “If I am shaved, then my strength will go from me” (Judges 16:17). The Philistines captured him and put out his eyes.
 
-在生命的最后，他向神祷告：“主耶和华啊，求你眷念我。神啊，求你赐我这一次的力量”（士 16:28）。他推倒了非利士人的神庙，自己也死在那里。<br>
-At the end of his life he prayed, “Lord Yahweh, remember me, please, and strengthen me, please, only this once” (Judges 16:28). He brought down the Philistines' temple and died there himself.
+在生命的最后，他向神祷告：“主耶和华啊，求你眷念我。神啊，求你赐我这一次的力量”（士 16:28）。他求这力量，是要为自己的双眼向非利士人报仇。他推倒了非利士人的神庙，里面的许多人和他自己都死了（士 16:30）。<br>
+At the end of his life he prayed, “Lord Yahweh, remember me, please, and strengthen me, please, only this once” (Judges 16:28). He asked for this strength to take revenge on the Philistines for his two eyes. He brought down their temple, and many people inside died along with him (Judges 16:30).
 
 ## 神使用不完美的人 | God uses imperfect people
 
