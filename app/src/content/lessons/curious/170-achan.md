@@ -57,8 +57,8 @@ sources:
 
 ## 当灭的物 | The devoted things
 
-耶利哥城倒塌以前，约书亚说，城里所有的都要在耶和华面前毁灭，金银和铜铁的器皿要归给耶和华（书 6:17-19）。百姓不可拿这些“当灭的物”，免得连累全营（书 6:18）。<br>
-Before Jericho fell, Joshua said that all in the city was devoted to Yahweh, to be destroyed, and that the silver and gold and the vessels of bronze and iron were to go to Yahweh (Joshua 6:17-19). The people were not to take any of these “devoted things,” or they would bring trouble on the whole camp (Joshua 6:18).
+耶利哥城倒塌以前，约书亚说，除了喇合一家，城里所有的都要在耶和华面前毁灭，金银和铜铁的器皿要归给耶和华（书 6:17-19）。百姓不可拿这些“当灭的物”，免得连累全营（书 6:18）。<br>
+Before Jericho fell, Joshua said that all in the city, except for Rahab and her household, was devoted to Yahweh, to be destroyed, and that the silver and gold and the vessels of bronze and iron were to go to Yahweh (Joshua 6:17-19). The people were not to take any of these “devoted things,” or they would bring trouble on the whole camp (Joshua 6:18).
 
 犹大支派的亚干却拿了，耶和华就向以色列人发怒（书 7:1）。拿东西的是一个人，经文却说“以色列人”犯了罪。<br>
 Yet Achan, of the tribe of Judah, took some of them, and Yahweh's anger burned against Israel (Joshua 7:1). One man took the things, but the text says that “the children of Israel” had sinned.

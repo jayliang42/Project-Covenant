@@ -102,8 +102,8 @@ Boaz told his workers to leave extra grain for Ruth (Ruth 2:15-16). Naomi said t
 路得照拿俄米的话，夜里到禾场上请波阿斯尽亲属的本分（得 3:9）。他愿意，可是还有一位更近的亲属（得 3:12-13）。<br>
 As Naomi told her, Ruth went to the threshing floor at night and asked Boaz to do a kinsman's part (Ruth 3:9). He was willing, but there was a closer relative (Ruth 3:12-13).
 
-波阿斯在城门口问那人，他先说肯赎。波阿斯说，买地也要娶路得，好叫死去的人在产业上留名。那人就说不能赎了（得 4:1-6）。<br>
-Boaz asked that man at the town gate, and at first he said that he would redeem the land. Boaz said that he must then marry Ruth too, so that the dead man's name would live on with his land. The man then said that he could not redeem it (Ruth 4:1-6).
+波阿斯在城门口问那人，他先说肯赎。波阿斯说，买地也要娶路得，好叫死去的人在产业上留名。那人就说不能赎了（得 4:1-6、10）。<br>
+Boaz asked that man at the town gate, and at first he said that he would redeem the land. Boaz said that he must then marry Ruth too, so that the dead man's name would live on with his land. The man then said that he could not redeem it (Ruth 4:1-6, 10).
 
 ## 从空空到满满 | From empty to full
 
