@@ -3,14 +3,15 @@ title:
   zh: "提摩太后书：在恩典上刚强，美好的仗已经打过（1–4 章）"
   en: "2 Timothy: be strong in grace; the good fight fought (chapters 1–4)"
 summary:
-  zh: "提摩太后书是保罗在监里、知道离世不远时写给提摩太的，劝他不要胆怯，在恩典上刚强，把道传给忠心的人。"
-  en: "Second Timothy, written by Paul in prison near the end of his life, urges Timothy not to be timid, to be strong in grace, and to pass the word on to faithful people."
+  zh: "写信的保罗在监牢里，请提摩太快来。这一课分段陪你读，讲眼泪、逼迫、圣经和孤单时的帮助。"
+  en: "Paul writes from prison and asks Timothy to come soon. This lesson goes with you through the letter: tears, persecution, Scripture, and help in lonely days."
 unit: letter
 order: 22
-minutes: 8
+minutes: 7
 status: published
 review: checked
 art: anchor-hope
+steps: true
 scripture:
   - ref: 提摩太后书 1:7
     refEn: 2 Timothy 1:7
@@ -23,53 +24,93 @@ scripture:
       zh: "那美好的仗我已经打过了，当跑的路我已经跑尽了，所信的道我已经守住了。"
       en: "I have fought the good fight. I have finished the course. I have kept the faith."
 reflect:
-  - { zh: "提摩太的信心先在外祖母和母亲心里。谁把信心传给了你？你又可以传给谁？", en: "Timothy's faith lived first in his grandmother and mother. Who passed faith on to you? To whom could you pass it on?" }
-  - { zh: "保罗在最孤单的时候说：“惟有主站在我旁边。”你在什么时候经历过这样的同在？", en: "In his loneliest moment Paul said, “But the Lord stood by me.” When have you experienced such presence?" }
+  - { zh: "提摩太的外祖母和母亲都有信心（提后 1:5）。有谁帮助你认识耶稣？你想怎样谢谢这个人？", en: "Timothy's grandmother and mother had faith (2 Timothy 1:5). Who has helped you to know Jesus? How would you like to thank this person?" }
+  - { zh: "保罗请提摩太赶紧来（提后 4:9）。你孤单的时候，可以请谁来，或者给谁打电话？", en: "Paul asks Timothy to come soon (2 Timothy 4:9). When you are lonely, whom could you ask to come, or whom could you call?" }
 check:
-  - q: { zh: "保罗说，神赐给我们的不是什么样的心？", en: "According to Paul, what kind of spirit did God not give us?" }
+  - type: match
+    q: { zh: "提摩太后书 2 章用几种人作比方。请把每一种人和保罗讲到的事连起来。", en: "2 Timothy 2 uses several kinds of people as pictures. Match each one with what Paul says." }
+    section: 2
+    pairs:
+      - left: { zh: "当兵的（2:4）", en: "A soldier (2:4)" }
+        right: { zh: "不让别的事缠住自己", en: "Does not get tangled up in other affairs" }
+      - left: { zh: "比武的人（2:5）", en: "An athlete (2:5)" }
+        right: { zh: "照着规矩比赛", en: "Competes by the rules" }
+      - left: { zh: "农夫（2:6）", en: "A farmer (2:6)" }
+        right: { zh: "劳力，也先得粮食", en: "Works hard and is first to get a share" }
+      - left: { zh: "工人（2:15）", en: "A workman (2:15)" }
+        right: { zh: "正确地讲解真理的道", en: "Handles the Word of Truth properly" }
+    explain: { zh: "农夫这幅图画讲到劳力，也讲到收成。保罗也叫提摩太在基督的恩典上刚强（提后 2:1）。", en: "The picture of the farmer speaks of hard work and also of the crops. Paul also tells Timothy to be strong in the grace of Christ (2 Timothy 2:1)." }
+  - q: { zh: "她信主以后，家里没有人反对，日子也平安。有人引提摩太后书 3:12，说她的信心是假的。可以怎样回答？", en: "Since she came to faith, no one at home has opposed her, and her days are peaceful. Someone quotes 2 Timothy 3:12 and says that her faith is false. What could one answer?" }
+    section: 3
     options:
-      - { zh: "胆怯的心", en: "A spirit of fear" }
-      - { zh: "仁爱的心", en: "A spirit of love" }
-      - { zh: "刚强的心", en: "A spirit of power" }
+      - { zh: "她要去惹家人生气，信心才会成真", en: "She should provoke her family, and then her faith will become real" }
+      - { zh: "她还没有敬虔度日，所以没有人反对", en: "She is not yet living a godly life, so no one opposes her" }
+      - { zh: "保罗在讲信徒的遭遇，没有拿它来验信心", en: "Paul tells what believers meet; he does not use it to test their faith" }
+    answer: 2
+    explain: { zh: "平安的日子可以感谢神。保罗也请人为君王和官长祷告，使信徒可以“平安无事地度日”（提前 2:2）。", en: "She can thank God for peaceful days. Paul also asks for prayer for kings and rulers, so that believers may lead “a tranquil and quiet life” (1 Timothy 2:2)." }
+  - q: { zh: "他搬到新的城市，很孤单，想请朋友来看他，又怕别人说他不够依靠神。提摩太后书 4:9-17 里，保罗是怎样做的？", en: "He has moved to a new city and is lonely. He would like to ask a friend to visit, but fears that others will say he does not trust God enough. What does Paul do in 2 Timothy 4:9-17?" }
+    section: 4
+    options:
+      - { zh: "他说主在旁边，也请提摩太快来", en: "He says that the Lord stood by him, and he asks Timothy to come soon" }
+      - { zh: "他说有主就够了，叫提摩太不用来", en: "He says that the Lord is enough, and tells Timothy not to come" }
+      - { zh: "他怪自己软弱，不敢把需要写出来", en: "He blames himself for being weak, and does not dare to write what he needs" }
     answer: 0
-    explain: { zh: "提摩太后书 1:7 说，因为神赐给我们，不是胆怯的心，乃是刚强、仁爱、谨守的心。仁爱和刚强都是神所赐的。", en: "2 Timothy 1:7: God gave us a spirit of power, love and self-control, in place of a spirit of fear. Love and power are both his gifts." }
-  - q: { zh: "保罗请提摩太来的时候把谁带来？", en: "Whom did Paul ask Timothy to bring when he came?" }
-    options:
-      - { zh: "腓利门", en: "Philemon" }
-      - { zh: "马可", en: "Mark" }
-      - { zh: "彼得", en: "Peter" }
-    answer: 1
-    explain: { zh: "保罗对提摩太说，独有路加在我这里；你来的时候要把马可带来，因为他在传道的事上于我有益处（提后 4:11）。曾经离队的马可后来成了保罗的帮手。", en: "Paul told Timothy only Luke was with him; bring Mark, for he is useful to me in ministry (2 Timothy 4:11). Mark, who once left, became Paul's helper." }
-  - q: { zh: "保罗说，圣经都是怎样来的？", en: "According to Paul, where does all Scripture come from?" }
-    options:
-      - { zh: "神所默示的", en: "It is inspired by God" }
-      - { zh: "人凭着自己的意思写的", en: "People wrote it from their own ideas" }
-      - { zh: "古时的哲学家编出来的", en: "Ancient philosophers made it up" }
-    answer: 0
-    explain: { zh: "保罗说：“圣经都是神所默示的……于教训、督责、使人归正、教导人学义都是有益的”（提后 3:16）。", en: "Paul says all Scripture is inspired by God and is useful for teaching, for reproof, for correction and for instruction in righteousness (2 Timothy 3:16)." }
+    explain: { zh: "保罗还请他带外衣、书和皮卷来（提后 4:13）。请人帮忙的时候，可以像他一样，把需要说得很具体。", en: "Paul also asks him to bring the cloak, the books and the parchments (2 Timothy 4:13). When you ask for help, you can say exactly what you need, as he does." }
+sources:
+  - label: { zh: "提摩太后书导论（美国天主教主教团，新美国圣经）", en: "2 Timothy, Introduction (United States Conference of Catholic Bishops, New American Bible)" }
+    url: "https://bible.usccb.org/bible/2timothy/0"
+    kind: reference
+    supports: { zh: "信里的保罗是囚犯；许多学者认为这封信出于跟随保罗的人，可能含有保罗自己写的片段", en: "The letter shows Paul as a prisoner; many scholars think it comes from followers of Paul and may contain fragments by Paul himself" }
+  - label: { zh: "优西比乌《教会史》第 2 卷（New Advent）", en: "Eusebius, Church History, Book 2 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/250102.htm"
+    kind: primary
+    supports: { zh: "卷二第 22 章：据说保罗第二次到罗马，在监禁中写了提摩太后书", en: "Book II, chapter 22: Paul is said to have come to Rome a second time and to have written 2 Timothy in that imprisonment" }
+  - label: { zh: "Arichea 和 Hatton：提摩太后书 2:13 翻译注释（联合圣经公会，TIPs）", en: "Arichea and Hatton, Translation commentary on 2 Timothy 2:13 (UBS handbook, TIPs)" }
+    url: "https://tips.translation.bible/story/translation-commentary-on-2-timothy-213/"
+    kind: reference
+    supports: { zh: "2:13 的两种读法：基督对信徒信实，或基督照他的公义审判", en: "Two readings of 2:13: Christ is faithful to believers, or Christ is true to his justice and judges" }
 ---
 
-## 一封临别的信 | A farewell letter
+## 1 章：记念你的眼泪 | 1: Remembering your tears
 
-信里说，保罗为福音被捆锁（提后 1:8, 16），知道“我离世的时候到了”（提后 4:6）。他写给提摩太，称他为“我亲爱的儿子”（提后 1:2）。提摩太的信心有家庭的根：“这信是先在你外祖母罗以和你母亲友妮基心里的，我深信也在你的心里。”（提后 1:5）。保罗提醒他：“因为神赐给我们，不是胆怯的心，乃是刚强、仁爱、谨守的心。”（提后 1:7）。“提摩太：年轻的同工”一课讲了提摩太的故事。<br>
-According to the letter, Paul was in chains for the gospel (2 Timothy 1:8, 16) and knew that “the time of my departure has come” (2 Timothy 4:6). He wrote to Timothy, calling him “my beloved child” (2 Timothy 1:2). Timothy's faith had family roots: it “lived first in your grandmother Lois, and your mother Eunice, and, I am persuaded, in you also” (2 Timothy 1:5). Paul reminds him, “For God didn’t give us a spirit of fear, but of power, love, and self-control” (2 Timothy 1:7). The lesson on Timothy tells his story.
+请读提摩太后书，大约十五分钟。写信的保罗正坐监（提后 1:8），收信的提摩太是他的同工。<br>
+Please read 2 Timothy. It takes about fifteen minutes. Paul writes as a prisoner (2 Timothy 1:8), and Timothy is his fellow worker.
 
-## 交托给忠心的人 | Entrust it to faithful people
+早期教会的优西比乌记下，这是保罗第二次在罗马坐监时写的。今天许多学者认为，是跟随保罗的人写的，里面可能有保罗自己的片段。<br>
+Eusebius, in the early church, records that Paul wrote it when he was in prison in Rome a second time. Many scholars today think that followers of Paul wrote it, perhaps with pieces by Paul himself.
 
-“我儿啊，你要在基督耶稣的恩典上刚强起来。你在许多见证人面前听见我所教训的，也要交托那忠心能教导别人的人。”（提后 2:1-2）。保罗用三个比方：精兵、守规矩的运动员、勤劳的农夫（提后 2:3-6）。他也提醒：“你当竭力在神面前得蒙喜悦，作无愧的工人，按着正意分解真理的道。”（提后 2:15）。保罗又引用一段可信的话，里面有一句警告：“我们若不认他，他也必不认我们”（提后 2:12）。紧接着的一句说：“我们纵然失信，他仍是可信的，因为他不能背乎自己。”（提后 2:13）。“培养接班的人：摩西和约书亚，以利亚和以利沙，保罗和提摩太”一课讲了这样的传承。<br>
-“You therefore, my child, be strengthened in the grace that is in Christ Jesus. The things which you have heard from me among many witnesses, commit the same things to faithful men, who will be able to teach others also” (2 Timothy 2:1-2). Paul uses three pictures: a soldier, an athlete who competes by the rules, and a hardworking farmer (2 Timothy 2:3-6). He urges, “Give diligence to present yourself approved by God, a workman who doesn’t need to be ashamed, properly handling the Word of Truth” (2 Timothy 2:15). Paul also quotes a trustworthy saying that includes a warning: “If we deny him, he also will deny us” (2 Timothy 2:12). The next line says, “If we are faithless, he remains faithful; for he can’t deny himself” (2 Timothy 2:13). The lesson on raising up new leaders discusses such passing on.
+保罗记得提摩太流过眼泪（提后 1:4），也深信他有信心（提后 1:5）。请看 1:7，神给人怎样的心。<br>
+Paul remembers Timothy's tears (2 Timothy 1:4), and he is sure of his faith (2 Timothy 1:5). In 1:7 see what kind of spirit God gives.
 
-## 圣经都是神所默示的 | All Scripture is God-breathed
+## 2 章：几幅图画 | 2: Several pictures
 
-保罗说末世有艰难的日子，许多人会离开真道（提后 3:1-5）。他劝提摩太：“但你所学习的，所确信的，要存在心里；因为你知道是跟谁学的，并且知道你是从小明白圣经，这圣经能使你因信基督耶稣，有得救的智慧。”（提后 3:14-15）。“圣经都是神所默示的……于教训、督责、使人归正、教导人学义都是有益的”（提后 3:16）。“读提摩太后书 3 章：圣经都是神所默示的”一课细读了这一章。<br>
-Paul warns of difficult times in the last days, when many will turn from the truth (2 Timothy 3:1-5). He urges Timothy, “But you remain in the things which you have learned and have been assured of, knowing from whom you have learned them. From infancy, you have known the holy Scriptures which are able to make you wise for salvation through faith, which is in Christ Jesus” (2 Timothy 3:14-15). “Every Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for instruction in righteousness” (2 Timothy 3:16). The lesson on 2 Timothy 3 reads this chapter closely.
+保罗叫提摩太把所听见的教给忠心的人（提后 2:2）。然后他讲了几种人：当兵的，比武的，农夫，工人。<br>
+Paul tells Timothy to pass on what he has heard to faithful people (2 Timothy 2:2). Then he speaks of several kinds of people: a soldier, an athlete, a farmer and a workman.
 
-## 美好的仗已经打过 | The good fight fought
+遇到反对的人怎么办？请看 2:24-25，数一数保罗用了几个讲温和、忍耐的词。<br>
+What about people who oppose us? In 2:24-25 count the words Paul uses for being gentle and patient.
 
-“务要传道，无论得时不得时，总要专心”（提后 4:2）。然后保罗回顾自己的一生：“我现在被浇奠，我离世的时候到了。那美好的仗我已经打过了，当跑的路我已经跑尽了，所信的道我已经守住了。从此以后，有公义的冠冕为我存留”（提后 4:6-8）。他面对死亡的时候，看见的是盼望。“盼望：灵魂的锚”一课讲了基督徒的盼望。<br>
-“Preach the word; be urgent in season and out of season” (2 Timothy 4:2). Then Paul looks back on his life: “For I am already being offered, and the time of my departure has come. I have fought the good fight. I have finished the course. I have kept the faith. From now on, the crown of righteousness is stored up for me” (2 Timothy 4:6-8). Facing death, Paul saw hope. The lesson on hope discusses the Christian hope.
+2:12-13 讲到不认主，也讲到失信。信徒对 2:13 的解释不同。如果你因为害怕说过不认识主，可以想一想彼得。他三次不认主，后来主又把羊托付给他（约 21:15-17）。<br>
+2:12-13 speaks of denying the Lord, and of being faithless. Believers explain 2:13 in different ways. If you once said out of fear that you did not know the Lord, think of Peter. He denied him three times, and later the Lord entrusted his sheep to him (John 21:15-17).
 
-## 惟有主站在我旁边 | But the Lord stood by me
+## 3 章：逼迫和圣经 | 3: Persecution and Scripture
 
-信的最后很个人：许多人离开了他，“独有路加在我这里”；他请提摩太带马可来，“因为他在传道……的事上于我有益处”（提后 4:11）。马可曾经离开过保罗的宣教团队，现在保罗却说他有益处。保罗说：“我初次申诉，没有人前来帮助，竟都离弃我；但愿这罪不归与他们。惟有主站在我旁边，加给我力量”（提后 4:16-17）。“保罗身边的同工：以巴弗提、以巴弗、阿尼色弗、马可和底马”一课讲了这些人，“希伯来书（一）：神借着他儿子说话，坦然来到施恩的宝座前（1–6 章）”一课接着读另一封书信。<br>
-The end of the letter is personal: many had left him, and “Only Luke is with me”; he asks Timothy to bring Mark, “for he is useful to me for service” (2 Timothy 4:11). Mark had once left Paul's mission team, yet now Paul calls him useful. Paul says, “At my first defense, no one came to help me, but all left me. May it not be held against them. But the Lord stood by me and strengthened me” (2 Timothy 4:16-17). The lesson on Paul's co-workers tells of these people, and the lesson Hebrews (1) reads on in another letter.
+保罗讲到自己受的逼迫，又说，立志敬虔度日的人“也都要受逼迫”（提后 3:12）。他没有叫人去找逼迫。他自己知道有人要打他，也逃走过（徒 14:5-6）。<br>
+Paul speaks of the persecutions he met, and says that all who desire to live godly lives “will suffer persecution” (2 Timothy 3:12). He does not tell anyone to look for it. When he learned that people wanted to attack him, he fled (Acts 14:5-6).
+
+家里有人因为你信主发怒，你可以先不争辩，顾到自己的安全。<br>
+If someone at home is angry because you believe, you do not have to argue. You can look to your safety first.
+
+请看 3:14-17，提摩太从小学了什么，它对人有什么用处。<br>
+In 3:14-17 see what Timothy learned from childhood, and what it is good for.
+
+## 4 章：你要赶紧来 | 4: Come soon
+
+保罗说，他离世的时候到了（提后 4:6）。请看 4:7，他怎样回头看自己的一生。<br>
+Paul says that the time of his departure has come (2 Timothy 4:6). In 4:7 see how he looks back on his life.
+
+有人离弃了他，他求神不要归罪给他们（提后 4:16）。有人害过他，他也叫提摩太防备那个人（提后 4:14-15）。这两样他都做了。<br>
+Some had left him, and he asks that it not be held against them (2 Timothy 4:16). One man had harmed him, and he warns Timothy to beware of that man (2 Timothy 4:14-15). He does both.
+
+读 4:9-21 的时候，把他提到的人名圈出来。<br>
+As you read 4:9-21, circle the names of the people he mentions.

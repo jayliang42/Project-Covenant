@@ -3,14 +3,15 @@ title:
   zh: "希伯来书（一）：神借着他儿子说话，坦然来到施恩的宝座前（1–6 章）"
   en: "Hebrews (1): God has spoken by his Son; come boldly to the throne of grace (chapters 1–6)"
 summary:
-  zh: "希伯来书 1–6 章：神借着他儿子说话，耶稣比天使和摩西更美，信徒可以坦然来到施恩的宝座前，不要退后。"
-  en: "Hebrews 1–6: God has spoken by his Son, Jesus is greater than angels and Moses, believers may approach the throne of grace with confidence, and must not drift away."
+  zh: "希伯来书前六章讲神借着儿子说话，耶稣体恤人的软弱。这一课分段陪你读，也讲第 6 章叫人害怕的警告。"
+  en: "The first six chapters of Hebrews say that God has spoken by his Son, and that Jesus feels for our weakness. This lesson goes with you through them, and through the frightening warning in chapter 6."
 unit: letter
 order: 23
-minutes: 9
+minutes: 8
 status: published
 review: checked
 art: royal-scepter
+steps: true
 scripture:
   - ref: 希伯来书 4:15-16
     refEn: Hebrews 4:15-16
@@ -23,53 +24,104 @@ scripture:
       zh: "我们有这指望，如同灵魂的锚，又坚固又牢靠，且通入幔内。"
       en: "This hope we have as an anchor of the soul, a hope both sure and steadfast and entering into that which is within the veil;"
 reflect:
-  - { zh: "希伯来书提醒读者不要“随流失去”。你的信心最近是在前进，还是慢慢漂走？", en: "Hebrews warns readers not to “drift away.” Lately, has your faith been moving forward or slowly drifting?" }
-  - { zh: "耶稣“凡事受过试探，与我们一样”。你可以带着什么软弱，坦然来到他面前？", en: "Jesus “has been in all points tempted like we are.” What weakness could you bring boldly to him?" }
+  - { zh: "希伯来书 3:13 叫信徒天天彼此相劝。你最想听到哪一句鼓励的话？谁可以对你说？", en: "Hebrews 3:13 tells believers to exhort one another day by day. What word of encouragement would you most like to hear? Who could say it to you?" }
+  - { zh: "耶稣“凡事受过试探，与我们一样”（来 4:15）。你想把哪一样软弱告诉他？", en: "Jesus “has been in all points tempted like we are” (Hebrews 4:15). Which weakness would you like to tell him about?" }
 check:
-  - q: { zh: "希伯来书说，神在这末世借着谁向我们说话？", en: "According to Hebrews, through whom has God spoken to us in these last days?" }
+  - q: { zh: "他又掉进老习惯里，觉得很丢脸，不敢祷告，想等自己好一点再来。希伯来书 4:15-16 怎样说到耶稣？", en: "He has fallen back into an old habit. He is ashamed, does not dare to pray, and wants to wait until he is doing better. What does Hebrews 4:15-16 say about Jesus?" }
+    section: 3
     options:
-      - { zh: "众天使", en: "Angels" }
-      - { zh: "摩西", en: "Moses" }
-      - { zh: "他的儿子", en: "His Son" }
-    answer: 2
-    explain: { zh: "希伯来书 1:1-2 说，神既在古时借着众先知多次多方地晓谕列祖，就在这末世借着他儿子晓谕我们。书信接着说儿子比天使更美（1:4），也比摩西更配得荣耀（3:3）。", en: "Hebrews 1:1-2: God spoke long ago through the prophets in many ways, but in these last days he has spoken through his Son. The letter adds that the Son is superior to angels (1:4) and worthy of more glory than Moses (3:3)." }
-  - q: { zh: "希伯来书 6:19 把我们的指望比作什么？", en: "What does Hebrews 6:19 compare our hope to?" }
-    options:
-      - { zh: "坚固的城", en: "A strong city" }
-      - { zh: "灵魂的锚", en: "An anchor of the soul" }
-      - { zh: "脚前的灯", en: "A lamp for the feet" }
-    answer: 1
-    explain: { zh: "希伯来书 6:19 说，我们有这指望，如同灵魂的锚，又坚固又牢靠，且通入幔内。锚让船在风浪中不被冲走。", en: "Hebrews 6:19: we have this hope as an anchor of the soul, sure and steadfast, entering behind the veil. An anchor keeps a ship from drifting in storms." }
-  - q: { zh: "希伯来书 4 章说，我们的大祭司怎样？", en: "What does Hebrews 4 say about our high priest?" }
-    options:
-      - { zh: "凡事受过试探，只是没有犯罪", en: "Tempted in every way, yet without sin" }
-      - { zh: "从来没有受过任何试探", en: "He was never tempted at all" }
-      - { zh: "受过试探，也和我们一样犯过罪", en: "He was tempted and sinned as we do" }
+      - { zh: "他体恤软弱的人，现在就可以来到他面前", en: "He feels for the weak, and we can come to him now" }
+      - { zh: "他没有受过试探，不过也愿意听人说话", en: "He was never tempted, yet he is willing to listen" }
+      - { zh: "他欢迎刚强的人，软弱的人要先等一等", en: "He welcomes the strong, and the weak have to wait" }
     answer: 0
-    explain: { zh: "希伯来书说，我们的大祭司“也曾凡事受过试探，与我们一样，只是他没有犯罪。”（来 4:15）。所以我们可以坦然无惧地来到施恩的宝座前（来 4:16）。", en: "Hebrews says our high priest was tempted in every way as we are, yet without sin (Hebrews 4:15). So we can come boldly to the throne of grace (Hebrews 4:16)." }
+    explain: { zh: "4:16 说，来到施恩的宝座前，是为要得怜恤和随时的帮助。需要帮助的时候就可以来。他也可以找一个信得过的人，一起面对这个习惯。", en: "4:16 says that we come to the throne of grace to receive mercy and help in time of need. So the time of need is a time to come. He can also ask someone he trusts to face this habit with him." }
+  - q: { zh: "她信主两年，最近有许多疑问，祷告也少了。读到希伯来书 6:4-6，她怕得睡不着。她可以怎样做？", en: "She has believed for two years. Lately she has many questions and prays less. After reading Hebrews 6:4-6 she is too afraid to sleep. What can she do?" }
+    section: 4
+    options:
+      - { zh: "断定自己没有指望，从此不再祷告", en: "Decide that there is no hope for her, and stop praying" }
+      - { zh: "每天反复查看自己，直到不再害怕", en: "Check herself again and again each day until the fear is gone" }
+      - { zh: "把害怕告诉神，也请可靠的信徒陪她读", en: "Tell God about the fear, and ask a sound believer to read with her" }
+    answer: 2
+    explain: { zh: "有疑问，祷告少了，都不能证明她离弃了神。6:9 里，作者对读者说的是安慰的话。如果这种害怕一再回来，也可以去看医生或者辅导员。", en: "Having questions and praying less do not prove that she has left God. In 6:9 the writer speaks words of comfort to his readers. If this fear keeps coming back, she can also see a doctor or a counselor." }
+  - type: match
+    q: { zh: "希伯来书 4–6 章用了几幅图画。请把每幅图画和它讲的事连起来。", en: "Hebrews 4–6 uses several pictures. Match each picture with what it is about." }
+    section: 5
+    pairs:
+      - left: { zh: "两刃的剑（4:12）", en: "A two-edged sword (4:12)" }
+        right: { zh: "神的道", en: "The word of God" }
+      - left: { zh: "施恩的宝座（4:16）", en: "The throne of grace (4:16)" }
+        right: { zh: "得怜恤和帮助的地方", en: "Where we receive mercy and help" }
+      - left: { zh: "奶（5:12-13）", en: "Milk (5:12-13)" }
+        right: { zh: "初学的道理", en: "The first things to learn" }
+      - left: { zh: "锚（6:19）", en: "An anchor (6:19)" }
+        right: { zh: "神所应许的指望", en: "The hope that God has promised" }
+    explain: { zh: "锚在水底下，船上的人看不见它，它仍然拉住船。6:18 说，神决不能说谎，所以这个指望牢靠。", en: "An anchor lies under the water. People on the ship cannot see it, and it still holds the ship. 6:18 says that it is impossible for God to lie, so this hope is sure." }
+sources:
+  - label: { zh: "谁写了希伯来书（Logos）", en: "Who Wrote Hebrews? (Logos)" }
+    url: "https://www.logos.com/grow/who-wrote-hebrews/"
+    kind: reference
+    supports: { zh: "信里没有写作者的名字；东方教会接受是保罗写的，德尔图良认为是巴拿巴，奥利金说只有神知道；今天多数学者认为不是保罗", en: "The letter does not name its author; the East accepted Paul, Tertullian named Barnabas, and Origen said that only God knows; most scholars today think it was not Paul" }
+  - label: { zh: "约翰·卫斯理：讲道第 86 篇《对后退之人的呼召》（西北拿撒勒大学卫斯理中心，英文）", en: "John Wesley, Sermon 86, A Call to Backsliders (Wesley Center, Northwest Nazarene University)" }
+    url: "https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/sermon-86-a-call-to-backsliders/"
+    kind: primary
+    supports: { zh: "第 6 和第 10 章的警告说的是已经称义、成圣的人；他们的罪是公开弃绝基督", en: "The warnings of chapters 6 and 10 concern people who had been justified and sanctified; their sin was openly renouncing Christ" }
+  - label: { zh: "离弃信仰的危险（Ligonier 事工，英文）", en: "The Threat of Apostasy (Ligonier Ministries)" }
+    url: "https://learn.ligonier.org/devotionals/the-threat-of-apostasy"
+    kind: reference
+    supports: { zh: "改革宗的读法：第 4–5 节也可以用来描写只在口头上承认信仰的人；真有信心的人会坚持到底", en: "The Reformed reading: verses 4–5 can also be true of people who only profess faith; those who have faith will persevere" }
+  - label: { zh: "希伯来书 6:4-6：离弃信仰（美国东正教会）", en: "Hebrews 6:4-6: Falling Away from the Faith (Orthodox Church in America)" }
+    url: "https://www.oca.org/questions/scripture/hebrews-64-6-falling-away-from-the-faith"
+    kind: primary
+    supports: { zh: "东正教（美国正教会）：离弃信仰的人可以借着悔改、祷告和认罪回来", en: "Orthodox (Orthodox Church in America): those who fall away can return through repentance, prayer and confession" }
+  - label: { zh: "什么是强迫症和宗教顾虑（国际强迫症基金会）", en: "What is OCD & Scrupulosity? (International OCD Foundation)" }
+    url: "https://iocdf.org/faith-ocd/what-is-ocd-scrupulosity/"
+    kind: reference
+    supports: { zh: "在心里反复念经文、反复祷告直到感觉对了，可以是强迫行为；可以治疗", en: "Repeating passages of Scripture in one's head, or a prayer until it feels right, can be a compulsion; it can be treated" }
 ---
 
-## 这封信写给谁 | Who the letter was written to
+## 1–2 章：神借着儿子说话 | 1–2: God has spoken by his Son
 
-希伯来书没有写作者的名字，教会历史上对作者是谁一直有不同的猜测。信里提到读者曾经为信仰受苦，财产被抢夺（来 10:32-34），现在却有人想要退后，甚至不再聚会（来 10:25）。作者一再说明耶稣比天使、比摩西、比旧约的祭司更美，劝读者坚持到底。全书大致可以这样读：1–6 章讲儿子比天使和摩西更美，他是体恤我们的大祭司；7–10 章讲他更美的祭司职分和一次永远的献祭；11–13 章讲信心、忍耐和日常的生活。“逐卷导读：希伯来书”一课介绍了整卷书。<br>
-Hebrews does not name its author, and church history has offered different guesses. The letter mentions that its readers had once suffered for their faith and had their property seized (Hebrews 10:32-34), yet now some were tempted to turn back and even stop meeting together (Hebrews 10:25). The author shows again and again that Jesus is greater than the angels, than Moses, and than the Old Testament priests, and urges readers to hold on to the end. The letter can be read roughly this way: chapters 1–6, the Son greater than angels and Moses, the high priest who sympathizes with us; chapters 7–10, his greater priesthood and once-for-all sacrifice; chapters 11–13, faith, endurance, and daily life. The book guide to Hebrews introduces the whole letter.
+请读希伯来书 1–6 章，大约十五分钟。信里没有写作者的名字。古时东方教会认为是保罗，德尔图良认为是巴拿巴，奥利金说只有神知道。今天多数学者认为不是保罗写的。<br>
+Please read Hebrews 1–6. It takes about fifteen minutes. The letter does not name its writer. The ancient churches of the East held that it was Paul, Tertullian thought of Barnabas, and Origen said that only God knows. Most scholars today think that it was not Paul.
 
-## 神借着他儿子说话 | God has spoken by his Son
+请看 1:1-3，神从前借着谁说话，后来又借着谁。2:14-18 说，这位儿子也成了血肉之体，受过苦。<br>
+In 1:1-3 see through whom God spoke in the past, and through whom he spoke later. 2:14-18 says that this Son also became flesh and blood, and suffered.
 
-“神既在古时借着众先知多次多方地晓谕列祖，就在这末世借着他儿子晓谕我们”（来 1:1-2）。儿子比天使更尊贵。第 2 章劝读者：“所以，我们当越发郑重所听见的道理，恐怕我们随流失去。”（来 2:1）。儿子成了血肉之体，“他自己既然被试探而受苦，就能搭救被试探的人。”（来 2:18）。“读希伯来书 1–2 章：神借着他儿子晓谕我们”一课细读了这两章。<br>
-“God, having in the past spoken to the fathers through the prophets at many times and in various ways, has at the end of these days spoken to us by his Son” (Hebrews 1:1-2). The Son is greater than the angels. Chapter 2 urges, “Therefore we ought to pay greater attention to the things that were heard, lest perhaps we drift away” (Hebrews 2:1). The Son shared our flesh and blood: “For in that he himself has suffered being tempted, he is able to help those who are tempted” (Hebrews 2:18). The lesson on Hebrews 1–2 reads these chapters closely.
+## 3:1–4:13：趁着今日 | 3:1–4:13: While it is today
 
-## 趁着还有今日 | While it is still today
+作者说，摩西在神的家里尽忠，像一个仆人；基督是儿子（来 3:5-6）。他很尊重摩西。<br>
+The writer says that Moses was faithful in God's house as a servant, and that Christ is the Son (Hebrews 3:5-6). He speaks of Moses with respect.
 
-第 3–4 章说，摩西在神的家中尽忠，基督却是儿子治理神的家（来 3:5-6）。作者引用诗篇 95 篇，提醒读者不要像旷野里的以色列人那样心里刚硬：“总要趁着还有今日，天天彼此相劝，免得你们中间有人被罪迷惑，心里就刚硬了。”（来 3:13）。神的道能辨明人心：“神的道是活泼的，是有功效的，比一切两刃的剑更快”（来 4:12）。“彼此劝勉：怎样坚固别人”一课讲了彼此相劝。<br>
-Chapters 3–4 say that Moses was faithful in God's house, while Christ is faithful as a Son over it (Hebrews 3:5-6). Quoting Psalm 95, the author warns readers not to harden their hearts as Israel did in the wilderness, but to “exhort one another day by day,” “lest any one of you be hardened by the deceitfulness of sin” (Hebrews 3:13). God's word discerns the heart: “For the word of God is living and active, and sharper than any two-edged sword” (Hebrews 4:12). The lesson on encouraging one another discusses mutual encouragement.
+然后他引《诗篇》95 篇，劝人不要硬着心。请看 3:13，信徒可以怎样彼此帮助。如果你听了这话心里难过，愿意听神，可以把这份心意告诉他。<br>
+Then he quotes Psalm 95 and urges people not to harden their hearts. In 3:13 see how believers can help one another. If these words trouble you and you want to listen to God, you can tell him so.
 
-## 坦然来到施恩的宝座前 | Come boldly to the throne of grace
+## 4:14–5:10：体恤人的大祭司 | 4:14–5:10: A high priest who feels for us
 
-“因我们的大祭司并非不能体恤我们的软弱。他也曾凡事受过试探，与我们一样，只是他没有犯罪。所以，我们只管坦然无惧地来到施恩的宝座前，为要得怜恤，蒙恩惠，作随时的帮助。”（来 4:15-16）。第 5 章说，耶稣是“照着麦基洗德的等次”成为大祭司（来 5:6, 10）。“读希伯来书 4 章：进入安息，坦然来到施恩的宝座前”一课细读了这一章。<br>
-“For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin. Let’s therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need” (Hebrews 4:15-16). Chapter 5 says Jesus became high priest “after the order of Melchizedek” (Hebrews 5:6, 10). The lesson on Hebrews 4 reads this chapter closely.
+大祭司替百姓到神面前，为罪献祭（来 5:1）。他自己也软弱，所以能体谅失迷的人（来 5:2）。作者说，耶稣是我们的大祭司。<br>
+A high priest went before God for the people and offered sacrifices for sins (Hebrews 5:1). He was weak himself, so he could be gentle with those who went astray (Hebrews 5:2). The writer says that Jesus is our high priest.
 
-## 灵魂的锚 | An anchor for the soul
+请看 4:15，他和我们哪里一样，哪里不一样。再看 5:7，他是怎样祷告的。<br>
+In 4:15 see how he is like us, and how he is different. Then see in 5:7 how he prayed.
 
-作者责备读者：“看你们学习的工夫，本该作师傅”，却还要吃奶（来 5:12）。他劝他们竭力进到完全的地步，又严肃地警告离弃真道的危险（来 6:1-8）；这几节怎样理解，基督徒有不同的看法。接着他安慰读者：神起了誓，叫我们有确实的盼望，“我们有这指望，如同灵魂的锚，又坚固又牢靠，且通入幔内。”（来 6:18-19）。“得救以后还会失去救恩吗？各传统的看法”和“盼望：灵魂的锚”两课讲了这些，“希伯来书（二）：更美的大祭司，一次永远的献祭（7–10 章）”一课接着读这封信。<br>
-The author rebukes his readers: “by this time you should be teachers,” yet they still need milk (Hebrews 5:12). He urges them to press on to maturity and gives a solemn warning about the danger of falling away (Hebrews 6:1-8); Christians understand these verses in different ways. Then he comforts them: God has sworn an oath so that we have a sure hope; “This hope we have as an anchor of the soul, a hope both sure and steadfast and entering into that which is within the veil” (Hebrews 6:18-19). The lessons on whether salvation can be lost and on hope discuss these things, and the lesson Hebrews (2) reads on in the letter.
+## 5:11–6:12：叫人害怕的警告 | 5:11–6:12: A frightening warning
+
+6:4-6 讲到离弃道理的人。教会的解释不同：<br>
+6:4-6 speaks of people who fell away. Churches explain it differently:
+
+- **循道宗**：卫斯理说，这些人真的得过恩典，后来公开弃绝了基督。<br>
+  **Methodist**: Wesley says that these people had received grace, and later openly renounced Christ.
+- **改革宗**：这些人可能只在口头上信过；真有信心的人会坚持到底。<br>
+  **Reformed**: these people may have believed in words only; those who have faith will persevere.
+- **东正教**：离开的人可以借着悔改、祷告和认罪回来。<br>
+  **Orthodox**: those who have left can return through repentance, prayer and confession.
+
+卫斯理又说，心里不安的人，并没有这样弃绝基督。请接着读 6:9-10，看看作者怎样对读者说话。<br>
+Wesley adds that people who are troubled have not renounced Christ in this way. Read on to 6:9-10, and see how the writer speaks to his readers.
+
+## 6:13-20：灵魂的锚 | 6:13-20: An anchor for the soul
+
+作者用神给亚伯拉罕的应许来鼓励读者。请看 6:17-18，这个指望凭什么牢靠。<br>
+The writer encourages his readers with the promise God gave to Abraham. In 6:17-18 see why this hope is sure.
+
+6:19 说，这指望“如同灵魂的锚”。你可以画一只船和一个锚，把你担心的事写在旁边，交给神。<br>
+6:19 calls this hope “an anchor of the soul”. You could draw a ship and an anchor, write beside it what worries you, and give it to God.

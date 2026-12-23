@@ -3,14 +3,15 @@ title:
   zh: "希伯来书（二）：更美的大祭司，一次永远的献祭（7–10 章）"
   en: "Hebrews (2): A better high priest; a once-for-all sacrifice (chapters 7–10)"
 summary:
-  zh: "希伯来书 7–10 章：耶稣照着麦基洗德的等次作大祭司，是更美之约的中保，一次献上自己，永远完成了救赎。"
-  en: "Hebrews 7–10: Jesus is high priest after the order of Melchizedek, mediator of a better covenant, who offered himself once for all and obtained eternal redemption."
+  zh: "希伯来书 7–10 章讲耶稣是大祭司，一次献上自己。这一课分段陪你读，也讲新约、聚会和第 10 章的警告。"
+  en: "Hebrews 7–10 says that Jesus is the high priest who offered himself once. This lesson goes with you through it, and speaks of the new covenant, meeting together and the warning in chapter 10."
 unit: letter
 order: 24
-minutes: 9
+minutes: 8
 status: published
 review: checked
 art: incense-rising
+steps: true
 scripture:
   - ref: 希伯来书 7:25
     refEn: Hebrews 7:25
@@ -23,48 +24,95 @@ scripture:
       zh: "又要彼此相顾，激发爱心，勉励行善。你们不可停止聚会，好像那些停止惯了的人，倒要彼此劝勉，既知道（原文是看见）那日子临近，就更当如此。"
       en: "Let’s consider how to provoke one another to love and good works, not forsaking our own assembling together, as the custom of some is, but exhorting one another, and so much the more as you see the Day approaching."
 reflect:
-  - { zh: "“他是长远活着，替他们祈求。”想到耶稣此刻正在为你代求，你有什么感受？", en: "“He lives forever to make intercession for them.” How do you feel knowing that Jesus is interceding for you right now?" }
-  - { zh: "“不可停止聚会。”你和教会、小组的关系最近怎样？你可以怎样“激发”别人的爱心？", en: "“Not forsaking our own assembling together.” How is your connection with your church or group lately? How could you spur someone else on to love?" }
+  - { zh: "“他是长远活着，替他们祈求”（来 7:25）。你希望耶稣今天为你祈求什么？", en: "“He lives forever to make intercession for them” (Hebrews 7:25). What would you like Jesus to ask for you today?" }
+  - { zh: "希伯来书 10:24 叫信徒彼此相顾。最近谁顾念过你？或者你想顾念谁？", en: "Hebrews 10:24 tells believers to care for one another. Who has cared for you lately? Or for whom would you like to care?" }
 check:
-  - q: { zh: "希伯来书说，耶稣用什么血进入圣所？", en: "According to Hebrews, with what blood did Jesus enter the Holy Place?" }
+  - type: match
+    q: { zh: "希伯来书 7–10 章把从前的祭司和耶稣放在一起讲。请连起来。", en: "Hebrews 7–10 speaks of the earlier priests and of Jesus side by side. Match them." }
+    section: 3
+    pairs:
+      - left: { zh: "祭司会死，要换人（7:23-24）", en: "Priests die and are replaced (7:23-24)" }
+        right: { zh: "他永远活着，不用换人", en: "He lives forever and needs no successor" }
+      - left: { zh: "进人手所造的圣所（9:24）", en: "They enter a holy place made with hands (9:24)" }
+        right: { zh: "他进了天堂", en: "He entered heaven itself" }
+      - left: { zh: "带着牛羊的血进去（9:12）", en: "They go in with the blood of animals (9:12)" }
+        right: { zh: "他用自己的血", en: "He came with his own blood" }
+      - left: { zh: "站着，屡次献祭（10:11-12）", en: "They stand and offer again and again (10:11-12)" }
+        right: { zh: "他献了一次，就坐下了", en: "He offered once and sat down" }
+    explain: { zh: "从前的祭司照着神给以色列人的吩咐事奉。作者说，那些条例好像影子，叫人看见后来的事（来 10:1）。", en: "The earlier priests served as God had told Israel. The writer says that those rules were like a shadow of what was to come (Hebrews 10:1)." }
+  - q: { zh: "他从前偷过公司的钱，已经认罪，也还清了。他还是常常不吃饭，要罚自己。希伯来书 10:12-14 怎样说到赎罪？", en: "He once stole money from his company. He has confessed it and paid it all back. Still he often goes without food to punish himself. What does Hebrews 10:12-14 say about atoning for sin?" }
+    section: 3
     options:
-      - { zh: "他自己的血，只一次", en: "His own blood, once for all" }
-      - { zh: "山羊和牛犊的血", en: "Blood of goats and calves" }
-      - { zh: "羔羊的血，每年一次", en: "A lamb's blood, yearly" }
-    answer: 0
-    explain: { zh: "希伯来书 9:12 说，基督并且不用山羊和牛犊的血，乃用自己的血，只一次进入圣所，成了永远赎罪的事。", en: "Hebrews 9:12: Christ entered the holy place once for all by his own blood, in place of the blood of goats and calves, securing eternal redemption." }
-  - q: { zh: "新约里，神应许把律法写在哪里？", en: "In the new covenant, where does God promise to write his laws?" }
+      - { zh: "基督开了头，剩下的要由人受苦补上", en: "Christ made a start, and people have to add their own suffering" }
+      - { zh: "基督献过一次祭，他不用再罚自己", en: "Christ made one offering, and he need not go on punishing himself" }
+      - { zh: "基督每年再献一次，他每年再等一次", en: "Christ offers again every year, and he waits again every year" }
+    answer: 1
+    explain: { zh: "把钱还给公司，是他对受害的人当负的责任，他已经做了。如果他停不下来，总要伤害自己，可以告诉信得过的人，也去看医生。", en: "Paying the company back was his duty to those he had harmed, and he has done it. If he cannot stop hurting himself, he can tell someone he trusts and see a doctor." }
+  - q: { zh: "她在家照顾病重的母亲，三个月没有去聚会，心里很难过。照希伯来书 10:24-25，教会的朋友可以怎样做？", en: "She is at home caring for her mother, who is very ill. She has not been to church for three months and is sad about it. Going by Hebrews 10:24-25, what can her friends at church do?" }
+    section: 4
     options:
-      - { zh: "他们心上", en: "On their hearts" }
-      - { zh: "新的石版上", en: "On new tablets" }
-      - { zh: "圣殿的墙上", en: "On temple walls" }
-    answer: 0
-    explain: { zh: "希伯来书 8:10 引用耶利米书 31:33：我要将我的律法放在他们里面，写在他们心上；我要作他们的神，他们要作我的子民。", en: "Hebrews 8:10 quotes Jeremiah 31:33: I will put my laws into their minds and write them on their hearts; I will be their God and they will be my people." }
-  - q: { zh: "希伯来书 7 章说，旧约的祭司都会死，耶稣这位大祭司怎样？", en: "Hebrews 7 says the old priests all died. What about Jesus as high priest?" }
-    options:
-      - { zh: "永远常存，职任长久不更换", en: "He lives forever and his priesthood never passes on" }
-      - { zh: "任期满了以后也要换别人", en: "Someone replaces him when his term ends" }
-      - { zh: "只在每年的节期才供职", en: "He serves only at the yearly festivals" }
-    answer: 0
-    explain: { zh: "旧约的祭司都会死，“这位既是永远常存的，他祭司的职任就长久不更换。”（来 7:24）。他是长远活着，替靠着他进到神面前的人祈求（来 7:25）。", en: "Priests under the old covenant all died. Jesus lives forever, so his priesthood does not pass to anyone else (Hebrews 7:24). He always lives to intercede for those who come to God through him (Hebrews 7:25)." }
+      - { zh: "提醒她，不来聚会的人已经离开了神", en: "Remind her that people who miss church have left God" }
+      - { zh: "先不打扰她，等她自己回来再说", en: "Leave her alone until she comes back by herself" }
+      - { zh: "去看她，鼓励她，也帮她照顾母亲", en: "Visit her, encourage her, and help care for her mother" }
+    answer: 2
+    explain: { zh: "10:24 说“彼此相顾”。照顾母亲也是行善。朋友可以问她哪一天方便，在家里和她一起读一段圣经。", en: "10:24 tells believers to think how they can help one another to love and good works. Caring for her mother is a good work too. Friends can ask which day suits her, and read a passage of the Bible with her at home." }
+sources:
+  - label: { zh: "谁写了希伯来书（Logos）", en: "Who Wrote Hebrews? (Logos)" }
+    url: "https://www.logos.com/grow/who-wrote-hebrews/"
+    kind: reference
+    supports: { zh: "信里没有写作者的名字；东方教会接受是保罗写的，德尔图良认为是巴拿巴，奥利金说只有神知道；今天多数学者认为不是保罗", en: "The letter does not name its author; the East accepted Paul, Tertullian named Barnabas, and Origen said that only God knows; most scholars today think it was not Paul" }
+  - label: { zh: "约翰·卫斯理：讲道第 86 篇《对后退之人的呼召》（西北拿撒勒大学卫斯理中心，英文）", en: "John Wesley, Sermon 86, A Call to Backsliders (Wesley Center, Northwest Nazarene University)" }
+    url: "https://wesley.nnu.edu/john-wesley/the-sermons-of-john-wesley-1872-edition/sermon-86-a-call-to-backsliders/"
+    kind: primary
+    supports: { zh: "第 10 章的警告说的是已经称义的人；他们的罪是公开弃绝基督；感到不安的人并没有这样弃绝", en: "The warning in chapter 10 concerns people who had been justified; their sin was openly renouncing Christ; those who are troubled have not renounced him in this way" }
+  - label: { zh: "故意犯罪（Ligonier 事工，英文）", en: "Sinning Deliberately (Ligonier Ministries)" }
+    url: "https://learn.ligonier.org/devotionals/sinning-deliberately"
+    kind: reference
+    supports: { zh: "改革宗的读法：最终弃绝基督的人从来没有真的信他", en: "The Reformed reading: those who finally deny Christ never placed their faith in him" }
 ---
 
-## 照着麦基洗德的等次 | After the order of Melchizedek
+## 7 章：长远活着的祭司 | 7: A priest who lives forever
 
-第 7 章讲麦基洗德：他是撒冷王，又是至高神的祭司，亚伯拉罕曾把十分之一给他（来 7:1-2）。旧约的祭司都会死，“这位既是永远常存的，他祭司的职任就长久不更换。凡靠着他进到神面前的人，他都能拯救到底；因为他是长远活着，替他们祈求。”（来 7:24-25）。他也不像那些大祭司每日要为自己献祭，“因为他只一次将自己献上，就把这事成全了。”（来 7:27）。“麦基洗德：从创世记到希伯来书的王和祭司”一课讲了这个人物。<br>
-Chapter 7 discusses Melchizedek, king of Salem and priest of God Most High, to whom Abraham gave a tenth (Hebrews 7:1-2). The Old Testament priests all died, “But he, because he lives forever, has his priesthood unchangeable. Therefore he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them” (Hebrews 7:24-25). Unlike those high priests, he did not need to offer sacrifices daily for himself, “For he did this once for all, when he offered up himself” (Hebrews 7:27). The lesson on Melchizedek discusses this figure.
+请读希伯来书 7–10 章，大约十五分钟。信里没有写作者的名字，今天多数学者认为不是保罗。<br>
+Please read Hebrews 7–10. It takes about fifteen minutes. The letter does not name its writer, and most scholars today think that it was not Paul.
 
-## 更美之约 | A better covenant
+麦基洗德是一位君王，也是祭司，他给亚伯拉罕祝福（创 14:18-20）。作者说，耶稣是像他那样的祭司。请看 7:23-25，耶稣和别的祭司有什么不同，他现在为人做什么。<br>
+Melchizedek was a king and also a priest, and he blessed Abraham (Genesis 14:18-20). The writer says that Jesus is a priest like him. In 7:23-25 see how Jesus differs from other priests, and what he does for people now.
 
-“如今耶稣所得的职任是更美的，正如他作更美之约的中保”（来 8:6）。作者引用耶利米书 31 章的新约应许：“我要将我的律法放在他们里面，写在他们心上；我要作他们的神；他们要作我的子民。”（来 8:10）。新约的中心，是神亲自改变人的心，并且赦免他们的罪。“读耶利米书 31 章：我以永远的爱爱你，要另立新约”一课读了这段应许。<br>
-“But now he has obtained a more excellent ministry, by so much as he is also the mediator of a better covenant” (Hebrews 8:6). The author quotes the new covenant promise of Jeremiah 31: “I will put my laws into their mind, I will also write them on their heart. I will be their God, and they will be my people” (Hebrews 8:10). At the center of the new covenant, God himself changes people's hearts and forgives their sins. The lesson on Jeremiah 31 reads this promise.
+## 8 章：新的约 | 8: The new covenant
 
-## 只一次进入圣所 | Once for all into the Holy Place
+作者引了先知耶利米的话。请看 8:8-12，这个约是和谁立的，神答应了哪几件事。<br>
+The writer quotes the prophet Jeremiah. In 8:8-12 see with whom this covenant is made, and what God promises.
 
-第 9 章描写会幕和大祭司每年一次进入至圣所的规矩，然后说：基督“并且不用山羊和牛犊的血，乃用自己的血，只一次进入圣所，成了永远赎罪的事。”（来 9:12）。“按着定命，人人都有一死，死后且有审判。像这样，基督既然一次被献，担当了多人的罪，将来要向那等候他的人第二次显现”（来 9:27-28）。第 10 章说：“我们凭这旨意，靠耶稣基督，只一次献上他的身体，就得以成圣。”（来 10:10）。“旧约为什么要杀动物献祭？”一课讨论了旧约的献祭。<br>
-Chapter 9 describes the tabernacle and the high priest's yearly entry into the Most Holy Place, then says that Christ did not use the blood of goats and calves, but “through his own blood, entered in once for all into the Holy Place, having obtained eternal redemption” (Hebrews 9:12). “Inasmuch as it is appointed for men to die once, and after this, judgment, so Christ also, having been offered once to bear the sins of many, will appear a second time” (Hebrews 9:27-28). Chapter 10 says, “by which will we have been sanctified through the offering of the body of Jesus Christ once for all” (Hebrews 10:10). The lesson on why the Old Testament required animal sacrifices discusses the old sacrifices.
+8:13 说前约旧了。这话讲的是约，没有说神不要犹太人了。保罗说，神没有弃绝他的百姓（罗 11:1-2），神的选召也没有后悔（罗 11:29）。<br>
+8:13 says that the first covenant has become old. It speaks of the covenant, and it does not say that God has rejected the Jews. Paul says that God did not reject his people (Romans 11:1-2), and that God does not take back his calling (Romans 11:29).
 
-## 坦然进入，彼此相顾 | Draw near, and consider one another
+## 9:1–10:18：一次献上 | 9:1–10:18: Offered once
 
-“弟兄们，我们既因耶稣的血得以坦然进入至圣所，是借着他给我们开了一条又新又活的路”，所以“就当存着诚心和充足的信心来到神面前”（来 10:19-22）。“也要坚守我们所承认的指望，不至摇动，因为那应许我们的是信实的。”（来 10:23）。“又要彼此相顾，激发爱心，勉励行善。你们不可停止聚会”（来 10:24-25）。这一章也有严肃的警告，并提醒读者记得从前受苦时的忍耐（来 10:26-39）。“为什么每周聚会：主日崇拜里有什么”一课讲了聚会，“希伯来书（三）：信心的云彩，奔那摆在前头的路程（11–13 章）”一课接着读这封信。<br>
-“Having therefore, brothers, boldness to enter into the holy place by the blood of Jesus, by the way which he dedicated for us, a new and living way,” “let’s draw near with a true heart in fullness of faith” (Hebrews 10:19-22). “Let’s hold fast the confession of our hope without wavering; for he who promised is faithful” (Hebrews 10:23). “Let’s consider how to provoke one another to love and good works,” and do not give up meeting together (Hebrews 10:24-25). This chapter also contains a solemn warning and reminds readers of their earlier endurance in suffering (Hebrews 10:26-39). The lesson on why we gather every week discusses meeting together, and the lesson Hebrews (3) reads on in the letter.
+从前的圣所有两层。里面的一层，大祭司一年只进去一次，为自己和百姓的过错献上血（来 9:7）。<br>
+The earlier sanctuary had two parts. The high priest went into the inner part once a year, and offered blood for his own sins and those of the people (Hebrews 9:7).
+
+读 9:11–10:14 的时候，把“一次”这个词圈出来，看看作者说了几遍。<br>
+As you read 9:11–10:14, circle the word “once” and see how often the writer says it.
+
+“旧约为什么要杀动物献祭？”一课讲了献祭的意思。<br>
+The lesson on why animals were sacrificed in the Old Testament explains the meaning of the offerings.
+
+## 10:19-25：来到神面前，彼此相顾 | 10:19-25: Draw near, and care for one another
+
+幔子是隔开里面那一层的帘子。作者说，耶稣给我们开了一条路，可以坦然来到神面前（来 10:19-22）。<br>
+The veil was the curtain in front of the inner part. The writer says that Jesus opened a way for us, so that we can come to God with boldness (Hebrews 10:19-22).
+
+10:25 劝人不要停止聚会，说的是停止惯了的人。如果你病了，要照顾家人，附近没有教会，或者去聚会会有危险，不能聚会不表示你离开了神。<br>
+10:25 urges people not to stop meeting, and it speaks of those who have made a habit of staying away. If you are ill, care for family, have no church near you, or would be in danger if you went, missing the meetings does not mean that you have left God.
+
+## 10:26-39：又一个警告 | 10:26-39: Another warning
+
+10:26-31 的话很重。请看 10:29，这里说的人是怎样对待耶稣的。<br>
+The words in 10:26-31 are hard. In 10:29 see how the people it speaks of treat Jesus.
+
+卫斯理说，他们得过恩典，后来公开弃绝了基督；不安的人没有这样做。有些改革宗信徒说，最后否认基督的人，从来没有真的信过他。<br>
+Wesley says that they had received grace and later openly renounced Christ, and that people who are troubled have not done this. Some Reformed believers say that those who finally deny Christ never had faith in him.
+
+如果你怕这说的是你，可以把害怕告诉神，也告诉一个可靠的信徒。请读到 10:39，看看作者怎样讲他的读者。<br>
+If you are afraid that this means you, you can tell God about your fear, and also tell a sound believer. Read on to 10:39, and see what the writer says of his readers.

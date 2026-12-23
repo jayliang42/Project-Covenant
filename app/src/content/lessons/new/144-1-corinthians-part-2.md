@@ -3,14 +3,15 @@ title:
   zh: "哥林多前书（二）：爱心造就人，基督已经复活（8–16 章）"
   en: "1 Corinthians (2): love builds up; Christ has been raised (chapters 8–16)"
 summary:
-  zh: "哥林多前书 8–16 章：祭偶像之物、主的晚餐、属灵恩赐和复活，保罗说知识叫人自高自大，惟有爱心能造就人。"
-  en: "1 Corinthians 8–16: idol food, the Lord's Supper, spiritual gifts and the resurrection; Paul says knowledge puffs up, but love builds up."
+  zh: "哥林多前书后半卷讲吃饭、聚会、恩赐、爱和复活。这一课分段陪你读，也讲教会看法不同的地方。"
+  en: "The second half of 1 Corinthians speaks of meals, worship, gifts, love and the resurrection. This lesson goes with you through it, and also tells where churches differ."
 unit: letter
 order: 17
 minutes: 8
 status: published
 review: checked
 art: bread-cup
+steps: true
 scripture:
   - ref: 哥林多前书 10:31
     refEn: 1 Corinthians 10:31
@@ -23,63 +24,102 @@ scripture:
       zh: "所以，我亲爱的弟兄们，你们务要坚固，不可摇动，常常竭力多做主工；因为知道，你们的劳苦在主里面不是徒然的。"
       en: "Therefore, my beloved brothers, be steadfast, immovable, always abounding in the Lord’s work, because you know that your labor is not in vain in the Lord."
 reflect:
-  - { zh: "有没有一件你有自由去做、却可能叫别人跌倒的事？你会怎样选择？", en: "Is there something you are free to do that might cause someone else to stumble? How will you choose?" }
-  - { zh: "“你们的劳苦在主里面不是徒然的。”这句话怎样鼓励你今天的工作和服事？", en: "“Your labor is not in vain in the Lord.” How does this encourage your work and service today?" }
+  - { zh: "有没有一件事你可以自由去做，却可能叫别人为难？你想怎样选择？", en: "Is there something you are free to do that might make things hard for someone else? How would you like to choose?" }
+  - { zh: "“你们的劳苦在主里面不是徒然的”（林前 15:58）。想到你今天做的事，这句话对你说什么？", en: "“Your labor is not in vain in the Lord” (1 Corinthians 15:58). When you think of what you do today, what does this say to you?" }
 check:
-  - q: { zh: "保罗说，什么能造就人？", en: "According to Paul, what builds up?" }
+  - q: { zh: "不信主的同事请他到家里吃饭。桌上有几样菜，他担心是供过偶像的。照哥林多前书 10:27，他可以怎样做？", en: "A fellow worker who does not believe invites him home for a meal. He worries that some of the dishes may have been offered to idols. Going by 1 Corinthians 10:27, what can he do?" }
+    section: 1
     options:
-      - { zh: "口才", en: "Eloquence" }
-      - { zh: "爱心", en: "Love" }
-      - { zh: "知识", en: "Knowledge" }
-    answer: 1
-    explain: { zh: "哥林多前书 8:1 说，知识是叫人自高自大，惟有爱心能造就人。保罗用这句话处理祭偶像之物的争论。", en: "1 Corinthians 8:1: knowledge puffs up, but love builds up. Paul uses this to address the dispute over food offered to idols." }
-  - q: { zh: "保罗说，信、望、爱三样之中，最大的是哪一样？", en: "According to Paul, which is the greatest of faith, hope, and love?" }
+      - { zh: "先一样一样问清楚，再决定吃不吃", en: "Ask about each dish first, then decide whether to eat" }
+      - { zh: "谢绝这顿饭，不和不信的人同席", en: "Decline the meal, and not sit at table with unbelievers" }
+      - { zh: "愿意去就去，吃的时候不用追问", en: "Go if he wishes, and eat without asking about it" }
+    answer: 2
+    explain: { zh: "如果有人告诉他，这是献过祭的，保罗叫他为了那个人不吃（林前 10:28）。他可以客气地说一声，吃别的菜。", en: "If someone tells him that it was offered in sacrifice, Paul says not to eat it, for the sake of that person (1 Corinthians 10:28). He can say so politely and eat something else." }
+  - q: { zh: "她这个星期对孩子发过火，已经道歉了，还是觉得自己不配领圣餐。哥林多前书 11:28 怎样说？", en: "This week she lost her temper with her child. She has said sorry, and still she feels unworthy to take Communion. What does 1 Corinthians 11:28 say?" }
+    section: 2
     options:
-      - { zh: "爱", en: "Love" }
-      - { zh: "信", en: "Faith" }
-      - { zh: "望", en: "Hope" }
+      - { zh: "省察自己，然后来吃饼、喝杯", en: "Examine yourself, and then eat and drink" }
+      - { zh: "等到不再犯罪，然后来吃饼喝杯", en: "Wait until you no longer sin, and then eat and drink" }
+      - { zh: "请别人断定你配不配，然后来吃", en: "Let others decide if you are worthy, and then eat" }
     answer: 0
-    explain: { zh: "哥林多前书 13:13 说，如今常存的有信，有望，有爱这三样，其中最大的是爱。", en: "1 Corinthians 13:13: now faith, hope and love remain, these three, and the greatest of these is love." }
-  - q: { zh: "保罗说，神必不叫我们受试探过于所能受的，在受试探的时候还会怎样？", en: "Paul says God will not let us be tempted beyond what we can bear. What else will he do when we are tempted?" }
-    options:
-      - { zh: "开一条出路", en: "Provide a way out" }
-      - { zh: "把一切试探都挪走", en: "Take every temptation away" }
-      - { zh: "让我们自己去想办法", en: "Leave us to find our own way" }
-    answer: 0
-    explain: { zh: "保罗说：“你们所遇见的试探，无非是人所能受的。神是信实的，必不叫你们受试探过于所能受的；在受试探的时候，总要给你们开一条出路，叫你们能忍受得住。”（林前 10:13）", en: "Paul says no temptation has come to them that is not common to people. God is faithful and will not let them be tempted beyond what they can bear; with the temptation he will also provide a way out, so that they can endure it (1 Corinthians 10:13)." }
+    explain: { zh: "保罗在那里责备的是只顾自己吃喝、叫穷人羞愧的人（林前 11:21-22）。谁可以领圣餐，各教会的规定不同，可以问你去的教会。", en: "There Paul rebukes people who eat and drink for themselves and put the poor to shame (1 Corinthians 11:21-22). Churches have different rules about who may take Communion, so she can ask the church she goes to." }
+  - type: order
+    q: { zh: "照哥林多前书 15:5-8，复活的基督先后显给哪些人看？请排好次序。", en: "According to 1 Corinthians 15:5-8, to whom did the risen Christ appear, one after another? Put them in order." }
+    section: 5
+    items:
+      - { zh: "矶法，就是彼得", en: "Cephas, that is, Peter" }
+      - { zh: "五百多位弟兄", en: "More than five hundred brothers" }
+      - { zh: "雅各", en: "James" }
+      - { zh: "保罗", en: "Paul" }
+    explain: { zh: "保罗说，那五百多人写信时大半还活着（林前 15:6）。读信的人还可以去问他们。", en: "Paul says that most of the five hundred were still alive when he wrote (1 Corinthians 15:6). His readers could still ask them." }
 sources:
-  - label: { zh: "保萨尼阿斯《希腊志》2.2–2.5（W. H. S. Jones 英译，Theoi）", en: "Pausanias, Description of Greece 2.2–2.5 (translated by W. H. S. Jones, Theoi)" }
-    url: "https://www.theoi.com/Text/Pausanias2A.html"
+  - label: { zh: "Richard Heard《新约导论》（1950）第 18 章：保罗和他的书信", en: "Richard Heard, An Introduction to the New Testament (1950), chapter 18: Paul and His Epistles" }
+    url: "https://www.religion-online.org/book-chapter/chapter-18-paul-and-his-epistles/"
+    kind: reference
+    supports: { zh: "保罗是作者，这一点没有受到严重质疑；一般认为信写于以弗所一带，约在主后 53–55 年", en: "Paul's authorship has not been seriously challenged; the letter is generally held to come from the neighbourhood of Ephesus, about AD 53–55" }
+  - label: { zh: "神召会《基本真理宣言》（creeds.net）", en: "Assemblies of God Statement of Fundamental Truths (creeds.net)" }
+    url: "https://www.creeds.net/Misc/AOGtruths.pdf"
     kind: primary
-    supports: { zh: "记下哥林多城里和卫城上的许多神庙", en: "Describes many temples in the city of Corinth and on its acropolis" }
+    supports: { zh: "五旬节派：说方言是受圣灵洗起初的外在凭据", en: "Pentecostal: speaking in tongues is the initial physical sign of baptism in the Holy Spirit" }
+  - label: { zh: "《天主教教理》799–801：神恩（美国天主教主教团）", en: "Catechism of the Catholic Church 799–801: Charisms (United States Conference of Catholic Bishops)" }
+    url: "https://www.usccb.org/sites/default/files/flipbooks/catechism/214/index.html"
+    kind: primary
+    supports: { zh: "平常的和特别的神恩都为造就教会，由牧者分辨", en: "Charisms, simple or extraordinary, build up the Church and are discerned by its shepherds" }
+  - label: { zh: "康普顿：《哥林多前书 13:8-13 与神迹性恩赐的停止》（底特律浸信会神学院）", en: "R. Bruce Compton, 1 Corinthians 13:8-13 and the Cessation of Miraculous Gifts (Detroit Baptist Theological Seminary)" }
+    url: "https://dbts.edu/wp-content/uploads/2025/10/1-Corinthians-13-8-13-and-the-Cessation-of-Miraculous-Gifts-Compton.pdf"
+    kind: reference
+    supports: { zh: "有些新教信徒根据林前 13:8-13，认为神迹性的恩赐已经停止；也有人认为还在继续", en: "On the basis of 1 Corinthians 13:8-13 some Protestants hold that miraculous gifts have ceased, and others that they continue" }
+  - label: { zh: "离开施虐的伴侣（美国妇女健康办公室）", en: "Leaving an abusive relationship (Office on Women's Health, U.S.)" }
+    url: "https://womenshealth.gov/relationships-and-safety/partner-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "离开以后暴力可能加重；让对方知道你的打算可能不安全", en: "Violence may get worse after leaving; it may be unsafe if the partner learns of the plan" }
 ---
 
-## 知识和爱心 | Knowledge and love
+## 8–10 章：自由和爱心 | 8–10: Freedom and love
 
-哥林多城里有许多神庙，市场上的肉有些可能先献过祭（林前 10:25-28）。信徒可以吃吗？保罗说：“我们晓得我们都有知识。但知识是叫人自高自大，惟有爱心能造就人。”（林前 8:1）。偶像算不得什么，但有些良心软弱的信徒会因此跌倒。保罗说：“食物若叫我弟兄跌倒，我就永远不吃肉，免得叫我弟兄跌倒了。”（林前 8:13）。他为了福音愿意放下自己的权利：“向什么样的人，我就作什么样的人。无论如何，总要救些人。”（林前 9:22）。最后他总结：“所以，你们或吃或喝，无论做什么，都要为荣耀神而行。”（林前 10:31）。“在次要的事上意见不同：罗马书 14 章”一课谈了类似的问题。<br>
-Corinth had many temples, and some of the meat in the market may have been offered to idols first (1 Corinthians 10:25-28). Could believers eat it? Paul says, “We know that we all have knowledge. Knowledge puffs up, but love builds up” (1 Corinthians 8:1). An idol is nothing, but some believers with weak consciences could stumble. Paul says, “Therefore if food causes my brother to stumble, I will eat no meat forever more, that I don’t cause my brother to stumble” (1 Corinthians 8:13). For the gospel he was willing to set aside his own rights: “I have become all things to all men, that I may by all means save some” (1 Corinthians 9:22). He sums up, “Whether therefore you eat, or drink, or whatever you do, do all to the glory of God” (1 Corinthians 10:31). The lesson on disagreeing over secondary matters discusses a similar question.
+请读哥林多前书 8–16 章，大约四十分钟，可以分几天读。这封信是保罗写给哥林多教会的，大约在 53 到 55 年。<br>
+Please read 1 Corinthians 8–16. It takes about forty minutes, and you can spread it over several days. Paul wrote this letter to the church in Corinth in about 53 to 55.
 
-## 神必开一条出路 | God will make a way out
+他们问，献过偶像的食物能不能吃。保罗说：“知识是叫人自高自大，惟有爱心能造就人”（林前 8:1）。请看 8:9-13，他为了谁愿意放下自己的自由。<br>
+They asked whether they might eat food that had been offered to idols. Paul says, “Knowledge puffs up, but love builds up” (1 Corinthians 8:1). In 8:9-13 see for whom he is willing to give up his own freedom.
 
-保罗提醒他们以色列人在旷野的失败，叫他们不要自以为站得稳。他接着说：“你们所遇见的试探，无非是人所能受的。神是信实的，必不叫你们受试探过于所能受的；在受试探的时候，总要给你们开一条出路，叫你们能忍受得住。”（林前 10:13）。“有疑惑、受试探的时候”一课谈了面对试探。<br>
-Paul reminds them of Israel's failures in the wilderness, warning them not to assume they stand firm. He goes on: “No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it” (1 Corinthians 10:13). The lesson on doubt and temptation discusses facing temptation.
+10:13 讲的是试探，没有说苦难总在人的力量以内。保罗自己也有过“力不能胜”的时候（林后 1:8）。<br>
+10:13 speaks of temptation. It does not say that suffering always stays within our strength. Paul too had a time that was “beyond our power” (2 Corinthians 1:8).
 
-## 主的晚餐 | The Lord's Supper
+## 11:17-34：主的晚餐 | 11:17-34: The Lord's Supper
 
-哥林多人聚会吃主的晚餐时，有钱的先吃，穷的人挨饿（林前 11:21-22）。保罗提醒他们这顿饭的来历：“我当日传给你们的，原是从主领受的，就是主耶稣被卖的那一夜，拿起饼来，祝谢了，就擘开”（林前 11:23-24）。他说：“你们每逢吃这饼，喝这杯，是表明主的死，直等到他来。”（林前 11:26）。主的晚餐是记念主，也是彼此等候、彼此接纳的时候。“领圣餐以前：怎样预备自己”一课讲了怎样预备。<br>
-When the Corinthians gathered for the Lord's Supper, the wealthy ate first and the poor went hungry (1 Corinthians 11:21-22). Paul reminds them where this meal came from: “For I received from the Lord that which also I delivered to you, that the Lord Jesus on the night in which he was betrayed took bread. When he had given thanks, he broke it” (1 Corinthians 11:23-24). He says, “For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until he comes” (1 Corinthians 11:26). The Lord's Supper is a time to remember the Lord, and also to wait for and welcome one another. The lesson on preparing for communion discusses how to prepare.
+哥林多人一同吃主的晚餐，有人饥饿，有人喝醉，没有的人觉得羞愧（林前 11:21-22）。读 11:27-32 的警告，要连着这件事读。<br>
+When the Corinthians came together for the Lord's Supper, one was hungry and another drunk, and those who had nothing were put to shame (1 Corinthians 11:21-22). Read the warning in 11:27-32 together with this.
 
-## 一个身子，许多肢体 | One body, many members
+11:29 说到“不分辨是主的身体”的人。11:30 讲的是那个教会当时的病人和死人。保罗没有说，每一种病都是神的审判。<br>
+11:29 speaks of the person who “doesn’t discern the Lord’s body”. 11:30 is about those who were sick or had died in that church at that time. Paul does not say that every illness is a judgment of God.
 
-哥林多人很看重显眼的恩赐，尤其是说方言。保罗说：“就如身子是一个，却有许多肢体；而且肢体虽多，仍是一个身子；基督也是这样。”（林前 12:12）。“你们就是基督的身子，并且各自作肢体。”（林前 12:27）。每一个恩赐都是为了造就教会。聚会的时候，“凡事都要规规矩矩地按着次序行。”（林前 14:40）。基督徒对某些恩赐今天的样子有不同的看法。“读哥林多前书 12 章：一个身子，许多肢体”和“属灵恩赐今天还有吗？方言、预言和医病”两课谈了这些。<br>
-The Corinthians prized showy gifts, especially speaking in tongues. Paul says, “For as the body is one, and has many members, and all the members of the body, being many, are one body; so also is Christ” (1 Corinthians 12:12). “Now you are the body of Christ, and members individually” (1 Corinthians 12:27). Every gift is meant to build up the church. When they gather, “Let all things be done decently and in order” (1 Corinthians 14:40). Christians hold different views on what some gifts look like today. The lessons on 1 Corinthians 12 and on spiritual gifts today discuss these things.
+## 12 和 14 章：各样的恩赐 | 12 and 14: Many gifts
 
-## 爱是恒久忍耐 | Love is patient
+教会好像一个身子，软弱的肢体也不可少（林前 12:22）。保罗问：“岂都是说方言的吗？”（林前 12:30）。<br>
+The church is like a body, and the weaker members are needed too (1 Corinthians 12:22). Paul asks, “Do all speak with various languages?” (1 Corinthians 12:30).
 
-在讲恩赐的中间，保罗写下了爱的诗：“爱是恒久忍耐，又有恩慈；爱是不嫉妒；爱是不自夸，不张狂”（林前 13:4）。没有爱，再大的恩赐也算不得什么（林前 13:1-3）。“如今常存的有信，有望，有爱这三样，其中最大的是爱。”（林前 13:13）。“爱是恒久忍耐：读哥林多前书 13 章”一课细读了这一章。<br>
-In the middle of his teaching on gifts, Paul writes a poem about love: “Love is patient and is kind. Love doesn’t envy. Love doesn’t brag, is not proud” (1 Corinthians 13:4). Without love, even the greatest gifts amount to nothing (1 Corinthians 13:1-3). “But now faith, hope, and love remain,” and “The greatest of these is love” (1 Corinthians 13:13). The lesson on 1 Corinthians 13 reads this chapter closely.
+神召会看说方言是受圣灵洗起初的凭据。天主教说，恩赐要由牧者分辨。有些新教信徒认为，方言已经停止了。<br>
+The Assemblies of God see tongues as the first sign of baptism in the Holy Spirit. The Catholic Church says that its shepherds are to discern gifts. Some Protestants hold that tongues have ceased.
 
-## 基督已经复活 | Christ has been raised
+11:5 讲到妇女在聚会中祷告、讲道，14:34 又叫她们闭口不言。教会对这两处的解释不同，“女性在教会中的服事：几种看法”一课讲得更细。<br>
+11:5 speaks of women praying and prophesying in worship, and 14:34 tells them to be silent. Churches explain these two places differently, and the lesson on women serving in the church says more.
 
-有人说没有死人复活的事。保罗先重述福音：“基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了”（林前 15:3-4）。他说：“基督若没有复活，你们的信便是徒然”（林前 15:17）；“但基督已经从死里复活，成为睡了之人初熟的果子。”（林前 15:20）。所以，“你们务要坚固，不可摇动，常常竭力多做主工；因为知道，你们的劳苦在主里面不是徒然的。”（林前 15:58）。信的最后，他安排为耶路撒冷的圣徒捐钱（林前 16:1-3），并且叮嘱：“凡你们所做的都要凭爱心而做。”（林前 16:14）。“身体的复活：读哥林多前书 15 章”一课细读了第 15 章，“加拉太书（一）：别的福音，因信称义，在基督里都成为一（1–3 章）”一课接着读保罗的另一封信。<br>
-Some were saying there is no resurrection of the dead. Paul first restates the gospel: “that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures” (1 Corinthians 15:3-4). He says, “If Christ has not been raised, your faith is vain” (1 Corinthians 15:17); “But now Christ has been raised from the dead. He became the first fruits of those who are asleep” (1 Corinthians 15:20). Therefore, “be steadfast, immovable, always abounding in the Lord’s work, because you know that your labor is not in vain in the Lord” (1 Corinthians 15:58). At the end of the letter he arranges a collection for the believers in Jerusalem (1 Corinthians 16:1-3) and urges, “Let all that you do be done in love” (1 Corinthians 16:14). The lesson on 1 Corinthians 15 reads chapter 15 closely, and the lesson on Galatians reads another of Paul's letters.
+## 13 章：爱 | 13: Love
+
+保罗讲恩赐，讲到一半，写了这一章。请慢慢读 13:4-7，看看哪一句像耶稣待人的样子。<br>
+In the middle of what he says about gifts, Paul wrote this chapter. Read 13:4-7 slowly, and see which line reminds you of how Jesus treated people.
+
+“凡事忍耐”（林前 13:7）没有叫人留下来挨打。前一节说，爱“不喜欢不义，只喜欢真理”（林前 13:6）。<br>
+“Endures all things” (1 Corinthians 13:7) does not tell anyone to stay and be beaten. The verse before says that love “doesn’t rejoice in unrighteousness, but rejoices with the truth” (1 Corinthians 13:6).
+
+如果有人打你，你可以离开。先悄悄告诉信得过、不会说出去的人，一起计划。情况紧急就报警，也要想到，报警可能叫他更凶。<br>
+If someone beats you, you may leave. First quietly tell someone you trust who will not pass it on, and plan together. In an emergency call the police, and bear in mind that a report may make him more violent.
+
+## 15–16 章：基督复活了 | 15–16: Christ has been raised
+
+哥林多有人说，没有死人复活的事（林前 15:12）。保罗先讲谁见过复活的基督，再讲死了的信徒也要复活。请看 15:26，他把死叫作什么。<br>
+Some in Corinth said that there is no resurrection of the dead (1 Corinthians 15:12). Paul first tells who saw the risen Christ, and then says that believers who have died will rise too. In 15:26 see what he calls death.
+
+第 16 章讲捐钱、行程和问安。信里的教会是一群有名有姓的人。<br>
+Chapter 16 speaks of a collection, travel plans and greetings. The church in this letter is a group of people with names.
