@@ -8881,9 +8881,13 @@
    "saying to them, “Go into the village that is opposite you, and immediately you will find a donkey tied, and a colt with her. Untie them, and bring them to me.",
    "耶稣就打发两个门徒，对他们说：「你们往对面村子里去，必看见一匹驴拴在那里，还有驴驹同在一处；你们解开，牵到我这里来。"
   ],
-  "Matthew 21:9": [
-   "The multitudes who went in front of him, and those who followed, kept shouting, “Hosanna to the son of David! Blessed is he who comes in the name of the Lord! Hosanna in the highest!”",
-   "前行后随的众人喊着说：和散那（原有求救的意思，在此是称颂的话）归于大卫的子孙！奉主名来的是应当称颂的！高高在上和散那！"
+  "Matthew 21:10": [
+   "When he had come into Jerusalem, all the city was stirred up, saying, “Who is this?”",
+   "耶稣既进了耶路撒冷，合城都惊动了，说：「这是谁？」"
+  ],
+  "Matthew 21:11": [
+   "The multitudes said, “This is the prophet, Jesus, from Nazareth of Galilee.”",
+   "众人说：「这是加利利拿撒勒的先知耶稣。」"
   ],
   "Matthew 21:31": [
    "Which of the two did the will of his father?” They said to him, “The first.” Jesus said to them, “Most certainly I tell you that the tax collectors and the prostitutes are entering into God’s Kingdom before you.",
@@ -9065,6 +9069,10 @@
    "and said, “What are you willing to give me, that I should deliver him to you?” They weighed out for him thirty pieces of silver.",
    "「我把他交给你们，你们愿意给我多少钱？」他们就给了他三十块钱。"
   ],
+  "Matthew 26:22": [
+   "They were exceedingly sorrowful, and each began to ask him, “It isn’t me, is it, Lord?”",
+   "他们就甚忧愁，一个一个地问他说：「主，是我吗？」"
+  ],
   "Matthew 26:28": [
    "for this is my blood of the new covenant, which is poured out for many for the remission of sins.",
    "因为这是我立约的血，为多人流出来，使罪得赦。"
@@ -9080,6 +9088,10 @@
   "Matthew 26:36": [
    "Then Jesus came with them to a place called Gethsemane, and said to his disciples, “Sit here, while I go there and pray.”",
    "耶稣同门徒来到一个地方，名叫客西马尼，就对他们说：「你们坐在这里，等我到那边去祷告。」"
+  ],
+  "Matthew 26:37": [
+   "He took with him Peter and the two sons of Zebedee, and began to be sorrowful and severely troubled.",
+   "于是带着彼得和西庇太的两个儿子同去，就忧愁起来，极其难过，"
   ],
   "Matthew 26:38": [
    "Then he said to them, “My soul is exceedingly sorrowful, even to death. Stay here, and watch with me.”",
@@ -9101,21 +9113,9 @@
    "Again, a second time he went away, and prayed, saying, “My Father, if this cup can’t pass away from me unless I drink it, your desire be done.”",
    "第二次又去祷告说：「我父啊，这杯若不能离开我，必要我喝，就愿你的意旨成全。」"
   ],
-  "Matthew 26:48": [
-   "Now he who betrayed him gave them a sign, saying, “Whoever I kiss, he is the one. Seize him.”",
-   "那卖耶稣的给了他们一个暗号，说：「我与谁亲嘴，谁就是他。你们可以拿住他。」"
-  ],
-  "Matthew 26:49": [
-   "Immediately he came to Jesus, and said, “Hail, Rabbi!” and kissed him.",
-   "犹大随即到耶稣跟前，说：「请拉比安」，就与他亲嘴。"
-  ],
   "Matthew 26:52": [
    "Then Jesus said to him, “Put your sword back into its place, for all those who take the sword will die by the sword.",
    "耶稣对他说：「收刀入鞘吧！凡动刀的，必死在刀下。"
-  ],
-  "Matthew 26:56": [
-   "But all this has happened that the Scriptures of the prophets might be fulfilled.” Then all the disciples left him and fled.",
-   "但这一切的事成就了，为要应验先知书上的话。」当下，门徒都离开他逃走了。"
   ],
   "Matthew 27:3": [
    "Then Judas, who betrayed him, when he saw that Jesus was condemned, felt remorse, and brought back the thirty pieces of silver to the chief priests and elders,",
@@ -9340,10 +9340,6 @@
   "Mark 3:14": [
    "He appointed twelve, that they might be with him, and that he might send them out to preach,",
    "他就设立十二个人，要他们常和自己同在，也要差他们去传道，"
-  ],
-  "Mark 3:19": [
-   "and Judas Iscariot, who also betrayed him. Then he came into a house.",
-   "还有卖耶稣的加略人犹大。"
   ],
   "Mark 3:22": [
    "The scribes who came down from Jerusalem said, “He has Beelzebul,” and, “By the prince of the demons he casts out the demons.”",
@@ -9745,6 +9741,14 @@
    "Jesus said to him, “Go your way. Your faith has made you well.” Immediately he received his sight, and followed Jesus on the way.",
    "耶稣说：「你去吧！你的信救了你了。」瞎子立刻看见了，就在路上跟随耶稣。"
   ],
+  "Mark 11:7": [
+   "They brought the young donkey to Jesus, and threw their garments on it, and Jesus sat on it.",
+   "他们把驴驹牵到耶稣那里，把自己的衣服搭在上面，耶稣就骑上。"
+  ],
+  "Mark 11:8": [
+   "Many spread their garments on the way, and others were cutting down branches from the trees, and spreading them on the road.",
+   "有许多人把衣服铺在路上，也有人把田间的树枝砍下来，铺在路上。"
+  ],
   "Mark 11:9": [
    "Those who went in front, and those who followed, cried out, “Hosanna! Blessed is he who comes in the name of the Lord!",
    "前行后随的人都喊着说：和散那（和散那：原有求救的意思，在此乃是称颂的话）！奉主名来的是应当称颂的！"
@@ -9769,10 +9773,6 @@
    "They sent some of the Pharisees and the Herodians to him, that they might trap him with words.",
    "后来，他们打发几个法利赛人和几个希律党的人到耶稣那里，要就着他的话陷害他。"
   ],
-  "Mark 12:14": [
-   "When they had come, they asked him, “Teacher, we know that you are honest, and don’t defer to anyone; for you aren’t partial to anyone, but truly teach the way of God. Is it lawful to pay taxes to Caesar, or not?",
-   "他们来了，就对他说：「夫子，我们知道你是诚实的，什么人你都不徇情面；因为你不看人的外貌，乃是诚诚实实传神的道。纳税给凯撒可以不可以？"
-  ],
   "Mark 12:15": [
    "Shall we give, or shall we not give?” But he, knowing their hypocrisy, said to them, “Why do you test me? Bring me a denarius, that I may see it.”",
    "我们该纳不该纳？」耶稣知道他们的假意，就对他们说：「你们为什么试探我？拿一个银钱来给我看！」"
@@ -9785,14 +9785,6 @@
    "Jesus answered them, “Render to Caesar the things that are Caesar’s, and to God the things that are God’s.” They marveled greatly at him.",
    "耶稣说：「凯撒的物当归给凯撒，神的物当归给神。」他们就很希奇他。"
   ],
-  "Mark 12:18": [
-   "Some Sadducees, who say that there is no resurrection, came to him. They asked him, saying,",
-   "撒都该人常说没有复活的事。他们来问耶稣说："
-  ],
-  "Mark 12:24": [
-   "Jesus answered them, “Isn’t this because you are mistaken, not knowing the Scriptures, nor the power of God?",
-   "耶稣说：「你们所以错了，岂不是因为不明白圣经，不晓得神的大能吗？"
-  ],
   "Mark 12:25": [
    "For when they will rise from the dead, they neither marry, nor are given in marriage, but are like angels in heaven.",
    "人从死里复活，也不娶也不嫁，乃像天上的使者一样。"
@@ -9804,10 +9796,6 @@
   "Mark 12:27": [
    "He is not the God of the dead, but of the living. You are therefore badly mistaken.”",
    "神不是死人的神，乃是活人的神。你们是大错了。」"
-  ],
-  "Mark 12:28": [
-   "One of the scribes came, and heard them questioning together, and knowing that he had answered them well, asked him, “Which commandment is the greatest of all?”",
-   "有一个文士来，听见他们辩论，晓得耶稣回答的好，就问他说：「诫命中哪是第一要紧的呢？」"
   ],
   "Mark 12:29": [
    "Jesus answered, “The greatest is, ‘Hear, Israel, the Lord our God, the Lord is one:",
@@ -9832,14 +9820,6 @@
   "Mark 12:34": [
    "When Jesus saw that he answered wisely, he said to him, “You are not far from God’s Kingdom.” No one dared ask him any question after that.",
    "耶稣见他回答的有智慧，就对他说：「你离神的国不远了。」从此以后，没有人敢再问他什么。"
-  ],
-  "Mark 12:38": [
-   "In his teaching he said to them, “Beware of the scribes, who like to walk in long robes, and to get greetings in the marketplaces,",
-   "耶稣在教训之间，说：「你们要防备文士；他们好穿长衣游行，喜爱人在街市上问他们的安，"
-  ],
-  "Mark 12:39": [
-   "and the best seats in the synagogues, and the best places at feasts:",
-   "又喜爱会堂里的高位，筵席上的首座。"
   ],
   "Mark 12:40": [
    "those who devour widows’ houses, and for a pretense make long prayers. These will receive greater condemnation.”",
@@ -9885,25 +9865,13 @@
    "Watch, keep alert, and pray; for you don’t know when the time is.",
    "你们要谨慎，警醒祈祷，因为你们不晓得那日期几时来到。"
   ],
-  "Mark 14:1": [
-   "It was now two days before the feast of the Passover and the unleavened bread, and the chief priests and the scribes sought how they might seize him by deception, and kill him.",
-   "过两天是逾越节，又是除酵节，祭司长和文士想法子怎么用诡计捉拿耶稣，杀他。"
-  ],
-  "Mark 14:3": [
-   "While he was at Bethany, in the house of Simon the leper, as he sat at the table, a woman came having an alabaster jar of ointment of pure nard—very costly. She broke the jar, and poured it over his head.",
-   "耶稣在伯大尼长大痲疯的西门家里坐席的时候，有一个女人拿着一玉瓶至贵的真哪哒香膏来，打破玉瓶，把膏浇在耶稣的头上。"
-  ],
-  "Mark 14:4": [
-   "But there were some who were indignant among themselves, saying, “Why has this ointment been wasted?",
-   "有几个人心中很不喜悦，说：「何用这样枉费香膏呢？"
-  ],
-  "Mark 14:5": [
-   "For this might have been sold for more than three hundred denarii, and given to the poor.” So they grumbled against her.",
-   "这香膏可以卖三十多两银子赒济穷人。」他们就向那女人生气。"
-  ],
   "Mark 14:6": [
    "But Jesus said, “Leave her alone. Why do you trouble her? She has done a good work for me.",
    "耶稣说：「由她吧！为什么难为她呢？她在我身上做的是一件美事。"
+  ],
+  "Mark 14:7": [
+   "For you always have the poor with you, and whenever you want to, you can do them good; but you will not always have me.",
+   "因为常有穷人和你们同在，要向他们行善随时都可以；只是你们不常有我。"
   ],
   "Mark 14:8": [
    "She has done what she could. She has anointed my body beforehand for the burying.",
@@ -10857,6 +10825,10 @@
    "“He said to him, ‘Son, you are always with me, and all that is mine is yours.",
    "父亲对他说：『儿啊！你常和我同在，我一切所有的都是你的；"
   ],
+  "Luke 15:32": [
+   "But it was appropriate to celebrate and be glad, for this, your brother, was dead, and is alive again. He was lost, and is found.’ ”",
+   "只是你这个兄弟是死而复活、失而又得的，所以我们理当欢喜快乐。』」"
+  ],
   "Luke 16:10": [
    "He who is faithful in a very little is faithful also in much. He who is dishonest in a very little is also dishonest in much.",
    "人在最小的事上忠心，在大事上也忠心；在最小的事上不义，在大事上也不义。"
@@ -10985,10 +10957,6 @@
    "Now he is not the God of the dead, but of the living, for all are alive to him.”",
    "神原不是死人的神，乃是活人的神；因为在他那里（那里：或译看来），人都是活的。」"
   ],
-  "Luke 22:3": [
-   "Satan entered into Judas, who was also called Iscariot, who was counted with the twelve.",
-   "这时，撒但入了那称为加略人犹大的心；他本是十二门徒里的一个。"
-  ],
   "Luke 22:19": [
    "He took bread, and when he had given thanks, he broke, and gave it to them, saying, “This is my body which is given for you. Do this in memory of me.”",
    "又拿起饼来，祝谢了，就擘开，递给他们，说：「这是我的身体，为你们舍的，你们也应当如此行，为的是记念我。」"
@@ -10997,9 +10965,9 @@
    "Likewise, he took the cup after supper, saying, “This cup is the new covenant in my blood, which is poured out for you.",
    "饭后也照样拿起杯来，说：「这杯是用我血所立的新约，是为你们流出来的。"
   ],
-  "Luke 22:26": [
-   "But not so with you. But one who is the greater among you, let him become as the younger, and one who is governing, as one who serves.",
-   "但你们不可这样；你们里头为大的，倒要像年幼的，为首领的，倒要像服事人的。"
+  "Luke 22:24": [
+   "A dispute also arose among them, which of them was considered to be greatest.",
+   "门徒起了争论，他们中间哪一个可算为大。"
   ],
   "Luke 22:27": [
    "For who is greater, one who sits at the table, or one who serves? Isn’t it he who sits at the table? But I am among you as one who serves.",
@@ -11017,33 +10985,13 @@
    "For I tell you that this which is written must still be fulfilled in me: ‘He was counted with transgressors.’ For that which concerns me has an end.”",
    "我告诉你们，经上写着说：『他被列在罪犯之中。』这话必应验在我身上；因为那关系我的事必然成就。」"
   ],
-  "Luke 22:39": [
-   "He came out and went, as his custom was, to the Mount of Olives. His disciples also followed him.",
-   "耶稣出来，照常往橄榄山去，门徒也跟随他。"
-  ],
   "Luke 22:42": [
    "saying, “Father, if you are willing, remove this cup from me. Nevertheless, not my will, but yours, be done.”",
    "说：「父啊！你若愿意，就把这杯撤去；然而，不要成就我的意思，只要成就你的意思。」"
   ],
-  "Luke 22:43": [
-   "An angel from heaven appeared to him, strengthening him.",
-   "有一位天使从天上显现，加添他的力量。"
-  ],
-  "Luke 22:44": [
-   "Being in agony he prayed more earnestly. His sweat became like great drops of blood falling down on the ground.",
-   "耶稣极其伤痛，祷告更加恳切，汗珠如大血点滴在地上。"
-  ],
-  "Luke 22:45": [
-   "When he rose up from his prayer, he came to the disciples, and found them sleeping because of grief,",
-   "祷告完了，就起来，到门徒那里，见他们因为忧愁都睡着了，"
-  ],
   "Luke 22:48": [
    "But Jesus said to him, “Judas, do you betray the Son of Man with a kiss?”",
    "耶稣对他说：「犹大！你用亲嘴的暗号卖人子吗？」"
-  ],
-  "Luke 22:51": [
-   "But Jesus answered, “Let me at least do this”—and he touched his ear, and healed him.",
-   "耶稣说：「到了这个地步，由他们吧！」就摸那人的耳朵，把他治好了。"
   ],
   "Luke 22:61": [
    "The Lord turned and looked at Peter. Then Peter remembered the Lord’s word, how he said to him, “Before the rooster crows you will deny me three times.”",
@@ -11605,10 +11553,6 @@
    "We have come to believe and know that you are the Christ, the Son of the living God.”",
    "我们已经信了，又知道你是神的圣者。」"
   ],
-  "John 6:70": [
-   "Jesus answered them, “Didn’t I choose you, the twelve, and one of you is a devil?”",
-   "耶稣说：「我不是拣选了你们十二个门徒吗？但你们中间有一个是魔鬼。」"
-  ],
   "John 7:5": [
    "For even his brothers didn’t believe in him.",
    "因为连他的弟兄说这话，是因为不信他。"
@@ -11893,10 +11837,6 @@
    "nor do you consider that it is advantageous for us that one man should die for the people, and that the whole nation not perish.”",
    "独不想一个人替百姓死，免得通国灭亡，就是你们的益处。」"
   ],
-  "John 12:1": [
-   "Then six days before the Passover, Jesus came to Bethany, where Lazarus was, who had been dead, whom he raised from the dead.",
-   "逾越节前六日，耶稣来到伯大尼，就是他叫拉撒路从死里复活之处。"
-  ],
   "John 12:3": [
    "Therefore Mary took a pound of ointment of pure nard, very precious, and anointed Jesus’s feet and wiped his feet with her hair. The house was filled with the fragrance of the ointment.",
    "马利亚就拿着一斤极贵的真哪哒香膏，抹耶稣的脚，又用自己头发去擦，屋里就满了膏的香气。"
@@ -11905,17 +11845,9 @@
    "“Why wasn’t this ointment sold for three hundred denarii, and given to the poor?”",
    "说：「这香膏为什么不卖三十两银子赒济穷人呢？」"
   ],
-  "John 12:6": [
-   "Now he said this, not because he cared for the poor, but because he was a thief, and having the money box, used to steal what was put into it.",
-   "他说这话，并不是挂念穷人，乃因他是个贼，又带着钱囊，常取其中所存的。"
-  ],
   "John 12:7": [
    "But Jesus said, “Leave her alone. She has kept this for the day of my burial.",
    "耶稣说：「由她吧！她是为我安葬之日存留的。"
-  ],
-  "John 12:8": [
-   "For you always have the poor with you, but you don’t always have me.”",
-   "因为常有穷人和你们同在，只是你们不常有我。」"
   ],
   "John 12:13": [
    "they took the branches of the palm trees and went out to meet him, and cried out, “Hosanna! Blessed is he who comes in the name of the Lord, the King of Israel!”",
@@ -11953,22 +11885,6 @@
    "Now before the feast of the Passover, Jesus, knowing that his time had come that he would depart from this world to the Father, having loved his own who were in the world, he loved them to the end.",
    "逾越节以前，耶稣知道自己离世归父的时候到了。他既然爱世间属自己的人，就爱他们到底。"
   ],
-  "John 13:3": [
-   "Jesus, knowing that the Father had given all things into his hands, and that he came from God, and was going to God,",
-   "耶稣知道父已将万有交在他手里，且知道自己是从神出来的，又要归到神那里去，"
-  ],
-  "John 13:4": [
-   "arose from supper, and laid aside his outer garments. He took a towel and wrapped a towel around his waist.",
-   "就离席站起来，脱了衣服，拿一条手巾束腰，"
-  ],
-  "John 13:5": [
-   "Then he poured water into the basin, and began to wash the disciples’ feet and to wipe them with the towel that was wrapped around him.",
-   "随后把水倒在盆里，就洗门徒的脚，并用自己所束的手巾擦干。"
-  ],
-  "John 13:6": [
-   "Then he came to Simon Peter. He said to him, “Lord, do you wash my feet?”",
-   "挨到西门•彼得，彼得对他说：「主啊，你洗我的脚吗？」"
-  ],
   "John 13:7": [
    "Jesus answered him, “You don’t know what I am doing now, but you will understand later.”",
    "耶稣回答说：「我所做的，你如今不知道，后来必明白。」"
@@ -11976,14 +11892,6 @@
   "John 13:8": [
    "Peter said to him, “You will never wash my feet!” Jesus answered him, “If I don’t wash you, you have no part with me.”",
    "彼得说：「你永不可洗我的脚！」耶稣说：「我若不洗你，你就与我无分了。」"
-  ],
-  "John 13:12": [
-   "So when he had washed their feet, put his outer garment back on, and sat down again, he said to them, “Do you know what I have done to you?",
-   "耶稣洗完了他们的脚，就穿上衣服，又坐下，对他们说：「我向你们所做的，你们明白吗？"
-  ],
-  "John 13:13": [
-   "You call me, ‘Teacher’ and ‘Lord.’ You say so correctly, for so I am.",
-   "你们称呼我夫子，称呼我主，你们说的不错，我本来是。"
   ],
   "John 13:14": [
    "If I then, the Lord and the Teacher, have washed your feet, you also ought to wash one another’s feet.",
@@ -12000,6 +11908,18 @@
   "John 13:21": [
    "When Jesus had said this, he was troubled in spirit, and testified, “Most certainly I tell you that one of you will betray me.”",
    "耶稣说了这话，心里忧愁，就明说：「我实实在在地告诉你们，你们中间有一个人要卖我了。」"
+  ],
+  "John 13:22": [
+   "The disciples looked at one another, perplexed about whom he spoke.",
+   "门徒彼此对看，猜不透所说的是谁。"
+  ],
+  "John 13:26": [
+   "Jesus therefore answered, “It is he to whom I will give this piece of bread when I have dipped it.” So when he had dipped the piece of bread, he gave it to Judas, the son of Simon Iscariot.",
+   "耶稣回答说：「我蘸一点饼给谁，就是谁。」耶稣就蘸了一点饼，递给加略人西门的儿子犹大。"
+  ],
+  "John 13:27": [
+   "After the piece of bread, then Satan entered into him. Then Jesus said to him, “What you do, do quickly.”",
+   "他吃了以后，撒但就入了他的心。耶稣便对他说：「你所做的，快做吧！」"
   ],
   "John 13:30": [
    "Therefore having received that morsel, he went out immediately. It was night.",
@@ -12156,6 +12076,26 @@
   "John 18:1": [
    "When Jesus had spoken these words, he went out with his disciples over the brook Kidron, where there was a garden, into which he and his disciples entered.",
    "耶稣说了这话，就同门徒出去，过了汲沦溪。在那里有一个园子，他和门徒进去了。"
+  ],
+  "John 18:4": [
+   "Jesus therefore, knowing all the things that were happening to him, went out, and said to them, “Who are you looking for?”",
+   "耶稣知道将要临到自己的一切事，就出来对他们说：「你们找谁？」"
+  ],
+  "John 18:5": [
+   "They answered him, “Jesus of Nazareth.” Jesus said to them, “I am he.” Judas also, who betrayed him, was standing with them.",
+   "他们回答说：「找拿撒勒人耶稣。」耶稣说：「我就是！」卖他的犹大也同他们站在那里。"
+  ],
+  "John 18:6": [
+   "When therefore he said to them, “I am he,” they went backward, and fell to the ground.",
+   "耶稣一说「我就是」，他们就退后倒在地上。"
+  ],
+  "John 18:7": [
+   "Again therefore he asked them, “Who are you looking for?” They said, “Jesus of Nazareth.”",
+   "他又问他们说：「你们找谁？」他们说：「找拿撒勒人耶稣。」"
+  ],
+  "John 18:8": [
+   "Jesus answered, “I told you that I am he. If therefore you seek me, let these go their way,”",
+   "耶稣说：「我已经告诉你们，我就是。你们若找我，就让这些人去吧。」"
   ],
   "John 18:11": [
    "Jesus therefore said to Peter, “Put the sword into its sheath. The cup which the Father has given me, shall I not surely drink it?”",
@@ -15204,10 +15144,6 @@
   "II Corinthians 8:9": [
    "For you know the grace of our Lord Jesus Christ, that though he was rich, yet for your sakes he became poor, that you through his poverty might become rich.",
    "你们知道我们主耶稣基督的恩典：他本来富足，却为你们成了贫穷，叫你们因他的贫穷，可以成为富足。"
-  ],
-  "II Corinthians 8:12": [
-   "For if the readiness is there, it is acceptable according to what you have, not according to what you don’t have.",
-   "因为人若有愿做的心，必蒙悦纳，乃是照他所有的，并不是照他所无的。"
   ],
   "II Corinthians 8:20": [
    "We are avoiding this, that any man should blame us concerning this abundance which is administered by us.",
