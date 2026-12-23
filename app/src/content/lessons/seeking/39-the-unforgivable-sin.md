@@ -58,7 +58,7 @@ sources:
   - label: { zh: "约翰·卫斯理讲道《呼唤退后的人》（CCEL）", en: "John Wesley, sermon “A Call to Backsliders” (CCEL)" }
     url: "https://www.ccel.org/ccel/wesley/sermons.vi.xxxiii.html"
     kind: primary
-    supports: { zh: "这罪就是说基督靠邪灵的能力行神迹；劝害怕的人不要再怕；几千个离开的人后来又回来", en: "This sin is saying that Christ worked miracles by an evil spirit; he tells those who fear it to fear no more; several thousand who fell away were restored" }
+    supports: { zh: "这罪就是说基督靠邪灵的能力行神迹；劝害怕的人不要再怕；他相信有几千个离开的人后来又回来", en: "This sin is saying that Christ worked miracles by an evil spirit; he tells those who fear it to fear no more; he is persuaded that several thousand who fell away were restored" }
   - label: { zh: "加尔文《基督教要义》3.3.22（CCEL）", en: "Calvin, Institutes 3.3.22 (CCEL)" }
     url: "https://www.ccel.org/ccel/calvin/institutes.v.iv.html"
     kind: primary
@@ -70,11 +70,11 @@ sources:
   - label: { zh: "马太·亨利注释：马太福音 12 章（CCEL）", en: "Matthew Henry's Commentary on Matthew 12 (CCEL)" }
     url: "https://www.ccel.org/ccel/henry/mhc5.Matt.xiii.html"
     kind: primary
-    supports: { zh: "怕自己犯了这罪的人，正显出他们没有犯", en: "Those who fear they have committed this sin give a good sign that they have not" }
+    supports: { zh: "怕自己犯了这罪，是没有犯的好迹象", en: "Those who fear they have committed this sin give a good sign that they have not" }
   - label: { zh: "不得赦免的罪（The Gospel Coalition）", en: "The Unpardonable Sin (The Gospel Coalition)" }
     url: "https://www.thegospelcoalition.org/essay/the-unpardonable-sin/"
     kind: reference
-    supports: { zh: "犯了这罪的人心里刚硬，不为这件事担忧；担忧的人可以知道自己没有犯", en: "Those who have committed it are hardened and do not worry about it; to be worried is a reliable sign that one has not" }
+    supports: { zh: "这罪不是无意、一时冲动或没有留神说错的话，是存心否认关于耶稣的真理", en: "The sin is not an accidental, impulsive or unguarded slip of the tongue; it is to repudiate the truth about Jesus on purpose" }
   - label: { zh: "什么是强迫症和宗教顾虑（国际强迫症基金会）", en: "What is OCD & Scrupulosity? (International OCD Foundation)" }
     url: "https://iocdf.org/faith-ocd/what-is-ocd-scrupulosity/"
     kind: reference
@@ -103,14 +103,17 @@ Jesus first said that all sins and all blasphemies can be forgiven. To blaspheme
 
 ## 害怕的人 | People who are afraid
 
-解经家马太·亨利说，怕自己犯了这罪的人，正显出他没有犯。圣经没有直接写这句话。有的牧者也这样推想，因为犯这罪的人心已经硬了，不会为这件事担忧。卫斯理也劝这样的人不要再怕。<br>
-The commentator Matthew Henry said that people who fear they have committed this sin show by this that they have not. The Bible does not say so directly. Some pastors reason in this way too, because the hearts of those who commit this sin are hard, and they do not worry about it. Wesley too told such people to be afraid no longer.
+解经家马太·亨利说，人怕自己犯了这罪，是一个好迹象，表明他没有犯。这是他的看法，圣经没有直接写这句话。卫斯理也劝这样的人不要再怕。<br>
+The commentator Matthew Henry said that when people fear they have committed this sin, it is a good sign that they have not. This is his view, and the Bible does not say so directly. Wesley too told such people to be afraid no longer.
+
+也有人真的说过骂耶稣的话。耶稣说，说话干犯他的人，还可得赦免。这一节的后半，又讲了一次第一节里那句关于圣灵的重话，意思一样（太 12:32）。有的牧者说，一时冲动说错的话，不是这罪。<br>
+Some people really have said words against Jesus. He said that whoever speaks a word against him can be forgiven. The second half of that verse says once more the heavy words about the Holy Spirit from the first section, and the meaning is the same (Matthew 12:32). Some pastors say that a wrong word spoken on impulse is not this sin.
 
 门徒彼得跟随耶稣很久，却发咒起誓，说不认识他（可 14:71）。他的故事没有停在那里。<br>
 Peter, a disciple, had followed Jesus for a long time, and yet he cursed and swore that he did not know him (Mark 14:71). His story did not stop there.
 
-希伯来书 6:4-6 也常使人害怕。它说，信了又离弃的人，不能再使他们悔改。基督徒对这段话的理解不同。卫斯理说，他知道有几千人离开以后又回来了。<br>
-Hebrews 6:4-6 also frightens many. It says that people who believed and then fell away cannot be brought to repentance again. Christians understand this passage in different ways. Wesley said that he knew of several thousand who had left and come back.
+希伯来书 6:4-6 也常使人害怕。它说，蒙了光照、尝过天恩的滋味又离弃的人，不能叫他们重新懊悔。基督徒对这段话的理解不同。卫斯理说，他相信有几千人离开以后又回来了。<br>
+Hebrews 6:4-6 also frightens many. It says that people who were once enlightened and tasted the heavenly gift, and then fell away, cannot be brought to repentance again. Christians understand this passage in different ways. Wesley said he was persuaded that several thousand had left and come back.
 
 ## 如果念头停不下来 | If the thoughts do not stop
 

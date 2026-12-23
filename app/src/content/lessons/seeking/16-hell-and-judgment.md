@@ -63,11 +63,11 @@ sources:
   - label: { zh: "基督复临安息日会基本信仰第 27 条：千禧年与罪的终结", en: "Seventh-day Adventist Fundamental Belief 27: The Millennium and the End of Sin" }
     url: "https://www.nadadventist.org/beliefs/the-millennium-and-the-end-of-sin/"
     kind: primary
-    supports: { zh: "从神那里来的火要烧灭不义的人，宇宙从此不再有罪和罪人", en: "Fire from God will consume the unrighteous, and the universe will be free of sin and sinners forever" }
+    supports: { zh: "从神那里来的火要烧灭不义的人，宇宙从此不再有罪和罪人；引用玛 4:1", en: "Fire from God will consume the unrighteous, and the universe will be free of sin and sinners forever; the page quotes Malachi 4:1" }
   - label: { zh: "基督教思想里的天堂和地狱（斯坦福哲学百科）", en: "Heaven and Hell in Christian Thought (Stanford Encyclopedia of Philosophy)" }
     url: "https://plato.stanford.edu/entries/heaven-hell/"
     kind: reference
-    supports: { zh: "为永远的刑罚辩护的两种理由（得罪无限的神；人自由地拒绝神）；盼望人人得救的人怎样理解刑罚，怎样引用罗 11:32；553 年的大公会议", en: "Two defences of everlasting punishment (an offence against an infinite God; a free refusal of God); how universalists understand punishment and quote Romans 11:32; the council of 553" }
+    supports: { zh: "为永远的刑罚辩护的两种理由（得罪无限的神；人自由地拒绝神）；盼望人人得救的人怎样理解刑罚，怎样引用罗 11:32；553 年以后的一千年里，大多数重要的神学家不接受人人得救的说法", en: "Two defences of everlasting punishment (an offence against an infinite God; a free refusal of God); how universalists understand punishment and quote Romans 11:32; most major theologians in the thousand years after 553 did not accept universal salvation" }
   - label: { zh: "英国福音联盟《地狱的性质》报告的报道（Christianity Today，2000）", en: "Report on the Evangelical Alliance UK study The Nature of Hell (Christianity Today, 2000)" }
     url: "https://www.christianitytoday.com/2000/04/unless-jesus-says-otherwise-hell-exists-asserts-evangelical/"
     kind: reference
@@ -107,10 +107,13 @@ Christians understand the outcome of the judgment in different ways, for example
 
 - **永远受苦**：长老会的《威斯敏斯特信条》这样说。天主教也说地狱是永远的，最主要的苦是和神分开。“刑罚怎么没有尽头”，问的就是这种理解。<br>
   **Suffering without end**: the Westminster Confession, used by Presbyterians, says this. The Catholic Church also says that hell is eternal, and that its chief pain is to be apart from God. The question how punishment can have no end is put to this view.
-- **最后消失**：基督复临安息日会说，神的火要把恶人烧灭，以后不再有罪和罪人。反对的人就引用“永刑”那一节（太 25:46）。<br>
-  **Ceasing to exist**: Seventh-day Adventists say that fire from God will consume the wicked, and that there will be no more sin or sinners. Those who object point to the verse on “eternal punishment” (Matthew 25:46).
-- **人人最后得救**：有些基督徒说，神的刑罚是要叫人醒过来，他的爱最后会赢得每一个人。他们引用罗马书 11:32。公元 553 年的大公会议否定了这种说法，英国的福音联盟也不接受。<br>
-  **Everyone saved in the end**: some Christians say that God punishes people to bring them to their senses, and that his love will finally win every one of them. They quote Romans 11:32. A general council of the church condemned this view in A.D. 553, and the Evangelical Alliance in Britain does not accept it either.
+- **最后消失**：基督复临安息日会说，神的火要把恶人烧灭，以后不再有罪和罪人。他们引用玛拉基书 4:1。反对的人引用“永刑”那一节（太 25:46）。<br>
+  **Ceasing to exist**: Seventh-day Adventists say that fire from God will consume the wicked, and that there will be no more sin or sinners. They quote Malachi 4:1. Those who object point to the verse on “eternal punishment” (Matthew 25:46).
+- **人人最后得救**：有些基督徒说，神的刑罚是要叫人醒过来，他的爱最后会赢得每一个人。他们引用罗马书 11:32。6 世纪以后的一千年里，大多数重要的神学家不接受这种说法。<br>
+  **Everyone saved in the end**: some Christians say that God punishes people to bring them to their senses, and that his love will finally win every one of them. They quote Romans 11:32. In the thousand years after the sixth century, most major theologians did not accept this view.
+
+英国福音联盟在 2000 年有一份报告，接受前两种理解，不接受第三种。<br>
+A report of the Evangelical Alliance in Britain in 2000 accepts the first two understandings and does not accept the third.
 
 ## 谁也不能替神下判断 | Nobody can judge in God's place
 

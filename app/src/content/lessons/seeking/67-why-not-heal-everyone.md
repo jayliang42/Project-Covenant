@@ -34,7 +34,7 @@ check:
       - { zh: "他不知道医好他的人是谁", en: "He did not know who had healed him" }
       - { zh: "他比别的病人祷告得更久", en: "He had prayed longer than the others" }
     answer: 1
-    explain: { zh: "约翰写道，那医好的人不知道是谁（约 5:13）。经文没有说他先有了信心，也没有说为什么是他。后来耶稣叫他不要再犯罪（约 5:14），经文没有说他的病是惩罚。", en: "John writes that the man who was healed did not know who it was (John 5:13). The text does not say that he had faith first, and it does not say why it was he. Later Jesus told him to sin no more (John 5:14), and the text does not say that his illness was a punishment." }
+    explain: { zh: "约翰写道，那医好的人不知道是谁（约 5:13）。经文没有说他先有了信心，也没有说为什么是他。后来耶稣对他说：“不要再犯罪，恐怕你遭遇的更加利害”（约 5:14）。这句话不容易读，可是经文没有说他从前的病是惩罚。", en: "John writes that the man who was healed did not know who it was (John 5:13). The text does not say that he had faith first, and it does not say why it was he. Later Jesus told him, “Sin no more, so that nothing worse happens to you” (John 5:14). This is hard to read, but the text does not say that his illness had been a punishment." }
   - q: { zh: "有人对一位病人说：“你没有好，是因为信得不够。”下面哪一句合乎福音书的记载？", en: "Someone tells a sick person, “You are not well because you do not believe enough.” Which statement fits the Gospels?" }
     section: 2
     options:
@@ -55,11 +55,11 @@ sources:
   - label: { zh: "雅各书 5:15 翻译注释（联合圣经公会，TIPs）", en: "Translation commentary on James 5:15 (United Bible Societies, TIPs)" }
     url: "https://tips.translation.bible/story/translation-commentary-on-james-515/"
     kind: reference
-    supports: { zh: "“叫他起来”在这里很可能指病人从床上起来，恢复健康，不指将来的复活", en: "“Raise him up” here most likely means raising the sick person from the bed to health, and cannot mean the resurrection" }
+    supports: { zh: "这里的信心是长老的信心，不是病人的信心；“叫他起来”很可能指病人从床上起来，恢复健康，不指将来的复活", en: "Faith here is the faith of the elders, not of the sick person; “raise him up” most likely means raising the sick person from the bed to health, and cannot mean the resurrection" }
   - label: { zh: "我们怎样看神的医治（神召会 Influence 杂志）", en: "What We Believe About Divine Healing (Influence, Assemblies of God)" }
     url: "https://influencemagazine.com/en/Practice/What-We-Believe-About-Divine-Healing"
     kind: reference
-    supports: { zh: "神的医治属于每个跟随基督的人；可以寻求医疗帮助；不能只因为一个人没有得医治，就说他做错了什么", en: "Divine healing belongs to every Christ follower; people may seek medical help; never suggest that a person is doing something wrong simply because he or she has not received healing" }
+    supports: { zh: "神的医治属于每个跟随基督的人；求医治要有信心，但信心不是要凑够数目的钱；可以寻求医疗帮助；不能只因为一个人没有得医治，就说他做错了什么", en: "Divine healing belongs to every Christ follower; faith is needed, but it is not a currency that must add up; people may seek medical help; never suggest that a person is doing something wrong simply because he or she has not received healing" }
 ---
 
 ## 水池旁边的一个人 | One man beside the pool
@@ -75,19 +75,19 @@ What about the other sick people that day? John does not say. Nor does he explai
 如果有人说，你的病没有好是因为信心太小，请不要把这句话背在身上。<br>
 If someone has told you that you are still ill because your faith is too small, please do not carry those words with you.
 
-福音书也有难读的地方。耶稣对一个女人说：“你的信救了你”（可 5:34）。在他的家乡，许多人厌弃他，不信他，他在那里就“不得行什么异能”，只治好了几个病人（可 6:3-6）。<br>
-The Gospels also have hard passages. Jesus told one woman, “your faith has made you well” (Mark 5:34). In his home town many people took offense at him and did not believe, and “He could do no mighty work there”, except that he healed a few sick people (Mark 6:3-6).
+福音书也有难读的地方。耶稣对一个女人说：“你的信救了你”（可 5:34）。他也对两个瞎子说：“照着你们的信给你们成全了吧”（太 9:29）。在他的家乡，许多人厌弃他，不信他，他在那里就“不得行什么异能”，只治好了几个病人（可 6:3-6）。<br>
+The Gospels also have hard passages. Jesus told one woman, “your faith has made you well” (Mark 5:34). He told two blind men, “According to your faith be it done to you” (Matthew 9:29). In his home town many people took offense at him and did not believe, and “He could do no mighty work there”, except that he healed a few sick people (Mark 6:3-6).
 
-第二处讲的是一城的人不接受耶稣。它没有讲到一个来求医治、却没有好的病人。<br>
-The second passage is about people of a town who did not accept Jesus. It does not speak of a sick person who came to ask for healing and was not healed.
+可是水池旁边的那个人，连医好他的是谁都不知道（约 5:13）。家乡那一处，讲的是许多人不接受耶稣，没有讲到一个来求医治、却没有好的病人。<br>
+Yet the man beside the pool did not even know who had healed him (John 5:13). The passage about the home town is about many people who did not accept Jesus. It does not speak of a sick person who came to ask for healing and was not healed.
 
 ## 雅各的应许 | The promise in James
 
-雅各书说，病了的人可以请教会的长老来祷告，又说：“主必叫他起来”（雅 5:14-15）。一份译经注释说，这里讲的是病人从床上起来，恢复健康。雅各接着说：“他若犯了罪，也必蒙赦免。”这里用了“若”字，没有说病人都犯了罪。有人照着做了，病却没有好。这些话对他们很难。<br>
-James says that a sick person may ask the elders of the church to come and pray, and he adds, “the Lord will raise him up” (James 5:14-15). A commentary for Bible translators says that this means getting up from the bed, well again. James goes on, “If he has committed sins, he will be forgiven.” He says “if”, and does not say that every sick person has sinned. Some people have done as James says, and the illness stayed. For them these words are hard.
+雅各书说，病了的人可以请教会的长老来祷告，又说：“出于信心的祈祷要救那病人，主必叫他起来”（雅 5:14-15）。一份译经注释说，这里的信心是长老的信心，不是病人的信心；“叫他起来”是从床上起来，恢复健康。雅各接着说：“他若犯了罪，也必蒙赦免。”他用了“若”字，没有说病人都犯了罪。有人照着做了，病却没有好。这些话对他们很难。<br>
+James says that a sick person may ask the elders of the church to come and pray, and he adds, “the prayer of faith will heal him who is sick, and the Lord will raise him up” (James 5:14-15). A commentary for Bible translators says that this is the faith of the elders, not of the sick person, and that “raise him up” means getting up from the bed, well again. James goes on, “If he has committed sins, he will be forgiven.” He says “if”, and does not say that every sick person has sinned. Some people have done as James says, and the illness stayed. For them these words are hard.
 
-神召会相信，神的医治是给每个信徒的。他们也说，不可以因为一个人没有好，就说他做错了什么。<br>
-The Assemblies of God believe that healing from God is for every believer. They also say that nobody should suggest that a person is doing something wrong because he or she has not been healed.
+神召会相信，神的医治是给每个信徒的。他们说，求医治要有信心，但是神不会等信心够了数才肯医治。他们也说，不可以因为一个人没有好，就说他做错了什么。<br>
+The Assemblies of God believe that healing from God is for every believer. They say that those who seek healing need faith, but that God does not wait until their faith adds up to enough. They also say that nobody should suggest that a person is doing something wrong because he or she has not been healed.
 
 保罗自己生过病（加 4:13）。他的同工提摩太也屡次患病，保罗在信里给了他一个很平常的劝告（提前 5:23）。<br>
 Paul himself was ill at one time (Galatians 4:13). Timothy, who worked with him, was often ill too, and Paul gave him some very ordinary advice in a letter (1 Timothy 5:23).

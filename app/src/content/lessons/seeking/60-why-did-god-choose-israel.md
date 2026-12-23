@@ -61,14 +61,22 @@ sources:
     url: "https://www.jewishencyclopedia.com/articles/4355-chosen-people"
     kind: reference
     supports: { zh: "拣选不表示更高的地位，表示更重的本分和责任：为神所启示的真理作见证", en: "The choice implies no superior claim, but a superior duty and responsibility: to testify to the truth revealed to them" }
-  - label: { zh: "殉道者查士丁《与特里弗对话》第 135 章", en: "Justin Martyr, Dialogue with Trypho, chapter 135" }
+  - label: { zh: "殉道者游斯丁《与特来弗的对话》第 135 章", en: "Justin Martyr, Dialogue with Trypho, chapter 135" }
     url: "https://www.newadvent.org/fathers/01289.htm"
     kind: primary
-    supports: { zh: "查士丁说基督徒是真的以色列族", en: "Justin says that Christians are the true Israelitic race" }
+    supports: { zh: "游斯丁说基督徒是真的以色列族", en: "Justin says that Christians are the true Israelitic race" }
   - label: { zh: "梵二《教会对非基督宗教态度宣言》第 4 节（梵蒂冈，1965）", en: "Second Vatican Council, Nostra Aetate 4 (Vatican, 1965)" }
     url: "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html"
     kind: primary
     supports: { zh: "神没有收回所赐的恩赐和呼召；不应把犹太人说成被神弃绝或咒诅", en: "God does not repent of his gifts or calls; Jews should not be presented as rejected or accursed by God" }
+  - label: { zh: "以赛亚书 53 章（维基百科）", en: "Isaiah 53 (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Isaiah_53"
+    kind: reference
+    supports: { zh: "从中世纪到今天，犹太教里多数人把仆人理解为以色列民族", en: "From the medieval period until today, the majority position within Judaism takes the servant to be the nation of Israel" }
+  - label: { zh: "十字军（History.com）", en: "Crusades (History.com)" }
+    url: "https://www.history.com/articles/crusades"
+    kind: reference
+    supports: { zh: "1096 年，一队十字军在莱茵河一带的城镇屠杀犹太人", en: "In 1096 a group of crusaders massacred Jews in towns in the Rhineland" }
 ---
 
 ## 一个民族和万族 | One people and all peoples
@@ -94,8 +102,11 @@ What do Jews themselves say? The Jewish Encyclopedia, written more than a hundre
 
 ## 基督徒怎样说 | What Christians have said
 
-古代的基督徒作者查士丁说，基督徒才是以色列族。天主教在 1965 年说，神没有收回给犹太人的恩赐和呼召，不可以说他们被神弃绝或咒诅。今天的基督徒对这件事仍然看法不同。许多犹太人也不同意基督徒这样读他们的圣经。<br>
-Justin, an ancient Christian writer, said that Christians are the true Israel. In 1965 the Catholic Church said that God has not taken back his gifts and his call to the Jews, and that they must not be described as rejected or cursed by God. Christians today still differ about this. Many Jews, too, do not agree with the way Christians read their Bible.
+古代的基督徒作者游斯丁说，基督徒才是真以色列。天主教在 1965 年说，神没有收回给犹太人的恩赐和呼召，不可以说他们被神弃绝或咒诅。今天的基督徒对这件事仍然看法不同。<br>
+Justin, an ancient Christian writer, said that Christians are the true Israel. In 1965 the Catholic Church said that God has not taken back his gifts and his call to the Jews, and that they must not be described as rejected or cursed by God. Christians today still differ about this.
+
+犹太人对同样的经文有自己的读法。例如以赛亚书 53 章讲到一位受苦的仆人，基督徒认为是耶稣，中世纪以来多数犹太解经家认为是以色列民族。<br>
+Jews have their own reading of the same texts. Isaiah 53, for example, speaks of a servant who suffers. Christians take him to be Jesus, and since the Middle Ages most Jewish interpreters have taken him to be the people of Israel.
 
 保罗写信给罗马信耶稣的外邦人，就是犹太人以外的人。他把以色列比作橄榄树，把他们比作后来接上去的枝子（罗 11:17）。<br>
 Paul wrote to gentile believers in Rome, that is, people who were not Jews. He compared Israel to an olive tree, and them to branches that were grafted in later (Romans 11:17).
@@ -105,5 +116,5 @@ Paul wrote to gentile believers in Rome, that is, people who were not Jews. He c
 彼得后来说，神不偏待人，各国中敬畏他、行义的人，他都悦纳（徒 10:34-35）。基督徒因此说，神拣选一个民族，为的是所有的民族。可是神为什么这样开始，经文没有完全说明。你可以仍然觉得这不公平。<br>
 Later Peter said that God shows no favoritism, and that in every nation he accepts those who fear him and do what is right (Acts 10:34-35). So Christians say that God chose one people for the sake of all. But why God began in this way, the text does not fully explain. You may still feel that it is unfair.
 
-谁也不可以用这些经文轻看犹太人。今天的以色列国和它的战争是另外的问题，这一课不谈。<br>
-Nobody may use these texts to look down on Jewish people. The state of Israel today and its wars are a separate question, which this lesson does not discuss.
+历史上有基督徒迫害、屠杀过犹太人，例如 1096 年的一些十字军。这是错的。谁也不可以用这些经文轻看犹太人。今天的以色列国和它的战争是另外的问题，这一课不谈。<br>
+In the past Christians have persecuted and killed Jews, as some crusaders did in 1096. This was wrong. Nobody may use these texts to look down on Jewish people. The state of Israel today and its wars are a separate question, which this lesson does not discuss.

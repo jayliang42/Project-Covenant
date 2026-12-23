@@ -39,7 +39,7 @@ check:
     section: 3
     options:
       - { zh: "他们没有听过，所以自动得救", en: "They never heard, so they are saved automatically" }
-      - { zh: "神的恩典推动他们寻求神", en: "God's grace moves them as they seek him" }
+      - { zh: "他们寻求神，有恩典推动他们", en: "God's grace moves them as they seek him" }
       - { zh: "他们靠行善，自己赚得救恩", en: "They earn salvation themselves by good deeds" }
     answer: 1
     explain: { zh: "会议说的是这样的人：没有听过福音不是他们自己的错，他们真心寻求神，又在恩典的推动下，照良心所知道的去做。", en: "The council speaks of people who through no fault of their own do not know the gospel, who sincerely seek God, and who, moved by grace, try to do what their conscience tells them." }
@@ -83,8 +83,11 @@ If you are missing them, you can read slowly, and you may want to talk with some
 有几句话读起来很重。门徒彼得说，除了耶稣，“别无拯救”（徒 4:12）。保罗说，神造的东西已经让人看见有神，所以人“无可推诿”，就是没有理由推说不知道（罗 1:20）。<br>
 Some of these words are heavy. Peter, a disciple, said of Jesus, “There is salvation in no one else” (Acts 4:12). Paul wrote that what God has made already lets people see that there is a God, so that they are “without excuse” (Romans 1:20).
 
-保罗也在雅典说，神离各人不远。从前世人不知道的时候，神“并不监察”，就是没有追究；如今神叫人悔改（徒 17:27-30）。<br>
-In Athens Paul also said that God is not far from each one of us. In the past, when people did not know, God “overlooked” it; now he calls them to repent (Acts 17:27-30).
+保罗也在雅典说，神离各人不远。从前世人不知道的时候，神“并不监察”，就是没有追究。如今他却吩咐各处的人都要悔改，因为他定了日子，要按公义审判天下（徒 17:27-31）。<br>
+In Athens Paul also said that God is not far from each one of us. In the past, when people did not know, God “overlooked” it. But now he commands all people everywhere to repent, because he has set a day to judge the world in righteousness (Acts 17:27-31).
+
+他又写信说，没有律法的人犯了罪，也要灭亡，只是不按律法。他说的律法，是神给以色列人的律法。他还说，这些人心里有是非之心作见证，有时责备他们，有时替他们说话（罗 2:12-16）。<br>
+He also wrote that people who sin without the law will also perish without the law. He means the law that God gave to Israel. He adds that their conscience bears witness in them, and that their thoughts sometimes accuse and sometimes excuse them (Romans 2:12-16).
 
 耶稣讲过两个做错事的仆人，一个知道主人的意思，一个不知道。他们受的责罚并不一样（路 12:47-48）。<br>
 Jesus spoke of two servants who did wrong. One knew what his master wanted, and one did not. They were not punished alike (Luke 12:47-48).
@@ -94,10 +97,10 @@ Jesus spoke of two servants who did wrong. One knew what his master wanted, and 
 基督徒的回答不一样，例如：<br>
 Christians give different answers, for example:
 
-- 长老会的《大教理问答》说，没有听过、没有信耶稣的人不能得救，照良心努力也不行。有人问，他们从来没有机会听，这怎么算公平？<br>
+- 长老会的《大教理问答》说，没有听过、没有信耶稣的人不能得救，努力照自然之光生活也不行。自然之光就是人天生能明白的道理。有人问，他们从来没有机会听，这怎么算公平？<br>
   The Larger Catechism, used by Presbyterians, says that people who never heard and never believed in Jesus cannot be saved, even if they try hard to live by what nature teaches them. Some ask how this is fair, since they never had a chance to hear.
-- 天主教的梵二会议说，没有听过而又真心寻求神的人，也可以得救。有人问，保罗为什么说，没有听见就不能信（罗 10:14）？<br>
-  The Second Vatican Council of the Catholic Church says that people who never heard but sincerely seek God can also be saved. Some ask why Paul then says that people cannot believe without hearing (Romans 10:14).
+- 天主教的梵二会议说，有些人没有听过福音，不是自己的错。他们真心寻求神，在恩典的推动下照良心去做，也可以得救。有人问，保罗为什么说，没有听见就不能信（罗 10:14）？<br>
+  The Second Vatican Council of the Catholic Church says that some people have not heard the gospel through no fault of their own. If they sincerely seek God and, moved by grace, do what their conscience tells them, they too can be saved. Some ask why Paul then says that people cannot believe without hearing (Romans 10:14).
 - 古代的革利免说，耶稣和使徒也向死了的人传过福音，因为不给人机会就定罪不公平。他引用彼得前书 3:19。那里提到的是挪亚时代的人（彼前 3:20）。<br>
   Clement, an ancient writer, says that Jesus and the apostles preached to the dead as well, since it would be unfair to condemn them without a chance. He quotes 1 Peter 3:19. The people mentioned there are those of Noah's time (1 Peter 3:20).
 - 有些新教徒说，圣经讲得太少，他们不下结论。<br>

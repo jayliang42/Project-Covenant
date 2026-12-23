@@ -35,7 +35,7 @@ check:
       - { zh: "抱着他们，为他们祝福", en: "He took them in his arms and blessed them" }
     answer: 2
     explain: { zh: "马可写道，耶稣抱着小孩子，给他们按手，为他们祝福（可 10:16）。经文没有提到他向父母要求什么。", en: "Mark writes that Jesus took the children in his arms, laid his hands on them and blessed them (Mark 10:16). The text does not mention that he asked anything of the parents." }
-  - q: { zh: "《威斯敏斯特信条》说，“蒙拣选的婴孩”夭折，靠基督得救。1903 年，美国的长老会说明，他们相信这包括哪些孩子？", en: "The Westminster Confession says that “elect infants” who die are saved by Christ. In 1903 a Presbyterian church in the United States explained which children it believed this includes. Which?" }
+  - q: { zh: "《威斯敏斯特信条》说，“蒙拣选的婴孩”夭折，靠基督得救。1903 年，美国的一个长老会说明，他们相信这包括哪些孩子？", en: "The Westminster Confession says that “elect infants” who die are saved by Christ. In 1903 a Presbyterian church in the United States explained which children it believed this includes. Which?" }
     section: 4
     options:
       - { zh: "所有夭折的孩子", en: "All children who die in infancy" }
@@ -56,10 +56,6 @@ sources:
     url: "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_1/vi_the_necessity_of_baptism.html"
     kind: primary
     supports: { zh: "教会把没有受洗就离世的孩子交托给神的怜悯，并盼望有使他们得救的路", en: "The Church entrusts children who died without baptism to the mercy of God, and hopes that there is a way of salvation for them" }
-  - label: { zh: "国际神学委员会《未受洗而夭折的婴儿得救的盼望》（梵蒂冈，2007）", en: "International Theological Commission, The Hope of Salvation for Infants Who Die Without Being Baptised (Vatican, 2007)" }
-    url: "https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20070419_un-baptised-infants_en.html"
-    kind: primary
-    supports: { zh: "第 18 段：奥古斯丁的看法；第 79 段：教会没有确实的知识，但有理由盼望", en: "Paragraph 18: Augustine's view; paragraph 79: the Church has no sure knowledge, but has grounds for hope" }
   - label: { zh: "《威斯敏斯特信条》第 10 章第 3 条（正统长老会）", en: "Westminster Confession of Faith 10.3 (Orthodox Presbyterian Church)" }
     url: "https://opc.org/wcf.html"
     kind: primary
@@ -71,7 +67,7 @@ sources:
   - label: { zh: "《小子们的得救》（Mohler 与 Akin，2009）", en: "The Salvation of the “Little Ones” (R. Albert Mohler Jr. and Daniel L. Akin, 2009)" }
     url: "https://albertmohler.com/2009/07/16/the-salvation-of-the-little-ones-do-infants-who-die-go-to-heaven"
     kind: primary
-    supports: { zh: "两位美国浸信会神学家：夭折的孩子不知善恶，没有犯过罪，在基督的恩典里平安；引用申 1:39", en: "Two American Baptist theologians: those who die in infancy know neither good nor evil, have committed no sins, and die secure in the grace of Christ; they cite Deuteronomy 1:39" }
+    supports: { zh: "两位美国浸信会神学家：夭折的孩子不知善恶，没有犯过罪，在基督的恩典里平安", en: "Two American Baptist theologians: those who die in infancy know neither good nor evil, have committed no sins, and die secure in the grace of Christ" }
   - label: { zh: "马太·亨利注释：撒母耳记下 12 章（CCEL）", en: "Matthew Henry's Commentary on 2 Samuel 12 (CCEL)" }
     url: "https://www.ccel.org/ccel/henry/mhc2.iiSam.xiii.html"
     kind: primary
@@ -102,20 +98,20 @@ If your child has just died, you can skip this section.
 大卫王犯了大罪。撒母耳记下说，神击打他的孩子，孩子病死了，先知把原因告诉了大卫（撒下 12:14-18）。孩子没有做错什么，这一段非常难读。它讲的是大卫一家。谁也不能拿它来说明，别的孩子为什么离开。<br>
 King David had done great wrong. 2 Samuel says that God struck his child, that the child fell ill and died, and that a prophet told David the reason (2 Samuel 12:14-18). The child had done nothing wrong, and this passage is very hard to read. It speaks of David's family. Nobody can use it to explain why other children die.
 
-后来大卫说：“我必往他那里去，他却不能回我这里来”（撒下 12:23）。解经家马太·亨利听出两层意思：大卫自己将来也会死，他也会在天上再见到孩子。<br>
+后来大卫说：“我必往他那里去，他却不能回我这里来”（撒下 12:23）。解经家马太·亨利听出两层意思：大卫自己将来也会死，也会在天上再见到孩子。<br>
 Afterward David said, “I will go to him, but he will not return to me” (2 Samuel 12:23). The commentator Matthew Henry heard two things in this: David too would die one day, and he would see his child again in heaven.
 
 ## 几个教会怎样说 | What several churches say
 
-- 天主教把没有受洗就离世的孩子交托给神的怜悯，盼望有使他们得救的路。古代的奥古斯丁说得更严厉，认为他们也要受很轻的刑罚。天主教的教理今天没有这样讲。<br>
-  The Catholic Church entrusts children who died without baptism to the mercy of God, and hopes that there is a way for them to be saved. Augustine, long ago, spoke more severely and thought that they too would be punished, though very lightly. The Catholic catechism today does not say this.
-- 长老会的《威斯敏斯特信条》说，“蒙拣选的婴孩”靠基督得救，没有说是哪些孩子。1903 年，美国的长老会说明，这句话不是说有的孩子会失丧。<br>
-  The Westminster Confession, used by Presbyterians, says that “elect infants” are saved by Christ, and does not say which children these are. In 1903 a Presbyterian church in the United States explained that this does not mean that some children are lost.
-- 两位美国浸信会神学家说，这么小的孩子不知道善恶，没有犯过罪，基督的恩典保守他们。他们引用申命记 1:39。那一节讲的是孩子可以进入应许的那地，没有讲到死后。<br>
-  Two American Baptist theologians say that children so young do not know good from evil and have committed no sins, and that the grace of Christ keeps them safe. They quote Deuteronomy 1:39. That verse is about children entering the promised land, and does not speak of what follows death.
+- 天主教把没有受洗就离世的孩子交托给神的怜悯，盼望有使他们得救的路。<br>
+  The Catholic Church entrusts children who died without baptism to the mercy of God, and hopes that there is a way for them to be saved.
+- 长老会的《威斯敏斯特信条》说，“蒙拣选的婴孩”靠基督得救，没有说是哪些孩子。1903 年，美国的一个长老会说明，他们相信所有夭折的孩子都包括在内。<br>
+  The Westminster Confession, used by Presbyterians, says that “elect infants” are saved by Christ, and does not say which children these are. In 1903 a Presbyterian church in the United States explained that it believed all children who die in infancy are included.
+- 两位美国浸信会神学家说，这么小的孩子不知道善恶，没有犯过罪，基督的恩典保守他们。<br>
+  Two American Baptist theologians say that children so young do not know good from evil and have committed no sins, and that the grace of Christ keeps them safe.
 
-经文没有明说，这些教会给的理由也不一样。他们都怀着盼望。<br>
-The Bible does not say it plainly, and these churches give different reasons. All of them have hope.
+这些教会给的理由不一样。他们都怀着盼望。<br>
+These churches give different reasons. All of them have hope.
 
 ## 怎样陪伴 | How to be with them
 

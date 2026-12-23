@@ -59,8 +59,8 @@ check:
 先知耶利米问神：“恶人的道路为何亨通呢？”（耶 12:1）。受苦的约伯也问，恶人为什么活得长久，又有势力（伯 21:7）。<br>
 The prophet Jeremiah asked God, “Why does the way of the wicked prosper?” (Jeremiah 12:1). Job, who was suffering, also asked why the wicked live long and have power (Job 21:7).
 
-神接着对耶利米说话，却没有在那里说明原因，只说后面的路会更难（耶 12:5-6）。<br>
-God then spoke to Jeremiah, but he did not explain the reason there. He only said that the road ahead would be harder (Jeremiah 12:5-6).
+神接着对耶利米说话，却没有说明原因。他先说，后面的路会更难（耶 12:5-6）。后来他又说，要把作恶的邻国从他们的地上拔出去（耶 12:14）。<br>
+God then spoke to Jeremiah, but he did not explain the reason. First he said that the road ahead would be harder (Jeremiah 12:5-6). Later he said that he would pluck up the evil neighbors from their land (Jeremiah 12:14).
 
 ## 两种话都有 | Both are in the Bible
 
