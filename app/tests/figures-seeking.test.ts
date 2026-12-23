@@ -41,6 +41,9 @@ test('the vineyard: hours of work and pay agree with Matthew 20', () => {
   assert.deepEqual([...f.art.matchAll(/data-paid="(\d)"/g)].map((m) => m[1]).sort(), ['1', '5']);
   assert.match(f.facts[4].refs[0], /20:8-9/);
   assert.match(f.facts[5].refs[0], /20:10/);
+  assert.match(f.facts[5].text.en, /Dashed: the text does not say/);
+  // The owner has the last word, and it is about his goodness (20:15).
+  assert.match(f.facts.at(-1)!.text.zh, /因为我作好人，你就红了眼吗？”$/);
 });
 
 test('the vineyard leaves the match question after it to the reader', () => {
@@ -73,6 +76,12 @@ test('the tower: the drawing has the numbers that the words give, and says that 
   assert.deepEqual([0, 1, 2, 3, 4, 5].map(layers), [0, 0, COURSES, 1, MONEY, MONEY]);
   assert.deepEqual([1, 2].map(coins), [MONEY, COURSES]);
   assert.ok(MONEY < COURSES);
+  // Two ways: A when he counts first, B when he does not.
+  assert.deepEqual(f.facts.map((x) => x.mark), ['A1', 'A2', 'B1', 'B2', 'B3']);
+  assert.deepEqual(f.go!.map((g) => f.facts[g.to - 1].mark), ['A1', 'B1']);
+  // Luke tells of the man who cannot finish. That he has enough is our case, and the text says so.
+  assert.match(f.facts[1].text.en, /The parable does not tell this case/);
+  assert.match(f.lead.en, /the numbers are ours/);
   assert.match(f.note!.en, /The parable gives no numbers.*are ours/);
   assert.match(f.note!.zh, /比喻里没有数字.*我们定的/);
   // Question 1 asks what Jesus wanted the crowd to do.

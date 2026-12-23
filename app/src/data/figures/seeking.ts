@@ -91,7 +91,7 @@ export function vineyard(): Sheet {
   const row = (n: number, zh: string, en: string): Label => ({ x: 33, y: y(n) - 11, text: t(zh, en), side: 'c', kind: 'note' });
   return {
     id, kind: 'sheet', w: 320, h: 208, whole: true, asks: true,
-    art: s.css(`html[data-lang-mode="both"] [data-figure="${id}"].is-live .fig-word{white-space:nowrap}html[data-lang-mode="both"] [data-figure="${id}"].is-live .fig-word .bi-en{display:inline;margin-left:.25em}`) + art,
+    art: s.css(`html[data-lang-mode="both"] [data-figure="${id}"].is-live .fig-word{white-space:nowrap}html[data-lang-mode="both"] [data-figure="${id}"].is-live .fig-word .bi-en{display:inline;margin-left:.25em}@media (max-height:639px){html[data-lang-mode="both"] [data-figure="${id}"].is-live .fig-open>.fig-do{margin-top:0}html[data-lang-mode="both"] [data-figure="${id}"].is-live .fig-label{margin-left:-8px}}`) + art,
     labels: [row(0, '清早', 'early'), row(1, '9 点', '9 am'), row(2, '中午', 'noon'), row(3, '3 点', '3 pm'), row(4, '5 点', '5 pm')],
     walk: t('你来雇人，再发工钱', 'Hire them, then pay them'),
     title: t('葡萄园里的一天', 'A day in the vineyard'),
@@ -102,10 +102,10 @@ export function vineyard(): Sheet {
       fact(t('上午九点', 'Nine o’clock'), t('有人在市上闲站，他叫他们也去：“所当给的，我必给你们。”', 'Others stand idle in the marketplace. He sends them too: “Whatever is right I will give you.”'), ['Matthew 20:3-4'], { ask: t('九点再去', 'Go at nine') }),
       fact(t('中午和三点', 'Noon and three o’clock'), t('他又出去两次，也是这样雇人。先来的人一直在做工。', 'He goes out twice more and hires in the same way. The others are still at work.'), ['Matthew 20:5'], { ask: t('中午和三点再去', 'Go at noon and three') }),
       fact(t('下午五点', 'Five o’clock'), t('还有人站在那里，因为没有人雇他们。他叫他们也去。', 'Some still stand there, because no one has hired them. He sends them too.'), ['Matthew 20:6-7'], { ask: t('五点再去', 'Go at five') }),
-      fact(t('晚上：后来的先领', 'Evening: the last come first'), t('管事的先发给后来的人。做了一小时的人，各得一钱。', 'The manager begins with the last. Those who worked one hour receive a denarius each.'), ['Matthew 20:8-9'], { ask: t('晚上发工钱', 'Evening: pay them') }),
-      fact(t('最先来的', 'The first group'), t('他们做了约十二小时，以为会多得，也是各得一钱。横着看工时，竖着看工钱。', 'After about twelve hours they expect more. They too receive a denarius each. The rows show the hours, the column shows the pay.'), ['Matthew 20:10'], { ask: t('发给先来的', 'Pay the first') }),
+      fact(t('晚上：后来的先领', 'Evening: the last come first'), t('家主叫管事的先发给后来的人。做了一小时的人，各得一钱。', 'The owner tells his manager to begin with the last. Those who worked one hour receive a denarius each.'), ['Matthew 20:8-9'], { ask: t('晚上发工钱', 'Evening: pay them') }),
+      fact(t('最先来的', 'The first group'), t('他们做了约十二小时，以为会多得，也是各得一钱。横着看工时，竖着看工钱。虚线圈：经文没有单独说。', 'After about twelve hours they expect more. They too receive a denarius each. Rows show the hours, the column the pay. Dashed: the text does not say.'), ['Matthew 20:10'], { ask: t('发给先来的', 'Pay the first') }),
       fact(t('他们埋怨', 'They complain'), t('他们整天劳苦受热，就说：“那后来的只做了一小时，你竟叫他们和我们一样吗？”', 'They have worked all day in the heat. “These last have spent one hour, and you have made them equal to us”, they say.'), ['Matthew 20:11-12'], { ask: t('他们怎么说？', 'What do they say?') }),
-      fact(t('家主回答', 'The owner answers'), t('“朋友，我不亏负你，你与我讲定的不是一钱银子吗？”他说，自己的东西可以随自己的意思用。', '“Friend, I am doing you no wrong. Didn’t you agree with me for a denarius?” He may do what he wants with what is his, he says.'), ['Matthew 20:13-15'], { ask: t('家主怎么说？', 'And the owner?') }),
+      fact(t('家主回答', 'The owner answers'), t('“朋友，我不亏负你，你与我讲定的不是一钱银子吗？”他又问：“因为我作好人，你就红了眼吗？”', '“Friend, I am doing you no wrong. Didn’t you agree with me for a denarius?” He also asks, “Is your eye evil, because I am good?”'), ['Matthew 20:13-15'], { ask: t('家主怎么说？', 'And the owner?') }),
     ],
   };
 }
@@ -127,7 +127,9 @@ export function roadHome(): Sheet {
   const pig = (x: number, y: number, k: number) => at(x, y, wash('shade', [[-12, -4], [-10, -11], [0, -13], [9, -11], [15, -7], [10, -3], [0, -3]], true, [0, 0]) + ink([[-12, -4], [-10, -11], [0, -13], [9, -11], [15, -7], [10, -3], [0, -3], [-12, -4]], 1.3) + [-8, -4, 5, 8].map((a) => ink([[a, -5], [a + 0.4, 1.6]], { w: 2.2, taper: 0.1 })).join('') + ink([[5, -11], [8, -15], [10, -10]], 1.2) + ink([[-12, -8], [-16, -10], [-15, -13]], 1), k);
   const walks = () => solid(BODY) + dot(0.8, -20.8, 3) + arm([[2, -14], [5.6, -10], [8.4, -11]]) + ink([[-2, -14], [-5, -10], [-5.6, -6]], { w: 1.9, taper: 0.2 }) + ink([[8.6, 0.6], [8.2, -20]], { w: 1.2, taper: 0.1 });
   // The father is a man with a house. He leans into his run.
-  const runs = () => solid([[-3.6, -7], [-1.6, -15], [1.6, -17.4], [4, -14.6], [3.6, -8], [7.4, -5], [6.4, 0.4], [4.6, 0], [4.6, -3.6], [0.4, -5.4], [-3.4, -2], [-8.6, -1.6], [-8.8, -3.4], [-5, -4.2]]) + dot(3.4, -20.4, 3);
+  const runs = () => solid([[-3.6, -7], [-1.6, -15], [1.6, -17.4], [4, -14.6], [3.6, -8], [7.4, -5], [6.4, 0.4], [4.6, 0], [4.6, -3.6], [0.4, -5.4], [-3.4, -2], [-8.6, -1.6], [-8.8, -3.4], [-5, -4.2]]) + dot(3.4, -20.4, 3) + wash('paper', [[-1.9, -13.4], [-0.6, -15.8], [3.7, -10], [3.6, -7.4]], false, [0, 0]);
+  // The sash tells the father from the son. It lies on the shoulder away from his arm.
+  const father = () => person() + flip(sash());
   const robed = () => solid(BODY) + wash('ochre', [[-3.7, -0.8], [-3.2, -8], [-2.2, -14.4], [0, -16.2], [2.2, -14.4], [3.2, -8], [3.9, -0.8]], true, [0, 0]) + dot(0, -20.8, 3);
   const house = wash('shade', [[270, F], [270, 32], [320, 32], [320, F]], false, [0, 0]) + rect('ochre', 264, 32, 50, F - 32, 1.5) + rect('ochre', 260, 25, 58, 8, 1.4) + door(271, F, 17, 36) + rect('shade', 296, 46, 10, 11, 1.2);
   const hills = ink([[-2, 58], [30, 42], [66, 50], [104, 36], [150, 48], [196, 34], [236, 46], [260, 42]], 1.1);
@@ -140,9 +142,9 @@ export function roadHome(): Sheet {
     s.on([0, 1, 2], at(44, F, seated(), 1.7), false), s.on([2], words(PLANNED, 44, 52), false),
     s.on([4], `<g style="opacity:.3">${at(250, F - 1, flip(runs()), 1.7)}</g>`),
     s.on([3, 4, 5], s.go([[44, F], [44, F], [44, F], [118, F + 1], [198, F - 1], [198, F - 1], [198, F - 1]], 4, at(0, 0, walks(), 1.85))),
-    s.on([4, 5], s.go([[56, 0], [56, 0], [56, 0], [56, 0], [0, 0], [0, 0], [0, 0]], 4, at(217, F - 1, person(), 1.9) + ink([[214, F - 28], [205, F - 29], [194, F - 25]], { w: 3.4, taper: 0.2 }))),
+    s.on([4, 5], s.go([[56, 0], [56, 0], [56, 0], [56, 0], [0, 0], [0, 0], [0, 0]], 4, at(217, F - 1, father(), 1.9) + ink([[214, F - 28], [205, F - 29], [194, F - 25]], { w: 3.4, taper: 0.2 }))),
     s.on([5], words(SAID, 194, 43), false),
-    s.on([6], at(204, F, person() + arm([[2, -14], [7, -13], [10, -15]]), 1.6) + at(236, F, robed(), 1.85) + at(254, F - 1, person(), 1.9) + ink([[251, F - 28], [242, F - 30], [232, F - 26]], { w: 3.4, taper: 0.2 }), false),
+    s.on([6], at(204, F, person() + arm([[2, -14], [7, -13], [10, -15]]), 1.6) + at(236, F, robed(), 1.85) + at(254, F - 1, father(), 1.9) + ink([[251, F - 28], [242, F - 30], [232, F - 26]], { w: 3.4, taper: 0.2 }), false),
   ].join('');
   const place = (n: number, y: number, zh: string, en: string, facts: number[]): Label => ({ x: road[n][0], y, text: t(zh, en), side: 'b', knot: true, facts });
   return {
@@ -151,10 +153,10 @@ export function roadHome(): Sheet {
     walk: t('带着儿子往前走', 'Move the son along'),
     title: t('回家的路', 'The road home'),
     lead: t('小儿子在远方。每到一站，看看他在哪里，父亲在哪里。', 'The younger son is far away. At each stop, see where he is and where his father is.'),
-    note: t('这是耶稣讲的比喻。图里的父亲是故事里的一个人，有房子，也有仆人。路有多长，两人在哪里相遇，经文没有说，图里的距离是猜的。红线是儿子走的路，红色针脚是父亲跑的路，淡色的人影是跑来的父亲。话框里一道线是一句话，虚线是经文没有记的那一句。', 'This is a parable that Jesus told. The father in the drawing is a man in the story, with a house and servants. The text does not say how long the road was or where the two met; the distances are a guess. The red line is the way the son walked, the red stitches are the way the father ran, and the pale figure is the father as he runs. In the speech box each line is one sentence, and the dashed line is the one that the text does not report.'),
+    note: t('这是耶稣讲的比喻。图里的父亲是故事里的一个人，有房子，也有仆人；他身上的带子是为了容易认出他。路有多长，两人在哪里相遇，经文没有说，图里的距离是猜的。红线是儿子走的路，红色针脚是父亲跑的路，淡色的人影是跑来的父亲。话框里一道线是一句话，虚线是经文没有记的那一句。', 'This is a parable that Jesus told. The father in the drawing is a man in the story, with a house and servants; he has a sash only so that you can find him. The text does not say how long the road was or where the two met; the distances are a guess. The red line is the way the son walked, the red stitches are the way the father ran, and the pale figure is the father as he runs. In the speech box each line is one sentence, and the dashed line is the one that the text does not report.'),
     facts: [
       fact(t('在远方放猪', 'Feeding pigs'), t('他花光了一切，替人放猪，饿着肚子。父亲在做什么，经文没有说。', 'He has spent everything. He feeds pigs and is hungry. The text does not say what his father is doing.'), ['Luke 15:13-16']),
-      fact(t('想好三句话', 'Three sentences'), t('他想对父亲说，自己得罪了天和父亲，不配称为儿子，求父亲把他当作雇工。', 'He plans to tell his father that he has sinned and is not worthy to be called his son, and to ask for the place of a hired servant.'), ['Luke 15:17-19']),
+      fact(t('想好三句话', 'Three sentences'), t('他想对父亲说，自己得罪了天和父亲，不配称为儿子，求父亲把他当作雇工。', 'He plans to tell his father that he has sinned against heaven and against him, and is not worthy to be called his son. He will ask to be a hired servant.'), ['Luke 15:17-19']),
       fact(t('起来上路', 'He sets out'), t('他往父亲那里去。父亲在哪里，经文到这里还没有说。', 'He is on his way to his father. The text has not yet said where his father is.'), ['Luke 15:20']),
       fact(t('父亲跑来', 'The father runs'), t('儿子还没有开口。父亲看见他，动了慈心，跑去抱着他。', 'The son has not said a word. The father sees him, is moved with compassion, runs and embraces him.'), ['Luke 15:20']),
       fact(t('儿子开口', 'The son speaks'), t('他说了前两句。经文没有记第三句，就是作雇工的那一句。', 'He says the first two sentences. The text does not report the third, about the hired servant.'), ['Luke 15:21']),
@@ -207,23 +209,25 @@ export function tower(): Sheet {
     s.on([OUT, LAUGH], at(100, G, person() + ink([[-2.4, -14], [-6.6, -9], [-7.4, -4]], 1.8) + ink([[2.4, -14], [6.6, -9], [7.4, -4]], 1.8), 1.9) + at(54, G, bag(false), 1.2)),
     s.on([LAUGH], at(262, G, points(), 1.85) + at(285, G + 1, points(), 1.7) + at(306, G, person(), 1.85)),
   ].join('');
-  const num = (y: number, n: number, zh: string, en: string, cls: string): Label => ({ x: 268, y, text: t(`${zh} ${n} 层`, `${en} ${n}`), side: 'c', kind: 'note', cls });
-  const labels = [num(26, COURSES, '要砌', 'plan:', s.mark([0, COUNT, BASE, OUT, LAUGH])), num(top - 19, MONEY, '钱够', 'money for', s.mark([COUNT, OUT, LAUGH])), num(22, COURSES, '钱够', 'money for', s.mark([ENOUGH], false))];
+  const num = (y: number, n: number, zh: string, en: string, cls: string): Label => ({ x: 268, y, text: t(`${zh} ${n} 层`, `${en} ${n} layers`), side: 'c', kind: 'note', cls });
+  const labels = [num(26, COURSES, '要砌', 'plan:', s.mark([0, COUNT, BASE, OUT, LAUGH])), num(top - 19, MONEY, '钱够', 'for', s.mark([COUNT, OUT, LAUGH])), num(22, COURSES, '钱够', 'for', s.mark([ENOUGH], false))];
   const again0 = { text: t('从头再来', 'Start again'), to: 0 };
   return {
-    id, kind: 'sheet', w: 320, h: 170, whole: true, asks: true, art: s.css() + art,
+    id, kind: 'sheet', w: 320, h: 170, whole: true, asks: true,
+    // On the smallest phones, in two languages, the drawing gets so small that the two words would stand on each other.
+    art: s.css(`@media (max-height:639px){${[COUNT, LAUGH].map((k) => `html[data-lang-mode="both"] [data-figure="${id}"].is-live[data-now="${k}"] .${labels[0].cls}`).join(',')}{opacity:0}[data-figure="${id}"].is-live:is([data-now="${COUNT}"],[data-now="${LAUGH}"]) .fig-label{margin-left:14px}html[data-lang-mode="both"] [data-figure="${id}"].is-live .fig-open>.fig-do{margin-top:0}}`) + art,
     labels,
     walk: t('先做哪一样？', 'What comes first?'),
     title: t('盖一座楼', 'Building a tower'),
-    lead: t(`有人想盖一座 ${COURSES} 层的楼。钱在袋子里，他还没有数。`, `Someone wants to build a tower of ${COURSES} layers. The money in the bag is not counted yet.`),
+    lead: t(`有人想盖一座 ${COURSES} 层的楼（数字是我们定的）。钱在袋子里，他还没有数。`, `Someone wants to build a tower of ${COURSES} layers (the numbers are ours). The money in the bag is not counted yet.`),
     go: [{ text: t('先数钱', 'Count first'), to: COUNT }, { text: t('马上动工', 'Build at once'), to: BASE }],
-    note: t(`比喻里没有数字。${COURSES} 层的楼、够砌 ${MONEY} 层的钱，都是我们定的。楼的样子也是猜的。`, `The parable gives no numbers. The ${COURSES} layers, and the money for ${MONEY} of them, are ours. The look of the tower is a guess too.`),
+    note: t(`比喻里没有数字。${COURSES} 层的楼、够砌 ${MONEY} 层的钱，都是我们定的。这些数字和你够不够好没有关系。楼的样子也是猜的。`, `The parable gives no numbers. The ${COURSES} layers, and the money for ${MONEY} of them, are ours. The numbers say nothing about whether you are good enough. The look of the tower is a guess too.`),
     facts: [
-      fact(t('先数钱：不够', 'Counted: not enough'), t(`钱只够砌 ${MONEY} 层。他还没有动工，就已经知道了。接下来他怎么做，比喻没有说。`, `There is money for only ${MONEY} layers. He knows it before he begins. The parable does not say what he does next.`), ['Luke 14:28'], { mark: '1', go: [{ text: t(`够 ${COURSES} 层呢？`, `What if ${COURSES}?`), to: ENOUGH }, { text: t('马上动工', 'Build at once'), to: BASE }] }),
-      fact(t('先数钱：够了', 'Counted: enough'), t('他数过以后动工，楼盖成了。', 'He counts, then he builds, and the tower is finished.'), ['Luke 14:28'], { mark: '2', go: [again0] }),
-      fact(t('安地基', 'The foundation'), t('地基安好了。钱够砌几层，他还不知道。', 'The foundation is laid. He does not know yet how far the money will go.'), ['Luke 14:29'], { mark: '3', go: [{ text: t('接着往上砌', 'Build on'), to: OUT }] }),
-      fact(t('钱用完了', 'The money runs out'), t(`砌到第 ${MONEY} 层，袋子空了，还差 ${COURSES - MONEY} 层。他现在才知道。`, `At layer ${MONEY} the bag is empty, and ${COURSES - MONEY} layers are missing. Only now does he know it.`), ['Luke 14:29'], { mark: '4', go: [{ text: t('有人路过', 'People come by'), to: LAUGH }] }),
-      fact(t('有人笑话他', 'People mock him'), t('看见的人说：“这个人开了工，却不能完工。”', 'Those who see it say, “This man began to build, and wasn’t able to finish.”'), ['Luke 14:29-30'], { mark: '5', go: [{ text: t('先数钱', 'Count first'), to: COUNT }, again0] }),
+      fact(t('先数钱：不够', 'Counted: not enough'), t(`钱只够砌 ${MONEY} 层。他还没有动工，就已经知道了。接下来他怎么做，比喻没有说。`, `There is money for only ${MONEY} layers. He knows it before he begins. The parable does not say what he does next.`), ['Luke 14:28'], { mark: 'A1', go: [{ text: t(`够 ${COURSES} 层呢？`, `What if ${COURSES}?`), to: ENOUGH }, { text: t('马上动工', 'Build at once'), to: BASE }] }),
+      fact(t('先数钱：够了', 'Counted: enough'), t('比喻没有讲这一种。如果他数过，钱也够，楼就能盖成。', 'The parable does not tell this case. If he counts and has enough, the tower can be finished.'), ['Luke 14:28'], { mark: 'A2', go: [again0] }),
+      fact(t('安地基', 'The foundation'), t('地基安好了。钱够砌几层，他还不知道。', 'The foundation is laid. He does not know yet how far the money will go.'), ['Luke 14:29'], { mark: 'B1', go: [{ text: t('接着往上砌', 'Build on'), to: OUT }] }),
+      fact(t('钱用完了', 'The money runs out'), t(`砌到第 ${MONEY} 层，袋子空了，还差 ${COURSES - MONEY} 层。他现在才知道。`, `At layer ${MONEY} the bag is empty, and ${COURSES - MONEY} layers are missing. Only now does he know it.`), ['Luke 14:29'], { mark: 'B2', go: [{ text: t('有人路过', 'People come by'), to: LAUGH }] }),
+      fact(t('有人笑话他', 'People mock him'), t('看见的人说：“这个人开了工，却不能完工。”', 'Those who see it say, “This man began to build, and wasn’t able to finish.”'), ['Luke 14:29-30'], { mark: 'B3', go: [{ text: t('先数钱', 'Count first'), to: COUNT }, again0] }),
     ],
   };
 }

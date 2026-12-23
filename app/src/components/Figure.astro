@@ -47,8 +47,9 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
         </p>
         <ol class="fig-facts" role="list">
           {fig.facts.map((f, i) => (
-            <li class="fig-panel" id={`fig-${id}-${i + 1}`} value={i + 1}>
-              <span class="fig-num" aria-hidden="true">{f.mark || i + 1}{!f.mark && <small>/{fig.facts.length}</small>}</span>
+            <li class="fig-panel" id={`fig-${id}-${i + 1}`} value={fig.go ? undefined : i + 1}>
+              {/* Where the ways part, the mark (A1, B1) says on which of them this is. */}
+              <span class="fig-num" aria-hidden={fig.go ? undefined : 'true'}>{f.mark || i + 1}{!f.mark && <small>/{fig.facts.length}</small>}</span>
               <strong><Bi text={f.name} /></strong>
               <span class="fig-text"><Bi text={f.text} /></span>
               <span class="fig-refs">{f.refs.map((r) => <a href={href(r)}><Bi text={{ zh: refZh(r), en: r.replace('-', '–') }} /></a>)}</span>
