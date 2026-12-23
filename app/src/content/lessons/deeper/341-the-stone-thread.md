@@ -74,8 +74,8 @@ Nebuchadnezzar dreamed of a great statue until “a stone was cut out without ha
 
 ## 这磐石 | This rock
 
-彼得认耶稣是基督以后，耶稣说：“你是彼得，我要把我的教会建造在这磐石上”（太 16:18）。“彼得”这个名字的意思是石头。基督徒对“这磐石”有几种理解：天主教会认为指彼得本人，并教导罗马主教是彼得的继承人；有人认为指彼得，作为使徒中的代表；有人认为指彼得所认信的“你是基督”；也有人认为指基督自己。““你们说我是谁？”彼得的认信和背起十字架”一课讲了这段经文。<br>
-After Peter confessed Jesus as the Christ, Jesus said, “you are Peter, and on this rock I will build my assembly” (Matthew 16:18). The name Peter means “stone.” Christians understand “this rock” in several ways: the Roman Catholic Church takes it to mean Peter himself and teaches that the bishop of Rome is Peter's successor; some take it to mean Peter as a representative of the apostles; some, Peter's confession that Jesus is the Christ; and others, Christ himself. The lesson on Peter's confession reads this passage.
+彼得认耶稣是基督以后，耶稣说：“你是彼得，我要把我的教会建造在这磐石上”（太 16:18）。“彼得”这个名字的意思是石头。基督徒对“这磐石”有几种理解：天主教会认为指彼得本人，并教导罗马主教是彼得的继承人；有人认为指彼得，作为使徒中的代表；有人认为指彼得所认信的“你是基督”；也有人认为指基督自己。“‘你们说我是谁？’彼得的回答和背起十字架”一课讲彼得的回答，也提到这句话。<br>
+After Peter confessed Jesus as the Christ, Jesus said, “you are Peter, and on this rock I will build my assembly” (Matthew 16:18). The name Peter means “stone.” Christians understand “this rock” in several ways: the Roman Catholic Church takes it to mean Peter himself and teaches that the bishop of Rome is Peter's successor; some take it to mean Peter as a representative of the apostles; some, Peter's confession that Jesus is the Christ; and others, Christ himself. The lesson on Peter's answer tells the story and mentions these words.
 
 ## 活石 | Living stones
 
