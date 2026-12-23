@@ -3,35 +3,48 @@ title:
   zh: "孔子和耶稣：儒家传统和福音有什么相通、有什么不同？"
   en: "Confucius and Jesus: where do the Confucian tradition and the gospel meet, and where do they differ?"
 summary:
-  zh: "己所不欲勿施于人，耶稣也说你们愿意人怎样待你们，也要怎样待人；儒家重孝道，圣经也说孝敬父母。两者的相似之处和不同之处。"
-  en: "Confucius taught not to do to others what you would not want; Jesus taught to do to others as you would have them do. Both value honouring parents. Similarities and differences."
+  zh: "这一课把《论语》和福音书里的几句话放在一起读，看孔子和耶稣怎样讲待人、孝敬父母、对待仇敌、修身和死亡。"
+  en: "This lesson reads some sayings from the Analects and the Gospels side by side: on how to treat others, on parents, on enemies, on becoming a better person, and on death."
 unit: hard-questions
 order: 17
-minutes: 8
+minutes: 6
 status: published
 review: checked
 art: compass-rose
+steps: true
 sources:
   - label: { zh: "《论语》理雅各英译（古腾堡计划）", en: "The Analects of Confucius, translated by James Legge (Project Gutenberg)" }
     url: "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html"
     kind: primary
-    supports: { zh: "第 15 篇第 23 章的“恕”，第 11 篇第 11 章论事鬼神和死", en: "Book XV, chapter XXIII on reciprocity; Book XI, chapter XI on serving the spirits and on death" }
+    supports: { zh: "本课所引各章的英译", en: "The English of the sayings quoted in this lesson" }
   - label: { zh: "《论语·卫灵公》原文（维基文库）", en: "Analects, Wei Ling Gong, Chinese text (Wikisource)" }
     url: "https://zh.wikisource.org/wiki/論語/衛靈公第十五"
     kind: primary
-    supports: { zh: "子贡问一言可以终身行之，孔子答“其恕乎”", en: "Zigong asks for one word to practice for life and Confucius answers with reciprocity" }
+    supports: { zh: "子贡问一言可以终身行之，孔子答“其恕乎”", en: "Zigong asks for one word to practice for life, and Confucius answers with reciprocity" }
+  - label: { zh: "《论语·雍也》原文（维基文库）", en: "Analects, Yong Ye, Chinese text (Wikisource)" }
+    url: "https://zh.wikisource.org/wiki/論語/雍也第六"
+    kind: primary
+    supports: { zh: "“己欲立而立人，己欲达而达人”", en: "Wishing to be established oneself, one establishes others" }
+  - label: { zh: "《论语·学而》原文（维基文库）", en: "Analects, Xue Er, Chinese text (Wikisource)" }
+    url: "https://zh.wikisource.org/wiki/論語/學而第一"
+    kind: primary
+    supports: { zh: "有子说孝弟是仁的根本", en: "Youzi on filial piety as the root of benevolence" }
+  - label: { zh: "《论语·颜渊》原文（维基文库）", en: "Analects, Yan Yuan, Chinese text (Wikisource)" }
+    url: "https://zh.wikisource.org/wiki/論語/顏淵第十二"
+    kind: primary
+    supports: { zh: "“为仁由己”；樊迟问仁，孔子答“爱人”", en: "Virtue comes from oneself; Fan Chi asks about benevolence, and Confucius answers, to love others" }
+  - label: { zh: "《论语·宪问》原文（维基文库）", en: "Analects, Xian Wen, Chinese text (Wikisource)" }
+    url: "https://zh.wikisource.org/wiki/論語/憲問第十四"
+    kind: primary
+    supports: { zh: "“以直报怨，以德报德”", en: "Recompense injury with justice, and kindness with kindness" }
+  - label: { zh: "《论语·述而》原文（维基文库）", en: "Analects, Shu Er, Chinese text (Wikisource)" }
+    url: "https://zh.wikisource.org/wiki/論語/述而第七"
+    kind: primary
+    supports: { zh: "“若圣与仁，则吾岂敢”", en: "The sage and the man of perfect virtue: how dare I rank myself with them?" }
   - label: { zh: "《论语·先进》原文（维基文库）", en: "Analects, Xian Jin, Chinese text (Wikisource)" }
     url: "https://zh.wikisource.org/wiki/論語/先進第十一"
     kind: primary
-    supports: { zh: "季路问事鬼神和死，孔子答“未知生，焉知死”", en: "Ji Lu asks about the spirits and about death; Confucius answers, not yet knowing life, how can one know death" }
-  - label: { zh: "孔子（网络哲学百科，英文）", en: "Confucius (Internet Encyclopedia of Philosophy)" }
-    url: "https://iep.utm.edu/confucius/"
-    kind: reference
-    supports: { zh: "人生来相近，君子和小人的分别在于后天的学习和修养", en: "People are alike at birth; what sets the junzi apart is developed through learning and self-cultivation" }
-  - label: { zh: "中国基督教神学（圣安德鲁斯神学百科，Chow、Wong，英文）", en: "Chinese Christian Theology (St Andrews Encyclopaedia of Theology, Chow and Wong)" }
-    url: "https://www.saet.ac.uk/Christianity/ChineseChristianTheology"
-    kind: reference
-    supports: { zh: "杨廷筠论事奉神和事奉父母；陆征祥论儒家教导和成圣的呼召；梁发论道德和基督的救赎", en: "Yang Tingyun on serving God and parents; Lou Tseng-tsiang on Confucian teaching and the call to holiness; Liang Fa on morality and Christ's atonement" }
+    supports: { zh: "季路问死，孔子答“未知生，焉知死”", en: "Ji Lu asks about death; Confucius answers that one who does not know life cannot know death" }
 scripture:
   - ref: 马太福音 7:12
     refEn: Matthew 7:12
@@ -44,53 +57,76 @@ scripture:
       zh: "耶稣对她说：“复活在我，生命也在我。信我的人虽然死了，也必复活；凡活着信我的人必永远不死。你信这话吗？”"
       en: "Jesus said to her, “I am the resurrection and the life. He who believes in me will still live, even if he dies. Whoever lives and believes in me will never die. Do you believe this?”"
 reflect:
-  - { zh: "你从儒家传统里学到的哪些价值，在圣经里也能找到？", en: "Which values you learned from the Confucian tradition can you also find in the Bible?" }
-  - { zh: "如果做好人要靠自己修养，你觉得自己能做到多少？这和圣经说的恩典有什么不同？", en: "If being good depended on your own self-cultivation, how far do you think you could get? How does this differ from the grace the Bible speaks of?" }
+  - { zh: "孔子说的哪一句话，对你影响最大？", en: "Which saying of Confucius has shaped you most?" }
+  - { zh: "两个人的话放在一起读，你看到了什么？", en: "When you read the two side by side, what do you notice?" }
 check:
-  - q: { zh: "孔子说“己所不欲，勿施于人”，耶稣说的意思相近的话是什么？", en: "Confucius said, “What you do not want done to yourself, do not do to others.” What similar saying did Jesus give?" }
+  - type: match
+    q: { zh: "《论语》和《马太福音》里的这几句话，讲的是什么？请配对。", en: "What are these sayings from the Analects and Matthew about? Match them." }
+    section: 3
+    pairs:
+      - left: { zh: "己欲立而立人", en: "“wishing to be established himself, seeks also to establish others”" }
+        right: { zh: "也帮别人站得稳", en: "Helping others to stand firm too" }
+      - left: { zh: "孝弟是仁的根本", en: "Filial piety is the root of benevolence" }
+        right: { zh: "爱从家里学起", en: "Love is first learned at home" }
+      - left: { zh: "以直报怨", en: "“Recompense injury with justice”" }
+        right: { zh: "公正地对待害过你的人", en: "Being just to one who wronged you" }
+      - left: { zh: "要爱你们的仇敌", en: "“love your enemies”" }
+        right: { zh: "愿恨你的人也得好处", en: "Wishing good to those who hate you" }
+    explain: { zh: "前三句在《论语》的《雍也》《学而》《宪问》三篇，最后一句在太 5:44。这里孔子和耶稣都没有叫人以怨报怨，但是怎样对待害过自己的人，两人说得不一样。", en: "The first three are in books VI, I and XIV of the Analects, and the last is in Matthew 5:44. Neither Confucius nor Jesus tells people here to repay injury with injury, but they differ on how to treat someone who has wronged you." }
+  - q: { zh: "孔子说：“若圣与仁，则吾岂敢？”（《论语·述而》）。他在说自己什么？", en: "Confucius says, “The sage and the man of perfect virtue; how dare I rank myself with them?” (Analects, book VII). What is he saying about himself?" }
+    section: 4
     options:
-      - { zh: "各人先顾好自己和家里，再去管别人", en: "Look after yourself and your household first" }
-      - { zh: "你们愿意人怎样待你们，也要怎样待人", en: "Do to others as you would have them do to you" }
-      - { zh: "以眼还眼，以牙还牙，一步也不必多让", en: "An eye for an eye, and not a step more" }
-    answer: 1
-    explain: { zh: "耶稣说，无论何事，你们愿意人怎样待你们，你们也要怎样待人（太 7:12；路 6:31）。孔子说“己所不欲，勿施于人”（《论语·卫灵公》）。一个从不要做什么说起，一个从主动去做说起。", en: "Jesus said, whatever you want others to do to you, do also to them (Matthew 7:12; Luke 6:31). Confucius said, what you do not want done to yourself, do not do to others (Analects 15). One is phrased as restraint, the other as action." }
-  - q: { zh: "关于死亡，耶稣说了什么？", en: "What did Jesus say about death?" }
+      - { zh: "他不想花力气去学做圣人", en: "He does not care to learn to be a sage" }
+      - { zh: "他不相信世上有过圣人", en: "He does not believe there were any sages" }
+      - { zh: "他不敢说自己已经是圣人", en: "He dares not say that he is a sage" }
+    answer: 2
+    explain: { zh: "他接着说，自己只是学而不厌，教人也不疲倦。他一直在学，却不说自己已经做到。", en: "He goes on to say that he only strives without growing weary, and teaches others without tiring. He keeps learning, and does not claim to have arrived." }
+  - q: { zh: "季路问死，孔子说：“未知生，焉知死？”（《论语·先进》）。从这句话可以知道什么？", en: "Ji Lu asks about death, and Confucius says, “While you do not know life, how can you know about death?” (Analects, book XI). What can we learn from this?" }
+    section: 5
     options:
-      - { zh: "复活在我，生命也在我", en: "I am the resurrection and the life" }
-      - { zh: "死后的事不必多问", en: "Do not ask about death" }
-      - { zh: "人死了就像灯灭了一样", en: "Death is like a lamp going out" }
+      - { zh: "他叫季路先学怎样活", en: "He wants Ji Lu to learn about life first" }
+      - { zh: "他认为死后什么都没有", en: "He thinks that nothing comes after death" }
+      - { zh: "他认为人死了都会复活", en: "He thinks that all the dead will rise" }
     answer: 0
-    explain: { zh: "耶稣对马大说：复活在我，生命也在我；信我的人虽然死了，也必复活（约 11:25）。孔子则说“未知生，焉知死”（《论语·先进》），较少谈死后的事。", en: "Jesus told Martha, I am the resurrection and the life; whoever believes in me, though he die, will live (John 11:25). Confucius said, not yet knowing life, how can one know death? (Analects 11), speaking little of the afterlife." }
-  - q: { zh: "以弗所书 6:2-3 说孝敬父母是一条怎样的诫命？", en: "According to Ephesians 6:2-3, what kind of commandment is honoring one's parents?" }
-    options:
-      - { zh: "第一条带应许的诫命", en: "The first commandment with a promise" }
-      - { zh: "只给小孩子的诫命", en: "A command only for small children" }
-      - { zh: "新约废掉了的诫命", en: "A command the New Testament abolished" }
-    answer: 0
-    explain: { zh: "这一课说，圣经也看重孝道：“要孝敬父母，使你得福，在世长寿”，这是第一条带应许的诫命（弗 6:2-3）。耶稣也责备过用宗教理由逃避奉养父母的人。", en: "The lesson says the Bible values honoring parents too: honor your father and mother, that it may go well with you, the first commandment with a promise (Ephesians 6:2-3). Jesus also rebuked people who used religious reasons to avoid supporting their parents." }
+    explain: { zh: "孔子在这里没有说死后有什么，也没有说死后什么都没有。他把季路的问题带回到怎样活。", en: "Confucius does not say here what comes after death, nor that nothing comes after it. He turns Ji Lu's question back to life." }
 ---
 
-## 己所不欲，勿施于人 | What you do not want done to yourself
+## 一个“恕”字 | One word
 
-《论语·卫灵公》记载，子贡问有没有一个字可以终身奉行，孔子回答：“其恕乎！己所不欲，勿施于人。”耶稣说：“所以，无论何事，你们愿意人怎样待你们，你们也要怎样待人，因为这就是律法和先知的道理。”（太 7:12）。许多人注意到，孔子的话是从反面说“不要做什么”，耶稣的话是从正面说“要去做什么”。两句话都提醒人设身处地为别人着想。基督徒相信，人心里有这样的道德感，是因为神造人时把是非之心放在人心里。“良心：心里的是非之心，可以信靠到什么程度？”一课谈了这一点。<br>
-The Analects record that when Zigong asked whether there was one word to practice for life, Confucius answered, “Is not RECIPROCITY such a word? What you do not want done to yourself, do not do to others” (in James Legge's translation). Jesus said, “Therefore whatever you desire for men to do to you, you shall also do to them; for this is the law and the prophets” (Matthew 7:12). Many have noticed that Confucius states the principle negatively, what not to do, while Jesus states it positively, what to do. Both sayings call people to put themselves in another's place. Christians believe people have this moral sense because God placed a sense of right and wrong in human hearts at creation. The lesson on conscience discusses this.
+子贡问孔子，有没有一句话可以终身照着做。孔子说：“其恕乎！己所不欲，勿施于人”（《论语·卫灵公》）。耶稣说：“你们愿意人怎样待你们，你们也要怎样待人”（太 7:12）。<br>
+Zigong asked Confucius whether one word could guide a whole life. Confucius answered, “Is not RECIPROCITY such a word? What you do not want done to yourself, do not do to others” (Analects, book XV). Jesus said, “whatever you desire for men to do to you, you shall also do to them” (Matthew 7:12).
 
-## 孝敬父母 | Honoring parents
+常有人说，孔子只讲不要做什么，耶稣才讲要做什么。这样说对孔子不公平。他也说过：“己欲立而立人，己欲达而达人”（《雍也》）。自己想站稳、想通达，也要帮别人做到。<br>
+People often say that Confucius taught only what to avoid, and Jesus what to do. That is unfair to Confucius. He also said that the good man, “wishing to be established himself, seeks also to establish others” (book VI). What he wants for himself, he helps others to reach.
 
-儒家传统非常重视孝道。圣经也说：“要孝敬父母，使你得福，在世长寿。”这是第一条带应许的诫命（弗 6:2-3）。耶稣责备过那些用宗教理由逃避奉养父母的人（可 7:10-13）。明代的信徒杨廷筠认为，事奉神的人也必须事奉父母。不同的是，圣经把孝敬父母放在敬爱神之下：神是最先要敬爱的。“孝敬父母：成年以后怎样尊敬和照顾父母”一课谈了这件事。<br>
-The Confucian tradition places great weight on filial piety. The Bible also says, “Honor your father and mother,” which is “the first commandment with a promise”: “that it may be well with you, and you may live long on the earth” (Ephesians 6:2-3). Jesus rebuked those who used religious reasons to avoid supporting their parents (Mark 7:10-13). Yang Tingyun, a Chinese believer of the Ming dynasty, held that serving God requires serving one's parents. The difference is that the Bible places honoring parents beneath loving God: God is to be loved first. The lesson on honoring parents as adults discusses this.
+## 父母在什么位置 | The place of parents
 
-## 未知生，焉知死？ | While you do not know life, how can you know death?
+孔子说，仁就是“爱人”（《颜渊》）。他的学生有子说，孝顺父母、敬重兄长，是仁的根本（《学而》）。圣经也叫人孝敬父母（弗 6:2）。有人拿奉献给神当理由，不奉养父母，耶稣责备他们（可 7:9-13）。<br>
+Confucius said that benevolence is “to love all men” (book XII). His student Youzi called filial piety and respect for elder brothers the root of benevolence (book I). The Bible also tells people to honor father and mother (Ephesians 6:2). Jesus rebuked those who gave an offering to God as a reason for not supporting their parents (Mark 7:9-13).
 
-《论语·先进》记载：季路问怎样事奉鬼神，孔子说：“未能事人，焉能事鬼？”季路又问死是怎么回事，孔子说：“未知生，焉知死？”在这段对话里，孔子没有多谈死后的事。耶稣却直接谈到死亡：“复活在我，生命也在我。信我的人虽然死了，也必复活”（约 11:25）。保罗说：“但基督已经从死里复活，成为睡了之人初熟的果子。”（林前 15:20）。福音的中心是一位死而复活的人。“耶稣真的复活了吗？历史学家怎样看证据”一课谈了复活的证据。<br>
-The Analects record that when Ji Lu asked about serving the spirits of the dead, Confucius said, “While you are not able to serve men, how can you serve their spirits?” When Ji Lu asked about death, he said, “While you do not know life, how can you know about death?” (Legge's translation). In this exchange Confucius does not say much about what follows death. Jesus, however, spoke directly about death: “I am the resurrection and the life. He who believes in me will still live, even if he dies” (John 11:25). Paul says, “But now Christ has been raised from the dead. He became the first fruits of those who are asleep” (1 Corinthians 15:20). At the center of the gospel is a man who died and rose again. The lesson on whether Jesus rose from the dead discusses the evidence.
+可是耶稣又说，爱父母过于爱他的，不配作他的门徒（太 10:37）。看重孝道的人会觉得这话很难接受，有些基督徒也觉得难。<br>
+Yet Jesus also said that whoever loves father or mother more than him is not worthy of him (Matthew 10:37). To people who prize filial piety this is hard to accept, and some Christians find it hard too.
 
-## 修身和恩典 | Self-cultivation and grace
+## 有人害过你 | When someone has wronged you
 
-儒家传统重视修身，相信人可以通过学习和努力成为君子。圣经也看重学习和品格，可是它对人的状况说得更沉重：“世人都犯了罪，亏缺了神的荣耀”；人得救靠的是“神的恩典，因基督耶稣的救赎，就白白地称义”（罗 3:23-24）。基督徒的成长也需要努力，但这努力是在领受恩典以后，靠着圣灵进行的。“恩典：为什么得救不能靠自己挣？”一课谈了这一点。<br>
-The Confucian tradition stresses self-cultivation, holding that a person can become a junzi, a person of noble character, through learning and effort. The Bible also values learning and character, but it speaks more soberly about the human condition: “all have sinned, and fall short of the glory of God”; people are “justified freely by his grace through the redemption that is in Christ Jesus” (Romans 3:23-24). Christian growth also takes effort, but that effort comes after receiving grace and is made in reliance on the Holy Spirit. The lesson on grace discusses this.
+有人问，用恩德回报怨恨，怎么样？孔子说，那么用什么回报恩德呢？应当“以直报怨，以德报德”（《宪问》）。“直”是公正。<br>
+Someone asked whether injury should be repaid with kindness. With what, then, will you repay kindness? said Confucius. “Recompense injury with justice, and recompense kindness with kindness” (book XIV).
 
-## 中国信徒的不同看法 | Different views among Chinese believers
+耶稣说，要爱仇敌，为逼迫你的人祷告（太 5:44）。这句话没有叫人留在危险里。如果有人正在伤害你，可以悄悄地请救助机构帮你想办法；情况紧急，就报警。<br>
+Jesus said to love your enemies and to pray for those who persecute you (Matthew 5:44). This does not tell anyone to stay in danger. If someone is hurting you, an aid organization can quietly help you make a plan. In an emergency, call the police.
 
-中国基督徒对儒家传统有不同的看法。有人看重两者相通的地方，例如做过外交官、后来成为修士的陆征祥认为，儒家的教导预先呼应了基督徒成圣的呼召。也有人看重两者不同的地方，例如 19 世纪写《劝世良言》的梁发说，人靠自己的努力达不到道德上的正直，要靠基督的救赎和圣灵的工作。保罗在雅典说，神造万族，“要叫他们寻求神，或者可以揣摩而得，其实他离我们各人不远”（徒 17:27）。我们可以尊重自己的文化传统，同时让耶稣基督成为信仰的中心。“基督教是西方的宗教吗？”一课谈了相关的问题，“基督教为什么有那么多宗派？”一课接着回答别的问题。<br>
-Chinese Christians hold different views of the Confucian tradition. Some stress what the two share: Lou Tseng-tsiang, a diplomat who later became a monk, held that Confucian teaching anticipated the Christian call to holiness. Others stress the difference: Liang Fa, who wrote Good News to Admonish the Ages in the 19th century, said that people cannot become morally upright by their own effort and need Christ's atonement and the work of the Holy Spirit. In Athens Paul said that God made every nation “that they should seek the Lord, if perhaps they might reach out for him and find him, though he is not far from each one of us” (Acts 17:27). We can respect our own cultural heritage while letting Jesus Christ be the center of our faith. The lesson on whether Christianity is a Western religion discusses a related question, and the lesson on why there are so many denominations answers another question.
+## 人怎样变好 | How a person becomes good
+
+孔子说：“为仁由己”（《颜渊》）。仁要靠自己去做，别人不能代替。儒家的人一生学习，一生修养自己。孔子谈到自己，也说：“若圣与仁，则吾岂敢？”（《述而》）。<br>
+Confucius taught that the practice of perfect virtue is “from a man himself” (book XII). Nobody can do it for another. Confucians go on learning and shaping their character all their lives. Of himself Confucius said, “The sage and the man of perfect virtue; how dare I rank myself with them?” (book VII).
+
+保罗说，世人都犯了罪，人因着耶稣在神面前被算为义，是神白白的恩典（罗 3:23-24）。基督徒也要努力学好，但他们相信，是神先接纳了人。有人会问，这样人还肯努力吗？保罗自己也提过这样的问题（罗 6:1）。<br>
+Paul said that all have sinned, and that people are counted righteous before God through Jesus, as a free gift of God's grace (Romans 3:23-24). Christians also work at doing good, but they believe that God accepted them first. Someone may ask whether people will then still make an effort. Paul himself raised a question like this (Romans 6:1).
+
+## 问到死亡 | Asked about death
+
+季路问死是怎么回事。孔子说：“未知生，焉知死？”（《先进》）。<br>
+Ji Lu asked about death. Confucius said, “While you do not know life, how can you know about death?” (book XI).
+
+马大的兄弟死了，耶稣对她说：“复活在我，生命也在我”（约 11:25）。在《论语》里，孔子没有这样讲过自己。基督徒信耶稣，是因为相信他这话是真的。你可以把两本书都读一读，自己判断。<br>
+Martha's brother had died, and Jesus said to her, “I am the resurrection and the life” (John 11:25). In the Analects Confucius does not speak of himself like this. Christians believe in Jesus because they hold that these words are true. You can read both books and judge for yourself.

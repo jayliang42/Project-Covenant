@@ -3,106 +3,121 @@ title:
   zh: "基督教为什么有那么多宗派？"
   en: "Why are there so many Christian denominations?"
 summary:
-  zh: "如果大家信同一位神，为什么分成这么多宗派？宗派是怎样形成的，各宗派共同相信什么，以及慕道朋友可以怎样看这件事。"
-  en: "If all believe in one God, why so many denominations? How they formed, what they hold in common, and how a seeker might think about it."
+  zh: "基督徒说信同一位神，却分成许多教会。这一课看几次大的分裂是怎样来的，各教会有什么相同和不同，也看分裂带来的问题。"
+  en: "Christians say that they believe in one God, and yet they are divided into many churches. This lesson looks at how some great divisions came about, at what the churches share and where they differ, and at the problem that division makes."
 unit: hard-questions
 order: 18
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: branching-tree
+steps: true
 scripture:
-  - ref: 约翰福音 17:20-21
-    refEn: John 17:20-21
+  - ref: 哥林多前书 1:12
+    refEn: 1 Corinthians 1:12
     text:
-      zh: "我不但为这些人祈求，也为那些因他们的话信我的人祈求，使他们都合而为一。正如你父在我里面，我在你里面，使他们也在我们里面，叫世人可以信你差了我来。"
-      en: "Not for these only do I pray, but for those also who will believe in me through their word, that they may all be one; even as you, Father, are in me, and I in you, that they also may be one in us; that the world may believe that you sent me."
-  - ref: 哥林多前书 1:10-13
-    refEn: 1 Corinthians 1:10-13
-    text:
-      zh: "弟兄们，我借我们主耶稣基督的名劝你们都说一样的话。你们中间也不可分党，只要一心一意，彼此相合。因为革来氏家里的人曾对我提起弟兄们来，说你们中间有纷争。我的意思就是你们各人说：“我是属保罗的”；“我是属亚波罗的”；“我是属矶法的”；“我是属基督的”。基督是分开的吗？保罗为你们钉了十字架吗？你们是奉保罗的名受了洗吗？"
-      en: "Now I beg you, brothers, through the name of our Lord, Jesus Christ, that you all speak the same thing, and that there be no divisions among you, but that you be perfected together in the same mind and in the same judgment. For it has been reported to me concerning you, my brothers, by those who are from Chloe’s household, that there are contentions among you. Now I mean this, that each one of you says, “I follow Paul,” “I follow Apollos,” “I follow Cephas,” and, “I follow Christ.” Is Christ divided? Was Paul crucified for you? Or were you baptized into the name of Paul?"
+      zh: "我的意思就是你们各人说：“我是属保罗的”；“我是属亚波罗的”；“我是属矶法的”；“我是属基督的”。"
+      en: "Now I mean this, that each one of you says, “I follow Paul,” “I follow Apollos,” “I follow Cephas,” and, “I follow Christ.”"
   - ref: 以弗所书 4:3
     refEn: Ephesians 4:3
     text:
       zh: "用和平彼此联络，竭力保守圣灵所赐合而为一的心。"
       en: "being eager to keep the unity of the Spirit in the bond of peace."
 reflect:
-  - { zh: "宗派多这件事，让你对基督教的哪方面产生了疑问？", en: "What questions about Christianity does the number of denominations raise for you?" }
-  - { zh: "如果要找一间教会，你最看重的是什么？", en: "If you were looking for a church, what would matter most to you?" }
+  - { zh: "宗派这么多，让你想问基督徒什么？", en: "What does the number of denominations make you want to ask Christians?" }
+  - { zh: "你见过什么分歧，后来又谈通了？", en: "What disagreement have you seen that was later settled?" }
 check:
-  - q: { zh: "哥林多教会的信徒说“我是属保罗的”“我是属亚波罗的”，保罗怎样回应？", en: "When the Corinthians said, “I follow Paul,” “I follow Apollos,” how did Paul respond?" }
+  - q: { zh: "哥林多有些信徒说：“我是属保罗的。”保罗听了，怎样回答他们？（林前 1:13）", en: "Some believers in Corinth say, “I follow Paul.” How does Paul answer them? (1 Corinthians 1:13)" }
+    section: 1
     options:
-      - { zh: "劝他们不可分党，要一心一意", en: "Urged them to be united, with no divisions" }
-      - { zh: "叫他们各自去成立新的教会", en: "Told them to start new churches" }
-      - { zh: "说只有跟随他的人才能得救", en: "Said only his followers are saved" }
-    answer: 0
-    explain: { zh: "保罗问：“基督是分开的吗？”（林前 1:13）分裂从一开始就是教会要面对的问题。", en: "Paul asks, “Is Christ divided?” (1 Corinthians 1:13). Division has been a problem for the church from the start." }
-  - q: { zh: "大多数宗派共同相信的是什么？", en: "What core do most denominations share?" }
-    options:
-      - { zh: "各宗派完全相同的崇拜形式和礼仪", en: "Identical worship forms" }
-      - { zh: "三一神，基督是神也是人，圣经的权威", en: "The Trinity, Christ divine and human, Scripture's authority" }
-      - { zh: "各宗派完全相同的教会治理和组织", en: "Identical church government" }
+      - { zh: "谢谢他们，请他们留在自己这一派", en: "He thanks them and keeps them in his party" }
+      - { zh: "问他们：保罗为你们钉了十字架吗", en: "He asks, “Was Paul crucified for you?”" }
+      - { zh: "叫他们去另外成立一间保罗的教会", en: "He tells them to start a church of Paul" }
     answer: 1
-    explain: { zh: "这些是早期信经表达的信仰。宗派之间的分别，多数在这些基本信仰以外的地方。", en: "This is the faith expressed in the early creeds. Most differences between denominations lie outside this core." }
-  - q: { zh: "这一课说，慕道的朋友可以先放下宗派的问题，先问什么？", en: "This lesson says seekers can set aside the question of denominations. What should they ask first?" }
+    explain: { zh: "保罗问：“基督是分开的吗？保罗为你们钉了十字架吗？”（林前 1:13）。他不要人拿他的名字来分派。", en: "Paul asks, “Is Christ divided? Was Paul crucified for you?” (1 Corinthians 1:13). He does not want people to form parties in his name." }
+  - type: match
+    q: { zh: "这几次分裂，各和什么事有关？请配对。", en: "What was each of these divisions about? Match them." }
+    section: 3
+    pairs:
+      - left: { zh: "451 年，埃及等地的教会", en: "451, the churches of Egypt and other lands" }
+        right: { zh: "怎样讲耶稣是神又是人", en: "How to say that Jesus is God and man" }
+      - left: { zh: "1054 年，罗马和君士坦丁堡", en: "1054, Rome and Constantinople" }
+        right: { zh: "教宗有多大的权力", en: "How much power the pope has" }
+      - left: { zh: "1524 年，瑞士的重洗派", en: "1524, the Anabaptists in Switzerland" }
+        right: { zh: "婴孩该不该受洗", en: "Whether babies should be baptized" }
+      - left: { zh: "1534 年，英国教会", en: "1534, the Church of England" }
+        right: { zh: "国王想取消自己的婚姻", en: "A king who wanted his marriage annulled" }
+    explain: { zh: "有的分裂主要是信仰上的，有的也和权力有关。每一次的原因都不止一个，这里只写了其中一个。", en: "Some divisions were mainly about belief, and some were also about power. Each had more than one cause, and only one is named here." }
+  - q: { zh: "有人说，教会这样分裂，叫人更难信耶稣。约翰福音 17:21 里，耶稣祷告的哪一点支持这个批评？", en: "Some say that the divided churches make it harder to believe in Jesus. Which part of his prayer in John 17:21 supports this criticism?" }
+    section: 5
     options:
-      - { zh: "耶稣是谁，他真的复活了吗", en: "Who Jesus is, and whether he really rose" }
-      - { zh: "哪一个宗派的人数最多", en: "Which denomination is the largest" }
-      - { zh: "哪一个宗派的历史最长", en: "Which denomination is the oldest" }
-    answer: 0
-    explain: { zh: "这一课说，对慕道的朋友来说，宗派的问题可以先放一放。更重要的问题是：耶稣是谁？他真的复活了吗？前面几课已经讨论过这些问题。", en: "The lesson says that seekers can set the question of denominations aside for now. The more important questions are who Jesus is and whether he really rose, which earlier lessons discuss." }
+      - { zh: "他求神叫所有的人都到一个地方敬拜", en: "He asks that all people worship in one place" }
+      - { zh: "他说门徒要等到末日，才能合而为一", en: "He says that unity must wait for the last day" }
+      - { zh: "他求门徒合而为一，叫世人可以信他", en: "He asks for unity, so that the world may believe" }
+    answer: 2
+    explain: { zh: "耶稣求父使信的人合而为一，“叫世人可以信你差了我来”（约 17:21）。所以，信徒分裂会影响别人能不能相信。", en: "Jesus asks the Father to make believers one, “that the world may believe that you sent me” (John 17:21). So division among believers affects whether others can believe." }
 sources:
-  - label: { zh: "全球基督教（皮尤研究中心，2011）", en: "Global Christianity (Pew Research Center, 2011)" }
-    url: "https://www.pewresearch.org/religion/2011/12/19/global-christianity-exec/"
-  - label: { zh: "基督教的运动和宗派（皮尤研究中心，2011）", en: "Christian Movements and Denominations (Pew Research Center, 2011)" }
-    url: "https://www.pewresearch.org/religion/2011/12/19/global-christianity-movements-and-denominations/"
-    supports: { zh: "新教里较大的宗派，以及五旬节派的来历", en: "The larger Protestant families, and the origin of Pentecostalism" }
   - label: { zh: "东方正统教会（OrthodoxWiki）", en: "Oriental Orthodox (OrthodoxWiki)" }
     url: "https://orthodoxwiki.org/Oriental_Orthodox"
-    supports: { zh: "5 世纪的分裂", en: "The separations of the fifth century" }
+    supports: { zh: "451 年迦克墩会议以后的分开", en: "The separation after the Council of Chalcedon in 451" }
   - label: { zh: "大分裂（美国东正教会）", en: "The Great Schism (Orthodox Church in America)" }
     url: "https://oca.org/orthodoxy/the-orthodox-faith/church-history/eleventh-century/the-great-schism"
-    supports: { zh: "1054 年东西方教会的分裂", en: "The division of East and West in 1054" }
+    supports: { zh: "1054 年互相开除教籍；教宗的权力；希腊文和拉丁文；经过很长的时间才分开", en: "The excommunications of 1054; the claims of the pope; Greek and Latin; a division that grew over a long time" }
   - label: { zh: "新教改革（OpenStax《世界史》第 2 册 5.1 节）", en: "The Protestant Reformation (OpenStax, World History Volume 2, section 5.1)" }
     url: "https://openstax.org/books/world-history-volume-2/pages/5-1-the-protestant-reformation"
     kind: reference
-    supports: { zh: "16 世纪形成的新教各传统", en: "The Protestant traditions formed in the sixteenth century" }
+    supports: { zh: "1517 年的路德；1524 年的瑞士重洗派；1534 年的英国教会", en: "Luther in 1517; the Swiss Anabaptists in 1524; the Church of England in 1534" }
+  - label: { zh: "尼西亚信经（北美基督教归正教会）", en: "Nicene Creed (Christian Reformed Church in North America)" }
+    url: "https://www.crcna.org/welcome/beliefs/creeds/nicene-creed"
+    kind: reference
+    supports: { zh: "信经的内容；东西方教会都尊重它，只有关于圣灵的一处不同", en: "The text of the creed; honored in East and West, with one difference about the Holy Spirit" }
+  - label: { zh: "天主教会和信义宗世界联会的共同声明，1999 年（梵蒂冈）", en: "Official Common Statement of the Lutheran World Federation and the Catholic Church, 1999 (Vatican)" }
+    url: "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en3.html"
+    kind: primary
+    supports: { zh: "双方在称义的基本真理上有共识", en: "A consensus in basic truths of the doctrine of justification" }
+  - label: { zh: "称义教义联合声明，第 13、40、43 段（梵蒂冈）", en: "Joint Declaration on the Doctrine of Justification, 13, 40 and 43 (Vatican)" }
+    url: "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html"
+    kind: primary
+    supports: { zh: "16 世纪的互相定罪；圣礼、教会的权柄等问题仍要澄清", en: "The condemnations of the sixteenth century; the sacraments and church authority still to be clarified" }
+  - label: { zh: "《大公主义法令》第 1 段，1964 年（梵蒂冈）", en: "Unitatis Redintegratio, 1, 1964 (Vatican)" }
+    url: "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html"
+    kind: primary
+    supports: { zh: "分裂违背基督的旨意，叫世人跌倒", en: "Division contradicts the will of Christ and scandalizes the world" }
 ---
 
-## 从一开始就有分歧 | Disagreement from the start
+## 从一开始就有分歧 | Divided from the start
 
-新约里的教会已经有分歧。哥林多的信徒分成几派，说“我是属保罗的”“我是属亚波罗的”，保罗劝他们“不可分党，只要一心一意，彼此相合”（林前 1:10-12）。保罗和巴拿巴因为要不要带马可同行，“起了争论，甚至彼此分开”（徒 15:39）。耶稣在被捕前，为门徒和后来因他们的话信他的人祷告：“使他们都合而为一……叫世人可以信你差了我来”（约 17:21）。<br>
-The church in the New Testament already had disagreements. The Corinthians split into factions saying, “I follow Paul,” “I follow Apollos,” and Paul urged them that “there be no divisions among you, but that you be perfected together in the same mind” (1 Corinthians 1:10-12). Paul and Barnabas disagreed about taking Mark along, and “the contention grew so sharp that they separated from each other” (Acts 15:39). Before his arrest Jesus prayed for his disciples and for those who would believe through their word, “that they may all be one... that the world may believe that you sent me” (John 17:21).
+哥林多是希腊的一座城。那里的信徒分了派，有人说自己属保罗，有人说自己属亚波罗（林前 1:12）。这两个人都在那里教导过人。保罗自己也和同伴巴拿巴起过争论，两人就分开走了（徒 15:39）。<br>
+Corinth is a city in Greece. The believers there formed parties: some said that they followed Paul, and some Apollos (1 Corinthians 1:12). Both men had taught there. Paul himself also had a sharp quarrel with his companion Barnabas, and the two went separate ways (Acts 15:39).
 
-## 宗派是怎样形成的 | How denominations formed
+## 几次大的分裂 | Some great divisions
 
-- **大的分裂**：5 世纪时，东方教会和东方正统教会（在埃及、埃塞俄比亚、叙利亚、亚美尼亚等地）已经和其他教会分开。后来东西方教会也分裂了，形成天主教和东正教，通常以 1054 年为标志。16 世纪宗教改革以后，形成新教的信义宗、改革宗（长老会）、圣公会和重洗派等传统。<br>
-  **Major divisions**: In the fifth century the Church of the East and the Oriental Orthodox churches (in Egypt, Ethiopia, Syria, Armenia, and elsewhere) had already separated from the other churches. Later East and West divided as well, into the Catholic and Orthodox churches, a split usually dated to 1054. After the sixteenth-century Reformation came the Protestant traditions, such as Lutheran, Reformed (Presbyterian), Anglican, and Anabaptist.
-- **复兴和宣教**：后来又有浸信会、循道宗（卫理公会）、五旬节派等，其中有些出自复兴运动。例如五旬节派源于 19 世纪的圣洁运动，20 世纪初在美国形成。<br>
-  **Revivals and mission**: Later came Baptists, Methodists, Pentecostals, and others, some of them out of revival movements. Pentecostalism, for example, has its roots in the nineteenth-century Holiness movement and took shape in the United States in the early twentieth century.
-- **原因有好几种**：有的是因为对洗礼、圣餐、教会治理等问题理解不同；有的和语言、民族、地域有关；有的是因为人的骄傲和争竞。<br>
-  **More than one cause**: Some divisions come from different understandings of baptism, the Lord's Supper, or church government; some relate to language, ethnicity, or region; some come from human pride and rivalry.
+451 年，一次会议说明了耶稣怎样是神，也是人。埃及、叙利亚和亚美尼亚等地的教会不接受这个说法，后来就和别的教会分开了。<br>
+In 451 a council stated how Jesus is both God and man. Churches in Egypt, Syria, Armenia and other lands did not accept its wording, and in time they separated from the rest.
 
-皮尤研究中心 2011 年的报告说，全世界基督徒中，天主教约占一半，新教约占 37%，东正教约占 12%。新教内部又分成许多宗派，其中较大的有圣公会、信义宗、浸信会和改革宗（长老会）。<br>
-A 2011 Pew Research Center report says that about half of the world's Christians are Catholic, about 37% Protestant, and about 12% Orthodox. Protestants are divided in turn into many denominations, and the larger families are Anglican, Lutheran, Baptist, and Reformed (Presbyterian).
+1054 年，罗马的代表和君士坦丁堡的主教互相开除教籍。西方的天主教和东方的东正教，经过很长的时间才完全分开。1517 年，路德批评教会卖赎罪券。这种券据说能减轻人死后所受的苦。新教从那时开始形成。<br>
+In 1054 envoys from Rome and the bishop of Constantinople expelled each other from the church. The Catholic West and the Orthodox East came apart slowly, over a long time. In 1517 Luther attacked the sale of indulgences, which were said to lessen what people suffer after death. The Protestant churches began to form from then on.
 
-## 共同相信的 | What they share
+## 原因不止一个 | More than one cause
 
-宗派虽然多，大多数宗派都承认早期信经所表达的基本信仰：一位神，圣父、圣子、圣灵；耶稣基督是神也是人，为人的罪死，第三天复活，将来要再来。它们大多也承认圣经是神的话，人得救靠神的恩典。宗派之间的分别，多数在这些基本信仰以外的地方。<br>
-Though there are many denominations, most affirm the core faith expressed in the early creeds: one God, Father, Son, and Holy Spirit; Jesus Christ, God and man, who died for sins, rose on the third day, and will come again. Most also hold that Scripture is God's word and that salvation is by God's grace. Most differences between denominations lie outside this core.
+有的分裂是因为对信仰的理解不同。瑞士的重洗派认为，人长大了，能自己决定，才可以受洗。有的也和语言有关：东方教会讲希腊文，西方教会讲拉丁文。<br>
+Some divisions came from different beliefs. The Anabaptists in Switzerland held that people should be baptized only when they are old enough to decide. Language played a part as well: the East spoke Greek, and the West spoke Latin.
 
-也要分清：有些团体虽然自称是基督教，却否认这些基本信仰，例如否认耶稣是神。各大传统一般不把这样的团体看作正统的基督教会。<br>
-It also helps to distinguish: some groups call themselves Christian but deny this core, for example denying that Jesus is God. The major traditions generally do not regard such groups as orthodox Christian churches.
+也有权力的争夺。东方教会不承认教宗可以管所有的教会。英国国王亨利八世想取消婚姻，教宗不准，国王就使英国教会脱离了罗马。<br>
+There were also struggles for power. The East did not accept that the pope could rule all the churches. King Henry VIII of England wanted his marriage annulled, the pope refused, and the king took the English church away from Rome.
 
-## 可以怎样看 | How to think about it
+## 相同和不同 | What they share and where they differ
 
-- **分裂是真实的问题**。教会的分裂和彼此攻击，是需要悔改的地方。保罗劝信徒“竭力保守圣灵所赐合而为一的心”（弗 4:3）。<br>
-  **Division is a real problem.** Splits and mutual attacks among churches call for repentance. Paul urges believers to be “eager to keep the unity of the Spirit” (Ephesians 4:3).
-- **不同不一定是敌对**。很多宗派之间有合作，例如一同翻译圣经、救灾、宣教。很多基督徒在不同宗派的教会之间转换，仍然认对方是弟兄姊妹。<br>
-  **Difference is not necessarily hostility.** Many denominations cooperate, for example in Bible translation, disaster relief, and mission. Many Christians move between churches of different denominations and still regard one another as brothers and sisters.
-- **先看耶稣是谁**。对慕道的朋友来说，宗派的问题可以先放一放。更重要的问题是：耶稣是谁？他真的复活了吗？这些问题，前面几课已经讨论过。<br>
-  **Start with who Jesus is.** For a seeker, the question of denominations can wait. The more important questions are: Who is Jesus? Did he really rise? Earlier lessons in this path discuss these.
+《尼西亚信经》是古代教会的一篇信仰宣告，讲父、子、圣灵，也讲耶稣受死、复活。东方和西方的教会都看重它，只有讲圣灵的一处，到今天还不一致。<br>
+The Nicene Creed is a statement of faith from the ancient church. It speaks of the Father, the Son and the Holy Spirit, and of the death and resurrection of Jesus. Churches of East and West both honor it, though they still differ over one phrase about the Holy Spirit.
 
-如果想进一步了解各传统的异同，可以读“扎根成长”路径里“天主教、东正教和新教：三大传统概览”一课。<br>
-To learn more about how the traditions compare, read the overview of the Catholic, Orthodox, and Protestant traditions in the Going Deeper path.
+有些分歧后来谈通了一部分。16 世纪，天主教和信义宗，就是跟随路德的教会，为神怎样接纳人互相定罪。1999 年，双方声明，在这件事的基本道理上已经一致。圣餐、教会由谁带领等问题，仍然没有解决。<br>
+Some disagreements were later settled in part. In the sixteenth century Catholics and Lutherans, the churches that follow Luther, condemned each other over how God accepts people. In 1999 the two sides declared that they agree on the basic truths of this matter. Other questions, such as the Lord's Supper and who leads the church, are still open.
+
+## 这是个真问题 | A real problem
+
+有人说，连基督徒自己都合不来，别人怎么能信？天主教 1964 年的一份文件也承认，教会分裂违背基督的旨意。许多基督徒为合一祷告，因为耶稣这样祷告过（约 17:21）。<br>
+Some ask: if Christians cannot agree among themselves, how can anyone else believe? A Catholic document of 1964 also admits that division goes against the will of Christ. Many Christians pray for unity, because Jesus did (John 17:21).
+
+你想了解耶稣，可以先读福音书，不用先选宗派。如果你去一间教会，可以问那里的人：你们信什么？和别的教会有什么不同？<br>
+If you want to know about Jesus, you can start with the Gospels, without choosing a denomination first. If you visit a church, you can ask the people there what they believe, and how they differ from other churches.
