@@ -45,7 +45,7 @@ check:
         right: { zh: "魂做不到的事，灵能做到", en: "The spirit can do what the soul cannot" }
       - left: { zh: "人有两部分", en: "A person has two parts" }
         right: { zh: "“魂”只是“灵”的另一个名字", en: "“Soul” is just another name for “spirit”" }
-    explain: { zh: "墨菲说我们就是我们的身体。司可福说，人因为有灵才能与神相交，因为有魂才知道自己。贺智说，“灵”和“魂”指的是同一样东西。", en: "Murphy says that we are our bodies. Scofield says that people can have communion with God because they are spirit, and know themselves because they are soul. Hodge says that “soul” and “spirit” name one and the same thing." }
+    explain: { zh: "墨菲说我们就是我们的身体。司可福说，人因为有灵才能与神沟通，因为有魂才知道自己。贺智说，“灵”和“魂”指的是同一样东西。", en: "Murphy says that we are our bodies. Scofield says that people can communicate with God because they are spirit, and know themselves because they are soul. Hodge says that “soul” and “spirit” name one and the same thing." }
   - q: { zh: "帖撒罗尼迦前书 5:23 写了“灵与魂与身子”。贺智拿路加福音 10:27 的“尽心、尽性、尽力、尽意”来作比较。他想说明什么？", en: "1 Thessalonians 5:23 names “spirit, soul, and body”. Hodge compares it with Luke 10:27: “with all your heart, with all your soul, with all your strength, and with all your mind”. What is his point?" }
     section: 4
     options:
@@ -78,7 +78,7 @@ sources:
   - label: { zh: "上面这本书的书评（圣母大学哲学书评）", en: "Review of the same book (Notre Dame Philosophical Reviews)" }
     url: "https://ndpr.nd.edu/reviews/bodies-and-souls-or-spirited-bodies/"
     kind: reference
-    supports: { zh: "墨菲的话“我们就是我们的身体”和“有灵的身体”；她说圣经作者没有问人有几个部分；书评对“是否还是同一个身体”的质疑", en: "Murphy's words “we are our bodies” and “Spirited bodies”; her point that the biblical authors did not ask how many parts a person has; the reviewer's question about having the same body" }
+    supports: { zh: "墨菲的话“我们就是我们的身体”和“有灵的身体”；书评作者反对说，如果换一个身体仍然是我，这个身体就不是必要的，墨菲不能两样都说", en: "Murphy's words “we are our bodies” and “Spirited bodies”; the reviewer's objection that if I could have another body, this body is not needed for being me, and Murphy cannot have it both ways" }
   - label: { zh: "《科学对灵魂有好处吗？》（《今日基督教》，2000 年）", en: "“Is Science Good for the Soul?” (Christianity Today, 2000)" }
     url: "https://www.christianitytoday.com/2000/01/is-science-good-for-soul/"
     kind: reference
@@ -95,32 +95,35 @@ The Hebrew here is nefesh chayyah. Genesis 1:24 uses the same expression of live
 
 ## 经文有几种讲法 | The texts speak in several ways
 
-保罗说，他愿意“离开身体与主同住”（林后 5:8）。听起来，人离开了身体也还在。他又写过“灵与魂与身子”，一连列出三样（帖前 5:23）。<br>
-Paul says that he would like “to be absent from the body and to be at home with the Lord” (2 Corinthians 5:8). It sounds as if a person is still there without the body. He also writes “spirit, soul, and body”, three words in a row (1 Thessalonians 5:23).
+保罗说，他愿意“离开身体与主同住”（林后 5:8）。听起来，人离开了身体也还在。<br>
+Paul says that he would like “to be absent from the body and to be at home with the Lord” (2 Corinthians 5:8). It sounds as if a person is still there without the body.
 
-传道书却说，人和兽“气息都是一样”，都归于尘土（传 3:19-20）。所以基督徒读了这些经文，有不同的看法。<br>
-Ecclesiastes, however, says that people and animals “have all one breath”, and that all turn to dust (Ecclesiastes 3:19-20). So Christians who read these texts have come to different views.
+保罗没有叫人去寻死。他接着说，活着也要得主的喜悦（林后 5:9）。如果你想结束自己的生命，请现在就联系当地的紧急服务或危机热线。<br>
+Paul tells no one to seek death. He goes on to say that he aims to please the Lord while he lives, too (2 Corinthians 5:9). If you are thinking of ending your life, contact your local emergency services or a crisis line now.
+
+保罗又写过“灵与魂与身子”（帖前 5:23）。传道书却说，人和兽“气息都是一样”，都归于尘土（传 3:19-20）。同一卷书后来又说，“灵仍归于赐灵的神”（传 12:7）。<br>
+Paul also writes “spirit, soul, and body” (1 Thessalonians 5:23). Ecclesiastes, however, says that people and animals “have all one breath”, and that all turn to dust (Ecclesiastes 3:19-20). Later the same book says that “the spirit returns to God who gave it” (Ecclesiastes 12:7).
 
 ## 三种看法 | Three views
 
 **两部分。** 人有身体和灵魂。《威斯敏斯特信条》说，人死后身体归于尘土，灵魂却不死，回到神那里。神学家贺智说，圣经里的“魂”和“灵”是同一样东西。<br>
 **Two parts.** A person has a body and a soul. The Westminster Confession says that after death the body returns to dust, while the soul does not die and returns to God. The theologian Charles Hodge says that “soul” and “spirit” in the Bible are one and the same thing.
 
-**三部分。** 《司可福圣经》的注释说，人有灵，所以能与神相交；有魂，所以知道自己；有身体，所以能感觉周围的世界。<br>
-**Three parts.** The notes of the Scofield Bible say that people have a spirit, and so can have communion with God; a soul, and so know themselves; and a body, and so perceive the world around them.
+**三部分。** 《司可福圣经》的注释说，人有灵，所以能知道神，与神沟通；有魂，所以知道自己；有身体，所以能感觉周围的世界。<br>
+**Three parts.** The notes of the Scofield Bible say that people have a spirit, and so can be aware of God and communicate with him; a soul, and so know themselves; and a body, and so perceive the world around them.
 
-**一个整体。** 神学家南希·墨菲说，“我们就是我们的身体”，此外没有一个叫灵魂的部分。她说人是“有灵的身体”，因为神的灵向人吹了气。她把盼望放在身体复活上。<br>
-**One whole.** The theologian Nancey Murphy says that “we are our bodies”, and that there is no further part called a soul. She calls people “Spirited bodies”, because God's Spirit has breathed on them. She sets her hope on the resurrection of the body.
+**一个整体。** 神学家南希·墨菲说，“我们就是我们的身体”，此外没有一个叫灵魂的部分。她说人是“有灵的身体”，因为神的灵向人吹了气。<br>
+**One whole.** The theologian Nancey Murphy says that “we are our bodies”, and that there is no further part called a soul. She calls people “Spirited bodies”, because God's Spirit has breathed on them.
 
 ## 别人怎样反对 | What others object
 
-对两部分的看法，墨菲等人说，保罗写“离开身体”的那一章，盼望的是将来的身体（林后 5:1-4）。她说，圣经的作者没有问人有几个部分。对三部分的看法，贺智请人比较另一节经文：“你要尽心、尽性、尽力、尽意”爱神（路 10:27）。<br>
-Against the view of two parts, Murphy and others say that in the chapter where Paul writes “absent from the body”, he longs for the body to come (2 Corinthians 5:1-4). The authors of the Bible, she says, did not ask how many parts a person has. Against the view of three parts, Hodge points to another verse: love God “with all your heart, with all your soul, with all your strength, and with all your mind” (Luke 10:27).
+对两部分的看法，墨菲等人说，保罗写“离开身体”的那一章，盼望的是将来的身体（林后 5:1-4）。对三部分的看法，贺智请人比较另一节经文：“你要尽心、尽性、尽力、尽意”爱神（路 10:27）。<br>
+Against the view of two parts, Murphy and others say that in the chapter where Paul writes “absent from the body”, he longs for the body to come (2 Corinthians 5:1-4). Against the view of three parts, Hodge points to another verse: love God “with all your heart, with all your soul, with all your strength, and with all your mind” (Luke 10:27).
 
-对整体的看法，一位哲学家问：如果我就是我的身体，将来的身体又是另造的，那个人还是我吗？墨菲回答，人的记忆、品格和与神的关系还在，就仍然是同一个人。<br>
-Against the view of one whole, a philosopher asks: if I am my body, and the body to come is made anew, is that person still me? Murphy answers that where memory, character and the relationship with God remain, it is still the same person.
+对整体的看法，难题是：如果我就是我的身体，将来的身体又是另造的，那个人还是我吗？墨菲说，人的记忆、品格和与神的关系还在，就是同一个人。一位哲学家反对说，那么没有这个身体也可以是我，墨菲不能两样都说。<br>
+For the view of one whole, the difficulty is this: if I am my body, and the body to come is made anew, is that person still me? Murphy says that where memory, character and the relationship with God remain, it is the same person. A philosopher objects: then I could be me without this body, and Murphy cannot say both.
 
 ## 三种看法都看重身体 | All three value the body
 
-这三种看法都盼望身体复活。圣经也没有只关心灵魂。雅各书问：如果有人没有衣服，又没有饭吃，你只对他说“平平安安地去吧”，却不给他身体需要的东西，这有什么用呢（雅 2:15-16）？<br>
-All three views hope for the resurrection of the body. Nor does the Bible care only for the soul. The letter of James asks: if someone has no clothes and no food, and you only say, “Go in peace”, without giving what the body needs, what good is it (James 2:15-16)?
+这三种看法都盼望身体复活。雅各书问：如果有人没有衣服，又没有饭吃，你只对他说“平平安安地去吧”，却不给他身体需要的东西，这有什么用呢（雅 2:15-16）？<br>
+All three views hope for the resurrection of the body. The letter of James asks: if someone has no clothes and no food, and you only say, “Go in peace”, without giving what the body needs, what good is it (James 2:15-16)?

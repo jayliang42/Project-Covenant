@@ -67,7 +67,7 @@ sources:
   - label: { zh: "拿先斯的贵格利，第 31 篇讲道，第 7 节（New Advent）", en: "Gregory of Nazianzus, Oration 31, section 7 (New Advent)" }
     url: "https://www.newadvent.org/fathers/310231.htm"
     kind: primary
-    supports: { zh: "他反问，难道因为神称为“父”，就以为神是男性吗", en: "He asks ironically whether one would take God to be male because he is called Father" }
+    supports: { zh: "他嘲笑因为神称为“父”就以为神是男性的想法", en: "He mocks the idea that God is male because he is called Father" }
   - label: { zh: "女性主义宗教哲学，第 3 节（斯坦福哲学百科）", en: "Feminist Philosophy of Religion, section 3 (Stanford Encyclopedia of Philosophy)" }
     url: "https://plato.stanford.edu/entries/feminist-religion/"
     kind: reference
@@ -79,7 +79,7 @@ sources:
   - label: { zh: "Simon Chan《我们为什么称神为父》（《今日基督教》，2013 年）", en: "Simon Chan, “Why We Call God ‘Father’” (Christianity Today, 2013)" }
     url: "https://www.christianitytoday.com/2013/08/why-we-call-god-father/"
     kind: reference
-    supports: { zh: "圣经用女性的画面讲神，却从来没有称神为母亲；耶稣教门徒称神为父", en: "The Bible uses feminine images of God but never addresses God as Mother; Jesus taught his disciples to call God Father" }
+    supports: { zh: "神首先是耶稣基督的父；耶稣教门徒称神为父；圣经用女性的画面讲神，却从来没有称神为母亲", en: "God is first of all the Father of Jesus Christ; Jesus taught his disciples to call God Father; the Bible uses feminine images of God but never addresses God as Mother" }
   - label: { zh: "《性别与谈论神：我们可以称神为母亲吗？》（Themelios）", en: "“Gender and God-Talk: Can We Call God ‘Mother’?” (Themelios)" }
     url: "https://www.thegospelcoalition.org/themelios/article/gender-and-god-talk-can-we-call-god-mother/"
     kind: reference
@@ -99,13 +99,10 @@ Moses also told the people of Israel not to carve any idol for God, neither a ma
 圣经也用母亲的画面讲神。神说：“母亲怎样安慰儿子，我就照样安慰你们”（赛 66:13）。神又说自己要喊叫，像生产的妇人（赛 42:14）。摩西的一首歌说，以色列人忘记了“产你的神”（申 32:18）。<br>
 The Bible also speaks of God in pictures of a mother. God says, “As one whom his mother comforts, so I will comfort you” (Isaiah 66:13). God also says that he will cry out like a woman giving birth (Isaiah 42:14). A song of Moses says that Israel has forgotten the “God who gave you birth” (Deuteronomy 32:18).
 
-耶稣也说，他多次想要聚集耶路撒冷的人，好像母鸡把小鸡聚集在翅膀底下（太 23:37）。<br>
-Jesus too says that he often wanted to gather the people of Jerusalem, as a hen gathers her chicks under her wings (Matthew 23:37).
-
 ## 为什么称神为“父” | Why “Father”?
 
-耶稣称神为父，也教门徒这样祷告：“我们在天上的父”（太 6:9）。所以基督徒今天仍然这样说。他们用这个词讲神和人的关系，例如神怜恤人，像父亲怜恤儿女（诗 103:13）。古代教父拿先斯的贵格利已经反问过：神称为“父”，难道就是男性吗？<br>
-Jesus called God his Father and taught his disciples to pray, “Our Father in heaven” (Matthew 6:9). So Christians still say it today. They use the word to speak of how God relates to people, for example that he has compassion on them as a father has on his children (Psalm 103:13). Long ago the church father Gregory of Nazianzus already asked: does the name “Father” make God male?
+耶稣称神为父，也教门徒这样祷告：“我们在天上的父”（太 6:9）。所以基督徒说，神首先是耶稣的父，也是他们的父。他们也用这个词讲神怎样待人，例如神怜恤人，像父亲怜恤儿女（诗 103:13）。有人因为“父”这个称呼就以为神是男性，古代教父拿先斯的贵格利早已嘲笑过这种想法。<br>
+Jesus called God his Father and taught his disciples to pray, “Our Father in heaven” (Matthew 6:9). So Christians say that God is first of all the Father of Jesus, and their Father too. They also use the word to speak of how God treats people, for example that he has compassion on them as a father has on his children (Psalm 103:13). Long ago the church father Gregory of Nazianzus already mocked the idea that the name “Father” makes God male.
 
 耶稣自己是男人。基督徒相信他是神的儿子成了人（约 1:14），这并没有使神变成男性。<br>
 Jesus himself was a man. Christians believe that he is the Son of God who became human (John 1:14), and that this did not make God male.
@@ -115,8 +112,8 @@ Jesus himself was a man. Christians believe that he is the Son of God who became
 有些批评者说，人总是把神讲成男性，就容易用神来支持男人管辖女人。这个反对很有分量。创世记说，男人和女人都是照着神的形像造的（创 1:27）。照这一节，男人并不比女人更像神。<br>
 Some critics say that when people always speak of God as male, it becomes easy to use God to support the rule of men over women. This is a weighty objection. Genesis says that both men and women were made in God's image (Genesis 1:27). By this verse, men are no more like God than women are.
 
-有些基督徒也称神为母亲。十四世纪的朱利安写道，神是我们的父，也是我们的母亲。另一些基督徒说，圣经虽然有这些画面，却没有直接称神为母亲，而且“父”是耶稣教的，所以他们只用“父”。<br>
-Some Christians also call God “Mother”. Julian of Norwich, in the fourteenth century, wrote that God is our Father and also our Mother. Other Christians say that the Bible has these pictures but never addresses God as Mother, and that “Father” is the word Jesus taught, so they use only “Father”.
+有些基督徒也称神为母亲。十四世纪的英国女子、诺里奇的朱利安写道，神是我们的父，也是我们的母亲。另一些基督徒说，圣经虽然有这些画面，却没有直接称神为母亲，而且“父”是耶稣教的，所以他们只用“父”。<br>
+Some Christians also call God “Mother”. Julian of Norwich, an English woman of the fourteenth century, wrote that God is our Father and also our Mother. Other Christians say that the Bible has these pictures but never addresses God as Mother, and that “Father” is the word Jesus taught, so they use only “Father”.
 
 ## 如果“父亲”这个词让你难受 | If the word “father” hurts
 

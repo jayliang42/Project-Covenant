@@ -100,8 +100,8 @@ The fourth-century theologian Gregory of Nyssa said that God is infinite, so peo
 
 ## 还没有显明的事 | What has not been shown
 
-先知以赛亚也写过新天新地。那里的人盖房子，自己住；栽种葡萄园，吃其中的果子（赛 65:17-21）。这幅图画和启示录的图画有些地方不同。<br>
-The prophet Isaiah also wrote of a new heaven and a new earth. The people there build houses and live in them; they plant vineyards and eat the fruit (Isaiah 65:17-21). This picture differs in some ways from the one in Revelation.
+先知以赛亚也写过新天新地。那里的人盖房子，自己住；栽种葡萄园，吃其中的果子（赛 65:17-21）。<br>
+The prophet Isaiah also wrote of a new heaven and a new earth. The people there build houses and live in them; they plant vineyards and eat the fruit (Isaiah 65:17-21).
 
 约翰一书说：“将来如何，还未显明”（约壹 3:2）。所以许多细节，基督徒也不知道。在那以前，人仍然会哭。耶稣在朋友拉撒路死后也哭了（约 11:35）。<br>
 The first letter of John says, “It is not yet revealed what we will be” (1 John 3:2). So there are many details that Christians do not know either. Until then people still weep. Jesus wept too, after his friend Lazarus had died (John 11:35).

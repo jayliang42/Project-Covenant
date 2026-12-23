@@ -75,13 +75,13 @@ sources:
 一个人如果总要别人称赞他，我们会觉得他自私。那么，神为什么要人敬拜他？<br>
 If a person always wants to be praised, we think him selfish. So why does God want people to worship him?
 
-哲学家休谟写过一本对话。里面有个人物说，以为神也“不停渴望掌声”，是荒谬的；这样的欲望在人身上已经算很低下了。圣经里也有让人这样问的话。神说：“我必不将我的荣耀归给假神”（赛 48:11）。<br>
-The philosopher David Hume wrote a dialogue in which one speaker says that it is absurd to think that God has “a restless appetite for applause”: even in people this is one of the lowest passions. Some words in the Bible raise the same question. God says, “I will not give my glory to another” (Isaiah 48:11).
+哲学家休谟写过一本对话。里面有个人物说，以为神也“不停渴望掌声”，是荒谬的；这样的欲望在人身上已经算很低下了。圣经里也有让人这样问的话。神说：“我为自己的缘故必行这事”（赛 48:11）。前面两节说，神为自己的名忍住怒气，没有剪除百姓（赛 48:9）。<br>
+The philosopher David Hume wrote a dialogue in which one speaker says that it is absurd to think that God has “a restless appetite for applause”: even in people this is one of the lowest passions. Some words in the Bible raise the same question. God says, “For my own sake, for my own sake, I will do it” (Isaiah 48:11). Two verses before, God holds back his anger for the sake of his name and spares the people (Isaiah 48:9).
 
 ## 神缺少什么吗？ | Does God lack anything?
 
-保罗在雅典说，神不用人手服事，“好像缺少什么”。他说，是神把生命和气息赐给所有的人（徒 17:24-25）。在一首诗里，神说：“我若是饥饿，我不用告诉你，因为世界和其中所充满的都是我的”（诗 50:12）。<br>
-Paul said in Athens that God is not served by human hands, “as though he needed anything”. It is God, he said, who gives life and breath to all (Acts 17:24-25). In a psalm God says, “If I were hungry, I would not tell you, for the world is mine, and all that is in it” (Psalm 50:12).
+保罗在雅典说，神不用人手服事，“好像缺少什么”。他说，是神把生命和气息赐给所有的人（徒 17:24-25）。<br>
+Paul said in Athens that God is not served by human hands, “as though he needed anything”. It is God, he said, who gives life and breath to all (Acts 17:24-25).
 
 古代的神学家奥古斯丁也说，敬拜没有使神得到什么，得到好处的是人。<br>
 Augustine, a theologian of the ancient church, also said that God gains nothing from worship, and that people do.
@@ -96,13 +96,13 @@ Someone who objects can still ask: if worship is good for people, why command it
 
 ## 神不听的祷告 | Prayers that God would not hear
 
-圣经里的神也有不要敬拜的时候。以赛亚的时候，耶路撒冷的人献祭，守节期，也常常祷告。神却说：“就是你们多多地祈祷，我也不听”（赛 1:15）。<br>
-There are also times in the Bible when God does not want worship. In Isaiah's day the people of Jerusalem brought sacrifices, kept the feasts and prayed often. Yet God said, “when you make many prayers, I will not hear” (Isaiah 1:15).
+圣经里的神也有不要敬拜的时候。以赛亚的时候，耶路撒冷的人献祭，守节期，也常常祷告。神却说：“就是你们多多地祈祷，我也不听”（赛 1:15）。这话是对那时的人说的。如果你祷告过，没有得到回应，这段经文没有说你做错了什么。<br>
+There are also times in the Bible when God does not want worship. In Isaiah's day the people of Jerusalem brought sacrifices, kept the feasts and prayed often. Yet God said, “when you make many prayers, I will not hear” (Isaiah 1:15). This was said to the people of that time. If you have prayed and had no answer, the passage does not say that you did something wrong.
 
 ## 神要的是什么 | What God asks for
 
-那些人一边敬拜，一边欺压别人。神要他们“寻求公平，解救受欺压的”，也替孤儿和寡妇说话（赛 1:17）。这话是对他们说的。如果你祷告过，没有得到回应，这段经文没有说你做错了什么。<br>
-Those people worshipped and at the same time oppressed others. God told them, “Seek justice. Relieve the oppressed”, and to speak up for orphans and widows (Isaiah 1:17). This was said to them. If you have prayed and had no answer, the passage does not say that you did something wrong.
+以赛亚时候的那些人一边敬拜，一边欺压别人。神要他们“寻求公平，解救受欺压的”，也替孤儿和寡妇说话（赛 1:17）。<br>
+Those people in Isaiah's day worshipped and at the same time oppressed others. God told them, “Seek justice. Relieve the oppressed”, and to speak up for orphans and widows (Isaiah 1:17).
 
 基督徒相信，看见耶稣，就看见神是怎样的。耶稣和门徒吃最后的晚饭时，替他们洗了脚（约 13:4-5）。他也说，他来“不是要受人的服事，乃是要服事人”（可 10:45）。<br>
 Christians believe that Jesus shows what God is like. At the last supper with his disciples, Jesus washed their feet (John 13:4-5). He also said that he “came not to be served, but to serve” (Mark 10:45).
