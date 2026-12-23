@@ -32,14 +32,14 @@ reflect:
   - { zh: "圣经把大卫的大罪原原本本地写了下来。你觉得圣经为什么不替它的英雄遮掩？", en: "The Bible records David's great sin in full. Why do you think it does not cover for its heroes?" }
   - { zh: "读一遍诗篇 23 篇。哪一句最贴近你现在的处境？", en: "Read Psalm 23 through. Which line is closest to where you are now?" }
 check:
-  - q: { zh: "大卫已经受膏，可是扫罗仍然作王。扫罗受恶魔搅扰，臣仆劝他找一个什么人来（撒上 16:16）？", en: "David had been anointed, but Saul was still king. An evil spirit troubled Saul. Whom did his servants tell him to look for (1 Samuel 16:16)?" }
+  - q: { zh: "大卫已经受膏，可是扫罗仍然作王。扫罗受恶魔搅扰，大卫被召来为他弹琴。大卫弹琴的时候，扫罗怎样（撒上 16:23）？", en: "David had been anointed, but Saul was still king. An evil spirit troubled Saul, and David was called to play the harp for him. What happened to Saul when David played (1 Samuel 16:23)?" }
     section: 1
     options:
-      - { zh: "善于弹琴的人", en: "Someone who played the harp well" }
-      - { zh: "会解梦的人", en: "Someone who could explain dreams" }
-      - { zh: "年长的先知", en: "An old prophet" }
+      - { zh: "他舒畅爽快，恶魔离了他", en: "He was refreshed, and the evil spirit left him" }
+      - { zh: "他认出大卫就是受膏的王", en: "He saw that David was the anointed king" }
+      - { zh: "他睡着了，一直睡到早晨", en: "He fell asleep and slept until morning" }
     answer: 0
-    explain: { zh: "一个少年人推荐了耶西的儿子大卫。扫罗很喜爱大卫，叫他留在身边（撒上 16:18-22）。", en: "One of the young men named David, the son of Jesse. Saul loved David and kept him at his side (1 Samuel 16:18-22)." }
+    explain: { zh: "臣仆先劝扫罗找一个善于弹琴的人，一个少年人推荐了耶西的儿子大卫（撒上 16:16-18）。扫罗很喜爱大卫，叫他留在身边（撒上 16:21-22）。", en: "Saul's servants had told him to look for someone who played well, and one of the young men named David, the son of Jesse (1 Samuel 16:16-18). Saul loved David and kept him at his side (1 Samuel 16:21-22)." }
   - q: { zh: "大卫王想为神建造一座殿。神借先知拿单怎样回答他（撒下 7:11-13）？", en: "King David wanted to build a house for God. How did God answer him through the prophet Nathan (2 Samuel 7:11-13)?" }
     section: 2
     options:

@@ -89,8 +89,8 @@ Samuel said that a king would take their sons and daughters for his service, and
 
 ## 扫罗作王 | Saul becomes king
 
-神指示撒母耳膏一个便雅悯人，他必救以色列脱离非利士人的手（撒上 9:16）。这人是扫罗（撒上 9:17）。撒母耳把油倒在他头上，膏了他（撒上 10:1）。众人从器具中间把他领出来，欢呼：“愿王万岁！”（撒上 10:23-24）。<br>
-God told Samuel to anoint a man of Benjamin, who would save Israel from the Philistines (1 Samuel 9:16). This was Saul (1 Samuel 9:17). Samuel poured oil on his head and anointed him (1 Samuel 10:1). The people brought him out from among the baggage and shouted, “Long live the king!” (1 Samuel 10:23-24).
+神指示撒母耳膏一个便雅悯人，他必救以色列脱离非利士人的手（撒上 9:16）。这人是扫罗（撒上 9:17）。撒母耳把油倒在他头上，膏了他（撒上 10:1）。众人从器具中间把他领出来。他站在百姓中间，比众人高出一头。大家欢呼：“愿王万岁！”（撒上 10:23-24）。<br>
+God told Samuel to anoint a man of Benjamin, who would save Israel from the Philistines (1 Samuel 9:16). This was Saul (1 Samuel 9:17). Samuel poured oil on his head and anointed him (1 Samuel 10:1). The people brought him out from among the baggage. When he stood among them, he was taller than anyone else by a head. They shouted, “Long live the king!” (1 Samuel 10:23-24).
 
 撒母耳吩咐过扫罗，在吉甲等候七天，等他来献祭（撒上 10:8）。后来非利士人来攻打。扫罗在吉甲等了撒母耳七天，撒母耳没有来，百姓也散去了，扫罗就自己献上燔祭（撒上 13:8-9）。燔祭刚献完，撒母耳就到了（撒上 13:10）。他说，扫罗没有遵守神的命令，扫罗的王位必不长久（撒上 13:13-14）。<br>
 Samuel had told Saul to wait seven days at Gilgal, until he came to offer the sacrifices (1 Samuel 10:8). Later the Philistines came to attack. At Gilgal Saul waited seven days for Samuel. Samuel had not come, and the people were scattering, so Saul offered the burnt offering himself (1 Samuel 13:8-9). As soon as he had finished, Samuel came (1 Samuel 13:10). Samuel said that Saul had not kept God's command, and that his kingdom would not continue (1 Samuel 13:13-14).

@@ -48,9 +48,9 @@ check:
   - q: { zh: "约拿单和拿兵器的人爬上山崖，杀了约二十个非利士人。接着非利士营里怎样（撒上 14:15、20）？", en: "Jonathan and his armor bearer climbed the cliff and killed about twenty Philistines. What happened next in the Philistine camp (1 Samuel 14:15, 20)?" }
     section: 3
     options:
-      - { zh: "全军围住了约拿单两个人", en: "The whole army surrounded the two of them" }
+      - { zh: "营里起了大火，众人逃跑", en: "Fire broke out in the camp, and everyone ran away" }
       - { zh: "全营惊慌，拿刀互相击杀", en: "Panic spread, and they struck each other with their swords" }
-      - { zh: "派人去见扫罗，向他求和", en: "They sent men to Saul to ask for peace" }
+      - { zh: "扫罗的军队先冲进了营里", en: "Saul's army broke into the camp first" }
     answer: 1
     explain: { zh: "营中、田野和众民都战兢，地也震动。扫罗来到战场的时候，看见非利士人用刀互相击杀。", en: "There was trembling in the camp, in the field and among all the people, and the earth quaked. When Saul reached the battle, the Philistines were striking each other with their swords." }
   - type: order

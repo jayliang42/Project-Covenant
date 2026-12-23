@@ -84,8 +84,8 @@ Yet later Saul tried to kill David with his spear, and David fled (1 Samuel 19:1
 在筵席上，扫罗说，大卫活着，约拿单的国位就站立不住。他要约拿单把大卫交出来，约拿单不肯。扫罗向他抡枪，约拿单就知道父亲决意要杀大卫（撒上 20:31-33）。<br>
 At a feast Saul said that while David lived, Jonathan's kingdom would not stand. He told Jonathan to hand David over, and Jonathan would not. Saul hurled his spear at him, and Jonathan knew that his father was determined to kill David (1 Samuel 20:31-33).
 
-第二天早晨，约拿单到田野里见大卫。两个人互相亲吻，一同哭泣。约拿单说，他们已经指着耶和华的名起誓，愿耶和华在他们两个人中间，也在他们的后代中间作证，直到永远（撒上 20:41-42）。<br>
-The next morning Jonathan met David in the field. They kissed each other and wept together. Jonathan said that they had sworn in Yahweh's name, and that Yahweh would be between the two of them, and between their descendants, forever, as a witness to their oath (1 Samuel 20:41-42).
+第二天早晨，大卫藏在田野里。约拿单把箭射到童子前头，这是两个人约好的记号，意思是大卫必须离开（撒上 20:19-22、35-37）。童子回城以后，两个人互相亲吻，一同哭泣。约拿单说，他们已经指着耶和华的名起誓，愿耶和华在他们两个人中间，也在他们的后代中间作证，直到永远（撒上 20:41-42）。<br>
+The next morning David hid in the field. Jonathan shot an arrow beyond his boy. This was the sign they had agreed on, and it meant that David had to go away (1 Samuel 20:19-22, 35-37). When the boy had gone back to the city, the two friends kissed each other and wept together. Jonathan said that they had sworn in Yahweh's name, and that Yahweh would be between the two of them, and between their descendants, forever, as a witness to their oath (1 Samuel 20:41-42).
 
 扫罗抡枪要刺自己的儿子，这是错的。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
 Saul hurled a spear at his own son, and that was wrong. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help.
