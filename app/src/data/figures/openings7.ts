@@ -5,22 +5,22 @@ import { star } from './motifs.ts';
 import { arm, blot, corner, crowd, edges, field, head, ink, line, move, n1, person, ring, rnd, shape, strokes, thread, town, tufts, turn, type Opening } from './openings-kit.ts';
 
 /** A box from its lower left corner. */
-const box = (x: number, y: number, a: number, b: number): P[] => [[x, y], [x + 0.6, y - b], [x + a, y - b - 0.8], [x + a, y]];
+export const box = (x: number, y: number, a: number, b: number): P[] => [[x, y], [x + 0.6, y - b], [x + a, y - b - 0.8], [x + a, y]];
 /** Something solid: paper under the colour, so that no line shows through. */
-const solid = (o: P[], cls: string, w = 1.9, smooth = false) => shape('wash paper', o, smooth) + shape(`wash ${cls}`, o, smooth) + (smooth ? ink(o, { w, closed: true }) : edges(o, w));
-const flat = (cls: string, x0: number, x1: number, y0: number, y1: number) => shape(`wash ${cls}`, [[x0, y0], [x1, y0], [x1, y1], [x0, y1]], false);
+export const solid = (o: P[], cls: string, w = 1.9, smooth = false) => shape('wash paper', o, smooth) + shape(`wash ${cls}`, o, smooth) + (smooth ? ink(o, { w, closed: true }) : edges(o, w));
+export const flat = (cls: string, x0: number, x1: number, y0: number, y1: number) => shape(`wash ${cls}`, [[x0, y0], [x1, y0], [x1, y1], [x0, y1]], false);
 /** Someone with a cloth over the head. */
-const veiled = (x: number, y: number, h: number, lean = 0) => { const s = h / 24; return person(x, y, h, lean) + blot(move([[-3.5 + lean, -20], [-2.6 + lean, -23.6], [lean, -24.8], [2.6 + lean, -23.6], [3.5 + lean, -20], [3.7 + lean, -15.5], [3.9 + lean * 0.4, -10.6], [0, -9.6], [-3.9 + lean * 0.4, -10.6], [-3.7 + lean, -15.5]], x, y, s)); };
+export const veiled = (x: number, y: number, h: number, lean = 0) => { const s = h / 24; return person(x, y, h, lean) + blot(move([[-3.5 + lean, -20], [-2.6 + lean, -23.6], [lean, -24.8], [2.6 + lean, -23.6], [3.5 + lean, -20], [3.7 + lean, -15.5], [3.9 + lean * 0.4, -10.6], [0, -9.6], [-3.9 + lean * 0.4, -10.6], [-3.7 + lean, -15.5]], x, y, s)); };
 /** Someone who sits on the ground with the knees up, and faces right (dir 1) or left. */
-const sits = (x: number, y: number, h: number, dir: 1 | -1 = 1) => { const s = h / 24; return blot(move([[-7, 0.4], [-7.4, -4], [-5.6, -10.4], [-2, -13], [1.2, -11.4], [2.4, -7.4], [6, -9.4], [8, -8.4], [10.6, -1], [10, 0.6]], x, y, dir * s, s)) + head(x - dir * 1 * s, y - 16.2 * s, 3 * s); };
+export const sits = (x: number, y: number, h: number, dir: 1 | -1 = 1) => { const s = h / 24; return blot(move([[-7, 0.4], [-7.4, -4], [-5.6, -10.4], [-2, -13], [1.2, -11.4], [2.4, -7.4], [6, -9.4], [8, -8.4], [10.6, -1], [10, 0.6]], x, y, dir * s, s)) + head(x - dir * 1 * s, y - 16.2 * s, 3 * s); };
 /** Someone who sits, seen from behind. */
-const back = (x: number, y: number, h: number) => { const s = h / 24; return blot(move([[-6.4, 0], [-5.6, -5], [-4, -10], [0, -12.4], [4, -10], [5.6, -5], [6.4, 0], [0, 0.8]], x, y, s)) + head(x, y - 15.4 * s, 3 * s); };
+export const back = (x: number, y: number, h: number) => { const s = h / 24; return blot(move([[-6.4, 0], [-5.6, -5], [-4, -10], [0, -12.4], [4, -10], [5.6, -5], [6.4, 0], [0, 0.8]], x, y, s)) + head(x, y - 15.4 * s, 3 * s); };
 /** Someone who stands in water to the waist: only what is above it. */
 const bust = (x: number, y: number, h: number, lean = 0) => { const s = h / 24; const l = lean * 0.7; const out = move([[-4.2, -7.4], [-4, -8.6], [-3.6 + l * 0.5, -12.4], [-3 + l, -15.4], [-1.6 + l, -17], [lean, -17.6], [1.6 + l, -17], [3 + l, -15.4], [3.6 + l * 0.5, -12.4], [4, -8.6], [4.2, -7.4]], x, y, s); return shape('ink', curve(out, false, 3), false) + head(x + lean * 1.25 * s, y - 20.8 * s, 3 * s) + strokes([move([[-6.6, -7], [-3, -6.2], [2, -6.4], [6.8, -7.2]], x, y, s)], 1.5, 'depth'); };
 const hooded = (x: number, y: number, h: number, lean = 0) => bust(x, y, h, lean) + blot(move([[-3.5 + lean, -20], [-2.6 + lean, -23.6], [lean, -24.8], [2.6 + lean, -23.6], [3.5 + lean, -20], [3.7 + lean, -15.5], [3.8, -10.6], [0, -9.6], [-3.8, -10.6], [-3.7 + lean, -15.5]], x, y, h / 24));
-/** Someone with a cloth over the head who kneels and leans over, facing right. */
-const kneels = (x: number, y: number, h: number) => { const s = h / 24; return blot(move([[-9, 0], [-9, -3], [-5.6, -6], [-5, -12], [-1, -16.6], [3, -15.6], [4.6, -10], [5, -4], [7, 0]], x, y, s)) + head(x + 4 * s, y - 19 * s, 3 * s) + blot(move([[1.2, -20.6], [3.4, -22.8], [6.4, -22], [6.4, -20], [4, -17.6], [4.4, -13], [-2, -11], [-1.4, -16]], x, y, s)); };
-const lamp = (x: number, y: number, s: number) => solid(move([[-8, 0], [-10, -4], [-5, -6], [6, -6], [12, -7], [9, -2], [5, 1]], x, y, s), 'ochre', 1.3, true) + blot(move([[11, -8], [9.6, -11], [12, -16], [13.6, -11]], x, y, s));
+/** Someone with a cloth over the head who kneels and leans over, facing right (dir 1) or left. */
+export const kneels = (x: number, y: number, h: number, dir: 1 | -1 = 1) => { const s = h / 24; return blot(move([[-9, 0], [-9, -3], [-5.6, -6], [-5, -12], [-1, -16.6], [3, -15.6], [4.6, -10], [5, -4], [7, 0]], x, y, dir * s, s)) + head(x + dir * 4 * s, y - 19 * s, 3 * s) + blot(move([[1.2, -20.6], [3.4, -22.8], [6.4, -22], [6.4, -20], [4, -17.6], [4.4, -13], [-2, -11], [-1.4, -16]], x, y, dir * s, s)); };
+export const lamp = (x: number, y: number, s: number) => solid(move([[-8, 0], [-10, -4], [-5, -6], [6, -6], [12, -7], [9, -2], [5, 1]], x, y, s), 'ochre', 1.3, true) + blot(move([[11, -8], [9.6, -11], [12, -16], [13.6, -11]], x, y, s));
 
 // ---------- Who is Jesus: on the road the disciples answer, and the thread leaves the drawing of him open ----------
 const who = (): Opening => {
@@ -524,7 +524,7 @@ const pall = (): Opening => {
 
 /** Leaves out the points of an outline that lie on a straight line between their neighbours (within 0.12
  *  units, which nobody can see). It keeps the page small. */
-const slim = (art: string) => art.replace(/M([-\d. L]+)Z/g, (whole: string, d: string) => {
+export const slim = (art: string) => art.replace(/M([-\d. L]+)Z/g, (whole: string, d: string) => {
   const pts = d.split('L').map((q) => q.split(' ').map(Number) as P);
   if (pts.length < 5) return whole;
   const keep = new Set([0, pts.length - 1]);
@@ -565,5 +565,7 @@ const DRAWN: Record<string, () => Opening> = {
   'curious/139-ephphatha': quiet,
   'curious/131-widow-of-nain': pall,
 };
+/** The same drawings with slimmer outlines. */
+export const slimmed = (drawn: Record<string, () => Opening>): Record<string, () => Opening> => Object.fromEntries(Object.entries(drawn).map(([id, draw]) => [id, () => { const { ref, wide, tall } = draw(); return { ref, wide: slim(wide), tall: slim(tall) }; }]));
 /** The pictures on the life of Jesus, by lesson id. */
-export const JESUS: Record<string, () => Opening> = Object.fromEntries(Object.entries(DRAWN).map(([id, draw]) => [id, () => { const { ref, wide, tall } = draw(); return { ref, wide: slim(wide), tall: slim(tall) }; }]));
+export const JESUS = slimmed(DRAWN);
