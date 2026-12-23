@@ -1,87 +1,91 @@
 ---
 title:
-  zh: "耳聋舌结的人：“以法大！”就是“开了吧！”"
+  zh: "听不见的人：“以法大！”就是“开了吧！”"
   en: "The deaf man: “Ephphatha!” that is, “Be opened!”"
 summary:
-  zh: "耶稣把一个耳聋舌结的人带到一边，用他能感觉到的方式医治他，说“开了吧”。众人说他所做的事都好。"
-  en: "Jesus takes a deaf man aside, heals him in ways he can feel, and says, “Be opened.” The crowd says he has done all things well."
+  zh: "有人带一个听不见的人来见耶稣。耶稣没有当着众人医治他，先带他到一边去。"
+  en: "Some people bring a deaf man to Jesus. Jesus does not heal him in front of the crowd, and first takes him aside."
 unit: jesus-works
 order: 15
-minutes: 5
+minutes: 4
 status: published
 review: checked
 art: open-hands
+steps: true
 scripture:
-  - ref: 马可福音 7:33-35
-    refEn: Mark 7:33-35
+  - ref: 马可福音 7:32
+    refEn: Mark 7:32
     text:
-      zh: "耶稣领他离开众人，到一边去，就用指头探他的耳朵，吐唾沫抹他的舌头，望天叹息，对他说：“以法大！”就是说：“开了吧！”他的耳朵就开了，舌结也解了，说话也清楚了。"
-      en: "He took him aside from the multitude, privately, and put his fingers into his ears, and he spat, and touched his tongue. Looking up to heaven, he sighed, and said to him, “Ephphatha!” that is, “Be opened!” Immediately his ears were opened, and the impediment of his tongue was released, and he spoke clearly."
-  - ref: 马可福音 7:37
-    refEn: Mark 7:37
-    text:
-      zh: "众人分外希奇，说：“他所做的事都好，他连聋子也叫他们听见，哑巴也叫他们说话。”"
-      en: "They were astonished beyond measure, saying, “He has done all things well. He makes even the deaf hear, and the mute speak!”"
+      zh: "有人带着一个耳聋舌结的人来见耶稣，求他按手在他身上。"
+      en: "They brought to him one who was deaf and had an impediment in his speech. They begged him to lay his hand on him."
 reflect:
   - { zh: "耶稣把这个人领到一边，单独为他做事。你有没有经历过神在安静的地方、单独地对待你？", en: "Jesus took the man aside and dealt with him privately. Have you known God to meet you personally, away from the crowd?" }
-  - { zh: "耶稣“望天叹息”。你觉得他为什么叹息？这让你怎样看耶稣对人的痛苦的感受？", en: "Jesus “sighed” as he looked up to heaven. Why do you think he sighed? What does this suggest about how he feels about human suffering?" }
+  - { zh: "你身边有没有听不见、或者说话不方便的人？你可以怎样用他明白的方式和他沟通？", en: "Is there someone near you who cannot hear or finds it hard to speak? How could you communicate in a way that person understands?" }
 check:
-  - q: { zh: "“以法大”是什么意思？", en: "What does “Ephphatha” mean?" }
+  - q: { zh: "有人带一个听不见的人来，求耶稣按手在他身上。耶稣先做了什么（可 7:33）？", en: "Some people brought a deaf man to Jesus and begged him to lay his hand on him. What did Jesus do first (Mark 7:33)?" }
+    section: 1
     options:
-      - { zh: "开了吧", en: "Be opened" }
-      - { zh: "起来走吧", en: "Get up and walk" }
-      - { zh: "不要怕", en: "Don't be afraid" }
+      - { zh: "问他和带他来的人信不信", en: "Asked the man and those who brought him whether they believed" }
+      - { zh: "请众人围过来，一起作见证", en: "Called the crowd to gather round and be witnesses" }
+      - { zh: "带他离开众人，到一边去", en: "Took him away from the crowd, to one side" }
+    answer: 2
+    explain: { zh: "耶稣领他离开众人，到一边去，然后才摸他的耳朵和舌头（可 7:33）。马可没有说耶稣问过他们信不信。", en: "Jesus took him aside from the crowd, and then touched his ears and his tongue (Mark 7:33). Mark does not say that Jesus asked them whether they believed." }
+  - q: { zh: "耶稣医治听不见的人以前，望着天叹息。马可福音有没有说，他为什么叹息（可 7:34）？", en: "Before he healed the deaf man, Jesus looked up to heaven and sighed. Does Mark's Gospel say why he sighed (Mark 7:34)?" }
+    section: 3
+    options:
+      - { zh: "没有说他为什么叹息", en: "No, it does not say why" }
+      - { zh: "说他为众人不信难过", en: "Yes, he was sad that the crowd did not believe" }
+      - { zh: "说他走了远路很疲倦", en: "Yes, he was tired after a long journey" }
     answer: 0
-    explain: { zh: "见马可福音 7:34。马可把这句话翻译给读者。", en: "See Mark 7:34. Mark translates the word for his readers." }
-  - q: { zh: "耶稣在医治以前，先做了什么？", en: "What did Jesus do before healing the man?" }
-    options:
-      - { zh: "先问他信不信", en: "First asked if he believed" }
-      - { zh: "领他离开众人，到一边去", en: "Took him aside from the crowd" }
-      - { zh: "叫众人围过来作见证", en: "Called the crowd to witness" }
-    answer: 1
-    explain: { zh: "耶稣领他离开众人，到一边去，用指头探他的耳朵，吐唾沫抹他的舌头，望天叹息，说“以法大”，就是开了吧（可 7:33-34）。他用这个耳聋的人能明白的方式，一步一步对待他。", en: "Jesus took him aside from the crowd, put his fingers in his ears, touched his tongue with spittle, looked up to heaven, sighed, and said, “Ephphatha,” that is, “Be opened” (Mark 7:33-34). He dealt with the deaf man in ways he could understand." }
-  - q: { zh: "众人看见那人能听能说，怎样说耶稣？", en: "When the crowd saw the man hearing and speaking, what did they say about Jesus?" }
-    options:
-      - { zh: "他所做的事都好", en: "He has done all things well" }
-      - { zh: "他是一个术士", en: "He is a sorcerer" }
-      - { zh: "他应当离开这里", en: "He should leave this place" }
-    answer: 0
-    explain: { zh: "众人说：“他所做的事都好，他连聋子也叫他们听见，哑巴也叫他们说话”（可 7:36-37）。这一课说，以赛亚曾说，神来拯救的时候，“聋子的耳必开通”（赛 35:5）。", en: "The people said he had done all things well, making even the deaf hear and the mute speak (Mark 7:36-37). The lesson notes that Isaiah said when God comes to save, the ears of the deaf will be opened (Isaiah 35:5)." }
+    explain: { zh: "马可只记下他望天叹息。许多读者认为，他为人的痛苦难过。这是读者的理解，经文没有说明。", en: "Mark records only that he looked up and sighed. Many readers think that he grieved over human suffering. That is how they understand it, and the text does not say so." }
+  - type: order
+    q: { zh: "按马可福音 7 章，把耶稣医治听不见的人的经过排好。", en: "Put the healing of the deaf man in order, as Mark 7 tells it." }
+    section: 4
+    items:
+      - { zh: "有人带他来见耶稣", en: "People bring him to Jesus" }
+      - { zh: "耶稣摸他的耳朵和舌头", en: "Jesus touches his ears and tongue" }
+      - { zh: "耶稣说：“以法大！”", en: "Jesus says, “Ephphatha!”" }
+      - { zh: "他听得见，说话也清楚了", en: "He can hear and speaks clearly" }
+      - { zh: "耶稣嘱咐众人不要说出去", en: "Jesus tells the people not to tell anyone" }
+    explain: { zh: "见马可福音 7:32 到 7:36。众人没有听耶稣的嘱咐，越发把这件事传开了。", en: "See Mark 7:32 to 7:36. The people did not do as Jesus told them, and spread the news all the more." }
 ---
 
-## 低加坡里 | The Decapolis
+## 有人带他来 | People brought him
 
-“耶稣又离了泰尔的境界，经过西顿，就从低加坡里境内来到加利利海”（可 7:31）。不久以前，耶稣在那里赶出“群”鬼，那人回去以后“在低加坡里传扬耶稣为他做了何等大的事”（可 5:20）。“住在坟茔里的人：将主为你所做的告诉他们”一课讲了那件事。<br>
-“Again he departed from the borders of Tyre and Sidon, and came to the sea of Galilee, through the middle of the region of Decapolis” (Mark 7:31). Earlier, Jesus had driven out “Legion” in that region, and the healed man “began to proclaim in Decapolis how Jesus had done great things for him” (Mark 5:20). The lesson on the man among the tombs tells that story.
+《马可福音》是新约里讲耶稣生平的一卷书。它说，耶稣离开泰尔一带，经过低加坡里，来到加利利海（可 7:31）。低加坡里是海那边的一个地区（可 5:1、20）。<br>
+The Gospel of Mark is one of the books of the New Testament that tell the life of Jesus. It says that Jesus left the region of Tyre and came through the Decapolis to the Sea of Galilee (Mark 7:31). The Decapolis was a region across the sea (Mark 5:1, 20).
 
-“有人带着一个耳聋舌结的人来见耶稣，求他按手在他身上”（可 7:32）。这个人听不见，也说不清楚，是别人把他带来的。<br>
-“They brought to him one who was deaf and had an impediment in his speech. They begged him to lay his hand on him” (Mark 7:32). The man could not hear and could hardly speak; others brought him.
+有人带着一个人来见耶稣。这个人听不见，说话也不清楚。他们求耶稣按手在他身上（可 7:32）。马可没有写这个人的名字，也没有说他自己求了什么。<br>
+Some people brought a man to Jesus. He was deaf, and his speech was not clear. They begged Jesus to lay his hand on him (Mark 7:32). Mark does not give the man's name, and does not say what he himself asked for.
 
-## 领他到一边 | Taken aside
+## 到一边去 | Taken aside
 
-“耶稣领他离开众人，到一边去”（可 7:33）。一个听不见的人，在吵闹的人群里可能会很不安。耶稣把他带到安静的地方。<br>
-“He took him aside from the multitude, privately” (Mark 7:33). For a man who could not hear, a noisy crowd might have been unsettling. Jesus took him somewhere quiet.
+耶稣领他离开众人，到一边去（可 7:33）。马可没有说明原因。这样，至少没有许多人围着看他。<br>
+Jesus took him aside, away from the crowd (Mark 7:33). Mark does not give the reason. At least the man did not have a crowd staring at him.
 
-然后耶稣“用指头探他的耳朵，吐唾沫抹他的舌头”（可 7:33）。对一个听不见的人来说，这些动作本身就在“说话”：耶稣用他能明白的方式，告诉他要为他的耳朵和舌头做什么。<br>
-Then Jesus “put his fingers into his ears, and he spat, and touched his tongue” (Mark 7:33). For a man who could not hear, these gestures themselves “spoke”: Jesus showed him, in a way he could understand, what he was about to do for his ears and tongue.
+耶稣用指头探他的耳朵，又吐唾沫抹他的舌头（可 7:33）。这个人听不见耶稣的话，却能看见他的动作，也能感觉到他的手。许多读者认为，耶稣用这些动作告诉他，自己要为他的耳朵和舌头做什么。<br>
+Jesus put his fingers into the man's ears, and he spat and touched his tongue (Mark 7:33). The man was unable to hear what Jesus said, yet he could see what Jesus did and feel his hands. Many readers think that Jesus was showing him in this way what he was going to do for his ears and his tongue.
 
-## 望天叹息 | Looking up, sighing
+## “以法大！” | “Ephphatha!”
 
-耶稣“望天叹息，对他说”：“以法大！”“就是说”：“开了吧！”（可 7:34）。“望天”是向父神仰望；“叹息”也许表示他为人的痛苦而难过。马可保留了耶稣说的原话“以法大”，再翻译出来。<br>
-Jesus, “Looking up to heaven, he sighed, and said to him,” “Ephphatha!” that is, “Be opened!” (Mark 7:34). Looking up to heaven, he turned to the Father; the sigh may show his grief over human suffering. Mark preserves Jesus' original word, “Ephphatha,” and then translates it.
+耶稣望着天叹息，对他说“以法大！”，就是“开了吧！”（可 7:34）。马可保留了耶稣说这句话的声音，再把意思翻译给读者。<br>
+Jesus looked up to heaven, sighed, and said to him, “Ephphatha!” that is, “Be opened!” (Mark 7:34). Mark kept the sound of the word that Jesus spoke, and then translated it for his readers.
 
-“他的耳朵就开了，舌结也解了，说话也清楚了”（可 7:35）。<br>
-“Immediately his ears were opened, and the impediment of his tongue was released, and he spoke clearly” (Mark 7:35).
+那人的耳朵就开了，说话也清楚了（可 7:35）。<br>
+The man's ears were opened, and he spoke clearly (Mark 7:35).
 
-## “他所做的事都好” | “He has done all things well”
+## 众人怎样说 | What the people said
 
-耶稣嘱咐他们不要告诉人，“但他越发嘱咐，他们越发传扬开了”。众人说：“他所做的事都好，他连聋子也叫他们听见，哑巴也叫他们说话”（可 7:36-37）。以赛亚曾说，神来拯救的时候，“聋子的耳必开通”，“哑巴的舌头必能歌唱”（赛 35:5-6）。<br>
-Jesus told them to tell no one, “but the more he commanded them, so much the more widely they proclaimed it.” The people said, “He has done all things well. He makes even the deaf hear, and the mute speak!” (Mark 7:36-37). Isaiah had said that when God came to save, “the ears of the deaf will be unstopped” and “the tongue of the mute will sing” (Isaiah 35:5-6).
+耶稣嘱咐众人不要告诉人。他越嘱咐，他们越发传开了（可 7:36）。他们非常希奇，说：“他所做的事都好，他连聋子也叫他们听见，哑巴也叫他们说话”（可 7:37）。“聋子”“哑巴”是旧译本的用词，今天我们说聋人和不能说话的人。<br>
+Jesus told the people not to tell anyone. The more he told them, the more they spread the news (Mark 7:36). They were amazed and said, “He has done all things well. He makes even the deaf hear, and the mute speak!” (Mark 7:37). “The mute” is the wording of the translation, and today we say people who cannot speak.
 
-## 一个提醒 | A note
+以赛亚书说到神来拯救他的百姓。那时聋人的耳朵必开通，不能说话的人必歌唱（赛 35:4-6）。许多基督徒读到众人的话，就想起以赛亚书的这一段。<br>
+The book of Isaiah speaks of God coming to save his people. Then the ears of the deaf will be opened, and those who cannot speak will sing (Isaiah 35:4-6). What the crowd said reminds many Christians of this passage.
 
-今天，许多聋人和有听力或语言障碍的人在教会里一同敬拜。这段经文不表示听不见是因为犯了罪或信心不够，也不表示每个人都会得着身体上的医治。教会可以学耶稣，用对方能明白的方式沟通，让每个人都能参与。<br>
-Today many Deaf people and people with hearing or speech impairments worship in churches. This passage does not mean that being deaf results from sin or weak faith, nor that everyone will receive physical healing. The church can learn from Jesus by communicating in ways people can understand, so that everyone can take part.
+## 今天听不见的人 | Deaf people today
 
-“耶稣的神迹：这些故事想说明什么？”一课讲耶稣的神迹，“两个外族人的信心：百夫长和迦南妇人”一课讲耶稣在泰尔、西顿一带遇见的妇人。<br>
-The lesson on Jesus' miracles explains their purpose, and the lesson on the faith of two outsiders tells of the woman Jesus met in the region of Tyre and Sidon.
+这个故事没有说，这个人听不见是因为犯了罪，或者信心不够。耶稣论到一个生来看不见的人，说那不是因为他或他父母犯了罪（约 9:3）。今天许多人祷告了，仍然听不见，这也不表示他们的信心太小。<br>
+This story does not say that the man was deaf because he had sinned or had too little faith. Jesus said of a man born blind that it was not because he or his parents had sinned (John 9:3). Today many people have prayed and are still deaf, and this does not mean that their faith is too small.
+
+耶稣用这个人能明白的方式待他。教会也可以用手语、文字和手势，让听不见的人和大家一同敬拜。<br>
+Jesus treated this man in a way that he could understand. Churches too can use sign language, writing and gestures, so that deaf people can worship together with everyone else.

@@ -3,88 +3,97 @@ title:
   zh: "耶稣在海面上走：彼得的一步和“主啊，救我！”"
   en: "Jesus walks on the sea: Peter's step and “Lord, save me!”"
 summary:
-  zh: "夜里耶稣在海面上走到门徒那里，彼得走了几步就往下沉，喊“主啊，救我”。这个故事讲信心、害怕和耶稣伸出的手。"
-  en: "At night Jesus walks on the sea to his disciples; Peter takes a few steps, sinks and cries out for help. A story of faith, fear and the hand Jesus holds out."
+  zh: "夜里起了逆风，耶稣在海面上走到门徒那里。彼得下船去迎他，后来开始往下沉。"
+  en: "At night, against a headwind, Jesus comes to his disciples walking on the sea. Peter steps out of the boat to meet him, and then he begins to sink."
 unit: jesus-works
 order: 11
-minutes: 5
+minutes: 4
 status: published
 review: checked
 art: sea-crossing
+steps: true
 scripture:
-  - ref: 马太福音 14:27
-    refEn: Matthew 14:27
+  - ref: 马太福音 14:28-29
+    refEn: Matthew 14:28-29
     text:
-      zh: "耶稣连忙对他们说：“你们放心，是我，不要怕！”"
-      en: "But immediately Jesus spoke to them, saying, “Cheer up! It is I! Don't be afraid.”"
-  - ref: 马太福音 14:30-31
-    refEn: Matthew 14:30-31
+      zh: "彼得说：“主，如果是你，请叫我从水面上走到你那里去。”耶稣说：“你来吧。”彼得就从船上下去，在水面上走，要到耶稣那里去；"
+      en: "Peter answered him and said, “Lord, if it is you, command me to come to you on the waters.” He said, “Come!” Peter stepped down from the boat, and walked on the waters to come to Jesus."
+  - ref: 约伯记 9:8
+    refEn: Job 9:8
     text:
-      zh: "只因见风甚大，就害怕，将要沉下去，便喊着说：“主啊，救我！”耶稣赶紧伸手拉住他，说：“你这小信的人哪，为什么疑惑呢？”"
-      en: "But when he saw that the wind was strong, he was afraid, and beginning to sink, he cried out, saying, “Lord, save me!” Immediately Jesus stretched out his hand, took hold of him, and said to him, “You of little faith, why did you doubt?”"
+      zh: "他独自铺张苍天，步行在海浪之上。"
+      en: "He alone stretches out the heavens, and treads on the waves of the sea."
 reflect:
-  - { zh: "彼得在看见风大以前，走得好好的。最近有什么“风浪”让你的眼睛离开了耶稣？", en: "Peter was walking well until he saw the wind. What “wind and waves” have recently drawn your eyes away from Jesus?" }
+  - { zh: "耶稣看见门徒在海上辛苦摇橹。你最近有什么辛苦的事，想让他知道？", en: "Jesus saw his disciples straining at the oars. What has been hard for you lately that you would like him to know?" }
   - { zh: "彼得往下沉的时候，只喊了一句话。你在困难中，可以怎样简单地向主呼求？", en: "As Peter sank, he cried out just one sentence. How could you call on the Lord simply in a hard moment?" }
 check:
-  - q: { zh: "耶稣在什么时候在海面上走到门徒那里？", en: "When did Jesus come to the disciples, walking on the sea?" }
+  - q: { zh: "天快亮的时候，门徒在船上看见耶稣在海面上走过来。他们起先怎样反应（太 14:26）？", en: "Shortly before morning the disciples in the boat saw Jesus coming toward them on the sea. How did they first react (Matthew 14:26)?" }
+    section: 1
     options:
-      - { zh: "夜里四更天", en: "In the fourth watch of the night" }
-      - { zh: "中午", en: "At noon" }
-      - { zh: "日落的时候", en: "At sunset" }
+      - { zh: "以为是鬼怪，吓得喊叫", en: "They thought it was a ghost and cried out in fear" }
+      - { zh: "认出是他，高兴地招呼", en: "They knew him and gladly called to him" }
+      - { zh: "以为有人落水，去救他", en: "They thought someone had fallen in and went to help" }
     answer: 0
-    explain: { zh: "见马太福音 14:25。四更天大约是天亮以前。", en: "See Matthew 14:25. The fourth watch was roughly the hours before dawn." }
-  - q: { zh: "彼得为什么开始往下沉？", en: "Why did Peter begin to sink?" }
+    explain: { zh: "门徒惊慌了，说是个鬼怪，就害怕得喊叫起来。耶稣连忙告诉他们，是他，不要怕（太 14:26-27）。", en: "The disciples were alarmed. They said it was a ghost, and they cried out in fear. At once Jesus told them that it was he and that they should not be afraid (Matthew 14:26-27)." }
+  - q: { zh: "彼得从船上下去，在水面上向耶稣走去。他为什么害怕，开始往下沉（太 14:30）？", en: "Peter stepped out of the boat and walked on the water toward Jesus. Why did he become afraid and begin to sink (Matthew 14:30)?" }
+    section: 3
     options:
-      - { zh: "他看见风甚大，就害怕", en: "He saw the strong wind and was afraid" }
-      - { zh: "耶稣叫他回到船上去", en: "Jesus told him to go back to the boat" }
-      - { zh: "他走到一半就累了", en: "He grew tired halfway" }
-    answer: 0
-    explain: { zh: "彼得从船上下去，在水面上走向耶稣，“只因见风甚大，就害怕，将要沉下去”，便喊“主啊，救我！”耶稣立刻伸手拉住他，说：“你这小信的人哪，为什么疑惑呢？”（太 14:29-31）。", en: "Peter stepped out and walked on the water toward Jesus, but seeing the strong wind he was afraid and began to sink, crying, “Lord, save me!” Jesus immediately took hold of him and said, “You of little faith, why did you doubt?” (Matthew 14:29-31)." }
-  - q: { zh: "耶稣和彼得上了船、风停了以后，船上的人怎样？", en: "After Jesus and Peter got into the boat and the wind stopped, what did those in the boat do?" }
-    options:
-      - { zh: "都拜他，说他是神的儿子", en: "Worshiped him and called him God's Son" }
-      - { zh: "都跳下船去，往岸上游", en: "Jumped out and swam to shore" }
-      - { zh: "都责怪彼得太冒失了", en: "Blamed Peter for being rash" }
-    answer: 0
-    explain: { zh: "“他们上了船，风就住了。在船上的人都拜他”，说：“你真是神的儿子了。”（太 14:32-33）。这一课说，这次风浪以后，门徒对耶稣是谁有了新的认识。", en: "When they got into the boat, the wind stopped, and those in the boat worshiped him, saying that he was the Son of God (Matthew 14:32-33). The lesson says that after this storm the disciples understood more of who Jesus is." }
+      - { zh: "他听见别的门徒喊他", en: "He heard the other disciples calling him" }
+      - { zh: "他看见风刮得非常大", en: "He saw that the wind was strong" }
+      - { zh: "他看不见耶稣在哪里", en: "He could no longer see where Jesus was" }
+    answer: 1
+    explain: { zh: "彼得见风大，就害怕，将要沉下去，便喊耶稣救他（太 14:30）。风从一开始就在刮（太 14:24）。", en: "Peter saw that the wind was strong, was afraid, began to sink, and cried out to Jesus to save him (Matthew 14:30). The wind had been blowing from the start (Matthew 14:24)." }
+  - type: order
+    q: { zh: "按马太福音 14 章，把耶稣在海面上走的那一夜排好。", en: "Put the night when Jesus walked on the sea in order, as Matthew 14 tells it." }
+    section: 4
+    items:
+      - { zh: "耶稣独自在山上祷告", en: "Jesus prays alone on the mountain" }
+      - { zh: "耶稣在海面上走向门徒", en: "Jesus walks on the sea toward the disciples" }
+      - { zh: "彼得下船，在水面上走", en: "Peter leaves the boat and walks on the water" }
+      - { zh: "耶稣伸手拉住彼得", en: "Jesus reaches out and takes hold of Peter" }
+      - { zh: "风停了", en: "The wind stops" }
+    explain: { zh: "见马太福音 14:23、14:25、14:29、14:31 和 14:32。耶稣拉住彼得的时候，风还在刮。", en: "See Matthew 14:23, 14:25, 14:29, 14:31 and 14:32. The wind was still blowing when Jesus took hold of Peter." }
 ---
 
-## 山上祷告，海上风浪 | Prayer on the mountain, wind on the sea
+## 逆风 | A headwind
 
-耶稣用五个饼两条鱼喂饱了众人以后，“随即催门徒上船，先渡到那边去，等他叫众人散开。散了众人以后，他就独自上山去祷告”（太 14:22-23）。门徒在海上遇到逆风：“那时船在海中，因风不顺，被浪摇撼”（太 14:24）。马可说，耶稣“看见门徒因风不顺，摇橹甚苦”（可 6:48）。<br>
-After feeding the crowd with five loaves and two fish, “Jesus made the disciples get into the boat, and to go ahead of him to the other side, while he sent the multitudes away. After he had sent the multitudes away, he went up into the mountain by himself to pray” (Matthew 14:22-23). On the sea the disciples met a headwind: “the boat was now in the middle of the sea, distressed by the waves, for the wind was contrary” (Matthew 14:24). Mark says Jesus saw “them distressed in rowing, for the wind was contrary to them” (Mark 6:48).
+《马太福音》是新约里讲耶稣生平的一卷书。它说，耶稣让五千多人吃饱以后，催门徒上船，先渡到海的那边去（太 14:21-22）。门徒是跟随他学习的人。众人散了，他独自上山去祷告（太 14:23）。<br>
+The Gospel of Matthew is one of the books of the New Testament that tell the life of Jesus. It says that after Jesus had fed more than five thousand people, he made his disciples get into the boat and cross the sea ahead of him (Matthew 14:21-22). The disciples were people who followed him and learned from him. When the crowd had gone, he went up the mountain alone to pray (Matthew 14:23).
 
-耶稣在山上祷告，也看见了在海上挣扎的门徒。<br>
-Jesus was praying on the mountain, and he also saw his disciples struggling on the sea.
+船在海中，风不顺，浪也大（太 14:24）。《马可福音》说，耶稣看见门徒摇橹很辛苦（可 6:48）。<br>
+The boat was out on the sea, with the wind against it and high waves (Matthew 14:24). The Gospel of Mark says that Jesus saw the disciples straining at the oars (Mark 6:48).
 
-## “是我，不要怕！” | “It is I! Don't be afraid”
+## “是我” | “It is I”
 
-“夜里四更天，耶稣在海面上走，往门徒那里去。门徒看见他在海面上走，就惊慌了”，说：“是个鬼怪！”他们害怕得喊叫起来。“耶稣连忙对他们说”：“你们放心，是我，不要怕！”（太 14:25-27）。<br>
-“In the fourth watch of the night, Jesus came to them, walking on the sea. When the disciples saw him walking on the sea, they were troubled,” saying, “It's a ghost!” They cried out for fear. “But immediately Jesus spoke to them, saying,” “Cheer up! It is I! Don't be afraid” (Matthew 14:25-27).
+夜里四更天，就是天快亮的时候，耶稣在海面上走，往门徒那里去（太 14:25）。门徒以为是鬼怪，就害怕得喊叫起来（太 14:26）。耶稣连忙说：“你们放心，是我，不要怕！”（太 14:27）。<br>
+In the fourth watch of the night, shortly before morning, Jesus came toward the disciples, walking on the sea (Matthew 14:25). They thought he was a ghost and cried out in fear (Matthew 14:26). At once Jesus said, “Cheer up! It is I! Don't be afraid” (Matthew 14:27).
 
-旧约说，神“独自铺张苍天，步行在海浪之上”（伯 9:8）。基督徒常把这两处经文连起来读：耶稣做了旧约说神所做的事。<br>
-The Old Testament says God “alone stretches out the heavens, and treads on the waves of the sea” (Job 9:8). Christians often read the two passages together: Jesus does what the Old Testament says God does.
+旧约的约伯记说，神“步行在海浪之上”（伯 9:8）。许多基督徒把这两处连起来读：耶稣做了约伯记说神所做的事。<br>
+The book of Job in the Old Testament says that God “treads on the waves of the sea” (Job 9:8). Many Christians read the two passages together: Jesus does what Job says God does.
 
-## 彼得的一步 | Peter's step
+## 彼得下船 | Peter leaves the boat
 
-彼得说：“主，如果是你，请叫我从水面上走到你那里去。”耶稣说：“你来吧。”“彼得就从船上下去，在水面上走，要到耶稣那里去”（太 14:28-29）。<br>
-Peter said, “Lord, if it is you, command me to come to you on the waters.” Jesus said, “Come!” “Peter stepped down from the boat, and walked on the waters to come to Jesus” (Matthew 14:28-29).
+门徒彼得说：“主，如果是你，请叫我从水面上走到你那里去”（太 14:28）。彼得本来是打鱼的人（太 4:18）。<br>
+Peter, one of the disciples, said, “Lord, if it is you, command me to come to you on the waters” (Matthew 14:28). Peter had been a fisherman (Matthew 4:18).
 
-可是，“只因见风甚大，就害怕，将要沉下去”。他喊着说：“主啊，救我！”“耶稣赶紧伸手拉住他”，说：“你这小信的人哪，为什么疑惑呢？”（太 14:30-31）。<br>
-Yet “when he saw that the wind was strong, he was afraid, and beginning to sink, he cried out, saying,” “Lord, save me!” “Immediately Jesus stretched out his hand, took hold of him,” and said, “You of little faith, why did you doubt?” (Matthew 14:30-31).
+耶稣说：“你来吧。”彼得就从船上下去，在水面上走，要到耶稣那里去（太 14:29）。<br>
+Jesus said, “Come!” Peter stepped down from the boat and walked on the water toward Jesus (Matthew 14:29).
 
-彼得的信心不够大，但他知道向谁呼求。耶稣的责备里，也带着立刻伸出来的手。<br>
-Peter's faith was small, yet he knew whom to call. Jesus' rebuke came together with a hand stretched out at once.
+彼得走在水上这一段，只有《马太福音》写了。马可和约翰也写了那一夜，但没有提到这件事（可 6:45-52；约 6:16-21）。<br>
+Only the Gospel of Matthew tells how Peter walked on the water. Mark and John also describe that night, but they do not mention it (Mark 6:45-52; John 6:16-21).
 
-## 在船上的人都拜他 | Those in the boat worshiped him
+## “主啊，救我！” | “Lord, save me!”
 
-“他们上了船，风就住了。在船上的人都拜他”，说：“你真是神的儿子了。”（太 14:32-33）。这次风浪以后，门徒对耶稣是谁有了新的认识。<br>
-“When they got up into the boat, the wind ceased.” Those in the boat worshiped him and confessed him as “the Son of God” (Matthew 14:32-33). After this storm the disciples came to a new understanding of who Jesus is.
+彼得看见风很大，就害怕，将要沉下去。他喊着说：“主啊，救我！”（太 14:30）。耶稣赶紧伸手拉住他，说：“你这小信的人哪，为什么疑惑呢？”（太 14:31）。彼得的信心小，耶稣没有等他信心变大才伸手。<br>
+When Peter saw that the wind was strong, he was afraid and began to sink. He cried out, “Lord, save me!” (Matthew 14:30). At once Jesus reached out, took hold of him, and said, “You of little faith, why did you doubt?” (Matthew 14:31). Peter's faith was small, and Jesus did not wait for it to grow before he reached out.
 
-## 我们的风浪 | Our own storms
+他们上了船，风就住了。船上的人都拜耶稣，说他是神的儿子（太 14:32-33）。马可说，门徒心里十分惊奇，还是不明白（可 6:51-52）。<br>
+When they got into the boat, the wind stopped. Those in the boat worshiped Jesus and said that he was the Son of God (Matthew 14:32-33). Mark says that the disciples were amazed and still did not understand (Mark 6:51-52).
 
-今天，我们也会遇到逆风：难处、疾病、失败、害怕。耶稣也许没有立刻让风停下来，他却说：“你们放心，是我，不要怕！”当我们往下沉的时候，也可以像彼得那样喊：“主啊，救我！”<br>
-Today we also meet headwinds: trouble, illness, failure, fear. Jesus may not stop the wind at once, yet he says, “Cheer up! It is I! Don't be afraid.” When we begin to sink, we can cry out as Peter did: “Lord, save me!”
+## 今天读这个故事 | Reading this story today
 
-“耶稣的神迹：这些故事想说明什么？”一课讲耶稣的神迹，“简短的祷告：“主啊，救我！””一课讲简短的祷告，“害怕的时候：“当刚强壮胆””一课讲怎样面对害怕。<br>
-The lesson on the miracles of Jesus explains what they are for, the lesson on short prayers looks at prayers like “Lord, save me!”, and the lesson on fear discusses how to face it.
+这个故事讲的是那一夜的彼得。它没有叫人去冒险，来证明自己有信心。遇到危险的时候，请马上叫人来救。<br>
+This story is about Peter on that night. It does not tell anyone to take risks in order to prove their faith. In danger, please call for help right away.
+
+也有人在患难中呼求神，事情却没有好转，甚至失去了亲人。这不表示他们的信心太小。人在难处里，仍然可以像彼得那样，用很短的一句话祷告。<br>
+Some people have called on God in trouble, and things did not get better, or they even lost someone they loved. This does not mean that their faith was too small. In hard times people can still pray as Peter did, in one short sentence.

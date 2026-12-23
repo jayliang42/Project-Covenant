@@ -3,83 +3,93 @@ title:
   zh: "平静风和海：夫子，我们丧命，你不顾吗？"
   en: "Jesus calms the storm: Teacher, don't you care that we are dying?"
 summary:
-  zh: "门徒在暴风中叫醒睡着的耶稣，耶稣斥责风和海，风就止住了。门徒害怕地问：这到底是谁？"
-  en: "In a storm the disciples wake the sleeping Jesus, who rebukes the wind and sea. Afraid, they ask who this is."
+  zh: "船在暴风里灌了水，门徒叫醒耶稣，问他顾不顾他们。那一夜，他们开始问，耶稣到底是谁。"
+  en: "The boat fills with water in a storm. The disciples wake Jesus and ask whether he cares. That night they begin to ask who he is."
 unit: jesus-works
 order: 12
-minutes: 5
+minutes: 4
 status: published
 review: checked
 art: anchor-hope
+steps: true
 scripture:
-  - ref: 马可福音 4:38-39
-    refEn: Mark 4:38-39
+  - ref: 马可福音 4:37
+    refEn: Mark 4:37
     text:
-      zh: "耶稣在船尾上，枕着枕头睡觉。门徒叫醒了他，说：“夫子！我们丧命，你不顾吗？”耶稣醒了，斥责风，向海说：“住了吧！静了吧！”风就止住，大大地平静了。"
-      en: "He himself was in the stern, asleep on the cushion, and they woke him up, and told him, “Teacher, don’t you care that we are dying?” He awoke, and rebuked the wind, and said to the sea, “Peace! Be still!” The wind ceased, and there was a great calm."
-  - ref: 马可福音 4:41
-    refEn: Mark 4:41
+      zh: "忽然起了暴风，波浪打入船内，甚至船要满了水。"
+      en: "A big wind storm arose, and the waves beat into the boat, so much that the boat was already filled."
+  - ref: 诗篇 44:23
+    refEn: Psalm 44:23
     text:
-      zh: "他们就大大地惧怕，彼此说：“这到底是谁，连风和海也听从他了。”"
-      en: "They were greatly afraid, and said to one another, “Who then is this, that even the wind and the sea obey him?”"
+      zh: "主啊，求你睡醒，为何尽睡呢？求你兴起，不要永远丢弃我们！"
+      en: "Wake up! Why do you sleep, Lord? Arise! Don’t reject us forever."
 reflect:
   - { zh: "门徒问：“你不顾吗？”你有没有在困难中觉得神好像在“睡觉”？你怎样向他说出来？", en: "The disciples asked, “Don’t you care?” Have you felt in hard times as if God were asleep? How did you tell him so?" }
   - { zh: "风浪平静以后，门徒反而更怕了，因为他们开始问“这到底是谁”。你会怎样回答这个问题？", en: "After the calm, the disciples were more afraid than before, because they began to ask “Who then is this?” How would you answer that question?" }
 check:
-  - q: { zh: "暴风起来的时候，耶稣在做什么？", en: "What was Jesus doing when the storm arose?" }
+  - q: { zh: "船在暴风里灌了水，门徒叫醒耶稣，问他顾不顾他们。照马可福音，耶稣醒了以后先做什么（可 4:39）？", en: "The boat was filling with water in a storm. The disciples woke Jesus and asked whether he cared. In Mark's Gospel, what did Jesus do first (Mark 4:39)?" }
+    section: 2
     options:
-      - { zh: "在船尾枕着枕头睡觉", en: "Asleep on a cushion in the stern" }
-      - { zh: "在船头向天祷告", en: "Praying at the bow" }
-      - { zh: "帮门徒把水舀出去", en: "Helping bail out water" }
-    answer: 0
-    explain: { zh: "马可记下一个细节：耶稣“在船尾上，枕着枕头睡觉”（可 4:38）。门徒叫醒他说：“夫子！我们丧命，你不顾吗？”", en: "Mark records a detail: Jesus was in the stern, asleep on the cushion (Mark 4:38). The disciples woke him: “Teacher, don’t you care that we are dying?”" }
-  - q: { zh: "风浪平静以后，门徒彼此问什么？", en: "After the calm, what did the disciples ask one another?" }
+      - { zh: "责备门徒不该叫醒他", en: "He scolded the disciples for waking him" }
+      - { zh: "和门徒一起往外舀水", en: "He helped the disciples bail out the water" }
+      - { zh: "斥责风，又向海说话", en: "He rebuked the wind and spoke to the sea" }
+    answer: 2
+    explain: { zh: "耶稣醒了，斥责风，向海说：“住了吧！静了吧！”风就止住了（可 4:39）。他没有因为门徒叫醒他而责备他们。后来他问他们，为什么胆怯（可 4:40）。", en: "Jesus woke, rebuked the wind, and said to the sea, “Peace! Be still!” The wind stopped (Mark 4:39). He did not scold them for waking him. Afterwards he asked them why they were afraid (Mark 4:40)." }
+  - q: { zh: "耶稣叫风停住以后，海大大地平静了。马可说，船上的门徒那时怎样（可 4:41）？", en: "Jesus stopped the wind, and there was a great calm on the sea. What does Mark say about the disciples in the boat then (Mark 4:41)?" }
+    section: 3
     options:
-      - { zh: "这到底是谁，连风和海也听从他", en: "Who is this, that even wind and sea obey him?" }
-      - { zh: "为什么他刚才不早一点叫风停", en: "Why did he not stop the wind sooner?" }
-      - { zh: "我们是不是应该回到岸上", en: "Should we turn back to shore?" }
-    answer: 0
-    explain: { zh: "风浪平静以后，门徒反而“大大地惧怕”，彼此说：“这到底是谁，连风和海也听从他了？”（可 4:41）。旧约说神使波浪平静（诗 107:29），门徒开始问耶稣的身份。", en: "After the calm the disciples were even more afraid and said to one another, “Who then is this, that even the wind and the sea obey him?” (Mark 4:41). The Old Testament says God stills the sea (Psalm 107:29); the disciples began asking who Jesus is." }
-  - q: { zh: "门徒叫醒耶稣的时候说了什么？", en: "What did the disciples say when they woke Jesus?" }
-    options:
-      - { zh: "夫子！我们丧命，你不顾吗？", en: "Teacher, don't you care that we are perishing?" }
-      - { zh: "夫子，请你起来帮我们划船", en: "Teacher, get up and help us row" }
-      - { zh: "夫子，我们还是回岸上去吧", en: "Teacher, let's go back to shore" }
-    answer: 0
-    explain: { zh: "“门徒叫醒了他，说”：“夫子！我们丧命，你不顾吗？”（可 4:38）。这一课说，这句话里有害怕，也有埋怨，圣经没有删掉门徒这样的话。", en: "The disciples woke him and said, Teacher, don't you care that we are perishing? (Mark 4:38). The lesson says these words hold fear and complaint, and the Bible did not remove them." }
+      - { zh: "放下心来，躺下睡觉", en: "They relaxed and lay down to sleep" }
+      - { zh: "大大地惧怕，彼此发问", en: "They were very afraid and asked one another a question" }
+      - { zh: "高兴得很，一起唱诗", en: "They were very glad and sang together" }
+    answer: 1
+    explain: { zh: "他们大大地惧怕，彼此问，这到底是谁，连风和海也听从他（可 4:41）。风浪已经停了，他们怕的不再是风浪。", en: "They were very afraid and asked one another who this was, that even the wind and the sea obeyed him (Mark 4:41). The storm was over, so it was no longer the storm that they feared." }
+  - type: match
+    q: { zh: "耶稣和门徒在海上遇到暴风。照马可福音 4 章，这几句话是对谁说的？", en: "Jesus and his disciples were caught in a storm at sea. In Mark 4, to whom were these words said?" }
+    section: 4
+    pairs:
+      - { left: { zh: "我们丧命，你不顾吗？", en: "Don't you care that we are dying?" }, right: { zh: "门徒对耶稣说", en: "The disciples, to Jesus" } }
+      - { left: { zh: "住了吧！静了吧！", en: "Peace! Be still!" }, right: { zh: "耶稣对海说", en: "Jesus, to the sea" } }
+      - { left: { zh: "为什么胆怯？", en: "Why are you so afraid?" }, right: { zh: "耶稣对门徒说", en: "Jesus, to the disciples" } }
+      - { left: { zh: "这到底是谁？", en: "Who then is this?" }, right: { zh: "门徒彼此说", en: "The disciples, to one another" } }
+    explain: { zh: "见马可福音 4:38 到 4:41。门徒先问耶稣顾不顾他们，后来问耶稣是谁。", en: "See Mark 4:38 to 4:41. The disciples first asked whether Jesus cared about them, and later asked who he was." }
 ---
 
-## “我们渡到那边去吧” | “Let’s go over to the other side”
+## 渡到那边去 | Over to the other side
 
-耶稣讲了一整天的比喻。“当那天晚上，耶稣对门徒说”：“我们渡到那边去吧。”（可 4:35）。去对岸是耶稣的主意，门徒是照着他的话上船的。<br>
-Jesus had spent the day teaching in parables. “On that day, when evening had come, he said to them,” “Let’s go over to the other side” (Mark 4:35). Crossing over was Jesus' idea; the disciples set out at his word.
+《马可福音》是新约里讲耶稣生平的一卷书。它说，耶稣在加利利海边教训人，讲了许多比喻（可 4:1-2）。加利利海其实是一个湖（路 8:22-23）。那天晚上，他对门徒说：“我们渡到那边去吧”（可 4:35）。门徒是跟随他学习的人。<br>
+The Gospel of Mark is one of the books of the New Testament that tell the life of Jesus. It says that Jesus was teaching by the Sea of Galilee and told many parables (Mark 4:1-2). This “sea” is a lake (Luke 8:22-23). That evening he said to his disciples, “Let’s go over to the other side” (Mark 4:35). The disciples were people who followed him and learned from him.
 
-“忽然起了暴风，波浪打入船内，甚至船要满了水”（可 4:37）。门徒里有几个是打鱼的，熟悉这片海，连他们也以为要丧命了。照着耶稣的话去做，并不保证一路上没有风浪。<br>
-“A big wind storm arose, and the waves beat into the boat, so much that the boat was already filled” (Mark 4:37). Several of the disciples were fishermen who knew this sea, yet even they thought they would die. Setting out at Jesus' word did not guarantee a calm crossing.
+忽然起了暴风。波浪打进船里，船快要满了水（可 4:37）。门徒里至少有四个人是打鱼的（可 1:16-20），他们也以为要丧命了。<br>
+Suddenly a great wind came up. The waves beat into the boat, and it was filling with water (Mark 4:37). At least four of the disciples were fishermen (Mark 1:16-20), and they too thought that they were going to die.
 
-## 船尾的枕头 | The cushion in the stern
+## 船尾的枕头 | A cushion in the stern
 
-“耶稣在船尾上，枕着枕头睡觉”（可 4:38）。马可记下了枕头这样的小细节。耶稣是真实的人，他也会累，也会睡着。<br>
-“He himself was in the stern, asleep on the cushion” (Mark 4:38). Mark records a small detail like the cushion. Jesus was a real man; he grew tired and fell asleep.
+耶稣在船尾，枕着枕头睡觉。门徒叫醒他，说：“夫子！我们丧命，你不顾吗？”（可 4:38）。他们叫他夫子，就是老师。<br>
+Jesus was in the stern, asleep on the cushion. The disciples woke him and said, “Teacher, don’t you care that we are dying?” (Mark 4:38). He was their teacher, and they called him that.
 
-“门徒叫醒了他，说”：“夫子！我们丧命，你不顾吗？”（可 4:38）。这句话里有害怕，也有埋怨。圣经没有删掉门徒这样的话；诗篇里也有许多类似的呼求。“想抱怨的时候：发怨言和向神倾诉有什么分别？”一课讲怎样把这样的话带到神面前。<br>
-“They woke him up, and told him,” “Teacher, don’t you care that we are dying?” (Mark 4:38). The words carry both fear and complaint. Scripture does not remove words like these from the disciples' mouths, and the Psalms contain many similar cries. The lesson on complaining and pouring out your heart to God discusses how to bring words like these to him.
+这句话里有害怕，也有埋怨，马可照样写了下来。诗篇里也有人对神说：“主啊，求你睡醒，为何尽睡呢？”（诗 44:23）。圣经里的人会把这样的话直接对神说。<br>
+Their words hold both fear and complaint, and Mark wrote them down as they were. In the Psalms, too, someone says to God, “Wake up! Why do you sleep, Lord?” (Psalm 44:23). People in the Bible say such things to God directly.
 
 ## “住了吧！静了吧！” | “Peace! Be still!”
 
-“耶稣醒了，斥责风，向海说”：“住了吧！静了吧！”“风就止住，大大地平静了”（可 4:39）。诗篇说到耶和华：“他使狂风止息，波浪就平静”（诗 107:29）。在旧约里，管理风和海的是神。<br>
-“He awoke, and rebuked the wind, and said to the sea,” “Peace! Be still!” “The wind ceased, and there was a great calm” (Mark 4:39). The psalm says of Yahweh, “He makes the storm a calm, so that its waves are still” (Psalm 107:29). In the Old Testament, it is God who rules the wind and the sea.
+耶稣醒了，斥责风，向海说：“住了吧！静了吧！”风就止住，大大地平静了（可 4:39）。<br>
+Jesus woke, rebuked the wind, and said to the sea, “Peace! Be still!” The wind stopped, and there was a great calm (Mark 4:39).
 
-耶稣对门徒说：“为什么胆怯？你们还没有信心吗？”（可 4:40）。他平静了风浪，也问到他们心里的事。<br>
-Jesus said to them, “Why are you so afraid? How is it that you have no faith?” (Mark 4:40). Having calmed the storm, he also asked about what was in their hearts.
+耶稣问门徒：“为什么胆怯？你们还没有信心吗？”（可 4:40）。在《马太福音》里，他是先问这句话，然后才平静风浪（太 8:26）。<br>
+Jesus asked the disciples, “Why are you so afraid? How is it that you have no faith?” (Mark 4:40). In the Gospel of Matthew he asks this first and then calms the storm (Matthew 8:26).
 
 ## “这到底是谁？” | “Who then is this?”
 
-风平浪静以后，门徒并没有轻松下来。“他们就大大地惧怕，彼此说”：“这到底是谁，连风和海也听从他了。”（可 4:41）。先前他们怕风浪；现在他们发现，和他们同船的这一位，比风浪更大。<br>
-When the calm came, the disciples did not relax. They were afraid, and said to one another, “Who then is this, that even the wind and the sea obey him?” (Mark 4:41). Before, they had feared the storm; now they realised that the one in the boat with them was greater than the storm.
+门徒大大地惧怕，彼此说：“这到底是谁，连风和海也听从他了”（可 4:41）。<br>
+The disciples were very afraid and said to one another, “Who then is this, that even the wind and the sea obey him?” (Mark 4:41).
 
-马可福音前半部分一再出现这个问题：耶稣是谁？“马可福音（一）：这到底是谁？（1:1–8:26）”一课沿着这个问题读下去。船到了对岸，他们遇见的就是住在坟茔里的那个人（可 5:1-2）。<br>
-The first half of Mark's Gospel keeps raising this question: who is Jesus? The lesson on Mark 1:1–8:26 follows this question through the book. When the boat reached the other side, they met the man who lived among the tombs (Mark 5:1-2).
+诗篇里有一首，说到坐船的人在风浪里哀求耶和华，就是以色列的神。耶和华“使狂风止息，波浪就平静”（诗 107:28-29）。现在他们看见耶稣对风和海说话，风和海就静了。马可在这里没有替他们回答，读者要自己往下读。<br>
+One of the psalms speaks of people in ships who cry in a storm to Yahweh, the God of Israel. Yahweh “makes the storm a calm, so that its waves are still” (Psalm 107:28-29). Now the disciples had seen Jesus speak to the wind and the sea, and they became still. Mark does not answer their question here, so the reader has to read on.
 
-“耶稣在海面上走：彼得的一步和“主啊，救我！””一课讲另一次在海上的经历，“害怕的时候：“当刚强壮胆””一课讲怎样面对害怕。<br>
-The lesson on Jesus walking on the sea tells of another night on the water, and the lesson “When you are afraid” discusses how to face fear.
+## 在风浪里的人 | People in a storm
+
+门徒是照着耶稣的话开船的，路上仍然遇到了暴风。所以，人遇到难处，不等于走错了路。<br>
+The disciples set out because Jesus told them to, and they still met a storm. So when people meet trouble, it does not mean that they have taken a wrong turn.
+
+那一夜，船上的人都活了下来。也有人祷告了，风浪却没有停，或者失去了亲人。这个故事没有说明原因，也没有说他们的信心太小。如果你正在害怕，可以把害怕告诉神，也可以告诉一个你信任的人。<br>
+That night everyone in the boat lived. Others have prayed, and the storm did not stop, or they lost someone they loved. This story does not explain why, and it does not say that their faith was too small. If you are afraid now, you can tell God, and you can also tell someone you trust.
