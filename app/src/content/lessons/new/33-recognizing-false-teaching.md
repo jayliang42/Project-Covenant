@@ -55,7 +55,7 @@ check:
       - { zh: "告诉他，不离开就不要再打电话来", en: "Tell him not to call again until he has left the group" }
       - { zh: "自己也加入，好从里面劝他出来", en: "Join the group too, so as to talk him out of it from the inside" }
     answer: 0
-    explain: { zh: "断了来往，弟弟就更难回头，也更容易相信团体说的话。小林不用每次都争论。如果弟弟被打、被关起来，或者有人骗他的钱，小林可以报警，或者找帮助受害者的机构。", en: "If contact breaks off, it is harder for the brother to come back, and easier for him to believe what the group says. Lin need not argue each time. If his brother is beaten, locked in or cheated of his money, Lin can call the police or an organization that helps victims." }
+    explain: { zh: "断了来往，弟弟就更难回头，也更容易相信团体说的话。小林不用每次都争论。如果弟弟被打、被关起来，或者有人骗他的钱，小林可以报警，或者找帮助受害者的机构。如果报警会使弟弟更危险，就先找这样的机构。", en: "If contact breaks off, it is harder for the brother to come back, and easier for him to believe what the group says. Lin need not argue each time. If his brother is beaten, locked in or cheated of his money, Lin can call the police or an organization that helps victims. If calling the police could put his brother in more danger, he can go to such an organization first." }
 further:
   - label: { zh: "使徒信经", en: "The Apostles' Creed" }
     path: Bible_Timeline/Apostles_Creed_Bilingual.md
@@ -69,10 +69,10 @@ sources:
     url: "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/nicene-creed"
     kind: primary
     supports: { zh: "东正教会用《尼西亚信经》承认信仰", en: "The Orthodox Church confesses its faith with the Nicene Creed" }
-  - label: { zh: "《尼西亚信经》（信义宗，Book of Concord）", en: "Nicene Creed (Lutheran, Book of Concord)" }
-    url: "https://bookofconcord.org/ecumenical-creeds/nicene-creed/"
+  - label: { zh: "《我们的信仰告白》（信义宗，密苏里总会蒙大拿教区）", en: "Our Confession (Lutheran, Montana District of the Missouri Synod)" }
+    url: "https://mtdistlcms.org/our-confession/"
     kind: primary
-    supports: { zh: "信义宗的信条书收入《尼西亚信经》", en: "The Lutheran confessions include the Nicene Creed" }
+    supports: { zh: "信义宗接受《尼西亚信经》：基督是真神，成了人，受死，第三天复活", en: "Lutherans accept the Nicene Creed: Christ is very God, was made man, died, and rose on the third day" }
   - label: { zh: "《威斯敏斯特信条》第 8 章：论中保基督（改革宗，CCEL）", en: "Westminster Confession, chapter 8: Of Christ the Mediator (Reformed, CCEL)" }
     url: "https://www.ccel.org/ccel/anonymous/westminster3.i.viii.html"
     kind: primary
@@ -81,7 +81,7 @@ sources:
     url: "https://bfm.sbc.net/bfm2000/"
     kind: primary
     supports: { zh: "基督是神永远的儿子，完全的神，完全的人；他死了，又从死里复活", en: "Christ is the eternal Son of God, fully God, fully man; he died and was raised from the dead" }
-  - label: { zh: "《神召会章程》：基本真理第 3 条（美国，2021）", en: "Constitution of the Assemblies of God: Fundamental Truths, 3 (United States, 2021)" }
+  - label: { zh: "《神召会章程》：基本真理第 2、3 条（美国，2021）", en: "Constitution of the Assemblies of God: Fundamental Truths, 2 and 3 (United States, 2021)" }
     url: "https://ag.org/-/media/AGORG/Downloads/Constitution-and-Bylaws/2021-Constitution-and-Bylaws.pdf"
     kind: primary
     supports: { zh: "主耶稣基督是神；他为人受死，身体复活", en: "The deity of the Lord Jesus Christ; his death for people and his bodily resurrection" }
@@ -89,6 +89,14 @@ sources:
     url: "https://thirtyoneeight.org/help-and-resources/knowledge-hub/definitions/spiritual-abuse"
     kind: reference
     supports: { zh: "用宗教的名义控制人、逼人给钱或过度服事；任何宗派都可能发生；受害人常常不再信任教会", en: "Controlling people in the name of religion, pressing them to give money or to serve more than they can; it can happen in any denomination; victims often lose trust in faith communities" }
+  - label: { zh: "《英国膜拜团体中的胁迫控制》（The Family Survival Trust，2022）", en: "Coercive Control in Cultic Groups in the United Kingdom (The Family Survival Trust, 2022)" }
+    url: "https://thefamilysurvivaltrust.org/wp-content/uploads/2025/02/Coercive-Control-in-Cultic-Groups-in-the-United-Kingdom-v2.pdf"
+    kind: reference
+    supports: { zh: "有的成员交出全部工资；带领的人决定谁和谁交往、结婚；认罪时说的话后来被用来威胁人；离开的人受到恐吓", en: "Some members handed over all their wages; leaders decided on relationships and marriages; what was confessed was later used to threaten people; people who left were threatened" }
+  - label: { zh: "强迫劳动的指标（国际劳工组织）", en: "Indicators of forced labour (International Labour Organization)" }
+    url: "https://www.ilo.org/media/288716/download"
+    kind: reference
+    supports: { zh: "扣留证件、扣留工资、拿走手机，都是强迫劳动的指标", en: "Keeping identity documents, withholding wages and taking away mobile phones are signs of forced labour" }
 ---
 
 ## 可以查一查 | You may check
@@ -105,15 +113,17 @@ So when you ask questions and check what you hear, this is no lack of faith.
   It says that some person living today is Christ come again (Matthew 24:23).
 - 不承认耶稣基督是成了肉身来的（约壹 4:2-3）；<br>
   It does not confess that Jesus Christ has come in the flesh (1 John 4:2-3).
-- 说只有他们这一群人能得救，别的信徒都不能；或者说交了钱才能得救（比较加 1:6-7）；<br>
-  It says that its own members are saved and no other believers are, or that you must pay to be saved (compare Galatians 1:6-7).
+- 说只有他们这一群人能得救，别的信基督的人都不能得救；<br>
+  It says that only its own members are saved, and that no one else who believes in Christ is.
+- 说交了钱才能得救（比较加 1:6-7）；<br>
+  It says that you must pay to be saved (compare Galatians 1:6-7).
 - 把一个人的新启示放在圣经以上，不准人比较。<br>
   It puts the new revelation of one person above the Bible, and does not let you compare.
 
 ## 不同的教会 | Churches that differ
 
-天主教、东正教、信义宗、改革宗、浸信会和神召会，在洗礼、圣餐、带领的人和敬拜上差别很大。可是它们的信经或信仰说明都承认：耶稣是神的儿子，成了人，受死，又复活了。<br>
-Catholic, Orthodox, Lutheran, Reformed, Baptist and Assemblies of God churches differ widely on baptism, communion, leaders and worship. Yet their creeds or statements of faith all confess that Jesus is the Son of God, that he became man, died, and rose again.
+天主教、东正教、信义宗、改革宗、浸信会和神召会，在洗礼、圣餐、带领的人和敬拜上差别很大。可是它们的信经或信仰说明都承认：耶稣是神的儿子，是真神，成了人，受死，又复活了。<br>
+Catholic, Orthodox, Lutheran, Reformed, Baptist and Assemblies of God churches differ widely on baptism, communion, leaders and worship. Yet their creeds or statements of faith all confess that Jesus is the Son of God and is truly God, that he became man, died, and rose again.
 
 一间教会和你的不一样，先不要叫它“异端”。你可以请他们把自己的信仰说明给你看。<br>
 When a church is different from yours, do not call it a false teaching at once. You can ask to see its own statement of faith.
@@ -137,14 +147,17 @@ This can happen in any denomination.
 
 ## 已经在里面了 | If you are already inside
 
-被骗不是羞耻的事，聪明的人也会被骗。你可以离开，不用先告诉他们。<br>
-It is no shame to have been deceived, and clever people are deceived too. You can leave, and you need not tell them beforehand.
+被骗不是羞耻的事，聪明的人也会被骗。你可以离开，不用先告诉他们。如果家人还在里面，又没有马上的危险，可以先找帮助受害者的机构一起计划。<br>
+It is no shame to have been deceived, and clever people are deceived too. You can leave, and you need not tell them beforehand. If some of your family are still inside and there is no immediate danger, you can first plan with an organization that helps victims.
 
 如果现在有危险，或者有人打你、关住你，就报警；能走，就先到安全的地方。证件被拿走了，也可以先走，以后再补。如果报警或离开会使你更危险，先找帮助受害者的机构一起计划。<br>
 If you are in danger now, or someone beats you or locks you in, call the police, and if you can leave, get to a safe place first. If they have taken your papers, you can still go first and replace the papers later. If calling the police or leaving could put you in more danger, plan first with an organization that helps victims.
 
-没有马上的危险，可以悄悄收好证件和钱，告诉外面一个你信任的人。<br>
-If there is no immediate danger, you can quietly put your papers and some money in a safe place, and tell someone outside whom you trust.
+没有马上的危险，可以悄悄收好证件和钱，告诉外面一个你信任的人。如果他们会查你的手机，就当面说，或者借别人的电话。<br>
+If there is no immediate danger, you can quietly put your papers and some money in a safe place, and tell someone outside whom you trust. If they check your phone, speak in person or borrow another phone.
 
 离开以后，你也许还怕遭灾。怕得停不下来，可以找医生谈。<br>
 After you have left, you may still fear disaster. If the fear does not stop, you can talk to a doctor.
+
+如果你不想活下去，请马上告诉一个你信任的人，并打当地的危机热线。<br>
+If you do not want to go on living, please tell someone you trust right away, and call your local crisis line.
