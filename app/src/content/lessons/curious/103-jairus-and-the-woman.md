@@ -3,95 +3,89 @@ title:
   zh: "睚鲁的女儿和患血漏的女人：路上被打断的神迹"
   en: "Jairus's daughter and the woman who touched his cloak: an interrupted miracle"
 summary:
-  zh: "耶稣去救睚鲁快死的女儿，路上停下来照顾一个患血漏十二年的女人。他怎样对待一个有地位的父亲和一个被忽略的女人。"
-  en: "On his way to save Jairus' dying daughter, Jesus stops for a woman bleeding for twelve years. See how he treats a man of standing and a woman others overlooked."
+  zh: "睚鲁的小女儿快要死了，耶稣跟他回家。路上，一个病了十二年的女人摸了耶稣的衣裳，耶稣就停了下来。"
+  en: "Jairus's little daughter is dying, and Jesus goes home with him. On the way a woman who has been ill for twelve years touches his clothes, and he stops."
 unit: jesus-works
 order: 7
 minutes: 6
 status: published
 review: checked
 art: galilee-boat
+steps: true
 scripture:
-  - ref: 马可福音 5:34
-    refEn: Mark 5:34
+  - ref: 马可福音 5:22-23
+    refEn: Mark 5:22-23
     text:
-      zh: "耶稣对她说：“女儿，你的信救了你，平平安安地回去吧！你的灾病痊愈了。”"
-      en: "He said to her, “Daughter, your faith has made you well. Go in peace, and be cured of your disease.”"
-  - ref: 马可福音 5:36
-    refEn: Mark 5:36
-    text:
-      zh: "耶稣听见所说的话，就对管会堂的说：“不要怕，只要信！”"
-      en: "But Jesus, when he heard the message spoken, immediately said to the ruler of the synagogue, “Don't be afraid, only believe.”"
+      zh: "有一个管会堂的人，名叫睚鲁，来见耶稣，就俯伏在他脚前，再三地求他，说：“我的小女儿快要死了，求你去按手在她身上，使她痊愈，得以活了。”"
+      en: "Behold, one of the rulers of the synagogue, Jairus by name, came; and seeing him, he fell at his feet, and begged him much, saying, “My little daughter is at the point of death. Please come and lay your hands on her, that she may be made healthy, and live.”"
 reflect:
-  - { zh: "睚鲁在等待的时候，耶稣停下来帮助别人。你在等候神的时候，有没有觉得神“耽误”了？", en: "While Jairus waited, Jesus stopped to help someone else. Have you ever felt that God was “delayed” while you waited?" }
-  - { zh: "耶稣不让那个女人悄悄离开，要当面称她为“女儿”。这对一个长期被人疏远的人意味着什么？", en: "Jesus would not let the woman slip away quietly; he called her “Daughter” to her face. What might that mean to someone long kept at a distance?" }
+  - { zh: "耶稣在路上停下来帮助别人的时候，睚鲁在旁边等着。你在等候的时候，有没有觉得神“耽误”了？", en: "Jairus had to wait while Jesus stopped to help someone else. Have you ever felt that God was “delayed” while you waited?" }
+  - { zh: "耶稣当着众人称那个女人为“女儿”。你想，这个称呼对她意味着什么？", en: "Jesus called the woman “Daughter” in front of the crowd. What do you think the word meant to her?" }
 check:
-  - q: { zh: "那个女人患血漏多少年了？", en: "For how many years had the woman suffered from bleeding?" }
+  - q: { zh: "一个患血漏十二年的女人在人群里摸了耶稣的衣裳，病就好了。耶稣转过来问：“谁摸我的衣裳？”那女人接着怎样做（可 5:33）？", en: "A woman who had been bleeding for twelve years touched Jesus' clothes in a crowd and was healed. Jesus asked, “Who touched my clothes?” What did she do (Mark 5:33)?" }
+    section: 2
     options:
-      - { zh: "十二年", en: "Twelve years" }
-      - { zh: "三年", en: "Three years" }
-      - { zh: "三十八年", en: "Thirty-eight years" }
-    answer: 0
-    explain: { zh: "见马可福音 5:25。睚鲁的女儿也是十二岁（可 5:42）。", en: "See Mark 5:25. Jairus's daughter was also twelve years old (Mark 5:42)." }
-  - q: { zh: "耶稣拉着孩子的手说了什么？", en: "What did Jesus say as he took the girl by the hand?" }
-    options:
-      - { zh: "以法大", en: "Ephphatha" }
-      - { zh: "马拉那他", en: "Maranatha" }
-      - { zh: "大利大，古米", en: "Talitha cumi" }
+      - { zh: "趁着人多，悄悄地走开了", en: "She slipped away in the crowd" }
+      - { zh: "请一个门徒替她去说明", en: "She asked a disciple to explain for her" }
+      - { zh: "俯伏在他跟前，说出实情", en: "She fell down before him and told him all" }
     answer: 2
-    explain: { zh: "耶稣拉着孩子的手说：“大利大，古米！”翻出来就是“闺女，我吩咐你起来！”（可 5:41）。马可保留了耶稣说的亚兰话。“以法大”是耶稣医治耳聋舌结的人时说的（可 7:34），“马拉那他”也是亚兰话，出现在哥林多前书 16:22：和合本译作“主必要来”，也可以译作“主啊，来吧”。", en: "Jesus took the child's hand and said, “Talitha cumi!” meaning “Girl, I tell you, get up!” (Mark 5:41). Mark preserves Jesus' Aramaic words. “Ephphatha” is what Jesus said healing a deaf man (Mark 7:34); “Maranatha” is also Aramaic and comes from 1 Corinthians 16:22. The WEB translates it “Come, Lord!”; the Chinese Union Version has “The Lord will come.”" }
-  - q: { zh: "耶稣当着众人怎样称呼那个患血漏的女人？", en: "What did Jesus call the woman with the bleeding in front of the crowd?" }
+    explain: { zh: "她恐惧战兢，来俯伏在耶稣跟前，“将实情全告诉他”（可 5:33）。耶稣没有责备她，他称她为“女儿”（可 5:34）。", en: "She came fearing and trembling, fell down before him, “and told him all the truth” (Mark 5:33). Jesus did not rebuke her; he called her “Daughter” (Mark 5:34)." }
+  - q: { zh: "耶稣拉着睚鲁女儿的手，叫她起来，她立刻起来走了。耶稣接着吩咐家里的人做什么（可 5:43）？", en: "Jesus took Jairus's daughter by the hand and told her to get up, and she rose and walked. What did he then tell her family to do (Mark 5:43)?" }
+    section: 4
     options:
-      - { zh: "女儿", en: "Daughter" }
-      - { zh: "妇人", en: "Woman" }
-      - { zh: "罪人", en: "Sinner" }
-    answer: 0
-    explain: { zh: "耶稣对她说：“女儿，你的信救了你，平平安安地回去吧！你的灾病痊愈了”（可 5:34）。这一课说，她的身体得了医治，耶稣也当着众人称她为“女儿”。", en: "Jesus said to her, Daughter, your faith has made you well; go in peace and be healed of your disease (Mark 5:34). The lesson says her body was healed, and Jesus also called her daughter in front of everyone." }
-sources:
-  - label: { zh: "Maranatha 词条（《圣经百科全书》，Bible Gateway）", en: "Maranatha (Encyclopedia of the Bible, Bible Gateway)" }
-    url: "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Maranatha"
-    kind: reference
-    supports: { zh: "“马拉那他”是哥林多前书 16:22 的亚兰话，可以有不同的译法", en: "“Maranatha” is Aramaic in 1 Corinthians 16:22 and can be translated in more than one way" }
+      - { zh: "带她到会堂去献礼物", en: "Take her to the synagogue with a gift" }
+      - { zh: "给她一些东西吃", en: "Give her something to eat" }
+      - { zh: "把这件事告诉全城的人", en: "Tell the whole town about it" }
+    answer: 1
+    explain: { zh: "耶稣“吩咐给她东西吃”（可 5:43）。他也嘱咐他们不要叫人知道这件事。", en: "Jesus “commanded that something should be given to her to eat” (Mark 5:43). He also ordered them to let no one know about this." }
+  - type: order
+    q: { zh: "把睚鲁和患血漏的女人的故事按先后排好（可 5:22-42）。", en: "Put the story of Jairus and the woman who was bleeding in order (Mark 5:22-42)." }
+    section: 5
+    items:
+      - { zh: "睚鲁求耶稣救他的女儿", en: "Jairus asks Jesus to save his daughter" }
+      - { zh: "女人摸了耶稣的衣裳", en: "The woman touches Jesus' clothes" }
+      - { zh: "耶稣称她为“女儿”", en: "Jesus calls her “Daughter”" }
+      - { zh: "睚鲁家里有人来报信", en: "People come with news from Jairus's house" }
+      - { zh: "耶稣拉着女孩的手", en: "Jesus takes the girl by the hand" }
+    explain: { zh: "见马可福音 5:22-23、5:27、5:34、5:35 和 5:41。报信的人来的时候，耶稣还在和那个女人说话。", en: "See Mark 5:22-23, 5:27, 5:34, 5:35 and 5:41. Jesus was still speaking to the woman when the news came." }
 ---
 
 ## 一位父亲的请求 | A father's plea
 
-耶稣坐船回到加利利海这边，许多人聚集到他那里。“有一个管会堂的人，名叫睚鲁，来见耶稣，就俯伏在他脚前，再三地求他”，说：“我的小女儿快要死了，求你去按手在她身上，使她痊愈，得以活了”（可 5:22-23）。耶稣就和他同去。管会堂的人在城里有地位，他却俯伏在耶稣脚前。<br>
-Jesus crossed back over the Sea of Galilee, and a great crowd gathered. “Behold, one of the rulers of the synagogue, Jairus by name, came; and seeing him, he fell at his feet, and begged him much,” saying, “My little daughter is at the point of death. Please come and lay your hands on her, that she may be made healthy, and live” (Mark 5:22-23). Jesus went with him. A synagogue ruler had standing in the town, yet he fell at Jesus' feet.
+马可福音是圣经里讲耶稣一生的四卷书之一，这一课照它来讲。睚鲁是管会堂的人，会堂是犹太人聚会、听圣经的地方。他俯伏在耶稣脚前，说小女儿快要死了，求耶稣去按手在她身上（可 5:22-23）。<br>
+The Gospel of Mark is one of the four books of the Bible that tell of the life of Jesus, and this lesson follows it. Jairus was a ruler of the synagogue, the place where Jews met and heard the Scriptures read. He fell at Jesus' feet, said that his little daughter was dying, and begged him to come and lay his hands on her (Mark 5:22-23).
 
-## 一个从后头来的女人 | A woman who came from behind
+耶稣就和他同去，有许多人跟着，拥挤他（可 5:24）。马太福音讲得比较短，在那里父亲一来就说女儿刚才死了（太 9:18）。<br>
+Jesus went with him, and a large crowd followed and pressed around him (Mark 5:24). The Gospel of Matthew tells the story more briefly. There the father says from the start that his daughter has just died (Matthew 9:18).
 
-路上很拥挤。“有一个女人，患了十二年的血漏，在好些医生手里受了许多的苦，又花尽了她所有的，一点也不见好，病势反倒更重了”（可 5:25-26）。按照律法，这样的病使她被看为不洁净（利 15:25）。十二年来，她失去了健康，也花光了钱。<br>
-The way was crowded. “A certain woman, who had a discharge of blood for twelve years, and had suffered many things by many physicians, and had spent all that she had, and was no better, but rather grew worse” (Mark 5:25-26). Under the law, such a condition made her ceremonially unclean (Leviticus 15:25). For twelve years she had lost her health and spent all her money.
+## 人群里的女人 | The woman in the crowd
 
-她“就从后头来，杂在众人中间，摸耶稣的衣裳”，心里想：“我只摸他的衣裳，就必痊愈。”“于是她血漏的源头立刻干了”（可 5:27-29）。<br>
-She “came up behind him in the crowd, and touched his clothes.” She said, “If I just touch his clothes, I will be made well.” “Immediately the flow of her blood was dried up” (Mark 5:27-29).
+人群里有一个女人，患血漏十二年了，就是一直流血的病。她看过好些医生，受了许多苦，钱都花尽了，病反倒更重（可 5:25-26）。按律法，这种病使人在礼仪上不洁净（利 15:25）。律法没有说她做错了什么。<br>
+In the crowd was a woman who had suffered from bleeding for twelve years. She had seen many doctors, suffered much, and spent all she had, and she was only getting worse (Mark 5:25-26). Under the law, this illness made a person ceremonially unclean (Leviticus 15:25). The law does not say that she had done anything wrong.
 
-## “谁摸我的衣裳？” | “Who touched my clothes?”
+她从后头来，摸了耶稣的衣裳，病立刻好了（可 5:27-29）。耶稣在众人中间转过来，说：“谁摸我的衣裳？”（可 5:30）。<br>
+She came up behind Jesus and touched his clothes, and at once she was healed (Mark 5:27-29). Jesus turned around in the crowd and asked, “Who touched my clothes?” (Mark 5:30).
 
-耶稣停了下来，问：“谁摸我的衣裳？”门徒觉得奇怪：这么多人拥挤，怎么还问谁摸你？“那女人知道在自己身上所成的事，就恐惧战兢，来俯伏在耶稣跟前，将实情全告诉他”（可 5:30-33）。<br>
-Jesus stopped and asked, “Who touched my clothes?” The disciples were puzzled: with such a crowd pressing in, how could he ask who touched him? “But the woman, fearing and trembling, knowing what had been done to her, came and fell down before him, and told him all the truth” (Mark 5:30-33).
+## 耶稣停下来 | Jesus stops
 
-耶稣对她说：“女儿，你的信救了你，平平安安地回去吧！你的灾病痊愈了”（可 5:34）。她的身体得了医治，耶稣也当着众人称她为“女儿”，让她平平安安地回去。<br>
-He said to her, “Daughter, your faith has made you well. Go in peace, and be cured of your disease” (Mark 5:34). Her body was healed, and Jesus also called her “Daughter” in front of everyone and sent her home in peace.
+门徒说，这么多人挤着他，他怎么还问谁摸了他。耶稣仍旧向四周看（可 5:31-32）。那女人就来，把实情全告诉他。耶稣说：“女儿，你的信救了你，平平安安地回去吧！”（可 5:33-34）。<br>
+The disciples said that everyone was pressing against him, so how could he ask who had touched him? Jesus went on looking around (Mark 5:31-32). Then the woman came and told him everything. Jesus said, “Daughter, your faith has made you well. Go in peace” (Mark 5:33-34).
 
-## “不要怕，只要信” | “Don't be afraid, only believe”
+他还在说话，就有人从睚鲁家里来，说：“你的女儿死了”（可 5:35）。耶稣对睚鲁说：“不要怕，只要信！”（可 5:36）。经文没有记下睚鲁说了什么。<br>
+While he was still speaking, people came from Jairus's house and said, “Your daughter is dead” (Mark 5:35). Jesus said to Jairus, “Don't be afraid, only believe” (Mark 5:36). The text does not record what Jairus said.
 
-就在这时，有人从睚鲁家来，说：“你的女儿死了，何必还劳动先生呢？”耶稣对睚鲁说：“不要怕，只要信！”（可 5:35-36）。对睚鲁来说，耶稣在路上停下来，好像是耽误了时间。<br>
-Just then people came from Jairus's house: “Your daughter is dead. Why bother the Teacher any more?” Jesus said to Jairus, “Don't be afraid, only believe” (Mark 5:35-36). To Jairus, Jesus' stop on the way must have seemed like lost time.
+## 拉着女孩的手 | He took the girl's hand
 
-到了睚鲁家，众人正在大声哭泣。耶稣说孩子是睡着了，众人就嗤笑他。耶稣带着孩子的父母和几个门徒进去，“就拉着孩子的手，对她说”：“大利大，古米！”意思是“闺女，我吩咐你起来！”“那闺女立时起来走”（可 5:41-42）。耶稣还吩咐“给她东西吃”（可 5:43）。<br>
-At Jairus's house people were weeping loudly. Jesus said the child was sleeping, and they laughed at him. He took the child's parents and a few disciples inside, and “Taking the child by the hand, he said to her,” “Talitha cumi!” which means “Girl, I tell you, get up!” “Immediately the girl rose up and walked” (Mark 5:41-42). Jesus also told them to give her “something ... to eat” (Mark 5:43).
+睚鲁家里的人正在大声哭。耶稣说，孩子是睡着了，他们就嗤笑他（可 5:38-40）。耶稣带着孩子的父母和三个门徒进去，拉着孩子的手，说：“大利大，古米！”马可接着写出这句话的意思：“闺女，我吩咐你起来！”（可 5:41）。<br>
+At Jairus's house people were weeping loudly. Jesus said that the child was asleep, and they ridiculed him (Mark 5:38-40). He took the child's parents and three disciples inside. He held the girl's hand and said, “Talitha cumi!” Mark gives the meaning: “Girl, I tell you, get up!” (Mark 5:41).
 
-## 两个“十二” | Two twelves
+女孩立刻起来走了。她十二岁（可 5:42）。<br>
+At once the girl rose and walked. She was twelve years old (Mark 5:42).
 
-马可提到，那个女人病了十二年，睚鲁的女儿也正好十二岁（可 5:25, 42）。一个有地位的父亲，一个被人忽略的女人，耶稣都没有放下。耶稣先停下来，后来也没有来迟。<br>
-Mark notes that the woman had been ill for twelve years, and Jairus's daughter was twelve years old (Mark 5:25, 42). A father of standing and a woman others overlooked: Jesus let go of neither. He stopped for one, and he was not too late for the other.
+## 没有好起来的时候 | When healing does not come
 
-## 生病和失去的时候 | In illness and loss
+今天，有的人病了许多年也没有好，有的父母失去了孩子。这不表示他们的信心太小，也不表示神在罚他们。“你的信救了你”是耶稣对这一个女人说的。他没有说，没有好的人都是不信。<br>
+Today some people are ill for many years and do not get better, and some parents lose a child. This does not mean that their faith is too small, or that God is punishing them. Jesus said “your faith has made you well” to this one woman. He did not say that everyone who stays ill lacks faith.
 
-这个女人曾经看过许多医生。生病的时候，看医生和祷告可以一起进行。圣经里也不是每个人的病都像这样得医治，有的人仍然要带着病痛生活，有的家庭仍然要面对亲人的离去。这不表示他们的信心太小。如果你正在这样的处境里，可以像睚鲁和这个女人一样，把实情全告诉耶稣，也让身边的人陪伴你。<br>
-This woman had seen many physicians. In illness, seeing a doctor and praying can go together. Not everyone in Scripture is healed like this; some still live with illness, and some families still face the death of someone they love. This does not mean that their faith is too small. If you are in such a place, you can tell Jesus the whole truth, as Jairus and this woman did, and let people around you walk with you.
-
-“耶稣的神迹：这些故事想说明什么？”一课讲耶稣的神迹，“生病的时候：祷告，也看医生”一课讲生病时怎样面对，“失去亲人的时候”一课讲哀伤。<br>
-The lesson on the miracles of Jesus explains what they are for, the lesson on illness discusses how to face sickness, and the lesson on grief speaks to those who have lost someone.
+生病的人可以祷告，也请继续看医生。失去亲人的人可以哀哭，耶稣也为死去的朋友哭过（约 11:35）。请让信任的人陪伴你。<br>
+If you are ill, you can pray, and please keep seeing your doctor. If you have lost someone, you may weep; Jesus wept for a friend who had died (John 11:35). Let people you trust be with you.
