@@ -2443,7 +2443,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'curious/98-simeon-and-anna': [
     { id: 'curious/37-john-the-baptist', reason: { zh: '接着读 · 施洗约翰：为耶稣预备道路的人', en: "Next · John the Baptist: the one who prepared the way for Jesus" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '动手做 · 等候神：还没有答案的时候', en: "Try it · Waiting on God: when the answer has not come" } },
-    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '背景 · 拿撒勒的约瑟：一个安静顺服的义人', en: "Background · Joseph of Nazareth: a quiet, obedient, righteous man" } },
+    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '背景 · 拿撒勒的约瑟：照神的话去做的义人', en: "Background · Joseph of Nazareth: a righteous man who did what God told him" } },
     { id: 'deeper/69-guide-luke', reason: { zh: '读深一点 · 逐卷导读：路加福音', en: "Going deeper · Book guide: Luke" } },
   ],
   'deeper/182-how-paul-wrote-letters': [
@@ -2459,7 +2459,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'seeking/56-why-jesus-came-when-he-did', reason: { zh: '接着想 · 神为什么等了那么久，才差耶稣来？', en: "Thinking further · Why did God wait so long to send Jesus?" } },
   ],
   'curious/99-zechariah-and-elizabeth': [
-    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '接着读 · 拿撒勒的约瑟：一个安静顺服的义人', en: "Next · Joseph of Nazareth: a quiet, obedient, righteous man" } },
+    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '接着读 · 拿撒勒的约瑟：照神的话去做的义人', en: "Next · Joseph of Nazareth: a righteous man who did what God told him" } },
     { id: 'curious/37-john-the-baptist', reason: { zh: '相关一课 · 施洗约翰：为耶稣预备道路的人', en: "Related lesson · John the Baptist: the one who prepared the way for Jesus" } },
     { id: 'new/65-waiting-on-god', reason: { zh: '相关一课 · 等候神：还没有答案的时候', en: "Related lesson · Waiting on God: when the answer has not come" } },
   ],
@@ -3911,7 +3911,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'deeper/339-trades-in-the-bible': [
     { id: 'deeper/133-the-samaritans', reason: { zh: '接着读 · 撒马利亚人：近邻和外人', en: "Next · The Samaritans: neighbours and outsiders" } },
     { id: 'new/18-work-and-study', reason: { zh: '动手做 · 工作和学业也是事奉', en: "Try it · Work and study are service too" } },
-    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '相关一课 · 拿撒勒的约瑟：一个安静顺服的义人', en: "Related lesson · Joseph of Nazareth: a quiet, obedient, righteous man" } },
+    { id: 'curious/97-joseph-of-nazareth', reason: { zh: '相关一课 · 拿撒勒的约瑟：照神的话去做的义人', en: "Related lesson · Joseph of Nazareth: a righteous man who did what God told him" } },
   ],
   'curious/148-lord-of-the-sabbath': [
     { id: 'curious/125-feeding-the-five-thousand', reason: { zh: '接着读 · 五个饼两条鱼：分给这许多人还算什么呢？', en: "Next · Five loaves and two fish: what are these among so many?" } },
