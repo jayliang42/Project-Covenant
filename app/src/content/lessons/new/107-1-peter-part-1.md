@@ -3,14 +3,15 @@ title:
   zh: "彼得前书（一）：活泼的盼望，被拣选的子民（1:1–2:10）"
   en: "1 Peter (1): A living hope, a chosen people (1:1–2:10)"
 summary:
-  zh: "彼得前书前半：神借耶稣复活叫信徒有活泼的盼望，他们是用基督的宝血赎回的，是被拣选的族类。"
-  en: "First Peter's first part: through Jesus' resurrection God gives a living hope; believers are redeemed by Christ's precious blood and are a chosen people."
+  zh: "彼得写信给分散各地、受人毁谤的信徒，讲到从耶稣复活而来的盼望。这一课分段陪你读 1:1–2:10，也讲信里的几幅图画。"
+  en: "Peter writes to scattered believers whom others speak against, and tells of a hope that comes from the resurrection of Jesus. This lesson goes with you through 1:1–2:10 and its pictures."
 unit: letter
 order: 5
-minutes: 8
+minutes: 6
 status: published
 review: checked
 art: anchor-hope
+steps: true
 scripture:
   - ref: 彼得前书 1:3
     refEn: 1 Peter 1:3
@@ -23,70 +24,81 @@ scripture:
       zh: "惟有你们是被拣选的族类，是有君尊的祭司，是圣洁的国度，是属神的子民，要叫你们宣扬那召你们出黑暗入奇妙光明者的美德。"
       en: "But you are a chosen race, a royal priesthood, a holy nation, a people for God’s own possession, that you may proclaim the excellence of him who called you out of darkness into his marvelous light."
 reflect:
-  - { zh: "彼得说信徒是“寄居的”。你在什么时候最能体会到自己像寄居的人？", en: "Peter calls believers people “living as foreigners.” When do you most feel like a foreigner in this world?" }
-  - { zh: "“你们来到主面前，也就像活石，被建造成为灵宫。”你在你的教会里，像一块怎样的石头？", en: "“You also, as living stones, are built up as a spiritual house.” What kind of stone are you in your church?" }
+  - { zh: "彼得称信徒为“寄居的”。你在家里或工作的地方，有没有觉得自己像外来的人？", en: "Peter calls believers people “living as foreigners”. At home or at work, do you ever feel like someone from elsewhere?" }
+  - { zh: "“你们虽然没有见过他，却是爱他”（彼前 1:8）。如果用一句话对耶稣说，你会说什么？", en: "“Whom, not having known, you love” (1 Peter 1:8). If you said one sentence to Jesus, what would it be?" }
 check:
-  - q: { zh: "彼得说神借着什么叫信徒有活泼的盼望？", en: "According to Peter, through what has God given believers a living hope?" }
+  - q: { zh: "一个信徒说：“活泼的盼望，就是相信我的日子会越来越顺。”彼得在 1:3-4 说的盼望是什么？", en: "A believer says, “A living hope means believing that my life will go better and better.” What is the hope of which Peter speaks in 1:3-4?" }
+    section: 2
     options:
-      - { zh: "耶稣基督从死里复活", en: "Jesus Christ's resurrection" }
-      - { zh: "信徒自己的努力", en: "Believers' own effort" }
-      - { zh: "罗马帝国的太平", en: "The Roman peace" }
+      - { zh: "从耶稣复活来的，存留在天上的基业", en: "An inheritance kept in heaven, which comes from the resurrection of Jesus" }
+      - { zh: "从平日行善来的，今生就看得见的福", en: "A blessing seen in this life, which comes from doing good each day" }
+      - { zh: "从心情乐观来的，遇事不难过的力量", en: "A strength never to be sad, which comes from a cheerful mind" }
     answer: 0
-    explain: { zh: "彼得前书 1:3 说，神照自己的大怜悯，借耶稣基督从死里复活，重生了我们，叫我们有活泼的盼望。", en: "1 Peter 1:3: God in his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead." }
-  - q: { zh: "彼得说信徒是用什么赎回来的？", en: "According to Peter, with what were believers redeemed?" }
+    explain: { zh: "收信的人正在“百般的试炼中暂时忧愁”（彼前 1:6）。彼得没有应许他们眼前的事会变顺。他说这基业不能朽坏，是为他们存留在天上的。", en: "The readers were grieved “in various trials” (1 Peter 1:6). Peter does not promise that things will soon go well for them. He says that this inheritance cannot perish and is kept in heaven for them." }
+  - q: { zh: "一位年轻人读了 1:18 说的“祖宗所传流虚妄的行为”。家里祭祖的日子快到了。哪一种做法也合 2:17 的“务要尊敬众人”？", en: "A young man reads in 1:18 of “the useless way of life handed down from your fathers”. The day of the family's ancestor rites is near. Which of these also fits “Honor all men” in 2:17?" }
+    section: 3
     options:
-      - { zh: "守律法的功劳", en: "Keeping the law" }
-      - { zh: "基督的宝血", en: "Christ's precious blood" }
-      - { zh: "金银财物", en: "Silver and gold" }
+      - { zh: "到了那天，当众说明祖先的做法全是虚妄", en: "On the day, tell everyone that all the ancestors did was useless" }
+      - { zh: "先私下告诉父母他信什么，也照常孝敬他们", en: "Tell his parents privately what he believes, and go on caring for them" }
+      - { zh: "从现在起搬出去住，不再和家里人来往", en: "Move out from now on and have no more to do with the family" }
     answer: 1
-    explain: { zh: "彼得前书 1:18-19 说，你们得赎，不是凭着能坏的金银等物，乃是凭着基督的宝血，如同无瑕疵、无玷污的羔羊之血。", en: "1 Peter 1:18-19: you were redeemed with the precious blood of Christ, a price beyond perishable silver or gold, like that of a lamb without blemish." }
-  - q: { zh: "彼得劝信徒像什么一样爱慕纯净的灵奶？", en: "Peter urges believers to long for pure spiritual milk like what?" }
-    options:
-      - { zh: "才生的婴孩爱慕奶一样", en: "As newborn babies long for milk" }
-      - { zh: "口渴的鹿切慕溪水一样", en: "As a thirsty deer longs for streams" }
-      - { zh: "饥饿的人寻找粮食一样", en: "As hungry people look for bread" }
-    answer: 0
-    explain: { zh: "彼得说：“就要爱慕那纯净的灵奶，像才生的婴孩爱慕奶一样，叫你们因此渐长，以致得救”（彼前 2:2）。这一课说，信徒也要天天亲近神的话。", en: "Peter says to long for pure spiritual milk, like newborn babies, so that by it you may grow up to salvation (1 Peter 2:2). The lesson says believers need to come to God's word daily." }
+    explain: { zh: "1:18 说的是从前那种没有神的生活，4:3 举了一些例子。它没有叫人看轻父母和先人。如果说出信仰会使你受伤害，可以先等一等，和信得过的人商量。", en: "1:18 speaks of the old way of life without God. 4:3 gives some examples. It does not tell anyone to think little of parents and ancestors. If speaking of your faith would bring you harm, you can wait and first talk it over with someone you trust." }
+  - type: match
+    q: { zh: "彼得在 1:1–2:10 用了几幅图画。每一幅说的是什么？", en: "Peter uses several pictures in 1:1–2:10. Of what does each one speak?" }
+    section: 4
+    pairs:
+      - left: { zh: "没有瑕疵的羔羊（1:19）", en: "A lamb without blemish (1:19)" }
+        right: { zh: "使人得赎的基督", en: "Christ, who redeems people" }
+      - left: { zh: "草上的花（1:24）", en: "The flower in the grass (1:24)" }
+        right: { zh: "人的荣美，不久就谢", en: "Human glory, which soon fades" }
+      - left: { zh: "婴孩爱慕奶（2:2）", en: "Babies longing for milk (2:2)" }
+        right: { zh: "信徒渴慕，因此长大", en: "Believers who long and so grow" }
+      - left: { zh: "许多活石（2:5）", en: "Many living stones (2:5)" }
+        right: { zh: "信徒一同被建造", en: "Believers built up together" }
+    explain: { zh: "“草必枯干，花必凋谢”出自以赛亚书 40 章。2:9 的“祭司”和“圣洁的国度”，用的是神在西奈山对以色列人说的话（出 19:5-6）。", en: "“The grass withers, and its flower falls” comes from Isaiah 40. In 2:9 “priesthood” and “holy nation” take up what God said to Israel at Mount Sinai (Exodus 19:5-6)." }
+sources:
+  - label: { zh: "优西比乌《教会史》第 3 卷第 3 章（New Advent，英文）", en: "Eusebius, Church History 3.3 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/250103.htm"
+    kind: primary
+    supports: { zh: "彼得前书被公认是真的；古时的长老引用它，没有争议", en: "The first letter of Peter was acknowledged as genuine, and the ancient elders used it as undisputed" }
+  - label: { zh: "优西比乌《教会史》第 2 卷第 15 章（New Advent，英文）", en: "Eusebius, Church History 2.15 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/250102.htm"
+    kind: primary
+    supports: { zh: "据说彼得在罗马写了这封信，用“巴比伦”称呼罗马", en: "Peter is said to have written the letter in Rome and to have called the city Babylon" }
+  - label: { zh: "Richard Heard《新约导论》（1950）第 17 章（英文）", en: "Richard Heard, An Introduction to the New Testament (1950), chapter 17" }
+    url: "https://www.religion-online.org/book-chapter/chapter-17-the-first-epistle-of-peter/"
+    kind: reference
+    supports: { zh: "近代质疑彼得是作者的理由，和 1 世纪末或 2 世纪初的年代；西拉可能帮他写；对“巴比伦”的不同看法", en: "Modern arguments against Peter as author, with a date at the end of the first or the start of the second century; Silvanus may have drafted the letter; views on Babylon" }
 ---
 
-## 这封信的背景 | About this letter
+## 写给分散的人 | To scattered people
 
-《彼得前书》共 5 章。作者自称“耶稣基督的使徒彼得”，写信“给那分散在本都、加拉太、加帕多家、亚细亚、庇推尼寄居的”（彼前 1:1）。这些地方在今天的土耳其一带。信的末尾说，彼得是托“西拉”转交这封信的（彼前 5:12），英文 WEB 译本作 Silvanus，同一个人的两种名字。信里也提到“在巴比伦与你们同蒙拣选的教会”（彼前 5:13）；许多人认为“巴比伦”在这里是指罗马，也有人有别的看法。“逐卷导读：彼得前书”一课介绍了这些讨论。<br>
-1 Peter has five chapters. The author calls himself “Peter, an apostle of Jesus Christ,” writing “to the chosen ones who are living as foreigners in the Dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia” (1 Peter 1:1). These places are in the region of modern Turkey. At the end Peter says he wrote “Through Silvanus” (1 Peter 5:12), whom the Chinese Union Version calls Silas, two forms of the same name. The letter also sends greetings from “She who is in Babylon, chosen together with you” (1 Peter 5:13); many think “Babylon” here refers to Rome, while others see it differently. The book guide to 1 Peter discusses these questions.
+请读彼得前书 1:1 到 2:10，大约十分钟，也可以分几次读。<br>
+Please read 1 Peter 1:1 to 2:10. It takes about ten minutes, or you can read it in several parts.
 
-读者正在受苦，被周围的人误解、毁谤。彼得一再讲到盼望、受苦、圣洁和行善。读的时候可以留意“寄居”“盼望”“受苦”这几个词出现在哪里。<br>
-The readers were suffering, misunderstood and slandered by those around them. Peter speaks again and again of hope, suffering, holiness, and doing good. As you read, notice where the words “foreigner,” “hope,” and “suffering” appear.
+写信的人自称“耶稣基督的使徒彼得”（彼前 1:1）。收信的人分散在五个地方，都在今天的土耳其。周围的人毁谤他们（彼前 2:12）。<br>
+The writer calls himself “Peter, an apostle of Jesus Christ” (1 Peter 1:1). His readers are scattered over five regions in what is now Turkey. The people around them speak against them (1 Peter 2:12).
 
-## 活泼的盼望 | A living hope
+早期教会公认这封信是彼得写的。有些近代学者认为，是后人用他的名字写的，在 1 世纪末或 2 世纪初。另一些学者回答说，彼得可能请西拉帮他写（彼前 5:12）。“逐卷导读：彼得前书”一课讲得更细。<br>
+The early church accepted the letter as Peter's. Some modern scholars think that someone wrote it later in his name, at the end of the first century or the start of the second. Others answer that Peter may have had the help of Silvanus in writing it (1 Peter 5:12). The book guide to 1 Peter says more.
 
-信一开头就是赞美：“愿颂赞归与我们主耶稣基督的父神！他曾照自己的大怜悯，借耶稣基督从死里复活，重生了我们，叫我们有活泼的盼望”（彼前 1:3）。这盼望是“不能朽坏、不能玷污、不能衰残”的基业（彼前 1:4）。<br>
-The letter opens with praise: “Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead” (1 Peter 1:3). This hope is an inheritance that cannot perish, be defiled, or fade away (1 Peter 1:4).
+## 1:1-12：活泼的盼望 | 1:1-12: A living hope
 
-他们“在百般的试炼中暂时忧愁”，但试炼使他们的信心“比那被火试验仍然能坏的金子更显宝贵”（彼前 1:6-7）。“你们虽然没有见过他，却是爱他”（彼前 1:8）。“读彼得前书 1 章：活泼的盼望，在世寄居”一课细读这一章。<br>
-They were “grieved in various trials,” yet the testing made their faith “more precious than gold that perishes even though it is tested by fire” (1 Peter 1:6-7). Though they had not seen Jesus, they loved him (1 Peter 1:8). The lesson on 1 Peter 1 reads this chapter closely.
+彼得一开头就赞美神，因为神“借耶稣基督从死里复活，重生了我们，叫我们有活泼的盼望”（彼前 1:3）。请看 1:4，他用了哪几个“不能”来讲这基业。<br>
+Peter begins by praising God, who “caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead” (1 Peter 1:3). In 1:4 look at the words he uses to say that this inheritance does not fade or spoil.
 
-## 要圣洁 | Be holy
+再看 1:6。喜乐和忧愁写在同一节里。有盼望的人也会忧愁，彼得没有责备他们。<br>
+Then look at 1:6. Joy and grief stand in the same verse. People who have hope also grieve, and Peter does not rebuke them.
 
-“所以要约束你们的心……谨慎自守，专心盼望耶稣基督显现的时候所带来给你们的恩”（彼前 1:13）。盼望改变人现在的生活：“那召你们的既是圣洁，你们在一切所行的事上也要圣洁”（彼前 1:15）。“神的圣洁：“圣哉！圣哉！圣哉！”和“你们要圣洁””一课讲了这一点。<br>
-“Therefore prepare your minds for action. Be sober, and set your hope fully on the grace that will be brought to you at the revelation of Jesus Christ” (1 Peter 1:13). Hope changes how we live now: “but just as he who called you is holy, you yourselves also be holy in all of your behavior” (1 Peter 1:15). The lesson on the holiness of God discusses this.
+## 1:13-25：圣洁，得赎 | 1:13-25: Holy and redeemed
 
-## 用宝血赎回 | Redeemed by precious blood
+彼得引旧约的话：“你们要圣洁，因为我是圣洁的”（彼前 1:16）。圣洁的意思是归给神。读 1:17-22 的时候，留意彼得为什么叫他们这样生活。他说到付出的代价（1:18-19），也说到彼此相爱（1:22）。<br>
+Peter quotes the Old Testament: “You shall be holy; for I am holy” (1 Peter 1:16). Holy means set apart for God. As you read 1:17-22, notice why Peter tells them to live like this. He speaks of the price that was paid (1:18-19) and of love for one another (1:22).
 
-彼得提醒他们：你们得赎，“不是凭着能坏的金银等物，乃是凭着基督的宝血，如同无瑕疵、无玷污的羔羊之血”（彼前 1:18-19）。所以他们要“从心里彼此切实相爱”（彼前 1:22）。<br>
-Peter reminds them that they were redeemed with the precious blood of Christ, “as of a lamb without blemish or spot, the blood of Christ” (1 Peter 1:19), and silver and gold could not do it. So they are to “love one another from the heart fervently” (1 Peter 1:22).
+## 2:1-10：神的子民 | 2:1-10: God's people
 
-他们是借着神的道重生的。彼得引用以赛亚书：“凡有血气的，尽都如草；他的美荣都像草上的花。草必枯干，花必凋谢；惟有主的道是永存的”（彼前 1:24-25）。“所传给你们的福音就是这道”（彼前 1:25）。<br>
-They were born again through God's word. Peter quotes Isaiah: “All flesh is like grass, and all of man’s glory like the flower in the grass. The grass withers, and its flower falls; but the Lord’s word endures forever” (1 Peter 1:24-25). “This is the word of Good News which was preached to you” (1 Peter 1:25).
+这一段图画很多。你可以画一画：奶、石头、房子。2:4 的石头是主自己。2:5 的石头是谁？<br>
+This part is full of pictures. You could draw them: milk, stones, a house. In 2:4 the stone is the Lord himself. Who are the stones in 2:5?
 
-## 像婴孩爱慕灵奶 | Like newborn babies
-
-“就要爱慕那纯净的灵奶，像才生的婴孩爱慕奶一样，叫你们因此渐长，以致得救”（彼前 2:2）。新生的婴孩天天要喝奶；信徒也要天天亲近神的话。“怎样开始每天读一点圣经（观察 · 解释 · 应用）”一课介绍了一个简单的读经方法。<br>
-Peter writes, “as newborn babies, long for the pure milk of the Word, that with it you may grow” (1 Peter 2:2). A newborn needs milk every day; so believers need God's word every day. The lesson on starting to read the Bible each day introduces a simple method.
-
-## 活石和灵宫 | Living stones, a spiritual house
-
-“主乃活石，固然是被人所弃的，却是被神所拣选、所宝贵的。你们来到主面前，也就像活石，被建造成为灵宫，作圣洁的祭司”（彼前 2:4-5）。每一个信徒都是一块活石，一起被建造成神的家。“磐石主线：从“他是磐石”到“活石””一课讲到这个画面。<br>
-Jesus is the living stone, rejected by people but chosen by God and precious, and “You also, as living stones, are built up as a spiritual house, to be a holy priesthood” (1 Peter 2:4-5). Every believer is a living stone, built together into God's house. The rock thread lesson explores this picture.
-
-彼得接着说：“惟有你们是被拣选的族类，是有君尊的祭司，是圣洁的国度，是属神的子民，要叫你们宣扬那召你们出黑暗入奇妙光明者的美德”（彼前 2:9）。“你们从前算不得子民，现在却作了神的子民；从前未曾蒙怜恤，现在却蒙了怜恤”（彼前 2:10）。被人看不起的寄居者，在神眼中是他的子民。“彼得前书（二）：在苦难中行善（2:11–5:14）”一课读这封信的后半部分。<br>
-Peter continues, “But you are a chosen race, a royal priesthood, a holy nation, a people for God’s own possession, that you may proclaim the excellence of him who called you out of darkness into his marvelous light” (1 Peter 2:9). Once they were no people; now they are God's people, and they have received mercy (1 Peter 2:10). Foreigners whom others looked down on are, in God's eyes, his own people. The lesson on 1 Peter, part 2, reads the second half of the letter.
+2:9-10 说他们是“属神的子民”。彼得是对一群人说的。如果你现在一个人信，身边没有教会，这话也包括你。有机会的时候，可以慢慢找一间可靠的教会。<br>
+2:9-10 calls them “a people for God’s own possession”. Peter says this to a group. If you believe alone now and have no church near you, these words include you too. When you have the chance, you can take your time to look for a sound church.
