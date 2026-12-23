@@ -47,7 +47,7 @@ check:
       - { zh: "子是父最先造出来的，所以比父小", en: "The Father made the Son first of all, so the Son is less" }
       - { zh: "子成了人，照他的人性说，父比他大", en: "The Son became man, and as man he is less than the Father" }
     answer: 2
-    explain: { zh: "《亚他那修信经》说，子照神性和父同等，照人性低于父。“父最先造了子”是阿里乌的主张，尼西亚会议没有接受。今天仍有人这样看，也有人不同意会议的结论。", en: "The Athanasian Creed says that the Son is equal to the Father in his divine nature and less than the Father in his human nature. That the Father made the Son first was the view of Arius, and the council did not accept it. Some people today still hold it, and some disagree with what the council decided." }
+    explain: { zh: "西方教会的《亚他那修信经》说，子照神性和父同等，照人性低于父。“父最先造了子”是阿里乌的主张，尼西亚会议没有接受。今天仍有人这样看，也有人不同意会议的结论。", en: "The Athanasian Creed, a creed of the Western church, says that the Son is equal to the Father in his divine nature and less than the Father in his human nature. That the Father made the Son first was the view of Arius, and the council did not accept it. Some people today still hold it, and some disagree with what the council decided." }
   - q: { zh: "有人说：“神像水，有时是冰，有时是水，有时是汽。”拿耶稣受洗的经过（太 3:16-17）来比，这个比方在哪里说不通？", en: "Someone says, “God is like water: sometimes ice, sometimes liquid, sometimes steam.” Compare this with the baptism of Jesus (Matthew 3:16-17). Where does the picture break down?" }
     section: 4
     options:

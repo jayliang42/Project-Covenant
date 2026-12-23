@@ -3,7 +3,7 @@ title:
   zh: "我信罪得赦免，我信身体复活，我信永生"
   en: "I believe in the forgiveness of sins, the resurrection of the body, and the life everlasting"
 summary:
-  zh: "《使徒信经》的最后三句讲罪得赦免、身体复活和永生。这一课逐句解释，也看各教会怎样认罪，以及亲人去世时这些话有什么帮助。"
+  zh: "《使徒信经》的最后三句讲罪得赦免、身体复活和永生。这一课逐句解释，也看不同的教会怎样认罪，以及亲人去世时这些话有什么帮助。"
   en: "The Apostles' Creed ends with the forgiveness of sins, the resurrection of the body and the life everlasting. This lesson explains each line, how churches confess sins, and how these words help when someone dies."
 unit: core
 order: 6
@@ -55,7 +55,7 @@ check:
       - { zh: "他去了更好的地方，没有什么可难过", en: "They are in a better place, so there is no reason to be sad" }
       - { zh: "你们想哭就哭，我在这里陪着你们", en: "Cry if you need to. I am here with you" }
     answer: 2
-    explain: { zh: "旁边的人看见耶稣哭，就说：“你看他爱这人是何等恳切”（约 11:36）。哀伤的时间有长有短。如果很久都吃不下、睡不着，或者不想活下去，请马上告诉身边的人，也找医生或当地的危机热线。", en: "When people saw Jesus weep, they said, “See how much affection he had for him!” (John 11:36). Grief can be short or long. If for a long time you cannot eat or sleep, or you do not want to go on living, please tell someone near you right away, and contact a doctor or a local crisis line." }
+    explain: { zh: "旁边的人看见耶稣哭，就说：“你看他爱这人是何等恳切”（约 11:36）。哀伤的时间有长有短。如果很久都吃不下、睡不着，请去看医生。如果你不想活下去，请马上告诉身边的人，并打当地的危机热线。", en: "When people saw Jesus weep, they said, “See how much affection he had for him!” (John 11:36). Grief can be short or long. If you cannot eat or sleep for a long time, please see a doctor. If you do not want to go on living, tell someone near you right away and call a local crisis line." }
 further:
   - label: { zh: "使徒信经逐句读", en: "The Apostles’ Creed, Phrase by Phrase" }
     path: Bible_Timeline/Apostles_Creed_Bilingual.md
@@ -98,10 +98,10 @@ The creed says, “I believe in the forgiveness of sins.” John writes, “If w
 约翰接着说，若有人犯罪，耶稣在父那里替我们说话，他为我们的罪献上了自己（约壹 2:1-2）。所以信主以后又犯了罪，仍然可以回到神面前。<br>
 John goes on to say that if anyone sins, Jesus speaks for us with the Father, and that he gave himself for our sins (1 John 2:1-2). So if you sin again after you have believed, you can still come back to God.
 
-## 各教会怎样认罪 | How churches confess sins
+## 不同的教会怎样认罪 | How churches confess sins
 
-各教会都相信赦免来自神。认罪的做法不同：<br>
-These churches all believe that forgiveness comes from God. They confess in different ways:
+赦免来自神。教会认罪的做法不同：<br>
+Forgiveness comes from God. Churches differ in how they confess sins:
 
 - **天主教**：信徒先省察自己，再把意识到的大罪向神父告明，这叫和好圣事。<br>
   **Catholic**: Believers examine themselves and then confess to a priest the grave sins they are aware of. This is called the sacrament of reconciliation.
@@ -114,15 +114,15 @@ These churches all believe that forgiveness comes from God. They confess in diff
 
 ## 身体复活 | The resurrection of the body
 
-有人以为，基督徒盼望的是灵魂离开身体，去天堂。信经说的是：“我信身体复活。”身体是神造的，神也要使它复活。<br>
-Some think that Christians hope for the soul to leave the body and go to heaven. The creed says, “I believe in the resurrection of the body.” God made the body, and he will raise it.
+许多基督徒相信，信徒去世以后就与主同在。信经还说到以后的事：“我信身体复活。”身体是神造的，神也要使它复活。<br>
+Many Christians believe that believers who die are with the Lord. The creed speaks also of what comes later: “I believe in the resurrection of the body.” God made the body, and he will raise it.
 
 保罗用种子来打比方。种下去的是一粒麦子，长出来的样子大不相同（林前 15:37）。他说：“所种的是软弱的，复活的是强壮的”（林前 15:43）。对生病、残疾或年老的人，这是一个实在的盼望。<br>
 Paul uses the picture of a seed. What is sown is a grain of wheat, and what comes up looks very different (1 Corinthians 15:37). He says, “It is sown in weakness; it is raised in power” (1 Corinthians 15:43). This is a solid hope for people who are ill, disabled or old.
 
 ## 有人去世的时候 | When someone dies
 
-保罗没有叫信徒不要哀伤。他希望他们哀伤的时候有指望，因为神必将在耶稣里睡了的人与耶稣一同带来（帖前 4:13-14）。他也说，离开身体，就是与主同住（林后 5:8）。<br>
+保罗没有叫信徒不要哀伤。他希望他们哀伤的时候有指望，因为神必将在耶稣里睡了的人与耶稣一同带来（帖前 4:13-14）。他也说到“离开身体与主同住”（林后 5:8）。<br>
 Paul does not tell believers not to grieve. He wants them to have hope in their grief, because God will bring with Jesus those who have fallen asleep in him (1 Thessalonians 4:13-14). He also speaks of being absent from the body and at home with the Lord (2 Corinthians 5:8).
 
 如果去世的亲人没有信主，你心里也许特别痛。我们不知道他最后的时刻和神之间发生了什么，也不必替神下判断。亚伯拉罕曾问：“审判全地的主岂不行公义吗？”（创 18:25）你可以把所爱的人交给这位审判者，也把自己的痛告诉他。<br>

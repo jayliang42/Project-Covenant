@@ -3,7 +3,7 @@ title:
   zh: "我信圣而公之教会，我信圣徒相通"
   en: "I believe in the holy catholic church, the communion of saints"
 summary:
-  zh: "信经讲完圣灵，接着讲教会。这一课解释“圣”“公”“圣徒相通”是什么意思，也看各教会怎样用自己的话来讲。"
+  zh: "信经讲完圣灵，接着讲教会。这一课解释“圣”“公”“圣徒相通”是什么意思，也看不同的教会怎样用自己的话来讲。"
   en: "After the Holy Spirit, the creed speaks of the church. This lesson explains “holy,” “catholic” and “the communion of saints,” and lets several churches say in their own words what they mean."
 unit: core
 order: 5
@@ -41,15 +41,15 @@ check:
     answer: 2
     explain: { zh: "保罗称他们为圣徒，也在同一封信里指出他们的错。如果教会里有人伤害了你，说出来是对的，你不必因为“大家都是圣徒”就忍着不说。", en: "Paul calls them saints, and in the same letter he points out what they do wrong. If someone in a church has harmed you, it is right to speak of it. You do not have to keep silent because “we are all saints.”" }
   - q: { zh: "一位新教信徒在信经里读到“catholic”这个词，问：“这是说我要加入罗马天主教吗？”怎样回答比较准确？", en: "A Protestant believer finds the word “catholic” in the creed and asks, “Does this mean that I have to join the Roman Catholic Church?” Which answer is accurate?" }
-    section: 2
+    section: 3
     options:
-      - { zh: "这个词是说教会普世而完整，各教会都用它来认信", en: "The word means universal and whole, and many churches confess it" }
+      - { zh: "这个词是说教会普世而完整，许多教会都用它来认信", en: "The word means universal and whole, and many churches confess it" }
       - { zh: "这个词是印错了，新教的信经里应当把它删去", en: "The word is a misprint, and Protestants should take it out" }
       - { zh: "这个词是说各教会之间已经没有什么分别了", en: "The word means that there is no difference left between churches" }
     answer: 0
-    explain: { zh: "天主教会也用这个词作自己的名称，并且相信唯一的教会存在于天主教会之内。别的教会念同一句信经，对教会的范围有自己的讲法。", en: "The Catholic Church also uses the word as its own name, and believes that the one church subsists in it. Other churches say the same line and explain in their own way how far the church reaches." }
+    explain: { zh: "天主教会也用这个词作自己的名称，并且相信唯一的教会存在于天主教会之内。许多别的教会也念这一句，对教会的范围有自己的讲法。", en: "The Catholic Church also uses the word as its own name, and believes that the one church continues to exist in it. Many other churches say the same line, and explain in their own way how far the church reaches." }
   - q: { zh: "一位姊妹病了半年，不能来聚会。她说：“我现在不算教会的人了。”按保罗用的身体的比方（林前 12:21-26），大家怎样回应比较合适？", en: "A woman has been ill for half a year and cannot come to church. She says, “I no longer count as part of the church.” Going by Paul's picture of the body (1 Corinthians 12:21-26), what is a fitting response?" }
-    section: 3
+    section: 4
     options:
       - { zh: "等她身体好了，再把她算作教会的人", en: "Count her as part of the church again when she is well" }
       - { zh: "去看望她，问她需要什么，也请她代祷", en: "Visit her, ask what she needs, and ask her to pray for others" }
@@ -103,7 +103,7 @@ sources:
   - label: { zh: "《向圣徒祷告》（美国东正教会）", en: "Praying to the Saints (Orthodox Church in America)" }
     url: "https://www.oca.org/reflections/fr.-lawrence-farley/praying-to-the-saints"
     kind: reference
-    supports: { zh: "东正教请离世的圣徒代祷；圣徒是代求的人，中保是基督", en: "The Orthodox ask departed saints to pray for them; the saints are intercessors, and Christ is the mediator" }
+    supports: { zh: "东正教请离世的圣徒代祷", en: "The Orthodox ask departed saints to pray for them" }
   - label: { zh: "《为离世的人祷告》（美国东正教会）", en: "Prayers for the Departed (Orthodox Church in America)" }
     url: "https://www.oca.org/questions/deathfunerals/prayers-for-the-departed"
     kind: reference
@@ -128,13 +128,19 @@ People in the church still do wrong. Paul writes to the believers in Corinth and
 
 ## “公”是什么意思 | What “catholic” means
 
-“公”译自希腊文 katholikos，意思是“普世的”“整体的”。各教会用自己的话来讲：<br>
-“Catholic” comes from the Greek word katholikos, which means “universal” or “as a whole.” Churches explain it in their own words:
+“公”译自希腊文 katholikos，意思是“普世的”“整体的”。天主教和东正教这样讲：<br>
+“Catholic” comes from the Greek word katholikos, which means “universal” or “as a whole.” Catholics and the Orthodox explain it like this:
 
-- **天主教**：基督唯一的教会存在于天主教会之内。其他基督徒也是弟兄。<br>
-  **Catholic**: The one church of Christ subsists in the Catholic Church. Other Christians are brothers and sisters too.
-- **东正教**：这个词是说完全、什么都不缺，这样的完全在东正教会里。<br>
-  **Orthodox**: The word means full, with nothing lacking. This fullness is found in the Orthodox Church.
+- **天主教**：这个词的意思是普世的。基督唯一的教会存在于天主教会之内。其他基督徒也是弟兄。<br>
+  **Catholic**: The word means universal. The one church of Christ “subsists in” the Catholic Church, which means that it continues to exist there. Other Christians are brothers and sisters too.
+- **东正教**：这个词是说完全、什么都不缺。他们相信，在东正教会里可以完整地参与神的教会。<br>
+  **Orthodox**: The word means full, with nothing lacking. They believe that in the Orthodox Church a person can share fully in the Church of God.
+
+## 新教教会怎样讲教会 | How Protestant churches describe the church
+
+许多新教教会也念这一句信经。它们的文件这样说教会是什么：<br>
+Many Protestant churches say this line of the creed too. Their documents describe the church like this:
+
 - **信义宗**：信徒聚在一起，福音教导得正确，圣礼也施行得正确，那里就是教会。<br>
   **Lutheran**: The church is where believers gather, the gospel is rightly taught and the sacraments are rightly given.
 - **改革宗**：神的儿子从世界开始到末了，从全人类中召聚他的教会。<br>
@@ -147,17 +153,15 @@ People in the church still do wrong. Paul writes to the believers in Corinth and
 “圣徒相通”的“相通”，意思是一同享有。信徒同有一位主、一个信仰、一个洗礼（弗 4:5），也彼此分担。马其顿和亚该亚的信徒自己筹了钱，送给耶路撒冷圣徒中的穷人（罗 15:26）。<br>
 “Communion” means having something together. Believers share one Lord, one faith, one baptism (Ephesians 4:5), and they also share one another's needs. Believers in Macedonia and Achaia collected money for the poor among the saints in Jerusalem (Romans 15:26).
 
-保罗用身体来打比方：眼不能对手说“我用不着你”（林前 12:21），一个肢体受苦，所有的肢体就一同受苦（林前 12:26）。有人因为生病、工作或家人反对，不能常来聚会，他仍然是这身体的一部分。<br>
-Paul uses the picture of a body. The eye cannot tell the hand, “I have no need for you” (1 Corinthians 12:21), and when one member suffers, all suffer with it (1 Corinthians 12:26). A person who cannot come often because of illness, work or a family that objects is still part of this body.
+保罗用身体来打比方：眼不能对手说“我用不着你”（林前 12:21），一个肢体受苦，所有的肢体就一同受苦（林前 12:26）。有人因为生病、工作或家人反对，不能常来聚会，或者完全不能来，他仍然是这身体的一部分。<br>
+Paul uses the picture of a body. The eye cannot tell the hand, “I have no need for you” (1 Corinthians 12:21), and when one member suffers, all suffer with it (1 Corinthians 12:26). A person who cannot come often, or cannot come at all, because of illness, work or a family that objects is still part of this body.
 
 ## 活着的和离世的信徒 | The living and those who have died
 
-希伯来书讲了历代信徒的故事，然后说，有许多见证人像云彩围着我们（来 12:1）。各教会都相信，在基督里离世的人仍然属于他。我们和他们怎样相通，说法不同：<br>
-Hebrews tells of believers of past ages, and then says that a great cloud of witnesses surrounds us (Hebrews 12:1). These churches all believe that those who have died in Christ still belong to him. They differ on how we share with them:
+希伯来书讲了历代信徒的故事，然后说，有许多见证人像云彩围着我们（来 12:1）。保罗说，信徒活着或死了，都是主的人（罗 14:8）。我们和离世的信徒怎样相通，教会的说法不同：<br>
+Hebrews tells of believers of past ages, and then says that a great cloud of witnesses surrounds us (Hebrews 12:1). Paul says that believers belong to the Lord whether they live or die (Romans 14:8). Churches differ on how we share with believers who have died:
 
-- **天主教**：在天上的圣徒替我们向父祈求，信徒可以请他们代祷。教会也为死后还在受炼净的人祷告。<br>
-  **Catholic**: The saints in heaven pray to the Father for us, and believers may ask for their prayers. The church also prays for those who are being purified after death.
-- **东正教**：也请圣徒代祷，为离世的人祷告，并且说中保是基督。<br>
-  **Orthodox**: The Orthodox also ask the saints to pray, and pray for the departed. They say that the mediator is Christ.
+- **天主教和东正教**：信徒请天上的圣徒代祷，也为离世的人祷告。天主教说，这样的祷告能帮助死后还在受炼净的人。<br>
+  **Catholic and Orthodox**: Believers ask the saints in heaven to pray for them, and they pray for those who have died. The Catholic Church says that this helps those who are being purified after death.
 - **信义宗和改革宗**：《奥斯堡信条》说，要记念圣徒，学他们的信心，但圣经没有教导人呼求他们。《威斯敏斯特信条》说，不为死人祷告。<br>
   **Lutheran and Reformed**: The Lutheran Augsburg Confession says that we remember the saints and learn from their faith, and that Scripture does not teach us to call on them. The Reformed Westminster Confession says that prayer is not to be made for the dead.

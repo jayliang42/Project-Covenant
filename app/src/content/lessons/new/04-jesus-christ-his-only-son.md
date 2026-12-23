@@ -90,8 +90,8 @@ Then the creed tells what happened, one event after another. It even names an of
 信经说，他“因圣灵感孕，由童贞女马利亚所生”。马太和路加都这样写。历史能查到多少，“认真思考信仰”那条路径里有一课专门讲。<br>
 The creed says that he “was conceived by the power of the Holy Spirit and born of the Virgin Mary.” Matthew and Luke both write this. How much history can find out is the subject of a lesson in the Seeking path.
 
-约翰说：“道成了肉身，住在我们中间”（约 1:14）。“道”就是神的儿子。教会因此说，耶稣是完全的神，也是完全的人。有一个晚上，门徒两样都看见了：他在船上睡着了，醒来以后，风和海都听从他（可 4:38-41）。<br>
-John writes, “The Word became flesh, and lived among us” (John 1:14). “The Word” is the Son of God. So the church says that Jesus is fully God and fully human. One evening the disciples saw both. He was asleep in the boat, and when he woke, the wind and the sea obeyed him (Mark 4:38-41).
+约翰说：“道成了肉身，住在我们中间”（约 1:14）。“道”就是神的儿子。教会因此说，耶稣是完全的神，也是完全的人。有一个晚上，他在船上睡着了，醒来以后平静了风浪。门徒彼此说：“这到底是谁，连风和海也听从他了”（可 4:41）。<br>
+John writes, “The Word became flesh, and lived among us” (John 1:14). “The Word” is the Son of God. So the church says that Jesus is fully God and fully human. One evening he was asleep in the boat, and when he woke, he calmed the storm. The disciples said to one another, “Who then is this, that even the wind and the sea obey him?” (Mark 4:41).
 
 ## 他为什么成为人 | Why he became human
 

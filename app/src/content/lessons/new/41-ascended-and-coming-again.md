@@ -3,7 +3,7 @@ title:
   zh: "升天、坐在父的右边、将来再来：信经里耶稣的后半段"
   en: "Ascended, seated at the Father's right hand, coming again: the rest of the Creed's lines on Jesus"
 summary:
-  zh: "《使徒信经》说，耶稣下到死人那里，升天，坐在父的右边，将来要来审判。这一课看这几句的意思，也看各教会怎样讲。"
+  zh: "《使徒信经》说，耶稣下到死人那里，升天，坐在父的右边，将来要来审判。这一课看这几句的意思，也看不同的教会怎样讲。"
   en: "The Apostles' Creed says that Jesus went to the dead, ascended, sits at the Father's right hand and will come to judge. This lesson looks at what these lines mean and how the churches explain them."
 unit: core
 order: 3
@@ -84,10 +84,10 @@ sources:
     url: "https://www.crcna.org/welcome/beliefs/confessions/heidelberg-catechism"
     kind: primary
     supports: { zh: "第 44 问：基督在十字架上和更早的时候灵魂所受的痛苦；第 52 问：将来的审判者已经替我受过审判", en: "Question 44: the anguish of soul Christ suffered on the cross and earlier; question 52: the coming judge has already stood trial in my place" }
-  - label: { zh: "使徒信经的逐步形成：各时期文本对照（沙夫《基督教信经》，CCEL）", en: "The gradual formation of the Apostles' Creed, texts compared (Schaff, Creeds of Christendom, CCEL)" }
-    url: "https://ccel.org/ccel/schaff/creeds2.iv.i.i.v.html"
+  - label: { zh: "《威斯敏斯特大要理问答》第 50 问（CCEL）", en: "Westminster Larger Catechism, question 50 (CCEL)" }
+    url: "https://ccel.org/ccel/anonymous/westminster2/westminster2.i.ii.html"
     kind: primary
-    supports: { zh: "“降在阴间”一句约在 390 年见于亚居拉的信经，更早的文本里没有", en: "The line on the descent is found in the creed of Aquileia about 390, and is missing from the earlier texts" }
+    supports: { zh: "改革宗的另一种讲法：基督被埋葬，留在死的状态里，直到第三天", en: "Another Reformed reading: Christ was buried and continued in the state of the dead until the third day" }
   - label: { zh: "《天主教教理》668–682：他将再来审判活人死人（梵蒂冈）", en: "Catechism of the Catholic Church 668–682: He will come again to judge (Vatican)" }
     url: "https://www.vatican.va/archive/ENG0015/__P1V.HTM"
     kind: primary
@@ -107,7 +107,7 @@ sources:
   - label: { zh: "《浸信会信仰与信息》2000 年版第 10 条（美南浸信会）", en: "Baptist Faith and Message 2000, Article X (Southern Baptist Convention)" }
     url: "https://bfm.sbc.net/bfm2000/"
     kind: primary
-    supports: { zh: "浸信会：神在自己的时候、用自己的方式使世界到达终局；基督亲自、看得见地再来", en: "Baptist: God will bring the world to its end in his own time and way; Christ will return personally and visibly" }
+    supports: { zh: "浸信会：基督亲自、看得见地再来，死人复活，基督按公义审判众人；条文没有提到千年国度", en: "Baptist: Christ will return personally and visibly, the dead will be raised, and Christ will judge all in righteousness; the article does not mention a thousand years" }
   - label: { zh: "信仰条文第 13 条（国际五旬节圣洁会）", en: "Articles of Faith, Article 13 (International Pentecostal Holiness Church)" }
     url: "https://iphc.org/beliefs/"
     kind: primary
@@ -116,8 +116,8 @@ sources:
 
 ## 降到死人那里 | He descended to the dead
 
-信经说，耶稣受死、埋葬以后，“降在阴间”。英文有的版本作 “He descended to the dead”，有的作 “hell”。这一句较晚才加进信经。下面这些教会都相信耶稣真的死了，对这一句各有解释：<br>
-After Jesus died and was buried, the creed says, “He descended to the dead.” Some English versions say “hell.” This line was added to the creed later. The churches below all believe that Jesus really died. Each explains the line in its own way:
+信经说，耶稣受死、埋葬以后，“降在阴间”。英文有的版本作 hell（地狱）。圣经里的“阴间”可以指死人所在的地方，和民间故事里的阴曹地府不同。对耶稣下到死人那里，教会有不同的讲法：<br>
+After Jesus died and was buried, the creed says, “He descended to the dead.” Some English versions say “hell.” In the Bible this can mean the place where the dead are, and it is different from the underworld of folk stories. Churches speak in different ways of his going to the dead:
 
 - **天主教**：他下到死人那里，释放了在他以前去世的义人。<br>
   **Catholic**: He went to the dead and freed the righteous who had died before him.
@@ -125,8 +125,8 @@ After Jesus died and was buried, the creed says, “He descended to the dead.”
   **Orthodox**: The hymns of Holy Saturday sing that he defeated hell and raised the dead.
 - **信义宗**：他下到阴间，打败了魔鬼。怎样发生，不必追究。<br>
   **Lutheran**: He went down into hell and conquered the devil. We need not work out how.
-- **改革宗**：《海德堡教理问答》说，这是指他在十字架上和更早的时候，灵魂所受的痛苦。<br>
-  **Reformed**: The Heidelberg Catechism says it means the anguish of soul he suffered on the cross and earlier.
+- **改革宗**：一份文件说，这是指他在十字架上和更早的时候灵魂所受的痛苦；另一份说，是指他死后留在死的状态里。<br>
+  **Reformed**: One document says it means the anguish of soul he suffered on the cross and earlier, and another says that he remained in the state of death.
 
 ## 升天，坐在父的右边 | Ascended, at the Father's right hand
 
@@ -144,17 +144,17 @@ While the disciples were looking up, two men in white told them that Jesus “wi
 什么时候呢？耶稣说：“但那日子，那时辰，没有人知道，连天上的使者也不知道，子也不知道，惟有父知道”（可 13:32）。门徒后来又问，他说，父定的时候“不是你们可以知道的”（徒 1:7）。<br>
 When? Jesus says, “But of that day or that hour no one knows, not even the angels in heaven, nor the Son, but only the Father” (Mark 13:32). When the disciples asked again later, he said that the times the Father has set are not for them to know (Acts 1:7).
 
-## 各教会怎样讲他的再来 | How churches speak of his return
+## 不同的教会怎样讲他的再来 | How churches speak of his return
 
-这些教会都相信，耶稣会亲自再来。细节上说法不同：<br>
-These churches all believe that Jesus himself will come again. They differ on the details:
+下面这些教会都相信，耶稣会亲自再来。细节上说法不同：<br>
+The churches below all believe that Jesus himself will come again. They differ on the details:
 
 - **天主教、东正教、信义宗和改革宗**的文件说，他来的时候，死人复活，接受审判。天主教和信义宗的文件不接受末日以前地上先有一个千年国度的说法。<br>
   **Catholic, Orthodox, Lutheran and Reformed** documents say that when he comes, the dead will rise and be judged. The Catholic and Lutheran ones do not accept that a kingdom of a thousand years on earth comes first.
-- **浸信会**的一份信仰告白说，神会在自己的时候、用自己的方式，使世界到达终局。<br>
-  **A Baptist** statement of faith says that God will bring the world to its end in his own time and in his own way.
+- **浸信会**的一份信仰告白也说，死人要复活，基督要审判众人。它没有讲到千年国度。<br>
+  **A Baptist** statement of faith also says that the dead will be raised and that Christ will judge everyone. It does not mention a kingdom of a thousand years.
 - **五旬节派**的一个宗派教导，他先来接走信徒，后来和他们一同回来，作王一千年。<br>
-  **One Pentecostal** church teaches that he will first come to take believers away, and later return with them and reign for a thousand years.
+  **One Pentecostal** denomination teaches that he will first come to take believers away, and later return with them and reign for a thousand years.
 
 ## 审判的是谁 | Who the judge is
 

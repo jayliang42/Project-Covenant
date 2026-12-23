@@ -95,7 +95,7 @@ sources:
   - label: { zh: "圣灵的洗和恩赐研究委员会报告（正统长老会）", en: "Report of the Committee on the Baptism and Gifts of the Holy Spirit (Orthodox Presbyterian Church)" }
     url: "https://www.opc.org/GA/giftsHS.html"
     kind: primary
-    supports: { zh: "一个改革宗教会的报告：预言和说方言的恩赐随使徒时代结束而停止", en: "The report of one Reformed church: the gifts of prophecy and tongues ceased with the close of the apostolic age" }
+    supports: { zh: "改革宗里的一种看法：预言和说方言的恩赐随使徒时代结束而停止。这是委员会的报告，不是教会的正式立场", en: "A view held among the Reformed: the gifts of prophecy and tongues ceased with the close of the apostolic age. This is a committee report and does not state the church's official position" }
 ---
 
 ## 圣灵是谁 | Who the Holy Spirit is
@@ -116,16 +116,16 @@ Jesus also says, “I will not leave you orphans” (John 14:18). Paul says that
 
 ## 果子和恩赐 | Fruit and gifts
 
-保罗说，圣灵所结的果子是“仁爱、喜乐、和平、忍耐、恩慈、良善、信实、温柔、节制”（加 5:22-23）。他用果子来打比方。<br>
-Paul says that the fruit of the Spirit is “love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control” (Galatians 5:22-23). He uses the picture of fruit.
+保罗说，圣灵所结的果子是“仁爱、喜乐、和平、忍耐、恩慈、良善、信实、温柔、节制”（加 5:22-23）。<br>
+Paul says that the fruit of the Spirit is “love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control” (Galatians 5:22-23).
 
-圣灵也给信徒不同的恩赐，用来帮助别人（林前 12:7）。对说方言这类恩赐，各教会看法不同。有的五旬节派教会教导，说方言是受圣灵洗的第一个凭据。有的改革宗教会认为，这类恩赐在使徒时代以后就停止了。保罗说，圣灵照自己的意思把恩赐分给各人（林前 12:11）。别人有的恩赐你没有，不说明圣灵不在你里面。<br>
-The Spirit also gives believers different gifts, to help others (1 Corinthians 12:7). Churches differ on gifts such as speaking in tongues. Some Pentecostal churches teach that it is the first evidence of being baptized in the Holy Spirit. Some Reformed churches hold that such gifts ended after the time of the apostles. Paul says that the Spirit gives gifts to each person as he himself wishes (1 Corinthians 12:11). If you do not have a gift that others have, it does not show that the Spirit is not in you.
+圣灵也给信徒不同的恩赐，用来帮助别人（林前 12:7）。对说方言这类恩赐，各教会看法不同。有的五旬节派教会教导，人信主以后还可以受圣灵的洗，说方言是它的第一个凭据。有些改革宗信徒认为，这类恩赐在使徒时代以后就停止了。保罗说，圣灵照自己的意思把恩赐分给各人（林前 12:11）。别人有的恩赐你没有，不说明圣灵不在你里面。<br>
+The Spirit also gives believers different gifts, to help others (1 Corinthians 12:7). Churches differ on gifts such as speaking in tongues. Some Pentecostal churches teach that believers can be baptized in the Holy Spirit after they have come to faith, and that speaking in tongues is the first evidence of it. Some Reformed Christians hold that such gifts ended after the time of the apostles. Paul says that the Spirit gives gifts to each person as he himself wishes (1 Corinthians 12:11). If you do not have a gift that others have, it does not show that the Spirit is not in you.
 
 ## “从父”和“从父和子” | “From the Father” and “from the Father and the Son”
 
-《使徒信经》只说“我信圣灵”。另一篇信经在 381 年写成，说得多一些：圣灵从父出来。耶稣也说过，圣灵是他从父那里差来的，是“从父出来”的（约 15:26）。<br>
-The Apostles' Creed says simply, “I believe in the Holy Spirit.” Another creed, from the year 381, says more: the Spirit proceeds from the Father, which means that he comes from him. Jesus also said that he would send the Spirit from the Father, and that the Spirit “proceeds from the Father” (John 15:26).
+《使徒信经》只说“我信圣灵”。《尼西亚信经》说得多一些。今天念的文字出自 381 年的会议，里面说，圣灵从父出来。耶稣也说过，圣灵是他从父那里差来的，是“从父出来”的（约 15:26）。<br>
+The Apostles' Creed says simply, “I believe in the Holy Spirit.” The Nicene Creed says more. The words used today go back to the council of 381, and they say that the Spirit proceeds from the Father, which means that he comes from him. Jesus also said that he would send the Spirit from the Father, and that the Spirit “proceeds from the Father” (John 15:26).
 
 后来西方教会在这里加了几个字，念作“从父和子出来”。天主教和许多新教教会这样念。东正教不接受加上的字，说父是圣灵永恒的源头。《天主教教理》认为，两种说法可以互相补充。<br>
 Later the Western church added words here and said “from the Father and the Son.” The Catholic Church and many Protestant churches say it this way. The Orthodox do not accept the added words, and say that the Father is the eternal source of the Spirit. The Catholic Catechism holds that the two ways of speaking can complement each other.

@@ -44,7 +44,7 @@ check:
       - { zh: "神能够做的事，有时他没有去做", en: "There are times when God does not do what he is able to do" }
       - { zh: "有些苦难太重，连父也挪不走", en: "Some suffering is so heavy that even the Father cannot remove it" }
     answer: 1
-    explain: { zh: "耶稣接着说：“不要从我的意思，只要从你的意思。”他求了，没有得到，仍然称神为父。所以你求的事没有成，不能证明你信得不够，也不能证明神不是你的父。", en: "Jesus goes on, “However, not what I desire, but what you desire.” He asked, did not receive it, and still called God his Father. So when you do not receive what you ask for, it does not prove that your faith is too small, or that God is not your Father." }
+    explain: { zh: "耶稣接着说：“不要从我的意思，只要从你的意思。”他求了，没有得到，仍然称神为父。所以你求的事没有成，不能证明你信得不够，也不能证明神不是你的父。这也不是说，有人伤害你的时候，神要你忍受下去。你可以离开，也可以找人帮助。", en: "Jesus goes on, “However, not what I desire, but what you desire.” He asked, did not receive it, and still called God his Father. So when you do not receive what you ask for, it does not prove that your faith is too small, or that God is not your Father. It also does not mean that God wants you to put up with someone who harms you. You may leave, and you may ask for help." }
   - q: { zh: "一位刚信的朋友说：“我爸爸常打我，我叫不出‘天父’这两个字。”从耶稣讲的那位父亲（路 15:20）出发，怎样回答比较好？", en: "A friend who is new to the faith says, “My father often beat me. I cannot bring myself to say ‘heavenly Father.’” Starting from the father in Jesus' story (Luke 15:20), what is a good answer?" }
     section: 4
     options:
@@ -89,6 +89,10 @@ sources:
     url: "https://www.oca.org/orthodoxy/the-orthodox-faith/church-history/third-century/liturgical-development"
     kind: reference
     supports: { zh: "《使徒传统》是 3 世纪的著作，记述罗马教会的礼仪", en: "The Apostolic Tradition is a third-century work describing the church in Rome" }
+  - label: { zh: "《“和子”：一个使教会分裂的问题？》（北美东正教与天主教神学对话，2003 年）", en: "The Filioque: A Church-Dividing Issue? (North American Orthodox-Catholic Theological Consultation, 2003)" }
+    url: "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf"
+    kind: primary
+    supports: { zh: "天主教和许多新教教会也用《尼西亚信经》", en: "Catholics and many Protestant churches also use the Nicene Creed" }
 ---
 
 ## 一份简短的信仰告白 | A short confession of faith
@@ -96,8 +100,8 @@ sources:
 刚信的人会听到许多新词。《使徒信经》用几句话说出教会所信的事，按父、子、圣灵分成三段。许多教会在礼拜里一起念它。<br>
 New believers hear many new words. The Apostles' Creed says in a few sentences what the church believes. It has three parts: on the Father, the Son and the Holy Spirit. Many churches say it together in worship.
 
-它的名字表示，里面是使徒所教导的事。它的根在洗礼里：一本三世纪的书写到，受洗的人要回答三个问题，第一个是：“你信神，全能的父吗？”今天的文字大约在六到八世纪才定下来。东正教用的是另一篇，叫《尼西亚信经》。<br>
-Its name means that it holds what the apostles taught. Its roots are in baptism. A book from the third century says that people being baptized answered three questions, and the first was, “Do you believe in God, the Father Almighty?” Today's wording was settled between about the sixth and the eighth century. The Orthodox churches use a different creed, the Nicene Creed.
+它的名字表示，里面是使徒所教导的事。它的根在洗礼里：一本三世纪的书写到，受洗的人要回答三个问题，第一个是：“你信神，全能的父吗？”今天的文字大约在六到八世纪才定下来。东正教用的是另一篇，叫《尼西亚信经》，天主教和许多新教教会也念它。<br>
+Its name means that it holds what the apostles taught. Its roots are in baptism. A book from the third century says that people being baptized answered three questions, and the first was, “Do you believe in God, the Father Almighty?” Today's wording was settled between about the sixth and the eighth century. The Orthodox churches use a different creed, the Nicene Creed, which Catholics and many Protestant churches say too.
 
 ## 造天地的主 | Maker of heaven and earth
 
