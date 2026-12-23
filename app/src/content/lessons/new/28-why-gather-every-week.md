@@ -3,14 +3,15 @@ title:
   zh: "为什么每周聚会：主日崇拜里有什么"
   en: "Why gather every week: what happens in Sunday worship"
 summary:
-  zh: "基督徒从一开始就在七日的第一日聚会。为什么每周聚会，早期基督徒聚会做什么，今天主日崇拜有哪几个部分。"
-  en: "Christians have gathered on the first day of the week from the start. Why meet weekly, what early Christians did when they met, and the parts of Sunday worship today."
+  zh: "基督徒为什么聚会，为什么多半在星期天？这一课看新约和二世纪的一份记录，讲今天聚会里有什么，也写给不能来的人。"
+  en: "Why do Christians gather, and why mostly on Sunday? This lesson looks at the New Testament and at a report from the second century, says what happens in a service today, and speaks to people who cannot come."
 unit: church
 order: 6
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: voices-together
+steps: true
 scripture:
   - ref: 希伯来书 10:24-25
     refEn: Hebrews 10:24-25
@@ -28,30 +29,33 @@ scripture:
       zh: "七日的第一日，我们聚会擘饼的时候，保罗因为要次日起行，就与他们讲论，直讲到半夜。"
       en: "On the first day of the week, when the disciples were gathered together to break bread, Paul talked with them, intending to depart on the next day, and continued his speech until midnight."
 reflect:
-  - { zh: "你所在教会的主日崇拜包括哪些部分？哪一部分对你最有帮助？", en: "What parts does your church's Sunday worship include? Which part helps you most?" }
-  - { zh: "希伯来书说聚会是为了“彼此相顾，激发爱心”。下次聚会，你可以怎样关心一个人？", en: "Hebrews says we gather to “provoke one another to love and good works.” At the next gathering, how could you care for one person?" }
+  - { zh: "上一次有人鼓励你，是什么时候？他说了什么，或者做了什么？", en: "When did someone last encourage you? What did that person say or do?" }
+  - { zh: "你认识的人里，有谁想聚会却来不了？你可以怎样和他保持联系？", en: "Do you know someone who would like to come to church and cannot? How could you stay in touch?" }
 check:
-  - q: { zh: "新约里的信徒在哪一天聚会擘饼？", en: "On what day did believers in the New Testament gather to break bread?" }
+  - q: { zh: "希伯来书 10:24-25 讲到聚会时要“彼此劝勉”。聚会结束以后，做哪一件事最合乎这两节？", en: "Hebrews 10:24-25 speaks of “exhorting one another” when believers meet. After the service, which of these fits the two verses best?" }
+    section: 1
     options:
-      - { zh: "七日的第一日", en: "The first day of the week" }
-      - { zh: "只在逾越节", en: "Only at Passover" }
-      - { zh: "每个月的第一天", en: "The first day of each month" }
-    answer: 0
-    explain: { zh: "使徒行传 20:7 和哥林多前书 16:2 都提到“七日的第一日”。启示录 1:10 提到“主日”，许多基督徒认为就是指这一天。这一天是耶稣复活的日子。", en: "Acts 20:7 and 1 Corinthians 16:2 both mention “the first day of the week.” Revelation 1:10 mentions “the Lord's day,” which many Christians understand to be this day. It is the day Jesus rose." }
-  - q: { zh: "按殉道者游斯丁（约主后 155 年）的记载，当时主日的聚会包括什么？", en: "According to Justin Martyr (about AD 155), what did the Sunday gathering include?" }
+      - { zh: "数一数这个月谁缺席，谁来得最多", en: "Count who was absent this month and who came most often" }
+      - { zh: "避开别人，赶快回家，免得有人打扰", en: "Avoid people and hurry home, so that nobody disturbs you" }
+      - { zh: "坐到一位很累的母亲旁边，听她说话", en: "Sit down beside a tired mother and listen to her" }
+    answer: 2
+    explain: { zh: "这两节讲的是彼此看顾，激发爱心。听人说话，也是鼓励人。有的星期你自己很累，那就让别人来听你说；安静地回家也可以。", en: "The two verses speak of caring for one another and stirring up love. To listen to someone is also to encourage. In some weeks you are the tired one, and others can listen to you. To go home quietly is fine too." }
+  - q: { zh: "照游斯丁的记录，二世纪的基督徒聚会时，怎样对待没有来的人和有需要的人？", en: "In Justin's report, how did Christians in the second century treat those who were absent and those in need when they met?" }
+    section: 3
     options:
-      - { zh: "读经、讲道、祷告、领饼和杯、捐献", en: "Reading, preaching, prayer, bread and cup, giving" }
-      - { zh: "唱诗和见证，不读经也不讲道", en: "Singing and testimony only" }
-      - { zh: "吃饭聊天，各人自由分享", en: "A meal and open conversation" }
-    answer: 0
-    explain: { zh: "游斯丁在《第一护教书》第 67 章记载了这几个部分。今天各教会崇拜的形式不同，但很多都保留了它们。", en: "Justin records these parts in chapter 67 of his First Apology. Churches today worship in different forms, but many keep them." }
-  - q: { zh: "游斯丁说，选在这一天聚会的原因之一是什么？", en: "According to Justin, what is one reason Christians met on that day?" }
+      - { zh: "没有来的人要先交钱，才可以再来聚会", en: "The absent had to pay before they could come again" }
+      - { zh: "把饼和酒送去，又用捐款帮助有需要的人", en: "Bread and wine were taken to them, and gifts of money helped the needy" }
+      - { zh: "只为在场的人祷告，不提没有来的人", en: "People prayed for those present and did not mention the absent" }
+    answer: 1
+    explain: { zh: "执事把饼和酒送给没有来的人。捐款用来帮助孤儿、寡妇、病人、坐监的人和外地来的人，而且各人随自己的意思给。", en: "The deacons took bread and wine to those who were absent. The money helped orphans, widows, the sick, prisoners and strangers, and each person gave as he chose." }
+  - q: { zh: "王姐中风以后不能出门。有人发给她希伯来书 10:25，说她“停止聚会”是不对的。怎样看这件事比较合适？", en: "Since her stroke Wang cannot leave the house. Someone sends her Hebrews 10:25 and says that she is wrong to “forsake” the assembly. What is a fitting way to see this?" }
+    section: 5
     options:
-      - { zh: "这是耶稣从死里复活的日子", en: "It was the day Jesus rose from the dead" }
-      - { zh: "这天是罗马皇帝规定的假日", en: "The emperor had made it a holiday" }
-      - { zh: "这天市场关门，大家都有空", en: "Markets closed and everyone was free" }
+      - { zh: "她是来不了；教会可以有人去看望她", en: "She is unable to come, and people from church can visit her" }
+      - { zh: "她应当忍着病来，神才看重她的信心", en: "She should come in spite of her illness, so that God values her faith" }
+      - { zh: "她既然不能来，就不再是教会的一分子", en: "Since she cannot come, she is no longer part of the church" }
     answer: 0
-    explain: { zh: "这一课说，游斯丁说明选在这一天的原因：这是神开始创造世界的第一日，也是耶稣基督从死里复活的日子。", en: "The lesson says Justin explained why they met on that day: it was the first day, when God began to create the world, and the day Jesus Christ rose from the dead." }
+    explain: { zh: "这一节说的是有人把不聚会当成习惯，并且叫大家彼此劝勉。王姐是病了。保罗说，一个肢体受苦，所有的肢体就一同受苦（林前 12:26）。", en: "The verse speaks of people who had made a habit of staying away, and tells all to encourage one another. Wang is ill. Paul says that when one member suffers, all the members suffer with it (1 Corinthians 12:26)." }
 further:
   - label: { zh: "主祷文", en: "The Lord's Prayer" }
     path: Bible_Timeline/Lords_Prayer_Bilingual.md
@@ -60,69 +64,81 @@ sources:
   - label: { zh: "殉道者游斯丁《第一护教书》（英译，New Advent）", en: "Justin Martyr, First Apology (English translation, New Advent)" }
     url: "https://www.newadvent.org/fathers/0126.htm"
     kind: primary
-    supports: { zh: "第 1 章：写给皇帝安东尼·庇护；第 67 章：主日聚会的内容，以及选在这一天的原因", en: "Chapter 1: addressed to the emperor Antoninus Pius; chapter 67: what happened at the Sunday gathering and why that day was chosen" }
+    supports: { zh: "第 67 章：主日聚会的内容，以及选这一天的原因", en: "Chapter 67: what happened at the Sunday gathering and why that day was chosen" }
   - label: { zh: "殉道者游斯丁（《天主教百科全书》，New Advent）", en: "St. Justin Martyr (Catholic Encyclopedia, New Advent)" }
     url: "https://www.newadvent.org/cathen/08580c.htm"
     kind: reference
     supports: { zh: "《第一护教书》约写于 153 至 155 年", en: "The First Apology was written about 153 to 155" }
-  - label: { zh: "殉道者游斯丁（Christianity Today）", en: "Justin Martyr (Christianity Today)" }
-    url: "https://www.christianitytoday.com/2008/08/justin-martyr/"
-    kind: reference
-    supports: { zh: "《第一护教书》写给皇帝安东尼·庇护，155 年发表", en: "The First Apology was addressed to the emperor Antoninus Pius and published in 155" }
-  - label: { zh: "主日（《天主教百科全书》，New Advent）", en: "Sunday (Catholic Encyclopedia, New Advent)" }
-    url: "https://www.newadvent.org/cathen/14335a.htm"
-    kind: reference
-    supports: { zh: "把启示录 1:10 的“主日”理解为七日的第一日", en: "Takes “the Lord's day” in Revelation 1:10 to be the first day of the week" }
+  - label: { zh: "《二十八条基本信仰》第 20 条：安息日（安息日会）", en: "28 Fundamental Beliefs, 20: The Sabbath (Seventh-day Adventist Church)" }
+    url: "https://szu.adventist.org/wp-content/uploads/2016/04/28_Beliefs.pdf"
+    kind: primary
+    supports: { zh: "守第七日为休息和敬拜的日子", en: "The seventh day is kept as the day of rest and worship" }
+  - label: { zh: "《天主教教理》2174-2185 条：主日（梵蒂冈网站）", en: "Catechism of the Catholic Church, 2174-2185: The Lord's Day (Vatican website)" }
+    url: "https://www.vatican.va/archive/ENG0015/__P7O.HTM"
+    kind: primary
+    supports: { zh: "主日参加弥撒是本分；有重要理由，例如生病或照顾婴孩，可以不来（2181 条）", en: "Sunday Mass is an obligation; a serious reason such as illness or the care of infants excuses (2181)" }
+  - label: { zh: "神圣礼仪（美国东正教会）", en: "The Divine Liturgy (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-church-year/the-divine-liturgy"
+    kind: primary
+    supports: { zh: "每个主日举行，是全教会一起做的事", en: "Celebrated every Lord's Day as the common action of the whole Church" }
+  - label: { zh: "《圣职人员指引》（美国东正教会）", en: "Guidelines for Clergy (Orthodox Church in America)" }
+    url: "https://www.oca.org/PDF/official/clergyguidelines.pdf"
+    kind: primary
+    supports: { zh: "神父要常去看望因身体不好而不能来的人", en: "Priests are to visit regularly those whose poor health keeps them from services" }
   - label: { zh: "《威斯敏斯特信条》第 21 章（Bible Presbyterian Church）", en: "Westminster Confession of Faith, chapter 21 (Bible Presbyterian Church)" }
     url: "https://bpc.org/wcf-ch-21"
     kind: primary
-    supports: { zh: "第 7 条：七日的第一日在圣经里称为主日", en: "Section 7: the first day of the week is called the Lord's Day in Scripture" }
+    supports: { zh: "第 6 条：不可随意忽略公众聚会；第 7 条：七日的第一日是主日", en: "Section 6: public assemblies are not to be carelessly neglected; section 7: the first day of the week is the Lord's Day" }
+  - label: { zh: "《教会法规》2025-2027 年版，W-3.0414（美国长老会）", en: "Book of Order 2025-2027, W-3.0414 (Presbyterian Church U.S.A.)" }
+    url: "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf"
+    kind: primary
+    supports: { zh: "可以把饼和杯送给缺席、不能出门或者住院的人", en: "The bread and cup may be taken to members who are absent, homebound or in hospital" }
 ---
 
-## 为什么要聚会 | Why gather
+## 为什么聚在一起 | Why gather
 
-有人说：“我在家里也可以读经祷告，为什么一定要去教会？”希伯来书的作者说：“又要彼此相顾，激发爱心，勉励行善。你们不可停止聚会，好像那些停止惯了的人，倒要彼此劝勉”（来 10:24-25）。聚会是为了自己领受，也是为了照顾别人、鼓励别人。<br>
-Some say, “I can read the Bible and pray at home. Why do I have to go to church?” The writer of Hebrews says, “Let's consider how to provoke one another to love and good works, not forsaking our own assembling together, as the custom of some is, but exhorting one another” (Hebrews 10:24-25). We gather to receive, and also to care for and encourage others.
+希伯来书说：“你们不可停止聚会，好像那些停止惯了的人，倒要彼此劝勉”（来 10:25）。前一节讲到为什么：信徒要彼此看顾，激发爱心，勉励行善。<br>
+Hebrews tells believers to look after one another, “not forsaking our own assembling together, as the custom of some is, but exhorting one another” (Hebrews 10:25). The verse before says why: they are to stir up love and good works.
 
-五旬节以后，第一批信徒“都恒心遵守使徒的教训，彼此交接，擘饼，祈祷”（徒 2:42）。新约提到他们在“七日的第一日”聚会擘饼（徒 20:7），并在这一天为穷困的信徒抽出钱来（林前 16:2）。启示录提到“主日”（启 1:10），没有说明是哪一天；许多基督徒认为就是指这一天。七日的第一日是耶稣复活的日子。<br>
-After Pentecost the first believers “continued steadfastly in the apostles' teaching and fellowship, in the breaking of bread, and prayer” (Acts 2:42). The New Testament mentions them gathering to break bread “on the first day of the week” (Acts 20:7) and setting money aside on that day for needy believers (1 Corinthians 16:2). Revelation mentions “the Lord's day” (Revelation 1:10) without saying which day it is; many Christians understand it to be this day. The first day of the week is the day Jesus rose.
+所以你来，自己得到鼓励，也可以鼓励别人。圣经没有写一年要来多少次。<br>
+So when you come, you are encouraged, and you can encourage others. The Bible does not say how many times a year a person must come.
 
-## 2 世纪的主日聚会 | A Sunday gathering in the second century
+## 七日的第一日 | The first day of the week
 
-大约主后 155 年，殉道者游斯丁（Justin Martyr）写信给罗马皇帝，描述基督徒在“称为太阳日的那一天”怎样聚会：<br>
-Around AD 155 Justin Martyr wrote to the Roman emperor and described how Christians met “on the day called Sunday”:
+抹大拉的马利亚在“七日的第一日”清早来到坟墓，看见石头挪开了（约 20:1）。那天晚上，门徒聚在一处，耶稣来到他们中间（约 20:19）。后来，特罗亚的信徒也在这一天聚会擘饼（徒 20:7）。<br>
+On “the first day of the week,” early in the morning, Mary Magdalene came to the tomb and saw that the stone had been taken away (John 20:1). That evening the disciples were together, and Jesus came and stood among them (John 20:19). Later the believers in Troas also met on this day to break bread (Acts 20:7).
 
-1. 住在城里和乡下的人聚在一处，在时间许可的范围内宣读“使徒的回忆录”或“先知的书”。<br>
-   Those living in the cities and the countryside gather in one place, and the “memoirs of the apostles” or the “writings of the prophets” are read as long as time permits.
-2. 读完以后，主领的人讲话，劝勉众人效法所读的好榜样。<br>
-   After the reading, the presider speaks, urging the people to imitate what has been read.
-3. 众人站起来一同祷告。<br>
-   All stand and pray together.
-4. 拿来饼、酒和水，主领的人献上祷告和感谢，众人说“阿们”，每个人领受；执事把饼和酒送给没有来的人。<br>
-   Bread, wine, and water are brought. The presider offers prayers and thanksgiving, the people say “Amen,” and each receives a share; deacons take portions to those who are absent.
-5. 有能力的人随意捐献，用来照顾孤儿、寡妇、病人、坐监的人和外地来的人。<br>
-   Those who are able give as they choose, and the gifts are used to care for orphans, widows, the sick, prisoners, and visitors from abroad.
+这一天就是星期天，许多教会称它为主日。安息日会在星期六聚会。<br>
+This day is Sunday, and many churches call it the Lord's Day. Seventh-day Adventists meet on Saturday.
 
-游斯丁说，选在这一天，因为这是神开始创造世界的第一日，也是耶稣基督从死里复活的日子。<br>
-Justin says they meet on this day because it is the first day, when God began to make the world, and the day Jesus Christ rose from the dead.
+## 二世纪的一次聚会 | A gathering in the second century
 
-## 今天崇拜里常见的部分 | Common parts of worship today
+大约主后 155 年，殉道者游斯丁向罗马皇帝说明基督徒星期天做什么：<br>
+About AD 155 Justin Martyr explained to the Roman emperor what Christians did on Sunday:
 
-今天各教会的崇拜形式差别很大：有的有固定的礼仪，有的比较自由。很多教会保留了游斯丁描述的读经、讲道、祷告、圣餐和奉献，也常有唱诗和祝福：<br>
-Churches today worship in very different forms. Some follow a set liturgy; others are freer. Many keep the reading, preaching, prayer, Supper, and giving that Justin described, and often add singing and a blessing:
+- 读使徒的回忆录或者先知的书；<br>
+  they read from the memoirs of the apostles or the writings of the prophets;
+- 主领的人讲话，劝大家照着去做；<br>
+  the one who led spoke and urged them to live by it;
+- 大家站起来祷告；<br>
+  all stood up and prayed;
+- 祝谢，分饼和酒，执事也送给没有来的人；<br>
+  they gave thanks and shared bread and wine, and deacons took some to the absent;
+- 愿意的人捐钱，帮助孤儿、寡妇、病人和坐监的人。<br>
+  those who were willing gave money for orphans, widows, the sick and prisoners.
 
-- **诗歌和赞美**：保罗说要“用诗章、颂词、灵歌，彼此教导，互相劝戒”（西 3:16）。唱歌是唱给神听的，也是彼此提醒。<br>
-  **Songs and praise**: Paul speaks of “teaching and admonishing one another with psalms, hymns, and spiritual songs” (Colossians 3:16). Singing is addressed to God, and it also reminds one another of the truth.
-- **读经和讲道**：一同听神的话，并听人解释和应用。<br>
-  **Scripture reading and preaching**: Hearing God's word together, explained and applied.
-- **祷告**：为教会、为世界、为有需要的人祷告。很多教会也一同念主祷文或认罪的祷告。<br>
-  **Prayer**: For the church, the world, and those in need. Many churches also pray the Lord's Prayer or a prayer of confession together.
-- **圣餐**：各教会举行的次数不同，有的每周，有的每月或每季。<br>
-  **The Lord's Supper**: Churches celebrate it with different frequency: some weekly, some monthly or quarterly.
-- **奉献**：把收入的一部分献给神，用于教会的事工和帮助有需要的人。<br>
-  **Giving**: Offering part of one's income to God, for the church's work and for helping those in need.
-- **祝福**：聚会结束时，牧者用圣经的话为会众祝福，然后差派大家回到生活中。<br>
-  **Blessing**: At the end, the minister blesses the congregation with words from Scripture and sends them back into daily life.
+## 今天的聚会 | A service today
 
-主日要不要像旧约的安息日那样休息，各传统看法不同。“扎根成长”路径里“安息日和主日”一课会介绍。<br>
-The traditions differ on whether Sunday should be a day of rest like the Old Testament Sabbath. The lesson on the Sabbath and the Lord's Day in the Going Deeper path introduces the views.
+今天许多教会仍旧读经、讲道、祷告、守圣餐、奉献，也唱诗。天主教和东正教的礼仪有固定的次序；别的教会有的也照次序，有的比较自由。你不知道什么时候站、什么时候坐，看看旁边的人就好。<br>
+Many churches today still read the Bible, preach, pray, share communion and collect gifts, and they sing. Catholic and Orthodox services follow a set order. Some other churches do too, and some are freer. If you do not know when to stand or sit, just look at the people beside you.
+
+天主教说，主日参加弥撒是信徒的本分；生病或照顾婴孩这样的重要理由可以免去。《威斯敏斯特信条》说，不可随意忽略聚会。<br>
+The Catholic Church says that taking part in Sunday Mass is a duty, and that a serious reason, such as illness or the care of infants, excuses a person. The Westminster Confession says that worship together is not to be carelessly neglected.
+
+## 不能来的时候 | When you cannot come
+
+有人生病或者行动不便，有人照顾家人，有人星期天上班，有人住得很远，有人为了安全不能去。来不了，不说明你的信心比别人小。<br>
+Some are ill or disabled, some care for a relative, some work on Sundays, some live far away, and for some it is not safe. If you cannot come, that does not mean that your faith is smaller than anyone else's.
+
+你可以问教会：能不能有人来看我？能不能把圣餐送到家里？别的日子有没有聚会？怕人多，可以坐在门边，或者先和两三个人见面；怕得厉害，可以找医生谈。<br>
+You can ask a church: Could someone visit me? Could communion be brought to my home? Is there a meeting on another day? If crowds frighten you, you can sit by the door, or first meet with two or three people. If the fear is strong, you can talk to a doctor.
