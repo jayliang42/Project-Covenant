@@ -3,14 +3,15 @@ title:
   zh: "朋友：圣经怎样讲友谊"
   en: "Friends: what the Bible says about friendship"
 summary:
-  zh: "信主后旧朋友可能疏远，新朋友还没建立。箴言里可贵的朋友，大卫和约拿单的友谊，耶稣称门徒为朋友，以及怎样做别人的好朋友。"
-  en: "After coming to faith old friends may drift before new ones form. Proverbs on good friends, David and Jonathan, Jesus calling his disciples friends, and how to be a good friend."
+  zh: "约拿单冒险护着大卫，耶稣称门徒为朋友。这一课讲好朋友是什么样，怎样认识新朋友，也讲朋友控制你的时候怎么办。"
+  en: "Jonathan took risks to protect David, and Jesus called his disciples friends. This lesson tells what a good friend is like, how to make new friends, and what to do when a friend controls you."
 unit: living-people
 order: 7
 minutes: 7
 status: published
 review: checked
 art: table-fellowship
+steps: true
 scripture:
   - ref: 约翰福音 15:15
     refEn: John 15:15
@@ -23,91 +24,77 @@ scripture:
       zh: "两个人总比一个人好，因为二人劳碌同得美好的果效。若是跌倒，这人可以扶起他的同伴；若是孤身跌倒，没有别人扶起他来，这人就有祸了。"
       en: "Two are better than one, because they have a good reward for their labor. For if they fall, the one will lift up his fellow; but woe to him who is alone when he falls, and doesn’t have another to lift him up."
 reflect:
-  - { zh: "谁曾经在你困难的时候扶起你？你可以怎样谢谢他？", en: "Who has lifted you up in a hard time? How could you thank them?" }
-  - { zh: "你身边有没有一个孤单的人，你可以主动去关心？", en: "Is there a lonely person near you whom you could reach out to?" }
+  - { zh: "谁曾经在你困难的时候扶起你？你可以怎样谢谢他？", en: "Who has lifted you up in a hard time? How could you thank this person?" }
+  - { zh: "和哪个朋友在一起，你可以放心说真话？", en: "With which friend do you feel free to say what is true?" }
 check:
-  - q: { zh: "约拿单去树林里见被追杀的大卫，做了什么？", en: "When Jonathan went to the woods to find David, who was being hunted, what did he do?" }
+  - q: { zh: "朋友对阿文说：“你最近天天喝醉，我很担心你。”阿文听了不高兴。箴言 27:6 可以怎样帮助他想这件事？", en: "A friend tells Wen, “You have been drunk every day lately, and I am worried about you.” Wen does not like to hear it. How could Proverbs 27:6 help him think about this?" }
+    section: 2
     options:
-      - { zh: "给他送去刀和粮食", en: "Brought him a sword and food" }
-      - { zh: "使他倚靠神得以坚固", en: "Strengthened his hand in God" }
-      - { zh: "劝他回去向扫罗认错", en: "Urged him to apologize to Saul" }
+      - { zh: "朋友说了叫他难受的话，就不再是朋友了", en: "A friend who says something painful is no longer his friend" }
+      - { zh: "朋友说得越难听，就说明他越是为阿文好", en: "The harsher his words are, the more this friend cares about Wen" }
+      - { zh: "这句话不好听，朋友说出来可能是为他好", en: "The words are unpleasant, and the friend may have said them for his good" }
+    answer: 2
+    explain: { zh: "这个朋友说了一件真的事，也说了他担心。有人常常骂你、羞辱你，说是为你好，那是另一回事。", en: "This friend named something true, and he said that he was worried. It is a different matter when someone often insults and shames you and says that it is for your good." }
+  - q: { zh: "小雪的朋友要看她的手机。他说：“耶稣把一切都告诉了朋友（约 15:15），所以你什么都要给我看。”可以怎样回答？", en: "A friend of Xue wants to look through her phone. He says, “Jesus told his friends everything (John 15:15), so you have to show me everything.” What could one answer?" }
+    section: 4
+    options:
+      - { zh: "耶稣自己愿意告诉人，他没有逼朋友说出秘密", en: "Jesus chose to tell them. He did not force secrets out of his friends" }
+      - { zh: "朋友之间应当没有秘密，她可以把手机给他看", en: "Friends should have no secrets, and she can let him see the phone" }
+      - { zh: "她可以先给他看一次，好叫他以后不再多问", en: "She can let him see it once, so that he will not ask again" }
+    answer: 0
+    explain: { zh: "小雪可以说：“我不给别人看我的手机。”她不用说理由。如果他因此生气、吓唬她，她可以离开他，也可以告诉信得过的人。", en: "Xue can say, “I do not show my phone to others.” She need not give a reason. If he gets angry and threatens her, she can leave him, and she can tell someone she trusts." }
+  - q: { zh: "老朋友对阿德说：“你信了耶稣，以后不和我们吃饭了吧？”从马太福音 11:19 看，他可以怎样回答？", en: "Old friends say to De, “Now that you believe in Jesus, you will not eat with us any more, will you?” What could he answer from Matthew 11:19?" }
+    section: 5
+    options:
+      - { zh: "“我还来，你们做什么，我都跟着你们做。”", en: "“I will still come, and whatever you do, I will do it with you.”" }
+      - { zh: "“我还来，不想做的事，我会说我不做。”", en: "“I will still come, and if I do not want to do a thing, I will say so.”" }
+      - { zh: "“我不来了，信的人要和信的人在一起。”", en: "“I will not come. Believers should keep company with believers.”" }
     answer: 1
-    explain: { zh: "扫罗天天寻索大卫的时候，约拿单起身往树林里去见大卫，“使他倚靠神得以坚固”（撒上 23:16），又说：“你不要惧怕”（23:17）。好朋友帮助人转向神。", en: "While Saul hunted David daily, Jonathan went to him in the woods and “strengthened his hand in God” (1 Samuel 23:16), saying, “Don’t be afraid” (23:17). A good friend turns us toward God." }
-  - q: { zh: "箴言 27:6 说朋友加的伤痕怎样？", en: "What does Proverbs 27:6 say about the wounds of a friend?" }
-    options:
-      - { zh: "出于忠诚", en: "They are faithful" }
-      - { zh: "应当报复", en: "They should be avenged" }
-      - { zh: "说明他不是真朋友", en: "They show he is no friend" }
-    answer: 0
-    explain: { zh: "朋友出于爱心说的逆耳之言，比仇敌的奉承更可贵。", en: "A friend's hard words spoken in love are worth more than an enemy's flattery." }
-  - q: { zh: "箴言 13:20 说，与谁同行的必得智慧？", en: "According to Proverbs 13:20, whoever walks with whom becomes wise?" }
-    options:
-      - { zh: "与智慧人同行", en: "With the wise" }
-      - { zh: "与有钱人同行", en: "With the rich" }
-      - { zh: "与有名的人同行", en: "With the famous" }
-    answer: 0
-    explain: { zh: "箴言说：“与智慧人同行的，必得智慧；和愚昧人作伴的，必受亏损”（箴 13:20）。保罗也说：“滥交是败坏善行”（林前 15:33）。", en: "Proverbs says whoever walks with the wise becomes wise, and the companion of fools suffers harm (Proverbs 13:20). Paul also says bad company corrupts good character (1 Corinthians 15:33)." }
+    explain: { zh: "耶稣和别人看不起的人一起吃饭，他自己还是照父的意思生活。箴言也说，和谁常在一起，会影响人（箴 13:20）。所以阿德可以去，也可以早一点回家。", en: "Jesus ate with people whom others looked down on, and he went on living by the Father's will. Proverbs also says that the company we keep affects us (Proverbs 13:20). So De can go, and he can go home early too." }
 sources:
-  - label: { zh: "C. S. Lewis《四种爱》（1960，Internet Archive）", en: "C. S. Lewis, The Four Loves (1960, Internet Archive)" }
-    url: "https://ia800801.us.archive.org/3/items/fourloves01lewi/fourloves01lewi_hocr.html"
-    kind: primary
-    supports: { zh: "第 4 章开头：古人看友谊是人生的冠冕、品格的学校，现代世界却忽视它", en: "Chapter 4 opens: to the ancients friendship was the crown of life and the school of virtue; the modern world ignores it" }
-  - label: { zh: "四种爱（维基百科）", en: "The Four Loves (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/The_Four_Loves"
+  - label: { zh: "为什么有人留在受虐待的关系里（美国全国家庭暴力热线）", en: "Why People Stay (National Domestic Violence Hotline, United States)" }
+    url: "https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/"
+    kind: reference
+    supports: { zh: "离开施暴的人，常常是最危险的时候", en: "Leaving is often the most dangerous time for survivors of abuse" }
+  - label: { zh: "离开施暴的人（美国妇女健康办公室）", en: "Leaving an abusive relationship (Office on Women's Health, United States)" }
+    url: "https://womenshealth.gov/relationships-and-safety/domestic-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "许多施暴的人在对方离开以后更加暴力；计划只告诉不会传话的人；帮助受害者的人可以一起作安全计划", en: "Many abusers get more violent after the victim leaves; share plans only with people who will not tell the abuser; advocates can help make a safety plan" }
 ---
 
-## 什么样的朋友可贵 | Friends worth having
+## 约拿单护着大卫 | Jonathan protects David
 
-箴言讲了很多关于朋友的话：<br>
-Proverbs has a great deal to say about friends:
+约拿单是扫罗王的儿子。他爱大卫，“如同爱自己的性命”（撒上 18:1）。扫罗要杀大卫，约拿单就去告诉大卫，叫他躲起来，又在父亲面前替他说好话（撒上 19:1-4）。<br>
+Jonathan was the son of King Saul. He loved David “as his own soul” (1 Samuel 18:1). When Saul wanted to kill David, Jonathan told David to hide, and spoke well of him to his father (1 Samuel 19:1-4).
 
-- “朋友乃时常亲爱，弟兄为患难而生”（箴 17:17）。好朋友在困难的时候也在你身边。<br>
-  “A friend loves at all times; and a brother is born for adversity” (Proverbs 17:17). A good friend is there in hard times as well as easy ones.
-- “滥交朋友的，自取败坏；但有一朋友比弟兄更亲密”（箴 18:24）。朋友的多少没有那么重要，几个可靠的朋友更重要。<br>
-  “A man of many companions may be ruined, but there is a friend who sticks closer than a brother” (Proverbs 18:24). A few reliable friends matter more than a large number of acquaintances.
-- “朋友加的伤痕出于忠诚；仇敌连连亲嘴却是多余”（箴 27:6）。好朋友愿意说你不爱听的真话。<br>
-  “The wounds of a friend are faithful, although the kisses of an enemy are profuse” (Proverbs 27:6). A good friend is willing to tell you truths you would rather not hear.
-- “铁磨铁，磨出刃来”（箴 27:17）。朋友彼此磨砺，一起成长。<br>
-  “Iron sharpens iron; so a man sharpens his friend's countenance” (Proverbs 27:17). Friends sharpen each other and grow together.
+后来大卫躲在树林里，约拿单去找他，“使他倚靠神得以坚固”（撒上 23:16）。<br>
+Later David was hiding in the woods. Jonathan went to him there “and strengthened his hand in God” (1 Samuel 23:16).
 
-箴言也提醒：“与智慧人同行的，必得智慧；和愚昧人作伴的，必受亏损”（箴 13:20）。保罗说：“滥交是败坏善行”（林前 15:33）。我们常和什么样的人在一起，会影响我们成为什么样的人。<br>
-Proverbs also warns, “One who walks with wise men grows wise, but a companion of fools suffers harm” (Proverbs 13:20). Paul says, “Evil companionships corrupt good morals” (1 Corinthians 15:33). The people we spend time with shape who we become.
+## 好朋友是什么样 | What a good friend is like
 
-## 大卫和约拿单 | David and Jonathan
+箴言说：“朋友乃时常亲爱”（箴 17:17）。你有难处的时候，好朋友也还在。传道书说，一个人跌倒了，他的同伴可以扶他起来（传 4:10）。<br>
+Proverbs says, “A friend loves at all times” (Proverbs 17:17). A good friend is still there when you are in trouble. Ecclesiastes says that when one falls, his companion can lift him up (Ecclesiastes 4:10).
 
-约拿单是扫罗王的儿子，本来可能继承王位。可是他和大卫成了好朋友：“约拿单的心与大卫的心深相契合。约拿单爱大卫，如同爱自己的性命”（撒上 18:1）。后来扫罗要杀大卫，约拿单冒着危险保护他。大卫躲在旷野的时候，“扫罗的儿子约拿单起身，往那树林里去见大卫，使他倚靠神得以坚固”（撒上 23:16）。<br>
-Jonathan was the son of King Saul and might have inherited the throne. Yet he and David became close friends: “The soul of Jonathan was knit with the soul of David, and Jonathan loved him as his own soul” (1 Samuel 18:1). When Saul later sought to kill David, Jonathan protected him at his own risk. While David was hiding in the wilderness, “Jonathan, Saul's son, arose, and went to David into the woods, and strengthened his hand in God” (1 Samuel 23:16).
+箴言也说：“朋友加的伤痕出于忠诚”（箴 27:6）。伤痕在这里是比方，指朋友当面责备你，叫你难受。前一节讲的就是当面的责备（箴 27:5）。<br>
+Proverbs also says, “The wounds of a friend are faithful” (Proverbs 27:6). The wounds here are a picture for the pain you feel when a friend rebukes you to your face. The verse before speaks of open rebuke (Proverbs 27:5).
 
-好朋友会在你软弱的时候来找你，帮助你重新倚靠神。<br>
-A good friend seeks you out when you are weak and helps you lean on God again.
+## 耶稣称门徒为朋友 | Jesus calls his disciples friends
 
-## 耶稣是朋友 | Jesus the friend
+最后一次晚餐以后，耶稣对门徒说：“我乃称你们为朋友”（约 15:15）。他说出理由：他从父那里听见的，都告诉他们了。他也说，人为朋友舍命，没有比这更大的爱（约 15:13）。第二天，他就死在十字架上。<br>
+After the last supper Jesus said to his disciples, “I have called you friends” (John 15:15). He gave the reason: he had told them everything that he heard from his Father. He also said that no love is greater than to lay down one's life for one's friends (John 15:13). The next day he died on the cross.
 
-耶稣被人批评是“税吏和罪人的朋友”（太 11:19）。他愿意和别人看不起的人一起吃饭。最后的晚餐那夜，他对门徒说：“人为朋友舍命，人的爱心没有比这个大的”（约 15:13）。“以后我不再称你们为仆人……我乃称你们为朋友”（约 15:15）。第二天，他就为他们舍了命。<br>
-Jesus was criticized as “a friend of tax collectors and sinners” (Matthew 11:19). He was willing to eat with people others looked down on. On the night of the Last Supper he told his disciples, “Greater love has no one than this, that someone lay down his life for his friends” (John 15:13). “No longer do I call you servants ... But I have called you friends” (John 15:15). The next day he laid down his life for them.
+## 朋友控制你的时候 | When a friend controls you
 
-## 怎样做别人的朋友 | How to be a friend
+有人不许你见别的朋友，总是向你要钱，拉你去做违法的事，还说：“你不听我的，就不是朋友。”你可以说不，可以少见他，也可以结束这段友谊。<br>
+Someone may forbid you to see other friends, keep asking you for money, draw you into breaking the law, and say, “If you do not do as I say, you are no friend.” You can say no, you can see him less, and you can end the friendship.
 
-- **陪伴**。约伯受苦的时候，他的三个朋友先“同他七天七夜坐在地上，一个人也不向他说句话，因为他极其痛苦”（伯 2:13）。后来他们说了很多不合适的话，可是一开始的安静陪伴是好的。<br>
-  **Be present**. When Job suffered, his three friends first “sat down with him on the ground seven days and seven nights, and no one spoke a word to him, for they saw that his grief was very great” (Job 2:13). Later they said many unhelpful things, but their quiet presence at first was good.
-- **同哭同乐**。“与喜乐的人要同乐；与哀哭的人要同哭”（罗 12:15）。<br>
-  **Share joy and sorrow**. “Rejoice with those who rejoice. Weep with those who weep” (Romans 12:15).
-- **彼此激励**。“又要彼此相顾，激发爱心，勉励行善”（来 10:24）。好朋友会帮助你更爱神、更爱人。<br>
-  **Spur one another on**. “Let's consider how to provoke one another to love and good works” (Hebrews 10:24). Good friends help you love God and others more.
+如果他威胁你、打你，先不要告诉他你要离开，因为那时可能更危险。和信得过的人一起计划。情况紧急，先到安全的地方，马上报警。<br>
+If he threatens or hits you, do not tell him beforehand that you are leaving, because the danger may be greater then. Plan with someone you trust. In an emergency, get to a safe place first and call the police at once.
 
-## 孤单的时候 | When you are lonely
+## 新朋友慢慢来 | New friends take time
 
-保罗晚年在监里写信给提摩太：“底马贪爱现今的世界，就离弃我……独有路加在我这里”（提后 4:10-11）。他请提摩太赶紧来，也把马可带来。连使徒也会孤单，也会直接说出自己需要朋友。<br>
-Late in life, writing from prison to Timothy, Paul said, “Demas left me, having loved this present world ... Only Luke is with me” (2 Timothy 4:10-11). He asked Timothy to come quickly and to bring Mark. Even an apostle could be lonely, and could say plainly that he needed friends.
+信主以后，有的老朋友可能疏远你。你不用离开他们。耶稣和许多人吃饭，有人就叫他“税吏和罪人的朋友”（太 11:19）。<br>
+After you come to faith, some old friends may keep away from you. You do not have to leave them. Jesus ate with many people, and some called him “a friend of tax collectors and sinners” (Matthew 11:19).
 
-信主以后，有些旧朋友可能会疏远。新的友谊需要时间。可以先在教会的小组或聚会里认识几个人，一起读经、吃饭、做事。也可以主动去关心别人，很多人和你一样在等别人先开口。<br>
-After coming to faith, some old friends may drift away. New friendships take time. You might start by getting to know a few people in a small group or church gathering, reading the Bible, sharing meals, and serving together. You can also reach out first; many people are waiting, as you are, for someone else to speak first.
-
-C. S. Lewis 在 1960 年出版的《四种爱》里，把友谊称为常被现代人忽视的一种爱。古人却把友谊看作人生的冠冕和品格的学校。<br>
-In The Four Loves, published in 1960, C. S. Lewis described friendship as a love the modern world tends to ignore, though the ancients saw it as the crown of life and the school of virtue.
-
-如果孤单的感觉很重、持续很久，影响到吃饭、睡觉或者日常生活，请和信任的人谈一谈，也可以寻求专业的帮助。<br>
-If loneliness is heavy and lasts a long time, affecting your eating, sleep, or daily life, please talk with someone you trust, and consider seeking professional help.
-
-“小组和团契：在几个人中间成长”一课讲到怎样在小组里建立关系。<br>
-The lesson on small groups discusses building relationships in a small group.
+新朋友要慢慢认识。你可以约一个人散步，下次见面时，问问他上次说的那件事怎么样了。<br>
+New friends are made slowly. You can ask someone to go for a walk, and the next time you meet, ask about something he told you before.
