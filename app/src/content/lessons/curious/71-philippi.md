@@ -39,7 +39,7 @@ check:
       - { zh: "你要悔改，离开罗马人所拜的神", en: "Repent and leave the Roman gods" }
       - { zh: "当信主耶稣，你和你一家都必得救", en: "Believe in the Lord Jesus, and you will be saved, you and your household" }
     answer: 2
-    explain: { zh: "地震以后监门都开了，禁卒以为囚犯逃走，要自杀。保罗喊住他。禁卒问怎样得救，他们说：“当信主耶稣，你和你一家都必得救”（徒 16:31），当夜他和全家都受了洗。", en: "After the earthquake opened the prison doors, the jailer, thinking the prisoners had fled, was about to kill himself when Paul stopped him. Asked how to be saved, they said, “Believe in the Lord Jesus Christ, and you will be saved, you and your household” (Acts 16:31), and that night he and his household were baptized." }
+    explain: { zh: "地震以后监门都开了，禁卒以为囚犯逃走，十分绝望。保罗大声告诉他，大家都还在。禁卒问怎样得救，他们说：“当信主耶稣，你和你一家都必得救”（徒 16:31），当夜他和全家都受了洗。", en: "After the earthquake opened the prison doors, the jailer, thinking the prisoners had fled, was in despair. Paul called out that they were all still there. When the jailer asked how to be saved, they said, “Believe in the Lord Jesus Christ, and you will be saved, you and your household” (Acts 16:31), and that night he and his household were baptized." }
   - q: { zh: "这一课说，腓立比的这三个人有什么共同点？", en: "According to this lesson, what did the three people in Philippi have in common?" }
     options:
       - { zh: "背景不同，福音都临到他们", en: "Different backgrounds, and the gospel reached each of them" }
@@ -64,8 +64,8 @@ On the Sabbath they went outside the city to a place of prayer by the river and 
 “有一个使女迎着面来，她被巫鬼所附，用法术，叫她主人们大得财利。”她一连多日跟着他们喊叫。保罗转身对那鬼说：“我奉耶稣基督的名，吩咐你从她身上出来！”那鬼当时就出来了（徒 16:16-18）。她的主人们“见得利的指望没有了”，就揪住保罗和西拉，把他们拉到官长面前（徒 16:19）。<br>
 “A certain girl having a spirit of divination met us, who brought her masters much gain by fortune telling.” For many days she followed them, crying out. Paul turned and said to the spirit, “I command you in the name of Jesus Christ to come out of her!” It came out that very hour (Acts 16:16-18). When “her masters saw that the hope of their gain was gone,” they seized Paul and Silas and dragged them before the authorities (Acts 16:19).
 
-这个使女处在社会的最底层，被主人用来赚钱。耶稣的名使她得了自由。经文没有告诉我们她后来怎样了。<br>
-This girl was at the very bottom of society, used by her owners to make money. The name of Jesus set her free. The text does not tell us what happened to her afterwards.
+这个使女处在社会的最底层，被主人用来赚钱。保罗奉耶稣的名吩咐，那鬼就离开了她。经文没有告诉我们她后来怎样了。<br>
+This girl was at the very bottom of society, used by her owners to make money. When Paul commanded it in the name of Jesus, the spirit left her. The text does not tell us what happened to her afterwards.
 
 ## 半夜的禁卒 | The jailer at midnight
 

@@ -62,7 +62,7 @@ God said through Obadiah, “The pride of your heart has deceived you, you who d
 ## 站在一旁 | Standing by
 
 “因你向兄弟雅各行强暴，羞愧必遮盖你……当外人掳掠雅各的财物……你竟站在一旁，像与他们同伙”（俄 1:10-11）。诗篇也记得：“耶路撒冷遭难的日子，以东人说：拆毁！拆毁！直拆到根基！”（诗 137:7）。<br>
-“For the violence done to your brother Jacob, shame will cover you ... in the day that strangers carried away his substance ... even you were like one of them” (Obadiah 1:10-11). A psalm also remembers: “Remember, Yahweh, against the children of Edom in the day of Jerusalem, who said, ‘Raze it! Raze it even to its foundation!’” (Psalm 137:7).
+“For the violence done to your brother Jacob, shame will cover you ... In the day that you stood on the other side, in the day that strangers carried away his substance ... even you were like one of them” (Obadiah 1:10-11). A psalm also remembers: “Remember, Yahweh, against the children of Edom in the day of Jerusalem, who said, ‘Raze it! Raze it even to its foundation!’” (Psalm 137:7).
 
 先知列出以东的错：“你兄弟遭难的日子，你不当瞪眼看着；犹大人被灭的日子，你不当因此欢乐；他们遭难的日子，你不当说狂傲的话”（俄 1:12）。旁观、幸灾乐祸、说狂傲的话，都被神看在眼里。“你仇敌跌倒，你不要欢喜”（箴 24:17）。<br>
 The prophet lists Edom's wrongs: “But don't look down on your brother in the day of his disaster, and don't rejoice over the children of Judah in the day of their destruction. Don't speak proudly in the day of distress” (Obadiah 1:12). Standing by, gloating, and speaking proudly are all seen by God. “Don't rejoice when your enemy falls” (Proverbs 24:17).

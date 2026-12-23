@@ -52,7 +52,7 @@ check:
 ## 王的计划被说破了 | The king's plans revealed
 
 亚兰王和以色列打仗，常常和臣仆商量在哪里安营。可是以利沙每次都事先告诉以色列王要防备哪里。亚兰王以为自己身边有内奸，他的臣仆说：“只有以色列中的先知以利沙，将王在卧房所说的话告诉以色列王了”（王下 6:12）。<br>
-The king of Syria, at war with Israel, kept planning with his officers where to camp. But each time Elisha warned the king of Israel where to be on guard. The king of Syria suspected a traitor, but one of his servants said, “Elisha, the prophet who is in Israel, tells the king of Israel the words that you speak in your bedroom” (2 Kings 6:12).
+The king of Syria (also called Aram), at war with Israel, kept planning with his officers where to camp. But each time Elisha warned the king of Israel where to be on guard. The king of Syria suspected a traitor, but one of his servants said, “Elisha, the prophet who is in Israel, tells the king of Israel the words that you speak in your bedroom” (2 Kings 6:12).
 
 ## 夜里被围 | Surrounded by night
 

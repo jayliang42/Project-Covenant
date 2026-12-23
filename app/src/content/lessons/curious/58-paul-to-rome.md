@@ -32,7 +32,7 @@ check:
       - { zh: "他在耶路撒冷被判了死罪", en: "He was sentenced to death in Jerusalem" }
       - { zh: "罗马皇帝下令传他去受审", en: "The emperor summoned him for trial" }
     answer: 0
-    explain: { zh: "保罗在非斯都面前说：“我要上告于凯撒”，非斯都回答：“你既上告于凯撒，可以往凯撒那里去”（徒 25:11-12）。罗马公民有权上诉皇帝。他在耶路撒冷没有被定罪，后来亚基帕王也说他若没有上告就可以释放（徒 26:32）。", en: "Before Festus Paul said, “I appeal to Caesar,” and Festus replied, “To Caesar you shall go” (Acts 25:11-12). Roman citizens could appeal to the emperor. He had not been condemned in Jerusalem, and King Agrippa later said he could have been freed had he not appealed (Acts 26:32)." }
+    explain: { zh: "保罗在非斯都面前说：“我要上告于凯撒”，非斯都回答：“你既上告于凯撒，可以往凯撒那里去”（徒 25:11-12）。他在耶路撒冷没有被定罪，后来亚基帕王也说他若没有上告就可以释放（徒 26:32）。", en: "Before Festus Paul said, “I appeal to Caesar,” and Festus replied, “To Caesar you shall go” (Acts 25:11-12). He had not been condemned in Jerusalem, and King Agrippa later said he could have been freed had he not appealed (Acts 26:32)." }
   - q: { zh: "船在米利大岛破了以后，船上的人怎样？", en: "After the ship broke apart off Malta, what happened to those on board?" }
     options:
       - { zh: "一半的人被浪冲走了", en: "Half were swept away by the waves" }
@@ -54,8 +54,8 @@ check:
 保罗在以弗所的时候说：“我到了那里以后，也必须往罗马去看看”（徒 19:21）。他写信给罗马的信徒：“情愿尽我的力量，将福音也传给你们在罗马的人”（罗 1:15）。<br>
 While in Ephesus Paul said, “After I have been there, I must also see Rome” (Acts 19:21). He wrote to the believers in Rome, “as much as is in me, I am eager to preach the Good News to you also who are in Rome” (Romans 1:15).
 
-他先去耶路撒冷。朋友们劝他不要去，他说自己“就是死在耶路撒冷也是愿意的”（徒 21:13）。在耶路撒冷，他在圣殿里被人围打，被罗马的千夫长带走。当夜，“主站在保罗旁边，说：放心吧！你怎样在耶路撒冷为我作见证，也必怎样在罗马为我作见证”（徒 23:11）。<br>
-First he went to Jerusalem. Friends begged him not to go. He said he was ready even “to die at Jerusalem for the name of the Lord Jesus” (Acts 21:13). In Jerusalem he was attacked in the temple and taken into custody by the Roman commander. That night “the Lord stood by him and said, ‘Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome’” (Acts 23:11).
+他先去耶路撒冷。朋友们劝他不要去，他说自己“就是死在耶路撒冷也是愿意的”（徒 21:13）。在耶路撒冷，他在圣殿里被人围打，被罗马的千夫长带走。第二天，他被带到公会受审。当夜，“主站在保罗旁边，说：放心吧！你怎样在耶路撒冷为我作见证，也必怎样在罗马为我作见证”（徒 23:11）。<br>
+First he went to Jerusalem. Friends begged him not to go. He said he was ready even “to die at Jerusalem for the name of the Lord Jesus” (Acts 21:13). In Jerusalem he was attacked in the temple and taken into custody by the Roman commander. The next day he was brought before the council, and the following night “the Lord stood by him and said, ‘Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome’” (Acts 23:11).
 
 ## 一次又一次受审 | Trial after trial
 

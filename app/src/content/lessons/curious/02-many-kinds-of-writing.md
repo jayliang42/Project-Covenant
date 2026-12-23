@@ -56,6 +56,11 @@ further:
   - label: { zh: "智慧与诗歌书：古代文本与敬拜背景", en: "Wisdom & Poetry Books Background" }
     path: Bible_Timeline/智慧与诗歌书_古代文本与敬拜背景.md
     why: { zh: "讲解希伯来平行句法，以及《约伯记》《箴言》《传道书》怎样互相补充。", en: "Explains Hebrew parallelism and how Job, Proverbs, and Ecclesiastes complement one another." }
+sources:
+  - label: { zh: "Richard Sheposh，“启示文学”（EBSCO Research Starters）", en: "Richard Sheposh, “Apocalyptic literature” (EBSCO Research Starters)" }
+    url: "https://www.ebsco.com/research-starters/literature-and-writing/apocalyptic-literature"
+    kind: reference
+    supports: { zh: "《但以理书》和《启示录》是启示文学的主要作品，用丰富的象征在逼迫中传达盼望和警告", en: "Daniel and Revelation are central works of apocalyptic literature, and use rich symbolism to convey hope and warning amid persecution" }
 ---
 
 ## 文体不同，读法也不同 | Different kinds of writing are read differently
@@ -68,15 +73,15 @@ Working out what kind of writing a book is, and reading it that way, saves a lot
 
 ## 六种常见文体 | Six common genres
 
-- **历史叙事**（如《创世记》《撒母耳记》《使徒行传》）：旧约有四成以上的篇幅是叙事，是圣经里最多的一种文体。要留意，圣经记下某人做了某事，只是记录（description），不代表赞成我们照着做（prescription）。<br>
-  **Historical narrative** (Genesis, Samuel, Acts): Over forty percent of the Old Testament is narrative, the most common kind of writing in the Bible. Keep in mind that when Scripture describes what someone did, it is a record, and does not by itself prescribe that behavior for us.
+- **历史叙事**（如《创世记》《撒母耳记》《使徒行传》）：旧约有很大一部分是叙事。要留意，圣经记下某人做了某事，只是记录（description），不代表赞成我们照着做（prescription）。<br>
+  **Historical narrative** (Genesis, Samuel, Acts): A large part of the Old Testament is narrative. Keep in mind that when Scripture describes what someone did, it is a record, and does not by itself prescribe that behavior for us.
 - **律法与盟约条文**（如《出埃及记》后半、《申命记》）：神在古代近东的历史处境中赐给以色列民的盟约规范，用来显明神的圣洁、保护弱者、塑造敬拜的群体。<br>
   **Law and covenant terms** (the second half of Exodus, Deuteronomy): Covenant rules given to ancient Israel in its historical setting, to show God's holiness, protect the vulnerable, and shape a worshiping community.
-- **诗歌**（如《诗篇》《雅歌》）：多用比喻、拟人和希伯来“平行句法”（上下两句意思呼应或对照）。诗篇说“群山欢呼”，是用诗的语言表达受造界的喜乐。<br>
-  **Poetry** (Psalms, Song of Songs): Full of metaphor, personification, and Hebrew parallelism, where two lines echo or contrast with each other. When a psalm says "the hills sing for joy," it is using the language of poetry to express creation's joy.
+- **诗歌**（如《诗篇》《雅歌》）：多用比喻、拟人和希伯来“平行句法”（上下两句意思呼应或对照）。诗篇说“愿诸山在耶和华面前一同欢呼”（诗 98:8），是用诗的语言表达受造界的喜乐。<br>
+  **Poetry** (Psalms, Song of Songs): Full of metaphor, personification, and Hebrew parallelism, where two lines echo or contrast with each other. When a psalm says “Let the mountains sing for joy together” (Psalm 98:8), it is using the language of poetry to express creation's joy.
 - **智慧文学**（如《箴言》《约伯记》《传道书》）：《箴言》总结日常生活的一般规律。《约伯记》和《传道书》讨论更难的问题：好人为什么也受苦，人算什么。<br>
   **Wisdom literature** (Proverbs, Job, Ecclesiastes): Proverbs sums up the usual patterns of daily life. Job and Ecclesiastes take up harder questions: why good people also suffer, and what a human life amounts to.
-- **先知书与启示文学**（如《以赛亚书》《阿摩司书》《启示录》）：先知是神圣约的代言人。他们也预言未来，但更多是在责备社会不义和偶像崇拜，并在审判中宣告盼望。《但以理书》后半和《启示录》属于“启示文学”，用象征性的画面告诉受压迫的信徒，神掌管历史。<br>
-  **Prophecy and apocalyptic writing** (Isaiah, Amos, Revelation): Prophets spoke for God's covenant. They did foretell the future, but more often they called out injustice and idolatry and announced hope in the middle of judgment. The second half of Daniel and Revelation are apocalyptic writing, which uses symbolic visions to tell persecuted believers that God rules over history.
-- **福音书与使徒书信**（新约）：四卷《福音书》记述耶稣的生平、教导、受死与复活。21 封《书信》是使徒写给各地教会或同工的信，回答具体的信仰和生活问题。<br>
-  **Gospels and Epistles** (New Testament): The four Gospels tell of Jesus' life, teaching, death, and resurrection. The twenty-one Epistles are letters from the apostles to churches or co-workers, answering concrete questions of faith and life.
+- **先知书与启示文学**（如《以赛亚书》《阿摩司书》《启示录》）：先知是神圣约的代言人。他们也预言未来，但更多是在责备社会不义和偶像崇拜，并在审判中宣告盼望。《但以理书》后半和《启示录》属于“启示文学”，用象征性的画面给受逼迫的信徒带来盼望。<br>
+  **Prophecy and apocalyptic writing** (Isaiah, Amos, Revelation): Prophets spoke for God's covenant. They did foretell the future, but more often they called out injustice and idolatry and announced hope in the middle of judgment. The second half of Daniel and Revelation are apocalyptic writing, which uses symbolic visions to give hope to persecuted believers.
+- **福音书与书信**（新约）：四卷《福音书》记述耶稣的生平、教导、受死与复活。21 封《书信》是写给各地教会或个人的信，回答具体的信仰和生活问题。其中许多封署名使徒，例如保罗和彼得；《希伯来书》没有写明作者。<br>
+  **Gospels and Epistles** (New Testament): The four Gospels tell of Jesus' life, teaching, death, and resurrection. The twenty-one Epistles are letters to churches or individuals, answering concrete questions of faith and life. Many of them carry the name of an apostle, such as Paul or Peter. Hebrews does not name its writer.

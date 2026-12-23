@@ -52,6 +52,14 @@ sources:
     url: "https://www.newadvent.org/cathen/08179b.htm"
     kind: reference
     supports: { zh: "大多数现代非天主教学者认为 40–66 章出自后来的作者；1908 年宗座圣经委员会认为这不足以证明", en: "Most modern non-Catholic scholars assign chapters 40–66 to a later writer; the 1908 Pontifical Biblical Commission held this unproven" }
+  - label: { zh: "拉希论以赛亚书 53:3（Sefaria）", en: "Rashi on Isaiah 53:3 (Sefaria)" }
+    url: "https://www.sefaria.org/Rashi_on_Isaiah.53.3"
+    kind: primary
+    supports: { zh: "拉希说，先知把全以色列说成一个人，“我的仆人”指雅各家", en: "Rashi says that the prophet speaks of all Israel as one man, and that “my servant” is the house of Jacob" }
+  - label: { zh: "“神的仆人”（Emil G. Hirsch，《犹太百科全书》）", en: "“Servant of God” (Emil G. Hirsch, Jewish Encyclopedia)" }
+    url: "https://www.jewishencyclopedia.com/articles/13444-servant-of-god"
+    kind: reference
+    supports: { zh: "拉希、伊本·以斯拉和金希认为，53 章是列国说的话，受苦的是以色列", en: "Rashi, Ibn Ezra and Kimhi hold that the nations speak in chapter 53 and that Israel is the one who suffers" }
   - label: { zh: "以赛亚书（维基百科）", en: "Book of Isaiah (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Book_of_Isaiah"
 ---
@@ -90,5 +98,8 @@ Chapters 40–66 speak to the situation after the exile to Babylon. Scholars dif
 以赛亚书里有几段讲到“耶和华的仆人”，最有名的是 53 章：“哪知他为我们的过犯受害，为我们的罪孽压伤。因他受的刑罚，我们得平安；因他受的鞭伤，我们得医治。我们都如羊走迷；各人偏行己路；耶和华使我们众人的罪孽都归在他身上”（赛 53:5-6）。<br>
 Several passages in Isaiah speak of “the servant of Yahweh,” the most famous being chapter 53: “He was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed. All we like sheep have gone astray. Everyone has turned to his own way; and Yahweh has laid on him the iniquity of us all” (Isaiah 53:5-6).
 
-腓利在旷野路上遇见一位正在读这段经文的官员，“腓利就开口从这经上起，对他传讲耶稣”（徒 8:35）。耶稣在拿撒勒的会堂里，也是打开以赛亚的书来读（路 4:17）。“耶稣为什么死在十字架上？”一课讲到耶稣的死有什么意义。<br>
-When Philip met an official reading this passage on a desert road, “Philip opened his mouth, and beginning from this Scripture, preached to him about Jesus” (Acts 8:35). In the synagogue at Nazareth, Jesus too opened the book of Isaiah to read (Luke 4:17). The lesson on why the cross explains the meaning of Jesus' death.
+腓利在旷野路上遇见一位正在读这段经文的官员，“腓利就开口从这经上起，对他传讲耶稣”（徒 8:35）。基督徒认为，这段经文说的是耶稣。耶稣在拿撒勒的会堂里，也是打开以赛亚的书来读（路 4:17）。“耶稣为什么死在十字架上？”一课讲到耶稣的死有什么意义。<br>
+When Philip met an official reading this passage on a desert road, “Philip opened his mouth, and beginning from this Scripture, preached to him about Jesus” (Acts 8:35). Christians understand this passage as speaking of Jesus. In the synagogue at Nazareth, Jesus too opened the book of Isaiah to read (Luke 4:17). The lesson on why the cross explains the meaning of Jesus' death.
+
+许多犹太解经家认为，这位仆人是以色列民。中世纪的拉希说，先知把全以色列说成一个人，例如“我的仆人雅各”（赛 44:1）。以赛亚书 49:3 也说：“你是我的仆人以色列。”照这样读，53 章是列国说的话，讲的是以色列所受的苦。<br>
+Many Jewish interpreters understand the servant as the people of Israel. The medieval commentator Rashi says that the prophet speaks of all Israel as one man, as in “Jacob my servant” (Isaiah 44:1). Isaiah 49:3 also says, “You are my servant, Israel.” Read this way, chapter 53 is spoken by the nations, and it describes what Israel suffered.

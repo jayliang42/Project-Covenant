@@ -32,7 +32,7 @@ check:
       - { zh: "如今我的丈夫必爱我", en: "Now my husband will love me" }
       - { zh: "我丈夫必与我联合", en: "My husband will be joined to me" }
     answer: 0
-    explain: { zh: "利亚给头三个儿子起名时，都盼望丈夫爱她（创 29:32-34）。到第四个，她说：“这回我要赞美耶和华”，给他起名叫犹大（29:35），不再把盼望放在丈夫的回应上。大卫和耶稣都出自犹大支派。", en: "Naming her first three sons, Leah kept hoping her husband would love her (Genesis 29:32-34). With the fourth she said, “This time I will praise Yahweh,” and named him Judah (29:35), no longer resting her hope on her husband. David and Jesus came from Judah." }
+    explain: { zh: "利亚给头三个儿子起名时，都盼望丈夫爱她（创 29:32-34）。到第四个，她说：“这回我要赞美耶和华”，给他起名叫犹大（29:35），这一次她没有提到丈夫。大卫和耶稣都出自犹大支派。", en: "Naming her first three sons, Leah kept hoping her husband would love her (Genesis 29:32-34). With the fourth she said, “This time I will praise Yahweh,” and named him Judah (29:35); this time she did not mention her husband. David and Jesus came from Judah." }
   - q: { zh: "拉结是在什么时候死的？", en: "When did Rachel die?" }
     options:
       - { zh: "在往以法他的路上生便雅悯时", en: "On the road to Ephrath, giving birth to Benjamin" }

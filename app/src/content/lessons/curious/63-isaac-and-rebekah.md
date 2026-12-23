@@ -39,7 +39,7 @@ check:
       - { zh: "带她去埃及求医", en: "He took her to Egypt for a cure" }
       - { zh: "为她祈求耶和华", en: "He prayed to Yahweh for her" }
     answer: 2
-    explain: { zh: "“以撒因他妻子不生育，就为她祈求耶和华；耶和华应允他的祈求”（创 25:21）。以撒没有像父亲那样另找使女。利百加怀孕时，以撒已经六十岁，他们等了二十年（创 25:20, 26）。", en: "“Isaac entreated Yahweh for his wife, because she was barren. Yahweh was entreated by him” (Genesis 25:21). Unlike his father, Isaac did not take a servant woman. Isaac was sixty when the twins were born; they had waited twenty years (Genesis 25:20, 26)." }
+    explain: { zh: "“以撒因他妻子不生育，就为她祈求耶和华；耶和华应允他的祈求”（创 25:21）。以撒没有像父亲那样另找使女。双胞胎出生时，以撒已经六十岁，他们等了二十年（创 25:20, 26）。", en: "“Isaac entreated Yahweh for his wife, because she was barren. Yahweh was entreated by him” (Genesis 25:21). Unlike his father, Isaac did not take a servant woman. Isaac was sixty when the twins were born; they had waited twenty years (Genesis 25:20, 26)." }
   - q: { zh: "家人问利百加“你和这人同去吗？”她怎样回答？", en: "When her family asked Rebekah, Will you go with this man? what did she say?" }
     options:
       - { zh: "我去", en: "I will go" }
@@ -77,5 +77,5 @@ God appeared to Isaac and renewed the promise to Abraham: “I will be with you,
 
 ## 一个不完美的家 | An imperfect family
 
-后来，以撒偏爱以扫，利百加偏爱雅各。利百加帮雅各骗了年老的以撒，得到长子的祝福，以扫因此想杀雅各（创 27 章）。圣经没有美化这个家庭，可是神的应许仍然一代一代地传下去。“雅各：抓住脚跟的人，后来叫以色列”一课接着讲这个故事。<br>
-Later Isaac favoured Esau and Rebekah favoured Jacob. Rebekah helped Jacob deceive the aged Isaac to receive the firstborn's blessing, and Esau then wanted to kill Jacob (Genesis 27). Scripture does not flatter this family, yet God's promise passed on from generation to generation. The lesson on Jacob continues the story.
+以撒偏爱以扫，利百加偏爱雅各（创 25:28）。后来利百加帮雅各骗了年老的以撒，得到长子的祝福，以扫因此想杀雅各（创 27 章）。圣经没有美化这个家庭，可是神的应许仍然一代一代地传下去。“雅各：抓住脚跟的人，后来叫以色列”一课接着讲这个故事。<br>
+Isaac favoured Esau and Rebekah favoured Jacob (Genesis 25:28). Later Rebekah helped Jacob deceive the aged Isaac to receive the firstborn's blessing, and Esau then wanted to kill Jacob (Genesis 27). Scripture does not flatter this family, yet God's promise passed on from generation to generation. The lesson on Jacob continues the story.

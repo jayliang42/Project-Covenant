@@ -3,8 +3,8 @@ title:
   zh: "保罗在亚基帕王面前：讲自己遇见基督的经过"
   en: "Paul before King Agrippa: telling how he met Christ"
 summary:
-  zh: "保罗被囚在凯撒利亚，在巡抚和亚基帕王面前讲自己遇见基督的经过。可以从中学习怎样讲自己的见证。"
-  en: "Imprisoned in Caesarea, Paul tells governors and King Agrippa how he met the risen Christ. A model for telling your own story of faith."
+  zh: "保罗被囚在凯撒利亚，在巡抚非斯都和亚基帕王面前讲自己遇见基督的经过。可以从中学习怎样讲自己的见证。"
+  en: "Imprisoned in Caesarea, Paul tells the governor Festus and King Agrippa how he met the risen Christ. A model for telling your own story of faith."
 unit: story-end
 order: 12
 minutes: 6
@@ -28,11 +28,11 @@ reflect:
 check:
   - q: { zh: "腓力斯听保罗讲道以后说了什么？", en: "What did Felix say after hearing Paul?" }
     options:
-      - { zh: "你几乎叫我作基督徒了", en: "You almost persuade me to be a Christian" }
+      - { zh: "你想少微一劝，便叫我作基督徒啊", en: "With a little persuasion are you trying to make me a Christian?" }
       - { zh: "你的学问太大，反叫你癫狂了", en: "Your great learning is driving you insane" }
       - { zh: "你暂且去吧，等我得便再叫你来", en: "Go your way for now; when I have time I will call you" }
     answer: 2
-    explain: { zh: "保罗对腓力斯讲论公义、节制和将来的审判，腓力斯甚觉恐惧，说：“你暂且去吧，等我得便再叫你来”（徒 24:25），其实他也盼望保罗送他银钱。“你的学问太大”是非斯都说的（26:24），“几乎叫我作基督徒”是亚基帕说的（26:28）。", en: "As Paul spoke of righteousness, self-control and the coming judgment, Felix was terrified and said, “Go your way for this time, and when it is convenient for me, I will summon you” (Acts 24:25); he also hoped for a bribe. “Your great learning” was Festus (26:24); “almost persuaded” was Agrippa (26:28)." }
+    explain: { zh: "保罗对腓力斯讲论公义、节制和将来的审判，腓力斯甚觉恐惧，说：“你暂且去吧，等我得便再叫你来”（徒 24:25），其实他也盼望保罗送他银钱。“你的学问太大”是非斯都说的（26:24），“你想少微一劝，便叫我作基督徒啊”是亚基帕说的（26:28）。", en: "As Paul spoke of righteousness, self-control and the coming judgment, Felix was terrified and said, “Go your way for this time, and when it is convenient for me, I will summon you” (Acts 24:25); he also hoped for a bribe. “Your great learning” was Festus (26:24); “With a little persuasion” was Agrippa (26:28)." }
   - q: { zh: "亚基帕和非斯都私下谈论保罗时怎样说？", en: "What did Agrippa and Festus say privately about Paul?" }
     options:
       - { zh: "这人应当交给犹太人审判", en: "This man should be handed to the Jews" }
@@ -56,8 +56,8 @@ Paul was arrested in Jerusalem and later sent to Caesarea. The governor Felix an
 
 ## 在亚基帕面前讲自己的故事 | Telling his story before Agrippa
 
-后来的巡抚非斯都请亚基帕王来听保罗。保罗说：“亚基帕王啊，犹太人所告我的一切事，今日得在你面前分诉，实为万幸”（徒 26:2）。他的见证有清楚的三部分：<br>
-Later the new governor Festus invited King Agrippa to hear Paul. Paul began, “I think myself happy, King Agrippa, that I am to make my defense before you today” (Acts 26:2). His testimony had three clear parts:
+后来，亚基帕王来问候新巡抚非斯都。他听说了保罗的案子，就说自己也愿意听保罗讲（徒 25:13-22）。保罗说：“亚基帕王啊，犹太人所告我的一切事，今日得在你面前分诉，实为万幸”（徒 26:2）。他的见证有清楚的三部分：<br>
+Later King Agrippa came to greet the new governor, Festus. He was told about Paul's case and said that he would like to hear Paul himself (Acts 25:13-22). Paul began, “I think myself happy, King Agrippa, that I am to make my defense before you today” (Acts 26:2). His testimony had three clear parts:
 
 - **从前的我**：“从前我自己以为应当多方攻击拿撒勒人耶稣的名……我就把许多圣徒囚在监里”（徒 26:9-10）。<br>
   **Who I was**: “I myself ... thought that I ought to do many things contrary to the name of Jesus of Nazareth ... I both shut up many of the saints in prisons” (Acts 26:9-10).

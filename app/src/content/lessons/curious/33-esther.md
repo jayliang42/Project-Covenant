@@ -3,8 +3,8 @@ title:
   zh: "以斯帖：没有提到神名字的书"
   en: "Esther: the book that never names God"
 summary:
-  zh: "犹太孤女以斯帖成了波斯王后，冒生命危险去救自己的民族。这卷书没有直接提到神，神却在暗中工作。"
-  en: "Esther, a Jewish orphan who became queen of Persia, risks her life to save her people. The book never names God, yet he works behind the scenes."
+  zh: "犹太孤女以斯帖成了波斯王后，冒生命危险去救自己的民族。这卷书没有直接提到神，许多读者却在故事里看出神在暗中工作。"
+  en: "Esther, a Jewish orphan who became queen of Persia, risks her life to save her people. The book never names God, yet many readers see him at work behind the scenes."
 unit: story-exile
 order: 14
 minutes: 7
@@ -21,7 +21,7 @@ reflect:
   - { zh: "末底改说：“焉知你得了王后的位分不是为现今的机会吗？”你现在所在的位置，可能是为了什么？", en: "Mordecai said, “Who knows if you haven't come to the kingdom for such a time as this?” What might your present place in life be for?" }
   - { zh: "以斯帖记没有直接提到神。回头看你的生活，有没有当时看不出、后来才明白是神带领的事？", en: "Esther never directly mentions God. Looking back on your life, is there something you only later recognized as God's leading, though you could not see it at the time?" }
 check:
-  - q: { zh: "以斯帖决定去见王以前，请犹太人做什么？", en: "Before deciding to go to the king, what did Esther ask the Jews to do?" }
+  - q: { zh: "以斯帖去见王以前，请犹太人做什么？", en: "Before going to the king, what did Esther ask the Jews to do?" }
     options:
       - { zh: "为她禁食三昼三夜", en: "Fast for her three days and nights" }
       - { zh: "为她向王写请愿书", en: "Write a petition to the king" }
@@ -58,8 +58,8 @@ After the exile, some Jews returned to Jerusalem, but many stayed throughout the
 
 ## 哈曼的阴谋 | Haman's plot
 
-王的宰相哈曼要所有人向他跪拜，末底改不肯。哈曼大怒，“他以为下手害末底改一人是小事，就要灭绝亚哈随鲁王通国所有的犹大人”（斯 3:6）。他掣签定了日子，又说服王下了谕旨。<br>
-The king's chief official, Haman, demanded that everyone bow to him, and Mordecai refused. Furious, Haman “scorned the thought of laying hands on Mordecai alone ... Therefore Haman sought to destroy all the Jews who were throughout the whole kingdom of Ahasuerus” (Esther 3:6). He cast lots to choose the day and persuaded the king to issue a decree.
+亚哈随鲁王抬举哈曼，使他的地位高过别的臣宰，又吩咐在朝门的臣仆都向他跪拜。末底改不肯（斯 3:1-2）。哈曼大怒，“他以为下手害末底改一人是小事，就要灭绝亚哈随鲁王通国所有的犹大人”（斯 3:6）。他掣签定了日子，又说服王下了谕旨。<br>
+King Ahasuerus promoted Haman above his other officials and commanded the servants at the king's gate to bow to him. Mordecai refused (Esther 3:1-2). Furious, Haman “scorned the thought of laying hands on Mordecai alone ... Therefore Haman sought to destroy all the Jews who were throughout the whole kingdom of Ahasuerus” (Esther 3:6). He cast lots to choose the day and persuaded the king to issue a decree.
 
 ## “为现今的机会” | “For such a time as this”
 
@@ -67,7 +67,7 @@ The king's chief official, Haman, demanded that everyone bow to him, and Mordeca
 Mordecai urged Esther to plead with the king. But going in to the king without being summoned could mean death. Mordecai told her, “If you remain silent now, then relief and deliverance will come to the Jews from another place, but you and your father's house will perish. Who knows if you haven't come to the kingdom for such a time as this?” (Esther 4:14).
 
 以斯帖回答：“你当去招聚书珊城所有的犹大人，为我禁食三昼三夜……然后我违例进去见王，我若死就死吧！”（斯 4:16）。<br>
-Esther replied, “Go, gather together all the Jews who are present in Susa, and fast for me ... Then I will go in to the king, which is against the law; and if I perish, I perish” (Esther 4:16).
+Esther replied, “Go, gather together all the Jews who are present in Susa, and fast for me, and neither eat nor drink three days, night or day ... Then I will go in to the king, which is against the law; and if I perish, I perish” (Esther 4:16).
 
 ## 一连串的转折 | A chain of reversals
 
@@ -84,8 +84,8 @@ The Jews made these days a festival, the days “turned to them from sorrow to g
 
 ## 没有提到神的名字 | God is never named
 
-希伯来文的以斯帖记从头到尾没有直接提到“神”。在希伯来圣经里，只有以斯帖记和雅歌是这样。希腊文的七十士译本加了几段补篇，里面有末底改和以斯帖的祷告。天主教和东正教的圣经收入这些补篇；新教的圣经一般不收，有的把它们放在“次经”部分。<br>
-The Hebrew book of Esther never directly mentions God. In the Hebrew Bible only Esther and the Song of Songs are like this. The Greek Septuagint added several passages, including prayers of Mordecai and Esther. Catholic and Orthodox Bibles include these additions; Protestant Bibles generally do not, though some print them in an Apocrypha section.
+希伯来文的以斯帖记从头到尾没有直接提到“神”。希腊文的七十士译本加了几段补篇，里面有末底改和以斯帖的祷告。天主教和东正教的圣经收入这些补篇；新教的圣经一般不收，有的把它们放在“次经”部分。<br>
+The Hebrew book of Esther never directly mentions God. The Greek Septuagint added several passages, including prayers of Mordecai and Esther. Catholic and Orthodox Bibles include these additions; Protestant Bibles generally do not, though some print them in an Apocrypha section.
 
-可是读者很难不看见神的手：一个孤女恰好成了王后，王恰好在那一夜睡不着，恰好读到那一段记录。末底改相信，即使以斯帖不开口，拯救也会“从别处”来（斯 4:14）。箴言说：“人心筹算自己的道路；惟耶和华指引他的脚步”（箴 16:9）。“约瑟：被卖的弟弟和神的安排”一课讲到另一个相似的故事：“从前你们的意思是要害我，但神的意思原是好的”（创 50:20）。<br>
-Yet readers can hardly miss God's hand: an orphan happens to become queen, the king happens to be sleepless that night, and happens to hear that very record. Mordecai believed that even if Esther kept silent, deliverance would come “from another place” (Esther 4:14). Proverbs says, “A man's heart plans his course, but Yahweh directs his steps” (Proverbs 16:9). The lesson on Joseph tells a similar story: “You meant evil against me, but God meant it for good” (Genesis 50:20).
+可是许多犹太人和基督徒读者在这里看见神的手：一个孤女恰好成了王后，王恰好在那一夜睡不着，恰好读到那一段记录。末底改相信，即使以斯帖不开口，拯救也会“从别处”来（斯 4:14）。箴言说：“人心筹算自己的道路；惟耶和华指引他的脚步”（箴 16:9）。“约瑟：被卖的弟弟和神的安排”一课讲到另一个相似的故事：“从前你们的意思是要害我，但神的意思原是好的”（创 50:20）。<br>
+Yet many Jewish and Christian readers see God's hand here: an orphan happens to become queen, the king happens to be sleepless that night, and happens to hear that very record. Mordecai believed that even if Esther kept silent, deliverance would come “from another place” (Esther 4:14). Proverbs says, “A man's heart plans his course, but Yahweh directs his steps” (Proverbs 16:9). The lesson on Joseph tells a similar story: “You meant evil against me, but God meant it for good” (Genesis 50:20).

@@ -32,21 +32,21 @@ check:
       - { zh: "埃及人拜的神", en: "The god of the Egyptians" }
       - { zh: "领他们出埃及地的神", en: "The god who brought them out of Egypt" }
     answer: 2
-    explain: { zh: "亚伦用金耳环铸了牛犊，百姓说：“以色列啊，这是领你出埃及地的神”（出 32:4）。他们没有说要换一个神，却想用看得见的形像来代表耶和华，这正违背了第二条诫命。", en: "Aaron cast a calf from gold earrings, and the people said, “These are your gods, Israel, which brought you up out of the land of Egypt” (Exodus 32:4). They did not claim a new god; they wanted a visible image to represent Yahweh, breaking the second commandment." }
+    explain: { zh: "亚伦用金耳环铸了牛犊，百姓说：“以色列啊，这是领你出埃及地的神”（出 32:4）。他们为自己造了一个看得见的像，这正违背了不可雕刻偶像的诫命（出 20:4）。", en: "Aaron cast a calf from gold earrings, and the people said, “These are your gods, Israel, which brought you up out of the land of Egypt” (Exodus 32:4). They had made themselves an image they could see, breaking the command not to make idols (Exodus 20:4)." }
   - q: { zh: "神在摩西面前宣告自己是怎样的神？", en: "How did God describe himself before Moses?" }
     options:
-      - { zh: "吞灭的火，必不放过罪人", en: "A consuming fire who spares no sinner" }
+      - { zh: "看重强者，不理会弱者", en: "Siding with the strong, ignoring the weak" }
       - { zh: "有怜悯有恩典，不轻易发怒", en: "Merciful and gracious, slow to anger" }
-      - { zh: "忌邪的神，必追讨罪到四代", en: "A jealous God visiting sin to the fourth generation" }
+      - { zh: "离人很远，不理会人的事", en: "Far away, with no interest in people" }
     answer: 1
-    explain: { zh: "金牛犊事件以后，神在摩西面前宣告：“耶和华，耶和华，是有怜悯有恩典的神，不轻易发怒，并有丰盛的慈爱和诚实”（出 34:6）。他也说必不以有罪的为无罪，可是恩典放在最前面。", en: "After the golden calf, God proclaimed before Moses, “Yahweh! Yahweh, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth” (Exodus 34:6). He also said he would not clear the guilty; mercy comes first." }
-  - q: { zh: "神说他自己不同去，摩西怎样回答？", en: "When God said he would not go with them himself, how did Moses answer?" }
+    explain: { zh: "金牛犊事件以后，神在摩西面前宣告：“耶和华，耶和华，是有怜悯有恩典的神，不轻易发怒，并有丰盛的慈爱和诚实”（出 34:6）。他也说必不以有罪的为无罪，并要追讨罪直到三、四代（出 34:7），可是恩典放在最前面。", en: "After the golden calf, God proclaimed before Moses, “Yahweh! Yahweh, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth” (Exodus 34:6). He also said he would not clear the guilty and would visit sin to the third and fourth generation (Exodus 34:7); mercy comes first." }
+  - q: { zh: "神起初说他自己不同去，摩西后来怎样对神说？", en: "God first said he would not go with them himself. What did Moses later say to God?" }
     options:
       - { zh: "你若不同去，就不要领我们上去", en: "If you do not go, do not lead us up" }
       - { zh: "那我们自己上去也就好了", en: "Then we will go up on our own" }
       - { zh: "那就请你派一位天使去吧", en: "Then please send an angel" }
     answer: 0
-    explain: { zh: "神说可以让他们进应许之地，但他自己不同去（出 33:3）。摩西不肯：“你若不亲自和我同去，就不要把我们从这里领上去。”（出 33:15）", en: "God said they could enter the promised land, but he would not go with them himself (Exodus 33:3). Moses would not accept it: if your presence does not go with us, do not bring us up from here (Exodus 33:15)." }
+    explain: { zh: "神说可以让他们进应许之地，但他自己不同去（出 33:3）。摩西恳求以后，神说必亲自和他同去（出 33:14）。摩西说：“你若不亲自和我同去，就不要把我们从这里领上去。”（出 33:15）", en: "God said they could enter the promised land, but he would not go with them himself (Exodus 33:3). After Moses pleaded, God said his presence would go with him (Exodus 33:14). Moses said that if God's presence did not go, God should not bring them up from there (Exodus 33:15)." }
 ---
 
 ## 等不及的百姓 | A people who could not wait
@@ -77,13 +77,13 @@ The next day Moses went up again to plead for the people: “Oh, this people hav
 
 ## “你若不亲自和我同去” | “If your presence doesn’t go with me”
 
-神说可以让他们进应许之地，但他自己不同去（出 33:3）。摩西不肯：“你若不亲自和我同去，就不要把我们从这里领上去。”（出 33:15）。神答应了：“我必亲自和你同去，使你得安息。”（出 33:14）。“耶和华与摩西面对面说话，好像人与朋友说话一般”（出 33:11）。<br>
-God said they could enter the promised land, but he himself would not go with them (Exodus 33:3). Moses would not accept that: “If your presence doesn’t go with me, don’t carry us up from here” (Exodus 33:15). God agreed: “My presence will go with you, and I will give you rest” (Exodus 33:14). “Yahweh spoke to Moses face to face, as a man speaks to his friend” (Exodus 33:11).
+神说可以让他们进应许之地，但他自己不同去（出 33:3）。摩西恳求神，神说：“我必亲自和你同去，使你得安息。”（出 33:14）。摩西说：“你若不亲自和我同去，就不要把我们从这里领上去。”（出 33:15）。神答应了他所求的（出 33:17）。“耶和华与摩西面对面说话，好像人与朋友说话一般”（出 33:11）。<br>
+God said they could enter the promised land, but he himself would not go with them (Exodus 33:3). Moses pleaded with God, and God said, “My presence will go with you, and I will give you rest” (Exodus 33:14). Moses said, “If your presence doesn’t go with me, don’t carry us up from here” (Exodus 33:15). God agreed to what he asked (Exodus 33:17). “Yahweh spoke to Moses face to face, as a man speaks to his friend” (Exodus 33:11).
 
 ## 神宣告自己的名 | God proclaims his name
 
-摩西求神显出荣耀。神叫他再凿两块石版上山（出 34:1），然后在他面前经过，宣告说：“耶和华，耶和华，是有怜悯有恩典的神，不轻易发怒，并有丰盛的慈爱和诚实，为千万人存留慈爱，赦免罪孽、过犯，和罪恶，万不以有罪的为无罪”（出 34:6-7）。<br>
-Moses asked to see God's glory. God told him to cut two new stone tablets and come up the mountain (Exodus 34:1), then passed before him and proclaimed, “Yahweh! Yahweh, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth, keeping loving kindness for thousands, forgiving iniquity and disobedience and sin; and who will by no means clear the guilty” (Exodus 34:6-7).
+摩西求神显出荣耀。神叫他再凿两块石版上山（出 34:1），然后在他面前经过，宣告说：“耶和华，耶和华，是有怜悯有恩典的神，不轻易发怒，并有丰盛的慈爱和诚实，为千万人存留慈爱，赦免罪孽、过犯，和罪恶，万不以有罪的为无罪”（出 34:6-7）。神接着说，他要追讨罪，直到三、四代。<br>
+Moses asked to see God's glory. God told him to cut two new stone tablets and come up the mountain (Exodus 34:1), then passed before him and proclaimed, “Yahweh! Yahweh, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth, keeping loving kindness for thousands, forgiving iniquity and disobedience and sin; and who will by no means clear the guilty” (Exodus 34:6-7). God went on to say that he visits sin to the third and fourth generation.
 
 就在百姓犯了大罪以后，神这样介绍自己：他赦免，也公义。后来的诗篇和先知书一再引用这几句话，像诗篇 103 篇和约珥书 2 章。“读诗篇 103 篇：我的心哪，你要称颂耶和华”一课和“约珥：蝗灾、撕裂心肠和圣灵浇灌”一课都讲到它。新的石版代表神重新和百姓立约。<br>
 Right after the people's great sin, God described himself this way: he forgives, and he is just. Later psalms and prophets echo these words again and again, such as Psalm 103 and Joel 2. The lessons on Psalm 103 and on Joel both discuss them. The new tablets show God renewing his covenant with his people.

@@ -83,8 +83,8 @@ At the foot of Sinai, Israel made a golden calf. Moses went back to God and said
 在旷野米利巴，百姓又因为没有水抱怨。神吩咐摩西对磐石说话，摩西却在怒气中用杖击打了磐石两下。神对他说：“因为你们不信我，不在以色列人眼前尊我为圣，所以你们必不得领这会众进我所赐给他们的地去”（民 20:12）。<br>
 At Meribah in the wilderness, the people again complained for lack of water. God told Moses to speak to the rock, but in anger Moses struck it twice with his staff. God said, “Because you didn't believe in me, to sanctify me in the eyes of the children of Israel, therefore you shall not bring this assembly into the land which I have given them” (Numbers 20:12).
 
-四十年后，神让摩西登上尼波山，看见应许之地。神说：“现在我使你眼睛看见了，你却不得过到那里去。”于是“耶和华的仆人摩西死在摩押地”（申 34:4-5）。“以后以色列中再没有兴起先知像摩西的。他是耶和华面对面所认识的”（申 34:10）。<br>
-Forty years on, God brought Moses up Mount Nebo to see the promised land. God said, “I have caused you to see it with your eyes, but you shall not go over there.” So “Moses the servant of Yahweh died there in the land of Moab” (Deuteronomy 34:4-5). “Since then, there has not arisen a prophet in Israel like Moses, whom Yahweh knew face to face” (Deuteronomy 34:10).
+旷野四十年快结束的时候，神让摩西登上尼波山，看见应许之地。神说：“现在我使你眼睛看见了，你却不得过到那里去。”于是“耶和华的仆人摩西死在摩押地”（申 34:4-5）。“以后以色列中再没有兴起先知像摩西的。他是耶和华面对面所认识的”（申 34:10）。<br>
+As the forty years in the wilderness came to an end, God brought Moses up Mount Nebo to see the promised land. God said, “I have caused you to see it with your eyes, but you shall not go over there.” So “Moses the servant of Yahweh died there in the land of Moab” (Deuteronomy 34:4-5). “Since then, there has not arisen a prophet in Israel like Moses, whom Yahweh knew face to face” (Deuteronomy 34:10).
 
 ## 一位像摩西的先知 | A prophet like Moses
 

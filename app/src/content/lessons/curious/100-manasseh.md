@@ -72,8 +72,8 @@ Back in Jerusalem, Manasseh “took away the foreign gods, and the idol out of Y
 
 ## 后果仍然存在 | The consequences remained
 
-列王纪下 21 章只记了玛拿西的恶行，没有记他的悔改。后来他的孙子约西亚全心归向神，列王纪仍然说：“然而，耶和华向犹大所发猛烈的怒气仍不止息，是因玛拿西诸事惹动他”（王下 23:26）。玛拿西个人蒙了赦免，他多年带给国家的败坏却没有一下子消失。<br>
-2 Kings 21 records only Manasseh's evil, not his repentance. Later, even after his grandson Josiah turned to God with all his heart, Kings still says, “Yahweh didn't turn from the fierceness of his great wrath, with which his anger burned against Judah, because of all the provocation with which Manasseh had provoked him” (2 Kings 23:26). Manasseh himself was forgiven, yet the corruption he had spread through the nation for years did not vanish at once.
+列王纪下 21 章只记了玛拿西的恶行，没有记他的悔改。后来他的孙子约西亚全心归向神，列王纪仍然说：“然而，耶和华向犹大所发猛烈的怒气仍不止息，是因玛拿西诸事惹动他”（王下 23:26）。列王纪还说，犹大后来受祸，也是因为玛拿西流了无辜人的血，“耶和华决不肯赦免”（王下 24:3-4）。神垂听了玛拿西的祷告，可是他多年带给国家的败坏没有一下子消失。<br>
+2 Kings 21 records only Manasseh's evil, not his repentance. Later, even after his grandson Josiah turned to God with all his heart, Kings still says, “Yahweh didn't turn from the fierceness of his great wrath, with which his anger burned against Judah, because of all the provocation with which Manasseh had provoked him” (2 Kings 23:26). Kings also says that disaster later came on Judah because of the innocent blood Manasseh had shed, “and Yahweh would not pardon” (2 Kings 24:3-4). God heard Manasseh's prayer, yet the corruption he had spread through the nation for years did not vanish at once.
 
 两卷书放在一起读，可以看见两件事：神的怜悯可以临到最坏的人；罪也会留下长久的伤害，需要别人用很长的时间去修补。<br>
 Read together, the two books show two things: God's mercy can reach the worst of people, and sin can leave lasting damage that others must spend a long time repairing.

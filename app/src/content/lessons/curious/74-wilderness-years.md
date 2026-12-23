@@ -67,16 +67,16 @@ Joshua and Caleb tore their clothes and said, “The land, which we passed throu
 因为不信，神说：“你们的儿女必在旷野飘流四十年……按你们窥探那地的四十日，一年顶一日”（民 14:33-34）。希伯来书说：“他们不能进入安息是因为不信的缘故了”（来 3:19）。<br>
 Because of unbelief, God said, “Your children shall be wanderers in the wilderness forty years ... After the number of the days in which you spied out the land, even forty days, for every day a year” (Numbers 14:33-34). Hebrews says, “We see that they weren't able to enter in because of unbelief” (Hebrews 3:19).
 
-可是神在旷野仍然照顾他们。摩西后来说：“你也要记念耶和华你的神在旷野引导你这四十年……将你和你列祖所不认识的吗哪赐给你吃……这四十年，你的衣服没有穿破，你的脚也没有肿”（申 8:2-4）。四十五年后，八十五岁的迦勒说：“或者耶和华照他所应许的与我同在，我就把他们赶出去”（书 14:10-12）。<br>
-Yet God still cared for them in the wilderness. Moses later said, “You shall remember all the way which Yahweh your God has led you these forty years in the wilderness ... and fed you with manna ... Your clothing didn't grow old on you, neither did your foot swell, these forty years” (Deuteronomy 8:2-4). Forty-five years later, Caleb, now eighty-five, said, “It may be that Yahweh will be with me, and I shall drive them out, as Yahweh said” (Joshua 14:10-12).
+可是神在旷野仍然照顾他们。摩西后来说：“你也要记念耶和华你的神在旷野引导你这四十年……将你和你列祖所不认识的吗哪赐给你吃……这四十年，你的衣服没有穿破，你的脚也没有肿”（申 8:2-4）。窥探那地以后四十五年，八十五岁的迦勒说：“或者耶和华照他所应许的与我同在，我就把他们赶出去”（书 14:10-12）。<br>
+Yet God still cared for them in the wilderness. Moses later said, “You shall remember all the way which Yahweh your God has led you these forty years in the wilderness ... and fed you with manna ... Your clothing didn't grow old on you, neither did your foot swell, these forty years” (Deuteronomy 8:2-4). Forty-five years after the spies' mission, Caleb, now eighty-five, said, “It may be that Yahweh will be with me, and I shall drive them out, as Yahweh said” (Joshua 14:10-12).
 
 ## 杆子上的铜蛇 | The bronze serpent on a pole
 
-后来百姓又怨讟：“这里没有粮，没有水，我们的心厌恶这淡薄的食物。”于是火蛇进入百姓中间，很多人死了。百姓承认：“我们怨讟耶和华和你，有罪了。”神对摩西说：“你制造一条火蛇，挂在杆子上；凡被咬的，一望这蛇，就必得活。”“凡被蛇咬的，一望这铜蛇就活了”（民 21:4-9）。<br>
-Later the people complained again: “there is no bread, there is no water, and our soul loathes this disgusting food!” Venomous snakes came among them, and many died. The people confessed, “We have sinned, because we have spoken against Yahweh and against you.” God told Moses, “Make a venomous snake, and set it on a pole. It shall happen that everyone who is bitten, when he sees it, shall live.” “If a serpent had bitten any man, when he looked at the serpent of bronze, he lived” (Numbers 21:4-9).
+后来百姓又怨讟：“这里没有粮，没有水，我们的心厌恶这淡薄的食物。”于是耶和华使火蛇进入百姓中间，很多人死了。百姓承认：“我们怨讟耶和华和你，有罪了。”神对摩西说：“你制造一条火蛇，挂在杆子上；凡被咬的，一望这蛇，就必得活。”“凡被蛇咬的，一望这铜蛇就活了”（民 21:4-9）。<br>
+Later the people complained again: “there is no bread, there is no water, and our soul loathes this disgusting food!” Yahweh sent venomous snakes among them, and many died. The people confessed, “We have sinned, because we have spoken against Yahweh and against you.” God told Moses, “Make a venomous snake, and set it on a pole. It shall happen that everyone who is bitten, when he sees it, shall live.” “If a serpent had bitten any man, when he looked at the serpent of bronze, he lived” (Numbers 21:4-9).
 
-耶稣对尼哥底母说：“摩西在旷野怎样举蛇，人子也必照样被举起来，叫一切信他的都得永生”（约 3:14-15）。被咬的人只需要仰望；人也只需要信靠被举起来的耶稣。后来以色列人把这条铜蛇当偶像烧香，希西家王把它打碎了（王下 18:4）。<br>
-Jesus told Nicodemus, “As Moses lifted up the serpent in the wilderness, even so must the Son of Man be lifted up, that whoever believes in him should not perish, but have eternal life” (John 3:14-15). Those who were bitten needed only to look. People need only to trust in the Jesus who was lifted up. Later the Israelites burned incense to this bronze serpent as an idol, and King Hezekiah broke it in pieces (2 Kings 18:4).
+耶稣对尼哥底母说：“摩西在旷野怎样举蛇，人子也必照样被举起来，叫一切信他的都得永生”（约 3:14-15）。被咬的人一望铜蛇就活了；耶稣说，信他的人必得永生。后来以色列人把这条铜蛇当偶像烧香，希西家王把它打碎了（王下 18:4）。<br>
+Jesus told Nicodemus, “As Moses lifted up the serpent in the wilderness, even so must the Son of Man be lifted up, that whoever believes in him should not perish, but have eternal life” (John 3:14-15). Those who were bitten looked at the serpent and lived. Jesus says that whoever believes in him will have eternal life. Later the Israelites burned incense to this bronze serpent as an idol, and King Hezekiah broke it in pieces (2 Kings 18:4).
 
 保罗说：“他们遭遇这些事都要作为鉴戒，并且写在经上，正是警戒我们”（林前 10:11）。“旷野主线：试验、供应和相遇的地方”一课从整本圣经看旷野这个主题。<br>
 Paul says, “Now all these things happened to them by way of example, and they were written for our admonition” (1 Corinthians 10:11). The lesson on the wilderness thread traces this theme through the whole Bible.

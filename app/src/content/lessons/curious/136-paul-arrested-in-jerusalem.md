@@ -39,7 +39,7 @@ check:
       - { zh: "千夫长吕西亚", en: "The commander Lysias" }
       - { zh: "一位同情保罗的法利赛人", en: "A Pharisee sympathetic to Paul" }
     answer: 0
-    explain: { zh: "四十多个犹太人起誓不吃不喝，要埋伏杀保罗。“保罗的外甥听见他们设下埋伏，就来到营楼里告诉保罗”（徒 23:16），又被带去告诉千夫长，千夫长当夜派兵护送保罗到该撒利亚。", en: "More than forty men vowed not to eat or drink until they killed Paul. Paul's sister's son heard of the ambush and came into the barracks to tell Paul (Acts 23:16), then told the commander, who sent Paul under guard to Caesarea that night." }
+    explain: { zh: "四十多个犹太人起誓不吃不喝，要埋伏杀保罗。“保罗的外甥听见他们设下埋伏，就来到营楼里告诉保罗”（徒 23:16），又被带去告诉千夫长，千夫长当夜派兵护送保罗到凯撒利亚。", en: "More than forty men vowed not to eat or drink until they killed Paul. Paul's sister's son heard of the ambush and came into the barracks to tell Paul (Acts 23:16), then told the commander, who sent Paul under guard to Caesarea that night." }
   - q: { zh: "先知亚迦布怎样表明保罗在耶路撒冷要被捆绑？", en: "How did the prophet Agabus show that Paul would be bound in Jerusalem?" }
     options:
       - { zh: "用保罗的腰带捆自己的手脚", en: "He tied his own hands and feet with Paul's belt" }
@@ -70,8 +70,8 @@ Paul asked to speak to the people. Standing on the stairs, he told them in Hebre
 保罗被带到公会受审，场面一片混乱，千夫长怕保罗被扯碎，又把他带回营楼（徒 23:10）。<br>
 Paul was brought before the council, where the hearing fell into chaos; afraid that Paul would be torn apart, the commander took him back into the barracks (Acts 23:10).
 
-“当夜，主站在保罗旁边，说”：“放心吧！你怎样在耶路撒冷为我作见证，也必怎样在罗马为我作见证。”（徒 23:11）。保罗多年想去罗马（罗 1:13-15）；现在，在最黑暗的一夜，主亲自应许他会去。<br>
-“The following night, the Lord stood by him and said,” “Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome” (Acts 23:11). Paul had long wanted to go to Rome (Romans 1:13-15); now, on his darkest night, the Lord himself promised that he would.
+“当夜，主站在保罗旁边，说”：“放心吧！你怎样在耶路撒冷为我作见证，也必怎样在罗马为我作见证。”（徒 23:11）。保罗多年想去罗马（罗 1:13-15）；现在，他被关在营楼里，主亲自应许他会去。<br>
+“The following night, the Lord stood by him and said,” “Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome” (Acts 23:11). Paul had long wanted to go to Rome (Romans 1:13-15); now, while he was held in the barracks, the Lord himself promised that he would.
 
 ## 四十多人的埋伏 | An ambush of more than forty men
 
