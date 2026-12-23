@@ -11,7 +11,11 @@ export interface Fact {
   /** On a drawing with `asks`: the words on the button that opens this fact, and its mark in the list. */
   ask?: Text;
   mark?: string;
+  /** On a drawing with `asks`: the ways on from here, when the reader has a choice. Without it the next fact follows. */
+  go?: Go[];
 }
+/** A button and the fact it opens (1-based, 0 is the opening). */
+export interface Go { text: Text; to: number }
 
 /** A word on the drawing. x and y are in drawing units; `side` says where the word sits from that point. */
 export interface Label {
@@ -35,6 +39,8 @@ export interface Label {
   also?: boolean;
   /** Let a long name break over two lines. */
   narrow?: boolean;
+  /** A class of the drawing's own, for a word that belongs to some of the stops. */
+  cls?: string;
 }
 
 /** A small thing to look for on a drawing. It is not graded. `tap` is the English word on the drawing that
@@ -43,7 +49,7 @@ export interface Task { ask: Text; tap: string; yes: Text; no: Text; refs: Ref[]
 
 interface Base { id: string; title: Text; lead: Text; note?: Text; mapCredit?: boolean }
 /** A drawing on one sheet with words placed on it: the maps and the family tree. */
-export interface Sheet extends Base { kind: 'sheet'; w: number; h: number; art: string; labels: Label[]; facts: Fact[]; walk: Text; tasks?: Task[]; /** Show all of it at every stop. */ whole?: boolean; /** The reader goes on with a button that asks the next question. */ asks?: boolean }
+export interface Sheet extends Base { kind: 'sheet'; w: number; h: number; art: string; labels: Label[]; facts: Fact[]; walk: Text; tasks?: Task[]; /** Show all of it at every stop. */ whole?: boolean; /** The reader goes on with a button that asks the next question. */ asks?: boolean; /** With `asks`: the choices at the opening. */ go?: Go[] }
 /** Small scenes in order. `beside` is a list of rows that fold, `under` is a strip that moves sideways. */
 export interface Scroll extends Base { kind: 'scroll'; layout: 'beside' | 'under'; w: number; h: number; scenes: (Fact & { art: string })[] }
 /** One line for each life, as long as the years the text gives. */
