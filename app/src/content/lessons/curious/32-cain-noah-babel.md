@@ -13,7 +13,7 @@ review: checked
 art: ark-rainbow
 steps: true
 figures:
-  - { id: cain-to-babel, section: 6 }
+  - { id: cain-to-babel, section: 5 }
 scripture:
   - ref: 创世记 4:7
     refEn: Genesis 4:7
@@ -29,62 +29,39 @@ reflect:
   - { zh: "该隐问：“我岂是看守我兄弟的吗？”你身边有没有一个你应该多关心的人？", en: "Cain asked, “Am I my brother's keeper?” Is there someone near you whom you ought to care for more?" }
   - { zh: "巴别塔的人要“传扬我们的名”。你在什么事上最想证明自己？", en: "The builders of Babel wanted to “make a name for ourselves.” Where are you most eager to prove yourself?" }
 check:
-  - type: cloze
-    section: 1
-    verse: Genesis 4:7
-    blank: { zh: "制伏它", en: "rule over it" }
-    options:
-      - { zh: "躲开它", en: "hide from it" }
-      - { zh: "顺从它", en: "give in to it" }
-    explain: { zh: "神在该隐动手以前就警告他：罪伏在门前，他要制伏它。该隐没有听。", en: "God warned Cain before he acted: sin was at the door, and he was to rule over it. Cain did not listen." }
-  - q: { zh: "神看见人在地上罪恶很大。经文说他的心里怎样？", en: "God saw how great human wickedness was. What does the text say about his heart?" }
-    section: 2
-    options:
-      - { zh: "他心中忧伤", en: "It was grieved" }
-      - { zh: "他心里惧怕", en: "It was afraid" }
-      - { zh: "他毫不在意", en: "It did not care" }
-    answer: 0
-    explain: { zh: "经文说神“心中忧伤”（创 6:6），然后才讲到洪水的审判。", en: "The text says it “grieved him in his heart” (Genesis 6:6), and only then tells of judgment by the flood." }
-  - q: { zh: "洪水以后，神用什么作为他和地立约的记号？", en: "After the flood, what did God give as the sign of his covenant with the earth?" }
-    section: 3
-    options:
-      - { zh: "云彩中的虹", en: "The rainbow in the clouds" }
-      - { zh: "一座祭坛", en: "An altar" }
-      - { zh: "两块石版", en: "Two stone tablets" }
-    answer: 0
-    explain: { zh: "见创世记 9:13-15。神应许“水就再不泛滥、毁坏一切有血肉的物了”。", en: "See Genesis 9:13-15. God promised that “the waters will no more become a flood to destroy all flesh.”" }
-  - q: { zh: "下面哪一点在创世记里有，在巴比伦的洪水故事里没有？", en: "Which of these is in Genesis but absent from the Babylonian flood story?" }
-    section: 4
-    options:
-      - { zh: "只有一位神，他为人的罪忧伤", en: "There is one God, who is grieved by human sin" }
-      - { zh: "一个人得到警告，造船得救", en: "One man is warned and is saved in a boat" }
-      - { zh: "众神彼此争吵，又发下洪水", en: "The gods quarrel and send a flood" }
-    answer: 0
-    explain: { zh: "得到警告、造船得救，两边的故事都有。众神争吵是巴比伦故事里的。创世记里只有一位神，他为人的罪忧伤，也守约。", en: "Both stories have a man who is warned and saved in a boat. The quarrelling gods belong to the Babylonian story. In Genesis there is one God, who is grieved by sin and keeps his covenant." }
-  - q: { zh: "人在巴别要建造城和塔，是为了什么？", en: "Why did people at Babel want to build a city and a tower?" }
-    section: 5
-    options:
-      - { zh: "为要传扬自己的名", en: "To make a name for themselves" }
-      - { zh: "为要敬拜神", en: "To worship God" }
-      - { zh: "为要躲避洪水", en: "To escape a flood" }
-    answer: 0
-    explain: { zh: "洪水以后，人又聚在一起说：“来吧！我们要建造一座城和一座塔，塔顶通天，为要传扬我们的名，免得我们分散在全地上”（创 11:4）。", en: "After the flood people gathered and said, Come, let us build a city and a tower with its top in the heavens, to make a name for ourselves, so we will not be scattered over the earth (Genesis 11:4)." }
-  - q: { zh: "巴别塔的故事之后，神接着做了什么？", en: "What does God do right after the story of Babel?" }
-    section: 6
-    options:
-      - { zh: "与挪亚立约，以虹为记号", en: "Made a covenant with Noah, with the rainbow as sign" }
-      - { zh: "在西奈山把律法赐给以色列", en: "Gave Israel the law at Sinai" }
-      - { zh: "呼召亚伯拉罕，借他赐福万族", en: "Called Abraham to bless all nations through him" }
-    answer: 2
-    explain: { zh: "巴别塔在创世记 11 章，接着 12:1-3 神呼召亚伯拉罕，应许地上的万族都要因他得福。与挪亚立约在巴别塔之前（9 章），西奈山的律法要到出埃及记才出现。", en: "Babel is in Genesis 11; right after, in 12:1-3, God calls Abraham and promises that all the families of the earth will be blessed through him. The covenant with Noah comes earlier (chapter 9), and the law at Sinai not until Exodus." }
   - type: order
-    q: { zh: "回到第一个故事：该隐和神之间的这几件事，先后是怎样的？", en: "Go back to the first story. In what order did these things happen between Cain and God?" }
+    q: { zh: "创世记 4 章里，神和该隐之间的这四件事，先后是怎样的？", en: "In Genesis 4, in what order do these four things happen between God and Cain?" }
+    section: 1
     items:
       - { zh: "神警告该隐，罪伏在门前", en: "God warns Cain that sin is at the door" }
       - { zh: "该隐在田间杀了亚伯", en: "Cain kills Abel in the field" }
       - { zh: "神问该隐，亚伯在哪里", en: "God asks Cain where Abel is" }
       - { zh: "神给该隐立了一个记号", en: "God puts a mark on Cain" }
-    explain: { zh: "见创世记 4:7-15。神在该隐动手以前就警告他，事后又来问他。该隐犯了罪，神仍然立记号保护他。", en: "See Genesis 4:7-15. God warned Cain before he acted and came to question him afterwards. Cain had sinned, and God still put a mark on him to protect him." }
+    explain: { zh: "见创世记 4:7-15。神在该隐动手以前就警告他。该隐杀了人，神仍然立记号，免得别人杀他。", en: "See Genesis 4:7-15. God warned Cain before he acted. Even after the murder, God put a mark on him so that no one would kill him." }
+  - q: { zh: "洪水以后，神说不再灭绝各种活物。那时人的心变好了吗？创世记 8:21 怎样说？", en: "After the flood God said he would never again strike every living thing. Had the human heart improved? What does Genesis 8:21 say?" }
+    section: 2
+    options:
+      - { zh: "人心已经变好，不再想恶事", en: "It had improved and no longer planned evil" }
+      - { zh: "人从小时心里就怀着恶念", en: "It is evil from a person's youth" }
+      - { zh: "挪亚一家的心里没有恶念", en: "Noah's family had no evil in their hearts" }
+    answer: 1
+    explain: { zh: "洪水以前，经文说人终日想的都是恶（创 6:5）。洪水以后，神说人从小就怀着恶念，却仍然应许保全活物。", en: "Before the flood the text says people thought only of evil (Genesis 6:5). After it God says the heart is still evil from youth, and he still promises to spare living things." }
+  - q: { zh: "巴比伦的《吉尔伽美什史诗》也讲到洪水。下面哪一点只在创世记里有？", en: "The Babylonian Epic of Gilgamesh also tells of a flood. Which of these is only in Genesis?" }
+    section: 4
+    options:
+      - { zh: "一位神为人的罪忧伤", en: "One God is grieved by human sin" }
+      - { zh: "一个人受警告，造船得救", en: "One man is warned and is saved in a boat" }
+      - { zh: "放出鸟去看水退了没有", en: "Birds are sent out to see if the water is down" }
+    answer: 0
+    explain: { zh: "受警告、造船和放鸟，两边的故事都有。巴比伦故事里有许多神，创世记里只有一位神，他心中忧伤（创 6:6）。", en: "Both stories have the warning, the boat and the birds. The Babylonian story has many gods; Genesis has one God, and he is grieved in his heart (Genesis 6:6)." }
+  - q: { zh: "巴别的故事和亚伯兰蒙召都讲到“名”（创 11:4；12:2）。两处有什么不同？", en: "The story of Babel and the call of Abram both speak of a “name” (Genesis 11:4; 12:2). How do they differ?" }
+    section: 5
+    options:
+      - { zh: "巴别的人和亚伯兰都要为自己传名", en: "At Babel and in Abram's story people make their own name" }
+      - { zh: "巴别的人自己要传名，神使亚伯兰的名为大", en: "At Babel people make their own name; God makes Abram's name great" }
+      - { zh: "神使巴别的人出名，亚伯兰要自己传名", en: "God makes Babel's name great; Abram makes his own" }
+    answer: 1
+    explain: { zh: "巴别的人说“为要传扬我们的名”，后来却分散了。神对亚伯兰说，他要使亚伯兰的名为大，也要使万族得福。", en: "The people at Babel said, “let's make a name for ourselves,” and they were scattered. God told Abram that he would make his name great and bless all families through him." }
 sources:
   - label: { zh: "楔形文字：宗教（《考古》杂志，2016 年 5/6 月号）", en: "Cuneiform: Religion (Archaeology magazine, May/June 2016)" }
     url: "https://archaeology.org/issues/online/collection/cuneiform-religion"
@@ -101,8 +78,8 @@ sources:
 
 ## 该隐和亚伯 | Cain and Abel
 
-亚当和夏娃离开伊甸园以后，他们的儿子该隐嫉妒弟弟亚伯。神警告该隐：“你若行得不好，罪就伏在门前。它必恋慕你，你却要制伏它”（创 4:7）。<br>
-After Adam and Eve left Eden, their son Cain grew jealous of his brother Abel. God warned Cain, “If you don't do well, sin crouches at the door. Its desire is for you, but you are to rule over it” (Genesis 4:7).
+亚当和夏娃离开伊甸园以后，他们的儿子该隐嫉妒弟弟亚伯。神在他动手以前就警告他，叫他制伏罪（创 4:7）。<br>
+After Adam and Eve left Eden, their son Cain grew jealous of his brother Abel. Before he acted, God warned him to rule over sin (Genesis 4:7).
 
 该隐没有听，在田间杀了亚伯。神问他：“你兄弟亚伯在哪里？”该隐说：“我不知道！我岂是看守我兄弟的吗？”（创 4:9）。<br>
 Cain did not listen and killed Abel in the field. God asked him, “Where is Abel, your brother?” Cain said, “I don't know. Am I my brother's keeper?” (Genesis 4:9).
@@ -123,8 +100,8 @@ God told Noah to build an ark to save his family and every kind of animal.
 
 ## 神和挪亚立约 | God's covenant with Noah
 
-洪水以后，神和挪亚以及一切活物立约：“我把虹放在云彩中，这就可作我与地立约的记号了……水就再不泛滥、毁坏一切有血肉的物了”（创 9:13-15）。<br>
-After the flood God made a covenant with Noah and every living creature: “I set my rainbow in the cloud, and it will be a sign of a covenant between me and the earth ... the waters will no more become a flood to destroy all flesh” (Genesis 9:13-15).
+洪水以后，神说人“从小时心里怀着恶念”（创 8:21）。他仍然和挪亚以及一切活物立约，以云彩中的虹作记号，应许水不再毁坏一切有血肉的物（创 9:13-15）。<br>
+After the flood God said that “the imagination of man’s heart is evil from his youth” (Genesis 8:21). He still made a covenant with Noah and every living creature. The rainbow in the cloud is its sign, and he promised that a flood would not destroy all flesh again (Genesis 9:13-15).
 
 洪水以前，神已经对挪亚说“我却要与你立约”（创 6:18）；“约”这个词在圣经里就是从挪亚的故事开始出现的。<br>
 Before the flood God had already told Noah, “I will establish my covenant with you” (Genesis 6:18); the word “covenant” first appears in the Bible in Noah's story.
@@ -137,8 +114,8 @@ The New Testament mentions Noah several times. Jesus said, “As the days of Noa
 古代近东也有洪水故事。1872 年，大英博物馆的乔治·史密斯译出了一块从尼尼微出土的泥版，那是《吉尔伽美什史诗》的第十一块泥版：神祇发洪水，一个叫乌特纳皮什蒂姆的人得到警告，造船得救，还放出鸟去探看水退了没有。更早的《阿特拉哈西斯史诗》也有类似的故事。<br>
 The ancient Near East also had flood stories. In 1872 George Smith of the British Museum translated a clay tablet from Nineveh: Tablet XI of the Epic of Gilgamesh. In it the gods send a flood; a man named Utnapishtim is warned, builds a boat, survives, and sends out birds to see whether the waters have gone down. The older Epic of Atrahasis has a similar story.
 
-这些相似之处怎样解释，看法不一。有人认为它们都记得一次很早的大灾难；有人认为创世记借用了当时人熟悉的故事来讲自己的信息。<br>
-Views differ on how to explain these similarities. Some think they all remember a very early catastrophe; others think Genesis used stories familiar to its first hearers to convey its own message.
+这些相似之处怎样解释，看法不一。多数圣经学者认为，创世记沿用了更早的两河流域洪水故事，来讲自己的信息；也有人认为，它们都记得一次很早的大灾难。<br>
+Views differ on how to explain these similarities. Most biblical scholars think that Genesis drew on older Mesopotamian flood stories to convey its own message. Others think that they all remember a very early catastrophe.
 
 相同的地方之外，不同的地方也值得注意：在巴比伦的故事里，众神彼此争吵；在创世记里，只有一位神，他因人的罪忧伤，也守约保守人。<br>
 Alongside the similarities, the differences matter too: in the Babylonian stories the gods quarrel among themselves; in Genesis there is one God, grieved by human sin and faithful to his covenant.
@@ -146,15 +123,13 @@ Alongside the similarities, the differences matter too: in the Babylonian storie
 洪水是覆盖全地还是一个地区，基督徒之间也有不同的理解。“旧约的世界：古代近东背景”一课介绍了怎样比较这些古代文献。<br>
 Christians also differ on whether the flood covered the whole earth or a region. The lesson “The world of the Old Testament: the ancient Near East” discusses how to compare these ancient texts.
 
-## 巴别塔 | The tower of Babel
+## 从巴别塔到亚伯拉罕 | From Babel to Abraham
 
 洪水以后，人又聚在一起说：“来吧！我们要建造一座城和一座塔，塔顶通天，为要传扬我们的名，免得我们分散在全地上”（创 11:4）。神变乱了他们的言语，使他们分散。“所以那城名叫巴别”（创 11:9）。<br>
 After the flood people gathered and said, “Come, let's build ourselves a city, and a tower whose top reaches to the sky, and let's make a name for ourselves, lest we be scattered abroad on the surface of the whole earth” (Genesis 11:4). God confused their language and scattered them. “Therefore its name was called Babel” (Genesis 11:9).
 
 希伯来文“巴别”和“变乱”（balal）发音相近，这是一个文字游戏。学者常把这个故事和巴比伦城里的阶梯式神庙塔联系起来。<br>
 In Hebrew “Babel” sounds like balal, “to confuse,” a play on words. Scholars often connect the story with the stepped temple towers of Babylon.
-
-## 巴别塔之后 | After Babel
 
 创世记 1–11 章讲的罪越来越扩散：从一对夫妻，到一个家庭，到全地，再到人联合起来要“传扬我们的名”。紧接着第 12 章，神呼召亚伯拉罕，应许要叫他的名为大，并且“地上的万族都要因你得福”（创 12:3）。<br>
 Genesis 1–11 shows sin spreading further and further: from a couple, to a family, to the whole earth, to people uniting to “make a name for ourselves.” Then in chapter 12 God calls Abraham, promises to make his name great, and says, “All the families of the earth will be blessed through you” (Genesis 12:3).

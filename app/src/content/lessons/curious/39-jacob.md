@@ -13,14 +13,9 @@ review: checked
 art: jacob-ladder
 steps: true
 figures:
-  - { id: family-of-promise, section: 5 }
-  - { id: jacob-journey, section: 8 }
+  - { id: family-of-promise, section: 3 }
+  - { id: jacob-journey, section: 5 }
 scripture:
-  - ref: 创世记 28:15
-    refEn: Genesis 28:15
-    text:
-      zh: "我也与你同在。你无论往哪里去，我必保佑你，领你归回这地，总不离弃你，直到我成全了向你所应许的。”"
-      en: "Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you, until I have done that which I have spoken of to you.”"
   - ref: 创世记 32:28
     refEn: Genesis 32:28
     text:
@@ -30,89 +25,48 @@ reflect:
   - { zh: "雅各醒来说：“耶和华真在这里，我竟不知道！”你有没有在很低落的时候，后来才发现神其实在那里？", en: "Jacob woke and said, “Surely Yahweh is in this place, and I didn't know it.” Have you ever found, looking back on a low point, that God was there?" }
   - { zh: "雅各抓住那人说：“你不给我祝福，我就不容你去。”雅各一生都在抓，这一次抓住的有什么不同？", en: "Jacob held on and said, “I won’t let you go unless you bless me.” Jacob had been grasping all his life. What is different about what he holds on to this time?" }
 check:
-  - q: { zh: "孩子出生以前，耶和华对利百加怎样说这两个儿子？", en: "Before the birth, what did Yahweh tell Rebekah about her two sons?" }
+  - q: { zh: "雅各骗了父亲，逃往哈兰，夜里在野外睡着了。神在梦里对他说了什么（创 28:13-15）？", en: "Jacob had deceived his father and was fleeing to Haran. As he slept outdoors, what did God say in his dream (Genesis 28:13-15)?" }
     section: 1
     options:
-      - { zh: "小的要服事大的", en: "The younger will serve the elder" }
-      - { zh: "大的要服事小的", en: "The elder will serve the younger" }
-      - { zh: "两个要一同作王", en: "The two will rule together" }
+      - { zh: "责备他，叫他向父亲认错", en: "He rebuked him and told him to confess" }
+      - { zh: "应许与他同在，领他回来", en: "He promised to be with him and bring him back" }
+      - { zh: "叫他把祝福还给哥哥以扫", en: "He told him to give the blessing back to Esau" }
     answer: 1
-    explain: { zh: "耶和华说：“将来大的要服事小的”（创 25:23）。以扫先出生，是大的。雅各随后出来，是小的。这句话在他们出生以前就说了。", en: "Yahweh said, “The elder will serve the younger” (Genesis 25:23). Esau was born first and was the elder; Jacob came second. These words were spoken before they were born." }
-  - type: order
-    section: 2
-    q: { zh: "雅各为什么要逃走？把这四件事按先后排好。", en: "Why did Jacob have to flee? Put these four events in order." }
-    items:
-      - { zh: "雅各用红豆汤换了长子名分", en: "Jacob trades stew for the birthright" }
-      - { zh: "雅各扮成以扫，骗得祝福", en: "Jacob dresses as Esau and takes the blessing" }
-      - { zh: "以扫心里说要杀雅各", en: "Esau says in his heart he will kill Jacob" }
-      - { zh: "雅各逃往舅舅拉班那里", en: "Jacob flees to his uncle Laban" }
-    explain: { zh: "名分的事在创世记 25 章，祝福的事在 27 章。以扫起了杀心，雅各就逃走了（27:41-43）。", en: "The birthright is in Genesis 25 and the blessing in chapter 27. When Esau planned to kill him, Jacob fled (27:41-43)." }
-  - q: { zh: "雅各在逃往哈兰的路上梦见了什么？", en: "What did Jacob dream on his way to Haran?" }
+    explain: { zh: "神重复了给亚伯拉罕的应许，又说不离弃他。这段话里没有责备。二十年以后，雅各果然回来了（创 31:41；33:18）。", en: "God repeated the promise made to Abraham and said he would not leave him. These verses hold no rebuke. After twenty years Jacob did come back (Genesis 31:41; 33:18)." }
+  - q: { zh: "雅各要娶拉结，拉班却在夜里把利亚送来（创 29:23-25）。这和雅各先前做的哪件事相像？", en: "Jacob was to marry Rachel, but at night Laban brought him Leah (Genesis 29:23-25). Which earlier act of Jacob's is this like?" }
     section: 3
     options:
-      - { zh: "烧着的荆棘没有烧毁", en: "A bush burning but not consumed" }
-      - { zh: "梯子顶天，使者上去下来", en: "A stairway to heaven with angels going up and down" }
-      - { zh: "天上的星都向他下拜", en: "The stars of heaven bowing to him" }
-    answer: 1
-    explain: { zh: "见创世记 28:12。耶稣后来说，人要看见神的使者“上去下来在人子身上”（约 1:51）。", en: "See Genesis 28:12. Jesus later said people would see the angels of God “ascending and descending on the Son of Man” (John 1:51)." }
-  - q: { zh: "雅各在伯特利梦醒以后说什么？", en: "What did Jacob say when he woke from his dream at Bethel?" }
+      - { zh: "他用一碗汤换长子的名分", en: "He traded a bowl of stew for the birthright" }
+      - { zh: "他在伯特利给那地方起名", en: "He gave Bethel its name" }
+      - { zh: "他扮成哥哥，骗了父亲", en: "He dressed as his brother and deceived his father" }
+    answer: 2
+    explain: { zh: "两次都是一个人冒充另一个人。雅各在眼睛看不清的父亲面前冒充哥哥（创 27:19），后来有人让姐姐冒充妹妹来骗他。", en: "Both times one person was passed off as another. Jacob posed as his brother before a father who could not see (Genesis 27:19); later the older sister was passed off to him as the younger." }
+  - q: { zh: "雅各离家二十年，怕哥哥以扫来杀他（创 32:11）。以扫带着四百人来了，见面时做了什么？", en: "After twenty years away, Jacob feared that Esau would come and kill him (Genesis 32:11). Esau came with four hundred men. What did he do when they met?" }
     section: 4
     options:
-      - { zh: "耶和华在这里，我竟不知道", en: "The LORD is in this place, and I did not know it" }
-      - { zh: "这不过是一个普通的梦罢了", en: "It was only an ordinary dream" }
-      - { zh: "我要赶快离开这个地方去", en: "I must hurry away from this place" }
-    answer: 0
-    explain: { zh: "雅各醒来说：“耶和华真在这里，我竟不知道！”（创 28:16）。他给那地方起名叫伯特利，就是神殿的意思（创 28:19）。", en: "Jacob woke and said, Surely the LORD is in this place, and I did not know it (Genesis 28:16). He named the place Bethel, meaning house of God (Genesis 28:19)." }
+      - { zh: "把雅各的牛羊都带走", en: "He took away Jacob's flocks" }
+      - { zh: "站在远处，不肯见雅各", en: "He stood far off and would not see him" }
+      - { zh: "跑过来，抱住雅各", en: "He ran to Jacob and embraced him" }
+    answer: 2
+    explain: { zh: "以扫跑来抱住雅各，与他亲嘴，两个人都哭了（创 33:4）。先前以扫心里说过要杀他（27:41）。", en: "Esau ran to him, embraced him and kissed him, and they both wept (Genesis 33:4). Years before, Esau had said in his heart that he would kill him (27:41)." }
   - type: match
+    q: { zh: "雅各的故事里，谁做了哪件事？", en: "In the story of Jacob, who did what?" }
     section: 5
-    q: { zh: "在哈兰的这几个人，各是谁？", en: "Who is who in Haran?" }
     pairs:
-      - { left: { zh: "拉班", en: "Laban" }, right: { zh: "欺哄雅各的舅舅", en: "The uncle who deceived Jacob" } }
-      - { left: { zh: "拉结", en: "Rachel" }, right: { zh: "雅各深爱的小女儿", en: "The younger daughter Jacob loved" } }
-      - { left: { zh: "利亚", en: "Leah" }, right: { zh: "婚礼后早晨看见的新娘", en: "The bride Jacob saw in the morning" } }
-    explain: { zh: "雅各为拉结服事了七年，早晨一看却是利亚（创 29:20-25）。他又为拉结服事了七年。", en: "Jacob served seven years for Rachel, and in the morning it was Leah (Genesis 29:20-25). He served another seven years for Rachel." }
-  - q: { zh: "雅各说，他先前过约旦河的时候只拿着什么？", en: "What did Jacob say was all he had when he first crossed the Jordan?" }
-    section: 6
-    options:
-      - { zh: "他的杖", en: "His staff" }
-      - { zh: "他的弓", en: "His bow" }
-      - { zh: "他的灯", en: "His lamp" }
-    answer: 0
-    explain: { zh: "雅各逃走时只有一根杖，回来时成了两队人（创 32:10）。他说这都出于神的慈爱，他一点也不配得。", en: "Jacob left with only a staff and came back as two companies (Genesis 32:10). He said this came from God's kindness, and that he was not worthy of it." }
-  - q: { zh: "雅各和那人摔跤的时候，为什么抓住不放？", en: "As Jacob wrestled with the man, why did he hold on and not let go?" }
-    section: 7
-    options:
-      - { zh: "要问出以扫走到了哪里", en: "He wanted to learn where Esau was" }
-      - { zh: "要那人给他祝福", en: "He wanted the man to bless him" }
-      - { zh: "要拦住那人过河", en: "He wanted to keep him from the river" }
-    answer: 1
-    explain: { zh: "雅各说：“你不给我祝福，我就不容你去”（创 32:26）。那人给他改名叫以色列（32:28），也在那里给他祝福（32:29）。雅各离开的时候，大腿瘸了（32:31）。", en: "Jacob said, “I won't let you go unless you bless me” (Genesis 32:26). The man renamed him Israel (32:28) and blessed him there (32:29). Jacob was limping when he left (32:31)." }
-  - q: { zh: "雅各说，见了以扫的面，如同见了什么？", en: "Jacob said that seeing Esau's face was like seeing what?" }
-    section: 8
-    options:
-      - { zh: "神的面", en: "The face of God" }
-      - { zh: "父亲的面", en: "The face of his father" }
-      - { zh: "天使的面", en: "The face of an angel" }
-    answer: 0
-    explain: { zh: "雅各原来很害怕，以扫却跑来抱住他。雅各说：“我见了你的面，如同见了神的面”（创 33:10）。", en: "Jacob had been afraid, but Esau ran and embraced him. Jacob said, “I have seen your face, as one sees the face of God” (Genesis 33:10)." }
-  - type: cloze
-    verse: Genesis 28:15
-    blank: { zh: "领你归回这地", en: "bring you again into this land" }
-    options:
-      - { zh: "使你忘记这地", en: "make you forget this land" }
-      - { zh: "把你赶出这地", en: "drive you out of this land" }
-    explain: { zh: "雅各逃亡的时候，神应许领他回来。过了二十年，雅各回到这地，也和哥哥和好了。", en: "While Jacob was fleeing, God promised to bring him back. Twenty years later he returned to this land and was reconciled with his brother." }
+      - { left: { zh: "利百加", en: "Rebekah" }, right: { zh: "安排儿子扮成哥哥", en: "Had her son dress up as his brother" } }
+      - { left: { zh: "以扫", en: "Esau" }, right: { zh: "用名分换了一碗汤", en: "Traded his birthright for stew" } }
+      - { left: { zh: "拉班", en: "Laban" }, right: { zh: "在婚礼那夜换了新娘", en: "Switched the bride on the wedding night" } }
+      - { left: { zh: "雅各", en: "Jacob" }, right: { zh: "抓住和他摔跤的人，求他祝福", en: "Held on to the man he wrestled and asked for a blessing" } }
+    explain: { zh: "见创世记 27:15、25:33、29:23 和 32:26。那人给雅各改名叫以色列，也给他祝福（32:28-29）。", en: "See Genesis 27:15, 25:33, 29:23 and 32:26. The man renamed Jacob Israel and blessed him (32:28-29)." }
 ---
 
-## 双胞胎出生 | The birth of twins
+## 双胞胎兄弟 | Twin brothers
 
 以撒的妻子利百加怀了双胞胎。耶和华对她说：“两国在你腹内；两族要从你身上出来。这族必强于那族；将来大的要服事小的”（创 25:23）。<br>
 Isaac's wife Rebekah was carrying twins. Yahweh told her, “Two nations are in your womb. Two peoples will be separated from your body. The one people will be stronger than the other people. The elder will serve the younger” (Genesis 25:23).
 
 哥哥以扫先出生，弟弟随后出来，“手抓住以扫的脚跟，因此给他起名叫雅各（就是抓住的意思）”（创 25:26）。<br>
 Esau was born first; then his brother came out, “and his hand had hold on Esau's heel. He was named Jacob” (Genesis 25:26). The name is linked with taking hold of the heel.
-
-## 红豆汤和祝福 | The stew and the blessing
 
 雅各的一生都在抓。他趁以扫饿了，用一碗红豆汤换了哥哥长子的名分（创 25:29-34）。<br>
 Jacob spent his life grabbing. When Esau came home hungry, Jacob traded him a bowl of stew for his birthright (Genesis 25:29-34).
@@ -131,8 +85,6 @@ On the run, Jacob slept with a stone for a pillow, and “dreamed and saw a stai
 神没有责备他，反而重复了给亚伯拉罕的应许，又说：“我也与你同在。你无论往哪里去，我必保佑你，领你归回这地，总不离弃你”（创 28:15）。<br>
 God did not rebuke him. He repeated the promise made to Abraham, and said, “Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you” (Genesis 28:15).
 
-## 神殿 | The house of God
-
 雅各醒来说：“耶和华真在这里，我竟不知道！”（创 28:16）。他给那地方起名叫“伯特利（就是神殿的意思）”（创 28:19）。<br>
 Jacob woke and said, “Surely Yahweh is in this place, and I didn't know it” (Genesis 28:16). He named the place Bethel, meaning house of God (Genesis 28:19).
 
@@ -150,18 +102,16 @@ The man who had deceived his father was now deceived himself. He served another 
 在拉班家二十年，雅各有了妻子、儿女和很多牲畜，后来他的十二个儿子成了以色列十二个支派的祖先。可是这个家庭也充满偏爱和嫉妒，“约瑟：被卖的弟弟和神的安排”一课讲到后来的事。<br>
 In twenty years with Laban, Jacob gained wives, children, and many flocks; his twelve sons became the ancestors of Israel's twelve tribes. Yet the household was full of favouritism and jealousy, and the lesson on Joseph tells what followed.
 
-## 害怕见哥哥 | Afraid to meet his brother
+## 见哥哥以前 | Before he met his brother
 
 神吩咐雅各回家乡。要见以扫了，他很害怕，就祷告说：“你向仆人所施的一切慈爱和诚实，我一点也不配得；我先前只拿着我的杖过这约旦河，如今我却成了两队了”（创 32:10）。<br>
 God told Jacob to go home. Facing Esau again, he was afraid, and prayed: “I am not worthy of the least of all the loving kindnesses, and of all the truth, which you have shown to your servant; for with just my staff I crossed over this Jordan; and now I have become two companies” (Genesis 32:10).
 
-## 摔跤的夜晚 | The night of wrestling
-
 那天夜里，“只剩下雅各一人。有一个人来和他摔跤，直到黎明”（创 32:24）。那人摸了雅各的大腿窝，他的大腿就扭了。雅各仍然抓住不放：“你不给我祝福，我就不容你去”（创 32:26）。<br>
 That night, “Jacob was left alone, and wrestled with a man there until the breaking of the day” (Genesis 32:24). The man touched the hollow of Jacob's thigh and put it out of joint. Still Jacob held on: “I won't let you go unless you bless me” (Genesis 32:26).
 
-那人说：“你的名不要再叫雅各，要叫以色列；因为你与神与人较力，都得了胜”（创 32:28）。<br>
-The man said, “Your name will no longer be called Jacob, but Israel; for you have fought with God and with men, and have prevailed” (Genesis 32:28).
+那人给他改名叫以色列，说他与神与人较力，都得了胜（创 32:28）。<br>
+The man renamed him Israel and said that he had fought with God and with men and had prevailed (Genesis 32:28).
 
 先知何西阿回顾这件事时说，雅各“与天使较力，并且得胜，哭泣恳求”（何 12:4）。<br>
 Looking back, the prophet Hosea said Jacob “struggled with the angel, and prevailed; he wept, and made supplication to him” (Hosea 12:4).
