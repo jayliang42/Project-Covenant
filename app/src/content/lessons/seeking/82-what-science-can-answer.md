@@ -12,6 +12,7 @@ status: published
 review: checked
 art: evidence-kinds
 steps: true
+figures: [{ id: three-trays, section: 5 }]
 scripture:
   - ref: 路加福音 1:3-4
     refEn: Luke 1:3-4
