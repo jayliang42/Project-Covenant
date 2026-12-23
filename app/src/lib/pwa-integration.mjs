@@ -3,7 +3,7 @@
 // The shell cache name changes whenever a shell file changes.
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
-import { join, relative, sep } from 'node:path';
+import { basename, join, relative, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 function walk(dir) {
@@ -32,11 +32,16 @@ export default function pwa() {
           rel === 'data/course.json' ||
           rel.startsWith('_astro/') ||
           rel.startsWith('icons/');
-        const files = walk(out)
+        const shell = walk(out)
           .filter((f) => !f.endsWith('sw.js') && !f.endsWith('.map'))
-          .filter((f) => isShell(relative(out, f).split(sep).join('/')))
-          // The 3D engine is large and few pages need it: it is cached when a scene is opened.
-          .filter((f) => !(f.endsWith('.js') && readFileSync(f, 'utf8').includes('THREE.WebGLRenderer')));
+          .filter((f) => isShell(relative(out, f).split(sep).join('/')));
+        // The 3D engine is large and few pages need it: it is cached when a scene is opened.
+        // The scenes import it, so the files that name it in a static import are left out too.
+        const scripts = new Map(shell.filter((f) => f.endsWith('.js')).map((f) => [f, readFileSync(f, 'utf8')]));
+        const engine = [...scripts].filter(([, code]) => code.includes('THREE.WebGLRenderer')).map(([f]) => f);
+        const usesEngine = (code) =>
+          engine.some((f) => code.includes(`from"./${basename(f)}"`) || code.includes(`import"./${basename(f)}"`));
+        const files = shell.filter((f) => !engine.includes(f) && !usesEngine(scripts.get(f) ?? ''));
         const hash = createHash('sha256');
         const urls = files.map((f) => {
           hash.update(f).update(readFileSync(f));

@@ -11,6 +11,9 @@ minutes: 7
 status: published
 review: checked
 art: lions-den
+steps: true
+figures:
+  - { id: wall-writing, section: 5 }
 scripture:
   - ref: 但以理书 4:34
     refEn: Daniel 4:34
@@ -26,51 +29,91 @@ reflect:
   - { zh: "尼布甲尼撒说“我用大能大力建”。你最容易把哪些成就看作全是自己的功劳？", en: "Nebuchadnezzar said he built Babylon “by the might of my power.” Which of your achievements are you most tempted to see as all your own?" }
   - { zh: "但以理对伯沙撒说，你“虽知道这一切，你心仍不自卑”。你知道的哪些功课，还没有真的改变你？", en: "Daniel told Belshazzar he knew all this yet did not humble his heart. What lessons do you know that have not yet changed you?" }
 check:
-  - q: { zh: "尼布甲尼撒什么时候聪明复归？", en: "When did Nebuchadnezzar's understanding return?" }
+  - q: { zh: "但以理给巴比伦王尼布甲尼撒解梦，说他要被赶出离开世人。但以理劝王怎样做（但 4:27）？", en: "Daniel explained a dream to Nebuchadnezzar, king of Babylon, and said that he would be driven away from people. What did he urge the king to do (Daniel 4:27)?" }
+    section: 1
     options:
-      - { zh: "他下令释放犹太人的时候", en: "When he ordered the Jews released" }
-      - { zh: "他举目望天的时候", en: "When he lifted his eyes to heaven" }
-      - { zh: "但以理为他祷告的时候", en: "When Daniel prayed for him" }
+      - { zh: "躲进王宫，等七期过去", en: "Stay in the palace until the seven times had passed" }
+      - { zh: "行公义，怜悯穷人", en: "Do what is right and show mercy to the poor" }
+      - { zh: "建一座坛，献上祭物", en: "Build an altar and offer sacrifices" }
     answer: 1
-    explain: { zh: "尼布甲尼撒夸口巴比伦是他用大能大力建造的，就被赶出离开世人，像牛吃草七期。日子满足以后，“我尼布甲尼撒举目望天，我的聪明复归于我”，他就称颂至高者（但 4:30-34）。", en: "Nebuchadnezzar boasted that he built Babylon by his own power, and was driven from people to eat grass like an ox for seven periods. At the end, he says, he lifted up his eyes to heaven, his understanding returned, and he blessed the Most High (Daniel 4:30-34)." }
-  - q: { zh: "“提客勒”是什么意思？", en: "What did “TEKEL” mean?" }
+    explain: { zh: "但以理说，王若这样做，他的平安或者可以延长（但 4:27）。过了十二个月，梦里的事才临到王（但 4:28-29）。", en: "Daniel said that if the king did this, his peace might last longer (Daniel 4:27). Twelve months went by before the dream came true (Daniel 4:28-29)." }
+  - q: { zh: "尼布甲尼撒夸口以后，失去了王位，被赶出离开世人。七期过去，他的王位怎样了（但 4:36）？", en: "After his boast Nebuchadnezzar lost his throne and was driven away from people. When the seven times had passed, what became of his throne (Daniel 4:36)?" }
+    section: 2
     options:
-      - { zh: "你的国要分给玛代人和波斯人", en: "Your kingdom is divided to the Medes and Persians" }
-      - { zh: "你被称在天平里，显出亏欠", en: "You are weighed in the balances and found wanting" }
-      - { zh: "神已经数算你国的年日", en: "God has numbered the days of your kingdom" }
-    answer: 1
-    explain: { zh: "但以理解释墙上的字：弥尼是神数算你国的年日到此完毕；提客勒是你被称在天平里，显出你的亏欠；毗勒斯是你的国分裂，归给玛代人和波斯人（但 5:26-28）。三个选项分别是三个字的意思。", en: "Daniel explained the writing: Mene, God has numbered your kingdom and ended it; Tekel, you are weighed in the balances and found wanting; Peres, your kingdom is divided and given to the Medes and Persians (Daniel 5:26-28). The three options are the three words." }
-  - q: { zh: "这一课说，尼布甲尼撒和伯沙撒的结局有什么不同？", en: "According to this lesson, how did the endings of Nebuchadnezzar and Belshazzar differ?" }
+      - { zh: "他把王位让给了儿子", en: "He handed it over to his son" }
+      - { zh: "王位归了玛代人", en: "It went to the Medes" }
+      - { zh: "他又坐稳了王位", en: "It was given back to him" }
+    answer: 2
+    explain: { zh: "但以理解梦时说过，树墩留在地里，表示王知道诸天掌权以后，国必定归他（但 4:26）。后来他的谋士和大臣又来朝见他（但 4:36）。", en: "When Daniel explained the dream, he said that the stump left in the ground meant this: the kingdom would be the king's again once he knew that heaven rules (Daniel 4:26). Later his counselors and lords came to him again (Daniel 4:36)." }
+  - q: { zh: "巴比伦王伯沙撒用耶路撒冷圣殿的器皿饮酒，墙上就出现了字。但以理责备他什么（但 5:22-23）？", en: "Belshazzar, king of Babylon, drank wine from the vessels of the Jerusalem temple, and writing appeared on the wall. What did Daniel rebuke him for (Daniel 5:22-23)?" }
+    section: 4
     options:
-      - { zh: "一个被降卑后承认神，一个不肯自卑", en: "One was humbled and honored God; the other would not humble himself" }
-      - { zh: "两个王最后都谦卑下来认识了神", en: "Both humbled themselves and came to know God" }
-      - { zh: "两个王都一直骄傲到底，没有改变", en: "Both stayed proud to the end" }
+      - { zh: "他知道从前那王的事，仍不自卑", en: "He knew the earlier king's story and still did not humble himself" }
+      - { zh: "他请了太多大臣，花了太多钱", en: "He had invited too many lords and spent too much money" }
+      - { zh: "他没有早一点学会读那种文字", en: "He had never learned to read that kind of writing" }
     answer: 0
-    explain: { zh: "这一课说，两个王都骄傲，都看见了神的作为。尼布甲尼撒被降卑以后，举目望天，承认神；伯沙撒知道前人的经历，却不肯自卑。", en: "The lesson says both kings were proud, and both saw God's works. Nebuchadnezzar, once humbled, lifted his eyes to heaven and acknowledged God; Belshazzar knew what had happened to the king before him, yet would not humble himself." }
+    explain: { zh: "但以理先讲尼布甲尼撒怎样因心高气傲失去王位，直到知道神掌权（但 5:20-21）。伯沙撒知道这一切，却没有把荣耀归给神（但 5:22-23）。", en: "Daniel first told how Nebuchadnezzar became proud and lost his throne until he knew that God rules (Daniel 5:20-21). Belshazzar knew all this and did not give glory to God (Daniel 5:22-23)." }
+  - type: order
+    q: { zh: "巴比伦有尼布甲尼撒和伯沙撒两个王。把他们的故事按先后排好。", en: "Nebuchadnezzar and Belshazzar were kings of Babylon. Put the events of their stories in order." }
+    section: 5
+    items:
+      - { zh: "王梦见一棵大树被砍倒", en: "The king dreams that a great tree is cut down" }
+      - { zh: "王夸口说，巴比伦是他建的", en: "The king boasts that he built Babylon" }
+      - { zh: "王举目望天，称颂神", en: "The king looks up to heaven and praises God" }
+      - { zh: "伯沙撒用圣殿的器皿饮酒", en: "Belshazzar drinks from the temple vessels" }
+      - { zh: "指头在墙上写字", en: "Fingers write on the wall" }
+    explain: { zh: "见但以理书 4:10-14、4:30、4:34、5:2-3 和 5:5。前三件是尼布甲尼撒的事，后两件是伯沙撒的事。", en: "See Daniel 4:10-14, 4:30, 4:34, 5:2-3 and 5:5. The first three are about Nebuchadnezzar, and the last two are about Belshazzar." }
 ---
 
-## 王宫上的夸口 | A boast on the palace roof
+## 王梦见一棵大树 | The king dreams of a great tree
 
-但以理曾经劝尼布甲尼撒：“王啊，求你悦纳我的谏言，以施行公义断绝罪过，以怜悯穷人除掉罪孽”（但 4:27）。可是一年以后，王在王宫上游行，说：“这大巴比伦不是我用大能大力建为京都，要显我威严的荣耀吗？”话还没说完，就有声音从天上来，说他要被赶出离开世人，“等你知道至高者在人的国中掌权，要将国赐与谁就赐与谁”（但 4:30-32）。<br>
-Daniel had urged Nebuchadnezzar, “break off your sins by righteousness, and your iniquities by showing mercy to the poor” (Daniel 4:27). Yet a year later the king, walking on his palace, said, “Is not this great Babylon, which I have built for the royal dwelling place, by the might of my power and for the glory of my majesty?” While the words were still in his mouth, a voice came from heaven saying he would be driven from people “until you know that the Most High rules in the kingdom of men, and gives it to whomever he will” (Daniel 4:30-32).
+巴比伦王尼布甲尼撒做了一个梦。梦里有一棵树，高得顶天。有一位圣者从天而降，叫人把树砍倒，只留下树墩（但 4:10-15）。<br>
+Nebuchadnezzar, king of Babylon, had a dream. In it a tree reached up to the sky. A holy one came down from heaven and called for the tree to be cut down, with only the stump left (Daniel 4:10-15).
+
+但以理告诉他，这树就是王。王要被赶出离开世人，吃草如牛，经过七期（“期”或译“年”），直到他知道“至高者在人的国中掌权”（但 4:22-25）。<br>
+Daniel told him that he was the tree. He would be driven away from people and eat grass like an ox. Seven times (seven periods, perhaps years) would pass over him, until he knew “that the Most High rules in the kingdom of men” (Daniel 4:22-25).
+
+## 王的夸口 | The king's boast
+
+过了十二个月，王在王宫里散步。他说：“这大巴比伦不是我用大能大力建为京都，要显我威严的荣耀吗？”（但 4:29-30）。<br>
+Twelve months later the king was walking in his palace. He said, “Is not this great Babylon, which I have built for the royal dwelling place, by the might of my power and for the glory of my majesty?” (Daniel 4:29-30).
+
+话还没有说完，就有声音从天上来，说他的国位离开他了（但 4:31）。他被赶出离开世人，吃草如牛，身上被露水滴湿，头发和指甲都长得很长（但 4:33）。<br>
+Before he had finished speaking, a voice from heaven said that the kingdom had left him (Daniel 4:31). He was driven away from people and ate grass like an ox. His body was wet with dew, and his hair and nails grew long (Daniel 4:33).
+
+经文没有给这件事起病名，讲的也只是这一位王。今天有人精神上生病，我们不能说这是因为骄傲。病一直没有好，也不能说是因为这人不够仰望神。生病的人需要治疗，也需要有人陪伴、尊重他们。<br>
+The text does not name this as an illness, and it speaks of this one king. When someone today has a mental illness, we cannot say that pride caused it. And when an illness does not go away, we cannot say that the person has not looked to God enough. People who are ill need treatment, and they need company and respect.
 
 ## 举目望天 | Lifting his eyes to heaven
 
-七期过后，尼布甲尼撒自己说：“日子满足，我─尼布甲尼撒举目望天，我的聪明复归于我，我便称颂至高者，赞美尊敬活到永远的神”（但 4:34）。他最后说：“那行动骄傲的，他能降为卑”（但 4:37）。但以理书第 4 章是用这位外邦王的口吻写的，他自己作见证，说神怎样使他谦卑下来。<br>
-After the seven periods, Nebuchadnezzar himself said, “At the end of the days I, Nebuchadnezzar, lifted up my eyes to heaven, and my understanding returned to me, and I blessed the Most High, and I praised and honored him who lives forever” (Daniel 4:34). He ends, “those who walk in pride he is able to abase” (Daniel 4:37). Daniel 4 is told in this foreign king's own voice, as his testimony of how God humbled him.
+日子满足，尼布甲尼撒举目望天，他的聪明就复归了。他称颂神说：“他的权柄是永有的；他的国存到万代”（但 4:34）。<br>
+At the end of that time Nebuchadnezzar lifted his eyes to heaven, and his understanding came back. He praised God: “his dominion is an everlasting dominion, and his kingdom from generation to generation” (Daniel 4:34).
+
+这一章大部分用王自己的口吻写成。他最后说：“那行动骄傲的，他能降为卑”（但 4:37）。<br>
+Much of this chapter is told in the king's own voice. He ends, “those who walk in pride he is able to abase” (Daniel 4:37).
 
 ## 伯沙撒的筵席 | Belshazzar's feast
 
-“伯沙撒王为他的一千大臣设摆盛筵，与这一千人对面饮酒。”他吩咐人把尼布甲尼撒从耶路撒冷圣殿掠来的金银器皿拿来，用来饮酒（但 5:1-2）。“当时，忽有人的指头显出，在王宫与灯台相对的粉墙上写字”（但 5:5）。<br>
-“Belshazzar the king made a great feast to a thousand of his lords, and drank wine before the thousand.” He ordered the gold and silver vessels Nebuchadnezzar had taken from the temple in Jerusalem to be brought for drinking (Daniel 5:1-2). “In the same hour, the fingers of a man's hand came out and wrote near the lamp stand on the plaster of the wall of the king's palace” (Daniel 5:5).
+后来的巴比伦王伯沙撒为一千大臣摆设盛筵。尼布甲尼撒曾从耶路撒冷圣殿掠来金银器皿，伯沙撒就叫人拿来饮酒，又赞美金银木石所造的神（但 5:1-4）。<br>
+A later king of Babylon, Belshazzar, gave a great feast for a thousand of his lords. Nebuchadnezzar had taken gold and silver vessels from the temple in Jerusalem. Belshazzar had them brought to drink wine from, and praised gods made of gold, silver, wood and stone (Daniel 5:1-4).
 
-但以理被召来，对伯沙撒说：“你虽知道这一切，你心仍不自卑，竟向天上的主自高……却没有将荣耀归与那手中有你气息，管理你一切行动的神”（但 5:22-23）。墙上的字是“弥尼，弥尼，提客勒，乌法珥新”：神已经数算你国的年日到此完毕；你被称在天平里，显出你的亏欠；你的国要分裂（但 5:25-28）。“当夜，迦勒底王伯沙撒被杀”（但 5:30）。<br>
-Daniel was summoned and told Belshazzar that he knew all this yet had not humbled his heart, and “you have not glorified the God in whose hand your breath is, and whose are all your ways” (Daniel 5:22-23). The writing was “MENE, MENE, TEKEL, UPHARSIN”: God had numbered the kingdom and ended it; the king was weighed in the balances and found wanting; the kingdom was divided (Daniel 5:25-28). “In that night Belshazzar the Chaldean King was slain” (Daniel 5:30).
+忽然有人的指头显出，在王宫的墙上写字。王变了脸色，双膝相碰（但 5:5-6）。巴比伦的哲士都读不出来，王就召来但以理（但 5:8、13）。<br>
+Suddenly the fingers of a man's hand appeared and wrote on the palace wall. The king's face changed, and his knees knocked together (Daniel 5:5-6). None of Babylon's wise men could read the writing, so the king sent for Daniel (Daniel 5:8, 13).
 
-## 两种结局 | Two endings
+## 墙上的字 | The writing on the wall
 
-两个王都骄傲，都看见了神的作为。尼布甲尼撒被降卑以后，举目望天，承认神；伯沙撒知道前人的经历，却不肯自卑。但以理书的这两章，一再说明同一件事：“至高者在人的国中掌权”（但 4:32）。<br>
-Both kings were proud, and both saw God at work. Nebuchadnezzar, once humbled, lifted his eyes to heaven and acknowledged God; Belshazzar knew what had happened before him, yet refused to humble himself. These two chapters of Daniel make the same point again and again: “the Most High rules in the kingdom of men” (Daniel 4:32).
+但以理不要王的赏赐，仍为他读出墙上的字（但 5:17、25-28）：<br>
+Daniel turned down the king's gifts and still read the writing to him (Daniel 5:17, 25-28):
 
-“但以理：在异乡忠心的人”一课讲但以理的故事，“乌西雅：强盛以后心高气傲的王”一课讲另一个骄傲的王，“谦卑：看自己合乎中道”一课讲谦卑。<br>
-The lesson on Daniel tells his story, the lesson on Uzziah tells of another proud king, and the lesson on humility discusses humility.
+- 弥尼：神已经数算你国的年日，到此完毕。<br>
+  MENE: God has counted the days of your kingdom and brought it to an end.
+- 提客勒：你被称在天平里，显出你的亏欠。<br>
+  TEKEL: You are weighed in the balances and found wanting.
+- 毗勒斯：你的国分裂，归给玛代人和波斯人。<br>
+  PERES: Your kingdom is divided and given to the Medes and Persians.
+
+当夜伯沙撒被杀，玛代人（又译米底亚人）大利乌得了国（但 5:30-31）。<br>
+That night Belshazzar was killed, and Darius the Mede received the kingdom (Daniel 5:30-31).
+
+尼布甲尼撒被降卑以后，承认神掌权。伯沙撒知道这件事，自己却没有谦卑下来。<br>
+After he was brought low, Nebuchadnezzar acknowledged that God rules. Belshazzar knew of this and did not humble himself.
