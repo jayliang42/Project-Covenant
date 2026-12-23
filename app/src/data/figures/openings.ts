@@ -26,6 +26,7 @@ import { WONDERING } from './openings15.ts';
 import { COMPARING } from './openings16.ts';
 import { DIFFICULT } from './openings17.ts';
 import { SEARCHING } from './openings18.ts';
+import { HURTING } from './openings19.ts';
 
 export { TALL, WIDE, type Opening } from './openings-kit.ts';
 
@@ -365,6 +366,7 @@ const DRAWINGS: Record<string, () => Opening> = {
   ...COMPARING,
   ...DIFFICULT,
   ...SEARCHING,
+  ...HURTING,
 };
 export const OPENING_IDS = Object.keys(DRAWINGS);
 
