@@ -8385,10 +8385,6 @@
    "The rain came down, the floods came, and the winds blew, and beat on that house; and it didn’t fall, for it was founded on the rock.",
    "雨淋，水冲，风吹，撞着那房子，房子总不倒塌，因为根基立在磐石上。"
   ],
-  "Matthew 7:26": [
-   "Everyone who hears these words of mine, and doesn’t do them will be like a foolish man, who built his house on the sand.",
-   "凡听见我这话不去行的，好比一个无知的人，把房子盖在沙土上；"
-  ],
   "Matthew 7:27": [
    "The rain came down, the floods came, and the winds blew, and beat on that house; and it fell—and great was its fall.”",
    "雨淋，水冲，风吹，撞着那房子，房子就倒塌了，并且倒塌得很大。」"
@@ -9549,6 +9545,10 @@
    "The Pharisees and the scribes asked him, “Why don’t your disciples walk according to the tradition of the elders, but eat their bread with unwashed hands?”",
    "法利赛人和文士问他说：「你的门徒为什么不照古人的遗传，用俗手吃饭呢？」"
   ],
+  "Mark 7:10": [
+   "For Moses said, ‘Honor your father and your mother;’ and, ‘He who speaks evil of father or mother, let him be put to death.’",
+   "摩西说：『当孝敬父母』；又说：『咒骂父母的，必治死他。』"
+  ],
   "Mark 7:11": [
    "But you say, ‘If a man tells his father or his mother, “Whatever profit you might have received from me is Corban,” ’ ” that is to say, given to God,",
    "你们倒说：『人若对父母说：我所当奉给你的，已经作了各耳板』（各耳板就是供献的意思），"
@@ -9556,6 +9556,10 @@
   "Mark 7:12": [
    "“then you no longer allow him to do anything for his father or his mother,",
    "以后你们就不容他再奉养父母。"
+  ],
+  "Mark 7:13": [
+   "making void the word of God by your tradition, which you have handed down. You do many things like this.”",
+   "这就是你们承接遗传，废了神的道。你们还做许多这样的事。」"
   ],
   "Mark 7:15": [
    "There is nothing from outside of the man, that going into him can defile him; but the things which proceed out of the man are those that defile the man.",
@@ -9696,10 +9700,6 @@
   "Mark 10:21": [
    "Jesus looking at him loved him, and said to him, “One thing you lack. Go, sell whatever you have, and give to the poor, and you will have treasure in heaven; and come, follow me, taking up the cross.”",
    "耶稣看着他，就爱他，对他说：「你还缺少一件：去变卖你所有的，分给穷人，就必有财宝在天上；你还要来跟从我。」"
-  ],
-  "Mark 10:22": [
-   "But his face fell at that saying, and he went away sorrowful, for he was one who had great possessions.",
-   "他听见这话，脸上就变了色，忧忧愁愁地走了，因为他的产业很多。"
   ],
   "Mark 10:25": [
    "It is easier for a camel to go through a needle’s eye than for a rich man to enter into God’s Kingdom.”",
@@ -10741,6 +10741,18 @@
    "“The lord said to the servant, ‘Go out into the highways and hedges, and compel them to come in, that my house may be filled.",
    "主人对仆人说：『你出去到路上和篱笆那里，勉强人进来，坐满我的屋子。"
   ],
+  "Luke 14:25": [
+   "Now great multitudes were going with him. He turned and said to them,",
+   "有极多的人和耶稣同行。他转过来对他们说："
+  ],
+  "Luke 14:26": [
+   "“If anyone comes to me, and doesn’t disregard his own father, mother, wife, children, brothers, and sisters, yes, and his own life also, he can’t be my disciple.",
+   "「人到我这里来，若不爱我胜过爱（爱我胜过爱：原文是恨）自己的父母、妻子、儿女、弟兄、姊妹，和自己的性命，就不能作我的门徒。"
+  ],
+  "Luke 14:27": [
+   "Whoever doesn’t bear his own cross, and come after me, can’t be my disciple.",
+   "凡不背着自己十字架跟从我的，也不能作我的门徒。"
+  ],
   "Luke 14:28": [
    "For which of you, desiring to build a tower, doesn’t first sit down and count the cost, to see if he has enough to complete it?",
    "你们哪一个要盖一座楼，不先坐下算计花费，能盖成不能呢？"
@@ -11480,6 +11492,10 @@
   "John 6:51": [
    "I am the living bread which came down out of heaven. If anyone eats of this bread, he will live forever. Yes, the bread which I will give for the life of the world is my flesh.”",
    "我是从天上降下来生命的粮；人若吃这粮，就必永远活着。我所要赐的粮就是我的肉，为世人之生命所赐的。」"
+  ],
+  "John 6:60": [
+   "Therefore many of his disciples, when they heard this, said, “This is a hard saying! Who can listen to it?”",
+   "他的门徒中有好些人听见了，就说：「这话甚难，谁能听呢？」"
   ],
   "John 6:66": [
    "At this, many of his disciples went back, and walked no more with him.",
@@ -14388,6 +14404,10 @@
   "I Corinthians 12:22": [
    "No, much rather, those members of the body which seem to be weaker are necessary.",
    "不但如此，身上肢体人以为软弱的，更是不可少的。"
+  ],
+  "I Corinthians 12:25": [
+   "that there should be no division in the body, but that the members should have the same care for one another.",
+   "免得身上分门别类，总要肢体彼此相顾。"
   ],
   "I Corinthians 12:26": [
    "When one member suffers, all the members suffer with it. When one member is honored, all the members rejoice with it.",
