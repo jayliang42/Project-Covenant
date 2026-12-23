@@ -42,7 +42,7 @@ check:
       - { zh: "“书里记下这件事，没有说这样做是对的”", en: "“The book records the deed and does not say that it was right”" }
       - { zh: "“这一章和神没有关系，可以从圣经里拿掉”", en: "“This chapter has nothing to do with God and can be taken out”" }
     answer: 1
-    explain: { zh: "听见这事的人也说，从来没有见过这样的事，大家应当商议怎样办（士 19:30）。书里也写了大卫的罪，先知拿单就责备他（撒下 12:7-9）。", en: "Those who heard of it said that nothing like it had ever been seen, and that they should consider what to do (Judges 19:30). The Bible also tells of David's sin, and there the prophet Nathan rebukes him (2 Samuel 12:7-9)." }
+    explain: { zh: "看见的人都说，从来没有见过这样的事，大家应当商议怎样办（士 19:30）。书里也写了大卫的罪，先知拿单就责备他（撒下 12:7-9）。", en: "Those who saw it said that nothing like it had ever been seen, and that they should consider what to do (Judges 19:30). The Bible also tells of David's sin, and there the prophet Nathan rebukes him (2 Samuel 12:7-9)." }
   - q: { zh: "一个小组的带领者说：“这段经文只有我讲得对。你去问别人，就是不信神。”组员可以怎样做？", en: "The leader of a group says, “I alone explain this passage rightly. If you ask others, you do not believe God.” What could a member do?" }
     section: 4
     options:
@@ -83,7 +83,7 @@ The official asked a good question too: is the prophet speaking about himself, o
 如果你受过暴力，可以先跳过这一节。<br>
 If you have suffered violence, you can skip this section for now.
 
-圣经写了一些残暴的事，没有称赞做的人。士师记最后说，那时候“各人任意而行”（士 21:25）。更难读的是另一些经文，那里说是神吩咐以色列人杀尽城里的人（申 20:16-17）。基督徒的读法不同，你不用急着找到答案。“旧约里的战争和审判：神为什么下这样的命令？”一课讲了几种读法。<br>
+圣经写了一些残暴的事，没有称赞做的人。士师记最后说，那时候“各人任意而行”（士 21:25）。更难读的是另一些经文，那里说是神吩咐以色列人杀尽某些城里的人（申 20:16-17）。基督徒的读法不同，你不用急着找到答案。“旧约里的战争和审判：神为什么下这样的命令？”一课讲了几种读法。<br>
 The Bible records some cruel deeds and does not praise those who did them. At its end Judges says that in those days “everyone did that which was right in his own eyes” (Judges 21:25). Other texts are harder. They say that God told Israel to kill all the people in certain cities (Deuteronomy 20:16-17). Christians read them in different ways, and you do not have to hurry to an answer. The lesson “War and judgment in the Old Testament: why would God command this?” describes several readings.
 
 亚伯拉罕也曾问神：“审判全地的主岂不行公义吗？”（创 18:25）。这样的问题可以对神说。<br>

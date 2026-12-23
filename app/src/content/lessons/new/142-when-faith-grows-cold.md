@@ -88,8 +88,8 @@ The Lord told the church in Ephesus to remember, to repent, and to do the first 
 
 ## 父亲跑过来 | The father runs
 
-税吏和罪人来听耶稣讲道，有人就埋怨他接待这样的人（路 15:1-2）。耶稣讲了一个比喻：小儿子离家，花光了钱，后来起身回家。他在路上想好了要对父亲说的话。<br>
-Tax collectors and sinners came to hear Jesus, and some people complained that he welcomed them (Luke 15:1-2). Jesus told a parable: a younger son left home, spent all his money, and at last set out for home. On the way he had planned what to say to his father.
+税吏和罪人来听耶稣讲道，有人就埋怨他接待这样的人（路 15:1-2）。耶稣讲了一个比喻：小儿子离家，花光了钱。他想好了要对父亲说的话，就起身回家。<br>
+Tax collectors and sinners came to hear Jesus, and some people complained that he welcomed them (Luke 15:1-2). Jesus told a parable: a younger son left home and spent all his money. He planned what to say to his father, and then set out for home.
 
 “相离还远，他父亲看见，就动了慈心”（路 15:20）。父亲跑去抱着他亲嘴，那时儿子还没有开口。<br>
 “But while he was still far off, his father saw him, and was moved with compassion” (Luke 15:20). The father ran, embraced him and kissed him, and the son had not yet said a word.

@@ -94,8 +94,8 @@ You can try one line now, on paper or in your heart.
 写下来的东西会落到别人手里。文士巴录写的书卷，就被王烧掉了（耶 36:4、23）。<br>
 What is written down can fall into other hands. A scroll that Baruch the scribe had written was burned by the king (Jeremiah 36:4, 23).
 
-如果家里有人反对你的信仰，会翻你的东西，或者会打你，就要小心。你可以不写，或者放在可靠的朋友那里。他能打开的手机也不安全。如果你打算离开他，不要写在他找得到的地方。写到别人的私事，最好不写名字。<br>
-Be careful if someone at home is against your faith, goes through your things, or hits you. You can write nothing, or keep the notes with a reliable friend. A phone that he or she can open is not safe either. If you plan to leave this person, do not write it where he or she could find it. When you write about other people's private matters, it is best to leave out their names.
+如果家里有人反对你的信仰，会翻你的东西，或者会打你，就要小心。你可以不写，或者放在可靠的朋友那里。那个人能打开的手机也不安全。如果你打算离开那个人，不要写在那个人找得到的地方。写到别人的私事，最好不写名字。<br>
+Be careful if someone at home is against your faith, goes through your things, or hits you. You can write nothing, or keep the notes with a reliable friend. A phone that the person at home can open is not safe either. If you plan to leave that person, do not write it where he or she could find it. When you write about other people's private matters, it is best to leave out their names.
 
 ## 什么时候停下来 | When to stop
 

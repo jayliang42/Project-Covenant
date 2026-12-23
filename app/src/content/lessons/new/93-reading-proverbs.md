@@ -99,5 +99,5 @@ If you were hit as a child, it was not your fault. If someone hits you now, you 
 箴言有 31 章。今天是几号，就可以读第几章。漏了几天，不用补。<br>
 Proverbs has 31 chapters. You can read the chapter that matches today's date. If you miss some days, there is no need to make them up.
 
-现在可以先试一句：“回答柔和，使怒消退；言语暴戾，触动怒气”（箴 15:1）。慢慢念一遍，想一想，今天你会和谁说话？<br>
-You can try one saying now: “A gentle answer turns away wrath, but a harsh word stirs up anger” (Proverbs 15:1). Read it once slowly, and think: with whom will you speak today?
+现在可以先试一句：“回答柔和，使怒消退；言语暴戾，触动怒气”（箴 15:1）。这句话说的也是常理。有人打你，不是因为你回答得不够柔和。慢慢念一遍，想一想，今天你会和谁说话？<br>
+You can try one saying now: “A gentle answer turns away wrath, but a harsh word stirs up anger” (Proverbs 15:1). This too tells what is usual. If someone hits you, it is not because your answer was not gentle enough. Read it once slowly, and think: with whom will you speak today?
