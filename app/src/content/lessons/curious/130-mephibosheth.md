@@ -45,15 +45,15 @@ check:
       - { zh: "乳母抱着他逃跑，他摔瘸了", en: "His nurse flees with him, and he falls and is lamed" }
       - { zh: "他住在罗·底巴的玛吉家里", en: "He lives in Machir's house in Lo Debar" }
       - { zh: "大卫叫他常与王同席吃饭", en: "David gives him a lasting place at the king's table" }
-      - { zh: "洗巴说他留在耶路撒冷等着得国", en: "Ziba says that he stayed in Jerusalem, hoping for the kingdom" }
+      - { zh: "洗巴说主人留在耶路撒冷等着得国", en: "Ziba says that his master stayed in Jerusalem, hoping for the kingdom" }
       - { zh: "他出来迎接平安回来的大卫", en: "He comes out to meet David, who has returned safely" }
     explain: { zh: "见撒母耳记下 4:4、9:4、9:7、16:3 和 19:24。大卫逃走的那些日子，他没有剃胡须，也没有洗衣服。", en: "See 2 Samuel 4:4, 9:4, 9:7, 16:3 and 19:24. While David was away he did not trim his beard or wash his clothes." }
 ---
 
 ## 逃难的孩子 | A child in flight
 
-米非波设是约拿单的儿子，扫罗王的孙子。他五岁那年，扫罗和约拿单在同一天战死了（撒上 31:2-6）。消息传来，乳母抱起他就逃。她跑得太急，孩子掉在地上，腿就瘸了（撒下 4:4）。<br>
-Mephibosheth was Jonathan's son and King Saul's grandson. When he was five, Saul and Jonathan died in battle on the same day (1 Samuel 31:2-6). When the news came, his nurse picked him up and fled. In her hurry he fell, and he became lame (2 Samuel 4:4).
+米非波设是约拿单的儿子，扫罗王的孙子。他五岁那年，扫罗和约拿单在同一天死在战场上（撒上 31:2-6）。消息传来，乳母抱起他就逃。她跑得太急，孩子掉在地上，腿就瘸了（撒下 4:4）。<br>
+Mephibosheth was Jonathan's son and King Saul's grandson. When he was five, Saul and Jonathan died on the battlefield on the same day (1 Samuel 31:2-6). When the news came, his nurse picked him up and fled. In her hurry he fell, and he became lame (2 Samuel 4:4).
 
 许多年以后，大卫已经作王了。米非波设有了一个小儿子（撒下 9:12），住在罗·底巴，在一个叫玛吉的人家里（撒下 9:4）。<br>
 Years later David was king. By then Mephibosheth had a young son of his own (2 Samuel 9:12). He was living in Lo Debar, in the house of a man named Machir (2 Samuel 9:4).

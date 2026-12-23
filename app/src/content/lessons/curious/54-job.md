@@ -52,7 +52,7 @@ check:
       - { zh: "说得不对，约伯说得对", en: "It was wrong; Job had spoken rightly" }
       - { zh: "和约伯说的一样，都错了", en: "It was as wrong as what Job said" }
     answer: 1
-    explain: { zh: "神对以利法说，他的怒气向他和他两个朋友发作。和合本把神的话译作“你们议论我不如我的仆人约伯说的是”。", en: "God told Eliphaz that he was angry with him and his two friends. He said, “you have not spoken of me the thing that is right, as my servant Job has.”" }
+    explain: { zh: "神对以利法说，他的怒气向他和他两个朋友发作。和合本把神的话译作“你们议论我不如我的仆人约伯说的是”，意思是他们说得不对，约伯说得对。", en: "God told Eliphaz that he was angry with him and his two friends. He said, “you have not spoken of me the thing that is right, as my servant Job has.”" }
   - type: match
     q: { zh: "约伯记里，这些话是谁说的？", en: "In the book of Job, who said what?" }
     section: 4

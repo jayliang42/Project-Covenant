@@ -19,7 +19,7 @@ scripture:
       zh: "王就心里伤恸，上城门楼去哀哭，一面走一面说：“我儿押沙龙啊！我儿，我儿押沙龙啊！我恨不得替你死，押沙龙啊，我儿！我儿！”"
       en: "The king was much moved, and went up to the room over the gate, and wept. As he went, he said, “My son Absalom! My son, my son Absalom! I wish I had died for you, Absalom, my son, my son!”"
 reflect:
-  - { zh: "大卫对暗嫩的罪发怒，却没有行动。你的家里有没有一直没有处理、大家都避开不谈的事？", en: "David was angry at Amnon's sin but took no action. Is there something in your family that has never been dealt with and that everyone avoids?" }
+  - { zh: "大卫对暗嫩的罪发怒，却没有行动。你的家里有没有一直没有处理、大家都避开不谈的事？如果是侵犯或暴力，你不必自己去跟家人谈，可以先告诉一个你信任的人。", en: "David was angry at Amnon's sin but took no action. Is there something in your family that has never been dealt with and that everyone avoids? If it is abuse or violence, you do not have to raise it with your family yourself. You can first tell someone you trust." }
   - { zh: "大卫让押沙龙回来，却两年不见他的面。你和家人之间，有没有需要跨出一步去修复的关系？如果家人侵犯或伤害过你，你不必为了和好去见他，先保护自己的安全。", en: "David let Absalom return but refused to see him for two years. Is there a relationship in your family that needs a step toward repair? If someone in your family has abused or harmed you, you do not have to see them in order to make peace. Protect your safety first." }
 check:
   - q: { zh: "大卫的儿子暗嫩强暴了妹妹她玛。大卫听见以后怎样，经文是怎么写的（撒下 13:21）？", en: "David's son Amnon raped his sister Tamar. What does the text say about David when he heard of it (2 Samuel 13:21)?" }

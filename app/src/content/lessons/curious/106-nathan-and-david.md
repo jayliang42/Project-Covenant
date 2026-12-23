@@ -3,8 +3,8 @@ title:
   zh: "“你就是那人！”拿单、大卫和诗篇 51 篇"
   en: "“You are the man!” Nathan, David, and Psalm 51"
 summary:
-  zh: "大卫王犯了奸淫和谋杀。先知拿单讲了一个羊羔的故事，让他看见自己的罪。诗篇 51 篇的标题把这首诗和这件事连在一起。"
-  en: "King David commits adultery and murder. The prophet Nathan tells him a story about a lamb and shows him his own sin. The heading of Psalm 51 links that psalm to this event."
+  zh: "大卫王犯了奸淫和谋杀。先知拿单讲了一个羊羔的故事，让他看见自己的罪。诗篇 51 篇的标题把这首诗和这件事连在一起。这一课也讲到一个婴孩的死。"
+  en: "King David commits adultery and murder. The prophet Nathan tells him a story about a lamb and shows him his own sin. The heading of Psalm 51 links that psalm to this event. This lesson also speaks of the death of a baby."
 unit: story-kings
 order: 9
 minutes: 6
@@ -82,8 +82,8 @@ He was forgiven, and what he had done still had consequences. Before David confe
 
 ## 孩子的死 | The death of the child
 
-拔示巴生的孩子得了重病。大卫禁食，恳求神。第七日，孩子死了（撒下 12:15-18）。大卫安慰了拔示巴（撒下 12:24）。孩子生病以前，拿单对大卫说过：“只是你行这事，叫耶和华的仇敌大得亵渎的机会，故此，你所得的孩子必定要死”（撒下 12:14）。<br>
-The child Bathsheba bore became very sick. David fasted and begged God for him. On the seventh day the child died (2 Samuel 12:15-18). David comforted Bathsheba (2 Samuel 12:24). Before the child was sick, Nathan had told David, “because by this deed you have given great occasion to Yahweh’s enemies to blaspheme, the child also who is born to you will surely die” (2 Samuel 12:14).
+拿单又对大卫说：“只是你行这事，叫耶和华的仇敌大得亵渎的机会，故此，你所得的孩子必定要死”（撒下 12:14）。后来拔示巴生的孩子得了重病。大卫禁食，恳求神。第七日，孩子死了（撒下 12:15-18）。大卫安慰了拔示巴（撒下 12:24）。<br>
+Nathan also told David, “because by this deed you have given great occasion to Yahweh’s enemies to blaspheme, the child also who is born to you will surely die” (2 Samuel 12:14). Then the child Bathsheba bore became very sick. David fasted and begged God for him. On the seventh day the child died (2 Samuel 12:15-18). David comforted Bathsheba (2 Samuel 12:24).
 
 拿单的话是针对这一个孩子对大卫说的，不能用来解释别的孩子为什么去世。有人问耶稣，一个人生来瞎眼是因为谁犯了罪，耶稣说，不是这人犯了罪，也不是他父母犯了罪（约 9:1-3）。如果你失去过孩子，请不要把这个故事理解成是你造成的。你的伤痛很重，可以找一个信任的人陪着你。<br>
 Nathan spoke these words to David about this one child. They do not explain why other children die. When people asked Jesus whose sin had caused a man to be born blind, he said it was neither the man's sin nor his parents' (John 9:1-3). If you have lost a child, please do not take this story to mean that you caused it. Your grief is heavy, and you can ask someone you trust to be with you.
