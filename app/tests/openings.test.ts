@@ -10,7 +10,7 @@ const both = arts.flatMap((a) => [{ id: `${a.id} wide`, art: a.wide, box: WIDE }
 const count = (art: string, what: RegExp) => [...art.matchAll(what)].length;
 
 test('the opening pictures belong to lessons that exist', () => {
-  assert.equal(OPENING_IDS.length, 93);
+  assert.equal(OPENING_IDS.length, 133);
   for (const id of OPENING_IDS) assert.ok(existsSync(new URL(`../src/content/lessons/${id}.md`, import.meta.url)), id);
   assert.ok(hasOpening('curious/52-hagar'));
   for (const id of ['curious/no-such-lesson', '52-hagar', 'toString', '']) assert.equal(hasOpening(id), false, id);
@@ -47,7 +47,7 @@ test('the counts agree with Genesis 18:24-32 and 24:10', () => {
 
 test('the pictures from Joseph to the last page are smaller, and their counts agree with the text', () => {
   const later = arts.slice(arts.findIndex((a) => a.id === 'curious/29-joseph'));
-  assert.equal(later.length, 83);
+  assert.equal(later.length, 123);
   for (const a of later) assert.ok(a.wide.length + a.tall.length < 100_000, `${a.id}: ${a.wide.length + a.tall.length}`);
   // Joshua 4:3: twelve stones.
   for (const { id, art } of both) if (id.includes('159-joshua')) assert.equal(count(art, /data-c="stone"/g), 12, id);
@@ -62,6 +62,25 @@ test('the pictures from Joseph to the last page are smaller, and their counts ag
     if (id.includes('101-uzziah')) assert.equal(count(art, /data-c="priest"/g), 81, id);
     // Acts 27:29: four anchors from the stern.
     if (id.includes('58-paul-to-rome')) assert.equal(count(art, /data-c="anchor"/g), 4, id);
+  }
+});
+
+test('the counts in the pictures on the life of Jesus agree with the text', () => {
+  const counts: [string, RegExp, number][] = [
+    ['49-temptation-in-the-wilderness', /data-c="day"/g, 40], // Matthew 4:2
+    ['118-wedding-at-cana', /data-c="jar"/g, 6], // John 2:6
+    ['119-the-paralysed-man', /data-c="carrier"/g, 4], // Mark 2:3
+    ['125-feeding-the-five-thousand', /data-c="loaf"/g, 5], // John 6:9
+    ['125-feeding-the-five-thousand', /data-c="fish"/g, 2],
+    ['121-pool-of-bethesda', /data-c="porch"/g, 5], // John 5:2
+    ['122-ten-lepers', /data-c="man"/g, 10], // Luke 17:12
+    ['36-the-twelve', /data-c="apostle"/g, 12], // Luke 6:13
+    ['53-i-am-sayings', /data-c="saying"/g, 7], // John 6:35; 8:12; 10:9, 11; 11:25; 14:6; 15:5
+  ];
+  for (const [name, what, n] of counts) {
+    const drawn = both.filter(({ id }) => id.includes(name));
+    assert.equal(drawn.length, 2, name);
+    for (const { id, art } of drawn) assert.equal(count(art, what), n, `${id}: ${what}`);
   }
 });
 
