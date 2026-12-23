@@ -68,8 +68,8 @@ sources:
 
 ## 诗人的眼泪 | A psalmist in tears
 
-诗人说：“我昼夜以眼泪当饮食”（诗 42:3）。他问自己：“我的心哪，你为何忧闷？”也对自己说：“应当仰望神”（诗 42:5）。<br>
-A psalmist says, “My tears have been my food day and night” (Psalm 42:3). He asks himself, “Why are you in despair, my soul?” He also tells himself, “Hope in God!” (Psalm 42:5).
+诗篇 42 篇的诗人切慕神，就像鹿切慕溪水（诗 42:1）。他说：“我昼夜以眼泪当饮食”（诗 42:3）。他问自己：“我的心哪，你为何忧闷？”也对自己说：“应当仰望神”（诗 42:5）。<br>
+The writer of Psalm 42 longs for God as a deer longs for water (Psalm 42:1). He says, “My tears have been my food day and night” (Psalm 42:3). He asks himself, “Why are you in despair, my soul?” He also tells himself, “Hope in God!” (Psalm 42:5).
 
 心情低落，不说明你的信心小。<br>
 Feeling low does not show that your faith is small.

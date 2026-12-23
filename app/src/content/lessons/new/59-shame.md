@@ -83,8 +83,8 @@ If the harm is still going on, you may leave. Leaving can raise the danger, so d
 
 ## 神来找躲起来的人 | God looks for people who hide
 
-亚当和夏娃吃了神吩咐不可吃的果子。他们知道自己赤身露体，就害怕，躲在树木中间（创 3:7-10）。这一次，他们做错了事。<br>
-Adam and Eve ate the fruit that God had told them not to eat. They knew that they were naked, were afraid, and hid among the trees (Genesis 3:7-10). This time they had done wrong.
+亚当和夏娃吃了神吩咐不可吃的果子。他们知道自己赤身露体，就用无花果树的叶子编了裙子。他们害怕，躲在树木中间（创 3:7-10）。这一次，他们做错了事。<br>
+Adam and Eve ate the fruit that God had told them not to eat. They knew that they were naked, and they sewed fig leaves together to cover themselves. They were afraid and hid among the trees (Genesis 3:7-10). This time they had done wrong.
 
 神呼唤亚当：“你在哪里？”（创 3:9）。他说出他们的错和后果，也用皮子做衣服给他们穿（创 3:21）。<br>
 God called to Adam, “Where are you?” (Genesis 3:9). He told them their wrong and its results, and he also made clothes of skins for them (Genesis 3:21).

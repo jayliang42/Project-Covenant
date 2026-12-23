@@ -106,7 +106,7 @@ Paul tells believers that the flesh and the Spirit are against each other (Galat
 保罗也警告说，一直行这些恶事的人不能承受神的国（加 5:21）。跌倒了又回转的人，和他们不一样。你跌倒了，可以向神认罪，他必赦免（约壹 1:9）。然后去向受了伤害的人道歉，再开始。如果你总怕神不要你了，怕得停不下来，请找信得过的信徒谈，也可以看医生。<br>
 Paul also warns that those who go on practicing such evil will not inherit God's Kingdom (Galatians 5:21). A person who falls and turns back is not like them. When you fall, you can confess it to God, and he will forgive (1 John 1:9). Then apologize to the person you hurt, and begin again. If you keep fearing that God has rejected you and the fear does not stop, please talk with a believer you trust. You can also see a doctor.
 
-## 今生能长到哪里 | How far we can grow in this life
+## 各教会怎样讲成长 | How churches describe growth
 
 下面的教会都说信徒会成长，对成长的说法有些不同。<br>
 The churches below all say that believers grow. They describe this growth in different ways.
