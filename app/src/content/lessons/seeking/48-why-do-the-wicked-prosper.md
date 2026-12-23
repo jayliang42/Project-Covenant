@@ -94,5 +94,5 @@ The Bible also tells people to act now: to seek justice and to help the oppresse
 有的人一生正直，到死也没有等到公道。神为什么不早一点拦住恶人，圣经没有完全回答。<br>
 Some people live upright lives and die without seeing justice. Why God does not stop the wicked sooner, the Bible does not fully answer.
 
-基督徒会想到耶稣。和他同钉十字架的一个犯人说，这个人没有做过一件不好的事（路 23:41）。他们因此相信，神知道受冤枉的滋味。这也没有说明，你遇到的事为什么会发生。<br>
-Christians think of Jesus. One of the criminals crucified with him said that this man had done nothing wrong (Luke 23:41). So they believe that God knows what it is like to suffer injustice. This does not explain either why it happened to you.
+基督徒会想到耶稣，他们相信他是成为人的神。和他同钉十字架的一个犯人说，这个人没有做过一件不好的事（路 23:41）。他们因此相信，神知道受冤枉的滋味。这也没有说明，你遇到的事为什么会发生。<br>
+Christians think of Jesus, whom they believe to be God made human. One of the criminals crucified with him said that this man had done nothing wrong (Luke 23:41). So they believe that God knows what it is like to suffer injustice. This does not explain either why it happened to you.

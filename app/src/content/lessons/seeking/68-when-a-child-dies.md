@@ -64,6 +64,10 @@ sources:
     url: "https://www.ccel.org/ccel/anonymous/westminster3.i.xxxviii.html"
     kind: primary
     supports: { zh: "信条不应理解为有夭折的孩子失丧；凡夭折的都在恩典的拣选之内", en: "The Confession is not to be read as teaching that any who die in infancy are lost; all of them are included in the election of grace" }
+  - label: { zh: "波特纳《改革宗预定论》论婴孩得救（CCEL）", en: "Loraine Boettner, The Reformed Doctrine of Predestination, on infant salvation (CCEL)" }
+    url: "https://www.ccel.org/ccel/boettner/predest.iv.iii.xi.html"
+    kind: reference
+    supports: { zh: "美国的这个长老会在 1903 年通过这份声明", en: "The Presbyterian Church in the U.S.A. adopted this statement in 1903" }
   - label: { zh: "《小子们的得救》（Mohler 与 Akin，2009）", en: "The Salvation of the “Little Ones” (R. Albert Mohler Jr. and Daniel L. Akin, 2009)" }
     url: "https://albertmohler.com/2009/07/16/the-salvation-of-the-little-ones-do-infants-who-die-go-to-heaven"
     kind: primary

@@ -83,8 +83,8 @@ further:
 
 ## 耶稣讲过审判 | Jesus spoke of judgment
 
-如果你正在为一位去世的人担心，可以先看最后一节，也可以改天再读。<br>
-If you are worried about someone who has died, you can read the last section first, or leave this for another day.
+如果你正在为一位去世的人担心，或者从前有人用地狱吓过你，可以先看最后一节，也可以改天再读。<br>
+If you are worried about someone who has died, or if someone has frightened you with hell in the past, you can read the last section first, or leave this for another day.
 
 耶稣讲过将来的审判。有些人看见别人饥饿、生病、坐牢，却没有帮助他们。这些人“要往永刑里去”，就是受永远的刑罚（太 25:42-46）。<br>
 Jesus spoke of a judgment to come. Some people saw others hungry, ill or in prison and did not help them. These people “will go away into eternal punishment” (Matthew 25:42-46).
