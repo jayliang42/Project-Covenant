@@ -100,7 +100,7 @@ Many people do not believe that Jesus was raised. That is a question you can loo
 
 ## 死后到复活之前 | Between death and resurrection
 
-经文对这段时间说得不多。耶稣对同钉的一个犯人说：“今日你要同我在乐园里了”（路 23:43）。圣经也常说，信徒死了是“睡了”（帖前 4:13）。<br>
+经文对这段时间说得不多。耶稣对同钉的一个犯人说：“今日你要同我在乐园里了”（路 23:43）。新约也常说，信徒死了是“睡了”（帖前 4:13）。<br>
 The Bible says little about this time. Jesus told a criminal who was crucified beside him, “today you will be with me in Paradise” (Luke 23:43). The New Testament also often says that believers who have died “have fallen asleep” (1 Thessalonians 4:13).
 
 保罗坐牢，可能被处死。他盼望死后和基督同在，也相信自己会活下去，继续帮助人（腓 1:13-25）。<br>

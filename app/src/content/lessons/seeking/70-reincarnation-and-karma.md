@@ -109,7 +109,7 @@ The disciples saw a man who had been blind from birth and asked who had sinned. 
 有一部佛经里，佛陀也说，人的苦乐并不都由从前的行为造成，生病和天气也是原因。有的佛教老师认为，许多这类原因背后还是有业。<br>
 In a Buddhist text the Buddha also says that what people feel is not all caused by past deeds. Illness and the weather are causes too. Some Buddhist teachers hold that karma is still behind many of these causes.
 
-相信业的人说，业能解释人为什么生来不一样。圣经常常没有说明原因。如果你或你的孩子生来有病，照耶稣这段话，别人不能说“一定有人犯了罪”。<br>
+相信业的人说，业能解释人为什么生来不一样。圣经常常没有说明原因。如果你或你的孩子生来有病，照耶稣这段话，谁也不能说“一定有人犯了罪”。<br>
 People who believe in karma say that it can explain why we are born so unequal. The Bible often gives no reason. If you or your child was born with an illness, these words of Jesus mean that nobody can say, “Someone must have sinned.”
 
 ## 恩典 | Grace

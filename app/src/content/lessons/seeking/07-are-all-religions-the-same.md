@@ -32,7 +32,7 @@ check:
     options:
       - { zh: "古兰经和新约都用尊敬的话讲耶稣这个人", en: "The Qur'an and the New Testament both speak of Jesus with respect" }
       - { zh: "古兰经和新约讲耶稣有没有被钉死，说法相反", en: "The Qur'an and the New Testament disagree on whether Jesus was crucified" }
-      - { zh: "佛经和新约都叫人替别人着想，不伤害别人", en: "Buddhist texts and the New Testament both ask people to think of others" }
+      - { zh: "佛经和新约都叫人替别人着想，不伤害别人", en: "Buddhist texts and the New Testament both ask people to think of others and not harm them" }
     answer: 1
     explain: { zh: "古兰经 4:157 说耶稣没有被钉死在十字架上。新约说他被钉死，又复活了（林前 15:3-4）。另外两个例子讲的是相近的地方。", en: "The Qur'an says in 4:157 that Jesus was not crucified. The New Testament says that he died and was raised (1 Corinthians 15:3-4). The other two examples are things that the religions share." }
   - q: { zh: "有人用“盲人摸象”说明，每个宗教都只看到真理的一部分。照纽毕真的批评，说这话的人像故事里的谁？", en: "Some use the blind men and the elephant to say that each religion sees only part of the truth. By Newbigin's criticism, whom in the story does such a speaker resemble?" }
