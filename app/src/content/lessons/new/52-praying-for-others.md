@@ -51,6 +51,11 @@ check:
       - { zh: "“她没有什么事，过几天就会来的。”", en: "“There is nothing wrong. She will come in a few days.”" }
     answer: 0
     explain: { zh: "这样回答没有说谎，也没有说出小丽的病。你可以再去问小丽，愿不愿意让小组知道，要说到什么程度。", en: "This answer is no lie, and it does not reveal her illness. You can then ask Li whether she would like the group to know, and how much." }
+sources:
+  - label: { zh: "为什么有人留在受虐待的关系里（美国全国家庭暴力热线）", en: "Why People Stay (National Domestic Violence Hotline, United States)" }
+    url: "https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/"
+    kind: reference
+    supports: { zh: "离开施暴的人，常常是最危险的时候", en: "Leaving is often the most dangerous time for survivors of abuse" }
 ---
 
 ## 为别人向神求 | Asking God for someone else
@@ -63,8 +68,8 @@ The Israelites had asked for a king and later saw that this was wrong. They aske
 
 ## 耶稣为彼得祈求 | Jesus prayed for Peter
 
-耶稣被捉拿的那一夜，对彼得说：“我已经为你祈求，叫你不至于失了信心”（路 22:32）。他也知道，彼得当夜会三次不认他（路 22:34）。所以他又说，彼得回头以后，要坚固弟兄。<br>
-On the night of his arrest Jesus told Peter, “I prayed for you, that your faith wouldn’t fail” (Luke 22:32). He also knew that Peter would deny him three times that night (Luke 22:34). So he added that Peter, once he had turned back, should strengthen his brothers.
+耶稣被捉拿的那一夜，对彼得说：“我已经为你祈求，叫你不至于失了信心”。他又说，彼得回头以后，要坚固弟兄（路 22:32）。他也知道，彼得当夜会三次不认他（路 22:34）。<br>
+On the night of his arrest Jesus told Peter, “I prayed for you, that your faith wouldn’t fail.” He added that Peter, once he had turned back, should strengthen his brothers (Luke 22:32). He also knew that Peter would deny him three times that night (Luke 22:34).
 
 希伯来书说，人靠着耶稣来到神面前，耶稣就替他们祈求（来 7:25）。所以你为一位信徒祷告的时候，耶稣也在为他祈求。<br>
 The letter to the Hebrews says that Jesus prays for those who come to God through him (Hebrews 7:25). So when you pray for a believer, Jesus is praying for that person too.

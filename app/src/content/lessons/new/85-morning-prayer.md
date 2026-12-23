@@ -30,7 +30,7 @@ check:
   - q: { zh: "小芬这几个月很苦。朋友说：“早晨感谢神，是日子顺利的人做的事。”从耶利米哀歌 3:22-23 看，可以怎样回答？", en: "Fen has had some very hard months. A friend says, “Thanking God in the morning is for people whose lives go well.” What could one answer from Lamentations 3:22-23?" }
     section: 2
     options:
-      - { zh: "写这几句话的人，盼望自己的苦难已经过去", en: "The one who wrote these words believed that his troubles were already over" }
+      - { zh: "写这几句话的人，以为自己的苦难已经过去", en: "The one who wrote these words believed that his troubles were already over" }
       - { zh: "写这几句话的人，心里正为城的毁灭而痛苦", en: "The one who wrote these words was in pain over the ruin of the city" }
       - { zh: "写这几句话的人，是在劝别人不要再提苦难", en: "The one who wrote these words was urging others to stop speaking of trouble" }
     answer: 1

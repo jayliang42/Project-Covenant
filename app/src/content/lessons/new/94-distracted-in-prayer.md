@@ -51,6 +51,11 @@ check:
       - { zh: "请他坐到前面来，好让大家提醒他专心", en: "Have him sit in front, so that the others can remind him to pay attention" }
     answer: 1
     explain: { zh: "诗篇说，神知道人的本体，记得人不过是尘土（诗 103:14）。小凯不是懒，也没有因此犯罪。他可以用短句祷告，也可以继续照医生的建议接受帮助。", en: "A psalm says that God knows how we are made and remembers that we are dust (Psalm 103:14). Kai is not lazy, and this is no sin. He can pray in short sentences, and he can go on getting help as his doctor advises." }
+sources:
+  - label: { zh: "什么是强迫症和宗教顾虑（国际强迫症基金会）", en: "What is OCD & Scrupulosity? (International OCD Foundation)" }
+    url: "https://iocdf.org/faith-ocd/what-is-ocd-scrupulosity/"
+    kind: reference
+    supports: { zh: "怕亵渎神是常见的强迫念头；可以治疗", en: "Fear of blasphemy is a common obsession; it can be treated" }
 ---
 
 ## 门徒也睡着了 | The disciples fell asleep
@@ -61,8 +66,8 @@ On the night of his arrest Jesus asked three disciples to stay awake with him. W
 耶稣叫他们警醒祷告，也说：“你们心灵固然愿意，肉体却软弱了”（太 26:41）。最后他对他们说：“起来！我们走吧”（太 26:46）。<br>
 Jesus told them to stay awake and pray. He also said, “The spirit indeed is willing, but the flesh is weak” (Matthew 26:41). In the end he said to them, “Arise, let’s be going” (Matthew 26:46).
 
-祷告的时候走神，很平常。这不是罪，也不说明你不爱神。<br>
-It is quite normal for the mind to wander in prayer. It is no sin, and it does not show that you do not love God.
+祷告的时候走神，很平常。念头自己跑开，你不用责怪自己。这不说明你不爱神。<br>
+It is quite normal for the mind to wander in prayer. When your thoughts drift off by themselves, you need not blame yourself. It does not show that you do not love God.
 
 ## 想到什么，就说什么 | Say what comes to mind
 
@@ -93,8 +98,8 @@ You do not have to try them all. If one suits you, use that one.
 有人从小就很难集中注意力，有人因为太累或者太忧虑，也专心不了。如果学习和工作也受影响，可以去看医生。<br>
 Some people have found it hard to concentrate since childhood. Others are too tired or too worried. If your studies or your work suffer too, you can see a doctor.
 
-也有人祷告时会冒出可怕的念头，自己并不想要，越赶越多。这不说明你恨神。医生和心理专业人员可以帮助你。<br>
-Some people have frightening thoughts while they pray. They do not want them, and the thoughts grow the more they fight them. This does not mean that you hate God. A doctor or a mental health professional can help you.
+也有人祷告时会冒出可怕的念头，自己并不想要，例如怕自己亵渎了神。这不说明你恨神。这可能是强迫症的表现，可以治疗。医生和心理专业人员可以帮助你。<br>
+Some people have frightening thoughts while they pray. They do not want them. They may fear, for example, that they have blasphemed God. This does not mean that you hate God. It may be a sign of obsessive-compulsive disorder, which can be treated. A doctor or a mental health professional can help you.
 
 ## 现在试一分钟 | Try one minute now
 

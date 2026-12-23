@@ -58,8 +58,8 @@ check:
 小组里轮到你祷告，你心跳得很快，脑子里一片空白。很多人都有过这样的时候。<br>
 It is your turn to pray in the group. Your heart beats fast, and your mind goes blank. Many people have known this.
 
-圣经里也有人一起祷告。彼得在监里的时候，“有好些人聚集祷告”（徒 12:12）。耶稣说，有两三个人奉他的名聚会，他就在他们中间（太 18:20）。<br>
-In the Bible, too, people prayed together. While Peter was in prison, “many were gathered together and were praying” (Acts 12:12). Jesus said that where two or three gather in his name, he is among them (Matthew 18:20).
+圣经里也有人一起祷告。彼得从监里出来的那一夜，“有好些人聚集祷告”（徒 12:12）。耶稣说，有两三个人奉他的名聚会，他就在他们中间（太 18:20）。<br>
+In the Bible, too, people prayed together. On the night Peter came out of prison, “many were gathered together and were praying” (Acts 12:12). Jesus said that where two or three gather in his name, he is among them (Matthew 18:20).
 
 ## 你在对谁说话 | To whom you are speaking
 

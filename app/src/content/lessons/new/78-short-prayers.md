@@ -59,7 +59,7 @@ sources:
 further:
   - label: { zh: "书单：祷告与日常生活", en: "Reading list: prayer and daily life" }
     path: Book_Studies/Reading_List_6_Prayer_and_Daily_Life_Bilingual.md
-    why: { zh: "介绍《俄罗斯朝圣者之旅》等讲祷告的书，写明难度、立场和中文版。", en: "Introduces The Way of a Pilgrim and other books on prayer, with their level, standpoint and Chinese editions." }
+    why: { zh: "介绍《俄羅斯朝聖者之旅與朝聖者的再出發》等讲祷告的书，写明难度、立场和中文版。", en: "Introduces The Way of a Pilgrim and other books on prayer, with their level, standpoint and Chinese editions." }
 ---
 
 ## 只有一句话的祷告 | Prayers of one sentence
@@ -77,8 +77,8 @@ Ecclesiastes says not to rush into many words before God (Ecclesiastes 5:2). The
 
 ## 事情正在发生的时候 | In the middle of things
 
-尼希米听说耶路撒冷荒凉，就哭了，在神面前禁食祷告了几日（尼 1:3-4）。后来有一天，他给波斯王倒酒，王忽然问他：“你要求什么？”尼希米说：“于是我默祷天上的神。”他祷告完，就回答王（尼 2:4-5）。<br>
-When Nehemiah heard that Jerusalem lay in ruins, he wept, and he fasted and prayed before God for some days (Nehemiah 1:3-4). Later, one day, he was serving wine to the Persian king. Suddenly the king asked him, “What is your request?” Nehemiah writes, “So I prayed to the God of heaven.” Then he answered the king (Nehemiah 2:4-5).
+尼希米听说耶路撒冷荒凉，就哭了，在神面前禁食祷告了几日（尼 1:3-4）。后来有一天，他给波斯王倒酒。王看出他心里愁烦，和他说了几句，就问他：“你要求什么？”尼希米说：“于是我默祷天上的神。”他祷告完，就回答王（尼 2:4-5）。<br>
+When Nehemiah heard that Jerusalem lay in ruins, he wept, and he fasted and prayed before God for some days (Nehemiah 1:3-4). Later, one day, he was serving wine to the Persian king. The king saw that he was sad, spoke with him, and asked, “What is your request?” Nehemiah writes, “So I prayed to the God of heaven.” Then he answered the king (Nehemiah 2:4-5).
 
 开会以前，考试的时候，听到坏消息的时候，你也可以在心里说一句。<br>
 Before a meeting, during an exam or when you hear bad news, you too can say one sentence silently.
@@ -103,5 +103,5 @@ Choose one, and say it slowly to God once now:
 - “主耶稣基督，神的儿子，求你怜悯我。”<br>
   “Lord Jesus Christ, Son of God, have mercy on me.”
 
-最后一句来自“耶稣祷文”，《天主教教理》提到它，俄罗斯东正教的灵修书也教人念它。说一次就可以，不用数次数。<br>
-The last one comes from the Jesus Prayer. The Catechism of the Catholic Church mentions it, and a devotional book from the Russian Orthodox Church teaches it. Once is enough, and you do not need to count.
+最后一句来自“耶稣祷文”，《天主教教理》提到它。《俄羅斯朝聖者之旅與朝聖者的再出發》这本书，讲一个俄罗斯人怎样学会念它。你现在说一次就可以。<br>
+The last one comes from the Jesus Prayer. The Catechism of the Catholic Church mentions it. The book *The Way of a Pilgrim* tells how a Russian man learned it. For now, saying it once is enough.
