@@ -31,7 +31,7 @@ check:
     section: 2
     options:
       - { zh: "神擦去人的眼泪，死亡不再有", en: "God wipes away tears, and death is no more" }
-      - { zh: "先前的天地过去，海也没有了", en: "The first earth passes away, and so does the sea" }
+      - { zh: "先前的地过去了，海也不再有", en: "The first earth passes away, and so does the sea" }
       - { zh: "圣城从天上下来，神与人同住", en: "The city comes down, and God lives with people" }
     answer: 2
     explain: { zh: "约翰看见圣城由神那里从天而降，又听见“神的帐幕在人间”（启 21:2-3）。在这幅图画里，神来与人同住，地也是新的。", en: "John sees the holy city coming down out of heaven from God, and hears that “God's dwelling is with people” (Revelation 21:2-3). In this picture God comes to live with people, and the earth too is new." }

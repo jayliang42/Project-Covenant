@@ -120,8 +120,8 @@ Paul also writes “spirit, soul, and body” (1 Thessalonians 5:23). Ecclesiast
 对两部分的看法，墨菲等人说，保罗写“离开身体”的那一章，盼望的是将来的身体（林后 5:1-4）。对三部分的看法，贺智请人比较另一节经文：“你要尽心、尽性、尽力、尽意”爱神（路 10:27）。<br>
 Against the view of two parts, Murphy and others say that in the chapter where Paul writes “absent from the body”, he longs for the body to come (2 Corinthians 5:1-4). Against the view of three parts, Hodge points to another verse: love God “with all your heart, with all your soul, with all your strength, and with all your mind” (Luke 10:27).
 
-对整体的看法，难题是：如果我就是我的身体，将来的身体又是另造的，那个人还是我吗？墨菲说，人的记忆、品格和与神的关系还在，就是同一个人。一位哲学家反对说，那么没有这个身体也可以是我，墨菲不能两样都说。<br>
-For the view of one whole, the difficulty is this: if I am my body, and the body to come is made anew, is that person still me? Murphy says that where memory, character and the relationship with God remain, it is the same person. A philosopher objects: then I could be me without this body, and Murphy cannot say both.
+对整体的看法，难题是：如果我就是我的身体，将来的身体又是另造的，那个人还是我吗？墨菲说，人的记忆、品格和与神的关系还在，就是同一个人。一位哲学家反对说，那么换一个身体也可以是我，墨菲就不能又说我就是这个身体。<br>
+For the view of one whole, the difficulty is this: if I am my body, and the body to come is made anew, is that person still me? Murphy says that where memory, character and the relationship with God remain, it is the same person. A philosopher objects: then I could be me with a different body, and so Murphy cannot also say that I am this body.
 
 ## 三种看法都看重身体 | All three value the body
 
