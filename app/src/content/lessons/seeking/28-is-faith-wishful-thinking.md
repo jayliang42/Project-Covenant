@@ -3,14 +3,15 @@ title:
   zh: "信仰是不是一种心理安慰？"
   en: "Is faith just wishful thinking?"
 summary:
-  zh: "弗洛伊德说人信神是出于愿望，像孩子渴望父亲的保护。认真看这个说法有理的地方，也介绍几种回应：信念的来源和它是否为真是两个问题。"
-  en: "Freud said belief in God springs from wishes, like a child's longing for a father's protection. Taking the point seriously, and several responses, including that where a belief comes from and whether it is true are separate questions."
+  zh: "费尔巴哈和弗洛伊德都说，人信神是因为有愿望。这一课听他们自己怎样说，看这个说法能说明什么，也读保罗讲复活的一句话。"
+  en: "Feuerbach and Freud both said that people believe in God because of their wishes. This lesson listens to their own words, asks what the argument can show, and reads a sentence of Paul about the resurrection."
 unit: hard-questions
 order: 19
-minutes: 8
+minutes: 6
 status: published
 review: checked
 art: anchor-hope
+steps: true
 scripture:
   - ref: 路加福音 9:23
     refEn: Luke 9:23
@@ -23,78 +24,94 @@ scripture:
       zh: "只要心里尊主基督为圣。有人问你们心中盼望的缘由，就要常作准备，以温柔、敬畏的心回答各人；"
       en: "But sanctify the Lord God in your hearts. Always be ready to give an answer to everyone who asks you a reason concerning the hope that is in you, with humility and fear,"
 reflect:
-  - { zh: "你希望有神吗？还是希望没有？这个愿望可能怎样影响你看证据？", en: "Do you hope there is a God, or hope there is not? How might that wish affect the way you weigh the evidence?" }
-  - { zh: "如果基督教是真的，它会要求你在生活中放下什么？这一点让你更想信，还是更不想信？", en: "If Christianity is true, what would it ask you to give up? Does that make you more inclined to believe, or less?" }
+  - { zh: "你希望有神，还是希望没有神？说不清也可以。", en: "Do you hope that there is a God, or that there is none? It is fine not to know." }
+  - { zh: "有没有一件事，你很想它是真的，后来发现真是这样，或者不是这样？", en: "Is there something you very much wanted to be true? Did it turn out to be so or not?" }
 check:
-  - q: { zh: "“一个信念的来源不能决定它的真假”，这个提醒针对的是哪一种推理错误？", en: "The reminder that a belief's origin does not settle its truth addresses which error in reasoning?" }
+  - q: { zh: "弗洛伊德举了穷女孩和王子的例子。照他的用法，把一个信念叫作“幻觉”，是什么意思？", en: "Freud gives the example of a poor girl and a prince. As he uses the word, what does it mean to call a belief an “illusion”?" }
+    section: 2
     options:
-      - { zh: "以偏概全：用少数例子推出全部", en: "Hasty generalization" }
-      - { zh: "诉诸权威：因名人说过就相信", en: "Appeal to authority" }
-      - { zh: "起源谬误：因来源而断定信念为假", en: "Genetic fallacy: judging a belief false by its origin" }
+      - { zh: "它主要出于愿望，真假还没有定", en: "A wish drives it, and it may be true or false" }
+      - { zh: "它一定是假的，和事实完全相反", en: "It is surely false and contrary to the facts" }
+      - { zh: "它是一种病，有病的人才会相信", en: "It is an illness, and only the sick hold it" }
+    answer: 0
+    explain: { zh: "他说，幻觉不一定是错的。一个信念主要由愿望推动，他就叫它幻觉，先不管它是不是真的。", en: "He says that an illusion is not necessarily an error. When a wish is what mainly drives a belief, he calls it an illusion and leaves aside whether it is true." }
+  - q: { zh: "有人说：“你信神，是因为你想要有个依靠，所以没有神。”这个推论的问题在哪里？", en: "Someone says, “You believe in God because you want someone to lean on, so there is no God.” What is wrong with this step?" }
+    section: 3
+    options:
+      - { zh: "想要依靠的人，其实并不多", en: "Few people want someone to lean on" }
+      - { zh: "想要依靠，是一件丢脸的事", en: "It is shameful to want support" }
+      - { zh: "想要依靠，不能说明有没有神", en: "Wanting support does not show if God exists" }
     answer: 2
-    explain: { zh: "有学者指出，用弗洛伊德的说法来证明没有神，就犯了起源谬误。弗洛伊德自己也说，幻觉不一定是假的。", en: "Some scholars point out that using Freud's account to prove there is no God commits the genetic fallacy. Freud himself said that illusions need not be false." }
-  - q: { zh: "下面哪一句最符合圣经对跟随耶稣的描写？", en: "Which statement best fits the Bible's description of following Jesus?" }
+    explain: { zh: "愿望说明人为什么去信，却不能决定他信的事是真是假。反过来也一样：很想有神，也不能证明有神。", en: "A wish can explain why someone believes, but it does not settle whether the belief is true. The reverse holds as well: to want God very much does not prove that he exists." }
+  - q: { zh: "照保罗说，基督若没有复活，靠他得安慰的信徒算是怎样的人？（林前 15:17-19）", en: "Paul asks what follows if Christ has not been raised. What then are the believers who take comfort in him? (1 Corinthians 15:17-19)" }
+    section: 5
     options:
-      - { zh: "要舍己背十字架，也有安息和盼望", en: "Deny yourself and take up the cross, with rest and hope" }
-      - { zh: "信了以后就不会再有任何难处", en: "No more troubles after believing" }
-      - { zh: "只要自己感觉好就可以了", en: "Whatever feels good" }
-    answer: 0
-    explain: { zh: "见路加福音 9:23 和马太福音 11:28。圣经两方面都讲。", en: "See Luke 9:23 and Matthew 11:28. The Bible speaks of both." }
-  - q: { zh: "这一课说，“你信是因为你想信”这个说法，还可以怎样用？", en: "According to this lesson, how else can the claim “you believe because you want to” be used?" }
-    options:
-      - { zh: "同样可以用在不信的人身上", en: "It can be turned on unbelievers too" }
-      - { zh: "只能用来证明神不存在", en: "It can only prove that God does not exist" }
-      - { zh: "只适用于心理学家自己", en: "It applies only to psychologists themselves" }
-    answer: 0
-    explain: { zh: "这一课说，愿望可以往两个方向推。哲学家内格尔本人不信神，他写过自己希望无神论是真的。所以双方都应该问自己：我的愿望有没有影响我怎样看证据？", en: "The lesson says wishes can push both ways. The philosopher Thomas Nagel, who does not believe in God, wrote that he wants atheism to be true. So both sides should ask whether their wishes shape how they see the evidence." }
+      - { zh: "有福的人，因为心里得了平安", en: "Blessed, because their hearts have peace" }
+      - { zh: "可怜的人，因为只有今生的指望", en: "Pitiable, with hope for this life only" }
+      - { zh: "聪明的人，因为日子过得更好", en: "Wise, because they live better lives" }
+    answer: 1
+    explain: { zh: "保罗说，若是那样，信徒就比众人更可怜（林前 15:19）。对他来说，信仰让人舒服还不够，还要是真的。", en: "Paul says that in that case believers are the most pitiable of all (1 Corinthians 15:19). For him it is not enough that faith comforts. It must also be true." }
 sources:
-  - label: { zh: "《一个幻觉的未来》（维基百科）", en: "The Future of an Illusion (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/The_Future_of_an_Illusion"
+  - label: { zh: "费尔巴哈《基督教的本质》英译本，第 12 章（古腾堡计划）", en: "Ludwig Feuerbach, The Essence of Christianity, English translation, chapter XII (Project Gutenberg)" }
+    url: "https://www.gutenberg.org/cache/epub/47025/pg47025-images.html"
+    kind: primary
+    supports: { zh: "神是“内心实现了的愿望”", en: "God is “the realised wish of the heart”" }
+  - label: { zh: "费尔巴哈（斯坦福哲学百科）", en: "Ludwig Andreas Feuerbach (Stanford Encyclopedia of Philosophy)" }
+    url: "https://plato.stanford.edu/entries/ludwig-feuerbach/"
+    kind: reference
+    supports: { zh: "《基督教的本质》出版于 1841 年", en: "The Essence of Christianity was published in 1841" }
+  - label: { zh: "弗洛伊德《一个幻觉的未来》第 6 章，1928 年英译本（古腾堡计划）", en: "Sigmund Freud, The Future of an Illusion, chapter VI, translation of 1928 (Project Gutenberg)" }
+    url: "https://www.gutenberg.org/cache/epub/76774/pg76774-images.html"
+    kind: primary
+    supports: { zh: "宗教出于最古老、最强烈的愿望；对父亲的渴望；幻觉不一定是错的；女孩和王子；有些教导可以和妄想相比；大多数教导不能证明，也不能推翻，但这不使人有理由去相信", en: "Religion as fulfilment of the oldest and strongest wishes; the longing for a father; an illusion is not necessarily an error; the girl and the prince; some doctrines compared to delusions; most can be neither proved nor refuted, which gives no right to believe them" }
+  - label: { zh: "弗洛伊德论宗教（网络哲学百科）", en: "Sigmund Freud: Religion (Internet Encyclopedia of Philosophy)" }
+    url: "https://iep.utm.edu/freud-r/"
+    kind: reference
+    supports: { zh: "《一个幻觉的未来》发表于 1927 年；承认信仰出于愿望，不等于否定信仰", en: "The Future of an Illusion appeared in 1927; one can accept that belief is shaped by wishes without rejecting belief" }
   - label: { zh: "托马斯·内格尔语录（维基语录）", en: "Thomas Nagel (Wikiquote)" }
     url: "https://en.wikiquote.org/wiki/Thomas_Nagel"
+    supports: { zh: "内格尔 1997 年的书《最后的话》第 130–131 页", en: "Nagel's The Last Word (1997), pages 130-131" }
 ---
 
-## 这个问题有道理 | The question is fair
+## 两个人的说法 | What two thinkers said
 
-很多人第一次接触信仰，是在困难的时候：生病、失去亲人、远离家乡、感到孤单。于是有人问：信神会不会只是因为人需要安慰？<br>
-Many people first come to faith in a hard time: illness, bereavement, being far from home, loneliness. So some ask: is believing in God just a way of finding comfort?
+哲学家费尔巴哈在 1841 年写道，神就是内心实现了的愿望。照他看，人把自己的本性当成了神。<br>
+In 1841 the philosopher Ludwig Feuerbach wrote that God is “the realised wish of the heart.” In his view, people take their own nature and call it God.
 
-这个问题值得认真对待。人确实会因为愿望而相信一些事，基督徒也不例外。如果一个人只是因为觉得舒服而信，他的信仰也很难经得起考验。<br>
-The question deserves to be taken seriously. People do believe things because they want them to be true, and Christians are no exception. If someone believes only because it feels comforting, that faith will struggle to survive testing.
+弗洛伊德创立了精神分析。1927 年，他说宗教是“幻觉”，来自人类最古老、最强烈的愿望。小孩子软弱，需要父亲保护。人长大了还是软弱，就盼望一位更有力量的父亲。<br>
+Sigmund Freud founded psychoanalysis. In 1927 he called religious teachings “illusions, fulfilments of the oldest, strongest and most insistent wishes of mankind.” A child is helpless and needs a father's protection. Grown people are still helpless, and so they long for a father who is stronger.
 
-## 弗洛伊德的说法 | Freud's argument
+## 弗洛伊德怎样用这个词 | How Freud used the word
 
-精神分析学的创始人弗洛伊德在 1927 年出版《一个幻觉的未来》。他认为宗教是一种“幻觉”：人对神的信仰来自人的愿望，特别是像孩子一样渴望一位父亲来保护自己。<br>
-In 1927 Sigmund Freud, the founder of psychoanalysis, published *The Future of an Illusion*. He argued that religion is an “illusion”: belief in God comes from human wishes, above all a childlike longing for a father to protect us.
+他解释说，这样的信念主要由愿望推动。例如，一个穷女孩相信会有王子来娶她。这很少发生，可是真的发生过。<br>
+He explained that such a belief is driven mainly by a wish. A poor girl, for example, believes that a prince will come and marry her. This is rare, but it has happened.
 
-值得注意的是，弗洛伊德自己说，“幻觉”不一定是假的。他用的这个词，是指一个信念由愿望推动，并没有判断它真不真。<br>
-Notably, Freud himself said that illusions need not be false. By “illusion” he meant a belief driven by a wish, without deciding whether it is true.
+弗洛伊德自己不信神。他认为，宗教的有些教导很不可能是真的，可以和妄想相比。大多数教导既不能证明，也不能推翻。他又说，推翻不了，并不使人有理由去相信。<br>
+Freud himself did not believe in God. He thought some religious teachings so unlikely that they could be compared to delusions. Most, he said, could be neither proved nor refuted. He added that this gives nobody a right to believe them.
 
-## 来源和真假是两个问题 | Origin and truth are separate questions
+## 口渴的人 | A thirsty man
 
-有学者指出，如果有人用弗洛伊德的说法来证明“所以没有神”，就犯了“起源谬误”：因为一个信念的来源，就断定它是假的。<br>
-Some scholars point out that using Freud's account to conclude “so there is no God” commits the genetic fallacy: judging a belief false because of where it came from.
+一个口渴的人很想找到水。他口渴，不说明附近有水，也不说明没有。要去找，才会知道。<br>
+A thirsty man wants very much to find water. His thirst does not show that there is water nearby, nor that there is none. He has to go and look.
 
-举个例子：一个口渴的人很想找到水。他的愿望并不能证明附近有水，也不能证明附近没有水。要知道有没有水，就得去看。同样，人渴望有神，并不说明神存在，也不说明神不存在。问题还是要回到证据和理由上。“有神吗？可以从哪里开始想这个问题”和“耶稣真的复活了吗？历史学家怎样看证据”两课就是在看这些理由。<br>
-Consider an example. A thirsty man longs to find water. His longing does not prove there is water nearby, nor that there is none. To find out, he has to go and look. In the same way, the longing for God neither shows that God exists nor shows that he does not. The question still comes back to evidence and reasons. The lessons “Does God exist? Where to start thinking about it” and “Did Jesus really rise? How historians look at the evidence” look at those reasons.
+批评信仰的人可以接着问：除了愿望，你还有别的理由吗？这样问是公平的。彼得也叫信徒作好准备，有人问他们为什么有盼望，就温柔地回答（彼前 3:15）。<br>
+A critic of faith can go on to ask: besides the wish, do you have any other reason? That is fair. Peter too told believers to be ready, and to answer gently when someone asks the reason for their hope (1 Peter 3:15).
 
-## 不信也可能有愿望 | Unbelief can have wishes too
+## 不信的人也有愿望 | Unbelievers have wishes too
 
-愿望可以往两个方向推。哲学家内格尔（Thomas Nagel）本人不信神，他在 1997 年的书 *The Last Word* 里坦白地写道：“I want atheism to be true”（我希望无神论是真的）。他说，他希望没有神，不希望宇宙是那样的。<br>
-Wishes can push in either direction. The philosopher Thomas Nagel, himself an atheist, wrote frankly in *The Last Word* (1997): “I want atheism to be true.” He hoped there was no God and did not want the universe to be like that.
+哲学家内格尔不信神。1997 年，他在书里坦白地说，他希望没有神，不愿意宇宙是那样的。别的不信的人不一定这样想。<br>
+The philosopher Thomas Nagel does not believe in God. In a book of 1997 he wrote, “I hope there is no God!” He did not want the universe to be like that. Other unbelievers may feel differently.
 
-所以，“你信是因为你想信”这个说法，同样可以用在不信的人身上。双方都应该问自己：我的愿望有没有影响我怎样看证据？<br>
-So the claim “you believe because you want to” can be turned on unbelievers as well. Both sides should ask themselves: are my wishes shaping how I weigh the evidence?
+所以，信的人和不信的人都可以问自己：我的愿望有没有影响我的判断？<br>
+So believers and unbelievers alike can ask themselves: do my wishes affect my judgment?
 
-## 圣经里的信仰并不总是舒服 | Faith in the Bible is not always comfortable
+## 安慰和真假 | Comfort and truth
 
-如果人只是为了舒服而编出一位神，这位神大概不会要求太多。圣经里的神却常常让人不安。耶稣说：“若有人要跟从我，就当舍己，天天背起他的十字架来跟从我”（路 9:23）。他劝人先“坐下算计花费”（路 14:28）。很多门徒听了他的话就“退去的，不再和他同行”（约 6:66）。诗篇 88 篇整篇都是黑暗中的呼求，结尾说：“你把我的良朋密友隔在远处，使我所认识的人进入黑暗里”（诗 88:18）。<br>
-If people simply invented a God for comfort, that God would probably not demand very much. Yet the God of the Bible often unsettles people. Jesus said, “If anyone desires to come after me, let him deny himself, take up his cross, and follow me” (Luke 9:23). He urged people first to “sit down and count the cost” (Luke 14:28). Many disciples who heard him “went back, and walked no more with him” (John 6:66). Psalm 88 is a cry from darkness from start to finish, ending, “You have put lover and friend far from me, and my friends into darkness” (Psalm 88:18).
+圣经里有许多安慰人的话，也有让人不舒服的话。耶稣说，跟从他的人要舍己，天天背起自己的十字架（路 9:23）。这也不能证明信仰是真的，因为人有时候也会相信让自己不舒服的事。<br>
+The Bible has many words that comfort people, and some that make them uneasy. Jesus said that his followers must deny themselves and take up their cross (Luke 9:23). This does not prove that the faith is true either, because people sometimes believe uncomfortable things as well.
 
-当然，圣经也讲安慰。耶稣说：“凡劳苦担重担的人可以到我这里来，我就使你们得安息”（太 11:28）。保罗说自己“四面受敌，却不被困住；心里作难，却不至失望”（林后 4:8）。基督教讲的安慰，是在真实的难处里得着的安慰，难处仍然在眼前。<br>
-Of course, the Bible also speaks of comfort. Jesus said, “Come to me, all you who labor and are heavily burdened, and I will give you rest” (Matthew 11:28). Paul described himself as “pressed on every side, yet not crushed; perplexed, yet not to despair” (2 Corinthians 4:8). The comfort Christianity offers is comfort found in the middle of real trouble, with the trouble still in view.
+保罗把真假看得很要紧。他对哥林多的信徒说，基督若没有复活，他们所信的也是枉然（林前 15:14）。<br>
+Truth mattered to Paul. He told the believers in Corinth that if Christ had not been raised, their faith was in vain (1 Corinthians 15:14).
 
-## 有理由的盼望 | A hope with reasons
-
-彼得劝信徒：“有人问你们心中盼望的缘由，就要常作准备，以温柔、敬畏的心回答各人”（彼前 3:15）。基督徒的盼望应当有“缘由”，可以拿出来讨论。如果你在难处中对信仰有兴趣，这不需要觉得不好意思。你也可以同时认真地问：这是真的吗？<br>
-Peter urged believers, “Always be ready to give an answer to everyone who asks you a reason concerning the hope that is in you, with humility and fear” (1 Peter 3:15). Christian hope should have reasons that can be talked through. If you have become interested in faith during a hard time, there is no need to feel embarrassed. You can also ask, seriously and at the same time: is it true?
+有人在生病或者孤单的时候开始想信仰的事，这不丢脸。你可以接受安慰，也可以继续问：这是真的吗？<br>
+Some people begin to think about faith when they are ill or lonely, and there is no shame in that. You can accept comfort, and you can go on asking whether it is true.
