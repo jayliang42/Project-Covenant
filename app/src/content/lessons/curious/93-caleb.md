@@ -11,6 +11,7 @@ minutes: 6
 status: published
 review: checked
 art: mountain-glory
+steps: true
 scripture:
   - ref: 民数记 14:24
     refEn: Numbers 14:24
@@ -26,60 +27,83 @@ reflect:
   - { zh: "十个探子看见的是巨人，迦勒看见的是神的应许。你现在面对的难处，你看见的是什么？", en: "Ten spies saw giants; Caleb saw God's promise. Facing your present difficulty, what do you see?" }
   - { zh: "迦勒到了老年仍然专心跟从神。你希望自己老了以后是什么样子？", en: "Caleb still followed God wholeheartedly in old age. What do you hope you will be like when you are old?" }
 check:
-  - q: { zh: "十二个探子回来以后，迦勒说了什么？", en: "What did Caleb say when the twelve spies returned?" }
+  - q: { zh: "百姓听了探子的话，想回埃及去。约书亚和迦勒劝他们不要怕迦南人。全会众怎样回应（民 14:10）？", en: "After the spies' report the people wanted to go back to Egypt. Joshua and Caleb urged them not to fear the people of Canaan. How did the congregation respond (Numbers 14:10)?" }
+    section: 1
     options:
-      - { zh: "我们要先派人再探一次", en: "Let us send spies once more" }
-      - { zh: "我们等摩西求问神再说", en: "Let us wait until Moses inquires of God" }
-      - { zh: "我们立刻上去得那地吧", en: "Let us go up at once and possess it" }
+      - { zh: "叫他们两人带路上去", en: "They asked the two to lead them up" }
+      - { zh: "说要用石头打死他们", en: "They spoke of stoning the two of them" }
+      - { zh: "请摩西再派别的探子", en: "They asked Moses to send other spies" }
+    answer: 1
+    explain: { zh: "这时耶和华的荣光在会幕中向众人显现。后来那些报恶信的探子死了，约书亚和迦勒仍然存活（民 14:37-38）。", en: "Then Yahweh's glory appeared at the Tent of Meeting to all the people. The spies who had brought the bad report later died, while Joshua and Caleb lived (Numbers 14:37-38)." }
+  - q: { zh: "进迦南以后，迦勒求约书亚把一片山地给他。照迦勒自己的话，那片山地是什么情形（书 14:12）？", en: "After Israel entered Canaan, Caleb asked Joshua for a stretch of hill country. By Caleb's own account, what was it like (Joshua 14:12)?" }
+    section: 2
+    options:
+      - { zh: "人都走了，城也空了", en: "The people had left and the cities were empty" }
+      - { zh: "别的支派已经住下了", en: "Another tribe had already settled there" }
+      - { zh: "有亚衲族人和坚固的城", en: "The Anakim were there, with fortified cities" }
     answer: 2
-    explain: { zh: "十个探子说那地的人高大，迦勒却安抚百姓，说：“我们立刻上去得那地吧！我们足能得胜”（民 13:30）。他相信神的应许，看重神过于看重巨人。", en: "Ten spies spoke of giants, but Caleb quieted the people: “Let’s go up at once, and possess it; for we are well able to overcome it!” (Numbers 13:30). He trusted God's promise more than he feared the giants." }
-  - q: { zh: "迦勒八十五岁的时候向约书亚求什么？", en: "What did Caleb ask Joshua for at eighty-five?" }
-    options:
-      - { zh: "神从前应许他的那山地", en: "The hill country God had promised him" }
-      - { zh: "平原上肥美的牧场", en: "Rich pastureland on the plain" }
-      - { zh: "约旦河东的城邑", en: "Towns east of the Jordan" }
-    answer: 0
-    explain: { zh: "迦勒八十五岁时说自己还像摩西打发他窥探那地的时候一样强壮，请约书亚把神那日应许的山地给他，虽然那里有亚衲族人和坚固的城（书 14:10-12）。他没有求安稳的地方养老。", en: "At eighty-five Caleb said he was as strong as when Moses sent him to spy, and asked Joshua for the hill country God had promised, though giants and fortified cities were there (Joshua 14:10-12). He did not ask for an easy place to retire." }
-  - q: { zh: "神怎样说迦勒？", en: "What did God say about Caleb?" }
-    options:
-      - { zh: "另有一个心志，专一跟从神", en: "He had a different spirit and followed God fully" }
-      - { zh: "身体比别的探子都强壮", en: "He was stronger than the other spies" }
-      - { zh: "比别的探子更聪明能干", en: "He was smarter than the other spies" }
-    answer: 0
-    explain: { zh: "神说：“惟独我的仆人迦勒，因他另有一个心志，专一跟从我，我就把他领进他所去过的那地”（民 14:24）。", en: "God said that because his servant Caleb had a different spirit and followed him fully, he would bring him into the land he had gone into (Numbers 14:24)." }
+    explain: { zh: "四十五年前，探子正是说到坚固的城和亚衲族人（民 13:28），百姓就害怕了。迦勒求的就是有这些人和城的地方。", en: "Forty-five years earlier the spies had spoken of fortified cities and the children of Anak (Numbers 13:28), and the people had been afraid. Caleb asked for a place that had both." }
+  - type: order
+    q: { zh: "迦勒一生的几件事，请按先后排好。", en: "Put these events from Caleb's life in order." }
+    section: 4
+    items:
+      - { zh: "摩西打发他去窥探迦南地", en: "Moses sends him to spy out Canaan" }
+      - { zh: "他安抚百姓，说足能得胜", en: "He quiets the people and says they can overcome" }
+      - { zh: "神应许他和后裔得那地", en: "God promises the land to him and his offspring" }
+      - { zh: "他向约书亚求那片山地", en: "He asks Joshua for the hill country" }
+      - { zh: "约书亚把希伯仑给他", en: "Joshua gives him Hebron" }
+    explain: { zh: "见民数记 13:6、13:30、14:24，以及约书亚记 14:12-13。他四十岁去窥探，八十五岁求那片山地。", en: "See Numbers 13:6, 13:30 and 14:24, and Joshua 14:12-13. He was forty when he went to spy and eighty-five when he asked for the hill country." }
 ---
 
 ## 十二个探子 | Twelve spies
 
-摩西从加低斯打发十二个人去窥探迦南地。他们回来说，那地果然流奶与蜜，可是那里的人强壮，城又坚固（民 13:27-28）。迦勒“在摩西面前安抚百姓”，说：“我们立刻上去得那地吧！我们足能得胜”（民 13:30）。其他的人却说：“我们不能上去攻击那民，因为他们比我们强壮”（民 13:31）。<br>
-Moses sent twelve men from Kadesh to spy out Canaan. They reported that the land did flow with milk and honey, but its people were strong and its cities fortified (Numbers 13:27-28). Caleb stilled the people before Moses and said, “Let's go up at once, and possess it; for we are well able to overcome it!” (Numbers 13:30). The others said, “We aren't able to go up against the people; for they are stronger than we” (Numbers 13:31).
+摩西打发十二个人去窥探迦南地，犹大支派派的是迦勒（民 13:6）。他们到了希伯仑，在那里看见亚衲族的人（民 13:22）。<br>
+Moses sent twelve men to spy out Canaan, and Caleb went for the tribe of Judah (Numbers 13:6). They came to Hebron and saw the children of Anak there (Numbers 13:22).
 
-约书亚和迦勒撕裂衣服，对全会众说：“耶和华若喜悦我们，就必将我们领进那地，把地赐给我们……有耶和华与我们同在，不要怕他们！”（民 14:6-9）。百姓却想用石头打死他们（民 14:10）。<br>
-Joshua and Caleb tore their clothes and said to the whole congregation, “If Yahweh delights in us, then he will bring us into this land, and give it to us ... Yahweh is with us. Don't fear them” (Numbers 14:6-9). Yet the people wanted to stone them (Numbers 14:10).
+四十天以后他们回来，说那地果然流奶与蜜，可是住在那里的人强壮，城也坚固（民 13:25-28）。<br>
+After forty days they came back and said that the land did flow with milk and honey, but that its people were strong and its cities fortified (Numbers 13:25-28).
+
+迦勒安抚百姓，说：“我们立刻上去得那地吧！我们足能得胜”（民 13:30）。和他同去的人却说不能，因为那地的人比他们强壮（民 13:31）。<br>
+Caleb quieted the people and said, “Let's go up at once, and possess it; for we are well able to overcome it!” (Numbers 13:30). The men who had gone with him said that they could not, because the people there were stronger (Numbers 13:31).
+
+那夜百姓都哭号，说要回埃及去（民 14:1-4）。约书亚和迦勒撕裂衣服，劝他们不要背叛耶和华，也不要怕那地的人，因为“有耶和华与我们同在”（民 14:6-9）。<br>
+That night the people wept and spoke of going back to Egypt (Numbers 14:1-4). Joshua and Caleb tore their clothes and urged them not to rebel against Yahweh or fear the people of the land, for “Yahweh is with us” (Numbers 14:6-9).
 
 ## 另有一个心志 | Another spirit
 
-神说：“惟独我的仆人迦勒，因他另有一个心志，专一跟从我，我就把他领进他所去过的那地”（民 14:24）。那一代的人在旷野飘流，“惟有耶孚尼的儿子迦勒和嫩的儿子约书亚才能进去”（民 14:30）。<br>
-God said, “But my servant Caleb, because he had another spirit with him, and has followed me fully, him I will bring into the land into which he went” (Numbers 14:24). That generation wandered in the wilderness, and none of them would enter the land “except Caleb the son of Jephunneh, and Joshua the son of Nun” (Numbers 14:30).
+会众说要拿石头打死他们两个人，这时耶和华的荣光在会幕中显现（民 14:10）。<br>
+The congregation spoke of stoning the two of them, and then Yahweh's glory appeared at the Tent of Meeting (Numbers 14:10).
 
-迦勒也在旷野走了四十年。因为别人不信，他也得一同在旷野等候，却一直记得神的应许。<br>
-Caleb also walked those forty years in the wilderness. Because others did not believe, he too had to wait in the wilderness, yet he kept holding on to God's promise.
+神说：“惟独我的仆人迦勒，因他另有一个心志，专一跟从我，我就把他领进他所去过的那地；他的后裔也必得那地为业”（民 14:24）。<br>
+God said, “But my servant Caleb, because he had another spirit with him, and has followed me fully, him I will bring into the land into which he went. His offspring shall possess it” (Numbers 14:24).
+
+那些二十岁以上、向神发怨言的人，都要死在旷野。那一代人里，只有迦勒和约书亚能进去（民 14:29-30）。<br>
+Those aged twenty and over who had complained against God would die in the wilderness. Of that generation, only Caleb and Joshua would go in (Numbers 14:29-30).
+
+迦勒信神，可是他也要和众人一同在旷野走这些年。经文没有记下他在这些年里说过什么。<br>
+Caleb had believed God, yet he too had to spend those years in the wilderness with everyone else. The text records nothing that he said during them.
 
 ## 八十五岁的请求 | A request at eighty-five
 
-进了迦南以后，迦勒来见约书亚，说：“耶和华的仆人摩西从加低斯‧巴尼亚打发我窥探这地，那时我正四十岁；我按着心意回报他。然而，同我上去的众弟兄使百姓的心消化；但我专心跟从耶和华─我的神”（书 14:7-8）。<br>
-After Israel entered Canaan, Caleb came to Joshua and said, “I was forty years old when Moses the servant of Yahweh sent me from Kadesh Barnea to spy out the land. I brought him word again as it was in my heart. Nevertheless, my brothers who went up with me made the heart of the people melt; but I wholly followed Yahweh my God” (Joshua 14:7-8).
+以色列人进了迦南以后，迦勒来见约书亚。他说，摩西打发他去窥探的时候他四十岁，神又使他活了四十五年，现在他八十五岁了（书 14:6-10）。<br>
+After Israel had entered Canaan, Caleb came to Joshua. He said that he had been forty when Moses sent him to spy, that God had kept him alive another forty-five years, and that he was now eighty-five (Joshua 14:6-10).
 
-他又说：“看哪，现今我八十五岁了，我还是强壮，像摩西打发我去的那天一样……求你将耶和华那日应许我的这山地给我；那里有亚衲族人，并宽大坚固的城……或者耶和华照他所应许的与我同在，我就把他们赶出去”（书 14:10-12）。他要的，正是当年让十个探子害怕的地方。<br>
-He went on, “Now, behold, I am eighty-five years old, today. As yet I am as strong today as I was in the day that Moses sent me ... Now therefore give me this hill country, of which Yahweh spoke in that day; for you heard in that day how the Anakim were there, and great and fortified cities. It may be that Yahweh will be with me, and I shall drive them out” (Joshua 14:10-12). He asked for the very place that had frightened the ten spies.
+他说自己还像那时一样强壮（书 14:11）。<br>
+He said that he was still as strong as he had been then (Joshua 14:11).
 
-“于是约书亚为耶孚尼的儿子迦勒祝福，将希伯仑给他为业……因为他专心跟从耶和华─以色列的神”（书 14:13-14）。<br>
-“Joshua blessed him; and he gave Hebron to Caleb the son of Jephunneh for an inheritance ... because he followed Yahweh, the God of Israel wholeheartedly” (Joshua 14:13-14).
+他接着说：“求你将耶和华那日应许我的这山地给我；那里有亚衲族人，并宽大坚固的城”（书 14:12）。四十五年前，叫百姓害怕的正是这样的人和这样的城。<br>
+He went on, “Now therefore give me this hill country, of which Yahweh spoke in that day; for you heard in that day how the Anakim were there, and great and fortified cities” (Joshua 14:12). Forty-five years earlier it was such people and such cities that had frightened Israel.
+
+迦勒又说：“或者耶和华照他所应许的与我同在，我就把他们赶出去”（书 14:12）。他说自己强壮，也说能不能成事要看神是否同在。<br>
+Caleb added, “It may be that Yahweh will be with me, and I shall drive them out, as Yahweh said” (Joshua 14:12). He had spoken of his strength, and he also said that the outcome depended on God being with him.
 
 ## 一生专心跟从 | Following wholeheartedly for a lifetime
 
-圣经几次说迦勒“专心跟从”神（民 14:24；申 1:36；书 14:8、14）。“他们年老的时候仍要结果子，要满了汁浆而常发青”（诗 92:14）。“那等候耶和华的必重新得力。他们必如鹰展翅上腾”（赛 40:31）。<br>
-Scripture says several times that Caleb followed God wholeheartedly (Numbers 14:24; Deuteronomy 1:36; Joshua 14:8, 14). “They will still produce fruit in old age. They will be full of sap and green” (Psalm 92:14). “those who wait for Yahweh will renew their strength. They will mount up with wings like eagles” (Isaiah 40:31).
+约书亚为迦勒祝福，把希伯仑给他为业。经文说，这是因为他专心跟从耶和华（书 14:13-14）。希伯仑就是探子当年看见亚衲族人的地方。<br>
+Joshua blessed Caleb and gave him Hebron as his inheritance. The text says that this was because he had followed Yahweh wholeheartedly (Joshua 14:13-14). Hebron was the place where the spies had once seen the children of Anak.
 
-“旷野四十年：十二个探子和铜蛇”一课讲探子的故事，“进入应许之地：约书亚、士师和路得”一课讲进入迦南以后的事。<br>
-The lesson on the forty years in the wilderness tells the story of the spies, and the lesson on entering the promised land covers what happened after Israel entered Canaan.
+圣经几次说迦勒专心跟从神。神这样说过，摩西这样说过，迦勒自己也这样说过（民 14:24；书 14:8-9）。<br>
+The Bible says several times that Caleb followed God wholeheartedly. God said it, Moses said it, and Caleb said it of himself (Numbers 14:24; Joshua 14:8-9).
+
+诗篇讲到栽在耶和华殿中的义人，说：“他们年老的时候仍要结果子”（诗 92:14）。迦勒老了，仍然记得神的应许，也仍然愿意去做难的事。<br>
+A psalm says of righteous people, who are planted in Yahweh's house, “They will still produce fruit in old age” (Psalm 92:14). When Caleb was old, he still remembered God's promise and was still willing to do something hard.
