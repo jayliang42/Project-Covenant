@@ -3,14 +3,15 @@ title:
   zh: "一天开始的时候：早晨的祷告"
   en: "At the start of the day: morning prayer"
 summary:
-  zh: "耶稣天未亮就起来到旷野祷告，诗人早晨向神陈明心意。圣经里早晨的祷告，以及一个把新的一天交给神的简单方法。"
-  en: "Jesus rose before dawn to pray in a deserted place, and the psalmist lays his requests before God in the morning. Morning prayer in Scripture, and a simple way to give each day to God."
+  zh: "耶稣有一次天没亮就起来祷告，诗人也在早晨向神说话。这一课讲早晨的祷告，写给早上很忙或者上夜班的人，也请你把一天交给神。"
+  en: "Once Jesus got up before dawn to pray, and the psalmists spoke to God in the morning. This lesson is about morning prayer, also for people with hectic mornings or night shifts, and about giving the day to God."
 unit: daily-practice
 order: 10
 minutes: 5
 status: published
 review: checked
 art: sunrise-field
+steps: true
 scripture:
   - ref: 诗篇 5:3
     refEn: Psalm 5:3
@@ -23,69 +24,78 @@ scripture:
       zh: "次日早晨，天未亮的时候，耶稣起来，到旷野地方去，在那里祷告。"
       en: "Early in the morning, while it was still dark, he rose up and went out, and departed into a deserted place, and prayed there."
 reflect:
-  - { zh: "你早上醒来的第一件事通常是什么？可以在哪里留出几分钟给神？", en: "What is usually the first thing you do when you wake up? Where could you make a few minutes for God?" }
-  - { zh: "今天有什么计划，你想先交托给神？", en: "What plans today would you like to entrust to God first?" }
+  - { zh: "你一天里的哪个时候，最容易有几分钟安静？", en: "At what time of day is it easiest for you to have a few quiet minutes?" }
+  - { zh: "今天有哪一件事，你想先告诉神？", en: "Which matter today would you like to tell God about first?" }
 check:
-  - q: { zh: "马可福音说，耶稣在什么时候到旷野去祷告？", en: "According to Mark, when did Jesus go to a deserted place to pray?" }
+  - q: { zh: "小芬这几个月很苦。朋友说：“早晨感谢神，是日子顺利的人做的事。”从耶利米哀歌 3:22-23 看，可以怎样回答？", en: "Fen has had some very hard months. A friend says, “Thanking God in the morning is for people whose lives go well.” What could one answer from Lamentations 3:22-23?" }
+    section: 2
     options:
-      - { zh: "中午吃饭以后", en: "After the midday meal" }
-      - { zh: "只在安息日的晚上", en: "Only on Sabbath evenings" }
-      - { zh: "次日早晨，天还没有亮", en: "Early, while it was still dark" }
+      - { zh: "写这几句话的人，盼望自己的苦难已经过去", en: "The one who wrote these words believed that his troubles were already over" }
+      - { zh: "写这几句话的人，心里正为城的毁灭而痛苦", en: "The one who wrote these words was in pain over the ruin of the city" }
+      - { zh: "写这几句话的人，是在劝别人不要再提苦难", en: "The one who wrote these words was urging others to stop speaking of trouble" }
+    answer: 1
+    explain: { zh: "在这几句前面，他说自己的困苦像苦胆（哀 3:19-20）。他一面说苦，一面想起神的慈爱。小芬如果现在说不出感谢，也可以先说苦。", en: "Just before these lines he says that his misery is like bitterness and wormwood (Lamentations 3:19-20). He speaks of his pain, and he also remembers God's love. If Fen cannot give thanks now, she can begin with her pain." }
+  - q: { zh: "小许在医院上夜班，早上八点才回家睡觉。她担心自己没有早晨祷告，神就不喜欢她。诗篇 55:17 可以怎样帮助她？", en: "Xu works nights in a hospital and goes home to sleep at eight in the morning. She worries that God is not pleased with her because she does not pray in the morning. How can Psalm 55:17 help her?" }
+    section: 3
+    options:
+      - { zh: "她可以少睡一会儿，把早晨的祷告补回来", en: "She can sleep a little less and make up for the morning prayer" }
+      - { zh: "她可以等以后换了白班，再开始天天祷告", en: "She can wait until she has a day shift and then begin to pray daily" }
+      - { zh: "她可以在上班以前，或者睡醒以后向神说话", en: "She can speak to God before work, or after she wakes up" }
     answer: 2
-    explain: { zh: "马可福音 1:35 说，次日早晨，天未亮的时候，耶稣起来，到旷野地方去，在那里祷告。前一晚他刚医治了许多人（1:32-34）。", en: "Mark 1:35: early, while it was still dark, Jesus rose and went to a solitary place to pray, after healing many the night before (1:32-34)." }
-  - q: { zh: "耶利米哀歌说，什么“每早晨都是新的”？", en: "According to Lamentations, what is “new every morning”?" }
+    explain: { zh: "这首诗的诗人在晚上、早晨、晌午都向神呼求，也相信神听他的声音。诗篇 127:2 又说，睡觉是神给他所爱的人的。小许下班以后可以安心睡觉。", en: "The writer of this psalm calls to God in the evening, in the morning and at noon, and trusts that God hears his voice. Psalm 127:2 adds that God gives sleep to those he loves. After work Xu can sleep in peace." }
+  - q: { zh: "小郑开店以前，把计划交托给神。半年以后店关了。他说：“箴言 16:3 说一定会成功，神骗了我。”从雅各书 4:14-15 看，可以怎样回答？", en: "Before opening his shop, Zheng entrusted his plans to God. Half a year later the shop closed. He says, “Proverbs 16:3 says that I will succeed. God has deceived me.” What could one answer from James 4:14-15?" }
+    section: 4
     options:
-      - { zh: "耶和华的慈爱和怜悯", en: "Yahweh's love and mercies" }
-      - { zh: "人自己每天的力气", en: "People's own strength each day" }
-      - { zh: "城里传来的新消息", en: "Fresh news from the city" }
-    answer: 0
-    explain: { zh: "耶利米哀歌 3:22-23 说，我们不至消灭，是出于耶和华诸般的慈爱，是因他的怜悯不至断绝；每早晨这都是新的，你的诚实广大。这是在耶路撒冷被毁的哀歌中写的。", en: "Lamentations 3:22-23: because of Yahweh's loving kindnesses we are not consumed; his compassion does not fail; they are new every morning, and great is his faithfulness. These words were written amid grief over Jerusalem's ruin." }
-  - q: { zh: "这一课建议早晨祷告可以先做什么？", en: "What does this lesson suggest doing first in morning prayer?" }
-    options:
-      - { zh: "为新的一天感谢神", en: "Thank God for the new day" }
-      - { zh: "先看完手机里的消息", en: "Read all the phone messages" }
-      - { zh: "先把昨天的事想一遍", en: "Go over everything from yesterday" }
-    answer: 0
-    explain: { zh: "这一课建议早晨先感谢：“这是耶和华所定的日子，我们在其中要高兴欢喜！”（诗 118:24）。然后读一小段经文，把今天的事交托给神，也为一个人祷告。", en: "The lesson suggests starting with thanks: this is the day the LORD has made; let us rejoice and be glad in it (Psalm 118:24). Then read a short passage, hand the day's tasks to God, and pray for one person." }
+      - { zh: "他先交托了，可是没有说“主若愿意”", en: "He did entrust his plans, but he did not say, “If the Lord wills”" }
+      - { zh: "交托的人仍旧不知道明天的事情会怎样", en: "Those who entrust their plans still do not know what tomorrow brings" }
+      - { zh: "他以后不用计划，等着神替他安排就好", en: "From now on he can make no plans and let God arrange things" }
+    answer: 1
+    explain: { zh: "箴言里还有一句：“人心筹算自己的道路；惟耶和华指引他的脚步”（箴 16:9）。店关了，不说明小郑交托得不好，也不说明神在罚他。他可以把失望告诉神。", en: "Proverbs also says, “A man’s heart plans his course, but Yahweh directs his steps” (Proverbs 16:9). That the shop closed does not show that Zheng entrusted it badly or that God is punishing him. He can tell God that he is disappointed." }
 ---
 
-## 耶稣的早晨 | Jesus' mornings
+## 耶稣的一个早晨 | A morning in the life of Jesus
 
-在迦百农忙碌的一天以后，“次日早晨，天未亮的时候，耶稣起来，到旷野地方去，在那里祷告”（可 1:35）。门徒找到他，说大家都在找他（可 1:36-37）。耶稣在人群和工作开始以前，先和父在一起。<br>
-After a busy day in Capernaum, “Early in the morning, while it was still dark, he rose up and went out, and departed into a deserted place, and prayed there” (Mark 1:35). The disciples found him and said everyone was looking for him (Mark 1:36-37). Before the crowds and the work began, Jesus first spent time with the Father.
+一天晚上，很多病人被带到耶稣那里，全城的人都聚在门前（可 1:32-33）。第二天“天未亮的时候，耶稣起来，到旷野地方去，在那里祷告”（可 1:35）。<br>
+One evening many sick people were brought to Jesus, and the whole city gathered at the door (Mark 1:32-33). The next day, “while it was still dark, he rose up and went out, and departed into a deserted place, and prayed there” (Mark 1:35).
 
-以赛亚书里，神的仆人说：“主每早晨提醒，提醒我的耳朵，使我能听，像受教者一样”（赛 50:4）。<br>
-In Isaiah, the Lord's servant says, “He awakens morning by morning, he awakens my ear to hear as those who are taught” (Isaiah 50:4).
+西门找到他，说：“众人都找你。”耶稣说，他们要往别处去，因为他也要在那里传道（可 1:36-38）。<br>
+Simon found him and said, “Everyone is looking for you.” Jesus said that they would go to other towns, because he was to preach there too (Mark 1:36-38).
 
-## 诗篇里的早晨 | Mornings in the Psalms
+## 诗人的早晨 | Mornings in the Psalms
 
-“耶和华啊，早晨你必听我的声音；早晨我必向你陈明我的心意，并要警醒！”（诗 5:3）。“求你使我清晨得听你慈爱之言，因我倚靠你；求你使我知道当行的路，因我的心仰望你”（诗 143:8）。“求你使我们早早饱得你的慈爱，好叫我们一生一世欢呼喜乐”（诗 90:14）。<br>
-“Yahweh, in the morning you will hear my voice. In the morning I will lay my requests before you, and will watch expectantly” (Psalm 5:3). “Cause me to hear your loving kindness in the morning, for I trust in you. Cause me to know the way in which I should walk, for I lift up my soul to you” (Psalm 143:8). “Satisfy us in the morning with your loving kindness, that we may rejoice and be glad all our days” (Psalm 90:14).
+一位诗人说：“耶和华啊，早晨你必听我的声音”（诗 5:3）。另一位诗人很疲乏，求神叫他早晨听见神的慈爱，知道该走哪条路（诗 143:7-8）。<br>
+One psalm says, “Yahweh, in the morning you will hear my voice” (Psalm 5:3). In another the writer is worn out. He asks God to let him hear of God's love in the morning, and to show him the way he should go (Psalm 143:7-8).
 
-耶利米哀歌在耶路撒冷陷落以后写道：“我们不致消灭，是出于耶和华诸般的慈爱；是因他的怜悯不致断绝。每早晨，这都是新的”（哀 3:22-23）。昨天怎样，今天早晨神的怜悯又是新的。<br>
-After Jerusalem fell, Lamentations says, “It is because of Yahweh's loving kindnesses that we are not consumed, because his compassion doesn't fail. They are new every morning” (Lamentations 3:22-23). Whatever yesterday held, God's mercy is new again this morning.
+耶路撒冷陷落以后，有人写下哀歌。哀歌里说，神的怜悯“每早晨，这都是新的”（哀 3:22-23）。<br>
+After Jerusalem fell, someone wrote laments. They say of God's mercies, “They are new every morning” (Lamentations 3:22-23).
 
-## 把计划交给神 | Entrusting our plans
+## 早晨做不到的时候 | When mornings do not work
 
-雅各提醒我们：“其实明天如何，你们还不知道。”我们只当说：“主若愿意，我们就可以活着，也可以做这事，或做那事”（雅 4:14-15）。箴言说：“你所做的，要交托耶和华，你所谋的，就必成立”（箴 16:3）。早晨是把一天的计划交给神的好时候。<br>
-James reminds us, “you don't know what your life will be like tomorrow,” and that we ought to say, “If the Lord wills, we will both live, and do this or that” (James 4:14-15). Proverbs says, “Commit your deeds to Yahweh, and your plans shall succeed” (Proverbs 16:3). Morning is a good time to hand the day's plans to God.
+有人上夜班，有人要照顾孩子，有人生病，有人整夜睡不着。马可讲的是耶稣那天早晨做的事。他没有说，每个信徒都要天没亮就起来。<br>
+Some work at night, some look after children, some are ill, and some lie awake all night. Mark tells what Jesus did on that morning. He does not say that every believer has to get up before dawn.
 
-## 一个简单的方法 | A simple pattern
+有一首诗说，诗人晚上、早晨、晌午都向神呼求（诗 55:17）。你可以选一个合适的时间。<br>
+In one psalm the writer calls to God in the evening, in the morning and at noon (Psalm 55:17). You can choose a time that suits you.
 
-不需要很长时间，五到十分钟也可以：<br>
-It need not take long; five or ten minutes is enough:
+## 计划和明天 | Plans and tomorrow
 
-- **感谢**：“这是耶和华所定的日子，我们在其中要高兴欢喜！”（诗 118:24）。为新的一天感谢神。<br>
-  **Give thanks**: “This is the day that Yahweh has made. We will rejoice and be glad in it!” (Psalm 118:24). Thank God for the new day.
-- **读一小段经文**：可以是一节诗篇，或者当天读经计划里的一段。<br>
-  **Read a short passage**: a verse from the Psalms, or the day's passage from your reading plan.
-- **交托**：把今天的事一件一件告诉神，求他带领。<br>
-  **Entrust**: tell God about today's tasks one by one and ask for his guidance.
-- **为一个人祷告**：想到今天会见到的一个人，为他祷告。<br>
-  **Pray for one person**: think of someone you will see today and pray for them.
+箴言说：“你所做的，要交托耶和华，你所谋的，就必成立”（箴 16:3）。雅各写信给作买卖的人说，明天怎样，他们还不知道。他们应当说：“主若愿意，我们就可以活着，也可以做这事，或做那事”（雅 4:13-15）。<br>
+Proverbs says, “Commit your deeds to Yahweh, and your plans shall succeed” (Proverbs 16:3). James writes to people who plan their business and tells them that they do not know about tomorrow. They ought to say, “If the Lord wills, we will both live, and do this or that” (James 4:13-15).
 
-如果早上实在太忙，也可以在路上、等车的时候做。重要的是，一天开始的时候先想到神。晚上可以接着做“一天结束的时候”的省察。<br>
-If mornings are hectic, you can pray on the way or while waiting for a bus. What matters is turning to God as the day begins. In the evening you can follow up with the reflection described in the lesson on the end of the day.
+你可以作计划，也可以把计划告诉神。<br>
+You can make plans, and you can tell God about them.
 
-“一天结束的时候：感恩、省察和交托”一课讲晚上的省察，“怎样开始每天读一点圣经（观察 · 解释 · 应用）”一课讲每天读经。<br>
-The lesson on the end of the day covers evening reflection, and the lesson on starting to read the Bible every day explains daily reading.
+## 现在交托一件事 | Entrust one thing now
+
+不管现在是早晨还是晚上，都可以试：<br>
+You can try this now, whether it is morning or evening:
+
+1. 想一件今天或明天要做的事。<br>
+   Think of one thing you have to do today or tomorrow.
+2. 告诉神，这件事里你担心什么。<br>
+   Tell God what worries you about it.
+3. 说：“神啊，求你带领我。”<br>
+   Say, “God, please guide me.”
+
+一分钟就够了。以后早晨有空，可以先谢谢神，用诗篇的话说：“这是耶和华所定的日子”（诗 118:24），再交托一件事。<br>
+One minute is enough. On a morning when you have time, you could thank God first in the words of a psalm, “This is the day that Yahweh has made” (Psalm 118:24), and then entrust one thing to him.
