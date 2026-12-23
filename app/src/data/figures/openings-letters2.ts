@@ -1,0 +1,185 @@
+// The opening pictures of the path for new believers (new), unit "letter": Ephesians, Colossians and Romans. The rules are at the top of openings.ts.
+// God and Jesus are not drawn. In Romans 11 it is God who grafts the branches in, so nobody stands at the olive tree. No picture answers a question of its lesson.
+import { curve, type P } from './pen.ts';
+import { blot, box, corner, ink, line, move, ring, rnd, shape, slab, strokes, thread, tufts, turn, type Opening } from './openings-kit.ts';
+import { flat, slimmed } from './openings7.ts';
+import { path, tree } from './openings13.ts';
+import { face, far, folds, on, reach, shoulder, soft, stands, strides, type At, type Side } from './openings19.ts';
+import { TALL_X, WIDE_X, flame, hat, sky, veil, wound } from './openings22.ts';
+import { jar } from './openings24.ts';
+
+type Pair = [number, number];
+type Spot = [number, number, number];
+/** Colours that stay light at night. */
+const lit = (art: string) => `<g class="salt">${art}</g>`;
+/** A level floor from side to side. */
+const level = (cls: string, [L, R]: Pair, y: number, bottom: number) => far(cls, [[L, y], [(L + R) / 2, y + 0.8], [R, y]], bottom);
+/** Light lines between the fingers. */
+const gaps = (all: P[][], w: number) => strokes(all, w, 'wash paper');
+/** Points on a hand: they start at the wrist and follow the forearm, or turn by `bend` degrees. */
+const held = (pts: P[], o: P[], bend: number, thumb: Side) => { const [p, q] = pts.slice(-2); return move(turn(o.map(([u, v]): P => [u, v * thumb]), (Math.atan2(q[1] - p[1], q[0] - p[0]) * 180) / Math.PI + bend), ...q); };
+const PALM: P[] = [[-0.7, -0.95], [0.6, -1.1], [1, -2.2], [1.7, -2.7], [2, -2.1], [1.8, -1.1], [3.4, -0.9], [4.2, -0.3], [4.1, 0.4], [3.2, 0.8], [1, 1.05], [-0.7, 0.95]];
+/** The thumb and the fingers meet, as when somebody takes a pinch. */
+const PINCH: P[] = [[-0.7, -0.95], [0.8, -1.35], [2.2, -1.1], [3.5, -0.4], [3.9, 0.1], [3.5, 0.5], [2.2, 1.1], [0.8, 1.25], [-0.7, 0.95]];
+/** An arm with a real hand: a palm, a thumb and fingers. The points are on the 24-unit person. */
+const hand = (a: At, dir: Side, pts: P[], bend = 0, thumb: Side = 1, shapeOf = PALM, w = 2.1) => shoulder(a, dir, ...pts[0], w) + ink(on(a, dir)(pts), { w: (w * a[2]) / 24, taper: 0.05 }) + blot(on(a, dir)(held(pts, shapeOf, bend, thumb)))
+  + (shapeOf === PALM && a[2] > 150 ? gaps([[[2.3, -0.3], [4.2, 0]], [[2.2, 0.35], [3.9, 0.45]]].map((o) => on(a, dir)(held(pts, o as P[], bend, thumb))), a[2] / 150) : '');
+/** An arm to the left whose hand points straight down and lets a pinch of something fall. */
+const sprinkles = (a: At, pts: P[]) => { const [p, q] = pts.slice(-2); const down = 90 - (Math.atan2(q[1] - p[1], q[0] - p[0]) * 180) / Math.PI; return hand(a, -1, pts, down, 1, PINCH) + gaps([on(a, -1)(held(pts, [[1.2, 0.3], [2.4, 0.3], [3.6, 0.15]], down, 1))], a[2] / 150); };
+/** An arm that hangs at the side. */
+const hangs = (a: At, dir: Side) => hand(a, dir, [[2.8, -14.4], [4.6, -11], [4.7, -8.2]], 0, 1);
+/** A root or a bough: a line that is a wide at its start and b wide at its end. */
+const limb = (pts: P[], a: number, b: number, cls: string, w = 1.8) => { const run = curve(pts, false, 9); const side = (d: Side) => run.map(([x, y], i): P => { const [p, q] = [run[Math.max(0, i - 1)], run[Math.min(run.length - 1, i + 1)]]; const l = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1; const r = (d * (a + ((b - a) * i) / (run.length - 1))) / 2; return [x - ((q[1] - p[1]) / l) * r, y + ((q[0] - p[0]) / l) * r]; });
+  const [l, r] = [side(1), side(-1)]; return shape(`wash ${cls}`, [...l, ...[...r].reverse()], false) + ink(l, { w, step: 9, taper: 0.1 }) + ink(r, { w, step: 9, taper: 0.1 }) + ink([l[l.length - 1], r[r.length - 1]], { w, taper: 0 }); };
+
+// ---------- Ephesians 2: a long stone wall has a wide gap, and in the gap two people from its two sides have taken each other's hand; the thread is the belt that both of them wear ----------
+const throughTheWall = (): Opening => {
+  const draw = (X: Pair, hills: P[], back: P[], foot: number, bottom: number, [bw, bh, rows]: Spot, gap: Pair, trail: [P[], P[]], [a, b, c, d]: [At, At, At, At], woods: Spot[], rubble: [number, number, number, string][], grass: [number, number][], k: number, w: number) => { const [L, R] = X;
+    const cut = (i: number, d: Side) => (d > 0 ? gap[1] + [0, 14, 8, 30, 22, 46, 40][i] * k : gap[0] - [0, 10, 20, 14, 38, 30, 52][i] * k);
+    const half = (d: Side) => { const end = d > 0 ? R : L; const top = foot - rows * bh; const edge = Array.from({ length: rows }, (_, i): P[] => [[cut(i, d), foot - i * bh], [cut(i, d), foot - (i + 1) * bh]]).flat(); const cols = Math.ceil(Math.abs(end - gap[0]) / bw) + 1;
+      const spots = Array.from({ length: rows }, (_, i) => Array.from({ length: cols }, (_, j) => ({ i, j, x: cut(i, d) + d * (j + 0.6 + (i % 2) * 0.35) * bw }))).flat().filter(({ x }) => (d > 0 ? x < R : x > L));
+      return shape('wash shade', [...edge, [end, top], [end, foot]], false) + spots.filter(({ i, j }) => (i * 3 + j * 5) % 7 < 2).map(({ i, x }) => { const y = foot - i * bh; const z = d > 0 ? Math.min(R, x + bw) : Math.max(L, x - bw); return shape(`wash ${i % 2 ? 'glow' : 'water'}`, [[x, y], [x, y - bh], [z, y - bh], [z, y]], false); }).join('')
+        + folds([...Array.from({ length: rows - 1 }, (_, i): P[] => [[Math[d > 0 ? 'min' : 'max'](cut(i, d), cut(i + 1, d)), foot - (i + 1) * bh], [(cut(i, d) + end) / 2, foot - (i + 1) * bh + 1], [end, foot - (i + 1) * bh]]), ...spots.map(({ i, x }): P[] => [[x, foot - i * bh - 1], [x + 0.8, foot - (i + 1) * bh + 1]])], 1.6 * Math.sqrt(k)) + line([[end, foot], ...edge, [end, top]], 2.2 * Math.sqrt(k)); };
+    const block = (x: number, y: number, s: number, cls: string, i: number) => slab(move(turn([[-15, 0], [-14, -14], [13, -15], [15, -1]], [6, -9, 3, -4, 12, -7][i % 6]), x, y, s), cls, 1.8);
+    const belt = (p: At) => thread(on(p)([[-4, -9.6], [0, -9.1], [4.1, -9.6]]), { w, taper: 0 });
+    return [flat('day', L, R, -140, back[0][1] + 8), far('water', hills, bottom), far('glow', back, bottom), ...woods.map(([x, y, s], i) => tree(x, y, s, i + 3)), level('ochre', X, foot, bottom), path('shade', ...trail),
+      strides(c, -1, 'glow', 0.5), hat(c, -1), hangs(c, -1), half(-1), half(1), ...rubble.map(([x, y, s, cls], i) => block(x, y, s, cls, i)), tufts(grass, k),
+      stands(b, 'glow', -0.3), hat(b, -1), belt(b), hangs(b, 1), stands(a, 'water', 0.3), wound(a, 'deeper', 0.6), belt(a), hangs(a, -1),
+      hand(b, -1, [[2.8, -14.4], [4.4, -11.2], [6.2, -11.2]], 0, 1), hand(a, 1, [[2.8, -14.4], [4.4, -11], [6, -11.2]], 0, 1), gaps([on(a)([[7.2, -12.1], [8.8, -11.5], [9.9, -10.3]])], a[2] / 90),
+      strides(d, 1, 'deeper', 0.6), wound(d, 'water', 0.8), hangs(d, 1)].join(''); };
+  return {
+    ref: 'Ephesians 2:14',
+    wide: draw(WIDE_X, [[-130, 96], [0, 78], [130, 92], [240, 66], [360, 86], [520, 70]], [[-130, 142], [120, 136], [260, 140], [520, 132]], 216, 289, [46, 27, 6], [92, 318], [[[84, 292], [130, 250], [160, 214], [196, 172], [262, 138]], [[262, 292], [270, 250], [268, 214], [280, 172], [288, 138]]], [[160, 244, 134], [240, 238, 134], [302, 192, 80], [34, 276, 132]], [[180, 144, 0.36], [352, 150, 0.5]], [[92, 226, 0.9, 'shade'], [322, 226, 1, 'glow'], [346, 242, 0.8, 'shade'], [312, 262, 0.7, 'shade']], [[366, 268], [330, 284]], 1, 4),
+    tall: draw(TALL_X, [[-150, 250], [0, 216], [150, 240], [280, 196], [400, 226], [600, 204]], [[-150, 340], [140, 330], [300, 336], [600, 324]], 500, 689, [74, 44, 6], [78, 374], [[[60, 720], [130, 610], [178, 500], [230, 410], [290, 334]], [[290, 720], [310, 600], [314, 500], [322, 410], [324, 334]]], [[166, 566, 200], [286, 556, 200], [356, 452, 120], [66, 666, 200]], [[196, 346, 0.6], [404, 352, 0.7]], [[80, 512, 1.4, 'shade'], [384, 516, 1.6, 'glow'], [410, 552, 1.3, 'shade'], [364, 600, 1.1, 'shade']], [[402, 640], [340, 664]], 1.4, 5.6),
+  };
+};
+
+// ---------- Ephesians 4: the old, torn clothes lie on a stool, and a clean tunic hangs ready on the peg; the thread is the band woven along its hem ----------
+const theCleanTunic = (): Opening => {
+  const draw = (X: Pair, floor: number, bottom: number, rail: [number, number, number], pegs: number[], clean: Spot, old: Spot, win: [number, number, number, number], k: number, w: number) => { const put = (o: P[]) => move(o, ...clean); const q = (o: P[]) => move(o, ...old); const [vx, vy, va, vb] = win; const s = clean[2];
+    return [flat('deep', ...X, -140, floor + 4), level('ochre', X, floor, bottom),
+      shape('wash day', box(...win), false), shape('wash glow', [[vx, vy], [vx, vy - vb * 0.36], [vx + va * 0.4, vy - vb * 0.5], [vx + va, vy - vb * 0.34], [vx + va, vy]], false), folds([[[vx, vy - vb * 0.36], [vx + va * 0.4, vy - vb * 0.5], [vx + va, vy - vb * 0.34]]], 1.4), line([...box(...win), [vx, vy]], 2.2 * k), slab(box(vx - 6 * k, vy + 7 * k, va + 12 * k, 7 * k), 'shade', 1.7),
+      slab(box(...rail, 11 * k), 'ochre', 1.9), ...pegs.map((x) => soft(ring(x, rail[1] - 5.5 * k, 4.4 * k, 4.4 * k, 9), 'shade', 1.7, 4)),
+      // The clean tunic: it hangs from the peg by its neck, and the sleeves fall at its sides.
+      lit(soft(put([...corner(-13, -3), [-34, 9], [-47, 34], [-55, 70], ...corner(-60, 92), ...corner(-38, 97), [-30, 66], [-31, 110], [-38, 160], ...corner(-42, 186), [0, 190], ...corner(42, 186), [38, 160], [31, 110], [30, 66], ...corner(38, 97), ...corner(60, 92), [55, 70], [47, 34], [34, 9], ...corner(13, -3), [0, 9]]), 'paper', 2.1, 5) + folds([[[-30, 66], [-27, 44], [-29, 30]], [[30, 66], [27, 44], [29, 30]], [[-6, 22], [-12, 80], [-17, 168]], [[8, 26], [11, 90], [18, 168]], [[1, 110], [1, 166]]].map((o) => put(o as P[])), 1.5)), blot(put(ring(0, 1, 3.6, 3.6, 9))), thread(put([[-40.4, 176], [0, 180], [40.4, 176]]), { w: w * s * 1.25, taper: 0 }), ...([-1, 1] as Side[]).map((d) => thread(put([[d * 38.6, 88], [d * 58, 83.6]]), { w: w * s * 0.8, taper: 0 })),
+      // A low bench, and the old tunic thrown over it: it is cut like the new one, but it is torn at the hem and patched.
+      strokes([[[-72, -46], [-76, 0]], [[72, -46], [76, 0]], [[-74, -14], [74, -14]]].map((o) => q(o as P[])), 5 * k), slab(q([[-86, -44], [-86, -54], [86, -54], [86, -44]]), 'glow', 1.9),
+      soft(q([...corner(-15, -66), [-34, -62], [-52, -52], [-60, -34], ...corner(-64, -12), ...corner(-56, -16), ...corner(-51, -7), ...corner(-45, -13), [-42, -30], [-33, -40], [-36, -20], ...corner(-42, 8), ...corner(-33, 1), ...corner(-27, 13), ...corner(-19, 3), ...corner(-12, 14), ...corner(-6, 2), ...corner(0, -12), ...corner(5, 5), ...corner(13, 14), ...corner(20, 4), ...corner(29, 12), ...corner(33, 1), ...corner(43, 8), [37, -20], [34, -40], [44, -28], ...corner(48, -8), ...corner(54, -14), ...corner(59, -6), ...corner(66, -12), [61, -34], [53, -52], [35, -62], ...corner(15, -66), [0, -56]]), 'shade', 2, 4), folds([[[-33, -40], [-31, -50]], [[34, -40], [32, -50]], [[-14, -46], [-18, -20], [-20, -4]], [[25, -16], [27, -4]], [[-15, -64], [0, -53], [15, -64]]].map((o) => q(o as P[])), 1.5 * Math.sqrt(k)),
+      slab(q([[3, -40], [22, -42], [23, -23], [5, -22]]), 'ochre', 1.6), slab(q([[-31, -22], [-18, -21], [-20, -8], [-33, -9]]), 'glow', 1.6), strokes([[[9, -45], [9, -37]], [[17, -46], [17, -38]], [[0, -35], [8, -35]], [[1, -28], [9, -28]], [[18, -36], [26, -37]], [[19, -29], [27, -30]], [[10, -26], [10, -18]], [[17, -27], [17, -19]], [[-27, -25], [-27, -18]], [[-22, -24], [-22, -17]], [[-29, -12], [-29, -5]], [[-24, -12], [-24, -5]]].map((o) => q(o as P[])), 1.4 * Math.sqrt(k))].join(''); };
+  return {
+    ref: 'Ephesians 4:22-24',
+    wide: draw(WIDE_X, 198, 289, [176, 30, 196], [200, 274, 348], [274, 27, 0.96], [92, 258, 1], [50, 122, 84, 70], 1, 5),
+    tall: draw(TALL_X, 524, 689, [176, 152, 226], [200, 300, 382], [300, 146, 1.72], [150, 632, 1.5], [44, 330, 92, 110], 1.6, 4.6),
+  };
+};
+
+// ---------- Colossians 2: a cut through the ground shows how deep the roots of a tree go, and beside it a house goes up on its foundation; the thread is the line that the builders have stretched for the next row of stones ----------
+const rootedAndBuilt = (): Opening => {
+  const draw = (X: Pair, hills: P[], ground: number, bottom: number, layers: P[][], [tx, ty, ts]: Spot, [hx, hw, bw, bh]: [number, number, number, number], man: At, pebbles: Spot[], k: number, w: number) => { const put = (o: P[]) => move(o, tx, ty, ts); const [L, R] = X; const cols = Math.round(hw / bw); const rows = [cols, cols, cols, cols - 1, cols - 2]; const q = Math.sqrt(k);
+    const stone = (x: number, y: number, a: number, b: number, cls: string) => slab([[x, y], [x + 0.6, y - b], [x + a, y - b], [x + a, y]], cls, 1.9);
+    const roots: [P[], number, number][] = [[[[-8, -6], [-30, 14], [-62, 24], [-92, 46]], 13, 2], [[[8, -6], [30, 16], [58, 26], [84, 52]], 13, 2], [[[-5, -2], [-20, 34], [-46, 62], [-58, 100]], 13, 2], [[[6, -2], [18, 36], [44, 66], [52, 106]], 13, 2], [[[0, -4], [-3, 40], [4, 80], [-2, 128]], 16, 2], [[[-28, 44], [-38, 48], [-70, 66]], 5, 1.4], [[[24, 46], [42, 48], [70, 78]], 5, 1.4], [[[0, 64], [14, 84], [24, 116]], 5, 1.4], [[[-1, 74], [-14, 92], [-26, 120]], 5, 1.4]];
+    const crown = put(Array.from({ length: 15 }, (_, i): P => { const a = (i / 15) * Math.PI * 2; const r = 1 + (rnd(i + 7) - 0.5) * 0.14 + (i % 2) * 0.09; return [Math.cos(a) * 66 * r, -104 + Math.sin(a) * 42 * r]; }));
+    return [flat('day', L, R, -140, ground + 4), far('water', hills, ground + 8), level('ochre', X, ground, bottom), ...layers.map((o) => far('glow', o, bottom)), ...pebbles.map(([x, y, s]) => soft(move([[-8, 0], [-5, -5], [3, -6], [8, -1], [4, 4], [-4, 4]], x, y, s), 'shade', 1.4, 5)),
+      ...[...roots].reverse().map(([o, a, b]) => limb(put(o), a * ts, b * ts, 'shade', 1.7 * q)),
+      soft(put([[-20, 4], [-10, -8], [-9, -34], [-16, -64], [-34, -86], [-26, -92], [-6, -72], [0, -96], [8, -72], [28, -92], [35, -85], [16, -62], [9, -34], [10, -8], [20, 4], [0, 8]]), 'shade', 2, 5), folds([put([[-3, 4], [-3, -26], [-6, -56]]), put([[4, 0], [3, -30], [7, -54]])], 1.6 * q), soft(crown, 'deeper', 2.1, 6), folds([[-40, -110], [-22, -128], [2, -118], [24, -132], [42, -108], [-10, -96], [20, -98], [-34, -90]].map(([u, v]) => put([[u, v], [u + 4, v - 3], [u + 8, v - 7]])), 1.6 * q),
+      // The foundation under the ground, then the walls with a gap for the door.
+      ...Array.from({ length: cols - 1 }, (_, i) => stone(hx - bw * 0.3 + (i * (hw + bw * 0.6)) / (cols - 1), ground + bh * 1.7, (hw + bw * 0.6) / (cols - 1), bh * 1.7, i % 2 ? 'water' : 'shade') + stone(hx - bw * 0.3 + (i * (hw + bw * 0.6)) / (cols - 1), ground + bh * 3.2, (hw + bw * 0.6) / (cols - 1), bh * 1.5, i % 2 ? 'shade' : 'water')),
+      ...rows.map((n, i) => { const off = i % 2 ? bw * 0.5 : 0; return Array.from({ length: n }, (_, j) => { const x = hx + (cols - n) * bw + j * bw; const [p, r] = [Math.max(hx + (cols - n) * bw, x - off), j === n - 1 ? hx + hw : x + bw - off]; return stone(p, ground - i * bh, r - p, bh, ['glow', 'shade', 'water', 'glow'][(i * 3 + j) % 4]); }).join(''); }),
+      slab([[hx + (hw * 1) / 3, ground], [hx + (hw * 1) / 3, ground - bh * 2.5], [hx + (hw * 2) / 3, ground - bh * 2.5], [hx + (hw * 2) / 3, ground]], 'water', 1.9), slab([[hx + hw * 0.25, ground - bh * 2.5], [hx + hw * 0.25, ground - bh * 3], [hx + hw * 0.75, ground - bh * 3], [hx + hw * 0.75, ground - bh * 2.5]], 'ochre', 1.8),
+      line([[hx - bw * 0.35, ground + 2], [hx - bw * 0.35, ground - bh * 6.2]], 4 * k), line([[hx + hw + bw * 0.3, ground + 2], [hx + hw + bw * 0.3, ground - bh * 6.2]], 4 * k), thread([[hx - bw * 0.35, ground - bh * 5.5], [hx + hw * 0.5, ground - bh * 5.44], [hx + hw + bw * 0.3, ground - bh * 5.5]], { w, taper: 0 }),
+      stands(man, 'glow', 0.4) + wound(man, 'deeper', 0.6) + stone(...on(man)([[5.6, -12.6]])[0], bw, bh, 'shade') + hand(man, 1, [[-1.6, -14.4], [2, -10.6], [5, -11.6]], 0, 1) + hand(man, 1, [[2.8, -14.4], [5, -11], [7, -11.8]], 0, 1)].join(''); };
+  return {
+    ref: 'Colossians 2:7',
+    wide: draw(WIDE_X, [[-130, 118], [0, 100], [120, 114], [250, 92], [380, 110], [520, 98]], 158, 289, [[[-130, 214], [40, 208], [200, 216], [520, 208]]], [92, 158, 0.96], [256, 108, 36, 18], [230, 162, 106], [[24, 240, 0.8], [168, 262, 1], [214, 236, 0.7], [300, 246, 1], [360, 226, 0.7], [30, 186, 0.6], [370, 268, 0.8]], 1, 3.6),
+    tall: draw(TALL_X, [[-150, 316], [0, 284], [140, 308], [280, 270], [400, 300], [600, 280]], 384, 689, [[[-150, 488], [40, 478], [220, 492], [600, 478]]], [122, 384, 1.42], [294, 132, 44, 28], [262, 390, 166], [[28, 540, 1.3], [230, 570, 1.6], [270, 500, 1], [360, 540, 1.5], [420, 640, 1.2], [60, 650, 1.4], [330, 650, 1]], 1.5, 5),
+  };
+};
+
+// ---------- Colossians 4: a family talks at table, a full bowl of salt stands in the middle, and the father strews a pinch of it on the food; the thread is the band painted round the bowl ----------
+const saltOnTheTable = (): Opening => {
+  const draw = (X: Pair, edge: number, front: number, bottom: number, [m, c, f]: [At, At, At], bowl: Spot, dish: Spot, loaves: Spot[], cups: Spot[], win: [number, number, number, number], k: number, w: number) => { const put = (o: P[]) => move(o, ...bowl); const d = (o: P[]) => move(o, ...dish); const [L, R] = X; const [vx, vy, va, vb] = win; const [px, py] = d([[0, -46]])[0]; const s = f[2] / 24; const pinch: P = [(f[0] - px) / s, (py - f[1]) / s];
+    return [flat('deep', ...X, -140, edge + 8), shape('wash day', box(...win), false), shape('wash glow', [[vx, vy], [vx, vy - vb * 0.36], [vx + va * 0.4, vy - vb * 0.5], [vx + va, vy - vb * 0.34], [vx + va, vy]], false), folds([[[vx, vy - vb * 0.36], [vx + va * 0.4, vy - vb * 0.5], [vx + va, vy - vb * 0.34]]], 1.4), line([...box(...win), [vx, vy]], 2.2 * k), slab(box(vx - 6 * k, vy + 7 * k, va + 12 * k, 7 * k), 'shade', 1.7),
+      stands(m, 'water', 0.2), veil(m, 'ochre', -1, 0.3), stands(c, 'shade', -0.3), stands(f, 'glow', -0.2), wound(f, 'water', -0.1), hand(f, 1, [[2.8, -14.4], [4.8, -11], [3, -8.6]]), hand(m, -1, [[2.8, -14.4], [4.8, -11], [3, -8.6]]),
+      slab([[L, front], [L, edge], [R, edge], [R, front]], 'ochre', 2), level('shade', X, front, bottom), folds([[[L, edge + (front - edge) * 0.36], [0, edge + (front - edge) * 0.37], [R, edge + (front - edge) * 0.35]], [[L, edge + (front - edge) * 0.72], [160, edge + (front - edge) * 0.71], [R, edge + (front - edge) * 0.73]]], 1.1),
+      ...loaves.map(([x, y, s]) => soft(ring(x, y, 27 * s, 13 * s, 12), 'glow', 1.9, 6) + folds([-11, 0, 11].map((u): P[] => [[x + (u - 3) * s, y - 6 * s], [x + (u + 3) * s, y + 2 * s]]), 1.6)), ...cups.map(([x, y, s]) => soft(move([...corner(-9, -20), [-8, -6], [-5, 0], [5, 0], [8, -6], ...corner(9, -20)], x, y, s), 'water', 1.7, 5) + soft(ring(x, y - 20 * s, 9 * s, 3 * s, 10), 'deeper', 1.5, 5)),
+      // The food, with a pinch of salt on its way down.
+      soft(d([...corner(-32, -14), [-22, 2], [-10, 7], [10, 7], [22, 2], ...corner(32, -14)]), 'water', 1.9, 6), soft(d(ring(0, -14, 32, 9, 14)), 'glow', 1.8, 6), ...[[-15, -16], [0, -13], [14, -16], [-4, -19], [8, -20]].map(([u, v], i) => soft(d(ring(u, v, 7.6, 5, 9)), i % 2 ? 'deeper' : 'ochre', 1.4, 4)),
+      lit([[-3, -39], [3, -36], [-1, -32], [5, -30], [-6, -29], [1, -26]].map(([u, v]) => slab(d([[u - 2, v], [u, v - 2.1], [u + 2, v], [u, v + 2.1]]), 'paper', 1.1)).join('')),
+      sprinkles(f, [[2.8, -14.4], [7.6, -13.4], [pinch[0], pinch[1] - 3.6]]), hand(m, 1, [[2.8, -14.4], [5, -10.8], [7, -10.6]], -4, 1),
+      // The bowl of salt.
+      lit(soft(put([[-37, -36], [-28, -47], [-16, -58], [-4, -64], [6, -63], [18, -55], [29, -45], [37, -36], [0, -28]]), 'paper', 1.9, 5) + folds([[[-18, -43], [-10, -50]], [[6, -56], [13, -50]], [[2, -42], [8, -40]]].map((o) => put(o as P[])), 1.8)), soft(put([...corner(-42, -36), [-36, -14], [-20, -3], ...corner(-15, 0), ...corner(15, 0), [20, -3], [36, -14], ...corner(42, -36), [22, -30], [0, -28], [-22, -30]]), 'deeper', 2.1, 5), thread(put([[-38.6, -23], [-20, -17], [0, -15], [20, -17], [38.6, -23]]), { w, taper: 0 })].join(''); };
+  return {
+    ref: 'Colossians 4:6',
+    wide: draw(WIDE_X, 160, 268, 289, [[82, 244, 178], [196, 226, 124], [318, 250, 188]], [170, 254, 1.16], [272, 238, 0.96], [[68, 214, 1.1]], [[106, 252, 1], [346, 226, 1]], [204, 78, 56, 52], 1, 5),
+    tall: draw(TALL_X, 420, 646, 689, [[98, 560, 276], [222, 520, 190], [366, 566, 290]], [170, 616, 1.75], [298, 548, 1.44], [[80, 520, 1.7]], [[60, 606, 1.6], [408, 596, 1.6]], [40, 214, 90, 94], 1.6, 7),
+  };
+};
+
+// ---------- Romans 4: Abraham, an old man with a white beard, has come out of his tent at night and looks up at the stars; the thread ties back the door of the tent ----------
+const heLooksUp = (): Opening => {
+  const draw = (X: Pair, n: number, hills: P[], ground: P[], bottom: number, [tx, ty, ts]: Spot, man: At, far2: Spot[], grass: [number, number][], k: number, w: number) => { const put = (o: P[]) => move(o, tx, ty, ts); const m = on(man); const q = Math.sqrt(k);
+    return [flat('night', ...X, -140, ground[0][1] + 10), sky(...X, hills[1][1] - 4, n, k * 1.15, (x, y) => Math.hypot(x - man[0] - man[2] * 0.05, y - man[1] + man[2] * 0.87) < man[2] * 0.19), far('deeper', hills, bottom), ...far2.map(([x, y, s]) => slab(move([[-30, 0], [-22, -16], [0, -24], [22, -16], [30, 0]], x, y, s), 'shade', 1.5) + slab(move([[-5, 0], [0, -14], [5, 0]], x, y, s), 'glow', 1.2)), far('deep', ground, bottom),
+      // The tent, with the light of a lamp inside.
+      ...[[[-116, -86], [-160, 2]], [[112, -84], [150, 2]]].map((o) => line(put(o as P[]), 1.8 * q)), slab(put([[-118, 0], [-116, -86], [-60, -112], [0, -128], [60, -110], [112, -84], [116, 0]]), 'shade', 2.2), folds([[[-60, -112], [-66, -60], [-66, -2]], [[-116, -86], [-60, -92], [0, -98]], [[78, -100], [84, -50], [84, -2]]].map((o) => put(o as P[])), 1.5 * q),
+      lit(shape('wash paper', put([[6, 0], [2, -92], [30, -98], [62, -88], [64, 0]]), false)), shape('wash glow', put([[6, 0], [2, -92], [30, -98], [62, -88], [64, 0]]), false), line(put([[6, 0], [2, -92], [30, -98], [62, -88], [64, 0]]), 1.9 * q), line(put([[33, -97], [33, -70]]), 1.6 * q), soft(put([[20, -70], [46, -70], [40, -60], [26, -60]]), 'ochre', 1.6, 4), flame(...put([[44, -70]])[0], ts * 0.8),
+      soft(put([...corner(2, -92), [18, -93], [22, -80], [8, -52], [12, -28], ...corner(14, 0), ...corner(-12, 0), [-8, -30], [-6, -52], [-6, -76]]), 'ochre', 1.9, 5), folds([put([[6, -86], [4, -68], [2, -56]]), put([[14, -84], [10, -68], [4, -56]]), put([[2, -46], [2, -26], [4, -4]])], 1.4 * q), thread(put([[-7.6, -52], [1, -49.6], [9.4, -52]]), { w: w * 1.2, taper: 0 }), ...[[[-3, -50], [-7, -42], [-6, -34]], [[-1, -50], [0, -42], [4, -36]]].map((o) => thread(put(o as P[]), { w: w * 0.7, taper: 0 })), tufts(grass, k),
+      // Abraham: the head is laid back, so the beard points forward.
+      line(m([[-7.6, -19], [-7.4, 0.4]]), 4.4 * k), stands(man, 'glow', -0.2), soft(m([[-3.6, -15.2], [-1.6, -17.6], [1.4, -17.6], [0.2, -12], [-1.6, -5], [-2.6, 0.2], [-4.8, 0], [-4.2, -8]]), 'ochre', 1.8, 6), face(man, -0.3, -20.7), lit(soft(m([[1.6, -19.2], [2.7, -20.4], [4.4, -19.8], [5.8, -17.6], [6, -15], [4.4, -15.6], [2.6, -16], [0.8, -17], [0, -18.2]]), 'paper', 1.6, 4)), soft(m([[1.2, -23.4], [-0.6, -24.6], [-2.8, -23.8], [-4, -21.4], [-4.2, -17.6], [-3, -16.6], [-2.4, -19.4], [-1, -21.8]]), 'water', 1.7, 4),
+      reach(man, -1, [[2.6, -14.4], [5, -11.4], [7.5, -13]], 2.1), gaps([[[-8.6, -13.5], [-6.6, -13.4]], [[-8.7, -12.8], [-6.5, -12.7]]].map((o) => m(o as P[])), man[2] / 130), hand(man, 1, [[2.8, -14.6], [6.6, -14.4], [9.6, -18.2]], -4, -1)].join(''); };
+  return {
+    ref: 'Romans 4:18-21; Genesis 15:5',
+    wide: draw(WIDE_X, 170, [[-130, 196], [0, 182], [130, 194], [260, 176], [390, 190], [520, 178]], [[-130, 232], [60, 226], [240, 232], [520, 224]], 289, [84, 246, 1.04], [262, 274, 164], [[356, 230, 0.8]], [[330, 262], [196, 276], [30, 274]], 1, 3.6),
+    tall: draw(TALL_X, 230, [[-150, 470], [0, 446], [150, 464], [290, 436], [420, 458], [600, 440]], [[-150, 536], [80, 526], [260, 536], [600, 522]], 689, [96, 562, 1.5], [282, 652, 256], [[408, 532, 1.1]], [[410, 620], [210, 660], [40, 640]], 1.6, 5.4),
+  };
+};
+
+// ---------- Romans 8: before sunrise somebody kneels at a low table by the window, elbows on it and the head bowed on the folded hands, without a word; the thread is the edge of the curtain, which the wind of the morning moves ----------
+const withoutWords = (): Opening => {
+  const draw = (X: Pair, floor: number, bottom: number, win: [number, number, number, number], day: Spot, hill: number[], man: At, table: [number, number, number], mat: P[], bed: Spot, k: number, w: number) => { const [vx, vy, va, vb] = win; const put = on(man); const [ta, tb, tt] = table; const s = man[2] / 24; const at = (u: number, v: number): P => [vx + va * u, vy - vb * v]; const ridge = hill.map((v, i) => at(i / (hill.length - 1), v)); const top = vy - vb - 8 * k;
+    return [flat('deeper', ...X, -140, floor + 4), level('deep', X, floor, bottom), slab(mat, 'shade', 1.7),
+      shape('wash day', box(...win), false), shape('wash glow', [at(0, 0), ...curve([at(0, 0.56), at(0.3, 0.68), at(0.55, 0.72), at(0.8, 0.67), at(1, 0.56)], false, 8), at(1, 0)], false), lit(shape('wash paper', ring(day[0], day[1], day[2], day[2], 18))), shape('wash water', [...curve(ridge, false, 8), at(1, 0), at(0, 0)], false), folds([ridge], 1.5 * k), line([...box(...win), [vx, vy]], 2.6 * k), slab(box(vx - 7 * k, vy + 8 * k, va + 14 * k, 8 * k), 'shade', 1.8),
+      line([[vx - 16 * k, top], [vx + va + 26 * k, top]], 4 * k), soft([...corner(vx + va * 0.8, top), [vx + va * 0.78, top + vb * 0.3], [vx + va * 0.66, top + vb * 0.62], [vx + va * 0.5, top + vb * 0.9], ...corner(vx + va * 0.46, top + vb * 1.06), [vx + va * 0.72, top + vb * 1.1], [vx + va * 0.92, top + vb * 1.2], ...corner(vx + va + 16 * k, top + vb * 1.22), [vx + va + 13 * k, top + vb * 0.6], ...corner(vx + va + 16 * k, top)], 'ochre', 1.9, 6), folds([[[0.9, 0], [0.87, 0.4], [0.68, 1.08]], [[1.02, 0], [1, 0.5], [0.88, 1.16]]].map((o) => o.map(([u, v]): P => [vx + va * u, top + vb * v])), 1.5 * k), thread([[vx + va * 0.8, top + 2 * k], [vx + va * 0.78, top + vb * 0.3], [vx + va * 0.66, top + vb * 0.62], [vx + va * 0.5, top + vb * 0.9], [vx + va * 0.46, top + vb * 1.06]], { w, taper: 0 }),
+      // The low table with a lamp that has burnt all night.
+      ...[ta + 6 * k, tb - 8 * k].map((x) => line([[x, tt + 6 * k], [x, floor + (bottom - floor) * 0.52]], 5.4 * k)), slab([[ta, tt + 9 * k], [ta, tt], [tb, tt], [tb, tt + 9 * k]], 'ochre', 2), soft(move([[-20, -9], [-10, -11], [12, -10], [24, -12], [26, -8], [14, 0], [-14, 0]], tb - 34 * k, tt - 1, bed[2]), 'glow', 1.7), flame(tb - 34 * k + 24 * bed[2], tt - 12 * bed[2], bed[2]),
+      // Who kneels: the back is bent, the forehead rests on the hands.
+      strokes([put([[-8, -1.2], [-11.6, -0.3]])], 2.3 * s), soft(put([[-9.4, 0.2], [-9.2, -3.6], [-6.2, -7.4], [-5, -12.6], [-1.8, -16.2], [2, -16], [4.6, -13.4], [4.4, -8.6], [4.6, -4], [5.4, 0.2]]), 'glow', 2.1, 7), folds([put([[-2, -8.6], [-4.4, -4.6], [-5.4, -1.4]]), put([[1.8, -8], [2, -1.4]])], 1.5 * k), face(man, 5, -17.2), soft(put([[2, -16.2], [1.6, -18.6], [3, -20.6], [5.6, -20.8], [7.6, -19.2], [6.4, -18.2], [4.4, -17.6], [3.4, -15.6]]), 'ochre', 1.7, 4),
+      shoulder(man, 1, 8, (tt - man[1]) / s - 1.1, 2), ink(put([[8, (tt - man[1]) / s - 1.1], [10.4, (tt - man[1]) / s - 1], [9.6, -14.6]]), { w: 2 * s, taper: 0.05 }), ink(put([[1.4, -13.8], [4.6, -11.2], [8.2, (tt - man[1]) / s - 0.9], [8.6, -14.4]]), { w: 2.1 * s, taper: 0.05 }), shoulder(man, 1, 1.4, -13.8),
+      // The folded hands, with the fingers across each other.
+      blot(put([[7.4, -14], [7.2, -16.4], [7.8, -18.4], [9, -19.2], [10.4, -18.6], [11, -16.6], [10.6, -14.2], [9, -13.6]])), gaps([[[8.4, -17.8], [10.6, -17.2]], [[8.2, -16.8], [10.8, -16.1]], [[8.2, -15.8], [10.6, -15]]].map((o) => put(o as P[])), s / 4)].join(''); };
+  return {
+    ref: 'Romans 8:26',
+    wide: draw(WIDE_X, 214, 289, [170, 158, 144, 118], [246, 104, 16], [0.26, 0.36, 0.28, 0.38, 0.3], [138, 262, 166], [188, 312, 190], [[60, 246], [214, 246], [230, 274], [40, 274]], [0, 0, 0.8], 1, 4),
+    tall: draw(TALL_X, 506, 689, [176, 366, 196, 216], [282, 268, 26], [0.26, 0.36, 0.28, 0.38, 0.3], [142, 606, 262], [222, 418, 490], [[36, 578], [262, 578], [290, 640], [10, 640]], [0, 0, 1.3], 1.6, 5.8),
+  };
+};
+
+// ---------- Romans 11: a great old olive tree stands on its roots, among its own boughs is one with the pale leaves of a wild olive, and all of them bear; the thread is the band where that bough was set in; the first oil stands under the tree ----------
+const oneRoot = (): Opening => {
+  const draw = (X: Pair, hills: P[], ground: P[], bottom: number, [tx, ty, ts]: Spot, small: Spot[], pot: Spot, basket: Spot, grass: [number, number][], k: number, w: number) => { const put = (o: P[]) => move(o, tx, ty, ts); const q = Math.sqrt(k); const b = (o: P[]) => move(o, ...basket);
+    const clump = (x: number, y: number, rx: number, ry: number, cls: string, seed: number) => { const o = Array.from({ length: 12 }, (_, i): P => { const a = (i / 12) * Math.PI * 2; const r = 1 + (rnd(i + seed) - 0.5) * 0.14 + (i % 2) * 0.12; return [x + Math.cos(a) * rx * r, y + Math.sin(a) * ry * r]; }); const spots = Array.from({ length: Math.round((rx * ry) / 110) }, (_, i): P => { const a = i * 2.4 + seed; const r = Math.sqrt((i + 0.6) / ((rx * ry) / 110)) * 0.82; return [x + Math.cos(a) * rx * r, y + Math.sin(a) * ry * r]; });
+      return soft(put(o), cls, 2, 6) + folds(spots.flatMap(([u, v], i): P[][] => (i % 4 === 1 ? [] : [put(i % 2 ? [[u - 4, v + 3], [u, v], [u + 4, v - 3]] : [[u - 4, v - 2], [u, v], [u + 4, v + 2]])])), 1.5 * q) + spots.filter((_, i) => i % 4 === 1).map(([u, v]) => blot(put(ring(u, v, 2.6, 3.4, 8)))).join(''); };
+    const [g0, g1]: P[] = [[30, -84], [92, -96]]; const bough: P[] = [g0, [60, -88], g1, [122, -112]]; const band = (u: number): P[] => { const [x, y] = [30 + 62 * u, -84 - 12 * u + 2.5 * Math.sin(u * 3)]; return [[x - 1.4, y - 9.4], [x + 1, y], [x + 0.6, y + 9.4]]; };
+    return [flat('day', ...X, -140, ground[0][1] + 8), far('water', hills, bottom), far('glow', ground, bottom), ...small.map(([x, y, s], i) => tree(x, y, s, i + 5)), tufts(grass, k),
+      clump(-46, -168, 46, 30, 'deeper', 5), clump(24, -182, 50, 32, 'deeper', 9), clump(-98, -132, 40, 28, 'deeper', 2),
+      limb(put([[-8, -70], [-40, -104], [-88, -122]]), 20 * ts, 7 * ts, 'shade', 2 * q), limb(put([[0, -80], [-14, -124], [-34, -158]]), 20 * ts, 7 * ts, 'shade', 2 * q), limb(put([[8, -80], [18, -126], [23, -156]]), 20 * ts, 7 * ts, 'shade', 2 * q), limb(put([[8, -72], ...bough.slice(0, 3)]), 21 * ts, 14 * ts, 'shade', 2 * q), limb(put([[84, -94], [104, -100], [124, -112]]), 9 * ts, 5 * ts, 'glow', 1.9 * q),
+      shape('wash shade', put([[-66, 12], [-38, 0], [-24, -18], [-26, -44], [-19, -72], [-10, -86], [4, -90], [14, -84], [22, -62], [22, -48], [26, -22], [40, -2], [72, 12], [40, 12], [20, 8], [8, 18], [-8, 8], [-30, 16]]), true, 5), ink(put([[-20, -70], [-26, -44], [-24, -18], [-38, 0], [-66, 12], [-30, 16], [-8, 8], [8, 18], [20, 8], [40, 12], [72, 12], [40, -2], [26, -22], [22, -48], [21, -70]]), { w: 2.3 * q, taper: 0.1 }), folds([[[-14, -6], [-14, -40], [-8, -74]], [[2, 2], [4, -34], [0, -62]], [[16, -8], [12, -40], [12, -70]], [[-34, 6], [-22, -8]], [[44, 6], [30, -8]]].map((o) => put(o as P[])), 1.7 * q),
+      clump(-70, -120, 30, 20, 'deeper', 12), clump(-6, -150, 34, 22, 'deeper', 15), clump(136, -126, 40, 30, 'glow', 21), ...[0.6, 0.77, 0.94].map((u) => thread(put(band(u)), { w, taper: 0 })),
+      jar(...pot, 'ochre'), soft(b([...corner(-24, -20), ...corner(24, -20), [18, 0], [0, 2], [-18, 0]]), 'shade', 1.8, 6), folds([b([[-22, -10], [0, -8], [22, -10]]), b([[-9, -18], [-7, 0]]), b([[9, -18], [7, 0]])], 1.4 * q), blot(b([[-23, -21], [-17, -26], [-9, -28], [-2, -31], [6, -29], [14, -28], [21, -22], [0, -19]]))].join(''); };
+  return {
+    ref: 'Romans 11:17-18',
+    wide: draw(WIDE_X, [[-130, 158], [0, 138], [130, 154], [260, 130], [390, 148], [520, 134]], [[-130, 214], [80, 206], [260, 212], [520, 202]], 289, [170, 250, 1.12], [[20, 212, 0.5], [366, 206, 0.44]], [286, 270, 1.1], [330, 272, 0.9], [[40, 256], [380, 246], [100, 278]], 1, 5),
+    tall: draw(TALL_X, [[-150, 420], [0, 386], [140, 410], [280, 370], [420, 398], [600, 380]], [[-150, 510], [80, 498], [280, 508], [600, 492]], 689, [190, 580, 1.4], [[36, 508, 0.7], [412, 498, 0.4]], [318, 632, 1.7], [388, 640, 1.4], [[50, 610], [420, 590], [110, 660]], 1.6, 7),
+  };
+};
+
+const DRAWN: Record<string, () => Opening> = {
+  'new/122-ephesians-part-1': throughTheWall,
+  'new/123-ephesians-part-2': theCleanTunic,
+  'new/128-colossians-part-1': rootedAndBuilt,
+  'new/129-colossians-part-2': saltOnTheTable,
+  'new/132-romans-part-1': heLooksUp,
+  'new/133-romans-part-2': withoutWords,
+  'new/134-romans-part-3': oneRoot,
+};
+/** The pictures of Ephesians, Colossians and Romans for new believers, by lesson id. */
+export const NEW_LETTERS_2 = slimmed(DRAWN);
