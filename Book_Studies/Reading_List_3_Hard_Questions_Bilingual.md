@@ -12,7 +12,7 @@
 | If you want to…<br>你想…… | Read<br>可以读 | Level, length and language<br>程度、页数和语言 |
 | --- | --- | --- |
 | think through why there is pain<br>想一想为什么有痛苦 | [The Problem of Pain](#problem-of-pain)<br>[《痛苦的奧祕：一場思辯之旅》](#problem-of-pain) | Some background; 176 pages; Chinese edition<br>有一点基础；176 页；有中文版 |
-| see answers to twelve common objections<br>看十二个常见质疑的回答 | [Confronting Christianity](#confronting-christianity)<br>[《直面基督教：世上最大宗教所面对的12个质疑》](#confronting-christianity) | Beginner; 240 pages; Chinese edition; free online<br>入门；240 页；有中文版；可以免费读 |
+| see answers to twelve common objections<br>看十二个常见质疑的回答 | [Confronting Christianity](#confronting-christianity)<br>[《直面基督教：世上最大宗教所面对的12个质疑》](#confronting-christianity) | Beginner; 240 pages; free Chinese e-book<br>入门；240 页；有免费的中文电子书 |
 | read the words of a grieving father<br>读一位父亲写下的哀伤 | [Lament for a Son](#lament-for-a-son)<br>[《孩子你忘了說再見》](#lament-for-a-son) | Beginner; 111 pages; Chinese edition (out of print)<br>入门；111 页；有中文版（已绝版） |
 | read Job beside people who suffer without cause<br>和无辜受苦的人一起读约伯 | [On Job](#on-job)<br>[《向全能者抗辯：論約伯記》](#on-job) | Some background; 136 pages; Chinese edition<br>有一点基础；136 页；有中文版 |
 | ask whether science has disproved God<br>问一问科学有没有否定神 | [Does Science Undermine Faith?](#science-and-faith)<br>[《科學與信仰相容嗎？》](#science-and-faith) | Beginner; 48 pages; Chinese edition<br>入门；48 页；有中文版 |

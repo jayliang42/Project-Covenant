@@ -4,15 +4,15 @@
 > **In Three Sentences | 三句话读懂本篇**
 >
 > Christians in many times and places have written about praying and living with God. The writers here include Augustine, Catholic, Orthodox and Anglican Christians, and a theology teacher in Taiwan. They suit new believers, and anyone who wants help with prayer on an ordinary day.<br>
-> 各个时代、各个地方的基督徒，都写过怎样祷告、怎样与神一起生活。这里的作者有奥古斯丁，有天主教、东正教和圣公会的基督徒，也有一位在台湾教神学的老师。这份书单适合刚信主的人，也适合想在平常日子里学祷告的人。
+> 许多时代、许多地方的基督徒写过怎样祷告、怎样与神一起生活。这里的作者有奥古斯丁，有天主教、东正教和圣公会的基督徒，也有一位在台湾教神学的老师。这份书单适合刚信主的人，也适合想在平常日子里学祷告的人。
 
 <a id="choose"></a>
 ## Choose a Book | 选一本书
 
 | If you want to…<br>你想…… | Read<br>可以读 | Level, length and language<br>程度、页数和语言 |
 | --- | --- | --- |
-| read how one man came to faith<br>读一个人怎样信主 | [Confessions](#confessions)<br>[《懺悔錄》](#confessions) | Some background; Chinese edition; free online<br>有一点基础；有中文版；可以免费读 |
-| remember God while you work<br>在工作时想到神 | [The Practice of the Presence of God](#presence-of-god)<br>[《清修庖廚中》](#presence-of-god) | Beginner; Chinese edition; free online<br>入门；有中文版；可以免费读 |
+| read how one man came to faith<br>读一个人怎样信主 | [Confessions](#confessions)<br>[《懺悔錄》](#confessions) | Some background; Chinese edition; English free online<br>有一点基础；有中文版；英文版可以免费读 |
+| remember God while you work<br>在工作时想到神 | [The Practice of the Presence of God](#presence-of-god)<br>[《清修庖廚中》](#presence-of-god) | Beginner; Chinese edition; English free online<br>入门；有中文版；英文版可以免费读 |
 | learn about the Jesus Prayer<br>认识耶稣祷文 | [The Way of a Pilgrim](#way-of-a-pilgrim)<br>[《俄羅斯朝聖者之旅與朝聖者的再出發》](#way-of-a-pilgrim) | Some background; 240 pages; Chinese edition<br>有一点基础；240 页；有中文版 |
 | think quietly about one parable<br>静静默想一个比喻 | [The Return of the Prodigal Son](#return-of-the-prodigal)<br>[《浪子回頭：一個歸家的故事》](#return-of-the-prodigal) | Beginner; 160 pages; Chinese edition<br>入门；160 页；有中文版 |
 | notice God in an ordinary day<br>在平常的一天里留意神 | [Liturgy of the Ordinary](#liturgy-of-the-ordinary)<br>[《每日生活禮讚：日常生活的屬靈操練》](#liturgy-of-the-ordinary) | Beginner; 184 pages; Chinese edition<br>入门；184 页；有中文版 |
@@ -21,8 +21,8 @@
 If you read only one, start with [The Practice of the Presence of God](#presence-of-god), because it is short, is for beginners, and is free to read in English.<br>
 如果只读一本，先读[《清修庖廚中》](#presence-of-god)，因为它篇幅短，适合初学者，英文版还可以免费读。
 
-Two of these books are free on the Christian Classics Ethereal Library (CCEL), an online library. CCEL says that most of its books are in the public domain in the United States, and the rules may differ in other countries.<br>
-这里有两本可以在网上书库 Christian Classics Ethereal Library（CCEL）免费读。CCEL 说明，它的多数书在美国属于公版，别的国家规定可能不同。
+Two of these books are free in English on the Christian Classics Ethereal Library (CCEL), an online library. CCEL says that most of its books are in the public domain in the United States, and the rules may differ in other countries.<br>
+这里有两本书的英文版，可以在网上书库 Christian Classics Ethereal Library（CCEL）免费读。CCEL 说明，它的多数书在美国属于公版，别的国家规定可能不同。
 
 <a id="books"></a>
 ## The Six Books | 六本书
@@ -36,8 +36,8 @@ Two of these books are free on the Christian Classics Ethereal Library (CCEL), a
   **内容：** 作者对神说话，回顾自己怎样信主。
 - **Level:** Some background<br>
   **程度：** 有一点基础
-- **Standpoint and limits:** He wrote around AD 397 and was influenced by Neoplatonist philosophy, a late form of Plato’s teaching. The last books, on time and creation, are hard to read.<br>
-  **立场和限制：** 他写在公元 397 年前后，受过新柏拉图主义哲学（从柏拉图发展来的一派后期哲学）的影响。后面几卷讲时间和创造，比较难读。
+- **Standpoint and limits:** He wrote around AD 397 and was influenced by Neoplatonist philosophy, a late form of Plato’s teaching. The last parts, on time and creation, are hard to read.<br>
+  **立场和限制：** 他在公元 397 年前后写这本书，受过新柏拉图主义哲学（从柏拉图发展来的一派后期哲学）的影响。后面几卷讲时间和创造，比较难读。
 - **Chinese edition:** A Chinese translation by 周士良 was [published in 1998](https://www.sanmin.com.tw/product/index/000082475). The publisher is 台湾商务印书馆. The Chinese edition has 366 pages. To find it in a shop or library, search for ISBN 9789570515060.<br>
   **中文版：** 《懺悔錄》，周士良译，[台湾商务印书馆，1998 年](https://www.sanmin.com.tw/product/index/000082475)，ISBN 9789570515060，366 页。
 - **Read it free:** The English text is on [CCEL](https://www.ccel.org/ccel/augustine/confessions.html). The same file also holds another book of his, the *Enchiridion*.<br>
@@ -53,8 +53,8 @@ Two of these books are free on the Christian Classics Ethereal Library (CCEL), a
 - **Level:** Beginner<br>
   **程度：** 入门
 - **Standpoint and limits:** The author was a lay brother (a member who was not a priest) in a Catholic monastery in Paris. Life there was unlike life with children or a job.<br>
-  **立场和限制：** 作者是巴黎一间天主教修道院里的平信徒修士（不是神父的修士）。修道院的生活和有孩子、要上班的人不一样。
-- **Chinese edition:** A Chinese translation by 刘巧玲 was [published in 2016](https://www.sanmin.com.tw/product/index/007774546) by [Kuangchi Cultural Group](https://www.kcg.org.tw/detailbook.php?id=312). The Chinese edition has 128 pages. To find it in a shop or library, search for ISBN 9789575468538. An older Chinese version has [another title](https://shop.campus.org.tw/ProductDetails.aspx?productID=000014199).<br>
+  **立场和限制：** 作者是巴黎一间天主教修道院里的修士，没有作神父。修道院的生活和有孩子、要上班的人不一样。
+- **Chinese edition:** A Chinese translation by 刘巧玲 was [published in 2016](https://www.sanmin.com.tw/product/index/007774546) by [Kuangchi Cultural Group](https://www.kcg.org.tw/detailbook.php?id=312). The Chinese edition has 128 pages. To find it in a shop or library, search for ISBN 9789575468538. An older Chinese version has the title [《與神同在》](https://shop.campus.org.tw/ProductDetails.aspx?productID=000014199).<br>
   **中文版：** 《清修庖廚中》，刘巧玲编译，[光启文化](https://www.kcg.org.tw/detailbook.php?id=312)，[2016 年](https://www.sanmin.com.tw/product/index/007774546)，ISBN 9789575468538，128 页。另有较早的中译本，书名是[《與神同在》](https://shop.campus.org.tw/ProductDetails.aspx?productID=000014199)。
 - **Read it free:** The English text is on [CCEL](https://www.ccel.org/ccel/lawrence/practice.html).<br>
   **免费阅读：** 英文版在 [CCEL 网上书库](https://www.ccel.org/ccel/lawrence/practice.html)。

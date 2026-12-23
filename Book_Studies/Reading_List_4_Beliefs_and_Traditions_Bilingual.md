@@ -14,7 +14,7 @@
 | start with what Christians share<br>先看基督徒共同相信什么 | [Mere Christianity](#mere-christianity)<br>[《返璞歸真：純粹的基督教》](#mere-christianity) | Beginner; 256 pages; Chinese edition<br>入门；256 页；有中文版 |
 | connect the main doctrines with daily life<br>把主要教义和日常生活连起来 | [Practicing Christian Doctrine](#practicing-doctrine)<br>[《实践基督教教义》（暂译）](#practicing-doctrine) | Some background; 256 pages; no Chinese edition found<br>有一点基础；256 页；没有找到中文版 |
 | understand the Orthodox Church<br>了解东正教会 | [The Orthodox Church](#orthodox-church)<br>[《東正教會導論》](#orthodox-church) | Some background; 368 pages; Chinese edition<br>有一点基础；368 页；有中文版 |
-| meet the Orthodox faith in Chinese<br>用中文认识东正教的信仰 | [When All Things Become Eucharist, Life Conquers Death](#all-things-eucharist)<br>[《當萬物成為感恩祭，生命勝過死亡：東正教信仰導論》](#all-things-eucharist) | Beginner; written in Chinese<br>入门；中文原著 |
+| meet the Orthodox faith in Chinese<br>用中文认识东正教的信仰 | [When All Things Become Eucharist, Life Conquers Death](#all-things-eucharist)<br>[《當萬物成為感恩祭，生命勝過死亡：東正教信仰導論》](#all-things-eucharist) | Beginner; e-book written in Chinese<br>入门；电子书，中文原著 |
 | look up what the Catholic Church teaches<br>查天主教会怎样教导 | [Catechism of the Catholic Church](#catholic-catechism)<br>[《天主教教理》](#catholic-catechism) | Some background; Chinese edition; free online<br>有一点基础；有中文版；可以免费读 |
 | read a Reformed catechism by question and answer<br>用一问一答读改革宗的教导 | [The Heidelberg Catechism](#heidelberg-catechism)<br>[《海德堡要理問答》](#heidelberg-catechism) | Beginner; Chinese edition; free online<br>入门；有中文版；可以免费读 |
 
@@ -74,12 +74,12 @@ Two books are about the Orthodox Church: [The Orthodox Church](#orthodox-church)
 
 - **Book:** Written in Chinese by Father 李亮. [Published in 2026](https://www.sanmin.com.tw/product/index/016021019). The publisher is 启示出版. The book number is ISBN 9786267857366 (e-book: 9786267857373). The English title above is our own translation.<br>
   **书：** 作者是李亮神父，[启示出版，2026 年](https://www.sanmin.com.tw/product/index/016021019)，ISBN 9786267857366（电子书：9786267857373）。
-- **What it covers:** It introduces the Orthodox faith by starting from its worship and the eucharist, which is another name for [the Lord’s Supper](../Glossary/README.md#lords-supper).<br>
-  **内容：** 这本书从东正教的礼仪和[圣餐](../Glossary/README.md#lords-supper)讲起，介绍东正教的信仰。书名里的“感恩祭”就是圣餐。
+- **What it covers:** It introduces the Orthodox faith by starting from its worship and the eucharist, which many Protestants call [the Lord’s Supper](../Glossary/README.md#lords-supper).<br>
+  **内容：** 这本书从东正教的礼仪和[圣餐](../Glossary/README.md#lords-supper)讲起，介绍东正教的信仰。书名里的“感恩祭”，新教徒多半叫圣餐。
 - **Level:** Beginner<br>
   **程度：** 入门
-- **Standpoint and limits:** The author has been an Orthodox missionary in Taiwan since 2000. He writes from inside the Orthodox faith. He starts from Chinese ideas of sacrifice, and he also discusses the Dao (the “Way” in Chinese thought) and Buddhist ideas. The details of this book rest on one bookshop page.<br>
-  **立场和限制：** 作者从 2000 年起在台湾做东正教的宣教工作。他从东正教信仰里面来写。书从华人熟悉的“祭”讲起，也谈到中国思想里的“道”和佛教的观念。这本书的信息只有一家书店的页面可以查到。
+- **Standpoint and limits:** The author has been an Orthodox missionary in Taiwan since 2000. He writes from inside the Orthodox faith. He starts from Chinese ideas of sacrifice, and he also discusses the Dao (the “Way” in Chinese thought) and Buddhist ideas. The details of this book rest on one bookshop page, and that page sells the e-book.<br>
+  **立场和限制：** 作者从 2000 年起在台湾做东正教的宣教工作。他从东正教信仰里面来写。书从华人熟悉的“祭”讲起，也谈到中国思想里的“道”和佛教的观念。这本书的信息只有一家书店的页面可以查到，那个页面卖的是电子书。
 - **Chinese edition:** This book was written in Chinese.<br>
   **中文版：** 原著就是中文。
 

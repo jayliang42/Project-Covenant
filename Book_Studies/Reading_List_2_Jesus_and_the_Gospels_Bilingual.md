@@ -4,7 +4,7 @@
 > **In Three Sentences | 三句话读懂本篇**
 >
 > Matthew, Mark, Luke and John each tell the story of Jesus. These six books help you ask who he was, how the four Gospels are arranged, and what his first hearers would have understood. They suit people who ask who Jesus is, or who are reading a Gospel now.<br>
-> 马太、马可、路加、约翰，各写了一卷耶稣的故事。这六本书帮助你去想耶稣是谁、四卷福音书怎样安排，以及当时的听众会怎样理解。这份书单适合想知道耶稣是谁的人，也适合正在读福音书的人。
+> 《马太福音》《马可福音》《路加福音》和《约翰福音》各自讲述耶稣的故事。这六本书帮助你去想耶稣是谁、四卷福音书怎样安排，以及当时的听众会怎样理解。这份书单适合想知道耶稣是谁的人，也适合正在读福音书的人。
 
 <a id="choose"></a>
 ## Choose a Book | 选一本书
@@ -18,11 +18,11 @@
 | read a pope’s personal search for Jesus<br>读一位教宗对耶稣的寻求 | [Jesus of Nazareth](#jesus-of-nazareth)<br>[《納匝肋人耶穌》](#jesus-of-nazareth) | Some background; 400 pages; Chinese edition<br>有一点基础；400 页；有中文版 |
 | study the Gospels as historical sources<br>把福音书当作史料来研究 | [The Historical Jesus of the Gospels](#historical-jesus)<br>[《福音書中歷史的耶穌》](#historical-jesus) | Academic; 869 pages; Chinese edition<br>学术；869 页；有中文版 |
 
-If you read only one, start with [Jesus: A Very Short Introduction](#jesus-short-introduction), because it is the shortest and is for beginners. To read in Chinese, start with [A True Portrait of the Four Gospels](#four-gospels-portrait), which has 182 pages.<br>
-如果只读一本，先读[《耶稣：简短的介绍》（暂译）](#jesus-short-introduction)，因为它最短，也适合初学者。想读中文书，可以先读[《四福音真貌：福音書的素材、結構與主題》](#four-gospels-portrait)，全书 182 页。
+If you read only one, start with [Jesus: A Very Short Introduction](#jesus-short-introduction), because it is the shortest and is for beginners. To read in Chinese, start with [A True Portrait of the Four Gospels](#four-gospels-portrait), the shortest book here in Chinese. It is a study tool and needs some background.<br>
+如果只读一本，先读[《耶稣：简短的介绍》（暂译）](#jesus-short-introduction)，因为它最短，也适合初学者。想读中文书，可以先读[《四福音真貌：福音書的素材、結構與主題》](#four-gospels-portrait)，它是这里页数最少的中文书。它是研读的工具书，需要有一点基础。
 
-Two books treat the Gospels as history: [Jesus: A Very Short Introduction](#jesus-short-introduction) is a short overview, and [The Historical Jesus of the Gospels](#historical-jesus) is a long, detailed study.<br>
-有两本书从历史的角度看福音书：[《耶稣：简短的介绍》（暂译）](#jesus-short-introduction)是简短的概览，[《福音書中歷史的耶穌》](#historical-jesus)是篇幅很长的详细研究。
+Two books study the Gospels as historical sources: [Jesus: A Very Short Introduction](#jesus-short-introduction) is a short overview, and [The Historical Jesus of the Gospels](#historical-jesus) is a long, detailed study.<br>
+有两本书把福音书当作史料来研究：[《耶稣：简短的介绍》（暂译）](#jesus-short-introduction)是简短的概览，[《福音書中歷史的耶穌》](#historical-jesus)是篇幅很长的详细研究。
 
 <a id="books"></a>
 ## The Six Books | 六本书

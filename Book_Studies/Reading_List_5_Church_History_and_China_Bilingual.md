@@ -18,8 +18,8 @@
 | learn how Chinese popular Christianity arose<br>了解中国民间基督教怎样兴起 | [Redeemed by Fire](#redeemed-by-fire)<br>[《浴火得救：現代中國民間基督教的興起》](#redeemed-by-fire) | Academic; 352 pages; Chinese edition<br>学术；352 页；有中文版 |
 | follow one Chinese Catholic village<br>跟着一个中国天主教村庄看历史 | [The Missionary’s Curse](#missionarys-curse)<br>[《傳教士的詛咒：一個華北村莊的全球史（1640–2000）》](#missionarys-curse) | Academic; 296 pages; Chinese edition<br>学术；296 页；有中文版 |
 
-If you read only one, start with [A New History of Christianity in China](#new-history-china), because it covers the whole period in China in one short book and has a Chinese edition.<br>
-如果只读一本，先读[《新編基督教在華傳教史》](#new-history-china)，因为它用一本不厚的书讲完中国的整段历史，也有中文版。
+If you read only one, start with [A New History of Christianity in China](#new-history-china), because it covers the whole period in China in one short book and has a Chinese edition. It needs some background. For a beginner’s book, choose [The Story of Christianity](#story-of-christianity) for the wider church, or [The Gospel Comes to China: Ten Talks](#gospel-to-china) for China.<br>
+如果只读一本，先读[《新編基督教在華傳教史》](#new-history-china)，因为它用一本不厚的书讲完中国的整段历史，也有中文版。读这本书需要有一点基础。想读入门的书，各地教会的历史可以选[《基督教史》](#story-of-christianity)，中国教会的历史可以选[《福臨中華：中國近代教會史十講》](#gospel-to-china)。
 
 Three books share some of the same centuries: [A New History of Christianity in China](#new-history-china) runs from the seventh century to the twenty-first, [Christianity in China from the Tang Dynasty to the Treaty of Nanking](#tang-to-nanking) studies only 635 to 1842 in depth, and [The Gospel Comes to China: Ten Talks](#gospel-to-china) covers 1807 to 1957 in ten talks.<br>
 有三本书讲到相同的年代：[《新編基督教在華傳教史》](#new-history-china)从七世纪讲到二十一世纪，[《中國基督教史：唐代至清代南京條約》](#tang-to-nanking)只细讲 635 年到 1842 年，[《福臨中華：中國近代教會史十講》](#gospel-to-china)用十讲说明 1807 年到 1957 年。
@@ -47,7 +47,7 @@ Three books share some of the same centuries: [A New History of Christianity in 
 - **Book:** *A New History of Christianity in China*, by Daniel H. Bays. [Wiley-Blackwell, 2011](https://www.wiley.com/en-us/shop/general-introductory-religion-theology/a-new-history-of-christianity-in-china-p-9781405159548), ISBN 9781405159548, 256 pages.<br>
   **书：** 这本书的作者是裴士丹（Daniel H. Bays），英文书名是 *A New History of Christianity in China*。版本：[Wiley-Blackwell，2011 年](https://www.wiley.com/en-us/shop/general-introductory-religion-theology/a-new-history-of-christianity-in-china-p-9781405159548)，ISBN 9781405159548，256 页。
 - **What it covers:** It runs from the Church of the East (an ancient church based in Persia) in the seventh century to the early twenty-first century.<br>
-  **内容：** 这本书从七世纪的景教（以波斯为中心的古代东方教会）讲到二十一世纪初。
+  **内容：** 这本书从七世纪的景教（东方教会在中国的名称，这个古老的教会以波斯为中心）讲到二十一世纪初。
 - **Level:** Some background<br>
   **程度：** 有一点基础
 - **Standpoint and limits:** The author was a history professor in the United States. The book puts a long history into one short book, and it came out in 2011, so later events are not in it.<br>

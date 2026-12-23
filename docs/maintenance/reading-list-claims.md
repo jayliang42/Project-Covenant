@@ -33,7 +33,7 @@ Page / 页面: [Reading_List_1_Starting_the_Bible_Bilingual.md](../../Book_Studi
 | How to Read the Bible Book by Book: A Guided Tour, by Gordon D. Fee and Douglas Stuart. Zondervan, 2014, ISBN 9780310518082, 448 pages.<br>戈登·费依（Gordon D. Fee）和道格拉思·史督华德（Douglas Stuart）。Zondervan，2014 年，ISBN 9780310518082，448 页。 | [Google Books](https://books.google.com/books?vid=ISBN9780310518082): book details / 书目信息 | `confirmed` |
 | A Chinese translation by 李柏佳 was published in 2023 by Campus Books. The Chinese edition has 552 pages. To find it in a shop or library, search for ISBN 9786267764749.<br>《聖經導覽手冊：逐卷讀經的藝術》，李柏佳译，校园书房出版社，2023 年，ISBN 9786267764749，552 页。 | [Campus Books](https://shop.campus.org.tw/ProductDetails.aspx?productID=000619981): book details / 书目信息 | `confirmed` |
 | It introduces the 66 books of the Bible one at a time.<br>这本书一卷一卷地介绍圣经的 66 卷书。 | [Google Books](https://books.google.com/books?vid=ISBN9780310518082): title and description / 书名和简介 | `confirmed` |
-| Both authors are evangelical scholars. (Evangelicals are Protestants who stress the Bible and personal faith.) Fee was also a Pentecostal scholar and a minister of the Assemblies of God. (Pentecostals stress the gifts of the Holy Spirit, and the Assemblies of God is one of their denominations.)<br>两位作者都是福音派学者。（福音派是看重圣经和个人信心的新教徒。）费依也是五旬宗学者和美国神召会牧师。（五旬宗看重圣灵的恩赐，神召会是其中一个宗派。） | [Google Books](https://books.google.com/books?vid=ISBN9780310518082): “evangelical scholars”<br>[Campus Books](https://shop.campus.org.tw/ProductDetails.aspx?productID=000619981): author note / 作者介绍 | `confirmed` |
+| Both authors are evangelical scholars. (Evangelicals are Protestants who stress the Bible and personal faith.) Fee was also a Pentecostal scholar and a minister of the Assemblies of God. (Pentecostals stress the gifts of the Holy Spirit, and the Assemblies of God is one of their denominations.)<br>两位作者都是福音派学者。（福音派是看重圣经和个人信心的新教徒。）费依也是五旬节派学者和美国神召会牧师。（五旬节派看重圣灵的恩赐，神召会是其中一个宗派。） | [Google Books](https://books.google.com/books?vid=ISBN9780310518082): “evangelical scholars”<br>[Campus Books](https://shop.campus.org.tw/ProductDetails.aspx?productID=000619981): author note / 作者介绍 | `confirmed` |
 
 Editorial / 编辑判断: The book covers all 66 books, so each one gets only a few pages.<br>
 这本书把 66 卷都讲到，所以每一卷只有几页。
@@ -268,11 +268,11 @@ Editorial / 编辑判断: For Catholic and Orthodox teaching, check their own bo
 | Statement / 说法 | Source and place / 来源和位置 | Result / 结果 |
 | --- | --- | --- |
 | 當萬物成為感恩祭，生命勝過死亡：東正教信仰導論, by Father 李亮. Published in 2026. The publisher is 启示出版. The book number is ISBN 9786267857366 (e-book: 9786267857373).<br>李亮神父。启示出版，2026 年，ISBN 9786267857366（电子书：9786267857373）。 | [San Min](https://www.sanmin.com.tw/product/index/016021019): book details / 书目信息 | `weaker` |
-| It introduces the Orthodox faith by starting from its worship and the eucharist, which is another name for [the Lord’s Supper](../../Glossary/README.md#lords-supper).<br>这本书从东正教的礼仪和[圣餐](../../Glossary/README.md#lords-supper)讲起，介绍东正教的信仰。书名里的“感恩祭”就是圣餐。 | [San Min](https://www.sanmin.com.tw/product/index/016021019): description / 内容简介 | `confirmed` |
+| It introduces the Orthodox faith by starting from its worship and the eucharist, which many Protestants call [the Lord’s Supper](../../Glossary/README.md#lords-supper).<br>这本书从东正教的礼仪和[圣餐](../../Glossary/README.md#lords-supper)讲起，介绍东正教的信仰。书名里的“感恩祭”，新教徒多半叫圣餐。 | [San Min](https://www.sanmin.com.tw/product/index/016021019): description / 内容简介 | `confirmed` |
 | The author has been an Orthodox missionary in Taiwan since 2000. He writes from inside the Orthodox faith. He starts from Chinese ideas of sacrifice, and he also discusses the Dao (the “Way” in Chinese thought) and Buddhist ideas.<br>作者从 2000 年起在台湾做东正教的宣教工作。他从东正教信仰里面来写。书从华人熟悉的“祭”讲起，也谈到中国思想里的“道”和佛教的观念。 | [San Min](https://www.sanmin.com.tw/product/index/016021019): description and author note / 简介和作者介绍 | `confirmed` |
 
-Editorial / 编辑判断: The details of this book rest on one bookshop page.<br>
-这本书的信息只有一家书店的页面可以查到。
+Editorial / 编辑判断: The details of this book rest on one bookshop page, and that page sells the e-book.<br>
+这本书的信息只有一家书店的页面可以查到，那个页面卖的是电子书。
 
 ### 4.5 Catechism of the Catholic Church | 《天主教教理》
 
@@ -321,7 +321,7 @@ Editorial / 编辑判断: For the church in China, use the books below.<br>
 | --- | --- | --- |
 | A New History of Christianity in China, by Daniel H. Bays. Wiley-Blackwell, 2011, ISBN 9781405159548, 256 pages.<br>裴士丹（Daniel H. Bays）。Wiley-Blackwell，2011 年，ISBN 9781405159548，256 页。 | [Wiley](https://www.wiley.com/en-us/shop/general-introductory-religion-theology/a-new-history-of-christianity-in-china-p-9781405159548): book details / 书目信息 | `confirmed` |
 | A Chinese translation by 尹文涓 was published in 2019. The publisher is 台湾基督教文艺出版社. The Chinese edition has 352 pages. To find it in a shop or library, search for ISBN 9789866131516.<br>《新編基督教在華傳教史》，尹文涓译，台湾基督教文艺出版社，2019 年，ISBN 9789866131516，352 页。 | [San Min](https://www.sanmin.com.tw/product/index/007560479): book details / 书目信息 | `confirmed` |
-| It runs from the Church of the East (an ancient church based in Persia) in the seventh century to the early twenty-first century.<br>这本书从七世纪的景教（以波斯为中心的古代东方教会）讲到二十一世纪初。 | [San Min](https://www.sanmin.com.tw/product/index/007560479): the period covered / 讲到的年代 | `confirmed` |
+| It runs from the Church of the East (an ancient church based in Persia) in the seventh century to the early twenty-first century.<br>这本书从七世纪的景教（东方教会在中国的名称，这个古老的教会以波斯为中心）讲到二十一世纪初。 | [San Min](https://www.sanmin.com.tw/product/index/007560479): the period covered / 讲到的年代 | `confirmed` |
 | The author was a history professor in the United States. The book puts a long history into one short book, and it came out in 2011, so later events are not in it.<br>作者是美国的历史教授。书把很长的历史放在一本不厚的书里，而且在 2011 年出版，所以后来的事没有讲。 | [Wiley](https://www.wiley.com/en-us/shop/general-introductory-religion-theology/a-new-history-of-christianity-in-china-p-9781405159548): author note, date and page count / 作者介绍、日期和页数 | `confirmed` |
 
 ### 5.3 Christianity in China from the Tang Dynasty to the Treaty of Nanking | 《中國基督教史：唐代至清代南京條約》
@@ -379,10 +379,10 @@ Page / 页面: [Reading_List_6_Prayer_and_Daily_Life_Bilingual.md](../../Book_St
 | Confessions, by Augustine, translated by Albert C. Outler. Outler’s translation was first published in 1955.<br>奥古斯丁，英译者 Albert C. Outler。Outler 的英译本在 1955 年初版。 | [CCEL](https://www.ccel.org/ccel/augustine/confessions.i.html): title page / 书名页 | `confirmed` |
 | A Chinese translation by 周士良 was published in 1998. The publisher is 台湾商务印书馆. The Chinese edition has 366 pages. To find it in a shop or library, search for ISBN 9789570515060.<br>《懺悔錄》，周士良译，台湾商务印书馆，1998 年，ISBN 9789570515060，366 页。 | [San Min](https://www.sanmin.com.tw/product/index/000082475): book details / 书目信息 | `confirmed` |
 | The author speaks to God and looks back on how he came to faith.<br>作者对神说话，回顾自己怎样信主。 | [CCEL](https://www.ccel.org/ccel/augustine/confessions.html): description / 内容简介 | `confirmed` |
-| He wrote around AD 397 and was influenced by Neoplatonist philosophy, a late form of Plato’s teaching.<br>他写在公元 397 年前后，受过新柏拉图主义哲学（从柏拉图发展来的一派后期哲学）的影响。 | [CCEL](https://www.ccel.org/ccel/augustine/confessions.html): date of writing / 写作年份<br>[San Min](https://www.sanmin.com.tw/product/index/000082475): description / 内容简介 | `confirmed` |
+| He wrote around AD 397 and was influenced by Neoplatonist philosophy, a late form of Plato’s teaching.<br>他在公元 397 年前后写这本书，受过新柏拉图主义哲学（从柏拉图发展来的一派后期哲学）的影响。 | [CCEL](https://www.ccel.org/ccel/augustine/confessions.html): date of writing / 写作年份<br>[San Min](https://www.sanmin.com.tw/product/index/000082475): description / 内容简介 | `confirmed` |
 | The English text is on CCEL. The same file also holds another book of his, the *Enchiridion*.<br>英文版在 CCEL 网上书库。同一个文件里还有他的另一本书 *Enchiridion*。 | [CCEL](https://www.ccel.org/ccel/augustine/confessions.html): free formats, contents / 免费格式和目录 | `confirmed` |
 
-Editorial / 编辑判断: The last books, on time and creation, are hard to read.<br>
+Editorial / 编辑判断: The last parts, on time and creation, are hard to read.<br>
 后面几卷讲时间和创造，比较难读。
 
 ### 6.2 The Practice of the Presence of God | 《清修庖廚中》
@@ -390,9 +390,9 @@ Editorial / 编辑判断: The last books, on time and creation, are hard to read
 | Statement / 说法 | Source and place / 来源和位置 | Result / 结果 |
 | --- | --- | --- |
 | The Practice of the Presence of God, by Brother Lawrence. online at CCEL, from an Epworth Press edition; the page names no translator or year.<br>劳伦斯修士（劳伦斯弟兄，Brother Lawrence）。CCEL 的在线版，根据 Epworth Press 的版本；页面没有写译者和年份。 | [CCEL](https://www.ccel.org/ccel/lawrence/practice.i.html): title page / 书名页 | `confirmed` |
-| A Chinese translation by 刘巧玲 was published in 2016 by Kuangchi Cultural Group. The Chinese edition has 128 pages. To find it in a shop or library, search for ISBN 9789575468538. An older Chinese version has another title.<br>《清修庖廚中》，刘巧玲编译，光启文化，2016 年，ISBN 9789575468538，128 页。另有较早的中译本，书名是《與神同在》。 | [Kuangchi](https://www.kcg.org.tw/detailbook.php?id=312): translator, ISBN, page count / 译者、书号、页数<br>[San Min](https://www.sanmin.com.tw/product/index/007774546): date / 日期<br>[Campus Books](https://shop.campus.org.tw/ProductDetails.aspx?productID=000014199): the other version / 另一个中译本<br>[CCBibleStudy](https://mail.ccbiblestudy.org/Topics/74Union/311.pdf): preface: translated in 1937 / 序：1937 年译成 | `confirmed` ([review / 审阅](#review-round)) |
+| A Chinese translation by 刘巧玲 was published in 2016 by Kuangchi Cultural Group. The Chinese edition has 128 pages. To find it in a shop or library, search for ISBN 9789575468538. An older Chinese version has the title 《與神同在》.<br>《清修庖廚中》，刘巧玲编译，光启文化，2016 年，ISBN 9789575468538，128 页。另有较早的中译本，书名是《與神同在》。 | [Kuangchi](https://www.kcg.org.tw/detailbook.php?id=312): translator, ISBN, page count / 译者、书号、页数<br>[San Min](https://www.sanmin.com.tw/product/index/007774546): date / 日期<br>[Campus Books](https://shop.campus.org.tw/ProductDetails.aspx?productID=000014199): the other version / 另一个中译本<br>[CCBibleStudy](https://mail.ccbiblestudy.org/Topics/74Union/311.pdf): preface: translated in 1937 / 序：1937 年译成 | `confirmed` ([review / 审阅](#review-round)) |
 | This short book gathers the author’s talks and letters on keeping God in mind during daily work such as cooking.<br>这本小书收集了作者的谈话和书信，讲怎样在做饭这样的日常工作里想到神。 | [CCEL](https://www.ccel.org/ccel/lawrence/practice.html): summary / 内容介绍<br>[CCEL](https://www.ccel.org/ccel/lawrence/practice.i.html): title page / 书名页 | `confirmed` |
-| The author was a lay brother (a member who was not a priest) in a Catholic monastery in Paris.<br>作者是巴黎一间天主教修道院里的平信徒修士（不是神父的修士）。 | [CCEL](https://www.ccel.org/ccel/lawrence/practice.html): summary of his life / 生平介绍 | `confirmed` |
+| The author was a lay brother (a member who was not a priest) in a Catholic monastery in Paris.<br>作者是巴黎一间天主教修道院里的修士，没有作神父。 | [CCEL](https://www.ccel.org/ccel/lawrence/practice.html): summary of his life / 生平介绍 | `confirmed` |
 | The English text is on CCEL.<br>英文版在 CCEL 网上书库。 | [CCEL](https://www.ccel.org/ccel/lawrence/practice.html): free formats / 免费格式 | `confirmed` |
 
 Editorial / 编辑判断: Life there was unlike life with children or a job.<br>
@@ -455,6 +455,9 @@ A content reviewer checked the published pages on 2026-12-22 and found the items
 | 6.5 | Chinese edition / 中文版 | Campus Books: title, author 黛詩．沃倫, translator 黃雅蓓, publisher, ISBN, 1 May 2020, 229 pages. / 校园书房：书名、作者、译者、出版社、书号、2020 年 5 月 1 日、229 页。 |
 | 1.1, 2.5, 4.2, 5.3, 5.5, 6.3 | Smaller additions / 较小的补充 | Google Books: “evangelical scholars” (1.1), volume 1 (2.5), second edition of 2023 (4.2). San Min: author note (5.3), translator 劉鴻蔭 (6.3). Harvard Library: ISBN and 290 pages (5.5). / Google Books：“evangelical scholars”（1.1）、第一卷（2.5）、2023 年第二版（4.2）。三民：作者介绍（5.3）、译者劉鴻蔭（6.3）。哈佛图书馆：书号和 290 页（5.5）。 |
 
+Another agent, who did not write the pages, then opened the links for the Chinese editions of 2.3, 3.2, 3.3, 3.4, 6.2 and 6.5 and for 4.4 on the same day. The title, translator, publisher, year and ISBN agree with the pages. It also compared four explanations of terms with these pages: [Reformed](https://www.crcna.org/welcome/beliefs/reformed-accent/what-reformed), [Church of the East](https://www.assyrianchurch.org/about-us/) and [its Chinese name](https://utkasianreligions.org/jesus-and-the-church-of-the-east-in-china/), [eucharist](https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-eucharist), and [Pentecostal](https://www.thegospelcoalition.org/essay/pentecostal-theology/). The other explanations stay editorial.<br>
+同一天，另一个没有写这些页面的 agent 打开了 2.3、3.2、3.3、3.4、6.2、6.5 的中文版链接和 4.4 的链接。书名、译者、出版社、年份和书号都和书单一致。它还拿四个词语的解释和下面的页面作了比较：[改革宗](https://www.crcna.org/welcome/beliefs/reformed-accent/what-reformed)、[东方教会](https://www.assyrianchurch.org/about-us/)和[它的中文名称](https://utkasianreligions.org/jesus-and-the-church-of-the-east-in-china/)、[感恩祭](https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-eucharist)、[五旬节派](https://www.thegospelcoalition.org/essay/pentecostal-theology/)。其他解释仍然是编辑判断。
+
 The Chinese author names follow the Chinese edition, as printed on the shop, publisher or library pages. Harvard records were read through the library’s data service, and the links open the same records in its catalogue.<br>
 中文作者名照中文版的写法，依据书店、出版社或图书馆的页面。哈佛图书馆的记录是通过它的数据接口读的，链接打开的是目录里的同一条记录。
 
@@ -466,7 +469,7 @@ The Chinese author names follow the Chinese edition, as printed on the shop, pub
 | No Chinese edition found: 1.2, 1.3, 1.4, 1.5, 2.1, 2.4, 4.2 / 没有找到中文版的七本 | The reviewer searched bookshops, Douban, Harvard and the web for all seven and found none. An edition may still exist. / 审的 agent 在书店、豆瓣、哈佛图书馆和网上搜索过这七本，都没有找到。仍然可能有中文版。 |
 | 3.2, date and ISBN / 3.2 的年份和书号 | Not confirmed, so the page leaves them out. / 没有确认，所以书单没有写。 |
 | 3.4, author name / 3.4 的作者名 | The pages opened give the author’s name only in Latin letters. / 打开的页面只用拉丁字母写作者名。 |
-| 4.4 | Only one bookshop page supports the book details. No second source could be opened. / 书目信息只有一个书店页面支持，没有能打开的第二个来源。 |
+| 4.4 | Only one bookshop page supports the book details. No second source could be opened. The page sells the e-book, dated 10 November 2026, and a search of the same shop shows no printed copy. / 书目信息只有一个书店页面支持，没有能打开的第二个来源。这个页面卖的是电子书，日期是 2026 年 11 月 10 日；在同一家书店搜索，没有看到纸本。 |
 | 5.1, translator / 5.1 的译者 | Douban and Queshu name 赵城艺. Both collect data from others, and San Min names no translator. A library record would be better. / 豆瓣和缺书网写了赵城艺。两者都是汇集别处资料的网站，三民没有写译者。最好再找一条图书馆记录。 |
 | 5.4, year / 5.4 的年份 | Google Books gives 1988 and Campus Books gives 1995. The page shows both. / Google Books 写 1988 年，校园书房写 1995 年。书单把两个都写上了。 |
 | 6.2, date / 6.2 的年份 | The page gives 2016, the date at San Min. The publisher gives 1990 for the first edition. / 书单写的是三民的 2016 年。出版社写初版是 1990 年。 |

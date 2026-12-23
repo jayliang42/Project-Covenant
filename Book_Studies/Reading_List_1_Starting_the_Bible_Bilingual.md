@@ -18,7 +18,7 @@
 | know how the Bible was written and collected<br>知道圣经怎样写成和收集 | [A History of the Bible](#history-of-the-bible)<br>[《圣经的历史》（暂译）](#history-of-the-bible) | Academic; 640 pages; no Chinese edition found<br>学术；640 页；没有找到中文版 |
 | learn how its first readers may have heard the New Testament<br>了解最早的读者可能怎样听新约 | [Back to the New Testament Scene](#new-testament-scene)<br>[《重返新約現場：從原會眾文化解讀新約》](#new-testament-scene) | Some background; 227 pages; written in Chinese<br>有一点基础；227 页；中文原著 |
 
-If you read only one, start with [How to Read the Bible Book by Book](#book-by-book), because it is for beginners and stays beside you through each book.<br>
+If you read only one, start with [How to Read the Bible Book by Book](#book-by-book), because it is for beginners and you can open it again for each book of the Bible.<br>
 如果只读一本，先读[《聖經導覽手冊：逐卷讀經的藝術》](#book-by-book)，因为它适合初学者，读每一卷时都可以翻开来看。
 
 Different churches print Bibles with different contents. The first book below covers the 66 books of a Protestant Bible, and Catholic and Orthodox Bibles have additional Old Testament books. [How the Bible Came to Us](../Bible_Timeline/How_the_Bible_Came_to_Us_Bilingual.md#canon-section) explains why.<br>
@@ -37,7 +37,7 @@ Different churches print Bibles with different contents. The first book below co
 - **Level:** Beginner<br>
   **程度：** 入门
 - **Standpoint and limits:** Both authors are evangelical scholars. (Evangelicals are Protestants who stress the Bible and personal faith.) Fee was also a Pentecostal scholar and a minister of the Assemblies of God. (Pentecostals stress the gifts of the Holy Spirit, and the Assemblies of God is one of their denominations.) The book covers all 66 books, so each one gets only a few pages.<br>
-  **立场和限制：** 两位作者都是福音派学者。（福音派是看重圣经和个人信心的新教徒。）费依也是五旬宗学者和美国神召会牧师。（五旬宗看重圣灵的恩赐，神召会是其中一个宗派。）这本书把 66 卷都讲到，所以每一卷只有几页。
+  **立场和限制：** 两位作者都是福音派学者。（福音派是看重圣经和个人信心的新教徒。）费依也是五旬节派学者和美国神召会牧师。（五旬节派看重圣灵的恩赐，神召会是其中一个宗派。）这本书把 66 卷都讲到，所以每一卷只有几页。
 - **Chinese edition:** A Chinese translation by 李柏佳 was [published in 2023 by Campus Books](https://shop.campus.org.tw/ProductDetails.aspx?productID=000619981). The Chinese edition has 552 pages. To find it in a shop or library, search for ISBN 9786267764749.<br>
   **中文版：** 《聖經導覽手冊：逐卷讀經的藝術》，李柏佳译，[校园书房出版社，2023 年](https://shop.campus.org.tw/ProductDetails.aspx?productID=000619981)，ISBN 9786267764749，552 页。
 
