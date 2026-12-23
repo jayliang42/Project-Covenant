@@ -10,7 +10,7 @@ const both = arts.flatMap((a) => [{ id: `${a.id} wide`, art: a.wide, box: WIDE }
 const count = (art: string, what: RegExp) => [...art.matchAll(what)].length;
 
 test('the opening pictures belong to lessons that exist', () => {
-  assert.equal(OPENING_IDS.length, 193);
+  assert.equal(OPENING_IDS.length, 208);
   for (const id of OPENING_IDS) assert.ok(existsSync(new URL(`../src/content/lessons/${id}.md`, import.meta.url)), id);
   assert.ok(hasOpening('curious/52-hagar'));
   for (const id of ['curious/no-such-lesson', '52-hagar', 'toString', '']) assert.equal(hasOpening(id), false, id);
@@ -47,10 +47,14 @@ test('the counts agree with Genesis 18:24-32 and 24:10', () => {
 
 test('the pictures from Joseph on are smaller, and their counts agree with the text', () => {
   const later = arts.slice(arts.findIndex((a) => a.id === 'curious/29-joseph'));
-  assert.equal(later.length, 183);
+  assert.equal(later.length, 198);
   for (const a of later) assert.ok(a.wide.length + a.tall.length < 100_000, `${a.id}: ${a.wide.length + a.tall.length}`);
   // Matthew 10:29: two sparrows for one coin.
   for (const { id, art } of both) if (id.includes('63-does-god-care')) assert.equal(count(art, /data-c="sparrow"/g), 2, id);
+  // John 20:24-25: Thomas and the other disciples. Without Judas and Thomas ten of the twelve are left.
+  for (const { id, art } of both) if (id.includes('27-can-miracles')) assert.deepEqual([count(art, /data-c="disciple"/g), count(art, /data-c="thomas"/g)], [10, 1], id);
+  // John 11:19: Martha and Mary, with their friends round them.
+  for (const { id, art } of both) if (id.includes('25-what-happens-after')) assert.equal(count(art, /data-c="sister"/g), 2, id);
   // Joshua 4:3: twelve stones.
   for (const { id, art } of both) if (id.includes('159-joshua')) assert.equal(count(art, /data-c="stone"/g), 12, id);
   for (const { id, art } of both) {

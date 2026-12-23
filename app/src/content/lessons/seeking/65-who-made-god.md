@@ -3,89 +3,94 @@ title:
   zh: "如果万物都是神造的，那神是谁造的？"
   en: "If God made everything, who made God?"
 summary:
-  zh: "神创造万物，那神是谁造的？圣经说神从亘古到永远，没有开始，不是被造的。圣经怎样讲神的永在，几种常见的思考方式，也承认人的理解有限。"
-  en: "If God made everything, who made God? The Bible says God is from everlasting to everlasting, uncreated. How Scripture speaks of God's eternity, common approaches to the question, and the limits of our understanding."
+  zh: "小孩会问，大人也会问：神是从哪里来的？这一课看圣经怎样说，有神论者怎样想，反对的人又怎样说，也说明哪里没有定论。"
+  en: "Children ask it, and so do adults: where did God come from? This lesson looks at what the Bible says, how people who believe in God reason about it, what critics reply, and where the matter is not settled."
 unit: big-questions
 order: 3
-minutes: 6
+minutes: 5
 status: published
 review: checked
 art: creation-dawn
+steps: true
 scripture:
   - ref: 诗篇 90:2
     refEn: Psalm 90:2
     text:
       zh: "诸山未曾生出，地与世界你未曾造成，从亘古到永远，你是神。"
       en: "Before the mountains were born, before you had formed the earth and the world, even from everlasting to everlasting, you are God."
-  - ref: 启示录 1:8
-    refEn: Revelation 1:8
-    text:
-      zh: "主神说：“我是阿拉法，我是俄梅戛（阿拉法，俄梅戛：是希腊字母首末二字），是昔在、今在、以后永在的全能者。”"
-      en: "“I am the Alpha and the Omega,” says the Lord God, “who is and who was and who is to come, the Almighty.”"
 reflect:
-  - { zh: "你第一次想到“神是谁造的”是在什么时候？这个问题让你觉得好奇，还是不安？", en: "When did you first wonder who made God? Did the question make you curious, or uneasy?" }
-  - { zh: "圣经说神“不用人手服事，好像缺少什么”。一位不需要任何东西的神，为什么还要创造世界、爱人？", en: "The Bible says God is not served by human hands “as though he needed anything.” Why would a God who needs nothing create a world and love people?" }
+  - { zh: "“神是谁造的？”这个问题，你是什么时候第一次想到的？没有想过也没关系。", en: "When did you first wonder who made God? It is fine if you never have." }
+  - { zh: "如果一个孩子问你这个问题，你会怎样回答？", en: "If a child asked you this question, what would you say?" }
 check:
-  - q: { zh: "诗篇 90:2 怎样描写神？", en: "How does Psalm 90:2 describe God?" }
+  - q: { zh: "有人说：“圣经自己讲，凡存在的都是造出来的。”约翰福音 1:3 其实是怎样说的？", en: "Someone says, “The Bible itself teaches that whatever exists was made.” What does John 1:3 in fact say?" }
+    section: 2
     options:
-      - { zh: "神是在世界之后才出现的", en: "God appeared after the world" }
-      - { zh: "神是由别的神生的", en: "God was born of another god" }
-      - { zh: "从亘古到永远，你是神", en: "From everlasting to everlasting, you are God" }
+      - { zh: "凡存在的，都有一个开头", en: "Whatever exists had a beginning" }
+      - { zh: "神也是借着别的造出来的", en: "God too was made through another" }
+      - { zh: "凡被造的，都是借着他造的", en: "Whatever was made was made through him" }
     answer: 2
-    explain: { zh: "诗篇 90:2 说，诸山未曾生出，地与世界你未曾造成，从亘古到永远，你是神。圣经说神没有开始，所以不需要一位造神者。", en: "Psalm 90:2: before the mountains were born or the earth formed, from everlasting to everlasting you are God. Scripture presents God as without beginning, needing no maker." }
-  - q: { zh: "圣经说“被造的”是什么？", en: "According to the Bible, what is it that was made?" }
+    explain: { zh: "约翰福音 1:3 先说“万物是借着他造的”，接着说明这是指“凡被造的”。这里的“他”指道，第 1 节说，道就是神。这里没有说神也是造出来的。", en: "John 1:3 first says, “All things were made through him,” and then speaks of what “has been made”. Here “him” is the Word, and verse 1 says that the Word was God. Nothing here says that God was made." }
+  - q: { zh: "有神论者说，需要解释的，是那些本来可以不存在的东西。按这个说法，下面哪一样不需要别的来源？", en: "Believers in God say that what needs explaining is whatever might not have existed. By this view, which of these needs no other source?" }
+    section: 3
     options:
-      - { zh: "神自己也是被更高的神造的", en: "God himself, made by a higher god" }
-      - { zh: "什么都不是被造的，都是永恒的", en: "Nothing; everything is eternal" }
-      - { zh: "天地和其中的万物", en: "Heaven, earth, and everything in them" }
-    answer: 2
-    explain: { zh: "约翰福音 1:3 说，万物是借着他造的；凡被造的，没有一样不是借着他造的。被造的是万物，造物主自己不在被造之列。", en: "John 1:3 says all things were made through him, and without him nothing was made that has been made. All things are created; the Creator himself is not among them." }
-  - q: { zh: "神向摩西介绍自己时说了什么？", en: "How did God introduce himself to Moses?" }
-    options:
-      - { zh: "我是自有永有的", en: "I AM WHO I AM" }
-      - { zh: "我是众神中最大的", en: "I am the greatest of the gods" }
-      - { zh: "我是你们祖先造出来的", en: "I was made by your ancestors" }
-    answer: 0
-    explain: { zh: "神向摩西介绍自己：“我是自有永有的”（出 3:14）。这一课说，神的存在不靠别的什么。", en: "God introduced himself to Moses as I AM WHO I AM (Exodus 3:14). The lesson says God's existence does not depend on anything else." }
+      - { zh: "一座很老的山", en: "A mountain that is very old" }
+      - { zh: "一位必然存在的神", en: "A God who exists necessarily" }
+      - { zh: "我们所在的银河系", en: "The galaxy in which we live" }
+    answer: 1
+    explain: { zh: "山和银河系再老、再大，也本来可以不存在，所以要问它们从哪里来。必然存在的意思，就是不可能不存在。有没有这样的神，要另外讨论。", en: "However old or large, a mountain or a galaxy might not have existed, so we can ask where it came from. To exist necessarily means that it could not have failed to exist. Whether there is such a God is a separate question." }
+  - type: match
+    q: { zh: "这几个意思分别是谁说的，或者写在哪里？", en: "Who says each of these things, or where is it written?" }
+    section: 5
+    pairs:
+      - left: { zh: "哲学家罗素", en: "The philosopher Russell" }
+        right: { zh: "宇宙就在那里", en: "The universe is just there" }
+      - left: { zh: "一些有神论者", en: "Some believers in God" }
+        right: { zh: "宇宙要有来源", en: "The universe needs a source" }
+      - left: { zh: "诗篇 90:2", en: "Psalm 90:2" }
+        right: { zh: "神从亘古就在", en: "God is from everlasting" }
+      - left: { zh: "使徒行传 17:25", en: "Acts 17:25" }
+        right: { zh: "神什么都不缺", en: "God lacks nothing" }
+    explain: { zh: "罗素认为宇宙不需要解释。有神论者认为宇宙本来可以不存在，所以要有来源。两处经文讲的是圣经作者所信的神。", en: "Russell held that the universe needs no explanation. Believers in God say that it might not have existed, so it needs a source. The two Bible passages tell of the God in whom their writers believed." }
+sources:
+  - label: { zh: "宇宙论论证（斯坦福哲学百科）", en: "Cosmological Argument (Stanford Encyclopedia of Philosophy)" }
+    url: "https://plato.stanford.edu/entries/cosmological-argument/"
+    kind: reference
+    supports: { zh: "需要解释的是本来可以不存在的东西，所以再问“谁造了神”并不合适（第 5 节）；反问为什么宇宙不能同样没有解释（第 5 节）；罗素说宇宙“就在那里”（第 5.2 节）；关于宇宙有没有开头的争论（第 8 节）", en: "That what needs explaining is what might not have existed, so asking for an explanation of a necessary being does not fit (section 5); the counter-question why the universe may not go without explanation in the same way (section 5); Russell's “just there” (section 5.2); the debate over whether the universe had a beginning (section 8)" }
 ---
 
-## 一个好问题 | A good question
+## 这个问题怎样来的 | Where the question comes from
 
-小孩子常问：“那神是谁造的？”大人也会问。圣经不怕人提问，“圣经欢迎人提问”一课讲到这一点。这个问题背后有一个想法：凡存在的东西都要有一个造它的。我们可以先看圣经怎样说，再看人们怎样思考。<br>
-Children often ask, “Then who made God?” Adults ask too. The Bible is not afraid of questions, as the lesson on the Bible welcoming questions explains. Behind this question is an assumption: everything that exists must have a maker. We can first look at what the Bible says, then at how people have reasoned about it.
+有人说，世界这么大，总要有谁来造它，所以有神。小孩子听了就问：“那神是谁造的？”<br>
+People say that a world this big must have been made by someone, so there is a God. A child hears this and asks, “Then who made God?”
 
-## 圣经说神是永在的 | The Bible says God is eternal
+这个问题问得有道理。如果每一样存在的东西都要有谁来造，神就也要有。所以要先看，基督徒是不是这样说的。<br>
+It is a reasonable question. If everything that exists must have a maker, then God must have one too. So we first need to see whether this is what Christians say.
 
-圣经从来没有说神是被造的，反而一再说神没有开始。“诸山未曾生出，地与世界你未曾造成，从亘古到永远，你是神”（诗 90:2）。神说：“我是首先的，我是末后的”（赛 44:6）。启示录说神是“昔在、今在、以后永在的全能者”（启 1:8）。<br>
-The Bible never says that God was made; again and again it says God has no beginning. “Before the mountains were born, before you had formed the earth and the world, even from everlasting to everlasting, you are God” (Psalm 90:2). God says, “I am the first, and I am the last” (Isaiah 44:6). Revelation calls God the one “who is and who was and who is to come, the Almighty” (Revelation 1:8).
+## 圣经怎样说 | What the Bible says
 
-神向摩西介绍自己：“我是自有永有的”（出 3:14）。英文 WEB 译本作 I AM WHO I AM。神的存在不靠别的什么。“神的名字：神、耶和华、全能者和阿爸父”一课讲到这个名字。<br>
-God introduced himself to Moses: “I AM WHO I AM” (Exodus 3:14). The Chinese Union Version renders it “I am the self-existent and eternal one.” God's existence does not depend on anything else. The lesson on the names of God discusses this name.
+有一篇诗对神说：“诸山未曾生出，地与世界你未曾造成，从亘古到永远，你是神”（诗 90:2）。接着诗人讲到人，说人像早晨长出来的草，到晚上就枯干了（诗 90:5-6）。人的日子有开头，也有结尾。诗人相信，神没有。<br>
+One psalm says to God, “Before the mountains were born, before you had formed the earth and the world, even from everlasting to everlasting, you are God” (Psalm 90:2). The poet then turns to people, and says that they are like grass that springs up in the morning and is dry by evening (Psalm 90:5-6). Our days have a beginning and an end. The poet believes that God has neither.
 
-## 被造的是万物 | It is everything else that was made
+在以赛亚书里，神说：“在我以前没有真神”（赛 43:10）。这些经文告诉我们，圣经的作者相信什么。它们没有解释，为什么会有一位没有开头的神。<br>
+In the book of Isaiah God says, “Before me there was no God formed” (Isaiah 43:10). These verses tell us what the writers of the Bible believed. They do not explain why there should be a God who has no beginning.
 
-圣经把“神”和“被造的”分得很清楚。“万物是借着他造的；凡被造的，没有一样不是借着他造的”（约 1:3）。“他在万有之先；万有也靠他而立”（西 1:17）。神也不需要别的东西来维持他：他“不用人手服事，好像缺少什么；自己倒将生命、气息、万物，赐给万人”（徒 17:25）。<br>
-The Bible draws a clear line between God and what is made. “All things were made through him. Without him, nothing was made that has been made” (John 1:3). “He is before all things, and in him all things are held together” (Colossians 1:17). Nor does God need anything to sustain him: he “isn’t served by men’s hands, as though he needed anything, seeing he himself gives to all life and breath, and all things” (Acts 17:25).
+## 有神论者怎样想 | How believers in God reason
 
-## 人们怎样思考这个问题 | How people reason about it
+许多相信有神的哲学家说，他们没有说过“每一样东西都要有来源”。他们说的是，本来可以不存在的东西，才需要一个来源。树是这样，地球也是这样。他们认为，这样的东西再多，也要有一个必然存在的来源。如果神就是这个来源，那么问他是谁造的，就不合适了。<br>
+Many philosophers who believe in God say that they never claimed that everything needs a source. Their claim is that a thing needs a source if it might not have existed. A tree is like this, and so is the earth. However many such things there are, they say, there must be a source that exists necessarily. If God is this source, then it does not fit to ask who made him.
 
-下面是讨论这个问题时常见的几种说法，各有人赞同，也各有人质疑：<br>
-Here are some common lines of thought in discussions of this question. Each has supporters and critics:
+## 反对的人怎样说 | What critics reply
 
-- 有开始的东西才需要原因。如果神没有开始，问“谁造了神”就像问“单身汉的妻子是谁”，问题本身不成立。<br>
-  Only things that begin need a cause. If God has no beginning, asking who made God is like asking who a bachelor's wife is: the question does not apply.
-- 如果每一个原因背后都还要有原因，一直往回推，永远推不到头。许多人认为，总要有一个本身不需要原因的存在。有神论者说这就是神；也有人认为，这个存在可能是宇宙本身，或者我们现在还不知道。<br>
-  If every cause needs a cause behind it, the chain goes back without end. Many people think there must be something that needs no cause. Theists say this is God; others think it could be the universe itself, or that we do not yet know.
-- 质疑的人会问：为什么可以说神不需要原因，宇宙却需要？回应的人常说，宇宙看起来是有开始、会变化的，而圣经讲的神是永在、不改变的。这些讨论到今天还在继续。<br>
-  Critics ask: why say God needs no cause but the universe does? Those who respond often point out that the universe appears to have a beginning and to change, while the God of the Bible is eternal and unchanging. These discussions continue today.
+反对的人问，既然可以说神不需要解释，为什么不能说宇宙也不需要？罗素就认为，宇宙就在那里。<br>
+Critics ask: if we may say that God needs no explanation, why may we not say the same of the universe? Russell held just that: the universe is simply there.
 
-“有神吗？可以从哪里开始想这个问题”一课和“科学和信仰一定有冲突吗？”一课讲了相关的讨论。<br>
-The lesson on whether God exists and the lesson on science and faith cover related discussions.
+有神论者回答，宇宙里的东西都可以不存在，所以宇宙自己也可以不存在。罗素说，不能这样从部分推到整体。有人又说，科学家认为宇宙从前又热又密，可见它有开头；也有人说，这还不能证明有开头。哲学家没有一致的结论。<br>
+Believers in God answer that the things in the universe might not have existed, so the universe itself might not have existed either. Russell said that one cannot reason from the parts to the whole in this way. Some add that, according to scientists, the universe was once hot and dense, so it had a beginning; others say that this does not yet prove a beginning. Philosophers have not reached agreement.
 
-## 承认我们有限 | Admitting our limits
+## 这对基督徒有什么要紧 | Why it matters to Christians
 
-“永远没有开始”是人很难想象的。神对约伯说：“我立大地根基的时候，你在哪里呢？”（伯 38:4）。保罗说：“深哉，神丰富的智慧和知识！他的判断何其难测！他的踪迹何其难寻！”（罗 11:33）。圣经也说：“隐秘的事是属耶和华─我们神的；惟有明显的事是永远属我们和我们子孙的”（申 29:29）。<br>
-Having no beginning at all is hard for us to imagine. God said to Job, “Where were you when I laid the foundations of the earth?” (Job 38:4). Paul writes, “Oh the depth of the riches both of the wisdom and the knowledge of God! How unsearchable are his judgments, and his ways past tracing out!” (Romans 11:33). Scripture also says, “The secret things belong to Yahweh our God; but the things that are revealed belong to us and to our children forever” (Deuteronomy 29:29).
+保罗在雅典对不信耶稣的人说，神不缺少什么，不用人来供应他；是他把生命和气息赐给所有的人（徒 17:25）。所以基督徒相信，神造人，是他愿意给，他自己并不缺少什么。保罗说的“所有的人”，也包括当时还不信的听众。<br>
+In Athens Paul told people who did not believe in Jesus that God lacks nothing and does not need people to supply him; he is the one who gives life and breath to all (Acts 17:25). So Christians believe that God made people because he was willing to give, and not to fill some need of his own. By “all” Paul meant his listeners too, who did not yet believe.
 
-想不通的地方，可以继续问、继续想。“还有很多问题没想通，可以先信吗？”一课讲了带着问题前行的人。<br>
-Where things are hard to grasp, you can keep asking and keep thinking. The lesson on believing with unanswered questions speaks to people who move forward while still asking.
+一位没有开头的神，是我们很难想象的。一个没有来源的宇宙，也很难想象。你可以说“我想不明白”，基督徒也常常这样说。<br>
+A God without a beginning is very hard for us to imagine. A universe without a source is hard to imagine too. You may say, “I cannot work this out,” and Christians often say it as well.
