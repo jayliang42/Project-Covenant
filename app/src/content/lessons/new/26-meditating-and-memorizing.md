@@ -36,7 +36,7 @@ check:
     section: 2
     options:
       - { zh: "小林静静坐着，让心里什么也不想", en: "Lin sits quietly and lets her mind become empty" }
-      - { zh: "老陈一面洗碗一面念一节，想今天怎样待同事", en: "Chen repeats a verse while he washes up, and thinks how to treat a colleague today" }
+      - { zh: "老陈洗碗时念一节，想怎样待同事", en: "Chen repeats a verse while he washes up, and thinks how to treat a colleague" }
       - { zh: "阿芳一天读十章，盼望早点读完全书", en: "Fang reads ten chapters a day and hopes to finish soon" }
     answer: 1
     explain: { zh: "静静坐一会儿可以帮助人休息，多读几章也很好，这两样和约书亚记 1:8 说的不同。神做过的事也可以默想：诗篇 77 篇的诗人在患难里，就默念神的作为（诗 77:12）。", en: "Sitting quietly can give rest, and reading many chapters is good too, but Joshua 1:8 describes something else. One can also meditate on what God has done, as the writer of Psalm 77 does in his trouble (Psalm 77:12)." }
