@@ -59,16 +59,16 @@ Jesus asked his disciples, “But who do you say that I am?” Peter answered, �
 “过了六天，耶稣带着彼得、雅各，和雅各的兄弟约翰，暗暗地上了高山，就在他们面前变了形像，脸面明亮如日头，衣裳洁白如光。忽然，有摩西、以利亚向他们显现，同耶稣说话”（太 17:1-3）。<br>
 “After six days, Jesus took with him Peter, James, and John his brother, and brought them up into a high mountain by themselves. He was changed before them. His face shone like the sun, and his garments became as white as the light. Behold, Moses and Elijah appeared to them talking with him” (Matthew 17:1-3).
 
-摩西代表律法，以利亚代表先知。他们两位都曾在西奈山（何烈山）遇见神；摩西下山的时候，“面皮因耶和华和他说话就发了光”（出 34:29）。路加说，他们谈论的是耶稣“在耶路撒冷将要成的事”（路 9:31），也就是他的死。“摩西：从尼罗河里的篮子到尼波山顶”和“以利亚：迦密山上的火和微小的声音”两课讲到这两位。<br>
-Moses represents the law and Elijah the prophets. Both had met God at Sinai (Horeb); when Moses came down the mountain, “the skin of his face shone by reason of his speaking with him” (Exodus 34:29). Luke says they spoke of what Jesus was “about to accomplish at Jerusalem” (Luke 9:31), that is, his death. The lessons on Moses and on Elijah tell their stories.
+基督徒常把摩西看作律法的代表，把以利亚看作先知的代表。他们两位都曾在西奈山（何烈山）遇见神；摩西下山的时候，“面皮因耶和华和他说话就发了光”（出 34:29）。路加说，他们谈论的是耶稣“在耶路撒冷将要成的事”（路 9:31），也就是他的死。“摩西：从尼罗河里的篮子到尼波山顶”和“以利亚：迦密山上的火和微小的声音”两课讲到这两位。<br>
+Christians often take Moses to stand for the law and Elijah for the prophets. Both had met God at Sinai (Horeb); when Moses came down the mountain, “the skin of his face shone by reason of his speaking with him” (Exodus 34:29). Luke says they spoke of what Jesus was “about to accomplish at Jerusalem” (Luke 9:31), that is, his death. The lessons on Moses and on Elijah tell their stories.
 
 ## “你们要听他！” | “Listen to him!”
 
 彼得说：“主啊，我们在这里真好！你若愿意，我就在这里搭三座棚，一座为你，一座为摩西，一座为以利亚。”话还没说完，“忽然有一朵光明的云彩遮盖他们，且有声音从云彩里出来，说：这是我的爱子，我所喜悦的。你们要听他！”（太 17:4-5）。<br>
 Peter said, “Lord, it is good for us to be here. If you want, let's make three tents here: one for you, one for Moses, and one for Elijah.” While he was still speaking, “a bright cloud overshadowed them. Behold, a voice came out of the cloud, saying, ‘This is my beloved Son, in whom I am well pleased. Listen to him’” (Matthew 17:4-5).
 
-门徒害怕，俯伏在地。“耶稣进前来，摸他们，说：起来，不要害怕！他们举目不见一人，只见耶稣在那里”（太 17:7-8）。摩西和以利亚都指向耶稣，最后留下的只有耶稣。<br>
-The disciples fell on their faces in fear. “Jesus came and touched them and said, ‘Get up, and don't be afraid.’ Lifting up their eyes, they saw no one, except Jesus alone” (Matthew 17:7-8). Moses and Elijah both point to Jesus, and in the end Jesus alone remains.
+门徒害怕，俯伏在地。“耶稣进前来，摸他们，说：起来，不要害怕！他们举目不见一人，只见耶稣在那里”（太 17:7-8）。最后留下的只有耶稣。基督徒常这样理解：律法和先知都指向他。<br>
+The disciples fell on their faces in fear. “Jesus came and touched them and said, ‘Get up, and don't be afraid.’ Lifting up their eyes, they saw no one, except Jesus alone” (Matthew 17:7-8). In the end Jesus alone remains. Christians often take this to mean that the law and the prophets point to him.
 
 ## 下山，走向十字架 | Down the mountain, toward the cross
 

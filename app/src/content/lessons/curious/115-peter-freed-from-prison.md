@@ -3,8 +3,8 @@ title:
   zh: "彼得出监：教会为他切切地祷告"
   en: "Peter freed from prison: the church prayed earnestly for him"
 summary:
-  zh: "希律把彼得下在监里，教会切切地为他祷告，天使在行刑前夜把他领出来。一个关于祷告和意外答应的故事。"
-  en: "Herod imprisons Peter, the church prays earnestly, and an angel leads him out the night before his trial. A story about prayer and surprising answers."
+  zh: "希律把彼得下在监里，教会切切地为他祷告，天使在希律要提他出来的前一夜把他领出来。一个关于祷告和意外答应的故事。"
+  en: "Herod imprisons Peter, the church prays earnestly, and an angel leads him out the night before Herod meant to bring him before the people. A story about prayer and surprising answers."
 unit: church-begins
 order: 7
 minutes: 6
@@ -40,7 +40,7 @@ check:
       - { zh: "以为是兵丁，不敢出声", en: "Thought it was soldiers and kept silent" }
     answer: 0
     explain: { zh: "罗大听出是彼得的声音，“欢喜得顾不得开门，跑进去告诉众人”，众人却说她是疯了，又说必是他的天使（徒 12:14-15）。他们正为彼得祷告，祷告蒙应允时却不敢相信。", en: "Rhoda recognized Peter's voice and, in her joy, ran in to tell them without opening the gate; they said she was crazy, then that it must be his angel (Acts 12:14-15). They were praying for Peter yet could not believe the answer." }
-  - q: { zh: "行刑前一夜，彼得在监里怎样？", en: "On the night before he was to be brought out, what was Peter doing in prison?" }
+  - q: { zh: "希律要提他出来的前一夜，彼得在监里怎样？", en: "On the night before Herod meant to bring him out, what was Peter doing in prison?" }
     options:
       - { zh: "睡着了", en: "Sleeping" }
       - { zh: "整夜哭泣", en: "Weeping all night" }
@@ -51,13 +51,13 @@ check:
 
 ## 雅各被杀，彼得被抓 | James killed, Peter arrested
 
-“那时，希律王下手苦害教会中几个人，用刀杀了约翰的哥哥雅各”（徒 12:1-2）。雅各是新约记载的第一位殉道的使徒。希律见犹太人喜欢这事，又把彼得抓起来，交给四班兵丁看守，每班四个人，打算过了逾越节就把他提出来，当着百姓办他（徒 12:3-4）。<br>
-“Now about that time, King Herod stretched out his hands to oppress some of the assembly. He killed James, the brother of John, with the sword” (Acts 12:1-2). James is the first apostle whose martyrdom the New Testament records. Seeing that this pleased the Jews, Herod seized Peter too and handed him over to four squads of four soldiers each, intending to bring him before the people after Passover (Acts 12:3-4).
+“那时，希律王下手苦害教会中几个人，用刀杀了约翰的哥哥雅各”（徒 12:1-2）。雅各是新约记载的第一位殉道的使徒。希律见这事讨好了城里一些反对教会的犹太人，又把彼得抓起来，交给四班兵丁看守，每班四个人，打算过了逾越节就把他提出来，当着百姓办他（徒 12:3-4）。雅各和彼得自己也是犹太人。<br>
+“Now about that time, King Herod stretched out his hands to oppress some of the assembly. He killed James, the brother of John, with the sword” (Acts 12:1-2). James is the first apostle whose martyrdom the New Testament records. Seeing that this pleased some Jews in the city who opposed the church, Herod seized Peter too and handed him over to four squads of four soldiers each, intending to bring him before the people after Passover (Acts 12:3-4). James and Peter were Jews themselves.
 
 “于是彼得被囚在监里；教会却为他切切地祷告神”（徒 12:5）。教会没有兵器，也没有权势，他们能做的就是一起祷告。<br>
 “Peter therefore was kept in the prison, but constant prayer was made by the assembly to God for him” (Acts 12:5). The church had no weapons and no power; what they could do was pray together.
 
-## 行刑前一夜 | The night before
+## 被提出来的前一夜 | The night before
 
 希律要提他出来的前一夜，彼得被两条铁链锁着，睡在两个兵丁当中（徒 12:6）。第二天可能就要被处死，他却睡着了。<br>
 On the night before Herod meant to bring him out, Peter was sleeping between two soldiers, bound with two chains (Acts 12:6). He might be put to death the next day, yet he was asleep.
@@ -78,8 +78,8 @@ The people inside said, “You are crazy!” and then, “It is his angel.” Pe
 
 ## 雅各和彼得 | James and Peter
 
-同一章里，雅各被杀，彼得被救。圣经没有解释为什么。神的作为并不总是照我们所想的方式，但两位使徒都在神的手中。耶稣曾对雅各和约翰说，他们要喝他所喝的杯（可 10:39）；他也对彼得说过，彼得将来要怎样死，荣耀神（约 21:19）。<br>
-In the same chapter James is killed and Peter is rescued. Scripture does not explain why. God does not always act in the way we expect, yet both apostles were in his hands. Jesus had told James and John that they would drink the cup he drank (Mark 10:39); he had also told Peter by what death he would one day glorify God (John 21:19).
+同一章里，雅各被杀，彼得被救。经文没有说明原因。如果你为人祷告过，事情却没有照你求的成就，这一章并没有说那是因为你祷告得不好。许多基督徒相信，两位使徒都在神的手中。耶稣曾对雅各和约翰说，他们要喝他所喝的杯（可 10:39）；他也对彼得说过，彼得将来要怎样死，荣耀神（约 21:19）。<br>
+In the same chapter James is killed and Peter is rescued. The text gives no reason. If you have prayed for someone and what you asked did not happen, this chapter does not say that your prayer was at fault. Many Christians trust that both apostles were in God's hands. Jesus had told James and John that they would drink the cup he drank (Mark 10:39); he had also told Peter by what death he would one day glorify God (John 21:19).
 
 ## 神的道日见兴旺 | The word of God grew
 

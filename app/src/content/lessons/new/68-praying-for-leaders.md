@@ -67,16 +67,16 @@ Paul was a great apostle, yet he often asked churches to pray for him. “Pray f
 
 ## 敬重和支持 | Honour and support
 
-保罗说：“敬重那在你们中间劳苦的人……又因他们所做的工，用爱心格外尊重他们”（帖前 5:12-13）。希伯来书说：“从前引导你们、传神之道给你们的人，你们要想念他们，效法他们的信心”（来 13:7），又说“要使他们交的时候有快乐，不致忧愁”（来 13:17）。“在道理上受教的，当把一切需用的供给施教的人”（加 6:6）。<br>
-Paul says, “respect and honor them in love for their work's sake” (1 Thessalonians 5:13). Hebrews says, “Remember your leaders, men who spoke to you the word of God, and considering the results of their conduct, imitate their faith” (Hebrews 13:7), and asks that they may serve “with joy, and not with groaning” (Hebrews 13:17). “Let him who is taught in the word share all good things with him who teaches” (Galatians 6:6).
+保罗说：“敬重那在你们中间劳苦的人……又因他们所做的工，用爱心格外尊重他们”（帖前 5:12-13）。希伯来书说：“从前引导你们、传神之道给你们的人，你们要想念他们，效法他们的信心”（来 13:7），又说带领者将来要向神交账，“要使他们交的时候有快乐，不致忧愁”（来 13:17）。“在道理上受教的，当把一切需用的供给施教的人”（加 6:6）。<br>
+Paul says, “respect and honor them in love for their work's sake” (1 Thessalonians 5:13). Hebrews says, “Remember your leaders, men who spoke to you the word of God, and considering the results of their conduct, imitate their faith” (Hebrews 13:7), and says that leaders will give account, asking “that they may do this with joy, and not with groaning” (Hebrews 13:17). “Let him who is taught in the word share all good things with him who teaches” (Galatians 6:6).
 
 一句感谢的话、一张卡片、按时参加、主动帮忙，都是实际的支持。<br>
 A word of thanks, a card, showing up on time, and offering to help are all practical support.
 
 ## 带领者也要负责任 | Leaders are accountable too
 
-圣经对带领者有要求。彼得说，长老要牧养神的群羊，要出于甘心乐意，不可贪财，也不可辖制所托付他们的，要作群羊的榜样（彼前 5:2-3）。保罗也说，控告长老要有两三个见证，犯罪的长老要被责备（提前 5:19-20）。敬重带领者，并不等于不能提出问题。<br>
-Scripture sets requirements for leaders. Peter says elders are to shepherd God's flock willingly and eagerly, not for dishonest gain, and without lording it over those in their care, being examples to the flock (1 Peter 5:2-3). Paul says that an accusation against an elder needs two or three witnesses, and that elders who sin are to be rebuked (1 Timothy 5:19-20). Honouring leaders does not mean you can never raise concerns.
+圣经对带领者有要求。彼得说，长老要牧养神的群羊，要出于甘心乐意，不可贪财，也不可辖制所托付他们的，要作群羊的榜样（彼前 5:2-3）。保罗也说，控告长老要有两三个见证，犯罪的长老要被责备（提前 5:19-20）。这是教会审理控告的规矩，没有叫受害的人不出声。受到伤害时，即使没有别的见证人，也可以说出来，并向可信任的人和有关部门求助。敬重带领者，并不等于不能提出问题。<br>
+Scripture sets requirements for leaders. Peter says elders are to shepherd God's flock willingly and eagerly, not for dishonest gain, and without lording it over those in their care, being examples to the flock (1 Peter 5:2-3). Paul says that an accusation against an elder needs two or three witnesses, and that elders who sin are to be rebuked (1 Timothy 5:19-20). This is a rule for how a church weighs an accusation. It does not tell a person who was harmed to keep silent. Even with no other witness, you can speak up and seek help from people you trust and the authorities. Honouring leaders does not mean you can never raise concerns.
 
 对带领者有意见时，可以先祷告，再私下温和地说明。如果遇到的是控制、欺骗或伤害，“在教会里受了伤怎么办？”一课谈到可以怎样寻求帮助。“教会怎样治理：主教制、长老制和会众制”一课介绍不同教会的治理方式。<br>
 If you have concerns about a leader, pray first, then speak privately and gently. If you encounter control, deception, or harm, the lesson on being hurt in church discusses how to seek help. The lesson on church government introduces how different churches are governed.

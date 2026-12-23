@@ -1,10 +1,10 @@
 ---
 title:
-  zh: "西面和亚拿：在圣殿里等候的两位老人"
-  en: "Simeon and Anna: two old people waiting in the temple"
+  zh: "西面和亚拿：等候的两个人"
+  en: "Simeon and Anna: two people who waited"
 summary:
-  zh: "婴孩耶稣被带到圣殿，两位长久等候的老人西面和亚拿认出了他，称谢神。长久的等候怎样得着回应。"
-  en: "When the infant Jesus is brought to the temple, two long-waiting elders, Simeon and Anna, recognize him and give thanks. How long waiting finds its answer."
+  zh: "婴孩耶稣被带到圣殿，一直在等候的西面和亚拿认出了他，称谢神。等候怎样得着回应。"
+  en: "When the infant Jesus is brought to the temple, Simeon and Anna, who have both been waiting, recognize him and give thanks. How their waiting finds its answer."
 unit: jesus-beginning
 order: 5
 minutes: 5
@@ -23,7 +23,7 @@ scripture:
       zh: "凡等候耶和华，心里寻求他的，耶和华必施恩给他。人仰望耶和华，静默等候他的救恩，这原是好的。"
       en: "Yahweh is good to those who wait for him, to the soul who seeks him. It is good that a man should hope and quietly wait for the salvation of Yahweh."
 reflect:
-  - { zh: "西面和亚拿等了很多年。你在等候神做什么？", en: "Simeon and Anna waited many years. What are you waiting for God to do?" }
+  - { zh: "西面和亚拿都在等候。你在等候神做什么？", en: "Simeon and Anna were both waiting. What are you waiting for God to do?" }
   - { zh: "亚拿看见耶稣以后，就去告诉别人。你可以把神的作为告诉谁？", en: "After seeing Jesus, Anna went and told others. Whom could you tell about what God has done?" }
 check:
   - q: { zh: "圣灵启示西面什么？", en: "What had the Holy Spirit revealed to Simeon?" }
@@ -70,8 +70,8 @@ Simeon also told Mary, “this child is set for the falling and the rising of ma
 
 ## 等候的人 | People who wait
 
-西面和亚拿都是年纪很大的人，一个盼望“以色列的安慰者”，一个和别人一同盼望“耶路撒冷得救赎”。他们在圣殿里等了很多年，神按着他的时间回应了他们。<br>
-Simeon and Anna were both very old; one looked for “the consolation of Israel,” and the other joined those waiting for “redemption in Jerusalem.” They waited in the temple for many years, and God answered them in his own time.
+西面盼望“以色列的安慰者”，亚拿和别人一同盼望“耶路撒冷得救赎”。亚拿年纪很大，多年不离开圣殿。人们常把西面也看作老人，不过路加没有说他的年龄，也没有说他等了多久。路加记载，两个人都在那一天见到了孩子耶稣。<br>
+Simeon looked for “the consolation of Israel,” and Anna joined those waiting for “redemption in Jerusalem.” Anna was very old and had stayed in the temple for many years. Simeon is often thought of as old too, though Luke does not give his age or say how long he had waited. Luke tells us that both of them saw the child Jesus that day.
 
 “凡等候耶和华，心里寻求他的，耶和华必施恩给他。人仰望耶和华，静默等候他的救恩，这原是好的”（哀 3:25-26）。“要等候耶和华！当壮胆，坚固你的心！”（诗 27:14）。<br>
 “Yahweh is good to those who wait for him, to the soul who seeks him. It is good that a man should hope and quietly wait for the salvation of Yahweh” (Lamentations 3:25-26). “Wait for Yahweh. Be strong, and let your heart take courage” (Psalm 27:14).

@@ -59,13 +59,13 @@ After his temptation in the wilderness, “Jesus returned in the power of the Sp
 有人把以赛亚的书交给他，他找到一处念道：“主的灵在我身上，因为他用膏膏我，叫我传福音给贫穷的人；差遣我报告：被掳的得释放，瞎眼的得看见，叫那受压制的得自由，报告神悦纳人的禧年。”（路 4:18-19）。这段话出自以赛亚书 61 章（赛 61:1-2）。“受膏者的主线：祭司、君王、先知和“基督””一课讲了“受膏”的意思。<br>
 He was handed the book of Isaiah and found the place, reading: “The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor. He has sent me to heal the broken hearted, to proclaim release to the captives, recovering of sight to the blind, to deliver those who are crushed, and to proclaim the acceptable year of the Lord” (Luke 4:18-19). The words come from Isaiah 61 (Isaiah 61:1-2). The lesson on the anointed thread explains what “anointed” means.
 
-“于是把书卷起来，交还执事，就坐下。会堂里的人都定睛看他。耶稣对他们说”：“今天这经应验在你们耳中了。”（路 4:20-21）。以赛亚所说的那一位，就站在他们面前。<br>
-“He closed the book, gave it back to the attendant, and sat down. The eyes of all in the synagogue were fastened on him. He began to tell them,” “Today, this Scripture has been fulfilled in your hearing” (Luke 4:20-21). The one Isaiah spoke of was standing before them.
+“于是把书卷起来，交还执事，就坐下。会堂里的人都定睛看他。耶稣对他们说”：“今天这经应验在你们耳中了。”（路 4:20-21）。耶稣是说，以赛亚所说的那一位就是他自己。<br>
+“He closed the book, gave it back to the attendant, and sat down. The eyes of all in the synagogue were fastened on him. He began to tell them,” “Today, this Scripture has been fulfilled in your hearing” (Luke 4:20-21). Jesus was saying that he was the one Isaiah spoke of.
 
 ## 这不是约瑟的儿子吗？ | Isn't this Joseph's son?
 
-“众人都称赞他，并希奇他口中所出的恩言；又说”：“这不是约瑟的儿子吗？”（路 4:22）。他们看着耶稣长大，很难接受他就是以赛亚所说的那一位。耶稣说：“我实在告诉你们，没有先知在自己家乡被人悦纳的。”（路 4:24）。“拿撒勒的约瑟：一个安静顺服的义人”一课讲了耶稣长大的家。<br>
-“All testified about him, and wondered at the gracious words which proceeded out of his mouth, and they said,” “Isn’t this Joseph’s son?” (Luke 4:22). They had watched Jesus grow up and found it hard to accept that he was the one Isaiah described. Jesus said, “Most certainly I tell you, no prophet is acceptable in his hometown” (Luke 4:24). The lesson on Joseph of Nazareth tells of the home where Jesus grew up.
+“众人都称赞他，并希奇他口中所出的恩言；又说”：“这不是约瑟的儿子吗？”（路 4:22）。这句话可能是惊讶，也可能是怀疑，路加没有说明。耶稣说：“我实在告诉你们，没有先知在自己家乡被人悦纳的。”（路 4:24）。“拿撒勒的约瑟：一个安静顺服的义人”一课讲了耶稣长大的家。<br>
+“All testified about him, and wondered at the gracious words which proceeded out of his mouth, and they said,” “Isn’t this Joseph’s son?” (Luke 4:22). The question may show surprise or doubt; Luke does not say which. Jesus said, “Most certainly I tell you, no prophet is acceptable in his hometown” (Luke 4:24). The lesson on Joseph of Nazareth tells of the home where Jesus grew up.
 
 ## 撒勒法的寡妇和乃缦 | The widow of Zarephath and Naaman
 

@@ -56,8 +56,8 @@ Israel spent forty years in the wilderness, eating the manna God gave each day. 
 
 ## “这是我自己得来的” | “I got this myself”
 
-摩西说，最危险的一句话是：“这货财是我力量、我能力得来的。”（申 8:17）。我们确实付出了努力，可是能力、健康、机会都是从神来的：“得货财的力量是他给你的”（申 8:18）。雅各书也说：“各样美善的恩赐和各样全备的赏赐都是从上头来的”（雅 1:17）。乌西雅王“得了非常的帮助，甚是强盛。他既强盛，就心高气傲”（代下 26:15-16）。“乌西雅：强盛以后心高气傲的王”一课讲了他的故事，“谦卑：看自己合乎中道”一课讲了骄傲和谦卑。<br>
-Moses said the most dangerous sentence is: “My power and the might of my hand has gotten me this wealth” (Deuteronomy 8:17). We do put in real effort, yet ability, health, and opportunity all come from God: “it is he who gives you power to get wealth” (Deuteronomy 8:18). James also says, “Every good gift and every perfect gift is from above” (James 1:17). King Uzziah “was marvelously helped until he was strong. But when he was strong, his heart was lifted up” (2 Chronicles 26:15-16). The lesson on Uzziah tells his story, and the lesson on humility discusses pride and humility.
+摩西提醒以色列人，不要在心里说：“这货财是我力量、我能力得来的。”（申 8:17）。我们确实付出了努力，可是能力、健康、机会都是从神来的：“得货财的力量是他给你的”（申 8:18）。雅各书也说：“各样美善的恩赐和各样全备的赏赐都是从上头来的”（雅 1:17）。乌西雅王“得了非常的帮助，甚是强盛。他既强盛，就心高气傲”（代下 26:15-16）。“乌西雅：强盛以后心高气傲的王”一课讲了他的故事，“谦卑：看自己合乎中道”一课讲了骄傲和谦卑。<br>
+Moses warned Israel not to say in their hearts, “My power and the might of my hand has gotten me this wealth” (Deuteronomy 8:17). We do put in real effort, yet ability, health, and opportunity all come from God: “it is he who gives you power to get wealth” (Deuteronomy 8:18). James also says, “Every good gift and every perfect gift is from above” (James 1:17). King Uzziah “was marvelously helped until he was strong. But when he was strong, his heart was lifted up” (2 Chronicles 26:15-16). The lesson on Uzziah tells his story, and the lesson on humility discusses pride and humility.
 
 ## 顺利的时候可以做什么 | What to do when life goes well
 
@@ -77,5 +77,5 @@ Jesus told a parable about a rich man whose land produced abundantly. He planned
 
 ## 两样都学会 | Learning both
 
-保罗说：“我知道怎样处卑贱，也知道怎样处丰富……随事随在，我都得了秘诀。”（腓 4:12）。处丰富也需要学习。箴言里有一段祷告：“使我也不贫穷也不富足；赐给我需用的饮食，恐怕我饱足不认你，说：耶和华是谁呢？”（箴 30:8-9）。无论顺利还是困难，都可以用同一句话回应神：“你吃得饱足，就要称颂耶和华─你的神”（申 8:10）。“知足：不再和别人比”一课讲了知足。<br>
-Paul says, “I know how to be humbled, and I also know how to abound. In everything and in all things I have learned the secret” (Philippians 4:12). Living in plenty also has to be learned. Proverbs contains this prayer: “Give me neither poverty nor riches. Feed me with the food that is needful for me, lest I be full, deny you, and say, ‘Who is Yahweh?’” (Proverbs 30:8-9). In good times and in hard times we can answer God the same way: “You shall eat and be full, and you shall bless Yahweh your God” (Deuteronomy 8:10). The lesson on contentment discusses contentment.
+保罗说：“我知道怎样处卑贱，也知道怎样处丰富……随事随在，我都得了秘诀。”（腓 4:12）。处丰富也需要学习。箴言里有一段祷告：“使我也不贫穷也不富足；赐给我需用的饮食，恐怕我饱足不认你，说：耶和华是谁呢？”（箴 30:8-9）。日子顺利的时候，可以记住这句话：“你吃得饱足，就要称颂耶和华─你的神”（申 8:10）。“知足：不再和别人比”一课讲了知足。<br>
+Paul says, “I know how to be humbled, and I also know how to abound. In everything and in all things I have learned the secret” (Philippians 4:12). Living in plenty also has to be learned. Proverbs contains this prayer: “Give me neither poverty nor riches. Feed me with the food that is needful for me, lest I be full, deny you, and say, ‘Who is Yahweh?’” (Proverbs 30:8-9). When life goes well, we can remember this sentence: “You shall eat and be full, and you shall bless Yahweh your God” (Deuteronomy 8:10). The lesson on contentment discusses contentment.

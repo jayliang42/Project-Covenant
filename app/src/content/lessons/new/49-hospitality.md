@@ -46,13 +46,13 @@ check:
       - { zh: "关上帐棚门，假装不在", en: "Shut the tent and pretended to be away" }
       - { zh: "叫仆人去把他们打发走", en: "Had a servant send them off" }
     answer: 0
-    explain: { zh: "亚伯拉罕在帐棚门口看见三个陌生人，就跑去迎接他们，拿水给他们洗脚，请他们在树下歇息，又拿饼来（创 18:2-5）。这一课说，他后来才知道，来的是神的使者。", en: "When Abraham saw three strangers at his tent door, he ran to meet them, brought water to wash their feet, invited them to rest under the tree and brought bread (Genesis 18:2-5). The lesson says he only later learned they were God's messengers." }
+    explain: { zh: "亚伯拉罕在帐棚门口看见三个陌生人，就跑去迎接他们，拿水给他们洗脚，请他们在树下歇息，又拿饼来（创 18:2-5）。创世记说，这是耶和华向他显现（创 18:1）。", en: "When Abraham saw three strangers at his tent door, he ran to meet them, brought water to wash their feet, invited them to rest under the tree and brought bread (Genesis 18:2-5). Genesis says that in this visit Yahweh appeared to him (Genesis 18:1)." }
 ---
 
 ## 圣经里的接待 | Hospitality in the Bible
 
-亚伯拉罕在帐棚门口看见三个陌生人，“他一见，就从帐棚门口跑去迎接他们……容我拿点水来，你们洗洗脚，在树下歇息歇息。我再拿一点饼来”（创 18:2-5）。他后来才知道，来的是神的使者。希伯来书说：“不可忘记用爱心接待客旅；因为曾有接待客旅的，不知不觉就接待了天使”（来 13:2）。<br>
-When Abraham saw three strangers near his tent, “he ran to meet them from the tent door ... Now let a little water be fetched, wash your feet, and rest yourselves under the tree. I will get a piece of bread” (Genesis 18:2-5). Only later did he learn who his guests were. Hebrews says, “Don't forget to show hospitality to strangers, for in doing so, some have entertained angels without knowing it” (Hebrews 13:2).
+亚伯拉罕在帐棚门口看见三个陌生人，“他一见，就从帐棚门口跑去迎接他们……容我拿点水来，你们洗洗脚，在树下歇息歇息。我再拿一点饼来”（创 18:2-5）。创世记说，这是耶和华向他显现（创 18:1）。希伯来书说：“不可忘记用爱心接待客旅；因为曾有接待客旅的，不知不觉就接待了天使”（来 13:2）。<br>
+When Abraham saw three strangers near his tent, “he ran to meet them from the tent door ... Now let a little water be fetched, wash your feet, and rest yourselves under the tree. I will get a piece of bread” (Genesis 18:2-5). Genesis says that in this visit Yahweh appeared to him (Genesis 18:1). Hebrews says, “Don't forget to show hospitality to strangers, for in doing so, some have entertained angels without knowing it” (Hebrews 13:2).
 
 耶稣常常在别人家里吃饭。他对撒该说：“今天我必住在你家里”，撒该“就急忙下来，欢欢喜喜地接待耶稣”（路 19:5-6）。马大“接他到自己家里”（路 10:38）。早期教会在家中擘饼，吕底亚受洗以后，请保罗一行人“到我家里来住”（徒 16:15）。<br>
 Jesus often ate in people's homes. He told Zacchaeus, “Today I must stay at your house,” and Zacchaeus “hurried, came down, and received him joyfully” (Luke 19:5-6). Martha “received him into her house” (Luke 10:38). The early church broke bread in homes, and Lydia, after her baptism, urged Paul and his companions, “Come into my house and stay” (Acts 16:15).

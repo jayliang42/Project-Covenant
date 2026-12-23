@@ -78,15 +78,15 @@ After Elizabeth conceived, Mary “went into the hill country with haste ... and
 ## “他的名字是约翰” | “His name is John”
 
 孩子出生后，“邻里亲族听见主向她大施怜悯，就和她一同欢乐”（路 1:58）。亲族要照父亲的名字叫他撒迦利亚，伊利莎白说：“不可！要叫他约翰。”撒迦利亚“要了一块写字的板，就写上，说”：“他的名字是约翰。”接着，“撒迦利亚的口立时开了，舌头也舒展了，就说出话来，称颂神”（路 1:60-64）。<br>
-When the child was born, “Her neighbors and her relatives heard that the Lord had magnified his mercy toward her, and they rejoiced with her” (Luke 1:58). The relatives wanted to name him Zacharias after his father, but Elizabeth said he would be called John. Zechariah “asked for a writing tablet, and wrote,” “His name is John.” Then “His mouth was opened immediately and his tongue freed, and he spoke, blessing God” (Luke 1:63-64).
+When the child was born, “Her neighbors and her relatives heard that the Lord had magnified his mercy toward her, and they rejoiced with her” (Luke 1:58). The relatives wanted to name him Zacharias after his father, but Elizabeth said he would be called John. Zechariah “asked for a writing tablet, and wrote,” “His name is John.” Then “His mouth was opened immediately and his tongue freed, and he spoke, blessing God” (Luke 1:60-64).
 
-他被圣灵充满，唱出一首赞美：“主─以色列的神是应当称颂的！因他眷顾他的百姓，为他们施行救赎”（路 1:68）。他对孩子说：“你要称为至高者的先知；因为你要行在主的前面，预备他的道路”（路 1:76）。他还说，神要“叫清晨的日光从高天临到我们，要照亮坐在黑暗中死荫里的人，把我们的脚引到平安的路上”（路 1:78-79）。<br>
-Filled with the Spirit, he sang a song of praise: “Blessed be the Lord, the God of Israel, for he has visited and redeemed his people” (Luke 1:68). To his son he said, “And you, child, will be called a prophet of the Most High; for you will go before the face of the Lord to prepare his ways” (Luke 1:76). God's mercy, he said, would bring “the dawn from on high” to “shine on those who sit in darkness and the shadow of death; to guide our feet into the way of peace” (Luke 1:78-79).
+他被圣灵充满，说预言赞美神：“主─以色列的神是应当称颂的！因他眷顾他的百姓，为他们施行救赎”（路 1:68）。他对孩子说：“你要称为至高者的先知；因为你要行在主的前面，预备他的道路”（路 1:76）。他还说，神要“叫清晨的日光从高天临到我们，要照亮坐在黑暗中死荫里的人，把我们的脚引到平安的路上”（路 1:78-79）。<br>
+Filled with the Spirit, he prophesied and praised God: “Blessed be the Lord, the God of Israel, for he has visited and redeemed his people” (Luke 1:68). To his son he said, “And you, child, will be called a prophet of the Most High; for you will go before the face of the Lord to prepare his ways” (Luke 1:76). God's mercy, he said, would bring “the dawn from on high” to “shine on those who sit in darkness and the shadow of death; to guide our feet into the way of peace” (Luke 1:78-79).
 
 ## 给正在等候的人 | For those who are waiting
 
-如果你也在为孩子或别的事长久祷告，这个故事可能让你感到安慰，也可能让你难过。圣经里不是每一个人的祷告都像撒迦利亚这样得着回应。路加说他们是义人，等候本身不说明你做错了什么。你可以像撒迦利亚一样把疑问带到神面前，也可以像马利亚和伊利莎白一样，找一个人一同等候。如果这份等候让你很痛苦，也可以和信任的朋友、牧者或专业人士谈谈。<br>
-If you too have prayed long for a child or for something else, this story may comfort you, or it may hurt. Not every prayer in the Bible is answered the way Zechariah's was. Luke calls this couple righteous, so waiting itself does not mean you have done wrong. You can bring your questions to God as Zechariah did, and, like Mary and Elizabeth, find someone to wait with. If the waiting is very painful, consider talking with a trusted friend, a pastor, or a professional.
+如果你也在为孩子或别的事长久祷告，这个故事可能让你感到安慰，也可能让你难过。圣经里不是每一个人的祷告都像撒迦利亚这样得着回应。路加说他们是义人，等候本身不说明你做错了什么。如果没有孩子是你心里的痛，你不用假装不难过。你可以把疑问带到神面前，诗篇里有许多人这样做（例如诗 13:1-2）。你也可以像马利亚和伊利莎白一样，找一个人一同等候。如果这份等候让你很痛苦，也可以和信任的朋友、牧者或专业人士谈谈。<br>
+If you too have prayed long for a child or for something else, this story may comfort you, or it may hurt. Not every prayer in the Bible is answered the way Zechariah's was. Luke calls this couple righteous, so waiting itself does not mean you have done wrong. If having no child is a grief to you, you do not have to pretend that it does not hurt. You can bring your questions to God, as many people in the Psalms do (for example Psalm 13:1-2). Like Mary and Elizabeth, you can also find someone to wait with. If the waiting is very painful, consider talking with a trusted friend, a pastor, or a professional.
 
 “施洗约翰：为耶稣预备道路的人”一课讲这孩子长大以后的事，“耶稣的降生：圣诞节在纪念什么？”一课讲耶稣降生的故事。<br>
 The lesson on John the Baptist tells what this child did as a man, and the lesson on the birth of Jesus tells the Christmas story.

@@ -59,8 +59,8 @@ Paul taught Timothy how to treat people in the church: “Don't rebuke an older 
 
 ## 尊敬年长的人 | Honouring the old
 
-“在白发的人面前，你要站起来；也要尊敬老人，又要敬畏你的神”（利 19:32）。“白发是荣耀的冠冕，在公义的道上必能得着”（箴 16:31）。彼得也说：“你们年幼的，也要顺服年长的。就是你们众人也都要以谦卑束腰，彼此顺服”（彼前 5:5）。<br>
-“You shall rise up before the gray head and honor the face of the elderly; and you shall fear your God” (Leviticus 19:32). “Gray hair is a crown of glory. It is attained by a life of righteousness” (Proverbs 16:31). Peter also says, “you younger ones, be subject to the elder. Yes, all of you clothe yourselves with humility, to subject yourselves to one another” (1 Peter 5:5).
+“在白发的人面前，你要站起来；也要尊敬老人，又要敬畏你的神”（利 19:32）。“白发是荣耀的冠冕，在公义的道上必能得着”（箴 16:31）。彼得也说：“你们年幼的，也要顺服年长的。就是你们众人也都要以谦卑束腰，彼此顺服”（彼前 5:5）。这段经文前面讲的是带领教会的长老（彼前 5:1-4），所以这里“年长的”也可能指他们。<br>
+“You shall rise up before the gray head and honor the face of the elderly; and you shall fear your God” (Leviticus 19:32). “Gray hair is a crown of glory. It is attained by a life of righteousness” (Proverbs 16:31). Peter also says, “you younger ones, be subject to the elder. Yes, all of you clothe yourselves with humility, to subject yourselves to one another” (1 Peter 5:5). The verses before this speak of the elders who lead the church (1 Peter 5:1-4), so “the elder” here may also mean them.
 
 ## 不可小看年轻人 | Do not look down on the young
 

@@ -26,13 +26,13 @@ reflect:
   - { zh: "复活的耶稣只叫了一声“马利亚”，她就认出他来。你在什么时候感到神认识你、叫着你的名字？", en: "The risen Jesus said only, “Mary,” and she recognized him. When have you sensed that God knows you and calls you by name?" }
   - { zh: "彼得三次不认主，耶稣三次问他“你爱我吗”。这对曾经跌倒的你有什么安慰？", en: "Peter denied Jesus three times, and Jesus asked him three times, “Do you love me?” What comfort does this give you if you have fallen?" }
 check:
-  - q: { zh: "耶稣在十字架上最后说了什么？", en: "What did Jesus say last on the cross?" }
+  - q: { zh: "按约翰福音 19:30，耶稣在十字架上尝了那醋以后，说了什么？", en: "According to John 19:30, what did Jesus say on the cross after he received the vinegar?" }
     options:
-      - { zh: "我交在你手里", en: "Into your hands" }
+      - { zh: "愿你们平安", en: "Peace be to you" }
       - { zh: "成了", en: "It is finished" }
       - { zh: "我渴了", en: "I am thirsty" }
     answer: 1
-    explain: { zh: "约翰福音 19:30 说，耶稣尝了那醋，就说：“成了！”便低下头，将灵魂交付神了。“我渴了”是稍前的话（19:28），“交在你手里”记在路加福音 23:46。", en: "John 19:30: when Jesus had received the sour wine, he said, “It is finished,” bowed his head and gave up his spirit. “I am thirsty” came just before (19:28); “into your hands” is in Luke 23:46." }
+    explain: { zh: "约翰福音 19:30 说，耶稣尝了那醋，就说：“成了！”便低下头，将灵魂交付神了。“我渴了”是稍前的话（19:28）。“愿你们平安”是他复活以后对门徒说的（20:19）。", en: "John 19:30: when Jesus had received the sour wine, he said, “It is finished,” bowed his head and gave up his spirit. “I am thirsty” came just before (19:28). “Peace be to you” is what he said to the disciples after he rose (20:19)." }
   - q: { zh: "多马看见复活的耶稣，说了什么？", en: "What did Thomas say when he saw the risen Jesus?" }
     options:
       - { zh: "这是不可能的", en: "This is impossible" }
@@ -51,8 +51,8 @@ check:
 
 ## 被捕和受审 | Arrest and trial
 
-兵丁来拿耶稣，耶稣问他们找谁，他们说：“找拿撒勒人耶稣。”耶稣说：“我就是！”他们就退后倒在地上（约 18:5-6）。在大祭司的院子里，看门的使女问彼得是不是耶稣的门徒，他说：“我不是。”（约 18:17）。彼得一共三次不认主。“客西马尼园：“愿你的意旨成全””一课讲了被捕前的那一夜。<br>
-When the soldiers came to arrest Jesus, he asked whom they were looking for. They said, “Jesus of Nazareth,” and he said, “I am he,” and they drew back and fell to the ground (John 18:5-6). In the high priest's courtyard, the maid at the door asked Peter whether he was one of Jesus' disciples, and he said, “I am not” (John 18:17). Peter denied the Lord three times in all. The lesson on Gethsemane tells of the night before the arrest.
+兵丁来拿耶稣，耶稣问他们找谁，他们说：“找拿撒勒人耶稣。”耶稣说：“我就是！”他们就退后倒在地上（约 18:5-6）。在大祭司的院子里，看门的使女问彼得是不是耶稣的门徒，他说：“我不是。”（约 18:17）。彼得一共三次不认主。“客西马尼园：“愿你的意旨成全””一课讲了被捕以前的那几个小时。<br>
+When the soldiers came to arrest Jesus, he asked whom they were looking for. They said, “Jesus of Nazareth,” and he said, “I am he,” and they drew back and fell to the ground (John 18:5-6). In the high priest's courtyard, the maid at the door asked Peter whether he was one of Jesus' disciples, and he said, “I am not” (John 18:17). Peter denied the Lord three times in all. The lesson on Gethsemane tells of the hours just before the arrest.
 
 彼拉多问耶稣：“这样，你是王吗？”耶稣说他来到世间，“特为给真理作见证”。彼拉多说：“真理是什么呢？”（约 18:37-38）。后来耶稣戴着荆棘冠冕、穿着紫袍出来，彼拉多说：“你们看这个人！”（约 19:5）。<br>
 Pilate asked Jesus, “Are you a king then?” Jesus said he had come into the world “that I should testify to the truth.” Pilate said, “What is truth?” (John 18:37-38). Later Jesus came out wearing the crown of thorns and the purple garment, and Pilate said, “Behold, the man!” (John 19:5).

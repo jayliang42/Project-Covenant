@@ -62,8 +62,8 @@ Jesus told a parable: a servant owed the king “ten thousand talents,” far mo
 可是这个仆人出去，遇见一个欠他“十两银子”的同伴，“便揪着他，掐住他的喉咙，说：‘你把所欠的还我！’”同伴哀求他宽容，“他不肯，竟去把他下在监里”（太 18:28-30）。主人知道了，就说：“你这恶奴才！你央求我，我就把你所欠的都免了，你不应当怜恤你的同伴，像我怜恤你吗？”（太 18:32-33）。<br>
 Yet this servant went out and found a fellow servant who owed him “one hundred denarii,” and “he grabbed him, and took him by the throat, saying, ‘Pay me what you owe!’” His fellow servant begged for patience, but he refused and had him thrown into prison (Matthew 18:28-30). When the master heard, he said, “You wicked servant! I forgave you all that debt, because you begged me. Shouldn't you also have had mercy on your fellow servant, even as I had mercy on you?” (Matthew 18:32-33).
 
-耶稣最后说：“你们各人若不从心里饶恕你的弟兄，我天父也要这样待你们了”（太 18:35）。蒙了大赦免的人，也要学着赦免别人。<br>
-Jesus concluded, “So my heavenly Father will also do to you, if you don't each forgive your brother from your hearts for his misdeeds” (Matthew 18:35). Those who have been forgiven much are to learn to forgive others.
+主人发怒，把他交给掌刑的，直到他还清所欠的债（太 18:34）。耶稣最后说：“你们各人若不从心里饶恕你的弟兄，我天父也要这样待你们了”（太 18:35）。蒙了大赦免的人，也要学着赦免别人。饶恕不等于留在伤害你的人身边，也不等于不说出来、不求助。<br>
+The master was angry and handed him over to be punished until he paid all he owed (Matthew 18:34). Jesus concluded, “So my heavenly Father will also do to you, if you don't each forgive your brother from your hearts for his misdeeds” (Matthew 18:35). Those who have been forgiven much are to learn to forgive others. Forgiving does not mean staying with someone who harms you, or keeping silent about it and not asking for help.
 
 ## 葡萄园的工人 | The vineyard workers
 
@@ -75,8 +75,8 @@ At paying time, those who came last “each received a denarius,” and so did t
 
 ## 恩典超过算计 | Grace beyond reckoning
 
-两个比喻都在讲恩典。在第一个比喻里，仆人得到了远超过他能偿还的赦免；在第二个比喻里，工人得到了超过他们工作所值的工钱。恩典不按我们的算法来。<br>
-Both parables are about grace. In the first, a servant receives forgiveness far beyond anything he could repay; in the second, workers receive wages beyond what their work earned. Grace does not follow our arithmetic.
+两个比喻都在讲恩典。在第一个比喻里，仆人得到了远超过他能偿还的赦免；在第二个比喻里，后来的工人得到了超过他们工作所值的工钱。恩典不按我们的算法来。<br>
+Both parables are about grace. In the first, a servant receives forgiveness far beyond anything he could repay; in the second, the workers hired later receive wages beyond what their work earned. Grace does not follow our arithmetic.
 
 两个比喻也都在问我们：领受了恩典的人，会怎样待别人？会像那个仆人一样掐住同伴的喉咙，还是像清早的工人一样嫉妒别人得了恩典？或者，我们会因为自己蒙了恩，就学着饶恕，也为别人蒙恩而高兴？<br>
 Both parables also ask us: how will those who have received grace treat others? Like the servant who seized his fellow by the throat, or like the early workers who resented the grace given to others? Or will we, having received grace, learn to forgive and rejoice when others receive it too?

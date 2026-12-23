@@ -41,7 +41,7 @@ check:
   - q: { zh: "天主教对中国祭祖礼仪的立场，在 1939 年有什么变化？", en: "How did the Catholic position on Chinese ancestral rites change in 1939?" }
     options:
       - { zh: "教廷再次重申禁令，没有作任何改变", en: "Rome restated the ban again without any change" }
-      - { zh: "教廷发布法令，准许参加祭孔和祭祖的礼", en: "A decree permitted honoring Confucius and ancestors" }
+      - { zh: "教廷发布法令，准许尊孔和向先人鞠躬", en: "A decree permitted honoring Confucius and bowing to the dead" }
       - { zh: "教廷到这时才第一次下令禁止这些礼仪", en: "Only then did Rome ban the rites for the first time" }
     answer: 1
     explain: { zh: "在这之前，1704 年、1715 年和 1742 年的教廷决定都禁止这些礼仪。这段争论称为“中国礼仪之争”。", en: "Before this, papal decisions in 1704, 1715, and 1742 had banned the rites. The dispute is known as the Chinese Rites controversy." }
@@ -53,8 +53,14 @@ check:
     answer: 0
     explain: { zh: "这一课说，圣经看重孝敬父母，也纪念先人；旧约又禁止向死人求问、求助（申 18:11）。所以争论的焦点在于：某个礼仪是表达纪念和敬意，还是在向死去的人祈求、献祭。", en: "The lesson says the Bible honors parents and remembers those who came before, and the Old Testament forbids consulting the dead (Deuteronomy 18:11). So the core question is whether a rite expresses remembrance and respect, or prays and sacrifices to the dead." }
 sources:
-  - label: { zh: "中国礼仪之争（大英百科）", en: "Chinese Rites Controversy (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/event/Chinese-Rites-Controversy"
+  - label: { zh: "中国礼仪之争（《新天主教百科全书》，Encyclopedia.com）", en: "Chinese Rites Controversy (New Catholic Encyclopedia, at Encyclopedia.com)" }
+    url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/chinese-rites-controversy"
+    kind: reference
+    supports: { zh: "耶稣会与多明我会、方济各会的分歧；1704、1715、1742 年的教廷决定；1939 年 12 月 8 日准许尊孔、准许在先人遗像或牌位前鞠躬的指令", en: "The disagreement between the Jesuits and the Dominicans and Franciscans; the papal decisions of 1704, 1715 and 1742; the instruction of 8 December 1939 permitting honours to Confucius and bowing before the dead, their pictures or tablets" }
+  - label: { zh: "中国礼仪之争文献选（福特汉姆大学互联网历史资料集）", en: "The Chinese Rites Controversy, 1715: documents (Fordham University, Internet History Sourcebooks)" }
+    url: "https://sourcebooks.fordham.edu/mod/1715chineserites.asp"
+    kind: primary
+    supports: { zh: "克勉十一世 1715 年的禁令和康熙 1721 年的谕令（英译节选）", en: "Clement XI's ban of 1715 and Kangxi's decree of 1721, in translated excerpts" }
   - label: { zh: "中国礼仪之争（维基百科）", en: "Chinese Rites controversy (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Chinese_Rites_controversy"
   - label: { zh: "艾迪生《中国的祭祖与基督教》（1925）第 4 章（Project Canterbury）", en: "James Thayer Addison, Chinese Ancestor Worship (1925), chapter 4 (Project Canterbury)" }
@@ -82,8 +88,8 @@ At the same time, the Old Testament forbids consulting the dead and seeking help
 
 ## 历史上的讨论 | Historical discussion
 
-**天主教。** 按利玛窦定下的方针工作的耶稣会士认为，祭祖和祭孔是社会礼俗，在一定限度内和信仰不冲突，可以容许。多明我会和方济各会不同意，把问题提到罗马，这就是“中国礼仪之争”。教廷在 1704 年、1715 年和 1742 年禁止这些礼仪。康熙皇帝不同意教廷的决定，在 1721 年下令禁止西洋人在中国传教。到 1939 年 12 月，教廷发布法令，准许信徒参加尊孔的仪式，也准许行祭祖的礼。<br>
-**Catholics.** Jesuits following the guidelines set by Matteo Ricci held that rites for ancestors and Confucius were civil customs, compatible with the faith within limits, and could be tolerated. The Dominicans and Franciscans disagreed and took the matter to Rome; this became the Chinese Rites controversy. Papal decisions in 1704, 1715, and 1742 banned the rites. The Kangxi Emperor rejected the papal decision and in 1721 banned Western missionaries from preaching in China. In December 1939 the Holy See issued a decree permitting Catholics to take part in ceremonies honouring Confucius and to observe ancestral rites.
+**天主教。** 按利玛窦定下的方针工作的耶稣会士认为，祭祖和祭孔是社会礼俗，在一定限度内和信仰不冲突，可以容许。多明我会和方济各会不同意，把问题提到罗马，这就是“中国礼仪之争”。教廷在 1704 年、1715 年和 1742 年禁止这些礼仪。康熙皇帝不同意教廷的决定，在 1721 年下令禁止西洋人在中国传教。到 1939 年 12 月，教廷发布法令，准许信徒参加尊孔的仪式，也准许在去世的人、他们的遗像或牌位前鞠躬，表示敬意。<br>
+**Catholics.** Jesuits following the guidelines set by Matteo Ricci held that rites for ancestors and Confucius were civil customs, compatible with the faith within limits, and could be tolerated. The Dominicans and Franciscans disagreed and took the matter to Rome; this became the Chinese Rites controversy. Papal decisions in 1704, 1715, and 1742 banned the rites. The Kangxi Emperor rejected the papal decision and in 1721 banned Western missionaries from preaching in China. In December 1939 the Holy See issued a decree permitting Catholics to take part in ceremonies honouring Confucius, and to bow before the dead, their pictures, or their tablets as a sign of respect.
 
 **新教。** 19 世纪的新教传教士大多认为祭祖属于拜偶像，不准信徒设牌位、行祭礼。1907 年在上海召开的新教宣教百年大会通过决议：一方面认为祭拜祖先和基督信仰不相容；另一方面说“教会把孝道看作基督徒最重要的本分之一”，并鼓励用对活人有益的方式纪念先人，例如修整坟墓，或用先人的名义建教堂、学校、医院。当时也有人提出在教会或坟前举行追思礼拜、定一个纪念先人的日子、用照片代替牌位、在家谱里记下先人的名字等做法。<br>
 **Protestants.** Most nineteenth-century Protestant missionaries regarded ancestral rites as idolatry and did not allow believers to keep tablets or perform the rites. The 1907 Centenary Missionary Conference in Shanghai resolved, on the one hand, that ancestor worship was incompatible with the Christian faith; on the other, that “the Church regards filial piety as one of the highest of Christian duties,” and it encouraged memorials of the dead that help the living, such as tending graves or building churches, schools, and hospitals in their memory. Other proposals at the time included memorial services in church or at the grave, an annual day of remembrance, photographs in place of tablets, and recording ancestors' names in a family register.
@@ -95,9 +101,9 @@ Churches today still differ on specific practices. Some believers consider bowin
 
 - **先多做孝敬的事。** 清明一起去扫墓、拔草、擦墓碑；春节早一点回家，帮忙准备年饭；平时多打电话，照顾年老的父母。让家人先看见你更孝顺了。<br>
   **First, do more to honour them.** At Qingming go along to sweep the grave, pull weeds, and clean the headstone; at New Year come home early and help prepare the meal; call often and care for ageing parents. Let your family first see that you have become more devoted to them.
-- **说明你在纪念什么。** 可以对家人说：“我很感谢爷爷奶奶，我想用祷告和鞠躬来纪念他们，不过我不上香。”语气要温和，不要批评别人的做法。<br>
-  **Explain what you are remembering.** You might say, “I'm very grateful for Grandpa and Grandma. I want to remember them with prayer and a bow, but I won't burn incense.” Speak gently, and do not criticise what others do.
-- **讲先人的故事。** 问长辈祖先是怎样的人，把故事记下来，传给下一代。诗篇说：“这代要对那代颂赞你的作为”（诗 145:4）。<br>
-  **Tell your ancestors' stories.** Ask the older generation what your forebears were like, write the stories down, and pass them on. The psalm says, “One generation will commend your works to another” (Psalm 145:4).
+- **说明你在纪念什么。** 可以对家人说：“我很感谢爷爷奶奶，我想为他们感谢神，安静地纪念他们，不过我不上香。”如果你的教会接受鞠躬，也可以鞠躬。语气要温和，不要批评别人的做法。<br>
+  **Explain what you are remembering.** You might say, “I'm very grateful for Grandpa and Grandma. I want to thank God for them and remember them quietly, but I won't burn incense.” If your church accepts bowing, you can also bow. Speak gently, and do not criticise what others do.
+- **讲先人的故事。** 问长辈祖先是怎样的人，把故事记下来，传给下一代。也可以讲神怎样看顾这个家。诗人对神说：“这代要对那代颂赞你的作为”（诗 145:4）。<br>
+  **Tell your ancestors' stories.** Ask the older generation what your forebears were like, write the stories down, and pass them on. You can also tell how God has cared for the family. The psalmist says to God, “One generation will commend your works to another” (Psalm 145:4).
 - **为家人祷告，给时间。** 家人的不理解往往是因为担心你不要这个家了。时间和行动比争论更能说明问题。<br>
   **Pray for your family, and give it time.** Relatives often object because they fear you are abandoning the family. Time and actions say more than arguments.

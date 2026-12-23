@@ -36,7 +36,7 @@ check:
   - q: { zh: "以利亚疲倦到想死的时候，天使先让他做什么？", en: "When Elijah was so exhausted he wanted to die, what did the angel first have him do?" }
     options:
       - { zh: "禁食祷告四十天", en: "Fast and pray forty days" }
-      - { zh: "起来吃，吃了再躺下睡", en: "Get up and eat, then sleep again" }
+      - { zh: "起来吃东西", en: "Get up and eat" }
       - { zh: "马上上山去打仗", en: "Go to battle at once" }
     answer: 1
     explain: { zh: "以利亚在罗腾树下求死后睡着了。天使拍醒他说起来吃吧，他吃了又躺下睡；天使第二次叫他起来吃（王上 19:5-7）。疲倦到极点时，先吃饭睡觉也是神的照顾。", en: "Elijah asked to die and fell asleep. An angel woke him to eat; he ate and slept again, and the angel fed him a second time (1 Kings 19:5-7). When exhausted, food and sleep are part of God's care." }
@@ -56,20 +56,20 @@ When God made humans, he made them with bodies, and he saw that everything he ha
 
 ## 圣灵的殿 | A temple of the Holy Spirit
 
-保罗说：“岂不知你们的身子就是圣灵的殿吗？……所以，要在你们的身子上荣耀神。”（林前 6:19-20）。又说要“将身体献上，当作活祭”（罗 12:1）。我们用身体工作、说话、拥抱人、帮助人。照顾身体，是为了更好地爱神、爱人。<br>
-Paul says, “Or don’t you know that your body is a temple of the Holy Spirit who is in you ... Therefore glorify God in your body” (1 Corinthians 6:19-20). He also urges us “to present your bodies a living sacrifice” (Romans 12:1). We work, speak, embrace, and help others with our bodies. Caring for the body helps us love God and others well.
+保罗说：“岂不知你们的身子就是圣灵的殿吗？……所以，要在你们的身子上荣耀神。”（林前 6:19-20）。保罗在这里讲的是要逃避淫行（林前 6:18），他讲的理由也让我们看重整个身体。他又说要“将身体献上，当作活祭”（罗 12:1）。我们用身体工作、说话、拥抱人、帮助人。照顾身体，是为了更好地爱神、爱人。<br>
+Paul says, “Or don’t you know that your body is a temple of the Holy Spirit who is in you ... Therefore glorify God in your body” (1 Corinthians 6:19-20). Paul is speaking here about fleeing sexual immorality (1 Corinthians 6:18), and the reason he gives also leads us to value the whole body. He also urges us “to present your bodies a living sacrifice” (Romans 12:1). We work, speak, embrace, and help others with our bodies. Caring for the body helps us love God and others well.
 
 ## 吃、睡、歇一歇 | Eating, sleeping, resting
 
-以利亚疲倦灰心到求死的时候，天使没有先责备他，却叫他“起来吃吧！”他吃了喝了，又躺下睡；天使第二次来，说：“起来吃吧！因为你当走的路甚远。”（王上 19:5-7）。门徒忙得连吃饭也没有工夫，耶稣说：“你们来，同我暗暗地到旷野地方去歇一歇。”（可 6:31）。保罗说：“从来没有人恨恶自己的身子，总是保养顾惜”（弗 5:29）。好好吃饭、睡觉、活动身体，生病时去看医生，都是照管神所交托的身体。“停下来：安息、休息和睡觉”一课和“生病的时候：祷告，也看医生”一课讲了这些。<br>
-When Elijah was so exhausted and discouraged that he asked to die, the angel did not begin by rebuking him; he said, “Arise and eat!” Elijah ate and drank and lay down again; the angel came a second time and said, “Arise and eat, because the journey is too great for you” (1 Kings 19:5-7). When the disciples were too busy even to eat, Jesus said, “You come apart into a deserted place, and rest awhile” (Mark 6:31). Paul says, “For no man ever hated his own flesh; but nourishes and cherishes it” (Ephesians 5:29). Eating well, sleeping, moving our bodies, and seeing a doctor when ill are all ways of caring for the body God has entrusted to us. The lessons on rest and on illness discuss these.
+以利亚疲倦灰心到求死的时候，天使没有先责备他，却叫他“起来吃吧！”他吃了喝了，又躺下睡；天使第二次来，说：“起来吃吧！因为你当走的路甚远。”（王上 19:5-7）。门徒忙得连吃饭也没有工夫，耶稣说：“你们来，同我暗暗地到旷野地方去歇一歇。”（可 6:31）。保罗劝丈夫爱妻子的时候，用人平常保养顾惜自己的身子来打比方（弗 5:28-29）。好好吃饭、睡觉、活动身体，生病时去看医生，都是照管神所交托的身体。“停下来：安息、休息和睡觉”一课和“生病的时候：祷告，也看医生”一课讲了这些。<br>
+When Elijah was so exhausted and discouraged that he asked to die, the angel did not begin by rebuking him; he said, “Arise and eat!” Elijah ate and drank and lay down again; the angel came a second time and said, “Arise and eat, because the journey is too great for you” (1 Kings 19:5-7). When the disciples were too busy even to eat, Jesus said, “You come apart into a deserted place, and rest awhile” (Mark 6:31). When Paul urges husbands to love their wives, he compares it to the way people ordinarily nourish and cherish their own bodies (Ephesians 5:28-29). Eating well, sleeping, moving our bodies, and seeing a doctor when ill are all ways of caring for the body God has entrusted to us. The lessons on rest and on illness discuss these.
 
 ## 不被外貌捆绑 | Not ruled by appearance
 
-今天很多人为外貌焦虑，不停地拿自己和别人比。神对撒母耳说：“人是看外貌；耶和华是看内心。”（撒上 16:7）。箴言说：“艳丽是虚假的，美容是虚浮的；惟敬畏耶和华的妇女必得称赞。”（箴 31:30）。彼得劝信徒，不要只注重外面的妆饰，要以“里面存着长久温柔、安静的心为妆饰”（彼前 3:3-4）。保罗也说：“操练身体，益处还少；惟独敬虔，凡事都有益处”（提前 4:8）。耶稣说：“生命不胜于饮食吗？身体不胜于衣裳吗？”（太 6:25）。“我的价值从哪里来？”一课讲了人的价值从哪里来。<br>
-Many people today are anxious about their appearance and constantly compare themselves with others. God told Samuel, “For man looks at the outward appearance, but Yahweh looks at the heart” (1 Samuel 16:7). Proverbs says, “Charm is deceitful, and beauty is vain; but a woman who fears Yahweh, she shall be praised” (Proverbs 31:30). Peter urges believers to care less about outward adornment and more about “the hidden person of the heart” and “a gentle and quiet spirit” (1 Peter 3:3-4). Paul says, “For bodily exercise has some value, but godliness has value in all things” (1 Timothy 4:8). Jesus asked, “Isn’t life more than food, and the body more than clothing?” (Matthew 6:25). The lesson on where our worth comes from discusses this.
+今天很多人为外貌焦虑，不停地拿自己和别人比。神对撒母耳说：“人是看外貌；耶和华是看内心。”（撒上 16:7）。箴言说：“艳丽是虚假的，美容是虚浮的；惟敬畏耶和华的妇女必得称赞。”（箴 31:30）。彼得劝作妻子的，不要只注重外面的妆饰，要以“里面存着长久温柔、安静的心为妆饰”（彼前 3:3-4）。这话对每个信徒都是提醒。保罗也说：“操练身体，益处还少；惟独敬虔，凡事都有益处”（提前 4:8）。耶稣说：“生命不胜于饮食吗？身体不胜于衣裳吗？”（太 6:25）。“我的价值从哪里来？”一课讲了人的价值从哪里来。<br>
+Many people today are anxious about their appearance and constantly compare themselves with others. God told Samuel, “For man looks at the outward appearance, but Yahweh looks at the heart” (1 Samuel 16:7). Proverbs says, “Charm is deceitful, and beauty is vain; but a woman who fears Yahweh, she shall be praised” (Proverbs 31:30). Peter urges wives to care less about outward adornment and more about “the hidden person of the heart” and “a gentle and quiet spirit” (1 Peter 3:3-4). His words are a reminder for every believer. Paul says, “For bodily exercise has some value, but godliness has value in all things” (1 Timothy 4:8). Jesus asked, “Isn’t life more than food, and the body more than clothing?” (Matthew 6:25). The lesson on where our worth comes from discusses this.
 
 ## 如果你正在挣扎 | If you are struggling
 
-如果你发现自己在吃东西、体重、外貌、运动上有很大的压力，常常因此自责、焦虑，甚至伤害自己的身体，请不要一个人扛着。可以告诉信任的人、牧者，也请寻求医生或专业辅导的帮助。神爱的是你这个人，他不会因为你的外貌而少爱你一点。<br>
-If you find yourself under heavy pressure about food, weight, appearance, or exercise, often blaming yourself, anxious, or even harming your body, please do not carry this alone. Tell someone you trust or a pastor, and please seek help from a doctor or professional counselor. God loves you as a person, and he does not love you any less because of how you look.
+如果你发现自己在吃东西、体重、外貌、运动上有很大的压力，常常因此自责、焦虑，甚至伤害自己的身体，请不要一个人扛着。可以告诉信任的人、牧者，也请寻求医生或专业辅导的帮助。如果你有不想活的念头，或者身体已经有危险，请马上告诉身边的人，并立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。神爱的是你这个人，他不会因为你的外貌而少爱你一点。<br>
+If you find yourself under heavy pressure about food, weight, appearance, or exercise, often blaming yourself, anxious, or even harming your body, please do not carry this alone. Tell someone you trust or a pastor, and please seek help from a doctor or professional counselor. If you have thoughts of ending your life, or your body is already in danger, tell someone near you right away, and contact your local emergency services or a crisis line at once, or go to the nearest emergency room. God loves you as a person, and he does not love you any less because of how you look.

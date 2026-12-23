@@ -72,14 +72,14 @@ Hope does not mean never grieving. Paul says believers grieve for those who have
 
 ## 失望的时候 | When we are discouraged
 
+如果你不想活下去，或者有伤害自己的念头，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。如果你长期感到没有盼望，也请找医生或专业辅导员帮助你。<br>
+If you do not want to go on living, or have thoughts of harming yourself, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room. If you have felt hopeless for a long time, please also seek help from a doctor or a professional counsellor.
+
 耶利米哀歌是在耶路撒冷被毁以后写的，作者心里非常痛苦。可是他说：“我想起这事，心里就有指望。我们不致消灭，是出于耶和华诸般的慈爱；是因他的怜悯不致断绝。每早晨，这都是新的；你的诚实极其广大！”（哀 3:21-23）。<br>
 Lamentations was written after Jerusalem's destruction, and its author was in deep anguish. Yet he says, “This I recall to my mind; therefore I have hope. It is because of Yahweh's loving kindnesses that we are not consumed, because his compassion doesn't fail. They are new every morning. Great is your faithfulness” (Lamentations 3:21-23).
 
 诗人对自己的心说话：“我的心哪，你为何忧闷？为何在我里面烦躁？应当仰望神，因我还要称赞他”（诗 42:11）。失望的时候，可以像他一样，直接说出心里的忧闷，再提醒自己神的作为。保罗为罗马的信徒祷告：“但愿使人有盼望的神，因信将诸般的喜乐、平安充满你们的心，使你们借着圣灵的能力大有盼望！”（罗 15:13）。<br>
 The psalmist speaks to his own heart: “Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him” (Psalm 42:11). When discouraged, we can do as he did: name the heaviness inside plainly, and then remind ourselves of what God has done. Paul prayed for the Roman believers, “May the God of hope fill you with all joy and peace in believing, that you may abound in hope, in the power of the Holy Spirit” (Romans 15:13).
-
-如果你长期感到没有盼望，甚至不想活下去，请马上告诉信任的人，并寻求专业的帮助。<br>
-If you have felt hopeless for a long time, or even feel you do not want to live, please tell someone you trust right away and seek professional help.
 
 ## 说出盼望的缘由 | Giving a reason for our hope
 

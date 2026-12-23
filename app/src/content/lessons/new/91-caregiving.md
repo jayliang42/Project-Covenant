@@ -63,7 +63,7 @@ Paul also says that children and grandchildren should “learn first to show pie
 When Moses judged the people alone from morning to evening, his father-in-law Jethro said, “The thing that you do is not good ... the thing is too heavy for you. You are not able to perform it yourself alone” (Exodus 18:17-18). Caring for family is often like this: day after day without rest, until body and spirit are worn out.
 
 保罗说：“你们各人的重担要互相担当，如此，就完全了基督的律法”（加 6:2）。照顾者需要别人一同担当，教会也有责任去帮助照顾者。<br>
-Paul says, “Bear one another's burdens, and so fulfill the law of Christ” (Galatians 6:2). Caregivers need others to share the load, and the church has a part in helping them.
+Paul says, “Bear one another's burdens, and so fulfill the law of Christ” (Galatians 6:2). Caregivers need others to share the load, and the church has a responsibility to help them.
 
 ## 照顾者也需要安息 | Caregivers need rest too
 
@@ -81,8 +81,8 @@ To disciples so busy they had no time to eat, Jesus said, “You come apart into
   **Learn about professional resources**: hospitals, community services, and professional agencies often offer care services and support for caregivers.
 - **留时间给自己**：睡眠、吃饭、短暂的休息和与神独处，都不是自私。<br>
   **Make time for yourself**: sleep, meals, short breaks, and time alone with God are not selfish.
-- **承认自己的感受**：疲惫、怨气、伤心都是常见的，可以向神倾诉，也可以和信任的人或辅导员谈。<br>
-  **Acknowledge your feelings**: weariness, resentment, and grief are common; you can pour them out to God and talk with someone you trust or a counsellor.
+- **承认自己的感受**：疲惫、怨气、伤心都是常见的，可以向神倾诉，也可以和信任的人或辅导员谈。如果你怕自己会伤害自己或被照顾的人，请马上找人接手，并联系医生。如果对方在伤害你，请先到安全的地方，并马上求助。如果现在有危险，请立刻联系当地的紧急服务。<br>
+  **Acknowledge your feelings**: weariness, resentment, and grief are common; you can pour them out to God and talk with someone you trust or a counsellor. If you fear you may harm yourself or the person you care for, get someone to take over right away and contact a doctor. If that person is hurting you, get to safety first and seek help right away. If there is danger now, contact your local emergency services at once.
 
 **给教会和朋友：**<br>
 **For churches and friends:**

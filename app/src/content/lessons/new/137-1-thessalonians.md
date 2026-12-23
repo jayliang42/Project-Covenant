@@ -32,7 +32,7 @@ check:
       - { zh: "家人", en: "Family" }
       - { zh: "工作", en: "Work" }
     answer: 0
-    explain: { zh: "帖撒罗尼迦前书 1:9 说，他们怎样离弃偶像归向神，要服事那又真又活的神。他们转向神，并没有离开家人或工作。", en: "1 Thessalonians 1:9: they turned to God from idols to serve the living and true God. They turned to God without abandoning family or work." }
+    explain: { zh: "帖撒罗尼迦前书 1:9 说，他们怎样离弃偶像归向神，要服事那又真又活的神。这节经文没有说他们离开家人或工作。", en: "1 Thessalonians 1:9: they turned to God from idols to serve the living and true God. The verse does not say that they left family or work." }
   - q: { zh: "保罗为什么写到“睡了的人”？", en: "Why did Paul write about “those who have fallen asleep”?" }
     options:
       - { zh: "免得信徒像没有指望的人一样忧伤", en: "So believers would not grieve without hope" }

@@ -47,6 +47,15 @@ check:
       - { zh: "网上聚会一点用处也没有", en: "As useless" }
     answer: 0
     explain: { zh: "这一课建议把网上聚会当作桥梁：不能到场的时候用它，能到场的时候尽量去。也要和一两个弟兄姊妹保持联系，不要只做观众。", en: "The lesson suggests treating online services as a bridge: use them when you cannot be there, and go in person when you can. Keep in touch with one or two fellow believers, and take part as a member of the church." }
+sources:
+  - label: { zh: "在网上举行圣餐的指引（英国循道公会）", en: "Guidance for conducting services of Holy Communion online (The Methodist Church in Britain)" }
+    url: "https://www.methodist.org.uk/documents/7928/f-and-o-conducting-services-of-holy-communion-online-0921_HlOtGjf.pdf"
+    kind: primary
+    supports: { zh: "2021 年的年议会设了一段分辨期，其间经批准可以在网上守圣餐，没有作最后决定；洗礼必须当面施行", en: "The 2021 Conference began a period of discernment in which online communion may be held with permission, and made no final decision; baptism must be celebrated in person" }
+  - label: { zh: "路德会密苏里总会会长会议谈网上圣餐（LCMS Reporter，2021）", en: "LCMS Council of Presidents addresses online communion (LCMS Reporter, 2021)" }
+    url: "https://reporter.lcms.org/2021/council-addresses-online-communion/"
+    kind: primary
+    supports: { zh: "决议劝会众和牧师不要在网上举行圣餐", en: "A resolution urging congregations and pastors to refrain from online communion" }
 ---
 
 ## 隔着距离的服事 | Ministry at a distance
@@ -64,8 +73,8 @@ Yet the apostles who wrote letters often said they longed to meet. John writes, 
 
 ## 一起的身体 | Gathered in body
 
-早期的信徒“天天同心合意恒切地在殿里，且在家中擘饼，存着欢喜、诚实的心用饭”（徒 2:46）。新约里很多“彼此”的吩咐，需要人在一起才能做到：保罗说，“你们聚会吃的时候，要彼此等待”（林前 11:33），又说要“亲嘴问安”（罗 16:16）。圣餐、洗礼、按手祷告、陪伴病人，都需要人在场。<br>
-The early believers, “Day by day, continuing steadfastly with one accord in the temple, and breaking bread at home, they took their food with gladness and singleness of heart” (Acts 2:46). Many of the New Testament's “one another” instructions need people to be together: Paul says, “when you come together to eat, wait for one another” (1 Corinthians 11:33), and tells believers to “Greet one another with a holy kiss” (Romans 16:16). Communion, baptism, laying on of hands in prayer, and sitting with the sick all require people to be present.
+早期的信徒“天天同心合意恒切地在殿里，且在家中擘饼，存着欢喜、诚实的心用饭”（徒 2:46）。新约里很多“彼此”的吩咐，需要人在一起才能做到：保罗说，“你们聚会吃的时候，要彼此等待”（林前 11:33），又说要“亲嘴问安”（罗 16:16）。洗礼、按手祷告、陪伴病人，都需要人在场。圣餐能不能在网上领，各教会看法不同：有的教会在一定条件下允许，有的教会劝人不要这样做。你可以问问自己教会的牧者。<br>
+The early believers, “Day by day, continuing steadfastly with one accord in the temple, and breaking bread at home, they took their food with gladness and singleness of heart” (Acts 2:46). Many of the New Testament's “one another” instructions need people to be together: Paul says, “when you come together to eat, wait for one another” (1 Corinthians 11:33), and tells believers to “Greet one another with a holy kiss” (Romans 16:16). Baptism, laying on of hands in prayer, and sitting with the sick require people to be present. Churches differ on whether communion can be taken online: some allow it under certain conditions, and others advise against it. You can ask the pastor of your own church.
 
 希伯来书说：“又要彼此相顾，激发爱心，勉励行善。你们不可停止聚会，好像那些停止惯了的人，倒要彼此劝勉”（来 10:24-25）。“道成了肉身，住在我们中间”（约 1:14）。神自己来到人中间，信徒也在彼此中间认识他。<br>
 Hebrews says, “Let's consider how to provoke one another to love and good works,” urging believers to keep meeting together and encourage one another (Hebrews 10:24-25). “The Word became flesh, and lived among us” (John 1:14). God himself came to live among people, and believers come to know him among one another.

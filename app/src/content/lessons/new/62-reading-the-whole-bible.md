@@ -32,7 +32,7 @@ check:
       - { zh: "只听不查，全部接受", en: "Accepted it without checking" }
       - { zh: "甘心领受，天天考查圣经", en: "Received it eagerly and searched Scripture daily" }
     answer: 2
-    explain: { zh: "使徒行传 17:11 说，庇哩亚人甘心领受这道，天天考查圣经，要晓得这道是与不是。路加称赞他们比帖撒罗尼迦人更开明。", en: "Acts 17:11: the Bereans received the word eagerly and examined the Scriptures daily to see whether these things were so. Luke commends them as more noble than those in Thessalonica." }
+    explain: { zh: "使徒行传 17:11 说，庇哩亚人甘心领受这道，天天考查圣经，要晓得这道是与不是。路加称赞他们贤于帖撒罗尼迦的人。", en: "Acts 17:11: the Bereans received the word eagerly and examined the Scriptures daily to see whether these things were so. Luke commends them as more noble than those in Thessalonica." }
   - q: { zh: "保罗说圣经有什么用处？", en: "What does Paul say Scripture is useful for?" }
     options:
       - { zh: "教训、督责、使人归正、教导人学义", en: "Teaching, reproof, correction, training in righteousness" }

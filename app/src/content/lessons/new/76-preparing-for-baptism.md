@@ -47,6 +47,15 @@ check:
       - { zh: "受洗要等到年老的时候", en: "Baptism should wait until old age" }
     answer: 0
     explain: { zh: "这一课说，不必等到自己“够好”，洗礼是对神恩典的回应。保罗曾被问：“现在你为什么耽延呢？起来……受洗”（徒 22:16）。", en: "The lesson says there is no need to wait until we are good enough; baptism is a response to God's grace. Paul himself was asked why he was waiting, and told to get up and be baptized (Acts 22:16)." }
+sources:
+  - label: { zh: "把洗礼放在心上（英国浸信会联会，Lynn Green）", en: "Baptism our hearts (Lynn Green, Baptists Together)" }
+    url: "https://baptist.org.uk/Articles/714808/Baptism_our_hearts.aspx"
+    kind: primary
+    supports: { zh: "《原则宣言》：洗礼是给认信的人施行的浸礼；洗礼也是公开表明信仰", en: "The Declaration of Principle: baptism is the immersion of those who have professed faith; baptism is also a public declaration of faith" }
+  - label: { zh: "《威斯敏斯特信条》第 28 章：洗礼（Bible Presbyterian Church）", en: "Westminster Confession of Faith, chapter 28: Of Baptism (Bible Presbyterian Church)" }
+    url: "https://bpc.org/wcf-ch-28"
+    kind: primary
+    supports: { zh: "第 3 条：用倒水或洒水施洗；第 4 条：为信徒的婴孩施洗", en: "Section 3: baptism by pouring or sprinkling; section 4: infants of believing parents are baptized" }
 ---
 
 ## 使徒行传里的洗礼 | Baptism in Acts
@@ -62,12 +71,12 @@ On the day of Pentecost Peter said, “Repent, and be baptized, every one of you
   **Putting on Christ**: “For as many of you as were baptized into Christ have put on Christ” (Galatians 3:27).
 - **归入一个身体**：“一主，一信，一洗”（弗 4:5）。受洗也表示加入神的家，和其他信徒成为一体。<br>
   **Joining one body**: “one Lord, one faith, one baptism” (Ephesians 4:5). Baptism also marks joining God's family and becoming one with other believers.
-- **公开的表明**：受洗是在众人面前表明自己跟随耶稣。<br>
-  **A public declaration**: baptism declares before others that you follow Jesus.
+- **公开的表明**：为认信的人施洗的教会，例如浸信会，也强调受洗是在众人面前表明自己跟随耶稣。<br>
+  **A public declaration**: churches that baptise people on their own confession of faith, such as Baptists, also stress that baptism declares before others that a person follows Jesus.
 
 ## 各教会的做法 | How churches practise it
 
-各传统对洗礼有不同的理解和做法：有的为婴孩施洗，有的只为能自己表明信仰的人施洗；有的用点水，有的全身浸入水中。有的教会会安排学道班，请受洗的人和牧者谈话，在洗礼时分享见证。“洗礼和圣餐：各传统的理解”一课有更多介绍。<br>
+各传统对洗礼有不同的理解和做法：有的为婴孩施洗，有的只为能自己表明信仰的人施洗；有的用点水或倒水，有的全身浸入水中。有的教会会安排学道班，请受洗的人和牧者谈话，在洗礼时分享见证。“洗礼和圣餐：各传统的理解”一课有更多介绍。<br>
 Traditions understand and practise baptism differently: some baptise infants and others only those who can profess faith themselves; some sprinkle or pour water, and others immerse. Some churches offer a preparation class, a conversation with a pastor, and a chance to share a testimony at the baptism. The lesson on baptism and the Lord's Supper across the traditions explains more.
 
 ## 可以怎样预备 | How to prepare

@@ -61,8 +61,8 @@ When Philip told Nathanael they had found Jesus, Nathanael was unimpressed: “C
 
 ## 四个朋友 | Four friends
 
-有人抬着一个瘫子要到耶稣那里，因为人多进不去，就“上了房顶，从瓦间把他连褥子缒到当中，正在耶稣面前。”（路 5:19）。耶稣见他们的信心，就对瘫子说：“你的罪赦了。”（路 5:20）。朋友的信心和努力，把瘫子带到了耶稣面前。我们也可以为朋友祷告，在他们走不动的时候陪他们一程。<br>
-Some men carried a paralyzed man to Jesus, and because of the crowd they could not get in, so “they went up to the housetop, and let him down through the tiles with his cot into the middle before Jesus” (Luke 5:19). Seeing their faith, Jesus said to him, “Man, your sins are forgiven you” (Luke 5:20). The friends' faith and effort brought the paralyzed man to Jesus. We too can pray for our friends and go part of the way with them when they cannot walk on their own.
+有人抬着一个瘫子要到耶稣那里，马可说抬他的有四个人（可 2:3）。因为人多进不去，他们就“上了房顶，从瓦间把他连褥子缒到当中，正在耶稣面前。”（路 5:19）。耶稣见他们的信心，就对瘫子说：“你的罪赦了。”（路 5:20）。朋友的信心和努力，把瘫子带到了耶稣面前。我们也可以为朋友祷告，在他们走不动的时候陪他们一程。<br>
+Some people carried a paralyzed man to Jesus; Mark says there were four of them (Mark 2:3). Because of the crowd they could not get in, so “they went up to the housetop, and let him down through the tiles with his cot into the middle before Jesus” (Luke 5:19). Seeing their faith, Jesus said to him, “Man, your sins are forgiven you” (Luke 5:20). The friends' faith and effort brought the paralyzed man to Jesus. We too can pray for our friends and go part of the way with them when they cannot walk on their own.
 
 ## 可以怎样邀请 | Ways to invite
 

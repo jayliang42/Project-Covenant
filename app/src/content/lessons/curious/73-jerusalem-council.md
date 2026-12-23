@@ -67,8 +67,8 @@ Then “All the multitude kept silence, and they listened to Barnabas and Paul r
 
 ## 雅各的建议 | James's proposal
 
-雅各引用先知阿摩司的话：“此后，我要回来，重新修造大卫倒塌的帐幕……叫余剩的人，就是凡称为我名下的外邦人，都寻求主”（徒 15:16-17；摩 9:11）。他说：“所以据我的意见，不可难为那归服神的外邦人；只要写信，吩咐他们禁戒偶像的污秽和奸淫，并勒死的牲畜和血”（徒 15:19-20）。<br>
-James quoted the prophet Amos: “After these things I will return. I will again build the tabernacle of David, which has fallen ... that the rest of men may seek after the Lord; all the Gentiles who are called by my name” (Acts 15:16-17; Amos 9:11). He said, “Therefore my judgment is that we don't trouble those from among the Gentiles who turn to God,” and that they should write asking them to “abstain from the pollution of idols, from sexual immorality, from what is strangled, and from blood” (Acts 15:19-20).
+雅各引用先知阿摩司的话：“此后，我要回来，重新修造大卫倒塌的帐幕……叫余剩的人，就是凡称为我名下的外邦人，都寻求主”（徒 15:16-17；摩 9:11-12）。他说：“所以据我的意见，不可难为那归服神的外邦人；只要写信，吩咐他们禁戒偶像的污秽和奸淫，并勒死的牲畜和血”（徒 15:19-20）。<br>
+James quoted the prophet Amos: “After these things I will return. I will again build the tabernacle of David, which has fallen ... that the rest of men may seek after the Lord; all the Gentiles who are called by my name” (Acts 15:16-17; Amos 9:11-12). He said, “Therefore my judgment is that we don't trouble those from among the Gentiles who turn to God,” and that they should write asking them to “abstain from the pollution of idols, from sexual immorality, from what is strangled, and from blood” (Acts 15:19-20).
 
 ## 一封让人欢喜的信 | A letter that brought joy
 
@@ -77,8 +77,8 @@ The council wrote, “For it seemed good to the Holy Spirit, and to us, to lay n
 
 ## 留给今天的教会 | For the church today
 
-这次会议确认了：得救是靠主耶稣的恩典，外邦人不必先成为犹太人。保罗后来写道：“并不分犹太人、希腊人，自主的、为奴的，或男或女，因为你们在基督耶稣里都成为一了”（加 3:28）。基督“将两下合而为一，拆毁了中间隔断的墙”（弗 2:14）。<br>
-This council confirmed that salvation is by the grace of the Lord Jesus, and that Gentiles need not first become Jews. Paul later wrote, “There is neither Jew nor Greek, there is neither slave nor free man, there is neither male nor female; for you are all one in Christ Jesus” (Galatians 3:28). Christ “made both one, and broke down the middle wall of separation” (Ephesians 2:14).
+这次会议确认了：得救是靠主耶稣的恩典，外邦人不必先成为犹太人。保罗在加拉太书里写道：“并不分犹太人、希腊人，自主的、为奴的，或男或女，因为你们在基督耶稣里都成为一了”（加 3:28）。基督“将两下合而为一，拆毁了中间隔断的墙”（弗 2:14）。<br>
+This council confirmed that salvation is by the grace of the Lord Jesus, and that Gentiles need not first become Jews. In Galatians Paul wrote, “There is neither Jew nor Greek, there is neither slave nor free man, there is neither male nor female; for you are all one in Christ Jesus” (Galatians 3:28). Christ “made both one, and broke down the middle wall of separation” (Ephesians 2:14).
 
 这次会议也给了一个处理分歧的例子：大家聚在一起，听经历、查考圣经、寻求圣灵的带领（徒 15:28），然后写下决定，用安慰的话传出去。“逐卷导读：加拉太书”一课讲同一个问题，“在次要的事上意见不同：罗马书 14 章”一课谈怎样在次要的事上彼此接纳。<br>
 The council also offers an example of handling disagreement: gathering together, listening to experience, searching Scripture, seeking the Holy Spirit's guidance (Acts 15:28), and then writing down the decision and sending it with words of encouragement. The book guide to Galatians addresses the same question, and the lesson on disagreeing on secondary matters discusses accepting one another on lesser issues.

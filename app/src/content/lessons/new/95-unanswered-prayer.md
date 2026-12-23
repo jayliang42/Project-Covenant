@@ -81,8 +81,8 @@ Jesus also said, “If you then, being evil, know how to give good gifts to your
 诗篇 13 篇开头问了四次“要到几时呢”，结尾却说：“但我倚靠你的慈爱；我的心因你的救恩快乐。我要向耶和华歌唱，因他用厚恩待我”（诗 13:5-6）。情况也许还没有改变，诗人却选择记起神的慈爱。<br>
 Psalm 13 begins by asking “How long?” four times, yet it ends, “But I trust in your loving kindness. My heart rejoices in your salvation. I will sing to Yahweh, because he has been good to me” (Psalm 13:5-6). The situation may not yet have changed, yet the psalmist chooses to remember God's loving kindness.
 
-如果你一直在为疾病、失去亲人或别的重担祷告，也请不要一个人承受，告诉教会里可信任的人，让他们和你一起祷告，也一起寻求实际的帮助。<br>
-If you have long been praying about illness, the loss of someone you love, or another heavy burden, please do not carry it alone: tell someone you trust at church, so they can pray with you and help you find practical support.
+如果你一直在为疾病、失去亲人或别的重担祷告，也请不要一个人承受，告诉教会里可信任的人，让他们和你一起祷告，也一起寻求实际的帮助。生病的时候，请继续看医生、接受治疗；长期悲伤难过，也可以找医生或心理辅导。祷告和治疗可以同时进行。<br>
+If you have long been praying about illness, the loss of someone you love, or another heavy burden, please do not carry it alone: tell someone you trust at church, so they can pray with you and help you find practical support. If you are ill, please keep seeing your doctor and continue treatment; if grief stays heavy, a doctor or counsellor can help. Prayer and treatment can go together.
 
 “祷告有用吗？”一课从更大的角度讨论祷告，“等候神：还没有答案的时候”一课讲等候，“耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏”一课读耶稣关于祷告的比喻。<br>
 The lesson on whether prayer works discusses prayer from a wider angle, the lesson on waiting on God discusses waiting, and the lesson on Jesus' three parables about prayer reads his teaching on prayer.

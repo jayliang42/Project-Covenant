@@ -51,8 +51,8 @@ check:
 
 ## 为什么被批评这么难受 | Why criticism hurts
 
-被人指出错处，常常碰到我们的面子、自尊和不安全感。有人马上辩解，有人记在心里很久，有人觉得自己一无是处。这些反应都很常见。圣经没有说批评一定好受：“凡管教的事，当时不觉得快乐，反觉得愁苦；后来却为那经练过的人结出平安的果子，就是义。”（来 12:11）。<br>
-Being told we are wrong often touches our pride, our self-respect, and our insecurity. Some of us defend ourselves at once, some carry the words for a long time, and some feel worthless. These reactions are common. Scripture does not pretend correction feels good: discipline seems painful at the time, “yet afterward it yields the peaceful fruit of righteousness to those who have been trained by it” (Hebrews 12:11).
+被人指出错处，常常碰到我们的面子、自尊和不安全感。有人马上辩解，有人记在心里很久，有人觉得自己一无是处。这些反应都很常见。圣经没有说批评一定好受：“凡管教的事，当时不觉得快乐，反觉得愁苦；后来却为那经练过的人结出平安的果子，就是义。”（来 12:11）。这节经文讲的是神对儿女的管教。人的批评不都是神的管教，但合理的指正也可能当时难受，后来有益处。<br>
+Being told we are wrong often touches our pride, our self-respect, and our insecurity. Some of us defend ourselves at once, some carry the words for a long time, and some feel worthless. These reactions are common. Scripture does not pretend correction feels good: discipline seems painful at the time, “yet afterward it yields the peaceful fruit of righteousness to those who have been trained by it” (Hebrews 12:11). This verse is about God's discipline of his children. People's criticism is not always that, yet fair correction can also hurt at first and help later.
 
 ## 受教的心 | A teachable heart
 
@@ -82,8 +82,8 @@ When the prophet Nathan exposed David's sin, David was king and could have refus
 不是每一句批评都对。保罗被哥林多的一些人论断，他说他把这看作很小的事，连自己也不论断自己，“但判断我的乃是主。”（林前 4:3-4）。他也说：“若仍旧讨人的喜欢，我就不是基督的仆人了。”（加 1:10）。“惧怕人的，陷入网罗；惟有倚靠耶和华的，必得安稳。”（箴 29:25）。听完以后，可以在神面前分辨：哪些该接受，哪些可以放下。“受了冤屈的时候：交托、不报复，也可以说话”一课讲了怎样面对不公平的对待。<br>
 Not every criticism is right. When some in Corinth judged Paul, he said he counted it a small matter and did not even judge himself; in the end, “he who judges me is the Lord” (1 Corinthians 4:3-4). He also wrote, “if I were still pleasing men, I wouldn’t be a servant of Christ” (Galatians 1:10). “The fear of man proves to be a snare, but whoever puts his trust in Yahweh is kept safe” (Proverbs 29:25). After listening, we can sort things out before God: what to accept and what to let go. The lesson on being treated unfairly discusses how to face injustice.
 
-如果有人长期用话羞辱你、贬低你、控制你，这已经超出了“批评”，是伤害。你不需要默默承受，可以告诉信任的人、牧者或专业的辅导人员，请他们帮助你；如果你有安全上的担心，要尽快寻求帮助。“在教会里受了伤怎么办？”一课也讲到这些。<br>
-If someone keeps using words to humiliate you, belittle you, or control you, that goes beyond criticism; it is harm. You do not have to bear it in silence. Tell someone you trust, a pastor, or a professional counselor, and ask for help; if you have any concern for your safety, seek help quickly. The lesson on being hurt in church also discusses this.
+如果有人长期用话羞辱你、贬低你、控制你，这已经超出了“批评”，是伤害，不是你的错。你不需要默默承受，可以告诉信任的人、牧者或专业的辅导人员，请他们帮助你；如果你担心自己的安全，可以离开，先到安全的地方，并向警方或有关部门求助。如果你现在有危险，请马上联系当地的紧急服务。“在教会里受了伤怎么办？”一课也讲到这些。<br>
+If someone keeps using words to humiliate you, belittle you, or control you, that goes beyond criticism; it is harm, and it is not your fault. You do not have to bear it in silence. Tell someone you trust, a pastor, or a professional counselor, and ask for help. If you are worried about your safety, you may leave, get to a safe place first, and seek help from the police or other authorities. If you are in danger now, contact your local emergency services right away. The lesson on being hurt in church also discusses this.
 
 ## 价值不在别人的评价里 | Your worth is not in others' verdicts
 

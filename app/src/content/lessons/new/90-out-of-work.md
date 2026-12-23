@@ -82,8 +82,11 @@ When Ruth and her mother-in-law Naomi returned to Bethlehem, they had nothing. R
 
 ## 如果压力太大 | If the pressure becomes too much
 
-如果你因为失业背上了沉重的债务，或者长时间心情低落、睡不好，请不要一个人扛。可以向教会、信任的朋友、正规的理财或债务咨询机构，以及医生或心理咨询师寻求帮助。“耶和华必在你前面行；他必与你同在，必不撇下你，也不丢弃你”（申 31:8）。<br>
-If losing work has left you with heavy debt, or you have felt low or slept poorly for a long time, please do not carry it alone. Seek help from your church, trusted friends, reputable financial or debt counselling services, and a doctor or counsellor. “Yahweh himself is who goes before you. He will be with you. He will not fail you nor forsake you” (Deuteronomy 31:8).
+如果你有不想活的念头，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。<br>
+If you have thoughts of ending your life, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room.
+
+如果你因为失业背上了沉重的债务，或者长时间心情低落、睡不好，请不要一个人扛。可以向教会、信任的朋友、正规的理财或债务咨询机构，以及医生或心理咨询师寻求帮助。也可以查一查当地有没有失业救济和食物援助。“耶和华必在你前面行；他必与你同在，必不撇下你，也不丢弃你”（申 31:8）。<br>
+If losing work has left you with heavy debt, or you have felt low or slept poorly for a long time, please do not carry it alone. Seek help from your church, trusted friends, reputable financial or debt counselling services, and a doctor or counsellor. Also check whether unemployment benefits and food assistance are available where you live. “Yahweh himself is who goes before you. He will be with you. He will not fail you nor forsake you” (Deuteronomy 31:8).
 
 “工作和学业也是事奉”一课讲工作，“忧虑的时候”一课讲忧虑，“我的价值从哪里来？”一课讲人的价值。<br>
 The lesson on work and study as service discusses work, the lesson on anxiety speaks to worry, and the lesson on where our worth comes from discusses human value.

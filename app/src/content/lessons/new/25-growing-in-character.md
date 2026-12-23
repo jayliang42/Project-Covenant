@@ -3,8 +3,8 @@ title:
   zh: "品格的成长：圣灵所结的果子"
   en: "Growing in character: the fruit of the Spirit"
 summary:
-  zh: "信耶稣以后人会慢慢改变，这是圣灵结果子，也要自己操练。加拉太书 5 章的九种果子，以及成长为什么慢。"
-  en: "After coming to faith people change slowly: the Spirit bears fruit, and we also train. The nine fruits of Galatians 5, and why growth is slow."
+  zh: "信耶稣以后人会慢慢改变，这是圣灵结果子，也要自己操练。加拉太书 5 章所列果子的九样品格，以及成长为什么慢。"
+  en: "After coming to faith people change slowly: the Spirit bears fruit, and we also train. The nine qualities of the fruit in Galatians 5, and why growth is slow."
 unit: living-heart
 order: 1
 minutes: 7
@@ -28,7 +28,7 @@ scripture:
       zh: "我们众人既然敞着脸得以看见主的荣光，好像从镜子里返照，就变成主的形状，荣上加荣，如同从主的灵变成的。"
       en: "But we all, with unveiled face seeing the glory of the Lord as in a mirror, are transformed into the same image from glory to glory, even as from the Lord, the Spirit."
 reflect:
-  - { zh: "九种果子里，哪一种是你现在最缺的？在哪些具体的场合最明显？", en: "Of the nine fruits, which do you most lack right now? In what specific situations does it show most?" }
+  - { zh: "这九样品格里，哪一样是你现在最缺的？在哪些具体的场合最明显？", en: "Of these nine qualities, which do you most lack right now? In what specific situations does it show most?" }
   - { zh: "回头看信主以来的日子，你在哪些地方已经有了改变？", en: "Looking back since you came to faith, where have you already changed?" }
 check:
   - q: { zh: "腓立比书 2:12-13 怎样描述人的努力和神的工作？", en: "How does Philippians 2:12-13 describe human effort and God's work?" }
@@ -57,6 +57,17 @@ sources:
     url: "https://bpc.org/wcf-ch-13"
   - label: { zh: "拿撒勒人会信仰条款（含“完全成圣”一条）", en: "Church of the Nazarene Articles of Faith (including Entire Sanctification)" }
     url: "https://crivoice.org/creednazarene.html"
+  - label: { zh: "《天主教教理》第 2001 条：恩宠（梵蒂冈）", en: "Catechism of the Catholic Church 2001: Grace (Vatican)" }
+    url: "https://www.vatican.va/archive/ENG0015/__P6Z.HTM"
+    kind: primary
+    supports: { zh: "天主教：人在成圣中的合作，由恩典引发并托住", en: "Catholic: grace arouses and sustains our cooperation in sanctification" }
+  - label: { zh: "《天主教教理》第 2012-2016 条：基督徒的圣德（梵蒂冈）", en: "Catechism of the Catholic Church 2012-2016: Christian Holiness (Vatican)" }
+    url: "https://www.vatican.va/archive/ENG0015/__P71.HTM"
+    kind: primary
+    supports: { zh: "天主教：属灵的长进是逐步的（第 2015 条）", en: "Catholic: spiritual progress is gradual (paragraph 2015)" }
+  - label: { zh: "在基督里的救恩：东正教的看法（Harry Pappas 神父）", en: "Salvation in Christ: Perspectives of the Orthodox Church (Fr. Harry Pappas)" }
+    url: "https://rsc.byu.edu/salvation-christ-comparative-christian-views/salvation-christ-perspectives-orthodox-church"
+    supports: { zh: "东正教：神和人同工，得救是一生的事，“神化”是分享神的生命", en: "Orthodox: God and people work together, salvation is a lifelong task, and theosis is sharing in God's life" }
 ---
 
 ## 圣灵所结的果子 | The fruit of the Spirit
@@ -94,15 +105,15 @@ So the Bible also calls people to train. Paul tells Timothy, “Exercise yoursel
 
 ## 今生能成长到什么地步 | How far can we grow in this life
 
-各传统都认为信徒应当成长，但对今生能成长到什么地步，看法不同。<br>
-Every tradition holds that believers should grow, but they differ on how far that growth can go in this life.
+各传统都认为信徒应当成长，但对成长怎样发生、今生能成长到什么地步，说法不同。<br>
+Every tradition holds that believers should grow, but they differ in how they describe that growth and how far it can go in this life.
 
 - **改革宗**：《威斯敏斯德信条》说，成圣遍及整个人，“但在今生是不完全的”，信徒里面一直有肉体和圣灵的相争（参加 5:17），直到离世。<br>
   **Reformed**: The Westminster Confession says sanctification reaches the whole person, “yet imperfect in this life.” There remains a struggle between the flesh and the Spirit within believers (compare Galatians 5:17) until death.
 - **卫斯理宗和圣洁运动**：例如拿撒勒人会相信“完全成圣”，认为这是神在人重生以后的一次工作，使人全心爱神，有完全的爱。<br>
   **Wesleyan and Holiness**: The Church of the Nazarene, for example, believes in “entire sanctification,” an act of God after regeneration that brings a person into wholehearted love for God and perfect love.
-- **天主教和东正教**：把成圣看作一生和神合作的过程。东正教用“神化”来描述人分享神的生命。<br>
-  **Catholic and Orthodox**: They see sanctification as a lifelong process of cooperating with God. Orthodox tradition uses “theosis” to describe sharing in God's life.
+- **天主教和东正教**：两者都说，人要和神的恩典合作。《天主教教理》讲到人在成圣中和恩典合作，也讲到属灵的长进是逐步的。东正教神父帕帕斯（Harry Pappas）说，得救是一生的事。东正教用“神化”来描述人分享神的生命。<br>
+  **Catholic and Orthodox**: Both speak of people cooperating with God's grace. The Catechism of the Catholic Church speaks of our cooperating with grace in sanctification and of gradual spiritual progress. The Orthodox priest Harry Pappas calls salvation a lifelong task. Orthodox tradition uses “theosis” to describe sharing in God's life.
 
 想进一步了解，可以读“扎根成长”路径里“称义和成圣”一课。<br>
 To learn more, read the lesson on justification and sanctification in the Going Deeper path.

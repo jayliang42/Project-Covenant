@@ -36,7 +36,7 @@ check:
   - q: { zh: "耶稣医好被鬼附的人以后，叫他做什么？", en: "After Jesus healed the man possessed by demons, what did he tell him to do?" }
     options:
       - { zh: "什么都不要对人说，先去给祭司察看", en: "Say nothing and show himself to the priest" }
-      - { zh: "回家去，把主为他做的事告诉亲属", en: "Go home and tell his family what the Lord did" }
+      - { zh: "回家去，把主为他做的事告诉亲属", en: "Go home and tell his friends what the Lord did" }
       - { zh: "跟着耶稣上船，和门徒一起去传道", en: "Get in the boat and travel with Jesus" }
     answer: 1
     explain: { zh: "耶稣说：“你回家去，到你的亲属那里，将主为你所做的是何等大的事……都告诉他们”（可 5:19）。讲自己经历过的事，是很自然的开始。", en: "Jesus said, “Go to your house, to your friends, and tell them what great things the Lord has done for you” (Mark 5:19). Telling what you have experienced is a natural place to start." }
@@ -58,8 +58,8 @@ further:
 
 ## 从自己的经历讲起 | Start with your own story
 
-新约里，很多人谈信仰是从讲自己的经历开始的。安得烈遇见耶稣以后，先去找哥哥西门，说：“我们遇见弥赛亚了”（约 1:41）。撒马利亚的妇人回到城里说：“你们来看！有一个人将我素来所行的一切事都给我说出来了”（约 4:29）。一个生来瞎眼、被耶稣医好的人说：“有一件事我知道，从前我是眼瞎的，如今能看见了”（约 9:25）。<br>
-In the New Testament, many people began talking about their faith by telling what had happened to them. After meeting Jesus, Andrew first found his brother Simon and told him, “We have found the Messiah!” (John 1:41). The Samaritan woman went back to her town and said, “Come, see a man who told me everything that I did” (John 4:29). A man born blind, whom Jesus had healed, said, “One thing I do know: that though I was blind, now I see” (John 9:25).
+新约里，很多人谈信仰是从讲自己的经历开始的。安得烈遇见耶稣以后，先去找哥哥西门，说：“我们遇见弥赛亚了”（约 1:41）。撒马利亚的妇人回到城里说：“你们来看！有一个人将我素来所行的一切事都给我说出来了”（约 4:29）。一个生来瞎眼、被耶稣医好的人说：“有一件事我知道，从前我是眼瞎的，如今能看见了”（约 9:25）。耶稣医好一个被鬼附的人以后，叫他回家去，把主为他所做的事告诉亲属（可 5:19）。<br>
+In the New Testament, many people began talking about their faith by telling what had happened to them. After meeting Jesus, Andrew first found his brother Simon and told him, “We have found the Messiah!” (John 1:41). The Samaritan woman went back to her town and said, “Come, see a man who told me everything that I did” (John 4:29). A man born blind, whom Jesus had healed, said, “One thing I do know: that though I was blind, now I see” (John 9:25). After Jesus healed a man possessed by demons, he told him to go home and tell his friends what the Lord had done for him (Mark 5:19).
 
 你不需要先成为神学专家。可以想一想这三个问题，准备一个简短的回答：<br>
 You do not need to be a theologian first. Think about these three questions and prepare a short answer:

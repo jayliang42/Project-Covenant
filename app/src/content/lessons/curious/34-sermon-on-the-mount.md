@@ -28,7 +28,7 @@ reflect:
 check:
   - q: { zh: "耶稣怎样说他和旧约律法的关系？", en: "How did Jesus describe his relationship to the Old Testament law?" }
     options:
-      - { zh: "律法的条文都要逐字遵守", en: "Every rule must be kept to the letter" }
+      - { zh: "他来是要废掉律法", en: "He came to destroy the law" }
       - { zh: "他来是要成全律法", en: "He came to fulfill the law" }
       - { zh: "律法只在圣殿时代有效", en: "The law was valid only while the temple stood" }
     answer: 1
@@ -98,8 +98,8 @@ Finally Jesus said, “Everyone therefore who hears these words of mine, and doe
 
 ## 历史上的几种读法 | Ways it has been read
 
-登山宝训的要求很高，历史上有几种不同的读法。重洗派等传统主张照字面去行。常和路德联系在一起的一种读法认为，这些要求是人做不到的，作用是让人看见自己需要恩典。施韦泽（Albert Schweitzer）提出“过渡时期伦理”的说法，认为耶稣以为世界很快就要结束。也有人把它分成属灵领域和世俗领域来读。托尔斯泰、甘地等不同背景的思想家也很欣赏这段教导。<br>
-Because its demands are so high, the sermon has been read in several ways. Anabaptists and others hold that it should be followed literally. A reading usually linked with Luther sees its demands as impossible to fulfil, serving to show people their need of grace. Albert Schweitzer popularized the idea of an “interim ethic,” suggesting Jesus expected the world to end soon. Others read it as applying to the spiritual realm while secular duties may require compromise. Thinkers from very different backgrounds, such as Leo Tolstoy and Mahatma Gandhi, admired its message.
+登山宝训的要求很高，历史上有几种不同的读法。重洗派等传统主张照字面去行。常和路德联系在一起的一种读法认为，这些要求是人做不到的，作用是让人看见自己需要恩典。施韦泽（Albert Schweitzer）提出“过渡时期伦理”的说法，认为耶稣以为世界很快就要结束。另一种读法也和路德的神学有关，认为它只适用于属灵的领域，在世俗的责任上可能需要妥协。托尔斯泰、甘地等不同背景的思想家也很欣赏这段教导。<br>
+Because its demands are so high, the sermon has been read in several ways. Anabaptists and others hold that it should be followed literally. A reading usually linked with Luther sees its demands as impossible to fulfil, serving to show people their need of grace. Albert Schweitzer popularized the idea of an “interim ethic,” suggesting Jesus expected the world to end soon. Another reading, also linked with Luther's theology, applies it only to the spiritual realm, while secular duties may require compromise. Thinkers from very different backgrounds, such as Leo Tolstoy and Mahatma Gandhi, admired its message.
 
 不论哪一种读法，登山宝训都描绘了天国子民的样子。读的时候，可以一次只读一小段，问自己：这一段在我身上会是什么样子？<br>
 Whichever reading one takes, the sermon portrays what citizens of the kingdom look like. Read a short section at a time and ask: what would this look like in my life?

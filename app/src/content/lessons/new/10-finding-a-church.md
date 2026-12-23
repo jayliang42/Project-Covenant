@@ -63,8 +63,8 @@ No church is perfect. When you look for one, start with these questions:
 
 - **讲不讲圣经**：讲道是不是从圣经出发，讲解经文的意思？耶稣基督的死和复活是不是讲道的中心？<br>
   **Is the Bible taught?** Does the preaching start from Scripture and explain what the passage means? Are Jesus Christ's death and resurrection at the centre?
-- **承不承认基本信仰**：教会是否承认《使徒信经》所说的基本内容，例如三位一体、耶稣是神也是人、他的死和复活？<br>
-  **Does it hold the basic faith?** Does the church affirm what the Apostles' Creed confesses, such as the Trinity, Jesus being both God and man, and his death and resurrection?
+- **承不承认基本信仰**：教会是否承认《使徒信经》和《尼西亚信经》所说的基本内容，例如三位一体、耶稣是神也是人、他的死和复活？<br>
+  **Does it hold the basic faith?** Does the church affirm what the Apostles' Creed and the Nicene Creed confess, such as the Trinity, Jesus being both God and man, and his death and resurrection?
 - **有没有彼此关心**：除了主日聚会，有没有小组、查经或其他让人互相认识、互相帮助的机会？<br>
   **Do people care for one another?** Besides Sunday worship, are there small groups, Bible studies, or other ways for people to know and help one another?
 - **领袖是否可以问责**：领袖有没有别人监督？财务是否透明？会不会要求你完全顺从某一个人？<br>
@@ -94,8 +94,11 @@ Once you have found a church, try not to keep moving from one to another. Stayin
 教会是由蒙恩的罪人组成的。时间长了，你可能会被人误解、伤害，或者对一些做法有意见。保罗写给教会的信里，常常处理的就是这些问题。他劝信徒“用爱心互相宽容，用和平彼此联络，竭力保守圣灵所赐合而为一的心”（弗 4:2-3）。<br>
 The church is made up of forgiven sinners. Over time you may be misunderstood or hurt, or disagree with how things are done. Many of Paul's letters to churches deal with exactly these problems. He urges believers to bear “with one another in love, being eager to keep the unity of the Spirit in the bond of peace” (Ephesians 4:2–3).
 
-遇到问题时，可以先直接和对方谈（太 18:15），也可以找你信任的领袖聊。不要只在背后议论。“教会里有矛盾的时候”一课讲得更详细。<br>
-When problems come, first talk directly with the person involved (Matthew 18:15), or speak with a leader you trust. Avoid talking only behind people's backs. The lesson “When there is conflict in the church” goes into more detail.
+如果是虐待、威胁或违法的事，那不是你的错，不要单独去面对对方。先到安全的地方，向可信任的人和当地有关部门求助；如果你现在有危险，请马上联系当地的紧急服务。“在教会里受了伤怎么办？”一课有更多建议。<br>
+If there is abuse, a threat, or a crime, it is not your fault, and you should not face the person alone. Get to safety first, and ask people you trust and the local authorities for help. If you are in danger now, contact your local emergency services right away. The lesson “What if you have been hurt in church?” offers more suggestions.
 
-有些情况确实需要离开，例如教会不再讲纯正的福音，或者有人滥用权力、隐瞒伤害。这时可以请成熟的基督徒朋友帮你判断，再找一间新的教会。<br>
-Some situations do call for leaving, for example when a church no longer preaches the true gospel, or when leaders abuse their power or cover up harm. In that case, ask mature Christian friends to help you think it through, and then look for a new church.
+如果是一般的矛盾和误会，可以先直接和对方谈（太 18:15），也可以找你信任的领袖聊。不要只在背后议论。“教会里有矛盾的时候”一课讲得更详细。<br>
+For ordinary conflicts and misunderstandings, first talk directly with the person involved (Matthew 18:15), or speak with a leader you trust. Avoid talking only behind people's backs. The lesson “When there is conflict in the church” goes into more detail.
+
+有些情况确实需要离开，例如教会不再讲纯正的福音，或者有人滥用权力、隐瞒伤害。如果有人受到伤害，先顾安全，不必等别人同意才离开。然后可以请成熟的基督徒朋友帮你判断，再找一间新的教会。<br>
+Some situations do call for leaving, for example when a church no longer preaches the true gospel, or when leaders abuse their power or cover up harm. If anyone is being harmed, safety comes first, and you do not need anyone's permission to leave. After that, ask mature Christian friends to help you think it through, and look for a new church.

@@ -74,16 +74,16 @@ Both name what is hard. The difference lies in direction and trust:
   **To whom it is spoken**: the grumbling in the wilderness was often aimed at Moses and at one another, muttered among themselves; lament in the Psalms is spoken directly to God.
 - **心里的方向**：怨言常常带着“神不管我们”的结论，想转身离开；哀告是带着痛苦往神那里去，求他回应。<br>
   **The heart's direction**: grumbling often carries the verdict that God does not care, and wants to turn away; lament takes the pain toward God and asks him to answer.
-- **最后落在哪里**：诗篇 13 篇问了四次“要到几时呢”，结尾却说：“但我倚靠你的慈爱；我的心因你的救恩快乐”（诗 13:5）。<br>
-  **Where it ends**: Psalm 13 asks “How long?” four times, yet ends, “But I trust in your loving kindness. My heart rejoices in your salvation” (Psalm 13:5).
+- **最后落在哪里**：诗篇 13 篇问了四次“要到几时呢”，结尾却说：“但我倚靠你的慈爱；我的心因你的救恩快乐”（诗 13:5）。也有的哀歌到最后仍在黑暗里，例如诗篇 88 篇（诗 88:18）；那也是祷告。<br>
+  **Where it ends**: Psalm 13 asks “How long?” four times, yet ends, “But I trust in your loving kindness. My heart rejoices in your salvation” (Psalm 13:5). Some laments are still in darkness at the end, such as Psalm 88 (Psalm 88:18), and that is prayer too.
 
 所以“不要发怨言”的意思，并非要我们假装一切都好。我们可以把真实的难处带到神面前。<br>
 So “do not grumble” does not mean we must pretend everything is fine. We can bring our real troubles to God.
 
 ## 和别人相处的时候 | With other people
 
-雅各书说：“弟兄们，你们不要彼此埋怨，免得受审判”（雅 5:9）。在家里、在工作中、在教会里，抱怨很容易传开，让人心里越来越苦。如果对别人有意见，可以直接、温和地和当事人谈；如果需要帮助，可以找能帮忙的人商量。<br>
-James says, “Don’t grumble, brothers, against one another, so that you won’t be judged” (James 5:9). At home, at work, and in church, complaining spreads easily and makes hearts more bitter. If you have a concern about someone, speak with that person directly and gently; if you need help, talk with someone who can help.
+雅各书说：“弟兄们，你们不要彼此埋怨，免得受审判”（雅 5:9）。在家里、在工作中、在教会里，抱怨很容易传开，让人心里越来越苦。如果对别人有意见，可以直接、温和地和当事人谈；如果需要帮助，可以找能帮忙的人商量。如果有人伤害、虐待或威胁你，那不是你的错。告诉别人并求助不是发怨言，也不必单独去找对方谈。请先到安全的地方，向可信任的人和有关部门求助。<br>
+James says, “Don’t grumble, brothers, against one another, so that you won’t be judged” (James 5:9). At home, at work, and in church, complaining spreads easily and makes hearts more bitter. If you have a concern about someone, speak with that person directly and gently; if you need help, talk with someone who can help. If someone is harming, abusing or threatening you, it is not your fault. Telling others and getting help is not grumbling, and you need not speak to that person alone. Get to safety first, and seek help from people you trust and from the authorities.
 
 ## 几个实际的做法 | Some practical steps
 

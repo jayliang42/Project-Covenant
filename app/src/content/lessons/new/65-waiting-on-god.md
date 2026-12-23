@@ -67,15 +67,15 @@ The psalmist says, “My soul longs for the Lord more than watchmen long for the
 “但那等候耶和华的必重新得力”（赛 40:31）。“凡等候耶和华，心里寻求他的，耶和华必施恩给他。人仰望耶和华，静默等候他的救恩，这原是好的”（哀 3:25-26）。雅各说：“看哪，农夫忍耐等候地里宝贵的出产，直到得了秋雨春雨。你们也当忍耐，坚固你们的心”（雅 5:7-8）。农夫等候的时候，仍然照顾田地。<br>
 “But those who wait for Yahweh will renew their strength” (Isaiah 40:31). “Yahweh is good to those who wait for him, to the soul who seeks him. It is good that a man should hope and quietly wait for the salvation of Yahweh” (Lamentations 3:25-26). James says, “Behold, the farmer waits for the precious fruit of the earth, being patient over it, until it receives the early and late rain. You also be patient. Establish your hearts” (James 5:7-8). While the farmer waits, he still tends the field.
 
-神的时间和我们的不一样。哈巴谷听到的回答是：“虽然迟延，还要等候；因为必然临到，不再迟延”（哈 2:3）。彼得说，主还没有成就应许，是因为他宽容人，愿人人都悔改（彼后 3:9）。<br>
-God's timing differs from ours. Habakkuk was told, “Though it takes time, wait for it; because it will surely come. It won't delay” (Habakkuk 2:3). Peter says the Lord has not yet fulfilled his promise because he is patient with people and wants all to come to repentance (2 Peter 3:9).
+神的时间和我们的不一样。哈巴谷听到的回答是：“虽然迟延，还要等候；因为必然临到，不再迟延”（哈 2:3）。彼得说，主还没有成就应许，是因为他宽容人，愿人人都悔改（彼后 3:9）。神应许的事必定成就。我们求的事，他有时不照我们的意思给：保罗三次求主叫他身上的刺离开，主没有挪去，只说“我的恩典够你用的”（林后 12:8-9）。<br>
+God's timing differs from ours. Habakkuk was told, “Though it takes time, wait for it; because it will surely come. It won't delay” (Habakkuk 2:3). Peter says the Lord has not yet fulfilled his promise because he is patient with people and wants all to come to repentance (2 Peter 3:9). What God has promised will come. What we ask for, he does not always give in the way we asked: Paul begged the Lord three times to take away the thorn in his flesh, and the thorn remained. The Lord told him, “My grace is sufficient for you” (2 Corinthians 12:8-9).
 
 ## 等候的时候可以做什么 | What to do while waiting
 
 - **继续祷告，把心里的话说出来**：可以用诗篇 13 篇或 130 篇祷告。<br>
   **Keep praying and speak your heart**: you can pray with Psalm 13 or Psalm 130.
-- **做今天能做的事**：像农夫照顾田地，在现在的位置上忠心。<br>
-  **Do what you can today**: like the farmer tending the field, be faithful where you are now.
+- **做今天能做的事**：像农夫照顾田地，在现在的位置上忠心。等候神不等于拖着不看医生，也不等于留在危险里。如果有人在伤害你，请先到安全的地方，并马上求助。<br>
+  **Do what you can today**: like the farmer tending the field, be faithful where you are now. Waiting on God does not mean putting off a doctor or staying in danger. If someone is hurting you, get to safety first and seek help right away.
 - **不和别人比较**：“你当默然倚靠耶和华，耐性等候他；不要因那道路通达的……心怀不平”（诗 37:7）。<br>
   **Don't compare yourself with others**: “Rest in Yahweh, and wait patiently for him. Don't fret because of him who prospers in his way” (Psalm 37:7).
 - **和别人一起等候**：门徒是一起在耶路撒冷等候、祷告的（徒 1:14）。告诉信任的弟兄姊妹，请他们和你一起祷告。<br>

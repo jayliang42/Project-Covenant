@@ -75,8 +75,8 @@ Paul says, “in humility, each counting others better than himself ... Have thi
 
 ## 谦卑不等于看不起自己 | Humility is not self-contempt
 
-谦卑的人知道自己需要神的怜悯，也知道自己是神所爱的。不断地责怪自己，有时仍然是把注意力放在自己身上。谦卑让人可以少想自己，多顾别人：“各人不要单顾自己的事，也要顾别人的事”（腓 2:4）。如果你常常觉得自己一无是处，“羞耻感：神怎样遮盖和医治”一课也许对你有帮助。<br>
-A humble person knows they need God's mercy and also knows they are loved by God. Constant self-blame can sometimes still keep our attention on ourselves. Humility frees us to think less about ourselves and more about others, each of us looking “also to the things of others” (Philippians 2:4). If you often feel worthless, the lesson on shame may help.
+谦卑的人知道自己需要神的怜悯，也知道自己是神所爱的。谦卑让人可以少想自己，多顾别人：“各人不要单顾自己的事，也要顾别人的事”（腓 2:4）。如果你常常觉得自己一无是处，“羞耻感：神怎样遮盖和医治”一课也许对你有帮助。如果这种感觉持续很久，请告诉信任的人，也可以看医生或心理辅导。<br>
+A humble person knows they need God's mercy and also knows they are loved by God. Humility frees us to think less about ourselves and more about others, each of us looking “also to the things of others” (Philippians 2:4). If you often feel worthless, the lesson on shame may help. If this feeling lasts, tell someone you trust, and consider seeing a doctor or counsellor.
 
 ## 在生活中学习谦卑 | Learning humility in daily life
 

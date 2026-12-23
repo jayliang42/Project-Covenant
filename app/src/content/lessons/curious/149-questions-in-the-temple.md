@@ -40,13 +40,18 @@ check:
       - { zh: "你离神的国不远了", en: "You are not far from God's Kingdom" }
     answer: 2
     explain: { zh: "一个文士问哪一条诫命是第一，耶稣答爱神、爱人。文士说这比一切燔祭和各样祭祀好得多，耶稣见他答得有智慧，就说：“你离神的国不远了”（可 12:32-34）。", en: "A scribe asked which commandment is first; Jesus answered love of God and neighbor. The scribe said this is more than all burnt offerings and sacrifices, and Jesus, seeing he answered wisely, said, “You are not far from God’s Kingdom” (Mark 12:32-34)." }
-  - q: { zh: "这一课说，许多解经的人认为“神的物”包括什么？", en: "According to this lesson, what do many interpreters say “the things that are God's” include?" }
+  - q: { zh: "这一课说，有些解经的人认为“神的物”包括什么？", en: "According to this lesson, what do some interpreters say “the things that are God's” include?" }
     options:
       - { zh: "我们自己整个人", en: "Our whole selves" }
       - { zh: "只有圣殿里的银钱", en: "Only the money in the temple" }
       - { zh: "只有安息日的时间", en: "Only the time on the Sabbath" }
     answer: 0
-    explain: { zh: "这一课说，钱币上有凯撒的像。许多解经的人指出，人是照着神的形像造的（创 1:27），所以“神的物”包括我们自己整个人。", en: "The lesson says the coin bore Caesar's image. Many interpreters point out that people are made in God's image (Genesis 1:27), so the things that are God's include our whole selves." }
+    explain: { zh: "这一课说，钱币上有凯撒的像。有些解经的人指出，人是照着神的形像造的（创 1:27），所以“神的物”包括我们自己整个人。", en: "The lesson says the coin bore Caesar's image. Some interpreters point out that people are made in God's image (Genesis 1:27), so the things that are God's include our whole selves." }
+sources:
+  - label: { zh: "德尔图良《论偶像崇拜》第 15 章（New Advent）", en: "Tertullian, On Idolatry, chapter 15 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/0302.htm"
+    kind: primary
+    supports: { zh: "钱币上凯撒的像归给凯撒，人身上神的形像归给神，也就是把自己归给神", en: "Caesar's image on the coin goes to Caesar, and God's image in people goes to God, so people give themselves to God" }
 ---
 
 ## 在圣殿里的那几天 | Those days in the temple
@@ -59,8 +64,8 @@ After Jesus entered Jerusalem he taught in the temple each day. The chief priest
 几个法利赛人和希律党的人来问：“纳税给凯撒可以不可以？我们该纳不该纳？”（可 12:14-15）。这个问题像一个圈套：若说该纳，可能失去百姓的心；若说不该纳，就可能被交到巡抚那里（参路 20:20）。耶稣说：“拿一个银钱来给我看！”他们拿了来，耶稣问：“这像和这号是谁的？”他们说：“是凯撒的。”耶稣说：“凯撒的物当归给凯撒，神的物当归给神。”（可 12:15-17）。<br>
 Some Pharisees and Herodians came and asked, “Is it lawful to pay taxes to Caesar, or not? Shall we give, or shall we not give?” (Mark 12:14-15). The question was a trap: answering yes might lose the people's support, while answering no could get him handed over to the governor (see Luke 20:20). Jesus said, “Bring me a denarius, that I may see it.” When they brought it he asked, “Whose is this image and inscription?” They said, “Caesar’s.” Jesus said, “Render to Caesar the things that are Caesar’s, and to God the things that are God’s” (Mark 12:15-17).
 
-钱币上有凯撒的像。许多解经的人指出，人是照着神的形像造的（创 1:27），所以“神的物”包括我们自己整个人。耶稣的回答承认人在地上有当尽的本分，同时提醒人，最终的效忠属于神。<br>
-The coin bore Caesar's image. Many interpreters point out that people are made in God's image (Genesis 1:27), so “the things that are God's” include our whole selves. Jesus' answer acknowledges that people have duties on earth, while reminding them that their final allegiance belongs to God.
+钱币上有凯撒的像。有些解经的人指出，人是照着神的形像造的（创 1:27），所以“神的物”包括我们自己整个人。早期教会的作者德尔图良就这样解释。耶稣的回答承认人在地上有当尽的本分，同时提醒人，最终的效忠属于神。<br>
+The coin bore Caesar's image. Some interpreters point out that people are made in God's image (Genesis 1:27), so “the things that are God's” include our whole selves. The early church writer Tertullian explained it this way. Jesus' answer acknowledges that people have duties on earth, while reminding them that their final allegiance belongs to God.
 
 ## 复活的问题 | The question about the resurrection
 
@@ -74,5 +79,5 @@ A scribe who heard Jesus answer well asked, “Which commandment is the greatest
 
 ## 耶稣的问题 | Jesus' own question
 
-“从此以后，没有人敢再问他什么。”（可 12:34）。接着耶稣反问：经上称基督为“大卫的子孙”，可是大卫在诗篇 110 篇里称他为“主”，他怎么又是大卫的子孙呢（可 12:35-37）？这些人来考问耶稣，最后要面对的，是耶稣自己是谁的问题。““你们说我是谁？”彼得的认信和背起十字架”一课讲了这个问题。<br>
-“No one dared ask him any question after that” (Mark 12:34). Then Jesus asked his own question: Scripture calls the Christ the son of David, yet David in Psalm 110 calls him “Lord,” so how can he be David's son (Mark 12:35-37)? Those who came to test Jesus were finally left facing the question of who Jesus himself is. The lesson on Peter's confession takes up this question.
+“从此以后，没有人敢再问他什么。”（可 12:34）。接着耶稣反问：文士说基督是“大卫的子孙”，可是大卫在诗篇 110 篇里称他为“主”，他怎么又是大卫的子孙呢（可 12:35-37）？这些人来考问耶稣，最后要面对的，是耶稣自己是谁的问题。““你们说我是谁？”彼得的认信和背起十字架”一课讲了这个问题。<br>
+“No one dared ask him any question after that” (Mark 12:34). Then Jesus asked his own question: The scribes say that the Christ is the son of David, yet David in Psalm 110 calls him “Lord,” so how can he be David's son (Mark 12:35-37)? Those who came to test Jesus were finally left facing the question of who Jesus himself is. The lesson on Peter's confession takes up this question.

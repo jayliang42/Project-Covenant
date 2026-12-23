@@ -47,12 +47,29 @@ check:
       - { zh: "取消这个筵席", en: "The banquet cancelled" }
     answer: 0
     explain: { zh: "这一课说，这个比喻里的邀请还在继续：主人要“坐满我的屋子”（路 14:23）。神邀请人来到他的筵席，不看人能不能报答。", en: "The lesson says the invitation in this parable still stands: the master wants his house to be filled (Luke 14:23). God invites people to his banquet whether or not they can repay him." }
+sources:
+  - label: { zh: "大筵席的比喻：请客、名声和回请（HTS Theological Studies，SciELO）", en: "The parable of the Feast: invitations, honour and reciprocity (HTS Theological Studies, SciELO)" }
+    url: "https://www.scielo.org.za/j/hts/a/MCCNBsh5qtrXdVKKCrzZPrx/?lang=en"
+    kind: reference
+    supports: { zh: "第一世纪请客牵涉名声，被请的人应当回请；先请一次、到时候再请一次是常见的做法", en: "In the first century a meal invitation involved honour and was to be returned; a double invitation was commonplace" }
+  - label: { zh: "IVP 新约注释：路加福音 14:15–24（Bible Gateway）", en: "IVP New Testament Commentary, Luke 14:15–24, “The Parable of the Great Supper” (Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/ivp-nt/Parable-Great-Supper"
+    kind: reference
+    supports: { zh: "这样的筵席会先发邀请，饭预备好了再由仆人来通知", en: "Such a meal was preceded by invitations, and a servant then announced that it was ready" }
+  - label: { zh: "路加福音 14:23 各家注释（Bible Hub）", en: "Commentaries on Luke 14:23 (Bible Hub)" }
+    url: "https://biblehub.com/commentaries/luke/14-23.htm"
+    kind: reference
+    supports: { zh: "Barnes、Cambridge Bible 和 Expositor's Greek Testament 都把“勉强”解释为劝请；后者说城外的人会不相信自己真的被邀请", en: "Barnes, the Cambridge Bible and the Expositor's Greek Testament take “compel” as urging; the last says that country people would doubt the invitation was meant seriously" }
+  - label: { zh: "马太福音 22:11 各家注释（Bible Hub）", en: "Commentaries on Matthew 22:11 (Bible Hub)" }
+    url: "https://biblehub.com/commentaries/matthew/22-11.htm"
+    kind: reference
+    supports: { zh: "礼服的不同解释：Gill 认为是基督的义，Ellicott 认为是圣洁", en: "Different readings of the wedding garment: Gill takes it as Christ's righteousness, Ellicott as holiness" }
 ---
 
 ## 在法利赛人家里吃饭 | Dinner at a Pharisee's house
 
-“安息日，耶稣到一个法利赛人的首领家里去吃饭，他们就窥探他。”（路 14:1）。耶稣看见客人都拣首位坐，就劝他们谦卑。他又对主人说：“你摆设午饭或晚饭，不要请你的朋友、弟兄、亲属，和富足的邻舍，恐怕他们也请你，你就得了报答。你摆设筵席，倒要请那贫穷的、残废的、瘸腿的、瞎眼的，你就有福了！因为他们没有什么可报答你。”（路 14:12-14）。许多学者指出，在那个时代，请客常常是为了换来回请和名声。“接待：打开家门和饭桌”一课谈了接待人。<br>
-“When he went into the house of one of the rulers of the Pharisees on a Sabbath to eat bread, they were watching him” (Luke 14:1). Seeing the guests choose the places of honor, Jesus urged them to be humble. He also said to his host, “When you make a dinner or a supper, don’t call your friends, nor your brothers, nor your kinsmen, nor rich neighbors, or perhaps they might also return the favor, and pay you back. But when you make a feast, ask the poor, the maimed, the lame, or the blind; and you will be blessed, because they don’t have the resources to repay you” (Luke 14:12-14). Many scholars note that in that time, people often hosted meals to win invitations in return and to gain honor. The lesson on hospitality discusses welcoming others.
+“安息日，耶稣到一个法利赛人的首领家里去吃饭，他们就窥探他。”（路 14:1）。耶稣看见客人都拣首位坐，就劝他们谦卑。他又对主人说：“你摆设午饭或晚饭，不要请你的朋友、弟兄、亲属，和富足的邻舍，恐怕他们也请你，你就得了报答。你摆设筵席，倒要请那贫穷的、残废的、瘸腿的、瞎眼的，你就有福了！因为他们没有什么可报答你。”（路 14:12-14）。有学者指出，在那个时代，被请的人应当回请，请客也关系到主人的名声。“接待：打开家门和饭桌”一课谈了接待人。<br>
+“When he went into the house of one of the rulers of the Pharisees on a Sabbath to eat bread, they were watching him” (Luke 14:1). Seeing the guests choose the places of honor, Jesus urged them to be humble. He also said to his host, “When you make a dinner or a supper, don’t call your friends, nor your brothers, nor your kinsmen, nor rich neighbors, or perhaps they might also return the favor, and pay you back. But when you make a feast, ask the poor, the maimed, the lame, or the blind; and you will be blessed, because they don’t have the resources to repay you” (Luke 14:12-14). Some scholars note that in that time a guest was expected to return the invitation, and that hosting a meal also affected the host's honor. The lesson on hospitality discusses welcoming others.
 
 ## “样样都齐备了” | “Everything is ready”
 
@@ -66,13 +83,13 @@ One of those at the table said, “Blessed is he who will feast in God’s Kingd
 
 ## 到大街小巷去 | Into the streets and lanes
 
-“家主就动怒，对仆人说：‘快出去，到城里大街小巷，领那贫穷的、残废的、瞎眼的、瘸腿的来。’”仆人回来说还有空座，主人又说：“你出去到路上和篱笆那里，勉强人进来，坐满我的屋子。”（路 14:21-23）。这些人正是耶稣刚才说的“没有什么可报答你”的人。许多解经者认为，“勉强人进来”是指恳切地劝请，因为城外的人不敢相信自己也被邀请。耶稣常常和税吏、罪人一起吃饭，这个比喻说明了原因。<br>
-“Then the master of the house, being angry, said to his servant, ‘Go out quickly into the streets and lanes of the city, and bring in the poor, maimed, blind, and lame.’” When the servant reported that there was still room, the master said, “Go out into the highways and hedges, and compel them to come in, that my house may be filled” (Luke 14:21-23). These are exactly the people Jesus had just described as unable to repay. Many interpreters think “compel them to come in” means urging them earnestly, because people outside the city would hardly believe they were invited too. Jesus often ate with tax collectors and sinners, and this parable explains why.
+“家主就动怒，对仆人说：‘快出去，到城里大街小巷，领那贫穷的、残废的、瞎眼的、瘸腿的来。’”仆人回来说还有空座，主人又说：“你出去到路上和篱笆那里，勉强人进来，坐满我的屋子。”（路 14:21-23）。这些人正是耶稣刚才说的“没有什么可报答你”的人。有几位解经者认为，“勉强人进来”是指恳切地劝请，因为城外的人不敢相信自己也被邀请。耶稣常常和税吏、罪人一起吃饭，这个比喻说明了原因。<br>
+“Then the master of the house, being angry, said to his servant, ‘Go out quickly into the streets and lanes of the city, and bring in the poor, maimed, blind, and lame.’” When the servant reported that there was still room, the master said, “Go out into the highways and hedges, and compel them to come in, that my house may be filled” (Luke 14:21-23). These are exactly the people Jesus had just described as unable to repay. Several interpreters think “compel them to come in” means urging them earnestly, because people outside the city would hardly believe they were invited too. Jesus often ate with tax collectors and sinners, and this parable explains why.
 
 ## 马太福音里的娶亲筵席 | The wedding feast in Matthew
 
-马太福音 22 章记载了一个相似的比喻：一个王为儿子摆设娶亲的筵席，被召的人不肯来，王就叫仆人到岔路口去，“凡遇见的，不论善恶都召聚了来，筵席上就坐满了客。”（太 22:10）。其中有一个人没有穿礼服，被丢在外边（太 22:11-13）。礼服代表什么，解经者有不同的理解，有人认为是神所赐的义，有人认为是悔改以后的新生活。比喻最后说：“因为被召的人多，选上的人少。”（太 22:14）。“筵席的主线：从西奈山上的吃喝到羔羊的婚筵”一课讲了这个主题。<br>
-Matthew 22 records a similar parable: a king prepared a wedding feast for his son, and when those invited would not come, he sent servants to the crossroads; they “gathered together as many as they found, both bad and good. The wedding was filled with guests” (Matthew 22:10). One man was not wearing wedding clothing and was thrown out (Matthew 22:11-13). Interpreters understand the wedding clothing in different ways: some see it as the righteousness God gives, others as the new life that follows repentance. The parable ends, “For many are called, but few chosen” (Matthew 22:14). The lesson on the feast thread discusses this theme.
+马太福音 22 章记载了一个相似的比喻：一个王为儿子摆设娶亲的筵席，被召的人不肯来，王就叫仆人到岔路口去，“凡遇见的，不论善恶都召聚了来，筵席上就坐满了客。”（太 22:10）。其中有一个人没有穿礼服，被丢在外边（太 22:11-13）。礼服代表什么，解经者有不同的理解，有人认为是神所赐的义，有人认为是圣洁的生活。比喻最后说：“因为被召的人多，选上的人少。”（太 22:14）。“筵席的主线：从西奈山上的吃喝到羔羊的婚筵”一课讲了这个主题。<br>
+Matthew 22 records a similar parable: a king prepared a wedding feast for his son, and when those invited would not come, he sent servants to the crossroads; they “gathered together as many as they found, both bad and good. The wedding was filled with guests” (Matthew 22:10). One man was not wearing wedding clothing and was thrown out (Matthew 22:11-13). Interpreters understand the wedding clothing in different ways: some see it as the righteousness God gives, others as a holy life. The parable ends, “For many are called, but few chosen” (Matthew 22:14). The lesson on the feast thread discusses this theme.
 
 ## 今天的邀请 | Today's invitation
 

@@ -51,8 +51,8 @@ check:
 
 ## 生来瘸腿的人 | A man lame from birth
 
-“路司得城里坐着一个两脚无力的人，生来是瘸腿的，从来没有走过。”他听保罗讲道，保罗看他有信心，就大声说：“你起来，两脚站直！”“那人就跳起来，而且行走”（徒 14:8-10）。<br>
-“At Lystra a certain man sat, impotent in his feet, a cripple from his mother’s womb, who never had walked.” He listened to Paul speak, and Paul, seeing that he had faith, said with a loud voice, “Stand upright on your feet!” “He leaped up and walked” (Acts 14:8-10).
+“路司得城里坐着一个两脚无力的人，生来是瘸腿的，从来没有走过。”他听保罗讲道，保罗看他有信心，就大声说：“你起来，两脚站直！”“那人就跳起来，而且行走”（徒 14:8-10）。今天有许多人一直带着残疾生活，这不表示他们的信心太小。<br>
+“At Lystra a certain man sat, impotent in his feet, a cripple from his mother’s womb, who never had walked.” He listened to Paul speak, and Paul, seeing that he had faith, said with a loud voice, “Stand upright on your feet!” “He leaped up and walked” (Acts 14:8-10). Many people today live with a disability, and this does not mean that their faith is too small.
 
 ## “有神借着人形降临” | “The gods have come down”
 
@@ -74,8 +74,8 @@ Rain, harvests, food, and gladness are all witnesses to God's goodness. The less
 
 ## 从称赞到石头 | From praise to stones
 
-可是不久，从安提阿和以哥念来的一些犹太人挑唆众人，“就用石头打保罗，以为他是死了，便拖到城外”（徒 14:19）。同一群人，前一刻要献祭，后一刻却拿起了石头。<br>
-Yet soon some Jews from Antioch and Iconium stirred up the crowd, and “they stoned Paul, and dragged him out of the city, supposing that he was dead” (Acts 14:19). The same crowd that wanted to offer sacrifice now picked up stones.
+可是不久，从安提阿和以哥念来的一些犹太人挑唆众人，“就用石头打保罗，以为他是死了，便拖到城外”（徒 14:19）。先前要献祭的众人，这时被人说动，转而反对保罗。<br>
+Yet soon some Jews from Antioch and Iconium stirred up the crowd, and “they stoned Paul, and dragged him out of the city, supposing that he was dead” (Acts 14:19). The crowd that had wanted to offer sacrifice was now won over against Paul.
 
 “门徒正围着他，他就起来，走进城去。第二天，同巴拿巴往特庇去”（徒 14:20）。后来他们还回到路司得、以哥念、安提阿，“坚固门徒的心，劝他们恒守所信的道；又说”：“我们进入神的国，必须经历许多艰难。”（徒 14:22）。<br>
 “But as the disciples stood around him, he rose up, and entered into the city. On the next day he went out with Barnabas to Derbe” (Acts 14:20). Later they even returned to Lystra, Iconium, and Antioch, “strengthening the souls of the disciples, exhorting them to continue in the faith, and that through many afflictions we must enter into God’s Kingdom” (Acts 14:22).
