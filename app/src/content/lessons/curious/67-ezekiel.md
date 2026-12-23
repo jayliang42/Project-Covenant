@@ -26,7 +26,7 @@ reflect:
   - { zh: "被掳的人说：“我们的指望失去了。”你生活中有没有看起来像“枯骨”的地方？", en: "The exiles said, “our hope is lost.” Is there any part of your life that looks like “dry bones”?" }
   - { zh: "神应许把“石心”换成“肉心”。你觉得“石心”说的是人心里的什么光景？", en: "God promises to replace a heart of stone with a heart of flesh. What condition of the heart do you think “stone” describes?" }
 check:
-  - q: { zh: "以西结在哪里看见神的异象？", en: "Where did Ezekiel see visions of God?" }
+  - q: { zh: "以西结书开头，天开了，以西结看见神的异象。那时他在哪里？", en: "At the start of the book, the heavens were opened and Ezekiel saw visions of God. Where was he?" }
     options:
       - { zh: "约旦河东边的摩押旷野", en: "In the wilderness of Moab east of the Jordan" }
       - { zh: "迦勒底人之地的迦巴鲁河边", en: "By the river Chebar in the land of the Chaldeans" }
@@ -39,7 +39,7 @@ check:
       - { zh: "平安的城", en: "The city of peace" }
       - { zh: "耶和华的所在", en: "Yahweh is there" }
     answer: 2
-    explain: { zh: "以西结书最后一句说：“从此以后，这城的名字必称为‘耶和华的所在’”（结 48:35）。全书从神的荣耀离开圣殿（10 章）开始，到神重新住在他百姓中间结束。“耶和华我们的义”出自耶利米书 23:6。", en: "The last line of Ezekiel: “The name of the city from that day shall be, ‘Yahweh is there’” (Ezekiel 48:35). The book moves from God's glory leaving the temple (chapter 10) to God dwelling among his people again. “Yahweh our righteousness” comes from Jeremiah 23:6." }
+    explain: { zh: "以西结书最后一句说：“从此以后，这城的名字必称为‘耶和华的所在’”（结 48:35）。书中先讲神的荣耀离开圣殿（10 章），最后讲神重新住在他百姓中间。“耶和华我们的义”出自耶利米书 23:6。", en: "The last line of Ezekiel: “The name of the city from that day shall be, ‘Yahweh is there’” (Ezekiel 48:35). The book tells how God's glory left the temple (chapter 10), and it ends with God dwelling among his people again. “Yahweh our righteousness” comes from Jeremiah 23:6." }
   - q: { zh: "神借以西结应许要赐给百姓怎样的心？", en: "What kind of heart did God promise through Ezekiel to give his people?" }
     options:
       - { zh: "除掉石心，赐给肉心", en: "A heart of flesh in place of stone" }

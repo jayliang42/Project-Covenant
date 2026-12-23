@@ -39,7 +39,7 @@ check:
       - { zh: "神不住人手所造的殿", en: "God does not live in temples made by hands" }
       - { zh: "从死里复活", en: "The resurrection of the dead" }
     answer: 2
-    explain: { zh: "保罗讲到神借着他从死里复活的人审判天下，“众人听见从死里复活的话，就有讥诮他的”，也有人说要再听，有几个人信了（徒 17:31-34）。希腊哲学多半看轻身体，复活的观念让他们难以接受。", en: "Paul spoke of God judging the world by the man he raised from the dead; when they heard of the resurrection, some mocked, others wanted to hear more, and a few believed (Acts 17:31-34). Greek philosophy often disdained the body, so resurrection was hard for them to accept." }
+    explain: { zh: "保罗讲到神借着他从死里复活的人审判天下，“众人听见从死里复活的话，就有讥诮他的”，也有人说要再听，有几个人信了（徒 17:31-34）。", en: "Paul spoke of God judging the world by the man he raised from the dead; when they heard of the resurrection, some mocked, others wanted to hear more, and a few believed (Acts 17:31-34)." }
   - q: { zh: "保罗在雅典说，神离我们各人怎样？", en: "What did Paul say in Athens about how far God is from each of us?" }
     options:
       - { zh: "离我们各人不远", en: "Not far from each of us" }
@@ -51,8 +51,8 @@ check:
 
 ## 满城都是偶像 | A city full of idols
 
-保罗在庇哩亚遇到反对以后，先到了雅典，等候西拉和提摩太。“保罗在雅典等候他们的时候，看见满城都是偶像，就心里着急”（徒 17:16）。雅典是古希腊有名的学术之城。保罗也去和人讲论，他“在会堂里与犹太人和虔敬的人，并每日在市上所遇见的人，辩论。”（徒 17:17）。“帖撒罗尼迦和庇哩亚：天天考查圣经”一课讲了保罗来雅典以前的事。<br>
-After meeting opposition in Berea, Paul went ahead to Athens to wait for Silas and Timothy. “Now while Paul waited for them at Athens, his spirit was provoked within him as he saw the city full of idols” (Acts 17:16). Athens was a famous center of learning in ancient Greece. Paul also went to talk with people; he “reasoned in the synagogue with the Jews and the devout persons, and in the marketplace every day with those who met him” (Acts 17:17). The lesson on Thessalonica and Berea tells what happened before Paul came to Athens.
+保罗在庇哩亚遇到反对以后，先到了雅典，等候西拉和提摩太。“保罗在雅典等候他们的时候，看见满城都是偶像，就心里着急”（徒 17:16）。保罗也去和人讲论，他“在会堂里与犹太人和虔敬的人，并每日在市上所遇见的人，辩论。”（徒 17:17）。“帖撒罗尼迦和庇哩亚：天天考查圣经”一课讲了保罗来雅典以前的事。<br>
+After meeting opposition in Berea, Paul went ahead to Athens to wait for Silas and Timothy. “Now while Paul waited for them at Athens, his spirit was provoked within him as he saw the city full of idols” (Acts 17:16). Paul also went to talk with people; he “reasoned in the synagogue with the Jews and the devout persons, and in the marketplace every day with those who met him” (Acts 17:17). The lesson on Thessalonica and Berea tells what happened before Paul came to Athens.
 
 ## 哲学家的好奇 | The philosophers' curiosity
 
@@ -71,8 +71,8 @@ Paul said that God made every nation from one, “that they should seek the Lord
 
 ## 悔改和复活 | Repentance and resurrection
 
-保罗接着说：“世人蒙昧无知的时候，神并不监察，如今却吩咐各处的人都要悔改。”神已经定了日子，要借着他所设立的人审判天下，“并且叫他从死里复活，给万人作可信的凭据。”（徒 17:30-31）。保罗的讲论最后落在耶稣的复活上。对许多希腊人来说，身体复活是很难接受的说法。<br>
-Paul went on: “The times of ignorance therefore God overlooked. But now he commands that all people everywhere should repent.” God has appointed a day when he will judge the world through the man he has ordained, “of which he has given assurance to all men, in that he has raised him from the dead” (Acts 17:30-31). Paul's speech ends with the resurrection of Jesus. For many Greeks, the resurrection of the body was a hard idea to accept.
+保罗接着说：“世人蒙昧无知的时候，神并不监察，如今却吩咐各处的人都要悔改。”神已经定了日子，要借着他所设立的人审判天下，“并且叫他从死里复活，给万人作可信的凭据。”（徒 17:30-31）。保罗的讲论最后落在耶稣的复活上。<br>
+Paul went on: “The times of ignorance therefore God overlooked. But now he commands that all people everywhere should repent.” God has appointed a day when he will judge the world through the man he has ordained, “of which he has given assurance to all men, in that he has raised him from the dead” (Acts 17:30-31). Paul's speech ends with the resurrection of Jesus.
 
 ## 三种回应 | Three responses
 

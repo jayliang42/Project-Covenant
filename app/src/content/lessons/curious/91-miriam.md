@@ -32,7 +32,7 @@ check:
       - { zh: "回到埃及去接留下的人", en: "Went back to Egypt for those left behind" }
       - { zh: "拿着鼓带领妇女歌颂耶和华", en: "Led the women in praise with a tambourine" }
     answer: 2
-    explain: { zh: "“亚伦的姐姐女先知米利暗，手里拿着鼓，众妇女也跟她出去拿鼓跳舞”，她应声唱：“你们要歌颂耶和华”（出 15:20-21）。这是圣经里最早的诗歌之一。", en: "“Miriam the prophetess, the sister of Aaron, took a tambourine in her hand; and all the women went out after her with tambourines and with dances,” and she sang, “Sing to Yahweh” (Exodus 15:20-21). It is among the oldest songs in Scripture." }
+    explain: { zh: "“亚伦的姐姐女先知米利暗，手里拿着鼓，众妇女也跟她出去拿鼓跳舞”，她应声唱：“你们要歌颂耶和华”（出 15:20-21）。", en: "“Miriam the prophetess, the sister of Aaron, took a tambourine in her hand; and all the women went out after her with tambourines and with dances,” and she sang, “Sing to Yahweh” (Exodus 15:20-21)." }
   - q: { zh: "米利暗受管教的时候，百姓怎样做？", en: "What did the people do while Miriam was being disciplined?" }
     options:
       - { zh: "由亚伦带领先走", en: "Went on ahead under Aaron" }
@@ -54,7 +54,7 @@ check:
 摩西出生的时候，法老下令把希伯来人的男孩丢在河里。摩西的母亲把他放在蒲草箱里，放在河边。“孩子的姊姊远远站着，要知道他究竟怎么样”（出 2:4）。法老的女儿发现孩子，姊姊就上前说：“我去在希伯来妇人中叫一个奶妈来，为你奶这孩子，可以不可以？”她就去叫了孩子的母亲来（出 2:7-8）。<br>
 When Moses was born, Pharaoh had ordered that Hebrew baby boys be thrown into the river. Moses' mother put him in a papyrus basket by the river. “His sister stood far off, to see what would be done to him” (Exodus 2:4). When Pharaoh's daughter found the baby, his sister stepped forward and said, “Should I go and call a nurse for you from the Hebrew women, that she may nurse the child for you?” and she went and called the child's own mother (Exodus 2:7-8).
 
-圣经在这里没有提她的名字。摩西只有一个姊姊叫米利暗（民 26:59），一般认为这位勇敢的姊姊就是她。<br>
+圣经在这里没有提她的名字。圣经里提到名字的摩西的姊姊，只有米利暗（民 26:59），一般认为这位勇敢的姊姊就是她。<br>
 Scripture does not name her here. Moses' only named sister is Miriam (Numbers 26:59), and she is generally taken to be this brave sister.
 
 ## 海边的歌 | The song by the sea
@@ -67,8 +67,8 @@ After Israel crossed the Red Sea, “Miriam the prophetess, the sister of Aaron,
 后来在旷野，“米利暗和亚伦因他所娶的古实女子就毁谤他”，说：“难道耶和华单与摩西说话，不也与我们说话吗？”（民 12:1-2）。表面上是为了摩西的妻子，他们心里的问题，似乎是不服摩西的位置。<br>
 Later, in the wilderness, “Miriam and Aaron spoke against Moses because of the Cushite woman whom he had married,” saying, “Has Yahweh indeed spoken only with Moses? Hasn't he spoken also with us?” (Numbers 12:1-2). On the surface the complaint was about Moses' wife, yet beneath it they seem to have resented Moses' role.
 
-神说，摩西“是在我全家尽忠的”，又问他们：“你们毁谤我的仆人摩西，为何不惧怕呢？”（民 12:7-8）。云彩挪开以后，米利暗长了大痲疯（民 12:10）。<br>
-God said of Moses, “He is faithful in all my house,” and asked them, “Why then were you not afraid to speak against my servant, against Moses?” (Numbers 12:7-8). When the cloud lifted, Miriam was leprous (Numbers 12:10).
+神说，摩西“是在我全家尽忠的”，又问他们：“你们毁谤我的仆人摩西，为何不惧怕呢？”（民 12:7-8）。云彩挪开以后，米利暗长了大痲疯（民 12:10）。这个故事不表示生病就是受罚；耶稣讲到一个生来瞎眼的人时说，不是这人犯了罪，也不是他父母犯了罪（约 9:3）。<br>
+God said of Moses, “He is faithful in all my house,” and asked them, “Why then were you not afraid to speak against my servant, against Moses?” (Numbers 12:7-8). When the cloud lifted, Miriam was leprous (Numbers 12:10). This story does not mean that illness is a punishment; Jesus said of a man born blind that neither he nor his parents had sinned to cause it (John 9:3).
 
 ## 摩西为她求 | Moses prays for her
 

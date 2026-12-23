@@ -52,6 +52,19 @@ check:
       - { zh: "回到埃及去的机会", en: "A chance to return to Egypt" }
     answer: 0
     explain: { zh: "这一课说，旧约结束时，百姓回到了家乡，可是先知应许的那位君王还没有来，他们仍然在外国的统治之下。", en: "The lesson says that at the end of the Old Testament the people were back home, yet the king the prophets promised had not come, and they were still under foreign rule." }
+sources:
+  - label: { zh: "耶路撒冷作犹大国的首都，主前 930–722 年（Michael Zank，波士顿大学）", en: "Jerusalem as the Capital of the Judahite Kingdom, 930–722 (Michael Zank, Boston University)" }
+    url: "https://www.bu.edu/mzank/Jerusalem/p/period2-2-1.htm"
+    kind: reference
+    supports: { zh: "所罗门约在主前 930 年去世，王国分裂；北国在 722 年被亚述所灭；耶路撒冷在 586 年被巴比伦所毁", en: "Solomon died and the kingdom divided about 930 BC; Assyria destroyed the north in 722; Babylon destroyed Jerusalem in 586" }
+  - label: { zh: "波斯统治下的巴勒斯坦（Lawrence H. Schiffman，My Jewish Learning）", en: "Palestine Under Persian Rule (Lawrence H. Schiffman, My Jewish Learning)" }
+    url: "https://www.myjewishlearning.com/article/palestine-under-persian-rule/"
+    kind: reference
+    supports: { zh: "塞鲁士在主前 538 年准许被掳的犹太人回乡，并重建圣殿", en: "In 538 BC Cyrus let the Jewish exiles return and the temple be rebuilt" }
+  - label: { zh: "犹太人怎样看耶稣？（My Jewish Learning）", en: "What Do Jews Believe About Jesus? (My Jewish Learning)" }
+    url: "https://www.myjewishlearning.com/article/what-do-jews-believe-about-jesus/"
+    kind: reference
+    supports: { zh: "犹太教不认为耶稣是弥赛亚", en: "Judaism does not hold that Jesus was the messiah" }
 further:
   - label: { zh: "旧约时间线", en: "Old Testament Timeline" }
     path: Bible_Timeline/Old_Testament_Timeline_Bilingual.md
@@ -85,10 +98,10 @@ Most of what the prophets said had two parts. One part was rebuke: the people wo
 主前 722 年，亚述灭了北国以色列。主前 586 年，巴比伦攻陷耶路撒冷，烧毁圣殿，把许多犹大人带到巴比伦。《诗篇》137 篇写的就是这时候的心情：“我们曾在巴比伦的河边坐下，一追想锡安就哭了。”<br>
 In 722 BC Assyria destroyed the northern kingdom of Israel. In 586 BC Babylon captured Jerusalem, burned the temple, and took many people of Judah to Babylon. Psalm 137 captures how they felt: “By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion.”
 
-波斯灭了巴比伦以后，波斯王塞鲁士（Cyrus）在主前 538 年准许犹太人回乡（拉 1:1-4）。他们重建了圣殿，后来尼希米又带领百姓修好了耶路撒冷的城墙。<br>
-After Persia conquered Babylon, the Persian king Cyrus allowed the Jews to go home in 538 BC (Ezra 1:1–4). They rebuilt the temple, and later Nehemiah led the people in rebuilding the walls of Jerusalem.
+波斯灭了巴比伦以后，波斯王塞鲁士（Cyrus）大约在主前 538 年准许犹太人回乡（拉 1:1-4）。他们重建了圣殿，后来尼希米又带领百姓修好了耶路撒冷的城墙。<br>
+After Persia conquered Babylon, the Persian king Cyrus allowed the Jews to go home around 538 BC (Ezra 1:1–4). They rebuilt the temple, and later Nehemiah led the people in rebuilding the walls of Jerusalem.
 
 ## 旧约结束时 | Where the Old Testament ends
 
-百姓回到了家乡，可是先知应许的那位君王还没有来，他们仍然在外国的统治之下。旧约最后一卷《玛拉基书》说，主要差遣使者在他前面预备道路（玛 3:1）。新约一开头，就是施洗约翰出来预备道路，然后耶稣登场。<br>
-The people were back in their land, but the king the prophets had promised had not yet come, and they were still ruled by foreign powers. Malachi, the last book of the Old Testament, says the Lord will send his messenger to prepare the way before him (Malachi 3:1). The New Testament opens with John the Baptist preparing the way, and then Jesus appears.
+百姓回到了家乡，可是先知应许的那位君王还没有来，他们仍然在外国的统治之下。旧约最后一卷《玛拉基书》说，主要差遣使者在他前面预备道路（玛 3:1）。新约先讲耶稣的家谱和出生（太 1 章）。然后施洗约翰出来预备道路，耶稣开始传道（太 3–4 章）。基督徒相信，耶稣就是先知应许的那位君王。犹太教不这样认为。<br>
+The people were back in their land, but the king the prophets had promised had not yet come, and they were still ruled by foreign powers. Malachi, the last book of the Old Testament, says the Lord will send his messenger to prepare the way before him (Malachi 3:1). The New Testament begins with the family line and birth of Jesus (Matthew 1). Then John the Baptist prepares the way, and Jesus begins to preach (Matthew 3–4). Christians believe that Jesus is the king the prophets promised. Judaism does not hold this belief.

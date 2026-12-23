@@ -51,8 +51,8 @@ check:
 
 ## 刀剑不离开你的家 | The sword will not depart from your house
 
-大卫犯了拔示巴和乌利亚的罪以后，神借拿单说：“你既藐视我，娶了赫人乌利亚的妻为妻，所以刀剑必永不离开你的家”（撒下 12:10）。接下来的几章，就是这个家里一连串的伤痛。<br>
-After David's sin with Bathsheba and against Uriah, God said through Nathan, “Now therefore the sword will never depart from your house, because you have despised me, and have taken Uriah the Hittite's wife to be your wife” (2 Samuel 12:10). The chapters that follow tell of one sorrow after another in that household.
+大卫得罪了拔示巴和乌利亚以后，神借拿单说：“你既藐视我，娶了赫人乌利亚的妻为妻，所以刀剑必永不离开你的家”（撒下 12:10）。接下来的几章，就是这个家里一连串的伤痛。<br>
+After David sinned against Bathsheba and Uriah, God said through Nathan, “Now therefore the sword will never depart from your house, because you have despised me, and have taken Uriah the Hittite's wife to be your wife” (2 Samuel 12:10). The chapters that follow tell of one sorrow after another in that household.
 
 ## 没有处理的罪 | A sin left unaddressed
 
@@ -61,16 +61,16 @@ David's eldest son Amnon violated his half-sister Tamar (2 Samuel 13:1-20). “B
 
 ## 回来了，却不见面 | Back, but kept at a distance
 
-押沙龙在基述住了三年，大卫“心里切切想念押沙龙”（撒下 13:39）。后来约押设法让押沙龙回来，王却说：“使他回自己家里去，不要见我的面”（撒下 14:24）。押沙龙在耶路撒冷住了两年，没有见到父亲。最后父子见面，“王就与押沙龙亲嘴”（撒下 14:33），经文没有说他们的关系从此修复，不久押沙龙就叛变了。<br>
-Absalom stayed in Geshur three years, and King David “longed to go out to Absalom” (2 Samuel 13:39). Joab later arranged for Absalom to return, but the king said, “Let him return to his own house, but let him not see my face” (2 Samuel 14:24). Absalom lived two years in Jerusalem without seeing his father. When at last they met, “the king kissed Absalom” (2 Samuel 14:33), yet Scripture does not say the relationship was restored, and soon Absalom rebelled.
+押沙龙在基述住了三年，大卫“心里切切想念押沙龙”（撒下 13:39）。后来约押设法让押沙龙回来，王却说：“使他回自己家里去，不要见我的面”（撒下 14:24）。押沙龙在耶路撒冷住了两年，没有见到父亲。最后父子见面，“王就与押沙龙亲嘴”（撒下 14:33），经文没有说他们的关系从此修复，过了几年，押沙龙叛变了。<br>
+Absalom stayed in Geshur three years, and King David “longed to go out to Absalom” (2 Samuel 13:39). Joab later arranged for Absalom to return, but the king said, “Let him return to his own house, but let him not see my face” (2 Samuel 14:24). Absalom lived two years in Jerusalem without seeing his father. When at last they met, “the king kissed Absalom” (2 Samuel 14:33), yet Scripture does not say the relationship was restored, and some years later Absalom rebelled.
 
 ## 叛变和死亡 | Rebellion and death
 
 押沙龙站在城门口，拦住来求王判断的人，“这样，押沙龙暗中得了以色列人的心”（撒下 15:6）。后来他在希伯仑自立为王，大卫被迫逃离耶路撒冷。诗篇 3 篇的标题说，那是“大卫逃避他儿子押沙龙的时候作的诗”：“但你─耶和华是我四围的盾牌，是我的荣耀，又是叫我抬起头来的”（诗 3:3）。<br>
 Absalom stood at the city gate intercepting those who came for the king's judgment, “So Absalom stole the hearts of the men of Israel” (2 Samuel 15:6). He then declared himself king at Hebron, and David was forced to flee Jerusalem. The heading of Psalm 3 says it was written when David fled from Absalom his son: “But you, Yahweh, are a shield around me, my glory, and the one who lifts up my head” (Psalm 3:3).
 
-打仗以前，大卫嘱咐众将：“你们要为我的缘故宽待那少年人押沙龙”（撒下 18:5）。可是押沙龙还是死在战场上。大卫听到消息，“就心里伤恸，上城门楼去哀哭，一面走一面说”：“我儿押沙龙啊！我儿，我儿押沙龙啊！我恨不得替你死，押沙龙啊，我儿！我儿！”（撒下 18:33）。<br>
-Before the battle David commanded his generals, “Deal gently for my sake with the young man, even with Absalom” (2 Samuel 18:5). Yet Absalom died in the fighting. When David heard, he “was much moved, and went up to the room over the gate, and wept. As he went, he said,” “My son Absalom! My son, my son Absalom! I wish I had died for you, Absalom, my son, my son!” (2 Samuel 18:33).
+打仗以前，大卫嘱咐众将：“你们要为我的缘故宽待那少年人押沙龙”（撒下 18:5）。可是大卫的元帅约押没有听从，他和手下的人杀了押沙龙（撒下 18:14-15）。大卫听到消息，“就心里伤恸，上城门楼去哀哭，一面走一面说”：“我儿押沙龙啊！我儿，我儿押沙龙啊！我恨不得替你死，押沙龙啊，我儿！我儿！”（撒下 18:33）。<br>
+Before the battle David commanded his generals, “Deal gently for my sake with the young man, even with Absalom” (2 Samuel 18:5). Yet David's general Joab did not obey. He and his men killed Absalom (2 Samuel 18:14-15). When David heard, he “was much moved, and went up to the room over the gate, and wept. As he went, he said,” “My son Absalom! My son, my son Absalom! I wish I had died for you, Absalom, my son, my son!” (2 Samuel 18:33).
 
 ## 我们可以学到什么 | What we can learn
 

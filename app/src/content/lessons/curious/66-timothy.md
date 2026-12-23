@@ -3,8 +3,8 @@ title:
   zh: "提摩太：年轻的同工"
   en: "Timothy: a young co-worker"
 summary:
-  zh: "提摩太从小跟外祖母和母亲学圣经，后来跟随保罗，被称为亲爱、忠心的儿子。信仰怎样一代一代传下去。"
-  en: "Timothy learned the Scriptures from his grandmother and mother, then followed Paul, who called him a beloved and faithful son. How faith passes from one generation to the next."
+  zh: "提摩太从小明白圣经，他的外祖母和母亲也有真诚的信心。他后来跟随保罗，被称为亲爱、忠心的儿子。信仰怎样一代一代传下去。"
+  en: "Timothy knew the Scriptures from childhood, and his grandmother and mother had sincere faith. He later followed Paul, who called him a beloved and faithful son. How faith passes from one generation to the next."
 unit: story-end
 order: 1
 minutes: 6
@@ -59,8 +59,8 @@ Paul later wrote to him, “having been reminded of the sincere faith that is in
 
 ## 保罗的同工 | Paul's co-worker
 
-提摩太跟着保罗旅行，常常被派去探望和坚固教会。保罗打发他去帖撒罗尼迦，“坚固你们，并在你们所信的道上劝慰你们”（帖前 3:2）。他也被派去哥林多（林前 4:17）和腓立比（腓 2:19）。<br>
-Timothy travelled with Paul and was often sent to visit and strengthen churches. Paul sent him to Thessalonica “to establish you, and to comfort you concerning your faith” (1 Thessalonians 3:2). He was also sent to Corinth (1 Corinthians 4:17) and Philippi (Philippians 2:19).
+提摩太跟着保罗旅行，常常被派去探望和坚固教会。保罗打发他去帖撒罗尼迦，“坚固你们，并在你们所信的道上劝慰你们”（帖前 3:2）。他也被派去哥林多（林前 4:17）。保罗还盼望快打发他去腓立比（腓 2:19）。<br>
+Timothy travelled with Paul and was often sent to visit and strengthen churches. Paul sent him to Thessalonica “to establish you, and to comfort you concerning your faith” (1 Thessalonians 3:2). He was also sent to Corinth (1 Corinthians 4:17), and Paul hoped to send him soon to Philippi (Philippians 2:19).
 
 保罗这样称赞他：“我没有别人与我同心，实在挂念你们的事……他兴旺福音，与我同劳，待我像儿子待父亲一样”（腓 2:20-22）。他也叫提摩太“我所亲爱、有忠心的儿子”（林前 4:17）。<br>
 Paul praised him: “I have no one else like-minded, who will truly care about you ... as a child serves a father, so he served with me in furtherance of the Good News” (Philippians 2:20-22). He called Timothy “my beloved and faithful child in the Lord” (1 Corinthians 4:17).
@@ -70,7 +70,7 @@ Paul praised him: “I have no one else like-minded, who will truly care about y
 提摩太似乎很年轻，也容易胆怯。保罗嘱咐哥林多教会：“若是提摩太来到，你们要留心，叫他在你们那里无所惧怕……无论谁都不可藐视他”（林前 16:10-11）。他对提摩太说：“不可叫人小看你年轻，总要在言语、行为、爱心、信心、清洁上，都作信徒的榜样”（提前 4:12）。他还提醒提摩太，神赐给我们的是“刚强、仁爱、谨守的心”（提后 1:7）。<br>
 Timothy seems to have been young and perhaps easily afraid. Paul told the Corinthian church, “if Timothy comes, see that he is with you without fear ... let no one despise him” (1 Corinthians 16:10-11). He told Timothy, “Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity” (1 Timothy 4:12). He also reminded Timothy that God has given us a spirit “of power, love, and self-control” (2 Timothy 1:7).
 
-## 保罗最后的信 | Paul's last letter
+## 提摩太后书里的嘱咐 | The charge in 2 Timothy
 
 提摩太后书读起来像保罗最后的嘱咐。他说：“记念你的眼泪，昼夜切切地想要见你”（提后 1:4），又说：“你要赶紧在冬天以前到我这里来”（提后 4:21）。他嘱咐提摩太：“你在许多见证人面前听见我所教训的，也要交托那忠心能教导别人的人”（提后 2:2）。从保罗到提摩太，再到“忠心的人”，再到“别人”，福音就这样传下去。<br>
 Second Timothy reads like Paul's last charge. He writes, “longing to see you, remembering your tears” (2 Timothy 1:4), and, “Be diligent to come before winter” (2 Timothy 4:21). He tells Timothy, “The things which you have heard from me among many witnesses, commit the same things to faithful men, who will be able to teach others also” (2 Timothy 2:2). From Paul to Timothy, to “faithful men,” to “others”: this is how the gospel is passed on.

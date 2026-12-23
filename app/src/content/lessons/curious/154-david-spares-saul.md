@@ -46,7 +46,7 @@ check:
       - { zh: "快刺吧，机会难得", en: "Strike now; this is your chance" }
       - { zh: "等他醒了再动手", en: "Wait until he wakes up" }
     answer: 0
-    explain: { zh: "亚比筛要用枪刺死扫罗，大卫说：“不可害死他。有谁伸手害耶和华的受膏者而无罪呢？”他把这件事交给神，只拿走了扫罗头旁的枪和水瓶（撒上 26:9-11）。", en: "Abishai wanted to spear Saul, and David said, Do not destroy him; who can lay a hand on the LORD's anointed and be guiltless? He left the matter to God and took only the spear and water jug by Saul's head (1 Samuel 26:9-11)." }
+    explain: { zh: "亚比筛要用枪刺死扫罗，大卫说：“不可害死他。有谁伸手害耶和华的受膏者而无罪呢？”他把这件事交给神，只拿走了扫罗头旁的枪和水瓶（撒上 26:9-12）。", en: "Abishai wanted to spear Saul, and David said, Do not destroy him; who can lay a hand on the LORD's anointed and be guiltless? He left the matter to God and took only the spear and water jug by Saul's head (1 Samuel 26:9-12)." }
 ---
 
 ## 被追杀的人 | A hunted man
@@ -66,10 +66,13 @@ When Saul left the cave, David called after him, holding up the piece of robe: �
 
 ## 第二次 | A second time
 
-扫罗没有一直悔改。后来他又带兵追杀大卫。有一夜，大卫和亚比筛进到扫罗的营里，扫罗正在睡觉。亚比筛要用枪刺死他，大卫说：“不可害死他。有谁伸手害耶和华的受膏者而无罪呢？”他把这件事交给神：“他或被耶和华击打，或是死期到了，或是出战阵亡”，只拿走了扫罗头旁的枪和水瓶（撒上 26:9-11）。在这两次之间，亚比该也拦阻了大卫向拿八报仇（撒上 25 章）。“亚比该：拦阻大卫报仇的聪明妇人”一课讲了这件事。<br>
-Saul did not stay repentant; later he again led troops to hunt David. One night David and Abishai crept into Saul's camp while Saul slept. Abishai wanted to pin him with a spear, but David said, “Don’t destroy him; for who can stretch out his hand against Yahweh’s anointed, and be guiltless?” He left the matter to God, “Yahweh will strike him; or his day shall come to die; or he shall go down into battle and perish,” and took only the spear and the water jar by Saul's head (1 Samuel 26:9-11). Between these two events, Abigail also kept David from avenging himself on Nabal (1 Samuel 25). The lesson on Abigail tells that story.
+扫罗没有一直悔改。后来他又带兵追杀大卫。有一夜，大卫和亚比筛进到扫罗的营里，扫罗正在睡觉。亚比筛要用枪刺死他，大卫说：“不可害死他。有谁伸手害耶和华的受膏者而无罪呢？”他把这件事交给神：“他或被耶和华击打，或是死期到了，或是出战阵亡”，只拿走了扫罗头旁的枪和水瓶（撒上 26:9-12）。在这两次之间，亚比该也拦阻了大卫向拿八报仇（撒上 25 章）。“亚比该：拦阻大卫报仇的聪明妇人”一课讲了这件事。<br>
+Saul did not stay repentant; later he again led troops to hunt David. One night David and Abishai crept into Saul's camp while Saul slept. Abishai wanted to pin him with a spear, but David said, “Don’t destroy him; for who can stretch out his hand against Yahweh’s anointed, and be guiltless?” He left the matter to God, “Yahweh will strike him; or his day shall come to die; or he shall go down into battle and perish,” and took only the spear and the water jar by Saul's head (1 Samuel 26:9-12). Between these two events, Abigail also kept David from avenging himself on Nabal (1 Samuel 25). The lesson on Abigail tells that story.
 
 ## 把伸冤交给神 | Leaving vengeance to God
 
 保罗说：“亲爱的弟兄，不要自己伸冤，宁可让步，听凭主怒”（罗 12:19），因为主说：“伸冤在我，我必报应。”耶稣“被骂不还口；受害不说威吓的话，只将自己交托那按公义审判人的主”（彼前 2:23）。大卫没有假装扫罗待他是对的，他清楚地说出了不公平，可是他不亲手报复。“受了冤屈的时候：交托、不报复，也可以说话”一课讲了这一点。<br>
 Paul says, “Don’t seek revenge yourselves, beloved, but give place to God’s wrath” (Romans 12:19), for the Lord says, “Vengeance belongs to me; I will repay.” Jesus, “When he was cursed, he didn’t curse back. When he suffered, he didn’t threaten, but committed himself to him who judges righteously” (1 Peter 2:23). David did not pretend Saul was treating him rightly; he named the injustice plainly, yet he would not take revenge with his own hand. The lesson on being treated unfairly discusses this.
+
+把伸冤交给神，不等于留在危险里，也不等于对虐待闭口不说。大卫自己就逃离了扫罗，躲了起来。如果有人伤害你或威胁你，请先到安全的地方，告诉信任的人，并且报警或向有关部门举报。<br>
+Leaving vengeance to God does not mean staying in danger or keeping silent about abuse. David himself fled from Saul and hid. If someone is hurting or threatening you, get to safety, tell someone you trust, and report it to the police or the proper authorities.

@@ -39,7 +39,7 @@ check:
       - { zh: "撕裂衣服、禁食，在神面前自卑", en: "Tore his clothes, fasted and humbled himself" }
       - { zh: "下令全国捉拿先知以利亚", en: "Ordered the prophet Elijah hunted down" }
     answer: 1
-    explain: { zh: "亚哈听了以利亚的话，就撕裂衣服，禁食，身穿麻布，睡卧也穿着。神对以利亚说，亚哈既在我面前自卑，他在世的日子我不降这祸（王上 21:27-29）。经文没有说他归还葡萄园。", en: "On hearing Elijah, Ahab tore his clothes, fasted and wore sackcloth, even sleeping in it. God told Elijah that since Ahab humbled himself, the disaster would not come in his days (1 Kings 21:27-29). The text does not say he returned the vineyard." }
+    explain: { zh: "亚哈听了以利亚的话，就撕裂衣服，禁食，身穿麻布，睡卧也穿着。神对以利亚说，亚哈既在我面前自卑，他在世的日子我不降这祸，到他儿子的时候才降（王上 21:27-29）。经文没有说他归还葡萄园。", en: "On hearing Elijah, Ahab tore his clothes, fasted and wore sackcloth, even sleeping in it. God told Elijah that since Ahab humbled himself, the disaster would wait until his son's time (1 Kings 21:27-29). The text does not say he returned the vineyard." }
   - q: { zh: "这一课说，亚哈的贪心是怎样一步一步发展的？", en: "According to this lesson, how did Ahab's greed grow step by step?" }
     options:
       - { zh: "想要、不高兴，最后谋杀", en: "Wanting, sulking, then murder" }
@@ -55,7 +55,7 @@ check:
 “Naboth the Jezreelite had a vineyard, which was in Jezreel, next to the palace of Ahab king of Samaria.” Ahab said, “Give me your vineyard, that I may have it for a garden of herbs, because it is near my house; and I will give you for it a better vineyard than it. Or, if it seems good to you, I will give you its worth in money.” Naboth said, “May Yahweh forbid me, that I should give the inheritance of my fathers to you!” (1 Kings 21:1-3).
 
 律法说：“地不可永卖，因为地是我的；你们在我面前是客旅，是寄居的”（利 25:23）。对拿伯来说，这块地是神分给他家族的产业，不能随便卖掉。<br>
-The law said, “The land shall not be sold in perpetuity, for the land is mine; for you are strangers and live as foreigners with me” (Leviticus 25:23). For Naboth, this land was his family's God-given inheritance, and he would not sell it.
+The law said, “The land shall not be sold in perpetuity, for the land is mine; for you are strangers and live as foreigners with me” (Leviticus 25:23). For Naboth, this land was his family's God-given inheritance, and it was not his to sell freely.
 
 ## 闷闷不乐的王 | A sulking king
 
@@ -80,8 +80,8 @@ No one spoke up for Naboth, yet God took up his cause. Proverbs says, “Open yo
 
 ## 亚哈的自卑 | Ahab humbles himself
 
-“亚哈听见这话，就撕裂衣服，禁食，身穿麻布，睡卧也穿着麻布，并且缓缓而行。”神对以利亚说：“亚哈在我面前这样自卑，你看见了吗？因他在我面前自卑，他还在世的时候，我不降这祸”（王上 21:27-29）。连亚哈这样的人悔改，神也看见了。<br>
-“When Ahab heard those words, he tore his clothes, and put sackcloth on his flesh, and fasted, and lay in sackcloth, and went softly.” The Lord said to Elijah, “See how Ahab humbles himself before me? Because he humbles himself before me, I will not bring the evil in his days” (1 Kings 21:27-29). Even when someone like Ahab humbled himself, God took notice.
+“亚哈听见这话，就撕裂衣服，禁食，身穿麻布，睡卧也穿着麻布，并且缓缓而行。”神对以利亚说：“亚哈在我面前这样自卑，你看见了吗？因他在我面前自卑，他还在世的时候，我不降这祸”（王上 21:27-29）。连亚哈这样的人自卑，神也看见了。审判没有取消。神说，到亚哈儿子的时候，祸要降在他的家（王上 21:29）。<br>
+“When Ahab heard those words, he tore his clothes, and put sackcloth on his flesh, and fasted, and lay in sackcloth, and went softly.” The Lord said to Elijah, “See how Ahab humbles himself before me? Because he humbles himself before me, I will not bring the evil in his days” (1 Kings 21:27-29). Even when someone like Ahab humbled himself, God took notice. The judgment was not cancelled. God said that the disaster would come on his house in his son's time (1 Kings 21:29).
 
 ## 今天的提醒 | A reminder for today
 

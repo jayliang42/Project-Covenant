@@ -3,8 +3,8 @@ title:
   zh: "进入应许之地：约书亚、士师和路得"
   en: "Into the promised land: Joshua, the judges, and Ruth"
 summary:
-  zh: "以色列人在约书亚带领下进入迦南，士师时代一再离开神又蒙拯救，外邦女子路得成了大卫家族的开端。"
-  en: "Under Joshua Israel enters Canaan; in the time of the judges they fall away and are rescued again and again; and Ruth, a foreigner, begins David's family line."
+  zh: "以色列人在约书亚带领下进入迦南，士师时代一再离开神又蒙拯救，外邦女子路得成了大卫的曾祖母。"
+  en: "Under Joshua Israel enters Canaan; in the time of the judges they fall away and are rescued again and again; and Ruth, a foreigner, becomes David's great-grandmother."
 unit: story-land
 order: 1
 minutes: 6
@@ -63,8 +63,8 @@ further:
 摩西死后，神对约书亚说：“你当刚强壮胆！不要惧怕，也不要惊惶；因为你无论往哪里去，耶和华你的神必与你同在”（书 1:9）。约书亚带领以色列人过约旦河，进入神应许给亚伯拉罕的迦南地。约书亚记把土地分给各支派，并说：“耶和华应许赐福给以色列家的话一句也没有落空，都应验了”（书 21:45）。<br>
 After Moses died, God said to Joshua, “Be strong and courageous. Don't be afraid. Don't be dismayed, for Yahweh your God is with you wherever you go” (Joshua 1:9). Joshua led Israel across the Jordan into Canaan, the land God had promised to Abraham. The book of Joshua divides the land among the tribes and says, “Nothing failed of any good thing which Yahweh had spoken to the house of Israel. All came to pass” (Joshua 21:45).
 
-约书亚记里有很多战争的记载，今天的读者常常读不下去。“认真思考信仰”路径里“旧约里的战争和审判”一课专门讨论这个问题。<br>
-Joshua contains many accounts of war, which readers today often find hard. The lesson on war and judgment in the Old Testament, in the Seeking path, takes up this question.
+那里原来住着迦南各族。约书亚记记载以色列人攻取城邑，有的城里男女老少都被杀了（书 6:21）。许多读者觉得这些记载很难接受。“认真思考信仰”路径里“旧约里的战争和审判”一课专门讨论这个问题。<br>
+Other peoples already lived in Canaan. Joshua tells how Israel took their cities, and in some of them men and women, young and old, were killed (Joshua 6:21). Many readers find these accounts hard. The lesson on war and judgment in the Old Testament, in the Seeking path, takes up this question.
 
 约书亚晚年召集百姓，请他们选择：“今日就可以选择所要事奉的……至于我和我家，我们必定事奉耶和华”（书 24:15）。<br>
 In his old age Joshua gathered the people and asked them to choose: “choose today whom you will serve... but as for me and my house, we will serve Yahweh” (Joshua 24:15).

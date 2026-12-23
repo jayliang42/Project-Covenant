@@ -54,6 +54,10 @@ sources:
     supports: { zh: "以弗所的狄安娜（亚底米）神庙有 127 根柱子，每根高 60 尺", en: "The temple of Diana (Artemis) at Ephesus had 127 columns, each sixty feet high" }
   - label: { zh: "以弗所的亚底米神庙（维基百科）", en: "Temple of Artemis (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Temple_of_Artemis"
+  - label: { zh: "以弗所书导论（美国天主教主教团，新美国圣经）", en: "Ephesians, Introduction (United States Conference of Catholic Bishops, New American Bible)" }
+    url: "https://bible.usccb.org/bible/ephesians/0"
+    kind: reference
+    supports: { zh: "学者对以弗所书的作者有不同看法；有些重要的早期抄本没有“在以弗所”，许多人认为这是写给小亚细亚几个教会的信", en: "Scholars differ on who wrote Ephesians; some important early manuscripts omit “in Ephesus,” and many regard it as a letter to several churches in Asia Minor" }
 ---
 
 ## 亚底米的城 | The city of Artemis
@@ -90,5 +94,5 @@ When they heard this they were filled with anger, and cried out, “Great is Art
 后来，保罗在米利都请以弗所的长老来，对他们说：“我凡事给你们作榜样，叫你们知道应当这样劳苦，扶助软弱的人，又当记念主耶稣的话。”主耶稣说过：“施比受更为有福”（徒 20:35）。“众人痛哭，抱着保罗的颈项，和他亲嘴”（徒 20:37）。<br>
 Later Paul called the Ephesian elders to Miletus and told them, “In all things I gave you an example, that so laboring you ought to help the weak, and to remember the words of the Lord Jesus,” who said, “It is more blessed to give than to receive” (Acts 20:35). “They all wept freely, and fell on Paul's neck and kissed him” (Acts 20:37).
 
-保罗后来写给这里的信徒一封信，就是以弗所书。启示录里写给七个教会的第一封信，也是写给以弗所教会的（启 2:1-7）。“逐卷导读：以弗所书”一课和“启示录里的七封信：写给七个教会”一课接着讲。<br>
-Paul later wrote to the believers there, in the letter we call Ephesians. The first of the seven letters in Revelation is also addressed to the church in Ephesus (Revelation 2:1-7). The lessons on the book of Ephesians and on the seven letters in Revelation continue the story.
+新约里有一封以弗所书。信的开头写明是保罗写的（弗 1:1），传统上也认为这是他写给这里信徒的信。许多学者怀疑作者是不是保罗，有人认为是他的秘书或后来的门徒写的。有些重要的早期抄本没有“在以弗所”这几个字，所以许多人认为这封信是写给小亚细亚好几个教会的。启示录里写给七个教会的第一封信，也是写给以弗所教会的（启 2:1-7）。“逐卷导读：以弗所书”一课和“启示录里的七封信：写给七个教会”一课接着讲。<br>
+The New Testament has a letter called Ephesians. The letter names Paul as its writer (Ephesians 1:1), and by tradition it is his letter to the believers there. Many scholars doubt that Paul wrote it, and some suggest a secretary of his or a later disciple. Some important early manuscripts lack the words “in Ephesus,” so many think the letter was meant for several churches in Asia Minor. The first of the seven letters in Revelation is also addressed to the church in Ephesus (Revelation 2:1-7). The lessons on the book of Ephesians and on the seven letters in Revelation continue the story.

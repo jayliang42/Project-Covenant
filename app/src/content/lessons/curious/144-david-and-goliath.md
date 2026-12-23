@@ -84,5 +84,5 @@ David slung a stone, struck Goliath on the forehead, and he fell to the ground. 
 
 ## 怎样读这个故事 | How to read this story
 
-人常把这个故事用来讲“弱者战胜强者”。在经文里，大卫自己把焦点放在神身上：他要普天下的人知道“以色列中有神”（撒上 17:46）。我们读的时候，可以把自己放在以色列惊惶的百姓中间：为我们争战的，是大卫的子孙耶稣，他胜过了我们自己胜不过的仇敌。“大卫和约拿单：立约的友谊”一课接着讲大卫和约拿单的友谊。<br>
-People often use this story to talk about the weak defeating the strong. In the text, David himself puts the focus on God: he wants all the earth to know “that there is a God in Israel” (1 Samuel 17:46). As we read, we can place ourselves among the frightened Israelites: the one who fights for us is David's descendant Jesus, who overcame enemies we could never defeat ourselves. The lesson on David and Jonathan continues with their friendship.
+人常把这个故事用来讲“弱者战胜强者”。在经文里，大卫自己把焦点放在神身上：他要普天下的人知道“以色列中有神”（撒上 17:46）。许多基督徒读的时候，把自己放在以色列惊惶的百姓中间，又从大卫想到他的子孙耶稣。他们相信，耶稣胜过了人自己胜不过的仇敌。这是基督徒的读法，撒母耳记上 17 章本身没有提到。“大卫和约拿单：立约的友谊”一课接着讲大卫和约拿单的友谊。<br>
+People often use this story to talk about the weak defeating the strong. In the text, David himself puts the focus on God: he wants all the earth to know “that there is a God in Israel” (1 Samuel 17:46). Many Christians place themselves among the frightened Israelites, and David makes them think of his descendant Jesus. They believe that Jesus overcame enemies that people cannot defeat themselves. This is a Christian reading, and 1 Samuel 17 itself does not mention it. The lesson on David and Jonathan continues with their friendship.

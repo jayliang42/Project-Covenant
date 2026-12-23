@@ -40,13 +40,13 @@ check:
       - { zh: "我喜爱怜恤，不喜爱祭祀", en: "I desire mercy, and not sacrifice" }
     answer: 2
     explain: { zh: "耶稣两次引用何西阿书 6:6“我喜爱怜恤，不喜爱祭祀”（太 9:13; 12:7），回应批评他与罪人吃饭、门徒掐麦穗的人。何西阿书 11:1 说神从埃及召出他的儿子，这句是马太自己引用的（太 2:15），不是耶稣说的。", en: "Jesus twice quoted Hosea 6:6, “I desire mercy, and not sacrifice” (Matthew 9:13; 12:7), answering critics of his eating with sinners and of his disciples plucking grain. Hosea 11:1, about God calling his son out of Egypt, is quoted by Matthew himself (Matthew 2:15), not by Jesus." }
-  - q: { zh: "神吩咐何西阿再去爱他的妻子，好像什么？", en: "God told Hosea to love his wife again. Like what?" }
+  - q: { zh: "神吩咐何西阿再去爱一个不忠的女人，好像什么？", en: "God told Hosea to go again and love an unfaithful woman. Like what?" }
     options:
       - { zh: "像神爱偏向别神的以色列", en: "As God loves Israel though they turn to other gods" }
       - { zh: "像父亲爱听话的长子", en: "As a father loves an obedient firstborn" }
       - { zh: "像王爱打胜仗的军队", en: "As a king loves a victorious army" }
     answer: 0
-    explain: { zh: "神又对何西阿说：“你再去爱一个淫妇……好像以色列人，虽然偏向别神……耶和华还是爱他们”（何 3:1）。这一课也说，何西阿的婚姻是一个关于神的爱的比喻，它并没有要求人留在受伤害、受虐待的关系里。", en: "God told Hosea to go again and love his wife, just as the LORD loves the Israelites though they turn to other gods (Hosea 3:1). The lesson also says Hosea's marriage is a picture of God's love; it does not require anyone to stay in a harmful or abusive relationship." }
+    explain: { zh: "神又对何西阿说：“你再去爱一个淫妇……好像以色列人，虽然偏向别神……耶和华还是爱他们”（何 3:1）。这一课也说，何西阿的婚姻是一个关于神的爱的比喻，它并没有要求人留在受伤害、受虐待的关系里。", en: "God told Hosea to go again and love a woman who was an adulteress, just as the LORD loves the Israelites though they turn to other gods (Hosea 3:1). The lesson also says Hosea's marriage is a picture of God's love; it does not require anyone to stay in a harmful or abusive relationship." }
 sources:
   - label: { zh: "“何西阿（Osee）”（《天主教百科全书》1911，New Advent）", en: "“Osee (Hosea)” (Catholic Encyclopedia, 1911, New Advent)" }
     url: "https://www.newadvent.org/cathen/11337a.htm"
@@ -69,13 +69,13 @@ sources:
 孩子们的名字也带着信息。第一个儿子叫耶斯列，是对北国王室的预言；女儿叫罗路哈玛，意思是“不蒙怜悯”；另一个儿子叫罗阿米，神说：“给他起名叫罗阿米（就是非我民的意思）；因为你们不作我的子民，我也不作你们的神”（何 1:9）。<br>
 The children's names carried messages too. The first son was named Jezreel, a prophecy against the northern royal house; a daughter was named Lo-Ruhamah, “not pitied”; another son was named Lo-Ammi. God said, “Call his name Lo-Ammi; for you are not my people, and I will not be yours” (Hosea 1:9).
 
-## 再去爱她 | Go and love her again
+## 再去爱 | Go again and love
 
 可是故事没有停在那里。紧接着神说：“从前在什么地方对他们说你们不是我的子民，将来在那里必对他们说你们是永生神的儿子”（何 1:10）。“我必……领她到旷野，对她说安慰的话”（何 2:14）。“我必聘你永远归我为妻，以仁义、公平、慈爱、怜悯聘你归我”（何 2:19）。<br>
 But the story does not stop there. Right away God says, “in the place where it was said to them, ‘You are not my people,’ they will be called ‘sons of the living God’” (Hosea 1:10). “I will ... bring her into the wilderness, and speak tenderly to her” (Hosea 2:14). “I will betroth you to me forever. Yes, I will betroth you to me in righteousness, in justice, in loving kindness, and in compassion” (Hosea 2:19).
 
-神又对何西阿说：“你再去爱一个淫妇……好像以色列人，虽然偏向别神……耶和华还是爱他们”（何 3:1）。<br>
-God said to Hosea again, “Go again, love a woman loved by another, and an adulteress, even as Yahweh loves the children of Israel, though they turn to other gods” (Hosea 3:1).
+神又对何西阿说：“你再去爱一个淫妇……好像以色列人，虽然偏向别神……耶和华还是爱他们”（何 3:1）。这一节没有说这个女人是不是歌篾。<br>
+God said to Hosea again, “Go again, love a woman loved by another, and an adulteress, even as Yahweh loves the children of Israel, though they turn to other gods” (Hosea 3:1). The verse does not say whether this woman is Gomer.
 
 ## 父亲的心 | A father's heart
 

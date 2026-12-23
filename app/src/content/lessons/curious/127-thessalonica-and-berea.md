@@ -60,7 +60,7 @@ After being beaten and imprisoned in Philippi, Paul and Silas travelled on and �
 ## 搅乱天下的人 | Those who turned the world upside down
 
 有些人信了，“并有许多虔敬的希腊人，尊贵的妇女也不少”（徒 17:4）。但也有人招聚市井匪类，闯进耶孙的家。找不到保罗和西拉，就把耶孙和几个弟兄拉到地方官那里，喊着说：“那搅乱天下的也到这里来了”（徒 17:5-6）。<br>
-Some believed, along with “of the devout Greeks a great multitude, and not a few of the chief women” (Acts 17:4). But others gathered men from the marketplace and attacked the house of Jason. Not finding Paul and Silas, they dragged Jason and some brothers before the city rulers, crying, “These who have turned the world upside down have come here also” (Acts 17:5-6).
+Some believed, along with “of the devout Greeks a great multitude, and not a few of the chief women” (Acts 17:4). But others gathered some wicked men from the marketplace and attacked the house of Jason. Not finding Paul and Silas, they dragged Jason and some brothers before the city rulers, crying, “These who have turned the world upside down have come here also” (Acts 17:5-6).
 
 地方官取了耶孙等人的保状，就释放了他们。“弟兄们随即在夜间打发保罗和西拉往庇哩亚去”（徒 17:9-10）。保罗在这里只待了很短的时间，后来他写了帖撒罗尼迦前书，说他们“离弃偶像，归向神，要服事那又真又活的神，等候他儿子从天降临”（帖前 1:9-10）。<br>
 The rulers took security from Jason and the others and let them go. “The brothers immediately sent Paul and Silas away by night to Beroea” (Acts 17:9-10). Paul had been there only a short time; later he wrote 1 Thessalonians, saying that they had “turned to God from idols, to serve a living and true God, and to wait for his Son from heaven” (1 Thessalonians 1:9-10).
