@@ -75,29 +75,32 @@ sources:
 请读彼得前书 2:11 到信的末了，大约十分钟，也可以分几次读。<br>
 Please read from 1 Peter 2:11 to the end of the letter. It takes about ten minutes, or you can read it in several parts.
 
-信徒被人毁谤。看看彼得叫他们用什么来回答（彼前 2:12，15）。2:17 有四句短话。对王是尊敬，对神是敬畏。彼得自己也对公会说过：“顺从神，不顺从人，是应当的”（徒 5:29）。<br>
-People speak against the believers. See with what Peter tells them to answer (1 Peter 2:12, 15). 2:17 has four short sentences: honor is for the king, and fear is for God. Peter himself also told the council, “We must obey God rather than men” (Acts 5:29).
+信徒被人毁谤。看看彼得叫他们用什么来回答（彼前 2:12，15）。2:17 对王说尊敬，对神说敬畏。彼得自己也对公会说过：“顺从神，不顺从人，是应当的”（徒 5:29）。<br>
+People speak against the believers. See with what Peter tells them to answer (1 Peter 2:12, 15). In 2:17 honor is for the king, and fear is for God. Peter himself also told the council, “We must obey God rather than men” (Acts 5:29).
 
 ## 2:18–3:7：对谁说的？ | 2:18–3:7: To whom is this said?
 
-2:18 对仆人说话。这个词常指家里的奴隶。奴隶是主人的财产，很难离开，也常常挨打。2:18-20 叫他们顺服，主人乖僻也一样。彼得称他们受的苦是冤屈的，又说行善受苦而能忍耐，“在神看是可喜爱的”（彼前 2:20）。保罗对奴隶说：“若能以自由，就求自由更好”（林前 7:21）。<br>
-2:18 speaks to servants. The word often means slaves in a household. Slaves were the property of their masters. They could hardly leave, and they were often beaten. 2:18-20 tells them to submit to their masters, even to wicked ones. Peter says that they are “suffering unjustly” (1 Peter 2:19). He also says that when they do well and patiently endure suffering, “this is commendable with God” (1 Peter 2:20). Paul tells slaves, “if you get an opportunity to become free, use it” (1 Corinthians 7:21).
+如果现在有人打你，请先读下一节“如果有人打你”。你可以离开。<br>
+If someone is beating you now, please read the next section first, “If someone beats you”. You may leave.
 
-3:1-6 对妻子说话，特别是丈夫不信的妻子。3:7 对丈夫说话，叫他们敬重妻子。夫妻今天怎样活出这几节，教会的看法不同。“圣经轻看女性吗？”一课讲到这个题目。<br>
-3:1-6 speaks to wives, above all to those whose husbands do not believe. 3:7 speaks to husbands and tells them to honor their wives. Churches differ on how couples are to live by these verses today. The lesson on whether the Bible looks down on women speaks of this.
+2:18 的“仆人”常指家里的奴隶。奴隶是主人的财产，很难离开，也常常挨打。2:18-20 叫他们顺服，主人乖僻也一样。彼得称他们受的苦是冤屈的，又说行善受苦而能忍耐，“在神看是可喜爱的”（彼前 2:20）。保罗对奴隶说：“若能以自由，就求自由更好”（林前 7:21）。<br>
+The “servants” of 2:18 were often slaves in a household. Slaves were the property of their masters. They could hardly leave, and they were often beaten. 2:18-20 tells them to submit to their masters, even to wicked ones. Peter says that they are “suffering unjustly” (1 Peter 2:19). He also says that when they do well and patiently endure suffering, “this is commendable with God” (1 Peter 2:20). Paul tells slaves, “if you get an opportunity to become free, use it” (1 Corinthians 7:21).
+
+3:1-6 对妻子说话，特别是丈夫不信的妻子。3:7 对丈夫说话，叫他们敬重妻子。夫妻今天怎样活出这几节，教会看法不同，请看“圣经轻看女性吗？”一课。<br>
+3:1-6 speaks to wives, above all to those whose husbands do not believe. 3:7 speaks to husbands and tells them to honor their wives. Churches differ on how couples are to live by these verses today. See the lesson on whether the Bible looks down on women.
 
 ## 如果有人打你 | If someone beats you
 
 被打不是你的错。这几节没有给任何人打人的权利。2:20 说到受责打，是写给当时的奴隶的，没有命令你忍受殴打，也没有叫你留在打你的人身边。你可以离开。<br>
 Being beaten is not your fault. These verses give nobody the right to beat another person. 2:20 speaks of beating, and it was written to slaves of that time. It does not command you to bear beatings, and it does not tell you to stay with someone who beats you. You may leave.
 
-请悄悄告诉一个信得过的人，或者援助受害者的机构，和他们一起计划。不要让对方知道你想离开，因为有的人在这时候会更加凶暴。情况紧急，就报警。<br>
-Please quietly tell a person you trust, or an organization that helps victims, and plan together with them. Do not let the other person know that you want to leave, because some become more violent then. In an emergency, call the police.
+请悄悄告诉一个信得过、不会说出去的人，或者援助受害者的机构，和他们一起计划。不要让打你的人知道你想离开，因为许多打人的人在这时候会更加凶暴。情况紧急，就报警。<br>
+Please quietly tell a person you trust who will not pass it on, or an organization that helps victims, and plan together with them. Do not let the person who beats you know that you want to leave, because many abusers become more violent then. In an emergency, call the police.
 
 ## 2:21–3:22：跟随基督 | 2:21–3:22: Following Christ
 
-信徒受了冤屈，彼得请他们看基督。读 2:22-24，留意基督没有做什么，又把自己交托给谁。3:15 讲到有人来问你的时候。看看彼得说要预备什么，用什么态度。不报复的人，也可以说出自己的冤屈，也可以离开伤害他的人。“受了冤屈的时候：交托、不报复，也可以说话”一课讲到这一点。<br>
-Peter tells believers who are wronged to look at Christ. Read 2:22-24, and notice what Christ did not do and to whom he entrusted himself. 3:15 speaks of the time when someone asks you. See what Peter says to prepare, and in what manner to speak. People who do not take revenge may still say that they were wronged, and they may leave someone who harms them. The lesson on being treated unjustly speaks of this.
+信徒受了冤屈，彼得请他们看基督。读 2:22-24，留意基督没有做什么，又把自己交托给谁。读 3:15，看看有人问你的时候，要预备什么，用什么态度。不报复的人，也可以说出自己的冤屈，也可以离开伤害他的人。“受了冤屈的时候：交托、不报复，也可以说话”一课讲到这一点。<br>
+Peter tells believers who are wronged to look at Christ. Read 2:22-24, and notice what Christ did not do and to whom he entrusted himself. Read 3:15 and see what to prepare for when someone asks you, and in what manner to speak. People who do not take revenge may still say that they were wronged, and they may leave someone who harms them. The lesson on being treated unjustly speaks of this.
 
 3:19-21 很难懂，第一次读，可以先跳过去。“读彼得前书 3 章：常作准备，回答心中盼望的缘由”一课介绍了几种看法。<br>
 3:19-21 is hard to understand. On a first reading you can pass over it. The lesson on 1 Peter 3 presents several views.
@@ -107,5 +110,5 @@ Peter tells believers who are wronged to look at Christ. Read 2:22-24, and notic
 彼得叫他们彼此相爱，彼此服事（彼前 4:8-10）。4:14-16 讲为基督的名受苦。看看他把哪一种受苦分开来讲。<br>
 Peter tells them to love and serve one another (1 Peter 4:8-10). 4:14-16 speaks of suffering for the name of Christ. See which kind of suffering he sets apart from this.
 
-5:7 说：“你们要将一切的忧虑卸给神，因为他顾念你们。”这是对忧虑的人说的安慰。如果卸下以后忧虑又回来，你可以再告诉神。忧虑叫你睡不着、做不了事，就去看医生。<br>
-5:7 says, “casting all your worries on him, because he cares for you.” These words comfort people who worry. If the worry comes back afterwards, you can tell God again. If worry keeps you from sleeping or working, see a doctor.
+5:7 说：“你们要将一切的忧虑卸给神，因为他顾念你们。”如果卸下以后忧虑又回来，你可以再告诉神。忧虑叫你睡不着、做不了事，就去看医生。<br>
+5:7 says, “casting all your worries on him, because he cares for you.” If the worry comes back afterwards, you can tell God again. If worry keeps you from sleeping or working, see a doctor.

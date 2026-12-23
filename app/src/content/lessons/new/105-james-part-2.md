@@ -76,7 +76,7 @@ sources:
   - label: { zh: "《公祷书》看望病人礼文（美国圣公会，英文）", en: "Book of Common Prayer, Ministration to the Sick (The Episcopal Church)" }
     url: "https://www.bcponline.org/PastoralOffices/ministration_to_the_sick.html"
     kind: primary
-    supports: { zh: "圣公会为病人抹油祷告，抹油以前可以读雅 5:14-16", en: "The Episcopal Church anoints and prays for the sick; James 5:14-16 is a reading before the anointing" }
+    supports: { zh: "美国圣公会为病人抹油祷告，抹油以前可以读雅 5:14-16", en: "The Episcopal Church anoints and prays for the sick; James 5:14-16 is a reading before the anointing" }
   - label: { zh: "《天主教教理》1455–1458：告明（梵蒂冈）", en: "Catechism of the Catholic Church 1455–1458: The confession of sins (Vatican)" }
     url: "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/vii_the_acts_of_the_penitent.html"
     kind: primary
@@ -116,7 +116,7 @@ He also mentions the endurance of Job (James 5:11). In his suffering Job told Go
 
 ## 5:13-20：为病人祷告 | 5:13-20: Prayer for the sick
 
-雅各叫病人请教会的长老来，抹油，祷告。5:15 说：“出于信心的祈祷要救那病人，主必叫他起来。”信徒照这话祷告，有的人好了，有的人没有好。天主教和东正教把这样的抹油看作圣事；圣公会等一些教会也有为病人抹油的礼文。<br>
+雅各叫病人请教会的长老来，抹油，祷告。5:15 说：“出于信心的祈祷要救那病人，主必叫他起来。”信徒照这话祷告，有的人好了，有的人没有好。天主教和东正教把这样的抹油看作圣事；美国圣公会等一些教会也有为病人抹油的礼文。<br>
 James tells the sick to call the elders of the church, who anoint and pray. 5:15 says that “the prayer of faith will heal him who is sick, and the Lord will raise him up.” Believers pray as this says. Some of the sick get well, and some do not. Catholics and Orthodox count this anointing as a sacrament. Some other churches, such as the Episcopal Church, also have a rite for it.
 
 5:16 叫信徒彼此认罪。天主教和东正教也有向神父认罪的圣事，“认罪：各传统怎样做”一课讲到这一点。在小组里，没有人可以逼你说。向谁说、说多少，你可以自己决定。<br>
