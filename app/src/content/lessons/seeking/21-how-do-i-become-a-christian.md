@@ -24,7 +24,7 @@ reflect:
 check:
   - type: order
     q: { zh: "腓立比的监狱遇到地震以后，看守监狱的人和保罗、西拉之间发生了几件事（徒 16:30-33）。请按先后排好。", en: "After an earthquake shook the prison at Philippi, several things happened between the jailer and Paul and Silas (Acts 16:30-33). Put them in order." }
-    section: 2
+    section: 1
     items:
       - { zh: "看守的人问怎样才可以得救", en: "The jailer asks what he must do to be saved" }
       - { zh: "保罗和西拉说：“当信主耶稣”", en: "Paul and Silas say, “Believe in the Lord Jesus Christ”" }
@@ -46,7 +46,7 @@ check:
       - { zh: "不算，保罗也讲到心里相信", en: "No, Paul also speaks of believing in the heart" }
       - { zh: "算，只要有别的信徒在旁边听见", en: "Yes, as long as other believers heard him" }
     answer: 1
-    explain: { zh: "保罗把口里承认和心里相信放在一起讲（罗 10:9）。美南浸信会的决议也说，光念一遍祷告不能使人得救。如果有人催你念，你可以说：“我还没有想好。”", en: "Paul puts confessing with the mouth and believing in the heart together (Romans 10:9). The Southern Baptist resolution also says that merely reciting a prayer does not save. If someone presses you to repeat one, you can say, “I am still thinking.”" }
+    explain: { zh: "保罗把口里承认和心里相信放在一起讲（罗 10:9）。美南浸信会 2012 年的一份决议肯定这种祷告可以表达悔改和信心，也说光念一遍不能使人得救。如果有人催你念，你可以说：“我还没有想好。”", en: "Paul puts confessing with the mouth and believing in the heart together (Romans 10:9). A 2012 Southern Baptist resolution affirms such a prayer as a way to express repentance and faith, and also says that merely reciting it does not save. If someone presses you to repeat one, you can say, “I am still thinking.”" }
 further:
   - label: { zh: "第一步", en: "First Steps" }
     path: Bible_Timeline/First_Steps_Bilingual.md
@@ -98,8 +98,8 @@ Two criminals were crucified with Jesus. One of them admitted his guilt and said
 
 ## 各教会有不同的看法 | Churches see it differently
 
-这些人的情形不同，却都转向耶稣，信靠他。洗礼和得救有什么关系，基督徒的看法不同。天主教和东正教相信，人在洗礼里罪得赦免。美南浸信会说，受洗是信的人顺服的行动，象征他的信心。救世军不举行洗礼，认为得救不靠礼仪。<br>
-These people were in different situations, yet all of them turned to Jesus and trusted him. Christians differ on how baptism and being saved are related. Catholics and the Orthodox believe that sins are forgiven in baptism. Southern Baptists say that being baptized is an act of obedience by a believer and a symbol of that person's faith. The Salvation Army does not baptize and holds that being saved does not depend on a ceremony.
+这些人的情形不同，却都转向耶稣，信靠他。洗礼和得救有什么关系，基督徒的看法不同。天主教和东正教相信，人在洗礼里罪得赦免。美南浸信会说，受洗是信的人顺服的行动，象征他的信心。救世军不举行洗礼，认为得救不靠礼仪。这里只举了几个例子，信义宗、改革宗等教会也各有自己的教导。<br>
+These people were in different situations, yet all of them turned to Jesus and trusted him. Christians differ on how baptism and being saved are related. Catholics and the Orthodox believe that sins are forgiven in baptism. Southern Baptists say that being baptized is an act of obedience by a believer and a symbol of that person's faith. The Salvation Army does not baptize and holds that being saved does not depend on a ceremony. These are only some examples. Lutheran, Reformed and other churches have their own teaching on this.
 
 有的教会请人念一段“决志祷告”，用来表示愿意信耶稣。<br>
 Some churches invite people to say a “prayer of commitment” to show that they want to believe in Jesus.

@@ -54,7 +54,7 @@ check:
 哥尼流是罗马军队的军官，住在凯撒利亚。他敬畏神，拿出许多钱帮助穷人，常常祷告（徒 10:1-2）。那时彼得还没有向他讲过耶稣。<br>
 Cornelius was an officer in the Roman army and lived in Caesarea. He feared God, gave generously to the needy, and prayed often (Acts 10:1-2). At that time Peter had not yet spoken to him about Jesus.
 
-有一天，天使对他说：“你的祷告和你的赒济达到神面前，已蒙记念了”（徒 10:4）。赒济就是帮助穷人。<br>
+有一天，天使对他说：“你的祷告和你的赒济达到神面前，已蒙记念了”（徒 10:4）。赒济就是帮助穷人。天使的意思是，神已经留意到了。<br>
 One day an angel said to him, “Your prayers and your gifts to the needy have gone up for a memorial before God” (Acts 10:4). That is, God had taken notice of them.
 
 ## 不确定有没有神 | Not sure that God is there

@@ -85,8 +85,8 @@ Jesus also said, “He who loves father or mother more than me is not worthy of 
 对有些人来说，说出自己信耶稣会有危险。你不必急着告诉家人。你可以先和一个信任的人商量，想好可以去的安全地方。<br>
 For some people it is dangerous to say that they believe in Jesus. You do not have to hurry to tell your family. You can first talk it over with someone you trust and think of a safe place to go.
 
-如果家人打你、威胁你，或者不许你出门，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。孝敬父母，不等于忍受伤害。<br>
-If your family hits you, threatens you, or keeps you from going out, it is not your fault. Get to a safe place first, tell someone you trust, and call the police or seek help from the authorities. Honoring your parents does not mean putting up with being hurt.
+如果家人打你、威胁你，或者不许你出门，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。如果你现在走不了，可以联系当地的家庭暴力求助热线，请他们帮你想安全的办法；有立即的危险，就马上报警。孝敬父母，不等于忍受伤害。<br>
+If your family hits you, threatens you, or keeps you from going out, it is not your fault. Get to a safe place first, tell someone you trust, and call the police or seek help from the authorities. If you cannot leave now, a local domestic violence helpline can help you plan a safe way; if you are in immediate danger, call the police at once. Honoring your parents does not mean putting up with being hurt.
 
 ## 祭祖怎么办 | What about the rites for ancestors?
 
@@ -97,6 +97,9 @@ Churches differ in practice. In 1974 the Catholic bishops of Taiwan approved nor
 In 1983 a group of evangelical Protestants met in Taipei to discuss the matter. All of them held that worshiping ancestors is contrary to the Bible. Some argued for other ways of remembering the dead, and others objected even to sweeping the graves.
 
 ## 平常可以做的事 | Things you can do
+
+如果和家人谈这件事是安全的，你可以：<br>
+If it is safe to talk with your family about this, you can:
 
 - 听听家人担心什么。他们可能怕你受骗，也可能怕失去你。<br>
   Listen to what your family is worried about. They may fear that you are being deceived, or that they will lose you.

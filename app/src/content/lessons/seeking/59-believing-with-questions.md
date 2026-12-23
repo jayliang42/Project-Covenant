@@ -29,7 +29,7 @@ check:
       - { zh: "医好了他的儿子", en: "Healed his son" }
       - { zh: "转过去问别的门徒", en: "Turned to question the other disciples" }
     answer: 1
-    explain: { zh: "耶稣把污鬼赶出去，拉着孩子的手扶他起来（可 9:25-27）。他没有叫父亲先回去把信心补足。", en: "Jesus drove out the spirit, took the boy by the hand and raised him up (Mark 9:25-27). He did not send the father away to gain more faith first." }
+    explain: { zh: "马可说，有污鬼使这孩子受苦。耶稣把污鬼赶出去，拉着孩子的手扶他起来（可 9:25-27）。马可讲的是这一个孩子，没有说别人的病也是这样来的。耶稣没有叫父亲先回去把信心补足。", en: "Mark says that an unclean spirit was making this boy suffer. Jesus drove it out, took the boy by the hand and raised him up (Mark 9:25-27). Mark is telling of this one boy and does not say that other people’s illnesses come from this. Jesus did not send the father away to gain more faith first." }
   - q: { zh: "门徒在加利利的山上看见复活的耶稣，就拜他，“然而还有人疑惑”（太 28:17）。耶稣接着怎样做（太 28:18-20）？", en: "On a mountain in Galilee the disciples saw the risen Jesus and bowed down to him, “but some doubted” (Matthew 28:17). What did Jesus do then (Matthew 28:18-20)?" }
     section: 2
     options:
