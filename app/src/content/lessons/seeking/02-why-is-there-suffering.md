@@ -45,7 +45,7 @@ check:
     answer: 2
     explain: { zh: "骗钱和酒后开车都是人的选择。干旱不是谁选择的，所以反对的人说，单用人的自由说明不了所有的苦难。", en: "Cheating and drunk driving are things that people choose. Nobody chooses a drought, so those who object say that human freedom alone cannot explain all suffering." }
   - q: { zh: "启示录 21:4 讲的是哪一件事？", en: "What is Revelation 21:4 about?" }
-    section: 4
+    section: 5
     options:
       - { zh: "苦难最早是从哪里来的", en: "Where suffering first came from" }
       - { zh: "神将来要为人做什么", en: "What God will one day do for people" }
@@ -83,8 +83,8 @@ In the Bible there is a man called Job. He lost his children and his property, a
 后来朋友开口了。其中一位说：“你的罪恶岂不是大吗？”（伯 22:5）。约伯不同意，一次又一次向神诉苦。书的结尾，神责备这几个朋友，说他们讲的不如约伯讲的对（伯 42:7）。<br>
 Later the friends began to speak. One of them said, “Isn’t your wickedness great?” (Job 22:5). Job disagreed, and he complained to God again and again. At the end of the book God rebukes these friends and says that they have not spoken rightly, as Job has (Job 42:7).
 
-书的开头写了一段天上的对话，可是没有说约伯知道这件事。神后来对他说了很多话，可是没有告诉他受苦的原因。<br>
-The book opens with a conversation in heaven, but it does not say that Job ever knew of it. Later God says a great deal to him, but he does not tell him why he suffered.
+书的开头写了一段天上的对话：撒但要试验约伯，神准许了（伯 1:9-12）。许多读者觉得这一段很难接受。书里没有说约伯知道这件事。神后来对他说了很多话，也没有告诉他受苦的原因。<br>
+The book opens with a conversation in heaven: Satan wants to put Job to the test, and God allows it (Job 1:9-12). Many readers find this hard to accept. The book does not say that Job ever knew of it. Later God says a great deal to him, and does not tell him why he suffered.
 
 ## 一种回答和反对的意见 | One answer, and the objections
 
@@ -94,10 +94,18 @@ Some Christians answer in this way: God gave people the freedom to choose, and p
 反对的人说，还有许多苦难不是谁选择的。就算是人作的恶，神为什么不拦住呢？这是很有分量的反对意见。哲学家到今天还在争论，这一课也没有最后的答案。<br>
 Those who object say that nobody chose much of the suffering in the world. And when people do evil, why does God not stop them? These are weighty objections. Philosophers still argue about them today, and this lesson has no final answer.
 
+## 耶稣也哭了 | Jesus wept too
+
+耶稣听说朋友拉撒路病了，还在原地住了两天（约 11:6）。他来到的时候，拉撒路已经死了。他看见拉撒路的姐妹哭，自己也哭了（约 11:33-35）。在场有人问，他难道不能叫这人不死吗（约 11:37）。<br>
+When Jesus heard that his friend Lazarus was ill, he stayed where he was for two more days (John 11:6). By the time he came, Lazarus was dead. Jesus saw the dead man's sister weeping, and he wept too (John 11:33-35). Some of those present asked whether he could not have kept this man from dying (John 11:37).
+
+那天，耶稣叫拉撒路活了过来（约 11:43-44）。今天失去亲人的人，没有等到这样的事。<br>
+That day Jesus brought Lazarus back to life (John 11:43-44). People who lose someone today do not see this happen.
+
 ## 基督徒盼望什么 | What Christians hope for
 
-耶稣的朋友拉撒路死了。耶稣后来叫他活过来，可是在那以前，他看见拉撒路的姐妹哭，自己也哭了（约 11:33-35）。后来耶稣被钉死在十字架上。基督徒相信耶稣就是神来到人间，所以他们相信，神知道受苦是什么滋味。<br>
-Lazarus, a friend of Jesus, died. Jesus later brought him back to life, but before that he saw the dead man's sister weeping, and he wept too (John 11:33-35). Later Jesus was put to death on a cross. Christians believe that in Jesus God himself came into the world, so they believe that God knows what it is like to suffer.
+后来耶稣被钉死在十字架上。基督徒相信耶稣就是神来到人间，所以他们相信，神知道受苦是什么滋味。<br>
+Later Jesus was put to death on a cross. Christians believe that in Jesus God himself came into the world, so they believe that God knows what it is like to suffer.
 
 圣经最后一卷书说，神要擦去人一切的眼泪，“不再有死亡”（启 21:4）。为什么要等这么久，基督徒也不知道。<br>
 The last book of the Bible says that God will wipe away every tear, and that “Death will be no more” (Revelation 21:4). Why it takes so long, Christians do not know either.

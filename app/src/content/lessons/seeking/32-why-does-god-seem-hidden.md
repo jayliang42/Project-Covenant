@@ -30,14 +30,14 @@ check:
   - q: { zh: "哲学家舍伦伯格认为，有一种人的存在说明没有一位完全慈爱的神。他说的是哪一种人？", en: "The philosopher J. L. Schellenberg argues that one kind of person shows that there is no perfectly loving God. Which kind does he mean?" }
     section: 2
     options:
-      - { zh: "读过圣经，却读不懂的人", en: "People who read the Bible and cannot follow it" }
-      - { zh: "相信神，却常常作恶的人", en: "People who believe in God and often do evil" }
-      - { zh: "对神不抗拒，却仍然不信的人", en: "People who do not resist God and still do not believe" }
+      - { zh: "读过很多遍圣经，却读不懂的人", en: "People who have read the Bible many times and cannot follow it" }
+      - { zh: "相信有神，却常常伤害别人的人", en: "People who believe that there is a God and often hurt others" }
+      - { zh: "愿意相信，找了多年仍信不来的人", en: "People who are willing, have looked for years and cannot believe" }
     answer: 2
-    explain: { zh: "他的理由是，慈爱的神会让每个愿意的人都能认识他。可是有人并不抗拒，仍然不相信有神。", en: "His reason is that a loving God would let everyone who is willing come to know him. Yet some people do not resist and still do not believe that there is a God." }
+    explain: { zh: "他的理由是，慈爱的神会让每个愿意的人都能认识他。可是有人愿意，仍然信不来。", en: "His reason is that a loving God would let everyone who is willing come to know him. Yet some people are willing and still cannot believe." }
   - type: match
     q: { zh: "这几句话的意思是谁说的？请配对。", en: "Who says something like this? Match them." }
-    section: 3
+    section: 4
     pairs:
       - left: { zh: "以赛亚书 45:15", en: "Isaiah 45:15" }
         right: { zh: "神把自己隐藏起来", en: "God has hidden himself" }
@@ -49,7 +49,7 @@ check:
         right: { zh: "看见我就是看见父", en: "To see me is to see the Father" }
     explain: { zh: "这几句话写在以赛亚书 45:15、诗篇 19:1 和约翰福音 14:8-9。圣经里既有人说神隐藏，也有人说神让人认识他。", en: "These words stand in Isaiah 45:15, Psalm 19:1 and John 14:8-9. In the Bible some people say that God hides, and some say that he makes himself known." }
   - q: { zh: "耶稣在十字架上喊：“为什么离弃我？”（可 15:34）。许多基督徒为什么从这句话得到安慰？", en: "On the cross Jesus cries, “why have you forsaken me?” (Mark 15:34). Why do many Christians find comfort in these words?" }
-    section: 4
+    section: 5
     options:
       - { zh: "这句话说明他没有受苦", en: "They show that he felt no pain" }
       - { zh: "耶稣也这样向神呼喊过", en: "Jesus too cried out to God this way" }
@@ -60,7 +60,7 @@ sources:
   - label: { zh: "神的隐藏（斯坦福哲学百科）", en: "Divine Hiddenness (Stanford Encyclopedia of Philosophy)" }
     url: "https://plato.stanford.edu/entries/divine-hiddenness/"
     kind: reference
-    supports: { zh: "舍伦伯格 1993 年的论证；有人用人的自由来回应；相关的争论", en: "Schellenberg's argument of 1993; the reply that appeals to human freedom; the debate about it" }
+    supports: { zh: "舍伦伯格 1993 年的论证，以及“要和神来往，先要相信有神”这一步；有人用人的自由来回应；相关的争论", en: "Schellenberg's argument of 1993, with the step that relating to God requires believing that he exists; the reply that appeals to human freedom; the debate about it" }
 ---
 
 ## 圣经里也有人这样说 | People in the Bible say it too
@@ -73,8 +73,10 @@ Those who said these words found God hidden. They still spoke to him.
 
 ## 一个反对的理由 | An argument against belief
 
-哲学家舍伦伯格在 1993 年提出一个理由。如果有一位完全慈爱的神，他会愿意和每个人来往。可是有些人并不抗拒神，仍然不相信有神。他认为，这说明没有这样的神。<br>
-In 1993 the philosopher J. L. Schellenberg set out an argument. A perfectly loving God would want a relationship with every person. Yet some people do not resist God and still do not believe that he exists. He concludes that there is no such God.
+哲学家舍伦伯格从 1993 年起提出一个理由。如果有一位完全慈爱的神，他会愿意和每个人来往。人要先相信有神，才能和他来往，所以神会让每个愿意的人都能相信。可是有些人愿意，仍然不相信有神。舍伦伯格认为，这说明没有这样的神。<br>
+Since 1993 the philosopher J. L. Schellenberg has set out an argument. A perfectly loving God would want a relationship with every person. People can only have one if they believe that he exists, so God would make belief possible for everyone who is willing. Yet some people are willing and still do not believe that he exists. Schellenberg concludes that there is no such God.
+
+## 一种回答 | One reply
 
 有些基督徒回答，神如果叫人不得不信，人就少了选择的自由。可是有人很想认识神，也找了很久。对他们来说，这个回答说明不了多少。这个争论今天还没有结束。<br>
 Some Christians reply that if God made people believe, they would have less freedom to choose. But some people very much want to know God and have searched for a long time. For them this reply explains little. The debate is still going on today.

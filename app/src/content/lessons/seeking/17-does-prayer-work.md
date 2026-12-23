@@ -35,14 +35,14 @@ check:
       - { zh: "甲组和乙组", en: "Group A and group B" }
     answer: 2
     explain: { zh: "甲组和乙组只差一样，就是有没有请人代祷。结果是 52% 和 51%，相差很小。丙组还多了一样：病人自己知道。", en: "Groups A and B differ in one thing only: whether people were asked to pray for them. The results were 52% and 51%, which is a very small difference. Group C differs in one more thing: the patients knew." }
-  - q: { zh: "耶稣说，祷告不要用许多重复话（太 6:7-8）。他给的理由是什么？", en: "Jesus says not to use many repeated words in prayer (Matthew 6:7-8). What reason does he give?" }
+  - q: { zh: "有人说：“我不会说话，祷告只说得出一句。”照马太福音 6:7-8，可以怎样回答？", en: "Someone says, “I am not good with words, and I can only pray one sentence.” Going by Matthew 6:7-8, what could you answer?" }
     section: 2
     options:
-      - { zh: "天父已经知道人需要什么", en: "The Father already knows what people need" }
-      - { zh: "祷告太长，别人会不耐烦", en: "Long prayers make other people impatient" }
-      - { zh: "每个人一天只能祷告一次", en: "Each person may pray only once a day" }
+      - { zh: "一句也可以，神不看话多话少", en: "One sentence is enough; God does not count words" }
+      - { zh: "同一句话多说几遍，神才会听", en: "Say it many times, or God will not listen to you" }
+      - { zh: "先跟别人学会说得好听再祷告", en: "First learn from others how to say it beautifully" }
     answer: 0
-    explain: { zh: "耶稣说，有人以为话多了神才会听（太 6:7）。他说天父早已知道人的需要（太 6:8）。", en: "Jesus says that some people think God will hear them because they say a lot (Matthew 6:7). He says that the Father already knows what people need (Matthew 6:8)." }
+    explain: { zh: "耶稣说，不要以为话多了神才会听（太 6:7）。人还没有开口，天父已经知道他需要什么（太 6:8）。", en: "Jesus says not to think that God will hear us because we say a lot (Matthew 6:7). Before a person speaks, the Father already knows what he needs (Matthew 6:8)." }
   - q: { zh: "耶稣求神撤去将要来的苦难（可 14:36）。保罗求主叫一根刺离开他（林后 12:8）。这两次祷告后来有什么相同？", en: "Jesus asks God to take away the suffering that is coming (Mark 14:36). Paul begs the Lord to take a thorn away from him (2 Corinthians 12:8). What do these two prayers have in common?" }
     section: 3
     options:
@@ -70,7 +70,7 @@ sources:
   - label: { zh: "祷告没有帮助心脏手术病人（哈佛公报，2006 年）", en: "Prayers don't help heart surgery patients (Harvard Gazette, 2006)" }
     url: "https://news.harvard.edu/gazette/story/2006/04/prayers-dont-help-heart-surgery-patients/"
     kind: reference
-    supports: { zh: "六家医院、1,802 名病人；陌生人的代祷没有减少并发症；研究者没有打算回答神是否应允代祷", en: "Six hospitals and 1,802 patients; prayers by strangers did not reduce complications; the investigators did not try to address whether God answers such prayers" }
+    supports: { zh: "六家医院、1,802 名病人；陌生人的代祷没有减少并发症；知道有人代祷的病人并发症较多，研究者说不清原因；研究者没有打算回答神是否应允代祷", en: "Six hospitals and 1,802 patients; prayers by strangers did not reduce complications; patients who knew of the prayers had more, with no clear explanation; the investigators did not try to address whether God answers such prayers" }
   - label: { zh: "STEP 研究摘要（美国心脏病学会）", en: "STEP trial summary (American College of Cardiology)" }
     url: "https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2010/02/23/19/21/STEP"
     kind: reference
@@ -97,8 +97,8 @@ In 2006 a study was published in the United States. It followed 1,802 heart surg
 - 请人代祷，病人也知道：59%<br>
   People were asked to pray; the patients knew: 59%
 
-如果有人期待代祷减少并发症，这项研究没有看到。研究的人说，他们没有打算回答神听不听祷告。<br>
-Anyone who expected such prayer to reduce complications will not find it in this study. The researchers said that they were not trying to answer whether God hears prayer.
+请陌生人代祷，没有减少并发症。知道有人代祷的病人，并发症反而多一些，研究的人说不清原因。他们也说，没有打算回答神听不听祷告。<br>
+Prayer by strangers did not reduce complications. Patients who knew that people were praying had more of them, and the researchers had no clear explanation for this. They also said that they were not trying to answer whether God hears prayer.
 
 ## 基督徒说祷告是什么 | What Christians mean by prayer
 
@@ -123,6 +123,9 @@ Some people say: when you get what you asked for, you say that God heard you; wh
 
 这个问题很公道。有些基督徒回答，他们相信神，主要是因为耶稣，祷告的结果证明不了什么。提问的人也许仍然不满意。<br>
 It is a fair question. Some Christians answer that they believe in God mainly because of Jesus, and that the results of prayer do not prove anything. The person who asked may still not be satisfied.
+
+耶稣也说过：“你们祈求，就给你们”（太 7:7）。有人求了很久，没有得到，就问这句话是什么意思。基督徒没有一个能让人人满意的回答。<br>
+Jesus also said, “Ask, and it will be given you” (Matthew 7:7). Some people have asked for a long time and not received, and they ask what these words mean. Christians have no answer that satisfies everyone.
 
 ## 生病的时候 | In times of illness
 

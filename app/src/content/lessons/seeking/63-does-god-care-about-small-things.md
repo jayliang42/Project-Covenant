@@ -42,7 +42,7 @@ check:
       - { zh: "等事情变得严重了再说", en: "Wait until the matter becomes serious" }
       - { zh: "先让自己一点也不担心", en: "First stop worrying completely" }
     answer: 0
-    explain: { zh: "这节经文说“凡事”（腓 4:6），没有说事情要多大才可以说。", en: "The verse says “in everything” (Philippians 4:6). It does not say how big a matter has to be." }
+    explain: { zh: "这节经文说“凡事”（腓 4:6），没有说事情要多大才可以说。这一节也说“一无挂虑”，可是没有叫人先不担心，才来祷告。担心的时候就可以说。", en: "The verse says “in everything” (Philippians 4:6). It does not say how big a matter has to be. The verse also says, “In nothing be anxious”, but it does not tell people to stop worrying before they pray. They can pray while they are worried." }
   - type: match
     q: { zh: "这几处经文各讲什么？请配对。", en: "What does each passage speak about? Match them." }
     section: 4
@@ -56,6 +56,15 @@ check:
       - left: { zh: "彼得前书 5:7", en: "1 Peter 5:7" }
         right: { zh: "把忧虑交给神", en: "Hand your worries to God" }
     explain: { zh: "这几处讲的都是神留意人：伤心的人、头发、眼泪和忧虑。", en: "All of these speak of God paying attention to people: to the brokenhearted, to hairs, to tears and to worries." }
+sources:
+  - label: { zh: "《威斯敏斯特信条》（正统长老会）", en: "Westminster Confession of Faith (Orthodox Presbyterian Church)" }
+    url: "https://opc.org/wcf.html"
+    kind: primary
+    supports: { zh: "第 5 章第 1 条：神管理一切受造之物和一切事，从最大的到最小的", en: "Chapter 5.1: God governs all creatures, actions and things, from the greatest even to the least" }
+  - label: { zh: "Greg Boyd：苦难是神隐秘计划的一部分吗？（ReKnew）", en: "Greg Boyd, Is Suffering Part of God's Secret Plan? (ReKnew)" }
+    url: "https://reknew.org/2014/10/is-suffering-part-of-gods-secret-plan/"
+    kind: reference
+    supports: { zh: "另一种看法：苦难是应当奉神的名抵挡的，不该当作从神来的", en: "The other view: suffering is something to oppose in the name of God rather than accept as coming from God" }
 ---
 
 ## 星星和人 | The stars and one person
@@ -71,8 +80,8 @@ Another psalm says that God counts the stars and also heals the brokenhearted (P
 耶稣差门徒出去，告诉他们会有人鞭打他们（太 10:17）。接着他讲到麻雀。麻雀很便宜，可是天父若不许，一只也不会掉在地上。他说：“你们的头发也都被数过了”（太 10:29-30）。<br>
 Jesus sent out his disciples and told them that people would beat them (Matthew 10:17). Then he spoke about sparrows. Sparrows are cheap, yet not one falls to the ground apart from the Father's will. He said, “the very hairs of your head are all numbered” (Matthew 10:29-30).
 
-耶稣没有说麻雀不会掉下来。<br>
-Jesus did not say that sparrows never fall.
+耶稣没有说麻雀不会掉下来，也没有说明它为什么掉下来。<br>
+Jesus did not say that sparrows never fall, and he did not explain why one falls.
 
 ## 眼泪 | Tears
 
@@ -89,8 +98,11 @@ Some people find this selfish, because there is war and hunger in the world. The
 
 ## 没有答案的地方 | What stays open
 
-也有人问：如果神连头发都数过，那件事发生的时候，他为什么不拦住？这几处经文没有回答。基督徒相信神在难处里仍然看顾人，可是说不出每件事的原因。<br>
-Others ask: if God has numbered even my hairs, why did he not stop what happened to me? These passages do not answer that. Christians believe that God still cares for people in their trouble, but they cannot give the reason for each thing that happens.
+也有人问：如果天父不许，麻雀就不会掉下来，那么我遇到的事也是他准许的吗？他为什么不拦住？这几处经文没有说明原因。<br>
+Others ask: if no sparrow falls apart from the Father's will, did he allow what happened to me too? Why did he not stop it? These passages do not give the reason.
+
+基督徒的看法也不同。有的说，每一件事都在神的管理之下，只是人常常不知道原因。有的说，许多苦难违背神的心意，不该说是从神来的。<br>
+Christians also differ. Some say that God governs everything that happens, though people often do not know the reason. Others say that much suffering goes against what God wants, and that we should not say that it comes from him.
 
 如果你觉得没有人在意你，请告诉一个你信任的人。<br>
 If you feel that nobody cares about you, please tell someone you trust.

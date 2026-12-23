@@ -52,10 +52,10 @@ check:
     answer: 1
     explain: { zh: "在这两处，耶稣都不让人从一个人受的苦断定他有罪（约 9:3；路 13:4-5）。", en: "In both places Jesus does not let people conclude from someone's suffering that the person is guilty (John 9:3; Luke 13:4-5)." }
   - q: { zh: "罗马书 8:1 说，在基督耶稣里的人不定罪了。基督徒怎样理解这句话？", en: "Romans 8:1 says that there is no condemnation for those who are in Christ Jesus. How do Christians understand this?" }
-    section: 5
+    section: 6
     options:
       - { zh: "他们以后不会再生病", en: "They will never be ill again" }
-      - { zh: "神不再定他们的罪", en: "God no longer condemns them" }
+      - { zh: "神已经赦免了他们", en: "God has forgiven them" }
       - { zh: "他们犯了法也不用负责", en: "They need not answer to the law" }
     answer: 1
     explain: { zh: "这一节讲的是神不定他们的罪（罗 8:1）。同一章后面也说到他们会遇见患难和困苦（罗 8:35）。", en: "The verse says that God does not condemn them (Romans 8:1). Later the same chapter also speaks of the trouble and distress that they may meet (Romans 8:35)." }
@@ -67,7 +67,7 @@ sources:
   - label: { zh: "Greg Boyd：苦难是神隐秘计划的一部分吗？（ReKnew）", en: "Greg Boyd, Is Suffering Part of God's Secret Plan? (ReKnew)" }
     url: "https://reknew.org/2014/10/is-suffering-part-of-gods-secret-plan/"
     kind: reference
-    supports: { zh: "常见的看法是神用苦难惩罚或管教人（参来 12 章）；作者认为耶稣从没有说他所帮助的病人是在受管教或受罚", en: "The common view that God uses misfortune to punish or discipline (compare Hebrews 12); the author's own view that Jesus never suggests that the sick people he helped were being disciplined or punished" }
+    supports: { zh: "常见的看法是神用苦难惩罚或管教人（参来 12 章）；作者认为多数时候这样解释一个人的苦难是武断的，因为没有神的启示，人无从知道", en: "The common view that God uses misfortune to punish or discipline (compare Hebrews 12); the author's own view that in most circumstances it is presumptuous to explain a person's suffering in this way, since without revelation we cannot know" }
 ---
 
 ## 门徒的问题 | The disciples' question
@@ -83,8 +83,8 @@ They saw a man who had been blind from birth, and they asked Jesus whether he ha
 有一座楼倒塌，压死了十八个人。耶稣问大家，那些人比耶路撒冷别的人更有罪吗？他说：“不是的！”（路 13:4-5）。<br>
 A tower fell and killed eighteen people. Jesus asked his listeners whether those people were worse than everyone else in Jerusalem. He said, “I tell you, no” (Luke 13:4-5).
 
-他接着说：“你们若不悔改，都要如此灭亡！”悔改就是转向神。这句话很重。耶稣是对所有在场的人说的，没有说受难的人比别人坏。<br>
-He went on, “unless you repent, you will all perish in the same way.” To repent is to turn to God. This is a heavy sentence. Jesus said it to everyone who was there, and he did not say that those who had died were worse than others.
+他接着说：“你们若不悔改，都要如此灭亡！”悔改就是转向神。这句话很重。耶稣是对所有在场的人说的。<br>
+He went on, “unless you repent, you will all perish in the same way.” To repent is to turn to God. These are hard words. Jesus said them to everyone who was there.
 
 ## 后果和伤害 | Consequences and harm
 
@@ -96,16 +96,24 @@ Some pain is caused by other people. If someone at home or elsewhere is hurting 
 
 ## 难读的地方 | Hard passages
 
-圣经有些地方说，某一场灾祸是神的审判，例如犹大国被攻打（王下 24:2-3）。在那里，是圣经自己这样说明的。旁人没有得到这样的说明，不能这样断定你的难处。<br>
-In some places the Bible says that a disaster was God's judgment, for example when the kingdom of Judah was attacked (2 Kings 24:2-3). There the Bible itself gives that explanation. Other people have been given no such explanation of your trouble, so they cannot declare this about you.
+圣经有些地方说，某一场灾祸是神的审判，例如以色列国被亚述灭掉（王下 17:6-7）。在那里，是圣经自己这样说明的。你的难处没有这样的说明，所以旁人不能断定那是神在罚你，你自己也不能。<br>
+In some places the Bible says that a disaster was God's judgment, for example when Assyria conquered the kingdom of Israel (2 Kings 17:6-7). There the Bible itself gives that explanation. No such explanation has been given for your trouble, so other people cannot declare that God is punishing you, and neither can you.
 
-有的基督徒认为，神有时也用难处管教人（参来 12:5-6）。有的基督徒不同意，说耶稣帮助病人的时候，从没有说他们在受罚。<br>
-Some Christians think that God sometimes also uses hardship to discipline people (compare Hebrews 12:5-6). Others disagree and say that when Jesus helped the sick, he never said that they were being punished.
+耶稣对一个已经痊愈的人说：“不要再犯罪，恐怕你遭遇的更加利害”（约 5:14）。这句话也不容易读。经文没有说他从前的病是惩罚。<br>
+To a man who had been made well Jesus said, “Sin no more, so that nothing worse happens to you” (John 5:14). These words are not easy to read either. The text does not say that his illness had been a punishment.
+
+## 难处是管教吗 | Is hardship discipline?
+
+有的基督徒认为，神有时也用难处管教人。他们引用希伯来书 12:5-6，那里用父亲管教儿子作比方，话说得很重。这不能拿来替伤害孩子的人辩护。<br>
+Some Christians think that God sometimes also uses hardship to discipline people. They quote Hebrews 12:5-6, which uses the picture of a father disciplining a son, and its words are severe. It does not excuse anyone who hurts a child.
+
+有的基督徒说，多数时候不该这样解释一个人的难处，因为人没有办法知道。<br>
+Others say that in most cases we should not explain a person's trouble in this way, because we have no means of knowing.
 
 ## 基督徒相信什么 | What Christians believe
 
-圣经说：“如今，那些在基督耶稣里的就不定罪了”（罗 8:1）。基督徒相信，耶稣已经为他们的罪死了，所以神不再定他们的罪。至于一个人为什么受苦，他们常常不知道。<br>
-The Bible says, “There is therefore now no condemnation to those who are in Christ Jesus” (Romans 8:1). Christians believe that Jesus has died for their sins, so God no longer condemns them. As for why a particular person suffers, they often do not know.
+圣经说：“如今，那些在基督耶稣里的就不定罪了”（罗 8:1）。基督徒相信，耶稣已经为他们的罪死了，所以神不再定他们的罪。这一节没有说，还不信的人遇到难处就是在受罚。至于一个人为什么受苦，他们常常不知道。<br>
+The Bible says, “There is therefore now no condemnation to those who are in Christ Jesus” (Romans 8:1). Christians believe that Jesus has died for their sins, so God no longer condemns them. This verse does not say that trouble is a punishment for those who do not believe. As for why a particular person suffers, they often do not know.
 
 如果内疚和害怕一直压着你，可以告诉信任的人或牧师，也可以寻求专业的帮助。生了病，请照医生的话治疗。<br>
 If guilt and fear keep weighing on you, you can tell someone you trust or a pastor, or seek professional help. If you are ill, please follow your doctor's treatment.
