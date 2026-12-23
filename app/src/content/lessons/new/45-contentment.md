@@ -3,14 +3,15 @@ title:
   zh: "知足：不再和别人比"
   en: "Contentment: no longer comparing"
 summary:
-  zh: "手机上天天看到别人的好成绩、好工作、好假期，容易觉得自己不够。圣经怎样讲比较和嫉妒，诗篇 73 篇的作者怎样走出来，知足怎样学会。"
-  en: "Our phones show us others' grades, jobs and holidays, and we feel we fall short. Scripture on comparison and envy, how the writer of Psalm 73 found his way out, and how contentment is learned."
+  zh: "看见别人的好工作、好假期，容易觉得自己不够。这一课看保罗怎样学会知足，也说明知足的人仍然可以争取公平。"
+  en: "When we see others' jobs and holidays, we easily feel that we fall short. This lesson looks at how Paul learned to be content, and shows that a content person may still ask for what is fair."
 unit: living
 order: 6
 minutes: 7
 status: published
 review: checked
 art: lilies-birds
+steps: true
 scripture:
   - ref: 腓立比书 4:11-13
     refEn: Philippians 4:11-13
@@ -23,75 +24,70 @@ scripture:
       zh: "你们存心不可贪爱钱财，要以自己所有的为足；因为主曾说：“我总不撇下你，也不丢弃你。”"
       en: "Be free from the love of money, content with such things as you have, for he has said, “I will in no way leave you, neither will I in any way forsake you.”"
 reflect:
-  - { zh: "最近一次你因为和别人比较而不开心，是因为什么？", en: "The last time comparing yourself with someone made you unhappy, what was it about?" }
-  - { zh: "今天你可以为哪三样已经有的东西感谢神？", en: "What three things that you already have could you thank God for today?" }
+  - { zh: "最近一次你和别人比，比的是什么？", en: "The last time you compared yourself with someone, what was it about?" }
+  - { zh: "你的生活里，有什么可以安心接受？又有什么是需要改变的？", en: "What in your life could you accept in peace, and what needs to change?" }
 check:
-  - q: { zh: "保罗说知足是怎样得来的？", en: "How does Paul say he came to be content?" }
+  - q: { zh: "阿华的工资已经够用。他看见邻居买了新车，也想再接一份夜班，好买一样的车。传道书 4:6 会提醒他什么？", en: "Hua already earns enough. He sees his neighbour's new car and thinks of taking a night job as well, to buy one like it. Of what might Ecclesiastes 4:6 remind him?" }
+    section: 1
     options:
-      - { zh: "是生来就有的安静性格", en: "A calm temperament from birth" }
-      - { zh: "是学会的，靠着加给他力量的主", en: "Learned, through the one who strengthens him" }
-      - { zh: "是因为生活宽裕，不缺什么", en: "Because he lacked nothing" }
+      - { zh: "东西少一点，日子安静，可能更好", en: "A little less, with quiet days, may be better" }
+      - { zh: "两手都抓满的人，才算蒙神赐福", en: "People with both hands full are the ones God blesses" }
+      - { zh: "想多挣一点钱的人，心里都有罪", en: "People who want to earn a little more all have sin in their hearts" }
+    answer: 0
+    explain: { zh: "这节经文把一把和两把放在一起比，没有说挣钱不对。有人挣的不够吃饭，要做两份工，经文不是在责备他们。", en: "The verse compares one handful with two. It does not say that earning money is wrong. Some people need two jobs in order to eat, and the verse does not blame them." }
+  - q: { zh: "小李把“我靠着那加给我力量的，凡事都能做”贴在墙上，说：“所以我考试一定得第一。”从腓立比书 4:11-13 看，保罗说的是什么？", en: "Li has put “I can do all things through Christ, who strengthens me” on his wall and says, “So I will surely come first in the exam.” Going by Philippians 4:11-13, what does Paul mean?" }
+    section: 2
+    options:
+      - { zh: "信心够大的人，想做的事都会成功", en: "People with enough faith succeed in whatever they want" }
+      - { zh: "有余或者缺乏，他靠主都能过下去", en: "In plenty or in need, he can live through it with Christ" }
+      - { zh: "靠着主的人，以后不会再缺少什么", en: "People who rely on Christ will lack nothing from then on" }
     answer: 1
-    explain: { zh: "见腓立比书 4:11-13。保罗写这封信的时候正在监里。", en: "See Philippians 4:11-13. Paul wrote this letter while in prison." }
-  - q: { zh: "诗篇 73 篇的作者什么时候不再嫉妒恶人？", en: "When did the writer of Psalm 73 stop envying the wicked?" }
+    explain: { zh: "前一节列出了饱足、饥饿、有余、缺乏。小李可以求神帮助他用心考试；考得不好，基督也不离开他。", en: "The verse before names being filled and being hungry, abounding and being in need. Li can ask God to help him do his best. If the exam goes badly, Christ does not leave him." }
+  - q: { zh: "有人说：“知足的人，不应该想改变自己的处境。”保罗对作奴隶的信徒说了什么（林前 7:21）？", en: "Someone says, “A content person should not want to change his situation.” What did Paul say to believers who were slaves (1 Corinthians 7:21)?" }
+    section: 2
     options:
-      - { zh: "进了神的圣所，思想他们的结局", en: "When he entered God's sanctuary and considered their end" }
-      - { zh: "他自己也变得像恶人那样有钱以后", en: "When he became as rich as the wicked" }
-      - { zh: "他一直没有走出来，到最后还在怀疑", en: "He never got past it and still doubted at the end" }
-    answer: 0
-    explain: { zh: "见诗篇 73:16-17。后来他说：“除你以外，在天上我有谁呢？”", en: "See Psalm 73:16-17. Then he says, “Whom do I have in heaven? There is no one on earth whom I desire besides you.”" }
-  - q: { zh: "这一课说，十诫的最后一条和其他诫命有什么不同？", en: "According to this lesson, how does the last commandment differ from the others?" }
-    options:
-      - { zh: "它讲的是人心里的贪恋", en: "It deals with desire in the heart" }
-      - { zh: "它只适用于有钱的人", en: "It applies only to the rich" }
-      - { zh: "它是后来才加上去的", en: "It was added later" }
-    answer: 0
-    explain: { zh: "十诫的最后一条说：“不可贪恋人的房屋；也不可贪恋人的妻子、仆婢、牛驴，并他一切所有的”（出 20:17）。这一课说，其他诫命多半讲行为，这一条讲的是心。", en: "The last commandment says not to covet your neighbor's house, wife, servants, ox, donkey or anything that belongs to your neighbor (Exodus 20:17). The lesson says most of the other commandments deal with actions, and this one deals with the heart." }
+      - { zh: "先学会知足，再等主人自己开口", en: "First learn to be content, and wait until the master offers" }
+      - { zh: "留在原来的地方，才算是顺服神", en: "To stay where they were was the way to obey God" }
+      - { zh: "如果有机会得自由，就去求自由", en: "If they had an opportunity to become free, they should use it" }
+    answer: 2
+    explain: { zh: "前后两节（林前 7:20、24）叫人守住蒙召时的身分。保罗在中间却说，作奴隶的不要忧虑，若能得自由，就去求。心里有平安，和想办法改变处境，可以同时有。", en: "The verses around it (1 Corinthians 7:20, 24) tell people to stay as they were when they were called. Between them Paul says that slaves should not be troubled, and that they should become free if they can. Peace of heart and steps toward change can go together." }
 ---
 
-## 比较和嫉妒 | Comparison and envy
+## 总觉得自己不够 | Feeling that we fall short
 
-十诫的最后一条说：“不可贪恋人的房屋；也不可贪恋人的妻子、仆婢、牛驴，并他一切所有的”（出 20:17）。其他诫命多半讲行为，这一条讲的是心里想要别人所有的。<br>
-The last of the Ten Commandments says, “You shall not covet your neighbor's house. You shall not covet your neighbor's wife, nor his male servant, nor his female servant, nor his ox, nor his donkey, nor anything that is your neighbor's” (Exodus 20:17). Most of the other commandments address actions; this one addresses the heart's desire for what belongs to others.
+打开手机，就看见别人的新房子、好工作和假期。比来比去，自己有的好像都不算什么。<br>
+We open the phone and see other people's new houses, good jobs and holidays. The more we compare, the less our own things seem to count.
 
-传道书看见：“人为一切的劳碌和各样灵巧的工作就被邻舍嫉妒。这也是虚空，也是捕风”（传 4:4）。很多努力的背后，其实是想比别人强。箴言说：“心中安静是肉体的生命；嫉妒是骨中的朽烂”（箴 14:30）。<br>
-Ecclesiastes observes, “I saw all the labor and achievement that is the envy of a man's neighbor. This also is vanity and a striving after wind” (Ecclesiastes 4:4). Much effort is driven by the wish to outdo others. Proverbs says, “The life of the body is a heart at peace, but envy rots the bones” (Proverbs 14:30).
+耶稣说：“人的生命不在乎家道丰富”（路 12:15）。传道书也说，满了一把，得享安静，强如满了两把去捕风（传 4:6）。<br>
+Jesus says, “a man’s life doesn’t consist of the abundance of the things which he possesses” (Luke 12:15). Ecclesiastes says that one handful with quietness is better than two handfuls and chasing after wind (Ecclesiastes 4:6).
 
-耶稣说：“你们要谨慎自守，免去一切的贪心，因为人的生命不在乎家道丰富”（路 12:15）。<br>
-Jesus said, “Beware! Keep yourselves from covetousness, for a man's life doesn't consist of the abundance of the things which he possesses” (Luke 12:15).
+## 保罗学会的 | What Paul learned
 
-## 诗篇 73 篇：差点滑倒的人 | Psalm 73: the one who nearly slipped
+保罗写腓立比书的时候，身上带着捆锁（腓 1:13）。他说，无论在什么景况都可以知足，“这是我已经学会了”（腓 4:11）。他挨过饿，也有过富余的时候（腓 4:12）。<br>
+When Paul wrote to the Philippians, he was in chains (Philippians 1:13). He says that he can be content in any state, and that he has “learned” this (Philippians 4:11). He had gone hungry, and he had also known times of plenty (Philippians 4:12).
 
-诗篇 73 篇的作者很诚实：“至于我，我的脚几乎失闪；我的脚险些滑跌。我见恶人和狂傲人享平安就心怀不平”（诗 73:2-3）。他看见不敬畏神的人过得很好，自己努力过正直的生活，却好像白费了。<br>
-The writer of Psalm 73 is frank: “As for me, my feet were almost gone. My steps had nearly slipped. For I was envious of the arrogant, when I saw the prosperity of the wicked” (Psalm 73:2-3). He saw people who did not fear God doing well, while his own efforts to live rightly seemed wasted.
+学会一件事需要时间。你今天还做不到，也没关系。<br>
+Learning takes time. It is all right if you cannot do it yet.
 
-转折发生在他来到神面前的时候：“我思索怎能明白这事，眼看实系为难，等我进了神的圣所，思想他们的结局”（诗 73:16-17）。最后他说：“除你以外，在天上我有谁呢？除你以外，在地上我也没有所爱慕的。我的肉体和我的心肠衰残；但神是我心里的力量，又是我的福分，直到永远”（诗 73:25-26）。<br>
-The turning point came when he came before God: “When I tried to understand this, it was too painful for me, until I entered God's sanctuary, and considered their latter end” (Psalm 73:16-17). At last he says, “Whom do I have in heaven? There is no one on earth whom I desire besides you. My flesh and my heart fails, but God is the strength of my heart and my portion forever” (Psalm 73:25-26).
+## 知足的人也可以说“不” | Content people may say no
 
-## 知足是学会的 | Contentment is learned
+保罗知足，也高高兴兴收下朋友送来的东西，说他们和他同受患难是美事（腓 4:14、18）。知足的人可以请人帮助。<br>
+Paul was content, and he was also glad to receive what his friends sent. He said that they did well to share in his trouble (Philippians 4:14, 18). A content person may ask for help.
 
-保罗在监里写信说：“我无论在什么景况都可以知足，这是我已经学会了。我知道怎样处卑贱，也知道怎样处丰富……我靠着那加给我力量的，凡事都能做”（腓 4:11-13）。“凡事都能做”这句话，在上下文里讲的就是在缺乏和丰富中都能知足。<br>
-Writing from prison, Paul said, “I have learned in whatever state I am, to be content in it. I know how to be humbled, and I also know how to abound ... I can do all things through Christ, who strengthens me” (Philippians 4:11-13). In context, “I can do all things” refers to being content both in need and in plenty.
+有人用“要知足”叫你忍受打骂、欺负或者不公平的工钱。你不用听他的。你可以离开伤害你的人，可以讨回应得的，也可以换工作。如果离开会使你更危险，先和帮助受害者的机构悄悄商量。<br>
+Some people say “be content” to make you put up with blows, bullying or unfair pay. You do not have to do what they say. You may leave a person who harms you, ask for what is due to you, or change your job. If leaving could put you in more danger, first plan it quietly with an organization that helps victims.
 
-知足的根基是神的同在：“你们存心不可贪爱钱财，要以自己所有的为足；因为主曾说：我总不撇下你，也不丢弃你”（来 13:5）。保罗也说：“敬虔加上知足的心便是大利了；因为我们没有带什么到世上来，也不能带什么去”（提前 6:6-7）。<br>
-The foundation of contentment is God's presence: “Be free from the love of money, content with such things as you have, for he has said, ‘I will in no way leave you, neither will I in any way forsake you’” (Hebrews 13:5). Paul also wrote, “Godliness with contentment is great gain. For we brought nothing into the world, and we certainly can't carry anything out” (1 Timothy 6:6-7).
+## 神不撇下你 | God does not leave you
 
-知足的人仍然努力，也仍然关心不公义的事。知足是在神面前安心，不靠和别人比较来决定自己的价值。<br>
-Content people still work hard and still care about injustice. Contentment means being at peace before God, without letting comparison with others decide our worth.
+希伯来书叫人以自己所有的为足，又说出理由，神说过：“我总不撇下你，也不丢弃你”（来 13:5）。前面两节还提到被捆绑和遭苦害的人（来 13:3）。神也没有撇下他们。<br>
+Hebrews tells people to be content with what they have, and gives the reason. God has said, “I will in no way leave you, neither will I in any way forsake you” (Hebrews 13:5). Two verses earlier it speaks of people in prison and people who are ill-treated (Hebrews 13:3). God has not left them either.
 
-## 怎样练习知足 | Practising contentment
+## 今天可以试一试 | Something to try today
 
-- **数算恩典**：每天写下几件值得感谢的事。“感恩：不可忘记他的一切恩惠”一课讲到感恩的操练。<br>
-  **Count your blessings**: write down a few things each day to be thankful for. The lesson on giving thanks covers this practice.
-- **留意比较的时刻**：发现自己在比较的时候，停一下，把这件事带到神面前。保罗说：“各人应当察验自己的行为”（加 6:4）。<br>
-  **Notice moments of comparison**: when you catch yourself comparing, pause and bring it to God. Paul says, “Let each man examine his own work” (Galatians 6:4).
-- **减少引起比较的东西**：如果某些应用或内容常常让你嫉妒、不安，可以减少使用的时间。<br>
-  **Cut back on triggers**: if certain apps or content often leave you envious or uneasy, spend less time on them.
-- **为别人的好事高兴**：保罗说：“与喜乐的人要同乐”（罗 12:15）。<br>
-  **Rejoice in others' good**: Paul says, “Rejoice with those who rejoice” (Romans 12:15).
+- 哪个应用常常叫你难受，今天少看一会儿。<br>
+  If one app often makes you feel bad, look at it a little less today.
+- 说出一样你已经有、又喜欢的东西，为它谢谢神。<br>
+  Name one thing that you already have and like, and thank God for it.
 
-诗人说：“用绳量给我的地界，坐落在佳美之处；我的产业实在美好”（诗 16:6）。<br>
-The psalmist says, “The lines have fallen to me in pleasant places. Yes, I have a good inheritance” (Psalm 16:6).
-
-如果和别人比较的念头让你长期低落、自我否定，影响到吃饭、睡觉或日常生活，请和信任的人谈一谈，也可以寻求专业的帮助。<br>
-If comparing yourself with others leaves you persistently low or down on yourself, affecting your eating, sleep, or daily life, please talk with someone you trust, and consider seeking professional help.
+如果你长期觉得自己没有用，吃不下，睡不好，请告诉信任的人，也去看医生。如果你不想活下去，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。看见别人好，心里发酸，可以读“嫉妒的时候：看见别人比我好”一课。<br>
+If you have long felt worthless, or cannot eat or sleep well, tell someone you trust, and see a doctor. If you do not want to go on living, tell someone you trust now, and contact your local emergency services or a crisis line right away. If it hurts to see others do well, you can read the lesson “When envy rises”.

@@ -3,14 +3,15 @@ title:
   zh: "金钱和奉献"
   en: "Money and giving"
 summary:
-  zh: "耶稣谈钱的次数很多，因为钱很容易占据人的心。本课看圣经怎样讲财物、知足和奉献，并介绍各教会对“十一奉献”的不同看法。"
-  en: "Jesus spoke about money often, because money so easily takes hold of the heart. This lesson looks at what the Bible says about possessions, contentment, and giving, and describes how churches differ on the tithe."
+  zh: "这一课看圣经怎样讲钱和奉献，听几个教会怎样说“十一奉献”，也写给手头紧的人：你可以先不给，也可以请人帮助。"
+  en: "What does the Bible say about money and giving? This lesson also listens to several churches on the tithe, and speaks to people who are short of money: you may wait with giving, and you may ask for help."
 unit: living
 order: 5
 minutes: 8
 status: published
 review: checked
 art: hidden-treasure
+steps: true
 scripture:
   - ref: 马太福音 6:19-21
     refEn: Matthew 6:19-21
@@ -28,30 +29,33 @@ scripture:
       zh: "你要嘱咐那些今世富足的人，不要自高，也不要倚靠无定的钱财；只要倚靠那厚赐百物给我们享受的神。又要嘱咐他们行善，在好事上富足，甘心施舍，乐意供给人，"
       en: "Charge those who are rich in this present world that they not be arrogant, nor have their hope set on the uncertainty of riches, but on the living God, who richly provides us with everything to enjoy; that they do good, that they be rich in good works, that they be ready to distribute, willing to share;"
 reflect:
-  - { zh: "看看你最近一个月的开销。它说明你最看重什么？", en: "Look at your spending over the past month. What does it say you value most?" }
-  - { zh: "你现在给出去的钱，是照自己心里定好的给，还是有剩才给？", en: "Do you give as you have decided in your heart, or only from what happens to be left over?" }
+  - { zh: "看看你最近一个月的开销，你最看重什么？", en: "Look at your spending over the past month. What do you value most?" }
+  - { zh: "你现在是可以帮助别人，还是需要别人帮助？你想对谁说？", en: "At present, are you able to help others, or do you need help yourself? Whom would you like to tell?" }
 check:
-  - q: { zh: "提摩太前书 6:10 说什么是“万恶之根”？", en: "According to 1 Timothy 6:10, what is “a root of all kinds of evil”?" }
+  - q: { zh: "阿兰加了薪，心里不安，问：“信耶稣的人可以有钱吗？”照提摩太前书 6:17-18，可以怎样回答她？", en: "Lan has had a pay rise and feels uneasy. She asks, “May a believer in Jesus have money?” What could one answer from 1 Timothy 6:17-18?" }
+    section: 1
     options:
-      - { zh: "富足的人", en: "Rich people" }
-      - { zh: "贪财（爱钱）", en: "The love of money" }
-      - { zh: "钱财本身", en: "Money itself" }
+      - { zh: "可以，不过要先把钱都分完，神才接纳她", en: "Yes, though she must first give it all away before God accepts her" }
+      - { zh: "可以享用，也要乐意分给别人，不倚靠钱", en: "Yes. She may enjoy it, gladly share it, and not rely on it" }
+      - { zh: "可以，钱变多了，说明神比以前更喜欢她", en: "Yes. Having more money shows that God likes her more than before" }
     answer: 1
-    explain: { zh: "圣经没有说钱是恶的。保罗接着嘱咐富足的人不要倚靠钱财，要倚靠神，并且乐意供给人（提前 6:17-18）。", en: "The Bible does not say money is evil. Paul goes on to tell the rich to set their hope on God and not on riches, and to be ready to share (1 Timothy 6:17-18)." }
-  - q: { zh: "关于基督徒是否必须奉献收入的十分之一，下面哪一项准确？", en: "Which statement about whether Christians must give a tenth of their income is accurate?" }
+    explain: { zh: "保罗说，神厚赐百物给我们享受，又叫富足的人乐意供给人。钱多钱少，都量不出神爱一个人有多少。雅各说，神拣选了贫穷人，叫他们在信上富足（雅 2:5）。", en: "Paul says that God richly provides us with everything to enjoy, and he tells the rich to be willing to share. Having much or little is no measure of God's love. James says that God chose those who are poor to be rich in faith (James 2:5)." }
+  - q: { zh: "旧约律法叫以色列人分出十分之一。每到第三年，这十分之一有什么用处（申 14:28-29）？", en: "The Old Testament law told the Israelites to set aside a tenth. What was it for in every third year (Deuteronomy 14:28-29)?" }
+    section: 3
     options:
-      - { zh: "看法不同：有的以十一为标准，有的强调甘心按能力给", en: "Views differ: some hold the tithe as standard, others stress willing giving" }
-      - { zh: "新约明确规定，每个信徒都必须奉献收入的十分之一", en: "The New Testament explicitly requires every believer to give a tenth of income" }
-      - { zh: "所有教会都认为奉献完全不重要，可有可无", en: "All churches think giving unimportant and optional" }
-    answer: 0
-    explain: { zh: "两种看法都同意哥林多后书 9:7 的原则：各人随本心所酌定的给，不要勉强。", en: "Both views accept the principle of 2 Corinthians 9:7: each should give as he has decided in his heart, without compulsion." }
-  - q: { zh: "耶稣说穷寡妇投的两个小钱比众人还多，为什么？", en: "Why did Jesus say the poor widow's two small coins were more than everyone else's gifts?" }
+      - { zh: "送到王宫里，供给王和他的军队", en: "It went to the palace to supply the king and his army" }
+      - { zh: "存在城里，给没有田产和贫苦的人吃", en: "It was stored in the towns to feed those without land or support" }
+      - { zh: "由各家收好，留到荒年自己家里用", en: "Each family stored it for its own use in years of famine" }
+    answer: 1
+    explain: { zh: "经文列出了利未人、寄居的、孤儿和寡妇。利未人在圣所服事，没有分到田地。律法叫他们都来，“吃得饱足”。", en: "The text names the Levites, foreigners, orphans and widows. The Levites served at the sanctuary and had received no land. The law says that they may all come, “eat and be satisfied.”" }
+  - q: { zh: "阿梅失业了，小组想给她送米和菜。她说：“我很少奉献，没有脸收。”照哥林多后书 8:14，朋友可以怎样说？", en: "Mei has lost her job, and her small group wants to bring her rice and vegetables. She says, “I have given so little. I am ashamed to accept.” What could a friend say from 2 Corinthians 8:14?" }
+    section: 4
     options:
-      - { zh: "她是在不足的时候给的", en: "She gave out of her poverty" }
-      - { zh: "她的钱币比别人的值钱", en: "Her coins were worth more" }
-      - { zh: "她每天都来投钱", en: "She gave every day" }
-    answer: 0
-    explain: { zh: "耶稣看见一个穷寡妇投了两个小钱，就说她所投的比众人还多，因为别人是有余才给，她是在不足的时候给（路 21:3-4）。", en: "Jesus saw a poor widow put in two small coins and said she had put in more than all the others, because they gave out of their abundance and she gave out of her poverty (Luke 21:3-4)." }
+      - { zh: "你先收下，以后再把欠教会的奉献补上", en: "Take it now, and later pay the church the offerings that you owe" }
+      - { zh: "等你奉献够了，再收大家的东西也不迟", en: "When you have given enough, it will be time to accept things from us" }
+      - { zh: "现在我们有富余，补你的不足，放心收下", en: "Just now we have more than enough and you are in need. Do accept it" }
+    answer: 2
+    explain: { zh: "保罗盼望的是“均平”：有富余的帮补不足的，将来也可能反过来。阿梅没有欠谁的债。", en: "Paul hopes for “equality”: those who have more help those who have less, and one day it may be the other way round. Mei owes nobody a debt." }
 further:
   - label: { zh: "登山宝训", en: "The Sermon on the Mount" }
     path: Bible_Timeline/Sermon_on_the_Mount_Bilingual.md
@@ -62,59 +66,61 @@ further:
 sources:
   - label: { zh: "《十一奉献是不是必须的？》（Baptist Standard）", en: "Does God really require 10 percent? (Baptist Standard)" }
     url: "https://baptiststandard.com/news/faith-culture/to-tithe-or-not-to-tithe-that-is-the-question"
-  - label: { zh: "Barna 调查：多数美国牧师不认为十一奉献是圣经的硬性要求（ChurchLeaders）", en: "Barna survey: most U.S. pastors do not see the tithe as a biblical mandate (ChurchLeaders)" }
-    url: "https://churchleaders.com/pastors/433831-most-us-pastors-dont-believe-tithing-is-a-biblical-mandate-barna.html"
-  - label: { zh: "《浸信会信仰与信息》（2000 年）第 13 条：管家职分", en: "Baptist Faith and Message 2000, Article XIII: Stewardship" }
-    url: "https://bfm.sbc.net/bfm2000/"
+    kind: reference
+    supports: { zh: "美南浸信会长期鼓励至少奉献十分之一；美国浸礼会把十一奉献看作感恩的回应，不看作律法上的义务", en: "The Southern Baptist Convention has long encouraged giving at least a tenth; American Baptist Churches USA sees the tithe as a grateful response and no legal obligation" }
   - label: { zh: "天主教徒是否必须奉献十分之一？（Catholic Answers）", en: "Are Catholics required to tithe 10 percent? (Catholic Answers)" }
     url: "https://catholic.com/qa/are-catholics-required-to-tithe-10-percent-of-their-income-to-the-church"
+    kind: reference
+    supports: { zh: "天主教不规定固定的比例；《天主教教理》2043 条讲按各人的能力供应教会的需要", en: "The Catholic Church sets no fixed percentage; Catechism 2043 speaks of providing for the needs of the church according to ability" }
   - label: { zh: "关于十一奉献的问答（美国东正教会）", en: "Question on tithing (Orthodox Church in America)" }
     url: "https://oca.org/questions/parishlife/tithing"
+    kind: primary
+    supports: { zh: "教会从来没有正式要求十一奉献；有些堂区鼓励信徒这样做", en: "Tithing has never been officially required; some parishes encourage it" }
 ---
 
 ## 钱和心 | Money and the heart
 
-耶稣说：“你的财宝在哪里，你的心也在那里”（太 6:21）。他又说：“一个人不能事奉两个主……你们不能又事奉神，又事奉玛门”（太 6:24）。“玛门”指钱财。耶稣把钱说成一个可能和神争位置的主人。<br>
-Jesus says, “where your treasure is, there your heart will be also” (Matthew 6:21). He also says, “No one can serve two masters... You can’t serve both God and Mammon” (Matthew 6:24). “Mammon” means wealth. Jesus speaks of money as a master that can compete with God for first place.
+耶稣说：“你的财宝在哪里，你的心也在那里”（太 6:21）。他又说，人不能又事奉神，又事奉“玛门”（太 6:24）。玛门就是钱财。<br>
+Jesus says, “where your treasure is, there your heart will be also” (Matthew 6:21). He also says that a person cannot serve both God and “Mammon” (Matthew 6:24). Mammon means wealth.
 
-圣经没有说钱是恶的。保罗说的是：“贪财是万恶之根”（提前 6:10）。有问题的是人爱钱、倚靠钱。钱本身是神给人使用的东西。<br>
-The Bible does not say that money is evil. What Paul says is, “the love of money is a root of all kinds of evil” (1 Timothy 6:10). The trouble lies in loving money and relying on it. Money itself is something God gives people to use.
+保罗写道：“贪财是万恶之根”（提前 6:10）。他说的是爱钱的心。<br>
+Paul writes, “the love of money is a root of all kinds of evil” (1 Timothy 6:10). He is speaking of a heart that loves money.
 
-## 知足 | Contentment
+## 随本心定 | As you decide in your heart
 
-保罗在监狱里写信说：“我无论在什么景况都可以知足，这是我已经学会了”（腓 4:11）。他说这是“学会”的，可见知足需要练习。<br>
-Paul writes from prison, “I have learned in whatever state I am, to be content in it” (Philippians 4:11). He says he “learned” it, so contentment takes practice.
+保罗为耶路撒冷的穷信徒募捐（罗 15:26）。他说，各人要随本心所酌定的，“不要作难，不要勉强”（林后 9:7）。给多少蒙悦纳，是照人所有的来看（林后 8:12）。<br>
+Paul collected money for poor believers in Jerusalem (Romans 15:26). He says that each should give as he has decided in his heart, “not grudgingly or under compulsion” (2 Corinthians 9:7). A gift is acceptable according to what a person has (2 Corinthians 8:12).
 
-实际的做法包括：量入为出，尽量不为消费借债，记账，买东西以前等几天再决定。这些做法圣经没有逐条规定，但它们能帮助人不被钱牵着走。<br>
-Practical steps include living within your income, avoiding debt for things you consume, keeping a record of spending, and waiting a few days before buying. The Bible gives no list of such steps, yet they help keep money from leading you around.
+有人用“多种的多收”（林后 9:6）说，奉献多就会发财。保罗接着说，神叫人“凡事富足，可以多多施舍”（林后 9:11）；这两半句连在一起，讲的是能帮助别人，没有应许谁会发财。他在别处责备那些把敬虔当作得利门路的人（提前 6:5）。<br>
+Some use the words about sowing and reaping bountifully (2 Corinthians 9:6) to say that giving much makes people rich. Paul goes on to say, “you being enriched in everything to all generosity” (2 Corinthians 9:11); the two halves belong together and speak of being able to help others, and they promise nobody wealth. Elsewhere he rebukes people who treat godliness as a means of gain (1 Timothy 6:5).
 
-## 奉献 | Giving
+## 十一奉献：几个教会的说法 | The tithe: what several churches say
 
-新约讲奉献，讲得最多的是态度。“各人要随本心所酌定的，不要作难，不要勉强，因为捐得乐意的人是神所喜爱的”（林后 9:7）。<br>
-When the New Testament speaks about giving, it speaks most about attitude. “Let each man give according as he has determined in his heart, not grudgingly or under compulsion, for God loves a cheerful giver” (2 Corinthians 9:7).
+旧约律法叫以色列人把田里出产的十分之一分出来（申 14:22）。今天的基督徒要不要这样做，教会的说法不同：<br>
+The Old Testament law told the Israelites to set aside a tenth of what their fields produced (Deuteronomy 14:22). Churches differ on whether Christians today should do this:
 
-耶稣看见一个穷寡妇投了两个小钱，就说她“所投的比众人还多”，因为别人是有余才给，她是在不足的时候给（路 21:3-4）。神看的是人按自己的能力给了多少。<br>
-Jesus saw a poor widow put in two small coins and said she “put in more than all of them,” because the others gave from their surplus and she gave out of her poverty (Luke 21:3-4). God looks at how much a person gives in proportion to what they have.
+- **浸信会**：美南浸信会长期鼓励信徒，至少奉献收入的十分之一。美国浸礼会说，十一奉献是感谢神的恩典，它不是律法上的义务。<br>
+  **Baptist**: The Southern Baptist Convention has long encouraged believers to give at least a tenth of their income. American Baptist Churches USA says that the tithe is thanks for God's grace, and that it is no legal obligation.
+- **天主教**：不规定比例。信徒有责任按自己的能力，供应教会的需要。<br>
+  **Catholic**: No percentage is set. Believers have a duty to provide for the needs of the church, each according to his ability.
+- **东正教**：美国东正教会说，教会从来没有正式要求十一奉献，有些堂区鼓励信徒这样做。<br>
+  **Orthodox**: The Orthodox Church in America says that the church has never officially required the tithe, and that some parishes encourage it.
 
-奉献的去处通常有三个：支持你所在的教会，帮助有需要的人，支持传福音的工作。<br>
-Giving usually goes in three directions: supporting your own church, helping people in need, and supporting the spread of the gospel.
+你可以问自己的教会怎样教导。<br>
+You can ask what your own church teaches.
 
-## 十一奉献：各教会的看法 | The tithe: what churches teach
+## 手头紧的时候 | When money is short
 
-旧约的律法要求以色列人把出产的十分之一献上。今天的基督徒是否必须照这个比例奉献，各教会看法不同。<br>
-The Old Testament law required Israelites to give a tenth of their produce. Churches differ on whether Christians today must give that percentage.
+如果你付不起饭钱、房租或者药费，先照顾自己和家里人。这段时间不奉献，不用内疚。你也可以告诉教会你的难处，请他们帮助。<br>
+If you cannot pay for food, rent or medicine, take care of yourself and your family first. You need not feel guilty if you give nothing during this time. You can also tell the church about your trouble and ask for help.
 
-- **把十分之一当作标准**：一些教会和教导理财的事工认为，十分之一是神为他子民定下的原则，今天仍然适用，新约的榜样往往给得更多。美南浸信会长期鼓励信徒至少把收入的十分之一奉献给所在的教会。<br>
-  **A tenth as the standard**: Some churches and financial-teaching ministries hold that the tenth is a principle God set for his people which still applies, and that New Testament examples often go beyond it. The Southern Baptist Convention has long encouraged believers to give at least a tenth of their income to their local church.
-- **凭恩典奉献**：另一些教会和学者认为，十一奉献属于摩西律法，基督已经成全了律法。新约没有规定比例，只要求信徒甘心、慷慨、按能力、有计划地给。美国浸礼会说，十一奉献是对神恩典的感恩回应，不是律法上的义务。<br>
-  **Giving by grace**: Other churches and scholars hold that the tithe belonged to the law of Moses, which Christ has fulfilled. The New Testament sets no percentage and asks believers to give willingly, generously, in proportion to their means, and with a plan. American Baptist Churches USA describes tithing as a grateful response to God's grace and says it is no legal obligation.
-- **天主教**：不规定固定的比例。《天主教教理》第 2043 条说，信徒有责任按各自的能力供应教会物质上的需要。<br>
-  **Catholic**: The Catholic Church sets no fixed percentage. Paragraph 2043 of the Catechism says the faithful have the duty of providing for the material needs of the church, each according to his own ability.
-- **东正教**：美国东正教会说明，教会从来没有正式要求十一奉献。有些堂区鼓励信徒这样做，教会更看重的是信徒出于感恩，把最先的一份献给神。<br>
-  **Orthodox**: The Orthodox Church in America explains that it has never officially required tithing. Some parishes encourage it, and the church gives more weight to believers offering the first portion to God out of gratitude.
+不要借钱来奉献。如果有人说，不给就会受咒诅，或者给了病就会好，你可以拒绝。<br>
+Do not borrow money in order to give. If someone says that you will be cursed unless you give, or healed if you do, you can refuse.
 
-Barna 在 2022 年发表的调查结果显示，美国牧师当中约有三分之一把十分之一作为会众奉献的标准。可见这个问题在教会里并没有一致的答案。<br>
-Barna survey findings published in 2022 show that about a third of U.S. pastors use the tenth as the giving standard for their congregation. The question plainly has no single answer across the churches.
+## 想开始的话 | If you would like to begin
 
-如果你刚开始学习奉献，可以先定一个比例，按时给，过一段时间再重新考虑。保罗说，奉献蒙悦纳，“乃是照他所有的，并不是照他所无的”，他也不要给的人受累（林后 8:12-13）。如果你现在连基本生活都有困难，不必为给得少或暂时不能给而内疚，也可以请教会帮助你。你也可以问问你的教会是怎样教导的。<br>
-If you are just beginning to give, you might settle on a percentage, give it regularly, and review it after a while. Paul says a gift is acceptable “according to what you have, not according to what you don’t have,” and he does not want the givers to be distressed (2 Corinthians 8:12-13). If you are struggling to meet basic needs, you need not feel guilty for giving little, or for giving nothing for now, and you can ask your church for help. You can also ask how your own church teaches on this.
+你可以先定一个付得起的数目，过几个月再看合不合适。家里的钱是大家一起用的，就先和家人商量。<br>
+You can choose an amount that you can afford, and see after a few months whether it suits you. If your family shares its money, talk with them first.
+
+可以给教会，可以帮助有难处的人，也可以支持传福音的工作。你可以问教会，钱是怎样用的。<br>
+You can give to a church, help people in need, or support the spreading of the gospel. You can ask the church how the money is used.
