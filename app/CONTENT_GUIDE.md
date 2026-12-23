@@ -200,6 +200,25 @@ check:
 - Cloze: the scripture block must have its `text`. Take out a word or phrase that carries the point of the verse.<br>填空题指向的经文块必须有 `text`。挖掉的应当是这节经文里要紧的词。
 - `q` may be left out for these three types; the page then shows a standard instruction.<br>这三种题可以不写 `q`，页面会显示一句通用的说明。
 
+<a id="step-lessons"></a>
+## Lessons Read One Screen at a Time | 一屏一屏读的课
+
+With `steps: true` a lesson opens as one `## ` section on a screen, with a question after some of them. The reader can still show the whole lesson, and without JavaScript the page is a normal lesson.<br>
+写上 `steps: true`，一课就一屏显示一个 `## ` 小节，有些小节后面出一道题。读者仍然可以显示整课；没有 JavaScript 时，页面就是普通的一课。
+
+| Field / 字段 | Meaning / 含义 |
+| --- | --- |
+| `steps: true` | Read one section at a time. / 一节一节地读。 |
+| `section: 2` (in a question / 写在题目里) | Ask after the second `## ` section. Without it the question comes at the end. / 第二个 `## ` 小节后面出这道题；不写就放在最后。 |
+| `figures: [{ id: hagar-road, section: 4 }]` | Show a drawing from `app/src/data/figures/` with that section. / 在那一节显示 `app/src/data/figures/` 里的一张图。 |
+
+- Aim for four or five sections of a few short paragraphs, and three to five questions. Do not ask after every section.<br>大约四五节，每节几小段，全课三到五道题。不要每节都出题。
+- A question also appears alone in the daily review. Name the person and the event, and never write “this section”.<br>题目也会单独出现在每日复习里。写明是谁、哪件事，不写“这一段”。
+- Ask why something happened, what the text leaves unsaid, or what comes next. Do not ask for a word the reader has just read.<br>问事情为什么发生、经文没有说什么，或者接下来怎样。不要考读者刚读过的一个词。
+- A question may let the reader guess before the next section. The verse it names must give the answer.<br>可以让读者先猜再读下一节，但题目里写的经节必须给出答案。
+- Check that a drawing does not show the answer to a question that comes after it.<br>检查图里有没有提前露出后面题目的答案。
+- After you join or split sections, correct every `section` number.<br>合并或拆开小节以后，改正每个 `section` 的数字。
+
 <a id="unit-size"></a>
 ## Course Size | 课程的大小
 
