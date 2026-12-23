@@ -7,9 +7,9 @@ import { far, path } from './openings13.ts';
 
 type At = [number, number, number];
 /** Many stars in one path, which keeps the page small: a large star is round, a small one has four corners. */
-const stars = (all: At[]) => `<g class="salt"><path class="wash paper" d="${all.map(([x, y, r]) => { const [q, d] = [n1(r), n1(r * 2)]; return r > 1.1 ? `M${n1(x - r)} ${n1(y)}a${q} ${q} 0 1 0 ${d} 0a${q} ${q} 0 1 0 -${d} 0z` : `M${n1(x - r)} ${n1(y)}l${q} -${q} ${q} ${q} -${q} ${q}z`; }).join('')}"/></g>`;
+export const stars = (all: At[]) => `<g class="salt"><path class="wash paper" d="${all.map(([x, y, r]) => { const [q, d] = [n1(r), n1(r * 2)]; return r > 1.1 ? `M${n1(x - r)} ${n1(y)}a${q} ${q} 0 1 0 ${d} 0a${q} ${q} 0 1 0 -${d} 0z` : `M${n1(x - r)} ${n1(y)}l${q} -${q} ${q} ${q} -${q} ${q}z`; }).join('')}"/></g>`;
 /** Uneven stars between two heights. */
-const strewn = (L: number, R: number, top: number, low: number, n: number, r: number, seed = 0): At[] => Array.from({ length: n }, (_, i): At => [L + rnd(i + 5 + seed) * (R - L), top + rnd(i + 170 + seed) * (low - top), r * (0.6 + rnd(i + 90 + seed) ** 2 * 1.4)]);
+export const strewn = (L: number, R: number, top: number, low: number, n: number, r: number, seed = 0): At[] => Array.from({ length: n }, (_, i): At => [L + rnd(i + 5 + seed) * (R - L), top + rnd(i + 170 + seed) * (low - top), r * (0.6 + rnd(i + 90 + seed) ** 2 * 1.4)]);
 
 // ---------- Psalm 19: on a hill road at night a traveller has stopped to look up; the thread is the lead rope of the donkey, and it hangs slack ----------
 const stopped = (): Opening => {
