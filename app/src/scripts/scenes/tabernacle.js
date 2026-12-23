@@ -3,8 +3,8 @@
 // The court is 100 x 50 around 0,0; the tent runs from x = 0 to x = -30. Texts, names and buttons belong to the page.
 import * as T from 'three';
 import {
-  Baker, Batch, Bloom, NOISE, Owner, Walk, canvasTexture, clamp, cloth, dragLook, flames, frameWatch, guessQuality, halos,
-  instances, lathe, lens, matrix, mix, motes, patch, plumes, puffAtlas, puffs, random, sculpt, sdf, smooth, softBox, translucent, tube, weave,
+  Baker, Batch, Bloom, NOISE, Owner, Walk, breathe, canvasTexture, clamp, cloth, dragLook, flames, frameWatch, guessQuality, halos, instances, lathe,
+  lens, matrix, mix, motes, patch, plumes, puffAtlas, puffs, random, sculpt, sdf, smooth, softBox, translucent, tube, prepare3d, weave,
 } from './kit.js';
 
 const PI = Math.PI;
@@ -85,9 +85,9 @@ const SURFACES = {
   wood: [`float g = fbm(uv, vec2(40., 3.), 4), k = fbm(uv + .3, vec2(9., 2.), 3); h = g * .4; r = .85; col = mix(srgb(74., 47., 30.), srgb(140., 96., 62.), g * .6 + k * .4);`, 1],
 };
 
-function makeMaterials(baker, tier, rnd, own, sky) {
+async function makeMaterials(baker, tier, rnd, own, sky) {
   const size = TIERS[tier].tex, S = {};
-  for (const [k, [body, relief]] of Object.entries(SURFACES)) S[k] = baker.surface(['bread', 'wood', 'linen'].includes(k) ? size / 2 : size, body, relief);
+  for (const [k, [body, relief]] of Object.entries(SURFACES)) { S[k] = baker.surface(['bread', 'wood', 'linen'].includes(k) ? size / 2 : size, body, relief); await breathe(); }
   const std = (s, o = {}) => new T.MeshStandardMaterial({ map: s?.map ?? null, normalMap: s?.normalMap ?? null, roughnessMap: s?.orm ?? null, metalnessMap: s?.orm ?? null, metalness: s ? 1 : 0, roughness: 1, ...o });
   const rel = (n) => new T.Vector2(n, n);
   const M = {
@@ -619,7 +619,7 @@ function skyLight(renderer, own, sky) {
 }
 
 // ---------------------------------------------------------------- the scene
-export function mountTabernacle(canvas, options = {}) {
+export async function mountTabernacle(canvas, options = {}) {
   const { reducedMotion = false, onReady, onArrive, onQuality, onError } = options;
   const auto = !['high', 'low'].includes(options.quality), own = new Owner();
   let tier = auto ? guessQuality() : options.quality, dead = false, paused = false, raf = 0;
@@ -631,14 +631,14 @@ export function mountTabernacle(canvas, options = {}) {
   const rnd = random(11), scene = new T.Scene(), cam = new T.PerspectiveCamera(50, 1, 0.12, 3200);
   const clock = { value: 0 }, sky = { uNight: { value: 0 }, uSunDir: { value: SUN }, uTime: clock };
   const baker = new Baker(renderer, own);
-  const noise = baker.texture(256, 'void main(){ gl_FragColor = vec4(fbm(vUv, 5., 5), fbm(vUv + .3, 9., 4), cells(vUv, 9.).x, vnoise(vUv, vec2(40.))); }'), atlas = puffAtlas(baker, tier === 'high' ? 512 : 256);
-  const M = makeMaterials(baker, tier, rnd, own, sky);
+  await breathe(); const noise = baker.texture(256, 'void main(){ gl_FragColor = vec4(fbm(vUv, 5., 5), fbm(vUv + .3, 9., 4), cells(vUv, 9.).x, vnoise(vUv, vec2(40.))); }'), atlas = puffAtlas(baker, tier === 'high' ? 512 : 256);
+  const M = await makeMaterials(baker, tier, rnd, own, sky);
   M.goldRough = own.add(M.goldFine.clone()); Object.assign(M.goldRough, { roughness: 1.7, color: new T.Color(0xb89a78) });
   M.incense = own.add(new T.MeshStandardMaterial({ color: 0xe8d6a6, roughness: 0.6 }));
 
   // light: a low sun, the sky, and four fires (altar, lampstand, light in the holy of holies, pillar of cloud)
-  scene.environment = skyLight(renderer, own, sky);
-  const holy = roomLight(renderer, own, { lamps: 1, door: 0.12 }), most = roomLight(renderer, own, { lamps: 0.32, door: 1.5 });
+  await breathe(); scene.environment = skyLight(renderer, own, sky);
+  await breathe(); const holy = roomLight(renderer, own, { lamps: 1, door: 0.12 }), most = roomLight(renderer, own, { lamps: 0.32, door: 1.5 });
   const sun = new T.DirectionalLight(0xffa766, 6.2); sun.position.copy(SUN).multiplyScalar(130); sun.castShadow = true; Object.assign(sun.shadow.camera, { left: -62, right: 62, top: 40, bottom: -40, near: 20, far: 240 }); sun.shadow.bias = -0.0005; sun.shadow.normalBias = 0.06; sun.shadow.autoUpdate = false; scene.add(sun);
   const point = (color, dist, decay, p) => { const l = new T.PointLight(color, 0, dist, decay); l.position.set(...p); scene.add(l); return l; };
   const fireL = point(0xff7a2c, 42, 1.7, [26, 4.6, 0]), lampL = point(0xffa24d, 26, 1.75, [-10, 4.15, 2.2]), arkL = point(0xffb468, 13, 1.7, [-22.2, 7.4, 0.8]), cloudL = point(0xff8436, 150, 1.25, [-25, 24, 0]);
@@ -653,7 +653,7 @@ export function mountTabernacle(canvas, options = {}) {
   M.goatIn = own.add(new T.MeshStandardMaterial().copy(M.goat)); M.goatIn.userData = {};
   M.mirror.envMapIntensity = 1.25;
 
-  const veilTex = canvasTexture(800, 1024, (g, w, h) => drawVeil(g, w, h, rnd), own), screenTex = canvasTexture(640, 1200, (g, w, h) => drawScreen(g, w, h, rnd), own);
+  await breathe(); const veilTex = canvasTexture(800, 1024, (g, w, h) => drawVeil(g, w, h, rnd), own), screenTex = canvasTexture(640, 1200, (g, w, h) => drawScreen(g, w, h, rnd), own);
   const woven = (tex, env, k) => indoors(new T.MeshStandardMaterial({ map: tex, normalMap: M.linen.normalMap, normalScale: new T.Vector2(0.55, 0.55), roughness: 0.95, side: T.DoubleSide }), env, k);
   // glowing wood and coal: dark crust, light in the cracks
   const ember = own.add(new T.MeshStandardMaterial({ color: 0x1a1210, roughness: 0.95 }));
@@ -677,19 +677,19 @@ export function mountTabernacle(canvas, options = {}) {
         #include <tonemapping_fragment>
         #include <colorspace_fragment>
       }` })); dome.frustumCulled = false; dome.renderOrder = -10; scene.add(dome);
-  land(outside, M, rnd, sky);
-  const campParts = camp(outside, M, rnd, clock, noise, atlas, sky);
+  await breathe(); land(outside, M, rnd, sky);
+  await breathe(); const campParts = camp(outside, M, rnd, clock, noise, atlas, sky);
   scatter(outside, M, rnd, sky);
   soilShade(root);
   const swap = M.silver; M.silver = M.silverOut; const gate = court(root, M, rnd, clock, screenTex); M.silver = swap;
-  altar(null, M, rnd, root, ember); basin(root, M, sky);
-  tentBody(tab, M);
-  const ceil = veilTex.clone(); ceil.repeat.set(30.3 / 2.5, 10.3 / 3.2); ceil.rotation = 0; own.add(ceil); const ceilMat = woven(ceil, holy, 0.5); ceilMat.normalMap = null; coverings(roof, M, ceilMat);
+  await breathe(); altar(null, M, rnd, root, ember); await breathe(); basin(root, M, sky);
+  await breathe(); tentBody(tab, M);
+  await breathe(); const ceil = veilTex.clone(); await breathe(); ceil.repeat.set(30.3 / 2.5, 10.3 / 3.2); ceil.rotation = 0; await breathe(); own.add(ceil); await breathe(); const ceilMat = woven(ceil, holy, 0.5); ceilMat.normalMap = null; await breathe(); coverings(roof, M, ceilMat);
   const tentMat = woven(screenTex, null, 1);
   tentMat.color.set(0xb8aca2); Object.assign(tentMat, { emissive: new T.Color(0xffffff), emissiveMap: screenTex, emissiveIntensity: 0 });
   const tentDoor = door(tab, 10.1, 9.2, -0.22, 0.2, tentMat, clock, { repeat: [4, 2], fold: 3.2, depth: 0.1 });
   const veil = door(tab, 10.1, 8.5, -20, 0.08, woven(veilTex, holy, 1.15), clock, { repeat: [4, 3], fold: 2.5, depth: 0.085 });
-  const lamps = lampstand(tab, M); table(tab, M, rnd); incenseAltar(tab, M, rnd, ember); ark(tab, M, tier === 'high');
+  await breathe(); const lamps = lampstand(tab, M); await breathe(); table(tab, M, rnd); await breathe(); incenseAltar(tab, M, rnd, ember); await breathe(); ark(tab, M, tier === 'high');
   const doors = [gate, tentDoor, veil], furniture = tab.children.filter((o) => o.isGroup);
   // who throws a shadow in which light
   const sunCasters = [], lampCasters = [], both = [];
@@ -720,6 +720,12 @@ export function mountTabernacle(canvas, options = {}) {
   let W = 1, H = 1, station = -1, s = 0, from = 0, to = 0, t = 1, dur = 1, aerial = false, arrive = null, night = 0, nightTo = 0, bloom = null, shadowDirty = 4, lampTurn = false, frames = 0, warm = 0, last = 0, sharp = 1;
   const euler = new T.Euler(0, 0, 0, 'YXZ'), q1 = new T.Quaternion(), m1 = new T.Matrix4(), v1 = new T.Vector3(), v2 = new T.Vector3(), up = new T.Vector3();
 
+  let ready = false;
+  /** Another quality needs other shaders. The last picture stays until they are there. */
+  async function change(q) {
+    ready = false; tier = q; await prepare3d(renderer, scene, cam, TIERS[q].bloom ? bloom : null); if (dead) return;
+    applyTier(); ready = true; start();
+  }
   function applyTier() {
     const c = TIERS[tier]; renderer.setPixelRatio(Math.min(globalThis.devicePixelRatio || 1, c.pixels) * sharp);
     if (sun.shadow.mapSize.x !== c.shadow) { sun.shadow.mapSize.set(c.shadow, c.shadow); sun.shadow.map?.dispose(); sun.shadow.map = null; }
@@ -791,6 +797,7 @@ export function mountTabernacle(canvas, options = {}) {
       sunCasters.forEach((o) => { o.castShadow = !byLamp; }); lampCasters.forEach((o) => { o.castShadow = byLamp; }); both.forEach((o) => { o.castShadow = true; });
       sun.shadow.needsUpdate = !byLamp; lampL.shadow.needsUpdate = byLamp;
     }
+    if (!ready) return; // before the shaders are there: only light and lens are set
     if (bloom) bloom.render(scene, cam); else { renderer.setRenderTarget(null); renderer.render(scene, cam); }
   }
   // A slow device first drops to the low tier, then draws fewer pixels, down to half.
@@ -803,7 +810,7 @@ export function mountTabernacle(canvas, options = {}) {
     try { draw(dt); } catch (e) { api.pause(); onError?.(e); return; }
     if (++frames === 3) onReady?.(); if (frames > 5) watch(ms);
   }
-  const start = () => { if (!raf && !dead && !paused && !document.hidden) { last = 0; raf = requestAnimationFrame(tick); } };
+  const start = () => { if (ready && !raf && !dead && !paused && !document.hidden) { last = 0; raf = requestAnimationFrame(tick); } };
   const listen = (o, n, f) => { o.addEventListener(n, f); own.add({ dispose: () => o.removeEventListener(n, f) }); };
   listen(document, 'visibilitychange', start); listen(canvas, 'webglcontextlost', (e) => { e.preventDefault(); api.pause(); onError?.(new Error('WebGL context lost')); });
   const ro = new ResizeObserver(size); ro.observe(canvas); own.add({ dispose: () => ro.disconnect() });
@@ -826,11 +833,11 @@ export function mountTabernacle(canvas, options = {}) {
     project(name) { const p = NAMES[name]; if (!p) return { x: 0, y: 0, visible: false }; v1.set(...p).project(cam); const x = (v1.x * 0.5 + 0.5) * W, y = (0.5 - v1.y * 0.5) * H; return { x, y, visible: v1.z < 1 && x >= 0 && x <= W && y >= 0 && y <= H }; },
     setInset({ left = 0, bottom = 0 } = {}) { inset.left = left; inset.bottom = bottom; },
     setTime(x) { nightTo = clamp(x); },
-    setQuality(q) { if (!TIERS[q] || q === tier) return; tier = q; applyTier(); watch = frameWatch(42, ease); onQuality?.(tier); },
+    setQuality(q) { if (!TIERS[q] || q === tier) return; change(q).then(() => { watch = frameWatch(42, ease); onQuality?.(tier); }); },
     pause() { paused = true; cancelAnimationFrame(raf); raf = 0; }, resume() { paused = false; start(); },
     dispose() { if (dead) return; dead = true; cancelAnimationFrame(raf); arrive?.(); own.freeScene(scene); bloom?.dispose(); renderer.dispose(); },
     debug: { info: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, quality: tier, sharp, s, station }), scene, view: () => ({ pos: cam.position.toArray(), open: doors.map((d) => d.open), night }), step: (dt) => { if (!reducedMotion) clock.value += dt; draw(dt); } },
   };
-  applyTier(); setDoors(-1, true); start(); onQuality?.(tier);
+  applyTier(); setDoors(-1, true); draw(0); await prepare3d(renderer, scene, cam, bloom); ready = true; start(); onQuality?.(tier);
   return api;
 }

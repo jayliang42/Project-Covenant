@@ -57,6 +57,7 @@ const FULL_VERT = 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(p
 export class Baker {
   constructor(renderer, own) {
     this.renderer = renderer; this.own = own;
+    renderer.debug.checkShaderErrors = Boolean(import.meta.env?.DEV || globalThis.sceneCheck); // asking for the messages makes the page wait for the graphics chip
     this.cam = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1);
     this.quad = new T.Mesh(new T.PlaneGeometry(2, 2)); this.quad.frustumCulled = false;
     this.scene = new T.Scene(); this.scene.add(this.quad); own.add(this.quad.geometry);
@@ -209,12 +210,12 @@ export const sdf = {
   },
 };
 
-/** Makes a smooth mesh from a distance function (surface nets). */
-export function sculpt(f, min, max, cell) {
+/** Makes a smooth mesh from a distance function (surface nets), one layer at a time. */
+function* carve(f, min, max, cell) {
   const n = [0, 1, 2].map((i) => Math.ceil((max[i] - min[i]) / cell) + 1), sx = 1, sy = n[0], sz = n[0] * n[1];
   const at = (i, j, k) => [min[0] + i * cell, min[1] + j * cell, min[2] + k * cell];
   const v = new Float32Array(n[0] * n[1] * n[2]);
-  for (let k = 0, o = 0; k < n[2]; k++) for (let j = 0; j < n[1]; j++) for (let i = 0; i < n[0]; i++) v[o++] = f(at(i, j, k));
+  for (let k = 0, o = 0; k < n[2]; k++) { for (let j = 0; j < n[1]; j++) for (let i = 0; i < n[0]; i++) v[o++] = f(at(i, j, k)); yield; }
   const id = new Int32Array(v.length).fill(-1), pos = [], idx = [], corner = [0, sx, sy, sx + sy, sz, sx + sz, sy + sz, sx + sy + sz];
   const edges = [[0, 1], [2, 3], [4, 5], [6, 7], [0, 2], [1, 3], [4, 6], [5, 7], [0, 4], [1, 5], [2, 6], [3, 7]];
   for (let k = 0; k < n[2] - 1; k++) for (let j = 0; j < n[1] - 1; j++) for (let i = 0; i < n[0] - 1; i++) {
@@ -245,6 +246,9 @@ export function sculpt(f, min, max, cell) {
   g.setIndex(idx);
   return worldUV(g, 1);
 }
+export function sculpt(...o) { const g = carve(...o); let r = g.next(); while (!r.done) r = g.next(); return r.value; }
+/** The same mesh for a large figure, with pauses between the layers. */
+export async function sculptInParts(...o) { const g = carve(...o); let r = g.next(); while (!r.done) { await breathe(); r = g.next(); } return r.value; }
 
 // ---------------------------------------------------------------- cloth
 
@@ -528,6 +532,28 @@ export function guessQuality() {
   const nav = globalThis.navigator ?? {}, mem = nav.deviceMemory ?? 8, cores = nav.hardwareConcurrency ?? 4;
   const phone = matchMedia('(pointer: coarse)').matches && Math.min(screen.width, screen.height) < 820;
   return mem <= 3 || cores <= 4 || (phone && cores < 6) ? 'low' : 'high';
+}
+
+let rested = 0;
+/** Between two parts of a long piece of work: lets the page paint and answer a press, when it has not done so for a while. */
+export async function breathe(ms = 24) {
+  if (performance.now() - rested < ms) return;
+  await new Promise((go) => setTimeout(go));
+  rested = performance.now();
+}
+/** Prepares the shaders beside the page before the first picture. Without this the first picture waits for all of them and the page is stuck. */
+export async function prepare3d(renderer, scene, cam, bloom) {
+  performance.mark('scene-built');
+  await breathe(0);
+  const before = renderer.getRenderTarget();
+  renderer.setRenderTarget(bloom?.target ?? null);
+  const ready = [renderer.compileAsync(scene, cam)];
+  if (bloom) for (const [m, target] of [[bloom.down, bloom.chain[0]], [bloom.up, bloom.chain[0]], [bloom.last, null]]) {
+    bloom.quad.material = m; renderer.setRenderTarget(target); ready.push(renderer.compileAsync(bloom.scene, bloom.cam));
+  }
+  renderer.setRenderTarget(before);
+  await Promise.all(ready);
+  performance.mark('scene-prepared');
 }
 
 /** Keeps every GPU object, so all of them can be freed. */
