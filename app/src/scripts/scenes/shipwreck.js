@@ -4,8 +4,8 @@
 // the land and the state of the ship. What Acts says is gone stays gone: the boat after 27:32, the wheat after 27:38.
 import * as T from 'three';
 import {
-  Baker, Batch, Bloom, NOISE, Owner, clamp, dragLook, flames, frameWatch, guessQuality, halos,
-  instances, lathe, lens, matrix, mix, patch, plumes, random, sculpt, sdf, smooth, softBox, translucent, tube,
+  Baker, Batch, Bloom, NOISE, Owner, breathe, clamp, dragLook, flames, frameWatch, guessQuality, halos, instances, lathe, lens, matrix, mix, patch,
+  plumes, random, sculpt, sdf, smooth, softBox, translucent, tube, prepare3d,
 } from './kit.js';
 
 const PI = Math.PI, V = (x, y, z) => new T.Vector3(x, y, z);
@@ -175,9 +175,9 @@ function dress(mat, id, U, { ship = false, deck = false, soft = false } = {}) {
   });
 }
 
-function makeMaterials(baker, tier, own, U) {
+async function makeMaterials(baker, tier, own, U) {
   const size = TIERS[tier].tex, S = {};
-  for (const [k, [body, relief]] of Object.entries(SURFACES)) S[k] = baker.surface(['hull', 'deck'].includes(k) ? size : size / 2, body, relief);
+  for (const [k, [body, relief]] of Object.entries(SURFACES)) { S[k] = baker.surface(['hull', 'deck'].includes(k) ? size : size / 2, body, relief); await breathe(); }
   const std = (s, o = {}) => new T.MeshStandardMaterial({ map: s?.map ?? null, normalMap: s?.normalMap ?? null, roughnessMap: s?.orm ?? null, roughness: 1, metalness: 0, ...o });
   const ship = (m, id, o) => { const h = 'float h1s(float n){ return fract(sin(n * 91.7) * 4375.5); }\n'; dress(m, id, U, { ship: true, ...o }); const p = m.userData.patches.at(-1); p.fragmentHead = h + p.fragmentHead; return m; };
   const M = {
@@ -606,7 +606,7 @@ function crowds(rnd) {
 }
 
 // ---------------------------------------------------------------- the scene
-export function mountShipwreck(canvas, options = {}) {
+export async function mountShipwreck(canvas, options = {}) {
   const { reducedMotion = false, onReady, onArrive, onQuality, onError } = options;
   const auto = !['high', 'low'].includes(options.quality), own = new Owner();
   let tier = auto ? guessQuality() : options.quality, dead = false, paused = false, raf = 0;
@@ -615,14 +615,14 @@ export function mountShipwreck(canvas, options = {}) {
   renderer.toneMapping = T.ACESFilmicToneMapping; renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFSoftShadowMap; renderer.info.autoReset = false;
 
   const rnd = random(27), scene = new T.Scene(), cam = new T.PerspectiveCamera(50, 1, 0.2, 5000), clock = { value: 0 }, fine = tier === 'high';
-  const baker = new Baker(renderer, own), noise = baker.texture(512, 'void main(){ gl_FragColor = vec4(fbm(vUv, 5., 6), fbm(vUv + .3, 9., 5), cells(vUv, 9.).x, 1.); }'), tex = seaTextures(baker, fine ? 1024 : 512);
+  await breathe(); const baker = new Baker(renderer, own), noise = baker.texture(512, 'void main(){ gl_FragColor = vec4(fbm(vUv, 5., 6), fbm(vUv + .3, 9., 5), cells(vUv, 9.).x, 1.); }'), tex = seaTextures(baker, fine ? 1024 : 512);
   const waves = new Waves(), u = (value) => ({ value }), col = () => u(V(0, 0, 0)), flat = own.add(new T.DataTexture(new Uint16Array([T.DataUtils.toHalfFloat(-60)]), 1, 1, T.RedFormat, T.HalfFloatType)); flat.needsUpdate = true;
   const U = {
     uTime: clock, uNoise: u(noise), uRipple: u(tex.ripple), uFoam: u(tex.foam), uGround: u(flat), uW: u(waves.w), uSea: u(0), uAmp: u(0), uChop: u(0), uPlace: u(new T.Vector4(0, 0, REACH * 2, 0)), uPlaceOn: u(0), uOrg: u(new T.Vector2()), uWindDir: u(new T.Vector2(1, 0)), uShipInv: u(new T.Matrix4()), uShipOn: u(1),
     uZen: col(), uMid: col(), uHor: col(), uGlow: col(), uSun: u(V(0, 1, 0)), uCloudA: col(), uCloudB: col(), uCloud: u(new T.Vector4()), uFlash: u(new T.Vector4(0, 1, 0, 0)), uDeep: col(), uScat: col(), uShoal: col(), uFoamCol: col(), uSunCol: col(), uLampPos: col(), uLampCol: col(),
     uFar: u(500), uFoamK: u(1), uRip: u(1), uWake: u(1), uWet: u(0), uBreak: u(-99), uRain: u(0), uRainCol: col(), uBlow: col(), uDrift: u(0), uSurf: u(0), uSprayCol: col(), uPx: u(400),
   };
-  const M = makeMaterials(baker, tier, own, U);
+  const M = await makeMaterials(baker, tier, own, U);
   const world = new T.Group(), ship = new T.Group(); scene.add(world); world.add(ship);
 
   // sky
@@ -639,11 +639,11 @@ export function mountShipwreck(canvas, options = {}) {
 
   // ---- the ship in parts; a stop names the parts it shows
   const part = {}, group = (name, build, parent = ship) => { const g = new T.Group(), b = new Batch(); build(b, M, g); b.build(g); g.name = name; g.visible = false; g.traverse((o) => { if (o.isMesh) o.frustumCulled = false; }); part[name] = g; parent.add(g); return g; };
-  group('hull', (b) => { hullBody(b, M); cabin(b, M); goose(b, M); mastAndStays(b, M); });
+  await breathe(); group('hull', (b) => { hullBody(b, M); cabin(b, M); goose(b, M); mastAndStays(b, M); });
   group('backStays', (b) => backStays(b, M, false)); group('backSlack', (b) => backStays(b, M, true));
-  group('sailHalf', (b) => mainRig(b, M, { gather: 0.52, belly: 1.3, turn: -0.42, top: true })); group('sailFurled', (b) => mainRig(b, M, { gather: 0.9, belly: 0.25, turn: 0.18 })); group('yardDown', (b) => loweredRig(b, M));
-  group('foreStowed', (b) => foreRig(b, M, false)); group('foreSet', (b) => foreRig(b, M, true)); group('oarsDown', (b) => steering(b, M, false)); group('oarsUp', (b) => steering(b, M, true));
-  group('girding', (b) => underGirding(b, M)); group('cables', (b) => sternCables(b, M, 0.5));
+  await breathe(); group('sailHalf', (b) => mainRig(b, M, { gather: 0.52, belly: 1.3, turn: -0.42, top: true })); await breathe(); group('sailFurled', (b) => mainRig(b, M, { gather: 0.9, belly: 0.25, turn: 0.18 })); await breathe(); group('yardDown', (b) => loweredRig(b, M));
+  await breathe(); group('foreStowed', (b) => foreRig(b, M, false)); await breathe(); group('foreSet', (b) => foreRig(b, M, true)); await breathe(); group('oarsDown', (b) => steering(b, M, false)); await breathe(); group('oarsUp', (b) => steering(b, M, true));
+  await breathe(); group('girding', (b) => underGirding(b, M)); await breathe(); group('cables', (b) => sternCables(b, M, 0.5));
   group('spare', (b) => { for (const s of [1, -1]) anchorShape(b, M, { p: [15.6, railY(15.6) - 0.7, s * (halfBeam(15.6) + 0.22)], r: [s * 0.1, s * 0.35, 0.25] }); });
   group('bowCable', (b) => b.add(rope([20.4, railY(20.4) + 0.1, 2.2], [40, -6, 5], 0.1, 0.8, 12, 7), M.rope));
   group('boat', (b) => boatShape(b, M));
@@ -659,11 +659,11 @@ export function mountShipwreck(canvas, options = {}) {
   group('sternLamp', (b) => { b.add(softBox(0.1, 3.4, 0.1, 0.02), M.wood, { p: [-17, 7.2, 0] }); b.add(softBox(0.8, 0.08, 0.08, 0.02), M.wood, { p: [-17.35, 8.85, 0] }); });
   group('gang', (b) => { b.add(beam([[4.2, 3.95, 5.7], [6, 2.05, 11.8]], 1.3, 0.12), M.deck); for (let i = 1; i < 9; i++) b.add(softBox(1.2, 0.05, 0.07, 0.01), M.wood, { p: [4.2 + i * 0.2, 4.03 - i * 0.211, 5.7 + i * 0.68] }); for (const [x, z] of [[17, 4.2], [-10, 5.3]]) b.add(rope([x, railY(x), z], [x > 0 ? 7.5 : -15, 2.7, 8], 0.07, 0.5), M.rope); }, world);
   group('loaves', (b) => { b.add(softBox(1.35, 0.42, 1.2, 0.05), M.wood, { p: [-7.4, deckY(-7.4) + 0.24, 1.5], r: [0, 0.25, 0] }, 0.3); const at = matrix({ p: [-7.4, deckY(-7.4) + 0.46, 1.55], r: [0, -Math.atan2(-4.15, 3.8), 0], s: 1.03 }); for (const s of [1, -1]) { const h = at.clone().multiply(matrix({ p: [0.46, 1.79, s * 0.13], r: [-s * 0.22, 0, -1.0] })); b.add(new T.SphereGeometry(0.2, 14, 8, s > 0 ? 0 : PI, PI), M.bread, h.clone().multiply(matrix({ s: [1, 0.4, 1] }))); b.add(new T.CircleGeometry(0.198, 16), M.crumb, h.clone().multiply(matrix({ r: [0, s > 0 ? PI : 0, 0], s: [1, 0.4, 1] }))); } for (let i = 0; i < 5; i++) b.add(new T.SphereGeometry(0.15, 10, 6), M.bread, { p: [-6.75 + (i % 3) * 0.2, deckY(-7) + 0.12 + (i > 2 ? 0.09 : 0), 0.35 + (i % 2) * 0.24], s: [1, 0.42, 1] }); b.add(new T.CylinderGeometry(0.42, 0.3, 0.14, 14), M.rope, { p: [-6.55, deckY(-7) + 0.05, 0.47] }); });
-  group('ribs', (b) => { b.add(beam(steps(-18.6, -5, 12).map((x) => V(x, keelY(x) - 0.1, 0)), 0.38, 0.48), M.spar); for (let i = 1; i < 9; i++) { const x = -19 + i * 1.45; for (const s of [1, -1]) b.add(spar(steps(0, 0.8 + 0.17 * Math.sin(i * 2.3 + s), 7).map((v) => onHull(x, v, s, v ? -0.32 : 0)), (t) => mix(0.2, 0.12, t), 10, 6), M.spar); } for (const [x, y, z, r, q] of [[-15, 2.4, -3.6, 0.5, 0.3], [-14, 1.4, 3.4, -0.4, -0.2], [-17, 0.6, -2.4, 0.9, 0.5], [-13, 3.2, 1.2, 0.25, 0.9]]) b.add(softBox(5, 0.12, 0.42, 0.03), M.spar, { p: [x, y, z], r: [0.4, q, r] }, 0.3); });
+  await breathe(); group('ribs', (b) => { b.add(beam(steps(-18.6, -5, 12).map((x) => V(x, keelY(x) - 0.1, 0)), 0.38, 0.48), M.spar); for (let i = 1; i < 9; i++) { const x = -19 + i * 1.45; for (const s of [1, -1]) b.add(spar(steps(0, 0.8 + 0.17 * Math.sin(i * 2.3 + s), 7).map((v) => onHull(x, v, s, v ? -0.32 : 0)), (t) => mix(0.2, 0.12, t), 10, 6), M.spar); } for (const [x, y, z, r, q] of [[-15, 2.4, -3.6, 0.5, 0.3], [-14, 1.4, 3.4, -0.4, -0.2], [-17, 0.6, -2.4, 0.9, 0.5], [-13, 3.2, 1.2, 0.25, 0.9]]) b.add(softBox(5, 0.12, 0.42, 0.03), M.spar, { p: [x, y, z], r: [0.4, q, r] }, 0.3); });
   group('sheetSpray', (b, m, g) => { const e = []; for (const s of [1, -1]) { e.push({ p: [16, 0.6, s * 3.6], v: [4, 8, s * 4], n: 90, size: 0.5, phase: 0.1, period: 6.1, wide: 1.3, gain: 0.5 }, { p: [2, 0.6, s * 5.9], v: [1.5, 7, s * 2.5], n: 70, size: 0.45, phase: 0.45 + s * 0.12, period: 7.3, wide: 1.8, gain: 0.45 }, { p: [-15, 0.6, s * 5], v: [1.5, 7.5, s * 2.5], n: 70, size: 0.45, phase: 0.75 - s * 0.1, period: 6.7, wide: 1.6, gain: 0.45 }); } g.add(splashes(e, U, rnd)); });
   group('sternSpray', (b, m, g) => { const e = []; for (let i = 0; i < 7; i++) e.push({ p: [-19 + (i % 4) * 1.6, 0.5, (i - 3) * 1.8], v: [2.5, 11 + (i % 3) * 2.5, (i - 3) * 0.6], n: 110, size: 0.6, phase: i * 0.147, period: 5.3, wide: 1.6, gain: 0.6 }); g.add(splashes(e, U, rnd)); });
   // in the sea or on land
-  group('harbour', (b, m, g) => { g.add(harbour(M, rnd, PLACES.myra.f)); }, world); group('beach', (b, m, g) => { g.add(beachThings(M, rnd, PLACES.malta.f)); const y = malta(...FIRE); g.add(flames(Array.from({ length: 7 }, (_, i) => ({ p: [FIRE[0] + Math.cos(i * 2.4) * 0.26, y + 0.28, FIRE[1] + Math.sin(i * 2.4) * 0.26], w: 0.6, h: rnd.range(0.7, 1.25), seed: rnd.next(), wild: 1 })), clock, noise, 0.4), halos([{ p: [FIRE[0], y + 0.9, FIRE[1]], size: 5, color: '#ff6a1e', seed: 0.4 }], clock, 0.22), plumes([{ p: [FIRE[0], y + 1, FIRE[1]], w: 9, h: 12, seed: 0.6 }], clock, noise, { color: '#8c9094', night: { value: 0 }, from: 0.05, to: 0.3, lean: 0.5, alpha: 0.42 })); }, world);
+  await breathe(); group('harbour', (b, m, g) => { g.add(harbour(M, rnd, PLACES.myra.f)); }, world); await breathe(); group('beach', (b, m, g) => { g.add(beachThings(M, rnd, PLACES.malta.f)); const y = malta(...FIRE); g.add(flames(Array.from({ length: 7 }, (_, i) => ({ p: [FIRE[0] + Math.cos(i * 2.4) * 0.26, y + 0.28, FIRE[1] + Math.sin(i * 2.4) * 0.26], w: 0.6, h: rnd.range(0.7, 1.25), seed: rnd.next(), wild: 1 })), clock, noise, 0.4), halos([{ p: [FIRE[0], y + 0.9, FIRE[1]], size: 5, color: '#ff6a1e', seed: 0.4 }], clock, 0.22), plumes([{ p: [FIRE[0], y + 1, FIRE[1]], w: 9, h: 12, seed: 0.6 }], clock, noise, { color: '#8c9094', night: { value: 0 }, from: 0.05, to: 0.3, lean: 0.5, alpha: 0.42 })); }, world);
   // cargo
   const sack = sackShape(), jar = jarShape(), stock = (name, list, jars = [], parent = ship) => { const g = new T.Group(); g.name = name; g.visible = false; if (list.length) g.add(instances(sack, M.sack, list)); if (jars.length) g.add(instances(jar, M.clay, jars)); part[name] = g; parent.add(g); };
   { const a = [], j = []; heap(a, rnd, -8.5, 2.0, 11.6, 4, 3, 3, 0.1); heap(a, rnd, -20, 2.0, 11, 5, 3, 3, 0); for (let i = 0; i < 14; i++) j.push({ p: [-29.5 + (i % 7) * 0.42, 1.9, 10.4 + Math.floor(i / 7) * 0.45], s: 1.15 }); for (let i = 0; i < 8; i++) j.push({ p: [2.4 + (i % 4) * 0.42, 1.9, 15.2 + Math.floor(i / 4) * 0.44], s: 1.15 }); stock('quayCargo', a, j, world); }
@@ -672,7 +672,7 @@ export function mountShipwreck(canvas, options = {}) {
   // other goods than the wheat: chests and roped bales
   const chest = (b, at) => { const add = (g, m, p) => b.add(g, m, at.clone().multiply(matrix(p)), 0.4); add(softBox(1, 0.6, 0.66, 0.03), M.wood, {}); for (const x of [-0.36, 0.36]) add(softBox(0.09, 0.64, 0.7, 0.02), M.wale, { p: [x, 0, 0] }); add(softBox(1.04, 0.07, 0.7, 0.02), M.wale, { p: [0, 0.31, 0] }); };
   const bale = (b, at) => { b.add(softBox(1.05, 0.58, 0.7, 0.14, 3), M.bale, at.clone(), 0.5); for (const x of [-0.27, 0.27]) b.add(new T.TorusGeometry(0.46, 0.028, 5, 24), M.rope, at.clone().multiply(matrix({ p: [x, 0, 0], r: [0, PI / 2, 0], s: [0.82, 0.68, 1] }))); };
-  group('goods', (b) => { [[-3.2, 1.7, 0.3], [-4.3, 2.5, 1.2], [-3.1, 2.9, -0.2]].forEach(([x, z, r], i) => (i % 2 ? chest : bale)(b, matrix({ p: [x, deckY(x, z) + 0.31, z], r: [0, r, 0] }))); chest(b, matrix({ p: [-3.2, 3.21, 2.2], r: [0, 0.5, 0] })); bale(b, matrix({ p: [-1.1, 2.9, 3.7], r: [0, 1.2, 0] })); chest(b, matrix({ p: [2.9, 2.9, 3.1], r: [0, 0.4, 0] })); bale(b, matrix({ p: [6.6, 3.45, 0.7], r: [0, 0.2, 0] })); });
+  await breathe(); group('goods', (b) => { [[-3.2, 1.7, 0.3], [-4.3, 2.5, 1.2], [-3.1, 2.9, -0.2]].forEach(([x, z, r], i) => (i % 2 ? chest : bale)(b, matrix({ p: [x, deckY(x, z) + 0.31, z], r: [0, r, 0] }))); chest(b, matrix({ p: [-3.2, 3.21, 2.2], r: [0, 0.5, 0] })); bale(b, matrix({ p: [-1.1, 2.9, 3.7], r: [0, 1.2, 0] })); chest(b, matrix({ p: [2.9, 2.9, 3.1], r: [0, 0.4, 0] })); bale(b, matrix({ p: [6.6, 3.45, 0.7], r: [0, 0.2, 0] })); });
   { const a = []; heap(a, rnd, -10.3, 2.66, -2.9, 2, 3, 2, 0.1); heap(a, rnd, 1.1, 2.6, 3.3, 2, 2, 2, 0.4); heap(a, rnd, -3.2, 2.6, 4.2, 3, 1, 2, 0); stock('wheat', a); }
   // things in the air at the fourth stop: a spar with its ropes (the ship's tackle), a chest and a jar
   const flying = [(b) => { b.add(new T.CylinderGeometry(0.08, 0.12, 3.9, 9), M.wood, {}, 0.4); for (const y of [-1.5, -0.4, 0.8, 1.7]) for (const o of [0, 0.09, 0.18]) b.add(new T.TorusGeometry(0.13, 0.035, 5, 12), M.rope, { p: [0, y + o, 0], r: [PI / 2, 0, 0] }); b.add(ropePath([[0, 1.8, 0.1], [0.5, 1.2, 0.3], [0.7, 0.3, 0.2], [0.35, -0.6, 0.3], [0.6, -1.4, 0.1]], 0.035, 24, 5), M.rope); b.add(new T.SphereGeometry(0.17, 10, 8), M.wale, { p: [0.62, -1.5, 0.1], s: [0.6, 1.2, 1] }); }, (b) => chest(b, new T.Matrix4()), (b) => b.add(jar, M.clay)].map((make, i) => { const o = new T.Group(), b = new Batch(); make(b); b.build(o); o.traverse((q) => { q.frustumCulled = false; }); o.visible = false; ship.add(o); return { o, spar: !i, x: [1.2, -1.5, 5.4][i], at: [0.665, 0.70, 0.2][i] }; });
@@ -686,7 +686,7 @@ export function mountShipwreck(canvas, options = {}) {
   const crowd = crowds(rnd), folk = {}, small = fine ? 0.06 : 0.068, far = fine ? 0.08 : 0.09, shapes = {};
   const shape = (key) => (shapes[key] ??= own.add(((pose, small) => pose === 'speak' || pose === 'bread' ? person(PAUL[pose], fine ? 0.03 : 0.036, { fine: true, mantle: 0.5, hair: '#77706a', bald: true, tuck: pose === 'bread' }) : pose === 'soldier' ? person({ ...POSES.stand, elbowR: [0.12, 1.12, -0.32], handR: [0.3, 1.28, -0.36] }, small, { helmet: true, mantle: 0.8 }) : person(POSES[pose], small, { mantle: ['swim', 'wade', 'wadeB', 'haul', 'throw'].includes(pose) ? 0 : 0.62, hood: pose === 'sit', bare: pose === 'swim' || pose === 'throw' || pose === 'haul' }))(key.replace('~', ''), key.endsWith('~') ? far : small)));
   for (const [stop, list] of Object.entries(crowd)) { const n = {}, eye = STOPS[NAMES.indexOf(stop)].pos; for (const p of list) { p.far = p.pose !== 'speak' && Math.hypot(p.x - eye[0], p.z - eye[2]) > (STOPS[NAMES.indexOf(stop)].near ?? 27); const k = p.key = p.pose + (p.far ? '~' : '') + (p.world ? '|w' : '|s'); n[k] = (n[k] ?? 0) + 1; } for (const k in n) folk[k] = Math.max(folk[k] ?? 0, n[k]); }
-  for (const k in folk) { const [pose, where] = k.split('|'), m = new T.InstancedMesh(shape(pose), M.folk, folk[k]); m.setColorAt(0, new T.Color(1, 1, 1)); m.castShadow = m.receiveShadow = true; m.frustumCulled = false; m.count = 0; m.visible = false; (where === 'w' ? world : ship).add(m); folk[k] = m; }
+  for (const k in folk) { await breathe(); const [pose, where] = k.split('|'), m = new T.InstancedMesh(shape(pose), M.folk, folk[k]); m.setColorAt(0, new T.Color(1, 1, 1)); m.castShadow = m.receiveShadow = true; m.frustumCulled = false; m.count = 0; m.visible = false; (where === 'w' ? world : ship).add(m); folk[k] = m; }
   const spears = new T.InstancedMesh(new T.CylinderGeometry(0.018, 0.018, 2.3, 6), M.wood, 12), spearsW = new T.InstancedMesh(spears.geometry, M.wood, 6); for (const [s, p] of [[spears, ship], [spearsW, world]]) { s.frustumCulled = false; s.castShadow = true; s.visible = false; p.add(s); }
   let floaters = [], tint = new T.Color();
   function seat(name) {
@@ -711,7 +711,7 @@ export function mountShipwreck(canvas, options = {}) {
   const BOAT = { myra: [-31, 0, -1.5, 0], havens: [-33, 0, 5, -0.4], storm: [-2.6, 2.7, -7.5, 0], cargo: [9.4, 3.2, -0.4, 0.05], dark: [9.4, 3.2, -0.4, 0.05], anchors: [-0.5, 0, -10, 0.3] };
   const rain = rainfall(fine ? 1500 : 800, [34, 26, 34], U), drift = spindrift(fine ? 1400 : 600, U), curtain = new T.Mesh(new T.PlaneGeometry(2, 2), new T.ShaderMaterial({ transparent: true, depthTest: false, depthWrite: false, uniforms: { uA: { value: 0 } }, vertexShader: 'void main(){ gl_Position = vec4(position.xy, 0., 1.); }', fragmentShader: 'uniform float uA; void main(){ gl_FragColor = vec4(0., 0., 0., uA); }' }));
   curtain.frustumCulled = false; curtain.renderOrder = 999; curtain.visible = false; world.add(rain, drift); scene.add(curtain);
-  const map = chart(own, noise, fine, clock); map.visible = false; scene.add(map); // it brings its own light
+  await breathe(); const map = chart(own, noise, fine, clock); map.visible = false; await breathe(); scene.add(map); // it brings its own light
 
   // ---- weather
   const now = structuredClone(MOODS.open); let name = 'open', place = null; const places = {};
@@ -848,6 +848,6 @@ export function mountShipwreck(canvas, options = {}) {
     dispose() { if (dead) return; dead = true; cancelAnimationFrame(raf); arrive?.(); own.freeScene(scene); envDome.geometry.dispose(); envRt?.dispose(); bloom?.dispose(); renderer.dispose(); },
     debug: { info: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, quality: tier, sharp, station, name }), scene, cam, now, U, MOODS, STOPS, OPEN, place0, step: (dt) => { if (!reducedMotion) clock.value += dt; draw(dt); } },
   };
-  applyTier(); place0(-1); start(); onQuality?.(tier);
+  applyTier(); place0(-1); await prepare3d(renderer, scene, cam, bloom); start(); onQuality?.(tier);
   return api;
 }

@@ -54,6 +54,8 @@ const { scene } = Astro.props;
         <p><T zh={scene.summary.zh} en={scene.summary.en} /></p>
         <button class="go only-3d" type="button" id="start" disabled><span class="wait"><T zh="正在搭建……" en="Building…" /></span><span class="ready"><T zh={scene.start.zh} en={scene.start.en} /></span></button>
         <p class="no3d" hidden><T zh="这台设备打不开立体场景，下面是文字版。" en="This device cannot show the 3D scene. The text version is below." /></p>
+        <p class="slow only-3d" role="status" hidden><T zh="这台设备搭得慢一些。可以再等一会儿，也可以先点右上角的“文字版”。" en="Building takes longer on this device. You can wait a little, or open “Text” at the top right first." /></p>
+        <p class="no-chip" hidden><T zh="这个浏览器没有用上显卡，立体场景会非常慢，所以先给你文字版。想试立体的，点右上角的“立体版”。" en="This browser does not use the graphics chip, and the 3D scene would be very slow. So here is the text version first. To try 3D all the same, choose “3D” at the top right." /></p>
       </div>
       <section class="scene-card" aria-live="polite">
         <div class="stops">

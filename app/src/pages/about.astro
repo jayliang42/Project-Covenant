@@ -25,7 +25,7 @@ const reviewed = all.filter((l) => l.data.review === 'reviewed').length;
       </ul>
 
       <h2 id="how"><T zh="这些课是怎么写的" en="How the lessons are written" /></h2>
-      <p><T zh={`课程由 AI 起草。全站目前 ${all.length} 课，其中 ${reviewed} 课经过人工审阅，这些课的标题下面写着审阅的年月。`} en={`The lessons are drafted by AI. Of the ${all.length} lessons on the site, ${reviewed} have been reviewed by a person; those show the month of the review under the title.`} /></p>
+      <p><T zh={reviewed ? `全站 ${all.length} 课，由 AI 查资料起草。其中 ${reviewed} 课经过人工审阅，标题下面写着审阅的年月。` : `全站 ${all.length} 课，由 AI 查资料起草。目前还没有人逐课审阅过。`} en={reviewed ? `The ${all.length} lessons on this site are researched and drafted by AI. ${reviewed} of them have been reviewed by a person and show the month of the review under the title.` : `The ${all.length} lessons on this site are researched and drafted by AI. No person has reviewed them one by one yet.`} /></p>
       <p><T zh="程序把课里带出处的经文引用，对照两种译本的原文逐字核对过；中英文两边成对。程序不检查解释是否妥当、历史事实是否准确、教义的表述是否平衡。" en="A script has checked every quotation that carries a reference, word for word, against the two translations, and that the Chinese and English are paired. It does not check whether an explanation is sound, a historical fact accurate, or a doctrinal statement balanced." /></p>
       <p><T zh="历史、背景和各传统的课，在课末列出资料来源。来源是为了让你自己去查，不是为了让你不必查。" en="Lessons on history, background and the traditions list their sources at the end. The sources are there so that you can check, not so that you need not." /></p>
 

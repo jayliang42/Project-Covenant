@@ -5,7 +5,10 @@
 // this model adds. Whose house it was is not known. Jesus is not shown: his place is in the south-east corner of the room,
 // where the visitor stands at the stop `room`.
 import * as T from 'three';
-import { Baker, Batch, Bloom, Owner, Walk, canvasTexture, clamp, cloth, dragLook, flames, STAND, frameWatch, guessQuality, halos, instances, lathe, lens, matrix, mix, patch, person, plumes, random, sculpt, sdf, smooth, softBox, tube } from './kit.js';
+import {
+  Baker, Batch, Bloom, Owner, STAND, Walk, breathe, canvasTexture, clamp, cloth, dragLook, flames, frameWatch, guessQuality, halos, instances, lathe,
+  lens, matrix, mix, patch, person, plumes, random, sculpt, sdf, smooth, softBox, tube, prepare3d,
+} from './kit.js';
 
 const PI = Math.PI, V = (x, y, z) => new T.Vector3(x, y, z), steps = (a, b, n) => Array.from({ length: n + 1 }, (_, i) => a + ((b - a) * i) / n);
 const TIERS = { high: { pixels: 2, shadow: 2048, tex: 1024, bloom: true }, low: { pixels: 1.5, shadow: 1024, tex: 512, bloom: false } };
@@ -119,8 +122,8 @@ const SURFACES = {
 };
 const rel = (n) => new T.Vector2(n, n);
 
-function makeMaterials(baker, tier, own, U) {
-  const size = TIERS[tier].tex, S = {}; for (const [k, [relief, , body]] of Object.entries(SURFACES)) S[k] = baker.surface(['rubble', 'earth', 'roofing', 'cobble'].includes(k) ? size : size / 2, body, relief);
+async function makeMaterials(baker, tier, own, U) {
+  const size = TIERS[tier].tex, S = {}; for (const [k, [relief, , body]] of Object.entries(SURFACES)) { S[k] = baker.surface(['rubble', 'earth', 'roofing', 'cobble'].includes(k) ? size : size / 2, body, relief); await breathe(); }
   const std = (s, o = {}) => new T.MeshStandardMaterial({ map: s?.map ?? null, normalMap: s?.normalMap ?? null, roughnessMap: s?.orm ?? null, roughness: 1, metalness: 0, ...o });
   const M = {
     rubble: dress(std(S.chink), U), far: dress(std(S.rubble, { normalScale: rel(0.8) }), U), stone: dress(std(S.stone, { normalScale: rel(0.9) }), U), slab: dress(std(S.stone, { color: 0x77716b, normalScale: rel(0.9) }), U), land: dress(std(S.earth, { vertexColors: true, normalScale: rel(0.9) }), U, { foot: 1 }), earth: dress(std(S.earth), U, { foot: 1 }),
@@ -565,16 +568,16 @@ function blobs(root, list) {
 }
 
 // ---------------------------------------------------------------- the scene
-export function mountCapernaum(canvas, options = {}) {
+export async function mountCapernaum(canvas, options = {}) {
   const { reducedMotion = false, onReady, onArrive, onQuality, onError, onDial } = options;
   const auto = !['high', 'low'].includes(options.quality), own = new Owner(); let tier = auto ? guessQuality() : options.quality, dead = false, paused = false, away = false, raf = 0, renderer;
   try { renderer = new T.WebGLRenderer({ canvas, antialias: tier === 'low', powerPreference: 'high-performance' }); } catch (e) { onError?.(e); throw e; }
   renderer.toneMapping = T.ACESFilmicToneMapping; renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFSoftShadowMap; renderer.info.autoReset = false;
 
   const fine = tier === 'high', scene = new T.Scene(), cam = new T.PerspectiveCamera(50, 1, 0.1, 2600), clock = { value: 0 }, u = (value) => ({ value }), col = () => u(V(0, 0, 0));
-  const baker = new Baker(renderer, own), noise = baker.texture(512, 'void main(){ gl_FragColor = vec4(fbm(vUv, 5., 6), fbm(vUv + .3, 9., 5), cells(vUv, 9.).x, 1.); }');
+  await breathe(); const baker = new Baker(renderer, own), noise = baker.texture(512, 'void main(){ gl_FragColor = vec4(fbm(vUv, 5., 6), fbm(vUv + .3, 9., 5), cells(vUv, 9.).x, 1.); }');
   const U = { uTime: clock, uNoise: u(noise), uSunDir: u(V(0, 1, 0)), uSunCol: col(), uZen: col(), uMid: col(), uLow: col(), uGlow: col(), uIn: u(1), uOpenK: u(0), uSkyIn: col(), uPatchP: col(), uPatchC: col(), uMatP: col(), uMatC: col(), uDoorC: col(), uLampC: u(V(0.05, 0.026, 0.009)), uSlope: u(new T.Vector2()), uMatY: u(-1), uShaft: u(0) }, lay = u(V(9, 9, 9));
-  const M = makeMaterials(baker, tier, own, U), shapes = {}, cell = fine ? 0.074 : 0.09;
+  const M = await makeMaterials(baker, tier, own, U), shapes = {}, cell = fine ? 0.074 : 0.09;
 
   // sky, and the light it gives
   const domeMat = new T.ShaderMaterial({ side: T.BackSide, depthWrite: false, uniforms: { ...U, uCloud: u(1) }, vertexShader: 'varying vec3 vP; void main(){ vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }', fragmentShader: `varying vec3 vP; uniform sampler2D uNoise; uniform vec3 uSunCol; uniform float uTime, uCloud; ${SKY}
@@ -590,9 +593,9 @@ export function mountCapernaum(canvas, options = {}) {
   const sun = new T.DirectionalLight(0xffffff, 4); sun.castShadow = true; sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.025; sun.shadow.autoUpdate = false; scene.add(sun, sun.target);
 
   // what is always there
-  const root = new T.Group(), rnd = random(11), afar = new T.Group(), built = new T.Group(); scene.add(root); root.add(afar, built); hills(afar, M); afar.add(lake(U)); const { rects, laneStones } = village(afar, M, rnd); floors(afar, M, rects);
-  palms(afar, M, [[-6.4, 28, 8.5, 0.9], [-8.2, 29.6, 6.8, -0.8], [15.4, 27.6, 7.6, 1.1], [21, 26.6, 9, -0.6], [-19, 27, 8, 0.7], [-12.4, 9.2, 7.2, 0.5], [18.4, -3, 7.5, -0.6], [29, 29.5, 8, 0.8]], rnd); for (const [x, z, h, q] of [[-3.2, -8.8, 4.4, 1], [13.6, 26.4, 4.2, 2], [-13, 25.6, 4.6, 3], [22.6, 9, 4.6, 4], [-18.2, -9, 5, 5], [2.4, 25.4, 3.6, 6], [31, 23, 4.8, 7]]) tree(afar, M, [x, ground(x, z), z], h, q, rnd);
-  const stone = house(built, M, rnd, clock); stones(built, M, stone.out);
+  await breathe(); const root = new T.Group(), rnd = random(11), afar = new T.Group(), built = new T.Group(); await breathe(); scene.add(root); await breathe(); root.add(afar, built); await breathe(); hills(afar, M); await breathe(); afar.add(lake(U)); await breathe(); const { rects, laneStones } = village(afar, M, rnd); await breathe(); floors(afar, M, rects);
+  await breathe(); palms(afar, M, [[-6.4, 28, 8.5, 0.9], [-8.2, 29.6, 6.8, -0.8], [15.4, 27.6, 7.6, 1.1], [21, 26.6, 9, -0.6], [-19, 27, 8, 0.7], [-12.4, 9.2, 7.2, 0.5], [18.4, -3, 7.5, -0.6], [29, 29.5, 8, 0.8]], rnd); await breathe(); for (const [x, z, h, q] of [[-3.2, -8.8, 4.4, 1], [13.6, 26.4, 4.2, 2], [-13, 25.6, 4.6, 3], [22.6, 9, 4.6, 4], [-18.2, -9, 5, 5], [2.4, 25.4, 3.6, 6], [31, 23, 4.8, 7]]) tree(afar, M, [x, ground(x, z), z], h, q, rnd);
+  await breathe(); const stone = house(built, M, rnd, clock); await breathe(); stones(built, M, stone.out);
 
   const casters = []; afar.traverse((o) => { if (o.castShadow) casters.push(o); });
 
@@ -711,5 +714,5 @@ export function mountCapernaum(canvas, options = {}) {
     dispose() { if (dead) return; dead = true; cancelAnimationFrame(raf); settle(); own.freeScene(scene); bloom?.dispose(); renderer.dispose(); },
     debug: { info: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, quality: tier, sharp, s, station }), scene, cam, part, STATIONS, U, walk, step: (dt) => { if (!reducedMotion) clock.value += dt; draw(dt); } },
   };
-  setParts(-1, -1); applyTier(); start(); onQuality?.(tier); return api;
+  setParts(-1, -1); applyTier(); await prepare3d(renderer, scene, cam, bloom); start(); onQuality?.(tier); return api;
 }

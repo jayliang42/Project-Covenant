@@ -5,7 +5,10 @@
 // stage of its own, with its own origin, and is never shown together with the city. The words of the page say what the text
 // gives and what this model adds. Not drawn: God, the slave girl, the beating, wounds, a sword, the moment before Paul calls.
 import * as T from 'three';
-import { Baker, Batch, Bloom, Owner, Walk, canvasTexture, clamp, cloth, dragLook, flames, STAND, frameWatch, guessQuality, halos, instances, lathe, lens, matrix, mix, patch, person, plumes, random, sculpt, sdf, smooth, softBox, tube } from './kit.js';
+import {
+  Baker, Batch, Bloom, Owner, STAND, Walk, breathe, canvasTexture, clamp, cloth, dragLook, flames, frameWatch, guessQuality, halos, instances, lathe,
+  lens, matrix, mix, patch, person, plumes, random, sculpt, sdf, smooth, softBox, tube, prepare3d,
+} from './kit.js';
 
 const PI = Math.PI, V = (x, y, z) => new T.Vector3(x, y, z), steps = (a, b, n) => Array.from({ length: n + 1 }, (_, i) => a + ((b - a) * i) / n);
 const TIERS = { high: { pixels: 2, shadow: 2048, key: 1024, tex: 1024, bloom: true }, low: { pixels: 1.5, shadow: 1024, key: 512, tex: 512, bloom: false } };
@@ -127,8 +130,8 @@ const SURFACES = {
 };
 const rel = (n) => new T.Vector2(n, n);
 
-function makeMaterials(baker, tier, own, U) {
-  const S = {}, big = TIERS[tier].tex; for (const [k, [relief, , body]] of Object.entries(SURFACES)) S[k] = baker.surface(['linen', 'wood', 'stone', 'grass'].includes(k) ? big / 2 : big, body, relief);
+async function makeMaterials(baker, tier, own, U) {
+  const S = {}, big = TIERS[tier].tex; for (const [k, [relief, , body]] of Object.entries(SURFACES)) { S[k] = baker.surface(['linen', 'wood', 'stone', 'grass'].includes(k) ? big / 2 : big, body, relief); await breathe(); }
   const std = (s, o = {}) => new T.MeshStandardMaterial({ map: s.map, normalMap: s.normalMap, roughnessMap: s.orm, metalnessMap: s.orm, roughness: 1, metalness: 1, ...o }), D = T.DoubleSide, d = (m, o) => dress(m, U, o);
   const M = {
     ashlar: d(std(S.ashlar)), cityWall: d(std(S.ashlar, { color: 0xf2dfc0 }), { foot: 1 }), dark: d(std(S.ashlar, { color: 0xb8aa9a, normalScale: rel(1.25) })), paving: d(std(S.paving), { foot: 0.8 }), floor: d(std(S.paving, { color: 0x8c7f70, normalScale: rel(1.3) })), wet: d(std(S.paving, { color: 0x9a9a9c, roughness: 0.62 }), { foot: 0.8 }), basalt: d(std(S.basalt, { side: D }), { foot: 1 }), wetRoad: d(std(S.basalt, { color: 0x8f9298, roughness: 0.6 }), { foot: 0.8 }),
@@ -617,16 +620,16 @@ function marks(root) {
 /** The strength of the shaking after `q` seconds, before the visitor touches the slider: up to the resting value, never above it. */
 export const quakeRise = (q, rest) => rest * smooth(0, 2.4, q);
 
-export function mountPhilippi(canvas, options = {}) {
+export async function mountPhilippi(canvas, options = {}) {
   const { reducedMotion = false, onReady, onArrive, onQuality, onError, onDial } = options;
   const auto = !['high', 'low'].includes(options.quality), own = new Owner(); let tier = auto ? guessQuality() : options.quality, dead = false, paused = false, away = false, raf = 0, renderer;
   try { renderer = new T.WebGLRenderer({ canvas, antialias: tier === 'low', powerPreference: 'high-performance' }); } catch (e) { onError?.(e); throw e; }
   renderer.toneMapping = T.ACESFilmicToneMapping; renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFSoftShadowMap; renderer.info.autoReset = false;
 
   const fine = tier === 'high', scene = new T.Scene(), cam = new T.PerspectiveCamera(50, 1, 0.1, 6000), clock = { value: 0 }, u = (value) => ({ value }), col = () => u(V(0, 0, 0));
-  const baker = new Baker(renderer, own), noise = baker.texture(512, 'void main(){ gl_FragColor = vec4(fbm(vUv, 5., 6), fbm(vUv + .3, 9., 5), cells(vUv, 9.).x, 1.); }');
+  await breathe(); const baker = new Baker(renderer, own), noise = baker.texture(512, 'void main(){ gl_FragColor = vec4(fbm(vUv, 5., 6), fbm(vUv + .3, 9., 5), cells(vUv, 9.).x, 1.); }');
   const U = { uTime: clock, uNoise: u(noise), uSunDir: u(V(0, 1, 0)), uSunCol: col(), uZen: col(), uMid: col(), uLow: col(), uGlow: col(), uFar: u(1500), uLamp: u(Array.from({ length: LAMPS }, () => new T.Vector4(0, 0, 0, 0))), uLampC: u(Array.from({ length: LAMPS }, () => V(1, 0.5, 0.2))), uLampN: u(0), uFloor: u(-99), uDim: u(1), uB0: u(V(-99, -99, -99)), uB1: u(V(99, 99, 99)) }, dustGlow = u(V(0, 0, 0));
-  const M = makeMaterials(baker, tier, own, U), shapes = {}, cell = fine ? 0.055 : 0.07; M.pool = waterMat(U, { still: 0.4, deep: [0.05, 0.05, 0.045] }); M.leaf2 = dress(new T.MeshStandardMaterial({ color: 0x4a5228, roughness: 0.5 }), U); M.dyed = dress(new T.MeshStandardMaterial({ color: 0x5f2350, roughness: 0.9, side: T.DoubleSide }), U); own.add(M.pool); own.add(M.leaf2); own.add(M.dyed);
+  const M = await makeMaterials(baker, tier, own, U), shapes = {}, cell = fine ? 0.055 : 0.07; M.pool = waterMat(U, { still: 0.4, deep: [0.05, 0.05, 0.045] }); M.leaf2 = dress(new T.MeshStandardMaterial({ color: 0x4a5228, roughness: 0.5 }), U); M.dyed = dress(new T.MeshStandardMaterial({ color: 0x5f2350, roughness: 0.9, side: T.DoubleSide }), U); own.add(M.pool); own.add(M.leaf2); own.add(M.dyed);
 
   // sky, and the light it gives
   const stars = u(0), dome = new T.Mesh(new T.SphereGeometry(3400, 40, 24), new T.ShaderMaterial({ side: T.BackSide, depthWrite: false, uniforms: { ...U, uStars: stars, uCloud: u(1) }, vertexShader: 'varying vec3 vP; void main(){ vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }', fragmentShader: `varying vec3 vP; uniform sampler2D uNoise; uniform vec3 uSunCol; uniform float uTime, uStars; ${SKY}
@@ -782,5 +785,5 @@ export function mountPhilippi(canvas, options = {}) {
     dispose() { if (dead) return; dead = true; cancelAnimationFrame(raf); settle(); own.freeScene(scene); bloom?.dispose(); renderer.dispose(); },
     debug: { info: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, quality: tier, sharp, s, station }), scene, cam, part, STATIONS, OPENING, TABLE, U, HOURS, walk, night, sun, key, step: (dt) => { if (!reducedMotion) clock.value += dt; draw(dt); } },
   };
-  setParts(-1, -1); applyTier(); start(); onQuality?.(tier); return api;
+  setParts(-1, -1); applyTier(); await prepare3d(renderer, scene, cam, bloom); start(); onQuality?.(tier); return api;
 }

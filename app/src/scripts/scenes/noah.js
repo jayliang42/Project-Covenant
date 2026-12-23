@@ -5,8 +5,8 @@
 import * as T from 'three';
 import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import {
-  Baker, Batch, Bloom, Owner, canvasTexture, clamp, dragLook, flames, frameWatch, guessQuality, halos,
-  instances, lathe, lens, matrix, mix, motes, patch, plumes, random, sculpt, sdf, smooth, softBox, translucent, tube,
+  Baker, Batch, Bloom, Owner, breathe, canvasTexture, clamp, dragLook, flames, frameWatch, guessQuality, halos, instances, lathe, lens, matrix, mix,
+  motes, patch, plumes, random, sculpt, sdf, smooth, softBox, translucent, tube, prepare3d,
 } from './kit.js';
 
 const PI = Math.PI, V = (x, y, z) => new T.Vector3(x, y, z), steps = (a, b, n) => Array.from({ length: n + 1 }, (_, i) => mix(a, b, i / n));
@@ -211,9 +211,9 @@ const longGrain = (mat) => patch(mat, 'grain', {
     #endif` },
   fragment: { normal_fragment_maps: `@ { vec3 d = vBoxH - abs(vBox), w = sign(vBox) * (1. - smoothstep(vec3(0.), vec3(.035), d)); normal = normalize(normal + (vAx * w.x + vAy * w.y + vAz * w.z) * .55); }` } });
 
-function makeMaterials(baker, tier, own, U) {
+async function makeMaterials(baker, tier, own, U) {
   const size = TIERS[tier].tex, S = {};
-  for (const [k, [body, relief]] of Object.entries(SURFACES)) S[k] = baker.surface(['hull', 'deck', 'land'].includes(k) ? size : size / 2, body, relief);
+  for (const [k, [body, relief]] of Object.entries(SURFACES)) { S[k] = baker.surface(['hull', 'deck', 'land'].includes(k) ? size : size / 2, body, relief); await breathe(); }
   const std = (s, o = {}) => new T.MeshStandardMaterial({ map: s?.map ?? null, normalMap: s?.normalMap ?? null, roughnessMap: s?.orm ?? null, roughness: 1, metalness: 0, ...o });
   const roofOff = (m) => patch(m, 'roofOff', { fragmentHead: 'uniform vec2 uRoof;', fragment: { map_fragment: 'if (vSh.x > uRoof.x && vSh.x < uRoof.y) discard;\n@' } });
   const M = {
@@ -647,7 +647,7 @@ const STOPS = [
 const WALK = { from: 1, time: 9, swap: 0.58, via: [[-29, 3.9, 29], [-21, 3.4, 19], [-20, 3.2, 12], [-20.2, 3.1, 6], [-21.6, 3.3, 2.2], [-24.6, 5.0, 0.3]] };
 
 // ---------------------------------------------------------------- the scene
-export function mountNoah(canvas, options = {}) {
+export async function mountNoah(canvas, options = {}) {
   const { reducedMotion = false, onReady, onArrive, onQuality, onError } = options;
   const auto = !['high', 'low'].includes(options.quality), own = new Owner();
   let tier = auto ? guessQuality() : options.quality, dead = false, paused = false, raf = 0;
@@ -656,14 +656,14 @@ export function mountNoah(canvas, options = {}) {
   renderer.toneMapping = T.ACESFilmicToneMapping; renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFSoftShadowMap; renderer.info.autoReset = false;
 
   const scene = new T.Scene(), cam = new T.PerspectiveCamera(50, 1, 0.2, 42000), clock = { value: 0 }, fine = tier === 'high';
-  const baker = new Baker(renderer, own), noise = baker.texture(512, 'void main(){ gl_FragColor = vec4(fbm(vUv, 5., 6), fbm(vUv + .3, 9., 5), cells(vUv, 9.).x, 1.); }'), tex = seaTextures(baker, fine ? 1024 : 512);
+  await breathe(); const baker = new Baker(renderer, own), noise = baker.texture(512, 'void main(){ gl_FragColor = vec4(fbm(vUv, 5., 6), fbm(vUv + .3, 9., 5), cells(vUv, 9.).x, 1.); }'), tex = seaTextures(baker, fine ? 1024 : 512);
   const waves = new Waves(), u = (value) => ({ value }), col = () => u(V(0, 0, 0)), flat = own.add(new T.DataTexture(new Uint16Array([T.DataUtils.toHalfFloat(-60)]), 1, 1, T.RedFormat, T.HalfFloatType)); flat.needsUpdate = true;
   const U = {
     uTime: clock, uNoise: u(noise), uRipple: u(tex.ripple), uFoam: u(tex.foam), uGround: u(flat), uW: u(waves.w), uSea: u(0), uAmp: u(0), uChop: u(0), uPlace: u(new T.Vector4(0, 0, 1400, 0)), uPlaceOn: u(0), uLevel: u(0), uOrg: u(new T.Vector2()), uWindDir: u(new T.Vector2(1, 0)), uArkInv: u(new T.Matrix4()), uArkOn: u(1),
     uZen: col(), uMid: col(), uHor: col(), uGlow: col(), uSun: u(V(0, 1, 0)), uCloudA: col(), uCloudB: col(), uCloud: u(new T.Vector4()), uFlash: u(new T.Vector4(0, 1, 0, 0)), uDeep: col(), uScat: col(), uShoal: col(), uFoamCol: col(), uSunCol: col(), uLampPos: col(), uLampCol: col(),
     uFar: u(500), uFoamK: u(1), uRip: u(1), uWake: u(1), uWet: u(0), uRain: u(0), uRainCol: col(), uBlow: col(), uSprayCol: col(), uPx: u(400), uBand: u(0), uBandCol: col(), uLamps: u(0), uLampK: col(), uMist: u(0), uBow: u(0), uBuilt: u(99), uPitch: u(99), uDoor: u(0), uRoof: u(new T.Vector2()), uStep: u(0),
   };
-  const M = makeMaterials(baker, tier, own, U), world = new T.Group(), ark = new T.Group(); scene.add(world); world.add(ark);
+  const M = await makeMaterials(baker, tier, own, U), world = new T.Group(), ark = new T.Group(); scene.add(world); world.add(ark);
 
   // sky
   const domeMat = new T.ShaderMaterial({ side: T.BackSide, depthWrite: false, depthTest: false, uniforms: U, vertexShader: 'varying vec3 vP; void main(){ vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }', fragmentShader: `varying vec3 vP; uniform sampler2D uNoise; ${SKY} ${CLOUDS} void main(){ gl_FragColor = vec4(min(skyFull(normalize(vP)), vec3(12.)), 1.); ${OUT} }` });
@@ -932,6 +932,6 @@ export function mountNoah(canvas, options = {}) {
     dispose() { if (dead) return; dead = true; cancelAnimationFrame(raf); arrive?.(); own.freeScene(scene); envDome.geometry.dispose(); envRt?.dispose(); bloom?.dispose(); renderer.dispose(); },
     debug: { info: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, quality: tier, sharp, station, name }), scene, cam, now, U, MOODS, STOPS, OPEN, NAMES, renderer, part, T, step: (dt) => { if (!reducedMotion) clock.value += dt; draw(dt); } },
   };
-  applyTier(); place0(-1); queue = [...new Set([...NAMES.slice(0, 5).flatMap((k) => SHOW[k]), 'tops', ...NAMES.slice(5).flatMap((k) => SHOW[k]), 'heights', 'chart'])]; start(); onQuality?.(tier);
+  applyTier(); place0(-1); queue = [...new Set([...NAMES.slice(0, 5).flatMap((k) => SHOW[k]), 'tops', ...NAMES.slice(5).flatMap((k) => SHOW[k]), 'heights', 'chart'])]; await prepare3d(renderer, scene, cam, bloom); start(); onQuality?.(tier);
   return api;
 }

@@ -530,6 +530,23 @@ export function guessQuality() {
   return mem <= 3 || cores <= 4 || (phone && cores < 6) ? 'low' : 'high';
 }
 
+let rested = 0;
+/** Between two parts of a long piece of work: lets the page paint and answer a press, when it has not done so for a while. */
+export async function breathe(ms = 24) {
+  if (performance.now() - rested < ms) return;
+  await new Promise((go) => setTimeout(go));
+  rested = performance.now();
+}
+/** Prepares the shaders beside the page before the first picture. Without this the first picture waits for all of them and the page is stuck. */
+export async function prepare3d(renderer, scene, cam, bloom) {
+  await breathe(0);
+  const before = renderer.getRenderTarget();
+  renderer.setRenderTarget(bloom?.target ?? null);
+  const ready = renderer.compileAsync(scene, cam);
+  renderer.setRenderTarget(before);
+  await ready;
+}
+
 /** Keeps every GPU object, so all of them can be freed. */
 export class Owner {
   constructor() { this.items = new Set(); }

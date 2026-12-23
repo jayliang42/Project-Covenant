@@ -4,8 +4,8 @@
 // The page's words say what the text gives and what this model adds. Texts, names and buttons belong to the page.
 import * as T from 'three';
 import {
-  Baker, Batch, Bloom, NOISE, Owner, Walk, canvasTexture, clamp, cloth, dragLook, flames, frameWatch, guessQuality, halos,
-  instances, lathe, lens, matrix, mix, motes, patch, person, plumes, puffAtlas, puffs, random, reliefSurface, sculpt, sdf, smooth, softBox, tube, weave, worldUV,
+  Baker, Batch, Bloom, NOISE, Owner, Walk, breathe, canvasTexture, clamp, cloth, dragLook, flames, frameWatch, guessQuality, halos, instances, lathe,
+  lens, matrix, mix, motes, patch, person, plumes, puffAtlas, puffs, random, reliefSurface, sculpt, sdf, smooth, softBox, tube, prepare3d, weave, worldUV,
 } from './kit.js';
 
 const PI = Math.PI, V = (x, y, z) => new T.Vector3(x, y, z);
@@ -255,16 +255,16 @@ function veilDrawing(own, rnd, size) {
 }
 
 // ---------------------------------------------------------------- materials
-function makeMaterials(baker, tier, rnd, own, sky, room, noise) {
+async function makeMaterials(baker, tier, rnd, own, sky, room, noise) {
   const { tex: size, relief: rs } = TIERS[tier], S = {};
-  for (const [k, [body, relief]] of Object.entries(SURFACES)) S[k] = baker.surface(['linen', 'hill', 'cedar'].includes(k) ? size / 2 : size, body, relief);
+  for (const [k, [body, relief]] of Object.entries(SURFACES)) { S[k] = baker.surface(['linen', 'hill', 'cedar'].includes(k) ? size / 2 : size, body, relief); await breathe(); }
   const std = (s, o = {}) => new T.MeshStandardMaterial({ map: s?.map ?? null, normalMap: s?.normalMap ?? null, roughnessMap: s?.orm ?? null, metalnessMap: s?.orm ?? null, metalness: s ? 1 : 0, roughness: 1, ...o }), rel = (n) => new T.Vector2(n, n);
   // the ground keeps the red of the cedar under thinner gold, so the figures stand out from it
   const carved = `float gr = fbm(uv, vec2(60., 5.), 4), up = smoothstep(.03, .16, d); float beat = fbm(uv, vec2(26., 58.), 3);
     h = d * 1.0 + gr * .035 * (1. - up) + beat * .03 * up; m = mix(.78, 1., up); r = mix(.52, .30, up) + .10 * beat; col = mix(mix(srgb(116., 66., 32.), srgb(166., 104., 52.), gr), mix(srgb(214., 150., 58.), srgb(244., 192., 100.), beat * .6 + g * .4), up); col *= 1. - clamp(e * 2.4, 0., .72);`;
-  const wall = reliefSurface(baker, own, wallDrawing(1024, own), rs, Math.round(rs * ROW / CELL), carved, 1.35, 1);
-  const leaf = reliefSurface(baker, own, doorDrawing(tier === 'high' ? 512 : 384, own), rs / 2, rs * 2.5, carved, 1.1, 1);
-  const panel = reliefSurface(baker, own, panelDrawing(1024, own), rs, rs / 2, `float w = fbm(uv, vec2(8., 4.), 4), up = smoothstep(.03, .18, d); h = d + w * .06; m = 1.; r = mix(.46, .27, up) + .1 * w; col = mix(srgb(112., 76., 44.), srgb(222., 168., 100.), up * .85 + w * .15) * (1. - clamp(e * 2., 0., .6));`, 1.0, 1);
+  await breathe(); const wall = reliefSurface(baker, own, wallDrawing(1024, own), rs, Math.round(rs * ROW / CELL), carved, 1.35, 1);
+  await breathe(); const leaf = reliefSurface(baker, own, doorDrawing(tier === 'high' ? 512 : 384, own), rs / 2, rs * 2.5, carved, 1.1, 1);
+  await breathe(); const panel = reliefSurface(baker, own, panelDrawing(1024, own), rs, rs / 2, `float w = fbm(uv, vec2(8., 4.), 4), up = smoothstep(.03, .18, d); h = d + w * .06; m = 1.; r = mix(.46, .27, up) + .1 * w; col = mix(srgb(112., 76., 44.), srgb(222., 168., 100.), up * .85 + w * .15) * (1. - clamp(e * 2., 0., .6));`, 1.0, 1);
   const M = {
     stone: std(S.stone, { normalScale: rel(1), envMapIntensity: 0.9 }), pave: std(S.pave, { normalScale: rel(0.9) }), beam: std(S.cedar, { normalScale: rel(1) }),
     bronze: std(S.bronze, { normalScale: rel(0.55), envMapIntensity: 1.25 }), panel: std(panel, { normalScale: rel(1.0), envMapIntensity: 1.2 }), cast: std(S.bronze, { normalScale: rel(0.8), envMapIntensity: 1.2, color: 0xf2dcc8 }),
@@ -642,9 +642,9 @@ const POSE = {
 };
 const WEAR = ['#b59a74', '#8f6a4e', '#77795f', '#9a5a44', '#5f6f86', '#c9b48c', '#7d5a52', '#94795a', '#5c6a70', '#ad8a5a', '#8b5a6a', '#6a5140'], WHITE = '#f4efe2';
 /** list: {pose, x, z, to: [x, z], c, y, s}. White clothes get a white cap. */
-function people(parent, M, list, cell, long = false) {
+async function people(parent, M, list, cell, long = false) {
   const groups = {}; for (const p of list) (groups[`${p.pose}|${p.c === WHITE}`] ??= []).push(p);
-  for (const [k, l] of Object.entries(groups)) { const [pose, white] = k.split('|'); parent.add(instances(person(POSE[pose], cell, { mantle: white === 'true' ? 0 : 0.66, hair: white === 'true' ? '#ddd3bd' : '#2b1f18', long }), M.folk, l.map((p) => ({ p: [p.x, p.y ?? 0, p.z], r: [0, -Math.atan2(p.to[1] - p.z, p.to[0] - p.x), 0], s: p.s ?? 1, c: p.c })), { cast: false })); }
+  for (const [k, l] of Object.entries(groups)) { await breathe(); const [pose, white] = k.split('|'); parent.add(instances(person(POSE[pose], cell, { mantle: white === 'true' ? 0 : 0.66, hair: white === 'true' ? '#ddd3bd' : '#2b1f18', long }), M.folk, l.map((p) => ({ p: [p.x, p.y ?? 0, p.z], r: [0, -Math.atan2(p.to[1] - p.z, p.to[0] - p.x), 0], s: p.s ?? 1, c: p.c })), { cast: false })); }
   parent.add(shade(new T.CylinderGeometry(0.13, 0.25, 1.7, 7).translate(0, 0.85, 0), list.map((p) => ({ p: [p.x, p.y ?? 0, p.z] }))));
   const brass = list.filter((p) => p.pose === 'trumpet'); if (brass.length) { const g = lathe([[0.012, 0], [0.014, 0.62], [0.03, 0.72], [0.07, 0.8], [0.06, 0.8], [0.012, 0.7]], 10); g.rotateZ(-PI / 2 + 0.12); g.translate(0.13, 1.61, 0); parent.add(instances(g, M.silver, brass.map((p) => ({ p: [p.x, p.y ?? 0, p.z], r: [0, -Math.atan2(p.to[1] - p.z, p.to[0] - p.x), 0] })), { cast: false })); }
 }
@@ -675,7 +675,7 @@ function skyLight(renderer, own, h) {
 function dimLight(renderer, own) { const s = new T.Scene(); s.background = new T.Color(0.02, 0.0105, 0.004); const pm = new T.PMREMGenerator(renderer), rt = pm.fromScene(s); pm.dispose(); own.add(rt); return rt.texture; }
 
 // ---------------------------------------------------------------- the scene
-export function mountTemple(canvas, options = {}) {
+export async function mountTemple(canvas, options = {}) {
   const { reducedMotion = false, onReady, onArrive, onQuality, onError } = options;
   const auto = !['high', 'low'].includes(options.quality), own = new Owner();
   let tier = auto ? guessQuality() : options.quality, dead = false, paused = false, raf = 0;
@@ -688,9 +688,9 @@ export function mountTemple(canvas, options = {}) {
   const sky = { uNight: { value: 0 }, uTime: clock, uSunDir: { value: V(0, 1, 0) }, uZen: { value: V(0, 0, 0) }, uMid: { value: V(0, 0, 0) }, uLow: { value: V(0, 0, 0) }, uGlow: { value: V(0, 0, 0) }, uSunCol: { value: V(1, 1, 1) } };
   const room = { uLamp: { value: 1 }, uOpenIn: { value: 0 }, uSeen: { value: 1 }, uDay: { value: 1 }, uFew: { value: 0 } };
   const baker = new Baker(renderer, own);
-  const noise = baker.texture(256, 'void main(){ gl_FragColor = vec4(fbm(vUv, 5., 5), fbm(vUv + .3, 9., 4), cells(vUv, 9.).x, vnoise(vUv, vec2(40.))); }'), atlas = puffAtlas(baker, fine ? 512 : 256);
-  const M = makeMaterials(baker, tier, rnd, own, sky, room, noise);
-  const envs = Object.fromEntries(['dawn', 'morning', 'noon', 'evening'].map((h) => [h, skyLight(renderer, own, h)])); envs.inside = envs.noon; const dim = dimLight(renderer, own);
+  await breathe(); const noise = baker.texture(256, 'void main(){ gl_FragColor = vec4(fbm(vUv, 5., 5), fbm(vUv + .3, 9., 4), cells(vUv, 9.).x, vnoise(vUv, vec2(40.))); }'), atlas = puffAtlas(baker, fine ? 512 : 256);
+  const M = await makeMaterials(baker, tier, rnd, own, sky, room, noise);
+  await breathe(); const envs = Object.fromEntries(['dawn', 'morning', 'noon', 'evening'].map((h) => [h, skyLight(renderer, own, h)])); envs.inside = envs.noon; await breathe(); const dim = dimLight(renderer, own);
   for (const m of Object.values(M)) if (m.userData.indoor) { m.envMap = dim; m.envMapIntensity = 1; }
   const ember = own.add(new T.MeshStandardMaterial({ color: 0x1a1210, roughness: 0.95 })); // glowing wood and coal: dark crust, light in the cracks
   patch(ember, 'ember', { uniforms: { uTime: clock, uNoise: { value: noise } }, vertexHead: 'varying vec3 vE;', vertex: { begin_vertex: '@ vec4 ew = vec4(transformed, 1.);\n#ifdef USE_INSTANCING\n ew = instanceMatrix * ew;\n#endif\n vE = ew.xyz;' }, fragmentHead: 'varying vec3 vE; uniform sampler2D uNoise; uniform float uTime;', fragment: { emissivemap_fragment: '@ { float a = texture2D(uNoise, vE.xz * .27 + vE.y * .21).r, b = texture2D(uNoise, vE.zy * .4 + vE.x * .3 + uTime * .006).g, br = .8 + .2 * sin(uTime * 1.3 + vE.x * 5. + vE.z * 4.); float k = smoothstep(.44, .70, a * .6 + b * .5) * br; totalEmissiveRadiance += mix(vec3(.9, .07, .006), vec3(2.0, .5, .08), k) * k; }' } });
@@ -715,15 +715,15 @@ export function mountTemple(canvas, options = {}) {
         #include <tonemapping_fragment>
         #include <colorspace_fragment>
       }` })); dome.frustumCulled = false; dome.renderOrder = -10; scene.add(dome);
-  land(afar, M); const windowsLit = countryside(afar, M, rnd, fine);
-  courtWalls(court, M); houseOutside(house, roof, M, sky); pillars(court, M, fine); altar(court, M, rnd, ember); const seaG = sea(court, M, sky, fine);
-  const dish = own.add(new T.MeshStandardMaterial({ color: 0x3c5a52, roughness: 0.06, metalness: 0.0, envMapIntensity: 1.3 })), row = stands(court, M, fine, dish);
-  const within = new T.Group(); house.add(within); rooms(within, roof, M); const doors = makeDoors(house, M); chains(within, M); ark(within, M); tableOfBread(within, M, rnd); incenseAltar(within, M, ember, rnd); const lamps = lampstands(within, M, fine);
-  const veilMat = own.add(new T.MeshStandardMaterial({ map: veilDrawing(own, rnd, fine ? 512 : 384), roughness: 0.92, side: T.DoubleSide, envMap: dim })); veilMat.color.setScalar(1.75); lamplit(veilMat, room); const veil = veilCloth(within, veilMat, clock);
+  await breathe(); land(afar, M); await breathe(); const windowsLit = countryside(afar, M, rnd, fine);
+  await breathe(); courtWalls(court, M); await breathe(); houseOutside(house, roof, M, sky); await breathe(); pillars(court, M, fine); await breathe(); altar(court, M, rnd, ember); await breathe(); const seaG = sea(court, M, sky, fine);
+  await breathe(); const dish = own.add(new T.MeshStandardMaterial({ color: 0x3c5a52, roughness: 0.06, metalness: 0.0, envMapIntensity: 1.3 })), row = stands(court, M, fine, dish);
+  await breathe(); const within = new T.Group(); await breathe(); house.add(within); await breathe(); rooms(within, roof, M); await breathe(); const doors = makeDoors(house, M); await breathe(); chains(within, M); await breathe(); ark(within, M); await breathe(); tableOfBread(within, M, rnd); await breathe(); incenseAltar(within, M, ember, rnd); await breathe(); const lamps = lampstands(within, M, fine);
+  await breathe(); const veilMat = own.add(new T.MeshStandardMaterial({ map: veilDrawing(own, rnd, fine ? 512 : 384), roughness: 0.92, side: T.DoubleSide, envMap: dim })); await breathe(); veilMat.color.setScalar(1.75); await breathe(); lamplit(veilMat, room); await breathe(); const veil = veilCloth(within, veilMat, clock);
   { const b = new Batch(); for (const z of [2.27, -2.27]) greatCherub(b, M, z, fine ? 0.054 : 0.064); b.add(new T.CylinderGeometry(0.035, 0.035, 3.1, 10), M.gold, { p: [-24.92, 4.72, 0], r: [PI / 2, 0, 0] }); for (const s of [1, -1]) { b.add(new T.SphereGeometry(0.07, 12, 8), M.gold, { p: [-24.92, 4.72, s * 1.57] }); b.add(new T.CylinderGeometry(0.025, 0.025, 0.36, 8), M.gold, { p: [-24.75, 4.72, s * 1.5], r: [0, 0, PI / 2] }); } b.build(within); }
   within.traverse((o) => { o.castShadow = false; });
   const platform = new T.Group(); court.add(platform);
-  people(day, M, dayPeople(), fine ? 0.056 : 0.07); const crowd = feast(rnd); people(feastG, M, crowd, fine ? 0.078 : 0.09, true); contact(feastG, crowd.map((p) => [p.x, p.z, 0.5, 0.5, 0.85]));
+  await people(day, M, dayPeople(), fine ? 0.056 : 0.07); await breathe(); const crowd = feast(rnd); await people(feastG, M, crowd, fine ? 0.078 : 0.09, true); await breathe(); contact(feastG, crowd.map((p) => [p.x, p.z, 0.5, 0.5, 0.85]));
   { const b = new Batch(); b.add(softBox(2.25, 1.35, 2.25, 0.05), M.bronze, { p: [17.4, 0.675, 0] }, 0.35); for (const y of [0.1, 1.25]) b.add(softBox(2.37, 0.16, 2.37, 0.04), M.bronze, { p: [17.4, y, 0] }, 0.35); b.build(platform); } // the platform of 2 Chronicles 6:13, still empty
   contact(court, [[ALTAR[0], 0, 5.6, 5.6, 0.7], [SEA[0], SEA[1], 3.9, 3.9, 0.55], ...STANDS.flatMap((x) => [[x, STANDZ, 1.5, 1.5, 0.75], [x, -STANDZ, 1.5, 1.5, 0.75]]), [1, 3, 1.7, 1.7, 0.7], [1, -3, 1.7, 1.7, 0.7], [-21, WING + 0.2, 19, 1.0, 0.5], [-21, -WING - 0.2, 19, 1.0, 0.5]]);
   contact(within, [...lamps.at.map((p) => [p[0], p[2], 0.62, 0.62, 0.42]), [TABLE[0], TABLE[1], 1.1, 0.75, 0.42], [INCENSE[0], 0, 0.72, 0.72, 0.45], [ARK[0], 0, 0.85, 1.1, 0.45], [CHERUB, 2.27, 1.0, 1.0, 0.45], [CHERUB, -2.27, 1.0, 1.0, 0.45], [-15, 4.42, 9.1, 0.5, 0.3], [-15, -4.42, 9.1, 0.5, 0.3], ...[1, -1].map((s) => [ARK[0] + 1.75, s * 0.7, 2.6, 0.2, 0.4])], 0.03, true);
@@ -886,6 +886,6 @@ export function mountTemple(canvas, options = {}) {
     dispose() { if (dead) return; dead = true; cancelAnimationFrame(raf); settle(); own.freeScene(scene); bloom?.dispose(); renderer.dispose(); },
     debug: { info: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, quality: tier, sharp, s, station }), scene, view: () => ({ pos: cam.position.toArray(), open: all.map((d) => d.open), night }), step: (dt) => { if (!reducedMotion) clock.value += dt; draw(dt); } },
   };
-  applyTier(); setDoors(-1, -1, true); start(); onQuality?.(tier);
+  applyTier(); setDoors(-1, -1, true); await prepare3d(renderer, scene, cam, bloom); start(); onQuality?.(tier);
   return api;
 }
