@@ -50,7 +50,7 @@ check:
       - { zh: "他的灵魂，他忘了自己还有灵魂", en: "His soul, for he had forgotten that he had one" }
       - { zh: "神和别的人，他想的都是自己的东西", en: "God and other people, for he thinks of his own things" }
     answer: 2
-    explain: { zh: "他说的是“我的出产”“我的仓房”“我的灵魂”。粮食多到没有地方放，他也没有想到谁会挨饿。", en: "He speaks of my crops, my barns, my grain and my soul. He had more grain than he could store, and he did not think of anyone who might be hungry." }
+    explain: { zh: "他说的是我的出产、我的仓房、我的粮食、我的灵魂。粮食多到没有地方放，他也没有想到谁会挨饿。", en: "He speaks of my crops, my barns, my grain and my soul. He had more grain than he could store, and he did not think of anyone who might be hungry." }
 ---
 
 ## 吃饱以后 | After a good meal

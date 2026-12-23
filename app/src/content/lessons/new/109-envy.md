@@ -55,8 +55,8 @@ check:
 
 ## 同一首歌 | The same song
 
-大卫打了胜仗，妇女们唱：“扫罗杀死千千，大卫杀死万万”（撒上 18:7）。扫罗王听了就发怒，从这日起怒视大卫（撒上 18:8-9）。第二天，他向大卫抡枪（撒上 18:10-11）。<br>
-David won a battle, and the women sang, “Saul has slain his thousands, and David his ten thousands” (1 Samuel 18:7). King Saul was angry when he heard it, and from that day he watched David (1 Samuel 18:8-9). The next day he threw a spear at him (1 Samuel 18:10-11).
+大卫打了胜仗，妇女们唱：“扫罗杀死千千，大卫杀死万万”（撒上 18:7）。扫罗王听了就发怒，从这日起怒视大卫（撒上 18:8-9）。后来他叫人杀大卫（撒上 19:1）。<br>
+David won a battle, and the women sang, “Saul has slain his thousands, and David his ten thousands” (1 Samuel 18:7). King Saul was angry when he heard it, and from that day he watched David (1 Samuel 18:8-9). Later he told his servants to kill him (1 Samuel 19:1).
 
 嫉妒常常这样开始：别人得了称赞，我们就觉得自己被拿走了什么。<br>
 Envy often begins like this. Someone else is praised, and we feel that something has been taken from us.

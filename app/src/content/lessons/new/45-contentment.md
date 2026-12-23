@@ -50,7 +50,7 @@ check:
       - { zh: "留在原来的地方，才算是顺服神", en: "To stay where they were was the way to obey God" }
       - { zh: "如果有机会得自由，就去求自由", en: "If they had an opportunity to become free, they should use it" }
     answer: 2
-    explain: { zh: "保罗叫他们不要为作奴隶忧虑，接着又叫他们去求自由。心里有平安，和想办法改变处境，可以同时有。", en: "Paul tells them not to let their slavery trouble them, and in the same verse he tells them to seek freedom. Peace of heart and steps toward change can go together." }
+    explain: { zh: "前后两节（林前 7:20、24）叫人守住蒙召时的身分。保罗在中间却说，作奴隶的不要忧虑，若能得自由，就去求。心里有平安，和想办法改变处境，可以同时有。", en: "The verses around it (1 Corinthians 7:20, 24) tell people to stay as they were when they were called. Between them Paul says that slaves should not be troubled, and that they should become free if they can. Peace of heart and steps toward change can go together." }
 ---
 
 ## 总觉得自己不够 | Feeling that we fall short

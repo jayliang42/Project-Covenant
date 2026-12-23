@@ -81,11 +81,11 @@ Genesis says that God put the man into the garden of Eden “to cultivate and ke
 
 ## 像是给主做的 | As for the Lord
 
-保罗写信给作仆人的信徒：“无论做什么，都要从心里做，像是给主做的”（西 3:23）。他接着叫作主人的公平待仆人（西 4:1）。他也对作奴隶的信徒说，若能得自由，就去求（林前 7:21）。<br>
-Paul writes to believers who were servants: “whatever you do, work heartily, as for the Lord” (Colossians 3:23). He goes on to tell masters to be just to their servants (Colossians 4:1). He also tells believers who were slaves to become free if they can (1 Corinthians 7:21).
+保罗写信给作奴隶的信徒，叫他们听从主人（西 3:22），又说：“无论做什么，都要从心里做，像是给主做的”（西 3:23）。他叫主人公平待他们（西 4:1）。在另一封信里，他说奴隶若能得自由，就去求（林前 7:21）。今天受雇的人可以辞职，也可以申诉。“凡事听从”不是写给他们的。<br>
+Paul writes to believers who were slaves. He tells them to obey their masters (Colossians 3:22), and he says, “whatever you do, work heartily, as for the Lord” (Colossians 3:23). He tells the masters to be just to them (Colossians 4:1). In another letter he says that slaves should become free if they can (1 Corinthians 7:21). An employee today may resign and may complain. The words “obey in all things” were not written to employees.
 
-十六世纪的改教家路德说，农夫种田，妇女做家务，在神面前和修士、神父的工作没有分别。照顾孩子和病人，也可以是给主做的。<br>
-Luther, a Reformer of the sixteenth century, said that a farmer's work in the field and a woman's work in the house do not differ in God's sight from the works of monks and priests. Caring for children and the sick can be done for the Lord too.
+十六世纪的改教家路德说，农夫种田，妇女做家务，在神面前和修士、神父的工作没有分别。<br>
+Luther, a Reformer of the sixteenth century, said that a farmer's work in the field and a woman's work in the house do not differ in God's sight from the works of monks and priests.
 
 ## 老板不守法的时候 | When an employer breaks the law
 

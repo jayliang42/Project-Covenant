@@ -91,8 +91,8 @@ Paul writes, “the love of money is a root of all kinds of evil” (1 Timothy 6
 保罗为耶路撒冷的穷信徒募捐（罗 15:26）。他说，各人要随本心所酌定的，“不要作难，不要勉强”（林后 9:7）。给多少蒙悦纳，是照人所有的来看（林后 8:12）。<br>
 Paul collected money for poor believers in Jerusalem (Romans 15:26). He says that each should give as he has decided in his heart, “not grudgingly or under compulsion” (2 Corinthians 9:7). A gift is acceptable according to what a person has (2 Corinthians 8:12).
 
-有人用“多种的多收”（林后 9:6）说，奉献多就会发财。保罗接着讲的，是人能多行善事、多多施舍（林后 9:8、11）。他在别处责备那些把敬虔当作得利门路的人（提前 6:5）。<br>
-Some use the words about sowing and reaping bountifully (2 Corinthians 9:6) to say that giving much makes people rich. Paul goes on to speak of doing good and being generous (2 Corinthians 9:8, 11). Elsewhere he rebukes people who treat godliness as a means of gain (1 Timothy 6:5).
+有人用“多种的多收”（林后 9:6）说，奉献多就会发财。保罗接着说，神叫人“凡事富足，可以多多施舍”（林后 9:11）；这两半句连在一起，讲的是能帮助别人，没有应许谁会发财。他在别处责备那些把敬虔当作得利门路的人（提前 6:5）。<br>
+Some use the words about sowing and reaping bountifully (2 Corinthians 9:6) to say that giving much makes people rich. Paul goes on to say, “you being enriched in everything to all generosity” (2 Corinthians 9:11); the two halves belong together and speak of being able to help others, and they promise nobody wealth. Elsewhere he rebukes people who treat godliness as a means of gain (1 Timothy 6:5).
 
 ## 十一奉献：几个教会的说法 | The tithe: what several churches say
 
