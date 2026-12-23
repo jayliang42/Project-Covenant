@@ -3,7 +3,26 @@
 interface Props { slug: string }
 const { slug } = Astro.props;
 ---
-{slug === 'shipwreck' ? (
+{slug === 'noahs-ark' ? (
+<svg class="scene-poster" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="na-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4d6076" /><stop offset=".55" stop-color="#a9b6b8" /><stop offset="1" stop-color="#f3e3bd" /></linearGradient>
+    <linearGradient id="na-sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fa7a8" /><stop offset=".3" stop-color="#3d6876" /><stop offset="1" stop-color="#12303f" /></linearGradient>
+    <radialGradient id="na-sun"><stop offset="0" stop-color="#fff6d8" /><stop offset=".35" stop-color="#ffe9ae" stop-opacity=".7" /><stop offset="1" stop-color="#ffe9ae" stop-opacity="0" /></radialGradient>
+  </defs>
+  <path fill="url(#na-sky)" d="M0 0h320v112H0z" />
+  <path fill="#e9ebe2" opacity=".55" d="M0 40c34-14 58-4 92-10s60-22 104-14 72 16 124 4v18c-44 10-76-2-116 2s-62 18-104 16S36 52 0 62z" />
+  <path fill="#5f7084" opacity=".45" d="M0 0h320v14c-46 16-84 2-132 10S104 40 62 30 22 30 0 36z" />
+  <circle cx="206" cy="84" r="54" fill="url(#na-sun)" />
+  <path fill="url(#na-sea)" d="M0 104h320v76H0z" />
+  <path fill="none" stroke="#fff1c8" stroke-width="2.2" stroke-linecap="round" opacity=".85" d="M190 108h34M182 114h20M210 114h26M186 121h44M174 129h26M208 130h34M180 139h54M166 150h30M212 151h40M172 164h66" />
+  <path fill="#6c4629" d="M108 88l8-7h84l8 7z" /><path fill="#ffce7a" d="M112 88h92v2.4h-92z" />
+  <path fill="#3b271a" d="M110 90.4h96v16c0 5-3 8-8 8h-80c-5 0-8-3-8-8z" />
+  <path fill="none" stroke="#261810" stroke-width="1.4" d="M110 98h96M122 90.4v24M136 90.4v24M150 90.4v24M164 90.4v24M178 90.4v24M192 90.4v24" />
+  <path fill="none" stroke="#e8f1ec" stroke-width="2" stroke-linecap="round" d="M98 114c12-4 20 3 32 0s22 3 34 0 24 3 34 0 14 0 20 1" />
+  <path fill="none" stroke="#a9c6c8" stroke-width="2" stroke-linecap="round" opacity=".7" d="M14 126c16-6 30-6 46 0M248 134c18-7 36-6 56 1M36 150c22-8 44-7 66 1M96 170c16-5 30-5 46 0M262 164c14-5 28-4 42 1" />
+</svg>
+) : slug === 'shipwreck' ? (
 <svg class="scene-poster" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
   <defs>
     <linearGradient id="sw-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1428" /><stop offset=".6" stop-color="#23465c" /><stop offset="1" stop-color="#6d9a95" /></linearGradient>
