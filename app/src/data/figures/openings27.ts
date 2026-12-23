@@ -5,7 +5,7 @@ import { curve, type P } from './pen.ts';
 import { beast, blot, box, corner, field, ink, line, moon, move, n1, ring, rnd, rough, shape, slab, strokes, thread, tufts, turn, type Opening } from './openings-kit.ts';
 import { flat, slimmed } from './openings7.ts';
 import { path, sun, tree } from './openings13.ts';
-import { face, far, folds, on, reach, rock, sleeve, soft, stands, strides, type At, type Side } from './openings19.ts';
+import { face, far, folds, on, reach, rock, sleeve, soft, stands, type At, type Side } from './openings19.ts';
 import { TALL_X, WIDE_X, flame, house, lamp, sits, sky, veil, wound } from './openings22.ts';
 import { jar } from './openings24.ts';
 
@@ -25,6 +25,12 @@ const PALM: P[] = [[-0.7, -0.95], [0.6, -1.1], [1, -2.2], [1.7, -2.7], [2, -2.1]
 const hand = (a: At, dir: Side, pts: P[], bend = 0, thumb: Side = 1, w = 2.1) => sleeve(a, dir, pts, w) + blot(on(a, dir)(held(pts, PALM, bend, thumb)));
 /** Two hands folded before the body, with light lines between the fingers. */
 const folded = (a: At, u: number, v: number) => { const put = on(a); return sleeve(a, 1, [[2.6, -14.2], [4.8, -11], [u + 0.8, v]]) + sleeve(a, -1, [[2.6, -14.2], [4.8, -11], [0.8 - u, v]]) + blot(put([[u - 2, v + 0.4], [u - 1.4, v - 1.2], [u - 0.2, v - 2], [u + 0.8, v - 1.8], [u + 1.8, v - 0.8], [u + 2, v + 0.6], [u + 0.8, v + 1.3], [u - 1, v + 1.3]])) + strokes([[[u - 1, v - 0.8], [u + 0.2, v - 0.1]], [[u - 1.1, v + 0.1], [u + 0.1, v + 0.7]], [[u - 0.1, v - 1.4], [u + 1, v - 0.6]]].map((o) => put(o as P[])), a[2] / 105, 'wash paper'); };
+/** Somebody who sits and is seen from the front, without the head. */
+const front = (p: At, cls: string) => { const put = on(p); return soft(put([[-6.6, 0], [-6.8, -6], [-4.8, -9.4], [-3.6, -14.8], [-1.4, -17.4], [1.6, -17.4], [3.6, -14.8], [4.8, -9.4], [6.8, -6], [6.6, 0], [0, 0.8]]), cls, 2, 6) + folds([put([[-4.4, -6.8], [-4, -0.8]]), put([[4.4, -6.8], [4, -0.8]]), put([[-3.4, -7.8], [0, -6.8], [3.4, -7.8]])], 1.4); };
+/** Somebody who sits, seen from the side, with the head bent a little forward. */
+const bent = (a: At, dir: Side, cls: string, cloth: string) => { const put = on(a, dir); return soft(put([[-4.6, -6], [-4.6, -12], [-3.4, -16.4], [-0.4, -17.6], [2.6, -16], [3.4, -11.4], [8.6, -9.4], [9.8, -6], [9.6, 0], [5.4, 0.2], [4.8, -4.6], [-1, -4.6]]), cls, 2) + folds([put([[3, -10.6], [-0.6, -7.4]]), put([[7.6, -7.4], [7.4, -1]])], 1.3) + face(a, 2.4 * dir, -19.2) + soft(put([[-0.9, -19], [-1.7, -21.2], [0.1, -23.4], [2.9, -23.8], [5.2, -22.4], [5.9, -20.2], [2.8, -20.6]]), cloth, 1.6, 6); };
+/** The back of a hand that lies flat, about 5 units long: it starts at (u, v) and points `deg` degrees from the right. */
+const flatHand = (a: At, u: number, v: number, deg: number, thumb: Side) => { const put = (o: P[]) => on(a)(move(turn(o.map(([p, q]): P => [p, q * thumb]), deg), u, v)); return blot(put([[-0.8, -0.95], [0.6, -1.3], [1.6, -2.5], [2.3, -2.4], [2.1, -1.4], [3.9, -1.1], [4.9, -0.6], [5.2, 0], [4.9, 0.6], [4, 1.2], [1.6, 1.4], [-0.8, 0.95]])) + strokes([[[2.6, -0.6], [4.7, -0.4]], [[2.6, 0], [4.9, 0.1]], [[2.5, 0.6], [4.4, 0.65]]].map((o) => put(o as P[])), a[2] / 115, 'wash paper'); };
 /** A board or a bough: a line that is a wide at its start and b wide at its end. */
 const limb = (pts: P[], a: number, b: number, cls: string, w = 1.8) => { const run = curve(pts, false, 6); const side = (d: Side) => run.map(([x, y], i): P => { const [p, q] = [run[Math.max(0, i - 1)], run[Math.min(run.length - 1, i + 1)]]; const l = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1; const r = (d * (a + ((b - a) * i) / (run.length - 1))) / 2; return [x - ((q[1] - p[1]) / l) * r, y + ((q[0] - p[0]) / l) * r]; }); const o = [...side(1), ...side(-1).reverse()]; return shape(`wash ${cls}`, o, false) + ink([...o, o[0]], { w, step: 9, taper: 0.1 }); };
 /** Rows of writing that nobody can read: broken strokes between two sides. */
@@ -55,7 +61,7 @@ const theLyreOnTheBench = (): Opening => {
   };
 };
 
-// ---------- 1 Samuel 12: in the wheat harvest the people have come to old Samuel and ask him to pray for them; he has a hand on his heart; the thread is the border of his cloak ----------
+// ---------- 1 Samuel 12: in the wheat harvest the people have come to old Samuel and ask him to pray for them; he lifts an open hand to heaven; the thread is the border of his cloak ----------
 const prayForYourServants = (): Opening => {
   const sheaf = ([x, y, s]: Spot) => { const put = thing([x, y, s]); return soft(put([[-15, 0], [-9, -22], [-20, -46], [-8, -52], [0, -56], [8, -52], [20, -46], [9, -22], [15, 0], [0, 2]]), 'ochre', 1.8, 6) + folds([[[-3, -26], [-10, -46]], [[0, -26], [0, -50]], [[3, -26], [10, -46]], [[-4, -18], [-8, -2]], [[3, -18], [7, -2]]].map((o) => put(o as P[])), 1.4) + strokes([put([[-9, -23], [0, -20], [9, -23]])], 3.4 * Math.sqrt(s)); };
   const draw = (X: Pair, hills: P[], field1: P[], ground: P[], bottom: number, sheaves: Spot[], rear: [At, string, string, number][], front: [At, string, string, number][], asks: At, samuel: At, k: number, w: number) => { const put = on(samuel, -1);
@@ -63,27 +69,29 @@ const prayForYourServants = (): Opening => {
     return [flat('day', ...X, -140, hills[0][1] + 30), far('water', hills, bottom), far('ochre', field1, bottom), folds(Array.from({ length: 26 }, (_, i): P[] => { const x = X[0] + 10 + i * 25 + rnd(i) * 9; const y = field1[1][1] + (10 + rnd(i + 6) * 18) * k; return [[x, y], [x + 1, y - 9 * k]]; }), 1.6), far('glow', ground, bottom), ...sheaves.map(sheaf), ...rear.map(one), ...front.map((o) => one(o) + (o[3] === 1 ? folded(o[0], 0.6, -10) : '')),
       // The one who speaks for them holds out both hands.
       stands(asks, 'paper', 0.7), wound(asks, 'deeper', 0.8), hand(asks, 1, [[2.4, -13.4], [4.8, -9.8], [7.2, -10]], 0), hand(asks, 1, [[2.8, -14.8], [5.6, -13.2], [7.8, -15.2]], 0),
-      // Samuel: a white beard, a cloak open at the front, a staff.
+      // Samuel: a grey beard, a cloak open at the front, a staff.
       stands(samuel, 'glow', -0.3), soft(put([[-4.9, -0.6], [-4.4, -9], [-3.4, -15.4], [-1.4, -17.8], [1, -17.4], [-0.4, -11], [-0.8, -0.4]]), 'deeper', 1.9, 6), soft(put([[1.6, -17.6], [3.6, -15], [4.4, -8], [5, -0.6], [3.2, -0.2], [2.8, -10]]), 'deeper', 1.8, 6), thread(put([[1, -17.2], [-0.4, -11], [-0.7, -0.6]]), { w, taper: 0.05 }), thread(put([[1.8, -17], [2.8, -10], [3.2, -0.5]]), { w, taper: 0.05 }), wound(samuel, 'paper', -0.4),
-      lit(soft(put([[-1.8, -20.2], [0.4, -19.2], [2.8, -20.2], [3.3, -17.6], [2.2, -14.4], [1, -13], [-0.4, -14.8], [-1.6, -17.4]]), 'paper', 1.7, 4) + folds([put([[0.4, -17.6], [0.8, -14.8]]), put([[1.8, -17.8], [1.7, -15.6]])], 1.3)), hand(samuel, -1, [[2.8, -14.2], [4.6, -10.6], [1.8, -10.8]], 24), strokes([put([[-7.9, -20], [-7.6, 0]])], 4.6 * k), reach(samuel, 1, [[2.8, -14.4], [5, -10.8], [7.7, -12.4]], 2.1)].join(''); };
+      lit(soft(put([[-1.8, -20.2], [0.4, -19.2], [2.8, -20.2], [3.2, -17.8], [2, -15.8], [0.8, -15.2], [-0.5, -15.8], [-1.6, -17.8]]), 'shade', 1.7, 4)), sleeve(samuel, -1, [[2.8, -14.2], [5.2, -11.4], [6.5, -14.8]]), flatHand(samuel, -6.6, -15.2, -84, -1), strokes([put([[-7.9, -20], [-7.6, 0]])], 4.6 * k), reach(samuel, 1, [[2.8, -14.4], [5, -10.8], [7.7, -12.4]], 2.1)].join(''); };
   return {
     ref: '1 Samuel 12:19-20',
     wide: draw(WIDE_X, [[-130, 104], [-20, 84], [90, 100], [220, 78], [350, 96], [520, 80]], [[-130, 136], [100, 130], [300, 136], [520, 128]], [[-130, 192], [100, 186], [300, 192], [520, 184]], 289, [[238, 178, 0.8], [368, 196, 0.94], [206, 170, 0.6]], [[[18, 226, 122], 'deeper', 'paper', 2], [[62, 220, 118], 'glow', 'water', 1], [[104, 222, 120], 'shade', '', 0], [[146, 224, 118], 'ochre', 'paper', 1]], [[[8, 276, 140], 'ochre', 'glow', 1], [[62, 278, 142], 'water', 'ochre', 2], [[112, 276, 104], 'glow', '', 0]], [160, 278, 146], [298, 276, 162], 1, 4),
-    tall: draw(TALL_X, [[-150, 300], [-20, 262], [90, 290], [220, 250], [350, 280], [600, 252]], [[-150, 356], [100, 346], [300, 356], [600, 342]], [[-150, 470], [100, 460], [300, 470], [600, 456]], 689, [[278, 452, 1.3], [430, 470, 1.4], [238, 432, 1]], [[[14, 548, 186], 'deeper', 'paper', 2], [[76, 540, 180], 'glow', 'water', 1], [[136, 544, 184], 'shade', '', 0], [[196, 548, 178], 'ochre', 'paper', 1]], [[[4, 664, 220], 'ochre', 'glow', 1], [[80, 668, 224], 'water', 'ochre', 2], [[146, 664, 156], 'glow', '', 0]], [192, 666, 224], [362, 662, 246], 1.6, 6),
+    tall: draw(TALL_X, [[-150, 300], [-20, 262], [90, 290], [220, 250], [350, 280], [600, 252]], [[-150, 356], [100, 346], [300, 356], [600, 342]], [[-150, 470], [100, 460], [300, 470], [600, 456]], 689, [[278, 452, 1.3], [430, 470, 1.4], [238, 432, 1]], [[[14, 548, 186], 'deeper', 'paper', 2], [[76, 540, 180], 'glow', 'water', 1], [[136, 544, 184], 'shade', '', 0], [[196, 548, 178], 'ochre', 'paper', 1]], [[[4, 664, 220], 'ochre', 'glow', 1], [[80, 668, 224], 'water', 'ochre', 2], [[108, 666, 156], 'glow', '', 0]], [154, 668, 216], [338, 662, 246], 1.6, 6),
   };
 };
 
 // ---------- Ephesians 3: a letter is being written by the light of a lamp; close by we see the sheet, the pot of ink and the hand with the reed pen; the thread is the cord that will tie the letter ----------
 const theLetterGrows = (): Opening => {
+  const HAND: P[] = [[13, -21], [16, -27], [24, -34], [36, -45], [50, -52], [66, -53], [84, -47], [104, -36], [120, -28], [124, -4], [108, 0], [94, 3], [80, 8], [62, 11], [46, 11], [37, 7], [36, 1], [30, -1], [27, -6], [29, -11], [22, -13], [15, -16]];
   const draw = (X: Pair, edge: number, bottom: number, sheet: P[], text: [Spot, number, number, number[]], pen: Spot, pot: Spot, light: Spot, cord: P[], k: number, w: number) => { const p = thing(pen); const s = pen[2]; const i = thing(pot); const t = thing(text[0], -4);
     return [flat('deep', ...X, -140, edge + 6), level('ochre', X, edge, bottom), folds([[[X[0], edge + 40 * k], [120 * k, edge + 43 * k], [X[1], edge + 41 * k]], [[X[0], edge + 92 * k], [160 * k, edge + 90 * k], [X[1], edge + 93 * k]]], 1.2),
       slab(box(light[0] - 26 * light[2], light[1] + 15 * light[2], 52 * light[2], 15 * light[2]), 'shade', 1.8), lamp(...light, 'glow'),
       soft(i([[-19, 0], [-23, -16], [-15, -28], ...corner(-17, -35), ...corner(17, -35), [15, -28], [23, -16], [19, 0], [0, 3]]), 'deeper', 2, 5), blot(i(ring(0, -35, 13, 3.4, 12))),
       lit(slab(sheet, 'paper', 2) + writing(t, 0, text[1], text[3], 1.9 * k, text[2])), thread(cord, { w: w * 0.6, taper: 0.1 }),
       // The hand, palm down, rests on the sheet: thumb and first finger hold the reed, the others are bent under it.
-      lit(limb(p([[1, -2], [30, -48], [62, -98]]), 3.4 * s, 6.4 * s, 'shade', 1.7) + blot(p([[-1, 1], [0, -4], [4, -7], [6, -4]]), true)
-        + blot(p([[13, -21], [16, -27], [24, -34], [36, -45], [50, -52], [66, -53], [84, -47], [104, -36], [120, -28], [124, -4], [108, 0], [94, 3], [80, 8], [62, 11], [46, 11], [37, 7], [36, 1], [30, -1], [27, -6], [29, -11], [22, -13], [15, -16]]), true, 3)
-        + strokes([[[19, -20], [33, -26], [47, -28], [62, -22]], [[31, -9], [44, -13], [56, -10]], [[38, 1], [50, -3], [62, 0]], [[24, -28], [36, -37], [47, -41]]].map((o) => p(o as P[])), 2.1 * Math.sqrt(s), 'wash paper')),
+      lit(limb(p([[1, -2], [30, -48], [62, -98]]), 3.4 * s, 6.4 * s, 'shade', 1.7) + blot(p([[-1, 1], [0, -4], [4, -7], [6, -4]]), true))
+        // The dark edge stays dark at night, when the hand is light on light paper.
+        + lit(ink(p(HAND), { w: 4 * Math.sqrt(s), closed: true, step: 3 })) + blot(p(HAND), true, 3)
+        + strokes([[[19, -20], [33, -26], [47, -28], [62, -22]], [[31, -9], [44, -13], [56, -10]], [[38, 1], [50, -3], [62, 0]], [[24, -28], [36, -37], [47, -41]]].map((o) => p(o as P[])), 2.1 * Math.sqrt(s), 'wash paper'),
       soft(p([[104, -44], [118, -46], [150, -40], [220, -6], [330, 60], [300, 150], [190, 74], [124, 24], [106, 10], ...corner(101, 2)]), 'water', 2.2, 7), folds([p([[116, -40], [113, -16], [117, 10]]), p([[140, -10], [180, 20], [220, 52]])], 1.7)].join(''); };
   return {
     ref: 'Ephesians 3:14-16',
@@ -92,18 +100,17 @@ const theLetterGrows = (): Opening => {
   };
 };
 
-// ---------- Matthew 18: by day three friends have sat down under a tree and pray together; one of them speaks, the others have folded their hands; the thread is the sash of the one who speaks ----------
+// ---------- Matthew 18: by day three friends have sat down under a tree and pray together; their heads are bent and their open hands are before them; the thread is the sash of one of them ----------
 const threeTogether = (): Opening => {
   const draw = (X: Pair, hills: P[], homes: [number, number, number, number, string][], land: P[], bottom: number, stem: Spot, [a, b, c]: [At, At, At], grass: [number, number][], k: number, w: number) => { const stool = (p: At, dir: Side) => slab(on(p, dir)([[-6, 0], [-5.4, -6.4], [4.4, -6.4], [4.8, 0]]), 'shade', 1.9);
-    const front = (p: At, cls: string) => { const put = on(p); return soft(put([[-6.6, 0], [-6.8, -6], [-4.8, -9.4], [-3.6, -14.8], [-1.4, -17.4], [1.6, -17.4], [3.6, -14.8], [4.8, -9.4], [6.8, -6], [6.6, 0], [0, 0.8]]), cls, 2, 6) + folds([put([[-4.4, -6.8], [-4, -0.8]]), put([[4.4, -6.8], [4, -0.8]]), put([[-3.4, -7.8], [0, -6.8], [3.4, -7.8]])], 1.4); };
     return [flat('day', ...X, -140, hills[0][1] + 40), far('water', hills, bottom), ...homes.map((o) => house(...o)), far('ochre', land, bottom), tree(...stem, 4), tufts(grass, k),
-      slab(on(b)([[-7.6, 0], [-7.4, -6], [7.4, -6], [7.6, 0]]), 'shade', 1.9), front(b, 'glow'), face(b, 0.2, -19.6), veil(b, 'paper', -1, 0.2, -19.8), folded(b, 0, -9),
-      stool(a, 1), sits(a, 1, 'water'), wound(a, 'paper', 1.2, 0.5), thread(on(a, 1)([[-4.5, -9.6], [-1, -8.6], [3.4, -10]]), { w, taper: 0 }), hand(a, 1, [[1.6, -13.8], [4.6, -11.4], [7.2, -14.6]], 0), hand(a, 1, [[1, -13.4], [2.6, -9.2], [6, -9.8]], 0),
-      stool(c, -1), sits(c, -1, 'deeper'), wound(c, 'ochre', -1.2, 0.5), folded(c, -4.4, -10.4)].join(''); };
+      slab(on(b)([[-7.6, 0], [-7.4, -6], [7.4, -6], [7.6, 0]]), 'shade', 1.9), front(b, 'glow'), face(b, 0.2, -18.8), veil(b, 'paper', -1, 0.2, -19.4), ...([1, -1] as Side[]).map((d) => sleeve(b, d, [[2.8, -13.8], [5, -9.4], [3.1, -8.8]], 2) + flatHand(b, 0.1 + d * 3, -9, -90 + d * 14, d)),
+      stool(a, 1), bent(a, 1, 'water', 'paper'), thread(on(a, 1)([[-4.5, -9.6], [-1, -8.6], [3.4, -10]]), { w, taper: 0 }), hand(a, 1, [[1.8, -13.6], [3.4, -9.4], [6.2, -10.4]], -8), hand(a, 1, [[2.2, -13.8], [4.2, -10.6], [7, -12.6]], 0),
+      stool(c, -1), bent(c, -1, 'deeper', 'ochre'), hand(c, -1, [[1.8, -13.6], [3.4, -9.4], [6.2, -10.4]], -8), hand(c, -1, [[2.2, -13.8], [4.2, -10.6], [7, -12.6]], 0)].join(''); };
   return {
     ref: 'Matthew 18:19-20',
-    wide: draw(WIDE_X, [[-130, 130], [-20, 112], [90, 126], [220, 106], [350, 122], [520, 106]], [[12, 168, 62, 44, 'glow'], [324, 170, 72, 56, 'paper']], [[-130, 172], [100, 166], [300, 172], [520, 164]], 289, [204, 206, 1.78], [[74, 272, 152], [200, 256, 146], [322, 272, 152]], [[26, 236], [138, 282], [370, 280], [258, 280]], 1, 4.4),
-    tall: draw(TALL_X, [[-150, 350], [-20, 314], [90, 340], [220, 304], [350, 332], [600, 304]], [[10, 414, 96, 70, 'glow'], [374, 416, 110, 88, 'paper']], [[-150, 420], [100, 410], [300, 420], [600, 406]], 689, [226, 500, 2.9], [[80, 648, 214], [234, 590, 200], [376, 648, 214]], [[24, 540], [226, 664], [420, 520], [150, 676]], 1.6, 6),
+    wide: draw(WIDE_X, [[-130, 130], [-20, 112], [90, 126], [220, 106], [350, 122], [520, 106]], [[12, 168, 62, 44, 'glow'], [324, 170, 72, 56, 'paper']], [[-130, 172], [100, 166], [300, 172], [520, 164]], 289, [204, 206, 1.78], [[96, 272, 152], [200, 254, 146], [304, 272, 152]], [[26, 236], [138, 282], [370, 280], [258, 280]], 1, 4.4),
+    tall: draw(TALL_X, [[-150, 350], [-20, 314], [90, 340], [220, 304], [350, 332], [600, 304]], [[10, 414, 96, 70, 'glow'], [374, 416, 110, 88, 'paper']], [[-150, 420], [100, 410], [300, 420], [600, 406]], 689, [226, 500, 2.9], [[88, 652, 210], [228, 588, 200], [368, 652, 210]], [[24, 540], [226, 664], [420, 520], [150, 676]], 1.6, 6),
   };
 };
 
@@ -127,18 +134,22 @@ const beforeTheKing = (): Opening => {
   };
 };
 
-// ---------- Luke 18: late in the day the judge sits under his awning and looks the other way, and the widow has come again, with a hand held out; the thread is the hem of the awning ----------
-const sheCameAgain = (): Opening => {
-  const draw = (X: Pair, glow: number, light: Spot, hills: P[], wall: Frame, gate: Frame, ground: number, bottom: number, trail: [P[], P[]], tent: Frame, judge: At, widow: At, k: number, w: number) => { const j = on(judge, 1); const [tx, ty, ta, tb] = tent; const n = 7;
-    return [flat('deep', ...X, -140, glow + 10), field('glow', [[X[0], glow], [200, glow - 8 * k], [X[1], glow + 4 * k]], ground), sun(...light), far('water', hills, ground + 8), slab(box(...wall), 'shade', 1.9), ...Array.from({ length: Math.floor(wall[2] / (34 * k)) }, (_, i) => slab(box(wall[0] + (i * 34 + 6) * k, wall[1] - wall[3], 19 * k, 13 * k), 'shade', 1.7)), slab(box(...gate), 'glow', 2), slab(box(gate[0] - 7 * k, gate[1] - gate[3], gate[2] + 14 * k, 11 * k), 'paper', 1.8), level('ochre', X, ground, bottom), path('glow', ...trail),
-      line([[tx + 8 * k, ty], [tx + 8 * k, ty - tb]], 5 * k), line([[tx + ta - 8 * k, ty], [tx + ta - 8 * k, ty - tb]], 5 * k),
-      slab(j([[-8.4, 1.8], [-8.4, -0.2], [9.4, -0.2], [9.4, 1.8]]), 'paper', 1.8), slab(j([[-7, 0], [-7.4, -17], [-5, -17.4], [-4.8, 0]]), 'ochre', 1.8), slab(j([[-6, 0], [-6, -6.2], [5, -6.2], [5, 0]]), 'ochre', 1.8), sits(judge, 1, 'deeper'), wound(judge, 'paper', 0.9), soft(j([[-0.6, -19.4], [1.4, -18.8], [3.8, -19.8], [3.8, -17], [2.6, -15.2], [0.8, -15.6]]), 'shade', 1.5, 4), hand(judge, 1, [[1.6, -14], [4, -10.8], [7, -9.6]], 0),
-      soft([[tx, ty - tb], [tx + ta * 0.08, ty - tb - 24 * k], [tx + ta * 0.5, ty - tb - 30 * k], [tx + ta * 0.92, ty - tb - 24 * k], [tx + ta, ty - tb], ...Array.from({ length: n * 2 - 1 }, (_, i): P => [tx + ta - ((i + 1) * ta) / (n * 2), ty - tb + (i % 2 ? 0 : 9 * k)])].flatMap(([a, b]) => [[a, b]] as P[]), 'glow', 2, 6), folds([0.2, 0.4, 0.6, 0.8].map((t): P[] => [[tx + ta * (0.12 + t * 0.76), ty - tb - 25 * k], [tx + ta * t, ty - tb - 3 * k]]), 1.5), thread([[tx + 3 * k, ty - tb - 3 * k], [tx + ta * 0.5, ty - tb - 1 * k], [tx + ta - 3 * k, ty - tb - 3 * k]], { w, taper: 0 }),
-      strides(widow, 1, 'night', 0.8), veil(widow, 'shade', -1, 0.8), hand(widow, 1, [[2.4, -14], [4.6, -10.6], [2.4, -9.6]], 20), hand(widow, 1, [[2.8, -14.4], [6, -11.8], [9.2, -13.4]], 0)].join(''); };
+// ---------- Psalm 13: "sorrow in my heart every day": in the evening two people sit side by side on a bench; one has the hands in the lap, and the other sits close with an arm round the first; the thread is the border of the shawl that lies over both ----------
+const sideBySide = (): Opening => {
+  const draw = (X: Pair, glow: number, light: Spot, hills: P[], ground: number, bottom: number, home: [number, number, number, number, string], stem: Spot, bench: Frame, sad: At, friend: At, grass: [number, number][], k: number, w: number) => { const s = sad[2] / 24; const put = on(sad); const d = (friend[0] - sad[0]) / s; const [bx, by, ba, bb] = bench;
+    return [flat('deep', ...X, -140, glow + 10), field('glow', [[X[0], glow], [200, glow - 8 * k], [X[1], glow + 4 * k]], ground), sun(...light), far('water', hills, ground + 8), house(...home), slab(box(home[0] + home[2] * 0.3, home[1] - home[3] * 0.44, home[2] * 0.2, home[3] * 0.26), 'ochre', 1.8), level('ochre', X, ground, bottom), tree(...stem, 5), tufts(grass, k),
+      slab(box(bx + ba * 0.05, by, ba * 0.08, bb), 'shade', 1.9), slab(box(bx + ba * 0.87, by, ba * 0.08, bb), 'shade', 1.9), slab(box(bx, by - bb + 11 * k, ba, 11 * k), 'paper', 2),
+      front(friend, 'glow'), front(sad, 'water'), sleeve(friend, 1, [[3, -13.6], [5, -10], [3.4, -8.6]]), flatHand(friend, 3.2, -8.4, 168, 1), folded(sad, 0, -8.4),
+      // One shawl over both backs and shoulders: it is open at the front, and its border runs round it.
+      soft(put([[-5.6, -7.6], [-5.8, -12], [-4, -16.2], [-1.6, -17.6], [1.8, -17.4], [d / 2, -15.6], [d - 1.8, -17.4], [d + 1.6, -17.6], [d + 4, -16.2], [d + 5.8, -12], [d + 5.6, -7.6], [d + 3.6, -7.8], [d + 2.8, -11.6], [d, -13.6], [d / 2, -12], [0, -13.6], [-2.8, -11.6], [-3.6, -7.8]]), 'shade', 2.1, 5),
+      thread(put([[-4.7, -8.2], [-3.6, -8.4], [-2.8, -12], [0, -14.1], [d / 2, -12.6], [d, -14.1], [d + 2.8, -12], [d + 3.6, -8.4], [d + 4.7, -8.2]]), { w, taper: 0 }),
+      face(sad, 0.3, -19.8), veil(sad, 'ochre', 1, 0.3, -20), face(friend, -0.4, -20.4), wound(friend, 'paper', -0.4),
+      // The hand of the friend on the far shoulder.
+      flatHand(sad, -5, -15.4, 24, -1)].join(''); };
   return {
-    ref: 'Luke 18:2-5',
-    wide: draw(WIDE_X, 84, [46, 116, 19], [[-130, 142], [-20, 122], [70, 136], [170, 120], [520, 128]], [188, 190, 340, 96], [204, 190, 38, 62], 188, 289, [[[-130, 246], [60, 240], [190, 246], [250, 262], [300, 260]], [[-130, 300], [60, 296], [180, 290], [250, 276], [300, 262]]], [226, 262, 152, 160], [298, 256, 138], [122, 276, 146], 1, 4.6),
-    tall: draw(TALL_X, 236, [64, 306, 32], [[-150, 356], [-20, 322], [80, 346], [190, 318], [600, 330]], [214, 440, 460, 170], [232, 440, 54, 106], 438, 689, [[[-150, 580], [60, 570], [190, 590], [270, 612], [340, 610]], [[-150, 690], [60, 686], [190, 672], [270, 644], [340, 612]]], [236, 618, 206, 262], [330, 606, 210], [128, 664, 226], 1.6, 6.4),
+    ref: 'Psalm 13:1-2',
+    wide: draw(WIDE_X, 84, [70, 116, 20], [[-130, 142], [-20, 122], [70, 136], [170, 118], [300, 132], [520, 118]], 196, 289, [292, 198, 130, 82, 'glow'], [40, 218, 0.94], [86, 268, 220, 50], [164, 264, 182], [228, 264, 184], [[24, 272], [342, 268], [366, 232]], 1, 4.6),
+    tall: draw(TALL_X, 236, [90, 306, 32], [[-150, 356], [-20, 322], [80, 346], [190, 314], [320, 340], [600, 318]], 440, 689, [330, 444, 190, 134, 'glow'], [54, 482, 1.6], [58, 642, 330, 82], [176, 636, 282], [274, 636, 284], [[30, 600], [404, 650], [420, 520]], 1.6, 6.6),
   };
 };
 
@@ -159,17 +170,17 @@ const theQuietShore = (): Opening => {
   };
 };
 
-// ---------- 1 Peter 5:7 in a picture: at midday, beside a tree on the road, a man lifts the last sack from his donkey, and the others lie on the ground already; the thread is the rope that held the load, and it hangs loose ----------
+// ---------- 1 Peter 5:7 in a picture: at midday, beside a tree on the road, the sacks stand on the ground, and a man rests with a hand on the bare back of his donkey; the thread is the rope that held the load, laid in a coil ----------
 const theLoadComesOff = (): Opening => {
-  const sack = ([x, y, s]: Spot, cls: string, deg = 0) => { const put = thing([x, y, s], deg); return soft(put([[-22, 0], [-26, -16], [-20, -36], [-7, -44], ...corner(-10, -54), [0, -51], ...corner(10, -55), [7, -44], [20, -36], [26, -16], [22, 0], [0, 3]]), cls, 2, 6) + folds([put([[-8, -45], [0, -43], [8, -45]]), put([[-12, -32], [-15, -14]]), put([[10, -34], [14, -20]])], 1.6); };
-  const draw = (X: Pair, light: Spot, hills: P[], land: P[], bottom: number, trail: [P[], P[]], stem: Spot, ass: Spot, sacks: [Spot, string, number][], man: At, last: Spot, grass: [number, number][], k: number, w: number) => { const d = thing(ass);
-    return [flat('day', ...X, -140, hills[0][1] + 40), sun(...light), far('water', hills, bottom), far('ochre', land, bottom), path('glow', ...trail), tree(...stem, 2), tufts(grass, k), beast(...ass, true), soft(d([[-26, -66], [-12, -65], [8, -62], [12, -58], [9, -44], [-10, -42], [-28, -46]]), 'glow', 1.8, 5),
-      thread(d([[-9, -66], [-8, -54], [-9, -40], [-13, -26], [-10, -10], [-18, -2], [-34, 0], [-46, 4], [-58, 1]]), { w, taper: 0.1 }), ...sacks.map(([p, cls, deg]) => sack(p, cls, deg)),
-      strides(man, -1, 'deeper', 0.2, 0), wound(man, 'paper', -0.4), sack(last, 'glow', -6), hand(man, -1, [[1.6, -14.2], [2, -8], [6, -5.4]], -20, 1)].join(''); };
+  const sack = ([x, y, s]: Spot, cls: string, deg = 0) => { const put = thing([x, y, s], deg); return soft(put([...corner(-19, 0), [-22, -22], [-20, -48], [-15, -62], ...corner(-20, -70), [-6, -66], [6, -67], ...corner(19, -71), [15, -62], [20, -46], [22, -22], ...corner(19, 0), [0, 3]]), cls, 2, 6) + folds([put([[-15, -60], [0, -57], [15, -60]]), put([[-9, -46], [-11, -16]]), put([[9, -44], [11, -20]])], 1.6); };
+  const draw = (X: Pair, light: Spot, hills: P[], land: P[], bottom: number, trail: [P[], P[]], stem: Spot, ass: Spot, sacks: [Spot, string, number][], man: At, rope: Spot, grass: [number, number][], k: number, w: number) => {
+    return [flat('day', ...X, -140, hills[0][1] + 40), sun(...light), far('water', hills, bottom), far('ochre', land, bottom), path('glow', ...trail), tree(...stem, 2), tufts(grass, k), ...sacks.map(([p, cls, deg]) => sack(p, cls, deg)), thread(coil(rope, -1), { w: w * 0.7, taper: 0.1 }),
+      // The donkey without the line of the saddle cloth, which is the last path of beast().
+      beast(...ass, true).replace(/<path[^>]*>$/, ''), stands(man, 'deeper', 0.3), wound(man, 'paper', 0.5), folds([on(man)([[-4, -9.6], [0, -8.8], [4, -9.6]])], 2 * k), hand(man, -1, [[2.8, -14.4], [4.6, -11], [4.7, -8.2]], 0, -1), sleeve(man, 1, [[2.8, -14.4], [5.6, -12], [8.2, -14.2]]), flatHand(man, 8.2, -14.3, 6, 1)].join(''); };
   return {
     ref: '1 Peter 5:7',
-    wide: draw(WIDE_X, [334, 40, 17], [[-130, 128], [-20, 106], [90, 122], [220, 98], [350, 118], [520, 100]], [[-130, 170], [100, 164], [300, 170], [520, 162]], 289, [[[-130, 214], [120, 206], [300, 208], [520, 198]], [[-130, 244], [120, 236], [300, 238], [520, 226]]], [52, 206, 1.34], [286, 270, 1.34], [[[28, 272, 0.86], 'shade', -4], [[78, 282, 0.86], 'shade', 5]], [190, 272, 152], [138, 240, 0.98], [[370, 280], [112, 206], [240, 286]], 1, 4.8),
-    tall: draw(TALL_X, [350, 110, 30], [[-150, 340], [-20, 300], [90, 330], [220, 288], [350, 320], [600, 290]], [[-150, 420], [100, 410], [300, 420], [600, 406]], 689, [[[-150, 492], [120, 478], [300, 482], [600, 466]], [[-150, 544], [120, 530], [300, 534], [600, 516]]], [84, 486, 2.5], [334, 634, 1.7], [[[34, 654, 1.24], 'shade', -4], [[98, 674, 1.24], 'shade', 5]], [222, 648, 224], [146, 600, 1.44], [[412, 666], [30, 560], [270, 674]], 1.6, 6.6),
+    wide: draw(WIDE_X, [334, 40, 17], [[-130, 128], [-20, 106], [90, 122], [220, 98], [350, 118], [520, 100]], [[-130, 170], [100, 164], [300, 170], [520, 162]], 289, [[[-130, 214], [120, 206], [300, 208], [520, 198]], [[-130, 244], [120, 236], [300, 238], [520, 226]]], [52, 206, 1.34], [286, 270, 1.34], [[[92, 246, 0.8], 'glow', 2], [[34, 268, 0.94], 'shade', -3], [[84, 278, 0.94], 'glow', 3]], [196, 274, 156], [140, 277, 0.8], [[370, 280], [146, 214]], 1, 4.8),
+    tall: draw(TALL_X, [350, 110, 30], [[-150, 340], [-20, 300], [90, 330], [220, 288], [350, 320], [600, 290]], [[-150, 420], [100, 410], [300, 420], [600, 406]], 689, [[[-150, 492], [120, 478], [300, 482], [600, 466]], [[-150, 544], [120, 530], [300, 534], [600, 516]]], [84, 486, 2.5], [334, 634, 1.7], [[[98, 610, 1.2], 'glow', 2], [[36, 640, 1.4], 'shade', -3], [[108, 662, 1.4], 'glow', 3]], [216, 640, 232], [218, 668, 1.3], [[412, 666], [20, 530]], 1.6, 6.6),
   };
 };
 
@@ -189,36 +200,36 @@ const writtenAtNight = (): Opening => {
   };
 };
 
-// ---------- Psalm 5:3, in the morning: a woman has pushed the shutters open, and behind the roofs of the town the sun comes up; the thread is the band round her head cloth, at the neck and at its ends ----------
+// ---------- Psalm 5:3, in the morning: a woman has pushed the shutters open, one hand still on the wood and the other on the sill, and behind the roofs of the town the sun comes up; the thread is the band round her head cloth, at the neck and at its ends ----------
 const theShuttersOpen = (): Opening => {
-  const draw = (X: Pair, floor: number, bottom: number, win: Frame, light: Spot, hills: P[], roofs: [number, number, number, number, string][], leaf: number, woman: At, bowl: Spot, k: number, w: number) => { const [x, y, a, b] = win; const put = on(woman); const shutter = (d: Side) => { const x0 = d > 0 ? x + a : x; const x1 = x0 + d * leaf; const o: P[] = [[x0, y], [x1, y + 14 * k], [x1, y - b - 14 * k], [x0, y - b]]; return slab(o, 'ochre', 2.1) + folds([0.34, 0.67].map((t): P[] => [[x0 + d * leaf * t, y + 14 * k * t - 2], [x0 + d * leaf * t, y - b - 14 * k * t + 2]]), 1.5) + folds([0.2, 0.8].flatMap((t): P[][] => { const v0 = y - b * t; const v1 = y + 14 * k - (b + 28 * k) * t; return [[[x0, v0 - 4 * k], [x1, v1 - 4 * k]], [[x0, v0 + 5 * k], [x1, v1 + 5 * k]]]; }), 1.7); };
+  const draw = (X: Pair, floor: number, bottom: number, win: Frame, light: Spot, hills: P[], roofs: [number, number, number, number, string][], leaf: number, woman: At, k: number, w: number) => { const [x, y, a, b] = win; const put = on(woman); const sill = ((y - woman[1]) * 24) / woman[2]; const shutter = (d: Side) => { const x0 = d > 0 ? x + a : x; const x1 = x0 + d * leaf; const o: P[] = [[x0, y], [x1, y + 14 * k], [x1, y - b - 14 * k], [x0, y - b]]; return slab(o, 'ochre', 2.1) + folds([0.34, 0.67].map((t): P[] => [[x0 + d * leaf * t, y + 14 * k * t - 2], [x0 + d * leaf * t, y - b - 14 * k * t + 2]]), 1.5) + folds([0.2, 0.8].flatMap((t): P[][] => { const v0 = y - b * t; const v1 = y + 14 * k - (b + 28 * k) * t; return [[[x0, v0 - 4 * k], [x1, v1 - 4 * k]], [[x0, v0 + 5 * k], [x1, v1 + 5 * k]]]; }), 1.7); };
     return [flat('deep', ...X, -140, floor + 4), level('shade', X, floor, bottom), flat('day', x, x + a, y - b, y), shape('wash glow', [...curve([[x, y - b * 0.56], [x + a * 0.5, y - b * 0.7], [x + a, y - b * 0.54]], false, 8), [x + a, y], [x, y]], false), sun(...light), shape('wash water', [...curve(hills, false, 6), [x + a, y], [x, y]], false), ink(hills, 1.6), ...roofs.map((o) => house(...o)), line([...box(...win), [x, y]], 2.6 * k), slab(box(x - 8 * k, y + 10 * k, a + 16 * k, 10 * k), 'shade', 1.9), shutter(1), shutter(-1),
-      soft(move([[-20, -15], [20, -15], [15, -2], [7, 0], [-7, 0], [-15, -2]], ...bowl), 'deeper', 1.9, 5), soft(ring(bowl[0], bowl[1] - 15 * bowl[2], 20 * bowl[2], 4.6 * bowl[2], 12), 'deep', 1.7, 5),
-      sleeve(woman, -1, [[2.8, -14], [5, -10.6], [3, -9]]), stands(woman, 'glow', 0), hand(woman, 1, [[2.8, -14.4], [6.6, -12.8], [9.4, -15.4]], 0),
+      stands(woman, 'glow', 0), sleeve(woman, -1, [[2.8, -14.2], [4.6, -11.8], [4.6, sill - 0.8]]), flatHand(woman, -4.4, sill - 0.5, 180, 1), sleeve(woman, 1, [[2.8, -14.4], [6.4, -12.4], [9.4, -14.6]]), flatHand(woman, 9.6, -14.8, -58, 1),
       // Her head cloth from behind: it is tied at the neck, and its ends hang down her back.
       soft(put([[-1.4, -18.4], [1.8, -18.4], [2.6, -14], [2.2, -10.4], [0.2, -9.6], [-1.8, -10.4], [-2.2, -14]]), 'water', 1.9, 5), soft(put([[-3.1, -20], [-2.9, -22.8], [0.2, -24.6], [3.3, -22.8], [3.5, -20], [2.2, -17.8], [0.2, -17.2], [-1.8, -17.8]]), 'water', 2, 5), folds([put([[0.2, -16.6], [0.2, -10.6]]), put([[-0.5, -18.2], [-1.9, -21.4]]), put([[0.9, -18.2], [2.3, -21.4]]), put([[0.2, -18.4], [0.2, -22]])], 1.5), thread(put([[-2, -18], [0.2, -17.3], [2.4, -18]]), { w, taper: 0 }), thread(put([[-2, -11.2], [0.2, -10.4], [2.4, -11.2]]), { w, taper: 0 })].join(''); };
   return {
     ref: 'Psalm 5:3',
-    wide: draw(WIDE_X, 238, 289, [104, 178, 182, 146], [250, 104, 25], [[104, 128], [150, 116], [200, 126], [250, 114], [286, 122]], [[108, 178, 34, 28, 'glow'], [212, 178, 34, 34, 'paper'], [250, 178, 30, 22, 'glow']], 60, [186, 276, 190], [128, 176, 0.7], 1, 4.8),
-    tall: draw(TALL_X, 560, 689, [102, 430, 246, 304], [160, 268, 42], [[102, 306], [160, 282], [220, 300], [290, 278], [348, 292]], [[106, 430, 56, 62, 'glow'], [252, 430, 44, 74, 'paper'], [300, 430, 44, 50, 'glow']], 72, [212, 660, 318], [130, 428, 1], 1.6, 6.8),
+    wide: draw(WIDE_X, 238, 289, [104, 200, 182, 168], [150, 108, 25], [[104, 140], [150, 128], [200, 138], [250, 126], [286, 134]], [[108, 200, 34, 28, 'glow'], [212, 200, 34, 34, 'paper'], [250, 200, 30, 22, 'glow']], 60, [216, 276, 190], 1, 4.8),
+    tall: draw(TALL_X, 560, 689, [102, 510, 246, 360], [162, 296, 42], [[102, 340], [160, 316], [220, 334], [290, 312], [348, 326]], [[106, 510, 50, 62, 'glow'], [252, 510, 44, 74, 'paper'], [300, 510, 44, 50, 'glow']], 72, [236, 664, 344], 1.6, 6.8),
   };
 };
 
-// ---------- Psalm 4:8: under a window full of stars a bed is laid out on the floor, the blanket is turned back, a small lamp burns, and the sandals stand beside it; the thread is the border of the blanket ----------
+// ---------- Psalm 4:8: under a window full of stars a bed is laid out on the floor, one corner of the blanket is turned back, a small lamp burns beside a cup of water, and the sandals stand beside it; the thread is the border of the blanket ----------
 const readyForSleep = (): Opening => {
-  const draw = (X: Pair, floor: number, bottom: number, win: Frame, bed: Spot, light: Spot, stool: Frame, shoes: Spot, k: number, w: number) => { const p = thing(bed); const s = bed[2]; const q = Math.sqrt(s);
+  const draw = (X: Pair, floor: number, bottom: number, win: Frame, bed: Spot, light: Spot, stool: Frame, cup: Spot, shoes: Spot, k: number, w: number) => { const p = thing(bed); const s = bed[2]; const q = Math.sqrt(s);
     return [flat('deep', ...X, -140, floor + 4), pane(win, k, night(win, 26, k)), level('ochre', X, floor, bottom), slab(box(...stool), 'shade', 1.9), lamp(...light, 'glow'),
       // The mattress: its top, its near side and its foot.
       lit(soft(p([...corner(-128, 0), ...corner(-98, -42), ...corner(112, -42), ...corner(134, 0), [0, 1]]), 'shade', 2 * q, 8)), soft(p([...corner(-128, 0), [0, 1], ...corner(134, 0), [135, 9], ...corner(133, 17), [0, 19], ...corner(-127, 17), [-130, 9]]), 'shade', 2 * q, 7), folds(Array.from({ length: 9 }, (_, i): P[] => p([[-104 + i * 26, 5], [-105 + i * 26, 13]])), 1.6 * q),
       lit(soft(p([[-112, -10], [-104, -24], [-98, -42], [-80, -44], [-56, -46], [-46, -40], [-50, -24], [-50, -8], [-72, -7], [-100, -5]]), 'paper', 2 * q, 5) + folds([p([[-104, -14], [-95, -18]]), p([[-94, -37], [-86, -32]]), p([[-54, -38], [-62, -33]]), p([[-56, -13], [-64, -17]])], 1.5 * q)),
-      // The blanket covers the foot of the bed and hangs over its side; its near corner is turned back.
-      soft(p([...corner(-22, -46), [40, -50], ...corner(116, -46), [128, -24], ...corner(140, 2), ...corner(139, 15), [60, 17], ...corner(-34, 15), ...corner(-36, 2), [-30, -20]]), 'deeper', 2.1 * q, 6), folds([p([[-30, 1], [50, 4], [138, 2]]), p([[70, -38], [84, -22]]), p([[34, -30], [42, -14]]), p([[100, -30], [108, -14]])], 1.6 * q),
-      soft(p([...corner(-22, -47), [-34, -18], ...corner(-37, 3), [-16, 1], ...corner(12, 3), [10, -22], ...corner(16, -48)]), 'glow', 2 * q, 6), thread(p([[8, -45], [2, -20], [3, 0]]), { w, taper: 0 }), thread(p([[-32, 10.4], [50, 12], [137, 10]]), { w, taper: 0 }),
+      // The blanket covers the foot of the bed and hangs over its side; its near corner is turned wide open.
+      soft(p([...corner(-30, -46), [40, -50], ...corner(116, -46), [128, -24], ...corner(140, 2), ...corner(139, 15), [100, 17], ...corner(62, 15), ...corner(60, 2)]), 'deeper', 2.1 * q, 6), folds([p([[62, 2], [100, 4], [138, 2]]), p([[86, -38], [98, -22]]), p([[106, -30], [114, -14]])], 1.6 * q),
+      soft(p([...corner(-30, -46), [14, -24], ...corner(60, 3), [62, -18], ...corner(58, -40), [14, -46]]), 'glow', 2 * q, 6), thread(p([[-20, -44.6], [14, -42], [53, -36.4], ...corner(53, -36.4), [56, -18], [55.4, -5]]), { w, taper: 0 }), thread(p([[64, 10.4], [100, 12], [137, 10]]), { w, taper: 0 }),
+      soft(move([...corner(-9, -22), [-8, -6], [-5, 0], [5, 0], [8, -6], ...corner(9, -22)], ...cup), 'water', 1.8, 5), soft(ring(cup[0], cup[1] - 22 * cup[2], 9 * cup[2], 3 * cup[2], 10), 'deeper', 1.6, 5),
       ...[-11, 11].map((u) => soft(move([[-7, 0], [-8, -9], [-6, -18], [0, -21], [6, -18], [7, -9], [6, 0], [0, 3]], shoes[0] + u * shoes[2], shoes[1], shoes[2]), 'shade', 1.8, 5) + folds([move([[-6, -8], [0, -14], [6, -8]], shoes[0] + u * shoes[2], shoes[1], shoes[2]), move([[0, -14], [0, -20]], shoes[0] + u * shoes[2], shoes[1], shoes[2])], 1.8))].join(''); };
   return {
     ref: 'Psalm 4:8',
-    wide: draw(WIDE_X, 190, 289, [138, 134, 138, 112], [206, 244, 1.12], [36, 160, 0.94], [12, 200, 50, 28], [66, 284, 0.82], 1, 4.2),
-    tall: draw(TALL_X, 464, 689, [130, 350, 206, 230], [232, 588, 1.36], [60, 414, 1.6], [16, 490, 90, 60], [84, 672, 1.4], 1.6, 5.8),
+    wide: draw(WIDE_X, 190, 289, [138, 134, 138, 112], [206, 244, 1.12], [34, 171, 0.94], [10, 200, 80, 28], [76, 174, 0.8], [66, 284, 0.82], 1, 4.2),
+    tall: draw(TALL_X, 464, 689, [130, 350, 206, 230], [232, 588, 1.36], [54, 429, 1.5], [14, 490, 124, 60], [114, 433, 1.3], [84, 672, 1.4], 1.6, 5.8),
   };
 };
 
@@ -263,7 +274,7 @@ const fatherAndMother = (): Opening => {
   };
 };
 
-// ---------- Isaiah 55:10: rain begins to fall on a dry field that has just been sown; the grains lie bare in the furrows, and nothing has come up yet; the thread is the strap of the empty seed bag on its post ----------
+// ---------- Isaiah 55:10: rain begins to fall on a dry field that has just been sown; the grains lie bare in the furrows, and nothing has come up yet; at the edge stands the open bag with the grain that is left; the thread is its strap ----------
 const rainOnTheSeed = (): Opening => {
   const draw = (X: Pair, clouds: Spot[], hills: P[], land: number, bottom: number, eye: P, home: [number, number, number, number, string], stem: Spot, n: number, gap: number, post: Spot, drops: number, k: number, w: number) => { const [L, R] = X; const b = thing(post); const at = (c: number, t: number): P => [eye[0] + (c - eye[0]) * t, land + (bottom - 5 - land) * ((t - (land - eye[1]) / (bottom - 5 - eye[1])) / (1 - (land - eye[1]) / (bottom - 5 - eye[1])))];
     const t0 = (land - eye[1]) / (bottom - 5 - eye[1]); const rows = Array.from({ length: n * 2 + 1 }, (_, i) => eye[0] + (i - n) * gap);
@@ -273,11 +284,12 @@ const rainOnTheSeed = (): Opening => {
       lit(seeds.map(([x, y, s], i) => soft(move(turn([[-4, 0], [-1, -2.4], [4, 0], [-1, 2.4]], rnd(i) * 180), x, y, s), 'paper', 1.4, 4)).join('')), shape('wash paper', rough(L, R, bottom, 3.5, 46, 5).concat([[R, bottom + 20], [L, bottom + 20]]), false),
       ...clouds.map((o) => soft(thing(o)([[-60, 0], [-76, -12], [-66, -30], [-42, -32], [-30, -50], [0, -54], [20, -42], [44, -46], [62, -28], [76, -14], [60, 0], [0, 3]]), 'deep', 1.9, 7)),
       `<path class="ink" d="${Array.from({ length: drops }, (_, i) => { const x = -20 + (490 * ((i * 0.618034 + 0.07) % 1)); const y = clouds[0][1] + 10 * k + rnd(i + 21) * (bottom - 34 * k - clouds[0][1]); const l = (11 + rnd(i + 2) * 8) * k; const q = 0.95 * Math.sqrt(k); return `M${[[x + q, y], [x - l * 0.2 + q, y + l], [x - l * 0.2 - q, y + l], [x - q, y]].map((o) => o.map((v) => Math.round(v * 10) / 10).join(' ')).join('L')}Z`; }).join('')}"/>`,
-      slab(b([[-5, 4], [-6, -98], [5, -100], [6, 4]]), 'shade', 1.9), slab(b([[-9, -84], [-9, -91], [22, -93], [22, -86]]), 'shade', 1.7), thread(b([[-2, -50], [8, -72], [15, -92], [22, -72], [32, -51]]), { w, taper: 0 }), soft(b([...corner(-6, -52), [14, -50], ...corner(36, -53), [38, -34], ...corner(36, -6), [15, -2], ...corner(-7, -5), [-9, -30]]), 'glow', 2.1, 6), soft(b([...corner(-8, -53), [14, -51], ...corner(38, -54), [37, -38], ...corner(16, -26), ...corner(-7, -37)]), 'ochre', 2, 6), blot(b(ring(15, -31, 1.8, 1.8, 6)))].join(''); };
+      soft(b([...corner(-27, 3), [-24, -14], [-27, -34], [-20, -52], ...corner(-25, -64), [0, -58], ...corner(24, -65), [20, -50], [26, -32], [23, -14], ...corner(28, 2), [0, 5]]), 'glow', 2.1, 6), soft(b([...corner(-25, -64), [-12, -70], [8, -70], ...corner(24, -65), [14, -57], [0, -55], [-14, -57]]), 'night', 1.8, 6),
+      lit(soft(b([[-17, -61], [-10, -71], [0, -76], [10, -71], [17, -61], [0, -57]]), 'paper', 1.8, 6) + folds([[-8, -65], [0, -70], [7, -65], [-1, -62], [10, -61]].map(([u, v]) => b([[u - 2.4, v], [u + 2.4, v - 1]])), 1.6)), folds([b([[-17, -48], [-15, -34], [-19, -16]]), b([[14, -46], [18, -30], [15, -12]]), b([[-3, -50], [-1, -38]]), b([[-20, -4], [-10, -7]])], 1.6), thread(b([[21, -36], [38, -30], [36, -10], [50, 2], [66, -2]]), { w, taper: 0.1 })].join(''); };
   return {
     ref: 'Isaiah 55:10',
-    wide: draw(WIDE_X, [[70, 38, 1.1], [246, 30, 1.3], [390, 42, 1], [-80, 34, 1.1], [500, 32, 1]], [[-130, 122], [-20, 104], [90, 118], [220, 98], [350, 114], [520, 100]], 140, 289, [190, 96], [292, 142, 44, 30, 'glow'], [352, 143, 0.44], 9, 74, [34, 268, 1.24], 84, 1, 4.6),
-    tall: draw(TALL_X, [[90, 96, 1.7], [300, 80, 2], [470, 110, 1.6], [-90, 90, 1.7], [600, 90, 1.4]], [[-150, 296], [-20, 258], [90, 284], [220, 246], [350, 274], [600, 250]], 330, 689, [226, 210], [318, 334, 72, 50, 'glow'], [416, 335, 0.72], 6, 118, [50, 632, 2.1], 96, 1.6, 6.8),
+    wide: draw(WIDE_X, [[70, 38, 1.1], [246, 30, 1.3], [390, 42, 1], [-80, 34, 1.1], [500, 32, 1]], [[-130, 122], [-20, 104], [90, 118], [220, 98], [350, 114], [520, 100]], 140, 289, [190, 96], [292, 142, 44, 30, 'glow'], [352, 143, 0.44], 9, 74, [40, 270, 1.1], 76, 1, 4.6),
+    tall: draw(TALL_X, [[90, 96, 1.7], [300, 80, 2], [470, 110, 1.6], [-90, 90, 1.7], [600, 90, 1.4]], [[-150, 296], [-20, 258], [90, 284], [220, 246], [350, 274], [600, 250]], 330, 689, [226, 210], [318, 334, 72, 50, 'glow'], [416, 335, 0.72], 6, 118, [64, 652, 1.8], 84, 1.6, 6.8),
   };
 };
 
@@ -292,7 +304,7 @@ const readingOnTheWay = (): Opening => {
       leg([[126, -68], [118, -40], [96, -20], [90, -4]]), leg([[190, -70], [212, -46], [204, -24], [214, -8]]),
       soft(put([[104, -82], [112, -92], [140, -92], [168, -95], [186, -106], [198, -128], [206, -142], [210, -152], [216, -143], [228, -134], [244, -118], [240, -111], [228, -113], [217, -115], [212, -98], [206, -76], [194, -60], [162, -54], [122, -56], [108, -62]]), 'shade', 2 * q, 5), leg([[122, -66], [128, -40], [116, -20], [124, -2]]), leg([[188, -68], [192, -40], [180, -20], [186, -2]]),
       blot(put([[108, -90], [99, -80], [95, -60], [98, -40], [103, -56], [107, -74], [113, -82]])), blot(put([[206, -144], [196, -130], [184, -108], [174, -98], [182, -95], [194, -106], [204, -124], [210, -138]])), blot(put(ring(225, -127, 2, 2, 6))), strokes([put([[222, -114], [220, -124], [212, -136]]), put([[160, -94], [156, -76], [158, -56]])], 2.6 * q), limb(put([[60, -44], [120, -62], [196, -76]]), 6 * s, 5 * s, 'ochre', 1.6),
-      stands(him, 'water', 0.4), soft(on(him)([[-3.6, -15], [-1.4, -17.8], [2.2, -17.8], [4.2, -15], [2.8, -12.8], [0.4, -12], [-2.2, -12.8]]), 'ochre', 1.7, 5), soft(on(him)([[-2.6, -20.8], [-2.6, -25], [0.9, -25.8], [4.2, -25], [4.2, -20.8], [0.9, -21.8]]), 'paper', 1.8, 5), stands(driver, 'glow', 0.4), wound(driver, 'deeper', 0.6),
+      stands(him, 'water', 0.4), soft(on(him)([[-3.6, -15], [-1.4, -17.8], [2.2, -17.8], [4.2, -15], [2.8, -12.8], [0.4, -12], [-2.2, -12.8]]), 'ochre', 1.7, 5), soft(on(him)([[-2.6, -20.8], [-2.6, -25], [0.9, -25.8], [4.2, -25], [4.2, -20.8], [0.9, -21.8]]), 'paper', 1.8, 5), soft(g([[-4.8, 0], [-4.6, -8], [-3.6, -14], [-1.4, -17.2], [1.6, -17.8], [3.6, -16], [4, -11], [4.2, 0]]), 'glow', 2, 6), face(driver, 1.8, -20.4), soft(g([[-1.4, -19.6], [-2.2, -22], [-0.6, -24.4], [2.2, -25], [4.8, -23.8], [5.4, -21.4], [2.2, -21.4]]), 'deeper', 1.8, 6), soft(g([[-1.2, -21.4], [-2.4, -19.4], [-4.6, -17], [-4.2, -15.4], [-1.6, -17], [0.2, -19.6]]), 'deeper', 1.6, 5), sleeve(driver, 1, [[2.4, -15], [5, -12.6], [7.8, -12.4]]),
       thread([...g([[8.4, -11]]), ...put([[150, -100], [200, -112], [221, -115]])], { w, taper: 0 }), hand(driver, 1, [[2.6, -14.2], [5, -10.8], [7.4, -11]], 0),
       lit(slab(pg([[-22, -17], [22, -17], [22, 17], [-22, 17]]), 'paper', 1.9) + folds([-9, -2, 5, 11].map((v) => pg([[-15, v], [14, v + 0.4]])), 1.7 * q)), ...[-23, 23].map((u) => soft(pg([[u - 4, -21], [u + 4, -21], [u + 4, 21], [u - 4, 21]]), 'ochre', 1.8, 5)),
       hand(him, 1, [[2.2, -13.4], [2.6, -9.8], [4.2, -9.6]], -20), slab(put([[-88, -28], [-94, -86], [-82, -86], [-72, -60], [70, -60], [78, -82], [90, -82], [82, -28]]), 'deeper', 2 * q), folds([put([[-78, -50], [78, -50]]), put([[-80, -38], [78, -38]])], 1.6 * q), wheel(-8, 34)].join(''); };
@@ -303,19 +315,21 @@ const readingOnTheWay = (): Opening => {
   };
 };
 
-// ---------- Luke 15:20, the way home: in the evening a road goes up to a house on a hill, the lamp burns inside and the door stands wide open; nobody is on the road; the thread is that road ----------
+// ---------- Luke 15:20, the way home: in the evening a road goes up to a house on a hill, the lamp burns inside and the door stands wide open, and a robe and sandals are laid ready beside it (15:22); nobody is on the road; the thread is the border of the robe and the cord of the lamp ----------
 const theDoorIsOpen = (): Opening => {
-  const draw = (X: Pair, warm: number, hills: P[], hill: P[], bottom: number, trail: [P[], P[]], mid: P[], home: Spot, woods: Spot[], grass: [number, number][], stones: Spot[], n: number, k: number, w: number) => { const h = thing(home); const s = home[2]; const q = Math.sqrt(s);
+  const draw = (X: Pair, warm: number, hills: P[], hill: P[], bottom: number, trail: [P[], P[]], home: Spot, woods: Spot[], grass: [number, number][], stones: Spot[], n: number, k: number, w: number) => { const h = thing(home); const s = home[2]; const q = Math.sqrt(s);
     return [flat('night', ...X, -140, warm + 8), sky(...X, warm - 30 * k, n, k, () => false), field('ochre', [[X[0], warm], [180, warm - 7 * k], [X[1], warm + 4 * k]], hills[0][1] + 40), far('water', hills, bottom), far('deep', hill, bottom), ...woods.map(([x, y, z], i) => tree(x, y, z, i + 2)),
       // The house: the room behind the open door has a lamp and a table, and the door is turned back against the wall.
-      slab(h([[-62, 2], [-62, -70], [62, -70], [62, 2]]), 'glow', 2 * q), slab(h([[-67, -70], [-67, -79], [67, -79], [67, -70]]), 'shade', 1.9 * q), slab(h([[30, -34], [30, -52], [48, -52], [48, -34]]), 'ochre', 1.8 * q), folds([h([[39, -34], [39, -52]])], 1.6 * q),
-      slab(h([[-16, 2], [-16, -54], [16, -54], [16, 2]]), 'ochre', 2 * q), strokes([h([[-7, -17], [16, -17]]), h([[-3, -17], [-3, 0]]), h([[12, -17], [12, 0]])], 2.6 * q), strokes([h([[2, -54], [2, -40]])], 1.6 * q), blot(h([[-5, -36], [-3, -40], [7, -40], [9, -36], [2, -33]])), flame(...h([[2, -40]])[0], 0.62 * s),
+      slab(h([[-62, 2], [-62, -70], [62, -70], [62, 2]]), 'glow', 2 * q), slab(h([[-67, -70], [-67, -79], [67, -79], [67, -70]]), 'shade', 1.9 * q), slab(h([[31, -40], [31, -57], [49, -57], [49, -40]]), 'ochre', 1.8 * q), folds([h([[40, -40], [40, -57]])], 1.6 * q),
+      slab(h([[-16, 2], [-16, -54], [16, -54], [16, 2]]), 'ochre', 2 * q), strokes([h([[-7, -17], [16, -17]]), h([[-3, -17], [-3, 0]]), h([[12, -17], [12, 0]])], 2.6 * q), thread(h([[2, -53], [2, -41]]), { w: w * 0.8, taper: 0 }), blot(h([[-5, -36], [-3, -40], [7, -40], [9, -36], [2, -33]])), flame(...h([[2, -40]])[0], 0.62 * s),
       slab(h([[-16, 2], [-16, -54], [-40, -59], [-40, 8]]), 'deeper', 2 * q), folds([h([[-24, 3], [-24, -56]]), h([[-32, 5], [-32, -57]])], 1.5 * q), blot(h(ring(-36, -24, 1.8, 2.4, 7))),
-      path('glow', ...trail), thread(mid, { w, taper: 0.35 }), slab(h([[-19, 8], [-19, 2], [19, 2], [19, 8]]), 'paper', 1.8 * q), tufts(grass, k), ...stones.map((o) => rock(...o, 'water'))].join(''); };
+      // The bench beside the door, with the robe over it, and the sandals in front.
+      strokes([h([[25, -14], [25, 3]]), h([[55, -14], [55, 3]])], 3 * q), slab(h([[21, -13], [21, -18], [59, -18], [59, -13]]), 'shade', 1.7 * q), lit(soft(h([...corner(28, -20), [40, -22], ...corner(52, -20), [53, -10], ...corner(52, -2), [40, -1], ...corner(28, -2), [27, -10]]), 'paper', 1.8 * q, 5) + folds([h([[35, -18], [35, -8]]), h([[45, -18], [45, -8]])], 1.4 * q)), thread(h([[28, -4.6], [40, -3.6], [52, -4.6]]), { w, taper: 0 }),
+      path('glow', ...trail), ...[33, 42].map((u) => soft(h([[u - 3, 8], [u - 3.4, 4], [u, 1], [u + 3.4, 4], [u + 3, 8], [u, 9.4]]), 'ochre', 1.7 * q, 4)), slab(h([[-19, 8], [-19, 2], [19, 2], [19, 8]]), 'paper', 1.8 * q), tufts(grass, k), ...stones.map((o) => rock(...o, 'water'))].join(''); };
   return {
     ref: 'Luke 15:20',
-    wide: draw(WIDE_X, 92, [[-130, 134], [-20, 114], [70, 130], [160, 112], [300, 126], [400, 108], [520, 122]], [[-130, 196], [0, 184], [110, 160], [190, 136], [250, 128], [320, 136], [420, 168], [520, 180]], 289, [[[-60, 300], [40, 262], [160, 240], [214, 214], [196, 190], [214, 166], [238, 136]], [[90, 300], [130, 280], [226, 254], [262, 218], [240, 192], [246, 168], [262, 136]]], [[24, 290], [92, 268], [194, 246], [238, 216], [218, 190], [230, 166], [250, 140]], [250, 128, 1.06], [[346, 144, 0.7], [150, 152, 0.46]], [[40, 222], [320, 214], [300, 262], [130, 206]], [[306, 240, 0.8], [88, 236, 0.6]], 40, 1, 4.8),
-    tall: draw(TALL_X, 268, [[-150, 352], [-20, 314], [80, 342], [180, 308], [330, 334], [450, 302], [600, 326]], [[-150, 480], [0, 456], [120, 412], [210, 372], [280, 358], [350, 370], [470, 430], [600, 456]], 689, [[[-80, 720], [30, 640], [180, 586], [250, 528], [216, 470], [240, 420], [264, 372]], [[110, 720], [170, 660], [280, 610], [326, 536], [276, 470], [282, 420], [296, 372]]], [[30, 690], [104, 648], [232, 598], [288, 532], [246, 470], [261, 420], [280, 378]], [280, 360, 1.5], [[412, 402, 1.1], [128, 410, 0.76]], [[60, 560], [380, 540], [340, 660], [130, 500]], [[370, 610, 1.3], [90, 590, 1]], 70, 1.6, 7),
+    wide: draw(WIDE_X, 92, [[-130, 134], [-20, 114], [70, 130], [160, 112], [300, 126], [400, 108], [520, 122]], [[-130, 196], [0, 184], [110, 160], [190, 136], [250, 128], [320, 136], [420, 168], [520, 180]], 289, [[[-60, 300], [40, 262], [160, 240], [214, 214], [196, 190], [214, 166], [238, 136]], [[90, 300], [130, 280], [226, 254], [262, 218], [240, 192], [246, 168], [262, 136]]], [250, 132, 1.34], [[366, 150, 0.7], [134, 160, 0.46]], [[40, 222], [320, 214], [300, 262], [130, 206]], [[306, 240, 0.8], [88, 236, 0.6]], 40, 1, 4.8),
+    tall: draw(TALL_X, 268, [[-150, 352], [-20, 314], [80, 342], [180, 308], [330, 334], [450, 302], [600, 326]], [[-150, 480], [0, 456], [120, 412], [210, 372], [280, 358], [350, 370], [470, 430], [600, 456]], 689, [[[-80, 720], [30, 640], [180, 586], [250, 528], [216, 470], [240, 420], [264, 372]], [[110, 720], [170, 660], [280, 610], [326, 536], [276, 470], [282, 420], [296, 372]]], [270, 362, 2.05], [[438, 414, 1.1], [92, 426, 0.76]], [[60, 560], [380, 540], [340, 660], [130, 500]], [[370, 610, 1.3], [90, 590, 1]], 70, 1.6, 7),
   };
 };
 
@@ -325,7 +339,7 @@ const DRAWN: Record<string, () => Opening> = {
   'new/86-pauls-prayers': theLetterGrows,
   'new/69-praying-aloud': threeTogether,
   'new/78-short-prayers': beforeTheKing,
-  'new/95-unanswered-prayer': sheCameAgain,
+  'new/95-unanswered-prayer': sideBySide,
   'new/54-silence-and-solitude': theQuietShore,
   'new/94-distracted-in-prayer': theLoadComesOff,
   'new/57-keeping-a-journal': writtenAtNight,
