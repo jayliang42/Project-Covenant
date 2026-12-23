@@ -66,7 +66,7 @@ Paul says, “exhort one another, and build each other up” (1 Thessalonians 5:
 所以劝勉别人以前，先看看他现在怎么样，听他说。<br>
 So before you encourage someone, look at how he is now, and listen to him.
 
-## 两个去找人的人 | Two men who went to someone
+## 两个帮助保罗的人 | Two men who helped Paul
 
 扫罗从前逼迫信徒。他信了主，到了耶路撒冷，门徒都怕他。巴拿巴接待他，带他去见使徒，替他说明（徒 9:26-27）。<br>
 Saul had persecuted believers. When he had come to faith and arrived in Jerusalem, the disciples were all afraid of him. Barnabas took him to the apostles and spoke for him (Acts 9:26-27).

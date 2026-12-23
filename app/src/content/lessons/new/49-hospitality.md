@@ -50,7 +50,7 @@ check:
       - { zh: "让他住一晚，自己把房间的门锁好就行", en: "Let him stay for one night, and lock the door of her own room" }
       - { zh: "不让他进来，告诉他哪里有旅馆或救助站", en: "Not let him in, and tell him where there is a hotel or a shelter" }
     answer: 2
-    explain: { zh: "希伯来书 13:2 称赞接待客旅的人，没有叫人把门打开给每一个来敲门的人。有人用经文逼你，你更可以说不。", en: "Hebrews 13:2 praises people who welcomed strangers. It does not tell anyone to open the door to every person who knocks. If someone uses a verse to press you, that is one more reason to say no." }
+    explain: { zh: "希伯来书 13:2 叫人不要忘记接待客旅，没有叫人把门打开给每一个来敲门的人。有人用经文逼你，你更可以说不。", en: "Hebrews 13:2 tells people not to forget to welcome strangers. It does not tell anyone to open the door to every person who knocks. If someone uses a verse to press you, that is one more reason to say no." }
 ---
 
 ## 树下的一顿饭 | A meal under the tree

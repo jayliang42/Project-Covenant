@@ -38,9 +38,9 @@ check:
   - q: { zh: "小平信了耶稣，父亲叫他搬出去，说：“连你的神也不会要你。”从约翰福音 9:34-35 看，可以怎样回答？", en: "Ping has come to believe in Jesus, and his father tells him to move out. He says, “Not even your God will want you.” What could one answer from John 9:34-35?" }
     section: 3
     options:
-      - { zh: "领袖们把那个人赶出去以后，耶稣就去见他", en: "After the leaders had thrown the man out, Jesus went to him" }
+      - { zh: "领袖们把那个人赶出去以后，耶稣找到了他", en: "After the leaders had thrown the man out, Jesus found him" }
       - { zh: "那个人向领袖道了歉以后，耶稣才愿意去见他", en: "After the man had apologized to the leaders, Jesus was willing to see him" }
-      - { zh: "那个人的父母一直护着他，所以耶稣才去见他", en: "The man's parents had stood by him, and so Jesus went to him" }
+      - { zh: "那个人的父母一直护着他，所以耶稣才去找他", en: "The man's parents had stood by him, and so Jesus looked for him" }
     answer: 0
     explain: { zh: "小平今晚需要一个安全的地方住，可以先找亲戚或信得过的朋友。以后他还可以给父亲打电话。如果父亲会打他，就不要一个人回去。", en: "Ping needs a safe place to sleep tonight. He can first turn to a relative or a friend he trusts. Later he can still phone his father. If his father might beat him, he should not go back alone." }
   - q: { zh: "阿伦向一个同事表白，她说不愿意。阿伦想：“真爱不会放弃。”他怎样做比较好？", en: "Lun has told a colleague that he loves her, and she has said no. He thinks, “Real love does not give up.” What would be a good thing for him to do?" }
