@@ -78,8 +78,8 @@ The letter bears the names of Paul and Timothy. Some scholars think that Paul wr
 保罗先感谢神，也为他们祷告。然后请慢慢读 1:15-20，最好读出声来。多数学者认为，这里引用了一首赞美诗，或者一段认信的话。<br>
 Paul first thanks God and prays for them. Then please read 1:15-20 slowly, aloud if you can. Most scholars think that a hymn or a confession of faith is quoted here.
 
-1:15 称爱子为“首生的”。请连着读 1:16-17，看看万有和他有什么关系。1:18 又一次用了“首先”这个意思，说他从死里首先复生。<br>
-1:15 calls the Son “the firstborn”. Read straight on to 1:16-17 and see how all things are related to him. 1:18 uses the word once more and calls him “the firstborn from the dead”.
+1:15 称爱子为“首生的”。请连着读 1:16-17，看看万有和他有什么关系。万有都是靠他造的，他在万有之先，所以“首生的”在这里没有说他是被造的。1:18 又一次用了“首先”这个意思，说他从死里首先复生。<br>
+1:15 calls the Son “the firstborn”. Read straight on to 1:16-17 and see how all things are related to him. All things were created by him, and he is before all things. So “firstborn” here does not say that he was created. 1:18 uses the word once more and calls him “the firstborn from the dead”.
 
 1:21-22 讲读信的人。他们从前怎样，如今怎样？<br>
 1:21-22 speaks of the readers. What were they once, and what are they now?

@@ -90,8 +90,8 @@ These verses do not tell anyone to put up with beating and abuse. If someone at 
 这里的仆人是奴隶。保罗叫他们听从主人，从心里做事，因为他们所事奉的是主基督（西 3:22-24）。他对主人也有吩咐。请看 3:25 和 4:1，不公平的人会怎样，主人该怎样待仆人。<br>
 The servants here are slaves. Paul tells them to obey their masters and to work from the heart, because the one they serve is the Lord Christ (Colossians 3:22-24). He also has something to say to masters. In 3:25 and 4:1 see what comes to people who do wrong, and how masters are to treat their servants.
 
-这几节也没有叫今天的人留在打人或扣住人的老板那里。“听从”不是留下来的理由，你可以悄悄找人帮忙，安全地离开。<br>
-These verses do not tell anyone today to stay with an employer who beats workers or will not let them go. “Obey” is no reason to stay. You may leave, and you can quietly find someone to help you do so safely.
+这几节也没有叫今天的人留在打人或扣住人的老板那里。“听从”不是留下来的理由，你可以悄悄找人帮忙，安全地离开。先不要让老板知道，也先想好安全的去处。情况紧急，就马上报警。<br>
+These verses do not tell anyone today to stay with an employer who beats workers or will not let them go. “Obey” is no reason to stay. You may leave, and you can quietly find someone to help you do so safely. Do not let the employer know yet, and plan a safe place to go first. In an emergency, call the police at once.
 
 “圣经支持奴隶制吗？”一课讲到奴隶制，“工作和学业也是事奉”一课讲到今天的工作。<br>
 The lesson on the Bible and slavery speaks of slavery, and the lesson on work and study speaks of work today.
