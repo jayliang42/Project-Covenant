@@ -29,7 +29,7 @@ reflect:
   - { zh: "亚伯拉罕七十五岁离开哈兰，到一百岁才有以撒。等了二十五年，他心里可能想过什么？", en: "Abraham left Haran at seventy-five and had Isaac at a hundred. What might have gone through his mind in those twenty-five years of waiting?" }
   - { zh: "圣经没有隐瞒亚伯拉罕、雅各撒谎和偏心的事。神仍然用这样的家族，这对你有什么意义？", en: "The Bible does not hide that Abraham and Jacob lied and played favourites. God still worked through this family. What does that mean for you?" }
 check:
-  - q: { zh: "神应许亚伯兰的后裔要成为大国（创 12:2）。那时他家里有什么难处，使这件事看来不可能？", en: "God promised that Abram's descendants would become a great nation (Genesis 12:2). What in his family made this seem impossible?" }
+  - q: { zh: "神应许亚伯兰的后裔要成为大国（创 12:2）。那时他家里有什么难处，使这件事看来不可能（创 11:30）？", en: "God promised that Abram's descendants would become a great nation (Genesis 12:2). What in his family made this seem impossible (Genesis 11:30)?" }
     section: 1
     options:
       - { zh: "他没有财物，也没有仆人", en: "He had no possessions and no servants" }
@@ -61,7 +61,7 @@ check:
       - { zh: "“地上的万族都要因你得福”", en: "“All the families of the earth will be blessed through you”" }
       - { zh: "“我要把这地赐给你的后裔”", en: "“I will give this land to your offspring”" }
     answer: 1
-    explain: { zh: "三句依次在创世记 12:2、12:3 和 12:7。另外两句讲的是他的后裔。保罗在加拉太书 3:8 引用万国得福的应许。", en: "They are in Genesis 12:2, 12:3 and 12:7. The other two are about his descendants. Paul quotes the promise to all nations in Galatians 3:8." }
+    explain: { zh: "“万族得福”在创世记 12:3。“大国”（12:2）和“这地”（12:7）讲的是他的后裔。保罗在加拉太书 3:8 引用万国得福的应许。", en: "The blessing for all families is in Genesis 12:3. The great nation (12:2) and the land (12:7) are about his descendants. Paul quotes the promise to all nations in Galatians 3:8." }
 further:
   - label: { zh: "圣经人物", en: "People of the Bible" }
     path: Bible_Timeline/Bible_People_Bilingual.md

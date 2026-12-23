@@ -32,7 +32,7 @@ check:
       - { zh: "应许与他同在，领他回来", en: "He promised to be with him and bring him back" }
       - { zh: "叫他把祝福还给哥哥以扫", en: "He told him to give the blessing back to Esau" }
     answer: 1
-    explain: { zh: "神重复了给亚伯拉罕的应许，又说不离弃他。这段话里没有责备。二十年以后，雅各果然回来了（创 31:41）。", en: "God repeated the promise made to Abraham and said he would not leave him. These verses hold no rebuke. After twenty years Jacob did come back (Genesis 31:41)." }
+    explain: { zh: "神重复了给亚伯拉罕的应许，又说不离弃他。这段话里没有责备。二十年以后，雅各果然回来了（创 31:41；33:18）。", en: "God repeated the promise made to Abraham and said he would not leave him. These verses hold no rebuke. After twenty years Jacob did come back (Genesis 31:41; 33:18)." }
   - q: { zh: "雅各要娶拉结，拉班却在夜里把利亚送来（创 29:23-25）。这和雅各先前做的哪件事相像？", en: "Jacob was to marry Rachel, but at night Laban brought him Leah (Genesis 29:23-25). Which earlier act of Jacob's is this like?" }
     section: 3
     options:
@@ -56,7 +56,7 @@ check:
       - { left: { zh: "利百加", en: "Rebekah" }, right: { zh: "安排儿子扮成哥哥", en: "Had her son dress up as his brother" } }
       - { left: { zh: "以扫", en: "Esau" }, right: { zh: "用名分换了一碗汤", en: "Traded his birthright for stew" } }
       - { left: { zh: "拉班", en: "Laban" }, right: { zh: "在婚礼那夜换了新娘", en: "Switched the bride on the wedding night" } }
-      - { left: { zh: "雅各", en: "Jacob" }, right: { zh: "抓住那人，求他祝福", en: "Held on to the man and asked for a blessing" } }
+      - { left: { zh: "雅各", en: "Jacob" }, right: { zh: "抓住和他摔跤的人，求他祝福", en: "Held on to the man he wrestled and asked for a blessing" } }
     explain: { zh: "见创世记 27:15、25:33、29:23 和 32:26。那人给雅各改名叫以色列，也给他祝福（32:28-29）。", en: "See Genesis 27:15, 25:33, 29:23 and 32:26. The man renamed Jacob Israel and blessed him (32:28-29)." }
 ---
 

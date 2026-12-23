@@ -114,8 +114,8 @@ The New Testament mentions Noah several times. Jesus said, “As the days of Noa
 古代近东也有洪水故事。1872 年，大英博物馆的乔治·史密斯译出了一块从尼尼微出土的泥版，那是《吉尔伽美什史诗》的第十一块泥版：神祇发洪水，一个叫乌特纳皮什蒂姆的人得到警告，造船得救，还放出鸟去探看水退了没有。更早的《阿特拉哈西斯史诗》也有类似的故事。<br>
 The ancient Near East also had flood stories. In 1872 George Smith of the British Museum translated a clay tablet from Nineveh: Tablet XI of the Epic of Gilgamesh. In it the gods send a flood; a man named Utnapishtim is warned, builds a boat, survives, and sends out birds to see whether the waters have gone down. The older Epic of Atrahasis has a similar story.
 
-这些相似之处怎样解释，看法不一。有人认为它们都记得一次很早的大灾难；有人认为创世记借用了当时人熟悉的故事来讲自己的信息。<br>
-Views differ on how to explain these similarities. Some think they all remember a very early catastrophe; others think Genesis used stories familiar to its first hearers to convey its own message.
+这些相似之处怎样解释，看法不一。多数圣经学者认为，创世记沿用了更早的两河流域洪水故事，来讲自己的信息；也有人认为，它们都记得一次很早的大灾难。<br>
+Views differ on how to explain these similarities. Most biblical scholars think that Genesis drew on older Mesopotamian flood stories to convey its own message. Others think that they all remember a very early catastrophe.
 
 相同的地方之外，不同的地方也值得注意：在巴比伦的故事里，众神彼此争吵；在创世记里，只有一位神，他因人的罪忧伤，也守约保守人。<br>
 Alongside the similarities, the differences matter too: in the Babylonian stories the gods quarrel among themselves; in Genesis there is one God, grieved by human sin and faithful to his covenant.

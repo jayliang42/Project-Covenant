@@ -39,7 +39,7 @@ check:
       - { zh: "在西奈山领受律法", en: "They receive the law at Sinai" }
       - { zh: "扫罗作他们的王", en: "Saul becomes their king" }
       - { zh: "被掳到巴比伦", en: "They are taken away to Babylon" }
-    explain: { zh: "出埃及在前，律法在三个月后到西奈山时开始颁布（出 19:1）。扫罗作王在撒母耳记上，被掳到巴比伦在列王纪下 25 章。", en: "The exodus came first, and Israel reached Sinai in the third month after it (Exodus 19:1). Saul's reign is in 1 Samuel, and the exile to Babylon is in 2 Kings 25." }
+    explain: { zh: "出埃及以后第三个月，以色列人到了西奈（出 19:1），在那里领受律法（出 20 章）。扫罗作王在撒母耳记上，被掳到巴比伦在列王纪下 25 章。", en: "In the third month after the exodus Israel came to Sinai (Exodus 19:1) and received the law there (Exodus 20). Saul's reign is in 1 Samuel, and the exile to Babylon is in 2 Kings 25." }
   - q: { zh: "耶稣复活以后，门徒问他是不是现在就复兴以色列国（徒 1:6）。耶稣交给他们什么事？", en: "After Jesus rose, the disciples asked if he would now restore the kingdom to Israel (Acts 1:6). What task did he give them?" }
     section: 4
     options:
