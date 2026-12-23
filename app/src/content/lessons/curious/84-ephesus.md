@@ -3,96 +3,102 @@ title:
   zh: "以弗所：焚烧邪术书和一场骚乱"
   en: "Ephesus: burning magic books and a riot"
 summary:
-  zh: "福音在以弗所传开，行邪术的人烧掉昂贵的书，银匠却因生意受损掀起骚乱。福音怎样改变一个城市。"
-  en: "In Ephesus the gospel spreads, sorcerers burn costly books, and silversmiths start a riot over lost trade. How the gospel changes a city."
+  zh: "保罗在以弗所讲道两年多。许多行过邪术的人烧掉自己的书，银匠底米丢聚集同行，满城都乱起来。"
+  en: "Paul teaches in Ephesus for more than two years. Many who practiced magic burn their own books, and the silversmith Demetrius gathers his fellow craftsmen until the whole city is in uproar."
 unit: story-end
 order: 7
 minutes: 7
 status: published
 review: checked
 art: temple-courts
+steps: true
 scripture:
   - ref: 使徒行传 19:20
     refEn: Acts 19:20
     text:
       zh: "主的道大大兴旺，而且得胜，就是这样。"
       en: "So the word of the Lord was growing and becoming mighty."
-  - ref: 使徒行传 20:35
-    refEn: Acts 20:35
-    text:
-      zh: "我凡事给你们作榜样，叫你们知道应当这样劳苦，扶助软弱的人，又当记念主耶稣的话，说：‘施比受更为有福。’”"
-      en: "In all things I gave you an example, that so laboring you ought to help the weak, and to remember the words of the Lord Jesus, that he himself said, ‘It is more blessed to give than to receive.’”"
 reflect:
-  - { zh: "以弗所的信徒把值钱的邪术书烧掉了。你的生活里有没有需要彻底放下的东西？", en: "The Ephesian believers burned valuable magic books. Is there something in your life you need to give up completely?" }
-  - { zh: "底米丢担心福音会影响生意。信仰在什么时候会让你付出代价？", en: "Demetrius feared the gospel would hurt business. When might faith cost you something?" }
+  - { zh: "以弗所有许多人烧掉了自己值钱的邪术书。有没有一样东西，你知道自己应该放下？", en: "Many people in Ephesus burned their own costly magic books. Is there something you know you should give up?" }
+  - { zh: "戏园里的人大半不知道为什么聚集。你有没有跟着众人生气，后来才弄清楚是什么事？", en: "Most of the people in the theater did not know why they were there. Have you ever been angry along with a crowd and only later found out what it was about?" }
 check:
-  - q: { zh: "保罗在以弗所的什么地方天天辩论，一共两年？", en: "Where in Ephesus did Paul reason daily for two years?" }
+  - q: { zh: "在以弗所，士基瓦的儿子们擅自用耶稣的名赶鬼，结果受伤逃走，全城都知道了。许多已经信主的人接着怎样做（徒 19:18）？", en: "In Ephesus the sons of Sceva used Jesus' name to drive out a spirit, and they fled wounded. The whole city heard of it. What did many who already believed do next (Acts 19:18)?" }
+    section: 2
     options:
-      - { zh: "犹太人的会堂", en: "The Jewish synagogue" }
-      - { zh: "以弗所的剧场", en: "The theater in Ephesus" }
-      - { zh: "推喇奴的学房", en: "The school of Tyrannus" }
+      - { zh: "赶紧搬到别的城去住", en: "They hurried away to live elsewhere" }
+      - { zh: "来承认自己所行的事", en: "They came and confessed what they had done" }
+      - { zh: "拿耶稣的名去学赶鬼", en: "They tried to drive out spirits too" }
+    answer: 1
+    explain: { zh: "许多信了的人来，承认诉说自己所行的事（徒 19:18）。接着，平素行邪术的人也把自己的书拿来（徒 19:19）。", en: "Many who had believed came, confessing and telling what they had done (Acts 19:18). Then those who had practiced magic brought their books (Acts 19:19)." }
+  - q: { zh: "以弗所的银匠底米丢制造亚底米女神的银龛。他聚集同行反对保罗，先提到的是什么（徒 19:25）？", en: "Demetrius, a silversmith in Ephesus, made silver shrines of the goddess Artemis. He gathered the craftsmen against Paul. What did he mention first (Acts 19:25)?" }
+    section: 3
+    options:
+      - { zh: "他们靠这生意发财", en: "They had their wealth from this trade" }
+      - { zh: "保罗偷了庙里的银子", en: "Paul had stolen silver from the temple" }
+      - { zh: "亚底米的庙太旧了", en: "The temple of Artemis was too old" }
+    answer: 0
+    explain: { zh: "底米丢先说：“你们知道我们是倚靠这生意发财”（徒 19:25）。然后他才说，女神的庙也要被人轻忽（徒 19:27）。", en: "Demetrius began, “you know that by this business we have our wealth” (Acts 19:25). Only then did he say that the temple of the goddess would be despised as well (Acts 19:27)." }
+  - q: { zh: "以弗所的众人拿住保罗的两个同伴，拥进戏园，喊叫了约两小时。城里的书记出来，怎样说这些人（徒 19:37）？", en: "The crowd in Ephesus seized two of Paul's companions, rushed into the theater and shouted for about two hours. What did the town clerk say about these men (Acts 19:37)?" }
+    section: 4
+    options:
+      - { zh: "他们应当马上被赶出以弗所城", en: "They must be driven out of the city at once" }
+      - { zh: "他们应当赔偿银匠所失去的钱", en: "They must repay what the silversmiths lost" }
+      - { zh: "他们没有偷庙，也没有毁谤女神", en: "They had not robbed temples or insulted the goddess" }
     answer: 2
-    explain: { zh: "保罗先在会堂讲了三个月，有人刚硬不信，他就带门徒离开，“在推喇奴的学房天天辩论。这样有两年之久”（徒 19:8-10）。剧场是后来银匠骚乱时众人聚集的地方（徒 19:29）。", en: "Paul spoke in the synagogue for three months; when some hardened their hearts, he withdrew with the disciples and reasoned daily in the school of Tyrannus for two years (Acts 19:8-10). The theater is where the crowd gathered in the later silversmiths' riot (Acts 19:29)." }
-  - q: { zh: "银匠底米丢为什么要聚集众人？", en: "Why did the silversmith Demetrius gather a crowd?" }
-    options:
-      - { zh: "怕生意受损，亚底米的庙被人轻忽", en: "He feared lost business and dishonor to Artemis' temple" }
-      - { zh: "保罗在会堂里当众批评了他", en: "Paul had criticized him in the synagogue" }
-      - { zh: "城里的官长不肯收他做的银器", en: "City officials refused his silver goods" }
-    answer: 0
-    explain: { zh: "底米丢制造亚底米神的银龛，他对同行说，保罗劝人说“人手所做的不是神”，他们的生意有危险，大女神亚底米的庙也要被人轻忽（徒 19:24-27）。福音改变了人的信仰，也影响了偶像经济。", en: "Demetrius made silver shrines of Artemis and told fellow craftsmen that Paul was persuading people that gods made with hands are no gods, so their trade was endangered and the great goddess' temple would be despised (Acts 19:24-27). The gospel changed belief and also affected the idol trade." }
-  - q: { zh: "有人想冒用耶稣的名赶鬼，恶鬼怎样回答？", en: "When some tried to cast out a demon in Jesus' name, what did the evil spirit answer?" }
-    options:
-      - { zh: "耶稣我认识，你们却是谁", en: "Jesus I know, but who are you?" }
-      - { zh: "我们立刻就离开这里", en: "We will leave at once" }
-      - { zh: "你们比保罗更有能力", en: "You have more power than Paul" }
-    answer: 0
-    explain: { zh: "有几个人想冒用耶稣的名赶鬼，恶鬼却说：“耶稣我认识，保罗我也知道。你们却是谁呢？”（徒 19:15）。这一课说，后来许多行邪术的人把书拿来，在众人面前焚烧。", en: "Some people tried to use Jesus' name to drive out evil spirits, but the spirit said, Jesus I know, and Paul I recognize, but who are you? (Acts 19:15). The lesson says many who had practiced magic later brought their books and burned them publicly." }
+    explain: { zh: "书记说，这些人“并没有偷窃庙中之物，也没有谤讟我们的女神”（徒 19:37）。书记自己也说亚底米是大女神（徒 19:35），仍然这样为他们说话。", en: "The clerk said that they were “neither robbers of temples nor blasphemers of your goddess” (Acts 19:37). He himself called Artemis great (Acts 19:35), and still he said this for them." }
+  - type: order
+    q: { zh: "保罗在以弗所的时候发生了这些事。请按先后排好。", en: "These things happened while Paul was in Ephesus. Put them in order." }
+    section: 5
+    items:
+      - { zh: "保罗在会堂讲道三个月", en: "Paul speaks in the synagogue for three months" }
+      - { zh: "在推喇奴的学房天天讲", en: "He teaches daily in the school of Tyrannus" }
+      - { zh: "行过邪术的人烧掉自己的书", en: "Those who practiced magic burn their own books" }
+      - { zh: "底米丢聚集同行的工人", en: "Demetrius gathers the craftsmen" }
+      - { zh: "书记叫众人散去", en: "The town clerk sends the crowd home" }
+    explain: { zh: "见使徒行传 19:8、19:9、19:19、19:24-25 和 19:41。骚乱平息以后，保罗才离开以弗所（徒 20:1）。", en: "See Acts 19:8, 19:9, 19:19, 19:24-25 and 19:41. Paul left Ephesus after the uproar was over (Acts 20:1)." }
 sources:
-  - label: { zh: "老普林尼《自然史》卷 36 第 21 章（英译）", en: "Pliny the Elder, Natural History 36.21 (English translation)" }
-    url: "https://peterburk.github.io/pliny/ChaptersHtml/36.%20Book%20XXXVI.%20The%20Natural%20History%20Of%20Stones./21.%20Chap.%2021.%20(14.)-The%20Temple%20Of%20Diana%20At%20Ephesus..html"
-    kind: primary
-    supports: { zh: "以弗所的狄安娜（亚底米）神庙有 127 根柱子，每根高 60 尺", en: "The temple of Diana (Artemis) at Ephesus had 127 columns, each sixty feet high" }
   - label: { zh: "以弗所的亚底米神庙（维基百科）", en: "Temple of Artemis (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Temple_of_Artemis"
-  - label: { zh: "以弗所书导论（美国天主教主教团，新美国圣经）", en: "Ephesians, Introduction (United States Conference of Catholic Bishops, New American Bible)" }
-    url: "https://bible.usccb.org/bible/ephesians/0"
     kind: reference
-    supports: { zh: "学者对以弗所书的作者有不同看法；有些重要的早期抄本没有“在以弗所”，许多人认为这是写给小亚细亚几个教会的信", en: "Scholars differ on who wrote Ephesians; some important early manuscripts omit “in Ephesus,” and many regard it as a letter to several churches in Asia Minor" }
+    supports: { zh: "神庙在今天土耳其的塞尔丘克附近，列为古代世界七大奇迹之一", en: "The temple stood near modern Selçuk in Turkey and is counted among the Seven Wonders of the Ancient World" }
 ---
 
-## 亚底米的城 | The city of Artemis
+## 天天讲，讲了两年 | Every day for two years
 
-以弗所在今天土耳其西部的塞尔丘克附近。城里的亚底米神庙是古代世界七大奇迹之一，后来重建的神庙长约 137 米、宽约 69 米；罗马作家普林尼记载它有 127 根石柱。神庙是以弗所人身份的中心，吸引了商人、君王和朝圣的人。今天那里只剩下地基和一根重新立起来的柱子。<br>
-Ephesus lay near modern Selçuk in western Turkey. Its Temple of Artemis was one of the Seven Wonders of the ancient world. The rebuilt temple measured about 137 by 69 metres; the Roman writer Pliny records 127 columns. The temple was central to Ephesian civic identity and drew merchants, rulers, and pilgrims. Today only its foundations and a single reconstructed column remain.
+以弗所在今天的土耳其。城里有女神亚底米的大庙，列为古代世界七大奇迹之一。<br>
+Ephesus lay in what is now Turkey. It had a great temple of the goddess Artemis, counted among the Seven Wonders of the ancient world.
 
-城里的书记对众人说：“谁不知道以弗所人的城是看守大亚底米的庙和从宙斯那里落下来的像呢？”（徒 19:35）。<br>
-The town clerk told the crowd, “what man is there who doesn't know that the city of the Ephesians is temple keeper of the great goddess Artemis, and of the image which fell down from Zeus?” (Acts 19:35).
+保罗先在会堂里讲了三个月（徒 19:8）。有些人心里刚硬，不肯相信，当众毁谤这道。保罗就带门徒离开，每天在推喇奴的学房里和人讨论（徒 19:9）。这样过了两年，住在亚细亚那一带的犹太人和希腊人都听见了主的道（徒 19:10）。<br>
+Paul first spoke in the synagogue for three months (Acts 19:8). Some were hardened, would not believe, and spoke evil of the Way in public. Paul left with the disciples and reasoned with people every day in the school of Tyrannus (Acts 19:9). This went on for two years, and both Jews and Greeks in the region called Asia heard the word of the Lord (Acts 19:10).
 
-## 两年的讲道 | Two years of teaching
+## 借用耶稣的名 | Using Jesus' name
 
-保罗先在会堂里“放胆讲道，一连三个月”。后来有人毁谤这道，他就“在推喇奴的学房天天辩论。这样有两年之久，叫一切住在亚细亚的，无论是犹太人，是希腊人，都听见主的道”（徒 19:8-10）。他后来对以弗所的长老说：“我三年之久昼夜不住地流泪、劝戒你们各人”（徒 20:31）。<br>
-Paul first “spoke boldly for a period of three months” in the synagogue. When some spoke evil of the Way, he moved to “reasoning daily in the school of Tyrannus. This continued for two years, so that all those who lived in Asia heard the word of the Lord Jesus, both Jews and Greeks” (Acts 19:8-10). He later told the Ephesian elders, “for a period of three years I didn't cease to admonish everyone night and day with tears” (Acts 20:31).
+有几个犹太人到各处念咒赶鬼，他们是士基瓦的儿子。他们擅自用耶稣的名赶鬼（徒 19:13-14）。恶鬼回答：“耶稣我认识，保罗我也知道。你们却是谁呢？”（徒 19:15）。被鬼附的人打伤了他们，他们就逃走了（徒 19:16）。城里的人都惧怕，尊主耶稣的名为大（徒 19:17）。<br>
+Some Jews went from place to place driving out spirits; they were sons of a man named Sceva. They took it on themselves to use Jesus' name (Acts 19:13-14). The evil spirit answered, “Jesus I know, and Paul I know, but who are you?” (Acts 19:15). The man with the spirit wounded them, and they fled (Acts 19:16). The people of the city were afraid, and the name of the Lord Jesus was honored (Acts 19:17).
 
-## 焚烧邪术书 | Burning the magic books
+今天有人生病，或者心里很困扰，请不要当作“被鬼附”，先陪他去看医生。<br>
+Today, when someone is ill or in great distress of mind, please do not treat it as possession by a spirit. Go with them to a doctor first.
 
-“神借保罗的手行了些非常的奇事”（徒 19:11）。有几个人想冒用耶稣的名赶鬼，恶鬼却说：“耶稣我认识，保罗我也知道。你们却是谁呢？”（徒 19:15）。<br>
-“God worked special miracles by the hands of Paul” (Acts 19:11). Some men tried to use Jesus' name to drive out spirits, but the evil spirit answered, “Jesus I know, and Paul I know, but who are you?” (Acts 19:15).
+## 烧掉自己的书 | They burned their own books
 
-于是，“那已经信的，多有人来承认诉说自己所行的事。平素行邪术的，也有许多人把书拿来，堆积在众人面前焚烧。他们算计书价，便知道共合五万块钱。主的道大大兴旺，而且得胜，就是这样”（徒 19:18-20）。<br>
-Then “Many also of those who had believed came, confessing, and declaring their deeds. Many of those who practiced magical arts brought their books together and burned them in the sight of all. They counted their price, and found it to be fifty thousand pieces of silver. So the word of the Lord was growing and becoming mighty” (Acts 19:18-20).
+许多平素行邪术的人把自己的书拿来，当众烧了。这些书一共值五万块银钱（徒 19:19）。<br>
+Many who had practiced magic brought their own books and burned them in front of everyone. The books were worth fifty thousand pieces of silver (Acts 19:19).
 
-## 银匠的骚乱 | The silversmiths' riot
+他们烧的是自己的书。经文没有叫人去毁坏别人的书，或者别人敬拜的东西。<br>
+The books they burned were their own. The text does not tell anyone to destroy other people's books or the things other people worship.
 
-“有一个银匠，名叫底米丢，是制造亚底米神银龛的，他使这样手艺人生意发达。”他聚集同行说：“众位，你们知道我们是倚靠这生意发财。”保罗说“人手所做的，不是神”，这会让他们的生意被人藐视，也让亚底米的庙被人轻忽（徒 19:24-27）。<br>
-“For a certain man named Demetrius, a silversmith who made silver shrines of Artemis, brought no little business to the craftsmen.” He gathered them and said, “Sirs, you know that by this business we have our wealth.” Paul was saying “that they are no gods that are made with hands,” which threatened both their trade and the honour of Artemis's temple (Acts 19:24-27).
+## 戏园里的喊声 | Shouting in the theater
 
-众人听见，就怒气填胸，喊着说：“大哉，以弗所人的亚底米啊！”（徒 19:28）。全城都乱了。“聚集的人纷纷乱乱，有喊叫这个的，有喊叫那个的；大半不知道是为什么聚集”（徒 19:32）。他们同声喊了“约有两小时”（徒 19:34）。最后，城里的书记劝众人按法律办事，把会众解散了（徒 19:35-41）。<br>
-When they heard this they were filled with anger, and cried out, “Great is Artemis of the Ephesians!” (Acts 19:28). The whole city was in uproar. “Some therefore cried one thing, and some another, for the assembly was in confusion. Most of them didn't know why they had come together” (Acts 19:32). They shouted with one voice “for a time of about two hours” (Acts 19:34). Finally the town clerk urged them to follow the law and dismissed the assembly (Acts 19:35-41).
+银匠底米丢对同行说，保罗讲人手所做的不是神，他们的生意和亚底米的庙都有危险（徒 19:26-27）。众人听了大怒，拿住保罗的两个同伴，拥进戏园（徒 19:28-29）。大半的人不知道为什么聚集（徒 19:32）。<br>
+The silversmith Demetrius told the craftsmen that Paul said gods made by hands are no gods, and that their trade and the temple of Artemis were in danger (Acts 19:26-27). The people were furious. They seized two of Paul's companions and rushed into the theater (Acts 19:28-29). Most of them did not know why they had come together (Acts 19:32).
 
-## 离别的话 | Farewell words
+有一个犹太人亚历山大想对众人说话。他们认出他是犹太人，就一同喊：“大哉！以弗所人的亚底米啊。”喊了约两小时（徒 19:33-34）。<br>
+A Jew named Alexander wanted to speak to the people. When they saw that he was a Jew, they all shouted together, “Great is Artemis of the Ephesians!” for about two hours (Acts 19:33-34).
 
-后来，保罗在米利都请以弗所的长老来，对他们说：“我凡事给你们作榜样，叫你们知道应当这样劳苦，扶助软弱的人，又当记念主耶稣的话。”主耶稣说过：“施比受更为有福”（徒 20:35）。“众人痛哭，抱着保罗的颈项，和他亲嘴”（徒 20:37）。<br>
-Later Paul called the Ephesian elders to Miletus and told them, “In all things I gave you an example, that so laboring you ought to help the weak, and to remember the words of the Lord Jesus,” who said, “It is more blessed to give than to receive” (Acts 20:35). “They all wept freely, and fell on Paul's neck and kissed him” (Acts 20:37).
+## 书记叫众人回家 | The town clerk sends them home
 
-新约里有一封以弗所书。信的开头写明是保罗写的（弗 1:1），传统上也认为这是他写给这里信徒的信。许多学者怀疑作者是不是保罗，有人认为是他的秘书或后来的门徒写的。有些重要的早期抄本没有“在以弗所”这几个字，所以许多人认为这封信是写给小亚细亚好几个教会的。启示录里写给七个教会的第一封信，也是写给以弗所教会的（启 2:1-7）。“逐卷导读：以弗所书”一课和“启示录里的七封信：写给七个教会”一课接着讲。<br>
-The New Testament has a letter called Ephesians. The letter names Paul as its writer (Ephesians 1:1), and by tradition it is his letter to the believers there. Many scholars doubt that Paul wrote it, and some suggest a secretary of his or a later disciple. Some important early manuscripts lack the words “in Ephesus,” so many think the letter was meant for several churches in Asia Minor. The first of the seven letters in Revelation is also addressed to the church in Ephesus (Revelation 2:1-7). The lessons on the book of Ephesians and on the seven letters in Revelation continue the story.
+城里的书记叫众人安静。他说，这些人没有偷庙里的东西，也没有毁谤女神（徒 19:35-37）。底米丢若要控告谁，可以到公堂去（徒 19:38）。他说完，就叫众人散去（徒 19:41）。<br>
+The town clerk quieted the crowd. He said that these men had not robbed the temple or insulted the goddess (Acts 19:35-37). If Demetrius had a charge against anyone, he could go to court (Acts 19:38). Then he sent the people home (Acts 19:41).
+
+保罗和门徒告别，往马其顿去了（徒 20:1）。<br>
+Paul took leave of the disciples and set out for Macedonia (Acts 20:1).

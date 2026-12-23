@@ -3,14 +3,17 @@ title:
   zh: "帖撒罗尼迦和庇哩亚：天天考查圣经"
   en: "Thessalonica and Berea: examining the Scriptures daily"
 summary:
-  zh: "保罗在帖撒罗尼迦讲道引起骚动，在庇哩亚遇见天天考查圣经的人。两座城，两种回应福音的方式。"
-  en: "Paul's preaching stirs a riot in Thessalonica, while the Bereans examine the Scriptures daily. Two cities, two ways of receiving the gospel."
+  zh: "保罗在帖撒罗尼迦的会堂讲道，有人相信，也有人闹事。庇哩亚的人天天考查圣经，看保罗讲的对不对。"
+  en: "Paul speaks in the synagogue of Thessalonica; some believe and others start a riot. In Berea people examine the Scriptures daily to see whether Paul is right."
 unit: story-end
 order: 3
 minutes: 6
 status: published
 review: checked
 art: weighing-evidence
+steps: true
+figures:
+  - { id: paul-second-way, section: 5 }
 scripture:
   - ref: 使徒行传 17:2-3
     refEn: Acts 17:2-3
@@ -23,68 +26,73 @@ scripture:
       zh: "这地方的人贤于帖撒罗尼迦的人，甘心领受这道，天天考查圣经，要晓得这道是与不是。"
       en: "Now these were more noble than those in Thessalonica, in that they received the word with all readiness of mind, examining the Scriptures daily to see whether these things were so."
 reflect:
-  - { zh: "庇哩亚人听了保罗的话，回去查考圣经。你听讲道或读文章的时候，会回到圣经里去查看吗？", en: "The Bereans heard Paul and then searched the Scriptures. When you hear a sermon or read an article, do you go back to the Bible to check?" }
+  - { zh: "庇哩亚人听了保罗的话，就去考查圣经。你听讲道或读文章的时候，会回到圣经里查对吗？", en: "The Bereans heard Paul and then examined the Scriptures. When you hear a sermon or read an article, do you go back to the Bible to check?" }
   - { zh: "庇哩亚人既“甘心领受”，又“考查”。在你身上，这两样哪一样比较容易，哪一样比较难？", en: "The Bereans both received the word readily and examined it. Which of these comes more easily to you, and which is harder?" }
 check:
-  - q: { zh: "庇哩亚人为什么被称为“贤于”帖撒罗尼迦的人？", en: "Why were the Bereans called “more noble” than those in Thessalonica?" }
+  - q: { zh: "在帖撒罗尼迦，有人把耶孙和几个信徒拉到地方官那里，说他们违背凯撒的命令。控告的人说，这些信徒讲了什么（徒 17:7）？", en: "In Thessalonica, Jason and some other believers were dragged before the city rulers and accused of acting against Caesar's decrees. What were they accused of saying (Acts 17:7)?" }
+    section: 2
     options:
-      - { zh: "甘心领受，又天天考查圣经", en: "They received the word eagerly and examined the Scriptures daily" }
-      - { zh: "他们没有逼迫保罗", en: "They did not persecute Paul" }
-      - { zh: "他们都是有学问的希腊人", en: "They were all learned Greeks" }
-    answer: 0
-    explain: { zh: "庇哩亚人“甘心领受这道，天天考查圣经，要晓得这道是与不是”（徒 17:11）。他们愿意听，也自己去查证。帖撒罗尼迦有人嫉妒，聚集匪类闹事（17:5）。", en: "The Bereans received the word with all readiness and examined the Scriptures daily to see whether these things were so (Acts 17:11): willing to listen, and checking for themselves. In Thessalonica some, out of jealousy, gathered a mob (17:5)." }
-  - q: { zh: "保罗在帖撒罗尼迦的会堂里讲解什么？", en: "What did Paul explain in the synagogue at Thessalonica?" }
+      - { zh: "凯撒不久就要死去", en: "That Caesar would soon die" }
+      - { zh: "人不用给凯撒纳税", en: "That no one need pay Caesar's tax" }
+      - { zh: "另有一个王，叫耶稣", en: "That there is another king, Jesus" }
+    answer: 2
+    explain: { zh: "他们说，这些人违背凯撒的命令，“说另有一个王耶稣”（徒 17:7）。保罗在会堂里讲的是，耶稣就是基督，他必须受害，从死里复活（徒 17:3）。", en: "They were accused of “saying that there is another king, Jesus” (Acts 17:7). What Paul had taught in the synagogue was that Jesus is the Christ, who had to suffer and rise from the dead (Acts 17:3)." }
+  - q: { zh: "庇哩亚会堂里的人天天考查圣经，看保罗讲的对不对。考查以后，结果怎样（徒 17:12）？", en: "The people in the synagogue of Berea examined the Scriptures daily to see whether Paul was right. What came of it (Acts 17:12)?" }
+    section: 3
     options:
-      - { zh: "基督必须受害，从死里复活", en: "The Christ had to suffer and rise from the dead" }
-      - { zh: "外邦人信了以后也要守割礼", en: "Gentiles who believe must also be circumcised" }
-      - { zh: "耶路撒冷的圣殿将要被拆毁", en: "The temple in Jerusalem would be destroyed" }
+      - { zh: "他们中间有许多人相信了", en: "Many of them believed" }
+      - { zh: "他们请保罗离开会堂", en: "They asked Paul to leave" }
+      - { zh: "他们一直没有得出结论", en: "They never came to a conclusion" }
     answer: 0
-    explain: { zh: "保罗一连三个安息日在会堂里，本着圣经讲解，说明基督必须受害，从死里复活，又说“我所传与你们的这位耶稣就是基督”（徒 17:2-3）。", en: "For three Sabbaths Paul reasoned from the Scriptures in the synagogue, explaining that the Christ had to suffer and rise from the dead, and that “This Jesus, whom I proclaim to you, is the Christ” (Acts 17:2-3)." }
-  - q: { zh: "这一课说，考查圣经有没有拦阻庇哩亚人相信？", en: "According to this lesson, did examining the Scriptures keep the Bereans from believing?" }
-    options:
-      - { zh: "没有，他们是查考以后信的", en: "No; they believed after examining" }
-      - { zh: "有，查得越多越不信", en: "Yes; the more they checked, the less they believed" }
-      - { zh: "有，所以他们都离开了", en: "Yes; so they all left" }
-    answer: 0
-    explain: { zh: "“所以他们中间多有相信的，又有希腊尊贵的妇女，男子也不少”（徒 17:12）。这一课说，考查圣经并没有拦阻他们相信，他们是查考以后信的。", en: "Many of them believed, along with a good number of prominent Greek women and men (Acts 17:12). The lesson says examining the Scriptures did not keep them from believing; they believed after examining." }
+    explain: { zh: "使徒行传说，“所以他们中间多有相信的”（徒 17:12）。经文用“所以”把考查圣经和相信连在一起。", en: "Acts says, “Many of them therefore believed” (Acts 17:12). The word “therefore” links their examining with their believing." }
+  - type: order
+    q: { zh: "保罗离开腓立比以后，在帖撒罗尼迦和庇哩亚发生了这些事。请按先后排好。", en: "These things happened in Thessalonica and Berea after Paul left Philippi. Put them in order." }
+    section: 4
+    items:
+      - { zh: "三个安息日在会堂里辩论", en: "Paul reasons in the synagogue on three Sabbaths" }
+      - { zh: "一群人闯进耶孙的家", en: "A crowd attacks Jason's house" }
+      - { zh: "弟兄们夜里送走保罗和西拉", en: "The believers send Paul and Silas away by night" }
+      - { zh: "庇哩亚的人天天考查圣经", en: "The Bereans examine the Scriptures daily" }
+      - { zh: "保罗往海边去，西拉留下", en: "Paul goes to the sea, and Silas stays behind" }
+    explain: { zh: "见使徒行传 17:2、17:5、17:10、17:11 和 17:14。保罗两次离开，都是弟兄们送他走的。", en: "See Acts 17:2, 17:5, 17:10, 17:11 and 17:14. Both times it was the believers who sent Paul on his way." }
 ---
 
-## 帖撒罗尼迦：本着圣经辩论 | Thessalonica: reasoning from the Scriptures
+## 帖撒罗尼迦的会堂 | The synagogue in Thessalonica
 
-保罗和西拉在腓立比被打、下监，出来以后继续往前走，“来到帖撒罗尼迦，在那里有犹太人的会堂”（徒 17:1）。“腓立比：一个城里的三个人”一课讲了他们在腓立比的经历。<br>
-After being beaten and imprisoned in Philippi, Paul and Silas travelled on and “came to Thessalonica, where there was a Jewish synagogue” (Acts 17:1). The lesson on Philippi tells what happened to them there.
+保罗和西拉离开腓立比，来到帖撒罗尼迦，那里有犹太人的会堂（徒 17:1）。保罗自己也是犹太人（徒 22:3）。他照平常的习惯进去，一连三个安息日，用圣经和他们讨论（徒 17:2）。<br>
+Paul and Silas left Philippi and came to Thessalonica, where there was a Jewish synagogue (Acts 17:1). Paul was himself a Jew (Acts 22:3). He went in, as was his custom, and on three Sabbaths he reasoned with them from the Scriptures (Acts 17:2).
 
-“保罗照他素常的规矩进去，一连三个安息日，本着圣经与他们辩论，讲解陈明基督必须受害，从死里复活”（徒 17:2-3）。保罗没有只讲自己的经历；他打开听众熟悉的经文，一步一步讲明。<br>
-“Paul, as was his custom, went in to them, and for three Sabbath days reasoned with them from the Scriptures, explaining and demonstrating that the Christ had to suffer and rise again from the dead” (Acts 17:2-3). Paul did more than tell his own story; he opened the Scriptures his hearers knew and explained them step by step.
+保罗讲明，基督必须受害，从死里复活，又说耶稣就是基督（徒 17:3）。会堂里有些人信了，还有许多敬拜神的希腊人和不少尊贵的妇女（徒 17:4）。<br>
+Paul explained that the Christ had to suffer and rise from the dead, and that Jesus is the Christ (Acts 17:3). Some in the synagogue believed, along with many devout Greeks and a good number of leading women (Acts 17:4).
 
-## 搅乱天下的人 | Those who turned the world upside down
+## 耶孙家的门口 | At Jason's house
 
-有些人信了，“并有许多虔敬的希腊人，尊贵的妇女也不少”（徒 17:4）。但也有人招聚市井匪类，闯进耶孙的家。找不到保罗和西拉，就把耶孙和几个弟兄拉到地方官那里，喊着说：“那搅乱天下的也到这里来了”（徒 17:5-6）。<br>
-Some believed, along with “of the devout Greeks a great multitude, and not a few of the chief women” (Acts 17:4). But others gathered some wicked men from the marketplace and attacked the house of Jason. Not finding Paul and Silas, they dragged Jason and some brothers before the city rulers, crying, “These who have turned the world upside down have come here also” (Acts 17:5-6).
+有些不信的犹太人心里嫉妒，就找来市井匪类，聚成一群，在城里闹起来。他们闯进耶孙的家，要找保罗和西拉（徒 17:5）。<br>
+Some of the Jews who did not believe were jealous. They found some wicked men from the marketplace, gathered a crowd, and set the city in an uproar. They attacked Jason's house, looking for Paul and Silas (Acts 17:5).
 
-地方官取了耶孙等人的保状，就释放了他们。“弟兄们随即在夜间打发保罗和西拉往庇哩亚去”（徒 17:9-10）。保罗在这里只待了很短的时间，后来他写了帖撒罗尼迦前书，说他们“离弃偶像，归向神，要服事那又真又活的神，等候他儿子从天降临”（帖前 1:9-10）。<br>
-The rulers took security from Jason and the others and let them go. “The brothers immediately sent Paul and Silas away by night to Beroea” (Acts 17:9-10). Paul had been there only a short time; later he wrote 1 Thessalonians, saying that they had “turned to God from idols, to serve a living and true God, and to wait for his Son from heaven” (1 Thessalonians 1:9-10).
+他们找不到这两个人，就把耶孙和几个信徒拉到地方官那里，说耶孙收留了“那搅乱天下的”人（徒 17:6-7），又说这些人违背罗马皇帝凯撒的命令（徒 17:7）。<br>
+They did not find the two men, so they dragged Jason and some other believers before the city rulers. They said that Jason had taken in men “who have turned the world upside down” (Acts 17:6-7), and that these men acted against the decrees of Caesar, the Roman emperor (Acts 17:7).
 
-## 庇哩亚：天天考查圣经 | Berea: examining the Scriptures daily
+## 庇哩亚：听了就去考查 | Berea: they listened and then examined
 
-到了庇哩亚，他们又进了犹太人的会堂。路加这样形容那里的人：“这地方的人贤于帖撒罗尼迦的人，甘心领受这道，天天考查圣经，要晓得这道是与不是”（徒 17:11）。<br>
-In Berea they again went into the Jewish synagogue. Luke describes the people there: “Now these were more noble than those in Thessalonica, in that they received the word with all readiness of mind, examining the Scriptures daily to see whether these things were so” (Acts 17:11).
+地方官叫耶孙和其余的人交了保，就放了他们（徒 17:9）。弟兄们当夜送保罗和西拉往庇哩亚去。二人到了，又进犹太人的会堂（徒 17:10）。<br>
+The rulers took security from Jason and the others and let them go (Acts 17:9). That night the believers sent Paul and Silas away to Berea. When the two arrived, they again went into the Jewish synagogue (Acts 17:10).
 
-庇哩亚人有两样特点。他们“甘心领受”，愿意听，没有一开始就拒绝；他们也“天天考查圣经”，没有因为讲的人是保罗就照单全收。连使徒讲的道，他们都拿圣经来查对。<br>
-The Bereans had two marks. They received the word “with all readiness of mind,” willing to listen and not dismissing it from the start; and they examined “the Scriptures daily,” rather than accepting everything because it was Paul who said it. Even an apostle's message they checked against the Scriptures.
+庇哩亚会堂里的人“甘心领受这道，天天考查圣经，要晓得这道是与不是”（徒 17:11）。他们愿意听，也自己去查对。连保罗讲的，他们也查对。<br>
+The people in that synagogue “received the word with all readiness of mind, examining the Scriptures daily to see whether these things were so” (Acts 17:11). They were willing to listen, and they checked for themselves. They checked even what Paul said.
 
-“所以他们中间多有相信的，又有希腊尊贵的妇女，男子也不少”（徒 17:12）。考查圣经，并没有拦阻他们相信；他们是查考以后信的。<br>
-“Many of them therefore believed; also of the prominent Greek women, and not a few men” (Acts 17:12). Examining the Scriptures did not keep them from faith; they believed after examining.
+## 又离开一座城 | Leaving another city
 
-## 又被赶走 | Driven out again
+庇哩亚有许多人信了，其中也有希腊的尊贵妇女和男子（徒 17:12）。帖撒罗尼迦那些反对保罗的犹太人听说了，就到庇哩亚来，煽动众人（徒 17:13）。<br>
+Many in Berea believed, among them prominent Greek women and men (Acts 17:12). When those Jews in Thessalonica who opposed Paul heard of it, they came to Berea and stirred up the crowds (Acts 17:13).
 
-帖撒罗尼迦的犹太人听说保罗在庇哩亚传道，也赶到那里，“耸动搅扰众人”。弟兄们便打发保罗往海边去，西拉和提摩太仍住在庇哩亚（徒 17:13-14）。送保罗的人带他到了雅典（徒 17:15）。保罗一次又一次被赶走，福音却一城又一城地传开了。<br>
-When the Jews of Thessalonica heard that Paul was preaching in Berea, they came there too, “agitating the multitudes.” The brothers sent Paul off toward the sea, while Silas and Timothy stayed in Berea (Acts 17:13-14). Those escorting Paul brought him to Athens (Acts 17:15). Paul was driven out again and again, yet the gospel spread from city to city.
+弟兄们立刻送保罗往海边去，西拉和提摩太留在庇哩亚（徒 17:14）。<br>
+The believers at once sent Paul off toward the sea, while Silas and Timothy stayed in Berea (Acts 17:14).
 
-## 今天怎样学庇哩亚人 | Learning from the Bereans today
+## 保罗走过的城 | The cities on Paul's way
 
-今天，我们听讲道、读书、看网上的文章，也可以学庇哩亚人：愿意听，也回到圣经里查对。读经的时候，要留意上下文，不要只抓一句话。“怎样听讲道”一课和“读上下文：几节容易被单独拿出来读的经文”一课讲具体的做法。<br>
-Today, when we hear sermons, read books, or read articles online, we can learn from the Bereans: be willing to listen, and go back to the Scriptures to check. When reading, pay attention to the context, and do not seize on a single sentence. The lessons on how to listen to a sermon and on reading in context give practical steps.
+有人把保罗送到雅典（徒 17:15）。后来他又到了哥林多（徒 18:1）。<br>
+Some of the believers brought Paul as far as Athens (Acts 17:15). From there he later went to Corinth (Acts 18:1).
 
-“怎样分辨异端和有害的团体”一课也讲到，按着圣经查验所听的话，是分辨错误教导的重要方法。<br>
-The lesson on recognising false teaching and harmful groups also explains that testing what we hear by Scripture is an important way to discern false teaching.
+他没有忘记帖撒罗尼迦的信徒。他打发提摩太去坚固他们（帖前 3:2），又写信说，各处的人都在讲他们怎样“离弃偶像，归向神”（帖前 1:8-9）。<br>
+He did not forget the believers in Thessalonica. He sent Timothy to strengthen them (1 Thessalonians 3:2), and he wrote that people everywhere were telling how they had “turned to God from idols” (1 Thessalonians 1:8-9).

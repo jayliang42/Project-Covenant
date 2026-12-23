@@ -3,14 +3,15 @@ title:
   zh: "哥林多：不要怕，只管讲，在这城里我有许多的百姓"
   en: "Corinth: don't be afraid, speak, for I have many people in this city"
 summary:
-  zh: "保罗在哥林多和亚居拉、百基拉一起做帐棚、讲道。遇到反对时，主在异象中对他说：不要怕，只管讲。"
-  en: "In Corinth Paul makes tents with Aquila and Priscilla and preaches. Facing opposition, he hears the Lord say in a vision not to be afraid."
+  zh: "保罗在哥林多和亚居拉、百基拉一起做帐棚，也在会堂讲道。有人反对他，主在异象中叫他不要怕。后来他被拉到公堂。"
+  en: "In Corinth Paul makes tents with Aquila and Priscilla and speaks in the synagogue. When some oppose him, the Lord tells him not to be afraid. Later he is taken to court."
 unit: story-end
 order: 5
 minutes: 6
 status: published
 review: checked
 art: jars-of-clay
+steps: true
 scripture:
   - ref: 使徒行传 18:9-10
     refEn: Acts 18:9-10
@@ -23,71 +24,81 @@ scripture:
       zh: "因为我曾定了主意，在你们中间不知道别的，只知道耶稣基督并他钉十字架。我在你们那里，又软弱，又惧怕又甚战兢。"
       en: "For I determined not to know anything among you except Jesus Christ and him crucified. I was with you in weakness, in fear, and in much trembling."
 reflect:
-  - { zh: "保罗后来说，他在哥林多“又软弱，又惧怕又甚战兢”。连保罗也会害怕，这对你有什么安慰？", en: "Paul later said he was with the Corinthians “in weakness, in fear, and in much trembling.” What comfort is there in knowing that even Paul was afraid?" }
+  - { zh: "保罗后来说，他在哥林多“又软弱，又惧怕又甚战兢”。连保罗也会害怕，你听了有什么感受？", en: "Paul later said he was with the Corinthians “in weakness, in fear, and in much trembling.” How does it strike you that even Paul was afraid?" }
   - { zh: "保罗一边做帐棚，一边传道。你的工作和你的信仰生活，是怎样连在一起的？", en: "Paul made tents while he preached. How are your work and your life of faith connected?" }
 check:
-  - q: { zh: "保罗在哥林多和亚居拉、百基拉一起做什么工作？", en: "What work did Paul do with Aquila and Priscilla in Corinth?" }
+  - q: { zh: "亚居拉和百基拉夫妇新近从意大利搬到哥林多，在那里遇见保罗。他们为什么离开意大利（徒 18:2）？", en: "Aquila and his wife Priscilla had recently moved from Italy to Corinth, where they met Paul. Why had they left Italy (Acts 18:2)?" }
+    section: 1
     options:
-      - { zh: "硝皮做鞋", en: "Tanning and shoemaking" }
-      - { zh: "织布染布", en: "Weaving and dyeing" }
-      - { zh: "制造帐棚", en: "Tentmaking" }
-    answer: 2
-    explain: { zh: "保罗在哥林多遇见从罗马来的亚居拉和百基拉，“他们本是制造帐棚为业。保罗因与他们同业，就和他们同住做工”（徒 18:3）。保罗常自己做工养活自己，免得加重教会的负担。", en: "In Corinth Paul met Aquila and Priscilla from Rome; they were tentmakers by trade, and Paul, of the same trade, stayed and worked with them (Acts 18:3). Paul often supported himself to avoid burdening the churches." }
-  - q: { zh: "主在异象中对保罗说了什么？", en: "What did the Lord say to Paul in the vision?" }
-    options:
-      - { zh: "你要先回安提阿去", en: "Go back to Antioch first" }
-      - { zh: "不要怕，只管讲，不要闭口", en: "Don't be afraid, but speak and don't be silent" }
-      - { zh: "这城的人不肯听，你要离开", en: "This city will not listen; leave it" }
+      - { zh: "保罗写信请他们来帮忙", en: "Paul had written to ask for their help" }
+      - { zh: "皇帝命犹太人离开罗马", en: "The emperor ordered Jews to leave Rome" }
+      - { zh: "哥林多的帐棚价钱更高", en: "Tents sold for more in Corinth" }
     answer: 1
-    explain: { zh: "主在夜间异象中对保罗说：“不要怕，只管讲，不要闭口！有我与你同在，必没有人下手害你，因为在这城里我有许多的百姓”（徒 18:9-10）。保罗就在那里住了一年零六个月。", en: "At night in a vision the Lord told Paul to speak and not be silent or afraid, for he was with him, no one would harm him, and he had many people in that city (Acts 18:9-10). Paul stayed a year and six months." }
-  - q: { zh: "保罗后来写信回想在哥林多的日子，说自己当时怎样？", en: "Writing later about his time in Corinth, how did Paul say he had been?" }
+    explain: { zh: "罗马皇帝革老丢命犹太人都离开罗马，亚居拉是犹太人，所以要走（徒 18:2）。这对夫妇被迫搬家，后来接待了保罗。", en: "The Roman emperor Claudius had commanded all Jews to leave Rome, and Aquila was a Jew (Acts 18:2). This couple had been forced to move, and they later took Paul in." }
+  - q: { zh: "在哥林多，主在夜间的异象中叫保罗不要怕，只管讲。保罗听了以后怎样做（徒 18:11）？", en: "In Corinth the Lord told Paul in a night vision to speak and not be afraid. What did Paul do after that (Acts 18:11)?" }
+    section: 3
     options:
-      - { zh: "又软弱，又惧怕又甚战兢", en: "Weak, afraid and trembling" }
-      - { zh: "勇敢刚强，一点也不怕", en: "Bold and strong, not afraid at all" }
-      - { zh: "很得意，觉得自己很成功", en: "Proud of his success" }
+      - { zh: "住了一年半，教导神的道", en: "He stayed a year and a half and taught" }
+      - { zh: "第二天就坐船离开那城", en: "He left the city by ship the next day" }
+      - { zh: "不再讲道，专心做帐棚", en: "He stopped preaching and made tents" }
     answer: 0
-    explain: { zh: "这一课说，主对保罗说“不要怕”，他当时可能心里害怕。保罗后来写信给哥林多教会，回想那段日子：“我在你们那里，又软弱，又惧怕又甚战兢”（林前 2:3）。", en: "The lesson says that the Lord's “Don't be afraid” suggests that Paul was afraid. Paul later wrote to the Corinthian church that he had been with them in weakness and fear and much trembling (1 Corinthians 2:3)." }
+    explain: { zh: "保罗在哥林多住了一年零六个月，将神的道教训他们（徒 18:11）。主说有许多百姓在那城里，保罗就留下来教导人。", en: "Paul lived in Corinth a year and six months, teaching the word of God (Acts 18:11). The Lord had said that he had many people in that city, and Paul stayed to teach." }
+  - q: { zh: "在哥林多，有人把保罗拉到方伯迦流的公堂，说他劝人不按律法敬拜神。迦流怎样处理（徒 18:14-16）？", en: "In Corinth Paul was brought before the governor Gallio and accused of leading people to worship God against the law. What did Gallio do (Acts 18:14-16)?" }
+    section: 4
+    options:
+      - { zh: "叫保罗马上离开哥林多", en: "He ordered Paul to leave Corinth" }
+      - { zh: "叫人把保罗关进监牢", en: "He had Paul put in prison" }
+      - { zh: "不肯审，叫人离开公堂", en: "He would not judge it and sent them out" }
+    answer: 2
+    explain: { zh: "迦流说，这是关乎言语、名目和他们律法的事，他不愿意审问（徒 18:15），就把他们撵出公堂（徒 18:16）。保罗还没有开口（徒 18:14）。", en: "Gallio said that this was about words and names and their own law, and he did not want to judge it (Acts 18:15). He drove them from the court (Acts 18:16). Paul had not yet spoken (Acts 18:14)." }
+  - type: order
+    q: { zh: "保罗在哥林多经过的事，请按先后排好。", en: "Put the events of Paul's stay in Corinth in order." }
+    section: 5
+    items:
+      - { zh: "和亚居拉、百基拉一起做工", en: "He works with Aquila and Priscilla" }
+      - { zh: "搬到会堂旁边的一个家", en: "He moves to a house next to the synagogue" }
+      - { zh: "主在异象中对他说话", en: "The Lord speaks to him in a vision" }
+      - { zh: "被拉到迦流的公堂", en: "He is taken to Gallio's court" }
+      - { zh: "坐船往叙利亚去", en: "He sails for Syria" }
+    explain: { zh: "见使徒行传 18:3、18:7、18:9、18:12 和 18:18。保罗离开的时候，百基拉和亚居拉同他一起走。", en: "See Acts 18:3, 18:7, 18:9, 18:12 and 18:18. When Paul left, Priscilla and Aquila went with him." }
 ---
 
 ## 做帐棚的人 | Tentmakers
 
-“这事以后，保罗离了雅典，来到哥林多”（徒 18:1）。他遇见了亚居拉和妻子百基拉；他们因为罗马皇帝革老丢命令犹太人离开罗马，新近从意大利来。“他们本是制造帐棚为业。保罗因与他们同业，就和他们同住做工”（徒 18:3）。“早期教会里的普通人：多加、吕底亚、百基拉和亚居拉”一课介绍了这对夫妇。<br>
-“After these things Paul departed from Athens, and came to Corinth” (Acts 18:1). He met Aquila and his wife Priscilla, who had recently come from Italy because the emperor Claudius had ordered all Jews to leave Rome. Paul joined them, and “because he practiced the same trade, he lived with them and worked, for by trade they were tent makers” (Acts 18:3). The lesson on ordinary people in the early church introduces this couple.
+保罗离开雅典，来到哥林多（徒 18:1）。他遇见犹太人亚居拉和他的妻子百基拉，他们新近从意大利来（徒 18:2）。他们和保罗都会做帐棚，保罗就和他们同住，一起做工（徒 18:3）。<br>
+Paul left Athens and came to Corinth (Acts 18:1). He met a Jew named Aquila and his wife Priscilla, who had recently come from Italy (Acts 18:2). They and Paul were all tentmakers, so Paul stayed with them and they worked together (Acts 18:3).
 
-保罗一边做工养活自己，一边“每逢安息日，保罗在会堂里辩论，劝化犹太人和希腊人”（徒 18:4）。<br>
-While working to support himself, Paul “reasoned in the synagogue every Sabbath and persuaded Jews and Greeks” (Acts 18:4).
+每逢安息日，保罗在会堂里和人讨论，劝说犹太人和希腊人（徒 18:4）。<br>
+Every Sabbath Paul reasoned in the synagogue and tried to persuade Jews and Greeks (Acts 18:4).
 
-## 转向外邦人 | Turning to the Gentiles
+## 会堂旁边的家 | The house next to the synagogue
 
-西拉和提摩太从马其顿来了以后，保罗专心传道，向犹太人证明耶稣是基督。有人抗拒、毁谤，保罗就说：“从今以后，我要往外邦人那里去。”（徒 18:5-6）。<br>
-After Silas and Timothy came down from Macedonia, Paul devoted himself to preaching, testifying to the Jews that Jesus was the Christ. When some opposed him and blasphemed, he said, “From now on, I will go to the Gentiles!” (Acts 18:5-6).
+西拉和提摩太从马其顿来了。保罗向犹太人证明，耶稣是基督（徒 18:5）。有些人抗拒他，说毁谤的话，保罗就说，从今以后他要往外邦人那里去（徒 18:6）。外邦人就是犹太人以外的人。<br>
+Silas and Timothy came from Macedonia. Paul testified to the Jews that Jesus was the Christ (Acts 18:5). When some opposed him and spoke evil, he said that from now on he would go to the Gentiles (Acts 18:6). Gentiles are people who are not Jews.
 
-他搬到会堂隔壁一个敬拜神的人家里。“管会堂的基利司布和全家都信了主，还有许多哥林多人听了，就相信受洗”（徒 18:8）。<br>
-He moved into the house of a God-fearing man next door to the synagogue. “Crispus, the ruler of the synagogue, believed in the Lord with all his house. Many of the Corinthians, when they heard, believed and were baptized” (Acts 18:8).
+保罗搬到一个敬拜神的人家里，这家就在会堂旁边（徒 18:7）。管会堂的基利司布和全家都信了主，还有许多哥林多人信了，受了洗（徒 18:8）。保罗后来到了以弗所，又进会堂和犹太人讨论（徒 18:19）。<br>
+Paul moved to the house of a man who worshiped God, right beside the synagogue (Acts 18:7). Crispus, the ruler of the synagogue, believed in the Lord with his whole household, and many other Corinthians believed and were baptized (Acts 18:8). Later, in Ephesus, Paul again went into the synagogue to reason with the Jews (Acts 18:19).
 
-## “不要怕，只管讲” | “Don’t be afraid; speak”
+## 夜里的异象 | A vision in the night
 
-“夜间，主在异象中对保罗说”：“不要怕，只管讲，不要闭口，有我与你同在，必没有人下手害你，因为在这城里我有许多的百姓。”（徒 18:9-10）。<br>
-“The Lord said to Paul in the night by a vision,” “Don’t be afraid, but speak and don’t be silent; for I am with you, and no one will attack you to harm you, for I have many people in this city” (Acts 18:9-10).
+夜间，主对保罗说：“不要怕，只管讲，不要闭口，有我与你同在”（徒 18:9-10）。主说，没有人会下手害他，因为在这城里主有许多百姓（徒 18:10）。保罗后来承认，他在哥林多又软弱，又惧怕（林前 2:3）。<br>
+One night the Lord said to Paul, “Don’t be afraid, but speak and don’t be silent; for I am with you” (Acts 18:9-10). The Lord said that no one would harm him, because he had many people in this city (Acts 18:10). Paul later admitted that he had been weak and afraid in Corinth (1 Corinthians 2:3).
 
-主对保罗说“不要怕”，他当时可能心里害怕。保罗后来写信给哥林多教会，回想那段日子：“我在你们那里，又软弱，又惧怕又甚战兢”（林前 2:3）。他说，他在他们中间“不知道别的，只知道耶稣基督并他钉十字架”（林前 2:2）。<br>
-The Lord's “Don’t be afraid” suggests that Paul was afraid at the time. Later, writing to the church in Corinth, Paul recalled those days: “I was with you in weakness, in fear, and in much trembling” (1 Corinthians 2:3). He said he had resolved “not to know anything among you except Jesus Christ and him crucified” (1 Corinthians 2:2).
+这是主在哥林多对保罗说的话。保罗在别的城受过伤，例如在腓立比，他挨过棍打（徒 16:22-23）。<br>
+The Lord said this to Paul about Corinth. In other cities Paul was hurt; in Philippi, for example, he was beaten with rods (Acts 16:22-23).
 
-主说“在这城里我有许多的百姓”。许多读者认为，这里也包括那时还没有信的人。“保罗在那里住了一年零六个月，将神的道教训他们”（徒 18:11）。<br>
-The Lord said, “I have many people in this city.” Many readers think that this includes people who had not yet believed. “He lived there a year and six months, teaching the word of God among them” (Acts 18:11).
+## 被拉到公堂 | Taken to court
 
-## 迦流不肯审问 | Gallio refuses to judge
+迦流作亚该亚的方伯，就是治理这一省的罗马官。那时，反对保罗的犹太人一同起来，把他拉到公堂（徒 18:12），说他劝人不按着律法敬拜神（徒 18:13）。保罗正要开口，迦流先说话了（徒 18:14）。<br>
+Gallio was then proconsul of Achaia, the Roman governor of that province. The Jews who opposed Paul acted together and brought him to court (Acts 18:12). They said that he persuaded people to worship God against the law (Acts 18:13). Paul was about to speak, but Gallio spoke first (Acts 18:14).
 
-后来迦流作亚该亚的方伯，犹太人把保罗拉到公堂，说他“劝人不按着律法敬拜神”（徒 18:12-13）。保罗还没开口，迦流就说，如果是关乎言语、名目和他们自己律法的事，“你们自己去办吧”，就把他们撵出公堂（徒 18:14-16）。主说“必没有人下手害你”，这话应验了。<br>
-Later, when Gallio was proconsul of Achaia, the Jews brought Paul before the judgment seat, saying, “This man persuades men to worship God contrary to the law” (Acts 18:12-13). Before Paul could speak, Gallio said that if it was a question of words and names and their own law, they should “look to it yourselves,” and he drove them from the judgment seat (Acts 18:14-16). The Lord's word, “no one will attack you to harm you,” came true.
+## 公堂前挨打的人 | A man beaten before the court
 
-众人揪住管会堂的所提尼，在堂前打他（徒 18:17）。保罗写哥林多前书的时候，信的开头提到“兄弟所提尼”（林前 1:1）。有人认为这就是那位管会堂的，后来也信了主；也有人认为只是同名的另一个人。圣经没有说明。<br>
-The crowd seized Sosthenes, the ruler of the synagogue, and beat him (Acts 18:17). When Paul wrote 1 Corinthians, he named “our brother Sosthenes” at the start of the letter (1 Corinthians 1:1). Some think this was the same synagogue ruler, who later believed; others think it was another man with the same name. Scripture does not say.
+迦流不肯审这件事，叫他们离开公堂（徒 18:15-16）。众人就揪住管会堂的所提尼，在公堂前打他，迦流却不管（徒 18:17）。经文没有说所提尼做错了什么。<br>
+Gallio would not judge the case and sent them out of the court (Acts 18:15-16). Then the crowd seized Sosthenes, the ruler of the synagogue, and beat him in front of the court, and Gallio did not care (Acts 18:17). The text does not say that Sosthenes had done anything wrong.
 
-## 后来的哥林多教会 | The church in Corinth afterwards
+保罗后来写信给哥林多人，提到一位“兄弟所提尼”（林前 1:1）。圣经没有说这是不是同一个人。<br>
+When Paul later wrote to the Corinthians, he mentioned “our brother Sosthenes” (1 Corinthians 1:1). The Bible does not say whether this was the same man.
 
-哥林多教会后来有不少问题：分党、诉讼、对聚会和复活的误解。保罗为此写了好几封信。他也提醒他们：“我栽种了，亚波罗浇灌了，惟有神叫他生长”（林前 3:6）。<br>
-The church in Corinth later had many problems: factions, lawsuits, and misunderstandings about worship and the resurrection. Paul wrote several letters to them. He also reminded them, “I planted. Apollos watered. But God gave the increase” (1 Corinthians 3:6).
-
-“逐卷导读：哥林多前书”一课和“逐卷导读：哥林多后书”一课介绍保罗写给这个教会的信，“亚波罗：有口才、也肯受教的传道人”一课讲后来在哥林多“浇灌”的亚波罗。<br>
-The book guides to 1 and 2 Corinthians introduce Paul's letters to this church, and the lesson on Apollos tells of the one who later “watered” in Corinth.
+保罗又住了多日，才坐船往叙利亚去（徒 18:18）。<br>
+Paul stayed many more days and then sailed for Syria (Acts 18:18).

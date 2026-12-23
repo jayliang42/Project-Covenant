@@ -3,14 +3,15 @@ title:
   zh: "亚波罗：有口才、也肯受教的传道人"
   en: "Apollos: an eloquent preacher who was willing to learn"
 summary:
-  zh: "亚波罗有口才、熟悉圣经，却只晓得约翰的洗礼；百基拉和亚居拉把神的道给他讲得更详细。受教的心和同工的关系。"
-  en: "Apollos was eloquent and knew the Scriptures but knew only John's baptism; Priscilla and Aquila explained God's way more fully. A teachable heart and partnership in ministry."
+  zh: "亚波罗熟悉圣经，却只知道约翰的洗礼。百基拉和亚居拉给他讲解得更详细。后来他到了哥林多，保罗在信里几次提到他。"
+  en: "Apollos knows the Scriptures but only John's baptism. Priscilla and Aquila explain more to him. Later he goes to Corinth, and Paul mentions him several times in his letters."
 unit: story-end
 order: 6
 minutes: 6
 status: published
 review: checked
 art: scroll-jars
+steps: true
 scripture:
   - ref: 使徒行传 18:26
     refEn: Acts 18:26
@@ -23,66 +24,72 @@ scripture:
       zh: "我栽种了，亚波罗浇灌了，惟有神叫他生长。"
       en: "I planted. Apollos watered. But God gave the increase."
 reflect:
-  - { zh: "亚波罗已经很会讲道，似乎仍然肯听百基拉和亚居拉的讲解。你愿意从谁那里学习？", en: "Apollos was already a gifted preacher, yet he seems to have listened to Priscilla and Aquila. From whom are you willing to learn?" }
+  - { zh: "百基拉和亚居拉把亚波罗接来，再给他讲解。有人要指出你不知道的事，你希望他怎样说？", en: "Priscilla and Aquila took Apollos aside and then explained. If someone needs to tell you something you do not know, how would you like them to do it?" }
   - { zh: "你在教会里，有没有不知不觉地说“我是属某某的”？", en: "In church, have you ever found yourself saying, in effect, “I follow so-and-so”?" }
 check:
-  - q: { zh: "百基拉和亚居拉听了亚波罗讲道以后，怎样做？", en: "What did Priscilla and Aquila do after hearing Apollos preach?" }
+  - q: { zh: "亚波罗在以弗所讲道以后，想到亚该亚去。以弗所的弟兄们怎样帮他（徒 18:27）？", en: "After speaking in Ephesus, Apollos wanted to go to Achaia. How did the believers in Ephesus help him (Acts 18:27)?" }
+    section: 2
     options:
-      - { zh: "劝他先去耶路撒冷见使徒们", en: "Urged him to visit the apostles first" }
-      - { zh: "接他来，把神的道讲解得更详细", en: "Took him aside and explained the way of God more accurately" }
-      - { zh: "立刻请他到哥林多去讲道", en: "Sent him off at once to preach in Corinth" }
-    answer: 1
-    explain: { zh: "亚波罗是有学问的犹太人，熟练圣经，只晓得约翰的洗礼。百基拉和亚居拉听了，“就接他来，将神的道给他讲解更加详细”（徒 18:24-26），没有当众纠正他。", en: "Apollos was a learned Jew, mighty in the Scriptures, who knew only John's baptism. Priscilla and Aquila heard him and took him aside and explained the way of God more accurately (Acts 18:24-26), without correcting him in public." }
-  - q: { zh: "保罗说，栽种和浇灌以后，是谁叫它生长？", en: "According to Paul, after planting and watering, who gives the growth?" }
-    options:
-      - { zh: "栽种的保罗", en: "Paul, who planted" }
-      - { zh: "浇灌的亚波罗", en: "Apollos, who watered" }
-      - { zh: "神", en: "God" }
-    answer: 2
-    explain: { zh: "哥林多人分党说“我是属保罗的”“我是属亚波罗的”。保罗说：“我栽种了，亚波罗浇灌了，惟有神叫他生长”（林前 3:6），所以栽种的、浇灌的都算不得什么。", en: "The Corinthians divided into factions, “I follow Paul,” “I follow Apollos.” Paul said, “I planted. Apollos watered. But God gave the increase” (1 Corinthians 3:6), so neither planter nor waterer is anything." }
-  - q: { zh: "亚波罗到了亚该亚以后怎样？", en: "What did Apollos do after he went to Achaia?" }
-    options:
-      - { zh: "多帮助蒙恩信主的人", en: "Greatly helped those who had believed" }
-      - { zh: "在那里开设了一间学房", en: "Opened a school there" }
-      - { zh: "和保罗争夺带领的位置", en: "Competed with Paul for leadership" }
+      - { zh: "写信请那里的门徒接待他", en: "They wrote asking the disciples to receive him" }
+      - { zh: "请他先留下来再学两年", en: "They asked him to stay and learn two more years" }
+      - { zh: "派百基拉、亚居拉陪他去", en: "They sent Priscilla and Aquila with him" }
     answer: 0
-    explain: { zh: "这一课说，亚波罗到了亚该亚，多帮助那蒙恩信主的人，又引圣经证明耶稣是基督（徒 18:27-28）。他有口才，似乎也肯受教。", en: "The lesson says that when Apollos reached Achaia, he greatly helped those who through grace had believed, showing from the Scriptures that Jesus was the Christ (Acts 18:27-28). He was eloquent and, it seems, also teachable." }
+    explain: { zh: "弟兄们勉励亚波罗，又写信请亚该亚的门徒接待他（徒 18:27）。亚波罗到了那里，帮助了许多信徒。", en: "The believers encouraged Apollos and wrote to the disciples in Achaia to receive him (Acts 18:27). When he arrived, he was a great help to those who had believed." }
+  - q: { zh: "亚波罗在哥林多讲过道。保罗后来听说，哥林多教会里起了纷争。那里的人各自怎样说（林前 1:12）？", en: "Apollos had preached in Corinth. Paul later heard that there were quarrels in the church there. What was each person saying (1 Corinthians 1:12)?" }
+    section: 3
+    options:
+      - { zh: "说自己比别人先信主", en: "That they had believed before the others" }
+      - { zh: "说自己不再需要教会", en: "That they no longer needed the church" }
+      - { zh: "说自己属于哪一个人", en: "That they belonged to this or that person" }
+    answer: 2
+    explain: { zh: "有人说属保罗，有人说属亚波罗，有人说属矶法，也有人说属基督（林前 1:12）。矶法就是彼得（约 1:42）。", en: "Some said that they followed Paul, some Apollos, some Cephas, and some Christ (1 Corinthians 1:12). Cephas is Peter (John 1:42)." }
+  - type: match
+    q: { zh: "亚波罗的故事里有这些人。把每个人和他们所做的事配对。", en: "These people belong to the story of Apollos. Match each with what they did." }
+    section: 5
+    pairs:
+      - { left: { zh: "百基拉和亚居拉", en: "Priscilla and Aquila" }, right: { zh: "把神的道讲解得更详细", en: "Explained the way of God more accurately" } }
+      - { left: { zh: "亚波罗", en: "Apollos" }, right: { zh: "在哥林多浇灌", en: "Watered in Corinth" } }
+      - { left: { zh: "保罗", en: "Paul" }, right: { zh: "在哥林多栽种", en: "Planted in Corinth" } }
+      - { left: { zh: "提多", en: "Titus" }, right: { zh: "受托给亚波罗送行", en: "Was asked to help Apollos on his journey" } }
+    explain: { zh: "依次见使徒行传 18:26、哥林多前书 3:6 和提多书 3:13。保罗说，叫教会生长的是神（林前 3:6）。", en: "See Acts 18:26, 1 Corinthians 3:6 and Titus 3:13. Paul says that it is God who gives the growth (1 Corinthians 3:6)." }
 ---
 
-## 有学问的亚历山大人 | A learned man from Alexandria
+## 从亚历山大来的人 | A man from Alexandria
 
-“有一个犹太人，名叫亚波罗，来到以弗所。他生在亚历山大，是有学问……最能讲解圣经。这人已经在主的道上受了教训，心里火热，将耶稣的事详细讲论教训人；只是他单晓得约翰的洗礼”（徒 18:24-25）。<br>
-“Now a certain Jew named Apollos, an Alexandrian by race, an eloquent man, came to Ephesus. He was mighty in the Scriptures. This man had been instructed in the way of the Lord; and being fervent in spirit, he spoke and taught accurately the things concerning Jesus, although he knew only the baptism of John” (Acts 18:24-25).
+犹太人亚波罗生在亚历山大，后来到了以弗所。他有口才，也很懂圣经（徒 18:24）。他心里火热，详细讲论耶稣的事，“只是他单晓得约翰的洗礼”（徒 18:25）。<br>
+Apollos was a Jew born in Alexandria, and he came to Ephesus. He was eloquent and knew the Scriptures well (Acts 18:24). He was full of zeal and taught carefully about Jesus, “although he knew only the baptism of John” (Acts 18:25).
 
-## 私下讲解 | Explained in private
+约翰的洗礼是悔改的洗。约翰叫人相信在他以后来的那一位，就是耶稣（徒 19:4）。<br>
+John's baptism was a baptism of repentance. John told people to believe in the one who would come after him, that is, Jesus (Acts 19:4).
 
-“他在会堂里放胆讲道；百基拉、亚居拉听见，就接他来，将神的道给他讲解更加详细”（徒 18:26）。百基拉和亚居拉是做帐棚的夫妇（徒 18:3）。他们没有当众批评他，他们私下接他来，给他讲解。经文没有写亚波罗怎样回应。从他后来的服事看，他似乎听进去了。<br>
-“He began to speak boldly in the synagogue. But when Priscilla and Aquila heard him, they took him aside, and explained to him the way of God more accurately” (Acts 18:26). Priscilla and Aquila were tentmakers (Acts 18:3). They did not criticise him in public; they took him aside and explained. The text does not record how Apollos responded. His later work suggests that he listened.
+## 接他来，给他讲解 | They took him aside and explained
 
-箴言说：“教导智慧人，他就越发有智慧；指示义人，他就增长学问”（箴 9:9）。<br>
-Proverbs says, “Instruct a wise person, and he will be still wiser. Teach a righteous person, and he will increase in learning” (Proverbs 9:9).
+保罗曾把百基拉和亚居拉留在以弗所（徒 18:18-19）。这对夫妇以做帐棚为业（徒 18:2-3）。他们在会堂里听见亚波罗放胆讲道，就把他接来，夫妻二人给他讲解神的道，讲得更加详细（徒 18:26）。<br>
+Paul had left Priscilla and Aquila in Ephesus (Acts 18:18-19). This couple made tents for a living (Acts 18:2-3). They heard Apollos speak boldly in the synagogue. The two of them took him aside and explained the way of God to him more accurately (Acts 18:26).
 
-## 在亚该亚帮助信徒 | Helping believers in Achaia
+经文没有写亚波罗当时怎样回答，接着就写他后来做的事。<br>
+The text does not record what Apollos answered. It goes on to what he did next.
 
-后来亚波罗想去亚该亚，以弗所的弟兄们就写信请那里的门徒接待他。“他到了那里，多帮助那蒙恩信主的人，在众人面前极有能力驳倒犹太人，引圣经证明耶稣是基督”（徒 18:27-28）。<br>
-Later Apollos wanted to go to Achaia, and the believers in Ephesus wrote to the disciples there to welcome him. “When he had come, he greatly helped those who had believed through grace; for he powerfully refuted the Jews, publicly showing by the Scriptures that Jesus was the Christ” (Acts 18:27-28).
+## 在亚该亚 | In Achaia
+
+亚波罗想到亚该亚去，哥林多城就在那一带（林后 1:1）。以弗所的信徒写信，请那里的门徒接待他。他到了，“多帮助那蒙恩信主的人”（徒 18:27）。<br>
+Apollos wanted to go to Achaia, the region where Corinth lay (2 Corinthians 1:1). The believers in Ephesus wrote and asked the disciples there to receive him. When he arrived, “he greatly helped those who had believed through grace” (Acts 18:27).
+
+他自己是犹太人，也在众人面前和别的犹太人辩论，引圣经证明耶稣是基督（徒 18:28）。<br>
+He was a Jew himself, and he debated in public with other Jews, showing from the Scriptures that Jesus was the Christ (Acts 18:28).
 
 ## “我是属亚波罗的” | “I follow Apollos”
 
-在哥林多，教会里有人分起派别来：有人说“我是属保罗的”，有人说“我是属亚波罗的”，也有人说“我是属矶法的”“我是属基督的”（林前 1:12）。保罗说：“亚波罗算什么？保罗算什么？无非是执事……我栽种了，亚波罗浇灌了，惟有神叫他生长”（林前 3:5-6）。“我们是与神同工的”（林前 3:9）。<br>
-In Corinth, the church began to divide into factions: some said “I follow Paul,” others “I follow Apollos,” and others “I follow Cephas” or “I follow Christ” (1 Corinthians 1:12). Paul said, “Who then is Apollos, and who is Paul, but servants through whom you believed ... I planted. Apollos watered. But God gave the increase” (1 Corinthians 3:5-6). “we are God's fellow workers” (1 Corinthians 3:9).
+后来哥林多教会起了纷争，有人说“我是属保罗的”，有人说“我是属亚波罗的”（林前 1:11-12）。<br>
+Later there were quarrels in the church in Corinth. Some said, “I follow Paul,” and others, “I follow Apollos” (1 Corinthians 1:11-12).
 
-保罗没有把亚波罗当作对手。他称亚波罗为“兄弟”，还再三劝他去哥林多（林前 16:12）。后来保罗也吩咐提多为亚波罗送行，叫他没有缺乏（多 3:13）。<br>
-Paul did not treat Apollos as a rival. He called Apollos “the brother” and urged him repeatedly to visit Corinth (1 Corinthians 16:12). Later Paul also told Titus to send Apollos on his way “that nothing may be lacking” for him (Titus 3:13).
+保罗问：“亚波罗算什么？保罗算什么？”（林前 3:5）。他说，他们二人都是仆人，各做主所交给的事。保罗栽种，亚波罗浇灌，叫教会生长的是神（林前 3:5-6）。<br>
+Paul asked, “Who then is Apollos, and who is Paul, but servants through whom you believed” (1 Corinthians 3:5). Both of them were servants, he said, each doing what the Lord had given him. Paul planted and Apollos watered, and it was God who made the church grow (1 Corinthians 3:5-6).
 
-## 今天的提醒 | A reminder for today
+## 保罗怎样待亚波罗 | How Paul treated Apollos
 
-- **有恩赐，也要肯受教**：亚波罗有口才、熟悉圣经，似乎仍然愿意听别人讲解。<br>
-  **Gifted and teachable**: Apollos was eloquent and knew the Scriptures well, yet he seems to have been willing to let others explain more to him.
-- **指正人可以私下、温和**：百基拉和亚居拉私下接他来讲解。<br>
-  **Correct privately and gently**: Priscilla and Aquila took him aside to explain.
-- **不要按照喜欢的传道人分派别**：栽种的、浇灌的，都是神的仆人。<br>
-  **Do not form factions around favourite preachers**: those who plant and those who water are all God's servants.
+保罗称亚波罗为兄弟，再三劝他和别的弟兄同到哥林多去。亚波罗那时不愿意去，说有机会再去（林前 16:12）。保罗把这件事照实告诉哥林多人。<br>
+Paul called Apollos a brother and strongly urged him to go to Corinth with the others. Apollos did not want to go then. He would go when he had the opportunity (1 Corinthians 16:12). Paul told the Corinthians this openly.
 
-“早期教会里的普通人：多加、吕底亚、百基拉和亚居拉”一课讲百基拉和亚居拉，“逐卷导读：哥林多前书”一课讲哥林多教会的分争。<br>
-The lesson on ordinary people in the early church tells more about Priscilla and Aquila, and the lesson on 1 Corinthians discusses the divisions in Corinth.
+提多书里也提到亚波罗。保罗吩咐提多给他送行，叫他没有缺乏（多 3:13）。<br>
+Apollos also appears in the letter to Titus. Paul told Titus to help him on his journey, so that he would lack nothing (Titus 3:13).
