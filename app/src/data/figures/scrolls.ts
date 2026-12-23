@@ -111,7 +111,7 @@ const life = (zh: string, en: string, years: number, sonAt: number, sonZh: strin
 export const lives = (): Lives => ({
   id: 'enoch-generations', kind: 'lives', max: 969,
   title: t('从亚当到挪亚，十代人', 'Ten generations, Adam to Noah'),
-  lead: t('每条线是一个人的年岁。竖线是“就死了”。以诺的线没有停住。', 'Each line is one life, in years. The bar is “he died.” Enoch’s line has no bar.'),
+  lead: t('每条线是一个人的年岁。竖线是“就死了”。以诺的线没有竖线。', 'Each line is one life, in years. The bar is “he died.” Enoch’s line has no bar.'),
   note: t('线上的圆点是下一个名字出生的年岁。挪亚的圆点是五百岁，圣经在那里写他生了三个儿子。数字照创世记 5 章的写法；基督徒对这些年岁有不同的理解。挪亚的总年岁在创世记 9:29。', 'The dot on each line marks the age at which the next person was born. Noah’s dot stands at 500, where the Bible names his three sons. The numbers are the ones Genesis 5 gives, and Christians understand them in different ways. Noah’s total comes from Genesis 9:29.'),
   lives: [
     life('亚当', 'Adam', 930, 130, '塞特', 'Seth', 'Genesis 5:3-5'),

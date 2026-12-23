@@ -64,7 +64,7 @@ export function family(): Sheet {
     walk: t('点名字，或按箭头', 'Tap a name or an arrow'),
     tasks: [
       { ask: t('雅各和以扫是双胞胎。他们的母亲是谁？点她的名字。', 'Jacob and Esau were twins. Who was their mother? Tap her name.'), tap: 'Rebekah', refs: ['Genesis 25:21-26'],
-        yes: t('对，是利百加。以撒为她祷告，神就让她怀了孕。', 'Yes, Rebekah. Isaac prayed for her, and she conceived.'),
+        yes: t('对，是利百加。以撒为她祷告，神就让她怀了孕。', 'Yes, Rebekah. Isaac prayed for her, and God let her conceive.'),
         no: t('不对，再找找。从雅各的名字顺着红线往上看。', 'is not the one. Look again: follow the red line up from Jacob.') },
     ],
     title: t('从他拉到十二个儿子', 'From Terah to the twelve sons'),

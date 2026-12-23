@@ -50,7 +50,7 @@ function abraham(): SheetFigure {
     tasks: [
       { ask: t('亚伯兰到了迦南，第一座坛筑在哪里？在图上点一点。', 'Where in Canaan did Abram build his first altar? Tap the place.'), tap: 'Shechem', refs: ['Genesis 12:6-7'],
         yes: t('对，是示剑。神在那里说，要把这地赐给他的后裔。', 'Yes, Shechem. There God said he would give this land to Abram’s offspring.'),
-        no: t('不对，再找找。那是他在迦南先到的地方。', 'is not the place. Look again: it is the first place he reached in Canaan.') },
+        no: t('不对，再找找。那是他进迦南以后，经文写到的第一个地方。', 'is not the place. Look again: it is the first place the text names after he enters Canaan.') },
     ],
     title: t('亚伯兰走过的路', 'The road Abram travelled'),
     lead: t('从吾珥到希伯仑，创世记 11:31 到 13:18。下面的图把迦南放大了。', 'From Ur to Hebron, Genesis 11:31 to 13:18. The lower map shows Canaan close up.'),
@@ -108,7 +108,7 @@ function jacob(): SheetFigure {
       { ask: t('雅各在哪里梦见梯子？在图上点一点。', 'Where did Jacob dream of the stairway? Tap the place.'), tap: 'Bethel', refs: ['Genesis 28:12-19'],
         yes: t('对，是伯特利。这个名字的意思是“神的殿”。', 'Yes, Bethel. The name means “house of God.”'),
         no: t('不对，再找找。那时他刚离开别是巴，要往哈兰去。', 'is not the place. Look again: he had just left Beersheba, on the way to Haran.') },
-      { ask: t('他在哪里得了“以色列”这个名字？在图上点一点。', 'Where was he given the name Israel? Tap the place.'), tap: 'Peniel', refs: ['Genesis 32:28-30'],
+      { ask: t('他最早是在哪里得了“以色列”这个名字？在图上点一点。', 'Where was he first given the name Israel? Tap the place.'), tap: 'Peniel', refs: ['Genesis 32:28-30'],
         yes: t('对，是毘努伊勒。这个名字的意思是“神的面”。', 'Yes, Peniel. The name means “face of God.”'),
         no: t('不对，再找找。那地方在约旦河东边。', 'is not the place. Look again: it is east of the Jordan.') },
     ],
@@ -259,7 +259,7 @@ function lot(): SheetFigure {
       { name: t('伯特利东边', 'East of Bethel'), text: t('两家的牧人相争。亚伯兰让罗得先选。', 'Their herdsmen quarrel. Abram lets Lot choose first.'), refs: ['Genesis 13:3-9'] },
       { name: t('约旦河的平原', 'The plain of the Jordan'), text: t('罗得看见这里都是滋润的，就选了它。他的帐棚一直挪到所多玛。', 'Lot sees that it is well watered and chooses it. He moves his tents as far as Sodom.'), refs: ['Genesis 13:10-12'] },
       { name: t('希伯仑', 'Hebron'), text: t('亚伯兰搬到幔利的橡树那里住，筑了一座坛。', 'Abram goes to live by the oaks of Mamre and builds an altar.'), refs: ['Genesis 13:18'] },
-      { name: t('所多玛', 'Sodom'), text: t('罗得迟延不走，天使就拉着他一家人的手，把他们领出城外。', 'Lot lingers, so the angels take his family by the hand and lead them out.'), refs: ['Genesis 19:15-16'] },
+      { name: t('所多玛', 'Sodom'), text: t('罗得迟延不走，天使就拉着他一家人的手，把他们领出城外。', 'Lot lingers, so the angels take him and his family by the hand and lead them out.'), refs: ['Genesis 19:15-16'] },
       { name: t('琐珥', 'Zoar'), text: t('罗得到了这里，日头已经出来。神就毁灭了所多玛。他的妻子回头看，变成了一根盐柱。', 'The sun is up when Lot arrives. Then God destroys Sodom. His wife looks back and becomes a pillar of salt.'), refs: ['Genesis 19:22-26'] },
     ],
   };
