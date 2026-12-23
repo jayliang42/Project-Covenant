@@ -94,8 +94,8 @@ Some did not believe that he had been blind, and they called his parents. The pa
 那人的父母怕被赶出会堂，就是犹太人聚集、读圣经的地方。约翰说，“犹太人”已经商议定了，谁认耶稣是基督，就把谁赶出去（约 9:22）。基督就是神应许要来的王。这里的“犹太人”指一些有权的人。这家人和耶稣也都是犹太人。<br>
 The man's parents were afraid of being put out of the synagogue, the place where Jews gather and read the Scriptures. John says that “the Jews” had agreed to put out anyone who confessed Jesus as the Christ (John 9:22), the king whom God had promised to send. Here “the Jews” means some people in power. This family and Jesus were Jews too.
 
-他们第二次叫那人来，说耶稣是个罪人（约 9:24）。他说：“有一件事我知道，从前我是眼瞎的，如今能看见了”（约 9:25）。<br>
-They called the man a second time and said that Jesus was a sinner (John 9:24). He said, “One thing I do know: that though I was blind, now I see” (John 9:25).
+盘问的人第二次叫那人来，说耶稣是个罪人（约 9:24）。他说：“有一件事我知道，从前我是眼瞎的，如今能看见了”（约 9:25）。<br>
+The people who were questioning him called the man a second time and said that Jesus was a sinner (John 9:24). He said, “One thing I do know: that though I was blind, now I see” (John 9:25).
 
 他们说他全然生在罪孽中，就把他赶出去了（约 9:34）。耶稣已经说过，他生来看不见，不是因为罪（约 9:3）。<br>
 They told him that he had been born altogether in sins, and they threw him out (John 9:34). Jesus had already said that the man was not born blind because of sin (John 9:3).

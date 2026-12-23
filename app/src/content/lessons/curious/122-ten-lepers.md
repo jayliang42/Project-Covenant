@@ -29,7 +29,7 @@ check:
       - { zh: "到约旦河里去洗七次", en: "Go and wash seven times in the Jordan" }
       - { zh: "走近来，让他摸一摸", en: "Come near so that he can touch them" }
     answer: 0
-    explain: { zh: "耶稣说：“你们去把身体给祭司察看”（路 17:14）。按律法，这种病好了的人要去见祭司（利 14:2-3）。在约旦河里洗七次的是乃缦（王下 5:10）。", en: "Jesus said, “Go and show yourselves to the priests” (Luke 17:14). Under the law, someone healed of this disease was to be brought to the priest (Leviticus 14:2-3). The one who washed seven times in the Jordan was Naaman (2 Kings 5:10)." }
+    explain: { zh: "耶稣说：“你们去把身体给祭司察看”（路 17:14）。按律法，这种病好了的人要去见祭司（利 14:2-3）。在约旦河里洗七次的是乃缦（王下 5:14）。", en: "Jesus said, “Go and show yourselves to the priests” (Luke 17:14). Under the law, someone healed of this disease was to be brought to the priest (Leviticus 14:2-3). The one who washed seven times in the Jordan was Naaman (2 Kings 5:14)." }
   - q: { zh: "十个长大麻风的人在路上都得了洁净，其中一个回来感谢耶稣。他是什么人（路 17:16）？", en: "Ten men with leprosy were cleansed on their way, and one of them came back to thank Jesus. Who was he (Luke 17:16)?" }
     section: 2
     options:

@@ -20,7 +20,7 @@ scripture:
       zh: "她姊妹两个就打发人去见耶稣，说：“主啊，你所爱的人病了。”"
       en: "The sisters therefore sent to him, saying, “Lord, behold, he for whom you have great affection is sick.”"
 reflect:
-  - { zh: "耶稣明知道要叫拉撒路复活，还是哭了。这对你面对失去和悲伤有什么安慰？", en: "Jesus wept even though he knew he would raise Lazarus. What comfort does this give you in loss and grief?" }
+  - { zh: "耶稣明知道要叫拉撒路复活，还是哭了。你读到这里，有什么感受？", en: "Jesus wept even though he knew he would raise Lazarus. What do you feel as you read this?" }
   - { zh: "耶稣问马大：“你信这话吗？”你会怎样回答？", en: "Jesus asked Martha, “Do you believe this?” How would you answer?" }
 check:
   - q: { zh: "马大和马利亚打发人告诉耶稣，她们的兄弟拉撒路病了。耶稣听见以后，先做了什么（约 11:6）？", en: "Martha and Mary sent word to Jesus that their brother Lazarus was ill. What did Jesus do first when he heard it (John 11:6)?" }
@@ -102,8 +102,8 @@ If someone you love has died, you may weep, for as long as you need. People who 
 坟墓是一个洞，有石头挡着（约 11:38）。耶稣叫人把石头挪开，向父祷告，然后大声说：“拉撒路出来！”那死人就出来了，手脚裹着布。耶稣说：“解开，叫他走！”（约 11:39-44）。<br>
 The tomb was a cave with a stone against it (John 11:38). Jesus had the stone taken away and prayed to the Father. Then he called in a loud voice, “Lazarus, come out!” The dead man came out, his hands and feet wrapped in cloths. Jesus said, “Free him, and let him go” (John 11:39-44).
 
-约翰没有说明，拉撒路为什么回来了。我们所爱的其他人没有这样回来。基督徒盼望的，是耶稣对马大说的复活。<br>
-John does not explain why Lazarus came back. Other people whom we love have not come back. Christians hope for the resurrection of which Jesus spoke to Martha.
+约翰记下耶稣的话：这是为神的荣耀，也是叫人相信（约 11:4，11:42）。我们所爱的其他人没有这样回来，约翰没有说明原因。基督徒盼望的，是耶稣对马大说的复活。<br>
+John records what Jesus said about this: it was for the glory of God, and so that people would believe (John 11:4, 11:42). Other people whom we love have not come back, and John does not say why. Christians hope for the resurrection of which Jesus spoke to Martha.
 
 来看马利亚的犹太人，有许多信了耶稣（约 11:45）。祭司长和法利赛人却聚集开会，从那日起商议要杀耶稣（约 11:47，11:53）。<br>
 Many of the Jews who had come to Mary believed in Jesus (John 11:45). But the chief priests and the Pharisees called a council, and from that day they planned to put Jesus to death (John 11:47, 11:53).

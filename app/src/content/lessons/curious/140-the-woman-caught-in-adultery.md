@@ -69,7 +69,7 @@ sources:
 
 ## 一个圈套 | A trap
 
-《约翰福音》是新约里讲耶稣生平的一卷书。它说，一天清早，耶稣在耶路撒冷的圣殿里教训人（约 8:2）。文士和法利赛人带来一个行淫时被拿的妇人（约 8:3）。文士是教导律法的人。法利赛人是严格守律法的一派犹太人（徒 26:5）。<br>
+《约翰福音》是新约里讲耶稣生平的一卷书。它说，一天清早，耶稣在耶路撒冷的圣殿里教导人（约 8:2）。文士和法利赛人带来一个行淫时被拿的妇人（约 8:3）。文士是教导律法的人。法利赛人是严格守律法的一派犹太人（徒 26:5）。<br>
 The Gospel of John is one of the books of the New Testament that tell the life of Jesus. It says that early one morning Jesus was teaching in the temple in Jerusalem (John 8:2). Scribes and Pharisees brought a woman who had been caught in adultery (John 8:3). The scribes were teachers of the law. The Pharisees were a group of Jews who kept the law strictly (Acts 26:5).
 
 他们说，摩西在律法上吩咐，要用石头打死这样的妇人。他们问耶稣，该把她怎么样（约 8:5）。经文说，他们这样问是试探耶稣，要得着告他的把柄（约 8:6）。<br>
@@ -80,8 +80,8 @@ They said that Moses had commanded in the law to stone such women, and they aske
 律法说，奸夫和淫妇都要治死（利 20:10）。文士和法利赛人说，这妇人是正在行淫的时候被拿的（约 8:4）。那么应该还有一个男人，他们却没有带他来。经文没有说他在哪里，也没有写妇人的名字和她的经历。<br>
 The law said that the man and the woman were both to be put to death (Leviticus 20:10). The scribes and Pharisees said that the woman had been caught in the very act (John 8:4). So there must have been a man too, yet they did not bring him. The text does not say where he was. It does not give the woman's name or tell us what had happened to her.
 
-有的人是被强迫的。如果你是这样，那不是你的罪。谁也不可以用这个故事来责备你。如果现在有人伤害你或威胁你，请先到安全的地方。然后告诉信任的人。你可以报警，也可以联系帮助受害者的机构。<br>
-Some people have been forced. If this happened to you, it was not your sin. No one may use this story to blame you. If someone is hurting or threatening you now, get to a safe place first. Then tell someone you trust. You can call the police, or contact an organization that helps victims.
+有的人是被强迫的。如果你是这样，那不是你的罪。谁也不可以用这个故事来责备你。如果现在有人伤害你或威胁你，请先到安全的地方。然后告诉信任的人。说出别人怎样伤害了你，并没有错。你可以报警，也可以联系帮助受害者的机构。<br>
+Some people have been forced. If this happened to you, it was not your sin. No one may use this story to blame you. If someone is hurting or threatening you now, get to a safe place first. Then tell someone you trust. It is not wrong to say what someone has done to you. You can call the police, or contact an organization that helps victims.
 
 ## 在地上画字 | Writing on the ground
 
