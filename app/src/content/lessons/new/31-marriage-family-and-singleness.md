@@ -3,14 +3,15 @@ title:
   zh: "婚姻、家庭和单身"
   en: "Marriage, family, and singleness"
 summary:
-  zh: "信主以后夫妻、父母和儿女的关系有什么不同？配偶不信怎么办？单身是不是少了什么？圣经对婚姻、家庭和单身的教导。"
-  en: "How does faith change marriage and family? What if a spouse does not believe? Is singleness lacking something? Scripture on marriage, family and singleness."
+  zh: "夫妻怎样彼此相待？配偶不信主怎么办？单身或者没有孩子，是不是少了什么？这一课读圣经的话，也讲家里有暴力时怎样求助。"
+  en: "How are husband and wife to treat each other? What if one of them does not believe? Do people who are single or have no children lack something? This lesson reads the Bible on these questions and tells how to get help when there is violence at home."
 unit: living-people
 order: 2
 minutes: 8
 status: published
 review: checked
 art: shared-yoke
+steps: true
 scripture:
   - ref: 创世记 2:24
     refEn: Genesis 2:24
@@ -28,84 +29,84 @@ scripture:
       zh: "我愿意众人像我一样；只是各人领受神的恩赐，一个是这样，一个是那样。我对着没有嫁娶的和寡妇说，若他们常像我就好。"
       en: "Yet I wish that all men were like me. However each man has his own gift from God, one of this kind, and another of that kind. But I say to the unmarried and to widows, it is good for them if they remain even as I am."
 reflect:
-  - { zh: "哥林多前书 13 章讲的爱，哪一句在你的家里最难做到？", en: "Of the descriptions of love in 1 Corinthians 13, which is hardest to live out in your home?" }
-  - { zh: "你可以怎样让单身的弟兄姊妹在你的生活和小组里感到被接纳？", en: "How could you help single brothers and sisters feel welcome in your life and your small group?" }
+  - { zh: "哥林多前书 13:4-7 讲的爱，哪一句是你盼望别人这样待你的？哪一句是你想学的？", en: "In the love described in 1 Corinthians 13:4-7, which line do you hope others will show you? Which one would you like to learn?" }
+  - { zh: "你可以怎样让单身的人、没有孩子的人，在你家或者小组里觉得自在？", en: "How could you help people who are single, or who have no children, feel at ease in your home or your group?" }
 check:
-  - q: { zh: "保罗在以弗所书 5 章讲夫妻关系以前，先说了什么？", en: "Before Paul speaks about husbands and wives in Ephesians 5, what does he say first?" }
+  - q: { zh: "丈夫对小芳说：“圣经叫你顺服我，所以家里的钱你不要问。”以弗所书 5:25 对丈夫怎样说？", en: "A husband tells Fang, “The Bible tells you to submit to me, so do not ask about our money.” What does Ephesians 5:25 say to husbands?" }
+    section: 2
     options:
-      - { zh: "当存敬畏基督的心，彼此顺服", en: "Submit to one another in reverence for Christ" }
-      - { zh: "丈夫可以随意对待妻子", en: "Husbands may treat wives as they please" }
-      - { zh: "婚姻是次要的，不必看重", en: "Marriage is secondary and unimportant" }
-    answer: 0
-    explain: { zh: "接着保罗要丈夫爱妻子，“正如基督爱教会，为教会舍己”（弗 5:25）。各传统对这一段怎样应用有不同的理解。", en: "Paul then tells husbands to love their wives “even as Christ also loved the assembly, and gave himself up for it” (Ephesians 5:25). The traditions apply this passage differently." }
-  - q: { zh: "按哥林多前书 7 章，配偶不信主而愿意继续同住，信主的一方应当怎样？", en: "According to 1 Corinthians 7, if an unbelieving spouse is willing to stay, what should the believing partner do?" }
+      - { zh: "保罗把家里的钱都交给丈夫来管", en: "Paul puts the husband in charge of all the family's money" }
+      - { zh: "保罗叫丈夫先说明，然后由他决定", en: "Paul tells the husband to explain first, and then to decide" }
+      - { zh: "保罗叫丈夫爱妻子，肯为她舍己", en: "Paul tells the husband to love his wife and to give himself for her" }
+    answer: 2
+    explain: { zh: "各教会对“顺服”怎样应用，看法不同。这一章没有叫丈夫控制妻子的钱。箴言 31:16 里那位能干的妻子，自己就买了田地。", en: "Churches differ on how “submit” applies. The chapter does not tell a husband to control his wife's money. The capable wife of Proverbs 31:16 buys a field herself." }
+  - q: { zh: "阿珍的丈夫待她很好，却不信主。有人对她说：“你们信的不一样，应当离婚。”照哥林多前书 7:12-14，可以怎样回答？", en: "Zhen's husband is good to her, and he does not believe. Someone tells her, “You do not share a faith, so you should divorce.” What could one answer from 1 Corinthians 7:12-14?" }
+    section: 3
     options:
-      - { zh: "不要离弃对方", en: "Not leave them" }
-      - { zh: "马上离婚", en: "Divorce at once" }
-      - { zh: "不再和对方说话", en: "Stop speaking to them" }
+      - { zh: "他愿意一起过日子，她不用为信仰离开", en: "He wants to share his life with her, so she need not leave over faith" }
+      - { zh: "她可以先搬出去，等他信了再回来", en: "She can move out first, and come back once he believes" }
+      - { zh: "她可以劝他受洗，他不肯就离婚", en: "She can urge him to be baptized, and divorce him if he refuses" }
     answer: 0
-    explain: { zh: "彼得前书 3:1-2 也说，不信的配偶可能“因……品行被感化过来”。耐心和爱比劝说更有力量。", en: "1 Peter 3:1-2 also says an unbelieving spouse may be won “by the behavior” of the believer. Patience and love speak louder than arguments." }
-  - q: { zh: "保罗对作父亲的说什么？", en: "What does Paul say to fathers?" }
+    explain: { zh: "保罗甚至说，不信的丈夫因着妻子成了圣洁。教会对这句话的解释不同。保罗在这里没有把这样的家看作不洁净的。", en: "Paul even says that the unbelieving husband is made holy through his wife. Churches explain this sentence differently. Paul does not treat such a home as unclean here." }
+  - q: { zh: "小雅结婚六年，没有孩子。婆婆说：“一定是你犯了罪。”路加福音 1:6-7 说，撒迦利亚和伊利莎白在神面前是义人，却没有孩子。从这里可以看出什么？", en: "Ya has been married for six years and has no child. Her mother-in-law says, “You must have sinned.” Luke 1:6-7 says that Zacharias and Elizabeth were righteous before God and had no child. What can we see from this?" }
+    section: 5
     options:
-      - { zh: "不要惹儿女的气", en: "Do not provoke your children" }
-      - { zh: "要叫儿女凡事都怕你", en: "Make your children fear you in everything" }
-      - { zh: "儿女的事都交给母亲", en: "Leave the children to their mother" }
-    answer: 0
-    explain: { zh: "保罗说：“你们作父亲的，不要惹儿女的气，恐怕他们失了志气”（西 3:21）。", en: "Paul tells fathers not to provoke their children, so that they will not lose heart (Colossians 3:21)." }
+      - { zh: "她先认罪，以后神就会给她孩子", en: "If she confesses first, God will then give her a child" }
+      - { zh: "没有孩子，不说明她犯了什么罪", en: "Having no child does not show that she has sinned" }
+      - { zh: "有孩子的人，在神面前比她更好", en: "People who have children are better than she is before God" }
+    answer: 1
+    explain: { zh: "这两位老人后来有了儿子。圣经没有应许每一对夫妻都会这样。小雅可以难过，也可以和丈夫一起去看医生。", en: "This old couple later had a son. The Bible does not promise this to every couple. Ya may be sad, and she and her husband can also see a doctor together." }
 further:
   - label: { zh: "关键经文", en: "Key Passages" }
     path: Bible_Timeline/Key_Passages_Bilingual.md
     why: { zh: "查找关于爱和家庭的经文。", en: "Find passages about love and family." }
+sources:
+  - label: { zh: "为什么有人留在受虐待的关系里（美国全国家庭暴力热线）", en: "Why People Stay (National Domestic Violence Hotline, United States)" }
+    url: "https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/"
+    kind: reference
+    supports: { zh: "离开施暴的人，常常是最危险的时候", en: "Leaving is often the most dangerous time for survivors of abuse" }
+  - label: { zh: "离开施暴的人（美国妇女健康办公室）", en: "Leaving an abusive relationship (Office on Women's Health, United States)" }
+    url: "https://womenshealth.gov/relationships-and-safety/domestic-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "许多施暴的人在对方离开以后更加暴力；计划只告诉不会传话的人；帮助受害者的人可以一起作安全计划", en: "Many abusers get more violent after the victim leaves; share plans only with people who will not tell the abuser; advocates can help make a safety plan" }
 ---
 
-## 婚姻是盟约 | Marriage is a covenant
+## 二人成为一体 | Two become one
 
-创世记说：“人要离开父母，与妻子连合，二人成为一体”（创 2:24）。先知玛拉基称妻子为“盟约的妻”，说耶和华在夫妻中间“作见证”（玛 2:14）。各大传统历来把婚姻理解为一男一女在神面前立的终身盟约。<br>
-Genesis says, “a man will leave his father and his mother, and will join with his wife, and they will be one flesh” (Genesis 2:24). The prophet Malachi calls a wife “the wife of your covenant” and says Yahweh “has been witness” between husband and wife (Malachi 2:14). The major traditions have historically understood marriage as a lifelong covenant between a man and a woman before God.
+创世记说：“人要离开父母，与妻子连合，二人成为一体”（创 2:24）。结了婚，仍然可以孝敬父母。家里的大事，由夫妻两个人一起决定。<br>
+Genesis says, “a man will leave his father and his mother, and will join with his wife, and they will be one flesh” (Genesis 2:24). Married people can still honor their parents. Husband and wife make the big decisions of the home together.
 
-“离开父母”在中国文化里需要特别留意：孝敬父母仍然重要，但夫妻的关系要放在首位，重要的决定由夫妻一同作。<br>
-“Leaving father and mother” deserves special attention in Chinese culture: honouring parents remains important, but the marriage comes first, and important decisions are made by husband and wife together.
+玛拉基称妻子为“你盟约的妻”（玛 2:14）。盟约是郑重的约定。各大传统历来把婚姻看作一男一女终身的盟约。<br>
+Malachi calls a wife “the wife of your covenant” (Malachi 2:14). A covenant is a solemn agreement. The major traditions have historically seen marriage as a lifelong covenant between a man and a woman.
 
-## 夫妻之间 | Between husband and wife
+## 夫妻彼此相待 | How husband and wife treat each other
 
-保罗讲夫妻关系，是从“存敬畏基督的心，彼此顺服”（弗 5:21）开始的。他要丈夫爱妻子，“正如基督爱教会，为教会舍己”（弗 5:25），“不可苦待她们”（西 3:19）。彼得说，丈夫要“按情理和妻子同住”，敬重她，因为她“与你一同承受生命之恩”（彼前 3:7）。<br>
-Paul begins his teaching on marriage with “subjecting yourselves to one another in the fear of Christ” (Ephesians 5:21). He tells husbands to love their wives “even as Christ also loved the assembly, and gave himself up for it” (Ephesians 5:25), and “don't be bitter against them” (Colossians 3:19). Peter says husbands should live with their wives “according to knowledge,” honouring them as “joint heirs of the grace of life” (1 Peter 3:7).
+保罗先说“彼此顺服”（弗 5:21），再对妻子说话，然后叫丈夫爱妻子，“正如基督爱教会，为教会舍己”（弗 5:25）。他也说，丈夫不可苦待妻子（西 3:19）。<br>
+Paul first writes of “subjecting yourselves to one another” (Ephesians 5:21). Then he speaks to wives, and he tells husbands to love their wives, “even as Christ also loved the assembly, and gave himself up for it” (Ephesians 5:25). He also says that husbands should not be bitter against their wives (Colossians 3:19).
 
-妻子要顺服丈夫的经文（弗 5:22-24），各传统的理解不同，“扎根成长”路径里“女性在教会中的服事”和“以弗所书”导读介绍了这些看法。圣经说的顺服和爱，都不要求人忍受暴力或虐待。如果家里有暴力或虐待，先顾安全，联系当地的紧急服务和可以帮助的人。<br>
-The traditions understand the passages on wives submitting to husbands (Ephesians 5:22-24) differently; the lessons on women in ministry and on Ephesians in the Going Deeper path introduce the views. The Bible's call to submission and love does not ask anyone to endure violence or abuse. If there is violence or abuse at home, put safety first and contact local emergency services and people who can help.
+日常有争执，可以先听对方说完。谈不好，可以找牧者或者婚姻辅导员。<br>
+In everyday quarrels, you can first hear each other out. If talking does not help, you can go to a pastor or a marriage counselor.
 
-几个实际的做法：<br>
-Some practical steps:
+## 配偶不信主 | When your husband or wife does not believe
 
-- **一起祷告**，哪怕只是几句话。<br>
-  **Pray together**, even if only a few sentences.
-- **不要带着怒气过夜**：“生气却不要犯罪；不可含怒到日落”（弗 4:26）。<br>
-  **Don't go to bed angry**: “Be angry, and don't sin. Don't let the sun go down on your wrath” (Ephesians 4:26).
-- **用哥林多前书 13 章检查自己**：“爱是恒久忍耐，又有恩慈……不计算人的恶。”<br>
-  **Check yourself against 1 Corinthians 13**: “Love is patient and is kind... takes no account of evil.”
-- **需要时寻求帮助**，例如请教会的牧者或专业的婚姻辅导。<br>
-  **Seek help when needed**, for example from a pastor or a professional marriage counsellor.
+保罗说，不信的一方情愿同住，信主的就不要离弃他。对方要走，就由他走（林前 7:12-15）。<br>
+Paul says that if the unbelieving partner is content to stay, the believer should not leave. If the other wants to go, let there be separation (1 Corinthians 7:12-15).
 
-## 配偶还没有信主 | When your spouse does not yet believe
+你可以请他一起去教会，他说不去，就尊重他。他信不信，不由你决定。<br>
+You can invite your husband or wife to church, and respect it if the answer is no. Whether the other person comes to believe is not in your power.
 
-保罗说：“倘若某弟兄有不信的妻子，妻子也情愿和他同住，他就不要离弃妻子”，反过来也是一样（林前 7:12-13）。彼得说，不信的配偶“虽然不听道，也可以因妻子的品行被感化过来”（彼前 3:1）。<br>
-Paul says, “if any brother has an unbelieving wife, and she is content to live with him, let him not leave her,” and the same for a wife (1 Corinthians 7:12-13). Peter says an unbelieving spouse may be won “by the behavior” of the believer “without a word” (1 Peter 3:1).
+## 家里有暴力 | When there is violence at home
 
-保罗也说，不信的一方若要离去，就由他离去；遇着这样的事，信主的一方不必拘束（林前 7:15）。如果配偶打你、威胁你或者虐待你，那不是你的错。先到安全的地方，并向可信任的人和有关部门求助。<br>
-Paul also says that if the unbelieving spouse leaves, the believer is not bound (1 Corinthians 7:15). If your spouse hits, threatens, or abuses you, it is not your fault. Get to safety first, and seek help from people you trust and from the authorities.
+圣经讲顺服、忍耐和饶恕，没有叫人留下来挨打。你可以离开。离开的时候可能更危险，所以事先不要让对方知道。和信得过的人，或者帮助受害者的机构，悄悄计划。情况紧急，先到安全的地方，马上报警。<br>
+The Bible speaks of submission, patience and forgiveness, and it does not tell anyone to stay and be beaten. You may leave. Leaving can raise the danger, so do not let the violent person know beforehand. Plan quietly with someone you trust or with an organization that helps victims. In an emergency, get to a safe place first and call the police at once.
 
-在这样的家庭里，可以尊重配偶的想法，不勉强对方去教会；用爱和忍耐生活；为对方祷告。信仰上的不同，不是不爱对方的理由。<br>
-In such a home you can respect your spouse's views and not pressure them to come to church; live with love and patience; and pray for them. A difference in faith is no reason to love them less.
+教会对离婚和再婚的看法不同，“婚姻、离婚和再婚：各传统的教导”一课有介绍。离过婚的人，一样可以向神祷告。<br>
+Churches differ on divorce and remarriage. The lesson “Marriage, divorce, and remarriage: what the traditions teach” describes their views. Those who have been divorced can pray to God like anyone else.
 
-## 父母和儿女 | Parents and children
+## 单身，或者没有孩子 | Single, or without children
 
-“要孝敬父母”是“第一条带应许的诫命”（弗 6:2）。保罗也对父母说：“你们作父亲的，不要惹儿女的气，恐怕他们失了志气”（西 3:21）。家里的信仰，更多是通过日常生活传给孩子的：“无论你坐在家里，行在路上，躺下，起来，都要谈论”（申 6:7）。<br>
-“Honor your father and mother” is the first commandment with a promise (Ephesians 6:2). Paul also tells parents, “Fathers, don't provoke your children, so that they won't be discouraged” (Colossians 3:21). Faith is passed on in a home mostly through daily life: “talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up” (Deuteronomy 6:7).
+耶稣没有结婚。保罗写信的时候也是单身，他说各人领受神的恩赐，“一个是这样，一个是那样”（林前 7:7）。单身的人不用赶着结婚。<br>
+Jesus did not marry. Paul too was single when he wrote that each has his own gift from God, “one of this kind, and another of that kind” (1 Corinthians 7:7). Single people need not hurry to marry.
 
-## 单身 | Singleness
-
-耶稣没有结婚；保罗写这封信的时候也是单身。保罗说：“我愿意众人像我一样；只是各人领受神的恩赐，一个是这样，一个是那样”（林前 7:7）。单身不是“少了什么”，也可以专心服事神（林前 7:32-35）。教会是神的家，单身的弟兄姊妹在其中同样是家人。<br>
-Jesus did not marry, and Paul was single when he wrote this letter. Paul says, “I wish that all men were like me. However each man has his own gift from God, one of this kind, and another of that kind” (1 Corinthians 7:7). Singleness is not a lack, and it can free a person to serve God with undivided attention (1 Corinthians 7:32-35). The church is God's household, and single brothers and sisters are family there too.
-
-关于离婚、再婚和性伦理，各传统的看法，“扎根成长”路径里有专门的两课介绍。<br>
-On divorce, remarriage, and sexual ethics, the Going Deeper path has two lessons introducing the traditions' views.
+有的夫妻想要孩子，却没有。难过的时候，可以告诉神。别人不应该拿孩子的事来逼他们。<br>
+Some couples long for a child and have none. When they are sad, they can tell God. Others should not put pressure on them about children.

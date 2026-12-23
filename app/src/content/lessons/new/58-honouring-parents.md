@@ -3,14 +3,15 @@ title:
   zh: "孝敬父母：成年以后怎样尊敬和照顾父母"
   en: "Honouring parents: respecting and caring for them as an adult"
 summary:
-  zh: "当孝敬父母是第一条带应许的诫命。成年以后怎样尊重、关心和照顾年老的父母，以及父母不理解信仰、相隔很远或关系受伤时怎么办。"
-  en: "Honouring parents is the first commandment with a promise. How adults respect and care for ageing parents, and what to do when parents don't understand our faith, live far away or the relationship is wounded."
+  zh: "长大以后，怎样孝敬父母？这一课读十诫和耶稣的话，讲照顾年老的父母、和父母意见不同，也讲父母伤害过你的时候怎么办。"
+  en: "How do we honor our parents once we are grown? This lesson reads the Ten Commandments and the words of Jesus. It speaks of caring for aging parents, of disagreeing with them, and of what to do when parents have hurt you."
 unit: living-people
 order: 4
 minutes: 7
 status: published
 review: checked
 art: reading-generations
+steps: true
 scripture:
   - ref: 出埃及记 20:12
     refEn: Exodus 20:12
@@ -23,63 +24,75 @@ scripture:
       zh: "耶稣见母亲和他所爱的那门徒站在旁边，就对他母亲说：“母亲（原文是妇人），看，你的儿子！”又对那门徒说：“看，你的母亲！”从此，那门徒就接她到自己家里去了。"
       en: "Therefore when Jesus saw his mother, and the disciple whom he loved standing there, he said to his mother, “Woman, behold, your son!” Then he said to the disciple, “Behold, your mother!” From that hour, the disciple took her to his own home."
 reflect:
-  - { zh: "这个星期，你可以用什么具体的方式向父母表达尊敬和关心？", en: "This week, what concrete way could you show your parents respect and care?" }
-  - { zh: "你和父母之间有没有需要带到神面前的难处？", en: "Is there a difficulty between you and your parents that you need to bring to God?" }
+  - { zh: "你和父母的关系现在怎样？你想对神说什么？", en: "How are things between you and your parents now? What would you like to say to God about it?" }
+  - { zh: "照顾父母的事，有没有一部分可以请别人和你一起分担？", en: "In caring for your parents, is there a part that someone could share with you?" }
 check:
-  - q: { zh: "耶稣在十字架上怎样安排他母亲？", en: "On the cross, what arrangement did Jesus make for his mother?" }
+  - q: { zh: "父亲叫成年的儿子阿明在一张假收据上签字，说：“你不签，就是不孝。”阿明可以怎样做？", en: "A father asks his grown son Ming to sign a false receipt and says, “If you do not sign, you are no good son.” What could Ming do?" }
+    section: 1
     options:
-      - { zh: "交给他所爱的那门徒照顾", en: "Entrusted her to the beloved disciple" }
-      - { zh: "叫她回加利利的老家", en: "Sent her back to Galilee" }
-      - { zh: "交给他的弟兄们照顾", en: "Left her with his brothers" }
-    answer: 0
-    explain: { zh: "耶稣在十字架上看见母亲和他所爱的门徒站在旁边，就对母亲说：“母亲，看你的儿子！”又对那门徒说：“看你的母亲！”从此那门徒接她到自己家里去了（约 19:26-27）。在极大的痛苦中，耶稣仍然照顾母亲。", en: "From the cross Jesus saw his mother and the disciple he loved, and said to her, “Woman, behold your son!” and to the disciple, “Behold, your mother!” From then on the disciple took her into his home (John 19:26-27). In agony Jesus still provided for his mother." }
-  - q: { zh: "耶稣为什么责备“各耳板”的做法？", en: "Why did Jesus rebuke the “Corban” practice?" }
+      - { zh: "签字是听话，出了事由父亲负责", en: "Sign, since that is obeying, and his father will answer for it" }
+      - { zh: "不签，也好好对父亲说明为什么", en: "Refuse to sign, and explain to his father calmly why" }
+      - { zh: "不签，从此不再认他作父亲", en: "Refuse to sign, and no longer treat him as his father" }
+    answer: 1
+    explain: { zh: "使徒说：“顺从神，不顺从人，是应当的”（徒 5:29）。阿明可以说：“爸，这个我不能签。别的事我愿意帮你。”", en: "The apostles said, “We must obey God rather than men” (Acts 5:29). Ming can say, “Dad, I can't sign this. I am glad to help you with other things.”" }
+  - q: { zh: "有人对小慧说：“把钱全都奉献吧，你妈妈的药费神会管。”想到马可福音 7:9-13，她可以怎样做？", en: "Someone tells Hui, “Give all your money to the church. God will see to your mother's medicine.” With Mark 7:9-13 in mind, what could she do?" }
+    section: 2
     options:
-      - { zh: "人用“已献给神”做借口，不奉养父母", en: "People used “given to God” to avoid supporting parents" }
-      - { zh: "因为他们献给圣殿的礼物太少", en: "They gave too little to the temple" }
-      - { zh: "因为那些父母自己已经很富有", en: "Those parents were already rich" }
+      - { zh: "先留出妈妈的药费，再想奉献多少", en: "Set aside the money for the medicine, and then think about what to give" }
+      - { zh: "先全部奉献，再求神另外给她药费", en: "Give it all first, and then ask God to provide for the medicine" }
+      - { zh: "把钱奉献了，以后妈妈由教会来养", en: "Give the money, and leave her mother's care to the church from then on" }
     answer: 0
-    explain: { zh: "耶稣说，摩西吩咐要孝敬父母，你们倒说，人若对父母说“我所当奉给你的已经作了各耳板（就是供献的意思）”，以后就不用奉养父母了。这样就是用传统废了神的道（可 7:10-13）。", en: "Jesus said Moses commanded honoring parents, but they taught that if someone declared his support for his parents “Corban,” a gift to God, he need not help them. This voided God's word by tradition (Mark 7:10-13)." }
-  - q: { zh: "路得对婆婆拿俄米说了什么？", en: "What did Ruth say to her mother-in-law Naomi?" }
+    explain: { zh: "保罗说，奉献要随本心，“不要作难，不要勉强”（林后 9:7）。有人催小慧拿出药费，她可以拒绝。", en: "Paul says that each should give as he has decided, “not grudgingly or under compulsion” (2 Corinthians 9:7). When someone presses Hui to hand over the money for medicine, she can say no." }
+  - q: { zh: "父亲从前常常打阿玲。现在他老了，要她搬回去照顾他。阿玲一想到就发抖。她可以怎样想？", en: "Ling's father used to beat her often. Now he is old and wants her to move back and care for him. Ling trembles at the thought. How could she think about it?" }
+    section: 4
     options:
-      - { zh: "你往哪里去，我也往那里去", en: "Where you go, I will go" }
-      - { zh: "我要回到摩押娘家去了", en: "I am going back to my family in Moab" }
-      - { zh: "你年老了，我照顾不了你", en: "You are old; I cannot care for you" }
-    answer: 0
-    explain: { zh: "路得对婆婆拿俄米说：“你往哪里去，我也往那里去；你在哪里住宿，我也在那里住宿；你的国就是我的国，你的神就是我的神”（得 1:16）。这一课用路得作照顾长辈的榜样。", en: "Ruth told Naomi that where she went, Ruth would go; where she stayed, Ruth would stay; her people would be Ruth's people and her God Ruth's God (Ruth 1:16). The lesson holds up Ruth as an example of caring for an older family member." }
+      - { zh: "他已经老了，她应当把从前的事忘掉", en: "He is old now, so she should forget what happened" }
+      - { zh: "他先道了歉，她就应当搬回去和他住", en: "Once he has apologized, she should move back in with him" }
+      - { zh: "她可以不搬回去，请别人安排他的照顾", en: "She can stay where she is, and ask others to arrange his care" }
+    answer: 2
+    explain: { zh: "阿玲可以问社区、医院，或者别的亲人。她做不到，也可以把这件事交给他们，自己不出面。害怕不说明她不孝。", en: "Ling can ask the local community services, a hospital or other relatives. If it is too much for her, she can leave it with them and stay out of it herself. Being afraid does not make her a bad daughter." }
+sources:
+  - label: { zh: "为什么有人留在受虐待的关系里（美国全国家庭暴力热线）", en: "Why People Stay (National Domestic Violence Hotline, United States)" }
+    url: "https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/"
+    kind: reference
+    supports: { zh: "离开施暴的人，常常是最危险的时候", en: "Leaving is often the most dangerous time for survivors of abuse" }
+  - label: { zh: "离开施暴的人（美国妇女健康办公室）", en: "Leaving an abusive relationship (Office on Women's Health, United States)" }
+    url: "https://womenshealth.gov/relationships-and-safety/domestic-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "许多施暴的人在对方离开以后更加暴力；计划只告诉不会传话的人；帮助受害者的人可以一起作安全计划", en: "Many abusers get more violent after the victim leaves; share plans only with people who will not tell the abuser; advocates can help make a safety plan" }
 ---
 
-## 第一条带应许的诫命 | The first commandment with a promise
+## 小时候和长大以后 | In childhood and as an adult
 
-“当孝敬父母，使你的日子在耶和华你神所赐你的地上得以长久”（出 20:12）。保罗说：“要孝敬父母，使你得福，在世长寿。这是第一条带应许的诫命”（弗 6:2-3）。箴言说：“你要听从生你的父亲；你母亲老了，也不可藐视她”（箴 23:22）。律法也说：“在白发的人面前，你要站起来；也要尊敬老人”（利 19:32）。<br>
-“Honor your father and your mother, that your days may be long in the land which Yahweh your God gives you” (Exodus 20:12). Paul says, “‘Honor your father and mother,’ which is the first commandment with a promise: ‘that it may be well with you, and you may live long on the earth’” (Ephesians 6:2-3). Proverbs says, “Listen to your father who gave you life, and don't despise your mother when she is old” (Proverbs 23:22). The law also says, “You shall rise up before the gray head and honor the face of the elderly” (Leviticus 19:32).
+十诫说：“当孝敬父母”（出 20:12）。保罗说，这条诫命带着应许（弗 6:2）。这句话没有说，早逝的人都是不孝的。<br>
+The Ten Commandments say, “Honor your father and your mother” (Exodus 20:12). Paul says that this commandment comes with a promise (Ephesians 6:2). It does not say that people who die young failed to honor their parents.
 
-小时候，孝敬父母常常表现为听从（西 3:20）。长大以后，孝敬父母更多表现为尊重、感恩、关心和照顾。<br>
-In childhood, honouring parents often takes the form of obedience (Colossians 3:20). In adulthood it is expressed more through respect, gratitude, concern, and care.
+保罗叫儿女“在主里”听从父母（弗 6:1）。长大以后，你自己作决定，也自己负责。你仍然可以尊重父母，感谢他们，关心他们。<br>
+Paul tells children to obey their parents “in the Lord” (Ephesians 6:1). As an adult you make your own decisions and answer for them. You can still respect your parents, thank them and care about them.
 
-## 照顾年老的父母 | Caring for ageing parents
+## 照顾年老的父母 | Caring for aging parents
 
-保罗说，儿女“先在自己家中学着行孝，报答亲恩，因为这在神面前是可悦纳的”（提前 5:4）。他还说：“人若不看顾亲属，就是背了真道，比不信的人还不好”（提前 5:8）。<br>
-Paul says children should “learn first to show piety toward their own family and to repay their parents, for this is acceptable in the sight of God” (1 Timothy 5:4). He adds, “if anyone doesn't provide for his own, and especially his own household, he has denied the faith, and is worse than an unbeliever” (1 Timothy 5:8).
+耶稣在十字架上看见母亲，就把她托付给一个门徒，那门徒接她到自己家里（约 19:26-27）。<br>
+From the cross Jesus saw his mother. He entrusted her to a disciple, who took her into his own home (John 19:26-27).
 
-耶稣在十字架上受苦的时候，还看见母亲，对他所爱的门徒说：“看，你的母亲！”“从此，那门徒就接她到自己家里去了”（约 19:26-27）。<br>
-While suffering on the cross, Jesus saw his mother and said to the disciple he loved, “Behold, your mother!” “From that hour, the disciple took her to his own home” (John 19:26-27).
+当时有人说，东西已经献给神了，就不用拿来奉养父母。耶稣说，这是废了神的道（可 7:11-13）。<br>
+Some people in those days said that their goods had been given to God, and so they need not support their parents. Jesus said that this made void the word of God (Mark 7:11-13).
 
-## 不可用信仰做借口 | Faith is no excuse
+照顾老人很累。你可以和兄弟姊妹商量钱和时间，也可以找社区、医生帮忙。请人来照顾，或者送去养老院，不等于不孝。<br>
+Caring for old people is tiring. You can talk with your brothers and sisters about money and time, and ask a doctor or local services for help. Hiring a caregiver or choosing a nursing home does not mean that you fail to honor your parents.
 
-耶稣责备当时的一些宗教领袖：人对父母说，“我所当奉给你的，已经作了各耳板”，意思是已经献给神了，“以后你们就不容他再奉养父母”（可 7:11-12）。耶稣说这是废了神的话（可 7:13）。教会的事工、读经祷告，都不能成为忽视父母的理由。<br>
-Jesus rebuked some religious leaders of his day: a person could tell his parents, “Whatever profit you might have received from me is Corban,” that is, given to God, “then you no longer allow him to do anything for his father or his mother” (Mark 7:11-12). Jesus said this made void the word of God (Mark 7:13). Church activities, Bible reading, and prayer are never reasons to neglect one's parents.
+## 意见不同，住得远 | When you disagree or live far away
 
-## 一些常见的难处 | Some common difficulties
+工作、婚姻和信仰，父母可能不赞成你的决定。你可以听他们说完，再说明自己的想法，不用骂，也不用骗。<br>
+Your parents may not agree with your decisions about work, marriage or faith. You can hear them out and then explain what you think, without insults and without deceiving them.
 
-- **父母不理解信仰**：耶稣说：“爱父母过于爱我的，不配作我的门徒”（太 10:37）。跟随耶稣排在第一位，同时仍然尊敬和关心父母。“家人不理解怎么办？”一课讲到更多。<br>
-  **Parents who do not understand the faith**: Jesus said, “He who loves father or mother more than me is not worthy of me” (Matthew 10:37). Following Jesus comes first, while still honouring and caring for parents. The lesson on when family does not understand says more.
-- **相隔很远**：在外地或外国读书工作，可以定期打电话、视频，记得重要的日子，为父母祷告，有机会就回去看望。<br>
-  **Living far away**: when studying or working in another city or country, call or video chat regularly, remember important dates, pray for your parents, and visit when you can.
-- **关系受过伤**：有些父母曾经严重伤害过儿女。孝敬父母不要求你回到危险的处境，也不要求你假装没事。可以在安全的距离上尊重他们，同时寻求可信任的人和专业的帮助。保罗说：“若是能行，总要尽力与众人和睦”（罗 12:18）。<br>
-  **A wounded relationship**: some parents have seriously harmed their children. Honouring parents does not require you to return to danger or pretend nothing happened. You can respect them from a safe distance while seeking help from trusted people and professionals. Paul says, “If it is possible, as much as it is up to you, be at peace with all men” (Romans 12:18).
+住得远，可以打电话，问问他们今天吃了什么，看过医生没有。<br>
+If you live far away, you can call and ask what they ate today and whether they have seen the doctor.
 
-## 路得的榜样 | Ruth's example
+## 父母伤害过你 | If your parents have hurt you
 
-路得对婆婆拿俄米说：“你往哪里去，我也往那里去；你在哪里住宿，我也在那里住宿；你的国就是我的国，你的神就是我的神”（得 1:16）。她照顾年老的婆婆，神也赐福给她。“路得：外族寡妇和大卫的家谱”一课讲到她的故事，“清明、春节和祭祖：信徒怎样尊敬祖先”一课讲到怎样纪念去世的长辈。<br>
-Ruth told her mother-in-law Naomi, “where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God” (Ruth 1:16). She cared for her ageing mother-in-law, and God blessed her. The lesson on Ruth tells her story, and the lesson on honouring ancestors discusses remembering elders who have died.
+有的父母打过、羞辱过，或者侵犯过儿女。那不是你的错。孝敬父母，没有要你替他们保密，也没有要你回到危险里。你可以少见面，也可以不见面。<br>
+Some parents have beaten, humiliated or sexually abused their children. That was not your fault. Honoring your parents does not require you to keep their secret or to go back into danger. You can see them less, or not at all.
+
+如果现在还有人在家里伤害你，你可以离开。离开的时候可能更危险，所以事先不要让他知道，和信得过的人，或者帮助受害者的机构，悄悄计划。情况紧急，先到安全的地方，马上报警。你还没成年，可以找信得过的老师，或者保护儿童的机构。<br>
+If someone at home is still hurting you, you may leave. Leaving can raise the danger, so do not let that person know beforehand. Plan quietly with someone you trust or with an organization that helps victims. In an emergency, get to a safe place first and call the police at once. If you are under age, you can turn to a teacher you trust or to a child protection agency.

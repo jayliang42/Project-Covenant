@@ -3,14 +3,15 @@ title:
   zh: "受了冤屈的时候：交托、不报复，也可以说话"
   en: "When you are treated unfairly: entrusting, not retaliating, and speaking up"
 summary:
-  zh: "在工作、学校、家里或教会都可能受委屈。基督被骂不还口，保罗说不要以恶报恶；耶稣被打时也发问，保罗也说明自己的权利。怎样面对不公平。"
-  en: "We may be treated unfairly at work, school, home or church. Christ did not curse back and Paul said not to repay evil, yet Jesus questioned the blow and Paul claimed his rights. Responding to injustice."
+  zh: "被人冤枉，或者拿不到工钱的时候，信徒可以怎样做？这一课讲耶稣、大卫和保罗，讲不报复，也讲怎样留证据，怎样找人帮助。"
+  en: "What can believers do when they are falsely accused, or are not paid for their work? This lesson tells about Jesus, David and Paul. It speaks of not taking revenge, of keeping evidence, and of getting help."
 unit: living-people
 order: 10
 minutes: 7
 status: published
 review: checked
 art: weighing-evidence
+steps: true
 scripture:
   - ref: 彼得前书 2:23
     refEn: 1 Peter 2:23
@@ -23,73 +24,77 @@ scripture:
       zh: "当将你的事交托耶和华，并倚靠他，他就必成全。他要使你的公义如光发出，使你的公平明如正午。"
       en: "Commit your way to Yahweh. Trust also in him, and he will do this: he will make your righteousness shine out like light, and your justice as the noon day sun."
 reflect:
-  - { zh: "你最近有没有受了委屈？你心里最想做的回应是什么？", en: "Have you been treated unfairly recently? What response do you most want to make?" }
-  - { zh: "在你的处境里，哪些事需要默默交托给神，哪些事需要平静地说出来？", en: "In your situation, what needs to be quietly entrusted to God, and what needs to be said calmly?" }
+  - { zh: "最近有没有一件不公平的事？你想怎样告诉神？", en: "Has something unfair happened lately? How would you like to tell God about it?" }
+  - { zh: "这件事，你可以找谁帮你看清楚下一步？", en: "Who could help you see the next step in this matter?" }
 check:
-  - q: { zh: "耶稣被差役打的时候说了什么？", en: "What did Jesus say when an officer struck him?" }
+  - q: { zh: "经理当着大家说小刘偷了钱。朋友劝他：“基督被骂不还口，你就什么都别说。”照约翰福音 18:23，小刘可以怎样做？", en: "In front of everyone the manager says that Liu stole money. A friend advises him, “Christ did not answer insults, so say nothing at all.” Going by John 18:23, what could Liu do?" }
+    section: 2
     options:
-      - { zh: "他默默忍受，一句话也没有说", en: "He bore it silently and said nothing" }
-      - { zh: "他叫天上的天使来惩罚那人", en: "He called angels from heaven to punish the man" }
-      - { zh: "我若说的是，你为什么打我呢？", en: "If I spoke well, why do you strike me?" }
-    answer: 2
-    explain: { zh: "大祭司的一个差役用手掌打耶稣。耶稣说：我若说的不是，你可以指证那不是；我若说的是，你为什么打我呢？（约 18:22-23）。他没有报复，也没有假装这是对的。", en: "An officer struck Jesus. Jesus said that if he had spoken wrongly, testify to the wrong; but if rightly, why strike him? (John 18:22-23). He did not retaliate, nor did he pretend it was right." }
-  - q: { zh: "罗马书 12 章说，我们该怎样胜过恶？", en: "According to Romans 12, how are we to overcome evil?" }
-    options:
-      - { zh: "远远躲开所有人", en: "Avoid everyone" }
-      - { zh: "以善胜恶", en: "Overcome evil with good" }
-      - { zh: "以恶报恶", en: "Repay evil with evil" }
+      - { zh: "不出声，因为一开口就是在还口", en: "Keep quiet, because to speak at all is to answer back" }
+      - { zh: "平静地问经理，这样说有什么证据", en: "Calmly ask the manager what evidence there is for this" }
+      - { zh: "把经理的私事说出来，让大家评理", en: "Reveal the manager's private affairs, and let everyone judge" }
     answer: 1
-    explain: { zh: "罗马书 12:21 说，你不可为恶所胜，反要以善胜恶。前面保罗说不要自己伸冤，宁可让步，听凭主怒（12:19）。这不等于要人留在危险中；遇到伤害仍要寻求安全和帮助。", en: "Romans 12:21 tells us to overcome evil with good instead of being overcome by it. Before this Paul says to leave vengeance to God (12:19). This does not mean staying in danger; seek safety and help when harmed." }
-  - q: { zh: "这一课说，把事交托给神是什么意思？", en: "According to this lesson, what does entrusting our cause to God mean?" }
+    explain: { zh: "耶稣也请打他的人拿出凭据来：“你可以指证那不是”。小刘可以说明事实，也可以请公司查清楚，不用骂人。", en: "Jesus too asked the man who struck him for proof: “testify of the evil.” Liu can state the facts and ask the company to look into it, without insulting anyone." }
+  - q: { zh: "老板三个月没有发工资。几个工人想去投诉，有人说：“信徒应当交托神，不要去告人。”可以怎样回答？", en: "The boss has paid no wages for three months. Some workers want to file a complaint. Someone says, “Believers should leave it to God and not go to the authorities.” What could one answer?" }
+    section: 3
     options:
-      - { zh: "把最后的判断留给神", en: "Leaving the final judgment to God" }
-      - { zh: "以后什么话都不再说", en: "Never saying anything again" }
-      - { zh: "等机会再自己报复", en: "Waiting for a chance to get even" }
+      - { zh: "可以祷告，也可以带着记录去投诉", en: "We can pray, and we can also take our records and complain" }
+      - { zh: "应当再等一等，免得老板丢了面子", en: "We should wait longer, so that the boss does not lose face" }
+      - { zh: "可以先拿店里的货，来抵没发的钱", en: "We can first take goods from the shop in place of the pay" }
     answer: 0
-    explain: { zh: "诗篇说：“当将你的事交托耶和华，并倚靠他，他就必成全。”（诗 37:5）这一课说，交托，就是把最后的判断留给神。交托也不等于什么都不能说。", en: "The psalm says to commit your way to the LORD and trust in him, and he will act (Psalm 37:5). The lesson says entrusting means leaving the final judgment to God. It does not mean we can say nothing." }
+    explain: { zh: "律法叫雇主当日发工价，因为雇工等着用钱（申 24:15）。耶稣的比喻里，有一个寡妇一次又一次去找官，求他给她伸冤（路 18:3）。", en: "The law tells employers to pay wages the same day, because the worker depends on them (Deuteronomy 24:15). In a parable of Jesus, a widow goes to the judge again and again and asks for justice (Luke 18:3)." }
+  - q: { zh: "扫罗哭着对大卫认错，可是大卫没有跟他回去，仍然上了山寨（撒上 24:16-22）。从这里可以看出什么？", en: "Saul wept and told David that he had done wrong. David still did not go back with him, and went up to the stronghold (1 Samuel 24:16-22). What can we see from this?" }
+    section: 4
+    options:
+      - { zh: "大卫没有跟他走，说明他还想报复", en: "David did not go with him, so he still wanted revenge" }
+      - { zh: "扫罗既然哭了，大卫就没有危险了", en: "Since Saul wept, David was no longer in danger" }
+      - { zh: "不报复一个人，也可以和他保持距离", en: "One can leave revenge alone and still keep one's distance" }
+    answer: 2
+    explain: { zh: "后来扫罗又带了三千人去追大卫（撒上 26:2）。人说了“我错了”，你仍然可以先看他以后怎样做。", en: "Later Saul took three thousand men and went after David again (1 Samuel 26:2). When someone says “I was wrong,” you can still wait and see what he does." }
+sources:
+  - label: { zh: "为什么有人留在受虐待的关系里（美国全国家庭暴力热线）", en: "Why People Stay (National Domestic Violence Hotline, United States)" }
+    url: "https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/"
+    kind: reference
+    supports: { zh: "离开施暴的人，常常是最危险的时候", en: "Leaving is often the most dangerous time for survivors of abuse" }
+  - label: { zh: "离开施暴的人（美国妇女健康办公室）", en: "Leaving an abusive relationship (Office on Women's Health, United States)" }
+    url: "https://womenshealth.gov/relationships-and-safety/domestic-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "许多施暴的人在对方离开以后更加暴力；计划只告诉不会传话的人；帮助受害者的人可以一起作安全计划", en: "Many abusers get more violent after the victim leaves; share plans only with people who will not tell the abuser; advocates can help make a safety plan" }
 ---
 
-## 圣经里受冤屈的人 | People in Scripture who were wronged
+## 约瑟说出自己的冤屈 | Joseph spoke about the wrong done to him
 
-约瑟被主人的妻子诬告，被下在监里。可是“耶和华与约瑟同在，向他施恩”（创 39:21）。多年以后，他对哥哥们说：“从前你们的意思是要害我，但神的意思原是好的”（创 50:20）。大卫被扫罗追杀，有机会报复，却说：“愿耶和华在你我中间判断是非，在你身上为我伸冤，我却不亲手加害于你”（撒上 24:12）。<br>
-Joseph was falsely accused by his master's wife and put in prison. Yet “Yahweh was with Joseph, and showed kindness to him” (Genesis 39:21). Years later he told his brothers, “you meant evil against me, but God meant it for good” (Genesis 50:20). Hunted by Saul, David had a chance for revenge but said, “May Yahweh judge between me and you, and may Yahweh avenge me of you; but my hand will not be on you” (1 Samuel 24:12).
+主人的妻子诬告约瑟，约瑟就被关进监里。神与他同在（创 39:19-21）。<br>
+His master's wife accused Joseph falsely, and he was put in prison. God was with him (Genesis 39:19-21).
 
-## 交托那按公义审判的主 | Entrusting ourselves to the righteous Judge
+约瑟没有把冤屈藏起来。他对一个要出监的人说，自己没有做过该坐监的事，请他在法老面前提到自己（创 40:14-15）。<br>
+Joseph did not hide the wrong. He told a man who was about to be released that he had done nothing to deserve prison, and asked him to mention his name to Pharaoh (Genesis 40:14-15).
 
-彼得写信给作仆人的信徒，其中有些人的主人待他们不好（彼前 2:18）。他说：“倘若人为叫良心对得住神，就忍受冤屈的苦楚，这是可喜爱的。”这段话讲的是他们的处境，没有叫能离开危险的人留下来。他指着基督说：“他被骂不还口；受害不说威吓的话，只将自己交托那按公义审判人的主”（彼前 2:19, 23）。<br>
-Peter wrote to believers who were servants, some of them under harsh masters (1 Peter 2:18): “For it is commendable if someone endures pain, suffering unjustly, because of conscience toward God.” He was speaking to their situation, and he does not tell people who can leave danger to stay in it. Of Christ he said, “When he was cursed, he didn't curse back. When he suffered, he didn't threaten, but committed himself to him who judges righteously” (1 Peter 2:19, 23).
+## 耶稣没有骂回去，也问了一句 | Jesus did not insult back, and he asked a question
 
-诗篇说：“当将你的事交托耶和华，并倚靠他，他就必成全。他要使你的公义如光发出，使你的公平明如正午”（诗 37:5-6）。交托，就是把最后的判断留给神。<br>
-A psalm says, “Commit your way to Yahweh. Trust also in him, and he will do this: he will make your righteousness shine out like light, and your justice as the noon day sun” (Psalm 37:5-6). To entrust is to leave the final verdict to God.
+彼得说，耶稣“被骂不还口”，把自己交托给按公义审判的神（彼前 2:23）。可是耶稣受审的时候，有差役打他，他说：“我若说的不是，你可以指证那不是；我若说的是，你为什么打我呢？”（约 18:23）。<br>
+Peter says that “when he was cursed, he didn’t curse back,” and that Jesus entrusted himself to God, who judges righteously (1 Peter 2:23). Yet when an officer struck him at his trial, Jesus said, “If I have spoken evil, testify of the evil; but if well, why do you beat me?” (John 18:23).
 
-## 不以恶报恶 | Not repaying evil for evil
+彼得那段话是写给仆人的，他们的主人有的很凶（彼前 2:18）。他没有叫能离开的人留下来受苦。<br>
+Peter wrote those words to servants, and some of their masters were harsh (1 Peter 2:18). He did not tell people who can leave to stay and suffer.
 
-“不要以恶报恶……若是能行，总要尽力与众人和睦。亲爱的弟兄，不要自己伸冤”（罗 12:17-19）。“你不可为恶所胜，反要以善胜恶”（罗 12:21）。受了冤屈，心里有怒气是自然的；圣经提醒我们，不要让怒气变成报复。<br>
-“Repay no one evil for evil ... If it is possible, as much as it is up to you, be at peace with all men. Don't seek revenge yourselves, beloved” (Romans 12:17-19). “Don't be overcome by evil, but overcome evil with good” (Romans 12:21). Anger at being wronged is natural; Scripture warns us not to let it turn into revenge.
+## 投诉、证据和法律 | Complaints, evidence and the law
 
-## 也可以说话 | Speaking up is also allowed
+有人要鞭打保罗，保罗问，没有定罪就鞭打罗马人，合不合法（徒 22:25）。后来他又上告到凯撒那里（徒 25:11）。<br>
+When Paul was about to be whipped, he asked whether it was lawful to whip a Roman who had not been found guilty (Acts 22:25). Later he appealed to Caesar (Acts 25:11).
 
-交托和不报复，不等于什么都不能说。耶稣受审时，有差役打他，耶稣说：“我若说的不是，你可以指证那不是；我若说的是，你为什么打我呢？”（约 18:23）。保罗在腓立比被人不经审判就鞭打下监，他说：“我们是罗马人，并没有定罪，他们就在众人面前打了我们……叫他们自己来领我们出去吧！”（徒 16:37）。后来在耶路撒冷，他也问：“人是罗马人，又没有定罪，你们就鞭打他，有这个例吗？”（徒 22:25）。<br>
-Entrusting and refusing revenge do not mean saying nothing. When an officer struck Jesus during his trial, Jesus said, “If I have spoken evil, testify of the evil; but if well, why do you beat me?” (John 18:23). In Philippi Paul had been beaten and jailed without a trial, and he said, “They have beaten us publicly without a trial, men who are Romans, and have cast us into prison! ... let them come themselves and bring us out!” (Acts 16:37). Later in Jerusalem he asked, “Is it lawful for you to scourge a man who is a Roman, and not found guilty?” (Acts 22:25).
+你也可以写下日期和经过，留着合同和信息，放在安全的地方。然后去找工会、劳动部门、学校，或者懂法律的人。怕对方报复，就先问他们怎样做比较安全。<br>
+You too can write down the dates and what happened, and keep contracts and messages in a safe place. Then you can go to a trade union, the labor office, the school, or someone who knows the law. If you fear that the other side will retaliate, first ask them how to go about it safely.
 
-圣经也吩咐我们为别人说话：“你当为哑巴……开口……你当开口按公义判断，为困苦和穷乏的辨屈”（箴 31:8-9）。平静地说明事实，通过正当的途径申诉，都可以是信心的行动。<br>
-Scripture also tells us to speak for others: “Open your mouth for the mute ... Open your mouth, judge righteously, and serve justice to the poor and needy” (Proverbs 31:8-9). Stating the facts calmly and raising a complaint through proper channels can both be acts of faith.
+## 不报复 | Without revenge
 
-## 几个具体的做法 | Some practical steps
+扫罗追杀大卫。大卫有机会杀他，却说：“愿耶和华在你我中间判断是非”（撒上 24:12）。保罗也叫信徒不要自己伸冤（罗 12:19）。<br>
+Saul was hunting David to kill him. David had a chance to kill Saul, and he said, “May Yahweh judge between me and you” (1 Samuel 24:12). Paul too tells believers not to take revenge themselves (Romans 12:19).
 
-- **先向神倾诉**：把委屈和怒气带到神面前，像诗篇作者那样祷告：“耶和华啊，求你按我的公义和我心中的纯正判断我”（诗 7:8）。<br>
-  **Pour it out to God first**: bring your hurt and anger to God, praying as the psalmist did, “Judge me, Yahweh, according to my righteousness, and to my integrity that is in me” (Psalm 7:8).
-- **找一个信得过的人谈**：别人的眼光可以帮你看清楚，哪些是误会，哪些是真的不公平。<br>
-  **Talk with someone you trust**: another perspective can help you see what is misunderstanding and what is unfair.
-- **说话时就事论事**：说明事实，不人身攻击，也不散布对方的坏话。<br>
-  **Keep to the facts when you speak**: state what happened, without personal attacks or spreading gossip.
-- **不要自己报复**：把最后的判断交给神。<br>
-  **Do not take revenge**: leave the final judgment to God.
+诗人说，要把事情交托耶和华（诗 37:5）。你可以今天告诉神，明天去投诉。心里有气，不说明你没有信心。<br>
+A psalm tells us to commit our way to Yahweh (Psalm 37:5). You can tell God about it today and file your complaint tomorrow. Being angry does not mean that you have no faith.
 
-## 如果你正在受到伤害 | If you are being harmed
+## 正在受伤害的时候 | If you are being harmed now
 
-如果你受到的是虐待、辱骂、威胁、暴力或别的伤害，忍耐不等于留在危险里。请先保护自己的安全，告诉信任的人，也可以寻求专业机构或有关部门的帮助。如果你现在有危险，请马上联系当地的紧急服务。耶稣说：“神的选民昼夜呼吁他，他……岂不终久给他们伸冤吗？”（路 18:7）。<br>
-If what you face is abuse, insults, threats, violence, or other harm, patience does not mean staying in danger. Please protect your safety first, tell someone you trust, and seek help from professional services or the proper authorities. If you are in danger now, contact your local emergency services right away. Jesus said, “Won't God avenge his chosen ones who are crying out to him day and night” (Luke 18:7).
-
-“生气的时候”一课讲怎样面对怒气，“饶恕得罪我的人”一课讲饶恕，“被朋友背叛的时候”一课讲被背叛的痛苦。<br>
-The lesson on anger discusses how to handle anger, the lesson on forgiving others covers forgiveness, and the lesson on betrayal speaks to the pain of being betrayed.
+有人打你、威胁你，或者侵犯你，你不用忍受。你可以离开。离开的时候可能更危险，所以事先不要让他知道，和信得过的人，或者帮助受害者的机构，悄悄计划。情况紧急，先到安全的地方，马上报警。<br>
+If someone beats, threatens or assaults you, you do not have to bear it. You may leave. Leaving can raise the danger, so do not let that person know beforehand. Plan quietly with someone you trust or with an organization that helps victims. In an emergency, get to a safe place first and call the police at once.
