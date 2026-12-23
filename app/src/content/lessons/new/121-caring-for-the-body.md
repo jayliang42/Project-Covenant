@@ -98,8 +98,8 @@ If you too do not want to go on living, please tell someone you trust right away
 有个人生来瞎眼，门徒问是谁犯了罪。耶稣说，不是他，也不是他父母（约 9:2-3）。提摩太屡次患病（提前 5:23）。保罗三次求主除去他身上的刺，刺还在，主说：“我的恩典够你用的”（林后 12:8-9）。<br>
 A man had been born blind, and the disciples asked who had sinned. Jesus said that neither he nor his parents had (John 9:2-3). Timothy was often ill (1 Timothy 5:23). Three times Paul begged the Lord to take away the thorn in his flesh. It stayed, and the Lord said, “My grace is sufficient for you” (2 Corinthians 12:8-9).
 
-生病、有残疾、胖或者瘦，都不是罪。人看外貌，“耶和华是看内心”（撒上 16:7）。<br>
-It is no sin to be ill or disabled, heavy or thin. People look at the outward appearance, “but Yahweh looks at the heart” (1 Samuel 16:7).
+生病、有残疾、胖或者瘦，都不是罪。撒母耳看见大卫的哥哥身材高大，以为神拣选了他。神说，人看外貌，“耶和华是看内心”（撒上 16:6-7）。<br>
+It is no sin to be ill or disabled, heavy or thin. Samuel saw how tall David's brother was, and thought that God had chosen him. God said that people look at the outward appearance, “but Yahweh looks at the heart” (1 Samuel 16:6-7).
 
 ## 需要帮助的时候 | When you need help
 
