@@ -66,3 +66,15 @@ export const waits = (x: number, y: number, h: number, dir: 1 | -1 = 1) => { con
 export const town = (x: number, y: number, s: number) => blot(move([[-30, 0], [-30, -11], [-22, -11], [-22, -19], [-12, -19], [-12, -12], [0, -12], [0, -24], [9, -24], [9, -13], [20, -13], [20, -9], [30, -9], [30, 0]], x, y, s), false);
 /** Tufts of grass. */
 export const tufts = (all: [number, number][], s: number) => strokes(all.flatMap(([x, y]): P[][] => [[[x, y], [x - 3 * s, y - 8 * s]], [[x + 2 * s, y], [x + 2.4 * s, y - 11 * s]], [[x + 4 * s, y], [x + 8 * s, y - 7 * s]]]), 1.4);
+/** A box from its lower left corner. */
+export const box = (x: number, y: number, a: number, b: number): P[] => [[x, y], [x + 0.6, y - b], [x + a, y - b - 0.8], [x + a, y]];
+/** A wall or a block: paper under the colour, so that no line shows through. */
+export const slab = (o: P[], cls: string, w = 1.9) => shape('wash paper', o, false) + shape(`wash ${cls}`, o, false) + edges(o, w);
+/** A plain crown on a person of h units who stands on (x, y). */
+export const crown = (x: number, y: number, h: number) => { const o = move([[-3.2, -22.6], [-3.8, -27], [-1.6, -24.8], [0, -28], [1.6, -24.8], [3.8, -27], [3.2, -22.6]], x, y, h / 24); return shape('wash paper', o, false) + shape('wash ochre', o, false) + edges(o, 1.5); };
+/** A jar about 60 units high at s = 1, turned by `deg` round its foot. */
+export const pot = (x: number, y: number, s: number, cls = 'ochre', deg = 0) => { const put = (pts: P[]) => move(turn(pts, deg), x, y, s); const o = put([[-9, 0], [-17, -12], [-20, -28], [-13, -44], [-8, -50], [-9, -58], [9, -58], [8, -50], [13, -44], [20, -28], [17, -12], [9, 0]]); return shape('wash paper', o) + shape(`wash ${cls}`, o) + ink(o, { w: 2 * Math.sqrt(s), closed: true }) + ink(put([[-15.4, -36], [0, -33.6], [15.4, -36]]), 1.3); };
+/** A floor line over the whole width. */
+export const floorLine = (y: number, w = 1.6) => ink([[-150, y], [200, y + 0.8], [600, y]], w);
+/** A person's walking stick, held in front (dir 1: to the right). */
+export const staff = (x: number, y: number, h: number, dir: 1 | -1) => arm(x, y, h, [[dir * 6, 0.6], [dir * 6.4, -22]], 1.3) + arm(x, y, h, [[dir * 2.2, -14.4], [dir * 6.2, -13.4]], 1.8);
