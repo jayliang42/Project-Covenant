@@ -94,10 +94,16 @@ If someone insults you every day, pushes you, blocks your promotion or tells eve
 保罗也这样做过。兵丁要鞭打他，他就问，没有定罪就鞭打罗马人，有没有这个例（徒 22:25）。<br>
 Paul spoke up in this way. When soldiers were about to whip him, he asked whether it was lawful to whip a Roman who had not been found guilty (Acts 22:25).
 
+如果你不想活下去，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+If you do not want to go on living, tell someone you trust now, and contact your local emergency services or a crisis line right away.
+
 ## 在危险的地方 | In dangerous places
 
-耶稣对门徒说：“有人在这城里逼迫你们，就逃到那城里去”（太 10:23）。所以躲开是可以的。说出信仰会叫你挨打、被赶出去或者被抓，你可以不说。不说出来，和不认耶稣是两回事。<br>
-Jesus told his disciples, “when they persecute you in this city, flee into the next” (Matthew 10:23). So you may get away. If speaking of your faith could get you beaten, thrown out or arrested, you may stay silent. Staying silent and denying Jesus are two different things.
+耶稣对门徒说：“有人在这城里逼迫你们，就逃到那城里去”（太 10:23）。所以你可以躲开。如果说出信仰会叫你挨打、被赶出去或者被抓，你可以先不说。<br>
+Jesus told his disciples, “when they persecute you in this city, flee into the next” (Matthew 10:23). So you may get away. If speaking of your faith could get you beaten, thrown out or arrested, you can wait.
+
+耶稣也警告说，人若在别人面前不认他，他在父面前也必不认那人（太 10:32-33）。这里讲的是否认耶稣。你为了安全先不说，并没有否认他。<br>
+Jesus also warns that he will deny before his Father those who deny him before others (Matthew 10:32-33). This is about disowning Jesus. If you wait to speak because you need to be safe, you have not disowned him.
 
 彼得因为害怕，三次说不认识耶稣。复活的耶稣又来找他，仍旧把羊交给他照顾（约 21:15-17）。<br>
 Peter was afraid and said three times that he did not know Jesus. The risen Jesus came to him again, and still gave him his sheep to care for (John 21:15-17).

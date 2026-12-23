@@ -97,8 +97,8 @@ You can first ask, “What do you need?” It may be a meal, or someone to go to
   If someone waves you down at night and you are afraid, you need not stop. You can call the emergency number for him.
 - 有人一再借钱，你可以说不。<br>
   If someone asks for loans again and again, you can say no.
-- 有人挨打，先问他想怎样做，再和他一起找帮助受害者的机构。不要去找打人的人理论。<br>
-  If someone is being beaten, first ask what he or she wants to do, and then look together for an organization that helps victims. Do not confront the one who does it.
+- 有人正在挨打，或者有孩子受伤害，你先到安全的地方，马上报警。没有眼前的危险，就先问受害的人想怎样做，再一起找帮助受害者的机构。不要去找打人的人理论。<br>
+  If someone is being beaten now, or a child is being harmed, get to a safe place and call the police at once. If there is no emergency, first ask the victim what he or she wants to do, and then look together for an organization that helps victims. Do not confront the one who does it.
 - 有人想结束生命，不要让他一个人待着，马上联系当地的紧急服务或危机热线。<br>
   If someone is thinking of ending his life, do not leave him alone. Contact the local emergency services or a crisis line right away.
 

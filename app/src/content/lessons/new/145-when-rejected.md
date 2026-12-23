@@ -58,8 +58,8 @@ check:
 利亚的父亲使计，把她嫁给了雅各。雅各爱的是她妹妹拉结（创 29:25-30）。“耶和华见利亚失宠”（创 29:31），就使她生育。<br>
 Leah's father tricked Jacob into marrying her. Jacob loved her sister Rachel (Genesis 29:25-30). “Yahweh saw that Leah was hated” (Genesis 29:31), and gave her children.
 
-生前三个儿子的时候，利亚每次都盼望丈夫会爱她。生第四个儿子时，她说：“这回我要赞美耶和华”（创 29:35）。这一章没有说雅各后来爱她。<br>
-With each of the first three sons Leah hoped that her husband would love her. When the fourth was born, she said, “This time I will praise Yahweh” (Genesis 29:35). This chapter does not say that Jacob came to love her.
+生第一个儿子时，利亚说丈夫必爱她。生第二个时，她说耶和华听见她失宠。生第三个时，她说丈夫必与她联合（创 29:32-34）。生第四个时，她说：“这回我要赞美耶和华”（创 29:35）。这一章没有说雅各后来爱她。<br>
+When the first son was born, Leah said that her husband would now love her. At the second, she said that Yahweh had heard that she was hated. At the third, she said that her husband would now be joined to her (Genesis 29:32-34). When the fourth was born, she said, “This time I will praise Yahweh” (Genesis 29:35). This chapter does not say that Jacob came to love her.
 
 ## 匠人不要的石头 | The stone the builders did not want
 
@@ -81,8 +81,8 @@ A psalm says, “When my father and my mother forsake me, then Yahweh will take 
 
 - **工作**：公司挑的是做这一份工的人。你可以请朋友帮你看看简历，再去试别的地方。<br>
   **Work**: a company is choosing someone for one particular job. You can ask a friend to look at your application, and then try elsewhere.
-- **感情**：对方说不愿意，就接受。不要一直发信息，也不要去等他。<br>
-  **Love**: when someone says no, accept it. Do not keep sending messages, and do not wait around for that person.
+- **感情**：对方说不愿意，就接受。不要一直发信息，不要跟着对方，也不要到对方住的地方或上班的地方去等。<br>
+  **Love**: when someone says no, accept it. Do not keep sending messages, do not follow the person, and do not go and wait where he or she lives or works.
 - **教会**：一间教会冷落你，你可以去看看别的教会。有人在那里伤害了你，“在教会里受了伤怎么办？”一课讲得更多。<br>
   **Church**: if one church gives you the cold shoulder, you can visit another. If someone there has harmed you, the lesson “What if you have been hurt in church?” says more.
 
@@ -91,5 +91,5 @@ A psalm says, “When my father and my mother forsake me, then Yahweh will take 
 “耶和华靠近伤心的人”（诗 34:18）。你可以哭，也可以对神说：“他们不要我，我很难过。”今天不用决定你是一个怎样的人。<br>
 “Yahweh is near to those who have a broken heart” (Psalm 34:18). You may cry, and you can tell God, “They do not want me, and it hurts.” You do not have to decide today what kind of person you are.
 
-如果你长时间吃不下、睡不好，请去看医生。如果你有伤害自己的念头，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
-If you cannot eat or sleep well for a long time, please see a doctor. If you have thoughts of harming yourself, tell someone you trust now, and contact your local emergency services or a crisis line right away.
+如果你长时间吃不下、睡不好，请去看医生。如果你有伤害自己的念头，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。没有人可以说，也可以直接联系他们。<br>
+If you cannot eat or sleep well for a long time, please see a doctor. If you have thoughts of harming yourself, tell someone you trust now, and contact your local emergency services or a crisis line right away. If there is no one you can tell, you can contact them directly.

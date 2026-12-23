@@ -1,10 +1,10 @@
 ---
 title:
-  zh: "被朋友背叛的时候"
-  en: "When a friend betrays you"
+  zh: "被亲近的人背叛的时候"
+  en: "When someone close betrays you"
 summary:
-  zh: "大卫被知己伤害，耶稣被门徒出卖。这一课讲怎样把痛告诉神，不报复又防备，信任怎样慢慢恢复，也讲配偶不忠。"
-  en: "A close friend hurt David, and a disciple betrayed Jesus. This lesson speaks of telling God the pain, of being careful without taking revenge, of trust, and of an unfaithful husband or wife."
+  zh: "大卫被知己伤害，耶稣被门徒出卖。这一课讲怎样把痛告诉神，怎样不报复又防备，信任为什么要慢慢来，也讲丈夫或妻子不忠。"
+  en: "A close friend hurt David, and a disciple betrayed Jesus. This lesson tells how to bring the pain to God, how to be careful without taking revenge, and why trust takes time. It also speaks of an unfaithful husband or wife."
 unit: living-people
 order: 9
 minutes: 6
@@ -67,13 +67,13 @@ sources:
 大卫说，辱骂他的人“是我知己的朋友”，从前和他一同去神的殿（诗 55:12-14）。他说：“但愿我有翅膀像鸽子，我就飞去”（诗 55:6）。<br>
 David says that the one who insulted him was “my familiar friend,” who used to walk with him in God's house (Psalm 55:12-14). He says, “Oh that I had wings like a dove! Then I would fly away” (Psalm 55:6).
 
-大卫哭，也说了很重的气话。这些话他都是对神说的。他又说：“你要把你的重担卸给耶和华”（诗 55:22）。<br>
-David weeps, and he also says very angry things. He says them all to God. He also says, “Cast your burden on Yahweh” (Psalm 55:22).
+大卫也说了很重的气话。这些话他都是对神说的。他又说：“你要把你的重担卸给耶和华”（诗 55:22）。<br>
+David also says very angry things. He says them all to God. He also says, “Cast your burden on Yahweh” (Psalm 55:22).
 
 ## 和耶稣同桌的人 | One who ate with Jesus
 
-最后一次晚餐时，耶稣“心里忧愁”，说门徒里有一个人要卖他（约 13:21）。那天夜里，犹大走过来，要和他亲嘴（路 22:47-48）。<br>
-At the last supper Jesus “was troubled in spirit” and said that one of the disciples would betray him (John 13:21). That night Judas came up to him to kiss him (Luke 22:47-48).
+最后一次晚餐时，耶稣“心里忧愁”，说门徒里有一个人要卖他（约 13:21）。那天夜里，加略人犹大走过来，要和他亲嘴（路 22:47-48）。<br>
+At the last supper Jesus “was troubled in spirit” and said that one of the disciples would betray him (John 13:21). That night Judas Iscariot came up to him to kiss him (Luke 22:47-48).
 
 耶稣知道被身边的人出卖有多痛。有人背叛了你，不说明你笨，也不说明你不值得爱。<br>
 Jesus knows how much it hurts to be betrayed by someone close. If someone has betrayed you, it does not mean that you are stupid or that you do not deserve love.
@@ -88,8 +88,8 @@ In the same passage he says that Alexander the coppersmith did him much evil and
 
 ## 信任要慢慢看 | Trust takes time
 
-约瑟的哥哥们把他卖了。多年以后他们来买粮，约瑟认得他们，却没有马上说自己是谁（创 42:7-8）。后来犹大愿意代替弟弟作奴仆（创 44:33），约瑟才和他们相认（创 45:1-3）。<br>
-Joseph's brothers had sold him. Years later they came to buy grain. Joseph recognized them, and he did not say at once who he was (Genesis 42:7-8). Later Judah offered to be a slave in place of his youngest brother (Genesis 44:33), and then Joseph told them who he was (Genesis 45:1-3).
+约瑟的哥哥们把他卖了。多年以后他们来买粮，约瑟认得他们，却没有马上说自己是谁（创 42:7-8）。后来他们中间的一个，就是雅各的儿子犹大，愿意代替最小的弟弟作奴仆（创 44:33），约瑟才和他们相认（创 45:1-3）。<br>
+Joseph's brothers had sold him. Years later they came to buy grain. Joseph recognized them, and he did not say at once who he was (Genesis 42:7-8). Later one of them, Judah the son of Jacob, offered to be a slave in place of his youngest brother (Genesis 44:33), and then Joseph told them who he was (Genesis 45:1-3).
 
 你饶恕了一个人，也可以不再把钱和秘密交给他，也可以不再见他。<br>
 When you have forgiven someone, you may still decide not to trust him with money or secrets, and not to see him again.
@@ -99,5 +99,5 @@ When you have forgiven someone, you may still decide not to trust him with money
 这不是你的错。你不用今天就决定去留。请去看医生，问问要不要检查感染。教会对离婚的看法不同，见“婚姻、离婚和再婚：各传统的教导”一课。<br>
 This is not your fault. You do not have to decide today whether to stay or to leave. Please see a doctor, and ask whether you should be tested for an infection. Churches differ about divorce. See the lesson “Marriage, divorce, and remarriage: what the traditions teach”.
 
-对方如果打你、威胁你，离开时可能更危险。先不要让对方知道，和信得过的人或帮助受害者的机构计划。情况紧急，先到安全的地方，马上报警。如果你不想活下去，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
-If this person beats or threatens you, leaving can raise the danger. Do not let him or her know beforehand, and plan with someone you trust or with an organization that helps victims. In an emergency, get to a safe place first and call the police at once. If you do not want to go on living, tell someone you trust now, and contact your local emergency services or a crisis line right away.
+对方如果打你、威胁你，离开时可能更危险。先不要让对方知道，和信得过的人或帮助受害者的机构计划。情况紧急，先到安全的地方，马上报警。如果你不想活下去，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。没有人可以说，也可以直接联系他们。<br>
+If this person beats or threatens you, leaving can raise the danger. Do not let him or her know beforehand, and plan with someone you trust or with an organization that helps victims. In an emergency, get to a safe place first and call the police at once. If you do not want to go on living, tell someone you trust now, and contact your local emergency services or a crisis line right away. If there is no one you can tell, you can contact them directly.

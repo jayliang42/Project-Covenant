@@ -71,8 +71,8 @@ God also sent him to a man named Elisha. Elisha left home, followed him and serv
 
 ## 保罗说“你来” | Paul says, “Come”
 
-保罗在监里写信给提摩太，说有的朋友离弃了他，有的去了别处，身边只有路加（提后 4:10-11）。他说，主站在他旁边，加给他力量（提后 4:17）。<br>
-Paul wrote to Timothy from prison. One friend had deserted him, others had gone elsewhere, and Luke alone was with him (2 Timothy 4:10-11). He says that the Lord stood by him and strengthened him (2 Timothy 4:17).
+保罗在监里写信给提摩太，说底马离弃了他，另外几个人去了别处，身边只有路加（提后 4:10-11）。他说，主站在他旁边，加给他力量（提后 4:17）。<br>
+Paul wrote to Timothy from prison. Demas had deserted him, others had gone elsewhere, and Luke alone was with him (2 Timothy 4:10-11). He says that the Lord stood by him and strengthened him (2 Timothy 4:17).
 
 他又写道：“你要赶紧地到我这里来”（提后 4:9）。他请提摩太带马可来，把他的外衣也带来，还要在冬天以前到（提后 4:11-13、21）。<br>
 He also writes, “Be diligent to come to me soon” (2 Timothy 4:9). He asks Timothy to bring Mark, to bring his cloak, and to come before winter (2 Timothy 4:11-13, 21).

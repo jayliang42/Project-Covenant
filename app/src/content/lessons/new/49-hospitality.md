@@ -42,7 +42,7 @@ check:
       - { zh: "带一点水果，约她到公园里坐坐，聊聊天", en: "Bring some fruit, and ask her to sit and talk in the park" }
       - { zh: "不告诉同屋的人，请她晚上来房间里吃饭", en: "Invite her to eat in the room at night without telling the others" }
     answer: 1
-    explain: { zh: "耶稣说，给人一杯凉水喝，也不会没有赏赐（太 10:42）。同屋的人也住在那里，所以请人来以前，先问问她们。", en: "Jesus says that even a cup of cold water given to someone will not go without its reward (Matthew 10:42). The others live in the room too, so she would ask them before inviting anyone." }
+    explain: { zh: "耶稣说，因为一个人是门徒，就给他一杯凉水喝，这样的人也必得赏赐（太 10:42）。同屋的人也住在那里，所以请人来以前，先问问她们。", en: "Jesus says that whoever gives someone a cup of cold water because he is a disciple will have his reward (Matthew 10:42). The others live in the room too, so she would ask them before inviting anyone." }
   - q: { zh: "小芳一个人住。刚认识的男人对她说：“你是基督徒，圣经叫你接待客旅，今晚让我住你家。”她可以怎样做？", en: "Fang lives alone. A man she has just met says, “You are a Christian, and the Bible tells you to welcome strangers. Let me sleep at your place tonight.” What could she do?" }
     section: 4
     options:
