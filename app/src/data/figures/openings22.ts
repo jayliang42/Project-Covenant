@@ -8,30 +8,30 @@ import { path, sun, tree } from './openings13.ts';
 import { scarf } from './openings17.ts';
 import { face, far, folds, on, palm, reach, rock, shoulder, sleeve, soft, solid, stands, strides, type At, type Side } from './openings19.ts';
 
-const WIDE_X: [number, number] = [-130, 520];
-const TALL_X: [number, number] = [-150, 600];
+export const WIDE_X: [number, number] = [-130, 520];
+export const TALL_X: [number, number] = [-150, 600];
 /** An open hand at the end of an arm; the points are on the 24-unit person. */
-const OPEN: P[] = [[8.2, -10.4], [10.2, -10.8], [12.4, -11.2], [12.4, -12.3], [10.4, -12.6], [9.6, -13.8], [8.8, -13.3], [8, -12]];
-const offers = (a: At, dir: Side) => palm(a, dir, [[2.8, -14.4], [5.4, -11], [8.6, -11.6]], OPEN);
+export const OPEN: P[] = [[8.2, -10.4], [10.2, -10.8], [12.4, -11.2], [12.4, -12.3], [10.4, -12.6], [9.6, -13.8], [8.8, -13.3], [8, -12]];
+export const offers = (a: At, dir: Side) => palm(a, dir, [[2.8, -14.4], [5.4, -11], [8.6, -11.6]], OPEN);
 /** A raised open hand. */
 const waves = (a: At, dir: Side) => palm(a, dir, [[2.8, -14.6], [5.8, -14.6], [6.8, -18.4]], [[5.9, -17.8], [5.3, -19.2], [4.4, -20], [4.7, -20.9], [5.7, -20.4], [5.9, -22.2], [6.7, -23], [7.8, -22.9], [8.4, -22], [8.4, -19.8], [7.8, -17.8]], 2);
 /** Somebody who sits on a seat 7 units high; dir 1 looks to the right. */
-const sits = (a: At, dir: Side, cls: string) => { const put = on(a, dir); return soft(put([[-4.6, -6], [-4.6, -12], [-3.4, -16.4], [-0.6, -17.8], [2.4, -16.4], [3.4, -11.4], [8.6, -9.4], [9.8, -6], [9.6, 0], [5.4, 0.2], [4.8, -4.6], [-1, -4.6]]), cls, 2) + folds([put([[3, -10.6], [-0.6, -7.4]]), put([[7.6, -7.4], [7.4, -1]])], 1.3) + face(a, 0.7 * dir, -20.8); };
+export const sits = (a: At, dir: Side, cls: string) => { const put = on(a, dir); return soft(put([[-4.6, -6], [-4.6, -12], [-3.4, -16.4], [-0.6, -17.8], [2.4, -16.4], [3.4, -11.4], [8.6, -9.4], [9.8, -6], [9.6, 0], [5.4, 0.2], [4.8, -4.6], [-1, -4.6]]), cls, 2) + folds([put([[3, -10.6], [-0.6, -7.4]]), put([[7.6, -7.4], [7.4, -1]])], 1.3) + face(a, 0.7 * dir, -20.8); };
 /** Somebody who sits on the ground with the knees up. */
-const rests = (a: At, dir: Side, cls: string) => { const put = on(a, dir); return soft(put([[-5, 0], [-5.2, -5], [-4, -10.4], [-1, -12.4], [2, -11.2], [3.4, -7.6], [6.8, -8.6], [8.6, -6.4], [9.4, 0], [2, 0.6]]), cls, 2) + folds([put([[3.2, -7], [0.6, -2.4]]), put([[7, -5.6], [7, -1]])], 1.3) + face(a, 0.6 * dir, -15.6); };
-const wound = (a: At, cls: string, u = 0.2, v = 0) => soft(on(a)(([[u - 3.4, -20.8], [u - 3.8, -22.8], [u - 2, -24.8], [u + 0.6, -25.2], [u + 3, -24.2], [u + 3.8, -22.4], [u + 3.4, -20.8], [u, -21.8]] as P[]).map(([p, q]): P => [p, q + v])), cls, 1.6);
-const veil = (a: At, cls: string, side: Side, u = 0, v = -20.8) => scarf(a[0] + (u * a[2]) / 24, a[1] + (v * a[2]) / 24, a[2], cls, side);
+export const rests = (a: At, dir: Side, cls: string) => { const put = on(a, dir); return soft(put([[-5, 0], [-5.2, -5], [-4, -10.4], [-1, -12.4], [2, -11.2], [3.4, -7.6], [6.8, -8.6], [8.6, -6.4], [9.4, 0], [2, 0.6]]), cls, 2) + folds([put([[3.2, -7], [0.6, -2.4]]), put([[7, -5.6], [7, -1]])], 1.3) + face(a, 0.6 * dir, -15.6); };
+export const wound = (a: At, cls: string, u = 0.2, v = 0) => soft(on(a)(([[u - 3.4, -20.8], [u - 3.8, -22.8], [u - 2, -24.8], [u + 0.6, -25.2], [u + 3, -24.2], [u + 3.8, -22.4], [u + 3.4, -20.8], [u, -21.8]] as P[]).map(([p, q]): P => [p, q + v])), cls, 1.6);
+export const veil = (a: At, cls: string, side: Side, u = 0, v = -20.8) => scarf(a[0] + (u * a[2]) / 24, a[1] + (v * a[2]) / 24, a[2], cls, side);
 /** Lights that stay light at night. */
 const stars = (all: [number, number, number][]) => `<g class="salt">${all.map(([x, y, r]) => shape('wash paper', ring(x, y, r, r, 6))).join('')}</g>`;
-const sky = (L: number, R: number, low: number, n: number, k: number, skip: (x: number, y: number) => boolean) => stars(Array.from({ length: n }, (_, i): [number, number, number] => [L + rnd(i + 11) * (R - L), -130 + rnd(i + 70) * (low + 130), (1.1 + rnd(i + 31) * 1.5) * k]).filter(([x, y]) => !skip(x, y)));
-const flame = (x: number, y: number, s: number) => `<g class="salt">${soft(move([[0, -16], [4.4, -6], [0, 0], [-4.4, -6]], x, y, s), 'paper', 1.2, 4)}</g>`;
+export const sky = (L: number, R: number, low: number, n: number, k: number, skip: (x: number, y: number) => boolean) => stars(Array.from({ length: n }, (_, i): [number, number, number] => [L + rnd(i + 11) * (R - L), -130 + rnd(i + 70) * (low + 130), (1.1 + rnd(i + 31) * 1.5) * k]).filter(([x, y]) => !skip(x, y)));
+export const flame = (x: number, y: number, s: number) => `<g class="salt">${soft(move([[0, -16], [4.4, -6], [0, 0], [-4.4, -6]], x, y, s), 'paper', 1.2, 4)}</g>`;
 /** A flat clay lamp, about 44 units long, with a small flame at its spout. */
-const lamp = (x: number, y: number, s: number, cls = 'glow') => soft(move([[-20, -9], [-10, -11], [12, -10], [24, -12], [26, -8], [14, 0], [-14, 0]], x, y, s), cls, 1.9) + flame(x + 24 * s, y - 11 * s, s);
+export const lamp = (x: number, y: number, s: number, cls = 'glow') => soft(move([[-20, -9], [-10, -11], [12, -10], [24, -12], [26, -8], [14, 0], [-14, 0]], x, y, s), cls, 1.9) + flame(x + 24 * s, y - 11 * s, s);
 /** An open scroll, about 40 wide and 28 high, round its middle. */
-const scroll = (x: number, y: number, s: number, deg = 0) => { const put = (o: P[]) => move(turn(o, deg), x, y, s); return slab(put([[-16, -11], [16, -11], [16, 11], [-16, 11]]), 'paper', 1.5) + folds([-7, -2.4, 2.4, 7].map((v) => put([[-11, v], [10, v + 0.3]])), 1.3) + [-17, 17].map((u) => soft(put([[u - 3, -14], [u + 3, -14], [u + 3, 14], [u - 3, 14]]), 'ochre', 1.6)).join(''); };
-const block = (x: number, y: number, a: number, b: number, cls: string) => slab(box(x, y, a, b), cls, 1.7);
+export const scroll = (x: number, y: number, s: number, deg = 0) => { const put = (o: P[]) => move(turn(o, deg), x, y, s); return slab(put([[-16, -11], [16, -11], [16, 11], [-16, 11]]), 'paper', 1.5) + folds([-7, -2.4, 2.4, 7].map((v) => put([[-11, v], [10, v + 0.3]])), 1.3) + [-17, 17].map((u) => soft(put([[u - 3, -14], [u + 3, -14], [u + 3, 14], [u - 3, 14]]), 'ochre', 1.6)).join(''); };
+export const block = (x: number, y: number, a: number, b: number, cls: string) => slab(box(x, y, a, b), cls, 1.7);
 /** A house with a flat roof. */
-const house = (x: number, y: number, a: number, b: number, cls: string) => block(x, y, a, b, cls) + block(x - a * 0.04, y - b, a * 1.08, b * 0.1, 'paper');
+export const house = (x: number, y: number, a: number, b: number, cls: string) => block(x, y, a, b, cls) + block(x - a * 0.04, y - b, a * 1.08, b * 0.1, 'paper');
 
 // ---------- Core 1. Genesis 1:1: a wide night sky over hills, water and a tree; the thread is one small red star ----------
 const heavenAndEarth = (): Opening => {
