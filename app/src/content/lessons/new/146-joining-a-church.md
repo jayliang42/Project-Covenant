@@ -47,7 +47,7 @@ check:
       - { zh: "“圣经叫我顺服，我就先签，心里不愿意也行”", en: "“The Bible tells me to obey, so I will sign, even against my will”" }
       - { zh: "“三年太长了，改成一年，我今天就可以签”", en: "“Three years is too long. Make it one year, and I will sign today”" }
     answer: 0
-    explain: { zh: "同一位彼得叫长老不可贪财，不可辖制人。保罗也说，捐钱不要勉强（林后 9:7）。小林可以把这份文件给信任的人看；要是已经签了，也可以离开，牵涉钱财就去问懂法律的人。", en: "Peter tells elders not to be greedy and not to lord it over people. Paul also says that nobody should give under compulsion (2 Corinthians 9:7). Lin can show the paper to someone he trusts. Even if he had signed, he could still leave, and he could ask someone who knows the law about the money." }
+    explain: { zh: "彼得叫长老不可贪财，不可辖制人。保罗也说，捐钱不要勉强（林后 9:7）。小林可以把这份文件给信任的人看；要是已经签了，也可以离开，牵涉钱财就去问懂法律的人。", en: "Peter tells elders not to be greedy and not to lord it over people. Paul also says that nobody should give under compulsion (2 Corinthians 9:7). Lin can show the paper to someone he trusts. Even if he had signed, he could still leave, and he could ask someone who knows the law about the money." }
   - q: { zh: "一位外地来的工人来聚会三个月，还没有人和他说过话。谁做的事最像巴拿巴？", en: "A worker from another region has come for three months, and nobody has spoken to him yet. Who acts most like Barnabas?" }
     section: 5
     options:

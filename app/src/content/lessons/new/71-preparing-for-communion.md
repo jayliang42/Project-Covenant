@@ -81,7 +81,7 @@ sources:
     url: "https://www.lcms.org/about/beliefs/faqs/doctrine"
     kind: primary
     supports: { zh: "一般由本总会和姊妹教会的成员领；牧师可以在特别情况下斟酌", en: "As a rule members of the Synod and its sister churches commune; pastors may use discretion in special cases" }
-  - label: { zh: "《教会法规》2025-2027 年版，W-3.0409（美国长老会）", en: "Book of Order 2025-2027, W-3.0409 (Presbyterian Church U.S.A.)" }
+  - label: { zh: "《教会法规》2025-2027 年版，G-1.0404、W-3.0409（美国长老会）", en: "Book of Order 2025-2027, G-1.0404 and W-3.0409 (Presbyterian Church U.S.A.)" }
     url: "https://pcusa.org/sites/default/files/2025-08/2025_0724_Book_of_Order_Interactive_2025-2027.pdf"
     kind: primary
     supports: { zh: "领圣餐不是给配得的人的权利；心里有疑惑的人也可以来", en: "Communion is no right of the worthy; even those who doubt may come to the table" }
@@ -137,8 +137,8 @@ If you fear that you are unworthy and the fear does not stop, you can talk to a 
   **Orthodox**: Those who have joined the Orthodox Church through baptism and anointing with oil.
 - **信义宗**：密苏里总会一般只请本会和姊妹教会的成员。<br>
   **Lutheran**: The Missouri Synod as a rule invites members of its own and its sister churches.
-- **改革宗**：美国长老会邀请受过洗的人，也说心里有疑惑的人可以来。<br>
-  **Reformed**: The Presbyterian Church (U.S.A.) invites those who have been baptized, and says that even those who doubt may come.
+- **改革宗**：美国长老会邀请受过洗的人。凡来领的人，教会都给他饼和杯，心里有疑惑的人也一样；还没有受洗的，请他预备受洗。<br>
+  **Reformed**: The Presbyterian Church (U.S.A.) invites those who have been baptized. All who come are offered the bread and cup, even those who doubt, and those not yet baptized are invited to prepare for baptism.
 - **浸信会**：美南浸信会说，先受浸，再领圣餐。<br>
   **Baptist**: The Southern Baptist Convention says that baptism by immersion comes first.
 - **神召会**：凡认基督为救主的人。<br>
@@ -160,8 +160,8 @@ Before the service you can ask: Is there bread without gluten? Is it wine or gra
 安静一会儿，把心里的事告诉神。<br>
 Be quiet for a moment and tell God what is on your heart.
 
-天主教请人领圣餐前一小时不吃不喝，水和药除外；年老、有病的人和照顾他们的人，吃了也可以领。不论哪间教会，如果你怀孕、有饮食失调，或者不吃东西会伤身体，就照常吃，再告诉神父或牧者。<br>
-The Catholic Church asks people not to eat or drink for one hour before communion, except water and medicine. The old, the ill and those who care for them may receive even if they have eaten. In any church, if you are pregnant, have an eating disorder, or would be harmed by going without food, eat as usual and tell the priest or pastor.
+天主教请人领圣餐前一小时不吃不喝，水和药除外；年老、有病的人和照顾他们的人，吃了也可以领。不论哪间教会，如果你怀孕、有饮食失调，或者不吃东西会伤身体，就不要禁食，按身体的需要吃。你不必向别人说明原因；有疑问，可以问神父或牧者。<br>
+The Catholic Church asks people not to eat or drink for one hour before communion, except water and medicine. The old, the ill and those who care for them may receive even if they have eaten. In any church, if you are pregnant, have an eating disorder, or would be harmed by going without food, do not fast, and eat what your body needs. You do not owe anyone an explanation. If you have a question, you can ask the priest or pastor.
 
 你得罪了人，耶稣叫你先去求和好（太 5:23-24）。如果是别人打你、威胁你，这两节没有叫你去找他。<br>
 If you have wronged someone, Jesus tells you to seek peace first (Matthew 5:23-24). If someone beats or threatens you, these verses do not tell you to go to him.

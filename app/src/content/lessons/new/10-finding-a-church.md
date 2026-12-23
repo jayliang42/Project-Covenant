@@ -37,7 +37,7 @@ check:
     options:
       - { zh: "回答得好，问钱的事就是没有信心", en: "It is a good answer, since asking about money shows a lack of faith" }
       - { zh: "有问题，保罗愿意让人看清钱的去处", en: "Something is wrong, since Paul wanted people to see that money was handled well" }
-      - { zh: "都可以，圣经没有讲过教会里的钱", en: "Either is fine, since the Bible never speaks of money in churches" }
+      - { zh: "没有关系，圣经没有讲过教会里的钱", en: "It does not matter, since the Bible never speaks of money in churches" }
     answer: 1
     explain: { zh: "保罗带着各教会的捐款，就留心在主面前和人面前都行得光明，免得别人挑他的不是。带领的人愿意被人问，是好事。", en: "Paul carried a collection from the churches, and he took care to act honorably in the sight of the Lord and of people, so that nobody could blame him. It is a good thing when leaders let themselves be asked." }
   - q: { zh: "学姐带阿芳去查经，叮嘱她：“别告诉你爸妈，也别上网查我们。今晚就要决定。”阿芳怎样做比较安全？", en: "An older student takes Fang to a Bible study and tells her, “Do not tell your parents, and do not look us up. You must decide tonight.” What would be safer for Fang?" }
