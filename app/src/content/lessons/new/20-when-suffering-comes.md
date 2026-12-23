@@ -91,8 +91,8 @@ If someone is harming you, it is not your fault, and you do not have to endure i
 大卫向神说：“耶和华啊，你忘记我要到几时呢？要到永远吗？”（诗 13:1）。这样的诗叫哀歌，《诗篇》里有很多。耶稣在十字架上也用《诗篇》22 篇的话呼喊神（太 27:46）。你也可以这样说，不用先把话说得好听。<br>
 David said to God, “How long, Yahweh? Will you forget me forever?” (Psalm 13:1). A psalm like this is called a lament, and there are many in the Psalms. On the cross Jesus also cried to God in the words of Psalm 22 (Matthew 27:46). You may speak like this too, and your words need not sound nice first.
 
-如果你有伤害自己的念头，或者觉得活不下去，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。如果你长时间情绪低落，也请找医生或心理专业人员。这样做和信靠神并不冲突。<br>
-If you have thoughts of harming yourself, or feel you cannot go on living, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room. If you have felt low for a long time, please also see a doctor or a mental health professional. This does not conflict with trusting God.
+如果你有伤害自己的念头，或者觉得活不下去，请马上告诉一个你信任的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。如果你长时间情绪低落，也请找医生或心理专业人员。这样做和信靠神并不冲突。<br>
+If you have thoughts of harming yourself, or feel you cannot go on living, tell someone you trust right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room. If you have felt low for a long time, please also see a doctor or a mental health professional. This does not conflict with trusting God.
 
 ## 神在苦难中做什么 | What God does in suffering
 

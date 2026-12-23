@@ -61,8 +61,8 @@ A psalmist prayed to God, “Don't reject me in my old age. Don't forsake me whe
 大卫请八十岁的巴西莱到耶路撒冷去住。巴西莱说，他尝不出饮食的滋味，也听不清歌声了，何必去拖累王呢（撒下 19:33-35）？圣经写下了老人的这些话。你有同样的担心，也可以告诉神。<br>
 David invited Barzillai, who was eighty, to live in Jerusalem. Barzillai answered that he could no longer taste his food or hear singing well. Why should he be a burden to the king (2 Samuel 19:33-35)? The Bible keeps these words of old people. If you have the same worries, you can tell God too.
 
-如果你觉得自己是拖累，不想活下去，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。<br>
-If you feel that you are a burden and do not want to go on living, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room.
+如果你觉得自己是拖累，不想活下去，请马上告诉一个你信任的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。<br>
+If you feel that you are a burden and do not want to go on living, tell someone you trust right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room.
 
 ## 神仍然抱着你 | God still carries you
 

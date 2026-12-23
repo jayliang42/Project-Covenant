@@ -79,8 +79,8 @@ Now there are still tears, and there is still pain. So people who have hope also
 
 ## 失望的时候 | When hope is low
 
-如果你不想活下去，或者有伤害自己的念头，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。如果你长期感到没有盼望，也请找医生或专业辅导员。<br>
-If you do not want to go on living, or have thoughts of harming yourself, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room. If you have felt hopeless for a long time, please also see a doctor or a professional counsellor.
+如果你不想活下去，或者有伤害自己的念头，请马上告诉一个你信任的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。如果你长期感到没有盼望，也请找医生或专业辅导员。<br>
+If you do not want to go on living, or have thoughts of harming yourself, tell someone you trust right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room. If you have felt hopeless for a long time, please also see a doctor or a professional counsellor.
 
 有一位诗人对自己说：“我的心哪，你为何忧闷？……应当仰望神，因我还要称赞他”（诗 42:11）。这句话在《诗篇》42 和 43 篇里说了三次。说过一次，忧闷还会回来，他就再说一次。<br>
 A psalmist says to himself, “Why are you in despair, my soul? ... Hope in God! For I shall still praise him” (Psalm 42:11). He says this three times in Psalms 42 and 43. After he has said it once, the heaviness comes back, and he says it again.

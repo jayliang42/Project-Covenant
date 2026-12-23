@@ -61,8 +61,8 @@ If you have just lost someone, you can read only this section and leave the rest
 拉撒路死了。耶稣去以前就说，他要去叫醒拉撒路（约 11:11）。可是到了那里，他看见马利亚哭，就“心里悲叹，又甚忧愁”（约 11:33）。接下来圣经写道：“耶稣哭了”（约 11:35）。你哭，不说明你没有信心。<br>
 Lazarus had died. Before Jesus went, he said that he was going to wake him (John 11:11). Yet when he came and saw Mary weeping, “he groaned in the spirit, and was troubled” (John 11:33). Then the Bible says, “Jesus wept” (John 11:35). Your tears do not mean that you have no faith.
 
-如果你想伤害自己，或者觉得活不下去，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。<br>
-If you think of harming yourself, or feel you cannot go on living, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room.
+如果你想伤害自己，或者觉得活不下去，请马上告诉一个你信任的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。<br>
+If you think of harming yourself, or feel you cannot go on living, tell someone you trust right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room.
 
 ## 把眼泪带到神面前 | Bringing your tears to God
 
@@ -90,8 +90,8 @@ Abraham asked God, “Shouldn't the Judge of all the earth do right?” (Genesis
 
 ## 往后的日子 | The days that follow
 
-以后什么时候觉得活不下去，都请像第一节说的那样，马上告诉身边的人，联系紧急服务或危机热线。如果哀伤很久都很重，叫你不能吃、不能睡，也请找医生或专业辅导员。<br>
-If at any later time you feel you cannot go on living, do as the first section says: tell someone near you right away, and contact the emergency services or a crisis line. If your grief stays very heavy for a long time and you cannot eat or sleep, please also see a doctor or a professional counsellor.
+以后什么时候觉得活不下去，都请像第一节说的那样，马上告诉一个你信任的人，联系紧急服务或危机热线。如果哀伤很久都很重，叫你不能吃、不能睡，也请找医生或专业辅导员。<br>
+If at any later time you feel you cannot go on living, do as the first section says: tell someone you trust right away, and contact the emergency services or a crisis line. If your grief stays very heavy for a long time and you cannot eat or sleep, please also see a doctor or a professional counsellor.
 
 - 哀伤没有固定的时间表。有的日子好一些，过后又会突然很难过。<br>
   Grief has no fixed timetable. Some days are easier, and then the pain can suddenly come back.

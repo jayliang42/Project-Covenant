@@ -86,5 +86,5 @@ A psalm also speaks of those who sow in tears (Psalm 126:5). They weep and sow, 
 - 唱不出来的时候，听别人唱也可以。<br>
   When you cannot sing, you can listen while others sing.
 
-如果你长期没有喜乐，提不起劲，请找医生或辅导员。如果你不想活下去，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。<br>
-If you have felt joyless and without energy for a long time, please see a doctor or a counsellor. If you do not want to go on living, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room.
+如果你长期没有喜乐，提不起劲，请找医生或辅导员。如果你不想活下去，请马上告诉一个你信任的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。<br>
+If you have felt joyless and without energy for a long time, please see a doctor or a counsellor. If you do not want to go on living, tell someone you trust right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room.

@@ -3,14 +3,15 @@ title:
   zh: "怎样和别人谈自己的信仰"
   en: "How to talk with others about your faith"
 summary:
-  zh: "很多基督徒想和朋友家人谈信仰，又怕说错、怕关系变僵。本课看新约里的人怎样讲自己的经历，以及几个尊重人的做法。"
-  en: "Many Christians want to talk about their faith with friends and family, but worry about saying the wrong thing or straining the relationship. This lesson looks at how people in the New Testament told their stories, and some respectful ways to go about it."
+  zh: "有人问你信什么，可以怎样回答？怎样先听别人说话？说出来有危险的时候怎么办？这一课也讲到不敢说和说错话的人。"
+  en: "How can you answer when someone asks what you believe? How do you listen first? What if it is dangerous to speak? This lesson also has a word for people who were afraid, or who said the wrong thing."
 unit: church
 order: 11
 minutes: 6
 status: published
 review: checked
 art: voices-together
+steps: true
 scripture:
   - ref: 彼得前书 3:15
     refEn: 1 Peter 3:15
@@ -23,30 +24,33 @@ scripture:
       zh: "你们要爱惜光阴，用智慧与外人交往。你们的言语要常常带着和气，好像用盐调和，就可知道该怎样回答各人。"
       en: "Walk in wisdom toward those who are outside, redeeming the time. Let your speech always be with grace, seasoned with salt, that you may know how you ought to answer each one."
 reflect:
-  - { zh: "如果有人问你：“你为什么信耶稣？”你会用两三句话怎么回答？", en: "If someone asked you, “Why do you believe in Jesus?”, how would you answer in two or three sentences?" }
-  - { zh: "你身边有哪一两个人，是你可以开始为他们祷告的？", en: "Who are one or two people around you whom you could start praying for?" }
+  - { zh: "如果一个你信任的人问你信什么，你会用哪两三句话回答？", en: "If someone you trust asked what you believe, which two or three sentences would you use?" }
+  - { zh: "在哪些人面前，现在不说比较安全？谁可以和你一起想这件事？", en: "With whom is it safer to say nothing for now? Who could think this through with you?" }
 check:
-  - q: { zh: "《彼得前书》3:15 说，有人问我们心中盼望的缘由时，要怎样回答？", en: "According to 1 Peter 3:15, how should we answer when someone asks about the hope in us?" }
+  - q: { zh: "午饭时同事问小周：“你星期天为什么去教会？”哪种回答最合彼得前书 3:15？", en: "At lunch a colleague asks Zhou, “Why do you go to church on Sundays?” Which answer best fits 1 Peter 3:15?" }
+    section: 1
     options:
-      - { zh: "用最有力的辩论在众人面前压倒对方", en: "Win the argument as forcefully as possible" }
-      - { zh: "常作准备，以温柔、敬畏的心回答", en: "Always be ready, and answer with humility and respect" }
-      - { zh: "不用回答，信仰是个人的私事", en: "Do not answer; faith is a private matter" }
-    answer: 1
-    explain: { zh: "彼得要信徒有准备，也要有好的态度。说什么和怎样说都重要。", en: "Peter asks believers to be prepared and also to have the right attitude. What we say and how we say it both matter." }
-  - q: { zh: "耶稣医好被鬼附的人以后，叫他做什么？", en: "After Jesus healed the man possessed by demons, what did he tell him to do?" }
+      - { zh: "“你先说说，你为什么不去？”", en: "“First tell me why you do not go.”" }
+      - { zh: "“你不信的话，说了也不懂。”", en: "“If you do not believe, you will not understand.”" }
+      - { zh: "“我信耶稣。你想听我说说吗？”", en: "“I believe in Jesus. Would you like to hear more?”" }
+    answer: 2
+    explain: { zh: "彼得说要以温柔、敬畏的心回答问的人。小周照实回答，也让同事决定要不要听下去。如果问的人会拿这件事害他，他可以先不说。", en: "Peter tells believers to answer those who ask, with humility and respect. Zhou gives a true answer and lets his colleague decide whether to hear more. If the person asking would use this to harm him, he can say nothing for now." }
+  - q: { zh: "在雅典，保罗看见一座写着“未识之神”的坛（徒 17:22-23）。他怎样开始讲？", en: "In Athens Paul sees an altar with the words “TO AN UNKNOWN GOD” (Acts 17:22-23). How does he begin?" }
+    section: 2
     options:
-      - { zh: "什么都不要对人说，先去给祭司察看", en: "Say nothing and show himself to the priest" }
-      - { zh: "回家去，把主为他做的事告诉亲属", en: "Go home and tell his friends what the Lord did" }
-      - { zh: "跟着耶稣上船，和门徒一起去传道", en: "Get in the boat and travel with Jesus" }
-    answer: 1
-    explain: { zh: "耶稣说：“你回家去，到你的亲属那里，将主为你所做的是何等大的事……都告诉他们”（可 5:19）。讲自己经历过的事，是很自然的开始。", en: "Jesus said, “Go to your house, to your friends, and tell them what great things the Lord has done for you” (Mark 5:19). Telling what you have experienced is a natural place to start." }
-  - q: { zh: "保罗说“我栽种了，亚波罗浇灌了”，那么是谁叫他生长？", en: "Paul says he planted and Apollos watered. Who gives the growth?" }
-    options:
-      - { zh: "惟有神", en: "God alone" }
-      - { zh: "栽种的保罗", en: "Paul, who planted" }
-      - { zh: "浇灌的亚波罗", en: "Apollos, who watered" }
+      - { zh: "他从这座坛说起，讲到造天地的神", en: "He starts from the altar and goes on to the God who made the world" }
+      - { zh: "他请人先拆掉这座坛，然后才开口", en: "He asks the people to pull down the altar before he speaks" }
+      - { zh: "他背诵以色列的律法，一条一条讲", en: "He recites the law of Israel and explains each command" }
     answer: 0
-    explain: { zh: "保罗说：“我栽种了，亚波罗浇灌了，惟有神叫他生长”（林前 3:6）。这一课说，人能不能信，不是靠我们说得多好，所以也要为人祷告。", en: "Paul says he planted, Apollos watered, and God gave the growth (1 Corinthians 3:6). The lesson says whether someone believes does not depend on how well we speak, so we also pray for people." }
+    explain: { zh: "保罗从雅典人天天看见的东西说起，还引用他们诗人的话（徒 17:28）。你也可以从朋友正在想的事说起。", en: "Paul starts from something the Athenians saw every day, and he also quotes their poets (Acts 17:28). You too can start from what your friend is thinking about." }
+  - q: { zh: "小雪的家人说过，谁信耶稣就打谁。有信徒对她说：“你今晚不告诉他们，就是不认耶稣。”下面哪句话说得对？", en: "Xue's family has said that they will beat anyone who believes in Jesus. A believer tells her, “If you do not tell them tonight, you are denying Jesus.” Which statement is right?" }
+    section: 4
+    options:
+      - { zh: "她今晚应该说，因为受苦的人是有福的", en: "She should tell them tonight, because those who suffer are blessed" }
+      - { zh: "她可以先不说，耶稣也叫门徒躲开逼迫", en: "She may wait, since Jesus also told his disciples to flee persecution" }
+      - { zh: "她应该停止信耶稣，免得家里天天吵架", en: "She should stop believing in Jesus, so that there is peace at home" }
+    answer: 1
+    explain: { zh: "耶稣叫门徒灵巧像蛇，驯良像鸽子，受逼迫就逃到别的城去（太 10:16，23）。彼得说为义受苦的人有福（彼前 3:14），没有叫人去找苦受。小雪可以找一个可靠、不会传话的人，或者帮助受害者的机构，商量怎样保护自己。", en: "Jesus told his disciples to be wise as serpents and harmless as doves, and to flee to another town when they were persecuted (Matthew 10:16, 23). Peter calls those who suffer for what is right blessed (1 Peter 3:14), and he does not tell anyone to look for suffering. Xue can look for a reliable person who will not pass things on, or an organization that helps victims, and plan with them how to stay safe." }
 further:
   - label: { zh: "盐、光与山上之城（双语讲道研读笔记）", en: "Salt, Light, and a City on a Hill (Bilingual Study)" }
     path: Bilingual_Notes/2026-03-29_Sunday_Salt_Light_and_City_on_a_Hill.md
@@ -56,55 +60,45 @@ further:
     why: { zh: "讲怎样在节期和日常关系里分享福音。", en: "Explains how to share the gospel through holidays and everyday relationships." }
 ---
 
-## 从自己的经历讲起 | Start with your own story
+## 有人问你的时候 | When someone asks
 
-新约里，很多人谈信仰是从讲自己的经历开始的。安得烈遇见耶稣以后，先去找哥哥西门，说：“我们遇见弥赛亚了”（约 1:41）。撒马利亚的妇人回到城里说：“你们来看！有一个人将我素来所行的一切事都给我说出来了”（约 4:29）。一个生来瞎眼、被耶稣医好的人说：“有一件事我知道，从前我是眼瞎的，如今能看见了”（约 9:25）。耶稣医好一个被鬼附的人以后，叫他回家去，把主为他所做的事告诉亲属（可 5:19）。<br>
-In the New Testament, many people began talking about their faith by telling what had happened to them. After meeting Jesus, Andrew first found his brother Simon and told him, “We have found the Messiah!” (John 1:41). The Samaritan woman went back to her town and said, “Come, see a man who told me everything that I did” (John 4:29). A man born blind, whom Jesus had healed, said, “One thing I do know: that though I was blind, now I see” (John 9:25). After Jesus healed a man possessed by demons, he told him to go home and tell his friends what the Lord had done for him (Mark 5:19).
+彼得写信给受苦的信徒说，有人问他们心中盼望的缘由，要“以温柔、敬畏的心回答各人”（彼前 3:15）。所以，回答可以很短，例如：“我信耶稣，他帮助我度过很难的日子。”<br>
+Peter wrote to believers who were suffering. When people asked about the reason for their hope, they were to answer “with humility and fear” (1 Peter 3:15), that is, with respect. So your answer can be short, for example: “I believe in Jesus. He has helped me through very hard days.”
 
-你不需要先成为神学专家。可以想一想这三个问题，准备一个简短的回答：<br>
-You do not need to be a theologian first. Think about these three questions and prepare a short answer:
+不知道怎样回答，就说：“我不知道，我去查一查。”<br>
+If you do not know the answer, say, “I do not know. I will look it up.”
 
-1. 认识耶稣以前，我的生活是什么样子？<br>
-   What was my life like before I knew Jesus?
-2. 我是怎样认识他的？<br>
-   How did I come to know him?
-3. 这以后，我的生活有什么改变？<br>
-   What has changed since then?
+## 可以讲什么 | What you can say
 
-## 福音的要点 | The heart of the message
+保罗这样总结福音：“基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了”（林前 15:3-4）。你可以用自己的话说一遍。<br>
+Paul sums up the gospel like this: “Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures” (1 Corinthians 15:3-4). You can put it into your own words.
 
-除了自己的经历，也要能简单说出福音的内容。保罗把它总结为：“基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了”（林前 15:3-4）。可以试着用自己的话，在一两分钟里说出：神是谁，人出了什么问题，耶稣做了什么，人可以怎样回应。<br>
-Besides your own story, it helps to be able to state the gospel simply. Paul summed it up: “Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures” (1 Corinthians 15:3-4). Try putting into your own words, in a minute or two, who God is, what has gone wrong with us, what Jesus has done, and how a person can respond.
+保罗在雅典看见一座坛，上面写着“未识之神”，就从那里说起（徒 17:22-23）。你也可以从朋友关心的事说起。<br>
+In Athens Paul saw an altar with the words “TO AN UNKNOWN GOD,” and he began from there (Acts 17:22-23). You too can begin with something your friend cares about.
 
-## 从对方熟悉的地方说起 | Start from what people know
+## 先听，也尊重对方 | Listen first, and respect the other person
 
-保罗在雅典看见一座坛，上面写着“未识之神”。他就从这里说起：“你们所不认识而敬拜的，我现在告诉你们”（徒 17:23）。他还引用了希腊诗人的话（徒 17:28）。和朋友谈信仰，也可以从对方关心的问题说起，例如人生的意义、家庭、苦难或死亡。<br>
-In Athens Paul saw an altar inscribed “TO AN UNKNOWN GOD,” and began there: “What therefore you worship in ignorance, I announce to you” (Acts 17:23). He also quoted Greek poets (Acts 17:28). When talking about faith with friends, you can likewise begin with questions they care about, such as the meaning of life, family, suffering, or death.
+箴言说，没有听完就回答，是愚昧（箴 18:13）。先问朋友怎样想，听他说完。他有自己的信仰，就请他讲讲，不要取笑。<br>
+A proverb says that it is foolish to answer before you have heard someone out (Proverbs 18:13). Ask your friend what he thinks and let him finish. If he has a faith of his own, ask him about it, and do not make fun of it.
 
-## 几个尊重人的做法 | Some respectful ways to go about it
+他说不想谈，就换个话题。病人、小孩、靠你发工资的人，不容易拒绝你，对他们更要小心。<br>
+If he does not want to talk about it, change the subject. Take special care with people who find it hard to refuse you, such as patients, children, or people whose wages you pay.
 
-- **先听**：了解对方关心什么、经历过什么、对信仰有什么看法，再说话。<br>
-  **Listen first**: Find out what the other person cares about, what they have been through, and what they think about faith, before you speak.
-- **说话带着和气**：保罗说：“你们的言语要常常带着和气，好像用盐调和，就可知道该怎样回答各人”（西 4:6）。<br>
-  **Speak graciously**: Paul writes, “Let your speech always be with grace, seasoned with salt, that you may know how you ought to answer each one” (Colossians 4:6).
-- **诚实回答问题**：不知道的就说不知道，可以回去查了再说。<br>
-  **Answer questions truthfully**: If you do not know, say so, and offer to look it up.
-- **尊重对方的选择**：不要逼人表态，也不要因为对方不信就疏远他。<br>
-  **Respect their choice**: Do not pressure anyone to decide, and do not pull away from someone because they do not believe.
-- **注意场合**：在工作的地方或不合适的场合，要守规矩，也要顾及别人的感受。<br>
-  **Mind the setting**: At work or in other settings where it is not appropriate, follow the rules and be considerate of others.
-- **为人祷告**：保罗说：“我栽种了，亚波罗浇灌了，惟有神叫他生长”（林前 3:6）。人能不能信，不是靠我们说得多好。<br>
-  **Pray for people**: Paul says, “I planted. Apollos watered. But God gave the increase” (1 Corinthians 3:6). Whether someone comes to faith does not depend on how well we speak.
+## 说出来有危险的时候 | When it is dangerous to speak
 
-## 怎样生活 | How you live
+如果说出来会使你挨打、丢工作，或者被抓，你可以先不说。以斯帖听末底改的话，没有告诉人自己是哪一族（斯 2:10）。耶稣叫门徒灵巧像蛇，驯良像鸽子，受逼迫就逃（太 10:16，23）。<br>
+If speaking could get you beaten, cost you your work, or get you arrested, you may say nothing for now. Esther followed Mordecai's advice and did not tell people which nation she came from (Esther 2:10). Jesus told his disciples to be wise as serpents and harmless as doves, and to flee when they were persecuted (Matthew 10:16, 23).
 
-耶稣说：“你们的光也当这样照在人前，叫他们看见你们的好行为，便将荣耀归给你们在天上的父”（太 5:16）。诚实地工作，善待家人，帮助有需要的人，在困难中仍有盼望，这些都会让别人看见信仰在一个人身上是什么样子。<br>
-Jesus said, “Let your light shine before men; that they may see your good works, and glorify your Father who is in heaven” (Matthew 5:16). Working with integrity, treating your family well, helping people in need, and keeping hope in hard times all let others see what faith looks like in a person's life.
+他也警告人不要在人面前不认他（太 10:33）。这一节没有说，暂时不开口就是不认他。有人逼问你的时候该怎么办，可以先和可靠的信徒谈。<br>
+He also warned people not to deny him before others (Matthew 10:33). This verse does not say that keeping silent for a time is the same as denying him. You can talk beforehand with a reliable believer about what to do if someone presses you with questions.
 
-彼得也说，有人问你们心中盼望的缘由，“就要常作准备，以温柔、敬畏的心回答各人”（彼前 3:15）。生活和话语可以一起说明你为什么相信。<br>
-Peter also says that when anyone asks about the hope in you, you should “always be ready to give an answer ... with humility and fear” (1 Peter 3:15). Your life and your words can work together to show why you believe.
+有人打你或者威胁你，先到安全的地方，再找信得过的人，或者帮助受害者的机构。如果报警不会给你带来危险，就报警。<br>
+If someone beats or threatens you, first get to a safe place, then turn to someone you trust or to an organization that helps victims. Call the police if doing so does not put you in danger.
 
-## 邀请一起读 | An invitation to read together
+## 害怕过，或者说错了 | If you were afraid, or said it badly
 
-拿但业怀疑的时候，腓力只说：“你来看！”（约 1:46）。很多时候，最好的做法是邀请朋友一起读一卷福音书，例如马可福音，每次读一小段，一起讨论。“对圣经好奇”这条路径也适合推荐给刚开始想了解的朋友。<br>
-When Nathanael doubted, Philip simply said, “Come and see” (John 1:46). Often the best step is to invite a friend to read a Gospel together, such as Mark, a short passage at a time with discussion. The Curious path is also a good place to point friends who are just starting to explore.
+有人认出彼得是跟从耶稣的，他三次不承认，后来痛哭（路 22:56-62）。耶稣复活以后去见他，把自己的羊托付给他（约 21:15-17）。<br>
+When people recognized Peter as a follower of Jesus, he denied it three times, and afterwards he wept bitterly (Luke 22:56-62). After Jesus rose, he met Peter and gave his sheep into Peter's care (John 21:15-17).
+
+保罗说：“我栽种了，亚波罗浇灌了，惟有神叫他生长”（林前 3:6）。朋友信不信，不由你决定，也不用数有几个人因为你信了。你可以为他祷告，继续作他的朋友。<br>
+Paul says, “I planted. Apollos watered. But God gave the increase” (1 Corinthians 3:6). You do not decide whether your friend believes, and there is no need to count how many people have believed through you. You can pray for him and go on being his friend.
