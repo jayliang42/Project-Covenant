@@ -3,14 +3,15 @@ title:
   zh: "圣经说神“后悔”，神会改变心意吗？"
   en: "The Bible says God “relented.” Does God change his mind?"
 summary:
-  zh: "圣经有时说神后悔，不降所说的灾祸，又说神必不致后悔，耶和华是不改变的。这两种说法怎样一起理解，以及几种解释。"
-  en: "Scripture sometimes says God relented from disaster, yet also that God does not repent and does not change. How to read these together, and several explanations."
+  zh: "圣经有的地方说神后悔了，有的地方说神不会后悔。这一课读约拿和摩西的故事，再看基督徒的几种理解和祷告的问题。"
+  en: "In some places the Bible says that God relented, and in others that he does not. This lesson reads the stories of Jonah and Moses, then looks at some ways Christians understand this and at what it means for prayer."
 unit: big-questions
 order: 22
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: weighing-evidence
+steps: true
 scripture:
   - ref: 约拿书 3:10
     refEn: Jonah 3:10
@@ -23,63 +24,90 @@ scripture:
       zh: "神非人，必不致说谎，也非人子，必不致后悔。他说话岂不照着行呢？他发言岂不要成就呢？"
       en: "God is not a man, that he should lie, nor a son of man, that he should repent. Has he said, and will he not do it? Or has he spoken, and will he not make it good?"
 reflect:
-  - { zh: "如果神的品格不改变，却会回应人的回转和祈求，那么祷告在你看来还有没有意义？", en: "If God's character does not change and yet he responds when people turn and ask, does prayer make sense to you?" }
-  - { zh: "约拿知道神“后悔不降所说的灾”，却因此不高兴。你有没有希望神惩罚某些人，而不是怜悯他们？", en: "Jonah knew that God would “relent of doing harm,” and he was unhappy about it. Have you ever wanted God to punish someone instead of showing them mercy?" }
+  - { zh: "你觉得，一个从来不改变决定的人更可靠，还是一个会听人说话的人更可靠？", en: "Whom would you trust more: someone who never changes a decision, or someone who listens?" }
+  - { zh: "如果你会祷告，你希望祷告能改变什么？没有祷告过也可以想一想。", en: "If you pray, what do you hope that prayer can change? You can think about this even if you have never prayed." }
 check:
-  - q: { zh: "尼尼微人离开恶道以后，神怎样做？", en: "What did God do after the people of Nineveh turned from their evil ways?" }
+  - q: { zh: "约拿说尼尼微四十日后要倾覆，后来城没有倾覆。耶利米书 18:7-8 怎样帮助人明白这件事？", en: "Jonah said that Nineveh would be overthrown in forty days, and it was not. How does Jeremiah 18:7-8 help to explain this?" }
+    section: 2
     options:
-      - { zh: "仍然按原计划毁灭他们", en: "Destroyed them as planned" }
-      - { zh: "叫约拿再去宣告审判", en: "Sent Jonah again" }
-      - { zh: "不把所说的灾祸降与他们", en: "Did not bring the disaster" }
-    answer: 2
-    explain: { zh: "约拿书 3:10 说，神察看他们的行为，见他们离开恶道，他就后悔，不把所说的灾祸降与他们了。", en: "Jonah 3:10: God saw their works, that they turned from their evil way, and he relented of the disaster he had said he would do to them." }
-  - q: { zh: "耶利米书 18 章说，一国若转离恶，神会怎样？", en: "According to Jeremiah 18, what will God do if a nation turns from its evil?" }
-    options:
-      - { zh: "不理会他们的改变", en: "Ignore their change" }
-      - { zh: "后悔，不把灾祸降与他们", en: "Relent of the disaster" }
-      - { zh: "加倍惩罚他们的罪", en: "Punish them double" }
-    answer: 1
-    explain: { zh: "耶利米书 18:7-8 说，我何时论到一邦或一国说要拔出、拆毁、毁坏，我所说的那一国若是转离他们的恶，我就必后悔，不将我想要施行的灾祸降与他们。神的警告常带着悔改的邀请。", en: "Jeremiah 18:7-8: if I announce that a nation will be uprooted and that nation turns from its evil, I will relent of the disaster I intended. God's warnings often carry an invitation to repent." }
-  - q: { zh: "许多神学家怎样理解圣经说神“后悔”？", en: "How do many theologians understand the Bible's statements that God relented?" }
-    options:
-      - { zh: "用人的语言来描写神", en: "As describing God in human language" }
-      - { zh: "神常常犯错，所以要改正", en: "God often makes mistakes and has to correct them" }
-      - { zh: "神的本性和旨意随时在变", en: "God's nature and purpose keep changing" }
+      - { zh: "神说要降灾，人若离开恶，他就不降", en: "If a nation turns from evil, God holds back the disaster" }
+      - { zh: "先知有时会听错，所以不必当真", en: "Prophets sometimes hear wrongly and need not be believed" }
+      - { zh: "神说要降的灾，迟早都会降下来", en: "A disaster that God announces will come sooner or later" }
     answer: 0
-    explain: { zh: "这一课说，许多神学家认为，“后悔”是用人的语言描写神，就像圣经说神的“手”“眼睛”一样；神的本性和永恒的旨意不改变，他在历史中也真实地回应人。", en: "The lesson says many theologians read God's relenting as describing God in human language, as Scripture speaks of his hand or his eyes; his nature and eternal purpose do not change, and he does respond to people in history." }
+    explain: { zh: "耶利米书 18:7-8 说，神宣告要毁坏一个国家，如果那国离开恶，神就不降所说的灾。照这样看，约拿的话虽然没有讲条件，条件已经在里面。", en: "Jeremiah 18:7-8 says that when God announces ruin for a nation and that nation turns from its evil, he does not bring it. Read in this way, Jonah's message held a condition although he did not state it." }
+  - type: match
+    q: { zh: "圣经说神“后悔”。这几种理解分别是谁的？", en: "The Bible says that God relented. Whose understanding is each of these?" }
+    section: 3
+    pairs:
+      - left: { zh: "加尔文", en: "Calvin" }
+        right: { zh: "这是用人的话讲神", en: "It is human language about God" }
+      - left: { zh: "开放神论者", en: "Open theists" }
+        right: { zh: "神有时会改变主意", en: "God sometimes changes his mind" }
+      - left: { zh: "一本圣经主题词典", en: "A dictionary of Bible themes" }
+        right: { zh: "打算会变，品格不变", en: "Plans change, character does not" }
+    explain: { zh: "加尔文说，变的是神的作为，旨意没有变。开放神论者说，神和人来往，真的会改变主意。那本词典说，神的打算可以因人悔改而变，他的誓言和品格不变。", en: "Calvin says that what changes is God's action and not his will. Open theists say that God does change his mind as he deals with people. The dictionary says that God's intention may change when people repent, while his oath and his character do not." }
+  - q: { zh: "摩西求神不要灭绝百姓的时候，提出了什么理由（出 32:12-13）？", en: "When Moses asked God not to destroy the people, what reason did he give (Exodus 32:12-13)?" }
+    section: 4
+    options:
+      - { zh: "百姓保证以后再也不会犯同样的罪", en: "The people had promised never to do it again" }
+      - { zh: "做牛犊的事，百姓其实都没有参加", en: "The people had taken no part in making the calf" }
+      - { zh: "神曾经向他们的祖先起誓，作过应许", en: "God had sworn a promise to their ancestors" }
+    answer: 2
+    explain: { zh: "摩西提到埃及人会怎样议论，又提到神对亚伯拉罕、以撒、以色列所起的誓（出 32:12-13）。他求神改变所说的，根据的是神已经作的应许。", en: "Moses speaks of what the Egyptians would say, and of the oath that God swore to Abraham, Isaac and Israel (Exodus 32:12-13). He asks God to turn from what he has said, on the ground of what God had already promised." }
 sources:
   - label: { zh: "加尔文《基督教要义》1.17.12–14（CCEL）", en: "Calvin, Institutes 1.17.12–14 (CCEL)" }
     url: "https://www.ccel.org/ccel/calvin/institutes.iii.xviii.html"
     kind: primary
+    supports: { zh: "“后悔”是照人的理解说的，改变的是作为；约拿的警告里有没有说出来的条件", en: "“Repentance” is said in a human way, and what changes is the action; Jonah's warning held an unstated condition" }
   - label: { zh: "圣经主题词典 1120：神的后悔（Bible Gateway）", en: "Dictionary of Bible Themes 1120: God, repentance of (Bible Gateway)" }
     url: "https://www.biblegateway.com/resources/1120-God-repentance/dictionary-of-bible-themes"
     kind: reference
-  - label: { zh: "开放神论（网络哲学百科）", en: "Open Theism (Internet Encyclopedia of Philosophy)" }
+    supports: { zh: "神的打算可以改变，常常是因为人悔改；他的誓言和品格不变", en: "God's plan or intention may change, often because people repent; his oath and his character do not" }
+  - label: { zh: "开放神论（互联网哲学百科）", en: "Open Theism (Internet Encyclopedia of Philosophy)" }
     url: "https://iep.utm.edu/o-theism/"
     kind: reference
+    supports: { zh: "神和人来往时有时会改变主意；摩西的例子；按这种看法，不能保证最后事事都合神的心意", en: "God sometimes changes his mind as he deals with people; the example of Moses; on this view nothing guarantees that everything will end as God wants" }
 ---
 
-## 圣经里的两种说法 | Two kinds of statements
+## 同一章里的两句话 | Two statements in one chapter
 
-以色列人拜金牛犊以后，神对摩西说要灭绝他们。摩西为百姓代求，“于是耶和华后悔，不把所说的祸降与他的百姓。”（出 32:14）。尼尼微人悔改以后，“神察看他们的行为，见他们离开恶道，他就后悔，不把所说的灾祸降与他们了。”（拿 3:10）。可是圣经也说：“神非人，必不致说谎，也非人子，必不致后悔。”（民 23:19）。“因我─耶和华是不改变的”（玛 3:6）。在撒母耳记上 15 章，神说他后悔立扫罗为王（撒上 15:11），撒母耳在同一章又说神“决不后悔”（撒上 15:29）。圣经作者把这两种说法放在一起，并不觉得矛盾。“圣经有没有自相矛盾？”一课谈了类似的问题。<br>
-After Israel worshiped the golden calf, God told Moses he would destroy them. Moses interceded for the people, “So Yahweh turned away from the evil which he said he would do to his people” (Exodus 32:14). After Nineveh repented, “God saw their works, that they turned from their evil way. God relented of the disaster which he said he would do to them” (Jonah 3:10). Yet Scripture also says, “God is not a man, that he should lie, nor a son of man, that he should repent” (Numbers 23:19), and, “For I, Yahweh, don’t change” (Malachi 3:6). In 1 Samuel 15, God says it grieves him that he made Saul king (1 Samuel 15:11), and in the same chapter Samuel says God will not “repent” (1 Samuel 15:29). The biblical writers place both kinds of statement side by side and do not treat them as contradicting each other. The lesson on whether the Bible contradicts itself discusses similar questions.
+撒母耳记上第 15 章里，神说：“我立扫罗为王，我后悔了”（撒上 15:11）。同一章后面，撒母耳又说，神“决不后悔”（撒上 15:29）。<br>
+In 1 Samuel 15 God says, “It grieves me that I have set up Saul to be king” (1 Samuel 15:11). Later in the same chapter Samuel says that God will not “lie nor repent” (1 Samuel 15:29).
 
-## 神预先说明的条件 | Conditions God has stated
+中文圣经里的“后悔”，有时指神心里难过，有时指他不照原来说的去做。这并没有说神做错了事。可是两种话放在一起，还是叫人问：神到底会不会改变？<br>
+The Chinese Bible uses one word, “regret”, sometimes for God grieving and sometimes for God not doing what he had said. This does not say that God had done wrong. But with the two kinds of statement side by side, people still ask: does God change or not?
 
-耶利米书 18 章给了一个线索：“我何时论到一邦或一国说，要拔出、拆毁、毁坏；我所说的那一邦，若是转意离开他们的恶，我就必后悔，不将我想要施行的灾祸降与他们。”（耶 18:7-8）。许多审判的警告本身带着条件：人若悔改，神就施怜悯。约拿明白这一点，所以说：“我知道你是有恩典、有怜悯的神，不轻易发怒，有丰盛的慈爱，并且后悔不降所说的灾”（拿 4:2）。按这种理解，神的心意始终是一样的：恨恶罪，怜悯悔改的人；改变的是人的回应。<br>
-Jeremiah 18 gives a clue: “At the instant I speak concerning a nation, and concerning a kingdom, to pluck up and to break down and to destroy it; if that nation, concerning which I have spoken, turns from their evil, I will repent of the evil that I thought to do to them” (Jeremiah 18:7-8). Many warnings of judgment carry a condition: if people repent, God shows mercy. Jonah understood this and said, “I knew that you are a gracious God, and merciful, slow to anger, and abundant in loving kindness, and you relent of doing harm” (Jonah 4:2). On this understanding, God's will is constant: he hates sin and has mercy on those who repent; what changes is people's response.
+## 尼尼微的四十天 | Forty days for Nineveh
 
-## 几种看法 | Several views
+约拿到外国的大城尼尼微去宣告：“再等四十日，尼尼微必倾覆了！”（拿 3:4）。他没有说“除非”。全城的人禁食，离开恶道。神就没有降下所说的灾祸（拿 3:5-10）。<br>
+Jonah went to Nineveh, a great foreign city, and announced, “In forty days, Nineveh will be overthrown!” (Jonah 3:4). He did not say “unless”. The whole city fasted and turned from its evil way. Then God did not bring the disaster he had spoken of (Jonah 3:5-10).
 
-基督徒对这些经文有几种理解。许多神学家认为，“后悔”是用人的语言描写神，就像圣经说神的“手”“眼睛”一样；神的本性和永恒的旨意不改变，但他在历史中真实地回应人。也有人更强调神和人之间真实的关系，认为神在不改变的品格中，会因人的祷告和悔改而采取不同的作为。还有少数人（这种看法叫“开放神论”）认为，人将来会怎样自由选择，神现在并不知道。这个看法和基督教传统的多数看法不同，受到不少神学家的批评。持这些看法的基督徒都信靠神，可是对将来有多少已经确定，他们的看法不同。许多神学家认为，神永恒的旨意不会改变；按开放神论，没有什么能保证事情最后都照神的心意成就。“神如果预先知道一切，人还有自由吗？”一课谈了相关的问题。<br>
-Christians understand these passages in several ways. Many theologians hold that “relenting” describes God in human language, just as the Bible speaks of God's “hand” or “eyes”; God's nature and eternal purpose do not change, yet he responds to people in history in a real way. Others put more emphasis on the real relationship between God and people, holding that within his unchanging character God takes different actions in response to prayer and repentance. A small minority, known as open theists, think God does not now know what people will freely choose. This view differs from most of the Christian tradition, and a number of theologians have criticized it. Christians who hold these views all trust God, but they differ on how much of the future is settled. Many theologians hold that God's eternal purpose does not change; on open theism, nothing guarantees that everything will turn out in the end as God wants. The lesson on foreknowledge and freedom discusses related questions.
+约拿很生气。他说，他早就知道神有怜悯，会不降所说的灾（拿 4:1-2）。<br>
+Jonah was angry. He said he had known all along that God is merciful and holds back from harm (Jonah 4:1-2).
 
-## 这对祷告的意义 | What this means for prayer
+## 三种理解 | Three ways to understand it
 
-摩西为百姓代求，神就没有照所说的灭绝他们，不过拜牛犊的百姓仍然受了审判（出 32:28, 35）。圣经邀请人向神祈求、认罪、代求，因为神会回应。雅各说：“你们要彼此认罪，互相代求”（雅 5:16）。同时，神不会像人那样反复无常：“在他并没有改变，也没有转动的影儿”（雅 1:17）。我们可以放心地向一位既不改变、又会回应的神祷告。“祷告有用吗？”一课谈了祷告。<br>
-When Moses interceded for the people, God did not destroy them as he had said he would, though judgment still fell on the people for the calf (Exodus 32:28, 35). Scripture invites people to ask, confess, and intercede, because God responds. James says, “Confess your offenses to one another, and pray for one another” (James 5:16). At the same time, God is not fickle like people: with him “can be no variation, nor turning shadow” (James 1:17). We can pray with confidence to a God who does not change and who responds. The lesson on whether prayer works discusses prayer.
+加尔文说，圣经用人能懂的话来讲神。我们看见神的作为变了，就说他“后悔”，他的旨意其实没有变。反对的人说，这样读，经文好像说了一件没有发生的事。<br>
+Calvin said that the Bible speaks of God in words that people can grasp. When we see that God acts differently, we say that he “repents”, though his will has not changed. Those who object say that the text then seems to tell of something that did not happen.
 
-## 神愿意人回转 | God wants people to turn
+开放神论者说，神和人来往，有时真的改变主意。反对的人说，民数记 23:19 不是这样讲的，而且照这种看法，没有什么能保证最后会像神所愿的那样。<br>
+Open theists say that God, in his dealings with people, does at times change his mind. Those who object say that this is not how Numbers 23:19 speaks, and that on this view nothing guarantees that things will end as God wants.
 
-约拿不高兴神怜悯尼尼微，神却问他：“这尼尼微大城，其中不能分辨左手右手的有十二万多人，并有许多牲畜，我岂能不爱惜呢？”（拿 4:11）。神宣告审判，是为了叫人回转。他“不轻易发怒，有丰盛的慈爱”。今天，神也愿意每一个人回转归向他。“约拿：一个不愿意去的先知”一课讲了约拿的故事。<br>
-Jonah was unhappy that God had mercy on Nineveh, but God asked him, “Shouldn’t I be concerned for Nineveh, that great city, in which are more than one hundred twenty thousand persons who can’t discern between their right hand and their left hand; and also much livestock?” (Jonah 4:11). God announces judgment so that people will turn back. He is “slow to anger, and abundant in loving kindness.” Today, too, God wants every person to turn to him. The lesson on Jonah tells his story.
+还有人说，神的打算会因为人悔改而改变，他的品格和誓言却不变。这样说仍要解释，神事先知不知道人会悔改。<br>
+Others say that God's intentions may change when people repent, while his character and his oath do not. This view still has to explain whether God knew beforehand that they would repent.
+
+## 摩西求情 | Moses pleads
+
+以色列人离开埃及以后，造了一只金牛犊来拜。神对摩西说，要灭绝他们。摩西求神转意，神就没有照所说的去做（出 32:7-14）。<br>
+After the people of Israel left Egypt, they made a golden calf and worshiped it. God told Moses that he would destroy them. Moses begged God to turn from this, and God did not do what he had said (Exodus 32:7-14).
+
+故事没有在这里结束。那一天约有三千人被杀，后来还有人受罚（出 32:28，32:35）。有的读者问，难道摩西比神更有怜悯吗？有的读者认为，是神自己愿意有人来求情。经文没有直接回答。<br>
+The story does not end there. About three thousand people were killed that day, and later others were punished (Exodus 32:28, 32:35). Some readers ask: was Moses more merciful than God? Some think that God himself wanted someone to plead for the people. The text gives no direct answer.
+
+## 那么，祷告有用吗？ | So does prayer do anything?
+
+圣经里的人向神求，因为他们相信神会听。圣经也说，在神那里“并没有改变，也没有转动的影儿”（雅 1:17）。那里讲的是，神给人的都是好的。基督徒把这两样都当作祷告的理由：神会听人说话，神不会反复无常。<br>
+People in the Bible ask God for things because they believe that he listens. The Bible also says that with God there “can be no variation, nor turning shadow” (James 1:17). That verse is about God giving what is good. Christians take both as reasons to pray: God listens to people, and he is not fickle.
+
+也有人求了很久，事情没有改变。这不能说明他们求得不够，或者说得不对。为什么会这样，基督徒常常不知道。<br>
+Some people have asked for a long time, and nothing has changed. This does not show that they asked too little or in the wrong words. Why it is so, Christians often do not know.

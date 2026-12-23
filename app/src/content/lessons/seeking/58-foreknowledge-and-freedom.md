@@ -3,95 +3,113 @@ title:
   zh: "神如果预先知道一切，人还有自由吗？"
   en: "If God knows everything in advance, are we still free?"
 summary:
-  zh: "如果神早知道我明天做什么，我还能选别的吗？圣经说神从起初指明末后，也要人拣选生命。圣经怎样把两者放在一起，以及历史上的几种看法。"
-  en: "If God knows what I'll do tomorrow, can I choose otherwise? Scripture says God declares the end from the beginning and calls us to choose life. How it holds both, and major historical views."
+  zh: "如果神早就知道我明天做什么，我还能作别的选择吗？这一课用彼得的故事说明这个问题，再看几种回答和各自的难处。"
+  en: "If God already knows what I will do tomorrow, can I still choose something else? This lesson uses the story of Peter to show the question, then looks at some answers and at the difficulty in each."
 unit: big-questions
 order: 21
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: four-clocks
+steps: true
 sources:
-  - label: { zh: "斯坦福哲学百科：Foreknowledge and Free Will（Linda Zagzebski 著，英文）", en: "Stanford Encyclopedia of Philosophy: Foreknowledge and Free Will (Linda Zagzebski)" }
+  - label: { zh: "预知与自由意志（斯坦福哲学百科）", en: "Foreknowledge and Free Will (Stanford Encyclopedia of Philosophy)" }
     url: "https://plato.stanford.edu/entries/free-will-foreknowledge/"
-  - label: { zh: "开放神论（网络哲学百科，英文）", en: "Open Theism (Internet Encyclopedia of Philosophy)" }
+    kind: reference
+    supports: { zh: "这个难题的每一步（第 1 节）；波爱修的回答和对它的反对（第 2.3 节）；否认神有无误预知的看法（第 3 节）", en: "The steps of the problem (section 1); the answer of Boethius and the objections to it (section 2.3); the view that denies infallible foreknowledge (section 3)" }
+  - label: { zh: "奥古斯丁《上帝之城》第 5 卷（New Advent）", en: "Augustine, The City of God, Book 5 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/120105.htm"
+    kind: primary
+    supports: { zh: "第 10 章：人犯罪，并不是因为神预先知道他会犯罪；第 9 章：神预先知道，人仍然凭意志行事", en: "Chapter 10: a man does not sin because God foreknew that he would sin; chapter 9: God foreknows, and we still act by our own will" }
+  - label: { zh: "《威斯敏斯特信条》3.1 和 5.4（正统长老会）", en: "Westminster Confession of Faith 3.1 and 5.4 (Orthodox Presbyterian Church)" }
+    url: "https://opc.org/wcf.html"
+    kind: primary
+    supports: { zh: "神定了一切要发生的事，却不强迫人的意志；罪从人来，神不是罪的作者，也不赞同罪", en: "God ordains whatever comes to pass, without violence to the will of creatures; sin comes from the creature, and God is not the author or approver of sin" }
+  - label: { zh: "开放神论（互联网哲学百科）", en: "Open Theism (Internet Encyclopedia of Philosophy)" }
     url: "https://iep.utm.edu/o-theism/"
     kind: reference
-    supports: { zh: "开放神论者认为，神知道一切可以知道的真理，但未定的将来还没有这样的真理", en: "Open theists hold that God knows all truths that can be known, but that there are not yet such truths about the undetermined future" }
+    supports: { zh: "神知道一切可以知道的事，未定的将来还不能知道；批评者用以赛亚书 40–48 章等经文反对；按这种看法，不能保证最后事事都合神的心意", en: "God knows all that can be known, and the undetermined future cannot yet be known; critics cite passages such as Isaiah 40–48; on this view nothing guarantees that everything will end as God wants" }
 scripture:
-  - ref: 以赛亚书 46:9-10
-    refEn: Isaiah 46:9-10
+  - ref: 以赛亚书 46:10
+    refEn: Isaiah 46:10
     text:
-      zh: "你们要追念上古的事。因为我是神，并无别神；我是神，再没有能比我的。我从起初指明末后的事，从古时言明未成的事，说：我的筹算必立定；凡我所喜悦的，我必成就。"
-      en: "Remember the former things of old: for I am God, and there is no other. I am God, and there is none like me. I declare the end from the beginning, and from ancient times things that are not yet done. I say: My counsel will stand, and I will do all that I please."
+      zh: "我从起初指明末后的事，从古时言明未成的事，说：我的筹算必立定；凡我所喜悦的，我必成就。"
+      en: "I declare the end from the beginning, and from ancient times things that are not yet done. I say: My counsel will stand, and I will do all that I please."
   - ref: 申命记 30:19
     refEn: Deuteronomy 30:19
     text:
       zh: "我今日呼天唤地向你作见证；我将生死祸福陈明在你面前，所以你要拣选生命，使你和你的后裔都得存活；"
       en: "I call heaven and earth to witness against you today that I have set before you life and death, the blessing and the curse. Therefore choose life, that you may live, you and your descendants,"
 reflect:
-  - { zh: "这个问题对你来说，是一个思想上的难题，还是和你的生活有关？", en: "For you, is this question an intellectual puzzle, or does it touch your life?" }
-  - { zh: "使徒行传 2:23 同时说到神的定旨和人的责任。这对你理解自己的选择有什么帮助？", en: "Acts 2:23 speaks of God's plan and human responsibility together. How does that help you think about your own choices?" }
+  - { zh: "对你来说，这是一个思考的题目，还是和你的生活有关？", en: "Is this a puzzle to think about for you, or does it touch your life?" }
+  - { zh: "如果有人早就知道你会怎样选择，你会觉得自己不自由吗？为什么？", en: "If someone had long known what you would choose, would you feel less free? Why?" }
 check:
-  - q: { zh: "使徒行传 2:23 怎样讲耶稣被钉十字架？", en: "How does Acts 2:23 speak of Jesus' crucifixion?" }
+  - type: order
+    q: { zh: "耶稣被捕的那一夜，彼得经历了这几件事。请按先后排好。", en: "These things happened with Peter on the night of Jesus' arrest. Put them in order." }
+    section: 2
+    items:
+      - { zh: "彼得说自己永远不会跌倒", en: "Peter says that he will never stumble" }
+      - { zh: "耶稣说彼得会三次不认他", en: "Jesus says that Peter will deny him three times" }
+      - { zh: "彼得发誓说不认得耶稣", en: "Peter swears that he does not know Jesus" }
+      - { zh: "彼得想起耶稣的话，就哭了", en: "Peter remembers what Jesus said and weeps" }
+    explain: { zh: "彼得先夸口（太 26:33），耶稣才说他会三次不认自己（太 26:34）。后来彼得发誓说不认得，鸡叫了，他就出去痛哭（太 26:74-75）。", en: "Peter first makes his boast (Matthew 26:33), and then Jesus says that he will deny him three times (Matthew 26:34). Later Peter swears that he does not know him, the rooster crows, and he goes out and weeps (Matthew 26:74-75)." }
+  - q: { zh: "奥古斯丁说，神预先知道一个人会犯罪，这个人并不因此才犯罪。下面哪个比方最接近他的意思？", en: "Augustine said that a person does not sin because God foreknew it. Which comparison is closest to what he meant?" }
+    section: 3
     options:
-      - { zh: "按神的定旨先见，也借无法之人的手", en: "By God's plan and foreknowledge, and by lawless hands" }
-      - { zh: "只是人的错，和神的旨意完全无关", en: "Only human fault, unrelated to God's purpose" }
-      - { zh: "只是神做的，经手的人没有责任", en: "Only God's act; those involved bore no guilt" }
-    answer: 0
-    explain: { zh: "彼得在五旬节说，耶稣按着神的定旨先见被交与人，你们就借着无法之人的手，把他钉在十字架上杀了（徒 2:23）。经文同时讲神的计划和人的责任。", en: "At Pentecost Peter said Jesus was delivered up by God's set plan and foreknowledge, and they crucified him by the hands of lawless men (Acts 2:23). The text holds God's plan and human responsibility together." }
-  - q: { zh: "奥古斯丁怎样回答这个问题？", en: "How did Augustine answer this question?" }
-    options:
-      - { zh: "神其实不知道将来的事", en: "God does not know the future" }
-      - { zh: "人其实没有任何选择的自由", en: "People have no choice" }
-      - { zh: "神预先知道，不等于神使人去做", en: "God foreknowing does not mean God causing" }
-    answer: 2
-    explain: { zh: "斯坦福哲学百科引奥古斯丁的话说，人犯罪并不是因为神预先知道他会犯罪，神的预知没有强迫将来的事发生。", en: "The Stanford Encyclopedia of Philosophy cites Augustine as saying that a person does not sin because God foreknew it, and that God's foreknowledge does not force the future to happen." }
-  - q: { zh: "波爱修怎样回答这个问题？", en: "How did Boethius answer this question?" }
-    options:
-      - { zh: "神不在时间之中，在永恒里一同看见一切", en: "God is outside time and sees past, present and future together in eternity" }
-      - { zh: "神只知道过去的事，不知道将来的事", en: "God knows only what is past and nothing of the future" }
-      - { zh: "人的每一个选择都是神事先替人做好的", en: "God has made every one of our choices for us beforehand" }
-    answer: 0
-    explain: { zh: "这一课介绍，波爱修认为神不在时间之中。对神来说，没有“昨天已经知道”这回事，他在永恒里一同看见过去、现在和将来。也有批评者不同意这个说法。", en: "The lesson explains that Boethius held that God is not in time. For God there is no knowing something yesterday; in eternity he sees past, present and future together. Critics have questioned this answer." }
+      - { zh: "木偶抬手，是因为有人拉线", en: "A puppet lifts its hand because someone pulls a string" }
+      - { zh: "天文学家算准日食，却没有造成它", en: "An astronomer predicts an eclipse but does not cause it" }
+      - { zh: "学生忘了考试，因为没有人提醒他", en: "A student misses a test because no one reminded him" }
+    answer: 1
+    explain: { zh: "奥古斯丁把“知道”和“使它发生”分开。天文学家知道哪一天有日食，可是日食不是他造成的。比方也有不合的地方：日食不会作选择。", en: "Augustine keeps knowing apart from causing. The astronomer knows the day of the eclipse but does not bring it about. The comparison has its limits: an eclipse does not choose." }
+  - type: match
+    q: { zh: "神预先知道一切，人怎样还有自由？这几种回答分别是谁的？", en: "How can people be free if God knows everything in advance? Whose answer is each of these?" }
+    section: 4
+    pairs:
+      - left: { zh: "波爱修", en: "Boethius" }
+        right: { zh: "神不在时间里", en: "God is not in time" }
+      - left: { zh: "《威斯敏斯特信条》", en: "The Westminster Confession" }
+        right: { zh: "神定了一切，却不强迫人", en: "God ordains all, but forces no one" }
+      - left: { zh: "开放神论者", en: "Open theists" }
+        right: { zh: "未定的将来还不能知道", en: "The open future cannot yet be known" }
+    explain: { zh: "波爱修说神不在时间里，所以没有“昨天就知道”。《威斯敏斯特信条》说神的计划包括一切，又说神不强迫人的意志。开放神论者说，还没有定的事，现在没有谁能知道。", en: "Boethius says that God is not in time, so there is no “he knew it yesterday”. The Westminster Confession says that God's plan covers everything, and also that he does no violence to the human will. Open theists say that what is not settled cannot be known by anyone yet." }
 ---
 
-## 问题是什么 | What the question is
+## 一杯茶的问题 | A question about a cup of tea
 
-假设神昨天就知道你明天早上会喝茶。神的知识不会错，那么明天早上你还能选择喝咖啡吗？如果不能，你的选择是自由的吗？哲学家称这个问题为“神学宿命论”的论证。<br>
-Suppose God knew yesterday that you will drink tea tomorrow morning. God's knowledge cannot be wrong; so tomorrow morning, can you still choose coffee? If not, is your choice free? Philosophers call this the argument for theological fatalism.
+假设神昨天就知道，你明天早上会喝茶。神不会弄错。昨天的事已经过去，谁也不能改变。这样看来，明天你就只能喝茶，不能喝咖啡。如果你不能作别的选择，这还算你自由的选择吗？<br>
+Suppose that God already knew yesterday that you will drink tea tomorrow morning. God cannot be wrong. Yesterday is past, and nobody can change it. So it seems that tomorrow you can only drink tea, and not coffee. If you cannot choose anything else, is it still your own free choice?
 
-## 圣经把两件事放在一起 | Scripture holds both together
+## 圣经里的两种话 | Two kinds of statement in the Bible
 
-圣经说神知道将来：“我从起初指明末后的事，从古时言明未成的事”（赛 46:10）。圣经也一再呼召人选择：“我将生死祸福陈明在你面前，所以你要拣选生命”（申 30:19）；“今日就可以选择所要事奉的”（书 24:15）。<br>
-Scripture says that God knows the future: “I declare the end from the beginning, and from ancient times things that are not yet done” (Isaiah 46:10). Scripture also calls people again and again to choose: “I have set before you life and death, the blessing and the curse. Therefore choose life” (Deuteronomy 30:19); “choose today whom you will serve” (Joshua 24:15).
+在以赛亚书里，神说自己从起初就讲明末后的事（赛 46:10）。摩西又对以色列人说：“所以你要拣选生命”（申 30:19）。一处说神知道将来，一处说人要选择。<br>
+In the book of Isaiah God says that he declares the end from the beginning (Isaiah 46:10). And Moses says to the people of Israel, “Therefore choose life” (Deuteronomy 30:19). The one says that God knows the future, and the other that people are to choose.
 
-最清楚的例子是十字架。彼得对众人说：“他既按着神的定旨先见被交与人，你们就借着无法之人的手，把他钉在十字架上，杀了”（徒 2:23）。神的计划和人的罪行，在同一件事里都是真的。约瑟也对哥哥们说：“从前你们的意思是要害我，但神的意思原是好的”（创 50:20）。<br>
-The clearest example is the cross. Peter told the crowd, “him, being delivered up by the determined counsel and foreknowledge of God, you have taken by the hand of lawless men, crucified and killed” (Acts 2:23). God's plan and human wrongdoing are both true of the same event. Joseph likewise told his brothers, “you meant evil against me, but God meant it for good” (Genesis 50:20).
+彼得的故事里两样都有。耶稣被捕以前，彼得说自己永远不会跌倒。耶稣说，彼得在鸡叫以先会三次不认他。事情后来照着耶稣的话发生了，彼得就出去痛哭（太 26:33-35，26:69-75）。耶稣早就知道，彼得还是为自己做的事难过。圣经没有解释这两样怎样合在一起。<br>
+Both are found in the story of Peter. Before Jesus was arrested, Peter said that he would never stumble. Jesus said that Peter would deny him three times before the rooster crowed. It then happened as Jesus had said, and Peter went out and wept (Matthew 26:33-35, 26:69-75). Jesus had known it beforehand, and Peter still grieved over what he himself had done. The Bible does not explain how the two fit together.
 
-圣经肯定两边，没有给出一套哲学解释。下面几种回答，是历史上的思想家尝试说明两者怎样能同时成立。<br>
-Scripture affirms both sides without offering a philosophical explanation. The answers below are attempts by thinkers in history to explain how both can be true.
+## 知道，不等于叫人去做 | To know is not to cause
 
-## 几种主要的回答 | Some major answers
+奥古斯丁说，一个人犯罪，并不是因为神预先知道他会犯罪。犯罪的是他自己。反对的人说，人的预料可能出错，神的预知不会出错，所以难题还在。<br>
+Augustine said that a person does not sin because God foreknew that he would. It is the person himself who sins. Those who object say that human predictions can turn out wrong and God's foreknowledge cannot, so the difficulty remains.
 
-斯坦福哲学百科的“预知与自由意志”条目介绍了以下几种回答：<br>
-The Stanford Encyclopedia of Philosophy entry “Foreknowledge and Free Will” introduces these answers:
+六世纪的哲学家波爱修说，神不在时间里。对神来说，没有“昨天就知道”这回事，他一同看见所有的时间。反对的人说，把“昨天”换成“永恒”，同样的难题又会出现。<br>
+The sixth-century philosopher Boethius said that God is not in time. For God there is no “he already knew yesterday”; he sees all times together. Those who object say that if you put “eternity” in the place of “yesterday”, the same difficulty comes back.
 
-- **奥古斯丁**：人犯罪，并不是因为神预先知道他会犯罪；神的预知没有强迫将来的事发生。神知道你会做什么，并不等于神使你去做。<br>
-  **Augustine**: A person does not sin because God foreknew it, and God's foreknowledge does not force the future to happen. That God knows what you will do does not mean that God makes you do it.
-- **波爱修（Boethius）**：神不在时间之中。对神来说，没有“昨天已经知道”这回事，他在永恒里一同看见过去、现在和将来。批评者认为，这样的说法仍然可以构造出类似的难题。<br>
-  **Boethius**: God is not in time. There is no “God already knew yesterday”; in eternity God sees past, present, and future together. Critics argue that a parallel version of the problem can still be built.
-- **奥卡姆（Ockham）**：神过去对将来的认识，部分是关于将来的事实，所以它不像一般的过去那样已经“定死”。批评者认为这个区分缺少独立的理由。<br>
-  **Ockham**: God's past beliefs about the future are partly facts about the future, so they are not fixed in the way the rest of the past is. Critics find this distinction lacking in independent support.
-- **莫利纳（Molina）**：神知道每一个人在任何处境下会怎样自由地选择，并按着这种知识决定创造怎样的世界。批评者认为这本身并没有解决宿命论的论证。<br>
-  **Molina**: God knows what each person would freely do in any circumstance, and uses that knowledge in deciding what world to create. Critics argue that this does not by itself answer the fatalist argument.
-- **开放神论**：持这种看法的人说，神知道一切可以知道的事，但人将来的自由选择还没有定下来，所以神不能无误地预先知道它们。这个看法放弃了神对人将来自由选择的无误预知，和上面几种看法有明显的分别。<br>
-  **Open theism**: Those who hold this view say that God knows everything that can be known, but future free choices are not yet settled, so God cannot infallibly foreknow them. This view gives up God's infallible foreknowledge of future free choices, which sets it clearly apart from the views above.
+## 另外两种回答 | Two other answers
 
-## 怎样带着这个问题生活 | Living with the question
+有些基督徒，例如许多改革宗的信徒，认为神定了一切要发生的事，人仍然照自己的意思行事，所以要负责任。他们的《威斯敏斯特信条》也说，罪是从人来的，神不是罪的作者。反对的人问，如果一切都定了，怎么能说神和恶没有关系？<br>
+Some Christians, for example many in the Reformed churches, hold that God has ordained all that happens, and that people still act by their own will and so are responsible. Their Westminster Confession also says that sin comes from people, and that God is not its author. Those who object ask: if everything is ordained, how can God have no part in evil?
 
-基督徒在这个问题上有不同的看法，“神的主权和人的选择”一课介绍了教会里关于预定和拣选的几种立场。不论采取哪一种看法，圣经的结论是一样的：神掌管历史，人也要为自己的选择负责。保罗在讨论神的计划以后，用敬拜结束：“深哉，神丰富的智慧和知识！他的判断何其难测！他的踪迹何其难寻！”（罗 11:33）。<br>
-Christians hold different views on this question; the lesson on God's sovereignty and human choice introduces several positions in the church on predestination and election. Whatever view one takes, Scripture's conclusion is the same: God governs history, and people are responsible for their choices. After discussing God's plan, Paul ends in worship: “Oh the depth of the riches both of the wisdom and the knowledge of God! How unsearchable are his judgments, and his ways past tracing out!” (Romans 11:33).
+另一些基督徒称为“开放神论者”。他们说，神知道一切可以知道的事，可是人还没有作的选择没有定下来，现在还不能知道。反对的人说，这和以赛亚书里的话不合，也不能保证神的应许都会成就。<br>
+Other Christians are called “open theists”. They say that God knows everything that can be known, but that choices people have not yet made are not settled and cannot be known now. Those who object say that this does not fit the words in Isaiah, and that it cannot guarantee that God's promises will all come about.
 
-“神的主权和人的选择”一课讲预定和拣选，“神的护理：神怎样托住并引导万事”一课讲神怎样引导历史，“神是怎样的神：神的属性和几场争论”一课讲神的属性。<br>
-The lesson on God's sovereignty and human choice discusses predestination and election, the lesson on providence discusses how God guides history, and the lesson on what God is like discusses God's attributes.
+这些只是几个例子。大家都同意的回答，现在还没有。<br>
+These are only some examples. There is still no answer on which everyone agrees.
+
+## 不要这样用这个问题 | How not to use this question
+
+如果有人伤害了你，他不能说“神早就知道，所以这不怪我”。圣经说，人受引诱作恶，不可说是神引诱他（雅 1:13-14）。作恶的人要为自己做的事负责。<br>
+If someone has hurt you, that person cannot say, “God knew it all along, so I am not to blame.” The Bible says that when people are tempted to do evil, they must not say that God is tempting them (James 1:13-14). Those who do evil are responsible for what they do.
+
+如果你失去了什么，也不需要接受别人说的“神早就定好了”。基督徒自己对这件事也有不同的看法。<br>
+And if you have lost someone or something, you do not have to accept it when others say, “God had it all planned.” Christians themselves do not agree about this.
