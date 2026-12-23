@@ -8,6 +8,9 @@ description:
 color: "#1f6a70"
 art: wanderer-home
 units:
+  - id: zero
+    title: { zh: 第零课：我不信神, en: "Lesson zero: I do not believe in God" }
+    summary: { zh: 从“我不信有神”开始，一步一步往前想。先看科学和信神为什么不冲突，再看世界、良心和意义，最后看基督徒为什么说耶稣就是那位神, en: "A road that begins with “I do not believe there is a God” and goes one step at a time: first why science and belief in God do not conflict, then the world, conscience and meaning, and at last why Christians say that Jesus is that God" }
   - id: big-questions
     title: { zh: 大问题, en: The big questions }
     summary: { zh: 有没有神、神是谁造的、神为什么好像藏起来、神会不会在乎小事、人活着为了什么、苦难、各宗教、科学、神迹、祷告、神为什么要人敬拜、神是男性吗、圣经里的“矛盾”、死后、轮回和因果报应、佛教和基督教怎样看苦、遇到不好的事是不是神的惩罚、天堂是什么样子、人有没有灵魂、神的预知与人的自由和神会不会改变心意, en: "Whether God exists, who made God, why God seems hidden, whether God cares about small things, what life is for, suffering, the religions, science, miracles, prayer, why God wants worship, whether God is male, alleged contradictions in the Bible, life after death, reincarnation and karma, how Buddhism and Christianity see suffering, whether hardship is God's punishment, what heaven will be like, whether we have a soul, God's foreknowledge and human freedom, and whether God changes his mind" }
