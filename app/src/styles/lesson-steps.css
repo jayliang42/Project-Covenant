@@ -13,10 +13,13 @@
 /* The heading above a question already gives its number. */
 .step .quiz-n { display: none; }
 @media (max-width: 760px) { .lesson:has(.step) .book-chip { min-height: 44px; } }
-/* The way back to the step view stays in reach while the reader scrolls through the whole lesson. */
-.step-switch { position: sticky; bottom: calc(var(--tabbar-h) + var(--safe-bottom) + 12px); z-index: 14; margin: 0; text-align: center; pointer-events: none; }
-.step-switch .btn { pointer-events: auto; box-shadow: 0 4px 18px rgb(0 0 0 / 28%); }
-@media (min-width: 1024px) { .step-switch { bottom: 20px; } }
+/* The way back to the step view stays in reach while the reader scrolls through the whole lesson.
+   It stands on a strip of the page's own paper, so that no line of text is ever half under the button. */
+.step-switch { position: sticky; bottom: calc(var(--tabbar-h) + var(--safe-bottom)); z-index: 14; margin: 0 -16px; padding: 6px 16px; border-top: 1px solid var(--line); background: var(--bg); text-align: center; }
+.step-switch:has([hidden]) { display: none; }
+html:has([data-view-steps]:not([hidden])) { scroll-padding-bottom: calc(var(--tabbar-h) + var(--safe-bottom) + 64px); }
+html:has([data-view-steps]:not([hidden])) .lesson-figure :is(.fig-tool, li) { scroll-margin-bottom: 0; }
+@media (min-width: 1024px) { .step-switch { bottom: 0; } }
 .step { scroll-margin-top: calc(var(--topbar-h) + var(--safe-top) + 12px); }
 @media print {
   .step-switch, .step .quiz-tools .btn, .step .quiz-retry, .step .quiz-pair select, .step .fig-walk, .step section:has(> .reflect-note):not(:has(.question-group)), .step .fig-hint { display: none !important; }
@@ -25,13 +28,25 @@
   /* A heading stays in one piece, both languages, together with what follows it. */
   .step :is(h1, h2, h3, figcaption, .block-title), .step .prose:has(> h2:only-child) { break-inside: avoid; break-after: avoid; }
   .step .block-title:has(+ .quiz) + .quiz { break-before: avoid; }
-  /* A tall drawing is made narrower, so that it goes on one page. */
-  .step .lesson-figure .fig-stage { width: fit-content; contain-intrinsic-inline-size: 360px; max-width: 100%; max-height: 17cm; margin-inline: auto; }
+  /* A question or a drawing that does not fit goes to the next page and leaves a gap. The smaller they are, the smaller the gap. */
+  .step .quiz { padding: 10px 14px; margin-bottom: 8px; }
+  .step :is(.quiz-options, .quiz-order) { gap: 5px; }
+  .step :is(.quiz-options, .quiz-order) button { min-height: 0; padding: 4px 12px; }
+  /* A drawing is 10 cm high at most. A very tall one keeps the width of a phone, so that its words stay clear, and is 17 cm at most.
+     The width that the script gave the drawing on the screen does not count on paper. */
+  .step .fig-sheet { max-width: none; }
+  .step .lesson-figure .fig-stage { width: max(min(100%, 30rem, 10cm / var(--ratio)), min(7.4cm, 17cm / var(--ratio))) !important; margin-inline: auto; }
+  /* The last screen has nothing for paper, and a margin at the very end could give an empty page. */
+  .step[data-step="finish"] { display: none; }
+  .step[data-step="more"] > section { margin-bottom: 20px; }
+  .step[data-step="more"] > section:last-of-type { margin-bottom: 0; }
   .step .quiz-order button { border: 1px solid #999; background: none; }
   /* A match question on paper: an empty line for each item, and the cards below. */
-  .step .pair-slot { display: block; min-height: 2.2em; border: 0; border-bottom: 1px solid #999; background: none; color: inherit; font: inherit; text-align: left; }
-  .step .pair-pool { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-  .step .pair-card { padding: 6px 12px; border: 1px solid #999; border-radius: 8px; background: none; color: inherit; font: inherit; }
+  .step .quiz-match { gap: 2px; }
+  .step .quiz-pair { padding-block: 2px; }
+  .step .pair-slot { display: block; min-height: 2em; border: 0; border-bottom: 1px solid #999; background: none; color: inherit; font: inherit; text-align: left; }
+  .step .pair-pool { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .step .pair-card { padding: 4px 12px; border: 1px solid #999; border-radius: 8px; background: none; color: inherit; font: inherit; }
 }
 
 @media screen {

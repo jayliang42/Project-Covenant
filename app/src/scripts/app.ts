@@ -5,6 +5,7 @@ import type { LangMode, State } from './store';
 import { GAP, gradeChoice, gradeMatch, gradeOrder, shuffled } from '../lib/quiz';
 import { setupTrainer } from './trainer';
 import { moveStep, revealStep, setupLessonSteps } from './lesson-steps';
+import { setupTapCards } from './tap-match';
 
 type Text = { zh: string; en?: string };
 interface LessonInfo { id: string; title: Text; summary?: Text; unit: string; minutes: number; url: string; questions: number; version: string }
@@ -732,6 +733,21 @@ function setupReviewSample() {
   document.querySelector('[data-review-again]')?.addEventListener('click', () => { draw(); box.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
 }
 
+/** The course review matches by tapping cards, as the lessons do. Call after the quizzes are set up. */
+function setupReviewCards() {
+  $$('.unit-review [data-quiz]').forEach((quiz) => {
+    setupTapCards(quiz);
+    if (!['order', 'match'].includes(quiz.dataset.type || '')) return;
+    quiz.addEventListener('quiz-answered', () => {
+      // The check button is gone. Move on to the explanation, so it is read out and in view.
+      const result = quiz.querySelector<HTMLElement>('[data-quiz-result]')!;
+      result.tabIndex = -1;
+      result.focus({ preventScroll: true });
+      result.scrollIntoView({ block: 'nearest' });
+    });
+  });
+}
+
 // ---------- saved verses, daily review, reading plans, print ----------
 function setupVerses() {
   const buttons = $$<HTMLButtonElement>('[data-save-verse]');
@@ -1145,6 +1161,7 @@ setupOffline();
 setupReadAloud();
 setupLesson();
 setupQuizzes();
+setupReviewCards();
 setupLessonSteps();
 setupMe();
 setupKeyboard();
