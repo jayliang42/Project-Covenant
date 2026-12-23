@@ -69,8 +69,8 @@ At that time Jesus was on the other side of the Jordan River (John 10:40). John 
 
 ## 已经四天了 | Four days already
 
-耶稣又住了两天，才说要去（约 11:6-7）。门徒说，不久以前，那里有人要拿石头打他（约 11:8）。耶稣告诉他们，拉撒路已经死了。他说，为了他们，他欢喜自己当时不在那里，好叫他们相信（约 11:14-15）。<br>
-Jesus stayed two more days, and then said that they would go (John 11:6-7). The disciples said that people there had just tried to stone him (John 11:8). Jesus told them that Lazarus had died. He said that for their sakes he was glad that he had not been there, so that they would believe (John 11:14-15).
+耶稣又住了两天，才说要去（约 11:6-7）。他告诉门徒，拉撒路已经死了。他说，为了他们，他欢喜自己当时不在那里，好叫他们相信（约 11:14-15）。他没有说，拉撒路死了他很欢喜。后来他在马利亚面前哭了（约 11:35）。<br>
+Jesus stayed two more days, and then said that they would go (John 11:6-7). He told his disciples that Lazarus had died. He said that for their sakes he was glad that he had not been there, so that they would believe (John 11:14-15). He did not say that he was glad that Lazarus had died. Later, when he was with Mary, he wept (John 11:35).
 
 耶稣到的时候，拉撒路在坟墓里已经四天了（约 11:17）。有好些犹太人来安慰马大和马利亚（约 11:19）。马大出去迎接耶稣，说：“主啊，你若早在这里，我兄弟必不死”（约 11:21）。<br>
 When Jesus came, Lazarus had been in the tomb for four days (John 11:17). Many of the Jews had come to comfort Martha and Mary (John 11:19). Martha went out to meet Jesus and said, “Lord, if you would have been here, my brother wouldn’t have died” (John 11:21).
@@ -83,13 +83,13 @@ Jesus said that her brother would rise again. Martha said that she knew he would
 耶稣对马大说：“复活在我，生命也在我。信我的人虽然死了，也必复活”（约 11:25）。他问马大信不信。马大说，她信他是基督，是神的儿子（约 11:26-27）。基督就是神应许要来的那位王。<br>
 Jesus told Martha, “I am the resurrection and the life. He who believes in me will still live, even if he dies” (John 11:25). He asked her whether she believed this. Martha said that she believed that he was the Christ, the Son of God (John 11:26-27). The Christ is the king whom God had promised to send.
 
-马大去叫马利亚。马利亚来了，俯伏在耶稣脚前，说了马大说过的那句话：他若早在这里，她兄弟必不死（约 11:28-32）。约翰没有写耶稣责备她们。<br>
-Martha went to call Mary. Mary came and fell down at the feet of Jesus. She said what Martha had said: if he had been there, her brother would not have died (John 11:28-32). John does not say that Jesus rebuked them.
+马大去叫马利亚。马利亚来了，俯伏在耶稣脚前，说了和马大一样的话（约 11:28-32）。约翰没有写耶稣责备她们。<br>
+Martha went to call Mary. Mary came and fell down at the feet of Jesus. She said the same words as Martha (John 11:28-32). John does not say that Jesus rebuked them.
 
 ## 耶稣哭了 | Jesus wept
 
-耶稣看见马利亚哭，同来的人也哭，心里就悲叹，又很忧愁（约 11:33）。他问他们把拉撒路安放在哪里。约翰接着写：“耶稣哭了”（约 11:35）。<br>
-When Jesus saw Mary weeping, and the people who had come with her weeping too, he groaned in the spirit and was troubled (John 11:33). He asked where they had laid Lazarus. Then John writes, “Jesus wept” (John 11:35).
+耶稣看见马利亚哭，同来的人也哭，心里就悲叹，又很忧愁（约 11:33）。约翰接着写：“耶稣哭了”（约 11:35）。<br>
+When Jesus saw Mary weeping, and the people who had come with her weeping too, he groaned in the spirit and was troubled (John 11:33). Then John writes, “Jesus wept” (John 11:35).
 
 耶稣说过，他去是要叫醒拉撒路（约 11:11）。他知道自己要做什么，仍然哭了。旁边的人说：“你看他爱这人是何等恳切”（约 11:36）。<br>
 Jesus had said that he was going to wake Lazarus (John 11:11). He knew what he was about to do, and still he wept. The people there said, “See how much affection he had for him!” (John 11:36).
@@ -102,8 +102,8 @@ If someone you love has died, you may weep, for as long as you need. People who 
 坟墓是一个洞，有石头挡着（约 11:38）。耶稣叫人把石头挪开，向父祷告，然后大声说：“拉撒路出来！”那死人就出来了，手脚裹着布。耶稣说：“解开，叫他走！”（约 11:39-44）。<br>
 The tomb was a cave with a stone against it (John 11:38). Jesus had the stone taken away and prayed to the Father. Then he called in a loud voice, “Lazarus, come out!” The dead man came out, his hands and feet wrapped in cloths. Jesus said, “Free him, and let him go” (John 11:39-44).
 
-约翰没有说明，为什么拉撒路回来了，别人所爱的人没有回来。基督徒盼望的，是耶稣对马大说的复活。<br>
-John does not explain why Lazarus came back, when others whom people love have not. Christians hope for the resurrection of which Jesus spoke to Martha.
+约翰没有说明，拉撒路为什么回来了。我们所爱的其他人没有这样回来。基督徒盼望的，是耶稣对马大说的复活。<br>
+John does not explain why Lazarus came back. Other people whom we love have not come back. Christians hope for the resurrection of which Jesus spoke to Martha.
 
-来看马利亚的犹太人，有许多信了耶稣（约 11:45）。祭司长和法利赛人却聚集开会，从那日起商议要杀耶稣（约 11:47，11:53）。后来，祭司长商议连拉撒路也要杀（约 12:10）。<br>
-Many of the Jews who had come to Mary believed in Jesus (John 11:45). But the chief priests and the Pharisees called a council, and from that day they planned to put Jesus to death (John 11:47, 11:53). Later the chief priests planned to kill Lazarus too (John 12:10).
+来看马利亚的犹太人，有许多信了耶稣（约 11:45）。祭司长和法利赛人却聚集开会，从那日起商议要杀耶稣（约 11:47，11:53）。<br>
+Many of the Jews who had come to Mary believed in Jesus (John 11:45). But the chief priests and the Pharisees called a council, and from that day they planned to put Jesus to death (John 11:47, 11:53).

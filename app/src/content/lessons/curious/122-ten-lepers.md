@@ -1,7 +1,7 @@
 ---
 title:
-  zh: "十个长大麻风的：那九个在哪里呢？"
-  en: "Ten lepers: where are the nine?"
+  zh: "十个长大麻风的人：那九个在哪里呢？"
+  en: "Ten men with leprosy: where are the nine?"
 summary:
   zh: "十个得了皮肤病的人远远地站着，求耶稣可怜他们。后来耶稣问：那九个在哪里？"
   en: "Ten men with a skin disease stand far off and ask Jesus for mercy. Later Jesus asks where the other nine are."
@@ -75,8 +75,8 @@ The Gospel of Luke is one of the books of the New Testament that tell the life o
 圣经里的“大麻风”很可能包括好几种皮肤病，和今天的麻风病很可能不是同一种病。今天的麻风病可以用药治好。<br>
 “Leprosy” in the Bible probably covered several skin diseases, and it was probably not the same illness as leprosy today. Leprosy today can be cured with medicine.
 
-照摩西的律法，得了这种病的人要独自住在营外（利 13:46）。这些人就没有走近耶稣。<br>
-Under the law of Moses, a person with this disease was to live alone, outside the camp (Leviticus 13:46). These men did not come near Jesus.
+照摩西的律法，得了圣经所说的那种皮肤病的人，要独自住在以色列人的营地外面（利 13:46）。这些人没有走近耶稣。<br>
+Under the law of Moses, a person with the skin disease that the Bible describes was to live alone, outside the camp of the Israelites (Leviticus 13:46). These men did not come near Jesus.
 
 ## 去见祭司 | Going to the priests
 

@@ -69,8 +69,8 @@ sources:
 
 ## 一个圈套 | A trap
 
-《约翰福音》是新约里讲耶稣生平的一卷书。它说，一天清早，耶稣在耶路撒冷的圣殿里教训人（约 8:2）。文士和法利赛人带来一个行淫时被拿的妇人，叫她站在当中（约 8:3）。文士是教导律法的人。法利赛人是严格守律法的一派犹太人（徒 26:5）。<br>
-The Gospel of John is one of the books of the New Testament that tell the life of Jesus. It says that early one morning Jesus was teaching in the temple in Jerusalem (John 8:2). Scribes and Pharisees brought a woman who had been caught in adultery and made her stand in the middle (John 8:3). The scribes were teachers of the law. The Pharisees were a group of Jews who kept the law strictly (Acts 26:5).
+《约翰福音》是新约里讲耶稣生平的一卷书。它说，一天清早，耶稣在耶路撒冷的圣殿里教训人（约 8:2）。文士和法利赛人带来一个行淫时被拿的妇人（约 8:3）。文士是教导律法的人。法利赛人是严格守律法的一派犹太人（徒 26:5）。<br>
+The Gospel of John is one of the books of the New Testament that tell the life of Jesus. It says that early one morning Jesus was teaching in the temple in Jerusalem (John 8:2). Scribes and Pharisees brought a woman who had been caught in adultery (John 8:3). The scribes were teachers of the law. The Pharisees were a group of Jews who kept the law strictly (Acts 26:5).
 
 他们说，摩西在律法上吩咐，要用石头打死这样的妇人。他们问耶稣，该把她怎么样（约 8:5）。经文说，他们这样问是试探耶稣，要得着告他的把柄（约 8:6）。<br>
 They said that Moses had commanded in the law to stone such women, and they asked Jesus what he said about her (John 8:5). The text says that they asked this to test him, so that they would have a charge to bring against him (John 8:6).
@@ -80,8 +80,8 @@ They said that Moses had commanded in the law to stone such women, and they aske
 律法说，奸夫和淫妇都要治死（利 20:10）。文士和法利赛人说，这妇人是正在行淫的时候被拿的（约 8:4）。那么应该还有一个男人，他们却没有带他来。经文没有说他在哪里，也没有写妇人的名字和她的经历。<br>
 The law said that the man and the woman were both to be put to death (Leviticus 20:10). The scribes and Pharisees said that the woman had been caught in the very act (John 8:4). So there must have been a man too, yet they did not bring him. The text does not say where he was. It does not give the woman's name or tell us what had happened to her.
 
-有的人是被强迫的。如果你是这样，那不是你的罪，谁也不可以用这个故事来责备你。如果现在有人伤害你或威胁你，请先到安全的地方，告诉信任的人，并且报警，或者联系帮助受害者的机构。<br>
-Some people have been forced. If this happened to you, it was not your sin, and no one may use this story to blame you. If someone is hurting or threatening you now, get to a safe place first, tell someone you trust, and call the police or contact an organization that helps victims.
+有的人是被强迫的。如果你是这样，那不是你的罪。谁也不可以用这个故事来责备你。如果现在有人伤害你或威胁你，请先到安全的地方。然后告诉信任的人。你可以报警，也可以联系帮助受害者的机构。<br>
+Some people have been forced. If this happened to you, it was not your sin. No one may use this story to blame you. If someone is hurting or threatening you now, get to a safe place first. Then tell someone you trust. You can call the police, or contact an organization that helps victims.
 
 ## 在地上画字 | Writing on the ground
 
@@ -91,24 +91,21 @@ Jesus stooped down and wrote on the ground with his finger (John 8:6). The text 
 带她来的人不住地问，耶稣就直起腰来说：“你们中间谁是没有罪的，谁就可以先拿石头打她”（约 8:7）。照律法，用石头治死一个人的时候，见证人要先动手（申 17:7）。现在，每一个指控她的人都要先想想自己有没有罪。<br>
 The people who had brought the woman kept asking, so Jesus looked up and said, “He who is without sin among you, let him throw the first stone at her” (John 8:7). Under the law, when someone was stoned to death, the witnesses had to act first (Deuteronomy 17:7). Now each person who accused her had to think first about whether he himself had sinned.
 
-耶稣说完，又弯下腰在地上画字（约 8:8）。<br>
-Then Jesus stooped down again and wrote on the ground (John 8:8).
-
 ## 只剩下两个人 | Only two were left
 
 带妇人来的人从老到少，一个一个地都出去了，只剩下耶稣和那个妇人（约 8:9）。耶稣问她，有没有人定她的罪。她说没有。耶稣说：“我也不定你的罪。去吧，从此不要再犯罪了！”（约 8:10-11）。<br>
 The people who had brought the woman went out one by one, from the oldest to the last, and only Jesus and the woman were left (John 8:9). Jesus asked her whether anyone had condemned her. She said that no one had. Jesus said, “Neither do I condemn you. Go your way. From now on, sin no more” (John 8:10-11).
 
-圣经说耶稣没有犯罪（来 4:15）。照他自己说的话，他可以拿石头，他却没有拿。他让她平安地离开，也叫她不要再犯罪。<br>
-The Bible says that Jesus was without sin (Hebrews 4:15). By his own words he could have thrown a stone, and he did not. He let her go unharmed, and he also told her to sin no more.
+圣经说耶稣没有犯罪（来 4:15）。照他自己说的话，他可以拿石头，他却没有拿。<br>
+The Bible says that Jesus was without sin (Hebrews 4:15). By his own words he could have thrown a stone, and he did not.
 
 ## 古抄本里没有的故事 | A story the early manuscripts lack
 
-抄本是人手抄写的书。早期的希腊文抄本都没有约翰福音 7:53 到 8:11 这一段。后来的抄本有这一段，放的位置却不一样。<br>
+抄本是人手抄写的书。早期的希腊文抄本都没有约翰福音 7:53 到 8:11 这一段。后来有些抄本有这一段，放的位置却不都一样。<br>
 A manuscript is a book copied by hand. The early Greek manuscripts all lack John 7:53 to 8:11. Later manuscripts that have it do not all put it in the same place.
 
 学者大多认为，这一段原来不在《约翰福音》里，人们先口头讲述它，后来才有人把它放进去。他们大多也认为，它记的是耶稣生平里的一件事。<br>
-Scholars generally hold that the passage was not in John's Gospel at first. People passed it on by word of mouth, and later someone placed it there. Most of them also think that it tells of something that happened in the life of Jesus.
+Scholars generally hold that the passage was not in John's Gospel at first. They think that people first passed it on by word of mouth, and that later someone placed it there. Most of them also think that it tells of something that happened in the life of Jesus.
 
-天主教会和其他多数教会都接受这个故事，所以今天仍然读它。也有人因为它原来不在这卷书里，就不接受它。<br>
-The Catholic Church and most other churches accept the story, and so it is still read today. Some people do not accept it, because it was not in this book at first.
+天主教会和其他多数教会都接受这个故事为圣经的一部分，所以今天仍然读它。也有人因为它原来不在这卷书里，就不接受它。<br>
+The Catholic Church and most other churches accept the story as part of the Bible, and so it is still read today. Some people do not accept it, because it was not in this book at first.

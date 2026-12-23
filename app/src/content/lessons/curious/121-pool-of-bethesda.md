@@ -82,8 +82,8 @@ The sick man said that he had no one to put him into the pool when the water was
 耶稣对他说：“起来，拿你的褥子走吧！”那人立刻痊愈，拿起褥子来走了（约 5:8-9）。耶稣没有等水动。约翰也没有写，他先问过那人信不信。<br>
 Jesus said to him, “Arise, take up your mat, and walk.” At once the man was made well, took up his mat and walked (John 5:8-9). Jesus did not wait for the water to move. Nor does John say that he first asked the man whether he believed.
 
-经文没有说，这人病了这么久是因为他不想好。如果你也病了很久，祷告了却没有好，这不表示你不想好，也不表示你信心太小。请照常看医生。<br>
-The text does not say that the man had been ill so long because he did not want to be well. If you too have been ill for a long time, and have prayed and are not healed, this does not mean that you do not want to be well, or that your faith is too small. Please see your doctor as usual.
+经文没有说，这人病得久是因为他不想好。也许你也病了很久，祷告了却没有好。这不表示你不想好，也不表示你信心太小。请照常看医生。<br>
+The text does not say that the man had been ill so long because he did not want to be well. Perhaps you too have been ill for a long time, and have prayed and are not healed. This does not mean that you do not want to be well, or that your faith is too small. Please see your doctor as usual.
 
 ## 谁叫你拿褥子的 | Who told you to carry it?
 
@@ -106,11 +106,8 @@ The man went and told those Jews that it was Jesus who had healed him (John 5:15
 
 ## 在安息日做事 | Working on the Sabbath
 
-有些人因为耶稣在安息日医病，就逼迫他。耶稣说，他的父做事直到如今，他也做事（约 5:16-17）。<br>
-Some people persecuted Jesus because he had healed on the Sabbath. Jesus said that his Father was still working, and so he was working too (John 5:16-17).
+有些人因为耶稣在安息日医病，就逼迫他。耶稣说，他的父做事直到如今，他也做事（约 5:16-17）。一些犹太拉比也说，神在安息日没有停下看顾万物的工作。<br>
+Some people persecuted Jesus because he had healed on the Sabbath. Jesus said that his Father was still working, and so he was working too (John 5:16-17). Some Jewish rabbis also said that God does not stop caring for all things on the Sabbath.
 
-一些犹太拉比也说，神在安息日没有停下看顾万物的工作，孩子也在这一天出生。耶稣说，父所做的事，他也照样做（约 5:19）。<br>
-Some Jewish rabbis also said that on the Sabbath God does not stop caring for all things, and children are born on that day too. Jesus said that he does the same things that his Father does (John 5:19).
-
-听见的人明白，他称神为他的父，把自己和神当作平等。他们就越发想要杀他（约 5:18）。<br>
-Those who heard him understood that he called God his own Father and made himself equal with God. They wanted all the more to kill him (John 5:18).
+听见的人明白，他称神为他的父，把自己和神当作平等。他们就越发想要杀他（约 5:18）。耶稣回答他们说，父所做的事，子也照样做（约 5:19）。<br>
+Those who heard him understood that he called God his own Father and made himself equal with God. They wanted all the more to kill him (John 5:18). Jesus answered them that whatever the Father does, the Son does too (John 5:19).

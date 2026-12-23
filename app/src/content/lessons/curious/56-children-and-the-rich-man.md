@@ -67,8 +67,8 @@ The Gospel of Mark is one of the books of the New Testament that tell the life o
 耶稣看见门徒拦阻孩子，就恼怒，说：“让小孩子到我这里来，不要禁止他们；因为在神国的，正是这样的人”（可 10:14）。神的国，就是神作王掌权的地方。<br>
 When Jesus saw the disciples stopping the children, he was indignant. He said, “Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these” (Mark 10:14). The Kingdom of God is where God rules as king.
 
-他又说，人要像小孩子一样承受神的国，不然就不能进去（可 10:15）。马可没有解释哪一点像小孩子。许多读者认为，小孩子接受别人给他的东西，不用先去赚来。<br>
-He also said that whoever does not receive God's Kingdom like a little child will not enter it (Mark 10:15). Mark does not explain in what way like a child. Many readers think of how a small child accepts what is given, without earning it first.
+他又说，人要像小孩子一样承受神的国，不然就不能进去（可 10:15）。马可没有解释哪一点像小孩子。小孩子接受别人给他的东西，不用先去赚来。耶稣可能指的是这一点。<br>
+He also said that whoever does not receive God's Kingdom like a little child will not enter it (Mark 10:15). Mark does not explain in what way like a child. A small child accepts what is given, without earning it first. Jesus may have meant this.
 
 耶稣抱着小孩子，给他们按手，为他们祝福（可 10:16）。<br>
 Jesus took the children in his arms, laid his hands on them and blessed them (Mark 10:16).
@@ -97,8 +97,11 @@ Jesus told his disciples how hard it is for those who have riches to enter God's
 耶稣说，在人是不能，在神却不然，因为神凡事都能（可 10:27）。有钱的人和没有钱的人都要靠神得救。<br>
 Jesus said that with people this is impossible, but not with God, because all things are possible with God (Mark 10:27). Rich or poor, people need God to save them.
 
-彼得说，他们已经撇下所有的跟从耶稣了（可 10:28）。耶稣说，为他和他的好消息撇下房屋、亲人、田地的人，今世必得百倍的房屋、弟兄姊妹和田地，也要受逼迫，来世必得永生（可 10:29-30）。他也说过，遵行神旨意的人就是他的弟兄姊妹和母亲（可 3:35）。<br>
-Peter said that they had left everything and followed Jesus (Mark 10:28). Jesus said that those who leave house, family or land for his sake and for his good news will receive a hundred times more houses, brothers, sisters and land in this time, with persecutions, and eternal life in the age to come (Mark 10:29-30). He had also said that whoever does the will of God is his brother, sister and mother (Mark 3:35).
+彼得说，他们已经撇下所有的跟从耶稣了（可 10:28）。耶稣说，有人为他和他的好消息撇下房屋、亲人、田地。这样的人今世必得百倍，也要受逼迫，来世必得永生（可 10:29-30）。<br>
+Peter said that they had left everything and followed Jesus (Mark 10:28). Jesus spoke of those who leave house, family or land for his sake and for his good news. They will receive a hundred times more in this time, with persecutions. In the age to come they will receive eternal life (Mark 10:29-30).
 
-耶稣没有叫每个人都卖掉一切。有钱的撒该说，要把一半分给穷人。耶稣说，救恩到了他的家（路 19:8-9）。<br>
-Jesus did not tell everyone to sell everything. A rich man named Zacchaeus said that he would give half to the poor. Jesus said that salvation had come to his house (Luke 19:8-9).
+他也说过，遵行神旨意的人就是他的弟兄姊妹和母亲（可 3:35）。所以这百倍可能是指，跟从他的人成为一家人。耶稣没有说，捐钱的人会发财。<br>
+He had also said that whoever does the will of God is his brother, sister and mother (Mark 3:35). So the hundred times more may mean that his followers become one family. Jesus did not say that people who give money will get rich.
+
+《路加福音》里另一个有钱的人撒该说，要把一半分给穷人。耶稣说，救恩到了他的家（路 19:8-9）。<br>
+In the Gospel of Luke another rich man, Zacchaeus, said that he would give half to the poor. Jesus said that salvation had come to his house (Luke 19:8-9).

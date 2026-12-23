@@ -21,7 +21,7 @@ scripture:
       en: "As he passed by, he saw a man blind from birth. His disciples asked him, “Rabbi, who sinned, this man or his parents, that he was born blind?”"
 reflect:
   - { zh: "“有一件事我知道，从前我是眼瞎的，如今能看见了。”这个人没有回答所有的问题，只说了自己知道的。你觉得这样的回答有分量吗？", en: "“One thing I do know: that though I was blind, now I see.” He did not answer every question, only said what he knew. Does an answer like that carry weight with you?" }
-  - { zh: "门徒看见受苦的人，先问“是谁犯了罪”。你看见别人受苦时，第一个反应是什么？", en: "Seeing a suffering man, the disciples first asked, “Who sinned?” What is your first reaction when you see others suffer?" }
+  - { zh: "门徒看见一个生来看不见的人，先问“是谁犯了罪”。你看见别人有残疾或者遇到难处时，第一个反应是什么？", en: "Seeing a man who had been born blind, the disciples first asked, “Who sinned?” What is your first reaction when you see someone who has a disability or is in trouble?" }
 check:
   - q: { zh: "门徒看见一个生来看不见的人，就问耶稣，是这人犯了罪，还是他父母犯了罪。耶稣怎样回答（约 9:3）？", en: "The disciples saw a man who had been blind from birth and asked Jesus whether he had sinned or his parents. What did Jesus answer (John 9:3)?" }
     section: 1
@@ -61,11 +61,11 @@ check:
 
 ## 是谁犯了罪？ | Who sinned?
 
-《约翰福音》是新约里讲耶稣生平的一卷书。它说，耶稣在路上看见一个人，生来就看不见（约 9:1）。那时他坐着讨饭（约 9:8）。<br>
-The Gospel of John is one of the books of the New Testament that tell the life of Jesus. It says that Jesus, passing by, saw a man who had been blind from birth (John 9:1). In those days the man sat and begged (John 9:8).
+《约翰福音》是新约里讲耶稣生平的一卷书。它说，耶稣在路上看见一个人，生来就看不见（约 9:1）。<br>
+The Gospel of John is one of the books of the New Testament that tell the life of Jesus. It says that Jesus, passing by, saw a man who had been blind from birth (John 9:1).
 
-门徒问耶稣，这人生来看不见，是谁犯了罪：是他自己，还是他父母（约 9:2）？他们以为，总要有一个人犯了罪，才会这样。<br>
-The disciples asked Jesus who had sinned, so that the man was born blind: he himself or his parents (John 9:2)? They took it for granted that someone's sin had caused it.
+门徒问耶稣，这人生来看不见，是谁犯了罪：是他自己，还是他父母（约 9:2）？他们以为，一定有人犯了罪。<br>
+The disciples asked Jesus why the man had been born blind. Who had sinned, the man himself or his parents (John 9:2)? They took it for granted that someone had sinned.
 
 ## 到池子里去洗 | Go and wash in the pool
 
@@ -86,7 +86,7 @@ The neighbors asked the man who had been healed how his eyes had been opened. He
 法利赛人是严格守律法的一派犹太人（徒 26:5）。他们有的说，耶稣在停工的安息日做这事，不是从神来的。有的问，罪人怎能行这样的神迹（约 9:14-16）。他们问那人怎样看耶稣，他说：“是个先知”（约 9:17）。<br>
 The Pharisees were a group of Jews who kept the law strictly (Acts 26:5). Some of them said that Jesus had done this on the Sabbath, the day of rest from work, and so was not from God. Others asked how a sinner could do such signs (John 9:14-16). They asked the man what he said about Jesus, and he answered, “He is a prophet” (John 9:17).
 
-有人不信他从前看不见，就叫他父母来问。父母说，儿子生来就看不见。至于是谁开了他的眼睛，他们说不知道，叫人去问他自己（约 9:18-21）。<br>
+有人不信他从前看不见，就叫他父母来问。父母说，儿子生来就看不见。是谁开了他的眼睛，他们说不知道，叫人去问他自己（约 9:18-21）。<br>
 Some did not believe that he had been blind, and they called his parents. The parents said that their son had been born blind. As for who had opened his eyes, they said that they did not know, and told them to ask him (John 9:18-21).
 
 ## 第二次盘问 | Questioned a second time
@@ -94,11 +94,11 @@ Some did not believe that he had been blind, and they called his parents. The pa
 那人的父母怕被赶出会堂，就是犹太人聚集、读圣经的地方。约翰说，“犹太人”已经商议定了，谁认耶稣是基督，就把谁赶出去（约 9:22）。基督就是神应许要来的王。这里的“犹太人”指一些有权的人。这家人和耶稣也都是犹太人。<br>
 The man's parents were afraid of being put out of the synagogue, the place where Jews gather and read the Scriptures. John says that “the Jews” had agreed to put out anyone who confessed Jesus as the Christ (John 9:22), the king whom God had promised to send. Here “the Jews” means some people in power. This family and Jesus were Jews too.
 
-他们第二次叫那人来，说耶稣是个罪人（约 9:24）。他说：“有一件事我知道，从前我是眼瞎的，如今能看见了”（约 9:25）。他又说，耶稣若不是从神来的，什么也不能做（约 9:33）。<br>
-They called the man a second time and said that Jesus was a sinner (John 9:24). He said, “One thing I do know: that though I was blind, now I see” (John 9:25). He also said that if Jesus were not from God, he could do nothing (John 9:33).
+他们第二次叫那人来，说耶稣是个罪人（约 9:24）。他说：“有一件事我知道，从前我是眼瞎的，如今能看见了”（约 9:25）。<br>
+They called the man a second time and said that Jesus was a sinner (John 9:24). He said, “One thing I do know: that though I was blind, now I see” (John 9:25).
 
-他们说他全然生在罪孽中，就把他赶出去了（约 9:34）。<br>
-They told him that he had been born altogether in sins, and they threw him out (John 9:34).
+他们说他全然生在罪孽中，就把他赶出去了（约 9:34）。耶稣已经说过，他生来看不见，不是因为罪（约 9:3）。<br>
+They told him that he had been born altogether in sins, and they threw him out (John 9:34). Jesus had already said that the man was not born blind because of sin (John 9:3).
 
 ## 耶稣又遇见他 | Jesus meets him again
 

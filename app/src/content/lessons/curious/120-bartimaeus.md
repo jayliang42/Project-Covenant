@@ -1,7 +1,7 @@
 ---
 title:
-  zh: "瞎子巴底买：大卫的子孙啊，可怜我吧！"
-  en: "Blind Bartimaeus: Son of David, have mercy on me!"
+  zh: "巴底买：大卫的子孙啊，可怜我吧！"
+  en: "Bartimaeus: Son of David, have mercy on me!"
 summary:
   zh: "巴底买看不见，在耶利哥的路旁讨饭。他听见耶稣经过，就喊起来，许多人却不许他作声。"
   en: "Bartimaeus is blind and begs by the road at Jericho. When he hears that Jesus is passing, he cries out, and many people tell him to be quiet."
@@ -95,5 +95,5 @@ Jesus said, “Go your way. Your faith has made you well.” At once he could se
 巴底买就在路上跟随耶稣（可 10:52）。这条路往耶路撒冷去。耶稣已经告诉十二个门徒，自己要在那里被杀，过三天复活（可 10:32-34）。马可没有说巴底买知不知道这件事。<br>
 Bartimaeus followed Jesus on the way (Mark 10:52). The road led to Jerusalem. Jesus had already told his twelve disciples that he would be killed there and would rise on the third day (Mark 10:32-34). Mark does not say whether Bartimaeus knew this.
 
-耶稣说，巴底买的信救了他。今天许多人也信耶稣，也祷告了，却仍然看不见。这不表示他们信心太小。看不见的人也可以跟随耶稣。<br>
+耶稣说，巴底买的信救了他，他的眼睛就好了。今天许多人也信耶稣，也祷告了，却仍然看不见。这不表示他们信心太小。看不见的人也可以跟随耶稣。<br>
 Jesus said that the faith of Bartimaeus had made him well. Today many people believe in Jesus and have prayed, and they still cannot see. This does not mean that their faith is too small. People who are blind can follow Jesus too.

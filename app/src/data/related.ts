@@ -1579,7 +1579,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'new/17-money-and-giving', reason: { zh: '动手做 · 金钱和奉献', en: "Try it · Money and giving" } },
     { id: 'seeking/12-grace', reason: { zh: '接着想 · 恩典：为什么得救不能靠自己挣？', en: "Thinking further · Grace: why salvation can't be earned" } },
     { id: 'deeper/125-teaching-children', reason: { zh: '相关一课 · 带孩子认识圣经：在家里和在教会', en: "Related lesson · Helping children know the Bible: at home and at church" } },
-    { id: 'curious/120-bartimaeus', reason: { zh: '接着读 · 瞎子巴底买：大卫的子孙啊，可怜我吧！', en: "Next · Blind Bartimaeus: Son of David, have mercy on me!" } },
+    { id: 'curious/120-bartimaeus', reason: { zh: '接着读 · 巴底买：大卫的子孙啊，可怜我吧！', en: "Next · Bartimaeus: Son of David, have mercy on me!" } },
   ],
   'deeper/140-the-seed-thread': [
     { id: 'deeper/01-covenant-thread', reason: { zh: '背景 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Background · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
@@ -3292,7 +3292,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
     { id: 'curious/20-the-last-week', reason: { zh: '相关一课 · 耶稣的最后一周：从进城到空坟墓', en: "Related lesson · The last week of Jesus: from the entry to the empty tomb" } },
     { id: 'new/78-short-prayers', reason: { zh: '动手做 · 简短的祷告：“主啊，救我！”', en: "Try it · Short prayers: “Lord, save me!”" } },
-    { id: 'curious/122-ten-lepers', reason: { zh: '接着读 · 十个长大麻风的：那九个在哪里呢？', en: "Next · Ten lepers: where are the nine?" } },
+    { id: 'curious/122-ten-lepers', reason: { zh: '接着读 · 十个长大麻风的人：那九个在哪里呢？', en: "Next · Ten men with leprosy: where are the nine?" } },
   ],
   'curious/121-pool-of-bethesda': [
     { id: 'curious/60-the-man-born-blind', reason: { zh: '接着读 · 生来瞎眼的人：从看不见到看见', en: "Next · The man born blind: from blindness to sight" } },
@@ -5291,7 +5291,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/521-mark-10': [
     { id: 'curious/56-children-and-the-rich-man', reason: { zh: '相关一课 · 小孩子和有钱的人：谁能进神的国？', en: "Related lesson · The children and the rich man: who can enter God's kingdom?" } },
-    { id: 'curious/120-bartimaeus', reason: { zh: '相关一课 · 瞎子巴底买：大卫的子孙啊，可怜我吧！', en: "Related lesson · Blind Bartimaeus: Son of David, have mercy on me!" } },
+    { id: 'curious/120-bartimaeus', reason: { zh: '相关一课 · 巴底买：大卫的子孙啊，可怜我吧！', en: "Related lesson · Bartimaeus: Son of David, have mercy on me!" } },
     { id: 'new/17-money-and-giving', reason: { zh: '动手做 · 金钱和奉献', en: "Try it · Money and giving" } },
     { id: 'deeper/537-mark-14', reason: { zh: '接着读 · 读马可福音 14 章：香膏、最后的晚餐和客西马尼', en: "Next · Reading Mark 14: the ointment, the Last Supper, and Gethsemane" } },
   ],
