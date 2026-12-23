@@ -3,14 +3,15 @@ title:
   zh: "心情低落的时候"
   en: "When you feel low"
 summary:
-  zh: "信徒也会心情低落，有时很久。诗人、以利亚和保罗都经历过，圣经没有把低落当成信心不够。神怎样照顾他们，以及怎样寻求帮助。"
-  en: "Believers can feel low, sometimes for a long time. The psalmists, Elijah and Paul did too, and Scripture does not treat it as weak faith. How God cared for them, and how to seek help."
+  zh: "信徒也会心情低落，有时很久。这一课读两首诗篇，看神怎样借着一个朋友安慰保罗，也讲抑郁症要看医生。"
+  en: "Believers can feel low too, sometimes for a long time. This lesson reads two psalms, tells how God comforted Paul through a friend, and says that depression needs a doctor."
 unit: living-heart
 order: 9
 minutes: 7
 status: published
 review: checked
 art: lamp-path
+steps: true
 scripture:
   - ref: 诗篇 42:5
     refEn: Psalm 42:5
@@ -23,63 +24,87 @@ scripture:
       zh: "压伤的芦苇，他不折断；将残的灯火，他不吹灭。他凭真实将公理传开。"
       en: "He won’t break a bruised reed. He won’t quench a dimly burning wick. He will faithfully bring justice."
 reflect:
-  - { zh: "如果你现在心情低落，可以用诗篇 42 篇或 88 篇向神说出来吗？", en: "If you feel low now, could you use Psalm 42 or 88 to tell God about it?" }
-  - { zh: "身边有没有一个你可以说实话的人？今天可以联系他吗？", en: "Is there someone near you with whom you can be open? Could you contact them today?" }
+  - { zh: "这一课的经文里，哪一句最能陪伴你？", en: "Which verse in this lesson is the best company for you?" }
+  - { zh: "你可以给谁发一条很短的信息？", en: "To whom could you send a very short message?" }
 check:
-  - q: { zh: "以利亚在罗腾树下求死以后，神先做了什么？", en: "After Elijah asked to die under the broom tree, what did God do first?" }
+  - q: { zh: "诗篇 42:5 的诗人叫自己仰望神。下一节他说：“我的心在我里面忧闷”（诗 42:6）。从这里可以看出什么？", en: "In Psalm 42:5 the writer tells himself to hope in God. In the next verse he says, “my soul is in despair within me” (Psalm 42:6). What can we see from this?" }
+    section: 1
     options:
-      - { zh: "严厉地责备他的信心太小", en: "Sternly rebuked his small faith" }
-      - { zh: "立刻差他回北方去继续作工", en: "Sent him straight back north to keep working" }
-      - { zh: "让天使给他吃喝，让他睡觉", en: "Sent an angel with food and let him sleep" }
-    answer: 2
-    explain: { zh: "以利亚在罗腾树下求死，然后睡着了。天使拍醒他，叫他起来吃；他吃了又睡，天使又第二次叫他吃喝（王上 19:5-8）。神先照顾他的身体，然后才和他说话。", en: "Elijah asked to die under a broom tree and fell asleep. An angel woke him to eat; he ate, slept again, and the angel fed him a second time (1 Kings 19:5-8). God first cared for his body, then spoke to him." }
-  - q: { zh: "保罗在哥林多后书 1 章怎样描述他在亚细亚的经历？", en: "How does Paul describe his experience in Asia in 2 Corinthians 1?" }
-    options:
-      - { zh: "一切都很顺利，没有遇到什么困难", en: "Everything went smoothly, with no real trouble" }
-      - { zh: "他在那里从来没有觉得软弱或害怕", en: "He never felt weak or afraid there" }
-      - { zh: "被压太重，力不能胜，连活命的指望都绝了", en: "Crushed beyond strength, despairing of life" }
-    answer: 2
-    explain: { zh: "保罗说，他们在亚细亚遭遇苦难，被压太重，力不能胜，甚至连活命的指望都绝了（林后 1:8），这是叫他们不靠自己，只靠叫死人复活的神（1:9）。使徒也会到绝望的边缘。若你也有活不下去的念头，请马上联系身边可信任的人或当地的危机热线。", en: "Paul says that in Asia they were burdened beyond their strength, so that they despaired even of life (2 Corinthians 1:8), that they might rely on God who raises the dead (1:9). Even apostles came near despair. If you have thoughts of not wanting to live, please contact someone you trust or a local crisis line right away." }
-  - q: { zh: "保罗说，神借着谁的到来安慰了他？", en: "According to Paul, whose arrival did God use to comfort him?" }
-    options:
-      - { zh: "提多", en: "Titus" }
-      - { zh: "巴拿巴", en: "Barnabas" }
-      - { zh: "彼得", en: "Peter" }
+      - { zh: "一个仰望神的人，心里仍然可能很低落", en: "A person who hopes in God may still feel very low" }
+      - { zh: "他叫自己仰望神以后，心情马上变好了", en: "After he told himself to hope in God, he felt better at once" }
+      - { zh: "他先要除去忧闷，然后才可以仰望神", en: "He had to get rid of his sadness first, and then he could hope in God" }
     answer: 0
-    explain: { zh: "这一课说，保罗在难处中，是借着提多的到来得安慰的（林后 7:6）。所以心情低落的时候，不要孤立自己。", en: "The lesson says that in his troubles Paul was comforted by the arrival of Titus (2 Corinthians 7:6). So when you feel down, do not cut yourself off from others." }
+    explain: { zh: "这首诗的最后一节又问了一次：“我的心哪，你为何忧闷？”（诗 42:11）。诗人还在难过，又把同样的话说了一遍。你也可以这样向神说。", en: "The last verse of the psalm asks once more, “Why are you in despair, my soul?” (Psalm 42:11). The writer is still sad, and he says the same thing again. You can speak to God like this too." }
+  - q: { zh: "阿杰的朋友心情低落，几个星期都不出门。提多去看保罗的事，可以怎样提醒阿杰？", en: "A friend of Jie has been low and has not gone out for weeks. What could the visit of Titus to Paul suggest to Jie?" }
+    section: 3
+    options:
+      - { zh: "发几节经文给他，叫他快点喜乐起来", en: "Send him some verses and tell him to be joyful again soon" }
+      - { zh: "先不去打扰他，等他好一些再联系", en: "Leave him alone, and get in touch when he is better" }
+      - { zh: "带点吃的去看他，陪他坐一会儿", en: "Visit him with some food, and sit with him for a while" }
+    answer: 2
+    explain: { zh: "箴言说，对伤心的人唱歌，就像冷天脱掉衣服（箴 25:20）。阿杰可以先听。他也可以直接问朋友有没有想过死。如果有立即的危险，就留在他身边，马上联系紧急服务或危机热线。", en: "Proverbs says that singing songs to a heavy heart is like taking off a garment in cold weather (Proverbs 25:20). Jie can begin by listening. He can also ask his friend directly whether he has thought of dying. In immediate danger he stays with him and contacts emergency services or a crisis line." }
+  - q: { zh: "小雪因为抑郁症吃药，最近好一些。有人对她说：“你信神，就不用吃药了。”她怎样做比较好？", en: "Xue takes medicine for depression and has lately been a little better. Someone tells her, “You believe in God, so you do not need medicine.” What would be a good thing for her to do?" }
+    section: 4
+    options:
+      - { zh: "停几天试试看，觉得不好再接着吃", en: "Stop for a few days to see, and start again if she feels worse" }
+      - { zh: "照常吃药，想停药就先和医生商量", en: "Go on taking it, and talk to her doctor first if she wants to stop" }
+      - { zh: "先把药减掉一半，好让那个人放心", en: "Cut the dose by half, to put that person's mind at rest" }
+    answer: 1
+    explain: { zh: "突然停药可能引起停药反应。吃药和祷告可以一起做。那个人也许是好意，但是他不是小雪的医生。", en: "Stopping suddenly can cause withdrawal symptoms. Taking medicine and praying can go together. That person may mean well, but he is no doctor of hers." }
+sources:
+  - label: { zh: "抑郁症（美国国家精神卫生研究所）", en: "Depression (National Institute of Mental Health)" }
+    url: "https://www.nimh.nih.gov/health/publications/depression"
+    kind: reference
+    supports: { zh: "多数患者能从治疗得到帮助", en: "Most people with depression benefit from treatment" }
+  - label: { zh: "英国国民保健署：抗抑郁药", en: "NHS: Antidepressants" }
+    url: "https://www.nhs.uk/medicines/antidepressants/"
+    kind: reference
+    supports: { zh: "不要突然停药，也不要没有问过医生就停药；停药可能引起停药反应", en: "Do not stop an antidepressant suddenly or without talking to a doctor; stopping can cause withdrawal symptoms" }
+  - label: { zh: "世界卫生组织：你认识的人可能在考虑自杀吗？（英文 PDF）", en: "World Health Organization: Do you know someone who may be considering suicide? (PDF)" }
+    url: "https://cdn.who.int/media/docs/default-source/campaigns-and-initiatives/world-mental-health-day/2021/4_suicide_for_friend_family_members_2021.pdf"
+    kind: reference
+    supports: { zh: "可以直接问；有立即的危险时不让他一个人待着，联系紧急服务或危机热线", en: "Asking is safe; in immediate danger do not leave the person alone, and contact emergency services or a crisis line" }
 ---
 
-## 圣经里低落的人 | People in Scripture who felt low
+## 诗人的眼泪 | A psalmist in tears
 
-诗人说：“我昼夜以眼泪当饮食；人不住地对我说：你的神在哪里呢？”（诗 42:3）。诗篇 88 篇从头到尾都很黑暗：“我心里满了患难；我的性命临近阴间”（诗 88:3），最后一句是“使我所认识的人进入黑暗里”（诗 88:18）。这样的诗也在圣经里，说明人可以把最黑暗的感受带到神面前。<br>
-The psalmist says, “My tears have been my food day and night, while they continually ask me, ‘Where is your God?’” (Psalm 42:3). Psalm 88 is dark from beginning to end: “my soul is full of troubles. My life draws near to Sheol” (Psalm 88:3), and it closes, “my friends into darkness” (Psalm 88:18). That such a psalm is in Scripture shows we may bring our darkest feelings to God.
+诗篇 42 篇的诗人切慕神，就像鹿切慕溪水（诗 42:1）。他说：“我昼夜以眼泪当饮食”（诗 42:3）。他问自己：“我的心哪，你为何忧闷？”也对自己说：“应当仰望神”（诗 42:5）。<br>
+The writer of Psalm 42 longs for God as a deer longs for water (Psalm 42:1). He says, “My tears have been my food day and night” (Psalm 42:3). He asks himself, “Why are you in despair, my soul?” He also tells himself, “Hope in God!” (Psalm 42:5).
 
-保罗说：“我们从前在亚细亚遭遇苦难，被压太重，力不能胜，甚至连活命的指望都绝了”（林后 1:8）。他也说：“那安慰丧气之人的神借着提多来安慰了我们”（林后 7:6）。<br>
-Paul says, “our affliction which happened to us in Asia ... we were weighed down exceedingly, beyond our power, so much that we despaired even of life” (2 Corinthians 1:8). He also says, “he who comforts the lowly, God, comforted us by the coming of Titus” (2 Corinthians 7:6).
+心情低落，不说明你的信心小。<br>
+Feeling low does not show that your faith is small.
 
-## 神怎样照顾以利亚 | How God cared for Elijah
+如果你不想活下去，请先不要往下读。现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+If you do not want to go on living, please stop reading here for now. Tell someone you trust now, and contact your local emergency services or a crisis line right away.
 
-以利亚在罗腾树下求死，然后睡着了。天使拍他说：“起来吃吧！”他吃了又睡。天使第二次来说：“起来吃吧！因为你当走的路甚远”（王上 19:5-7）。神先照顾他的身体，让他吃饭、睡觉，以后才对他说话。神没有责备他。<br>
-Elijah asked to die under a broom tree, then fell asleep. An angel touched him and said, “Arise and eat!” He ate and slept again. The angel came a second time: “Arise and eat, because the journey is too great for you” (1 Kings 19:5-7). God first cared for his body with food and sleep, and only afterwards spoke to him. God did not rebuke him.
+## 一首很暗的诗 | A very dark psalm
 
-## 低落不等于信心不够 | Low mood is not lack of faith
+诗篇 88 篇的诗人说：“我心里满了患难”（诗 88:3）。最后一句说的还是黑暗（诗 88:18）。这首诗没有快乐的结尾，也收在圣经里。<br>
+The writer of Psalm 88 says, “my soul is full of troubles” (Psalm 88:3). Its last line still speaks of darkness (Psalm 88:18). This psalm has no happy ending, and it is in the Bible.
 
-诗人一面问“我的心哪，你为何忧闷？”一面说“应当仰望神”（诗 42:5）。低落和信心可以同时存在。“耶和华靠近伤心的人”（诗 34:18）。“压伤的芦苇，他不折断；将残的灯火，他不吹灭”（赛 42:3）。耶稣说：“凡劳苦担重担的人可以到我这里来，我就使你们得安息”（太 11:28）。<br>
-The psalmist both asks, “Why are you in despair, my soul?” and says, “Hope in God!” (Psalm 42:5). Low mood and faith can exist together. “Yahweh is near to those who have a broken heart” (Psalm 34:18). “He won't break a bruised reed. He won't quench a dimly burning wick” (Isaiah 42:3). Jesus said, “Come to me, all you who labor and are heavily burdened, and I will give you rest” (Matthew 11:28).
+你也可以把难受的事照实告诉神。没有力气说话，就安静地坐一会儿，或者请别人替你祷告。<br>
+You too can tell God how bad you feel, just as it is. If you have no strength to speak, sit quietly for a while, or ask someone else to pray for you.
 
-## 一些可以做的事 | Some things you can do
+## 提多来了 | Titus came
 
-- **照顾身体**：像神照顾以利亚那样，尽量按时吃饭、睡觉，适当走动。<br>
-  **Care for your body**: as God cared for Elijah, try to eat and sleep regularly and move about.
-- **说出来**：用诗篇向神祷告，也告诉一个可信任的人。<br>
-  **Speak it out**: pray the Psalms to God, and tell someone you trust.
-- **不要孤立自己**：保罗是借着提多的到来得安慰的。<br>
-  **Don't isolate yourself**: Paul was comforted through Titus coming to him.
-- **寻求专业的帮助**：如果低落持续很久、影响到学习工作和生活，可以去看医生或心理咨询。寻求帮助是智慧的做法。<br>
-  **Seek professional help**: if low mood lasts a long time and affects your studies, work, or daily life, see a doctor or counsellor. Seeking help is a wise thing to do.
+有一段时间，保罗“外有争战，内有惧怕”（林后 7:5）。后来提多来看他。保罗说，神“借着提多来安慰了我们”（林后 7:6）。<br>
+There was a time when Paul wrote, “Fightings were outside. Fear was inside” (2 Corinthians 7:5). Then Titus came to him. Paul says that God “comforted us by the coming of Titus” (2 Corinthians 7:6).
 
-如果你有伤害自己或结束生命的念头，请马上联系当地的紧急服务或危机热线，并告诉身边可信任的人。你不需要一个人承受。<br>
-If you have thoughts of harming yourself or ending your life, please contact local emergency services or a crisis line right away, and tell someone you trust nearby. You do not have to carry this alone.
+你可以对一个信得过的人说：“我最近心里很难受。你能来陪我坐一会儿吗？”<br>
+You can say to someone you trust, “I have been feeling very low. Could you come and sit with me for a while?”
 
-“我曾耐性等候耶和华；他垂听我的呼求。他从祸坑里，从淤泥中，把我拉上来”（诗 40:1-2）。“用诗篇祷告”和“孤单的时候”两课提供更多帮助。<br>
-“I waited patiently for Yahweh. He turned to me, and heard my cry. He brought me up also out of a horrible pit, out of the miry clay” (Psalm 40:1-2). The lessons on praying the Psalms and on loneliness offer more help.
+## 抑郁症要看医生 | Depression needs a doctor
+
+如果低落了很久，睡觉、吃饭、上班上学都受影响，这可能是抑郁症。请去看医生。治疗可以帮助多数得这种病的人。已经在吃药，就照医生说的继续吃。<br>
+If you have been low for a long time, and it affects your sleep, your eating, your work or your studies, this may be depression. Please see a doctor. Treatment helps most people who have this illness. If you already take medicine, go on taking it as your doctor told you.
+
+如果出现伤害自己或者结束生命的念头，请不要等，也不要一个人待着。马上告诉一个你信任的人，联系当地的紧急服务或危机热线。<br>
+If thoughts of harming yourself or ending your life come, please do not wait, and do not stay alone. Tell someone you trust at once, and contact your local emergency services or a crisis line.
+
+## 今天做一件小事 | One small thing today
+
+以赛亚说到神的仆人：“压伤的芦苇，他不折断；将残的灯火，他不吹灭”（赛 42:3）。马太说，这话讲的是耶稣（太 12:17-20）。他不会把软弱的人推开。<br>
+Isaiah says of God's servant, “He won’t break a bruised reed. He won’t quench a dimly burning wick” (Isaiah 42:3). Matthew says that these words speak of Jesus (Matthew 12:17-20). He does not push weak people away.
+
+今天可以做一件小事：喝一杯水，吃一点东西，或者发一条信息。做不到，也没有关系。<br>
+Today you can do one small thing: drink a glass of water, eat a little, or send one message. If you cannot, that is all right too.

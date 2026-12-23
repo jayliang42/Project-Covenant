@@ -3,14 +3,15 @@ title:
   zh: "恋爱和找对象：信徒可以怎样想"
   en: "Dating and looking for a partner: how believers can think about it"
 summary:
-  zh: "圣经没有讲约会，却讲了婚姻是什么、信徒和谁结婚、怎样看外貌和内心、怎样保守身体和尊重对方。用这些原则看恋爱，也谈单身和不健康的关系。"
-  en: "Scripture says nothing about dating, but speaks of marriage, whom believers may marry, appearance and heart, honouring the body and respecting others. Applying this to dating, singleness and unhealthy relationships."
+  zh: "圣经没有讲怎样约会，但讲了人的内心、尊重和婚姻。这一课用这些话来看恋爱，也讲对方逼迫你的时候怎么办，还讲到单身。"
+  en: "The Bible does not tell us how to date. It does speak about the heart, respect and marriage. This lesson applies those words to dating, tells what to do when someone pressures you, and speaks about being single."
 unit: living-people
 order: 1
 minutes: 7
 status: published
 review: checked
 art: shared-yoke
+steps: true
 scripture:
   - ref: 撒母耳记上 16:7
     refEn: 1 Samuel 16:7
@@ -23,73 +24,86 @@ scripture:
       zh: "爱人不可虚假。恶，要厌恶；善，要亲近。爱弟兄，要彼此亲热；恭敬人，要彼此推让。"
       en: "Let love be without hypocrisy. Abhor that which is evil. Cling to that which is good. In love of the brothers be tenderly affectionate to one another; in honor preferring one another;"
 reflect:
-  - { zh: "你找对象时最看重什么？这些和圣经看重的有什么相同和不同？", en: "What matters most to you in a partner? How does that compare with what Scripture values?" }
-  - { zh: "在恋爱这件事上，你可以向谁寻求意见和代祷？", en: "Whom can you ask for advice and prayer about relationships?" }
+  - { zh: "你找对象时最看重什么？撒母耳记上 16:7 有没有让你想到别的？", en: "What matters most to you in a partner? Does 1 Samuel 16:7 bring anything else to mind?" }
+  - { zh: "在恋爱这件事上，你可以请谁给你意见？", en: "Whom could you ask for advice about dating?" }
 check:
-  - q: { zh: "保罗说寡妇再嫁时有什么条件？", en: "What condition did Paul give for a widow's remarriage?" }
+  - q: { zh: "小敏的男朋友长得高，又会说话。阿姨说：“条件这么好，快定下来吧。”照撒母耳记上 16:7，小敏可以怎样想？", en: "Min's boyfriend is tall and speaks well. Her aunt says, “He has so much to offer. Settle it quickly.” Going by 1 Samuel 16:7, how could Min think about it?" }
+    section: 1
     options:
-      - { zh: "必须嫁给同一个支派的人", en: "Only within her tribe" }
-      - { zh: "要先得到长老的同意", en: "Only with elders' approval" }
-      - { zh: "只是要嫁这在主里面的人", en: "Only to someone in the Lord" }
-    answer: 2
-    explain: { zh: "保罗说，丈夫活着的时候，妻子是被约束的；丈夫若死了，她就可以自由，随意再嫁，只是要嫁这在主里面的人（林前 7:39）。很多教会从这节引申出，信徒的婚姻对象最好也是信徒。", en: "Paul says a wife is bound while her husband lives; if he dies she is free to marry whom she wishes, only in the Lord (1 Corinthians 7:39). Many churches draw from this that believers should marry believers." }
-  - q: { zh: "耶和华对撒母耳说，人看外貌，耶和华看什么？", en: "God told Samuel that people look at appearance. What does Yahweh look at?" }
-    options:
-      - { zh: "家世", en: "Family background" }
-      - { zh: "内心", en: "The heart" }
-      - { zh: "身高", en: "Height" }
+      - { zh: "长得好的人靠不住，应当和他分手", en: "Good-looking people cannot be relied on, so she should end it" }
+      - { zh: "先多看看他怎样待人，再作决定", en: "She can first see more of how he treats people, and then decide" }
+      - { zh: "神会直接告诉她，不用自己去了解", en: "God will tell her directly, so she need not find out for herself" }
     answer: 1
-    explain: { zh: "撒母耳看见高大的以利押，以为就是神要膏的人。耶和华说不要看他的外貌和身材，因为人是看外貌，耶和华是看内心（撒上 16:7）。", en: "Samuel saw tall Eliab and assumed he was the one. Yahweh said not to look at his appearance or height: man looks at the outward appearance, but Yahweh looks at the heart (1 Samuel 16:7)." }
-  - q: { zh: "这一课建议在哪里认识人比较好？", en: "Where does this lesson suggest getting to know people?" }
+    explain: { zh: "长得好看没有错。后来神选了大卫，经文也说他容貌俊美（撒上 16:12）。小敏可以喜欢他的样子，也慢慢认识他这个人。", en: "There is nothing wrong with good looks. God then chose David, and the text says that he had a handsome face (1 Samuel 16:12). Min can like how her boyfriend looks and still take time to know him." }
+  - q: { zh: "小伟对女朋友说：“你爱我，就发一张没穿衣服的照片给我。不发就分手。”想到帖撒罗尼迦前书 4:6，她可以怎样看这件事？", en: "Wei says to his girlfriend, “If you love me, send me a photo of yourself without clothes. If you won't, we are finished.” With 1 Thessalonians 4:6 in mind, how could she see this?" }
+    section: 3
     options:
-      - { zh: "在教会和小组的群体里", en: "Among others at church and in groups" }
-      - { zh: "只在网上私下聊天", en: "Only in private online chats" }
-      - { zh: "只靠父母安排见面", en: "Only through meetings parents arrange" }
+      - { zh: "他在逼她，她可以不发，也可以找人帮忙", en: "He is pressuring her. She can refuse, and she can ask for help" }
+      - { zh: "相爱的人要彼此顺服，她应当答应他", en: "People in love should submit to each other, so she should agree" }
+      - { zh: "先发一张，再请他答应不给别人看", en: "She can send one, and then ask him to promise not to show it" }
     answer: 0
-    explain: { zh: "这一课建议在群体里认识人：在教会、小组、团契活动中认识人，可以看到对方在不同场合的样子。", en: "The lesson suggests getting to know people in community: at church, in small groups and fellowship activities you can see how someone is in different settings." }
+    explain: { zh: "保罗说，在这样的事上不可欺负人，主必追究。如果照片已经发出去，他拿来威胁她，那是他做错了，错不在她。她不要给钱，也不要再发照片。留着信息，告诉一个信得过的人，和他一起去报警。", en: "Paul says that no one should wrong another in this matter, and that the Lord calls people to account for it. If a photo has already been sent and he uses it to threaten her, this is wrong and not her fault. She should send no money and no more photos. She can keep the messages, tell someone she trusts, and go to the police together with that person." }
+  - q: { zh: "阿珊三十五岁，没有对象。姑姑说：“再不结婚，你这辈子就不完整了。”照哥林多前书 7:7，阿珊可以怎样想？", en: "Shan is thirty-five and has no partner. Her aunt says, “If you do not marry soon, your life will never be complete.” Going by 1 Corinthians 7:7, how could Shan think about it?" }
+    section: 5
+    options:
+      - { zh: "姑姑是长辈，听她的话才算孝敬", en: "Her aunt is her elder, and honoring her means doing as she says" }
+      - { zh: "保罗单身，所以不结婚的人更圣洁", en: "Paul was single, so people who do not marry are holier" }
+      - { zh: "结婚或者单身都可以，我不用赶着结婚", en: "I may marry or stay single, and I need not hurry to marry" }
+    answer: 2
+    explain: { zh: "保罗接着说，结婚并不是犯罪（林前 7:28）。阿珊可以盼望结婚，也可以谢谢姑姑关心，然后按自己的步子来。", en: "Paul goes on to say that to marry is no sin (1 Corinthians 7:28). Shan can hope to marry. She can also thank her aunt for caring, and then go at her own pace." }
+sources:
+  - label: { zh: "为什么有人留在受虐待的关系里（美国全国家庭暴力热线）", en: "Why People Stay (National Domestic Violence Hotline, United States)" }
+    url: "https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/"
+    kind: reference
+    supports: { zh: "离开施暴的人，常常是最危险的时候", en: "Leaving is often the most dangerous time for survivors of abuse" }
+  - label: { zh: "离开施暴的人（美国妇女健康办公室）", en: "Leaving an abusive relationship (Office on Women's Health, United States)" }
+    url: "https://womenshealth.gov/relationships-and-safety/domestic-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "许多施暴的人在对方离开以后更加暴力；计划只告诉不会传话的人；帮助受害者的人可以一起作安全计划", en: "Many abusers get more violent after the victim leaves; share plans only with people who will not tell the abuser; advocates can help make a safety plan" }
 ---
-
-## 先想清楚婚姻是什么 | First, what marriage is
-
-“人要离开父母，与妻子连合，二人成为一体”（创 2:24）。在圣经里，婚姻是一生的盟约。恋爱和找对象的目的，是寻找一个可以一起走一生、一起跟随神的人。“婚姻、家庭和单身”一课讲到婚姻的意义。<br>
-“A man will leave his father and his mother, and will join with his wife, and they will be one flesh” (Genesis 2:24). In Scripture marriage is a lifelong covenant. The purpose of dating and looking for a partner is to find someone with whom to walk through life and follow God together. The lesson on marriage, family, and singleness discusses the meaning of marriage.
-
-## 在主里面 | In the Lord
-
-保罗讲到寡妇再嫁时说：“只是要嫁这在主里面的人”（林前 7:39）。他在另一处谈到和不信的人的关系，说：“你们和不信的原不相配，不要同负一轭”（林后 6:14）。很多教会把这节也用在婚姻上。一起跟随耶稣，会影响一个家庭的方向、价值观和怎样养育孩子。<br>
-Speaking of a widow's remarriage, Paul says she may marry “only in the Lord” (1 Corinthians 7:39). Elsewhere, writing about ties with unbelievers in general, he says, “Don't be unequally yoked with unbelievers” (2 Corinthians 6:14). Many churches apply this verse to marriage as well. Following Jesus together shapes a household's direction, values, and how children are raised.
-
-如果你已经和不信主的人结婚，圣经并不要你离开（林前 7:12-13）。“婚姻、家庭和单身”一课里有一段讲到配偶还没有信主的情况。<br>
-If you are already married to someone who does not believe, Scripture does not ask you to leave (1 Corinthians 7:12-13). The lesson on marriage, family, and singleness has a section on when a spouse does not yet believe.
 
 ## 看内心 | Looking at the heart
 
-“人是看外貌；耶和华是看内心”（撒上 16:7）。“艳丽是虚假的，美容是虚浮的；惟敬畏耶和华的妇女必得称赞”（箴 31:30）。外貌、学历、收入都可以考虑，可是更要看对方怎样对待神、怎样对待别人、怎样面对失败和压力。<br>
-“Man looks at the outward appearance, but Yahweh looks at the heart” (1 Samuel 16:7). “Charm is deceitful, and beauty is vain; but a woman who fears Yahweh, she shall be praised” (Proverbs 31:30). Appearance, education, and income may be considered, yet it matters more how the person treats God, treats others, and faces failure and pressure.
+撒母耳看见高大的以利押，以为神选了他。神却说：“人是看外貌；耶和华是看内心”（撒上 16:7）。<br>
+Samuel saw tall Eliab and thought that God had chosen him. God told him, “Man looks at the outward appearance, but Yahweh looks at the heart” (1 Samuel 16:7).
 
-## 尊重和圣洁 | Respect and purity
+我们看不见别人的内心，所以要慢慢认识。他怎样对待家人和陌生人？做错了事，他会道歉吗？你说“不”，他怎样反应？也可以和朋友们一起见面，听听他们怎么看。<br>
+We cannot see another person's heart, so it takes time to know someone. How does he treat his family and strangers? Does he apologize when he is wrong? How does he react when you say no? You can also meet together with friends, and hear what they think.
 
-“神的旨意就是要你们成为圣洁，远避淫行；要你们各人晓得怎样用圣洁、尊贵守着自己的身体”（帖前 4:3-4）。雅歌几次嘱咐：“不要惊动、不要叫醒我所亲爱的，等他自己情愿”（歌 2:7）。和合本的小字说，这句或译“不要激动爱情，等它自发”，意思是不要催促爱情。<br>
-“This is the will of God: your sanctification, that you abstain from sexual immorality, that each one of you know how to control his own body in sanctification and honor” (1 Thessalonians 4:3-4). The Song of Songs repeatedly urges, “that you not stir up, nor awaken love, until it so desires” (Song of Songs 2:7), which means not to rush love. The Chinese Union Version reads “my beloved” here and gives “love” in a note.
+## 在主里面 | In the Lord
 
-“爱人不可虚假……恭敬人，要彼此推让”（罗 12:9-10）。保罗也说：“各人不要单顾自己的事，也要顾别人的事”（腓 2:4）。尊重对方的意愿、界线和信仰，是爱的一部分。<br>
-“Let love be without hypocrisy ... in honor preferring one another” (Romans 12:9-10). Paul also says, “each of you not just looking to his own things, but each of you also to the things of others” (Philippians 2:4). Respecting the other person's wishes, boundaries, and faith is part of love.
+保罗说，寡妇可以再嫁，“只是要嫁这在主里面的人”（林前 7:39）。他又说：“你们和不信的原不相配，不要同负一轭”（林后 6:14），那一段接着讲的是偶像。你去的教会可能把这两处都用在婚姻上，劝信徒和信徒结婚，你可以问一问。<br>
+Paul says that a widow may marry again, “only in the Lord” (1 Corinthians 7:39). He also writes, “Don’t be unequally yoked with unbelievers” (2 Corinthians 6:14), and that passage goes on to speak of idols. The church you visit may apply both to marriage and advise believers to marry believers. You can ask it.
 
-如果一段关系里有控制、威胁、暴力，或者对方逼你做你不愿意做的事，这不是健康的关系，也不是你的错。请告诉一个信任的人，并寻求帮助。如果你现在有危险，请马上联系当地的紧急服务。<br>
-If a relationship involves control, threats, violence, or pressure to do what you do not want to do, it is not a healthy relationship, and it is not your fault. Please tell someone you trust and seek help. If you are in danger now, contact your local emergency services right away.
+你喜欢的人不信主，可以和信得过的信徒谈谈。不要叫他为了结婚假装相信。如果你们已经结了婚，他也情愿同住，保罗说不要因此离弃他（林前 7:12-14）。<br>
+If the person you love does not believe, you can talk it over with a believer you trust. Do not make that person pretend to believe in order to marry you. If you are already married and your husband or wife is content to live with you, Paul says not to leave for that reason (1 Corinthians 7:12-14).
 
-## 一些实际的建议 | Some practical suggestions
+## 尊重对方 | Respecting each other
 
-- **在群体里认识人**：在教会、小组、团契活动中认识人，可以看到对方在不同场合的样子。<br>
-  **Get to know people in community**: meeting people through church, small groups, and fellowship lets you see them in different settings.
-- **听取意见**：请成熟的信徒、父母或者朋友给你意见，也为你代祷。<br>
-  **Seek counsel**: ask mature believers, parents, or friends for their advice and prayers.
-- **一起祷告，一起谈信仰**：看看你们能不能一起谈神、一起祷告。<br>
-  **Pray and talk about faith together**: see whether you can talk about God and pray together.
-- **保守你的心**：“你要保守你心，胜过保守一切”（箴 4:23）。<br>
-  **Guard your heart**: “Keep your heart with all diligence” (Proverbs 4:23).
+保罗叫信徒远避淫行，又说，不要在这事上欺负人（帖前 4:3-6）。罗马书也说，爱人不可虚假，要彼此恭敬（罗 12:9-10）。你去的教会可能教导，性关系属于婚姻，也可以问一问。<br>
+Paul tells believers to keep away from sexual immorality, and not to wrong anyone in this matter (1 Thessalonians 4:3-6). Romans also says to love without hypocrisy and to honor one another (Romans 12:9-10). The church you visit may teach that sexual relations belong in marriage. You can ask about that too.
 
-## 单身也是恩赐 | Singleness is a gift too
+亲吻、拍照这些事，都要两个人愿意。人害怕了、喝醉了，或者不敢出声，都不算愿意。答应过一次，以后也可以说“不”。<br>
+Kissing, taking photos and the like need the consent of both. A person who is afraid, drunk, or too scared to speak has not consented. Someone who agreed once can still say no later.
 
-保罗说：“各人领受神的恩赐，一个是这样，一个是那样”（林前 7:7）。单身的人在教会里一样是完整的、有价值的成员，不需要因为单身而觉得自己不够好。<br>
-Paul says, “each man has his own gift from God, one of this kind, and another of that kind” (1 Corinthians 7:7). Single people are full and valued members of the church, and they need not feel less because they are single.
+## 被逼迫，被控制 | Pressure and control
+
+有人不准你见朋友，查你的手机，威胁你，或者打你。这不是你的错，你可以离开。<br>
+Someone may forbid you to see your friends, check your phone, threaten you or hit you. It is not your fault, and you may leave.
+
+离开的时候可能更危险，所以事先不要告诉他，也不要单独去见他。和信得过的人，或者帮助受害者的机构，悄悄计划。情况紧急，先到安全的地方，马上报警。<br>
+Leaving can raise the danger, so say nothing beforehand to the person who does this, and do not meet that person alone. Plan quietly with someone you trust or with an organization that helps victims. In an emergency, get to a safe place first and call the police at once.
+
+有人拿你的照片威胁你，是他做错了，错不在你。不要给钱，也不要再发照片。留着信息，告诉信得过的人，一起去报警。<br>
+If someone threatens you with your photos, this is wrong and not your fault. Send no money and no more photos. Keep the messages, tell someone you trust, and go to the police together.
+
+如果你不想活下去，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+If you do not want to go on living, tell someone you trust now, and contact your local emergency services or a crisis line right away.
+
+## 从前的事，单身的日子 | The past, and being single
+
+有人为从前的感情抬不起头。你做错了，可以告诉神，他必赦免（约壹 1:9）。如果是别人侵犯了你，你没有罪。<br>
+Some people are ashamed of a past relationship. If you did wrong, you can tell God, and he will forgive you (1 John 1:9). If someone assaulted you, the sin is not yours.
+
+保罗说，单身和结婚都是神的恩赐（林前 7:7）。没有对象的人，在神眼里没有少了什么。<br>
+Paul says that single life and marriage are both gifts from God (1 Corinthians 7:7). In God's eyes, a person without a partner lacks nothing.
