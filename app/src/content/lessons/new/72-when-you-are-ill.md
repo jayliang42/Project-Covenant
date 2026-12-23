@@ -83,7 +83,7 @@ James writes that the prayer of faith will heal the sick person (James 5:15). So
 ## 身体还在等候 | The body still waits
 
 保罗说，信徒也在叹息，等候“我们的身体得赎”（罗 8:23）。现在有的病会好，有的病人要带着过很多年。你可以每天求医治，也可以告诉神你累了。<br>
-Paul says that believers also groan as they wait for “the redemption of our body” (Romans 8:23). Now some illnesses go away, and people live with others for many years. You can ask for healing each day, and you can also tell God that you are tired.
+Paul says that believers also groan as they wait for “the redemption of our body” (Romans 8:23). Now some illnesses go away, and some last for many years. You can ask for healing each day, and you can also tell God that you are tired.
 
 如果病痛叫你不想活下去，或者想伤害自己，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。长期低落或者焦虑，也请告诉你的医生。<br>
 If illness or pain makes you not want to go on living, or you think of harming yourself, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room. If you feel low or anxious for a long time, please tell your doctor too.

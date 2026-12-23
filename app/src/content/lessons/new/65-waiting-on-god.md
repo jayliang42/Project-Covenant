@@ -38,7 +38,7 @@ check:
   - q: { zh: "一位信徒盼望结婚，祷告了十年。朋友说：“只要信心够，神一定会给你。”哪一种回答比较合圣经？", en: "A believer hopes to marry and has prayed for ten years. A friend says, “If your faith is strong enough, God will surely give it to you.” Which answer fits the Bible better?" }
     section: 3
     options:
-      - { zh: "神没有这样应许，你仍可以告诉他", en: "God has not promised this, and you can still ask him" }
+      - { zh: "神没有这样应许，你仍可以向他求", en: "God has not promised this, and you can still ask him" }
       - { zh: "再等一等，信心够了就一定会有", en: "Wait a little more, and strong faith will surely get it" }
       - { zh: "十年都没有，说明你求的是错的", en: "After ten years it is clear that your request was wrong" }
     answer: 0

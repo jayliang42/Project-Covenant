@@ -82,8 +82,8 @@ When your rest is interrupted, look for another chance. To sleep, to eat, and to
 照顾家人的人会疲倦，会伤心，有时也会生气。你可以把这些告诉神，也可以告诉一个信得过的人。<br>
 People who care for a family member grow tired and sad, and sometimes angry. You can tell God this, and you can also tell someone you trust.
 
-如果你怕自己会伤害自己，或者伤害你照顾的人，请马上找人来接手，并联系医生。如果现在有危险，请立刻联系当地的紧急服务或危机热线。<br>
-If you fear that you may harm yourself or the person you care for, get someone to take over right away and contact a doctor. If there is danger now, contact your local emergency services or a crisis line at once.
+如果你不想活下去，或者怕自己会伤害你照顾的人，请马上找人来接手。请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。<br>
+If you do not want to go on living, or fear that you may harm the person you care for, get someone to take over right away. Also tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room.
 
 ## 怎样帮助照顾的人 | How to help a carer
 
