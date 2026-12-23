@@ -37,7 +37,7 @@ check:
     options:
       - { zh: "有了喜乐，别的品格就不那么要紧", en: "Someone who has joy needs the other qualities less" }
       - { zh: "忍耐是一种恩赐，有的人没有得到", en: "Patience is a gift that some people have not received" }
-      - { zh: "忍耐和喜乐同属一个果子，他也可以学", en: "Patience and joy belong to one fruit, and he can learn it too" }
+      - { zh: "忍耐和喜乐都是圣灵结的，他也可以学", en: "Patience and joy both come from the Spirit, and he can learn patience too" }
     answer: 2
     explain: { zh: "保罗说恩赐各有分别（林前 12:4），列出果子的时候却没有把九样分给不同的人。小孙可以求圣灵也在忍耐上帮助他。", en: "Paul says that gifts differ (1 Corinthians 12:4). When he lists the fruit, he does not hand out the nine qualities to different people. Sun can ask the Spirit to help him with patience too." }
   - q: { zh: "小陈说话刻薄，想改。怎样做和腓立比书 2:12-13 比较相合？", en: "Chen speaks harshly to people and wants to change. What would fit Philippians 2:12-13?" }
@@ -71,16 +71,16 @@ sources:
     supports: { zh: "天主教：属灵的长进是逐步的（第 2015 条）", en: "Catholic: spiritual progress is gradual (paragraph 2015)" }
   - label: { zh: "在基督里的救恩：东正教的看法（Harry Pappas 神父）", en: "Salvation in Christ: Perspectives of the Orthodox Church (Fr. Harry Pappas)" }
     url: "https://rsc.byu.edu/salvation-christ-comparative-christian-views/salvation-christ-perspectives-orthodox-church"
-    supports: { zh: "东正教：神和人同工，得救是一生的事，“神化”是分享神的生命", en: "Orthodox: God and people work together, salvation is a lifelong task, and theosis is sharing in God's life" }
+    supports: { zh: "东正教：神和人同工，“神化”是分享神的生命", en: "Orthodox: God and people work together, and theosis is sharing in God's life" }
 ---
 
-## 九样品格，一个果子 | Nine qualities, one fruit
+## 圣灵所结的果子 | The fruit of the Spirit
 
 保罗写道：“圣灵所结的果子，就是仁爱、喜乐、和平、忍耐、恩慈、良善、信实、温柔、节制”（加 5:22-23）。<br>
 Paul writes, “the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control” (Galatians 5:22-23).
 
-“果子”在原文是单数，九样都从同一位圣灵来。恩赐各人不同，有人教导，有人帮助人（林前 12:28）。这个果子，圣灵要在每个信徒身上结出来。<br>
-In the original the word “fruit” is singular, and all nine come from the same Spirit. Gifts differ: some teach, and some help others (1 Corinthians 12:28). This fruit the Spirit wants to grow in every believer.
+保罗把九样写在一起，都说是圣灵所结的果子。恩赐各人不同，有人教导，有人帮助人（林前 12:28）。这个果子，圣灵要在每个信徒身上结出来。<br>
+Paul puts all nine together and calls them the fruit of the Spirit. Gifts differ: some teach, and some help others (1 Corinthians 12:28). This fruit the Spirit wants to grow in every believer.
 
 ## 慢慢长出来 | It grows slowly
 
@@ -92,8 +92,8 @@ Paul says that believers are changed into the Lord's image “from glory to glor
 
 ## 神动工，人操练 | God works, and people train
 
-保罗叫腓立比的信徒“做成你们得救的工夫”，接着说，是神在他们心里运行（腓 2:12-13）。他们已经信了主。保罗叫他们把得着的救恩活出来。<br>
-Paul tells the believers in Philippi to “work out your own salvation,” and then says that it is God who works in them (Philippians 2:12-13). They already believed. Paul tells them to live out the salvation they had received.
+保罗叫腓立比的信徒“做成你们得救的工夫”，接着说，是神在他们心里运行（腓 2:12-13）。他们已经信了主。很多信徒这样理解这句话：把得着的救恩活出来。<br>
+Paul tells the believers in Philippi to “work out your own salvation,” and then says that it is God who works in them (Philippians 2:12-13). They already believed. Many believers understand the words in this way: live out the salvation you have received.
 
 你可以这个月只留意一样，例如忍耐：看看自己什么时候最急，为这件事祷告，也请信得过的朋友提醒你。不用给自己记分。<br>
 This month you can pay attention to one quality, such as patience. Notice when you are most impatient, pray about it, and ask a friend you trust to remind you. You do not have to keep a score.
@@ -103,8 +103,8 @@ This month you can pay attention to one quality, such as patience. Notice when y
 保罗对信徒说，情欲和圣灵相争（加 5:17）。这里的“情欲”，指人里面抗拒神的倾向。信主以后，这样的争战还在。<br>
 Paul tells believers that the flesh and the Spirit are against each other (Galatians 5:17). Here “the flesh” means the part of us that resists God. After people come to faith, this struggle is still there.
 
-保罗也警告放任自己行恶的人（加 5:21）。你跌倒了，可以向神认罪，他必赦免（约壹 1:9）。然后去向受了伤害的人道歉，再开始。如果你总怕神不要你了，怕得停不下来，请找信得过的信徒谈，也可以看医生。<br>
-Paul also warns those who give themselves over to doing evil (Galatians 5:21). When you fall, you can confess it to God, and he will forgive (1 John 1:9). Then apologize to the person you hurt, and begin again. If you keep fearing that God has rejected you and the fear does not stop, please talk with a believer you trust. You can also see a doctor.
+保罗也警告说，一直行这些恶事的人不能承受神的国（加 5:21）。跌倒了又回转的人，和他们不一样。你跌倒了，可以向神认罪，他必赦免（约壹 1:9）。然后去向受了伤害的人道歉，再开始。如果你总怕神不要你了，怕得停不下来，请找信得过的信徒谈，也可以看医生。<br>
+Paul also warns that those who go on practicing such evil will not inherit God's Kingdom (Galatians 5:21). A person who falls and turns back is not like them. When you fall, you can confess it to God, and he will forgive (1 John 1:9). Then apologize to the person you hurt, and begin again. If you keep fearing that God has rejected you and the fear does not stop, please talk with a believer you trust. You can also see a doctor.
 
 ## 今生能长到哪里 | How far we can grow in this life
 
@@ -113,9 +113,9 @@ The churches below all say that believers grow. They describe this growth in dif
 
 - **改革宗**：《威斯敏斯德信条》说，人在今生变得圣洁，但是还不完全。<br>
   **Reformed**: The Westminster Confession says that people become holy in this life, but not yet completely.
-- **圣洁运动**：拿撒勒人会相信，人重生以后，神会再做一次工作，使人全心爱他。<br>
-  **Holiness movement**: The Church of the Nazarene believes that after the new birth God does a further work, so that a person loves him with the whole heart.
+- **圣洁运动**：拿撒勒人会的信仰条款里有“完全成圣”一条，讲神使信徒全心爱他。<br>
+  **Holiness movement**: The Articles of Faith of the Church of the Nazarene include one on “entire sanctification,” about God bringing believers to love him with the whole heart.
 - **天主教**：《天主教教理》说，人和神的恩典合作，一步一步长进。<br>
   **Catholic**: The Catechism of the Catholic Church says that people cooperate with God's grace and make progress step by step.
-- **东正教**：东正教神父帕帕斯说，得救是一生的事，人也分享神的生命。<br>
-  **Orthodox**: The Orthodox priest Harry Pappas says that salvation is a lifelong task, and that people share in God's life.
+- **东正教**：东正教神父帕帕斯说，神和人同工，人分享神的生命。<br>
+  **Orthodox**: The Orthodox priest Harry Pappas says that God and people work together, and that people share in God's life.

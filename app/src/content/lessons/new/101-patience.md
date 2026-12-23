@@ -80,8 +80,8 @@ Proverbs says that to rule one's own spirit is better than to take a city (Prove
 
 ## 等雨的农夫 | The farmer who waits for rain
 
-雅各说，农夫等候地里的出产，直到得了秋雨春雨（雅 5:7）。他叫受苦的信徒也忍耐，坚固自己的心（雅 5:8）。<br>
-James says that the farmer waits for the fruit of the earth until the early and the late rain have come (James 5:7). He tells believers who suffer to be patient too, and to make their hearts firm (James 5:8).
+雅各说，农夫等候地里的出产，直到得了秋雨春雨（雅 5:7）。他叫受苦的信徒也忍耐，坚固自己的心，因为主来的日子近了（雅 5:8）。<br>
+James says that the farmer waits for the fruit of the earth until the early and the late rain have come (James 5:7). He tells believers who suffer to be patient too, and to make their hearts firm, because the coming of the Lord is near (James 5:8).
 
 农夫不能叫天下雨，也不能叫麦子明天就熟。他把该种的种下去，然后等。你等考试结果或者签证的时候，也可以先做今天的事。<br>
 A farmer cannot make it rain, and he cannot make the wheat ripen by tomorrow. He sows what he has to sow, and then he waits. When you wait for exam results or a visa, you too can do what belongs to today.

@@ -64,8 +64,8 @@ sources:
 
 ## 写给有纷争的教会 | Written to a church with quarrels
 
-哥林多的信徒有许多恩赐，却彼此纷争（林前 1:11）。保罗写道，就算能说天使的话语，有移山的信心，若没有爱，“我就算不得什么”（林前 13:1-2）。<br>
-The believers in Corinth had many gifts, but there were quarrels among them (1 Corinthians 1:11). Paul writes that even if he could speak the languages of angels and had faith that moves mountains, without love “I am nothing” (1 Corinthians 13:1-2).
+哥林多的信徒有许多恩赐，却彼此纷争（林前 1:11）。保罗写道，没有爱，说天使的话语也像鸣的锣（林前 13:1）；没有爱，就算有移山的信心，“我就算不得什么”（林前 13:2）。<br>
+The believers in Corinth had many gifts, but there were quarrels among them (1 Corinthians 1:11). Paul writes that without love even the languages of angels are like sounding brass (1 Corinthians 13:1). Even with faith that moves mountains, without love “I am nothing” (1 Corinthians 13:2).
 
 今天常有人在婚礼上读这一章。保罗当时是写给整个教会的。<br>
 Today people often read this chapter at weddings. Paul wrote it to a whole church.

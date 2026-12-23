@@ -50,7 +50,20 @@ check:
       - { zh: "先为老师和孩子祷告，等事情清楚一些", en: "First pray for the teacher and the child until things are clearer" }
       - { zh: "对孩子说“你说出来是对的”，马上报警", en: "Tell the child that he was right to speak, and call the police at once" }
     answer: 2
-    explain: { zh: "先去问老师，他可能会吓唬孩子，或者把证据收起来。查明事情是警察的工作。小魏也要让孩子不再和那位老师单独在一起。", en: "If Wei asks the teacher first, he may frighten the child or hide the evidence. To find out what happened is the work of the police. Wei also needs to see that the child is no longer alone with that teacher." }
+    explain: { zh: "先去问老师，就会惊动他，孩子可能更危险。查明事情是警察和保护儿童的部门的工作。小魏也要让孩子不再和那位老师单独在一起。", en: "To ask the teacher first would alert him, and the child could be in more danger. To find out what happened is the work of the police and the child protection services. Wei also needs to see that the child is no longer alone with that teacher." }
+sources:
+  - label: { zh: "NSPCC（英国防止虐待儿童协会）：识别和回应虐待（英文）", en: "NSPCC Learning: Recognising and responding to abuse" }
+    url: "https://learning.nspcc.org.uk/child-abuse-and-neglect/recognising-and-responding-to-abuse"
+    kind: reference
+    supports: { zh: "孩子有立即的危险时报警；向警方或儿童保护机构报告；不把孩子说的话告诉被指的人", en: "Call the police when a child is in immediate danger; report to the police or child protection services; do not tell the person accused" }
+  - label: { zh: "thirtyone:eight（基督教安全保护机构）：怎样回应虐待的指控（英文）", en: "thirtyone:eight (Christian safeguarding charity): How to respond to an allegation of abuse" }
+    url: "https://thirtyoneeight.org/help-and-resources/help-guides/how-to-respond-to-an-allegation-of-abuse"
+    kind: reference
+    supports: { zh: "不答应保密，说明可能要让别人知道；过早告诉别人，可能惊动被指的人", en: "Do not promise secrecy; explain that others may need to know; telling others too early may alert the alleged abuser" }
+  - label: { zh: "富勒青年研究所：年轻人说出受虐待时（英文）", en: "Fuller Youth Institute: When a young person discloses abuse" }
+    url: "https://fulleryouthinstitute.org/blog/when-a-young-person-discloses-abuse"
+    kind: reference
+    supports: { zh: "带领者的责任是报告，调查和判断由有关部门去做", en: "A leader's duty is to report; the authorities investigate and judge" }
 ---
 
 ## 刺和梁木 | The speck and the beam

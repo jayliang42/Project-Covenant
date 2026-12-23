@@ -85,8 +85,8 @@ James tells believers to confess to one another and pray for one another (James 
 家人不信，说出信仰会使你有危险，你可以先不说。这不是假冒为善。<br>
 If your family does not believe and speaking of your faith would put you in danger, you can wait. This is not hypocrisy.
 
-别人的秘密，不要替他公开。如果有人正在受伤害，就要告诉能保护他的人。<br>
-Do not make another person's secret public. If someone is being harmed, tell people who can protect that person.
+别人的秘密，不要替他公开。可是有人正在受伤害，或者说他不想活了，就要马上告诉能保护他的人。朋友叫你保密，这样的事也不要保密。<br>
+Do not make another person's secret public. But if someone is being harmed, or says that he does not want to live, tell people who can protect that person at once. Do not keep this secret, even if your friend asks you to.
 
 ## 在家里 | At home
 

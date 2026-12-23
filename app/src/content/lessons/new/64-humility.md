@@ -3,8 +3,8 @@ title:
   zh: "谦卑：看自己合乎中道"
   en: "Humility: thinking of yourself rightly"
 summary:
-  zh: "谦卑是照实看自己。这一课读税吏的祷告和耶稣洗脚的事，也看保罗怎样要求官长认错：谦卑的人可以说出自己受了亏待。"
-  en: "Humility means seeing yourself as you are. This lesson reads the tax collector's prayer and how Jesus washed feet. It also tells how Paul asked officials to own their wrong: a humble person can say that he has been treated unjustly."
+  zh: "谦卑是照实看自己。这一课读税吏的祷告和耶稣洗脚的事，也看保罗怎样要求官长亲自来：谦卑的人可以说出自己受了亏待。"
+  en: "Humility means seeing yourself as you are. This lesson reads the tax collector's prayer and how Jesus washed feet. It also tells how Paul asked officials to come in person: a humble person can say that he has been treated unjustly."
 unit: living-heart
 order: 2
 minutes: 6
@@ -50,13 +50,13 @@ check:
       - { zh: "她可以在背后告诉大家他爱抢功劳", en: "She can tell everyone behind his back that he takes credit from others" }
       - { zh: "她可以照实说，这份报告是她写的", en: "She can say truthfully that she wrote the report" }
     answer: 2
-    explain: { zh: "保罗没有骂官长，也没有报复。他说出事实，要他们来认错。后来官长亲自来领他和西拉出监（徒 16:39）。", en: "Paul did not insult the officials or take revenge. He stated the facts and asked them to come and own their wrong. In the end the officials came themselves and brought him and Silas out of prison (Acts 16:39)." }
+    explain: { zh: "保罗没有骂官长，也没有报复。他说出事实，要他们亲自来领他和西拉出去。后来官长真的来了（徒 16:39）。", en: "Paul did not insult the officials or take revenge. He stated the facts and asked them to come themselves and bring him and Silas out. In the end the officials did come (Acts 16:39)." }
 ---
 
 ## 照实看自己 | Seeing yourself as you are
 
-保罗说，不要看自己过于所当看的，要“看得合乎中道”（罗 12:3）。他也问：“你有什么不是领受的呢？”（林前 4:7）。能力、机会和身边的人，都是领受的。<br>
-Paul tells people not to think of themselves more highly than they ought, but “to think reasonably” (Romans 12:3). He also asks, “what do you have that you didn't receive?” (1 Corinthians 4:7). Our abilities, our chances and the people around us have all been given to us.
+保罗说，不要看自己过于所当看的，要“看得合乎中道”（罗 12:3）。他也问：“你有什么不是领受的呢？”（林前 4:7）。能力、机会和别人给我们的帮助，都是领受的。<br>
+Paul tells people not to think of themselves more highly than they ought, but “to think reasonably” (Romans 12:3). He also asks, “what do you have that you didn't receive?” (1 Corinthians 4:7). Our abilities, our chances and the help we had from others have all been given to us.
 
 照实看自己，也包括不说自己一无是处。你会做的事，可以承认，也可以为它感谢神。<br>
 Seeing yourself as you are also means not calling yourself worthless. You can admit what you are able to do, and thank God for it.
@@ -96,3 +96,6 @@ If someone treats you unjustly, you can say so. If someone beats or threatens yo
 
 如果你总觉得自己一无是处，谦卑没有叫你这样想。请告诉信得过的人；这种感觉很久都不走，就去看医生。<br>
 If you keep feeling worthless, humility does not ask you to think so. Tell someone you trust. If the feeling stays for a long time, see a doctor.
+
+如果你不想活下去，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+If you do not want to go on living, tell someone you trust now, and contact your local emergency services or a crisis line right away.
