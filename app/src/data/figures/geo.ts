@@ -58,6 +58,11 @@ export const PLACE = {
   ziklag: [34.6816, 31.3912] as P, // Tel Sera, one of many sites proposed
   jerusalem: [35.234167, 31.776667] as P,
   dan: [35.652, 33.249] as P,
+  // For Elijah's road. Cherith and Jezreel as above, in both lists. Zarephath is the point given in the Wikipedia article on
+  // Sarepta, since OpenBible.info's own point there comes from OpenStreetMap.
+  cherith: [35.591389, 32.394722] as P, // Wadi al-Yabis, the site with the most support of several
+  zarephath: [35.295833, 33.4575] as P,
+  jezreel: [35.327953, 32.557853] as P, // Tel Jezreel
 };
 
 /** Modern courses of the rivers, drawn by eye through a few towns that stand on them. */
