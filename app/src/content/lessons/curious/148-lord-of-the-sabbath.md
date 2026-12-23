@@ -52,7 +52,7 @@ check:
 ## 安息日原来的意思 | What the Sabbath was for
 
 十诫说：“当记念安息日，守为圣日。”（出 20:8）。神六日创造，第七日安息（出 20:11）；申命记又提醒以色列人，他们曾在埃及作奴仆，是神把他们领出来的（申 5:15）。不停地做工的奴隶，如今每七天可以停下来。安息日原是神给人的礼物。“安息日和主日：基督徒怎样守第四条诫命”一课讲了基督徒对安息日的几种看法。<br>
-The Ten Commandments say, “Remember the Sabbath day, to keep it holy” (Exodus 20:8). God created in six days and rested on the seventh (Exodus 20:11); Deuteronomy also reminds Israel that they had been slaves in Egypt and that God had brought them out (Deuteronomy 5:15). Slaves who had worked without end could now stop every seventh day. The Sabbath was God's gift to his people. The lesson on the Sabbath and the Lord's Day presents several Christian views on the Sabbath.
+The Ten Commandments say, “Remember the Sabbath day, to keep it holy” (Exodus 20:8). God created in six days and rested on the seventh (Exodus 20:11); Deuteronomy also reminds Israel that they had been slaves in Egypt and that God had brought them out (Deuteronomy 5:15). Slaves who had worked without end could now stop every seventh day. The Sabbath was God's gift to people. The lesson on the Sabbath and the Lord's Day presents several Christian views on the Sabbath.
 
 ## 掐麦穗 | Plucking grain
 
@@ -71,5 +71,5 @@ There was a woman who “was bent over, and could in no way straighten herself u
 
 ## 安息日的主 | Lord of the Sabbath
 
-在这几个故事里，耶稣没有废掉安息日，他常常在安息日进会堂（路 4:16）。他反对的是把安息日变成重担、拦阻人得帮助的做法。安息日原是让人得释放、得安息的日子，耶稣就在这一天释放人。他也邀请所有的人：“凡劳苦担重担的人可以到我这里来，我就使你们得安息。”（太 11:28）。“停下来：安息、休息和睡觉”一课讲了今天怎样安息。<br>
-In these stories Jesus did not abolish the Sabbath; he regularly went to the synagogue on the Sabbath (Luke 4:16). What he opposed was turning the Sabbath into a burden that kept people from help. The Sabbath was meant as a day of freedom and rest, and on that day Jesus set people free. He invites everyone: “Come to me, all you who labor and are heavily burdened, and I will give you rest” (Matthew 11:28). The lesson on rest discusses how to rest today.
+在这几个故事里，耶稣没有废掉安息日，他常常在安息日进会堂（路 4:16）。他反对的是把安息日变成重担、拦阻人得帮助的做法。耶稣和他的门徒也是犹太人，当时的犹太人对他的做法有不同的反应：有人反对他，会堂里的众人却因他所行的事欢喜（路 13:17）。安息日原是让人得释放、得安息的日子，耶稣就在这一天释放人。他也邀请所有的人：“凡劳苦担重担的人可以到我这里来，我就使你们得安息。”（太 11:28）。“停下来：安息、休息和睡觉”一课讲了今天怎样安息。<br>
+In these stories Jesus did not abolish the Sabbath; he regularly went to the synagogue on the Sabbath (Luke 4:16). What he opposed was turning the Sabbath into a burden that kept people from help. Jesus and his disciples were Jews too, and Jewish people at the time reacted to him in different ways: some opposed him, but the crowd in the synagogue rejoiced at what he did (Luke 13:17). The Sabbath was meant as a day of freedom and rest, and on that day Jesus set people free. He invites everyone: “Come to me, all you who labor and are heavily burdened, and I will give you rest” (Matthew 11:28). The lesson on rest discusses how to rest today.

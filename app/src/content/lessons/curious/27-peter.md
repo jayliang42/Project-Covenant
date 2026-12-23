@@ -44,27 +44,61 @@ check:
       - { zh: "各传统都一致认为“磐石”只指彼得的信心", en: "All traditions take the “rock” as Peter's faith only" }
       - { zh: "各传统都一致认为它确立了罗马主教的权柄", en: "All traditions see it as establishing the bishop of Rome's authority" }
     answer: 0
-    explain: { zh: "大英百科说，今天多数学者认为“磐石”指彼得本人；早期也有人理解为基督或彼得的信心。是否由此推出历代罗马主教的权柄，各传统看法不同。", en: "Britannica says most scholars today take the “rock” to mean Peter himself; some earlier interpreters took it as Christ or Peter's faith. Whether it implies authority for later bishops of Rome is where the traditions differ." }
-  - q: { zh: "彼得第一次见识耶稣的能力时，俯伏在耶稣面前说什么？", en: "When Peter first saw Jesus' power, what did he say as he fell at his feet?" }
+    explain: { zh: "天主教会认为“磐石”指彼得，历代教宗继承他的职分。也有人认为“磐石”指基督，或指彼得的信心。是否由此推出历代罗马主教的权柄，各传统看法不同。", en: "The Catholic Church takes the “rock” to be Peter and holds that the popes succeed to his office. Others have taken it as Christ or as Peter's faith. Whether it implies authority for later bishops of Rome is where the traditions differ." }
+  - q: { zh: "打到很多鱼以后，彼得俯伏在耶稣面前说什么？", en: "After the great catch of fish, what did Peter say as he fell at Jesus' knees?" }
     options:
       - { zh: "主啊，离开我，我是个罪人", en: "Go away from me, Lord; I am a sinner" }
       - { zh: "请你作我们以色列的王", en: "Be our king over Israel" }
       - { zh: "请你明天再帮我们打鱼", en: "Help us fish again tomorrow" }
     answer: 0
-    explain: { zh: "这一课说，彼得第一次见识耶稣的能力时，俯伏在耶稣面前说：“主啊，离开我，我是个罪人！”（路 5:8）耶稣却叫他跟从自己，说要叫他“得人”。", en: "The lesson says that when Peter first saw Jesus' power, he fell at his feet and said, Go away from me, Lord, for I am a sinful man (Luke 5:8). Jesus instead called him to follow and said he would catch people." }
+    explain: { zh: "这一课说，打到很多鱼以后，彼得俯伏在耶稣面前说：“主啊，离开我，我是个罪人！”（路 5:8）耶稣却叫他跟从自己，说要叫他“得人”。", en: "The lesson says that after the great catch of fish, Peter fell at Jesus' knees and said, Go away from me, Lord, for I am a sinful man (Luke 5:8). Jesus instead called him to follow and said he would catch people." }
 sources:
   - label: { zh: "优西比乌《教会史》第 3 卷（New Advent）", en: "Eusebius, Church History, Book 3 (New Advent)" }
     url: "https://www.newadvent.org/fathers/250103.htm"
     kind: primary
     supports: { zh: "第 3 卷第 1 章：彼得在罗马被钉十字架", en: "Book 3, chapter 1: Peter was crucified at Rome" }
-  - label: { zh: "使徒彼得（大英百科）", en: "St. Peter the Apostle (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/biography/Saint-Peter-the-Apostle"
+  - label: { zh: "优西比乌《教会史》第 2 卷（New Advent）", en: "Eusebius, Church History, Book 2 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/250102.htm"
+    kind: primary
+    supports: { zh: "第 25 章：彼得在尼禄在位时被钉十字架；该犹提到梵蒂冈的纪念处", en: "Chapter 25: Peter was crucified under Nero; Caius points to a memorial at the Vatican" }
+  - label: { zh: "彼得的结局（Christian History Institute）", en: "Peter’s Fate (Christian History Institute)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/ch156-peters-fate"
+    kind: reference
+    supports: { zh: "彼得在主后 64 至 67 年之间、尼禄在位时被杀", en: "Peter was killed between AD 64 and 67, during the reign of Nero" }
+  - label: { zh: "圣彼得大教堂下的使徒墓（国家地理）", en: "The tomb of the apostle beneath St. Peter's Basilica (National Geographic)" }
+    url: "https://www.nationalgeographic.com/history/article/tomb-apostle-saint-peter-basilica-vatican"
+    kind: reference
+    supports: { zh: "梵蒂冈 1968 年的宣布，以及骸骨鉴定的争论", en: "The Vatican's 1968 announcement and the debate over the bones" }
+  - label: { zh: "《教会宪章》第 3 章（梵二会议文件，Clerus.org）", en: "Lumen Gentium, chapter 3 (Second Vatican Council, Clerus.org)" }
+    url: "https://www.clerus.org/bibliaclerusonline/en/gh4.htm"
+    kind: primary
+    supports: { zh: "第 18 和 22 节：基督立彼得在其他使徒之上，立他为磐石；罗马教宗是彼得的继承人", en: "Sections 18 and 22: Christ placed Peter over the other apostles and made him the rock; the Roman Pontiff is his successor" }
+  - label: { zh: "奥古斯丁新约讲道第 26 篇（New Advent）", en: "Augustine, Sermon 26 on the New Testament (New Advent)" }
+    url: "https://www.newadvent.org/fathers/160326.htm"
+    kind: primary
+    supports: { zh: "“磐石”指基督", en: "The “rock” is Christ" }
+  - label: { zh: "屈梭多模马太福音讲道第 54 篇（New Advent）", en: "Chrysostom, Homily 54 on Matthew (New Advent)" }
+    url: "https://www.newadvent.org/fathers/200154.htm"
+    kind: primary
+    supports: { zh: "“磐石”指彼得所承认的信心", en: "The “rock” is the faith Peter confessed" }
+  - label: { zh: "IVP 新约注释：马太福音 16:17-18（Bible Gateway）", en: "IVP New Testament Commentary on Matthew 16:17-18 (Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/ivp-nt/Foundational-Revelation"
+    kind: reference
+    supports: { zh: "这部注释认为“磐石”指彼得，并介绍其他看法", en: "This commentary takes the “rock” to be Peter and mentions other views" }
+  - label: { zh: "从东正教角度看首席地位和会议制（莫斯科牧首区对外教会关系部）", en: "Primacy and Synodality from an Orthodox Perspective (Moscow Patriarchate, Department for External Church Relations)" }
+    url: "https://mospat.ru/en/news/50932"
+    kind: primary
+    supports: { zh: "引用牧首区文件：法规和教父传统没有提到普世首席主教的管辖权", en: "Quotes the Patriarchate's document: canons and patristic tradition do not mention the jurisdiction of a universal first hierarch" }
+  - label: { zh: "《论教宗的权力和首席地位》（路德宗信仰文件，1537 年）", en: "Treatise on the Power and Primacy of the Pope (Lutheran confession, 1537)" }
+    url: "https://bookofconcord.org/power-and-primacy/"
+    kind: primary
+    supports: { zh: "否认罗马主教按神的设立高于其他主教", en: "Denies that the bishop of Rome is above other bishops by divine right" }
 ---
 
 ## 渔夫 | A fisherman
 
-彼得原名西门，是加利利的渔夫。耶稣给他起名叫“矶法”，亚兰文的意思是“磐石”，希腊文就是“彼得”。他第一次见识耶稣的能力时，俯伏在耶稣面前说：“主啊，离开我，我是个罪人！”（路 5:8）耶稣却叫他跟从自己，说要叫他“得人”。<br>
-Peter, originally named Simon, was a fisherman from Galilee. Jesus named him Cephas, Aramaic for “rock,” which in Greek is Peter. When he first saw Jesus' power, he fell at Jesus' knees and said, “Depart from me, for I am a sinful man, Lord” (Luke 5:8). Jesus called him to follow and said he would catch people.
+彼得原名西门，是加利利的渔夫。耶稣给他起名叫“矶法”，亚兰文的意思是“磐石”，希腊文就是“彼得”。有一次，耶稣叫他下网，他们打上来很多鱼，他就俯伏在耶稣面前说：“主啊，离开我，我是个罪人！”（路 5:8）耶稣却叫他跟从自己，说要叫他“得人”。<br>
+Peter, originally named Simon, was a fisherman from Galilee. Jesus named him Cephas, Aramaic for “rock,” which in Greek is Peter. Once, when Jesus told him to let down the nets and they caught a great many fish, he fell at Jesus' knees and said, “Depart from me, for I am a sinful man, Lord” (Luke 5:8). Jesus called him to follow and said he would catch people.
 
 在十二门徒的名单里，彼得总是排在第一位。他性子急，常常第一个开口：在海上，他请耶稣叫他从水面上走过去，走了几步，见风甚大就害怕，喊着说：“主啊，救我！”（太 14:30）<br>
 Peter is always named first in the lists of the Twelve. He was impulsive and often first to speak. On the lake he asked Jesus to let him walk on the water; after a few steps he saw the wind, grew afraid, and cried, “Lord, save me!” (Matthew 14:30).
@@ -79,21 +113,21 @@ At the Last Supper Peter said he was ready to die with Jesus. Jesus told him, �
 
 ## 被挽回 | Restored
 
-耶稣复活以后，在提比哩亚海边给门徒预备了早饭。吃完以后，他三次问彼得：“你爱我吗？”彼得三次回答：“主啊，是的，你知道我爱你。”耶稣三次对他说：“你喂养我的羊”（约 21:15-17）。三次不认，三次托付。<br>
-After the resurrection Jesus made breakfast for the disciples by the Sea of Tiberias. Afterwards he asked Peter three times, “Do you love me?” Three times Peter answered, “Yes, Lord; you know that I have affection for you.” Three times Jesus told him, “Feed my sheep” (John 21:15-17). Three denials, three commissions.
+耶稣复活以后，在提比哩亚海边给门徒预备了早饭。吃完以后，他三次问彼得：“你爱我吗？”彼得三次说，耶稣知道他爱他。耶稣三次把羊托付给他，最后一次说：“你喂养我的羊”（约 21:15-17）。三次不认，三次托付。<br>
+After the resurrection Jesus made breakfast for the disciples by the Sea of Tiberias. Afterwards he asked Peter three times, “Do you love me?” Three times Peter said that Jesus knew he loved him. Three times Jesus gave him the care of his sheep, the last time saying, “Feed my sheep” (John 21:15-17). Three denials, three commissions.
 
 ## 教会的领袖 | A leader of the church
 
 五旬节那天，彼得站起来，高声对耶路撒冷的众人讲道（徒 2:14），那天约有三千人受洗。后来公会的人见彼得和约翰的胆量，“又看出他们原是没有学问的小民，就希奇，认明他们是跟过耶稣的”（徒 4:13）。新约里有两封彼得书信。在第一封里，他称自己是“作长老、作基督受苦的见证”的人，劝长老们“务要牧养在你们中间神的群羊”（彼前 5:1-2）。<br>
 On the day of Pentecost Peter stood up and preached to the crowds in Jerusalem (Acts 2:14), and about three thousand were baptised. Later the council members, seeing the boldness of Peter and John, “perceived that they were unlearned and ignorant men... They recognized that they had been with Jesus” (Acts 4:13). Two New Testament letters bear Peter's name. In the first he calls himself “a fellow elder, and a witness of the sufferings of Christ,” and urges the elders, “Shepherd the flock of God which is among you” (1 Peter 5:1-2).
 
-按教会的传统，彼得大约在主后 64 年尼禄在位时在罗马殉道。大英百科说，关于他在罗马的证据和埋葬的地点仍有争论。<br>
-According to church tradition, Peter was martyred in Rome around AD 64 under Nero. Britannica notes that the evidence for Rome is debated and the place of his burial is unresolved.
+按教会的传统，彼得在尼禄皇帝在位时在罗马殉道，可能在主后 64 至 67 年之间。4 世纪的优西比乌记下了这个传统，也引用一位更早的作者，说纪念彼得的地方在梵蒂冈。1968 年，梵蒂冈宣布找到了彼得的骸骨，但那些骸骨是不是他的，至今仍有争论。<br>
+According to church tradition, Peter was martyred in Rome under the emperor Nero, perhaps between AD 64 and 67. Eusebius recorded this tradition in the fourth century. He also quoted an earlier writer who placed Peter's memorial at the Vatican. In 1968 the Vatican announced that Peter's bones had been found, but whether they are his is still debated.
 
 ## “这磐石”是什么意思 | What “this rock” means
 
-马太福音 16:18 的理解，是各传统之间的一个分歧。天主教会认为，基督把彼得立为使徒之首，历代罗马主教（教宗）继承彼得的职分。大英百科说，今天多数学者认为“磐石”指的是彼得本人；早期也有解经者认为指基督，或指彼得承认耶稣是基督的信心。东正教和新教一般承认彼得在使徒中的领导地位，但不认为由此可以推出历代罗马主教对全教会的管辖权。<br>
-Matthew 16:18 is one point where the traditions differ. The Catholic Church holds that Christ made Peter head of the apostles and that the bishops of Rome (the popes) succeed to Peter's office. Britannica says most scholars today take the “rock” to refer to Peter himself; some earlier interpreters took it to mean Christ, or Peter's faith in confessing Jesus as the Christ. The Orthodox and Protestants generally recognise Peter's leadership among the apostles but do not believe it establishes jurisdiction for later bishops of Rome over the whole church.
+马太福音 16:18 的理解，是各传统之间的一个分歧。天主教会认为，基督把彼得立为使徒之首，历代罗马主教（教宗）继承彼得的职分。其他解经者看法不一。古代的奥古斯丁认为“磐石”指基督，屈梭多模认为指彼得承认耶稣的信心。也有现代的解经书认为指的是彼得本人。东正教和新教一般不接受罗马主教对全教会有管辖权。例如，莫斯科牧首区的一份文件说，教会的法规和教父的传统都没有提到这样的权柄。16 世纪路德宗的一份信仰文件也否认这种权柄是神所设立的。<br>
+Matthew 16:18 is one point where the traditions differ. The Catholic Church holds that Christ made Peter head of the apostles and that the bishops of Rome (the popes) succeed to Peter's office. Other interpreters differ. In the early church, Augustine took the “rock” to be Christ, and Chrysostom took it to be the faith Peter confessed. Some modern commentaries take it to be Peter himself. The Orthodox and Protestants generally do not accept that the bishop of Rome has jurisdiction over the whole church. For example, a document of the Moscow Patriarchate says that neither church canons nor the tradition of the Fathers mention such authority. A sixteenth-century Lutheran confession also denies that God established it.
 
-各传统都同意：彼得的故事说明，跌倒的人可以被挽回，并且被神重新使用。<br>
-All traditions agree that Peter's story shows that someone who falls can be restored and used by God again.
+许多基督徒从彼得的故事看到：跌倒的人可以被挽回，并且被神重新使用。<br>
+Many Christians see in Peter's story that someone who falls can be restored and used by God again.

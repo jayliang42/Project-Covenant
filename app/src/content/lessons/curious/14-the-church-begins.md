@@ -39,7 +39,7 @@ check:
       - { zh: "安提阿", en: "Antioch" }
       - { zh: "罗马", en: "Rome" }
     answer: 1
-    explain: { zh: "《使徒行传》11:26 说：“门徒称为‘基督徒’是从安提阿起首。”安提阿在今天土耳其南部，是当时罗马帝国的大城。", en: "Acts 11:26 says, “The disciples were first called Christians in Antioch.” Antioch, in what is now southern Turkey, was one of the great cities of the Roman Empire." }
+    explain: { zh: "《使徒行传》11:26 说：“门徒称为‘基督徒’是从安提阿起首。”安提阿在今天的土耳其境内，是古代地中海世界的一座大都会。", en: "Acts 11:26 says, “The disciples were first called Christians in Antioch.” Antioch, in what is now Turkey, was a major city of the ancient Mediterranean world." }
   - q: { zh: "这一课说，《使徒行传》大致照什么次序写？", en: "According to this lesson, in what order is Acts roughly written?" }
     options:
       - { zh: "从耶路撒冷一直到地极", en: "From Jerusalem out to the ends of the earth" }
@@ -54,6 +54,11 @@ further:
   - label: { zh: "圣经中的节期", en: "Feasts of the Bible" }
     path: Bible_Timeline/Feasts_of_the_Bible_Bilingual.md
     why: { zh: "介绍逾越节、五旬节等节期在旧约和新约里的意思。", en: "Explains what Passover, Pentecost, and the other feasts mean in the Old and New Testaments." }
+sources:
+  - label: { zh: "安提阿藏品（普林斯顿大学艺术博物馆）", en: "Antioch Collection (Princeton University Art Museum)" }
+    url: "https://artmuseum.princeton.edu/art/collections/themes/antioch-collection"
+    kind: reference
+    supports: { zh: "安提阿在今天的土耳其境内，是古代地中海世界的一座大都会", en: "Antioch lay in present-day Turkey and was a major city of the ancient Mediterranean" }
 ---
 
 ## 四十天和一个吩咐 | Forty days and one instruction
@@ -74,8 +79,8 @@ Peter stood up and preached that the crucified Jesus had risen and that God had 
 
 ## 福音传到外邦人中间 | The good news reaches the Gentiles
 
-耶路撒冷的信徒受到逼迫，许多人分散到各地，“那些分散的人往各处去传道”（徒 8:4）。腓利到撒马利亚传道。彼得原来认为犹太人不该和外邦人来往，后来去了罗马军官哥尼流的家，说：“我真看出神是不偏待人”（徒 10:34）。<br>
-When the believers in Jerusalem were persecuted, many scattered, and “those who were scattered abroad went around preaching the word” (Acts 8:4). Philip preached in Samaria. Peter had believed that Jews should not mix with Gentiles. Then he went to the house of the Roman officer Cornelius and said, “Truly I perceive that God doesn’t show favoritism” (Acts 10:34).
+耶路撒冷的信徒受到逼迫，许多人分散到各地，“那些分散的人往各处去传道”（徒 8:4）。腓利到撒马利亚传道。彼得原来认为犹太人不该和外邦人来往，后来去了罗马军官哥尼流的家，说：“我真看出神是不偏待人”（徒 10:34）。后来在安提阿，门徒第一次被称为基督徒（徒 11:26）。<br>
+When the believers in Jerusalem were persecuted, many scattered, and “those who were scattered abroad went around preaching the word” (Acts 8:4). Philip preached in Samaria. Peter had believed that Jews should not mix with Gentiles. Then he went to the house of the Roman officer Cornelius and said, “Truly I perceive that God doesn’t show favoritism” (Acts 10:34). Later, in Antioch, the disciples were first called Christians (Acts 11:26).
 
 逼迫过教会的扫罗在去大马士革的路上遇见了复活的耶稣，后来他就是使徒保罗。保罗几次远行，在今天的土耳其和希腊一带建立教会。新约里的许多书信，就是他写给这些教会的。<br>
 Saul, who had persecuted the church, met the risen Jesus on the road to Damascus and became the apostle Paul. Paul made several long journeys and planted churches in what are now Turkey and Greece. Many of the letters in the New Testament are ones he wrote to these churches.

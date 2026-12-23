@@ -34,7 +34,7 @@ check:
       - { zh: "律法已经过时，不必再遵守", en: "The law is outdated and need not be kept" }
       - { zh: "神看外在的行为，也看内心的动机", en: "God looks at outward actions and at the heart's motives" }
     answer: 2
-    explain: { zh: "耶稣把诫命追溯到人的内心，让人看见自己需要天父的恩典和更新。", en: "Jesus traces the commandments back to the heart, so that we see our need of the Father's grace and renewal." }
+    explain: { zh: "耶稣说，杀人的要受审判，向弟兄动怒的也要受审判（太 5:21-22）。所以神看行为，也看人的内心。", en: "Jesus says that murder brings judgment, and that anger with a brother does too (Matthew 5:21-22). So God looks at actions and also at the heart." }
   - q: { zh: "在《路加福音》15 章“浪子与两个儿子”的比喻里，父亲怎样对待远方归来的小儿子？", en: "In the parable of Luke 15, how did the father respond when the younger son was still a long way off?" }
     options:
       - { zh: "等他进门认错以后才原谅他", en: "Forgave him only after he came in and confessed" }
@@ -68,8 +68,8 @@ Two good places to start with Jesus' teaching are the **Sermon on the Mount** (M
 
 ## 登山宝训：谁是有福的人 | The Sermon on the Mount: who is blessed
 
-《马太福音》第 5 章开头是著名的“八福”。耶稣说有福的是这些人：**虚心的人**（直译是“灵里贫穷的人”，就是知道自己两手空空、需要神恩典的人）、哀恸的人、温柔的人、饥渴慕义的人、怜恤人的人、清心的人、使人和睦的人。这和人们通常羡慕的强者、成功者很不一样。<br>
-Matthew 5 opens with the well-known Beatitudes. Jesus says these are the blessed: **the poor in spirit** (those who know they come to God with empty hands and need his grace), those who mourn, the meek, those who hunger and thirst for righteousness, the merciful, the pure in heart, and the peacemakers. This is very different from the strong and successful whom people usually envy.
+《马太福音》第 5 章开头是著名的“八福”。耶稣说有福的是这些人：**虚心的人**（直译是“灵里贫穷的人”，就是知道自己两手空空、需要神恩典的人）、哀恸的人、温柔的人、饥渴慕义的人、怜恤人的人、清心的人、使人和睦的人，还有为义受逼迫的人。这和人们通常羡慕的强者、成功者很不一样。<br>
+Matthew 5 opens with the well-known Beatitudes. Jesus says these are the blessed: **the poor in spirit** (those who know they come to God with empty hands and need his grace), those who mourn, the meek, those who hunger and thirst for righteousness, the merciful, the pure in heart, the peacemakers, and those who are persecuted for doing right. This is very different from the strong and successful whom people usually envy.
 
 接着，耶稣把旧约律法讲到人的内心。他说，手没有杀人还不够，向弟兄动怒、骂弟兄是蠢货的人也要受审判。他教人在暗中向天父祷告，不要站在街角做给人看。他还教人为逼迫自己的人祷告。<br>
 Jesus then takes the Old Testament law down to the heart. He says it is not enough that your hands have not killed. Anyone who is angry with a brother and calls him a fool will also face judgment. He teaches people to pray to the Father in secret and not on street corners to be seen. He also teaches them to pray for those who persecute them.

@@ -4,7 +4,7 @@ title:
   en: "The parable of the lost son: a father and two sons"
 summary:
   zh: "这是耶稣讲过的最有名的故事之一。本课一段一段地读它，看小儿子、大儿子和父亲各自代表什么，以及耶稣是讲给谁听的。"
-  en: "This is one of the best-known stories Jesus told. This lesson reads it part by part, looking at what the younger son, the older son, and the father each stand for, and at whom Jesus was addressing."
+  en: "This is one of the best-known stories Jesus told. This lesson reads it part by part, looking at what the younger son, the older son, and the father each stand for, and whom Jesus was addressing."
 unit: jesus-parables
 order: 4
 minutes: 7
@@ -44,7 +44,7 @@ check:
       - { zh: "看见他，就动了慈心，跑去抱着他", en: "He saw him, was moved with compassion, ran, and embraced him" }
       - { zh: "先派仆人去问他带回了多少钱", en: "He sent a servant to ask how much money he had brought back" }
     answer: 1
-    explain: { zh: "在当时的文化里，有身份的长辈不会当众奔跑。儿子准备好的那句“把我当作一个雇工吧”还没有说出口，父亲已经吩咐人拿袍子和戒指来。", en: "In that culture a dignified elder did not run in public. Before the son could say his prepared line, “make me as one of your hired servants,” the father was already calling for the robe and the ring." }
+    explain: { zh: "一本新约注释说，按当时中东的规矩，父亲不会这样迎接一个悖逆的儿子。儿子准备好的那句“把我当作一个雇工吧”还没有说出口，父亲已经吩咐人拿袍子和戒指来。", en: "One New Testament commentary says that by the customs of the Middle East at that time no father would greet a rebellious son this way. Before the son could say his prepared line, “make me as one of your hired servants,” the father was already calling for the robe and the ring." }
   - q: { zh: "大儿子对父亲说起弟弟的时候，怎样称呼他？", en: "When the older son spoke to his father about his brother, what did he call him?" }
     options:
       - { zh: "你这个儿子", en: "This son of yours" }
@@ -59,6 +59,11 @@ further:
   - label: { zh: "游子吟：全书解读与阅读指南", en: "Song of a Wanderer: reading guide" }
     path: Book_Studies/游子吟_永恒在召唤_全书解读与阅读指南.md
     why: { zh: "一本以“游子归家”为题、写给华人知识分子的书的导读。", en: "A guide to a book written for Chinese intellectuals around the theme of the wanderer coming home." }
+sources:
+  - label: { zh: "IVP 新约注释：路加福音 15:11–32（Bible Gateway）", en: "IVP New Testament Commentary, Luke 15:11–32, “Parable of the Forgiving Father” (Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/ivp-nt/Parable-Forgiving-Father"
+    kind: reference
+    supports: { zh: "犹太人认为父亲不应太早分家产；当时中东的父亲不会这样迎接悖逆的儿子；父亲恢复了他儿子的身份", en: "In Jewish thinking a father should not divide the estate too early; no Middle Eastern father would greet a rebellious son this way; the father restores him to full sonship" }
 ---
 
 ## 耶稣讲给谁听 | Whom Jesus was addressing
@@ -68,16 +73,16 @@ Luke 15 opens: “all the tax collectors and sinners were coming close to him to
 
 ## 小儿子 | The younger son
 
-小儿子对父亲说：“父亲，请你把我应得的家业分给我”（路 15:12）。父亲还活着，儿子就要分家产，这等于说“我只要你的钱，不要你这个人”。父亲把产业分给了他。他去了远方，把钱花光，又遇上饥荒，最后去给人放猪，饿得想吃猪食。<br>
-The younger son said to his father, “Father, give me my share of your property” (Luke 15:12). To ask for the inheritance while the father was alive was as good as saying, “I want your money and I do not want you.” The father divided the property. The son went to a far country, spent everything, was caught in a famine, and ended up feeding pigs, hungry enough to want their food.
+小儿子对父亲说：“父亲，请你把我应得的家业分给我”（路 15:12）。父亲还活着，儿子就要分家产。一本新约注释说，当时的犹太人认为，父亲不应该太早把家产分出去。父亲就把产业分给他们。小儿子去了远方，把钱花光，又遇上饥荒，最后去给人放猪，饿得想吃猪食。<br>
+The younger son said to his father, “Father, give me my share of your property” (Luke 15:12). He asked for the inheritance while his father was still alive. One New Testament commentary says that in Jewish thinking of that time a father should not divide the estate too early. The father divided the property between them. The younger son went to a far country, spent everything, was caught in a famine, and ended up feeding pigs, hungry enough to want their food.
 
 他醒悟过来，准备好一段话：“父亲！我得罪了天，又得罪了你；从今以后，我不配称为你的儿子，把我当作一个雇工吧”（路 15:18-19）。他以为儿子的身份已经没有了，回去只能靠做工换一口饭。<br>
 He came to himself and prepared a speech: “Father, I have sinned against heaven, and in your sight. I am no more worthy to be called your son. Make me as one of your hired servants” (Luke 15:18-19). He assumed his place as a son was gone and that he could only work for his food.
 
 ## 父亲 | The father
 
-“相离还远，他父亲看见，就动了慈心，跑去抱着他的颈项，连连与他亲嘴”（路 15:20）。父亲一直在望着那条路。儿子的话只说了一半，父亲就吩咐仆人拿上好的袍子、戒指和鞋来，又宰了肥牛犊。袍子、戒指和鞋都是儿子身份的记号。<br>
-“While he was still far off, his father saw him, and was moved with compassion, and ran, and fell on his neck, and kissed him” (Luke 15:20). The father had been watching the road. The son got through only half his speech before the father called for the best robe, a ring, and sandals, and had the fattened calf killed. Robe, ring, and sandals were all marks of a son.
+“相离还远，他父亲看见，就动了慈心，跑去抱着他的颈项，连连与他亲嘴”（路 15:20）。儿子的话只说了一半，父亲就吩咐仆人拿上好的袍子、戒指和鞋来，又宰了肥牛犊。儿子只想作雇工，父亲却恢复了他儿子的身份。<br>
+“While he was still far off, his father saw him, and was moved with compassion, and ran, and fell on his neck, and kissed him” (Luke 15:20). The son got through only half his speech before the father called for the best robe, a ring, and sandals, and had the fattened calf killed. The son hoped only to be a servant, and the father restored him as a son.
 
 父亲说：“我这个儿子是死而复活，失而又得的”（路 15:24）。耶稣用这位父亲来说明神怎样对待回转的人。<br>
 The father said, “this, my son, was dead, and is alive again. He was lost, and is found” (Luke 15:24). Jesus uses this father to show how God treats those who turn back.

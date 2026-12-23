@@ -67,8 +67,8 @@ Jesus went on, “Sell that which you have, and give gifts to the needy. Make fo
 
 ## 财主和拉撒路 | The rich man and Lazarus
 
-另一个比喻里，“有一个财主穿着紫色袍和细麻布衣服，天天奢华宴乐。又有一个讨饭的，名叫拉撒路，浑身生疮，被人放在财主门口，要得财主桌子上掉下来的零碎充饥；并且狗来舔他的疮”（路 16:19-21）。财主每天进出都经过他。<br>
-In another parable, “there was a certain rich man, and he was clothed in purple and fine linen, living in luxury every day. A certain beggar, named Lazarus, was taken to his gate, full of sores, and desiring to be fed with the crumbs that fell from the rich man's table. Yes, even the dogs came and licked his sores” (Luke 16:19-21). The rich man passed him every day.
+另一个比喻里，“有一个财主穿着紫色袍和细麻布衣服，天天奢华宴乐。又有一个讨饭的，名叫拉撒路，浑身生疮，被人放在财主门口，要得财主桌子上掉下来的零碎充饥；并且狗来舔他的疮”（路 16:19-21）。拉撒路就躺在财主自己家的门口。<br>
+In another parable, “there was a certain rich man, and he was clothed in purple and fine linen, living in luxury every day. A certain beggar, named Lazarus, was taken to his gate, full of sores, and desiring to be fed with the crumbs that fell from the rich man's table. Yes, even the dogs came and licked his sores” (Luke 16:19-21). Lazarus lay at the rich man's own gate.
 
 两人都死了。拉撒路“被天使带去放在亚伯拉罕的怀里”，财主却在阴间受痛苦（路 16:22-23）。亚伯拉罕对财主说：“儿啊，你该回想你生前享过福，拉撒路也受过苦；如今他在这里得安慰，你倒受痛苦”（路 16:25）。<br>
 Both men died. Lazarus “was carried away by the angels to Abraham's bosom,” while the rich man was in torment in Hades (Luke 16:22-23). Abraham said to the rich man, “Son, remember that you, in your lifetime, received your good things, and Lazarus, in the same way, bad things. But here he is now comforted, and you are in anguish” (Luke 16:25).

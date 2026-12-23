@@ -62,8 +62,8 @@ Mark records how Jesus felt when he saw them: “Jesus came out, saw a great mul
 耶稣问腓力：“我们从哪里买饼叫这些人吃呢？”约翰解释，“他说这话是要试验腓力；他自己原知道要怎样行”（约 6:5-6）。<br>
 Jesus asked Philip, “Where are we to buy bread, that these may eat?” John explains, “He said this to test him, for he himself knew what he would do” (John 6:5-6).
 
-腓力回答：“就是二十两银子的饼，叫他们各人吃一点也是不够的。”（约 6:7）。英文 WEB 译本作“二百个银币”，一个银币大约是当时一个工人一天的工钱（参太 20:2）。腓力算得没有错：靠他们手里的钱，办不到。<br>
-Philip answered, “Two hundred denarii worth of bread is not sufficient for them, that every one of them may receive a little” (John 6:7). A denarius was about a labourer's wage for a day at the time (compare Matthew 20:2). Philip's sums were right: with the money they had, it could not be done.
+腓力回答：“就是二十两银子的饼，叫他们各人吃一点也是不够的。”（约 6:7）。英文 WEB 译本作“二百个银币”，一个银币大约是当时一个工人一天的工钱（参太 20:2）。腓力的意思是，就算买这么多钱的饼，也不够大家吃。<br>
+Philip answered, “Two hundred denarii worth of bread is not sufficient for them, that every one of them may receive a little” (John 6:7). A denarius was about a labourer's wage for a day at the time (compare Matthew 20:2). Philip meant that even this much bread would not be enough for everyone.
 
 安得烈找到了一点东西：“在这里有一个孩童，带着五个大麦饼、两条鱼，只是分给这许多人还算什么呢？”（约 6:9）。他把手里仅有的带到耶稣面前，虽然自己也觉得不够。<br>
 Andrew found something: “There is a boy here who has five barley loaves and two fish, but what are these among so many?” (John 6:9). He brought the little there was to Jesus, though he himself thought it was not enough.

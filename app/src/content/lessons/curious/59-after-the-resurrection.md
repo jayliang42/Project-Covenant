@@ -37,9 +37,9 @@ check:
     options:
       - { zh: "你是基督，永生神的儿子", en: "You are the Christ, the Son of the living God" }
       - { zh: "我的主！我的神！", en: "My Lord and my God!" }
-      - { zh: "夫子，你真的复活了", en: "Teacher, it is really you" }
+      - { zh: "夫子，你真的复活了", en: "Teacher, you have really risen" }
     answer: 1
-    explain: { zh: "多马说过不摸到钉痕就不信。八天以后耶稣请他来摸，多马说：“我的主！我的神！”（约 20:28）。“你是基督，永生神的儿子”是彼得在该撒利亚腓立比说的（太 16:16）。", en: "Thomas had said he would not believe without touching the nail marks. Eight days later Jesus invited him to touch, and Thomas said, “My Lord and my God!” (John 20:28). “You are the Christ, the Son of the living God” was Peter's confession at Caesarea Philippi (Matthew 16:16)." }
+    explain: { zh: "多马说过不摸到钉痕就不信。八天以后耶稣请他来摸，多马说：“我的主！我的神！”（约 20:28）。“你是基督，永生神的儿子”是彼得在凯撒利亚·腓立比说的（太 16:16）。", en: "Thomas had said he would not believe without touching the nail marks. Eight days later Jesus invited him to touch, and Thomas said, “My Lord and my God!” (John 20:28). “You are the Christ, the Son of the living God” was Peter's confession at Caesarea Philippi (Matthew 16:16)." }
   - q: { zh: "复活的耶稣在加利利海边为门徒预备了什么？", en: "What did the risen Jesus have ready for his disciples by the Sea of Galilee?" }
     options:
       - { zh: "炭火和早饭", en: "A charcoal fire and breakfast" }

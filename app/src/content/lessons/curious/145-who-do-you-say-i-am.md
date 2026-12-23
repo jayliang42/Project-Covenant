@@ -47,6 +47,15 @@ check:
       - { zh: "你的心意很好，我会考虑", en: "You mean well; I will think about it" }
     answer: 0
     explain: { zh: "耶稣转过来，对彼得说：“撒但，退我后边去吧！你是绊我脚的；因为你不体贴神的意思，只体贴人的意思。”（太 16:23）", en: "Jesus turned and said to Peter, Get behind me, Satan; you are a stumbling block to me, for you are setting your mind on human things and not on the things of God (Matthew 16:23)." }
+sources:
+  - label: { zh: "普鲁塔克《论神的惩罚为何延迟》第 9 节（英译，古腾堡计划）", en: "Plutarch, On the Delay of the Divine Justice, section 9 (English translation, Project Gutenberg)" }
+    url: "https://www.gutenberg.org/cache/epub/58567/pg58567-images.html"
+    kind: primary
+    supports: { zh: "要被钉十字架的罪犯自己背着十字架", en: "A criminal who is to be crucified carries his own cross" }
+  - label: { zh: "《马太福音 16:18 的“这磐石”指什么？》（The Gospel Coalition）", en: "“What Does ‘This Rock’ Refer to in Matthew 16:18?” (The Gospel Coalition)" }
+    url: "https://thegospelcoalition.org/article/what-does-this-rock-refer-to-matthew-1618"
+    kind: reference
+    supports: { zh: "“这磐石”有指彼得、指彼得的认信、指基督几种理解；各传统对彼得的位置看法不同", en: "“This rock” has been taken as Peter, as his confession, and as Christ; traditions differ on Peter's place" }
 ---
 
 ## 人说我是谁？ | Who do people say I am?
@@ -72,8 +81,8 @@ Jesus turned and said to Peter, “Get behind me, Satan! You are a stumbling blo
 
 ## 背起十字架 | Taking up the cross
 
-耶稣对门徒说：“若有人要跟从我，就当舍己，背起他的十字架来跟从我。因为，凡要救自己生命……的，必丧掉生命；凡为我丧掉生命的，必得着生命。”（太 16:24-25）。在罗马世界，背十字架的人是走向死刑的人。“十字架在罗马世界里意味着什么”一课介绍了这个背景。<br>
-Jesus told his disciples, “If anyone desires to come after me, let him deny himself, and take up his cross, and follow me. For whoever desires to save his life will lose it, and whoever will lose his life for my sake will find it” (Matthew 16:24-25). In the Roman world, a person carrying a cross was on the way to execution. The lesson on the cross in the Roman world explains this background.
+耶稣对门徒说：“若有人要跟从我，就当舍己，背起他的十字架来跟从我。因为，凡要救自己生命……的，必丧掉生命；凡为我丧掉生命的，必得着生命。”（太 16:24-25）。在罗马世界，背十字架的人是走向死刑的人。“十字架在罗马世界里意味着什么”一课介绍了这个背景。背起十字架不表示要忍受虐待，受到伤害的人可以离开，去安全的地方寻求帮助。<br>
+Jesus told his disciples, “If anyone desires to come after me, let him deny himself, and take up his cross, and follow me. For whoever desires to save his life will lose it, and whoever will lose his life for my sake will find it” (Matthew 16:24-25). In the Roman world, a person carrying a cross was on the way to execution. The lesson on the cross in the Roman world explains this background. Taking up the cross does not mean accepting abuse, and anyone who is being hurt can leave, find safety, and ask for help.
 
 “人若赚得全世界，赔上自己的生命，有什么益处呢？人还能拿什么换生命呢？”（太 16:26）。跟随耶稣有代价，耶稣也应许，为他丧掉生命的，必得着生命。“跟随耶稣意味着什么？还没准备好怎么办？”一课接着讲这一点。<br>
 “For what will it profit a man, if he gains the whole world, and forfeits his life? Or what will a man give in exchange for his life?” (Matthew 16:26). Following Jesus has a cost, and Jesus also promises that whoever loses his life for him will find it. The lesson on what following Jesus involves takes this up.

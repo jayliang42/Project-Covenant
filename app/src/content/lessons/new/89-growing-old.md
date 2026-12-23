@@ -95,5 +95,5 @@ The fruit of older believers need not mean doing a great deal. Prayer, companion
 “求你指教我们怎样数算自己的日子，好叫我们得着智慧的心”（诗 90:12）。<br>
 “So teach us to count our days, that we may gain a heart of wisdom” (Psalm 90:12).
 
-“孝敬父母：成年以后怎样尊敬和照顾父母”一课讲照顾父母，“西面和亚拿：在圣殿里等候的两位老人”一课讲两位年老的信徒，“盼望：灵魂的锚”一课讲盼望。<br>
-The lesson on honouring parents discusses caring for parents, the lesson on Simeon and Anna tells of two elderly believers, and the lesson on hope speaks of the anchor of the soul.
+“孝敬父母：成年以后怎样尊敬和照顾父母”一课讲照顾父母，“西面和亚拿：等候的两个人”一课讲两位等候弥赛亚的信徒，“盼望：灵魂的锚”一课讲盼望。<br>
+The lesson on honouring parents discusses caring for parents, the lesson on Simeon and Anna tells of two believers who waited for the Messiah, and the lesson on hope speaks of the anchor of the soul.

@@ -44,7 +44,7 @@ check:
       - { zh: "13 卷", en: "Thirteen" }
       - { zh: "27 卷", en: "Twenty-seven" }
     answer: 1
-    explain: { zh: "其中 7 卷，学者普遍认为出自保罗本人。另外 6 卷的作者，学者看法不一；教会传统认为都是保罗写的。", en: "Scholars widely agree that seven of them come from Paul himself. Scholars differ on the other six, which church tradition attributes to Paul." }
+    explain: { zh: "几乎所有学者都同意，其中 7 卷出自保罗本人。另外 6 卷的作者，学者看法不一；教会传统认为都是保罗写的。", en: "Almost all scholars agree that seven of them come from Paul himself. Scholars differ on the other six, which church tradition attributes to Paul." }
   - q: { zh: "主对亚拿尼亚怎样说保罗？", en: "What did the Lord tell Ananias about Paul?" }
     options:
       - { zh: "是我所拣选的器皿", en: "He is my chosen instrument" }
@@ -63,40 +63,56 @@ further:
     path: Bible_Timeline/使徒行传与保罗书信_旅程年代与城市史料对照.md
     why: { zh: "按旅程查看保罗到过的城市和相关史料。", en: "Follow Paul's journeys city by city with related historical sources." }
 sources:
-  - label: { zh: "使徒保罗（大英百科）", en: "St. Paul the Apostle (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/biography/Saint-Paul-the-Apostle"
+  - label: { zh: "新约导论第 14 讲：作为宣教士的保罗（耶鲁大学公开课）", en: "Introduction to the New Testament, Lecture 14: Paul as Missionary (Open Yale Courses)" }
+    url: "https://oyc.yale.edu/religious-studies/rlst-152/lecture-14"
+    kind: reference
+    supports: { zh: "几乎所有学者都同意 7 卷出自保罗；其余 6 卷有争议，其中 3 卷多数学者认为不是他写的", en: "Almost all scholars accept seven letters as Paul's; the other six are disputed, and most think three of these are not his" }
+  - label: { zh: "保罗的新约书信（圣经考古学会）", en: "Unpacking Paul’s New Testament Letters (Biblical Archaeology Society)" }
+    url: "https://www.biblicalarchaeology.org/daily/biblical-topics/bible-interpretation/unpacking-pauls-new-testament-letters/"
+    kind: reference
+    supports: { zh: "没有争议的 7 卷书信的名单", en: "The list of the seven undisputed letters" }
+  - label: { zh: "优西比乌《教会史》第 2 卷（New Advent）", en: "Eusebius, Church History, Book 2 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/250102.htm"
+    kind: primary
+    supports: { zh: "第 25 章：保罗在尼禄在位时在罗马被斩首", en: "Chapter 25: Paul was beheaded in Rome under Nero" }
+  - label: { zh: "优西比乌《教会史》第 3 卷（New Advent）", en: "Eusebius, Church History, Book 3 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/250103.htm"
+    kind: primary
+    supports: { zh: "第 3 章：优西比乌说保罗有 14 封书信；他也算上希伯来书，并说有人不同意", en: "Chapter 3: Eusebius counts 14 letters of Paul, including Hebrews, and notes that some rejected Hebrews" }
   - label: { zh: "使徒保罗和他的时代年表（Christian History Institute）", en: "Christian History Timeline: The Apostle Paul and His Times (Christian History Institute)" }
     url: "https://christianhistoryinstitute.org/magazine/article/apostle-paul-timeline"
+    kind: reference
+    supports: { zh: "大数在今天的土耳其；归信约在主后 33 至 36 年；40 和 50 年代的旅程；主后 64 年在罗马殉道", en: "Tarsus in modern Turkey; conversion about AD 33 to 36; journeys in the 40s and 50s; martyred in Rome in AD 64" }
 ---
 
 ## 逼迫教会的人 | A persecutor of the church
 
-保罗原名扫罗，生在大数（今天土耳其南部），是犹太人，属于法利赛派，熟读律法。他自己说：“我从前在犹太教中……怎样极力逼迫残害神的教会。我又……为我祖宗的遗传更加热心”（加 1:13-14）。司提反殉道的时候，他在旁边看守众人的衣服（徒 7:58）。<br>
-Paul, first called Saul, was born in Tarsus, in what is now southern Turkey. He was a Jew, a Pharisee, and well trained in the law. He says of himself, “I persecuted the assembly of God and ravaged it... being more exceedingly zealous for the traditions of my fathers” (Galatians 1:13-14). When Stephen was martyred, he stood by, keeping watch over the clothes of those who stoned him (Acts 7:58).
+保罗又名扫罗，生在大数（在今天的土耳其境内），是犹太人，属于法利赛派，熟读律法。他自己说：“我从前在犹太教中……怎样极力逼迫残害神的教会。我又……为我祖宗的遗传更加热心”（加 1:13-14）。司提反殉道的时候，他在旁边看守众人的衣服（徒 7:58）。<br>
+Paul, also called Saul, was born in Tarsus, in what is now Turkey. He was a Jew, a Pharisee, and well trained in the law. He says of himself, “I persecuted the assembly of God and ravaged it... being more exceedingly zealous for the traditions of my fathers” (Galatians 1:13-14). When Stephen was martyred, he stood by, keeping watch over the clothes of those who stoned him (Acts 7:58).
 
 ## 大马士革路上 | On the road to Damascus
 
-大约主后 33 年，他拿着大祭司的文书去大马士革捉拿基督徒。路上，忽然有光从天上照着他，他仆倒在地，听见有声音说：“扫罗！扫罗！你为什么逼迫我？”他问：“主啊！你是谁？”那声音说：“我就是你所逼迫的耶稣”（徒 9:4-5）。<br>
-Around AD 33 he set out for Damascus with letters from the high priest to arrest Christians. On the way a light from the sky suddenly shone around him. He fell to the ground and heard a voice: “Saul, Saul, why do you persecute me?” He asked, “Who are you, Lord?” The voice said, “I am Jesus, whom you are persecuting” (Acts 9:4-5).
+大约在主后 33 至 36 年之间，他拿着大祭司的文书去大马士革捉拿基督徒。路上，忽然有光从天上照着他，他仆倒在地，听见有声音说：“扫罗！扫罗！你为什么逼迫我？”他问：“主啊！你是谁？”那声音说：“我就是你所逼迫的耶稣”（徒 9:4-5）。<br>
+Sometime around AD 33 to 36 he set out for Damascus with letters from the high priest to arrest Christians. On the way a light from the sky suddenly shone around him. He fell to the ground and heard a voice: “Saul, Saul, why do you persecute me?” He asked, “Who are you, Lord?” The voice said, “I am Jesus, whom you are persecuting” (Acts 9:4-5).
 
 他瞎了三天，后来一位叫亚拿尼亚的信徒为他按手，他就看得见了，并且受了洗。主对亚拿尼亚说，这人“是我所拣选的器皿，要在外邦人和君王，并以色列人面前宣扬我的名”（徒 9:15）。<br>
 He was blind for three days. Then a believer named Ananias laid hands on him, his sight returned, and he was baptized. The Lord had told Ananias that this man “is my chosen vessel to bear my name before the nations and kings, and the children of Israel” (Acts 9:15).
 
 ## 外邦人的使徒 | Apostle to the Gentiles
 
-主后 40 年代和 50 年代，保罗几次长途旅行，走遍今天的土耳其和希腊，在许多城市建立了教会，例如加拉太、腓立比、帖撒罗尼迦、哥林多和以弗所。他写信给这些教会，回答他们的问题，劝勉他们。这些信后来成了新约的一部分。<br>
-In the AD 40s and 50s Paul made several long journeys through what are now Turkey and Greece, founding churches in many cities, such as those of Galatia, Philippi, Thessalonica, Corinth, and Ephesus. He wrote letters to these churches, answering their questions and encouraging them. These letters later became part of the New Testament.
+主后 40 年代和 50 年代，保罗几次长途旅行，走遍今天的土耳其和希腊，在许多地方建立了教会，例如加拉太地区的几座城，以及腓立比、帖撒罗尼迦、哥林多和以弗所。他写信给这些教会，回答他们的问题，劝勉他们。这些信后来成了新约的一部分。<br>
+In the AD 40s and 50s Paul made several long journeys through what are now Turkey and Greece, founding churches in many places, such as the towns of Galatia, and Philippi, Thessalonica, Corinth, and Ephesus. He wrote letters to these churches, answering their questions and encouraging them. These letters later became part of the New Testament.
 
 他为此付出很大的代价。他列举自己的经历：“被犹太人鞭打五次，每次四十减去一下；被棍打了三次；被石头打了一次；遇着船坏三次”（林后 11:24-25）。后来他在耶路撒冷被捕，被押送到罗马。按教会的传统，他在主后 60 年代尼禄皇帝在位的时候，在罗马殉道。<br>
 It cost him a great deal. He lists what he endured: “Five times I received forty stripes minus one from the Jews. Three times I was beaten with rods. Once I was stoned. Three times I suffered shipwreck” (2 Corinthians 11:24-25). Later he was arrested in Jerusalem and taken to Rome under guard. According to church tradition he was martyred in Rome in the AD 60s, during the reign of the emperor Nero.
 
 ## 他的信 | His letters
 
-新约 27 卷书里，有 13 卷署名保罗，从《罗马书》到《腓利门书》。学者普遍认为，其中 7 卷出自保罗本人：罗马书、哥林多前后书、加拉太书、腓立比书、帖撒罗尼迦前书、腓利门书。其余 6 卷是不是保罗亲笔，学者看法不一，教会的传统认为都是保罗写的。<br>
-Of the New Testament's 27 books, 13 bear Paul's name, from Romans to Philemon. Scholars widely agree that seven come from Paul himself: Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians, and Philemon. Scholars differ on whether Paul wrote the other six himself, and church tradition attributes all of them to him.
+新约 27 卷书里，有 13 卷署名保罗，从《罗马书》到《腓利门书》。几乎所有学者都同意，其中 7 卷出自保罗本人：罗马书、哥林多前后书、加拉太书、腓立比书、帖撒罗尼迦前书、腓利门书。其余 6 卷是不是保罗写的，学者看法不一；对其中的提摩太前后书和提多书，多数学者认为不是。教会的传统认为这 13 卷都是保罗写的。<br>
+Of the New Testament's 27 books, 13 bear Paul's name, from Romans to Philemon. Almost all scholars agree that seven come from Paul himself: Romans, 1 and 2 Corinthians, Galatians, Philippians, 1 Thessalonians, and Philemon. Scholars differ on whether Paul wrote the other six; most think that he did not write three of them, 1 and 2 Timothy and Titus. Church tradition attributes all 13 to him.
 
-这些信讲的中心是：人得救是因为神的恩典，借着信耶稣，不靠遵守律法；犹太人和外邦人在基督里成为一家。保罗把自己的经历说成一句话：“我已经与基督同钉十字架，现在活着的不再是我，乃是基督在我里面活着”（加 2:20）。<br>
-At the centre of these letters is this: people are saved by God's grace through faith in Jesus, not by keeping the law, and Jews and Gentiles become one family in Christ. Paul sums up his own story in one sentence: “I have been crucified with Christ, and it is no longer I who live, but Christ lives in me” (Galatians 2:20).
+这些信反复讲到的一个主题是：人得救是因为神的恩典，借着信耶稣，不靠遵守律法；犹太人和外邦人在基督里成为一家。保罗把自己的经历说成一句话：“我已经与基督同钉十字架，现在活着的不再是我，乃是基督在我里面活着”（加 2:20）。<br>
+One theme that Paul returns to in these letters is this: people are saved by God's grace through faith in Jesus, not by keeping the law, and Jews and Gentiles become one family in Christ. Paul sums up his own story in one sentence: “I have been crucified with Christ, and it is no longer I who live, but Christ lives in me” (Galatians 2:20).
 
 ## 一个人的转变 | One man's change
 

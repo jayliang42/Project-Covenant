@@ -3,8 +3,8 @@ title:
   zh: "耶稣受审：在大祭司、彼拉多和希律面前"
   en: "Jesus on trial: before the high priest, Pilate, and Herod"
 summary:
-  zh: "耶稣一夜之间在大祭司、彼拉多和希律面前受审，无罪却被定罪。顺着福音书读这几场审判，也谈怎样正确读这段历史。"
-  en: "Overnight Jesus stands before the high priest, Pilate and Herod and is condemned though innocent. Reading the trials, and how to read this history rightly."
+  zh: "从夜里到第二天早上，耶稣先后在大祭司、彼拉多和希律面前受审，无罪却被定罪。顺着福音书读这几场审判，也谈怎样正确读这段历史。"
+  en: "From the night into the next morning Jesus stands before the high priest, Pilate and Herod, and is condemned though innocent. Reading the trials, and how to read this history rightly."
 unit: jesus-cross
 order: 8
 minutes: 8
@@ -41,7 +41,7 @@ check:
       - { zh: "他说自己是犹太人的王，该死", en: "He claimed to be king and deserves death" }
       - { zh: "他煽动百姓不纳税", en: "He stirred people not to pay taxes" }
     answer: 0
-    explain: { zh: "彼拉多审问耶稣以后，对祭司长和众人说：“我查不出这人有什么罪来”（路 23:4），以后又说了两次（23:14, 22）。控告耶稣不纳税的是公会的人（23:2），彼拉多没有认同。", en: "After questioning Jesus, Pilate told the chief priests and crowds, “I find no basis for a charge against this man” (Luke 23:4), and said so twice more (23:14, 22). It was the council who accused him of forbidding taxes (23:2); Pilate did not agree." }
+    explain: { zh: "彼拉多审问耶稣以后，对祭司长和众人说：“我查不出这人有什么罪来”（路 23:4），以后又说了两次（23:14, 22）。控告耶稣禁止纳税给凯撒的是公会的人（23:2），彼拉多没有认同。", en: "After questioning Jesus, Pilate told the chief priests and crowds, “I find no basis for a charge against this man” (Luke 23:4), and said so twice more (23:14, 22). It was the council who accused him of forbidding taxes (23:2); Pilate did not agree." }
   - q: { zh: "希律见到耶稣的时候，指望看见什么？", en: "What did Herod hope to see when he met Jesus?" }
     options:
       - { zh: "耶稣为自己辩护", en: "Jesus defend himself" }
@@ -70,8 +70,8 @@ The council lacked authority to carry out an execution (John 18:31), so they bro
 
 ## 在希律面前 | Before Herod
 
-彼拉多知道耶稣是加利利人，属希律所管，就把他送到希律那里。“希律看见耶稣，就很欢喜；因为听见过他的事，久已想要见他，并且指望看他行一件神迹，于是问他许多的话，耶稣却一言不答。”（路 23:8-9）。希律和他的兵丁就藐视耶稣，戏弄他，给他穿上华丽衣服，送回彼拉多那里（路 23:11）。以赛亚书说：“他像羊羔被牵到宰杀之地，又像羊在剪毛的人手下无声，他也是这样不开口。”（赛 53:7）。“新约里的几个希律”一课讲了这位希律。<br>
-Learning that Jesus was a Galilean under Herod's jurisdiction, Pilate sent him to Herod. Herod was glad to see Jesus, for he had long wanted to see him, having heard many things about him, and he hoped to see him perform a miracle. “He questioned him with many words, but he gave no answers” (Luke 23:8-9). Herod and his soldiers treated him with contempt, mocked him, dressed him in fine clothing, and sent him back to Pilate (Luke 23:11). Isaiah says, “As a lamb that is led to the slaughter, and as a sheep that before its shearers is silent, so he didn’t open his mouth” (Isaiah 53:7). The lesson on the Herods of the New Testament tells of this Herod.
+彼拉多知道耶稣是加利利人，属希律所管，就把他送到希律那里。“希律看见耶稣，就很欢喜；因为听见过他的事，久已想要见他，并且指望看他行一件神迹，于是问他许多的话，耶稣却一言不答。”（路 23:8-9）。希律和他的兵丁就藐视耶稣，戏弄他，给他穿上华丽衣服，送回彼拉多那里（路 23:11）。基督徒读到这里，会想到以赛亚书的话：“他像羊羔被牵到宰杀之地，又像羊在剪毛的人手下无声，他也是这样不开口。”（赛 53:7）。“新约里的几个希律”一课讲了这位希律。<br>
+Learning that Jesus was a Galilean under Herod's jurisdiction, Pilate sent him to Herod. Herod was glad to see Jesus, for he had long wanted to see him, having heard many things about him, and he hoped to see him perform a miracle. “He questioned him with many words, but he gave no answers” (Luke 23:8-9). Herod and his soldiers treated him with contempt, mocked him, dressed him in fine clothing, and sent him back to Pilate (Luke 23:11). Christians connect this silence with words in Isaiah: “As a lamb that is led to the slaughter, and as a sheep that before its shearers is silent, so he didn’t open his mouth” (Isaiah 53:7). The lesson on the Herods of the New Testament tells of this Herod.
 
 ## 巴拉巴和众人的喊声 | Barabbas and the crowd's cry
 
@@ -80,5 +80,5 @@ At the feast the governor customarily released one prisoner. There was a man nam
 
 ## 怎样读这段历史 | How to read this history
 
-福音书记下的，是当时的几位宗教领袖、一位罗马巡抚、一位分封的王和一群人。早期门徒祷告时说，希律和本丢·彼拉多，外邦人和以色列民，都聚集攻打耶稣（徒 4:27）；新约也一再说，耶稣是为众人的罪死的。历史上曾有人借这些经文指责整个犹太民族，这是错误的。例如天主教 1965 年的《我们的时代》宣言说，耶稣受难时所发生的事，不能不加区别地归咎于当时所有的犹太人，也不能归咎于今天的犹太人。耶稣在十字架上为钉他的人祷告：“父啊！赦免他们；因为他们所做的，他们不晓得。”（路 23:34）。“十字架上的七句话：从“父啊，赦免他们”到“成了””一课接着讲。<br>
-The Gospels record what a few religious leaders, a Roman governor, a regional king, and a crowd did at that time. When the early disciples prayed, they said that Herod and Pontius Pilate, with the Gentiles and the people of Israel, had gathered against Jesus (Acts 4:27); the New Testament also says again and again that Jesus died for the sins of all. In history some have used these passages to blame the whole Jewish people, and that is wrong. For example, the Catholic declaration Nostra Aetate of 1965 says that what happened in Christ's passion cannot be charged against all the Jews then alive without distinction, nor against the Jews of today. On the cross Jesus prayed for those who crucified him: “Father, forgive them, for they don’t know what they are doing” (Luke 23:34). The lesson on the sayings from the cross continues.
+福音书记下的，是当时的一些宗教领袖、一位罗马巡抚、一位分封的王和一群人。早期门徒祷告时说，希律和本丢·彼拉多，外邦人和以色列民，都聚集攻打耶稣（徒 4:27）；新约也一再说，耶稣是为众人的罪死的。历史上曾有人借这些经文指责整个犹太民族，这是错误的。例如天主教 1965 年的《我们的时代》宣言说，耶稣受难时所发生的事，不能不加区别地归咎于当时所有的犹太人，也不能归咎于今天的犹太人。耶稣在十字架上为钉他的人祷告：“父啊！赦免他们；因为他们所做的，他们不晓得。”（路 23:34）。“十字架上的七句话：从“父啊，赦免他们”到“成了””一课接着讲。<br>
+The Gospels record what some of the religious leaders, a Roman governor, a regional king, and a crowd did at that time. When the early disciples prayed, they said that Herod and Pontius Pilate, with the Gentiles and the people of Israel, had gathered against Jesus (Acts 4:27); the New Testament also says again and again that Jesus died for the sins of all. In history some have used these passages to blame the whole Jewish people, and that is wrong. For example, the Catholic declaration Nostra Aetate of 1965 says that what happened in Christ's passion cannot be charged against all the Jews then alive without distinction, nor against the Jews of today. On the cross Jesus prayed for those who crucified him: “Father, forgive them, for they don’t know what they are doing” (Luke 23:34). The lesson on the sayings from the cross continues.

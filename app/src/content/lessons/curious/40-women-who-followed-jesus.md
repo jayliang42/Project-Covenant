@@ -26,20 +26,20 @@ reflect:
   - { zh: "马大“为许多的事思虑烦扰”。你现在有哪些事让你忙乱，没有时间安静地听耶稣说话？", en: "Martha was “anxious and troubled about many things.” What is keeping you so busy that you have no quiet time to listen to Jesus?" }
   - { zh: "耶稣叫“马利亚”的名字，她就认出了他。你觉得耶稣认识你、叫得出你的名字吗？", en: "When Jesus called “Mary” by name, she recognized him. Do you sense that Jesus knows you and calls you by name?" }
 check:
-  - q: { zh: "谁第一个见到复活的耶稣？", en: "Who was the first to see the risen Jesus?" }
+  - q: { zh: "在约翰福音里，谁第一个见到复活的耶稣？", en: "In John's Gospel, who was the first to see the risen Jesus?" }
     options:
       - { zh: "耶稣的母亲马利亚", en: "Mary the mother of Jesus" }
       - { zh: "伯大尼的马大", en: "Martha of Bethany" }
       - { zh: "抹大拉的马利亚", en: "Mary Magdalene" }
     answer: 2
-    explain: { zh: "约翰福音 20:14-18 记载复活的耶稣先向抹大拉的马利亚显现，叫她的名字，差她去告诉门徒。马可福音 16:9 也说耶稣“先向抹大拉的马利亚显现”。", en: "John 20:14-18 records the risen Jesus appearing first to Mary Magdalene, calling her by name and sending her to tell the disciples. Mark 16:9 also says he “appeared first to Mary Magdalene.”" }
+    explain: { zh: "约翰福音 20:14-18 记载，复活的耶稣向抹大拉的马利亚显现，叫她的名字，差她去告诉门徒。马可福音 16:9 也说耶稣“先向抹大拉的马利亚显现”。马太福音 28 章记载，耶稣遇见了她和另一个马利亚。", en: "John 20:14-18 records the risen Jesus appearing to Mary Magdalene, calling her by name and sending her to tell the disciples. Mark 16:9 also says he “appeared first to Mary Magdalene.” Matthew 28 tells of Jesus meeting her together with another Mary." }
   - q: { zh: "关于抹大拉的马利亚，下面哪一种说法有圣经根据？", en: "Which statement about Mary Magdalene has a biblical basis?" }
     options:
       - { zh: "耶稣从她身上赶出七个鬼", en: "Jesus had cast seven demons out of her" }
       - { zh: "她以前是城里有名的妓女", en: "She had been a well-known prostitute in the town" }
       - { zh: "她是伯大尼马大和拉撒路的妹妹", en: "She was the sister of Martha and Lazarus of Bethany" }
     answer: 0
-    explain: { zh: "见路加福音 8:2-3。说她是妓女，或者把她和其他几位女子当成同一个人，是 591 年以后在西方流传的说法，圣经并没有这样说。", en: "See Luke 8:2-3. The idea that she was a prostitute, or the same person as other women in the Gospels, spread in the West after 591; the Bible does not say this." }
+    explain: { zh: "见路加福音 8:2-3。有人说她是妓女，或者把她和其他几位女子当成同一个人。圣经并没有这样说。把她们当成同一个人的看法，在 591 年格列高利一世的讲道以后，对西方教会影响很大。", en: "See Luke 8:2-3. Some have said that she was a prostitute, or that she was the same person as other women in the Gospels. The Bible does not say this. The view that they were one person had a wide influence in the Western church after Gregory I's sermon in 591." }
   - q: { zh: "这一课说，跟随耶稣的这些妇女怎样帮助耶稣和门徒？", en: "According to this lesson, how did the women who followed Jesus help him and the disciples?" }
     options:
       - { zh: "出钱供给他们的需要", en: "They supported them with their own money" }
@@ -48,12 +48,22 @@ check:
     answer: 0
     explain: { zh: "这一课说，这些妇女有的被耶稣医治过，有的来自有地位的家庭，比如希律王管家的妻子约亚拿。她们跟着耶稣走路，也出钱供给他和门徒的需要（路 8:1-3）。", en: "The lesson says some of these women had been healed by Jesus, and some came from families of standing, such as Joanna, the wife of Herod's steward. They traveled with Jesus and supported him and the disciples out of their own means (Luke 8:1-3)." }
 sources:
-  - label: { zh: "格列高利一世《福音书讲道》第 33 篇（英译，Roger Pearse 网志）", en: "Gregory the Great, Homily 33 on the Gospels (English translation, Roger Pearse's weblog)" }
-    url: "https://www.roger-pearse.com/weblog/2020/10/12/a-homily-of-gregory-the-great-and-mary-magdalene/"
-    kind: primary
-    supports: { zh: "把路加福音 7 章的罪妇认作约翰所说的马利亚，也就是主赶出七个鬼的那位", en: "Identifies the sinful woman of Luke 7 with the Mary named by John and with the Mary from whom seven demons were cast out" }
+  - label: { zh: "《抹大拉的马利亚，使徒的使徒》（梵蒂冈新闻公报，2016 年）", en: "“Mary Magdalene, apostle of the apostles” (Vatican press bulletin, 2016)" }
+    url: "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2016/06/10/160610c.html"
+    kind: reference
+    supports: { zh: "西方传统把这几位女子当成同一个人，在格列高利一世以后尤其如此；这种看法影响了西方的著作、艺术和礼仪", en: "Western tradition, especially after Gregory the Great, took these women as one person, and this influenced Western writers, art and liturgy" }
+  - label: { zh: "“抹大拉的马利亚”（《天主教百科全书》，New Advent）", en: "“St. Mary Magdalen” (Catholic Encyclopedia, New Advent)" }
+    url: "https://www.newadvent.org/cathen/09761a.htm"
+    kind: reference
+    supports: { zh: "希腊教父总体上把她们看作三个人", en: "The Greek Fathers, as a whole, distinguish three persons" }
+  - label: { zh: "抹大拉的马利亚（History.com）", en: "Mary Magdalene (History.com)" }
+    url: "https://www.history.com/articles/mary-magdalene-jesus-wife-prostitute-saint"
+    kind: reference
+    supports: { zh: "591 年，格列高利一世在讲道里把这三位女子当成同一个人", en: "In a sermon in 591 Gregory I took the three women to be one person" }
   - label: { zh: "抹大拉的马利亚（维基百科）", en: "Mary Magdalene (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Mary_Magdalene"
+    kind: reference
+    supports: { zh: "1969 年修订的罗马礼仪年历不再把她和另外两位女子当成同一个人", en: "The 1969 revision of the Roman calendar no longer identified her with the other two women" }
 ---
 
 ## 和十二个门徒同行的妇女 | The women who travelled with the twelve
@@ -74,7 +84,7 @@ Later their brother Lazarus died. Martha told Jesus, “Lord, if you would have 
 
 ## 膏耶稣的妇女 | The women who anointed Jesus
 
-福音书记载了几次妇女用香膏抹耶稣。在一个法利赛人家里，城里一个有罪的女人哭着用眼泪湿了耶稣的脚，用头发擦干，又把香膏抹上。耶稣说：“她许多的罪都赦免了，因为她的爱多”，又对她说：“你的罪赦免了”（路 7:47-48）。<br>
+福音书不止一次记载妇女用香膏抹耶稣。在一个法利赛人家里，城里一个有罪的女人哭着用眼泪湿了耶稣的脚，用头发擦干，又把香膏抹上。耶稣说：“她许多的罪都赦免了，因为她的爱多”，又对她说：“你的罪赦免了”（路 7:47-48）。<br>
 The Gospels record more than one occasion when a woman anointed Jesus with perfume. In a Pharisee's house, a woman of the city known as a sinner wet his feet with her tears, wiped them with her hair, and poured perfume on them. Jesus said, “Her sins, which are many, are forgiven, for she loved much,” and told her, “Your sins are forgiven” (Luke 7:47-48).
 
 耶稣受难前不久，在伯大尼，马利亚“拿着一斤极贵的真哪哒香膏，抹耶稣的脚，又用自己头发去擦，屋里就满了膏的香气”（约 12:3）。马可记载有人责备一位用香膏膏耶稣的妇女浪费，耶稣却说：“普天之下，无论在什么地方传这福音，也要述说这女人所做的，以为记念”（可 14:9）。<br>
@@ -90,11 +100,11 @@ Early after the Sabbath, these women brought the spices to the tomb and found it
 
 ## 抹大拉的马利亚 | Mary Magdalene
 
-约翰福音记载，抹大拉的马利亚在坟墓外面哭。一个人问她：“妇人，为什么哭？你找谁呢？”她以为是看园的。那人说：“马利亚。”她转过来说：“拉波尼！”（就是夫子的意思）。复活的耶稣差她去告诉门徒。“抹大拉的马利亚就去告诉门徒说：我已经看见了主”（约 20:15-18）。<br>
-John records that Mary Magdalene stood weeping outside the tomb. Someone asked her, “Woman, why are you weeping? Who are you looking for?” She thought he was the gardener. He said, “Mary.” She turned and said, “Rabboni!” which means Teacher. The risen Jesus sent her to tell the disciples. “Mary Magdalene came and told the disciples that she had seen the Lord” (John 20:15-18).
+约翰福音记载，抹大拉的马利亚在坟墓外面哭。一个人问她：“妇人，为什么哭？你找谁呢？”她以为是看园的。那人说：“马利亚。”她转过来说：“拉波尼！”（就是夫子的意思）。在约翰的记载里，她是第一个见到复活的耶稣的人。耶稣差她去告诉门徒。“抹大拉的马利亚就去告诉门徒说：我已经看见了主”（约 20:15-18）。<br>
+John records that Mary Magdalene stood weeping outside the tomb. Someone asked her, “Woman, why are you weeping? Who are you looking for?” She thought he was the gardener. He said, “Mary.” She turned and said, “Rabboni!” which means Teacher. In John's account she is the first to see the risen Jesus. He sent her to tell the disciples. “Mary Magdalene came and told the disciples that she had seen the Lord” (John 20:15-18).
 
-很多人以为抹大拉的马利亚从前是妓女。圣经里并没有这样的记载。这个说法始于 591 年，教宗格列高利一世在一篇讲道里，把她和路加福音 7 章那位有罪的女人、伯大尼的马利亚当成同一个人。东正教从来没有这样认为。1969 年，天主教也在礼仪年历里去掉了这种等同。<br>
-Many people assume Mary Magdalene had been a prostitute. The Bible says nothing of the kind. The idea began in 591, when Pope Gregory I, in a sermon, identified her with the sinful woman of Luke 7 and with Mary of Bethany. The Eastern Orthodox Church has never made this identification, and in 1969 the Catholic Church removed it from its liturgical calendar.
+很多人以为抹大拉的马利亚从前是妓女。圣经里并没有这样的记载。591 年，教宗格列高利一世在一篇讲道里，把路加福音 7 章那位有罪的女人、抹大拉的马利亚和伯大尼的马利亚当成同一个人。在他以后，这种看法对西方教会影响很大。讲希腊语的早期教会作者大多把她们看作三个人。1969 年，天主教修订礼仪年历，不再把她们当成同一个人。<br>
+Many people assume Mary Magdalene had been a prostitute. The Bible says nothing of the kind. In a sermon in 591, Pope Gregory I took the sinful woman of Luke 7, Mary Magdalene, and Mary of Bethany to be one person. After him this view had a wide influence in the Western church. Most of the early Greek church writers treated them as three different women. In 1969 the Catholic Church revised its calendar and no longer treated them as one person.
 
 “第三天的早晨：耶稣复活了”一课讲到复活的早晨。“十二使徒：耶稣选了什么样的人”一课介绍了和她们一起跟随耶稣的十二个人。<br>
 The lesson on the empty tomb covers the morning of the resurrection. The lesson on the twelve apostles introduces the twelve men who followed Jesus alongside these women.

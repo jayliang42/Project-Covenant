@@ -32,7 +32,7 @@ check:
       - { zh: "亚利马太的约瑟", en: "Joseph of Arimathea" }
       - { zh: "去坟墓的妇女们", en: "The women who went to the tomb" }
     answer: 2
-    explain: { zh: "四福音书都说妇女们最先到了坟墓，抹大拉的马利亚是其中一位。彼得和约翰是听了妇女的话才跑去的（约 20:2-3）；亚利马太的约瑟是安葬耶稣的人。在那个时代，妇女的证词常常不被看重，福音书仍然这样记载。", en: "All four Gospels say women reached the tomb first, Mary Magdalene among them. Peter and John ran there after hearing the women (John 20:2-3); Joseph of Arimathea was the one who buried Jesus. Women's testimony was often discounted in that era, yet the Gospels record it this way." }
+    explain: { zh: "四福音书都说妇女们最先到了坟墓，抹大拉的马利亚是其中一位。彼得和约翰是听了妇女的话才跑去的（约 20:2-3）；亚利马太的约瑟是安葬耶稣的人。1 世纪的犹太历史学家约瑟夫写道，不可接纳妇女的证词。福音书仍然这样记载。", en: "All four Gospels say women reached the tomb first, Mary Magdalene among them. Peter and John ran there after hearing the women (John 20:2-3); Joseph of Arimathea was the one who buried Jesus. Josephus, a first-century Jewish historian, wrote that women's testimony should not be accepted. The Gospels still record it this way." }
   - q: { zh: "《路加福音》里，复活的耶稣怎样让门徒知道他不是鬼魂？", en: "In Luke, how did the risen Jesus show the disciples he was not a ghost?" }
     options:
       - { zh: "请坟墓旁的天使为他作见证", en: "Had the angels at the tomb testify for him" }
@@ -51,6 +51,11 @@ further:
   - label: { zh: "复活与早期见证：文本史与历史研究边界", en: "Resurrection and Early Witnesses: Textual History and Historical Boundaries" }
     path: Bible_Timeline/复活与早期见证_文本史与历史研究边界.md
     why: { zh: "整理复活记载的早期文本，以及历史学家怎样讨论这些证据。", en: "Gathers the early texts about the resurrection and how historians discuss the evidence." }
+sources:
+  - label: { zh: "约瑟夫《犹太古史》4.219（Lexundria）", en: "Josephus, Antiquities of the Jews 4.219 (Lexundria)" }
+    url: "https://lexundria.com/j_aj/4.219/wst"
+    kind: primary
+    supports: { zh: "约瑟夫说，不可接纳妇女的证词", en: "Josephus says that the testimony of women should not be admitted" }
 ---
 
 ## 星期天清早 | Early on Sunday

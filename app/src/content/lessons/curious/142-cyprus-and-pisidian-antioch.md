@@ -3,8 +3,8 @@ title:
   zh: "塞浦路斯和彼西底的安提阿：第一次出去传福音"
   en: "Cyprus and Pisidian Antioch: the first journey out"
 summary:
-  zh: "圣灵差遣巴拿巴和保罗第一次出去传福音，在塞浦路斯和彼西底的安提阿遇见接受和反对。教会宣教的开始。"
-  en: "The Spirit sends Barnabas and Paul on their first mission; in Cyprus and Pisidian Antioch they meet both welcome and resistance. The beginning of the church's mission."
+  zh: "圣灵差遣巴拿巴和保罗出去传福音，他们在塞浦路斯和彼西底的安提阿遇见接受和反对。这是保罗几次传道旅程的第一次。"
+  en: "The Spirit sends out Barnabas and Paul; in Cyprus and Pisidian Antioch they meet both welcome and resistance. This was the first of Paul's mission journeys."
 unit: church-begins
 order: 10
 minutes: 6
@@ -59,8 +59,8 @@ While the church in Antioch of Syria was fasting and praying, the Holy Spirit to
 他们经过全岛，到了帕弗。罗马方伯士求·保罗“是个通达人，他请了巴拿巴和扫罗来，要听神的道”（徒 13:7）。可是一个名叫以吕马的行法术的人“敌挡使徒，要叫方伯不信真道”（徒 13:8）。<br>
 They went through the whole island to Paphos. The Roman proconsul Sergius Paulus was “a man of understanding. This man summoned Barnabas and Saul, and sought to hear the word of God” (Acts 13:7). But a sorcerer named Elymas “withstood them, seeking to turn the proconsul away from the faith” (Acts 13:8).
 
-“扫罗又名保罗，被圣灵充满，定睛看他”（徒 13:9），责备他混乱主的正道，宣告他要暂时瞎眼。以吕马的眼睛立刻昏蒙黑暗，要人拉着手领他。“方伯看见所做的事，很希奇主的道，就信了”（徒 13:12）。从这里开始，使徒行传就称扫罗为保罗，而且常常把他的名字放在巴拿巴前面。保罗自己曾经在去大马士革的路上瞎眼三天（徒 9:8-9）。“保罗：从逼迫教会的人到使徒”一课讲了他的经历。<br>
-“But Saul, who is also called Paul, filled with the Holy Spirit, fastened his eyes on him” (Acts 13:9), rebuked him for perverting the right ways of the Lord, and declared that he would be blind for a season. At once mist and darkness fell on Elymas, and he needed someone to lead him by the hand. “Then the proconsul, when he saw what was done, believed, being astonished at the teaching of the Lord” (Acts 13:12). From here on, Acts calls Saul by the name Paul, and often names him before Barnabas. Paul himself had been blind for three days on the road to Damascus (Acts 9:8-9). The lesson on Paul tells his story.
+“扫罗又名保罗，被圣灵充满，定睛看他”（徒 13:9），责备他混乱主的正道，宣告他要暂时瞎眼。以吕马的眼睛立刻昏蒙黑暗，要人拉着手领他。“方伯看见所做的事，很希奇主的道，就信了”（徒 13:12）。从这里开始，使徒行传就称扫罗为保罗，而且常常把他的名字放在巴拿巴前面。保罗自己曾经在去大马士革的路上失明，被人领进城，三天看不见（徒 9:8-9）。“保罗：从逼迫教会的人到使徒”一课讲了他的经历。<br>
+“But Saul, who is also called Paul, filled with the Holy Spirit, fastened his eyes on him” (Acts 13:9), rebuked him for perverting the right ways of the Lord, and declared that he would be blind for a season. At once mist and darkness fell on Elymas, and he needed someone to lead him by the hand. “Then the proconsul, when he saw what was done, believed, being astonished at the teaching of the Lord” (Acts 13:12). From here on, Acts calls Saul by the name Paul, and often names him before Barnabas. Paul himself had lost his sight on the road to Damascus, was led into the city, and could not see for three days (Acts 9:8-9). The lesson on Paul tells his story.
 
 ## 马可离开了 | Mark turns back
 

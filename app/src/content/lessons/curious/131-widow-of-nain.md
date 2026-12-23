@@ -86,5 +86,8 @@ Soon afterwards John the Baptist sent messengers to ask Jesus whether he was the
 今天，失去亲人的人未必会看见亲人像这样复活。但这段经文让我们看见，耶稣看见哀哭的人，怜悯他们，也有胜过死亡的能力。如果你正在哀伤中，可以把心里的痛告诉他，也可以请信任的人陪伴你；如果悲伤重得难以承受，请寻求医生或辅导者的帮助。<br>
 Today, those who lose someone they love may not see them raised like this. Yet this passage shows that Jesus sees those who mourn, has compassion on them, and has power over death. If you are grieving, you can tell him about your pain, and you can ask someone you trust to be with you; if the grief is too heavy to bear, please seek help from a doctor or a counsellor.
 
+耶稣对这位母亲说“不要哭”，随后就叫她的儿子起来。这句话不是说哀伤的人不可以哭。拉撒路死了以后，耶稣自己也哭了（约 11:35）。如果你的孩子或亲人没有活过来，这也不表示你的信心太小。<br>
+Jesus said “Don’t cry” to this mother, and then he raised her son. The words do not mean that people who grieve should not weep. After Lazarus died, Jesus himself wept (John 11:35). If your child or someone you love did not live, this does not mean that your faith was too small.
+
 “失去亲人的时候”一课讲怎样面对哀伤，“拉撒路：耶稣哭了，又叫死人出来”一课讲耶稣另一次叫死人复活，“以利亚：迦密山上的火和微小的声音”一课讲以利亚的故事。<br>
 The lesson on losing someone you love discusses grief, the lesson on Lazarus tells of another time Jesus raised the dead, and the lesson on Elijah tells his story.

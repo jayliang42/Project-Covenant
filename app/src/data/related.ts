@@ -2438,7 +2438,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '背景 · 耶稣的降生：圣诞节在纪念什么？', en: "Background · The birth of Jesus: what does Christmas remember?" } },
     { id: 'seeking/42-the-virgin-birth', reason: { zh: '相关问题 · 童女怀孕：圣经怎样说，学者怎样争论？', en: "Related question · The virgin birth: what Scripture says and what scholars debate" } },
     { id: 'deeper/138-the-herods', reason: { zh: '背景 · 新约里的几个希律', en: "Background · The Herods of the New Testament" } },
-    { id: 'curious/98-simeon-and-anna', reason: { zh: '接着读 · 西面和亚拿：在圣殿里等候的两位老人', en: "Next · Simeon and Anna: two old people waiting in the temple" } },
+    { id: 'curious/98-simeon-and-anna', reason: { zh: '接着读 · 西面和亚拿：等候的两个人', en: "Next · Simeon and Anna: two people who waited" } },
   ],
   'curious/98-simeon-and-anna': [
     { id: 'curious/37-john-the-baptist', reason: { zh: '接着读 · 施洗约翰：为耶稣预备道路的人', en: "Next · John the Baptist: the one who prepared the way for Jesus" } },
@@ -2666,7 +2666,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'new/89-growing-old': [
     { id: 'new/58-honouring-parents', reason: { zh: '相关一课 · 孝敬父母：成年以后怎样尊敬和照顾父母', en: "Related lesson · Honouring parents: respecting and caring for them as an adult" } },
-    { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：在圣殿里等候的两位老人', en: "Related lesson · Simeon and Anna: two old people waiting in the temple" } },
+    { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：等候的两个人', en: "Related lesson · Simeon and Anna: two people who waited" } },
     { id: 'new/91-caregiving', reason: { zh: '接着读 · 照顾家人的时候：担当重担，也让别人帮你担', en: "Next · When you are caring for family: bearing burdens, and letting others help" } },
   ],
   'new/90-out-of-work': [
@@ -3007,7 +3007,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'deeper/251-the-temple-in-jesus-day': [
     { id: 'deeper/06-god-dwelling-with-people', reason: { zh: '读深一点 · 圣殿主线：神要与人同住', en: "Going deeper · The temple thread: God wants to live among his people" } },
     { id: 'curious/48-the-return', reason: { zh: '背景 · 回到耶路撒冷：重建圣殿、城墙和信仰', en: "Background · Returning to Jerusalem: rebuilding the temple, the walls, and faith" } },
-    { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：在圣殿里等候的两位老人', en: "Related lesson · Simeon and Anna: two old people waiting in the temple" } },
+    { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：等候的两个人', en: "Related lesson · Simeon and Anna: two people who waited" } },
     { id: 'deeper/382-priests-and-levites', reason: { zh: '接着读 · 祭司和利未人：会幕和圣殿里的服事', en: "Next · Priests and Levites: serving in the tabernacle and the temple" } },
   ],
   'new/96-when-guilt-lingers': [
@@ -3857,7 +3857,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'curious/147-the-synagogue-at-nazareth': [
     { id: 'deeper/110-the-synagogue', reason: { zh: '背景 · 会堂：耶稣和保罗讲道的地方', en: "Background · The synagogue: where Jesus and Paul taught" } },
     { id: 'curious/133-the-widow-of-zarephath', reason: { zh: '相关一课 · 撒勒法的寡妇：一把面和一点油', en: "Related lesson · The widow of Zarephath: a handful of meal and a little oil" } },
-    { id: 'curious/151-a-day-in-capernaum', reason: { zh: '接着读 · 迦百农的一天：打鱼的人、会堂、彼得的岳母和清早的祷告', en: "Next · A day in Capernaum: fishermen, the synagogue, Peter's mother-in-law, and prayer before dawn" } },
+    { id: 'curious/151-a-day-in-capernaum', reason: { zh: '接着读 · 迦百农的一天：会堂、彼得的岳母和清早的祷告', en: "Next · A day in Capernaum: the synagogue, Peter's mother-in-law, and prayer before dawn" } },
   ],
   'deeper/333-genesis-1': [
     { id: 'deeper/267-genesis-3', reason: { zh: '接着读 · 读创世记 3 章：蛇、果子和“你在哪里？”', en: "Next · Reading Genesis 3: the serpent, the fruit, and “Where are you?”" } },
@@ -4330,7 +4330,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/387-luke-2': [
     { id: 'curious/16-the-birth-of-jesus', reason: { zh: '相关一课 · 耶稣的降生：圣诞节在纪念什么？', en: "Related lesson · The birth of Jesus: what does Christmas remember?" } },
-    { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：在圣殿里等候的两位老人', en: "Related lesson · Simeon and Anna: two old people waiting in the temple" } },
+    { id: 'curious/98-simeon-and-anna', reason: { zh: '相关一课 · 西面和亚拿：等候的两个人', en: "Related lesson · Simeon and Anna: two people who waited" } },
     { id: 'deeper/517-luke-5', reason: { zh: '接着读 · 读路加福音 5 章：把船开到水深之处，我来召罪人悔改', en: "Next · Reading Luke 5: put out into the deep; calling sinners to repentance" } },
   ],
   'deeper/388-john-10': [
@@ -4982,7 +4982,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'deeper/474-mark-1': [
     { id: 'deeper/25-guide-mark', reason: { zh: '背景 · 逐卷导读：马可福音和“对观福音”', en: "Background · Book guide: Mark and the Synoptic Gospels" } },
     { id: 'new/21-mark-1-who-is-this', reason: { zh: '相关一课 · 马可福音（一）：这到底是谁？（1:1–8:26）', en: "Related lesson · Mark (1): Who then is this? (1:1–8:26)" } },
-    { id: 'curious/151-a-day-in-capernaum', reason: { zh: '相关一课 · 迦百农的一天：打鱼的人、会堂、彼得的岳母和清早的祷告', en: "Related lesson · A day in Capernaum: fishermen, the synagogue, Peter's mother-in-law, and prayer before dawn" } },
+    { id: 'curious/151-a-day-in-capernaum', reason: { zh: '相关一课 · 迦百农的一天：会堂、彼得的岳母和清早的祷告', en: "Related lesson · A day in Capernaum: the synagogue, Peter's mother-in-law, and prayer before dawn" } },
     { id: 'seeking/30-what-is-repentance', reason: { zh: '相关问题 · “悔改”是什么意思？', en: "Related question · What does “repent” mean?" } },
     { id: 'curious/49-temptation-in-the-wilderness', reason: { zh: '相关一课 · 旷野四十天：耶稣受试探', en: "Related lesson · Forty days in the wilderness: the temptation of Jesus" } },
     { id: 'deeper/521-mark-10', reason: { zh: '接着读 · 读马可福音 10 章：小孩子、富有的人和人子来服事人', en: "Next · Reading Mark 10: little children, a rich man, and the Son of Man who came to serve" } },

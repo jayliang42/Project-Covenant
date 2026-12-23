@@ -1,10 +1,10 @@
 ---
 title:
-  zh: "迦百农的一天：打鱼的人、会堂、彼得的岳母和清早的祷告"
-  en: "A day in Capernaum: fishermen, the synagogue, Peter's mother-in-law, and prayer before dawn"
+  zh: "迦百农的一天：会堂、彼得的岳母和清早的祷告"
+  en: "A day in Capernaum: the synagogue, Peter's mother-in-law, and prayer before dawn"
 summary:
-  zh: "耶稣在迦百农的一天：呼召门徒、会堂教训、医治彼得的岳母、晚上医病赶鬼，天未亮去祷告。看耶稣怎样过一天。"
-  en: "A day with Jesus in Capernaum: calling disciples, teaching, healing Peter's mother-in-law, ministering at night, and praying before dawn. How Jesus spent a day."
+  zh: "耶稣先在海边呼召门徒，然后在迦百农过了一个安息日：在会堂教训人，医治彼得的岳母，晚上医病赶鬼，第二天天未亮去祷告。"
+  en: "Jesus first calls disciples by the sea, then spends a Sabbath in Capernaum: teaching, healing Peter's mother-in-law, healing many at evening, and praying before the next dawn."
 unit: jesus-beginning
 order: 9
 minutes: 6

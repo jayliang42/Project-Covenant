@@ -32,7 +32,7 @@ check:
       - { zh: "是要在他身上显出神的作为来", en: "So that God's works might be revealed in him" }
       - { zh: "是他父母犯了罪，报应在他身上", en: "His parents sinned and he bore the penalty" }
     answer: 1
-    explain: { zh: "耶稣回答：“也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来”（约 9:3）。当时很多人认为病痛一定是某个罪的直接惩罚，耶稣拒绝了这种推论。", en: "Jesus answered, “This man didn’t sin, nor did his parents; but, that the works of God might be revealed in him” (John 9:3). Many then assumed illness was a direct punishment for some sin; Jesus rejected that inference." }
+    explain: { zh: "耶稣回答：“也不是这人犯了罪，也不是他父母犯了罪，是要在他身上显出神的作为来”（约 9:3）。门徒的问题以为瞎眼一定是某个人犯罪的结果，耶稣没有接受这种想法。", en: "Jesus answered, “This man didn’t sin, nor did his parents; but, that the works of God might be revealed in him” (John 9:3). The disciples' question assumed that someone's sin had caused the blindness; Jesus did not accept that." }
   - q: { zh: "这个人对耶稣的认识最后到了哪一步？", en: "Where did the man's understanding of Jesus finally arrive?" }
     options:
       - { zh: "回到法利赛人那里，不再见耶稣", en: "He went back to the Pharisees and avoided Jesus" }
@@ -65,8 +65,8 @@ Jesus “spat on the ground, made mud with the saliva, anointed the blind man's 
   When neighbours asked, he said, “A man called Jesus” (John 9:11).
 - 法利赛人问他，他说：“是个先知”（约 9:17）。<br>
   When the Pharisees asked, he said, “He is a prophet” (John 9:17).
-- 法利赛人说耶稣是罪人，他说：“他是个罪人不是，我不知道；有一件事我知道，从前我是眼瞎的，如今能看见了”（约 9:25）。<br>
-  When the Pharisees called Jesus a sinner, he said, “I don't know if he is a sinner. One thing I do know: that though I was blind, now I see” (John 9:25).
+- 有些法利赛人对他说耶稣是罪人，他说：“他是个罪人不是，我不知道；有一件事我知道，从前我是眼瞎的，如今能看见了”（约 9:25）。<br>
+  When some of the Pharisees told him that Jesus was a sinner, he said, “I don't know if he is a sinner. One thing I do know: that though I was blind, now I see” (John 9:25).
 - 再被盘问，他说：“这人若不是从神来的，什么也不能做”（约 9:33）。<br>
   Questioned again, he said, “If this man were not from God, he could do nothing” (John 9:33).
 - 被赶出去以后，耶稣找到他，问：“你信神的儿子吗？”他说：“主啊，我信！”就拜耶稣（约 9:35-38）。<br>
@@ -74,8 +74,8 @@ Jesus “spat on the ground, made mud with the saliva, anointed the blind man's 
 
 ## 他的父母和法利赛人 | His parents and the Pharisees
 
-他的父母怕被赶出会堂，只说：“他已经成了人，你们问他吧”（约 9:21-23）。法利赛人一再盘问，最后“把他赶出去了”（约 9:34）。<br>
-His parents, afraid of being put out of the synagogue, said only, “He is of age. Ask him” (John 9:21-23). The Pharisees questioned him repeatedly and finally “threw him out” (John 9:34).
+他的父母怕被赶出会堂，只说：“他已经成了人，你们问他吧”（约 9:21-23）。法利赛人的意见不一致：有的说耶稣不是从神来的，因为他不守安息日；有的问，一个罪人怎能行这样的神迹（约 9:16）。他们一再盘问这个人，最后“把他赶出去了”（约 9:34）。<br>
+His parents, afraid of being put out of the synagogue, said only, “He is of age. Ask him” (John 9:21-23). The Pharisees did not agree among themselves. Some said Jesus was not from God, because he did not keep the Sabbath; others asked how a sinner could do such signs (John 9:16). They questioned the man repeatedly and finally “threw him out” (John 9:34).
 
 ## 谁看见了？ | Who really sees?
 
