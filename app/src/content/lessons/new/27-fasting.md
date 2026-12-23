@@ -3,14 +3,15 @@ title:
   zh: "禁食：为什么，怎样做"
   en: "Fasting: why and how"
 summary:
-  zh: "耶稣讲禁食时说的是“禁食的时候”，好像默认门徒会禁食。各传统的禁食做法，为什么禁食，以及怎样安全地开始。"
-  en: "Jesus said “when you fast,” as if expecting it. Fasting practices across traditions, why we fast, and how to begin safely."
+  zh: "禁食是什么，谁不要不吃饭，不饿肚子怎样参加？这一课也看以赛亚和耶稣怎样讲禁食，以及几个教会传统的做法。"
+  en: "What is fasting, who should not go without food, and how can you take part without going hungry? This lesson also looks at what Isaiah and Jesus say about fasting, and at the customs of several church traditions."
 unit: daily
 order: 9
 minutes: 7
 status: published
 review: checked
 art: morning-prayer
+steps: true
 scripture:
   - ref: 马太福音 6:16-18
     refEn: Matthew 6:16-18
@@ -28,79 +29,132 @@ scripture:
       zh: "他们事奉主、禁食的时候，圣灵说：“要为我分派巴拿巴和扫罗，去做我召他们所做的工。”于是禁食祷告，按手在他们头上，就打发他们去了。"
       en: "As they served the Lord and fasted, the Holy Spirit said, “Separate Barnabas and Saul for me, for the work to which I have called them.” Then, when they had fasted and prayed and laid their hands on them, they sent them away."
 reflect:
-  - { zh: "有没有什么事，是你特别想放下别的、专心向神祷告的？", en: "Is there something for which you would like to set other things aside and pray with focus?" }
-  - { zh: "以赛亚书 58 章说，神喜悦的禁食和怎样对待穷人有关。这对你的禁食有什么提醒？", en: "Isaiah 58 links the fast God desires with how we treat the poor. What does that say to you about fasting?" }
+  - { zh: "有没有一样东西（不必是食物），放下它一个晚上，你就有时间安静祷告？", en: "Is there something, not necessarily food, that you could put aside for one evening to have time for quiet prayer?" }
+  - { zh: "以赛亚书 58 章把禁食和对待穷人连在一起。你身边有谁需要帮助？", en: "Isaiah 58 connects fasting with how we treat the poor. Who around you needs help?" }
 check:
-  - q: { zh: "耶稣在马太福音 6 章对禁食的主要提醒是什么？", en: "What is Jesus' main warning about fasting in Matthew 6?" }
+  - q: { zh: "小雅十九岁，两年前得过厌食症，现在好了。小组约好星期五一起不吃饭，为一件事祷告。她怎样做最好？", en: "Ya is nineteen. Two years ago she had anorexia, and now she is well. Her group agrees to go without food on Friday and pray about something. What is best for her?" }
+    section: 2
     options:
-      - { zh: "不要做给人看，要在暗中向父禁食", en: "Not for show; fast to the Father in secret" }
-      - { zh: "禁食是得救必须满足的条件", en: "Fasting is required for salvation" }
-      - { zh: "门徒以后永远不需要再禁食", en: "Disciples will never need to fast" }
+      - { zh: "照常吃三餐，用别的方式和大家一起祷告", en: "Eat her three meals, and pray with the group in another way" }
+      - { zh: "少吃一顿就好，有大家陪着，不会有事", en: "Skip one meal, since nothing can happen with the others there" }
+      - { zh: "已经好了，就可以和别人一样不吃饭", en: "Go without food like the others, since she is well now" }
     answer: 0
-    explain: { zh: "耶稣说禁食的时候“要梳头洗脸”，不叫人看出来。他也说，新郎离开以后，门徒“就要禁食”（太 9:15）。", en: "Jesus says that when fasting one should “anoint your head, and wash your face” so as not to be seen. He also says that after the bridegroom is taken away, his disciples “will fast” (Matthew 9:15)." }
-  - q: { zh: "按美国天主教主教团的说明，拉丁礼天主教徒在哪两天必须禁食？", en: "According to the US Catholic bishops, on which two days must Latin Catholics fast?" }
+    explain: { zh: "从前得过饮食失调的人，不吃饭可能使病再回来。小雅不必向大家说明原因。小组也可以改约一个大家都能参加的方式，例如一起放下手机。", en: "For someone who once had an eating disorder, going without food may bring the illness back. Ya does not have to explain her reasons to everyone. The group could also choose a way in which all can join, such as putting their phones aside together." }
+  - q: { zh: "一位老板每个星期五禁食祷告，却三个月没有给工人发工资。从以赛亚书 58:3-7 看，神要他做什么？", en: "An employer fasts and prays every Friday, but he has not paid his workers for three months. Going by Isaiah 58:3-7, what does God want him to do?" }
+    section: 3
     options:
-      - { zh: "圣灰星期三和耶稣受难日", en: "Ash Wednesday and Good Friday" }
-      - { zh: "圣诞节和复活节的当天", en: "Christmas Day and Easter Day" }
-      - { zh: "一年里的每一个主日早晨", en: "Every Sunday morning of the year" }
-    answer: 0
-    explain: { zh: "禁食的规定适用于 18 岁到 59 岁的人；14 岁以上的人在四旬期的星期五不吃肉。", en: "The fasting rule applies from age 18 to 59; those 14 and older abstain from meat on the Fridays of Lent." }
-  - q: { zh: "以赛亚书 58 章说，神喜悦的禁食包括什么？", en: "According to Isaiah 58, what is part of the fast God delights in?" }
+      - { zh: "每个星期多禁食一天，为工人祷告", en: "Fast one more day each week, and pray for the workers" }
+      - { zh: "把工资发给工人，不再亏待他们", en: "Pay the workers, and stop treating them unjustly" }
+      - { zh: "请工人和他一起禁食，同心祷告", en: "Invite the workers to fast and pray together with him" }
+    answer: 1
+    explain: { zh: "以赛亚书 58:3 责备的人，正是在禁食的日子勒逼工人。新约的雅各书也说，工人被欠的工钱在喊冤，神听见了（雅 5:4）。", en: "Isaiah 58:3 rebukes people who oppressed their laborers on the very day of their fast. In the New Testament James also says that wages held back from workers cry out, and God has heard (James 5:4)." }
+  - q: { zh: "一个人禁食祷告，求一份工作，还是没有得到。朋友说：“你再多禁几天，神就会给你。”这句话有什么问题？", en: "Someone fasted and prayed for a job and did not get it. A friend says, “Fast a few more days, and God will give it to you.” What is wrong with this?" }
+    section: 4
     options:
-      - { zh: "把饼分给饥饿的人", en: "Sharing bread with the hungry" }
-      - { zh: "禁食的天数越多越好", en: "Fasting as many days as possible" }
-      - { zh: "让众人都看见自己禁食", en: "Letting everyone see that we fast" }
-    answer: 0
-    explain: { zh: "这一课说，禁食的目的不是向神证明自己，也不是赚取什么。以赛亚书 58 章说，神喜悦的禁食是“把你的饼分给饥饿的人，将飘流的穷人接到你家中”（赛 58:7）。", en: "The lesson says fasting is not for proving ourselves to God or earning anything. Isaiah 58 says the fast God delights in includes sharing bread with the hungry and bringing the homeless poor into your house (Isaiah 58:7)." }
+      - { zh: "求工作是小事，不应当为它禁食祷告", en: "A job is a small thing, and one should not fast and pray for it" }
+      - { zh: "他应当先问，自己有什么罪拦阻了神", en: "The friend should first ask which sin is standing in God's way" }
+      - { zh: "它把禁食当作代价，好像神收了就要给", en: "It treats fasting as a price, as if God then had to give the job" }
+    answer: 2
+    explain: { zh: "保罗三次求主把他身上的“刺”拿走。主没有拿走，对他说：“我的恩典够你用的”（林后 12:7-9）。求的事没有得到，不说明你禁食得不够。", en: "Paul begged the Lord three times to take away his “thorn.” It stayed, and the Lord told him, “My grace is sufficient for you” (2 Corinthians 12:7-9). If you do not receive what you asked for, that does not mean that you fasted too little." }
 sources:
-  - label: { zh: "四旬期的禁食和守斋（堪萨斯城-圣约瑟夫教区转载美国天主教主教团的说明，2020）", en: "Lenten Fast & Abstinence (Diocese of Kansas City–St. Joseph, reproducing the USCCB text, 2020)" }
-    url: "https://kcsjcatholic.org/2020/02/lenten-fast-abstinence/"
+  - label: { zh: "间歇性断食（Healthdirect，澳大利亚政府资助的健康信息服务）", en: "Intermittent fasting (Healthdirect, Australia's government-funded health information service)" }
+    url: "https://www.healthdirect.gov.au/intermittent-fasting"
+    kind: reference
+    supports: { zh: "体重过轻、现在或从前有饮食失调、怀孕或哺乳的人，孩子和青少年，老年人，以及必须随饭吃药的人不要断食；正在治疗癌症或用糖尿病药的人先问医生；不舒服就停止", en: "Not for people who are underweight, have or have had an eating disorder, are pregnant or breastfeeding, for children, teenagers and older adults, or those who take medicine with food; people treated for cancer or taking diabetes medicines should ask a doctor first; stop if you feel unwell" }
+  - label: { zh: "斋月与饮食失调（英国饮食失调慈善机构 Beat）", en: "Ramadan with an eating disorder (Beat, eating disorder charity, United Kingdom)" }
+    url: "https://beateatingdisorders.org.uk/get-information-and-support/about-eating-disorders/eating-disorders-and-celebrations-and-events/ramadan-with-an-eating-disorder"
+    kind: reference
+    supports: { zh: "谈的是穆斯林的斋月：有饮食失调的人禁食，可能严重影响健康和康复；可以用别的方式参加", en: "Written about the Muslim month of Ramadan: fasting could significantly affect the health and recovery of someone with an eating disorder; there are other ways to take part" }
+  - label: { zh: "《天主教法典》第 1249-1253 条（梵蒂冈网站）", en: "Code of Canon Law, canons 1249-1253 (Vatican website)" }
+    url: "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann1244-1253_en.html"
     kind: primary
-    supports: { zh: "拉丁礼天主教徒禁食和不吃肉的日子、年龄和餐数", en: "The days, ages, and meals for fasting and abstinence among Latin Catholics" }
-  - label: { zh: "东正教的禁食节期（美国东正教会）", en: "Fasting and Fast-Free Seasons of the Church (Orthodox Church in America)" }
+    supports: { zh: "圣灰星期三和耶稣受难日守大斋和小斋；守大斋的年龄；主教团可以规定细节", en: "Fast and abstinence on Ash Wednesday and Good Friday; the ages for fasting; bishops' conferences may determine details" }
+  - label: { zh: "四旬期的大斋和小斋（美国兰辛教区，2019）", en: "Lenten Fast and Abstinence (Diocese of Lansing, United States, 2019)" }
+    url: "https://dioceseoflansing.org/node/2322"
+    kind: primary
+    supports: { zh: "可以吃一顿正餐和两顿小餐；身体或精神有病的人、怀孕和哺乳的妇女不必守", en: "One full meal and two smaller ones may be eaten; the physically or mentally ill and pregnant or nursing women are excused" }
+  - label: { zh: "教会的禁食节期（美国东正教会）", en: "Fasting and Fast-Free Seasons of the Church (Orthodox Church in America)" }
     url: "https://www.oca.org/liturgics/outlines/fasting-fast-free-seasons-of-the-church"
-  - label: { zh: "《十二使徒遗训》第 8 章（Riddle 英译，New Advent）", en: "The Didache, chapter 8 (Riddle translation, New Advent)" }
-    url: "https://www.newadvent.org/fathers/0714.htm"
     kind: primary
-    supports: { zh: "第 8 章：不要在一周的第二日和第五日禁食，要在第四日和预备日（星期五）禁食", en: "Chapter 8: fast on the fourth day and the Preparation (Friday), not on the second and fifth days" }
+    supports: { zh: "多数星期三、星期五和四个斋期；严格的斋日不吃肉、蛋、奶、鱼，不用酒和油", en: "Most Wednesdays and Fridays and four seasons; on strict fast days no meat, eggs, dairy products, fish, wine or oil" }
+  - label: { zh: "《禁食：东正教前线的见闻》（《基督教历史》杂志第 125 期）", en: "Fasting: from the Orthodox front lines (Christian History, issue 125)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/fasting-from-the-orthodox-front-lines"
+    kind: reference
+    supports: { zh: "一位东正教徒的说明：病人、小孩子、怀孕和哺乳的妇女不必守斋", en: "An Orthodox writer explains that those who are ill, small children, and pregnant or nursing women are exempt" }
+  - label: { zh: "《奥格斯堡信条》第 26 条（英译，Book of Concord）", en: "Augsburg Confession, Article XXVI (English translation, Book of Concord)" }
+    url: "https://bookofconcord.org/augsburg-confession/article-xxvi/"
+    kind: primary
+    supports: { zh: "不反对禁食本身；反对把规定的日子和食物当作必需的事奉（39 段）", en: "Does not condemn fasting in itself, but prescribed days and foods as though they were a necessary service (paragraph 39)" }
+  - label: { zh: "《威斯敏斯特信条》第 21 章第 5 节（CCEL）", en: "Westminster Confession of Faith, chapter 21, section 5 (CCEL)" }
+    url: "https://www.ccel.org/ccel/anonymous/westminster3.i.xxiii.html"
+    kind: primary
+    supports: { zh: "在特别的时候郑重地禁食", en: "Solemn fastings upon special occasions" }
+  - label: { zh: "《1689 年浸信会信条》第 22 章第 5 节", en: "The 1689 Baptist Confession of Faith, chapter 22, paragraph 5" }
+    url: "https://www.the1689confession.com/1689/chapter-22"
+    kind: primary
+    supports: { zh: "在特别的时候禁食", en: "Fastings upon special occasions" }
 ---
 
-## 圣经里的禁食 | Fasting in the Bible
+## 禁食是什么 | What fasting is
 
-禁食就是在一段时间里不吃东西（有时也不喝水），专心向神祷告。圣经里的人在几种时候禁食：<br>
-Fasting means going without food (sometimes also without water) for a time in order to focus on prayer to God. People in the Bible fasted at several kinds of times:
+禁食，是有一段时间不吃饭，或者不吃某些食物，好专心祷告。安提阿的教会“禁食祷告”，然后送巴拿巴和扫罗出去传道（徒 13:3）。<br>
+To fast is to go without food, or without certain foods, for a time in order to pray. The church in Antioch “had fasted and prayed” before it sent out Barnabas and Saul to preach (Acts 13:3).
 
-- **悔改的时候**：“你们应当禁食、哭泣、悲哀，一心归向我。你们要撕裂心肠，不撕裂衣服”（珥 2:12-13）。<br>
-  **In repentance**: “turn to me with all your heart, and with fasting, and with weeping, and with mourning. Tear your heart, and not your garments” (Joel 2:12-13).
-- **遇到危难的时候**：以斯帖在见王以前，请全城的犹太人为她禁食三天（斯 4:16）。<br>
-  **In danger**: Before going to the king, Esther asked the Jews of the city to fast for her for three days (Esther 4:16).
-- **做重要决定的时候**：安提阿教会“事奉主、禁食的时候”，圣灵差派巴拿巴和扫罗；他们又“禁食祷告”，然后打发他们去（徒 13:2-3）。<br>
-  **Before important decisions**: As the church in Antioch “served the Lord and fasted,” the Holy Spirit set apart Barnabas and Saul, and after they “had fasted and prayed” they sent them off (Acts 13:2-3).
+有人问耶稣，他的门徒为什么不禁食。耶稣说，新郎还在的时候，他们不能哀恸；新郎离开以后，“他们就要禁食”（太 9:14-15）。新约没有写明在哪一天，也没有写明多久。<br>
+Some people asked Jesus why his disciples did not fast. He said that they could not mourn while the bridegroom was with them. When the bridegroom has been taken away, “then they will fast” (Matthew 9:14-15). The New Testament does not name a day or a length of time.
 
-耶稣自己在旷野禁食四十天。他教导门徒说：“你们禁食的时候，不可像那假冒为善的人……你禁食的时候，要梳头洗脸，不叫人看出你禁食来，只叫你暗中的父看见”（太 6:16-18）。他又说，新郎离开以后，门徒“就要禁食”（太 9:15）。<br>
-Jesus himself fasted forty days in the wilderness. He taught his disciples, “when you fast, don't be like the hypocrites... when you fast, anoint your head, and wash your face; so that you are not seen by men to be fasting, but by your Father who is in secret” (Matthew 6:16-18). He also said that after the bridegroom was taken away, his disciples “will fast” (Matthew 9:15).
+## 先看你的身体 | Your body first
 
-禁食的目的不是向神证明自己，也不是赚取什么。以赛亚书 58 章说，神喜悦的禁食是“把你的饼分给饥饿的人，将飘流的穷人接到你家中”（赛 58:7）。禁食和怜悯人应当连在一起。<br>
-Fasting is not meant to prove anything to God or to earn anything. Isaiah 58 says the fast God chooses is “to distribute your bread to the hungry, and that you bring the poor who are cast out to your house” (Isaiah 58:7). Fasting and mercy belong together.
+不吃饭可能伤害身体，有时候会有生命危险。下面这些人，不要为了禁食不吃饭，也不要少吃：<br>
+Going without food can harm the body, and sometimes it can endanger life. These people should not go without food, or eat less, in order to fast:
 
-## 各传统的做法 | How the traditions practise it
+- 现在有饮食失调（例如厌食或暴食）的人，或者从前有过的人<br>
+  anyone who has an eating disorder, such as anorexia or binge eating, or has had one in the past
+- 孩子和青少年<br>
+  children and teenagers
+- 怀孕或者哺乳的人<br>
+  anyone who is pregnant or breastfeeding
+- 体重过轻的人和老年人<br>
+  anyone who is underweight, and older people
 
-- **早期教会**：《十二使徒遗训》是很早的基督徒手册。它说，不要像假冒为善的人那样在星期一和星期四禁食，而要在星期三和星期五禁食。<br>
-  **The early church**: The Didache, a very early Christian handbook, says not to fast with the hypocrites on Mondays and Thursdays, but on Wednesdays and Fridays.
-- **东正教**：一年中大部分的星期三和星期五是禁食日，另有四个禁食节期：大斋期、使徒斋、圣母安息斋和圣诞斋。严格的禁食日不吃肉、蛋、奶制品、鱼，也不用酒和油。<br>
-  **Orthodox**: Most Wednesdays and Fridays of the year are fast days, and there are four fasting seasons: Great Lent, the Apostles' Fast, the Dormition Fast, and the Nativity Fast. On strict fast days there is no meat, eggs, dairy, fish, wine, or oil.
-- **天主教**：在美国，拉丁礼天主教徒在圣灰星期三和耶稣受难日要禁食（18 到 59 岁），这两天只吃一顿正餐，另外两顿小餐加起来不到一顿正餐；14 岁以上的人在这两天和四旬期的每个星期五不吃肉。<br>
-  **Catholic**: In the United States, Latin Catholics aged 18 to 59 fast on Ash Wednesday and Good Friday: one full meal, plus two smaller meals that together do not equal a full meal. Those aged 14 and over abstain from meat on those days and on all Fridays of Lent.
-- **新教**：多数新教教会没有规定的禁食日，由信徒自己或教会在特别的时候决定禁食，例如为某件事一同禁食祷告。也有一些新教教会在四旬期鼓励信徒禁食或放下某样东西。<br>
-  **Protestant**: Most Protestant churches have no required fast days. Believers or churches decide to fast at particular times, for example fasting and praying together about a specific need. Some Protestant churches encourage fasting or giving something up during Lent.
+有糖尿病或别的病，或者正在吃药，要先问医生。<br>
+If you have diabetes or another illness, or take medicine, ask a doctor first.
 
-## 怎样开始，要注意什么 | How to start, and cautions
+照常吃饭，不说明你的信心小。如果你想用挨饿来惩罚自己，请告诉医生或信得过的人。<br>
+If you eat as usual, that does not mean that your faith is weak. If you want to go hungry to punish yourself, please tell a doctor or someone you trust.
 
-- **先想到身体**。如果你正在经历或曾有饮食失调（例如厌食或暴食），请不要做不吃东西的禁食，选择别的方式。怀孕或哺乳期的人、有糖尿病等疾病或在服药的人，以及青少年，没有先问过医生，也不要这样禁食。别的方式有很多，例如一段时间不用手机、不看娱乐节目，把时间用来祷告。禁食时要照常喝水。觉得头晕或不舒服，就停下来吃东西。<br>
-  **Think of your body first.** If you have or have had an eating disorder (such as anorexia or binge eating), please do not fast from food; choose another form. People who are pregnant or breastfeeding, who have conditions such as diabetes or take medication, and teenagers should not fast from food without first asking a doctor. There are many other forms, such as setting aside the phone or entertainment for a time and using that time to pray. Keep drinking water while you fast, and stop and eat if you feel faint or unwell.
-- **从短的开始**，比如不吃一顿饭，把吃饭的时间用来读经和祷告。<br>
-  **Start small**, such as skipping one meal and using that time to read Scripture and pray.
-- **定一个祷告的重点**，知道自己为什么禁食。<br>
-  **Choose a focus for prayer**, so you know why you are fasting.
-- **不要张扬**，也不要用禁食来衡量自己或别人的属灵程度。<br>
-  **Don't make a show of it**, and don't use fasting to measure your own or anyone else's spirituality.
+## 不饿肚子也可以 | Without going hungry
+
+你可以照常吃饭，放下别的东西。例如一个晚上不看手机，用这段时间祷告。<br>
+You can eat as usual and put something else aside. For example, leave your phone for one evening and use the time to pray.
+
+以赛亚书 58 章里，有人一面禁食，一面勒逼工人。神说，他所拣选的禁食，是叫受欺压的人得自由，“把你的饼分给饥饿的人”（赛 58:3-7）。<br>
+In Isaiah 58 there are people who fast and at the same time oppress their laborers. God says that the fast he has chosen is to let the oppressed go free and “to distribute your bread to the hungry” (Isaiah 58:3-7).
+
+## 禁食不是交易 | Fasting is not a trade
+
+以赛亚书里的人问神：“我们禁食，你为何不看见呢？”（赛 58:3）。在他们看来，禁食了，神就应当有回报。<br>
+The people in Isaiah ask God, “Why have we fasted ... and you don’t see?” (Isaiah 58:3). To them, God owes something in return for a fast.
+
+耶稣叫门徒禁食的时候梳头洗脸，不叫人看出来（太 6:16-18）。他说父会报答，没有说报答是什么。所以，不要用禁食来量自己或别人的信心。<br>
+Jesus tells his disciples to wash their faces and tend their hair when they fast, so that nobody notices (Matthew 6:16-18). He says that the Father will reward them, and he does not say what the reward is. So do not use fasting to measure your own faith or anyone else's.
+
+如果你身体健康，也想试一试，可以少吃一顿，照常喝水。头晕或者不舒服，就马上吃东西。<br>
+If you are healthy and would like to try, you can leave out one meal and drink water as usual. If you feel dizzy or unwell, eat at once.
+
+## 各教会的做法 | What the churches do
+
+- **东正教**：多数星期三、星期五和四个斋期，不吃肉、蛋、奶等食物。<br>
+  **Orthodox**: on most Wednesdays and Fridays, and in four fasting seasons, they leave out meat, eggs, dairy products and other foods.
+- **天主教**：圣灰星期三和耶稣受难日禁食。在美国，可以吃一顿正餐、两顿小餐。<br>
+  **Catholic**: they fast on Ash Wednesday and Good Friday. In the United States one full meal and two smaller ones may be eaten.
+- **信义宗**：《奥格斯堡信条》不反对禁食，反对强制规定日子。<br>
+  **Lutheran**: the Augsburg Confession does not object to fasting. It objects to treating prescribed days as something that has to be kept.
+- **改革宗和浸信会**：十七世纪的信条说，遇到特别的事，可以禁食。<br>
+  **Reformed and Baptist**: their confessions of the seventeenth century speak of fasting on special occasions.
+
+一个美国天主教教区和一位东正教作者都说，病人、孕妇和哺乳的人不必守。<br>
+A Catholic diocese in the United States and an Orthodox writer both say that those who are ill, pregnant or nursing are excused.
+
+这个星期，你可以有一个晚上放下手机祷告。不做也可以。<br>
+This week you can put your phone aside for one evening and pray. You can also leave it.
