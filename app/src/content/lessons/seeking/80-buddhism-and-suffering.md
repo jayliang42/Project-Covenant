@@ -3,80 +3,124 @@ title:
   zh: "佛教和基督教怎样看人生的苦？"
   en: "How do Buddhism and Christianity see the suffering of life?"
 summary:
-  zh: "佛教的四圣谛讲苦和苦的止息，圣经也认真面对苦难，受造之物一同叹息，耶稣自己也受苦。两者都承认人生有苦，对苦的来源和出路看法不同。"
-  en: "Buddhism's Four Noble Truths address suffering and its end; the Bible also takes suffering seriously, and Jesus himself suffered. Both see suffering, yet differ on its source and the way out."
+  zh: "佛陀第一次讲道就讲到苦，圣经里也有许多人在苦中呼喊。这一课看两边怎样讲苦、苦从哪里来，又盼望什么。"
+  en: "The Buddha spoke of suffering in his first sermon, and many people in the Bible cry out in pain. This lesson looks at how each side speaks of suffering, where each says it comes from, and what each hopes for."
 unit: big-questions
 order: 17
-minutes: 8
+minutes: 6
 status: published
 review: checked
 art: weighing-evidence
+steps: true
 sources:
-  - label: { zh: "《转法轮经》（相应部 56.11，Thanissaro Bhikkhu 英译，Access to Insight）", en: "Dhammacakkappavattana Sutta (SN 56.11, Thanissaro Bhikkhu translation, Access to Insight)" }
+  - label: { zh: "《佛说转法轮经》（安世高译，维基文库）", en: "The Sutra of Turning the Wheel of the Dharma, in Chinese (translated by An Shigao, Wikisource)" }
+    url: "https://zh.wikisource.org/wiki/%E4%BD%9B%E8%AA%AA%E8%BD%89%E6%B3%95%E8%BC%AA%E7%B6%93"
+    kind: primary
+    supports: { zh: "苦、苦的来源、苦的止息和八种正道；“所爱别苦”", en: "Suffering, its origin, its end and the eightfold path; parting from those one loves is suffering" }
+  - label: { zh: "《转法轮经》（相应部 56.11，Thanissaro Bhikkhu 英译，Access to Insight）", en: "Dhammacakkappavattana Sutta (SN 56.11, translated by Thanissaro Bhikkhu, Access to Insight)" }
     url: "https://accesstoinsight.org/tipitaka/sn/sn56/sn56.011.than.html"
     kind: primary
-    supports: { zh: "相传释迦牟尼第一次讲道时讲的四圣谛，第一谛讲苦", en: "The Four Noble Truths of the traditional first sermon, the first being suffering" }
-  - label: { zh: "四圣谛（大英百科全书）", en: "Four Noble Truths (Encyclopaedia Britannica)" }
-    url: "https://www.britannica.com/topic/Four-Noble-Truths"
+    supports: { zh: "佛陀的第一次讲道；四圣谛；贪爱带来再次的生命；八正道里有正志和正精进；“这是最后一次出生”", en: "The Buddha's first sermon; the Four Noble Truths; craving makes for further becoming; right resolve and right effort in the Eightfold Path; “This is the last birth”" }
+  - label: { zh: "佛陀（斯坦福哲学百科）", en: "Buddha (Stanford Encyclopedia of Philosophy)" }
+    url: "https://plato.stanford.edu/entries/buddha/"
+    kind: reference
+    supports: { zh: "“苦”不只指疼痛，也指人因万事短暂而有的失落（第 2 节）；涅槃是苦的止息（第 1 节）", en: "Suffering means more than pain, and includes the frustration that comes because things do not last (section 2); nirvana is the cessation of suffering (section 1)" }
+  - label: { zh: "寂天（斯坦福哲学百科）", en: "Śāntideva (Stanford Encyclopedia of Philosophy)" }
+    url: "https://plato.stanford.edu/entries/shantideva/"
+    kind: reference
+    supports: { zh: "第 3 节：大乘佛教的菩萨立志留在轮回里，直到众生都从苦中得救", en: "Section 3: in Mahayana Buddhism a bodhisattva intends to remain in the cycle of rebirth until all beings are saved from suffering" }
 scripture:
-  - ref: 希伯来书 4:15
-    refEn: Hebrews 4:15
+  - ref: 诗篇 13:1
+    refEn: Psalms 13:1
     text:
-      zh: "因我们的大祭司并非不能体恤我们的软弱。他也曾凡事受过试探，与我们一样，只是他没有犯罪。"
-      en: "For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin."
-  - ref: 启示录 21:4
-    refEn: Revelation 21:4
+      zh: "耶和华啊，你忘记我要到几时呢？要到永远吗？你掩面不顾我要到几时呢？"
+      en: "How long, Yahweh? Will you forget me forever? How long will you hide your face from me?"
+  - ref: 罗马书 8:22
+    refEn: Romans 8:22
     text:
-      zh: "神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛，因为以前的事都过去了。”"
-      en: "He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more. The first things have passed away.”"
+      zh: "我们知道，一切受造之物一同叹息，劳苦，直到如今。"
+      en: "For we know that the whole creation groans and travails in pain together until now."
 reflect:
-  - { zh: "你在生活中经历过哪一种苦？你通常怎样面对它？", en: "What kind of suffering have you experienced in your life? How do you usually face it?" }
-  - { zh: "知道耶稣自己也受过苦，对你面对苦难有什么不同？", en: "What difference does it make to you in facing suffering that Jesus himself suffered?" }
+  - { zh: "难过的时候，你通常怎样做？有什么对你有帮助？", en: "What do you usually do when you are in pain or sorrow? What has helped you?" }
+  - { zh: "这一课里佛教和基督教的说法，哪一点让你想多了解？没有也可以。", en: "Is there anything in what Buddhists or Christians say here that you would like to know more about? It is fine if there is not." }
 check:
-  - q: { zh: "根据大英百科全书，四圣谛的第一谛讲什么？", en: "According to Britannica, what does the first of the Four Noble Truths concern?" }
+  - q: { zh: "一个人因为和所爱的人分离而难过。在佛陀的第一次讲道里，“和所爱的分离”属于哪一条？", en: "A person grieves over being parted from someone he loves. Where does the Buddha's first sermon place “separation from the loved”?" }
+    section: 1
     options:
-      - { zh: "苦：人生有苦", en: "Dukkha: life involves suffering" }
-      - { zh: "集：苦的原因", en: "Samudaya: the origin of suffering" }
-      - { zh: "灭：苦的止息", en: "Nirodha: the cessation of suffering" }
+      - { zh: "第一条，讲人生的苦", en: "The first truth, on suffering" }
+      - { zh: "第二条，讲苦的来源", en: "The second, on where it comes from" }
+      - { zh: "第四条，讲止息的路", en: "The fourth, on the path to its end" }
     answer: 0
-    explain: { zh: "根据大英百科全书，四圣谛依次是苦、集、灭、道：人生有苦，苦有原因，苦可以止息，有止息苦的道路。第一谛讲的是苦。", en: "According to Britannica, the Four Noble Truths are, in order, suffering, its origin, its cessation and the path to cessation. The first is suffering." }
-  - q: { zh: "启示录说，将来神要怎样？", en: "According to Revelation, what will God do in the future?" }
+    explain: { zh: "佛经在第一条里列出生、老、病、死，也列出和所爱的分离。第二条讲的来源是贪爱。", en: "The text lists separation from the loved under the first truth, with birth, aging, illness and death. The second truth names craving as the origin." }
+  - q: { zh: "佛教的第二条真理讲贪爱，雅各书 1:14-15 讲人的私欲。这两处有什么相近的地方？", en: "The second Buddhist truth speaks of craving, and James 1:14-15 speaks of a person's own lust. What do the two have in common?" }
+    section: 3
     options:
-      - { zh: "让人忘记从前的一切", en: "Forgetting everything" }
-      - { zh: "擦去眼泪，不再有死亡和疼痛", en: "Wipe away tears; no more death or pain" }
-      - { zh: "让人在六道中不断轮回", en: "Endless cycles of rebirth" }
+      - { zh: "都说苦是神给人的惩罚", en: "Both say that suffering is a punishment from God" }
+      - { zh: "都说苦是前世行为造成的", en: "Both say that suffering comes from a former life" }
+      - { zh: "都说人的欲望会带来害处", en: "Both say that human desire can lead to harm" }
+    answer: 2
+    explain: { zh: "佛经说贪爱是苦的来源。雅各书说私欲生出罪，罪生出死。雅各书没有讲前世，佛经的这一条也没有讲神的惩罚。", en: "The Buddhist text says that craving is the origin of suffering. James says that lust gives birth to sin, and sin to death. James does not speak of former lives, and this Buddhist truth does not speak of punishment by God." }
+  - q: { zh: "有人说：“佛教徒只求自己脱离苦，不管别人。”佛教里的哪一件事说明这话不公平？", en: "Someone says, “Buddhists only want to escape suffering themselves and do not care about others.” What in Buddhism shows that this is unfair?" }
+    section: 4
+    options:
+      - { zh: "佛陀讲到生、老、病、死都是苦", en: "The Buddha says that birth, aging, illness and death are suffering" }
+      - { zh: "菩萨立愿留下，直到众生都脱离苦", en: "Bodhisattvas vow to stay until all beings are free from suffering" }
+      - { zh: "佛教有许多宗派，讲法也不都一样", en: "Buddhism has many schools, and they do not all teach alike" }
     answer: 1
-    explain: { zh: "启示录 21:4 说，神要擦去他们一切的眼泪，不再有死亡，也不再有悲哀、哭号、疼痛，因为以前的事都过去了。基督教对苦的盼望是神亲手医治和更新。", en: "Revelation 21:4: he will wipe away every tear; death will be no more, nor mourning, crying or pain, for the former things have passed away. The Christian hope for suffering is God's own healing and renewal." }
-  - q: { zh: "这一课说，圣经认为苦最深的根源是什么？", en: "According to this lesson, what does the Bible see as the deepest root of suffering?" }
-    options:
-      - { zh: "人和神关系的破裂", en: "The broken relationship between people and God" }
-      - { zh: "人前世所造的业", en: "Karma from former lives" }
-      - { zh: "人心里的各种欲望", en: "The many desires in the human heart" }
-    answer: 0
-    explain: { zh: "这一课说，两种看法都注意到人的欲望和苦有关系，圣经也说私欲会生出罪来（雅 1:15）。可是圣经认为，苦最深的根源是人和神关系的破裂。", en: "The lesson says both traditions see a link between desire and suffering, and the Bible too says desire gives birth to sin (James 1:15). Yet the Bible holds that the deepest root of suffering is the broken relationship between people and God." }
+    explain: { zh: "大乘佛教的菩萨为了众生留在世间。另外两项也是真的，但没有说到关心别人。", en: "In Mahayana Buddhism a bodhisattva stays in the world for the sake of all beings. The other two are true as well, but they say nothing about care for others." }
 ---
 
-## 佛教怎样讲苦 | How Buddhism speaks of suffering
+## 佛教怎样讲苦 | How Buddhists speak of suffering
 
-根据大英百科全书的介绍，“四圣谛”是佛教的基本教义之一，相传是释迦牟尼觉悟以后第一次讲道时提出的。第一谛说，在轮回中的存在都带着苦，生、老、病、死，和所爱的分离、得不到想要的，都是苦。第二谛说，苦的来源是贪爱和执著。第三谛说苦可以止息，就是涅槃。第四谛是通往止息的道路，就是“八正道”。佛教徒希望通过修行，从苦和轮回中得到解脱。这里只是简单的介绍，佛教内部也有许多不同的宗派和讲法。<br>
-According to Encyclopaedia Britannica, the Four Noble Truths are one of the fundamental doctrines of Buddhism, said to have been set forth by the Buddha in his first sermon after his enlightenment. The first truth says that existence in samsara, the cycle of rebirth, is marked by suffering: birth, aging, sickness, death, separation from what one loves, and not gaining what one desires. The second says the origin of suffering is craving or attachment. The third says suffering can cease, in nirvana. The fourth is the path to that cessation, the Eightfold Path. Buddhists seek, through practice, to be freed from suffering and from rebirth. This is only a brief introduction, and Buddhism itself has many schools and ways of teaching.
+佛经说，佛陀第一次讲道，讲了四件事，叫四圣谛：<br>
+Buddhist texts say that in his first sermon the Buddha taught four things, called the Four Noble Truths:
 
-## 圣经也认真面对苦 | The Bible also takes suffering seriously
+- 人生有苦，例如生、老、病、死。<br>
+  There is suffering in life, for example birth, aging, illness and death.
+- 苦的来源是贪爱。<br>
+  Suffering comes from craving.
+- 放下贪爱，苦就止息，这叫涅槃。<br>
+  When craving is let go, suffering ends. This is called nirvana.
+- 通往止息的路是八正道，例如正见、正言、正行。<br>
+  The way to its end is the Eightfold Path, for example right view, right speech and right action.
 
-圣经没有回避苦难。人犯罪以后，神对亚当说：“你必终身劳苦才能从地里得吃的……直到你归了土”（创 3:17-19）。保罗说：“我们知道，一切受造之物一同叹息，劳苦，直到如今。”（罗 8:22）。诗篇里有许多哀歌，约伯也向神发问。圣经允许人在苦中向神哭诉。“如果神是良善的，为什么有苦难？”一课谈了这个问题。<br>
-The Bible does not avoid suffering. After humanity sinned, God said to Adam, “You will eat from it with much labor all the days of your life ... until you return to the ground” (Genesis 3:17-19). Paul says, “For we know that the whole creation groans and travails in pain together until now” (Romans 8:22). The Psalms contain many laments, and Job questions God. Scripture allows people to cry out to God in their suffering. The lesson on why there is suffering if God is good discusses this question.
+这里的“苦”比疼痛更广，也指人因为万事都留不住而有的失落。佛教有许多宗派，讲法不都一样。<br>
+“Suffering” here is wider than pain. It also means the frustration people feel because nothing lasts. Buddhism has many schools, and they do not all teach alike.
 
-## 苦从哪里来？ | Where does suffering come from?
+## 圣经怎样讲苦 | How the Bible speaks of suffering
 
-两种看法都注意到人的欲望和苦有关系。圣经也说，私欲会生出罪来（雅 1:15）。可是圣经认为，苦最深的根源是人和神关系的破裂：人离开了生命的源头，罪和死就进入世界。所以出路是和神和好。圣经也说，有一些欲望是好的，比如渴慕神、爱人。<br>
-Both views notice that human desire is connected with suffering. The Bible also says that desire gives birth to sin (James 1:15). But the Bible sees the deepest root of suffering in the broken relationship between humanity and God: having turned away from the source of life, people let sin and death into the world. So the way out is reconciliation with God. The Bible also says that some desires are good, such as longing for God and loving others.
+圣经里有人在苦中向神喊：“耶和华啊，你忘记我要到几时呢？”（诗 13:1）。耶和华是神的名字。保罗说，一切受造之物都在叹息、劳苦（罗 8:22）。<br>
+In the Bible people cry out to God in their pain: “How long, Yahweh? Will you forget me forever?” (Psalm 13:1). Yahweh is God's name. Paul says that the whole creation groans in pain (Romans 8:22).
 
-## 神进入了人的苦 | God entered human suffering
+圣经留下了这些呼喊。人可以把难过和疑问都对神说。<br>
+The Bible has kept these cries. People may tell God about both their sorrow and their questions.
 
-圣经最独特的地方，是说神自己进入了人的苦。耶稣“多受痛苦，常经忧患”（赛 53:3），在十字架上受死。希伯来书说：“因我们的大祭司并非不能体恤我们的软弱。他也曾凡事受过试探，与我们一样，只是他没有犯罪。”（来 4:15）。耶稣邀请人：“凡劳苦担重担的人可以到我这里来，我就使你们得安息。”（太 11:28）。基督徒相信，解脱的道路是神来到人中间，背负了人的罪和苦，并不靠人自己修行到达。<br>
-What stands out most in the Bible is that God himself entered human suffering. Jesus was “a man of suffering and acquainted with disease” (Isaiah 53:3) and died on a cross. Hebrews says, “For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin” (Hebrews 4:15). Jesus invites people, “Come to me, all you who labor and are heavily burdened, and I will give you rest” (Matthew 11:28). Christians believe that the way out is God coming among us and bearing our sin and suffering. People do not reach it by their own practice.
+## 苦从哪里来 | Where suffering comes from
 
-## 将来的盼望 | The hope to come
+佛经说，贪爱使人再次出生，苦也接着再来。雅各书也讲到人里面的欲望：“私欲既怀了胎，就生出罪来”（雅 1:15）。<br>
+Buddhist texts say that craving leads to another birth, and suffering comes again. The letter of James also speaks of desire inside us: “the lust, when it has conceived, bears sin” (James 1:15).
 
-佛教盼望从轮回中解脱；圣经盼望的是身体的复活和新天新地。启示录说：“神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛，因为以前的事都过去了。”（启 21:4）。这个盼望是受造的世界被更新。如果你正在经历很深的痛苦，除了寻求神，也请和可信任的人谈谈，必要时寻求专业的帮助。“轮回和因果报应：圣经怎样看？”一课谈了相关的问题，“遇到不好的事，是不是神在惩罚我？”一课接着回答别的问题。<br>
-Buddhism hopes for release from the cycle of rebirth; the Bible hopes for the resurrection of the body and a new heaven and a new earth. Revelation says, “He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more. The first things have passed away” (Revelation 21:4). This hope is for the created world to be renewed. If you are going through deep pain right now, along with seeking God, please talk with someone you trust, and seek professional help if needed. The lesson on reincarnation and karma discusses a related question, and the lesson on whether bad things are God's punishment answers another question.
+两边都没有说一切愿望都不好。八正道里有正志和正精进。诗篇里有人说，他的心渴想神（诗 42:2）。<br>
+Neither side says that every wish is bad. The Eightfold Path includes right resolve and right effort. In the Psalms someone says that his soul thirsts for God (Psalm 42:2).
+
+圣经把苦的开头讲成人和神的关系出了问题。创世记说，人不听神的话，以后就有了劳苦和死（创 3:17-19）。这讲的是整个人类。一个人受苦，不能说明他犯了什么罪（约 9:3）。<br>
+The Bible tells the beginning of suffering as a break between people and God. In Genesis people disobey God, and then come hard toil and death (Genesis 3:17-19). This is about all humanity. When one person suffers, it does not show that he has sinned (John 9:3).
+
+## 怎样走出来 | The way out
+
+佛教徒走八正道，学习放下贪爱。大乘佛教还讲菩萨。菩萨立愿留在世间，直到众生都脱离苦。<br>
+Buddhists walk the Eightfold Path and learn to let go of craving. Mahayana Buddhists also speak of bodhisattvas, who vow to stay in the world until all beings are free from suffering.
+
+基督徒相信，神的儿子耶稣来到人中间，自己也受了苦（来 2:18）。他们说，耶稣的死使人和神和好（罗 5:10）。耶稣说：“凡劳苦担重担的人可以到我这里来，我就使你们得安息”（太 11:28）。<br>
+Christians believe that Jesus, the Son of God, came to live among us and suffered himself (Hebrews 2:18). They say that his death reconciles people to God (Romans 5:10). Jesus said, “Come to me, all you who labor and are heavily burdened, and I will give you rest” (Matthew 11:28).
+
+基督徒和别人一样会生病，会失去亲人。<br>
+Christians fall ill and lose people they love, just as others do.
+
+## 盼望什么 | What each hopes for
+
+佛教徒盼望苦止息，不再轮回。基督徒盼望身体复活，受造的世界也得到更新（罗 8:21-23）。圣经最后一卷书说，那时“不再有死亡，也不再有悲哀、哭号、疼痛”（启 21:4）。同一章也说，有些人不在其中（启 21:8）。这一点很难读，基督徒也有不同的理解。<br>
+Buddhists hope that suffering will end and that there will be no more rebirth. Christians hope that the body will be raised and that the created world will be made new (Romans 8:21-23). The last book of the Bible says that then “Death will be no more; neither will there be mourning, nor crying, nor pain, any more” (Revelation 21:4). The same chapter says that some will not share in this (Revelation 21:8). That is hard to read, and Christians understand it in different ways.
+
+如果你现在很苦，请找一个信任的人陪你，也可以寻求专业的帮助。如果你有伤害自己的念头，请马上联系当地的紧急服务或危机热线。<br>
+If you are in great pain now, ask someone you trust to be with you. You can also seek professional help. If you have thoughts of harming yourself, contact your local emergency services or a crisis line right away.
