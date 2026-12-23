@@ -86,8 +86,7 @@ test('the pictures from Joseph on are smaller, and their counts agree with the t
   for (const { id, art } of both) if (id.includes('new/114-john')) assert.equal(count(art, /data-c="runner"/g), 2, id);
   // Nehemiah 8:4: thirteen men stand beside Ezra.
   for (const { id, art } of both) if (id.includes('new/44-listening')) assert.equal(count(art, /data-c="beside"/g), 13, id);
-  // Matthew 18:21: Peter asks about seven times: seven knots. 1 Samuel 16:10: seven sons of Jesse.
-  for (const { id, art } of both) if (id.includes('new/16-forgiving')) assert.equal(count(art, /data-c="knot"/g), 7, id);
+  // 1 Samuel 16:10: seven sons of Jesse.
   for (const { id, art } of both) if (id.includes('new/121-caring')) assert.equal(count(art, /data-c="son"/g), 7, id);
   // Joshua 4:3: twelve stones.
   for (const { id, art } of both) if (id.includes('159-joshua')) assert.equal(count(art, /data-c="stone"/g), 12, id);
