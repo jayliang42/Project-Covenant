@@ -103,8 +103,8 @@ Some people have frightening thoughts while they pray. They do not want them. Th
 
 ## 现在试一分钟 | Try one minute now
 
-说：“神啊，我来了。”然后告诉他一件事。走神了，就说：“神啊，我刚才在想______。”再接着说。走神几次都没有关系，每次回来就好。<br>
-Say, “God, here I am.” Then tell him one thing. If your mind wanders, say, “God, I was just thinking about ______,” and go on. It does not matter how many times this happens. Each time, just come back.
+说：“神啊，我来了。”然后告诉他一件事。走神了，就说：“神啊，我刚才在想______。”再接着说。可怕的、自己不想要的念头，不用一个一个说出来，接着祷告就好。走神几次都没有关系，每次回来就好。<br>
+Say, “God, here I am.” Then tell him one thing. If your mind wanders, say, “God, I was just thinking about ______,” and go on. You do not have to name frightening thoughts that you do not want. Just go on praying. It does not matter how many times this happens. Each time, just come back.
 
 小声说、在心里说，都可以。一分钟到了，就可以停。<br>
 You can speak softly or silently. When the minute is over, you can stop.

@@ -88,8 +88,8 @@ Each of them has its time. A reader of Proverbs needs to think: which situation 
 
 ## 不可以拿来伤害人 | Not to be used to hurt people
 
-箴言 13:24 说，不用杖打儿子的人是恨恶他，疼爱儿子的人会管教他。这样的话不容易读。保罗叫作父亲的不要惹儿女的气（弗 6:4）。世界卫生组织说，打孩子会伤害孩子的身体和心理。所以不可以用箴言为打孩子辩护。<br>
-Proverbs 13:24 says that a father who spares the rod hates his son, and that one who loves his son disciplines him. Such words are not easy to read. Paul tells fathers not to provoke their children (Ephesians 6:4). The World Health Organization says that hitting children harms them in body and mind. So no one may use Proverbs to defend hitting a child.
+箴言 13:24 说，不用杖打儿子的人是恨恶他，疼爱儿子的人会管教他。这样的话不容易读，也有人用它支持打孩子。可是保罗叫作父亲的不要惹儿女的气（弗 6:4）。世界卫生组织说，打孩子会伤害孩子的身体和心理。所以不可以用箴言为打孩子辩护。<br>
+Proverbs 13:24 says that a father who spares the rod hates his son, and that one who loves his son disciplines him. Such words are not easy to read, and some people use them to support hitting children. But Paul tells fathers not to provoke their children (Ephesians 6:4). The World Health Organization says that hitting children harms them in body and mind. So no one may use Proverbs to defend hitting a child.
 
 如果你小时候被打过，那不是你的错。如果现在有人打你，你可以告诉信得过的人，或者找帮助受害者的机构。<br>
 If you were hit as a child, it was not your fault. If someone hits you now, you can tell a person you trust, or turn to an organization that helps victims.

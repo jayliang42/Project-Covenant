@@ -86,8 +86,8 @@ After a few verses you can write three lines. Take Psalm 62:8 as an example:
 3. **我对神说什么**：神啊，我很怕，求你帮助她。<br>
    **What I say to God**: God, I am afraid. Please help her.
 
-你现在就可以试一行，写在纸上，或者在心里说。<br>
-You can try one line now, on paper or in your heart.
+你现在就可以试一行，写在纸上，或者在心里说。如果家里有人会翻你的东西，就只在心里说。<br>
+You can try one line now, on paper or in your heart. If someone at home goes through your things, say it only in your heart.
 
 ## 谁会看见 | Who may see it
 

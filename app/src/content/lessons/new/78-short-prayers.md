@@ -4,7 +4,7 @@ title:
   en: "Short prayers: “Lord, save me!”"
 summary:
   zh: "祷告可以很短。彼得快沉下去的时候喊了一句，尼希米在王面前默祷。这一课看圣经里的短祷告，也讲说不出话的时候怎么办。"
-  en: "A prayer can be short. Peter cried out one sentence as he began to sink, and Nehemiah prayed silently before the king. This lesson looks at short prayers in the Bible, and at what to do when words fail."
+  en: "A prayer can be short. Peter cried out one sentence as he began to sink, and Nehemiah prayed before he answered the king. This lesson looks at short prayers in the Bible, and at what to do when words fail."
 unit: daily-practice
 order: 5
 minutes: 6
@@ -103,5 +103,5 @@ Choose one, and say it slowly to God once now:
 - “主耶稣基督，神的儿子，求你怜悯我。”<br>
   “Lord Jesus Christ, Son of God, have mercy on me.”
 
-最后一句来自“耶稣祷文”，《天主教教理》提到它。《俄羅斯朝聖者之旅與朝聖者的再出發》这本书，讲一个俄罗斯人怎样学会念它。你现在说一次就可以。<br>
-The last one comes from the Jesus Prayer. The Catechism of the Catholic Church mentions it. The book *The Way of a Pilgrim* tells how a Russian man learned it. For now, saying it once is enough.
+最后一句来自“耶稣祷文”，《天主教教理》提到它。你现在说一次就可以。<br>
+The last one comes from the Jesus Prayer. The Catechism of the Catholic Church mentions it. For now, saying it once is enough.

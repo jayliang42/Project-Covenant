@@ -35,7 +35,7 @@ check:
       - { zh: "自己最近做错了什么，才会得这个病", en: "What she did wrong lately to bring this illness on herself" }
     answer: 0
     explain: { zh: "这话是约伯的朋友以利法说的（伯 4:1）。后来神对以利法说，他和两个朋友议论神，说得不对（伯 42:7）。圣经如实记下人说的话，那句话不一定说得对。小张的病不说明她犯了罪。", en: "The words are those of Job's friend Eliphaz (Job 4:1). Later God told Eliphaz that he and his two friends had not spoken rightly about him (Job 42:7). The Bible records what people said, and what they said may be wrong. Zhang's illness does not show that she has sinned." }
-  - q: { zh: "士师记 19 章写了一件残暴的事。有人说：“圣经既然写下来，神就是赞成的。”怎样回答比较合适？", en: "Judges 19 tells of a cruel deed. Someone says, “It is written in the Bible, so God approves of it.” What is a fitting answer?" }
+  - q: { zh: "士师记 19 章写了一件残暴的事。有人说：“圣经既然写下来，神就是赞成的。”怎样回答比较合适？（这一章写到对一个女人的暴力，你不用去读它，也能回答。）", en: "Judges 19 tells of a cruel deed. Someone says, “It is written in the Bible, so God approves of it.” What is a fitting answer? (The chapter describes violence against a woman. You can answer without reading it.)" }
     section: 3
     options:
       - { zh: "“圣经里的人做的事，我们都可以照着做”", en: "“We may do whatever people in the Bible did”" }
