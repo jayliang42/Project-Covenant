@@ -67,10 +67,14 @@ sources:
     url: "https://openstax.org/books/world-history-volume-2/pages/5-1-the-protestant-reformation"
     kind: reference
     supports: { zh: "1517 年的路德；1524 年的瑞士重洗派；1534 年的英国教会", en: "Luther in 1517; the Swiss Anabaptists in 1524; the Church of England in 1534" }
-  - label: { zh: "尼西亚信经（北美基督教归正教会）", en: "Nicene Creed (Christian Reformed Church in North America)" }
-    url: "https://www.crcna.org/welcome/beliefs/creeds/nicene-creed"
+  - label: { zh: "尼西亚信经（美国东正教会）", en: "Nicene Creed (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/nicene-creed"
     kind: reference
-    supports: { zh: "信经的内容；东西方教会都尊重它，只有关于圣灵的一处不同", en: "The text of the creed; honored in East and West, with one difference about the Holy Spirit" }
+    supports: { zh: "信经的内容", en: "The text of the creed" }
+  - label: { zh: "关于“和子”一句的声明，1990 年（英国循道会）", en: "The Filioque Clause, 1990 (Methodist Church in Britain)" }
+    url: "https://www.methodist.org.uk/documents/8023/fo-statement-the-filioque-clause-1990_XFgIlge.pdf"
+    kind: primary
+    supports: { zh: "东西方共有这篇信经；西方在讲圣灵的一句里加了“和子”，东正教会从来没有采用", en: "The creed is common to East and West; the West added “and the Son” in the words on the Holy Spirit, and the Orthodox churches have never adopted it" }
   - label: { zh: "天主教会和信义宗世界联会的共同声明，1999 年（梵蒂冈）", en: "Official Common Statement of the Lutheran World Federation and the Catholic Church, 1999 (Vatican)" }
     url: "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en3.html"
     kind: primary
@@ -92,18 +96,18 @@ Corinth is a city in Greece. The believers there formed parties: some said that 
 
 ## 几次大的分裂 | Some great divisions
 
-451 年，一次会议说明了耶稣怎样是神，也是人。埃及、叙利亚和亚美尼亚等地的教会不接受这个说法，后来就和别的教会分开了。<br>
-In 451 a council stated how Jesus is both God and man. Churches in Egypt, Syria, Armenia and other lands did not accept its wording, and in time they separated from the rest.
+451 年，一次会议说明了耶稣怎样是神，也是人。埃及、叙利亚和亚美尼亚等地的教会也相信耶稣是神，也是人，但不接受会议的措辞，后来就和别的教会分开了。<br>
+In 451 a council stated how Jesus is both God and man. Churches in Egypt, Syria, Armenia and other lands also believed that Jesus is both God and man, but did not accept the council's wording, and in time they separated from the rest.
 
 1054 年，罗马的代表和君士坦丁堡的主教互相开除教籍。西方的天主教和东方的东正教，经过很长的时间才完全分开。1517 年，路德批评教会卖赎罪券。这种券据说能减轻人死后所受的苦。新教从那时开始形成。<br>
 In 1054 envoys from Rome and the bishop of Constantinople expelled each other from the church. The Catholic West and the Orthodox East came apart slowly, over a long time. In 1517 Luther attacked the sale of indulgences, which were said to lessen what people suffer after death. The Protestant churches began to form from then on.
 
 ## 原因不止一个 | More than one cause
 
-有的分裂是因为对信仰的理解不同。瑞士的重洗派认为，人长大了，能自己决定，才可以受洗。有的也和语言有关：东方教会讲希腊文，西方教会讲拉丁文。<br>
+有的分裂是因为对信仰的理解不同。瑞士的重洗派认为，人长大了，能自己决定，才可以受洗。有的也和语言有关：东正教会讲希腊文，天主教会讲拉丁文。<br>
 Some divisions came from different beliefs. The Anabaptists in Switzerland held that people should be baptized only when they are old enough to decide. Language played a part as well: the East spoke Greek, and the West spoke Latin.
 
-也有权力的争夺。东方教会不承认教宗可以管所有的教会。英国国王亨利八世想取消婚姻，教宗不准，国王就使英国教会脱离了罗马。<br>
+也有权力的争夺。东正教会不承认教宗可以管所有的教会。英国国王亨利八世想取消婚姻，教宗不准，国王就使英国教会脱离了罗马。<br>
 There were also struggles for power. The East did not accept that the pope could rule all the churches. King Henry VIII of England wanted his marriage annulled, the pope refused, and the king took the English church away from Rome.
 
 ## 相同和不同 | What they share and where they differ
@@ -111,8 +115,8 @@ There were also struggles for power. The East did not accept that the pope could
 《尼西亚信经》是古代教会的一篇信仰宣告，讲父、子、圣灵，也讲耶稣受死、复活。东方和西方的教会都看重它，只有讲圣灵的一处，到今天还不一致。<br>
 The Nicene Creed is a statement of faith from the ancient church. It speaks of the Father, the Son and the Holy Spirit, and of the death and resurrection of Jesus. Churches of East and West both honor it, though they still differ over one phrase about the Holy Spirit.
 
-有些分歧后来谈通了一部分。16 世纪，天主教和信义宗，就是跟随路德的教会，为神怎样接纳人互相定罪。1999 年，双方声明，在这件事的基本道理上已经一致。圣餐、教会由谁带领等问题，仍然没有解决。<br>
-Some disagreements were later settled in part. In the sixteenth century Catholics and Lutherans, the churches that follow Luther, condemned each other over how God accepts people. In 1999 the two sides declared that they agree on the basic truths of this matter. Other questions, such as the Lord's Supper and who leads the church, are still open.
+有些分歧后来谈通了一部分。16 世纪，天主教和信义宗，就是跟随路德的教会，为神怎样接纳人互相定罪。1999 年，天主教会和信义宗世界联会声明，双方在这件事的基本道理上已经一致。圣餐、教会由谁带领等问题，仍然没有解决。<br>
+Some disagreements were later settled in part. In the sixteenth century Catholics and Lutherans, the churches that follow Luther, condemned each other over how God accepts people. In 1999 the Catholic Church and the Lutheran World Federation declared that they agree on the basic truths of this matter. Other questions, such as the Lord's Supper and who leads the church, are still open.
 
 ## 这是个真问题 | A real problem
 

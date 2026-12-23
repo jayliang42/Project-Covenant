@@ -34,7 +34,7 @@ check:
       - { zh: "照他们教的做，不学他们的行为", en: "Do what they teach, and not as they act" }
       - { zh: "跟着他们做，不用自己分辨对错", en: "Act as they act, without judging it" }
     answer: 1
-    explain: { zh: "耶稣说，他们所吩咐的要遵行，但不要效法他们的行为（太 23:3）。照他的话，教的人做错了，还要另外看他教的对不对。", en: "Jesus says to keep what they tell you and not to do as they do (Matthew 23:3). By his words, when a teacher acts wrongly, one still has to ask whether the teaching is right." }
+    explain: { zh: "耶稣说，他们所吩咐的要遵行，但不要效法他们的行为（太 23:3）。他接着责备他们把难担的重担搁在人的肩上（太 23:4）。所以，这句话没有叫人听从伤害人的领袖。", en: "Jesus says to keep what they tell you and not to do as they do (Matthew 23:3). He goes on to rebuke them for laying heavy burdens on people's shoulders (Matthew 23:4). So this saying does not tell anyone to obey a leader who does harm." }
   - q: { zh: "有个信徒常常骗人，却说：“我认识神，人都会犯错。”约翰一书 2:4 怎样说这样的人？", en: "A believer often cheats people and says, “I know God, and everyone makes mistakes.” What does 1 John 2:4 say of such a person?" }
     section: 2
     options:
@@ -88,8 +88,8 @@ Jesus was criticized for eating with people of bad reputation. He answered, “T
 
 ## 受伤害是另一回事 | Being harmed is another matter
 
-如果教会里有人打你、控制你或侵犯你，这不是普通的缺点，也不是你的错。你可以告诉信任的人，也可以找救助机构。离开施暴的人，有时候会更危险，所以请先和他们悄悄计划好。情况紧急，就马上报警。<br>
-If someone in a church hits you, controls you or assaults you, that is no ordinary fault, and it is not your fault. You can tell someone you trust, and you can go to an aid organization. Leaving a violent person can sometimes raise the danger, so plan it quietly with them first. In an emergency, call the police at once.
+如果教会里有人打你、控制你或侵犯你，这不是普通的缺点，也不是你的错。你可以告诉信任的人，也可以找救助机构。离开施暴的人的时候，常常最危险，所以请先和救助机构悄悄计划好。情况紧急，就马上报警。<br>
+If someone in a church hits you, controls you or assaults you, that is no ordinary fault, and it is not your fault. You can tell someone you trust, and you can go to an aid organization. The time of leaving a violent person is often the most dangerous, so plan it quietly with the aid organization first. In an emergency, call the police at once.
 
 谁也不可以拿“大家都是罪人”这句话叫你忍受。你可以离开那间教会，也可以把事情说出来。饶恕不饶恕，什么时候饶恕，都由你自己决定。<br>
 Nobody may use the words “we are all sinners” to make you put up with it. You may leave that church, and you may say what happened. Whether you forgive, and when, is for you to decide.

@@ -34,7 +34,7 @@ check:
       - { zh: "说只有罗马能给人自由", en: "They say that only Rome can free people" }
       - { zh: "说自己从来不是奴仆", en: "They say they were never slaves" }
     answer: 2
-    explain: { zh: "他们说，自己从来没有作过谁的奴仆（约 8:33）。耶稣说的却是另一种捆绑，就是罪（约 8:34）。", en: "They say that they have never been in bondage to anyone (John 8:33). Jesus is speaking of another kind of bondage, which is sin (John 8:34)." }
+    explain: { zh: "他们说，自己从来没有作过谁的奴仆（约 8:33）。耶稣说的却是另一种捆绑，就是罪（约 8:34）。这段对话后面有很重的话（约 8:44），是对当时和他争论的人说的，不能用来恨犹太人。耶稣和他的门徒也是犹太人。", en: "They say that they have never been in bondage to anyone (John 8:33). Jesus is speaking of another kind of bondage, which is sin (John 8:34). Later in this exchange there is a very harsh saying (John 8:44). It was spoken to those who were arguing with him then, and it gives no ground for hating Jews. Jesus and his disciples were Jews too." }
   - q: { zh: "有人说，信耶稣只是换了一个主人。基督徒说这位主人和别的不同。约翰福音 15:13 讲的是哪一点？", en: "Some say that to believe in Jesus is only to change masters. Christians say that this master is different. Which point does John 15:13 name?" }
     section: 3
     options:
@@ -78,8 +78,8 @@ Someone may say that people who do not believe in God can also give up bad habit
 
 ## 要放下什么 | What believers lay down
 
-信的人不再自己定对错的标准。保罗对信徒说：“你们不是自己的人”（林前 6:19）。他还说，他们作了神的奴仆（罗 6:22）。<br>
-Those who believe no longer set the standard of right and wrong for themselves. Paul told believers, “You are not your own” (1 Corinthians 6:19). He also said that they had become servants of God (Romans 6:22).
+信的人不再自己定对错的标准。保罗讲到淫乱的时候，对信徒说：“你们不是自己的人”（林前 6:18-19）。信徒在性的事上要听从神，在别的事上也一样。保罗还说，他们作了神的奴仆（罗 6:22）。<br>
+Those who believe no longer set the standard of right and wrong for themselves. When Paul was speaking of sexual immorality, he told believers, “You are not your own” (1 Corinthians 6:18-19). They are to obey God in sexual matters, and in other matters as well. Paul also said that they had become servants of God (Romans 6:22).
 
 这话很重。有人因此说，这只是换了一个主人，人要自己定方向，才算自由。基督徒承认自己有主人，又说这位主人和别的不同。你可以想一想，这个回答够不够。<br>
 These are strong words. Some therefore say that this only changes the master, and that people are free when they set their own course. Christians agree that they have a master, and say that this one is different. You may ask yourself whether that answer is enough.
@@ -97,5 +97,5 @@ If someone uses God's name to control you, keeps you from your family, demands y
 轭是套在牲口肩上的木具，牲口负着它拉车。耶稣请劳苦的人到他那里得安息，也叫他们负他的轭，又说这轭是容易的（太 11:28-30）。所以他没有说，跟从他就什么也不用背。<br>
 A yoke is a wooden frame on the shoulders of a working animal, which pulls a cart with it. Jesus invites weary people to come to him for rest. He also tells them to take up his yoke, and says that it is easy (Matthew 11:28-30). So he does not say that his followers carry nothing.
 
-后来有许多门徒离开了他。他问留下的十二个人：“你们也要去吗？”（约 6:66-67）。他让他们自己回答。<br>
-Later many disciples left him. He asked the twelve who stayed, “You don’t also want to go away, do you?” (John 6:67). He let them answer for themselves.
+有一次，许多门徒离开了他。他问留下的十二个人：“你们也要去吗？”（约 6:66-67）。他让他们自己回答。<br>
+Once, many disciples left him. He asked the twelve who stayed, “You don’t also want to go away, do you?” (John 6:66-67). He let them answer for themselves.

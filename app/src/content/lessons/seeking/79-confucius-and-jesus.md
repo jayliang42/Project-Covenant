@@ -33,8 +33,8 @@ sources:
     url: "https://zh.wikisource.org/wiki/論語/顏淵第十二"
     kind: primary
     supports: { zh: "“为仁由己”；樊迟问仁，孔子答“爱人”", en: "Virtue comes from oneself; Fan Chi asks about benevolence, and Confucius answers, to love others" }
-  - label: { zh: "《论语·宪问》原文（维基文库）", en: "Analects, Xian Wen, Chinese text (Wikisource)" }
-    url: "https://zh.wikisource.org/wiki/論語/憲問第十四"
+  - label: { zh: "《论语》原文，见《宪问》篇（古腾堡计划）", en: "The Analects, Chinese text; see Xian Wen (Project Gutenberg)" }
+    url: "https://www.gutenberg.org/cache/epub/23839/pg23839-images.html"
     kind: primary
     supports: { zh: "“以直报怨，以德报德”", en: "Recompense injury with justice, and kindness with kindness" }
   - label: { zh: "《论语·述而》原文（维基文库）", en: "Analects, Shu Er, Chinese text (Wikisource)" }
@@ -101,8 +101,8 @@ People often say that Confucius taught only what to avoid, and Jesus what to do.
 
 ## 父母在什么位置 | The place of parents
 
-孔子说，仁就是“爱人”（《颜渊》）。他的学生有子说，孝顺父母、敬重兄长，是仁的根本（《学而》）。圣经也叫人孝敬父母（弗 6:2）。有人拿奉献给神当理由，不奉养父母，耶稣责备他们（可 7:9-13）。<br>
-Confucius said that benevolence is “to love all men” (book XII). His student Youzi called filial piety and respect for elder brothers the root of benevolence (book I). The Bible also tells people to honor father and mother (Ephesians 6:2). Jesus rebuked those who gave an offering to God as a reason for not supporting their parents (Mark 7:9-13).
+孔子说，仁就是“爱人”（《颜渊》）。他的学生有子说，孝顺父母、敬重兄长，是仁的根本（《学而》）。圣经也叫人孝敬父母（弗 6:2）。有些宗教领袖说，东西献给了神，就不用拿来奉养父母，耶稣责备他们（可 7:9-13）。<br>
+Confucius said that benevolence is “to love all men” (book XII). His student Youzi called filial piety and respect for elder brothers the root of benevolence (book I). The Bible also tells people to honor father and mother (Ephesians 6:2). Some religious leaders taught that what was given to God need not go to support one's parents, and Jesus rebuked them (Mark 7:9-13).
 
 可是耶稣又说，爱父母过于爱他的，不配作他的门徒（太 10:37）。看重孝道的人会觉得这话很难接受，有些基督徒也觉得难。<br>
 Yet Jesus also said that whoever loves father or mother more than him is not worthy of him (Matthew 10:37). To people who prize filial piety this is hard to accept, and some Christians find it hard too.

@@ -34,16 +34,16 @@ check:
       - { zh: "条约规定中国官员都必须信教", en: "The treaty made Chinese officials convert" }
       - { zh: "条约不许中国人自己当传道人", en: "The treaty barred Chinese preachers" }
     answer: 0
-    explain: { zh: "保护传教写进了两国的条约，所以传教看上去有外国政府在背后支持。条约没有要求人信教。", en: "The protection of missions was written into a treaty between two states, so missions seemed to have a foreign government behind them. The treaty did not require anyone to believe." }
+    explain: { zh: "保护传教写进了战争逼出来的条约，所以传教看上去有外国政府在背后支持。条约没有要求人信教。", en: "The protection of missions was written into a treaty forced by war, so missions seemed to have a foreign government behind them. The treaty did not require anyone to believe." }
   - type: order
     q: { zh: "这几件事，哪一件在前，哪一件在后？从早到晚排好。", en: "In what order did these things happen? Put the earliest first." }
     section: 3
     items:
       - { zh: "阿克苏姆的国王成为基督徒", en: "The king of Aksum becomes a Christian" }
-      - { zh: "印度西南部已经有教会", en: "There is a church in south-west India" }
+      - { zh: "科斯马斯写到印度西南部的教会", en: "Cosmas writes of a church in south-west India" }
       - { zh: "阿罗本来到唐朝的长安", en: "Alopen reaches Chang'an under the Tang" }
       - { zh: "丹麦王宣布接受基督教", en: "The king of Denmark announces Christianity" }
-    explain: { zh: "阿克苏姆王信主在四世纪，印度的教会见于六世纪初的记载，阿罗本到长安在 635 年，丹麦王在十世纪后半。", en: "The king of Aksum believed in the fourth century. A record of the early sixth century mentions the church in India. Alopen reached Chang'an in 635, and the king of Denmark came in the later tenth century." }
+    explain: { zh: "阿克苏姆王信主在四世纪，科斯马斯的记载在六世纪初（印度的教会可能更早），阿罗本到长安在 635 年，丹麦王在十世纪后半。", en: "The king of Aksum believed in the fourth century. Cosmas wrote in the early sixth century, though the church in India may be older. Alopen reached Chang'an in 635, and the king of Denmark came in the later tenth century." }
   - q: { zh: "别的民族的人信了耶稣，要不要先照犹太人的规矩受割礼？彼得说不必，他的理由是什么？（徒 15:8-9）", en: "Must people of other nations who believe in Jesus first be circumcised, as Jews are? Peter says no. What is his reason? (Acts 15:8-9)" }
     section: 5
     options:
@@ -61,6 +61,10 @@ sources:
     url: "https://zh.wikisource.org/wiki/中英天津條約"
     kind: primary
     supports: { zh: "传教和学教的人一体保护，中国官员不得禁阻", en: "Those who teach or learn the religion are to be protected, and Chinese officials may not hinder them" }
+  - label: { zh: "第二次鸦片战争（英国国家陆军博物馆）", en: "Second China War (National Army Museum, London)" }
+    url: "https://www.nam.ac.uk/explore/second-china-war"
+    kind: reference
+    supports: { zh: "英军攻下大沽炮台以后，1858 年 6 月 26 日签订《天津条约》，中国被迫接受条件", en: "After the Taku forts fell, the Treaty of Tientsin was signed on 26 June 1858 and the Chinese were forced to accept its terms" }
   - label: { zh: "1860 年代在中国的美国宣教士（康涅狄格学院）", en: "American Missionaries in China in the 1860s (Connecticut College)" }
     url: "https://omeka.conncoll.edu/exhibits/show/gold-journal/essays/missionaries"
     kind: reference
@@ -72,7 +76,7 @@ sources:
   - label: { zh: "多马派基督徒（《戈尔吉亚叙利亚传统百科词典》）", en: "Thomas Christians (Gorgias Encyclopedic Dictionary of the Syriac Heritage)" }
     url: "https://gedsh.bethmardutho.org/Thomas-Christians"
     kind: reference
-    supports: { zh: "六世纪初，科斯马斯提到马拉巴尔有教会", en: "In the early sixth century Cosmas mentions a church in Malabar" }
+    supports: { zh: "六世纪初，科斯马斯提到马拉巴尔有教会；当地的传统说教会是使徒多马建立的", en: "In the early sixth century Cosmas mentions a church in Malabar; the tradition that the apostle Thomas founded it" }
   - label: { zh: "景教碑碑文（英译，福特汉姆大学网络史料集）", en: "Nestorian Tablet, 781 (Fordham Internet History Sourcebooks)" }
     url: "https://sourcebooks.web.fordham.edu/halsall/eastasia/781nestorian.asp"
     kind: primary
@@ -93,8 +97,8 @@ sources:
 
 ## “洋教”这个印象 | The impression of a foreign religion
 
-有人把基督教叫作“洋教”，这有历史的原因。1858 年，英国和清朝签了《天津条约》，里面说，传教和学教的人，中国官员都要保护，不可阻挡。后来有的传教士还插手地方上的事，替信徒争取保护。<br>
-Some Chinese people call Christianity a “foreign religion”, and history gives them a reason. In 1858 Britain and the Qing government signed the Treaty of Tientsin. It said that Chinese officials must protect those who taught or learned the religion, and must not hinder them. Later some missionaries interfered in local affairs to gain protection for their converts.
+有人把基督教叫作“洋教”，这有历史的原因。1858 年，英国出兵打败清朝，逼清朝签了《天津条约》。里面说，传教和学教的人，中国官员都要保护，不可阻挡。后来有的传教士还插手地方上的事，替信徒争取保护。<br>
+Some Chinese people call Christianity a “foreign religion”, and history gives them a reason. In 1858, after defeating the Qing government in war, Britain made it sign the Treaty of Tientsin. It said that Chinese officials must protect those who taught or learned the religion, and must not hinder them. Later some missionaries interfered in local affairs to gain protection for their converts.
 
 ## 从亚洲西部开始 | It began in western Asia
 
@@ -109,8 +113,8 @@ Still, to come from Asia is not to come from China. For Chinese people, Christia
 欧洲很早就有教会，例如腓立比（徒 16:12-15）。丹麦却很晚，国王到十世纪后半才宣布接受基督教。<br>
 Europe had churches early, in Philippi for example (Acts 16:12-15). Denmark came late: its king announced Christianity only in the later tenth century.
 
-那时，阿罗本到长安已经三百多年了。他属于东方教会，中国人叫它“景教”。西安有一块石碑，记着唐太宗准许他传教。印度西南部在六世纪初已经有教会。非洲还要早：阿克苏姆王国在今天的埃塞俄比亚一带，国王在四世纪就成了基督徒。<br>
-By then it was more than three hundred years since Alopen had come to Chang'an. He belonged to the Church of the East, which the Chinese called Jingjiao. A stone in Xi'an records that Emperor Taizong of the Tang allowed his teaching. South-west India had a church by the early sixth century. Africa was earlier still: in the kingdom of Aksum, in the area of today's Ethiopia, the king became a Christian in the fourth century.
+那时，阿罗本到长安已经三百多年了。他属于东方教会，这个教会在中国叫“景教”。西安有一块石碑，记着唐太宗准许他传教。六世纪初，有个叫科斯马斯的人写到印度西南部的教会，那里的信徒说，教会是使徒多马建立的。非洲的阿克苏姆王国在今天的埃塞俄比亚一带，国王在四世纪就成了基督徒。<br>
+By then it was more than three hundred years since Alopen had come to Chang'an. He belonged to the Church of the East, which was known in China as Jingjiao. A stone in Xi'an records that Emperor Taizong of the Tang allowed his teaching. In the early sixth century a man named Cosmas wrote of a church in south-west India, and Christians there trace it back to the apostle Thomas. In the African kingdom of Aksum, in the area of today's Ethiopia, the king became a Christian in the fourth century.
 
 ## 今天的基督徒 | Christians today
 

@@ -34,7 +34,7 @@ check:
       - left: { zh: "1096 年，美因茨", en: "Mainz, 1096" }
         right: { zh: "城里的犹太人", en: "The Jews of the city" }
       - left: { zh: "1099 年，耶路撒冷", en: "Jerusalem, 1099" }
-        right: { zh: "城里的穆斯林", en: "The Muslims of the city" }
+        right: { zh: "城里的穆斯林和犹太人", en: "The Muslims and Jews of the city" }
       - left: { zh: "1204 年，君士坦丁堡", en: "Constantinople, 1204" }
         right: { zh: "东方的基督徒", en: "Christians of the East" }
       - left: { zh: "1215 年，教会的规定", en: "The church rule of 1215" }
@@ -47,7 +47,7 @@ check:
       - { zh: "说从来不认识他们，叫他们离开", en: "Say he never knew them, and send them away" }
       - { zh: "叫他们回去，再多行一些异能", en: "Send them back to do more mighty works" }
     answer: 1
-    explain: { zh: "耶稣说：“我从来不认识你们，你们这些作恶的人，离开我去吧！”（太 7:23）。奉他的名做事，不能遮盖恶行。", en: "Jesus says, “I never knew you. Depart from me, you who work iniquity” (Matthew 7:23). Doing things in his name does not cover up evil." }
+    explain: { zh: "耶稣说：“我从来不认识你们，你们这些作恶的人，离开我去吧！”（太 7:23）。这是对自称跟从他的人的警告。教会不能拿这句话推卸责任。", en: "Jesus says, “I never knew you. Depart from me, you who work iniquity” (Matthew 7:23). It is a warning to those who say that they follow him. The church cannot use it to escape responsibility." }
   - q: { zh: "有人说：“教会做过这样的恶事，我没法相信。”怎样回答他比较合适？", en: "Someone says, “The church has done such evil that I cannot believe.” What is a fitting answer?" }
     section: 5
     options:
@@ -65,24 +65,28 @@ sources:
     url: "https://sourcebooks.fordham.edu/source/cde-jlem.asp"
     kind: primary
     supports: { zh: "富尔彻说妇女和孩子也没有幸免；雷蒙说这是神公正的审判，并为此赞美神", en: "Fulcher: neither women nor children were spared; Raymond: a just judgment of God, with praise to God for it" }
+  - label: { zh: "耶路撒冷之围，1099 年：基督徒、犹太人和穆斯林的记载（COJS）", en: "Siege of Jerusalem, 1099: Christian, Jewish and Muslim accounts (Center for Online Judaic Studies)" }
+    url: "https://cojs.org/siege_of_jerusalem-_1099/"
+    kind: reference
+    supports: { zh: "十字军也屠杀了耶路撒冷的犹太人", en: "The Crusaders also massacred the Jews of Jerusalem" }
   - label: { zh: "尼基塔斯：君士坦丁堡被劫，1204 年（福特汉姆大学网络史料集）", en: "Nicetas Choniates, The Sack of Constantinople, 1204 (Fordham Internet History Sourcebooks)" }
     url: "https://sourcebooks.fordham.edu/source/choniates1.asp"
     kind: primary
-    supports: { zh: "十字军抢掠君士坦丁堡，伤害城里的人", en: "The Crusaders plundering Constantinople and harming its people" }
+    supports: { zh: "十字军抢掠君士坦丁堡，打伤、强奸城里的人", en: "The Crusaders plundering Constantinople, wounding and raping its people" }
   - label: { zh: "第四次拉特兰会议教规第 3 条，1215 年（福特汉姆大学网络史料集）", en: "Fourth Lateran Council, canon 3, 1215 (Fordham Internet History Sourcebooks)" }
     url: "https://sourcebooks.fordham.edu/basis/lateran4.asp"
     kind: primary
-    supports: { zh: "被定为异端的人交给官长惩罚，没收财产", en: "Those condemned as heretics handed to the rulers for punishment, their property confiscated" }
+    supports: { zh: "被定为异端的人受官长惩罚，没收财产；官长起誓除尽异端", en: "Those condemned as heretics punished by the rulers, their property confiscated; rulers swearing to exterminate heretics" }
   - label: { zh: "宗教裁判所（History.com）", en: "Inquisition (History.com)" }
     url: "https://www.history.com/articles/inquisition"
     supports: { zh: "被定为异端的人遭受酷刑和火刑", en: "Torture and burning of people condemned as heretics" }
-  - label: { zh: "独立调查委员会最终报告摘要，法国，2021 年（CIASE）", en: "Summary of the Final Report, 2021 (CIASE, independent commission, France)" }
+  - label: { zh: "法国天主教会性侵害调查最终报告摘要，2021 年（独立委员会 CIASE）", en: "Sexual Violence in the Catholic Church, France 1950-2020: Summary of the Final Report, 2021 (CIASE, independent commission)" }
     url: "https://www.ciase.fr/medias/Ciase-Summary-of-the-Final-Report-5-october-2021.pdf"
     kind: primary
     supports: { zh: "1950 年到 2020 年约二十一万六千个孩子受害的估计，以及长期的隐瞒", en: "The estimate of about 216,000 child victims from 1950 to 2020, and the long concealment" }
-  - label: { zh: "德国的一份性侵害调查，2024 年（《爱尔兰时报》）", en: "A report on sexual abuse in Germany, 2024 (The Irish Times)" }
+  - label: { zh: "德国新教教会性侵害调查，2024 年（《爱尔兰时报》）", en: "Report on sexual abuse in the Protestant churches in Germany, 2024 (The Irish Times)" }
     url: "https://www.irishtimes.com/world/europe/2024/01/26/german-protestant-churches-riddled-with-sexual-abuse-and-cover-ups-report-finds"
-    supports: { zh: "另一个宗派里有儿童受害，事情被掩盖", en: "Children abused in another denomination, and the matter covered up" }
+    supports: { zh: "德国新教教会里有儿童受害，事情被掩盖", en: "Children abused in the Protestant churches in Germany, and the matter covered up" }
   - label: { zh: "宽恕日祷文，2000 年 3 月 12 日（梵蒂冈）", en: "Universal Prayer, Day of Pardon, 12 March 2000 (Vatican)" }
     url: "https://www.vatican.va/news_services/liturgy/documents/ns_lit_doc_20000312_prayer-day-pardon_en.html"
     kind: primary
@@ -94,11 +98,11 @@ sources:
 
 ## 十字军和异端审判 | Crusades and trials of heretics
 
-1096 年，一队十字军攻进美因茨，在今天的德国，杀害了城里的犹太人。1099 年，十字军占领耶路撒冷，屠杀城里的穆斯林，连妇女和孩子也杀。1204 年，他们抢掠了君士坦丁堡，那是一座基督徒的城。<br>
-In 1096 a band of Crusaders broke into Mainz, in today's Germany, and killed the Jews of the city. In 1099 the Crusaders took Jerusalem and slaughtered the Muslims there, women and children too. In 1204 they plundered Constantinople, a Christian city.
+1096 年，一队十字军攻进美因茨，在今天的德国，杀害了城里的犹太人。1099 年，十字军占领耶路撒冷，屠杀城里的穆斯林和犹太人，连妇女和孩子也杀。1204 年，他们抢掠了君士坦丁堡，打伤、强奸城里的人。那是一座基督徒的城。<br>
+In 1096 a band of Crusaders broke into Mainz, in today's Germany, and killed the Jews of the city. In 1099 the Crusaders took Jerusalem and slaughtered the Muslims and Jews there, women and children too. In 1204 they plundered Constantinople, and wounded and raped its people. It was a Christian city.
 
-1215 年，教会的一次大会规定，信仰被判为错误的“异端”，要交给官长惩罚，财产也要没收。后来，许多这样的人受了酷刑，有的被烧死。<br>
-In 1215 a council of the church ruled that “heretics”, people whose beliefs were judged to be wrong, must be handed to the rulers for punishment and lose their property. Later many such people were tortured, and some were burned.
+1215 年，教会的一次大会规定，信仰被判为错误的“异端”，要受官长惩罚，没收财产。官长还要起誓，把异端从自己管的地方除尽。后来，许多这样的人受了酷刑，也有许多人被烧死。<br>
+In 1215 a council of the church ruled that “heretics”, people whose beliefs were judged to be wrong, must be punished by the rulers and lose their property. Rulers also had to swear to exterminate heretics from their lands. Later many such people were tortured, and many were burned.
 
 ## 他们说是神的意思 | They said it was God's will
 
@@ -118,16 +122,16 @@ The Old Testament also has texts that are hard to read: God tells Israel to take
 
 ## 近年的事 | In recent years
 
-法国有一个宗派，请独立的委员会调查自己。2021 年的报告估计，七十年里约有二十一万六千个孩子遭到神父、执事和修士等人侵害，教会还长期隐瞒。2024 年，德国另一个宗派的调查也发现，有孩子受害，事情被掩盖。<br>
-In France one denomination had an independent commission investigate it. The report of 2021 estimates that over seventy years priests, deacons, monks and others abused about 216,000 children, and that the church long concealed it. In 2024 an inquiry into another denomination, in Germany, also found that children had been abused and that it was covered up.
+法国的天主教会请独立的委员会调查自己。2021 年的报告估计，七十年里约有二十一万六千个孩子遭到神父、执事和修士等人侵害，教会还长期隐瞒。2024 年，德国新教教会的一份调查也发现，有孩子受害，事情被掩盖。<br>
+The Catholic Church in France had an independent commission investigate it. The report of 2021 estimates that over seventy years priests, deacons, monks and others abused about 216,000 children, and that the church long concealed it. In 2024 an inquiry into the Protestant churches in Germany also found that children had been abused and that it was covered up.
 
-如果教会里有人侵害过你，这不是你的错。你可以告诉信任的人，也可以找救助机构，和他们悄悄商量安全的办法。情况紧急，或者有孩子还在危险中，请马上报警。谁也不可以要你保密，或者催你饶恕。<br>
-If someone in a church has abused you, it is not your fault. You can tell someone you trust, and you can go to an aid organization and quietly work out a safe plan with them. In an emergency, or if a child is still in danger, call the police at once. Nobody may ask you to keep it secret or press you to forgive.
+如果教会里有人侵害过你，这不是你的错。你可以告诉信任的人，也可以找救助机构，请机构的人悄悄帮你想安全的办法。情况紧急，或者有孩子还在危险中，请马上报警。谁也不可以要你保密，或者催你饶恕。<br>
+If someone in a church has abused you, it is not your fault. You can tell someone you trust, and you can go to an aid organization, whose staff can quietly help you make a safe plan. In an emergency, or if a child is still in danger, call the police at once. Nobody may ask you to keep it secret or press you to forgive.
 
 ## 那么还能信吗 | Can one still believe?
 
 2000 年，教宗约翰·保禄二世公开求神赦免。他承认教会的人用过不合福音的手段，也得罪过犹太人。有人批评他说得太笼统。<br>
 In 2000 Pope John Paul II publicly asked God for forgiveness. He confessed that people of the church had used methods that did not fit the gospel, and had sinned against the Jews. Some criticized his words as too general.
 
-耶稣讲到假先知，说凭着果子就可以认出他们来（太 7:15-16）。所以，用教会的行为来问基督教，是公平的。许多基督徒回答，请看耶稣自己怎样说，怎样做。有人听了，还是不能信。<br>
-Jesus says that false prophets are known by their fruits (Matthew 7:15-16). So it is fair to question Christianity about what the church has done. Many Christians answer: look at what Jesus himself said and did. Some people hear this and still cannot believe.
+耶稣讲到假先知，说凭着果子就可以认出他们来（太 7:15-16）。所以，用教会的行为来问基督教，是公平的。有些基督徒承认这些事，也说教会必须负责，他们还是信。也有人知道了这些事，就不能信。<br>
+Jesus says that false prophets are known by their fruits (Matthew 7:15-16). So it is fair to question Christianity about what the church has done. Some Christians admit these wrongs, say that the church must answer for them, and still believe. Others learn of them and cannot believe.

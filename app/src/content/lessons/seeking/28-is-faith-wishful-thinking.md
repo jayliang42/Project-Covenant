@@ -63,14 +63,14 @@ sources:
   - label: { zh: "弗洛伊德《一个幻觉的未来》第 6 章，1928 年英译本（古腾堡计划）", en: "Sigmund Freud, The Future of an Illusion, chapter VI, translation of 1928 (Project Gutenberg)" }
     url: "https://www.gutenberg.org/cache/epub/76774/pg76774-images.html"
     kind: primary
-    supports: { zh: "宗教出于最古老、最强烈的愿望；对父亲的渴望；幻觉不一定是错的；女孩和王子；大多数教导不能证明，也不能推翻", en: "Religion as fulfilment of the oldest and strongest wishes; the longing for a father; an illusion is not necessarily an error; the girl and the prince; most doctrines can be neither proved nor refuted" }
+    supports: { zh: "宗教出于最古老、最强烈的愿望；对父亲的渴望；幻觉不一定是错的；女孩和王子；有些教导可以和妄想相比；大多数教导不能证明，也不能推翻，但这不使人有理由去相信", en: "Religion as fulfilment of the oldest and strongest wishes; the longing for a father; an illusion is not necessarily an error; the girl and the prince; some doctrines compared to delusions; most can be neither proved nor refuted, which gives no right to believe them" }
   - label: { zh: "弗洛伊德论宗教（网络哲学百科）", en: "Sigmund Freud: Religion (Internet Encyclopedia of Philosophy)" }
     url: "https://iep.utm.edu/freud-r/"
     kind: reference
     supports: { zh: "《一个幻觉的未来》发表于 1927 年；承认信仰出于愿望，不等于否定信仰", en: "The Future of an Illusion appeared in 1927; one can accept that belief is shaped by wishes without rejecting belief" }
   - label: { zh: "托马斯·内格尔语录（维基语录）", en: "Thomas Nagel (Wikiquote)" }
     url: "https://en.wikiquote.org/wiki/Thomas_Nagel"
-    supports: { zh: "内格尔 1997 年的书《最后的话》第 130 页", en: "Nagel's The Last Word (1997), page 130" }
+    supports: { zh: "内格尔 1997 年的书《最后的话》第 130–131 页", en: "Nagel's The Last Word (1997), pages 130-131" }
 ---
 
 ## 两个人的说法 | What two thinkers said
@@ -86,8 +86,8 @@ Sigmund Freud founded psychoanalysis. In 1927 he called religious teachings “i
 他解释说，这样的信念主要由愿望推动。例如，一个穷女孩相信会有王子来娶她。这很少发生，可是真的发生过。<br>
 He explained that such a belief is driven mainly by a wish. A poor girl, for example, believes that a prince will come and marry her. This is rare, but it has happened.
 
-弗洛伊德自己不信神。他认为，宗教的有些教导很不可能是真的，大多数既不能证明，也不能推翻。<br>
-Freud himself did not believe in God. He thought some religious teachings very unlikely, and said that most could be neither proved nor refuted.
+弗洛伊德自己不信神。他认为，宗教的有些教导很不可能是真的，可以和妄想相比。大多数教导既不能证明，也不能推翻。他又说，推翻不了，并不使人有理由去相信。<br>
+Freud himself did not believe in God. He thought some religious teachings so unlikely that they could be compared to delusions. Most, he said, could be neither proved nor refuted. He added that this gives nobody a right to believe them.
 
 ## 口渴的人 | A thirsty man
 
@@ -99,8 +99,8 @@ A critic of faith can go on to ask: besides the wish, do you have any other reas
 
 ## 不信的人也有愿望 | Unbelievers have wishes too
 
-哲学家内格尔不信神。1997 年，他在书里坦白地说，他希望没有神，不愿意宇宙是那样的。他说的是他自己，别的不信的人不一定这样想。<br>
-The philosopher Thomas Nagel does not believe in God. In a book of 1997 he wrote, “I hope there is no God!” He did not want the universe to be like that. He was speaking of himself, and other unbelievers may feel differently.
+哲学家内格尔不信神。1997 年，他在书里坦白地说，他希望没有神，不愿意宇宙是那样的。别的不信的人不一定这样想。<br>
+The philosopher Thomas Nagel does not believe in God. In a book of 1997 he wrote, “I hope there is no God!” He did not want the universe to be like that. Other unbelievers may feel differently.
 
 所以，信的人和不信的人都可以问自己：我的愿望有没有影响我的判断？<br>
 So believers and unbelievers alike can ask themselves: do my wishes affect my judgment?
