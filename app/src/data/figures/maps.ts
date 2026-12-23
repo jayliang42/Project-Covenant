@@ -65,7 +65,7 @@ function abraham(): SheetFigure {
     ],
     facts: [
       { name: t('吾珥', 'Ur'), text: t('他拉带着亚伯兰、撒莱和罗得离开这里，要往迦南去。', 'Terah leaves with Abram, Sarai and Lot. They mean to go to Canaan.'), refs: ['Genesis 11:31'] },
-      { name: t('哈兰', 'Haran'), text: t('他们走到这里就住下了。后来神叫亚伯兰离开，他就出发了。那年他七十五岁。', 'They stop here and settle. Later God tells Abram to leave, and he goes. He is seventy-five.'), refs: ['Genesis 11:31', 'Genesis 12:1-4'] },
+      { name: t('哈兰', 'Haran'), text: t('他们走到这里就住下了。神叫亚伯兰离开，他就出发了。那年他七十五岁。', 'They stop here and settle. God tells Abram to leave, and he goes. He is seventy-five.'), refs: ['Genesis 11:31', 'Genesis 12:1-4'] },
       { name: t('示剑', 'Shechem'), text: t('神说要把这地赐给他的后裔。他在这里筑了一座坛。', 'God says he will give this land to Abram’s offspring. Abram builds an altar.'), refs: ['Genesis 12:6-7'] },
       { name: t('伯特利东边', 'East of Bethel'), text: t('他在伯特利和艾中间搭帐棚，又筑了一座坛。', 'He camps between Bethel and Ai and builds another altar.'), refs: ['Genesis 12:8'] },
       { name: t('埃及', 'Egypt'), text: t('迦南有饥荒，他就下埃及去。', 'There is a famine in Canaan, so he goes down to Egypt.'), refs: ['Genesis 12:10'] },
@@ -93,7 +93,7 @@ function jacob(): SheetFigure {
     step(3, stitches(goFar, 2.8, 6, 4) + arrow(goFar, 0.6, 5)), step(4, thread(homeFar, { w: 3 }) + arrow(homeFar, 0.5, 5)), lens,
     ground('jacob-near', large, { detail: true, rivers: ['jordan', 'jordanLower', 'jabbok'], gap: 3 }),
     '<g clip-path="url(#jacob-near)">', hills(large, RANGE.slice(2, 3).concat(EAST)),
-    at(...large.to([35.43, 31.86]), stairway(), 0.82), at(...large.to([34.95, 32.18]), tent(), 0.8),
+    at(...large.to([35.43, 31.86]), stairway(), 0.82), at(...large.to([35.41, 32.13]), tent(), 0.6),
     step(2, stitches(g1) + arrow(g1, 0.4)), step(3, stitches(g2) + arrow(g2, 0.55)),
     step(4, thread(h1) + arrow(h1, 0.5)), step(5, thread(h2) + arrow(h2, 0.5)), step(6, thread(h3) + arrow(h3, 0.55)), step(7, thread(h4) + arrow(h4, 0.6)),
     '</g>',
@@ -117,9 +117,9 @@ function jacob(): SheetFigure {
     facts: [
       { name: t('别是巴', 'Beersheba'), text: t('以扫想杀他，他就从这里往哈兰去。', 'Esau wants to kill him, so he sets out from here for Haran.'), refs: ['Genesis 27:41-43', 'Genesis 28:10'] },
       { name: t('伯特利', 'Bethel'), text: t('他梦见一个梯子顶着天。神说会带他回到这地。', 'He dreams of a stairway that reaches heaven. God says he will bring him back to this land.'), refs: ['Genesis 28:12-15'] },
-      { name: t('哈兰', 'Haran'), text: t('他在舅舅拉班家里二十年，有了妻子、儿女和很多牲畜。', 'He spends twenty years with his uncle Laban and gains wives, children and many flocks.'), refs: ['Genesis 29:4-5', 'Genesis 31:41'] },
+      { name: t('哈兰', 'Haran'), text: t('他在舅舅拉班家里二十年，有了妻子、儿女和很多牲畜。', 'He spends twenty years with his uncle Laban and gains wives, children and many flocks.'), refs: ['Genesis 29:4-5', 'Genesis 30:43', 'Genesis 31:17-18', 'Genesis 31:41'] },
       { name: t('毘努伊勒', 'Peniel'), text: t('有一个人和他摔跤，直到黎明。他得了新名字，叫以色列。', 'A man wrestles with him until daybreak. He is given a new name, Israel.'), refs: ['Genesis 32:24-30'] },
-      { name: t('示剑', 'Shechem'), text: t('他和以扫和好以后，来到这里搭帐棚，筑了一座坛。', 'After he and Esau make peace, he camps here and builds an altar.'), refs: ['Genesis 33:4', 'Genesis 33:18-20'] },
+      { name: t('示剑', 'Shechem'), text: t('他和以扫和好以后，先到疏割，后来到示剑，在城东搭帐棚，筑了一座坛。', 'After he and Esau make peace, he goes to Succoth first. Then he comes to Shechem, camps east of the city and builds an altar.'), refs: ['Genesis 33:4', 'Genesis 33:17-20'] },
       { name: t('又到伯特利', 'Bethel again'), text: t('神叫他回到这里。他筑了一座坛，神又向他显现，赐福给他。', 'God tells him to return here. He builds an altar, and God appears again and blesses him.'), refs: ['Genesis 35:1-7', 'Genesis 35:9'] },
       { name: t('希伯仑', 'Hebron'), text: t('他终于来到父亲以撒那里。', 'At last he comes to his father Isaac.'), refs: ['Genesis 35:27'] },
     ],
@@ -146,7 +146,7 @@ function rebekah(): SheetFigure {
   return {
     id: 'rebekah-journey', kind: 'sheet', w: 320, h: Math.ceil(h + 48), art, mapCredit: true, walk: TAP, next: NEXT,
     title: t('为以撒找妻子的路', 'The road to find Isaac a wife'),
-    lead: t('一针一针的线是仆人去的路，实线是利百加来的路。他带了十匹骆驼。', 'The stitched line is the servant’s road. The solid line is Rebekah’s road. He took ten camels.'),
+    lead: t('一针一针的线是仆人去的路，实线是利百加来的路。仆人带了十匹骆驼。', 'The stitched line is the servant’s road. The solid line is Rebekah’s road. The servant took ten camels.'),
     note: t('拿鹤的城在哪里不确定。后来利百加说她哥哥拉班住在哈兰（创 27:43），所以图上画在哈兰一带。圣经没有写他们走哪条路，路线是示意。', 'The site of Nahor’s city is uncertain. Rebekah later says that her brother Laban lives in Haran (Genesis 27:43), so the map puts it near Haran. The Bible does not describe the roads, so the lines are only a sketch.'),
     labels: [
       put(s, home, t('亚伯拉罕家', 'Abraham’s home'), { side: 'l', narrow: true, knot: true, facts: [1], unsure: true }),
@@ -190,7 +190,7 @@ function hagar(): SheetFigure {
     lead: t('实线是她怀孕时逃走的路，一针一针的线是她带着孩子被打发走的路。', 'The solid line is her flight while she was pregnant. The stitched line is the road after she was sent away with her son.'),
     note: t('虚线圈里的地方只能标出大概。圣经说那口水泉在加低斯和巴列中间（创 16:14），巴列在哪里也不清楚。路线是示意。', 'The places in dashed rings can only be marked roughly. The Bible says the spring was between Kadesh and Bered (Genesis 16:14), and the site of Bered is not known either. The lines are only a sketch.'),
     labels: [
-      put(s, hebron, t('亚伯兰家', 'Abram’s home'), { side: 't', knot: true, facts: [1] }),
+      put(s, hebron, t('亚伯兰家', 'Abram’s home'), { side: 't', knot: true, facts: [1], unsure: true }),
       put(s, spring, t('水泉', 'The spring'), { side: 'l', knot: true, facts: [2], unsure: true }),
       put(s, [34.88, 31.14], t('别是巴旷野', 'Beersheba wilderness'), { side: 'r', narrow: true, knot: true, facts: [3] }),
       put(s, paran, t('巴兰的旷野', 'Wilderness of Paran'), { side: 'b', knot: true, facts: [4], unsure: true }),
@@ -213,32 +213,32 @@ function lot(): SheetFigure {
   const G = (...p: P[]) => p.map(s.to);
   const { bethel, hebron, zoar } = PLACE;
   const [nx, ny] = s.to([35.71, 31.85]);
-  const [sx, sy] = s.to([35.5, 31.14]);
+  const [sx, sy] = s.to([35.53, 31.19]);
   const abram = G(bethel, [35.27, 31.72], [35.14, 31.62], hebron);
   const trunk = G(bethel, [35.33, 31.89], [35.42, 31.87]);
   const north = G([35.42, 31.87], [35.5, 31.9], [35.56, 31.89]);
-  const south = G([35.42, 31.87], [35.4, 31.72], [35.32, 31.5], [35.32, 31.32], [35.36, 31.24]);
-  const flight = G([35.47, 31.08], [35.48, 31.0], zoar);
+  const south = G([35.42, 31.87], [35.4, 31.72], [35.32, 31.5], [35.32, 31.32], [35.39, 31.23]);
+  const flight = G([35.56, 31.155], [35.55, 31.09], zoar);
   const reed = (x: number, y: number) => at(x, y, ink([[0, 0], [-1, -5], [-4, -9]], 1) + ink([[0, 0], [0.5, -6], [0, -11]], 1) + ink([[0, 0], [2, -5], [5, -8]], 1));
   const art = [
     ground('lot-map', s, { detail: true, rivers: ['jordanLower'], gap: 3 }),
     '<g clip-path="url(#lot-map)">',
     hills(s, [[35.0, 31.98], [35.08, 31.84], [35.0, 31.7], [35.2, 31.36], [35.12, 31.22], [35.78, 31.6], [35.84, 31.4], [35.74, 31.3], [35.86, 31.74], [35.72, 31.0], [35.62, 30.9], [35.8, 31.12]]),
-    ...([[35.49, 32.06], [35.6, 32.04], [35.46, 31.97], [35.5, 31.81], [35.6, 31.95]] as P[]).map((p) => reed(...s.to(p))),
-    `<ellipse class="unsure" cx="${nx}" cy="${ny}" rx="37" ry="23"/><ellipse class="unsure" cx="${sx}" cy="${sy}" rx="44" ry="30"/>`,
-    at(...s.to([35.05, 31.9]), tent(), 0.66), at(...s.to([34.97, 31.52]), oak(), 0.9),
+    ...([[35.49, 32.06], [35.6, 32.04], [35.52, 31.99], [35.5, 31.81], [35.6, 31.95]] as P[]).map((p) => reed(...s.to(p))),
+    `<ellipse class="unsure" cx="${nx}" cy="${ny}" rx="37" ry="23"/><ellipse class="unsure" cx="${sx}" cy="${sy}" rx="41" ry="36"/>`,
+    at(...s.to([35.36, 31.97]), tent(), 0.66), at(...s.to([34.97, 31.52]), oak(), 0.9),
     step(3, ink(abram, 2.6)), step(2, thread(trunk) + arrow(trunk, 0.6) + stitches(north, 2.6, 4, 5) + stitches(south, 2.6, 4, 5)), step(5, stitches(flight, 2.6, 4, 4)), '</g>',
   ].join('');
   return {
     id: 'lot-and-sodom', kind: 'sheet', w: 320, h: Math.ceil(s.y + s.h + 5), art, mapCredit: true, walk: TAP, next: NEXT,
     title: t('罗得的选择', 'What Lot chose'),
     lead: t('红线是罗得，他往东走。另一条线是亚伯兰，他留在迦南。', 'The red line is Lot, who went east. The other line is Abram, who stayed in Canaan.'),
-    note: t('没有人能确定所多玛在哪里。较多人认为在死海南部，也有人认为在死海北边，所以图上画了两个圈。琐珥的位置也有争议。', 'Nobody is sure where Sodom was. More scholars look near the south of the Dead Sea, and some look north of it, so the map has two rings. The site of Zoar is debated too.'),
+    note: t('没有人能确定所多玛在哪里。较多人认为在死海南部，也有人认为在死海北边，所以图上画了两个圈。琐珥的位置也有争议。圣经没有写他们走哪条路，路线是示意。', 'Nobody is sure where Sodom was. More scholars look near the south of the Dead Sea, and some look north of it, so the map has two rings. The site of Zoar is debated too. The Bible does not describe the roads, so the lines are only a sketch.'),
     labels: [
       put(s, bethel, t('伯特利', 'Bethel'), { side: 't', knot: true, facts: [1] }),
       put(s, [35.8, 32.02], t('约旦河平原', 'Plain of the Jordan'), { side: 'c', kind: 'land', narrow: true, facts: [2] }),
       put(s, hebron, t('希伯仑', 'Hebron'), { side: 'b', knot: true, facts: [3] }),
-      put(s, [35.5, 31.14], t('所多玛？', 'Sodom?'), { side: 'c', kind: 'place', facts: [4], unsure: true }),
+      put(s, [35.53, 31.2], t('所多玛？', 'Sodom?'), { side: 'c', kind: 'place', facts: [4], unsure: true }),
       put(s, [35.71, 31.85], t('所多玛？', 'Sodom?'), { side: 'c', kind: 'place', facts: [4], unsure: true }),
       put(s, zoar, t('琐珥', 'Zoar'), { side: 'l', knot: true, facts: [5], unsure: true }),
       put(s, [35.5, 31.52], t('死海', 'Dead Sea'), { side: 'c', kind: 'water' }),
@@ -247,8 +247,8 @@ function lot(): SheetFigure {
       { name: t('伯特利东边', 'East of Bethel'), text: t('两家的牧人相争。亚伯兰让罗得先选。', 'Their herdsmen quarrel. Abram lets Lot choose first.'), refs: ['Genesis 13:3-9'] },
       { name: t('约旦河的平原', 'The plain of the Jordan'), text: t('罗得看见这里都是滋润的，就选了它。他的帐棚一直挪到所多玛。', 'Lot sees that it is well watered and chooses it. He moves his tents as far as Sodom.'), refs: ['Genesis 13:10-12'] },
       { name: t('希伯仑', 'Hebron'), text: t('亚伯兰搬到幔利的橡树那里住，筑了一座坛。', 'Abram goes to live by the oaks of Mamre and builds an altar.'), refs: ['Genesis 13:18'] },
-      { name: t('所多玛', 'Sodom'), text: t('罗得迟延不走，天使就拉着他一家人的手，把他们领出城外。后来神毁灭了那城。', 'Lot lingers, so the angels take his family by the hand and lead them out. Then God destroys the city.'), refs: ['Genesis 19:15-16', 'Genesis 19:24-25'] },
-      { name: t('琐珥', 'Zoar'), text: t('罗得到了这里，日头已经出来。他的妻子回头看，变成了一根盐柱。', 'The sun is up when Lot arrives. His wife has looked back and become a pillar of salt.'), refs: ['Genesis 19:22-26'] },
+      { name: t('所多玛', 'Sodom'), text: t('罗得迟延不走，天使就拉着他一家人的手，把他们领出城外。', 'Lot lingers, so the angels take his family by the hand and lead them out.'), refs: ['Genesis 19:15-16'] },
+      { name: t('琐珥', 'Zoar'), text: t('罗得到了这里，日头已经出来。神就毁灭了所多玛。他的妻子回头看，变成了一根盐柱。', 'The sun is up when Lot arrives. Then God destroys Sodom. His wife looks back and becomes a pillar of salt.'), refs: ['Genesis 19:22-26'] },
     ],
   };
 }

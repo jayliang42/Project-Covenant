@@ -18,12 +18,13 @@ const own = (key: string): P => {
   if (!known[key]) throw new Error(`Drawings: no place "${key}" in data/maps/batch2-places.json`);
   return [known[key].lon, known[key].lat];
 };
-/** Longitude and latitude. The second group comes from the same OpenBible.info point list as the first. */
+/** Longitude and latitude. Peniel and Shur come from the same OpenBible.info point list as the first group.
+    Zoar is es-Safi, the first candidate on OpenBible.info's current page: openbible.info/geo/modern/m28cd4b/al-safi */
 export const PLACE = {
   ur: own('Ur'), haran: own('Haran'), shechem: own('Shechem'), bethel: own('Bethel 1'), hebron: own('Hebron'),
   egypt: own('Egypt'), beersheba: own('Beersheba'), kadesh: own('Kadesh-barnea'),
   peniel: [35.70287, 32.184373] as P,
-  zoar: [35.419061, 30.926523] as P,
+  zoar: [35.487657, 31.036904] as P,
   shur: [33.247, 30.2354] as P,
 };
 

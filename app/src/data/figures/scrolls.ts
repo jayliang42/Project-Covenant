@@ -47,7 +47,7 @@ export const story = (): Scroll => ({
   scenes: [
     { name: t('创造', 'Creation'), text: t('神造了世界。人按神的形像被造。', 'God makes the world. Humans are made in his image.'), refs: ['Genesis 1-2'], art: acts[0] },
     { name: t('失落', 'Fall'), text: t('人不信任神，自己定善恶。人和神、和自己、和别人、和大地的关系都坏了。', 'Humans stop trusting God and decide good and evil for themselves. Things go wrong with God, within themselves, with each other and with the earth.'), refs: ['Genesis 3-11'], art: acts[1] },
-    { name: t('应许与以色列', 'Promise and Israel'), text: t('神呼召亚伯拉罕，应许万族要因他的后裔得福。以色列等候一位君王。', 'God calls Abraham and promises that all families will be blessed through his descendants. Israel waits for a king.'), refs: ['Genesis 12:1-3'], art: acts[2] },
+    { name: t('应许与以色列', 'Promise and Israel'), text: t('神呼召亚伯拉罕，应许万族要因他的后裔得福。以色列等候一位君王。', 'God calls Abraham and promises that all families will be blessed through his descendants. Israel waits for a king.'), refs: ['Genesis 12:1-3', 'Genesis 22:18'], art: acts[2] },
     { name: t('耶稣', 'Jesus'), text: t('等候的那一位来了。他死在十字架上，第三天复活。', 'The one they waited for comes. He dies on the cross and rises on the third day.'), refs: ['1 Corinthians 15:3-4'], art: acts[3] },
     { name: t('教会与万国', 'The church and the nations'), text: t('门徒把好消息带到万国。今天跟随耶稣的人就在这一幕里。', 'His followers take the good news to all nations. People who follow Jesus today are in this act.'), refs: ['Acts 1:8'], art: acts[4] },
     { name: t('新创造', 'New creation'), text: t('天地更新，神与人同住，不再有死亡。', 'Heaven and earth are made new. God lives with people, and there is no more death.'), refs: ['Revelation 21:1-4', 'Revelation 22:1-2'], art: acts[5] },
@@ -97,22 +97,22 @@ export const spread = (): Scroll => ({
   title: t('从该隐到巴别', 'From Cain to Babel'),
   lead: t('五个场景，按经文的次序。红线到巴别塔散开，又从一个家庭接着往前走。', 'Five scenes in the order of the text. The red line flies apart at Babel and goes on with one family.'),
   scenes: [
-    { name: t('该隐和亚伯', 'Cain and Abel'), text: t('兄弟两人都献上供物。该隐嫉妒，在田间杀了弟弟。神立了记号保护该隐。', 'Both brothers bring a gift. Cain is jealous and kills his brother in the field. God puts a mark on Cain to protect him.'), refs: ['Genesis 4:3-8', 'Genesis 4:15'], art: scenes[0] },
+    { name: t('该隐和亚伯', 'Cain and Abel'), text: t('兄弟两人都献上供物。该隐大大地发怒，在田间杀了弟弟。神立了记号保护该隐。', 'Both brothers bring a gift. Cain is very angry and kills his brother in the field. God puts a mark on Cain to protect him.'), refs: ['Genesis 4:3-8', 'Genesis 4:15'], art: scenes[0] },
     { name: t('洪水', 'The flood'), text: t('地上满了罪恶，神心中忧伤。挪亚一家和各样的动物进了方舟。', 'The earth is full of evil, and God is grieved. Noah’s family and every kind of animal go into the ark.'), refs: ['Genesis 6:5-8', 'Genesis 7:13-18'], art: scenes[1] },
     { name: t('虹的约', 'The covenant of the rainbow'), text: t('神和一切活物立约，水不再毁坏一切有血肉的物。', 'God makes a covenant with every living creature. A flood will never again destroy all flesh.'), refs: ['Genesis 8:20', 'Genesis 9:13-15'], art: scenes[2] },
-    { name: t('巴别塔', 'The tower of Babel'), text: t('人要造塔传扬自己的名。神变乱他们的言语，他们就分散了。', 'People build a tower to make a name for themselves. God confuses their language, and they scatter.'), refs: ['Genesis 11:4', 'Genesis 11:7-9'], art: scenes[3] },
+    { name: t('巴别塔', 'The tower of Babel'), text: t('人要造塔传扬自己的名。神变乱他们的言语，使他们分散在全地上。', 'People build a tower to make a name for themselves. God confuses their language and scatters them over the earth.'), refs: ['Genesis 11:4', 'Genesis 11:7-9'], art: scenes[3] },
     { name: t('亚伯兰', 'Abram'), text: t('神呼召一个人，说要叫他的名为大，地上的万族都要因他得福。', 'God calls one man. He says he will make his name great and that all the families of the earth will be blessed through him.'), refs: ['Genesis 12:1-3'], art: scenes[4] },
   ],
 });
 
 // ---------- ten lives ----------
 const DIED = t('就死了', 'then he died');
-const life = (zh: string, en: string, years: number, sonAt: number, sonZh: string, sonEn: string, ref: string) => ({ name: t(zh, en), years, sonAt, son: t(`${sonAt} 岁生${sonZh}`, `${sonEn} born when he was ${sonAt}`), end: DIED, refs: [ref] });
+const life = (zh: string, en: string, years: number, sonAt: number, sonZh: string, sonEn: string, ref: string) => ({ name: t(zh, en), years, sonAt, son: t(`${sonAt} 岁生${sonZh}`, `at ${sonAt}, father of ${sonEn}`), end: DIED, refs: [ref] });
 export const lives = (): Lives => ({
   id: 'enoch-generations', kind: 'lives', max: 969,
   title: t('从亚当到挪亚，十代人', 'Ten generations, Adam to Noah'),
   lead: t('每条线是一个人的一生，线越长，年岁越大。竖线停在“就死了”。以诺的线没有停住。', 'Each line is one life. A longer line means more years. The bar at the end is where “he died.” Enoch’s line has no bar.'),
-  note: t('线上的圆点是下一个名字出生的年岁。数字照创世记 5 章的写法；基督徒对这些年岁有不同的理解。挪亚的总年岁在创世记 9:29。', 'The dot on each line marks the age at which the next person was born. The numbers are the ones Genesis 5 gives, and Christians understand them in different ways. Noah’s total comes from Genesis 9:29.'),
+  note: t('线上的圆点是下一个名字出生的年岁。挪亚的圆点是五百岁，圣经在那里写他生了三个儿子。数字照创世记 5 章的写法；基督徒对这些年岁有不同的理解。挪亚的总年岁在创世记 9:29。', 'The dot on each line marks the age at which the next person was born. Noah’s dot stands at 500, where the Bible names his three sons. The numbers are the ones Genesis 5 gives, and Christians understand them in different ways. Noah’s total comes from Genesis 9:29.'),
   lives: [
     life('亚当', 'Adam', 930, 130, '塞特', 'Seth', 'Genesis 5:3-5'),
     life('塞特', 'Seth', 912, 105, '以挪士', 'Enosh', 'Genesis 5:6-8'),
