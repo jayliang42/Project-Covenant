@@ -74,8 +74,8 @@ On the map of the way home from Babylon, Babylon and Jerusalem are points from [
 The suggestions for Tarshish in the note on the picture of Jonah come from the Wikipedia article on [Tarshish](https://en.wikipedia.org/wiki/Tarshish).<br>
 约拿图的说明里关于他施的几种看法，取自维基百科[他施条目](https://en.wikipedia.org/wiki/Tarshish)。
 
-The places on the maps of Paul's way to Corinth, of his voyage to Rome and of the seven letters come from the current [OpenBible.info data](https://www.openbible.info/geo/) under CC BY 4.0; none of the points used comes from OpenStreetMap. The roads and the ship's course are drawn by hand, and so is the stop in the storm. That the island in Acts 28 is generally taken to be Malta, and that an island in the Adriatic has also been proposed, comes from the Wikipedia article on [Acts 28](https://en.wikipedia.org/wiki/Acts_28).<br>
-保罗到哥林多、保罗坐船去罗马、七封信这三张图上的地点，取自 [OpenBible.info 现在的数据](https://www.openbible.info/geo/)，授权是 CC BY 4.0，所用的点都不来自 OpenStreetMap。路线和航线是手工画的，风暴那一站也是手工放的。使徒行传 28 章的岛一般认为是马耳他，也有人提出亚得里亚海的一个岛，这一点取自维基百科[使徒行传 28 章条目](https://en.wikipedia.org/wiki/Acts_28)。
+The places on the maps of Paul's way to Corinth, of his voyage to Rome and of the seven letters come from the current [OpenBible.info data](https://www.openbible.info/geo/) under CC BY 4.0; none of the points used comes from OpenStreetMap. The roads and the ship's course are drawn by hand, and so is the stop in the storm. That the island in Acts 28 is generally taken to be Malta, and that an island off Dalmatia has also been proposed, comes from the Wikipedia articles on [Acts 28](https://en.wikipedia.org/wiki/Acts_28) and [Mljet](https://en.wikipedia.org/wiki/Mljet).<br>
+保罗到哥林多、保罗坐船去罗马、七封信这三张图上的地点，取自 [OpenBible.info 现在的数据](https://www.openbible.info/geo/)，授权是 CC BY 4.0，所用的点都不来自 OpenStreetMap。路线和航线是手工画的，风暴那一站也是手工放的。使徒行传 28 章的岛一般认为是马耳他，也有人提出达尔马提亚海岸边的一个岛，这一点取自维基百科[使徒行传 28 章条目](https://en.wikipedia.org/wiki/Acts_28)和[姆列特岛条目](https://en.wikipedia.org/wiki/Mljet)。
 
 <a id="artworks"></a>
 ## Public-Domain Artworks | 公有领域画作
