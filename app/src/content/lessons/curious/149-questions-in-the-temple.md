@@ -79,5 +79,5 @@ A scribe who heard Jesus answer well asked, “Which commandment is the greatest
 
 ## 耶稣的问题 | Jesus' own question
 
-“从此以后，没有人敢再问他什么。”（可 12:34）。接着耶稣反问：文士说基督是“大卫的子孙”，可是大卫在诗篇 110 篇里称他为“主”，他怎么又是大卫的子孙呢（可 12:35-37）？这些人来考问耶稣，最后要面对的，是耶稣自己是谁的问题。““你们说我是谁？”彼得的认信和背起十字架”一课讲了这个问题。<br>
-“No one dared ask him any question after that” (Mark 12:34). Then Jesus asked his own question: The scribes say that the Christ is the son of David, yet David in Psalm 110 calls him “Lord,” so how can he be David's son (Mark 12:35-37)? Those who came to test Jesus were finally left facing the question of who Jesus himself is. The lesson on Peter's confession takes up this question.
+“从此以后，没有人敢再问他什么。”（可 12:34）。接着耶稣反问：文士说基督是“大卫的子孙”，可是大卫在诗篇 110 篇里称他为“主”，他怎么又是大卫的子孙呢（可 12:35-37）？这些人来考问耶稣，最后要面对的，是耶稣自己是谁的问题。““你们说我是谁？”彼得的回答和背起十字架”一课讲了这个问题。<br>
+“No one dared ask him any question after that” (Mark 12:34). Then Jesus asked his own question: The scribes say that the Christ is the son of David, yet David in Psalm 110 calls him “Lord,” so how can he be David's son (Mark 12:35-37)? Those who came to test Jesus were finally left facing the question of who Jesus himself is. The lesson on Peter's answer takes up this question.

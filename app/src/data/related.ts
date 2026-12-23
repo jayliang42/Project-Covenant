@@ -564,7 +564,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会怎样用信经说明耶稣是谁', en: "Background · How the early creeds stated who Jesus is" } },
     { id: 'seeking/45-did-early-christians-worship-jesus', reason: { zh: '想查证 · 耶稣是神，是后来才有的说法吗？', en: "Checking the evidence · Was Jesus' divinity a later idea?" } },
     { id: 'seeking/51-isaiah-53', reason: { zh: '接着想 · 以赛亚书 53 章说的是谁？', en: "Thinking further · Who is Isaiah 53 about?" } },
-    { id: 'curious/145-who-do-you-say-i-am', reason: { zh: '相关一课 · “你们说我是谁？”彼得的认信和背起十字架', en: "Related lesson · “Who do you say that I am?” Peter's confession and taking up the cross" } },
+    { id: 'curious/145-who-do-you-say-i-am', reason: { zh: '相关一课 · “你们说我是谁？”彼得的回答和背起十字架', en: "Related lesson · “Who do you say that I am?” Peter's answer and taking up the cross" } },
   ],
   'new/25-growing-in-character': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 各传统怎样理解成圣', en: "Going deeper · How the traditions understand sanctification" } },
@@ -1217,7 +1217,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/40-women-who-followed-jesus', reason: { zh: '相关一课 · 跟随耶稣的妇女：从加利利到空坟墓', en: "Related lesson · The women who followed Jesus: from Galilee to the empty tomb" } },
     { id: 'curious/50-the-transfiguration', reason: { zh: '接着读 · 登山变像：三个门徒看见的荣耀', en: "Next · The transfiguration: the glory three disciples saw" } },
     { id: 'curious/27-peter', reason: { zh: '接着读 · 彼得：跌倒又被挽回的门徒', en: "Next · Peter: the disciple who fell and was restored" } },
-    { id: 'curious/145-who-do-you-say-i-am', reason: { zh: '相关一课 · “你们说我是谁？”彼得的认信和背起十字架', en: "Related lesson · “Who do you say that I am?” Peter's confession and taking up the cross" } },
+    { id: 'curious/145-who-do-you-say-i-am', reason: { zh: '相关一课 · “你们说我是谁？”彼得的回答和背起十字架', en: "Related lesson · “Who do you say that I am?” Peter's answer and taking up the cross" } },
   ],
   'new/42-rest-and-sabbath': [
     { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
@@ -1579,7 +1579,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'new/17-money-and-giving', reason: { zh: '动手做 · 金钱和奉献', en: "Try it · Money and giving" } },
     { id: 'seeking/12-grace', reason: { zh: '接着想 · 恩典：为什么得救不能靠自己挣？', en: "Thinking further · Grace: why salvation can't be earned" } },
     { id: 'deeper/125-teaching-children', reason: { zh: '相关一课 · 带孩子认识圣经：在家里和在教会', en: "Related lesson · Helping children know the Bible: at home and at church" } },
-    { id: 'curious/120-bartimaeus', reason: { zh: '接着读 · 瞎子巴底买：大卫的子孙啊，可怜我吧！', en: "Next · Blind Bartimaeus: Son of David, have mercy on me!" } },
+    { id: 'curious/120-bartimaeus', reason: { zh: '接着读 · 巴底买：大卫的子孙啊，可怜我吧！', en: "Next · Bartimaeus: Son of David, have mercy on me!" } },
   ],
   'deeper/140-the-seed-thread': [
     { id: 'deeper/01-covenant-thread', reason: { zh: '背景 · 圣约主线：从挪亚、亚伯拉罕、西奈、大卫到新约', en: "Background · The Covenant Thread: Noah, Abraham, Sinai, David, and the New Covenant" } },
@@ -3292,7 +3292,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/60-the-man-born-blind', reason: { zh: '相关一课 · 生来瞎眼的人：从看不见到看见', en: "Related lesson · The man born blind: from blindness to sight" } },
     { id: 'curious/20-the-last-week', reason: { zh: '相关一课 · 耶稣的最后一周：从进城到空坟墓', en: "Related lesson · The last week of Jesus: from the entry to the empty tomb" } },
     { id: 'new/78-short-prayers', reason: { zh: '动手做 · 简短的祷告：“主啊，救我！”', en: "Try it · Short prayers: “Lord, save me!”" } },
-    { id: 'curious/122-ten-lepers', reason: { zh: '接着读 · 十个长大麻风的：那九个在哪里呢？', en: "Next · Ten lepers: where are the nine?" } },
+    { id: 'curious/122-ten-lepers', reason: { zh: '接着读 · 十个长大麻风的人：那九个在哪里呢？', en: "Next · Ten men with leprosy: where are the nine?" } },
   ],
   'curious/121-pool-of-bethesda': [
     { id: 'curious/60-the-man-born-blind', reason: { zh: '接着读 · 生来瞎眼的人：从看不见到看见', en: "Next · The man born blind: from blindness to sight" } },
@@ -3940,7 +3940,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/341-the-stone-thread': [
     { id: 'deeper/122-the-water-thread', reason: { zh: '相关一课 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Related lesson · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
-    { id: 'curious/145-who-do-you-say-i-am', reason: { zh: '相关一课 · “你们说我是谁？”彼得的认信和背起十字架', en: "Related lesson · “Who do you say that I am?” Peter's confession and taking up the cross" } },
+    { id: 'curious/145-who-do-you-say-i-am', reason: { zh: '相关一课 · “你们说我是谁？”彼得的回答和背起十字架', en: "Related lesson · “Who do you say that I am?” Peter's answer and taking up the cross" } },
     { id: 'deeper/354-the-wilderness-thread', reason: { zh: '接着读 · 旷野的主线：从夏甲的水泉到“在旷野预备耶和华的路”', en: "Next · The wilderness thread: from Hagar's spring to “Prepare the way of Yahweh in the wilderness”" } },
   ],
   'new/120-changing-churches': [
@@ -5291,7 +5291,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/521-mark-10': [
     { id: 'curious/56-children-and-the-rich-man', reason: { zh: '相关一课 · 小孩子和有钱的人：谁能进神的国？', en: "Related lesson · The children and the rich man: who can enter God's kingdom?" } },
-    { id: 'curious/120-bartimaeus', reason: { zh: '相关一课 · 瞎子巴底买：大卫的子孙啊，可怜我吧！', en: "Related lesson · Blind Bartimaeus: Son of David, have mercy on me!" } },
+    { id: 'curious/120-bartimaeus', reason: { zh: '相关一课 · 巴底买：大卫的子孙啊，可怜我吧！', en: "Related lesson · Bartimaeus: Son of David, have mercy on me!" } },
     { id: 'new/17-money-and-giving', reason: { zh: '动手做 · 金钱和奉献', en: "Try it · Money and giving" } },
     { id: 'deeper/537-mark-14', reason: { zh: '接着读 · 读马可福音 14 章：香膏、最后的晚餐和客西马尼', en: "Next · Reading Mark 14: the ointment, the Last Supper, and Gethsemane" } },
   ],

@@ -3,80 +3,111 @@ title:
   zh: "毕士大池边：你要痊愈吗？"
   en: "At the pool of Bethesda: do you want to be made well?"
 summary:
-  zh: "毕士大池边，耶稣问一个病了三十八年的人：你要痊愈吗？医治发生在安息日，引起争论。"
-  en: "At the pool of Bethesda Jesus asks a man ill for thirty-eight years if he wants to be well. The Sabbath healing sparks controversy."
+  zh: "耶路撒冷的毕士大池边躺着许多病人。耶稣问一个病了三十八年的人，要不要痊愈。"
+  en: "Many sick people lie by the pool of Bethesda in Jerusalem. Jesus asks a man who has been ill for thirty-eight years whether he wants to be made well."
 unit: jesus-people
 order: 2
 minutes: 6
 status: published
 review: checked
 art: river-of-life
+steps: true
 scripture:
   - ref: 约翰福音 5:6
     refEn: John 5:6
     text:
       zh: "耶稣看见他躺着，知道他病了许久，就问他说：“你要痊愈吗？”"
       en: "When Jesus saw him lying there, and knew that he had been sick for a long time, he asked him, “Do you want to be made well?”"
-  - ref: 约翰福音 5:17
-    refEn: John 5:17
-    text:
-      zh: "耶稣就对他们说：“我父做事直到如今，我也做事。”"
-      en: "But Jesus answered them, “My Father is still working, so I am working, too.”"
 reflect:
   - { zh: "那人说“没有人把我放在池子里”。你有没有觉得自己孤单无助、没有人帮你的时候？", en: "The man said, “I have no one to put me into the pool.” Have you felt alone, with no one to help?" }
   - { zh: "耶稣问：“你要痊愈吗？”在你的生活里，你真心想要神改变的是什么？", en: "Jesus asked, “Do you want to be made well?” What in your life do you sincerely want God to change?" }
 check:
-  - q: { zh: "池边那个人病了多少年？", en: "How long had the man at the pool been ill?" }
+  - q: { zh: "毕士大池边有一个人病了三十八年。耶稣问他要不要痊愈，他怎样回答（约 5:7）？", en: "A man by the pool of Bethesda had been ill for thirty-eight years. Jesus asked him whether he wanted to be made well. What did he answer (John 5:7)?" }
+    section: 1
     options:
-      - { zh: "三十八年", en: "Thirty-eight years" }
-      - { zh: "十八年", en: "Eighteen years" }
-      - { zh: "十二年", en: "Twelve years" }
-    answer: 0
-    explain: { zh: "约翰福音 5:5 说那人病了三十八年。十八年是被鬼附而弯腰的女人（路 13:11），十二年是患血漏的女人（可 5:25）。", en: "John 5:5 says the man had been ill thirty-eight years. Eighteen years was the woman bent over (Luke 13:11); twelve years, the woman with bleeding (Mark 5:25)." }
-  - q: { zh: "为什么有人反对这个人拿着褥子走？", en: "Why did some object to the man carrying his mat?" }
+      - { zh: "说他早就不想痊愈了", en: "That he no longer wanted to be made well" }
+      - { zh: "说他没有钱去请医生", en: "That he had no money for a doctor" }
+      - { zh: "说没有人帮他下池子", en: "That he had no one to help him into the pool" }
+    answer: 2
+    explain: { zh: "他说，水动的时候，没有人把他放在池子里。他正去的时候，就有别人比他先下去（约 5:7）。", en: "He said that he had no one to put him into the pool when the water was stirred, and while he was on his way, someone else stepped down before him (John 5:7)." }
+  - q: { zh: "耶稣医好了毕士大池边一个病了三十八年的人，他拿着褥子走了。有人说他这样做不可以，因为什么（约 5:10）？", en: "Jesus healed a man by the pool of Bethesda who had been ill for thirty-eight years, and the man walked away carrying his mat. Why did some people say that this was not allowed (John 5:10)?" }
+    section: 2
     options:
-      - { zh: "因为那天是安息日", en: "Because it was the Sabbath" }
-      - { zh: "因为他是在圣殿里", en: "Because he was in the temple" }
-      - { zh: "因为他没有先见祭司", en: "Because he had not seen a priest first" }
-    answer: 0
-    explain: { zh: "那人痊愈，拿起褥子走了，“那天是安息日”，犹太人的一些领袖就对他说：“今天是安息日，你拿褥子是不可的”（约 5:9-10）。约翰记下了他们对拿褥子的反对。", en: "The man was healed and carried his mat, and that day was a Sabbath, so some of the Jewish leaders said it was not lawful for him to carry his mat (John 5:9-10). John records their objection to the mat." }
-  - q: { zh: "耶稣问“你要痊愈吗？”，那人怎样回答？", en: "When Jesus asked, Do you want to be healed? how did the man answer?" }
+      - { zh: "因为那张褥子是别人的", en: "Because the mat belonged to someone else" }
+      - { zh: "因为那一天是安息日", en: "Because that day was the Sabbath" }
+      - { zh: "因为他还没有见过祭司", en: "Because he had not yet seen a priest" }
+    answer: 1
+    explain: { zh: "他们说：“今天是安息日，你拿褥子是不可的”（约 5:10）。安息日是停工休息的日子，先知耶利米说过那天不要担担子（耶 17:21）。", en: "They said, “It is the Sabbath. It is not lawful for you to carry the mat” (John 5:10). The Sabbath is the day of rest from work, and the prophet Jeremiah had said to carry no burden on it (Jeremiah 17:21)." }
+  - q: { zh: "耶稣在安息日医好了毕士大池边的病人，有些人因此逼迫他。耶稣怎样回答他们（约 5:17）？", en: "Jesus healed the sick man by the pool of Bethesda on the Sabbath, and some people persecuted him for it. How did Jesus answer them (John 5:17)?" }
+    section: 4
     options:
-      - { zh: "没有人把我放进池子", en: "No one puts me into the pool" }
-      - { zh: "我早已不想再痊愈了", en: "I gave up wanting to be healed" }
-      - { zh: "我的病很快就会好的", en: "I will be well soon" }
+      - { zh: "他的父做事，他也做事", en: "His Father is working, and so is he" }
+      - { zh: "他不知道那天是安息日", en: "He had not known that it was the Sabbath" }
+      - { zh: "那个病人不能再等一天", en: "The sick man could not wait another day" }
     answer: 0
-    explain: { zh: "他回答：“先生，水动的时候，没有人把我放在池子里；我正去的时候，就有别人比我先下去”（约 5:7）。这一课说，他没有直接说“要”，只说出了自己的无助。", en: "He answered that he had no one to put him into the pool when the water was stirred, and while he was going, someone else stepped down before him (John 5:7). The lesson says he never said yes outright; he spoke of his helplessness." }
+    explain: { zh: "耶稣说：“我父做事直到如今，我也做事”（约 5:17）。他说的“我父”就是神，听见的人明白他的意思（约 5:18）。", en: "Jesus said, “My Father is still working, so I am working, too” (John 5:17). By “my Father” he meant God, and those who heard him understood this (John 5:18)." }
+  - type: order
+    q: { zh: "把约翰福音 5 章里毕士大池边的故事按先后排好。", en: "Put the story of the man by the pool of Bethesda in order, as John 5 tells it." }
+    section: 5
+    items:
+      - { zh: "耶稣问病人，要不要痊愈", en: "Jesus asks the sick man whether he wants to be made well" }
+      - { zh: "病人拿起褥子走了", en: "The man takes up his mat and walks" }
+      - { zh: "有人说，安息日不可拿褥子", en: "Some say that he may not carry a mat on the Sabbath" }
+      - { zh: "耶稣在殿里遇见他", en: "Jesus finds him in the temple" }
+      - { zh: "他告诉人，医好他的是耶稣", en: "He tells people that it was Jesus who healed him" }
+    explain: { zh: "见约翰福音 5:6、5:9、5:10、5:14 和 5:15。他起先不知道医好他的是谁（约 5:13）。", en: "See John 5:6, 5:9, 5:10, 5:14 and 5:15. At first he did not know who had healed him (John 5:13)." }
+sources:
+  - label: { zh: "《新美国圣经》约翰福音 5 章及注释（梵蒂冈网站，英文）", en: "New American Bible, John 5, with notes (Vatican website)" }
+    url: "https://www.vatican.va/archive/ENG0839/__PXD.HTM"
+    kind: reference
+    supports: { zh: "早期的希腊文抄本都没有第 4 节（5:4 的注释）；耶稣从来没有把罪和苦难一对一地连在一起（5:14 的注释）；斐洛和一些拉比坚持说，神的看顾在安息日没有停下，万物靠它存在，孩子也在那天出生（5:17 的注释）", en: "The early Greek manuscripts all lack verse 4 (note on 5:4); Jesus never drew a one-to-one connection between sin and suffering (note on 5:14); Philo and some rabbis insisted that God's providence remains active on the Sabbath, keeping all things in existence and giving life in birth (note on 5:17)" }
 ---
 
 ## 池边的病人 | The sick by the pool
 
-“在耶路撒冷，靠近羊门有一个池子，希伯来话叫作毕士大，旁边有五个廊子；里面躺着瞎眼的、瘸腿的、血气枯干的许多病人”（约 5:2-3）。<br>
-In Jerusalem by the sheep gate was a pool called Bethesda, with five porches, where “a great multitude of those who were sick, blind, lame, or paralyzed” lay (John 5:2-3).
+《约翰福音》是新约里讲耶稣生平的一卷书。它说，耶路撒冷有一个池子，叫毕士大。池边躺着许多病人，有人看不见，有人瘸腿，有人瘫痪（约 5:2-3）。<br>
+The Gospel of John is one of the books of the New Testament that tell the life of Jesus. It says that there was a pool in Jerusalem called Bethesda. Many sick people lay beside it. Some were blind, some were lame, and some were paralyzed (John 5:2-3).
 
-人们等候水动，相信谁先下去就能痊愈。和合本把这部分放在括号里，注明是“有古卷加”的；英文 WEB 译本则放在正文里。这表示有些古抄本有这几句，有些没有。<br>
-People waited for the water to move, believing that whoever went in first would be healed. The Chinese Union Version places this part in brackets, noting that some ancient manuscripts add it; the WEB includes it in the text. This shows that some ancient manuscripts contain these lines and others do not.
+病人盼着池水动起来（约 5:7）。约翰福音 5:4 说，有天使下来搅动水，水动以后谁先下去，谁的病就好。早期的希腊文抄本都没有这一节，所以和合本把它放在括号里。<br>
+The sick people hoped for the water to move (John 5:7). John 5:4 says that an angel came down and stirred the water, and whoever stepped in first was healed. The early Greek manuscripts all lack this verse, so the Chinese Union Version puts it in brackets.
 
-## “你要痊愈吗？” | “Do you want to be made well?”
+有一个人病了三十八年。耶稣看见他躺着，就问他：“你要痊愈吗？”（约 5:5-6）。<br>
+One man had been ill for thirty-eight years. Jesus saw him lying there and asked him, “Do you want to be made well?” (John 5:5-6).
 
-“在那里有一个人，病了三十八年。耶稣看见他躺着，知道他病了许久，就问他说”：“你要痊愈吗？”（约 5:5-6）。<br>
-“A certain man was there who had been sick for thirty-eight years. When Jesus saw him lying there, and knew that he had been sick for a long time, he asked him,” “Do you want to be made well?” (John 5:5-6).
+## “拿你的褥子走吧” | “Take up your mat, and walk”
 
-这个问题听起来奇怪，但病了这么久的人，可能早已不敢盼望。他回答：“先生，水动的时候，没有人把我放在池子里；我正去的时候，就有别人比我先下去”（约 5:7）。他没有直接说“要”，只说出了自己的无助。<br>
-The question sounds strange, yet someone ill for so long may have stopped daring to hope. He answered, “Sir, I have no one to put me into the pool when the water is stirred up, but while I’m coming, another steps down before me” (John 5:7). He did not say “yes”; he only spoke of his helplessness.
+病人说，水动的时候，没有人把他放在池子里。他正去的时候，就有别人先下去了（约 5:7）。<br>
+The sick man said that he had no one to put him into the pool when the water was stirred. While he was on his way, someone else stepped in first (John 5:7).
 
-## “起来，拿你的褥子走吧！” | “Arise, take up your mat, and walk”
+耶稣对他说：“起来，拿你的褥子走吧！”那人立刻痊愈，拿起褥子来走了（约 5:8-9）。耶稣没有等水动。约翰也没有写，他先问过那人信不信。<br>
+Jesus said to him, “Arise, take up your mat, and walk.” At once the man was made well, took up his mat and walked (John 5:8-9). Jesus did not wait for the water to move. Nor does John say that he first asked the man whether he believed.
 
-“耶稣对他说”：“起来，拿你的褥子走吧！”“那人立刻痊愈，就拿起褥子来走了”（约 5:8-9）。他不需要等水动，也不需要有人把他放进池子。耶稣的一句话就够了。<br>
-“Jesus said to him,” “Arise, take up your mat, and walk.” “Immediately, the man was made well, and took up his mat and walked” (John 5:8-9). He did not need the water to move or someone to carry him in. A word from Jesus was enough.
+经文没有说，这人病得久是因为他不想好。也许你也病了很久，祷告了却没有好。这不表示你不想好，也不表示你信心太小。请照常看医生。<br>
+The text does not say that the man had been ill so long because he did not want to be well. Perhaps you too have been ill for a long time, and have prayed and are not healed. This does not mean that you do not want to be well, or that your faith is too small. Please see your doctor as usual.
 
-## 安息日的争论 | The Sabbath dispute
+## 谁叫你拿褥子的 | Who told you to carry it?
 
-“那天是安息日，所以犹太人对那医好的人说”：“今天是安息日，你拿褥子是不可的。”（约 5:9-10）。这里的“犹太人”指一些宗教领袖；耶稣自己也是犹太人。后来耶稣在殿里遇见他，对他说：“你已经痊愈了，不要再犯罪，恐怕你遭遇的更加利害”（约 5:14）。这句话提醒他身体之外更深的需要；约翰福音在别处也清楚地说，疾病不一定是某个人犯罪的结果（约 9:3）。<br>
-“Now it was the Sabbath on that day. So the Jews said to him who was cured,” “It is the Sabbath. It is not lawful for you to carry the mat” (John 5:9-10). Here “the Jews” means some of the religious leaders; Jesus was Jewish too. Later Jesus found him in the temple and said, “Behold, you are made well. Sin no more, so that nothing worse happens to you” (John 5:14). These words point him to a deeper need than his body's; elsewhere John's Gospel makes clear that illness is not always the result of a person's sin (John 9:3).
+那天是安息日，就是律法叫人停工休息的日子。有些犹太人对那人说，安息日不可拿褥子（约 5:9-10）。先知耶利米说过，安息日不要担担子（耶 17:21-22）。约翰写的是“犹太人”，这里指一些反对耶稣这样做的人。耶稣自己也是犹太人。<br>
+That day was the Sabbath, the day on which the law told people to rest from work. Some Jews told the man that he was not allowed to carry his mat on the Sabbath (John 5:9-10). The prophet Jeremiah had said to carry no burden on that day (Jeremiah 17:21-22). John writes “the Jews,” and here he means some people who objected to what Jesus did. Jesus himself was a Jew.
 
-有人因为耶稣在安息日医病而反对他。耶稣说：“我父做事直到如今，我也做事”（约 5:17）。约翰说，他们更想杀他，因为他“称神为他的父，将自己和神当作平等”（约 5:18）。<br>
-Some opposed Jesus for healing on the Sabbath. Jesus said, “My Father is still working, so I am working, too” (John 5:17). John says they sought all the more to kill him, because he “called God his own Father, making himself equal with God” (John 5:18).
+他们问那人，是谁叫他拿褥子走的。他不知道，因为耶稣已经离开了（约 5:11-13）。<br>
+They asked the man who had told him to take up his mat and walk. He did not know, because Jesus had already left (John 5:11-13).
 
-“安息日和主日：基督徒怎样守第四条诫命”一课讲安息日，“新旧约抄本是怎么保存下来的”一课介绍古抄本，“生来瞎眼的人：从看不见到看见”一课讲约翰福音里另一个医治的故事。<br>
-The lesson on the Sabbath and the Lord's Day discusses the Sabbath, the lesson on how the manuscripts were preserved introduces ancient manuscripts, and the lesson on the man born blind tells another healing story from John.
+## 在殿里 | In the temple
+
+后来耶稣在圣殿里遇见那个得医治的人，对他说：“你已经痊愈了，不要再犯罪，恐怕你遭遇的更加利害”（约 5:14）。<br>
+Later Jesus found the man he had healed in the temple and said to him, “Behold, you are made well. Sin no more, so that nothing worse happens to you” (John 5:14).
+
+约翰没有说这人犯过什么罪，也没有说他的病是从罪来的。耶稣论到另一个人说，他生来看不见，不是因为他或他父母犯了罪（约 9:3）。所以，不可以看见别人生病，就说他犯了罪。同一章后面，耶稣说到将来的审判（约 5:29）。“更加利害”的事，可能指的就是审判。<br>
+John does not say what sin the man had committed, or that his illness came from sin. Of another man Jesus said that he was born blind, and that neither he nor his parents had sinned to cause it (John 9:3). So when we see that someone is ill, we may not say that he has sinned. Later in the same chapter Jesus speaks of a judgment to come (John 5:29). The “worse” thing may be that judgment.
+
+那人就去告诉那些犹太人，医好他的是耶稣（约 5:15）。<br>
+The man went and told those Jews that it was Jesus who had healed him (John 5:15).
+
+## 在安息日做事 | Working on the Sabbath
+
+有些人因为耶稣在安息日医病，就逼迫他。耶稣说，他的父做事直到如今，他也做事（约 5:16-17）。一些犹太拉比也说，神在安息日没有停下看顾万物的工作。<br>
+Some people persecuted Jesus because he had healed on the Sabbath. Jesus said that his Father was still working, and so he was working too (John 5:16-17). Some Jewish rabbis also said that God does not stop caring for all things on the Sabbath.
+
+听见的人明白，他称神为他的父，把自己和神当作平等。他们就越发想要杀他（约 5:18）。耶稣回答他们说，父所做的事，子也照样做（约 5:19）。<br>
+Those who heard him understood that he called God his own Father and made himself equal with God. They wanted all the more to kill him (John 5:18). Jesus answered them that whatever the Father does, the Son does too (John 5:19).
