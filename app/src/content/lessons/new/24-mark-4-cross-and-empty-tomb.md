@@ -37,7 +37,7 @@ check:
     options:
       - { zh: "在圣殿里和他们见面", en: "Meet them in the temple" }
       - { zh: "先问他们为什么逃走", en: "First ask them why they fled" }
-      - { zh: "先到加利利去等他们", en: "Go before them into Galilee" }
+      - { zh: "比他们先到加利利去", en: "Go before them into Galilee" }
     answer: 2
     explain: { zh: "门徒还没有逃走，耶稣就已经讲到以后再见面。空坟墓里的少年人后来又提起这句话（可 16:7）。", en: "Before the disciples have fled, Jesus already speaks of meeting them again. The young man in the empty tomb later repeats these words (Mark 16:7)." }
   - q: { zh: "祭司长把耶稣交给彼拉多。按马可福音，彼拉多看出他们为什么这样做（可 15:10）？", en: "The chief priests handed Jesus over to Pilate. According to Mark, what did Pilate see as their reason (Mark 15:10)?" }

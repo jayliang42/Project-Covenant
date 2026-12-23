@@ -95,8 +95,8 @@ Jesus rides into the city on a colt. The prophet Zechariah had written of a humb
 马可把无花果树的故事分成两半，中间放进圣殿里的事（可 11:12-21）。你可以把两件事对照着读：树有叶子，没有果子；圣殿本该是“万国祷告的殿”（可 11:17）。<br>
 Mark divides the story of the fig tree into two halves and places the events in the temple between them (Mark 11:12-21). You can read the two side by side. The tree has leaves and no fruit. The temple was to be “a house of prayer for all the nations” (Mark 11:17).
 
-11:24 讲到祈求就必得着。请和 14:36 一起读：耶稣自己也求过一件事，又把它交给父。<br>
-11:24 says that those who ask will receive. Please read it together with 14:36, where Jesus himself asks for something and leaves it to the Father.
+11:24 讲到祈求就必得着。请和 14:36 一起读：耶稣自己也求过一件事，又把它交给父。如果你求过，却没有得着，请不要断定是信心不够。<br>
+11:24 says that those who ask will receive. Please read it together with 14:36, where Jesus himself asks for something and leaves it to the Father. If you have asked and not received, please do not conclude that your faith was too weak.
 
 ## 第 12 章：殿里的问答 | Chapter 12: Questions in the temple
 

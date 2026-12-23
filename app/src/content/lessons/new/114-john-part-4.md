@@ -91,8 +91,8 @@ Notice who comes to bury Jesus. You have met one of them in earlier chapters.
 
 ## 第 20 章：坟墓空了 | Chapter 20: The tomb is empty
 
-先后来到的有抹大拉的马利亚、两个门徒，还有后来的多马。留意每个人看见了什么，听见了什么，怎样信了。“那没有看见就信的有福了”（约 20:29），这句话也说到后来的读者。<br>
-Mary Magdalene comes first, then two disciples, and later there is Thomas. Notice what each of them sees and hears, and how each comes to believe. “Blessed are those who have not seen, and have believed” (John 20:29): these words also speak of later readers.
+最先来到坟墓的是抹大拉的马利亚，接着是两个门徒。多马是后来在屋里见到耶稣的（约 20:26）。留意每个人看见了什么，听见了什么，怎样信了。“那没有看见就信的有福了”（约 20:29），这句话也说到后来的读者。<br>
+Mary Magdalene comes to the tomb first, and then two disciples. Thomas sees Jesus later, indoors (John 20:26). Notice what each of them sees and hears, and how each comes to believe. “Blessed are those who have not seen, and have believed” (John 20:29): these words also speak of later readers.
 
 门徒关着门，因为怕“犹太人”（约 20:19）。他们自己也是犹太人，怕的是那些捉拿耶稣的领袖。<br>
 The disciples have locked the doors for fear of “the Jews” (John 20:19). They are Jews themselves. The people they fear are the leaders who had Jesus arrested.

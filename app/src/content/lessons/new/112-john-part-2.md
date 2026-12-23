@@ -99,7 +99,7 @@ In 8:58 Jesus says “I AM”. Many Christians hold that he uses here the name t
 
 ## 第 9 章：看见了的人 | Chapter 9: The man who can see
 
-这一章像一场审问。有人反复盘问那个从前看不见的人，连他的父母也害怕，不敢多说（约 9:22）。留意他每一次怎样讲到耶稣。他没有说自己知道的比实际多。<br>
+这一章像一场审问。有人反复盘问那个从前看不见的人，连他的父母也害怕，不敢多说（约 9:22）。留意他每一次怎样讲到耶稣。他知道多少，就说多少。<br>
 This chapter is like a court hearing. The man who used to be blind is questioned again and again. Even his parents are afraid and say little (John 9:22). Notice how he speaks of Jesus each time. He does not claim to know more than he does.
 
 ## 第 10 章：好牧人 | Chapter 10: The good shepherd
