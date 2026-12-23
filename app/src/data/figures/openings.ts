@@ -28,6 +28,7 @@ import { DIFFICULT } from './openings17.ts';
 import { SEARCHING } from './openings18.ts';
 import { HURTING } from './openings19.ts';
 import { HISTORY_TOO } from './openings21.ts';
+import { NEW_LIFE } from './openings22.ts';
 import { HISTORY } from './openings20.ts';
 
 export { TALL, WIDE, type Opening } from './openings-kit.ts';
@@ -371,6 +372,7 @@ const DRAWINGS: Record<string, () => Opening> = {
   ...HURTING,
   ...HISTORY_TOO,
   ...HISTORY,
+  ...NEW_LIFE,
 };
 export const OPENING_IDS = Object.keys(DRAWINGS);
 
