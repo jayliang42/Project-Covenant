@@ -83,6 +83,9 @@ The places on the map of the birth of Jesus and on the map of the Sea of Galilee
 The heights of Jerusalem (754 m) and Jericho (258 m below sea level) on the drawing of the road to Jericho come from the Wikipedia articles on [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem) and [Jericho](https://en.wikipedia.org/wiki/Jericho), and are rounded on the drawing. That the site of Emmaus is not settled, and that several sites have been proposed, comes from the article on [Emmaus](https://en.wikipedia.org/wiki/Emmaus).<br>
 下耶利哥的路那张图上，耶路撒冷的高度（754 米）和耶利哥的高度（低于海面 258 米）取自维基百科[耶路撒冷条目](https://en.wikipedia.org/wiki/Jerusalem)和[耶利哥条目](https://en.wikipedia.org/wiki/Jericho)，图上用的是约数。以马忤斯的位置没有定论，有几个地点被提出来，这一点取自[以马忤斯条目](https://en.wikipedia.org/wiki/Emmaus)。
 
+The towns on the map of Paul's first journey come from the current [OpenBible.info data](https://www.openbible.info/geo/) under CC BY 4.0, opened on 2026-12-23; none of the points used comes from OpenStreetMap. Derbe stands at Kerti Höyük, the first of the sites on its [page on Derbe](https://www.openbible.info/geo/ancient/aa401a9/derbe). The Wikipedia article on [Derbe](https://en.wikipedia.org/wiki/Derbe) also calls this the most likely site and says that it is debated, so the map marks it as not certain. OpenBible.info gives one site for Lystra, near Hatunsaray, as does the Wikipedia article on [Lystra](https://en.wikipedia.org/wiki/Lystra). The roads and the ways by sea are drawn by hand.<br>
+保罗第一次出门的图上，城镇取自 [OpenBible.info 现在的数据](https://www.openbible.info/geo/)，授权是 CC BY 4.0，于 2026-12-23 打开；所用的点都不来自 OpenStreetMap。特庇放在凯尔蒂土丘（Kerti Höyük），也就是 OpenBible.info 的[特庇页面](https://www.openbible.info/geo/ancient/aa401a9/derbe)列出的第一个地点。维基百科[特庇条目](https://en.wikipedia.org/wiki/Derbe)也说这是最可能的地点，并说有争议，所以图上标为不确定。路司得，OpenBible.info 只列一个地点，在哈通萨赖（Hatunsaray）附近，维基百科[路司得条目](https://en.wikipedia.org/wiki/Lystra)也这样说。陆路和航线是手工画的。
+
 <a id="artworks"></a>
 ## Public-Domain Artworks | 公有领域画作
 
