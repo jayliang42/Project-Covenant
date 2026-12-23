@@ -60,7 +60,7 @@ sources:
   - label: { zh: "《威斯敏斯特信条》（正统长老会）", en: "Westminster Confession of Faith (Orthodox Presbyterian Church)" }
     url: "https://opc.org/wcf.html"
     kind: primary
-    supports: { zh: "第 5 章第 1 条：神管理一切受造之物和一切事，从最大的到最小的", en: "Chapter 5.1: God governs all creatures, actions and things, from the greatest even to the least" }
+    supports: { zh: "第 5 章第 1 条：神管理一切受造之物和一切事，从最大的到最小的；第 4 条：罪出于受造者，不出于神", en: "Chapter 5.1: God governs all creatures, actions and things, from the greatest even to the least; 5.4: sin comes from the creature and not from God" }
   - label: { zh: "Greg Boyd：苦难是神隐秘计划的一部分吗？（ReKnew）", en: "Greg Boyd, Is Suffering Part of God's Secret Plan? (ReKnew)" }
     url: "https://reknew.org/2014/10/is-suffering-part-of-gods-secret-plan/"
     kind: reference
@@ -101,8 +101,8 @@ Some people find this selfish, because there is war and hunger in the world. The
 也有人问：如果天父不许，麻雀就不会掉下来，那么我遇到的事也是他准许的吗？他为什么不拦住？这几处经文没有说明原因。<br>
 Others ask: if no sparrow falls apart from the Father's will, did he allow what happened to me too? Why did he not stop it? These passages do not give the reason.
 
-基督徒的看法也不同。有的说，每一件事都在神的管理之下，只是人常常不知道原因。有的说，许多苦难违背神的心意，不该说是从神来的。<br>
-Christians also differ. Some say that God governs everything that happens, though people often do not know the reason. Others say that much suffering goes against what God wants, and that we should not say that it comes from him.
+基督徒的看法也不同。有的说，每一件事都在神的管理之下，只是人常常不知道原因。他们也说，罪出于人，不出于神。有的说，许多苦难违背神的心意，不该说是从神来的。<br>
+Christians also differ. Some say that God governs everything that happens, though people often do not know the reason. They also say that sin comes from people, and not from God. Others say that much suffering goes against what God wants, and that we should not say that it comes from him.
 
 如果你觉得没有人在意你，请告诉一个你信任的人。<br>
 If you feel that nobody cares about you, please tell someone you trust.
