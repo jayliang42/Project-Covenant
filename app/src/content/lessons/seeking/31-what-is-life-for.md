@@ -3,115 +3,111 @@ title:
   zh: "人活着是为了什么？"
   en: "What is life for?"
 summary:
-  zh: "考上好学校、找到好工作、买房成家，然后呢？读传道书对人生意义的追问，再看圣经怎样回答：人照神的形像被造，为神而造。"
-  en: "Good school, good job, a home and family: then what? Reading Ecclesiastes' search for meaning, and the Bible's answer that we are made in God's image and for God."
+  zh: "人活着是为了什么？这一课读传道书里一个什么都试过的人，看圣经说人是怎样造的，也看不同意的人怎样说。"
+  en: "What are we living for? This lesson reads about a man in Ecclesiastes who tried everything. It looks at what the Bible says about how people were made, and at what those who disagree say."
 unit: big-questions
 order: 6
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: winding-path
+steps: true
 scripture:
-  - ref: 传道书 3:11
-    refEn: Ecclesiastes 3:11
+  - ref: 传道书 2:11
+    refEn: Ecclesiastes 2:11
     text:
-      zh: "神造万物，各按其时成为美好，又将永生（原文是永远）安置在世人心里。然而神从始至终的作为，人不能参透。"
-      en: "He has made everything beautiful in its time. He has also set eternity in their hearts, yet so that man can’t find out the work that God has done from the beginning even to the end."
-  - ref: 歌罗西书 1:16
-    refEn: Colossians 1:16
+      zh: "后来，我察看我手所经营的一切事和我劳碌所成的功。谁知都是虚空，都是捕风；在日光之下毫无益处。"
+      en: "Then I looked at all the works that my hands had worked, and at the labor that I had labored to do; and behold, all was vanity and a chasing after wind, and there was no profit under the sun."
+  - ref: 创世记 1:27
+    refEn: Genesis 1:27
     text:
-      zh: "因为万有都是靠他造的，无论是天上的，地上的；能看见的，不能看见的；或是有位的，主治的，执政的，掌权的；一概都是借着他造的，又是为他造的。"
-      en: "For by him all things were created in the heavens and on the earth, visible things and invisible things, whether thrones or dominions or principalities or powers. All things have been created through him and for him."
+      zh: "神就照着自己的形像造人，乃是照着他的形像造男造女。"
+      en: "God created man in his own image. In God’s image he created him; male and female he created them."
 reflect:
-  - { zh: "如果明天就是你生命的最后一天，你会觉得这一生是为了什么？", en: "If tomorrow were the last day of your life, what would you say your life had been for?" }
-  - { zh: "传道书说神“将永远安置在世人心里”。你有没有感到心里有一种东西，是成绩、金钱和成功都满足不了的？", en: "Ecclesiastes says God “has set eternity in their hearts.” Have you sensed something in you that grades, money, and success cannot satisfy?" }
+  - { zh: "哪一件平常的事，让你觉得日子值得过？一时想不到也可以。", en: "Which ordinary thing makes a day feel worth living? It is fine if nothing comes to mind now." }
+  - { zh: "你有没有得到过很想要的东西，后来却觉得空？", en: "Have you ever got something you really wanted and then felt empty?" }
 check:
-  - q: { zh: "传道书里常译作“虚空”的希伯来词 hevel，字面意思是什么？", en: "What does the Hebrew word hevel, often translated “vanity” in Ecclesiastes, literally mean?" }
+  - q: { zh: "传道书里译作“虚空”的词，字面意思是“气”。作者用它形容自己的财富和工程（传 2:11），是想说什么？", en: "The word translated “vanity” in Ecclesiastes literally means “breath”. The writer uses it for his wealth and his building works (Ecclesiastes 2:11). What does he want to say?" }
+    section: 1
     options:
-      - { zh: "气、雾气", en: "Breath, vapor" }
-      - { zh: "黑暗、阴影", en: "Darkness, shadow" }
-      - { zh: "罪、过犯", en: "Sin, transgression" }
-    answer: 0
-    explain: { zh: "hevel 的字面意思是“气”“雾气”，引申为短暂、抓不住、没有实质。", en: "Hevel literally means “vapour” or “breath,” and by extension something fleeting, ungraspable, or insubstantial." }
-  - q: { zh: "耶稣说哪两条是最大的诫命？", en: "Which two commandments did Jesus call the greatest?" }
+      - { zh: "这些东西都是偷来的", en: "All these things were stolen" }
+      - { zh: "这些东西不能长久抓住", en: "These things cannot be held for long" }
+      - { zh: "这些东西别人都看不见", en: "Nobody else can see these things" }
+    answer: 1
+    explain: { zh: "一口气很快就散了，手抓不住。同一节还说这一切都是“捕风”（传 2:11）。", en: "A breath is soon gone, and no hand can hold it. The same verse also calls all of this “chasing after wind” (Ecclesiastes 2:11)." }
+  - q: { zh: "创世记 1:27 说，神照着自己的形像造人。一个人病了，不能再工作。基督徒照这节经文怎样看他的价值？", en: "Genesis 1:27 says that God created people in his own image. Someone falls ill and can no longer work. Going by this verse, how do Christians see that person's worth?" }
+    section: 3
     options:
-      - { zh: "尽心尽性尽意爱神；爱人如己", en: "Love God fully; love your neighbor as yourself" }
-      - { zh: "守安息日为圣日；不可偷盗", en: "Keep the Sabbath; do not steal" }
-      - { zh: "当孝敬父母；不可杀人", en: "Honor your father and mother; do not kill" }
-    answer: 0
-    explain: { zh: "耶稣说，你要尽心、尽性、尽意爱主你的神，这是诫命中的第一，且是最大的；其次也相仿，就是要爱人如己。这两条诫命是律法和先知一切道理的总纲（太 22:37-40）。", en: "Jesus said the first and greatest commandment is to love the Lord your God with all your heart, soul and mind, and the second is like it: love your neighbor as yourself. On these two hang the whole law and the prophets (Matthew 22:37-40)." }
-  - q: { zh: "奥古斯丁在《忏悔录》的开头写了什么？", en: "What did Augustine write at the start of his Confessions?" }
-    options:
-      - { zh: "我们的心若不在你里面安息，就不得安宁", en: "Our heart is restless until it rests in you" }
-      - { zh: "人应当先认识自己，再去认识神", en: "One should know oneself first, and then God" }
-      - { zh: "人生的意义在于建立功业，留名后世", en: "Life's meaning lies in great achievements and a lasting name" }
-    answer: 0
-    explain: { zh: "大约 400 年，奥古斯丁在《忏悔录》的开头写道：“你造我们是为了你，我们的心若不在你里面安息，就不得安宁。”这一课说，很多人追求了一样又一样东西以后，发现心里仍然有一块空着。", en: "Around AD 400 Augustine wrote at the start of his Confessions that God made us for himself, and our heart is restless until it rests in him. The lesson says many people find an empty place remains after pursuing one thing after another." }
+      - { zh: "比能工作的人少一些", en: "It is less than that of people who work" }
+      - { zh: "要看他以后能不能好", en: "It depends on whether he recovers" }
+      - { zh: "和从前一样，没有减少", en: "It is the same as before" }
+    answer: 2
+    explain: { zh: "这节经文讲的是神怎样造人（创 1:27），没有提到人做成了什么。所以基督徒说，生病或者不能工作，不会使人的价值减少。", en: "The verse speaks of how God made people (Genesis 1:27), and it says nothing about what they achieve. So Christians say that illness, or being unable to work, does not lessen a person's worth." }
+  - type: match
+    q: { zh: "这几句话的意思出自哪里？请配对。", en: "Where does each idea come from? Match them." }
+    section: 3
+    pairs:
+      - left: { zh: "传道书 2:11", en: "Ecclesiastes 2:11" }
+        right: { zh: "劳碌像捕风", en: "Toil is like chasing wind" }
+      - left: { zh: "奥古斯丁", en: "Augustine" }
+        right: { zh: "心在神里面才安宁", en: "The heart finds rest in God" }
+      - left: { zh: "耶稣（太 22:37-39）", en: "Jesus (Matthew 22:37-39)" }
+        right: { zh: "爱神，也爱邻舍", en: "Love God and your neighbor" }
+      - left: { zh: "小要理问答", en: "The Shorter Catechism" }
+        right: { zh: "荣耀神，以他为乐", en: "Glorify God and enjoy him" }
+    explain: { zh: "传道书说到劳碌的空虚。奥古斯丁、耶稣和小要理问答的话，都把人活着的目的连到神那里。", en: "Ecclesiastes speaks of how empty toil can be. The words of Augustine, Jesus and the Shorter Catechism all link the purpose of life to God." }
 sources:
-  - label: { zh: "《威斯敏斯德小要理问答》全文（CCEL）", en: "Westminster Shorter Catechism, full text (CCEL)" }
+  - label: { zh: "希伯来文 hebel（Strong 1892，BibleHub）", en: "Hebrew hebel (Strong's 1892, BibleHub)" }
+    url: "https://biblehub.com/hebrew/1892.htm"
+    kind: reference
+    supports: { zh: "这个词的意思是气、一口气，也用来指虚空", en: "The word means vapor or breath, and is used figuratively for vanity" }
+  - label: { zh: "奥古斯丁《忏悔录》（Pusey 英译，古腾堡计划）", en: "Augustine, Confessions (Pusey translation, Project Gutenberg)" }
+    url: "https://www.gutenberg.org/files/3296/3296-h/3296-h.htm"
+    kind: primary
+    supports: { zh: "第 1 卷开头：我们的心不安，直到在你里面安息", en: "Opening of Book 1: our heart is restless, until it repose in Thee" }
+  - label: { zh: "人生的意义（斯坦福哲学百科）", en: "The Meaning of Life (Stanford Encyclopedia of Philosophy)" }
+    url: "https://plato.stanford.edu/entries/life-meaning/"
+    kind: reference
+    supports: { zh: "自然主义的看法：就算没有属灵的世界，人也可以过很有意义的一生", en: "The naturalist view: even if there is no spiritual realm, a substantially meaningful life is possible" }
+  - label: { zh: "《威斯敏斯特小要理问答》（CCEL）", en: "Westminster Shorter Catechism (CCEL)" }
     url: "https://ccel.org/creeds/westminster-shorter-cat.html"
     kind: primary
     supports: { zh: "第一问：人生的首要目的是荣耀神，永远以他为乐", en: "Question 1: man's chief end is to glorify God and enjoy him forever" }
-  - label: { zh: "奥古斯丁《忏悔录》（Pusey 英译，古腾堡计划）", en: "Augustine, Confessions (Pusey translation, Project Gutenberg)" }
-    url: "https://www.gutenberg.org/cache/epub/3296/pg3296.html"
-    kind: primary
-    supports: { zh: "奥古斯丁说人的心若不在神里面安息就不得安宁（第 1 卷第 1 章）", en: "Augustine's line that the heart is restless until it rests in God (Book 1, chapter 1)" }
-  - label: { zh: "传道书（维基百科）", en: "Ecclesiastes (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Ecclesiastes"
-  - label: { zh: "威斯敏斯特小要理问答（维基百科）", en: "Westminster Shorter Catechism (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Westminster_Shorter_Catechism"
-  - label: { zh: "奥古斯丁《忏悔录》（维基百科）", en: "Confessions (Augustine) (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Confessions_(Augustine)"
 ---
 
-## 一个很老的问题 | A very old question
+## 什么都试过的人 | A man who tried everything
 
-很多人一路努力：考试、升学、工作、买房、结婚。每一步都有一个目标。可是有时候，尤其是在夜里，或者在达到一个目标以后，会冒出一个问题：然后呢？这一切到底为了什么？<br>
-Many people work hard step by step: exams, school, a job, a home, marriage. Each step has a goal. Yet sometimes, especially at night or after reaching a goal, a question surfaces: and then what? What is all this for?
+传道书是圣经里的一卷书。说话的人盖房子，栽葡萄园，积蓄金银，想要什么就给自己什么（传 2:4-10）。后来他回头看，说这一切“都是虚空，都是捕风”（传 2:11）。<br>
+Ecclesiastes is a book of the Bible. The speaker built houses, planted vineyards and gathered silver and gold. Whatever he wanted, he gave himself (Ecclesiastes 2:4-10). Then he looked back and said that “all was vanity and a chasing after wind” (Ecclesiastes 2:11).
 
-这个问题很老。圣经里有一卷书，从头到尾都在问这个问题，就是传道书。<br>
-The question is very old. One book of the Bible asks it from beginning to end: Ecclesiastes.
+“虚空”的希伯来原文，字面意思是“气”，就像冬天呼出的一口气。<br>
+The Hebrew word behind “vanity” literally means “breath”, like the breath you see on a winter day.
 
-## 传道书的追问 | The questions of Ecclesiastes
+## 不安的心 | A restless heart
 
-传道书一开头就说：“虚空的虚空，虚空的虚空，凡事都是虚空。人一切的劳碌，就是他在日光之下的劳碌，有什么益处呢？”（传 1:2-3）。“虚空”的希伯来文是 hevel，字面意思是“气”“雾气”。人生像呼出的一口气，很快就散了，抓也抓不住。<br>
-Ecclesiastes opens, “‘Vanity of vanities,’ says the Preacher; ‘Vanity of vanities, all is vanity.’ What does man gain from all his labor in which he labors under the sun?” (Ecclesiastes 1:2-3). The Hebrew word for “vanity” is hevel, literally “vapour” or “breath.” Life is like a breath you exhale: it quickly disappears, and you cannot hold on to it.
+大约在公元 400 年，北非的主教奥古斯丁写了一本书，讲自己怎样信了神。他在开头对神说：“我们的心若不在你里面安息，就不得安宁。”<br>
+Around AD 400 Augustine, a bishop in North Africa, wrote a book about how he came to believe. Near the beginning he says to God that our heart is restless until it rests in him.
 
-传道者试过各种答案：学问、享乐、事业、财富。他建造房屋、栽种园子、积蓄金银。最后他说：“谁知都是虚空，都是捕风；在日光之下毫无益处”（传 2:11）。“日光之下”这个说法在书中出现了二十多次，可以理解为只从地上看人生。<br>
-The Preacher tried many answers: learning, pleasure, achievement, wealth. He built houses, planted gardens, and gathered silver and gold. In the end he said, “Behold, all was vanity and a chasing after wind, and there was no profit under the sun” (Ecclesiastes 2:11). The phrase “under the sun” appears more than twenty times in the book, and can be read as looking at life only from an earthly point of view.
+有人不同意。许多人不信神，也觉得自己的日子很有意义。他们爱家人，做有用的事，帮助别人。有些哲学家也认为，没有神，人生仍然可以有意义。<br>
+Others disagree. Many people do not believe in God and find that their life has plenty of meaning. They love their families, do useful work and help others. Some philosophers also hold that life can have meaning without God.
 
-圣经把这样坦白的追问收在里面。如果你也有这样的感受，你并不孤单。<br>
-The Bible includes such frank questions. If you feel this way too, you are not alone.
+## 圣经说人是怎样造的 | How the Bible says people were made
 
-## 心里的“永远” | “Eternity” in the heart
+圣经第一章说，“神就照着自己的形像造人”（创 1:27）。所以基督徒相信，每个人都有价值。<br>
+The first chapter of the Bible says, “God created man in his own image” (Genesis 1:27). So Christians believe that every person has worth.
 
-传道书也说：“神造万物，各按其时成为美好，又将永生（原文是永远）安置在世人心里。然而神从始至终的作为，人不能参透”（传 3:11）。人活在有限的时间里，心里却有一种对“永远”的渴望。<br>
-Ecclesiastes also says, “He has made everything beautiful in its time. He has also set eternity in their hearts, yet so that man can't find out the work that God has done from the beginning even to the end” (Ecclesiastes 3:11). People live in limited time, yet carry a longing for eternity in their hearts.
+有人问耶稣哪条诫命最大。他说，要尽心爱神，其次是“爱人如己”（太 22:37-39）。1647 年的《威斯敏斯特小要理问答》说，人生的首要目的是荣耀神，永远以他为乐。“荣耀神”就是用自己的生活尊敬神。<br>
+Someone asked Jesus which commandment is the greatest. He said to love God with all your heart, and next, “love your neighbor as yourself” (Matthew 22:37-39). The Westminster Shorter Catechism of 1647 says that the chief purpose of human life is to glorify God and to enjoy him forever. To glorify God is to honor him by the way you live.
 
-大约 400 年，奥古斯丁在《忏悔录》的开头写道：“你造我们是为了你，我们的心若不在你里面安息，就不得安宁。”很多人在追求了一样又一样东西以后，发现心里仍然有一块空着。<br>
-Around AD 400, Augustine wrote near the beginning of his Confessions: “Thou madest us for Thyself, and our heart is restless, until it repose in Thee.” Many people, after chasing one thing after another, find that part of their heart is still empty.
+## 平常的日子 | Ordinary days
 
-## 圣经的回答 | The Bible's answer
+圣经没有告诉你该做哪一份工作，该住在哪里。这些事要自己慢慢想，也可以和别人商量。<br>
+The Bible does not tell you which job to take or where to live. You have to think such things over for yourself, and you can talk them through with others.
 
-**人是照着神的形像造的**。“神就照着自己的形像造人”（创 1:27）。人的价值不在于成绩、收入或别人的评价。诗人看着星空问：“人算什么，你竟顾念他？”他接着说，神“赐他荣耀尊贵为冠冕”（诗 8:4-5）。<br>
-**People are made in God's image.** “God created man in his own image” (Genesis 1:27). A person's worth does not rest on grades, income, or others' opinions. Looking at the night sky, the psalmist asked, “What is man, that you think of him?” and went on to say that God “crowned him with glory and honor” (Psalm 8:4-5).
+传道书也说，吃喝和在劳碌中享福，是从神手里来的（传 2:24）。基督徒说，做饭、上班、陪伴生病的人，都可以是爱神和爱人的事。<br>
+Ecclesiastes also says that to eat and drink, and to enjoy good in one's work, comes from the hand of God (Ecclesiastes 2:24). Christians say that cooking, going to work or sitting with someone who is ill can all be ways to love God and other people.
 
-**人是为神造的**。保罗说：“万有都是靠他造的……一概都是借着他造的，又是为他造的”（西 1:16）。1647 年的《威斯敏斯特小要理问答》第一问是：“人生的首要目的是什么？”回答是：“荣耀神，以神为乐，直到永远。”<br>
-**People are made for God.** Paul writes, “All things have been created through him and for him” (Colossians 1:16). The first question of the Westminster Shorter Catechism of 1647 asks, “What is the chief end of man?” The answer: “Man's chief end is to glorify God, and to enjoy him forever.”
-
-**人是为了爱神爱人而活**。有人问耶稣哪一条诫命最大，耶稣说：“你要尽心、尽性、尽意爱主你的神。这是诫命中的第一，且是最大的。其次也相仿，就是要爱人如己”（太 22:37-39）。先知弥迦也说：“只要你行公义，好怜悯，存谦卑的心，与你的神同行”（弥 6:8）。<br>
-**People are made to love God and others.** Asked which commandment was the greatest, Jesus said, “You shall love the Lord your God with all your heart, with all your soul, and with all your mind. This is the first and great commandment. A second likewise is this, ‘You shall love your neighbor as yourself’” (Matthew 22:37-39). The prophet Micah said that God requires us “to act justly, to love mercy, and to walk humbly with your God” (Micah 6:8).
-
-## 日常生活仍然有意义 | Ordinary life still matters
-
-传道书没有叫人离开日常生活。它说：“你只管去欢欢喜喜吃你的饭，心中快乐喝你的酒，因为神已经悦纳你的作为”（传 9:7）。在神面前，吃饭、工作、照顾家人，都可以是好的。书的最后说：“敬畏神，谨守他的诫命，这是人所当尽的本分”（传 12:13）。<br>
-Ecclesiastes does not tell people to abandon ordinary life. It says, “Eat your bread with joy, and drink your wine with a merry heart; for God has already accepted your works” (Ecclesiastes 9:7). Before God, eating, working, and caring for family can all be good. The book ends, “Fear God and keep his commandments; for this is the whole duty of man” (Ecclesiastes 12:13).
-
-耶稣问：“人若赚得全世界，赔上自己的生命，有什么益处呢？”（太 16:26）。他也说：“我来了，是要叫羊得生命，并且得的更丰盛”（约 10:10）。基督信仰认为，人在认识造他的神以后，才找到活着的方向。<br>
-Jesus asked, “What will it profit a man, if he gains the whole world, and forfeits his life?” (Matthew 16:26). He also said, “I came that they may have life, and may have it abundantly” (John 10:10). The Christian faith holds that people find life's direction in knowing the God who made them.
+## 如果一直觉得空虚 | If the emptiness does not go away
 
 如果这些问题让你长期感到空虚、没有盼望，甚至不想活下去，请马上和信任的人谈，并寻求专业的帮助。如果你有伤害自己的念头，请马上联系当地的紧急服务或危机热线。<br>
-If these questions leave you feeling empty and hopeless for a long time, or even not wanting to live, please talk with someone you trust right away and seek professional help. If you have thoughts of harming yourself, contact your local emergency services or a crisis line right away.
-
-“扎根成长”路径里的“形像主线”一课更详细地讲到神的形像。“工作和学业也是事奉”一课讲到日常工作的意义。<br>
-The lesson on the image thread in the Going deeper path looks at the image of God in more detail. The lesson on work and study discusses the meaning of everyday work.
+If these questions leave you feeling empty or hopeless for a long time, or even not wanting to live, please talk with someone you trust right away and seek professional help. If you have thoughts of harming yourself, contact your local emergency services or a crisis line right away.
