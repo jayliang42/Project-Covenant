@@ -884,23 +884,28 @@ a.term:hover { text-decoration-style: solid; }
 .trainer-back p { margin: 0 0 8px; }
 .trainer-card .quiz { border: 0; padding: 0; margin: 0; background: none; }
 .trainer-ask.visually-hidden { margin: -1px; }
-/* Matching by tapping cards, the same as in the step view of a lesson (src/scripts/tap-match.ts). */
-.trainer .quiz-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 10px; padding: 0; background: none; }
-.trainer .quiz-pair select { display: none; }
-.trainer :is(.pair-slot, .pair-card) { display: block; min-height: 46px; padding: 8px 12px; border: 1.5px solid var(--line); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font: inherit; line-height: 1.35; text-align: left; cursor: pointer; }
-.trainer .pair-slot { width: 100%; }
-.trainer .pair-slot:not(.filled) { border-style: dashed; }
-.trainer .pair-slot.open { border: 2.5px solid var(--accent-text); }
-.trainer .pair-slot:disabled { cursor: default; opacity: 1; }
-.trainer .pair-slot s { display: block; font-size: 0.86em; }
-.trainer .quiz-pair:is(.correct, .wrong) { border: 0; }
-.trainer .quiz-pair.correct .pair-slot { border-color: var(--good); background: color-mix(in srgb, var(--good) 13%, transparent); }
-.trainer .pair-pool { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: 8px; }
-.trainer .pair-tray { position: sticky; bottom: calc(var(--tabbar-h) + var(--safe-bottom)); z-index: 5; margin-top: 12px; padding: 10px 0; border-top: 1px solid var(--line); background: var(--surface); }
-.trainer .pair-tray.empty, .trainer .pair-tray .btn:disabled, .trainer .pair-tray:has(.pair-pool[hidden]) .step-how { display: none; }
-.trainer .pair-pool + .quiz-tools { margin-top: 0; }
-.trainer .step-how { margin: 0 0 8px; font-size: 0.94rem; color: var(--muted); }
-@media (min-width: 1024px) { .trainer .pair-tray { bottom: 0; } }
+/* Matching by tapping cards in the daily review and the course review, the same as in the step view of a lesson (src/scripts/tap-match.ts). */
+.tap-cards .quiz-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 10px; padding: 0; background: none; }
+.tap-cards .quiz-pair select { display: none; }
+.tap-cards :is(.pair-slot, .pair-card) { display: block; min-height: 46px; padding: 8px 12px; border: 1.5px solid var(--line); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); font: inherit; line-height: 1.35; text-align: left; cursor: pointer; }
+.tap-cards .pair-slot { width: 100%; }
+.tap-cards .pair-slot:not(.filled) { border-style: dashed; }
+.tap-cards .pair-slot.open { border: 2.5px solid var(--accent-text); }
+.tap-cards .pair-slot:disabled { cursor: default; opacity: 1; }
+.tap-cards .pair-slot s { display: block; font-size: 0.86em; }
+.tap-cards .quiz-pair:is(.correct, .wrong) { border: 0; }
+.tap-cards .quiz-pair.correct .pair-slot { border-color: var(--good); background: color-mix(in srgb, var(--good) 13%, transparent); }
+.tap-cards .pair-pool { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: 8px; }
+.tap-cards .pair-tray { bottom: calc(var(--tabbar-h) + var(--safe-bottom)); z-index: 5; margin-top: 12px; padding: 10px 0; border-top: 1px solid var(--line); background: var(--surface); }
+/* The cards stay in sight once the first one is placed. Before that they would lie on the question itself.
+   Not by focus: the tray would then move under the finger that is tapping. */
+.tap-cards:has(.pair-slot.filled) .pair-tray { position: sticky; }
+.tap-cards .pair-tray.empty, .tap-cards .pair-tray .btn:disabled, .tap-cards .pair-tray:has(.pair-pool[hidden]) .step-how { display: none; }
+.tap-cards .pair-pool + .quiz-tools { margin-top: 0; }
+.tap-cards .step-how { margin: 0 0 8px; font-size: 0.94rem; color: var(--muted); }
+.tap-cards .quiz-result { scroll-margin-block: calc(var(--topbar-h) + var(--safe-top) + 12px) calc(var(--tabbar-h) + var(--safe-bottom) + 12px); }
+@media (min-width: 1024px) { .tap-cards .pair-tray { bottom: 0; } }
+@media print { .tap-cards :is(.step-how, .quiz-tools) { display: none; } }
 .review-how summary { min-height: 44px; padding: 10px 0; cursor: pointer; }
 .trainer-actions { display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
 .trainer-reveal { align-self: stretch; min-height: 48px; }

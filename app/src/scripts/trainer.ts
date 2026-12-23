@@ -5,7 +5,7 @@
 import * as store from './store';
 import type { Grade, Mode } from './store';
 import { quizHtml, type Question } from '../lib/quiz';
-import { setupTapping } from './tap-match';
+import { setupTapCards } from './tap-match';
 
 type Text = { zh: string; en?: string };
 export interface TrainerLesson { id: string; title: Text; unit: string; url: string }
@@ -388,7 +388,7 @@ export async function setupTrainer(d: TrainerDeps) {
     bindGrades(item);
     if (!f.reveal) {
       d.setupQuizzes(stage);
-      stage.querySelectorAll<HTMLElement>('[data-quiz]').forEach(setupTapping);
+      stage.querySelectorAll<HTMLElement>('[data-quiz]').forEach(setupTapCards);
       stage.querySelector('[data-quiz]')?.addEventListener('quiz-answered', (e) => {
         revealed = true;
         stage.querySelector('.trainer-after')?.removeAttribute('hidden');

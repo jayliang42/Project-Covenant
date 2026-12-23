@@ -1,4 +1,4 @@
-// Two helpers that the step view of a lesson and the daily review share:
+// Two helpers that the step view of a lesson, the daily review and the course review share:
 // matching by tapping cards, and the short instruction above an order question.
 const all = <T extends HTMLElement = HTMLElement>(sel: string, from: ParentNode) => Array.from(from.querySelectorAll<T>(sel));
 const both = (zh: string, en: string) => `<span data-ui="zh">${zh}</span><span data-ui="en" lang="en">${en}</span>`;
@@ -7,12 +7,14 @@ const both = (zh: string, en: string) => `<span data-ui="zh">${zh}</span><span d
 const how = (zh: string, en: string) => Object.assign(document.createElement('p'), { className: 'step-ui step-how', innerHTML: both(zh, en) });
 
 // The drop-down lists of a match question stay the source of truth (app.ts grades them).
-// In the step view and in the daily review the reader sees a row of cards instead: tap a card and it goes into the open row.
+// In the step view and in both reviews the reader sees a row of cards instead: tap a card and it goes into the open row.
+let matches = 0; // a page can hold several match questions, and each needs its own ids
 function tapMatch(quiz: HTMLElement) {
   const box = quiz.querySelector<HTMLElement>('.quiz-match');
   const selects = all<HTMLSelectElement>('select[data-left]', quiz);
   if (!box || !selects.length) return;
   let open = 0;
+  const name = `match-${++matches}`;
   const text = (o: HTMLOptionElement) => {
     const make = (lang: string, value: string) => Object.assign(document.createElement('span'), { textContent: value, className: lang === 'zh' ? 'bi-zh' : 'bi-en' });
     const zh = make('zh', o.dataset.zh || '');
@@ -27,9 +29,9 @@ function tapMatch(quiz: HTMLElement) {
     sel.dispatchEvent(new Event('change'));
   };
   const slots = selects.map((sel, i) => {
-    const slot = Object.assign(document.createElement('button'), { type: 'button', className: 'pair-slot', id: `slot-${quiz.dataset.qi}-${i}` });
+    const slot = Object.assign(document.createElement('button'), { type: 'button', className: 'pair-slot', id: `${name}-slot-${i}` });
     const left = sel.closest('.quiz-pair')!.querySelector<HTMLElement>('.quiz-left')!;
-    left.id = `left-${quiz.dataset.qi}-${i}`;
+    left.id = `${name}-left-${i}`;
     slot.setAttribute('aria-labelledby', `${left.id} ${slot.id}`);
     slot.addEventListener('click', () => {
       open = i;
@@ -90,8 +92,8 @@ function tapMatch(quiz: HTMLElement) {
     cards.forEach((c) => (c.hidden = done || selects.some((x) => x.value === c.dataset.value)));
     // Names the open row, because on a short screen the row itself can be under the tray.
     const left = selects[open]?.closest('.quiz-pair')!.querySelector('.quiz-left');
-    const name = (lang: string) => (left?.querySelector(`[data-lang="${lang}"]`) || left)?.textContent?.trim() || '';
-    ask.replaceChildren(...how(`点一张卡片，配给：${name('zh')}`, `Tap a card for: ${name('en')}`).childNodes);
+    const nameIn = (lang: string) => (left?.querySelector(`[data-lang="${lang}"]`) || left)?.textContent?.trim() || '';
+    ask.replaceChildren(...how(`点一张卡片，配给：${nameIn('zh')}`, `Tap a card for: ${nameIn('en')}`).childNodes);
     pool.hidden = cards.every((c) => c.hidden);
     tray.classList.toggle('empty', done);
   };
@@ -107,4 +109,10 @@ function tapMatch(quiz: HTMLElement) {
 export function setupTapping(quiz: HTMLElement) {
   if (quiz.dataset.type === 'match') tapMatch(quiz);
   if (quiz.dataset.type === 'order') quiz.querySelector('.quiz-order')?.before(how('从最早的一件开始，一件一件点。', 'Tap them one by one, starting with the earliest.'));
+}
+
+/** The same outside the step view: in the daily review and in the course review. */
+export function setupTapCards(quiz: HTMLElement) {
+  quiz.classList.add('tap-cards');
+  setupTapping(quiz);
 }
