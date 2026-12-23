@@ -101,8 +101,8 @@ sources:
 
 ## 第一份：14:1-52 | Part 1: 14:1-52
 
-最后三章可以分四次读，每次几分钟。这里写到出卖、受审和死刑。读累了，就停下来。<br>
-You can read the last three chapters in four parts of a few minutes each. They tell of betrayal, a trial and an execution. When it becomes too much, stop.
+最后三章可以分四次读。这里写到出卖、受审和死刑。读累了，就停下来。<br>
+You can read the last three chapters in four parts. They tell of betrayal, a trial and an execution. When it becomes too much, stop.
 
 逾越节记念神救以色列人出埃及。在这个节期的晚饭上，耶稣递给门徒饼和杯，说明自己的死是为了多人（可 14:22-24）。饭后他在客西马尼祷告：“不要从我的意思，只要从你的意思”（可 14:36）。这是耶稣对父说的话。没有人可以用它叫你忍受别人的伤害。<br>
 Passover remembers how God rescued Israel from Egypt. At the supper of this feast Jesus gives the disciples bread and a cup, and says that his death is for many (Mark 14:22-24). Afterwards he prays in Gethsemane: “not what I desire, but what you desire” (Mark 14:36). Jesus says this to his Father. Nobody may use it to make you put up with harm from others.
@@ -120,21 +120,21 @@ Later, for centuries, the church taught that all Jews were responsible for the d
 耶稣喊着说：“我的神！我的神！为什么离弃我？”（可 15:34）这是诗篇 22 篇的第一句。读完这一份，可以接着读那篇诗篇。<br>
 Jesus cries out, “My God, my God, why have you forsaken me?” (Mark 15:34). These are the first words of Psalm 22. After this part you can go on to read that psalm.
 
-耶稣断气的时候，殿里的幔子裂为两半（可 15:38）。马可没有解释。希伯来书用幔子讲到，人借着耶稣可以进到神面前（来 10:19-20）。留意这一天谁站在旁边，谁来帮忙。<br>
-When Jesus dies, the veil of the temple is torn in two (Mark 15:38). Mark does not explain it. Hebrews uses the veil to say that people can come to God through Jesus (Hebrews 10:19-20). Notice who stands by on this day, and who comes to help.
+耶稣断气的时候，殿里的幔子裂为两半（可 15:38）。希伯来书用幔子讲到，人借着耶稣可以进到神面前（来 10:19-20）。留意这一天谁站在旁边，谁来帮忙。<br>
+When Jesus dies, the veil of the temple is torn in two (Mark 15:38). Hebrews uses the veil to say that people can come to God through Jesus (Hebrews 10:19-20). Notice who stands by on this day, and who comes to help.
 
 ## 第四份：16:1-8 | Part 4: 16:1-8
 
 三个妇女清早来膏耶稣的身体。坟墓里一个穿白袍的少年人对她们说：“他已经复活了，不在这里”（可 16:6）。他叫她们去告诉“他的门徒和彼得”（可 16:7）。彼得几天前刚说过，他不认得耶稣（可 14:71）。<br>
 Early in the morning three women come to anoint the body of Jesus. In the tomb a young man in a white robe tells them, “He has risen. He is not here” (Mark 16:6). He sends them to “his disciples and Peter” (Mark 16:7). A few days before, Peter had said that he did not know Jesus (Mark 14:71).
 
-16:8 说，她们害怕，什么也不告诉人。马太写到后来的事：她们又害怕又欢喜，跑去告诉门徒（太 28:8）。<br>
-16:8 says that they were afraid and told nobody. Matthew tells what came later: with fear and great joy they ran to tell the disciples (Matthew 28:8).
+16:8 说，她们害怕，什么也不告诉人。同一个时刻，马太这样写：她们急忙离开坟墓，又害怕又欢喜，跑去告诉门徒（太 28:8）。<br>
+16:8 says that they were afraid and told nobody. Matthew tells of the same moment in this way: they left the tomb quickly, with fear and great joy, and ran to tell the disciples (Matthew 28:8).
 
 ## 16:8 以后 | After 16:8
 
-你的圣经在这里可能有括号或一条注。两部四世纪的抄本，《西奈抄本》和《梵蒂冈抄本》，到 16:8 就结束了。后来的多数抄本和《和合本》有 16:9-20。今天许多学者认为，这十二节是后来的人加上的；也有学者认为是原有的。<br>
-Your Bible may have brackets or a note here. Two manuscripts of the fourth century, Codex Sinaiticus and Codex Vaticanus, end at 16:8. Most later manuscripts and the Chinese Union Version have 16:9-20. Many scholars today think that these twelve verses were added later. Some think that they were there from the start.
+你的圣经在这里可能有括号或一条注。两部四世纪的抄本到 16:8 就结束了。后来的多数抄本和《和合本》有 16:9-20。今天许多学者认为，这十二节是后来的人加上的；也有学者认为是原有的。<br>
+Your Bible may have brackets or a note here. Two manuscripts of the fourth century end at 16:8. Most later manuscripts and the Chinese Union Version have 16:9-20. Many scholars today think that these twelve verses were added later. Some think that they were there from the start.
 
-你不用为这条注害怕。这几节里的事，大多在别的福音书和使徒行传里也有。请不要照 16:18 去试着拿蛇，或者喝有毒的东西。<br>
-You need not be afraid of this note. Most of what these verses tell is also found in the other Gospels and in Acts. Please do not try to pick up snakes or drink poison because of 16:18.
+你不用为这条注害怕。这几节里的事，大多在别的福音书和使徒行传里也有。请不要照 16:18 去试着拿蛇，或者喝有毒的东西。这一节也说，手按病人，病人就必好了。如果有人没有好起来，请不要断定是谁的信心不够。<br>
+You need not be afraid of this note. Most of what these verses tell is also found in the other Gospels and in Acts. Please do not try to pick up snakes or drink poison because of 16:18. The same verse says that the sick will recover when hands are laid on them. If someone does not get well, please do not conclude that somebody's faith was too weak.

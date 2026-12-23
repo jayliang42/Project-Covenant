@@ -53,7 +53,7 @@ check:
       - { zh: "两个穿白衣的天使", en: "Two angels in white" }
       - { zh: "复活的耶稣站在那里", en: "The risen Jesus standing there" }
     answer: 0
-    explain: { zh: "他们那时还不明白，圣经说耶稣必要从死里复活（约 20:9）。看见天使的是马利亚（约 20:12）。同一章里，每个人信的经过都不一样。", en: "They did not yet understand from the Scripture that Jesus must rise from the dead (John 20:9). It was Mary who saw the angels (John 20:12). In this one chapter each person comes to believe in a different way." }
+    explain: { zh: "他们那时还不明白，圣经说耶稣必要从死里复活（约 20:9）。看见天使的是抹大拉的马利亚（约 20:12）。同一章里，每个人信的经过都不一样。", en: "They did not yet understand from the Scripture that Jesus must rise from the dead (John 20:9). It was Mary Magdalene who saw the angels (John 20:12). In this one chapter each person comes to believe in a different way." }
   - q: { zh: "耶稣和彼得说完了话。彼得看见另一个门徒跟在后面，就问这个人将来如何。耶稣怎样回答（约 21:21-22）？", en: "After Jesus had spoken with Peter, Peter saw another disciple following and asked what would happen to him. How did Jesus answer (John 21:21-22)?" }
     section: 4
     options:
@@ -78,8 +78,8 @@ sources:
 最后四章可以分四次读，每次大约五分钟。你读过马可福音的话，会发现约翰写了一些不同的事，例如耶稣和彼拉多的长谈（约 18:33-38，19:8-11）。<br>
 You can read the last four chapters in four parts of about five minutes each. If you have read Mark, you will find that John tells some other things, such as the long talk between Jesus and Pilate (John 18:33-38, 19:8-11).
 
-这里常说“犹太人”。留意上下文：喊着要钉十字架的，是祭司长和差役（约 19:6）；下令的是罗马巡抚彼拉多（约 19:16）。这不是整个犹太民族做的事。<br>
-“The Jews” are often mentioned here. Look at the passage: those who shout for the crucifixion are the chief priests and the officers (John 19:6), and the one who orders it is Pilate, the Roman governor (John 19:16). It was not the deed of the whole Jewish people.
+这里常说“犹太人”。留意上下文：喊着要钉十字架的，是祭司长和差役（约 19:6）；下令的是罗马巡抚彼拉多（约 19:16）；动手钉的是兵丁（约 19:23）。这不是整个犹太民族做的事。<br>
+“The Jews” are often mentioned here. Look at the passage: those who shout for the crucifixion are the chief priests and the officers (John 19:6), the one who orders it is Pilate, the Roman governor (John 19:16), and soldiers carry it out (John 19:23). It was not the deed of the whole Jewish people.
 
 ## 19:17-42：十字架和安葬 | 19:17-42: Cross and burial
 
@@ -91,8 +91,8 @@ Notice who comes to bury Jesus. You have met one of them in earlier chapters.
 
 ## 第 20 章：坟墓空了 | Chapter 20: The tomb is empty
 
-先后来到的有马利亚、两个门徒，还有后来的多马。留意每个人看见了什么，听见了什么，怎样信了。“那没有看见就信的有福了”（约 20:29），这句话也说到后来的读者。<br>
-Mary comes first, then two disciples, and later there is Thomas. Notice what each of them sees and hears, and how each comes to believe. “Blessed are those who have not seen, and have believed” (John 20:29): these words also speak of later readers.
+先后来到的有抹大拉的马利亚、两个门徒，还有后来的多马。留意每个人看见了什么，听见了什么，怎样信了。“那没有看见就信的有福了”（约 20:29），这句话也说到后来的读者。<br>
+Mary Magdalene comes first, then two disciples, and later there is Thomas. Notice what each of them sees and hears, and how each comes to believe. “Blessed are those who have not seen, and have believed” (John 20:29): these words also speak of later readers.
 
 门徒关着门，因为怕“犹太人”（约 20:19）。他们自己也是犹太人，怕的是那些捉拿耶稣的领袖。<br>
 The disciples have locked the doors for fear of “the Jews” (John 20:19). They are Jews themselves. The people they fear are the leaders who had Jesus arrested.

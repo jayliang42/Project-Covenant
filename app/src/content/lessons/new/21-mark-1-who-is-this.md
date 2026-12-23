@@ -88,7 +88,7 @@ sources:
   - label: { zh: "《马可福音的独特贡献》（杨百翰大学 Religious Studies Center）", en: "Mark's Unique Contribution (BYU Religious Studies Center)" }
     url: "https://rsc.byu.edu/vol-17-no-2-2016/marks-unique-contribution"
     kind: reference
-    supports: { zh: "“立刻”这个希腊词在全书出现 41 次，在第 1 章出现 10 次", en: "The Greek word for “immediately” occurs 41 times in the book, ten of them in chapter 1" }
+    supports: { zh: "“立刻”这个希腊词在全书出现 41 次，第 1 章里特别多", en: "The Greek word for “immediately” occurs 41 times in the book, especially often in chapter 1" }
 ---
 
 ## 怎样读这卷书 | How to read this book
@@ -104,24 +104,24 @@ This lesson divides the first half into four parts of about ten minutes each. Yo
 马可第一句就称耶稣为“神的儿子”（可 1:1）。读者一开头就知道了，故事里的人却要慢慢去认识他。<br>
 In his first sentence Mark calls Jesus “the Son of God” (Mark 1:1). The reader knows it from the start, but the people in the story come to know him slowly.
 
-这几章的事一件接着一件。希腊文里“立刻”这个词，全书有 41 次，第 1 章就有 10 次。留意有哪些声音讲到耶稣。文士是研究和教导律法的人。3:6 已经有人商议要除灭他。<br>
-In these chapters one event quickly follows another. The Greek word for “immediately” occurs 41 times in the book, ten of them in chapter 1. Notice which voices speak about Jesus. Scribes were people who studied and taught the law. By 3:6 some are already planning to destroy him.
+这几章的事一件接着一件。希腊文里“立刻”这个词，全书有 41 次，第 1 章里特别多。留意有哪些声音讲到耶稣。文士是研究和教导律法的人。3:6 已经有人商议要除灭他。<br>
+In these chapters one event quickly follows another. The Greek word for “immediately” occurs 41 times in the book, and especially often in chapter 1. Notice which voices speak about Jesus. Scribes were people who studied and taught the law. By 3:6 some are already planning to destroy him.
 
 ## 第二份：3:7–4:41 | Part 2: 3:7–4:41
 
-第 3 章讲到亵渎圣灵的罪（可 3:28-30），有人读了很害怕。“认真思考信仰”路径里有一课专门讲这几节。如果害怕停不下来，请告诉信得过的人，也可以找医生。<br>
-Chapter 3 speaks of the sin against the Holy Spirit (Mark 3:28-30), and some people are frightened by it. A lesson in the Seeking path is about these verses. If the fear does not stop, please tell someone you trust. You can also see a doctor.
+第 3 章讲到亵渎圣灵的罪，有人读了很害怕。耶稣先说：“我实在告诉你们，世人一切的罪和一切亵渎的话都可得赦免”（可 3:28）。接着他说，亵渎圣灵的，永不得赦免（可 3:29）。他这样说，是因为有人说他被污鬼附着（可 3:30）。“认真思考信仰”路径里有一课讲这几节：“什么是‘不得赦免的罪’？我会不会犯了？”如果害怕停不下来，请告诉信得过的人，也可以找医生。<br>
+Chapter 3 speaks of the sin against the Holy Spirit, and some people are frightened by it. Jesus first says, “Most certainly I tell you, all sins of the descendants of man will be forgiven, including their blasphemies with which they may blaspheme” (Mark 3:28). Then he says that whoever blasphemes against the Holy Spirit never has forgiveness (Mark 3:29). He says this because some said that he had an unclean spirit (Mark 3:30). A lesson in the Seeking path is about these verses: “What is the ‘unforgivable sin’? Could I have committed it?” If the fear does not stop, please tell someone you trust. You can also see a doctor.
 
-第 4 章多半是比喻，就是用日常的事讲神的国。撒种的比喻，耶稣自己解释了（可 4:13-20）。那天晚上，他和门徒在海上遇见暴风。留意门徒末了问的那句话（可 4:41）。<br>
-Chapter 4 is mostly parables, which use everyday things to speak of God's Kingdom. Jesus himself explains the parable of the sower (Mark 4:13-20). That evening he and the disciples meet a storm on the lake. Notice the question that the disciples ask at the end (Mark 4:41).
+第 4 章多半是比喻，就是用日常的事讲神的国。留意末了门徒在船上问的话（可 4:41）。<br>
+Chapter 4 is mostly parables, which use everyday things to speak of God's Kingdom. Notice what the disciples ask in the boat at the end (Mark 4:41).
 
 ## 第三份：5:1–6:29 | Part 3: 5:1–6:29
 
 第 5 章的几个人都走投无路：没有人能制伏的那个人，病了十二年的女人，女儿快要死的父亲。留意耶稣对他们每个人说的话。<br>
 The people in chapter 5 have no way out: a man whom nobody can restrain, a woman who has been ill for twelve years, a father whose daughter is dying. Notice what Jesus says to each of them.
 
-也许你也祷告过，你的亲人却没有好起来。请不要因此断定，是谁的信心不够。<br>
-Perhaps you have prayed too, and someone you love did not get well. Please do not conclude from this that somebody's faith was too weak.
+也许你也祷告过，你自己或者你的亲人却没有好起来。请不要因此断定，是谁的信心不够。<br>
+Perhaps you have prayed too, and you or someone you love did not get well. Please do not conclude from this that somebody's faith was too weak.
 
 第 6 章里，耶稣回到家乡。接着是施洗约翰被杀的事（可 6:14-29），这一段读起来很沉重。<br>
 In chapter 6 Jesus goes back to his home town. Then comes the killing of John the Baptist (Mark 6:14-29), which is hard to read.

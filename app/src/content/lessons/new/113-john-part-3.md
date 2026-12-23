@@ -96,8 +96,11 @@ Jesus is going away, and the disciples are sad. Notice what they ask. Jesus prom
 “常在我里面”（约 15:4），就是像枝子连着葡萄树一样，一直靠着他。读到 15:6 的时候，有人会害怕。同一段话里，耶稣也说：“我爱你们，正如父爱我一样”（约 15:9）。<br>
 “Remain in me” (John 15:4) means to stay close to him and to depend on him, as a branch stays on the vine. 15:6 frightens some people. In the same talk Jesus also says, “Even as the Father has loved me, I also have loved you” (John 15:9).
 
-耶稣没有说跟从他会很容易。他说：“在世上，你们有苦难；但你们可以放心，我已经胜了世界”（约 16:33）。<br>
-Jesus does not say that it will be easy to follow him. He says, “In the world you have trouble; but cheer up! I have overcome the world” (John 16:33).
+耶稣答应门徒，奉他的名所求的，他必成就（约 14:13-14，参看 15:7）。如果你求过，却没有得着，请不要断定是信心不够。耶稣自己也求过父撤去苦杯，后来还是接受了（可 14:36，约 18:11）。<br>
+Jesus promises the disciples that he will do what they ask in his name (John 14:13-14; see also 15:7). If you have asked and not received, please do not conclude that your faith was too weak. Jesus himself asked his Father to take away the cup of suffering, and in the end he accepted it (Mark 14:36, John 18:11).
+
+耶稣也说：“在世上，你们有苦难；但你们可以放心，我已经胜了世界”（约 16:33）。<br>
+Jesus also says, “In the world you have trouble; but cheer up! I have overcome the world” (John 16:33).
 
 ## 第 17 章：耶稣的祷告 | Chapter 17: The prayer of Jesus
 

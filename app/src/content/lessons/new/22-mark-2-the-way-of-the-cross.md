@@ -43,11 +43,11 @@ check:
   - q: { zh: "丈夫打她，有人对她说：“这是你的十字架，忍耐吧。”读过马可福音 8:34-35，你可以怎样回答？", en: "Her husband beats her, and someone tells her, “This is your cross. Bear it.” After reading Mark 8:34-35, how could you answer?" }
     section: 3
     options:
-      - { zh: "耶稣说的是因跟从他而受的苦，不是挨打", en: "Jesus means suffering for following him, not beatings" }
+      - { zh: "耶稣说的是为他受的苦，没有叫她留下挨打", en: "Jesus means suffering for his sake. He does not tell her to stay and be beaten" }
       - { zh: "耶稣说的是家里的苦，过一阵子就会好", en: "Jesus means trouble at home, which will pass in time" }
       - { zh: "耶稣说的是命里的苦，谁也没办法躲开", en: "Jesus means the suffering of fate, which nobody escapes" }
     answer: 0
-    explain: { zh: "耶稣说的是“为我和福音”丧掉生命（可 8:35）。家里的暴力不是这样的事。她离开危险的地方，没有违背耶稣的话。", en: "Jesus speaks of losing one’s life “for my sake and the sake of the Good News” (Mark 8:35). Violence at home is something else. If she leaves a dangerous place, she does not go against his words." }
+    explain: { zh: "耶稣说的是“为我和福音”丧掉生命（可 8:35）。家里的暴力不是这样的事。就算丈夫是因为她信耶稣才打她，她也可以离开。耶稣对门徒说，在这城里受逼迫，就逃到别的城去（太 10:23）。她离开危险的地方，没有违背耶稣的话。", en: "Jesus speaks of losing one’s life “for my sake and the sake of the Good News” (Mark 8:35). Violence at home is something else. Even if he beats her because she believes in Jesus, she may leave. Jesus told his disciples to flee to the next town when they were persecuted in one (Matthew 10:23). If she leaves a dangerous place, she does not go against his words." }
   - q: { zh: "门徒看见一个人奉耶稣的名赶鬼，就禁止他，因为他不和他们一起走。耶稣对门徒说了什么（可 9:39）？", en: "The disciples saw a man driving out demons in the name of Jesus. They tried to stop him, because he was not one of their group. What did Jesus tell them (Mark 9:39)?" }
     section: 4
     options:
@@ -86,19 +86,19 @@ Jesus asks the disciples, “But who do you say that I am?” Peter answers, “
 
 ## 第一份：8:27–9:29 | Part 1: 8:27–9:29
 
-过了六天，三个门徒在山上听见声音说：“这是我的爱子，你们要听他”（可 9:7）。耶稣受洗的时候，也有声音称他为爱子（可 1:11）。下山的时候，耶稣又讲到从死里复活，他们听不懂（可 9:9-10）。<br>
-Six days later three disciples hear a voice on a mountain: “This is my beloved Son. Listen to him” (Mark 9:7). At his baptism too a voice called Jesus the beloved Son (Mark 1:11). On the way down Jesus speaks of rising from the dead, and they do not understand (Mark 9:9-10).
+过了六天，三个门徒在山上听见声音说：“这是我的爱子，你们要听他”（可 9:7）。耶稣受洗的时候，也有声音称他为爱子（可 1:11）。<br>
+Six days later three disciples hear a voice on a mountain: “This is my beloved Son. Listen to him” (Mark 9:7). At his baptism too a voice called Jesus the beloved Son (Mark 1:11).
 
 山下有一位父亲，他的儿子从小受苦。许多信徒后来也用他的话祷告：“我信！但我信不足，求主帮助”（可 9:24）。<br>
 Below, a father is waiting whose son has suffered since childhood. Many believers have since made his words their own prayer: “I believe. Help my unbelief!” (Mark 9:24).
 
 ## “背起他的十字架” | “Take up his cross”
 
-耶稣说，要跟从他的人，就当舍己，背起自己的十字架（可 8:34）。罗马人用十字架处死人。舍己，就是不再由自己作主，听从耶稣。<br>
-Jesus says that whoever wants to follow him must deny himself and take up his cross (Mark 8:34). The Romans put people to death on crosses. To deny oneself means to obey Jesus and to give up being one's own master.
+耶稣说，要跟从他的人，就当舍己，背起自己的十字架（可 8:34）。罗马人用十字架处死人。耶稣是说，跟从他的人可能会因此受苦，甚至丧命（可 8:35）。<br>
+Jesus says that whoever wants to follow him must deny himself and take up his cross (Mark 8:34). The Romans put people to death on crosses. Jesus means that those who follow him may suffer for it and may even lose their lives (Mark 8:35).
 
-有人用这一节叫受虐待的人忍耐。耶稣没有这样说。如果有人打你、威胁你，请悄悄告诉信得过的人，和援助机构一起计划怎样离开。情况紧急，就报警。<br>
-Some use this verse to tell abused people to put up with it. Jesus does not say this. If someone beats or threatens you, quietly tell a person you trust, and plan with an aid organization how to leave. In an emergency, call the police.
+这一节没有叫受虐待的人忍耐。如果有人打你、威胁你，请悄悄告诉信得过的人，和援助机构计划怎样离开。就算对方是因为你信耶稣才动手，你也可以离开（太 10:23）。情况紧急，就报警。<br>
+This verse does not tell abused people to put up with the abuse. If someone beats or threatens you, quietly tell a person you trust, and plan with an aid organization how to leave. Even if the person does it because you believe in Jesus, you may leave (Matthew 10:23). In an emergency, call the police.
 
 这里也没有叫人结束自己的生命。如果你不想活下去，请马上告诉身边的人，并打当地的危机热线。<br>
 Nor does it tell anyone to end his or her life. If you do not want to go on living, please tell someone near you right away, and call your local crisis line.
@@ -108,8 +108,8 @@ Nor does it tell anyone to end his or her life. If you do not want to go on livi
 这一份里，耶稣讲怎样彼此相待。留意他怎样对待小孩子（可 9:36-37，10:13-16），也留意他怎样看那个财主（可 10:21）。<br>
 In this part Jesus speaks about how to treat one another. Notice how he treats children (Mark 9:36-37, 10:13-16), and how he looks at the rich man (Mark 10:21).
 
-有两处不容易读。9:43-47 说到砍下手来。这是很重的比方，叫人认真离开罪，请不要伤害自己的身体。10:2-12 讲离婚。如果你离过婚，或者婚姻里有危险，可以和信得过的牧者谈，不用一个人想。<br>
-Two places are not easy to read. 9:43-47 speaks of cutting off a hand. This is a strong picture that calls people to turn from sin in earnest. Please do not harm your body. 10:2-12 is about divorce. If you are divorced, or if your marriage is dangerous, you can talk with a pastor you trust. You need not think it through alone.
+9:43-47 说到砍下手来。这是很重的比方，叫人认真离开罪，请不要伤害自己的身体。10:2-12 讲离婚。这几节没有叫人留在危险里。如果婚姻里有危险，请先顾到安全，找信得过的人和援助机构帮忙。如果你离过婚，心里不安，可以和信得过的牧者谈，不用一个人想。<br>
+9:43-47 speaks of cutting off a hand. This is a strong picture that calls people to turn from sin in earnest. Please do not harm your body. 10:2-12 is about divorce. These verses do not tell anyone to stay in danger. If your marriage is dangerous, see to your safety first, and get help from a person you trust and an aid organization. If you are divorced and this troubles you, you can talk with a pastor you trust. You need not think it through alone.
 
 ## 第三份：10:32-52 | Part 3: 10:32-52
 

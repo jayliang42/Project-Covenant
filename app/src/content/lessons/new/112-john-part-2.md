@@ -42,7 +42,7 @@ check:
       - { zh: "当时要杀他的一些人", en: "Some people who wanted to kill him then" }
       - { zh: "还没有听过他的外邦人", en: "Gentiles who had not yet heard him" }
     answer: 1
-    explain: { zh: "耶稣自己是犹太人，听他的人也是。他对撒马利亚妇人说，救恩是从犹太人出来的（约 4:22）。就在那一天，还有许多人信了他（约 8:30）。", en: "Jesus is a Jew, and so are those who hear him. He told the Samaritan woman that salvation is from the Jews (John 4:22). On that same day many also believed in him (John 8:30)." }
+    explain: { zh: "耶稣对这些人说，他们想要杀他（约 8:37、40）。这句话是对当时那几个人说的，不能用来骂别的犹太人。耶稣自己是犹太人。他对撒马利亚妇人说，救恩是从犹太人出来的（约 4:22）。后来也有许多犹太人信了他（约 11:45）。", en: "Jesus says of these people that they want to kill him (John 8:37, 40). He said it to those few people then, and nobody may use it to insult other Jews. Jesus himself is a Jew. He told the Samaritan woman that salvation is from the Jews (John 4:22). Later many Jews believed in him too (John 11:45)." }
   - type: order
     q: { zh: "耶稣开了一个人的眼睛，这人生来就看不见。他后来几次讲到耶稣，请按约翰福音 9 章的先后排好。", en: "Jesus opened the eyes of a man who had been blind from birth. Put what the man said about Jesus afterwards in the order of John 9." }
     section: 4
@@ -61,6 +61,10 @@ sources:
     url: "https://www.vatican.va/roman_curia/congregations/cfaith/pcb_documents/rc_con_cfaith_doc_20020212_popolo-ebraico_en.html"
     kind: primary
     supports: { zh: "第 76 节：8:44 只针对耶稣同时代的少数人；第 87 节：新约里争论的经文曾被人用来反对犹太人，不可用在各时各地的犹太人身上", en: "Section 76: John 8:44 concerns only a small number of Jesus’ contemporaries; section 87: polemical texts of the New Testament have in fact been used against Jews, and are never meant for Jews of all times and places" }
+  - label: { zh: "约翰福音 8 章注释（《新美国圣经》修订版，美国天主教主教团）", en: "Notes on John 8 (New American Bible, Revised Edition, United States Conference of Catholic Bishops)" }
+    url: "https://bible.usccb.org/bible/john/8"
+    kind: reference
+    supports: { zh: "所有早期希腊文抄本都没有 7:53–8:11 这一段", en: "All early Greek manuscripts lack the passage 7:53–8:11" }
 ---
 
 ## 第 5 章：池边的病人 | Chapter 5: The sick man at the pool
@@ -81,11 +85,14 @@ After five thousand people have eaten, the crowd comes looking for Jesus the nex
 
 ## 第 7、8 章：节期里的争论 | Chapters 7 and 8: A dispute at the feast
 
-耶稣在住棚节上耶路撒冷去。百姓的看法不一样（约 7:12、43）。留意差役为什么空手回来（约 7:46），也留意尼哥底母说了什么（约 7:50-51）。<br>
-Jesus goes up to Jerusalem for the Feast of Booths. The people are divided about him (John 7:12, 43). Notice why the officers come back without him (John 7:46), and what Nicodemus says (John 7:50-51).
+耶稣在住棚节上耶路撒冷去。百姓的看法不一样（约 7:12、43）。留意尼哥底母说了什么（约 7:50-51）。<br>
+Jesus goes up to Jerusalem for the Feast of Booths. The people are divided about him (John 7:12, 43). Notice what Nicodemus says (John 7:50-51).
 
-第 8 章的话越来越重，耶稣和一些人彼此指责。后来有人用 8:44 这样的话作理由，去恨所有的犹太人。这是滥用圣经。<br>
-In chapter 8 the words grow harsher, and Jesus and some others accuse each other. Later people used words like 8:44 as a reason to hate all Jews. That is a misuse of the Bible.
+你的圣经可能给 7:53–8:11 加了括号或注，因为早期的希腊文抄本没有这个故事。“行淫时被拿的妇人”那一课说明了这件事。<br>
+Your Bible may have brackets or a note at 7:53–8:11, because the early Greek manuscripts do not have this story. The lesson on the woman caught in adultery explains this.
+
+第 8 章里，耶稣和一些人彼此指责。后来有人用 8:44 这样的话作理由，去恨所有的犹太人。这是滥用圣经。<br>
+In chapter 8 Jesus and some others accuse each other. Later people used words like 8:44 as a reason to hate all Jews. That is a misuse of the Bible.
 
 8:58 那句话，原文是“我是”。许多基督徒认为，耶稣在这里用了神对摩西说过的名（出 3:14）。<br>
 In 8:58 Jesus says “I AM”. Many Christians hold that he uses here the name that God told Moses (Exodus 3:14).
@@ -97,7 +104,7 @@ This chapter is like a court hearing. The man who used to be blind is questioned
 
 ## 第 10 章：好牧人 | Chapter 10: The good shepherd
 
-耶稣用羊和牧人作比方：“我是好牧人；好牧人为羊舍命”（约 10:11）。留意他说自己和羊的关系，也留意他说谁能不能把羊夺走（约 10:28-29）。如果你担心神会丢下你，可以把这两节多读几遍。<br>
+耶稣用羊和牧人作比方：“我是好牧人；好牧人为羊舍命”（约 10:11）。留意他说自己和羊的关系，也留意他说，有没有人能把羊夺走（约 10:28-29）。如果你担心神会丢下你，可以把这两节多读几遍。<br>
 Jesus speaks in a picture of sheep and a shepherd: “I am the good shepherd. The good shepherd lays down his life for the sheep” (John 10:11). Notice what he says about himself and the sheep, and whether anyone can snatch them away (John 10:28-29). If you are afraid that God will let go of you, you can read these two verses several times.
 
 末了，争论还没有停，也有许多人信了他（约 10:39-42）。<br>
