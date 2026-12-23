@@ -5,32 +5,13 @@
 // wide screen. The whole view box is always shown, so nothing that matters is ever cut. Land, sky and
 // thread run on past its left, right and top edges and fill whatever room the box has left over.
 // The bottom edge belongs to the picture: washes end there in a hand-cut line.
+// The first ten are here; the pictures for the exodus and for the land are in openings2.ts.
 import { curve, dot, ink, nib, thread, wash, at, type P } from './pen.ts';
-import { house, oak, star, tent, thorn } from './motifs.ts';
+import { house, star, tent, thorn } from './motifs.ts';
+import { corner, field, move, n1, person, rnd, rough, shape, strokes, type Opening } from './openings-kit.ts';
+import { MORE } from './openings2.ts';
 
-export interface Opening { /** the verses the picture is taken from */ ref: string; wide: string; tall: string }
-export const WIDE = { w: 390, h: 300 };
-export const TALL = { w: 450, h: 700 };
-
-// ---------- small helpers ----------
-const n1 = (v: number) => String(Math.round(v * 10) / 10);
-const shape = (cls: string, pts: P[], smooth = true, step = 3) => `<path class="${cls}" d="M${(smooth ? curve(pts, true, step) : pts).map(([x, y]) => `${n1(x)} ${n1(y)}`).join('L')}Z"/>`;
-/** Many short strokes in one path, which keeps the page small. */
-const strokes = (all: P[][], w: number, cls = 'ink') => `<path class="${cls}" d="${all.map((s) => nib(s, { w, step: 7 })).join('')}"/>`;
-const move = (pts: P[], x: number, y: number, sx = 1, sy = Math.abs(sx)): P[] => pts.map(([a, b]) => [x + a * sx, y + b * sy]);
-/** A sharp corner in a pen line. */
-const corner = (x: number, y: number): P[] => [[x, y], [x + 0.01, y]];
-/** The same uneven numbers on every build. */
-const rnd = (n: number) => { const s = Math.sin(n * 91.7 + 4.1) * 24634.6345; return s - Math.floor(s); };
-/** An uneven run of points from left to right. */
-const rough = (x0: number, x1: number, y: number, by: number, gap: number, seed = 1): P[] => Array.from({ length: Math.ceil((x1 - x0) / gap) + 1 }, (_, i): P => [x0 + ((x1 - x0) * i) / Math.ceil((x1 - x0) / gap), y + (rnd(i + seed) - 0.5) * 2 * by]);
-/** Colour from a line along the top down to a hand-cut lower edge. */
-const field = (cls: string, top: P[], bottom: number, seed = 3) => shape(`wash ${cls}`, [...curve(top, false, 6), ...curve(rough(top[0][0], top[top.length - 1][0], bottom, 3.5, 46, seed).reverse(), false, 8)], false);
-/** A person: a robe and a head, h units high, standing on (x, y). */
-const person = (x: number, y: number, h: number, lean = 0) => {
-  const s = h / 24;
-  return shape('ink', move([[-4.6, 0], [-4, -8], [-3 + lean * 0.7, -15.4], [lean, -17.6], [3 + lean * 0.7, -15.4], [4, -8], [4.8, 0], [0, 0.8]], x, y, s), true, 2) + dot(x + lean * 1.25 * s, y - 20.8 * s, 3 * s);
-};
+export { TALL, WIDE, type Opening } from './openings-kit.ts';
 
 // ---------- One story: one line, drawn without lifting the pen, from the first tree to the last ----------
 const parts = {
@@ -351,6 +332,7 @@ const DRAWINGS: Record<string, () => Opening> = {
   'curious/165-lot': salt,
   'curious/63-isaac-and-rebekah': caravan,
   'curious/39-jacob': ladder,
+  ...MORE,
 };
 export const OPENING_IDS = Object.keys(DRAWINGS);
 

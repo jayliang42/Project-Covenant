@@ -1334,7 +1334,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'curious/43-gideon-and-samson': [
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
     { id: 'deeper/92-guide-joshua-judges', reason: { zh: '读深一点 · 逐卷导读：约书亚记和士师记', en: "Going deeper · Book guide: Joshua and Judges" } },
-    { id: 'curious/156-jephthah', reason: { zh: '接着读 · 耶弗他：被赶出家门的勇士和一个轻率的誓言', en: "Next · Jephthah: the warrior driven from home and a rash vow" } },
+    { id: 'curious/156-jephthah', reason: { zh: '接着读 · 耶弗他：被赶出家门的勇士和他许的愿', en: "Next · Jephthah: the warrior driven from home and the vow he made" } },
   ],
   'deeper/128-angels-and-spiritual-powers': [
     { id: 'new/07-doubt-and-temptation', reason: { zh: '入门 · 有疑惑、受试探的时候', en: "First look · When doubts and temptations come" } },
@@ -2915,7 +2915,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'deeper/234-micah-6': [
     { id: 'curious/64-amos-and-micah', reason: { zh: '背景 · 阿摩司和弥迦：神向你所要的是什么', en: "Background · Amos and Micah: what God requires of you" } },
     { id: 'deeper/142-honesty-in-work-and-business', reason: { zh: '相关一课 · 工作和生意中的诚实：公道的天平', en: "Related lesson · Honesty in work and business: just balances" } },
-    { id: 'curious/82-balaam', reason: { zh: '相关一课 · 巴兰和他的驴：想咒诅，却说出了祝福', en: "Related lesson · Balaam and his donkey: hired to curse, he spoke blessing" } },
+    { id: 'curious/82-balaam', reason: { zh: '相关一课 · 巴兰和他的驴：受雇来咒诅，却说出了祝福', en: "Related lesson · Balaam and his donkey: hired to curse, he spoke blessing" } },
     { id: 'deeper/481-micah-7', reason: { zh: '接着读 · 读弥迦书 7 章：我虽跌倒，却要起来；有何神像你', en: "Next · Reading Micah 7: when I fall, I will arise; who is a God like you?" } },
   ],
   'deeper/235-habakkuk-3': [
@@ -4710,7 +4710,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/57-hosea', reason: { zh: '相关一课 · 何西阿：不肯放手的爱', en: "Related lesson · Hosea: a love that will not let go" } },
   ],
   'curious/171-korah': [
-    { id: 'curious/82-balaam', reason: { zh: '接着读 · 巴兰和他的驴：想咒诅，却说出了祝福', en: "Next · Balaam and his donkey: hired to curse, he spoke blessing" } },
+    { id: 'curious/82-balaam', reason: { zh: '接着读 · 巴兰和他的驴：受雇来咒诅，却说出了祝福', en: "Next · Balaam and his donkey: hired to curse, he spoke blessing" } },
     { id: 'deeper/281-psalm-84', reason: { zh: '读深一点 · 读诗篇 84 篇：你的居所何等可爱', en: "Going deeper · Reading Psalm 84: how lovely are your dwellings" } },
     { id: 'deeper/210-psalms-42-43', reason: { zh: '读深一点 · 读诗篇 42–43 篇：我的心哪，你为何忧闷？', en: "Going deeper · Reading Psalms 42–43: why are you in despair, my soul?" } },
   ],
@@ -4869,7 +4869,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'deeper/95-guide-2-peter-jude', reason: { zh: '背景 · 逐卷导读：彼得后书和犹大书', en: "Background · Book guide: 2 Peter and Jude" } },
     { id: 'new/33-recognizing-false-teaching', reason: { zh: '相关一课 · 怎样分辨异端和有害的团体', en: "Related lesson · How to recognise false teaching and harmful groups" } },
     { id: 'new/07-doubt-and-temptation', reason: { zh: '相关问题 · 有疑惑、受试探的时候', en: "Related question · When doubts and temptations come" } },
-    { id: 'curious/82-balaam', reason: { zh: '相关一课 · 巴兰和他的驴：想咒诅，却说出了祝福', en: "Related lesson · Balaam and his donkey: hired to curse, he spoke blessing" } },
+    { id: 'curious/82-balaam', reason: { zh: '相关一课 · 巴兰和他的驴：受雇来咒诅，却说出了祝福', en: "Related lesson · Balaam and his donkey: hired to curse, he spoke blessing" } },
     { id: 'curious/171-korah', reason: { zh: '相关一课 · 可拉的背叛，和后来写诗的可拉后裔', en: "Related lesson · Korah's rebellion, and the sons of Korah who later wrote psalms" } },
   ],
   'deeper/461-1-john-2': [

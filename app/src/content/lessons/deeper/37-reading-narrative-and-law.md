@@ -73,8 +73,8 @@ sources:
 
 ## 叙事：记事多，评论少 | Narrative: much reporting, little comment
 
-从创世记到以斯帖记，旧约有大量叙事。叙事的作者很少停下来说“这是对的”或“这是错的”。亚伯拉罕两次说妻子是妹妹，雅各骗父亲的祝福，士师耶弗他轻率许愿，结果赔上了女儿，经文都只是记下来。<br>
-From Genesis to Esther, the Old Testament holds a great deal of narrative. Its writers seldom stop to say “this was right” or “this was wrong.” Abraham twice calls his wife his sister, Jacob tricks his father out of a blessing, and the judge Jephthah makes a rash vow that costs him his daughter. The text simply records these events.
+从创世记到以斯帖记，旧约有大量叙事。叙事的作者很少停下来说“这是对的”或“这是错的”。亚伯拉罕两次说妻子是妹妹，雅各骗父亲的祝福，士师耶弗他许了愿，结果牵连到自己的女儿，经文都只是记下来。<br>
+From Genesis to Esther, the Old Testament holds a great deal of narrative. Its writers seldom stop to say “this was right” or “this was wrong.” Abraham twice calls his wife his sister, Jacob tricks his father out of a blessing, and the judge Jephthah makes a vow that falls on his own daughter. The text simply records these events.
 
 所以读叙事，不能把每件事都当作榜样。可以问几个问题：<br>
 So in reading narrative, not every event can be taken as an example. Ask a few questions:

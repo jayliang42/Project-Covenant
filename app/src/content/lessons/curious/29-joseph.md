@@ -11,77 +11,111 @@ minutes: 6
 status: published
 review: checked
 art: joseph-granary
+steps: true
+figures:
+  - { id: joseph-road, section: 4 }
 scripture:
-  - ref: 创世记 39:2
-    refEn: Genesis 39:2
-    text:
-      zh: "约瑟住在他主人埃及人的家中，耶和华与他同在，他就百事顺利。"
-      en: "Yahweh was with Joseph, and he was a prosperous man. He was in the house of his master the Egyptian."
-  - ref: 创世记 45:5
-    refEn: Genesis 45:5
-    text:
-      zh: "现在，不要因为把我卖到这里自忧自恨。这是神差我在你们以先来，为要保全生命。"
-      en: "Now don’t be grieved, nor angry with yourselves, that you sold me here, for God sent me before you to preserve life."
   - ref: 创世记 50:20
     refEn: Genesis 50:20
     text:
       zh: "从前你们的意思是要害我，但神的意思原是好的，要保全许多人的性命，成就今日的光景。"
       en: "As for you, you meant evil against me, but God meant it for good, to save many people alive, as is happening today."
+  - ref: 创世记 45:5
+    refEn: Genesis 45:5
+    text:
+      zh: "现在，不要因为把我卖到这里自忧自恨。这是神差我在你们以先来，为要保全生命。"
+      en: "Now don’t be grieved, nor angry with yourselves, that you sold me here, for God sent me before you to preserve life."
 reflect:
   - { zh: "约瑟在不公平的处境里，仍然忠心做眼前的事。你现在有没有一个不公平、却还要继续面对的处境？", en: "In unfair circumstances Joseph stayed faithful in the work in front of him. Are you facing an unfair situation that you still have to live with?" }
   - { zh: "约瑟说：“你们的意思是要害我，但神的意思原是好的。”这句话有没有改变你看待过去某件伤害的方式？", en: "Joseph said, “You meant evil against me, but God meant it for good.” Does this change how you see some past hurt?" }
 check:
-  - q: { zh: "约瑟的哥哥们为什么恨他？", en: "Why did Joseph's brothers hate him?" }
+  - q: { zh: "哥哥们把约瑟丢进坑里，本来想杀他。犹大为什么提议把他卖掉（创 37:26-27）？", en: "Joseph's brothers threw him into a pit and meant to kill him. Why did Judah suggest selling him instead (Genesis 37:26-27)?" }
+    section: 1
     options:
-      - { zh: "他把哥哥们的羊群卖给了外人", en: "He sold his brothers' flocks to outsiders" }
-      - { zh: "他娶了埃及祭司的女儿", en: "He married an Egyptian priest's daughter" }
-      - { zh: "父亲偏爱他，给他做了彩衣", en: "Their father favored him and gave him a special coat" }
+      - { zh: "父亲已经派人来找约瑟了", en: "Their father had already sent men to look for Joseph" }
+      - { zh: "杀他没有益处，他又是骨肉", en: "Killing him gained nothing, and he was their own flesh" }
+      - { zh: "约瑟答应不再讲自己的梦", en: "Joseph had promised to stop telling his dreams" }
+    answer: 1
+    explain: { zh: "犹大说杀了弟弟没有什么益处，又说他是“我们的骨肉”。约瑟保住了性命，却被自己的哥哥们卖了。", en: "Judah said there was no profit in killing him, and that he was “our flesh.” Joseph's life was spared, yet his own brothers sold him." }
+  - q: { zh: "约瑟治理埃及的时候，哥哥们来买粮，向他下拜，却不认得他。约瑟认出了他们，他怎样做（创 42:7-9）？", en: "When Joseph governed Egypt, his brothers came to buy grain and bowed to him without knowing him. He recognized them. What did he do (Genesis 42:7-9)?" }
+    section: 3
+    options:
+      - { zh: "马上告诉他们自己是谁", en: "Told them at once who he was" }
+      - { zh: "不肯卖粮，把他们赶走", en: "Refused to sell and drove them away" }
+      - { zh: "装作生人，说他们是奸细", en: "Acted like a stranger and called them spies" }
     answer: 2
-    explain: { zh: "“约瑟的哥哥们见父亲爱约瑟过于爱他们，就恨约瑟，不与他说和睦的话”（创 37:4）。约瑟讲自己的梦，也让他们更恨他。", en: "“His brothers saw that their father loved him more than all his brothers, and they hated him, and couldn't speak peaceably to him” (Genesis 37:4). Joseph's dreams made them hate him even more." }
-  - q: { zh: "约瑟的故事怎样连到出埃及？", en: "How does Joseph's story lead into the exodus?" }
+    explain: { zh: "约瑟想起从前的梦，没有说出自己是谁，还对他们说严厉的话。经文没有直接说他为什么这样做。后来他们带着便雅悯再来，他才与他们相认（创 45:1-4）。", en: "Joseph remembered his dreams, hid who he was and spoke roughly. The text does not directly say why. He made himself known only after they had come back with Benjamin (Genesis 45:1-4)." }
+  - q: { zh: "雅各死后，约瑟的哥哥们怕他报仇，来俯伏在他面前。约瑟叫他们不要害怕，他说了什么理由（创 50:19）？", en: "After Jacob died, Joseph's brothers feared revenge and fell down before him. He told them not to be afraid. What reason did he give (Genesis 50:19)?" }
+    section: 4
     options:
-      - { zh: "雅各全家因饥荒搬到埃及，后来受奴役", en: "Jacob's family moved to Egypt in a famine and were later enslaved" }
-      - { zh: "约瑟亲自带领以色列人离开埃及", en: "Joseph himself led Israel out of Egypt" }
-      - { zh: "约瑟死后，家人立刻回到迦南", en: "After Joseph died his family went straight back to Canaan" }
+      - { zh: "他不能代替神", en: "He was not in the place of God" }
+      - { zh: "他已经忘记了", en: "He had forgotten it all" }
+      - { zh: "法老不许他报仇", en: "Pharaoh would not allow revenge" }
     answer: 0
-    explain: { zh: "见出埃及记 1:8。约瑟临死前还嘱咐，将来离开埃及时要把他的骸骨带走（创 50:25）。", en: "See Exodus 1:8. Before he died, Joseph asked that his bones be carried up when Israel left Egypt (Genesis 50:25)." }
-  - q: { zh: "这一课说，约瑟的故事有没有说他受的苦是好事？", en: "According to this lesson, does Joseph's story call his suffering a good thing?" }
-    options:
-      - { zh: "没有，神在恶意中仍然工作", en: "No; God was still at work in the midst of evil intent" }
-      - { zh: "有，受苦本身就是好事", en: "Yes; suffering is good in itself" }
-      - { zh: "有，哥哥们做得没有错", en: "Yes; the brothers did nothing wrong" }
-    answer: 0
-    explain: { zh: "这一课说，约瑟的故事没有说他受的苦是好事，哥哥们的恶也被称为恶。它说的是：神在人的恶意中间仍然在工作，可以把它转成保全生命的事。", en: "The lesson says Joseph's story does not call his suffering good, and his brothers' evil is called evil. What it says is that God is still at work in the middle of human malice and can turn it into saving many lives." }
+    explain: { zh: "约瑟说：“我岂能代替神呢？”他没有忘记，接着就说他们从前的意思是要害他（创 50:20）。他又应许养活他们和他们的孩子。", en: "Joseph asked, “Am I in the place of God?” He had not forgotten: he went on to say that they had meant evil against him (Genesis 50:20). He also promised to provide for them and their children." }
+  - type: order
+    q: { zh: "约瑟的一生里，这几件事谁先谁后？", en: "In what order did these things happen in Joseph's life?" }
+    section: 5
+    items:
+      - { zh: "哥哥们把他卖给去埃及的商人", en: "His brothers sold him to traders going to Egypt" }
+      - { zh: "主人的妻子诬告他，他被关进监里", en: "His master's wife accused him falsely, and he was put in prison" }
+      - { zh: "他替法老解梦，被派治理埃及", en: "He explained Pharaoh's dreams and was set over Egypt" }
+      - { zh: "哥哥们来买粮，向他下拜", en: "His brothers came for grain and bowed to him" }
+      - { zh: "父亲死后，他安慰害怕的哥哥们", en: "After their father died, he comforted his frightened brothers" }
+    explain: { zh: "见创世记 37、39、41、42 和 50 章。约瑟十七岁时做梦，梦见哥哥们向他下拜（37:2-8）。许多年以后，他们来买粮，果然向他下拜（42:6）。", en: "See Genesis 37, 39, 41, 42 and 50. At seventeen Joseph dreamed that his brothers bowed to him (37:2-8). Many years later they came for grain and did bow to him (42:6)." }
 ---
 
 ## 偏爱和嫉妒 | Favouritism and envy
 
-约瑟是雅各的第十一个儿子。“以色列原来爱约瑟过于爱他的众子……他给约瑟做了一件彩衣”（创 37:3）。哥哥们“就恨约瑟，不与他说和睦的话”（创 37:4）。后来约瑟梦见哥哥们向他下拜，他们就更恨他（创 37:5-8）。有一天约瑟去田野找他们，他们把他丢进坑里，又卖给了往埃及去的商人，然后拿沾了血的彩衣回去，让父亲以为他被野兽吃了。<br>
-Joseph was Jacob's eleventh son. “Israel loved Joseph more than all his children ... and he made him a tunic of many colors” (Genesis 37:3). His brothers “hated him, and couldn't speak peaceably to him” (Genesis 37:4). Later Joseph dreamed that his brothers bowed down to him, and they hated him all the more (Genesis 37:5-8). One day Joseph went to find them in the fields; they threw him into a pit, sold him to traders going to Egypt, and took his bloodstained coat home so their father would think a wild animal had killed him.
+雅各爱约瑟过于爱别的儿子，因为约瑟是他年老时生的。他给约瑟做了一件彩衣，哥哥们就恨约瑟（创 37:3-4）。<br>
+Jacob loved Joseph more than his other sons, because Joseph was born in his old age. He made him a tunic of many colors, and the brothers hated Joseph (Genesis 37:3-4).
 
-创世记没有把这个家庭写得很完美。偏爱、嫉妒、欺骗，在亚伯拉罕的家族里一代一代出现。神的应许就是在这样的家庭里往前推进的。<br>
-Genesis does not portray this family as ideal. Favouritism, envy, and deception appear generation after generation in Abraham's family. God's promise moved forward through just such a family.
+约瑟梦见哥哥们的禾捆向他的禾捆下拜，把梦告诉他们，他们就越发恨他（创 37:5-8）。<br>
+Joseph dreamed that his brothers' sheaves bowed down to his sheaf. He told them the dream, and they hated him all the more (Genesis 37:5-8).
 
-## 在埃及：奴隶、囚犯、宰相 | In Egypt: slave, prisoner, ruler
+有一天，约瑟去看望在外面放羊的哥哥们。他们商量要杀他。流便想救他，就劝他们不要流他的血，把他丢进坑里（创 37:13-24）。<br>
+One day Joseph went to see his brothers, who were out with the flocks. They planned to kill him. Reuben wanted to save him, so he urged them to shed no blood and to throw him into a pit (Genesis 37:13-24).
 
-约瑟被卖给法老的护卫长波提乏。“耶和华与他同在，他就百事顺利”（创 39:2）。波提乏的妻子引诱他，他拒绝说：“我怎能作这大恶，得罪神呢？”（创 39:9）她反过来诬告他，约瑟就被关进监里。<br>
-Joseph was sold to Potiphar, captain of Pharaoh's guard. “Yahweh was with Joseph, and he was a prosperous man” (Genesis 39:2). Potiphar's wife tried to seduce him; he refused, saying, “How then can I do this great wickedness, and sin against God?” (Genesis 39:9). She falsely accused him, and Joseph was put in prison.
+## 卖到埃及 | Sold into Egypt
 
-在监里，约瑟为法老的两个臣仆解梦。两年以后，法老做了一个没人能解的梦，才想起约瑟。约瑟对法老说：“这不在乎我，神必将平安的话回答法老”（创 41:16）。他说，埃及会有七个丰年，接着七个荒年，并建议在丰年储存粮食。法老就立他治理埃及全地。<br>
-In prison Joseph interpreted the dreams of two of Pharaoh's officials. Two years later Pharaoh had a dream no one could explain, and only then was Joseph remembered. Joseph told Pharaoh, “It isn't in me. God will give Pharaoh an answer of peace” (Genesis 41:16). He said Egypt would have seven years of plenty followed by seven years of famine, and advised storing grain in the good years. Pharaoh put him in charge of all Egypt.
+犹大提议把约瑟卖给过路的以实玛利人，约瑟就被带到埃及。哥哥们把彩衣染上羊血，父亲以为野兽吃了他（创 37:27-33）。<br>
+Judah suggested selling Joseph to passing Ishmaelites, and Joseph was taken to Egypt. The brothers dipped his tunic in goat's blood, and their father thought that a wild animal had eaten him (Genesis 37:27-33).
 
-## 哥哥们站在他面前 | The brothers stand before him
+约瑟作了护卫长波提乏的奴仆。“耶和华与他同在，他就百事顺利”（创 39:2）。<br>
+Joseph became a slave of Potiphar, the captain of the guard. “Yahweh was with Joseph, and he was a prosperous man” (Genesis 39:2).
 
-饥荒临到迦南，雅各打发儿子们去埃及买粮。他们向这位埃及宰相下拜，没有认出他就是约瑟。约瑟试验他们几次，看见犹大愿意替小弟弟便雅悯作奴隶，他忍不住放声大哭，说：“我是你们的兄弟约瑟，就是你们所卖到埃及的。现在，不要因为把我卖到这里自忧自恨。这是神差我在你们以先来，为要保全生命”（创 45:4-5）。<br>
-When famine reached Canaan, Jacob sent his sons to Egypt to buy grain. They bowed before the Egyptian governor without recognizing him as Joseph. Joseph tested them several times. When he saw Judah offer to become a slave in place of their youngest brother Benjamin, he wept aloud and said, “I am Joseph, your brother, whom you sold into Egypt. Now don't be grieved, nor angry with yourselves, that you sold me here, for God sent me before you to preserve life” (Genesis 45:4-5).
+波提乏的妻子要约瑟和她同寝。约瑟不肯，说这是得罪神的大恶（创 39:7-9）。她就诬告约瑟，波提乏把他关进监里（创 39:14-20）。<br>
+Potiphar's wife told Joseph to sleep with her. He refused and said that it would be a great sin against God (Genesis 39:7-9). So she falsely accused him, and Potiphar put him in prison (Genesis 39:14-20).
 
-雅各全家搬到埃及。雅各死后，哥哥们怕约瑟报复。约瑟说：“不要害怕，我岂能代替神呢？从前你们的意思是要害我，但神的意思原是好的，要保全许多人的性命，成就今日的光景”（创 50:19-20）。他还应许养活他们和他们的孩子，“用亲爱的话安慰他们”（创 50:21）。<br>
-Jacob's whole family moved to Egypt. After Jacob died, the brothers feared Joseph would take revenge. Joseph said, “Don't be afraid, for am I in the place of God? As for you, you meant evil against me, but God meant it for good, to save many people alive, as is happening today” (Genesis 50:19-20). He promised to provide for them and their children, and “comforted them, and spoke kindly to them” (Genesis 50:21).
+## 从监狱到王宫 | From prison to palace
 
-## 这个故事说什么 | What the story says
+在监里，约瑟替法老的酒政解梦，求他出监以后在法老面前提到自己。酒政却忘了他（创 40:14, 23）。<br>
+In prison Joseph explained a dream to Pharaoh's chief cup bearer and asked him to speak to Pharaoh for him when he was free. But the cup bearer forgot him (Genesis 40:14, 23).
 
-约瑟的故事没有说他受的苦是好事，哥哥们的恶也被称为恶。它说的是：神在人的恶意中间仍然在工作，可以把它转成保全生命的事。约瑟也没有假装没受过伤，他哭了好几次。他的饶恕是在看清了过去以后作出的。<br>
-Joseph's story does not call his suffering good, and it names his brothers' evil as evil. It says that God was still at work in the midst of human malice and could turn it toward saving life. Joseph did not pretend he had not been hurt; he wept several times. His forgiveness came after he had looked clearly at the past.
+过了两年，法老做了没有人能解的梦，酒政才想起约瑟（创 41:1, 9-14）。约瑟对法老说：“这不在乎我，神必将平安的话回答法老”（创 41:16）。<br>
+Two years later Pharaoh had dreams that no one could explain, and the cup bearer remembered Joseph (Genesis 41:1, 9-14). Joseph told Pharaoh, “It isn't in me. God will give Pharaoh an answer of peace” (Genesis 41:16).
 
-这个故事也连起了圣经的大故事。雅各一家到了埃及，后来“有不认识约瑟的新王起来”（出 1:8），以色列人在埃及受苦，于是有了下一课的出埃及。<br>
-The story also links the larger biblical story. Jacob's family settled in Egypt; later “there arose a new king over Egypt, who didn't know Joseph” (Exodus 1:8), the Israelites suffered there, and that leads to the exodus in the next lesson.
+他说，七个丰年以后要来七个荒年，所以应当积蓄粮食。法老就派他治理埃及（创 41:29-41）。<br>
+He said that seven years of famine would follow seven years of plenty, so grain should be stored. Pharaoh set him over Egypt (Genesis 41:29-41).
+
+## 哥哥们来买粮 | The brothers come for grain
+
+迦南也有饥荒，十个哥哥来买粮，向约瑟下拜。约瑟装作生人，说他们是奸细（创 42:3-9）。<br>
+There was famine in Canaan too, and ten brothers came for grain and bowed to Joseph. He acted like a stranger and called them spies (Genesis 42:3-9).
+
+后来他们带着小弟弟便雅悯再来。约瑟叫人把银杯放进便雅悯的口袋，说要留他作奴仆。犹大怕父亲受不了，求约瑟留下自己，放便雅悯回家（创 44:2, 17, 33-34）。<br>
+Later they came back with their youngest brother, Benjamin. Joseph had a silver cup put in Benjamin's sack and said that he would keep him as a slave. Judah feared what this would do to their father, so he begged Joseph to keep him and let Benjamin go home (Genesis 44:2, 17, 33-34).
+
+约瑟放声大哭，说：“我是你们的兄弟约瑟”，又说神差他先来，为要保全生命（创 45:2-5）。雅各全家就搬到埃及（创 46:5-7）。<br>
+Joseph wept aloud and said, “I am Joseph, your brother.” He said that God had sent him ahead of them to preserve life (Genesis 45:2-5). Jacob's whole family then moved to Egypt (Genesis 46:5-7).
+
+## 父亲死了以后 | After their father died
+
+哥哥们求约瑟饶恕，约瑟就哭了（创 50:17）。他说：“不要害怕，我岂能代替神呢？从前你们的意思是要害我，但神的意思原是好的，要保全许多人的性命”（创 50:19-20）。<br>
+The brothers asked Joseph to forgive them, and he wept (Genesis 50:17). He said, “Don't be afraid, for am I in the place of God? As for you, you meant evil against me, but God meant it for good, to save many people alive” (Genesis 50:19-20).
+
+约瑟把他们的恶叫作恶，没有说自己受的苦是好事。他应许养活他们（创 50:21）。<br>
+Joseph called their evil evil, and he did not say that his suffering was good. He promised to provide for them (Genesis 50:21).
+
+后来，“有不认识约瑟的新王起来”（出 1:8），以色列人就在埃及受苦。<br>
+Later “there arose a new king over Egypt, who didn't know Joseph” (Exodus 1:8), and the Israelites suffered in Egypt.

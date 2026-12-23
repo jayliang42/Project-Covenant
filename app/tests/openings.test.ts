@@ -9,8 +9,8 @@ const arts = OPENING_IDS.map((id) => ({ id, ...openingById(id) }));
 const both = arts.flatMap((a) => [{ id: `${a.id} wide`, art: a.wide, box: WIDE }, { id: `${a.id} tall`, art: a.tall, box: TALL }]);
 const count = (art: string, what: RegExp) => [...art.matchAll(what)].length;
 
-test('the ten opening pictures belong to lessons that exist', () => {
-  assert.equal(OPENING_IDS.length, 10);
+test('the opening pictures belong to lessons that exist', () => {
+  assert.equal(OPENING_IDS.length, 31);
   for (const id of OPENING_IDS) assert.ok(existsSync(new URL(`../src/content/lessons/${id}.md`, import.meta.url)), id);
   assert.ok(hasOpening('curious/52-hagar'));
   for (const id of ['curious/no-such-lesson', '52-hagar', 'toString', '']) assert.equal(hasOpening(id), false, id);
@@ -43,6 +43,14 @@ test('the counts agree with Genesis 18:24-32 and 24:10', () => {
     if (id.includes('86-abraham-pleads')) assert.deepEqual([...art.matchAll(/data-count="(\d+)"><path class="ink" d="([^"]*)"/g)].map(([, n, d]) => [Number(n), count(d, /M/g)]), COUNTS.map((n) => [n, n]), id);
     if (id.includes('63-isaac-and-rebekah')) assert.equal(count(art, /data-camel/g), 10, id);
   }
+});
+
+test('the pictures from Joseph to Ruth are smaller, and their counts agree with the text', () => {
+  const later = arts.slice(arts.findIndex((a) => a.id === 'curious/29-joseph'));
+  assert.equal(later.length, 21);
+  for (const a of later) assert.ok(a.wide.length + a.tall.length < 100_000, `${a.id}: ${a.wide.length + a.tall.length}`);
+  // Joshua 4:3: twelve stones.
+  for (const { id, art } of both) if (id.includes('159-joshua')) assert.equal(count(art, /data-c="stone"/g), 12, id);
 });
 
 test('counted people, camels, tents and houses stay inside the view box, so no box can cut them', () => {
