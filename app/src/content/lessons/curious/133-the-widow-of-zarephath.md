@@ -34,7 +34,7 @@ check:
       - { zh: "面和油够用，直到神降雨", en: "The meal and oil would last until God sent rain" }
       - { zh: "她的儿子长大要作先知", en: "Her son would grow up to be a prophet" }
     answer: 1
-    explain: { zh: "神说，坛内的面必不减少，瓶里的油必不缺短，直到他使雨降在地上的日子（王上 17:14）。神应许的是她们每天要用的面和油。", en: "God said that the jar of meal would not run out and the jar of oil would not fail until the day he sent rain on the earth (1 Kings 17:14). What he promised was the meal and oil they needed day by day." }
+    explain: { zh: "神说，坛内的面必不减少，瓶里的油必不缺短，直到他使雨降在地上的日子（王上 17:14）。神应许的是他们每天要用的面和油。", en: "God said that the jar of meal would not run out and the jar of oil would not fail until the day he sent rain on the earth (1 Kings 17:14). What he promised was the meal and oil they needed day by day." }
   - q: { zh: "撒勒法寡妇的儿子没有了气息，她以为是神想念她的罪。经文自己怎样说孩子的事（王上 17:17）？", en: "The son of the widow of Zarephath stopped breathing, and she thought that God was remembering her sin. What does the text itself say about the boy (1 Kings 17:17)?" }
     section: 3
     options:

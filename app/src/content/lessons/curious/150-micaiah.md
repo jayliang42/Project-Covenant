@@ -97,8 +97,8 @@ Then Micaiah said, “I saw all Israel scattered on the mountains, as sheep that
 
 ## 米该雅看见的异象 | What Micaiah saw
 
-米该雅又讲了一个异象。耶和华坐在宝座上，问谁去引诱亚哈上阵。有一个灵说，他要在众先知口中说谎言，耶和华就叫他去（王上 22:19-23）。<br>
-Micaiah also described a vision. Yahweh sat on his throne and asked who would entice Ahab into battle. A spirit said that he would speak lies through the prophets, and Yahweh told him to go (1 Kings 22:19-23).
+米该雅又讲了一个异象。耶和华坐在宝座上，问谁去引诱亚哈上基列的拉末去，在那里阵亡。有一个灵说，他要在众先知口中说谎言，耶和华就叫他去（王上 22:19-23）。<br>
+Micaiah also described a vision. Yahweh sat on his throne and asked who would entice Ahab to go up to Ramoth Gilead and fall there. A spirit said that he would speak lies through the prophets, and Yahweh told him to go (1 Kings 22:19-23).
 
 这个异象很难懂，解经的人看法不同。有人认为，它借用了地上君王朝廷的画面，意思是神容许这灵说谎。也有人认为，它讲的是真实发生的事，这灵就是撒但，神容许他迷惑众先知。米该雅把这一切都当面告诉了亚哈。<br>
 This vision is hard to understand, and interpreters differ. Some think that it borrows the picture of an earthly king's court, and that it means God allowed the spirit to lie. Others think that it shows something that really happened, that the spirit is Satan, and that God allowed him to deceive the prophets. Micaiah told Ahab all of this to his face.

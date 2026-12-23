@@ -97,8 +97,8 @@ After talking with the people, Jehoshaphat had singers go ahead of the army and 
 
 ## 以后的事 | Afterward
 
-第四天，众人聚集在比拉迦谷称颂耶和华（代下 20:26）。约沙法的国从此太平（代下 20:30）。经文没有说，唱歌是打胜仗的方法，也没有说每个祷告的人都会这样得救。<br>
-On the fourth day the people gathered in Beracah Valley and blessed Yahweh (2 Chronicles 20:26). After that Jehoshaphat's kingdom had peace (2 Chronicles 20:30). The text does not say that singing is a way to win battles, or that everyone who prays will be rescued like this.
+犹大人收取敌人留下的财物，收了三天。第四天，众人聚集在比拉迦谷称颂耶和华（代下 20:25-26）。约沙法的国从此太平（代下 20:30）。经文没有说，唱歌是打胜仗的方法，也没有说每个祷告的人都会这样得救。<br>
+The people of Judah spent three days gathering what the enemy had left. On the fourth day they gathered in Beracah Valley and blessed Yahweh (2 Chronicles 20:25-26). After that Jehoshaphat's kingdom had peace (2 Chronicles 20:30). The text does not say that singing is a way to win battles, or that everyone who prays will be rescued like this.
 
 后来约沙法又和亚哈的儿子合伙造船，再一次受了责备，船也破坏了（代下 20:35-37）。他寻求神，也不止一次做错。遇到不知道怎样行的事，我们可以像他那样照实告诉神，也和别人商量。<br>
 Later Jehoshaphat joined Ahab's son in building ships. He was rebuked again, and the ships were wrecked (2 Chronicles 20:35-37). He sought God, and he went wrong more than once. When we do not know what to do, we can tell God so plainly, as he did, and talk it over with others.

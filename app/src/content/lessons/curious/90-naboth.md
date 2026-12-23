@@ -3,8 +3,8 @@ title:
   zh: "拿伯的葡萄园：贪心、假见证和神的公义"
   en: "Naboth's vineyard: greed, false witness, and God's justice"
 summary:
-  zh: "亚哈王想要拿伯的葡萄园，耶洗别用假见证害死了拿伯，神差以利亚去责备亚哈。贪心怎样引出杀人的罪，神怎样责问害死他的王。"
-  en: "King Ahab covets Naboth's vineyard; Jezebel has Naboth killed by false witnesses, and God sends Elijah to confront Ahab. How greed turns into crime, and how God confronts the king who wronged him."
+  zh: "亚哈王想要拿伯的葡萄园，耶洗别用假见证害死了拿伯，神差以利亚去责备亚哈。贪心怎样引出杀人的罪，神怎样责问害死拿伯的王。"
+  en: "King Ahab covets Naboth's vineyard; Jezebel has Naboth killed by false witnesses, and God sends Elijah to confront Ahab. How greed leads to murder, and how God confronts the king responsible for Naboth's death."
 unit: story-divided
 order: 3
 minutes: 6

@@ -71,13 +71,16 @@ Elisha wanted to repay her, and asked whether she wanted anything from the king 
 仆人基哈西说，她没有儿子，丈夫也老了。以利沙就叫她来，对她说：“明年到这时候，你必抱一个儿子”（王下 4:14-16）。<br>
 His servant Gehazi said that she had no son and that her husband was old. Elisha called her and said, “At this season, when the time comes around, you will embrace a son” (2 Kings 4:14-16).
 
+下一节讲到孩子死了。如果你也失去过孩子，可以先停一停。这一课的最后一节是写给你的。<br>
+In the next section the boy dies. If you have lost a child too, you can pause before you go on. The last section of this lesson is written for you.
+
 ## 孩子死了 | The boy dies
 
 妇人果然生了一个儿子。孩子渐渐长大，有一天在田里对父亲说：“我的头啊，我的头啊！”仆人把他抱到母亲那里。他坐在母亲的膝上，到晌午就死了（王下 4:17-20）。<br>
 The woman did bear a son. One day, when he had grown, he said to his father in the field, “My head! My head!” A servant carried him to his mother. He sat on her knees until noon, and then he died (2 Kings 4:17-20).
 
-她把孩子放在以利沙的床上，骑驴赶到迦密山。基哈西来迎接她，问孩子平安吗，她只说：“平安”（王下 4:21-26）。经文没有说她为什么这样回答。到了以利沙面前，她就抱住他的脚。基哈西前来要推开她（王下 4:27）。如果你也失去过孩子，读到这里可以停一停。这一课的最后一节是写给你的。<br>
-She laid him on Elisha's bed and rode quickly to Mount Carmel. Gehazi came to meet her and asked whether the child was well. She said only, “It is well” (2 Kings 4:21-26). The text does not say why she answered this way. When she reached Elisha, she caught hold of his feet, and Gehazi came to push her away (2 Kings 4:27). If you have lost a child too, you can pause here. The last section of this lesson is written for you.
+她把孩子放在以利沙的床上，骑驴赶到迦密山。基哈西来迎接她，问孩子平安吗，她只说：“平安”（王下 4:21-26）。经文没有说她为什么这样回答。到了以利沙面前，她就抱住他的脚。基哈西前来要推开她（王下 4:27）。<br>
+She laid him on Elisha's bed and rode quickly to Mount Carmel. Gehazi came to meet her and asked whether the child was well. She said only, “It is well” (2 Kings 4:21-26). The text does not say why she answered this way. When she reached Elisha, she caught hold of his feet, and Gehazi came to push her away (2 Kings 4:27).
 
 ## 孩子活了 | The boy lives
 
@@ -92,8 +95,8 @@ The boy was dead, lying on Elisha's bed. Elisha shut the door, prayed to Yahweh 
 经文没有说孩子为什么死，也没有说谁犯了罪。<br>
 The text does not say why the boy died, and it does not say that anyone had sinned.
 
-这个孩子活过来了，可是今天许多失去孩子的父母，没有经历这样的神迹。这不是因为他们的信心不够。书念的妇人可以抱着神人的脚说出自己的痛苦，失去孩子的人也可以向神倾诉。拉撒路死了，耶稣自己也哭了（约 11:35）。<br>
-This boy came back to life, yet many parents who lose a child today do not see such a miracle. That is not because their faith was lacking. The woman of Shunem could hold the prophet's feet and pour out her pain, and those who lose a child can pour out their hearts to God too. When Lazarus had died, Jesus himself wept (John 11:35).
+这个孩子活过来了，可是今天许多失去孩子的父母，没有经历这样的神迹。这不是因为他们的信心不够。书念的妇人可以抱着神人的脚说出自己的痛苦，失去孩子的人也可以向神倾诉。耶稣的朋友拉撒路死了，耶稣自己也哭了（约 11:35）。<br>
+This boy came back to life, yet many parents who lose a child today do not see such a miracle. That is not because their faith was lacking. The woman of Shunem could hold the prophet's feet and pour out her pain, and those who lose a child can pour out their hearts to God too. When his friend Lazarus had died, Jesus himself wept (John 11:35).
 
 如果你正在经历这样的失去，请让身边可信的人陪伴你。“婴孩或年幼的孩子死了，会去哪里？”一课和“失去亲人的时候”一课也许能给你一些安慰。<br>
 If you are going through such a loss, please let people you trust walk with you. The lessons “When a baby or young child dies, where do they go?” and “When someone you love dies” may offer some comfort.
