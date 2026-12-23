@@ -71,8 +71,8 @@ The letter is written to a whole church. The Lord warns that if they do not repe
 有人忙，心里被忧虑和钱财占满了（可 4:19）。有人藏着一件没有承认的罪。有人受了伤，对人或对神失望。有人只是过了新鲜的时候。<br>
 Some people are busy, and worries and money fill their mind (Mark 4:19). Some hide a sin that they have not confessed. Some have been hurt, and are disappointed with people or with God. For some, the newness has simply worn off.
 
-如果你有一段时间什么都不想做，睡不好，吃不下，这可能是抑郁症。请去看医生，多数人治疗以后会好一些。生病不说明信心小。如果想结束自己的生命，请马上联系当地的紧急服务或危机热线，也告诉身边的人。<br>
-If for some time you have had no interest in anything, and you sleep and eat poorly, this may be depression. Please see a doctor. Treatment helps most people. Being ill does not show that your faith is small. If you think of ending your life, contact your local emergency services or a crisis line right away, and tell someone near you.
+如果你有一段时间什么都不想做，睡不好，吃不下，这可能是抑郁症。请去看医生，多数人治疗以后会好一些。生病不说明信心小。如果想结束自己的生命，请马上联系当地的紧急服务或危机热线，也告诉一个你信任的人。<br>
+If for some time you have had no interest in anything, and you sleep and eat poorly, this may be depression. Please see a doctor. Treatment helps most people. Being ill does not show that your faith is small. If you think of ending your life, contact your local emergency services or a crisis line right away, and tell someone you trust.
 
 ## 主说的三件事 | Three things the Lord said
 

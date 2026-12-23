@@ -78,8 +78,8 @@ The believers in Corinth read a letter from Paul, were grieved, and repented. Pa
 做了这些以后，你可能还会难过一阵。这不表示神没有赦免你。<br>
 After you have done this, you may still feel sad for a while. It does not mean that God has not forgiven you.
 
-如果你有伤害自己的念头，请现在就告诉身边的人，或者马上联系当地的紧急服务或危机热线。<br>
-If you have thoughts of harming yourself, tell someone near you now, or contact your local emergency services or a crisis line right away.
+如果你有伤害自己的念头，请现在就告诉一个你信任的人，或者马上联系当地的紧急服务或危机热线。<br>
+If you have thoughts of harming yourself, tell someone you trust now, or contact your local emergency services or a crisis line right away.
 
 ## 别人加给你的 | Guilt that others put on you
 

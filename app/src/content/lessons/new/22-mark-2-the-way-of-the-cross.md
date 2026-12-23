@@ -100,8 +100,8 @@ Jesus says that whoever wants to follow him must deny himself and take up his cr
 这一节没有叫受虐待的人忍耐。如果有人打你、威胁你，请悄悄告诉信得过的人，和援助机构计划怎样离开。就算对方是因为你信耶稣才动手，你也可以离开（太 10:23）。情况紧急，就报警。<br>
 This verse does not tell abused people to put up with the abuse. If someone beats or threatens you, quietly tell a person you trust, and plan with an aid organization how to leave. Even if the person does it because you believe in Jesus, you may leave (Matthew 10:23). In an emergency, call the police.
 
-这里也没有叫人结束自己的生命。如果你不想活下去，请马上告诉身边的人，并打当地的危机热线。<br>
-Nor does it tell anyone to end his or her life. If you do not want to go on living, please tell someone near you right away, and call your local crisis line.
+这里也没有叫人结束自己的生命。如果你不想活下去，请马上告诉一个你信任的人，并打当地的危机热线。<br>
+Nor does it tell anyone to end his or her life. If you do not want to go on living, please tell someone you trust right away, and call your local crisis line.
 
 ## 第二份：9:30–10:31 | Part 2: 9:30–10:31
 
