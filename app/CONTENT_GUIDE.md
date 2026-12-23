@@ -102,8 +102,8 @@ In 中英 mode, a paragraph whose two halves split into the same number of sente
 
 ## Library Documents in the App | 学堂里的资料库文档
 
-About twenty library documents (timelines, people, places, covenants, parables, miracles and others) are read inside the app at `/ref/<slug>/`. The list is in `src/data/reference.mjs`; the text is loaded straight from the repository file, so edit the library file, not a copy. Links between these documents, to the glossary and to shared art are pointed at the app's own pages when it builds; links to other library pages open the library site.<br>
-资料库里约二十篇常用文档（时间线、人物、地名、约、比喻、神迹等）在学堂里直接读，网址是 `/ref/<slug>/`。名单在 `src/data/reference.mjs`；正文直接读仓库里的原文件，所以要改就改资料库的文件，不要复制一份。构建时，这些文档之间、到词汇表和插画的链接会改指学堂自己的页面；指向其他资料库页面的链接仍然打开资料库网站。
+Nearly thirty library documents (timelines, people, places, covenants, parables, miracles, reading lists and others) are read inside the app at `/ref/<slug>/`. The list is in `src/data/reference.mjs`; the text is loaded straight from the repository file, so edit the library file, not a copy. Links between these documents, to the glossary and to shared art are pointed at the app's own pages when it builds; links to other library pages open the library site.<br>
+资料库里近三十篇常用文档（时间线、人物、地名、约、比喻、神迹、推荐书单等）在学堂里直接读，网址是 `/ref/<slug>/`。名单在 `src/data/reference.mjs`；正文直接读仓库里的原文件，所以要改就改资料库的文件，不要复制一份。构建时，这些文档之间、到词汇表和插画的链接会改指学堂自己的页面；指向其他资料库页面的链接仍然打开资料库网站。
 
 <a id="plain-writing"></a>
 ## Plain Writing | 平实的写法

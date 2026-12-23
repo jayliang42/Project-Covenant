@@ -55,6 +55,18 @@ export const REFERENCE_GROUPS = [
       { slug: 'reading-toolkit', path: 'Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md', zh: '读经工具箱', en: 'Bible Reading Toolkit' },
     ],
   },
+  {
+    zh: '推荐书单',
+    en: 'Reading lists',
+    docs: [
+      { slug: 'reading-list-bible', path: 'Book_Studies/Reading_List_1_Starting_the_Bible_Bilingual.md', zh: '开始读圣经', en: 'Starting to Read the Bible' },
+      { slug: 'reading-list-jesus', path: 'Book_Studies/Reading_List_2_Jesus_and_the_Gospels_Bilingual.md', zh: '认识耶稣和四福音', en: 'Meeting Jesus in the Four Gospels' },
+      { slug: 'reading-list-questions', path: 'Book_Studies/Reading_List_3_Hard_Questions_Bilingual.md', zh: '信仰里的难题', en: 'Hard Questions about Faith' },
+      { slug: 'reading-list-beliefs', path: 'Book_Studies/Reading_List_4_Beliefs_and_Traditions_Bilingual.md', zh: '基督徒信什么，各传统有什么不同', en: 'What Christians Believe, and Where the Traditions Differ' },
+      { slug: 'reading-list-history', path: 'Book_Studies/Reading_List_5_Church_History_and_China_Bilingual.md', zh: '教会的历史和福音来到中国', en: 'Church History, and How the Gospel Came to China' },
+      { slug: 'reading-list-prayer', path: 'Book_Studies/Reading_List_6_Prayer_and_Daily_Life_Bilingual.md', zh: '祷告和每天的生活', en: 'Prayer and Everyday Life' },
+    ],
+  },
 ];
 
 /** @type {RefDoc[]} */

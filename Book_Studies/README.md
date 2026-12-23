@@ -46,6 +46,25 @@ Choose by the question you are asking right now. Each title opens its guide. No 
 - **Reading boundary | 阅读提醒：** The 1996 Chinese edition, later *New Evidence* Chinese editions, and current English revision do not share one chapter map. Check edition, quotations, and current scholarship, and do not present historical inference as mechanical proof of theology. / 1996 年中文版、后来的《新铁证待判》中文版本与当前英文修订版并不共用一张章节地图；应核对版本、引文与现行研究，也不要把历史推论写成神学结论的机械证明。
 - **Guide status | 导读状态：** Fully bilingual original thematic guide with edition crosswalk and linked section index. / 原创完整双语主题导读，含版本对照与可跳转页内索引。
 
+<a id="reading-lists"></a>
+## Reading Lists | 推荐书单
+
+Each list has six books. A table at the top of each page helps you choose, and short notes give the level, the author’s standpoint and the Chinese edition.<br>
+每份书单有六本书。页面开头有一张表帮你挑选，后面的简短说明写出程度、作者的立场和中文版。
+
+- [Starting to Read the Bible](./Reading_List_1_Starting_the_Bible_Bilingual.md): six books to help you start and keep going.<br>
+  [开始读圣经](./Reading_List_1_Starting_the_Bible_Bilingual.md)：六本帮助你开始读、也读得下去的书。
+- [Meeting Jesus in the Four Gospels](./Reading_List_2_Jesus_and_the_Gospels_Bilingual.md): who Jesus is and how the four Gospels are built.<br>
+  [认识耶稣和四福音](./Reading_List_2_Jesus_and_the_Gospels_Bilingual.md)：耶稣是谁，四卷福音书怎样写成。
+- [Hard Questions about Faith](./Reading_List_3_Hard_Questions_Bilingual.md): suffering, science and other doubts.<br>
+  [信仰里的难题](./Reading_List_3_Hard_Questions_Bilingual.md)：苦难、科学和其他疑问。
+- [What Christians Believe, and Where the Traditions Differ](./Reading_List_4_Beliefs_and_Traditions_Bilingual.md): shared beliefs, and what each tradition says for itself.<br>
+  [基督徒信什么，各传统有什么不同](./Reading_List_4_Beliefs_and_Traditions_Bilingual.md)：共同的信仰，以及各传统自己的说法。
+- [Church History, and How the Gospel Came to China](./Reading_List_5_Church_History_and_China_Bilingual.md): the wider church, then China.<br>
+  [教会的历史和福音来到中国](./Reading_List_5_Church_History_and_China_Bilingual.md)：先讲各地的教会，再讲中国。
+- [Prayer and Everyday Life](./Reading_List_6_Prayer_and_Daily_Life_Bilingual.md): books on prayer for ordinary days.<br>
+  [祷告和每天的生活](./Reading_List_6_Prayer_and_Daily_Life_Bilingual.md)：在平常日子里学祷告的书。
+
 <a id="reading-rule"></a>
 ## How to Use These Guides | 怎样使用这些导读
 
