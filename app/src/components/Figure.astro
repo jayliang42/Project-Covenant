@@ -486,7 +486,7 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
       for (const lang of ['.bi-zh', '.bi-en']) {
         const line = task!.querySelector(`.fig-no ${lang}`)!;
         const b = line.querySelector('b') || line.insertAdjacentElement('afterbegin', document.createElement('b'))!;
-        b.textContent = `${a.querySelector(lang)!.textContent!.trim()} `;
+        b.textContent = `${a.querySelector(lang)!.textContent!.trim().replace(/[?？]$/, '')} `;
       }
       status.textContent = task!.querySelector<HTMLElement>(right ? '.fig-reply .fig-yes' : '.fig-no')!.innerText;
     };
