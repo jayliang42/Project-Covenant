@@ -28,15 +28,15 @@ reflect:
   - { zh: "你听过“耶稣复活是抄来的”这种说法吗？当时你怎样想？没有听过也可以。", en: "Have you heard it said that the resurrection of Jesus was copied? What did you think? If you have not heard it, that is fine too." }
 check:
   - q: { zh: "有一篇二世纪的文字写到阿多尼斯像活了过来。为什么单凭它，不能说最早的基督徒借用了阿多尼斯的故事？", en: "A text from the second century AD speaks of Adonis as if he were alive again. Why can this text alone not show that the first Christians borrowed from the story of Adonis?" }
-    section: 2
+    section: 3
     options:
       - { zh: "它的作者拜别的神，所以他的话不可信", en: "Its author worshiped other gods, so his word cannot be trusted" }
       - { zh: "它比最早传讲耶稣复活的人还要晚", en: "It is later than the first people who preached that Jesus rose" }
       - { zh: "它是用希腊文写的，犹太人都看不懂", en: "It is in Greek, which no Jews could read" }
     answer: 1
-    explain: { zh: "要说甲抄了乙，先要知道乙在甲以前就有了。保罗在一世纪中期已经写到耶稣复活。史密斯说，讲阿多尼斯活过来的文字都比较晚。梅廷格认为更早的叙利亚神话里可能有这个想法，这一点还在争论。", en: "To say that one story copied another, we first need to know that the other was there before it. Paul already wrote about the resurrection of Jesus in the middle of the first century. Smith says that the texts in which Adonis comes back to life are all late. Mettinger thinks the idea may already have existed in older Syrian myths; this is still disputed." }
+    explain: { zh: "要说甲抄了乙，先要知道乙在甲以前就有了。保罗在一世纪中期已经写到耶稣复活。史密斯说，讲阿多尼斯死后复活的文字都比较晚；他每年来往阴间的故事是另一种，里面没有说他死。梅廷格认为更早的叙利亚神话里可能有这个想法，这一点还在争论。", en: "To say that one story copied another, we first need to know that the other was there before it. Paul already wrote about the resurrection of Jesus in the middle of the first century. Smith says that the texts in which Adonis rises after death are all late; the story in which he goes to and from the underworld each year is a different one and does not tell of his death. Mettinger thinks the idea may already have existed in older Syrian myths; this is still disputed." }
   - q: { zh: "以西结书 8:14-15 说，有些耶路撒冷的妇女为死去的外邦神搭模斯哭泣，神说这是可憎的事。这两节经文说明什么？", en: "Ezekiel 8:14-15 tells of women in Jerusalem weeping for Tammuz, a foreign god who had died, and God calls it an abomination. What do these verses show?" }
-    section: 3
+    section: 4
     options:
       - { zh: "犹太人知道这类故事，先知反对这种敬拜", en: "Jews knew such stories, and the prophet opposed this worship" }
       - { zh: "犹太人没有听过外邦的神，所以不会借用", en: "Jews had never heard of foreign gods, so could not borrow" }
@@ -44,22 +44,22 @@ check:
     answer: 0
     explain: { zh: "这两节对两边都有话说。犹太人听过邻国的神话，所以不能说他们完全不知道。他们的先知又把这种敬拜叫作可憎的事，所以也不能随便说他们乐意照着编。", en: "These verses say something to both sides. Jews had heard the myths of their neighbors, so we cannot say that they knew nothing of them. Their prophet also called this worship an abomination, so we cannot simply assume that they were glad to copy it." }
   - q: { zh: "假如所有学者都同意，耶稣复活的说法不是从神话借来的。这能说明什么？", en: "Suppose all scholars agreed that the resurrection of Jesus was not borrowed from myths. What would that show?" }
-    section: 4
+    section: 5
     options:
       - { zh: "耶稣复活这件事已经得到证明", en: "That the resurrection of Jesus has been proved" }
       - { zh: "古代别的神话都没有什么价值", en: "That the other ancient myths have no value" }
-      - { zh: "它另有来历，是不是真事还要查", en: "That it has another origin; whether it is true is a further question" }
+      - { zh: "这个说法是从别处来的", en: "That the claim came from somewhere else" }
     answer: 2
     explain: { zh: "“从哪里来”和“是不是真事”是两个问题。一个说法没有抄别人，也可能是弄错了；一个故事和别的故事相像，也可能真有其事。", en: "“Where does it come from?” and “Did it happen?” are two questions. A claim that was not copied can still be mistaken, and a story that resembles others can still be true." }
 sources:
-  - label: { zh: "弗雷泽《金枝》1922 年节本，第 29 章（古腾堡计划）", en: "Frazer, The Golden Bough, abridged edition of 1922, chapter 29 (Project Gutenberg)" }
-    url: "https://www.gutenberg.org/ebooks/3623"
+  - label: { zh: "弗雷泽《金枝》1922 年节本，第 29 章，另见第 32 章（古腾堡计划）", en: "Frazer, The Golden Bough, abridged edition of 1922, chapter 29; see also chapter 32 (Project Gutenberg)" }
+    url: "https://www.gutenberg.org/files/3623/3623-h/3623-h.htm#chapter29"
     kind: primary
-    supports: { zh: "弗雷泽说，奥西里斯、搭模斯、阿多尼斯和阿提斯代表草木每年枯萎又生长，是每年死去又复活的神", en: "Frazer says that Osiris, Tammuz, Adonis and Attis stood for the yearly decay and revival of plant life, as a god who annually died and rose again" }
+    supports: { zh: "弗雷泽说，奥西里斯、搭模斯、阿多尼斯和阿提斯代表草木每年枯萎又生长，是每年死去又复活的神；阿多尼斯每年一部分时间住在阴间，指的是草木（第 32 章）", en: "Frazer says that Osiris, Tammuz, Adonis and Attis stood for the yearly decay and revival of plant life, as a god who annually died and rose again; that Adonis spent part of the year in the lower world stood for plant life (chapter 32)" }
   - label: { zh: "乔纳森·史密斯“死而复活的神”，《宗教百科全书》（Encyclopedia.com）", en: "Jonathan Z. Smith, “Dying and Rising Gods,” Encyclopedia of Religion (Encyclopedia.com)" }
     url: "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/dying-and-rising-gods"
     kind: reference
-    supports: { zh: "这个类别大体上是误称；奥西里斯作了死人的王，没有回到从前的生活；说阿多尼斯复活的文字都比较晚，多半由基督徒写成或受他们影响", en: "The category is largely a misnomer; Osiris became lord of the dead and did not return to his former life; the texts that say Adonis rose are late and largely written or influenced by Christians" }
+    supports: { zh: "这个类别大体上是误称；奥西里斯作了死人的王，没有回到从前的生活；阿多尼斯的故事有两种，一种说他轮流住在阴间和地上，没有讲死后重生，一种说他死了；说阿多尼斯复活的文字都比较晚，多半由基督徒写成或受他们影响", en: "The category is largely a misnomer; Osiris became lord of the dead and did not return to his former life; there are two forms of the Adonis story, one in which he lives by turns below and above, with no death and rebirth, and one in which he dies; the texts that say Adonis rose are late and largely written or influenced by Christians" }
   - label: { zh: "弗兰克福特评梅廷格《复活之谜》（《布林莫尔古典学评论》，2002 年）", en: "David Frankfurter, review of Mettinger, The Riddle of Resurrection (Bryn Mawr Classical Review, 2002)" }
     url: "https://bmcr.brynmawr.edu/2002/2002.09.07"
     kind: reference
@@ -81,11 +81,16 @@ In 1890 the British scholar James Frazer published The Golden Bough. He said tha
 
 ## 先看神话自己怎样说 | What the myths themselves say
 
-奥西里斯被杀，身体又拼合起来，以后他在阴间作死人的王。他没有回到从前的生活。博物馆的网页上有他的像，身上裹着布，像木乃伊。阿多尼斯较早的故事只讲他死了、有人哀哭，说他活过来的文字出现得晚。<br>
-Osiris was murdered and his body was put together again, and after that he ruled over the dead in the underworld. He did not return to his former life. A museum's web page shows a figure of him, wrapped in cloth like a mummy. The older stories of Adonis tell only that he died and was mourned. The texts that say he came back to life are late.
+奥西里斯被杀，身体又拼合起来，以后他在阴间作死人的王。他没有回到从前的生活。博物馆的网页上有他的像，身上裹着布，像木乃伊。<br>
+Osiris was murdered and his body was put together again, and after that he ruled over the dead in the underworld. He did not return to his former life. A museum's web page shows a figure of him, wrapped in cloth like a mummy.
 
-1987 年，宗教学者史密斯说，“死而复活的神”这个类别大体上是叫错了名字。2001 年，梅廷格不同意。他认为，早在耶稣以前，近东就有几位神死去又活过来，例如巴力。学者还在讨论。<br>
-In 1987 Jonathan Z. Smith, a scholar of religion, said that “dying and rising gods” was largely the wrong name for these gods. In 2001 Tryggve Mettinger disagreed. He holds that long before Jesus there were some gods in the Near East who died and came back, such as Baal. Scholars are still discussing this.
+阿多尼斯的故事，有一种说他每年一部分时间住在阴间，一部分时间住在地上。弗雷泽说，这讲的是草木枯了又长，最容易叫人想到死和复活。另一种说他死了，有人哀哭。说他死后又活过来的文字出现得晚。<br>
+One story of Adonis says that he spends part of each year in the underworld and part on earth. Frazer says that this is about plants that wither and grow again, which more than anything else in nature brings death and resurrection to mind. Another story says that he died and was mourned. The texts that say he came back to life after death are late.
+
+## 学者怎样判断 | How scholars judge them
+
+1987 年，宗教学者史密斯说，“死而复活的神”这个类别大体上是叫错了名字。例如阿多尼斯来往两处的故事，并没有讲他死后复活。2001 年，梅廷格不同意。他认为，早在耶稣以前，近东就有几位神死去又活过来，例如巴力。学者还在讨论。<br>
+In 1987 Jonathan Z. Smith, a scholar of religion, said that “dying and rising gods” was largely the wrong name for these gods. The story in which Adonis goes to and fro, for example, does not speak of death and rising again. In 2001 Tryggve Mettinger disagreed. He holds that long before Jesus there were some gods in the Near East who died and came back, such as Baal. Scholars are still discussing this.
 
 ## 最早传讲的人 | The first people who preached it
 

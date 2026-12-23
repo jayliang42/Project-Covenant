@@ -46,11 +46,11 @@ check:
   - q: { zh: "学者赫塔多和邓雅各对早期的基督徒看法不同。下面哪一点两个人都会接受？", en: "The scholars Larry Hurtado and James Dunn see the first Christians differently. Which of these would both accept?" }
     section: 4
     options:
-      - { zh: "耶稣很早就在信徒的敬拜里有特别的位置", en: "Very early, Jesus had a special place in believers' worship" }
+      - { zh: "耶稣在信徒的敬拜里有特别的位置", en: "Jesus has a special place in believers' worship" }
       - { zh: "最早的信徒不再相信只有一位神", en: "The first believers gave up belief in one God" }
       - { zh: "耶稣是在尼西亚会议上才受到尊崇的", en: "Jesus was first honored at the Council of Nicaea" }
     answer: 0
-    explain: { zh: "两个人争论的是，这样的尊崇算不算把耶稣当作神来敬拜。他们都说，最早的信徒仍然相信只有一位神，也都说耶稣从很早就和敬拜分不开。", en: "They dispute whether this honor means that Jesus was worshiped as God. Both say that the first believers still believed in one God, and both say that from very early on Jesus belonged to their worship." }
+    explain: { zh: "两个人争论的是，这样的尊崇算不算把耶稣当作神来敬拜。他们都说，信徒仍然只信一位神。赫塔多说，这样的尊崇很早就有；邓雅各也说，基督徒的敬拜里不会没有耶稣。", en: "They dispute whether this honor means that Jesus was worshiped as God. Both say that belief in one God remained. Hurtado says that this honor began very early; Dunn too says that Jesus cannot be left out of Christian worship." }
 sources:
   - label: { zh: "尼西亚会议文献（New Advent）", en: "Documents of the First Council of Nicaea (New Advent)" }
     url: "https://www.newadvent.org/fathers/3801.htm"

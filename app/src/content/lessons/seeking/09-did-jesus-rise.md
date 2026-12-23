@@ -29,9 +29,9 @@ check:
       - { zh: "保罗写信以前，已经有人说见过复活的耶稣", en: "Before Paul wrote, people already said they had seen Jesus risen" }
       - { zh: "耶稣从坟墓里出来的时候，保罗正在旁边看见", en: "Paul was standing by and saw Jesus come out of the tomb" }
     answer: 1
-    explain: { zh: "保罗说，他把自己领受的传给别人，所以这些话比他的信更早。这几节没有提到空坟墓，也没有提到妇女，那是福音书写的。这几节说有人看见了耶稣，没有说谁看见他从坟墓里出来。", en: "Paul says that he passed on what he had received, so these words are older than his letter. The verses do not mention an empty tomb or the women; the Gospels do. They say that people saw Jesus. They do not say that anyone watched him come out of the tomb." }
+    explain: { zh: "保罗说，他把自己领受的传给别人，所以这消息比他的信更早。这几节没有提到空坟墓，也没有提到妇女，那是福音书写的。这几节说有人看见了耶稣，没有说谁看见他从坟墓里出来。", en: "Paul says that he passed on what he had received, so this message is older than his letter. The verses do not mention an empty tomb or the women; the Gospels do. They say that people saw Jesus. They do not say that anyone watched him come out of the tomb." }
   - q: { zh: "使徒因为传讲耶稣挨了打，心里还是欢喜，又继续传（徒 5:40-42）。从这件事能推出什么？", en: "The apostles were beaten for preaching Jesus, yet they rejoiced and went on preaching (Acts 5:40-42). What does this allow us to conclude?" }
-    section: 3
+    section: 4
     options:
       - { zh: "他们看见的确实是耶稣", en: "What they had seen was in fact Jesus" }
       - { zh: "他们早就料到他会复活", en: "They had expected him to rise" }
@@ -40,7 +40,7 @@ check:
     explain: { zh: "人肯为一件事受苦，说明他相信这件事。人也可能相信一件弄错了的事，所以还要看别的证据。路加福音 24:11 说，使徒起初以为复活的消息是胡言。", en: "When people are willing to suffer for something, it shows that they believe it. People can also believe something that is mistaken, so other evidence is needed as well. Luke 24:11 says that at first the apostles thought the news of the resurrection was nonsense." }
   - type: match
     q: { zh: "关于耶稣的死和复活，有三句话。请把每句话和它的情形配对。", en: "Here are three statements about the death and resurrection of Jesus. Match each with how things stand." }
-    section: 4
+    section: 5
     pairs:
       - left: { zh: "耶稣被处死", en: "Jesus was executed" }
         right: { zh: "连不信他的罗马作者也这样写", en: "Even a Roman writer who did not believe in him says so" }
@@ -64,7 +64,7 @@ sources:
   - label: { zh: "克雷格和叶尔曼的辩论：耶稣复活有历史证据吗？（2006 年，全文，登在克雷格的网站上）", en: "The Craig–Ehrman debate: Is There Historical Evidence for the Resurrection of Jesus? (2006, full transcript on Craig's site)" }
     url: "https://www.reasonablefaith.org/media/debates/is-there-historical-evidence-for-the-resurrection-of-jesus-the-craig-ehrman/"
     kind: primary
-    supports: { zh: "叶尔曼：保罗的信写在约 25 年以后，福音书写在 35 到 65 年以后，各书的细节不同；保罗没有提到坟墓旁的妇女；历史学家可以说耶稣死在十字架上，不能说神做了什么。克雷格：妇女的见证和空坟墓；这段传统比保罗的信更早；复活是最好的解释", en: "Ehrman: Paul wrote about 25 years later and the Gospels 35 to 65 years later, with different details; Paul does not mention the women at the tomb; a historian can say that Jesus died on the cross, and cannot say what God did. Craig: the testimony of the women and the empty tomb; the tradition is older than Paul's letter; the resurrection is the best explanation" }
+    supports: { zh: "叶尔曼：保罗的信写在约 25 年以后，福音书写在 35 到 65 年以后，各书的细节不同；保罗没有提到坟墓旁的妇女；马可有理由写妇女发现空坟墓；历史学家可以说耶稣死在十字架上，不能说神做了什么。克雷格：妇女的见证和空坟墓；这段传统比保罗的信更早；雅各和保罗原来不信；复活是最好的解释", en: "Ehrman: Paul wrote about 25 years later and the Gospels 35 to 65 years later, with different details; Paul does not mention the women at the tomb; Mark had a reason to tell of women finding it; a historian can say that Jesus died on the cross, and cannot say what God did. Craig: the testimony of the women and the empty tomb; the tradition is older than Paul's letter; James and Paul had not believed before; the resurrection is the best explanation" }
   - label: { zh: "叶尔曼的访谈（美国公共广播 Fresh Air，2014 年，WAMC 电台网页）", en: "Interview with Bart Ehrman (NPR, Fresh Air, 2014, on the site of WAMC)" }
     url: "https://www.wamc.org/2014-04-07/if-jesus-never-called-himself-god-how-did-he-become-one"
     kind: primary
@@ -77,27 +77,29 @@ sources:
 
 ## 最早的一段话 | The earliest text
 
-讲到耶稣复活的文字，留到今天的，最早是保罗的信。这封信写在耶稣死后大约二十五年。保罗列出耶稣向谁显现：矶法（就是彼得）、雅各、五百多人，最后是他自己（林前 15:3-8）。他说这段话是他“领受”来的，就是别人传给他的。他也在耶路撒冷见过彼得和雅各（加 1:18-19）。<br>
-The oldest surviving writing about the resurrection of Jesus is in the letters of Paul. This letter was written about twenty-five years after Jesus died. Paul lists those to whom Jesus appeared: Cephas (that is, Peter), James, more than five hundred people, and last of all himself (1 Corinthians 15:3-8). He says that he “received” these words, which means that others had passed them on to him. He had also met Peter and James in Jerusalem (Galatians 1:18-19).
+讲到耶稣复活的文字，留到今天的，最早是保罗的信。这封信写在耶稣死后大约二十五年。保罗列出耶稣向谁显现：矶法（就是彼得）、雅各、五百多人，最后是他自己（林前 15:3-8）。他说这消息是他“领受”来的，就是别人传给他的；讲他自己的那一句，是他加上的。他也在耶路撒冷见过彼得和雅各（加 1:18-19）。<br>
+The oldest surviving writing about the resurrection of Jesus is in the letters of Paul. This letter was written about twenty-five years after Jesus died. Paul lists those to whom Jesus appeared: Cephas (that is, Peter), James, more than five hundred people, and last of all himself (1 Corinthians 15:3-8). He says that he “received” this message, which means that others had passed it on to him; the words about himself are his own. He had also met Peter and James in Jerusalem (Galatians 1:18-19).
 
 信的原件没有留下来。抄本 P46 抄于 200 年前后，你可以在网上看它的照片。<br>
 The letter that Paul sent has not survived. The copy called P46 was made around AD 200, and you can look at photographs of it online.
 
-## 同意的和争论的 | What is agreed and what is disputed
+## 两位学者都接受的 | What two scholars both accept
 
 2006 年，两位学者公开辩论。叶尔曼不信基督教，克雷格是基督徒。两人都接受：耶稣死在十字架上；后来有些跟随者相信自己看见了他。罗马历史作者塔西佗也写到，耶稣被彼拉多处死。<br>
 In 2006 two scholars held a public debate. Bart Ehrman is not a Christian, and William Lane Craig is. Both accept that Jesus died on a cross, and that some of his followers later believed they had seen him. The Roman historian Tacitus also writes that Pilate had Jesus put to death.
 
-坟墓是不是空的，他们看法不同。克雷格说，福音书写最先发现空坟墓的是妇女；那时妇女的话不受看重，编故事的人不会这样写。叶尔曼说，保罗没有提到这些妇女；耶稣大概被埋在公共的坟坑里。<br>
-On whether the tomb was empty they differ. Craig says that in the Gospels women are the first to find it empty; at that time a woman's word counted for little, so someone inventing the story would not have told it like this. Ehrman says that Paul does not mention these women, and that Jesus was probably put into a common grave.
+## 坟墓是空的吗 | Was the tomb empty?
+
+坟墓是不是空的，克雷格和叶尔曼看法不同。克雷格说，福音书写最先发现空坟墓的是妇女；那时妇女的话不受看重，编故事的人不会这样写。叶尔曼回答说，马可正有理由这样写，因为在他的书里，明白耶稣是谁的是不受看重的人。他又说，保罗没有提到这些妇女；耶稣大概被埋在公共的坟坑里。<br>
+Craig and Ehrman differ on whether the tomb was empty. Craig says that in the Gospels women are the first to find it empty; at that time a woman's word counted for little, so someone inventing the story would not have told it like this. Ehrman answers that Mark had a reason to write this, because in his book it is people of low standing who understand who Jesus is. He adds that Paul does not mention these women, and that Jesus was probably put into a common grave.
 
 ## 怎样解释 | How people explain it
 
 马太记下当时的一个说法：门徒偷走了尸体（太 28:12-15）。叶尔曼的解释是，有些跟随者看见了异象。他又说，福音书写得晚，细节也对不上。例如马可说妇女什么也不告诉人（可 16:8），马太说她们跑去告诉门徒（太 28:8）。<br>
 Matthew records what some said at the time: the disciples stole the body (Matthew 28:12-15). Ehrman's explanation is that some followers saw visions. He adds that the Gospels were written late and that their details do not fit together. Mark, for example, says that the women told no one (Mark 16:8), and Matthew says that they ran to tell the disciples (Matthew 28:8).
 
-基督徒回答说，原来不信的人也说看见了他，例如耶稣的弟弟雅各（约 7:5；林前 15:7），还有逼迫教会的保罗（林前 15:8-9）。<br>
-Christians reply that people who had not believed also said they had seen him, such as Jesus' brother James (John 7:5; 1 Corinthians 15:7), and Paul, who had persecuted the church (1 Corinthians 15:8-9).
+克雷格回答说，看见耶稣的人里，有两个原来不信：一个是耶稣的弟弟雅各（约 7:5），保罗写到耶稣也向他显现（林前 15:7）；一个是保罗自己，他从前逼迫教会（林前 15:8-9）。<br>
+Craig replies that two of those who saw Jesus had not believed before: Jesus' brother James (John 7:5), to whom, Paul writes, Jesus also appeared (1 Corinthians 15:7), and Paul himself, who had persecuted the church (1 Corinthians 15:8-9).
 
 ## 历史走到哪里 | Where history stops
 

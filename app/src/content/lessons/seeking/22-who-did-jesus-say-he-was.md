@@ -34,7 +34,7 @@ check:
       - { zh: "他说，除了神以外，没有良善的（可 10:18）", en: "He says that no one is good except God alone (Mark 10:18)" }
       - { zh: "他说，那日子、那时辰，子也不知道（可 13:32）", en: "He says that even the Son does not know the day or the hour (Mark 13:32)" }
     answer: 0
-    explain: { zh: "老师可以教人认罪，在场的文士却认为只有神能赦罪。耶稣说他有这个权柄。另外两处也是马可写的，它们说明耶稣和父有分别，读的时候不应该略过。", en: "A teacher can teach people to confess their sins, but the scribes who were there held that only God can forgive them. Jesus says that he has this authority. The other two sayings are in Mark as well. They show a difference between Jesus and the Father, and a reader should not skip them." }
+    explain: { zh: "老师可以教人认罪，在场的文士却认为只有神能赦罪。耶稣说他有这个权柄。另外两处也是马可写的，它们说明耶稣和父有分别，读的时候不应该略过。可 13:32 里他也称自己为“子”，不过这一节讲的是他不知道的事。", en: "A teacher can teach people to confess their sins, but the scribes who were there held that only God can forgive them. Jesus says that he has this authority. The other two sayings are in Mark as well. They show a difference between Jesus and the Father, and a reader should not skip them. In Mark 13:32 he also calls himself “the Son”, but that verse is about what he does not know." }
   - q: { zh: "叶尔曼认为，耶稣没有自称是神，因为只有约翰福音记下那样直接的话。如果发现了什么，他的理由就会变弱？", en: "Ehrman thinks that Jesus did not call himself God, because only John's Gospel has such direct sayings. What discovery would weaken his argument?" }
     section: 4
     options:
