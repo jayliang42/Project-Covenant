@@ -43,14 +43,14 @@ check:
       - { zh: "会站稳，比别的门徒更勇敢", en: "He will stand firm, braver than the others" }
     answer: 0
     explain: { zh: "“回头”说明他先会跌倒，“坚固你的弟兄”说明他还有事要做。耶稣复活以后，三次把照顾羊的事交给彼得（约 21:15-17）。", en: "“Turned again” shows that he will first fall, and “establish your brothers” shows that there is still work for him. After Jesus rose, he gave Peter his sheep to care for three times over (John 21:15-17)." }
-  - q: { zh: "有人借了同事的钱，骗他说已经还了。他向神认了罪。那笔钱怎么办，最合马太福音 5:23-24 的意思？", en: "Someone borrowed money from a colleague and lied that he had paid it back. He has confessed this to God. What should he do about the money, in line with Matthew 5:23-24?" }
+  - q: { zh: "有人借了同事的钱，骗他说已经还了，后来向神认了罪。两个人仍然常常说话。那笔钱怎么办，最合马太福音 5:23-24 的意思？", en: "Someone borrowed money from a colleague and lied that he had paid it back. Later he confessed this to God. The two still talk often. What should the borrower do about the money, in line with Matthew 5:23-24?" }
     section: 4
     options:
       - { zh: "神已经赦免了，就不用再对同事提起", en: "God has forgiven him, so he need not mention it to the colleague" }
       - { zh: "把同样多的钱奉献给教会，算是还了", en: "He gives the same sum to the church, and that counts as paying back" }
       - { zh: "去向同事说实话，商量怎样把钱还上", en: "He tells the colleague the truth and works out how to pay it back" }
     answer: 2
-    explain: { zh: "耶稣叫人把礼物留在祭坛前，先去和那个人和好。吃亏的是同事，所以实话和钱都要给他。撒该也说，他讹诈了谁，就还四倍（路 19:8）。", en: "Jesus tells the person to leave the gift at the altar and first go and make peace. The colleague is the one who lost, so both the truth and the money are due to him. Zacchaeus too said that he would repay four times what he had taken wrongly (Luke 19:8)." }
+    explain: { zh: "耶稣叫人把礼物留在祭坛前，先去和那个人和好。吃亏的是同事，他也没有躲着这个人，所以可以当面说实话、还钱。撒该也说，他讹诈了谁，就还四倍（路 19:8）。", en: "Jesus tells the person to leave the gift at the altar and first go and make peace. The colleague is the one who lost, and he does not avoid this man, so the man can tell him the truth and pay him back in person. Zacchaeus too said that he would repay four times what he had taken wrongly (Luke 19:8)." }
 further:
   - label: { zh: "在基督里的安息与平安（双语讲道研读笔记）", en: "Rest and Peace in Christ (Bilingual Study)" }
     path: Bilingual_Notes/2026-02-15_Sunday_Rest_and_Peace_in_Christ.md
@@ -73,8 +73,8 @@ John wrote to believers so that they would not sin. He also said, “If anyone s
 大卫有一段时间不肯说出自己的罪，心里身上都很难受（诗 32:3-4）。后来他对神说了，神就赦免了他（诗 32:5）。<br>
 For a time David would not speak of his sin, and he suffered in heart and body (Psalm 32:3-4). Then he told God, and God forgave him (Psalm 32:5).
 
-认罪就是对神说：这件事我做了，这是错的。不需要特别的话。约翰说：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪”（约壹 1:9）。<br>
-To confess is to tell God: I did this, and it was wrong. It needs no special words. John says, “If we confess our sins, he is faithful and righteous to forgive us the sins” (1 John 1:9).
+认罪就是对神说：这件事我做了，这是错的。不需要特别的话。约翰说：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪”（约壹 1:9）。有的教会，例如天主教和东正教，也请信徒向神父认罪。“认罪：各传统怎样做”一课会讲到。<br>
+To confess is to tell God: I did this, and it was wrong. It needs no special words. John says, “If we confess our sins, he is faithful and righteous to forgive us the sins” (1 John 1:9). Some churches, such as the Catholic and the Orthodox, also have believers confess to a priest. The lesson “Confession: how the traditions practise it” tells more.
 
 ## 彼得回来了 | Peter came back
 
@@ -89,8 +89,8 @@ But before this Jesus had already told him, “I prayed for you, that your faith
 耶稣说，你献礼物的时候，如果想起有人对你不满，就先去和他和好（太 5:23-24）。所以伤害了人，除了向神认罪，也要向那个人道歉，能弥补的就弥补。<br>
 Jesus said that if you are bringing a gift to God and remember that someone has something against you, you should first go and make peace (Matthew 5:23-24). So when you have hurt someone, confess to God, and also apologize to that person and repair what you can.
 
-如果对方怕你，或者不想见你，就不要找上门去。可以先问一位有经验的人该怎么做。如果是犯法的事，要承担责任，不可叫对方替你隐瞒。<br>
-If that person is afraid of you or does not want to see you, do not go to them. You can first ask someone with experience what to do. If it was a crime, take responsibility for it, and do not ask the other person to hide it for you.
+如果对方怕你，或者不想见你，就不要去找他。也不要打电话、发信息，或者托人传话。如果你打过人或者侵犯过人，也一样不要联系对方。犯法的事，要向警方说实话，承担后果。你可以先问律师。不可叫任何人替你隐瞒。<br>
+If that person is afraid of you or does not want to see you, do not go to them. Do not call, write, or send someone with a message either. If you have beaten or assaulted someone, the same is true: do not contact that person. If you broke the law, tell the police the truth and accept the consequences. You can ask a lawyer first. Do not ask anyone to hide it for you.
 
 ## 这是我的错吗 | Was it my fault?
 

@@ -47,7 +47,7 @@ check:
       - { zh: "前者说，信徒也可能失丧；后者说，真信徒终会蒙保守", en: "The first says that a believer may be lost, and the second that a true believer is kept in the end" }
       - { zh: "前者说，他从此不能悔改；后者说，他本来不用悔改", en: "The first says that he can never repent, and the second that he need not repent" }
     answer: 0
-    explain: { zh: "所以照威斯敏斯特信条看，他如果真信过，神会带他回来。自由意志浸信会说，人可能不再信靠基督，因而失丧，也可以悔改归回。旁人看不见他的心，这两种说法都不叫我们替神下结论。", en: "By the Westminster Confession, if his faith was real, God will bring him back. The Free Will Baptists say that a person may stop trusting Christ and be lost, and may also repent and return. Others cannot see his heart, and neither view asks us to decide in God's place." }
+    explain: { zh: "照威斯敏斯特信条看，他如果真信过，神会带他回来。自由意志浸信会说，得救的人可能不再信靠基督，因而失丧。他们又说，重生的人犯了罪，心里愿意悔改，就可以归回。旁人看不见他的心，这两种说法都不叫我们替神下结论。", en: "By the Westminster Confession, if his faith was real, God will bring him back. The Free Will Baptists say that a saved person may stop trusting Christ and be lost. They also say that a regenerate person who has sinned and wants to repent may be restored. Others cannot see his heart, and neither view asks us to decide in God's place." }
   - type: match
     q: { zh: "四位信徒心里不安，各去问自己教会的牧者。哪句回答合乎哪一种教导？", en: "Four uneasy believers each ask the pastor of their own church. Which answer goes with which teaching?" }
     section: 4
@@ -55,7 +55,7 @@ check:
       - { left: { zh: "“你真的信，也可能要等很久才有把握”", en: "“You may truly believe and still wait long to be sure”" }, right: { zh: "威斯敏斯特信条", en: "Westminster Confession" } }
       - { left: { zh: "“想一想你领过的圣礼：神在那里向你许诺了什么？”", en: "“Think of the sacraments you received: what did God promise you there?”" }, right: { zh: "信义宗", en: "Lutheran" } }
       - { left: { zh: "“圣灵会让你心里知道，你是神的孩子”", en: "“The Spirit will let you know in your heart that you are God's child”" }, right: { zh: "约翰·卫斯理", en: "John Wesley" } }
-      - { left: { zh: "“你不能完全确定，但可以坚定地盼望”", en: "“You cannot be fully certain, but you can hope firmly”" }, right: { zh: "天主教", en: "Catholic" } }
+      - { left: { zh: "“你不能完全确定自己会坚持到底，但可以坚定地盼望”", en: "“You cannot be fully certain of persevering to the end, but you can hope firmly”" }, right: { zh: "天主教", en: "Catholic" } }
     explain: { zh: "四种教导都承认信徒会有不安的时候，也都叫人去看神做的事。它们不同的地方，是人今生能不能完全确定，以及从哪里得到把握。", en: "All four know that believers can be uneasy, and all four point people to what God does. They differ on whether people can be fully certain in this life, and on where assurance comes from." }
 further:
   - label: { zh: "第一步", en: "First Steps" }
@@ -96,19 +96,19 @@ sources:
   - label: { zh: "自由意志浸信会信仰纲要（2026 年版）第 13 章和附录", en: "Treatise of the National Association of Free Will Baptists (2026), Chapter XIII and its appendix" }
     url: "https://nafwb.org/site/wp-content/uploads/NAFWB-Treatise-2026.pdf"
     kind: primary
-    supports: { zh: "得救的人可能不再信靠基督而失丧；心里愿意悔改的人可以归回", en: "A saved person may cease to trust in Christ and be lost; one who desires to repent may be restored" }
+    supports: { zh: "附录第 2 点：得救的人可能不再信靠基督而失丧；第 4 点：重生的人犯了罪，心里愿意悔改，可以归回", en: "Appendix, point 2: a saved person may cease to trust in Christ and be lost; point 4: a regenerate person who has sinned and desires to repent may be restored" }
   - label: { zh: "加拿大五旬节会《基要真理声明》（2026 年修订）", en: "Pentecostal Assemblies of Canada, Statement of Essential Truths (amended 2026)" }
     url: "https://paoc.org/docs/default-source/fellowship-services-documents/constitutions/2026/2026-statement-of-essential-truths-and-positions-and-practices.pdf?sfvrsn=9e0cc06a_4"
     kind: primary
-    supports: { zh: "“救恩”一段：留在基督里、不转离的人，有内住的圣灵使他们确信得救", en: "Section on salvation: those who remain in Christ and do not turn away are assured of salvation by the indwelling Holy Spirit" }
+    supports: { zh: "加拿大一个五旬节宗派自己的声明，不代表所有五旬节教会。“救恩”一段：留在基督里、不转离的人，有内住的圣灵作保证，在审判的日子得救", en: "The statement of one Pentecostal body in Canada, which does not speak for all Pentecostals. Section on salvation: those who remain in Christ and do not turn away are assured of salvation on judgment day by the indwelling Holy Spirit" }
   - label: { zh: "特兰托会议第六期《论称义》（1547 年，EWTN）", en: "Council of Trent, Session VI, Decree on Justification (1547, EWTN)" }
     url: "https://www.ewtn.com/catholicism/library/decree-on-justification-1496"
     kind: primary
-    supports: { zh: "没有人能以信德的确定性知道自己已得恩典（第 9 章）；应当把最坚固的盼望放在神的帮助上（第 13 章）；借告解圣事恢复（第 14 章）；大罪使人失去称义的恩典（第 15 章）", en: "No one can know with the certainty of faith that he has obtained grace (chapter IX); all ought to place the firmest hope in God's help (chapter XIII); grace is recovered through penance (chapter XIV) and lost by mortal sin (chapter XV)" }
+    supports: { zh: "没有人能以信德的确定性知道自己已得恩典（第 9 章）；没有特别的启示，不能知道神拣选了谁（第 12 章），也不能绝对确定自己会坚持到底（法规第 16 条）；应当把最坚固的盼望放在神的帮助上（第 13 章）；借告解圣事恢复（第 14 章）；大罪使人失去称义的恩典（第 15 章）", en: "No one can know with the certainty of faith that he has obtained grace (chapter IX); without special revelation no one can know whom God has chosen (chapter XII) or be absolutely certain of persevering to the end (canon 16); all ought to place the firmest hope in God's help (chapter XIII); grace is recovered through penance (chapter XIV) and lost by mortal sin (chapter XV)" }
   - label: { zh: "希伯来书 6:4-6：离弃信仰（美国东正教会）", en: "Hebrews 6:4-6: Falling Away from the Faith (Orthodox Church in America)" }
     url: "https://www.oca.org/questions/scripture/hebrews-64-6-falling-away-from-the-faith"
-    kind: primary
-    supports: { zh: "得救是一个过程；受洗的人可能离开，也总有悔改的可能", en: "Salvation is a process; the baptized can fall away, and repentance always remains possible" }
+    kind: reference
+    supports: { zh: "教会网站上回答一位读者的问题，没有署名：得救是一个过程；受洗的人可能离开，也总有悔改的可能", en: "An unsigned answer to a reader's question on the church's website: salvation is a process; the baptized can fall away, and repentance always remains possible" }
 ---
 
 ## 约翰为什么写信 | Why John wrote
@@ -142,21 +142,21 @@ Churches give different answers:
   Lutherans, Methodists and Free Will Baptists say that a believer may depart from grace, and that one who repents can return.
 - 天主教说，大罪（很严重的罪）使人失去称义的恩典，人可以借着悔改和告解重新得着。<br>
   The Catholic Church says that mortal sin, a very grave sin, loses the grace of justification, and that people can regain it through repentance and confession to a priest.
-- 美国东正教会说，得救是一个过程，人可能离开，也总可以悔改。<br>
-  The Orthodox Church in America says that salvation is a process, and that people can fall away and can always repent.
+- 美国东正教会在网站的一篇问答里说，得救是一个过程，人可能离开，也总可以悔改。<br>
+  In an answer on its website, the Orthodox Church in America says that salvation is a process, and that people can fall away and can always repent.
 
 ## 能有多大的把握 | How sure can one be?
 
-- 威斯敏斯特信条说，信徒今生可以确实知道，不过有的真信徒要等很久。<br>
-  The Westminster Confession says that believers can be certain in this life, though some true believers wait long for it.
-- 信义宗的《协同式》说，神用圣礼（例如洗礼和圣餐）向每个信徒印证他的应许。<br>
-  The Lutheran Formula of Concord says that God seals his promise to each believer through the sacraments, such as baptism and communion.
+- 威斯敏斯特信条说，信徒今生可以确实知道，不过有的要等很久。<br>
+  The Westminster Confession says that believers can be certain in this life, though some wait long for it.
+- 信义宗的《协同式》说，神用圣礼（例如洗礼）向每个信徒印证他的应许。<br>
+  The Lutheran Formula of Concord says that God seals his promise to each believer through the sacraments, such as baptism.
 - 循道宗的约翰·卫斯理说，圣灵直接在人心里作见证。<br>
   John Wesley, the Methodist, said that the Spirit testifies directly within a person.
-- 加拿大五旬节会说，留在基督里的人，有圣灵使他们确信得救。<br>
-  The Pentecostal Assemblies of Canada say that the Spirit assures those who remain in Christ of their salvation.
-- 天主教的特兰托会议说，人没有特别的启示就不能完全确定，但应当坚定地盼望神的帮助。<br>
-  The Catholic Council of Trent said that without a special revelation no one can be fully certain, and that all should hope firmly in God's help.
+- 加拿大五旬节会说，留在基督里、不转离的人，在审判的日子必定得救，圣灵就是保证。<br>
+  The Pentecostal Assemblies of Canada say that those who remain in Christ and do not turn away are assured, by the Holy Spirit, of salvation on the day of judgment.
+- 天主教的特兰托会议说，人没有特别的启示，就不能完全确定自己会坚持到底，但应当坚定地盼望神的帮助。<br>
+  The Catholic Council of Trent said that without a special revelation no one can be fully certain of persevering to the end, and that all should hope firmly in God's help.
 
 ## 不安的时候 | When you are uneasy
 

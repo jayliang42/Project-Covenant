@@ -18,11 +18,11 @@ scripture:
     text:
       zh: "从此就知道我们是属真理的，并且我们的心在神面前可以安稳。我们的心若责备我们，神比我们的心大，一切事没有不知道的。"
       en: "And by this we know that we are of the truth, and persuade our hearts before him, because if our heart condemns us, God is greater than our heart, and knows all things."
-  - ref: 罗马书 8:1
-    refEn: Romans 8:1
+  - ref: 以赛亚书 43:25
+    refEn: Isaiah 43:25
     text:
-      zh: "如今，那些在基督耶稣里的就不定罪了。"
-      en: "There is therefore now no condemnation to those who are in Christ Jesus, who don’t walk according to the flesh, but according to the Spirit."
+      zh: "惟有我为自己的缘故涂抹你的过犯；我也不记念你的罪恶。"
+      en: "I, even I, am he who blots out your transgressions for my own sake; and I will not remember your sins."
 reflect:
   - { zh: "你心里的内疚，更像这一课讲的哪一种？说不清也可以。", en: "Which kind of guilt in this lesson is most like yours? It is fine if you cannot tell." }
   - { zh: "如果朋友为一件不是他做的事责备自己，你会对他说什么？", en: "If a friend blamed himself for something he did not do, what would you say to him?" }
@@ -42,7 +42,7 @@ check:
       - { zh: "最后作判断的是神，不是他的感觉", en: "The final judgment is God's, and his feeling does not decide it" }
       - { zh: "神什么都知道，所以他更应该害怕", en: "God knows everything, so he should fear all the more" }
     answer: 1
-    explain: { zh: "前一节说，约翰写这些，是要叫信徒的心在神面前可以安稳（约壹 3:19）。神也知道他已经认了罪。", en: "The verse before speaks of believers whose hearts can be at rest before God (1 John 3:19). God also knows that this person has confessed." }
+    explain: { zh: "前一节说，信徒的心在神面前可以安稳（约壹 3:19）。神也知道他已经认了罪。", en: "The verse before speaks of believers whose hearts can be at rest before God (1 John 3:19). God also knows that this person has confessed." }
   - type: match
     q: { zh: "三个人都说自己很内疚。哪一步适合谁？", en: "Three people all say that they feel guilty. Which step fits each of them?" }
     section: 4
@@ -50,7 +50,7 @@ check:
       - { left: { zh: "他拿了店里的钱，还没有告诉人", en: "He took money from the shop and has told no one" }, right: { zh: "说实话，把钱还回去", en: "Tell the truth and pay it back" } }
       - { left: { zh: "丈夫打她，还说都是她的错", en: "Her husband beats her and says that it is all her fault" }, right: { zh: "这不是她的罪，找安全的人帮助", en: "It is not her sin; find safe people who help" } }
       - { left: { zh: "一件旧事，他天天认罪，睡不着觉", en: "He confesses the same old thing every day and cannot sleep" }, right: { zh: "找医生或心理咨询师谈", en: "Talk with a doctor or a counselor" } }
-    explain: { zh: "心里的感觉可能很像，来由却不同。在家里挨打的人如果想离开，可以先悄悄找帮助受害者的机构商量，因为离开的时候可能更危险。遇到紧急的危险，请报警。", en: "The feeling may be much the same, and yet it comes from different places. Someone who is beaten at home and wants to leave can first plan it quietly with an organization that helps victims, because leaving can raise the danger. In an emergency, call the police." }
+    explain: { zh: "心里的感觉可能很像，来由却不同。挨打的人需要的是安全，她没有罪要认。遇到紧急的危险，请报警。", en: "The feeling may be much the same, and yet it comes from different places. The woman who is beaten needs safety, and she has nothing to confess here. In an emergency, call the police." }
 sources:
   - label: { zh: "什么是强迫症和宗教顾虑（国际强迫症基金会）", en: "What is OCD & Scrupulosity? (International OCD Foundation)" }
     url: "https://iocdf.org/faith-ocd/what-is-ocd-scrupulosity/"
@@ -60,6 +60,14 @@ sources:
     url: "https://www.nimh.nih.gov/health/publications/depression"
     kind: reference
     supports: { zh: "内疚、觉得自己没有价值是抑郁症的一种症状；多数患者能从治疗得到帮助", en: "Feelings of guilt or worthlessness are among the symptoms; most people with depression benefit from treatment" }
+  - label: { zh: "为什么有人留在受虐待的关系里（美国全国家庭暴力热线）", en: "Why People Stay (National Domestic Violence Hotline, United States)" }
+    url: "https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/"
+    kind: reference
+    supports: { zh: "离开施暴的人，常常是最危险的时候", en: "Leaving is often the most dangerous time for survivors of abuse" }
+  - label: { zh: "离开施暴的人（美国妇女健康办公室）", en: "Leaving an abusive relationship (Office on Women's Health, United States)" }
+    url: "https://womenshealth.gov/relationships-and-safety/domestic-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "许多施暴的人在对方离开以后更加暴力；帮助受害者的人可以一起作安全计划", en: "Many abusers get more violent after the victim leaves; advocates can help make a safety plan" }
 ---
 
 ## 为自己做错的事 | Guilt for what you did
@@ -81,6 +89,9 @@ Someone who was beaten is told, “You provoked it.” Someone who was assaulted
 说这些话的人，把别人的错或者一场病都怪到你身上。别人做的恶事不是你的罪，你不用为它认罪。生了病，也不说明你犯了什么罪。你可以告诉一位信任的人，也可以报警。<br>
 People who say this blame you for what others did, or for an illness. The evil that someone else did is not your sin, and you do not need to confess it. To be ill does not show that you have sinned. You can tell someone you trust, and you can go to the police.
 
+如果打你的人和你住在一起，你想离开，可以先悄悄找帮助受害者的机构商量，因为离开的时候可能更危险。<br>
+If the person who beats you lives with you and you want to leave, first plan it quietly with an organization that helps victims, because leaving can raise the danger.
+
 ## 认了还停不下来 | Guilt that does not stop
 
 有人认过罪，也道了歉，心里却天天控告自己。约翰说，我们的心若责备我们，“神比我们的心大”（约壹 3:20）。神也对他的百姓说：“我也不记念你的罪恶”（赛 43:25）。意思是，他不再拿这罪和他们算账。<br>
@@ -99,8 +110,8 @@ If you want to harm yourself, please do not wait. Contact your local emergency s
 
 ## 说一次就够 | Once is enough
 
-保罗写道：“如今，那些在基督耶稣里的就不定罪了”（罗 8:1）。旧事再回来的时候，你可以对神说：“这件事我已经告诉你了，谢谢你赦免我。”说一次就够，不必说到心里平静为止。<br>
-Paul writes, “There is therefore now no condemnation to those who are in Christ Jesus” (Romans 8:1). When the old matter comes back, you can say to God, “I have already told you this. Thank you for forgiving me.” Once is enough. You do not have to repeat it until you feel calm.
+保罗说，基督耶稣死了，又复活了，现在替我们祈求（罗 8:34）。旧事再回来的时候，你可以对神说：“这件事我已经告诉你了，谢谢你赦免我。”说一次就够，不必说到心里平静为止。<br>
+Paul says that Christ Jesus died and was raised, and that he now prays for us (Romans 8:34). When the old matter comes back, you can say to God, “I have already told you this. Thank you for forgiving me.” Once is enough. You do not have to repeat it until you feel calm.
 
-这个星期，你可以把心里的内疚告诉一个信任的人。还没有准备好，也可以不说。<br>
-This week you can tell one person you trust about your guilt. If you are not ready, you can leave it.
+这个星期，你可以把心里的内疚告诉一个信任的人。如果你已经为同一件事问过人很多次，可以改为约一位医生或心理咨询师。还没有准备好，也可以不说。<br>
+This week you can tell one person you trust about your guilt. If you have already asked people about the same thing many times, you can make an appointment with a doctor or a counselor instead. If you are not ready, you can leave it.

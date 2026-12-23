@@ -62,11 +62,11 @@ further:
 
 ## 两件不同的事 | Two different things
 
-疑惑是不确定：神在吗？我信的对吗？试探是明知道不对，还是很想去做。<br>
-To doubt is to be unsure: is God there? Is what I believe right? To be tempted is to know that something is wrong and still want to do it.
+疑惑是不确定：神在吗？我信的对吗？试探是有人或者有什么事，引诱你去做不对的事。有时候你心里很想去做，有时候并不想。<br>
+To doubt is to be unsure: is God there? Is what I believe right? To be tempted is to have someone or something urge you to do wrong. Sometimes you feel a strong wish to do it, and sometimes you do not.
 
-疑惑不是罪，它是一个还没有回答的问题。有疑惑的人需要时间，也需要有人一起谈。受试探的人需要离开那个地方，也需要帮助。这两样来了，都不说明你没有信。<br>
-A doubt is not a sin. It is a question that has no answer yet. People who doubt need time, and someone to talk with. People who are tempted need to get away from that place, and they need help. When either of these comes, it does not show that you have no faith.
+有疑问，不等于犯罪。这一课说的疑惑，是一个还没有回答的问题。有疑惑的人需要时间，也需要有人一起谈。受试探的人需要离开那个地方，也需要帮助。这两样来了，都不说明你没有信。<br>
+To have a question is not the same as to sin. By doubt this lesson means a question that has no answer yet. People who doubt need time, and someone to talk with. People who are tempted need to get away from that place, and they need help. When either of these comes, it does not show that you have no faith.
 
 ## 约翰在监里问 | John asks from prison
 
@@ -90,8 +90,8 @@ James urges people to ask without doubting, and he is speaking of a double-minde
 
 ## 耶稣也受过试探 | Jesus was tempted too
 
-耶稣在旷野禁食四十昼夜，饿了。魔鬼叫他把石头变成食物。耶稣引用经上的话说，人活着不是单靠食物，还要靠神口里所出的话（太 4:2-4）。<br>
-Jesus fasted in the wilderness for forty days and nights, and he was hungry. The devil told him to turn stones into bread. Jesus quoted the Scriptures: people do not live by bread alone, and they need the words that come from God (Matthew 4:2-4).
+耶稣在旷野禁食四十昼夜，饿了。魔鬼叫他把石头变成食物。耶稣没有照做，他引用经上的话说，人活着不是单靠食物，还要靠神口里所出的话（太 4:2-4）。<br>
+Jesus fasted in the wilderness for forty days and nights, and he was hungry. The devil told him to turn stones into bread. Jesus did not do it, and he quoted the Scriptures: people do not live by bread alone, and they need the words that come from God (Matthew 4:2-4).
 
 希伯来书说，耶稣“也曾凡事受过试探，与我们一样，只是他没有犯罪”（来 4:15）。<br>
 Hebrews says that Jesus “has been in all points tempted like we are, yet without sin” (Hebrews 4:15).

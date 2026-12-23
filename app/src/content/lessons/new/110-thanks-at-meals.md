@@ -87,8 +87,8 @@ Do not use the prayer to teach others a lesson, and do not make everyone wait fo
 有的人被家里发现祷告，会挨打，或者被赶出去。如果你也这样，在心里感谢就好。耶稣说，父在暗中察看（太 6:6）。你没有义务让自己受伤。<br>
 Some people would be beaten or thrown out if their family found them praying. If this is so for you, it is enough to give thanks in your heart. Jesus said that the Father sees in secret (Matthew 6:6). You have no duty to let yourself be hurt.
 
-有人威胁你，请告诉一位可靠的人。情况紧急就报警。<br>
-If someone threatens you, please tell a reliable person. In an emergency, call the police.
+有人威胁你，请告诉一位可靠、不会说出去的人。情况紧急，就先到安全的地方去，再报警。如果在你那里报警也有危险，就先找你信任的人，或者帮助受害者的机构。<br>
+If someone threatens you, please tell a reliable person who will not pass it on. In an emergency, get to a safe place and then call the police. If calling the police is dangerous where you live, turn first to someone you trust, or to an organization that helps victims.
 
 这个星期，你可以选一顿饭，在心里感谢神一次。不做也可以。<br>
 This week you can choose one meal and thank God once in your heart. You can also leave it.

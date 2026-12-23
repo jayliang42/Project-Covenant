@@ -62,13 +62,13 @@ sources:
 如果你不知道祷告该说什么，耶稣的门徒也有过这样的时候。有一个门徒对他说：“求主教导我们祷告”（路 11:1）。<br>
 Perhaps you do not know what to say when you pray. The disciples of Jesus knew this too. One of them said to him, “Lord, teach us to pray” (Luke 11:1).
 
-耶稣就教他们一段祷告，后来的人叫它**主祷文**（太 6:9-13）。你可以照着念，也可以用自己的话说。<br>
-Jesus then taught them a prayer, which later came to be called the **Lord's Prayer** (Matthew 6:9-13). You can say it as it stands, or use your own words.
+耶稣就教他们一段祷告（路 11:2-4）。马太福音也记了这段祷告，文字长一些（太 6:9-13）。后来的人叫它**主祷文**。你可以照着念，也可以用自己的话说。<br>
+Jesus then taught them a prayer (Luke 11:2-4). Matthew has it too, in a longer form (Matthew 6:9-13). Later it came to be called the **Lord's Prayer**. You can say it as it stands, or use your own words.
 
 ## 先想到神 | First, God
 
-祷告的开头是“我们在天上的父”（太 6:9）。耶稣叫门徒像孩子对父亲那样说话。如果你的父亲伤害过你，“父”这个字可能很难开口。你可以先称他“神”。耶稣讲过一个税吏，他就这样开口祷告（路 18:13）。<br>
-The prayer begins, “Our Father in heaven” (Matthew 6:9). Jesus tells his disciples to speak as children speak to a father. If your own father has hurt you, the word “Father” may be hard to say. You can begin by saying “God.” Jesus told of a tax collector who began his prayer in this way (Luke 18:13).
+下面照马太福音的文字来看。祷告的开头是“我们在天上的父”（太 6:9）。耶稣叫门徒像孩子对父亲那样说话。如果你的父亲伤害过你，“父”这个字可能很难开口。你可以先称他“神”。耶稣讲过一个税吏，他就这样开口祷告（路 18:13）。<br>
+What follows uses the wording in Matthew. The prayer begins, “Our Father in heaven” (Matthew 6:9). Jesus tells his disciples to speak as children speak to a father. If your own father has hurt you, the word “Father” may be hard to say. You can begin by saying “God.” Jesus told of a tax collector who began his prayer in this way (Luke 18:13).
 
 接下去的三句，求人尊敬神的名，求神作王，求神的旨意成就。<br>
 The next three lines ask that people honor God's name, that God rule as king, and that his will be done.
