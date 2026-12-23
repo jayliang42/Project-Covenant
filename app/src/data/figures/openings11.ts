@@ -3,24 +3,24 @@
 import { curve, dot, type P } from './pen.ts';
 import { arm, blot, box, edges, field, floorLine, head, ink, move, n1, person, ring, rnd, runner, shape, slab, staff, strokes, thread, town, tufts, type Opening } from './openings-kit.ts';
 
-type Who = [number, number, number];
-const salt = (art: string) => `<g class="salt">${art}</g>`;
+export type Who = [number, number, number];
+export const salt = (art: string) => `<g class="salt">${art}</g>`;
 /** Straight strokes with hardly any points. */
-const bars = (all: [P, P][], w: number) => `<path class="ink" d="${all.map(([p, q], i) => { const l = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1; const [a, b] = [((q[0] - p[0]) / l) * w * 0.5, ((q[1] - p[1]) / l) * w * 0.5]; const [u, v] = [0.8 + rnd(i) * 0.5, 0.8 + rnd(i + 9) * 0.5]; return `M${[[p[0] - a - b * u, p[1] - b + a * u], [q[0] + a - b * v, q[1] + b + a * v], [q[0] + a + b * v, q[1] + b - a * v], [p[0] - a + b * u, p[1] - b - a * u]].map(([x, y]) => `${n1(x)} ${n1(y)}`).join('L')}Z`; }).join('')}"/>`;
+export const bars = (all: [P, P][], w: number) => `<path class="ink" d="${all.map(([p, q], i) => { const l = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1; const [a, b] = [((q[0] - p[0]) / l) * w * 0.5, ((q[1] - p[1]) / l) * w * 0.5]; const [u, v] = [0.8 + rnd(i) * 0.5, 0.8 + rnd(i + 9) * 0.5]; return `M${[[p[0] - a - b * u, p[1] - b + a * u], [q[0] + a - b * v, q[1] + b + a * v], [q[0] + a + b * v, q[1] + b - a * v], [p[0] - a + b * u, p[1] - b - a * u]].map(([x, y]) => `${n1(x)} ${n1(y)}`).join('L')}Z`; }).join('')}"/>`;
 /** The outlines of upright rectangles, each as an outer and an inner edge. */
 const frames = (all: P[][], w: number) => `<path class="ink" d="${all.map((o, i) => { const [x0, x1] = [Math.min(...o.map((p) => p[0])), Math.max(...o.map((p) => p[0]))]; const [y0, y1] = [Math.min(...o.map((p) => p[1])), Math.max(...o.map((p) => p[1]))]; const h = w / 2; const j = (n: number) => (rnd(i * 8 + n) - 0.5) * w * 0.5; const at = (l: P[]) => `M${l.map(([x, y]) => `${n1(x)} ${n1(y)}`).join('L')}Z`; return at([[x0 - h + j(1), y0 - h], [x1 + h, y0 - h + j(2)], [x1 + h + j(3), y1 + h], [x0 - h, y1 + h]]) + at([[x0 + h, y0 + h + j(4)], [x0 + h + j(5), y1 - h], [x1 - h, y1 - h], [x1 - h + j(6), y0 + h]]); }).join('')}"/>`;
 /** Several straight shapes of one colour in one path. */
 const tiles = (cls: string, all: P[][]) => (all.length ? `<path class="wash ${cls}" d="${all.map((o) => `M${o.map(([x, y]) => `${n1(x)} ${n1(y)}`).join('L')}Z`).join('')}"/>` : '');
 /** Straight blocks that do not overlap, each with its colour, and all their outlines in one path. */
-const blocks = (all: [P[], string][], w: number) => tiles('paper', all.map(([o]) => o)) + [...new Set(all.map(([, c]) => c))].map((c) => tiles(c, all.filter(([, d]) => d === c).map(([o]) => o))).join('') + frames(all.map(([o]) => o), w);
+export const blocks = (all: [P[], string][], w: number) => tiles('paper', all.map(([o]) => o)) + [...new Set(all.map(([, c]) => c))].map((c) => tiles(c, all.filter(([, d]) => d === c).map(([o]) => o))).join('') + frames(all.map(([o]) => o), w);
 /** A person with a cloth over the head. */
 const veiled = (x: number, y: number, h: number, lean = 0) => person(x, y, h, lean) + blot(move([[-4.6, -9], [-4.2, -17], [-3.2, -22.4], [0, -24.8], [3.2, -22.4], [4.2, -17], [4.6, -9]], x, y, h / 24));
 /** A person in a robe with a colour, so that people who stand close together stay apart. */
-const robed = (x: number, y: number, h: number, cls: string, veil = false) => { const s = h / 24; const o = move([[-4.8, 0], [-4.3, -8], [-3.4, -15], [0, -17.6], [3.4, -15], [4.3, -8], [5, 0]], x, y, s); return shape('wash paper', o, true, 6) + shape(`wash ${cls}`, o, true, 6) + ink(o, { w: 1.3 * Math.sqrt(s), closed: true, step: 9 }) + (veil ? blot(move([[-3.8, -13.6], [-3.5, -21], [0, -24.4], [3.5, -21], [3.8, -13.6], [0, -15]], x, y, s), true, 4) : head(x, y - 20.4 * s, 3 * s)); };
+export const robed = (x: number, y: number, h: number, cls: string, veil = false) => { const s = h / 24; const o = move([[-4.8, 0], [-4.3, -8], [-3.4, -15], [0, -17.6], [3.4, -15], [4.3, -8], [5, 0]], x, y, s); return shape('wash paper', o, true, 6) + shape(`wash ${cls}`, o, true, 6) + ink(o, { w: 1.3 * Math.sqrt(s), closed: true, step: 9 }) + (veil ? blot(move([[-3.8, -13.6], [-3.5, -21], [0, -24.4], [3.5, -21], [3.8, -13.6], [0, -15]], x, y, s), true, 4) : head(x, y - 20.4 * s, 3 * s)); };
 const cloths = ['water', 'ink', 'shade', 'ochre', 'ink', 'deeper'];
-const people = (all: Who[], women = true) => all.map(([x, y, h], i) => { const c = cloths[i % 6]; const veil = women && (i % 3 === 1 || i % 6 === 5); return c !== 'ink' ? robed(x, y, h, c, veil) : veil ? veiled(x, y, h) : person(x, y, h, rnd(i) - 0.5); }).join('');
+export const people = (all: Who[], women = true) => all.map(([x, y, h], i) => { const c = cloths[i % 6]; const veil = women && (i % 3 === 1 || i % 6 === 5); return c !== 'ink' ? robed(x, y, h, c, veil) : veil ? veiled(x, y, h) : person(x, y, h, rnd(i) - 0.5); }).join('');
 /** Hills one behind the other: colour, top line, lower edge. */
-const land = (all: [string, P[]][], bottom: number) => all.map(([cls, top]) => shape('wash paper', [...curve(top, false, 16), [600, bottom - 12], [-150, bottom - 12]], false) + field(cls, top, bottom, 5) + ink(top, { w: 1.6, step: 12 })).join('');
+export const land = (all: [string, P[]][], bottom: number) => all.map(([cls, top]) => shape('wash paper', [...curve(top, false, 16), [600, bottom - 12], [-150, bottom - 12]], false) + field(cls, top, bottom, 5) + ink(top, { w: 1.6, step: 12 })).join('');
 
 // ---------- Lesson 1: many books on two shelves, and one thread through all of them ----------
 const shelves = (): Opening => {
