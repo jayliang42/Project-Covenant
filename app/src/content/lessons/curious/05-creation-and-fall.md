@@ -12,6 +12,8 @@ status: published
 review: checked
 art: garden-thorn
 steps: true
+figures:
+  - { id: broken-bonds, section: 4 }
 scripture:
   - ref: 创世记 3:8-10
     refEn: Genesis 3:8-10
@@ -51,7 +53,7 @@ check:
     options:
       - { zh: "他听见神的声音就害怕", en: "He was afraid when he heard God" }
       - { zh: "他吃了那树上的果子", en: "He had eaten from the tree" }
-      - { zh: "他赤身露体，没有衣服", en: "He was naked" }
+      - { zh: "他赤身露体", en: "He was naked" }
     answer: 1
     explain: { zh: "亚当只说自己害怕，因为赤身露体。神接着问他，是不是吃了那棵树上的果子（创 3:11），他才承认。", en: "Adam spoke only of his fear and his nakedness. God then asked whether he had eaten from the tree (Genesis 3:11), and only then did he admit it." }
 further:
@@ -86,36 +88,36 @@ Many Christians think that if the world is only the result of matter colliding b
 
 ## 神造的世界和人 | The world and the people God made
 
-《创世记》第 1 章里，神创造万物，一再说“神看着是好的”。造人的时候，他照着自己的形像造了男人和女人（创 1:27）。<br>
-In Genesis 1, God creates all things and says again and again that it is "good." When he makes humans, he makes them, man and woman, in his own image (Genesis 1:27).
+《创世记》第 1 章里，神创造万物，经文一再说“神看着是好的”。造人的时候，他照着自己的形像造了男人和女人（创 1:27）。<br>
+In Genesis 1, God creates all things, and the text says again and again that he saw that it was "good." When he makes humans, he makes them, man and woman, in his own image (Genesis 1:27).
 
 在古代近东的王权观念里，君王被看作神明的“形像”和代表。《创世记》却说，**每一个普通人，无论男女、贫富、强弱，都有创造主的形像**。人的尊严、平等和良心都以此为根基。<br>
 In ancient Near Eastern ideas about kingship, the king was seen as the "image" and representative of a god. Genesis says that **every ordinary person, male or female, rich or poor, strong or weak, bears the Creator's image**. Human dignity, equality, and conscience rest on this.
 
 ## 信任破裂以后 | After trust breaks
 
-《创世记》第 3 章讲这一切是怎么坏的：人不再信任神的良善，想自己作主，自己定义善恶。人与神之间的信任一断，四种关系跟着受损：<br>
-Genesis 3 tells how things went wrong: humans stopped trusting God's goodness and wanted to rule themselves and define good and evil on their own. Once trust with God broke, four relationships were damaged with it:
+《创世记》第 3 章讲这一切是怎么坏的。神吩咐人不可吃一棵树上的果子。蛇是神所造的，比别的活物狡猾。它对女人说，吃了不一定死，还能像神一样知道善恶。她和丈夫就吃了（创 2:17；3:1-6）。<br>
+Genesis 3 tells how things went wrong. God had told them not to eat from one tree. The serpent, a creature God had made, was more cunning than the other animals. It told the woman that they would not die and would know good and evil as God does. She and her husband ate (Genesis 2:17; 3:1-6).
 
-1. **人与神**：原来坦然同行，现在害怕，躲在树丛后面。<br>
+他们不再信任神，想自己定义善恶。四种关系跟着受损：<br>
+They stopped trusting God and wanted to define good and evil on their own. Four relationships were damaged with it:
+
+1. **人与神**：原来坦然相处，现在害怕，躲在树丛后面。<br>
    **With God**: Open fellowship turned into fear and hiding among the trees.
-2. **人与自己**：心里有了羞耻、空虚和防备。<br>
-   **Within the self**: Shame, emptiness, and defensiveness set in.
-3. **人与人**：亚当马上把责任推给夏娃。到下一章（创 4），该隐杀了亲弟弟亚伯。<br>
-   **Between people**: Adam at once blamed Eve. In the next chapter (Genesis 4), Cain killed his own brother Abel.
+2. **人与自己**：心里有了羞耻和防备。<br>
+   **Within the self**: Shame and defensiveness set in.
+3. **人与人**：亚当马上把责任推给夏娃。<br>
+   **Between people**: Adam at once blamed Eve.
 4. **人与大地**：劳动成了汗流满面的重担，地里长出荆棘。<br>
    **With the earth**: Work became sweat and burden, and the ground grew thorns.
 
 ## 神来找人 | God comes looking
 
-人听见神在园中行走，就躲了起来（创 3:8）。神对他们说的第一句话是<strong>“你在哪里？”</strong>，是在找人。<br>
-The humans heard God walking in the garden and hid (Genesis 3:8). His first words to them were **"Where are you?"** He was looking for them.
+人听见神在园中行走，就躲了起来。神呼唤那人，说：<strong>“你在哪里？”</strong>神是在找他们（创 3:8-9）。<br>
+The humans heard God walking in the garden and hid. God called to the man, **"Where are you?"** He was looking for them (Genesis 3:8-9).
 
-神又对蛇说，女人的后裔要伤它的头，它要伤他的脚跟（创 3:15）。这句话有不同的读法。许多基督徒认为它指向耶稣，《天主教教理》说这是第一次预告弥赛亚。<br>
-God also told the serpent that the woman's offspring would bruise its head, and that it would bruise his heel (Genesis 3:15). People read this verse in different ways. Many Christians think it points to Jesus, and the Catechism of the Catholic Church calls it the first announcement of the Messiah.
-
-中世纪的犹太解经家大卫·金希（David Kimhi）认为，它讲的是蛇和人类彼此为敌。<br>
-The medieval Jewish commentator David Kimhi took it to be about hostility between snakes and humankind.
+神又对引诱他们的蛇说，女人的后裔要伤它的头，它要伤他的脚跟（创 3:15）。许多基督徒认为这句话指向耶稣，《天主教教理》说这是第一次预告弥赛亚。中世纪的犹太解经家大卫·金希（David Kimhi）认为，它讲的是蛇和人类彼此为敌。<br>
+God also told the serpent that had tempted them that the woman's offspring would bruise its head, and that it would bruise his heel (Genesis 3:15). Many Christians think this points to Jesus, and the Catechism of the Catholic Church calls it the first announcement of the Messiah. The medieval Jewish commentator David Kimhi took it to be about hostility between snakes and humankind.
 
 基督徒读圣经后面的故事，看见神一步步把躲藏的人找回来。<br>
 As Christians read it, the rest of the Bible tells how God, step by step, brings back the people who hid.

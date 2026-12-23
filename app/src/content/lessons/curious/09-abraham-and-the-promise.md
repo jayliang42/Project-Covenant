@@ -87,14 +87,14 @@ God promised him three things: his descendants would become a great nation, they
 
 ## 数算众星，长久等待 | Counting the stars and a long wait
 
-亚伯兰出发时七十五岁（创 12:4），妻子撒莱一直没有孩子。神带他到外面看星星，说他的后裔也要这样多。亚伯兰信了，神就算他为义（创 15:6）。<br>
-Abram was seventy-five when he set out (Genesis 12:4), and his wife Sarai had no children. God took him outside to look at the stars and said his descendants would be as many. Abram believed, and God counted him righteous (Genesis 15:6).
+亚伯兰出发时七十五岁（创 12:4），妻子撒莱一直没有孩子。快到埃及时，他怕人杀他，就叫撒莱说自己是他的妹妹（创 12:10-13）。<br>
+Abram was seventy-five when he set out (Genesis 12:4), and his wife Sarai had no children. As they came near Egypt he was afraid of being killed, so he asked Sarai to say that she was his sister (Genesis 12:10-13).
 
-可是等待很漫长。亚伯兰两次在外地谎称妻子是妹妹（创 12，20 章），又照撒莱的主意和使女夏甲生了以实玛利（创 16 章）。直到亚伯拉罕一百岁，以撒才出生（创 21:5）。<br>
-But the wait was long. Twice in foreign lands Abram claimed his wife was his sister (Genesis 12 and 20), and on Sarai's suggestion he had a son, Ishmael, with her servant Hagar (Genesis 16). Isaac was not born until Abraham was a hundred (Genesis 21:5).
+后来，神带他到外面看星星，说他的后裔也要这样多。亚伯兰信了，神就算他为义（创 15:5-6）。<br>
+Later God took him outside to look at the stars and said his descendants would be as many. Abram believed, and God counted him righteous (Genesis 15:5-6).
 
-《创世记》写了亚伯拉罕几岁的时候发生了什么，没有写那是哪一年。<br>
-Genesis tells how old Abraham was when some of these things happened. It does not say which year it was.
+可是等待很漫长。亚伯兰照撒莱的主意，和使女夏甲生了以实玛利（创 16 章）。后来神给他改名叫亚伯拉罕，给撒莱改名叫撒拉（创 17:5, 15）。在基拉耳，亚伯拉罕自己也说撒拉是他的妹妹（创 20:1-2）。直到他一百岁，撒拉才生了以撒（创 21:2-5）。<br>
+But the wait was long. On Sarai's suggestion Abram had a son, Ishmael, with her servant Hagar (Genesis 16). Later God renamed him Abraham and renamed Sarai Sarah (Genesis 17:5, 15). In Gerar Abraham himself said that Sarah was his sister (Genesis 20:1-2). He was a hundred when Sarah bore Isaac (Genesis 21:2-5).
 
 ## 应许传了下去 | The promise passes on
 
@@ -106,5 +106,5 @@ Jacob favoured his son Joseph, and Joseph's jealous brothers sold him into Egypt
 
 ## 和后来的故事有什么关系？ | How does this connect to the rest?
 
-新约多次回到亚伯拉罕。保罗说，神预先把好消息传给了亚伯拉罕，就是万国要因他得福（加 3:8）。《马太福音》第一句话就说耶稣是“亚伯拉罕的后裔”（太 1:1）。<br>
-The New Testament returns to Abraham again and again. Paul says God announced the good news in advance to Abraham: all the nations would be blessed in him (Galatians 3:8). The first sentence of Matthew calls Jesus “the son of Abraham” (Matthew 1:1).
+新约多次回到亚伯拉罕。保罗说，圣经早已把福音传给亚伯拉罕，就是万国都要因他得福（加 3:8）。《马太福音》第一句话就说耶稣是“亚伯拉罕的后裔”（太 1:1）。<br>
+The New Testament returns to Abraham again and again. Paul says that the Scripture preached the good news to Abraham in advance: all the nations would be blessed in him (Galatians 3:8). The first sentence of Matthew calls Jesus “the son of Abraham” (Matthew 1:1).

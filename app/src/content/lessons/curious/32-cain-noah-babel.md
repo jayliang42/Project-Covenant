@@ -78,8 +78,8 @@ sources:
 
 ## 该隐和亚伯 | Cain and Abel
 
-亚当和夏娃离开伊甸园以后，他们的儿子该隐嫉妒弟弟亚伯。神在他动手以前就警告他，叫他制伏罪（创 4:7）。<br>
-After Adam and Eve left Eden, their son Cain grew jealous of his brother Abel. Before he acted, God warned him to rule over sin (Genesis 4:7).
+亚当和夏娃离开伊甸园以后，生了该隐和亚伯。兄弟两人都向神献供物。神看中了亚伯的供物，没有看中该隐的，该隐就大大发怒（创 4:3-5）。神在他动手以前就警告他，叫他制伏罪（创 4:7）。<br>
+After Adam and Eve left Eden, they had two sons, Cain and Abel. Both brought offerings to God. God accepted Abel's offering but not Cain's, and Cain became very angry (Genesis 4:3-5). Before he acted, God warned him to rule over sin (Genesis 4:7).
 
 该隐没有听，在田间杀了亚伯。神问他：“你兄弟亚伯在哪里？”该隐说：“我不知道！我岂是看守我兄弟的吗？”（创 4:9）。<br>
 Cain did not listen and killed Abel in the field. God asked him, “Where is Abel, your brother?” Cain said, “I don't know. Am I my brother's keeper?” (Genesis 4:9).
@@ -92,11 +92,11 @@ Once the relationship between people and God was broken, relationships between p
 几代以后，“耶和华见人在地上罪恶很大，终日所思想的尽都是恶，耶和华就后悔造人在地上，心中忧伤”（创 6:5-6）。<br>
 Generations later, “Yahweh saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of man's heart was continually only evil. Yahweh was sorry that he had made man on the earth, and it grieved him in his heart” (Genesis 6:5-6).
 
-神的回应是审判，但经文先说神“心中忧伤”。接着说：“惟有挪亚在耶和华眼前蒙恩”（创 6:8）。<br>
-God's response was judgment, but the text first says he was grieved. Then: “But Noah found favor in Yahweh's eyes” (Genesis 6:8).
+神要用洪水审判，“惟有挪亚在耶和华眼前蒙恩”（创 6:8）。神叫他造方舟，保全他一家和各样的动物。<br>
+God would judge the earth with a flood. “But Noah found favor in Yahweh's eyes” (Genesis 6:8). God told him to build an ark to save his family and every kind of animal.
 
-神叫挪亚造方舟，保全他一家和各样的动物。<br>
-God told Noah to build an ark to save his family and every kind of animal.
+洪水来了，方舟以外、陆地上的人和动物都死了（创 7:21-23）。<br>
+The flood came, and the people and land animals outside the ark died (Genesis 7:21-23).
 
 ## 神和挪亚立约 | God's covenant with Noah
 
@@ -111,28 +111,25 @@ The New Testament mentions Noah several times. Jesus said, “As the days of Noa
 
 ## 古代的洪水故事 | Ancient flood stories
 
-古代近东也有洪水故事。1872 年，大英博物馆的乔治·史密斯译出了一块从尼尼微出土的泥版，那是《吉尔伽美什史诗》的第十一块泥版：神祇发洪水，一个叫乌特纳皮什蒂姆的人得到警告，造船得救，还放出鸟去探看水退了没有。更早的《阿特拉哈西斯史诗》也有类似的故事。<br>
-The ancient Near East also had flood stories. In 1872 George Smith of the British Museum translated a clay tablet from Nineveh: Tablet XI of the Epic of Gilgamesh. In it the gods send a flood; a man named Utnapishtim is warned, builds a boat, survives, and sends out birds to see whether the waters have gone down. The older Epic of Atrahasis has a similar story.
+1872 年，大英博物馆的乔治·史密斯译出一块泥版。泥版从尼尼微出土，上面是巴比伦的《吉尔伽美什史诗》里的洪水故事。<br>
+In 1872 George Smith of the British Museum translated a clay tablet found at Nineveh. It holds the flood story from the Babylonian Epic of Gilgamesh.
 
-这些相似之处怎样解释，看法不一。多数圣经学者认为，创世记沿用了更早的两河流域洪水故事，来讲自己的信息；也有人认为，它们都记得一次很早的大灾难。<br>
-Views differ on how to explain these similarities. Most biblical scholars think that Genesis drew on older Mesopotamian flood stories to convey its own message. Others think that they all remember a very early catastrophe.
+它和创世记有相同的地方：一个人得到警告，造船得救，还放出鸟去看水退了没有。也有不同的地方：巴比伦的故事里，许多神彼此争吵。创世记里只有一位神，他为人的罪忧伤，也守约保守人。<br>
+In some ways it is like Genesis: one man is warned, is saved in a boat, and sends out birds to see whether the water has gone down. In other ways it is different. In the Babylonian story many gods quarrel. In Genesis there is one God, who is grieved by human sin and keeps his covenant.
 
-相同的地方之外，不同的地方也值得注意：在巴比伦的故事里，众神彼此争吵；在创世记里，只有一位神，他因人的罪忧伤，也守约保守人。<br>
-Alongside the similarities, the differences matter too: in the Babylonian stories the gods quarrel among themselves; in Genesis there is one God, grieved by human sin and faithful to his covenant.
+多数圣经学者认为，创世记沿用了更早的两河流域洪水故事，来讲自己的信息。也有人认为，这些故事都记得同一场大灾难。<br>
+Most biblical scholars think that Genesis drew on older Mesopotamian flood stories to convey its own message. Others think that these stories all remember the same great disaster.
 
-洪水是覆盖全地还是一个地区，基督徒之间也有不同的理解。“旧约的世界：古代近东背景”一课介绍了怎样比较这些古代文献。<br>
-Christians also differ on whether the flood covered the whole earth or a region. The lesson “The world of the Old Testament: the ancient Near East” discusses how to compare these ancient texts.
+## 从该隐到亚伯拉罕 | From Cain to Abraham
 
-## 从巴别塔到亚伯拉罕 | From Babel to Abraham
-
-洪水以后，人又聚在一起说：“来吧！我们要建造一座城和一座塔，塔顶通天，为要传扬我们的名，免得我们分散在全地上”（创 11:4）。神变乱了他们的言语，使他们分散。“所以那城名叫巴别”（创 11:9）。<br>
-After the flood people gathered and said, “Come, let's build ourselves a city, and a tower whose top reaches to the sky, and let's make a name for ourselves, lest we be scattered abroad on the surface of the whole earth” (Genesis 11:4). God confused their language and scattered them. “Therefore its name was called Babel” (Genesis 11:9).
+先是亚当和夏娃犯罪，后来该隐杀了弟弟，到挪亚的时候，地上的人罪恶很大。洪水以后，人又聚在一起说：“来吧！我们要建造一座城和一座塔，塔顶通天，为要传扬我们的名，免得我们分散在全地上”（创 11:4）。神变乱了他们的言语，使他们分散。“所以那城名叫巴别”（创 11:9）。<br>
+First Adam and Eve sinned, then Cain killed his brother, and by the time of Noah human wickedness was great. After the flood people gathered and said, “Come, let's build ourselves a city, and a tower whose top reaches to the sky, and let's make a name for ourselves, lest we be scattered abroad on the surface of the whole earth” (Genesis 11:4). God confused their language and scattered them. “Therefore its name was called Babel” (Genesis 11:9).
 
 希伯来文“巴别”和“变乱”（balal）发音相近，这是一个文字游戏。学者常把这个故事和巴比伦城里的阶梯式神庙塔联系起来。<br>
 In Hebrew “Babel” sounds like balal, “to confuse,” a play on words. Scholars often connect the story with the stepped temple towers of Babylon.
 
-创世记 1–11 章讲的罪越来越扩散：从一对夫妻，到一个家庭，到全地，再到人联合起来要“传扬我们的名”。紧接着第 12 章，神呼召亚伯拉罕，应许要叫他的名为大，并且“地上的万族都要因你得福”（创 12:3）。<br>
-Genesis 1–11 shows sin spreading further and further: from a couple, to a family, to the whole earth, to people uniting to “make a name for ourselves.” Then in chapter 12 God calls Abraham, promises to make his name great, and says, “All the families of the earth will be blessed through you” (Genesis 12:3).
+紧接着第 12 章，神呼召亚伯兰，就是后来的亚伯拉罕。神应许要叫他的名为大，并且“地上的万族都要因你得福”（创 12:2-3）。<br>
+Then in chapter 12 God calls Abram, who is later named Abraham. God promises to make his name great, and says, “All the families of the earth will be blessed through you” (Genesis 12:2-3).
 
-人想自己传名，神却要亲自赐福给分散的万族。“亚伯拉罕：一个家族和一个应许”一课接着讲这个故事。<br>
-People tried to make a name for themselves; God himself would bless the scattered nations. The lesson “Abraham: one family and one promise” continues the story.
+巴别的人分散了，神仍然要赐福给万族。“亚伯拉罕：一个家族和一个应许”一课接着讲这个故事。<br>
+The people of Babel were scattered, and God still meant to bless all nations. The lesson “Abraham: one family and one promise” continues the story.
