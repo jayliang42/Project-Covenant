@@ -49,8 +49,8 @@ After humanity sinned, “Yahweh God sent him out from the garden of Eden ... an
 
 ## 寄居的先祖 | Ancestors who lived as sojourners
 
-神呼召亚伯拉罕说：“你要离开本地、本族、父家，往我所要指示你的地去”（创 12:1）。亚伯拉罕、以撒、雅各一生住帐棚，在应许之地也是寄居的。后来雅各一家下到埃及。以色列人献初熟的土产时要说：“我祖原是一个将亡的亚兰人，下到埃及寄居”（申 26:5）。<br>
-God called Abraham: “Leave your country, and your relatives, and your father's house, and go to the land that I will show you” (Genesis 12:1). Abraham, Isaac, and Jacob lived in tents all their lives, sojourners even in the promised land. Later Jacob's family went down to Egypt. When Israelites brought their firstfruits they were to say, “My father was a Syrian ready to perish. He went down into Egypt, and lived there, few in number” (Deuteronomy 26:5).
+神呼召亚伯拉罕说：“你要离开本地、本族、父家，往我所要指示你的地去”（创 12:1）。亚伯拉罕、以撒、雅各在应许之地也像在异地一样，居住帐棚（来 11:9）。后来雅各一家下到埃及。以色列人献初熟的土产时要说：“我祖原是一个将亡的亚兰人，下到埃及寄居”（申 26:5）。<br>
+God called Abraham: “Leave your country, and your relatives, and your father's house, and go to the land that I will show you” (Genesis 12:1). Abraham, Isaac, and Jacob lived in tents, as foreigners even in the promised land (Hebrews 11:9). Later Jacob's family went down to Egypt. When Israelites brought their firstfruits they were to say, “My father was a Syrian ready to perish. He went down into Egypt, and lived there, few in number” (Deuteronomy 26:5).
 
 因为自己作过寄居的，律法吩咐以色列人善待住在他们中间的外人：“和你们同居的外人，你们要看他如本地人一样，并要爱他如己，因为你们在埃及地也作过寄居的”（利 19:34）。<br>
 Because they had been foreigners themselves, the law told Israel to treat the foreigners living among them well: “The stranger who lives as a foreigner with you shall be to you as the native-born among you, and you shall love him as yourself; for you lived as foreigners in the land of Egypt” (Leviticus 19:34).
@@ -60,8 +60,8 @@ Because they had been foreigners themselves, the law told Israel to treat the fo
 以色列进了应许之地，后来却因为一再离弃神，被掳到亚述和巴比伦。诗篇 137 篇说：“我们曾在巴比伦的河边坐下，一追想锡安就哭了”（诗 137:1）。耶利米写信叫他们在那里安家、为那城求平安，又应许：“为巴比伦所定的七十年满了以后，我要眷顾你们……使你们仍回此地”（耶 29:10）。<br>
 Israel entered the promised land, but after turning from God again and again they were taken into exile in Assyria and Babylon. Psalm 137 says, “By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion” (Psalm 137:1). Jeremiah wrote telling them to settle there and seek the peace of the city, and promised, “After seventy years are accomplished for Babylon, I will visit you ... in causing you to return to this place” (Jeremiah 29:10).
 
-波斯王塞鲁士下诏，让被掳的人回去：“在你们中间凡作他子民的，可以上犹大的耶路撒冷，在耶路撒冷重建耶和华以色列神的殿”（拉 1:3）。可是回来的人发现，家园和圣殿都不能和从前相比。先知们说，更大的“回家”还在后面。“出埃及：贯穿全本圣经的救赎图画”一课讲到先知所说的“新的出埃及”。<br>
-The Persian king Cyrus issued a decree letting the exiles return: “Whoever there is among you of all his people ... let him go up to Jerusalem, which is in Judah, and build the house of Yahweh, the God of Israel” (Ezra 1:3). Yet those who returned found that neither the land nor the temple matched what had been before. The prophets spoke of a greater homecoming still to come. The lesson on the exodus theme describes the prophets' “new exodus.”
+波斯王塞鲁士下诏，让被掳的人回去：“在你们中间凡作他子民的，可以上犹大的耶路撒冷，在耶路撒冷重建耶和华以色列神的殿”（拉 1:3）。可是新殿立根基的时候，许多见过旧殿的老年人大声哭号（拉 3:12）；先知哈该也说，这殿在他们眼中“如无有”（该 2:3）。很多基督徒认为，先知也讲到一个更大的“回家”。“出埃及：贯穿全本圣经的救赎图画”一课讲到先知所说的“新的出埃及”。<br>
+The Persian king Cyrus issued a decree letting the exiles return: “Whoever there is among you of all his people ... let him go up to Jerusalem, which is in Judah, and build the house of Yahweh, the God of Israel” (Ezra 1:3). Yet when the foundation of the new temple was laid, many old people who had seen the first one wept aloud (Ezra 3:12), and through Haggai God asked, “Isn't it in your eyes as nothing?” (Haggai 2:3). Many Christians read the prophets as speaking also of a greater homecoming. The lesson on the exodus theme describes the prophets' “new exodus.”
 
 ## 没有枕头的地方 | Nowhere to lay his head
 
@@ -70,8 +70,8 @@ Jesus himself lived like someone without a home: “The foxes have holes, and th
 
 ## 客旅和神家里的人 | Pilgrims, and members of God's household
 
-新约用两种说法讲信徒。一方面，他们“在世上是客旅，是寄居的”（来 11:13）。彼得写信给“分散在本都、加拉太……寄居的”信徒（彼前 1:1），劝他们：“你们是客旅，是寄居的”（彼前 2:11）。保罗说：“我们却是天上的国民”（腓 3:20）。<br>
-The New Testament speaks of believers in two ways. On the one hand, they are “strangers and pilgrims on the earth” (Hebrews 11:13). Peter writes to believers “living as foreigners in the Dispersion in Pontus, Galatia,” and other regions (1 Peter 1:1), and urges them “as foreigners and pilgrims” (1 Peter 2:11). Paul says, “Our citizenship is in heaven” (Philippians 3:20).
+新约用两种说法讲信徒。一方面，他们是客旅。希伯来书说，信心的先祖承认自己“在世上是客旅，是寄居的”（来 11:13）。彼得用类似的话讲信徒。他写信给“分散在本都、加拉太……寄居的”信徒（彼前 1:1），劝他们：“你们是客旅，是寄居的”（彼前 2:11）。保罗说：“我们却是天上的国民”（腓 3:20）。<br>
+The New Testament speaks of believers in two ways. On the one hand, they are pilgrims. Hebrews says the ancestors of faith confessed that they were “strangers and pilgrims on the earth” (Hebrews 11:13). Peter uses similar words for believers. He writes to those “living as foreigners in the Dispersion in Pontus, Galatia,” and other regions (1 Peter 1:1), and urges them “as foreigners and pilgrims” (1 Peter 2:11). Paul says, “Our citizenship is in heaven” (Philippians 3:20).
 
 另一方面，他们在神那里有了家：“你们不再作外人和客旅，是与圣徒同国，是神家里的人了”（弗 2:19）。教会就是这样一个家，原来彼此陌生的人，在这里成了弟兄姊妹。<br>
 On the other hand, they have found a home with God: “You are no longer strangers and foreigners, but you are fellow citizens with the saints and of the household of God” (Ephesians 2:19). The church is such a household, where people who were strangers to one another become brothers and sisters.

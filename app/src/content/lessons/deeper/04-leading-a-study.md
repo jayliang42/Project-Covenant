@@ -47,6 +47,14 @@ further:
 sources:
   - label: { zh: "归纳式查经的历史（Asbury 神学院图书馆）", en: "History of inductive Bible study (Asbury Theological Seminary library)" }
     url: "https://guides.asburyseminary.edu/inductivebiblestudy/history"
+  - label: { zh: "thirtyone:eight（基督教安全保护机构）：怎样回应虐待的指控（英文）", en: "thirtyone:eight (Christian safeguarding charity): How to respond to an allegation of abuse" }
+    url: "https://thirtyoneeight.org/help-and-resources/help-guides/how-to-respond-to-an-allegation-of-abuse"
+    kind: reference
+    supports: { zh: "不答应保密，说明可能要让别人知道；过早告诉别人，可能惊动被指的人", en: "Do not promise secrecy; explain that others may need to know; telling others too early may alert the alleged abuser" }
+  - label: { zh: "世界卫生组织：你认识的人可能在考虑自杀吗？（英文 PDF）", en: "World Health Organization: Do you know someone who may be considering suicide? (PDF)" }
+    url: "https://cdn.who.int/media/docs/default-source/campaigns-and-initiatives/world-mental-health-day/2021/4_suicide_for_friend_family_members_2021.pdf"
+    kind: reference
+    supports: { zh: "有立即的危险时，不让他一个人待着，联系紧急服务或危机热线", en: "In immediate danger, do not leave the person alone; contact emergency services or a crisis line" }
 ---
 
 ## 两个要求：忠于经文，温和待人 | Two requirements: faithful to the text, gentle with people
@@ -71,8 +79,8 @@ You do not need to write a sermon to prepare. Read the passage carefully three t
 4. **应用与代祷（15 分钟，1–2 个问题）**：最后问：“这一周，这段经文会让我们在家庭、工作或忧虑的事上有哪一件具体的改变？”然后简短地彼此代祷。<br>
    **Application and prayer (15 min, 1–2 questions)**: Finally ask, "What one specific thing would this passage change this week in our family, work, or worries?" Then pray briefly for one another.
 
-“观察、解释、应用”这个次序常被称为“归纳式查经”，就是先从经文本身的细节出发，再得出结论。它在英语世界的推广和 20 世纪初纽约的“圣经神学院”有关。这所学校由怀特（Wilbert Webster White）创办，1900 年 10 月举行第一次公开聚会，目标是让传道人“认识圣经胜过认识任何别的书”。后来在这里任教的特雷纳（Robert Traina）把这种方法和传统的释经学结合起来。今天很多教会和学生团契的查经，都是从这个传统来的。<br>
-The order of observation, interpretation, and application is often called inductive Bible study: starting from the details of the text itself before drawing conclusions. Its spread in the English-speaking world is linked to the Biblical Seminary in New York in the early twentieth century. The school was founded by Wilbert Webster White, held its first public meeting in October 1900, and held that the ministry “must know its Bible better than any other book.” Robert Traina, who later taught there, connected the method with traditional exegesis. Many church and student-group Bible studies today come from this tradition.
+“观察、解释、应用”这个次序常被称为“归纳式查经”，就是先从经文本身的细节出发，再得出结论。它在英语世界的推广和 20 世纪初纽约的“圣经神学院”有关。这所学校由怀特（Wilbert Webster White）创办，1900 年 10 月举行第一次公开聚会，目标是让传道人“认识圣经胜过认识任何别的书”。后来在这里任教的特雷纳（Robert Traina）把这种方法和传统的释经学结合起来。后来一些学生团契和宣教机构也教导这种方法，例如 InterVarsity 学生团契。<br>
+The order of observation, interpretation, and application is often called inductive Bible study: starting from the details of the text itself before drawing conclusions. Its spread in the English-speaking world is linked to the Biblical Seminary in New York in the early twentieth century. The school was founded by Wilbert Webster White, held its first public meeting in October 1900, and held that the ministry “must know its Bible better than any other book.” Robert Traina, who later taught there, connected the method with traditional exegesis. Student and mission organizations such as InterVarsity Christian Fellowship later taught this method too.
 
 ## 带领者的四个习惯 | Four habits for study leaders
 
@@ -82,5 +90,5 @@ The order of observation, interpretation, and application is often called induct
   **Separate what the text says from what is inferred**: Know which points the passage states plainly, which are inferences from historical background, and which are understood differently by different traditions. When you are unsure of a historical detail, say so: "I'm not sure about this. Let me look it up and get back to you." People trust that more than a guess.
 - **给安静的人机会，也提醒健谈的人**：可以微笑着说：“刚才听了几位的分享，我也想听听还没开口的朋友怎么看第 X 节。”<br>
   **Make room for quiet people and gently limit talkative ones**: You might say with a smile, "We've heard from a few of you. I'd like to hear how those who haven't spoken yet see verse X."
-- **保守隐私**：小组里分享的个人难处和代祷事项，没有本人同意不外传，也不写进公开的笔记。<br>
-  **Keep confidences**: Personal struggles and prayer requests shared in the group are not passed on without the person's consent and are not written into public notes.
+- **保守隐私**：小组里分享的个人难处和代祷事项，没有本人同意不外传，也不写进公开的笔记。只有一种例外：有人处在危险中，或者有孩子或弱势的成年人正在受伤害。这时要告诉能保护他们的人。把你的打算告诉向你倾诉的人或者受伤害的人。绝不要事先惊动可能伤害人的一方，即使他就是向你倾诉的人。有立即的危险时，马上联系紧急服务。“小组里遇到难处时怎么办”一课讲到具体的步骤。<br>
+  **Keep confidences**: Personal struggles and prayer requests shared in the group are not passed on without the person's consent and are not written into public notes. There is one exception: when someone is in danger, or a child or vulnerable adult is being harmed, tell the people who can protect them. Say so to the one who confided in you or who is being harmed. Never warn the one who may be doing the harm, even if that is the person who confided in you. If the danger is immediate, call emergency services at once. The lesson on handling hard moments in a small group gives the steps.

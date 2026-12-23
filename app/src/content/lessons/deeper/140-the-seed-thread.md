@@ -23,7 +23,7 @@ scripture:
       zh: "我实实在在地告诉你们，一粒麦子不落在地里死了，仍旧是一粒，若是死了，就结出许多子粒来。"
       en: "Most certainly I tell you, unless a grain of wheat falls into the earth and dies, it remains by itself alone. But if it dies, it bears much fruit."
 reflect:
-  - { zh: "神在人刚犯罪的时候就给了应许。这对你看自己的失败有什么帮助？", en: "God gave a promise right after the first sin. How does that help you view your own failures?" }
+  - { zh: "很多基督徒把创世记 3:15 读作神在人刚犯罪时给的应许。这样读，对你看自己的失败有什么帮助？", en: "Many Christians read Genesis 3:15 as a promise God gave right after the first sin. How might that reading help you view your own failures?" }
   - { zh: "耶稣说“一粒麦子……若是死了，就结出许多子粒来”。你生活里有哪些需要“落在地里”的东西？", en: "Jesus said a grain of wheat “if it dies, it bears much fruit.” What in your life might need to “fall into the earth”?" }
 check:
   - q: { zh: "保罗在加拉太书 3:16 说应许给亚伯拉罕的“那一个子孙”是谁？", en: "In Galatians 3:16, whom does Paul say the single “offspring” promised to Abraham is?" }
@@ -51,8 +51,8 @@ sources:
 
 ## 女人的后裔 | The woman's offspring
 
-人刚刚违背神，神就对蛇说：“我又要叫你和女人彼此为仇；你的后裔和女人的后裔也彼此为仇。女人的后裔要伤你的头；你要伤他的脚跟”（创 3:15）。在审判的话里，已经有了盼望。<br>
-Right after humanity disobeyed, God said to the serpent, “I will put hostility between you and the woman, and between your offspring and her offspring. He will bruise your head, and you will bruise his heel” (Genesis 3:15). Within the words of judgment there is already hope.
+人刚刚违背神，神就对蛇说：“我又要叫你和女人彼此为仇；你的后裔和女人的后裔也彼此为仇。女人的后裔要伤你的头；你要伤他的脚跟”（创 3:15）。很多基督徒在这段审判的话里，已经读到了盼望。<br>
+Right after humanity disobeyed, God said to the serpent, “I will put hostility between you and the woman, and between your offspring and her offspring. He will bruise your head, and you will bruise his heel” (Genesis 3:15). Many Christians already find hope within these words of judgment.
 
 这节经文有不同的理解。约在主后 180 年，爱任纽认为这是旧约里第一个关于弥赛亚的预言，其他一些教父也这样看，后来的基督徒称它为“原始福音”。早期犹太人的亚兰文意译本（他尔根）也有弥赛亚的解读。后期的拉比犹太教一般把“女人的后裔”和“蛇的后裔”看作复数的群体，没有弥赛亚的含义。<br>
 This verse is read in different ways. Around AD 180 Irenaeus regarded it as the first messianic prophecy in the Old Testament, as did several other Church Fathers, and later Christians called it the “protevangelium,” or first gospel. The early Jewish Aramaic Targums also read it messianically. Later rabbinic Judaism generally took “the woman's offspring” and “the serpent's offspring” as plural groups, with no messianic meaning.
@@ -81,5 +81,5 @@ Jesus often used sowing to describe God's kingdom: “God's Kingdom is as if a m
 讲到自己的死，耶稣说：“一粒麦子不落在地里死了，仍旧是一粒，若是死了，就结出许多子粒来”（约 12:24）。以赛亚讲到受苦的仆人：“耶和华却定意将他压伤……他必看见后裔，并且延长年日”（赛 53:10）。保罗讲复活时也用种子的画面：“所种的是必朽坏的，复活的是不朽坏的”（林前 15:42）。彼得说信徒重生是“借着神活泼常存的道”，这道是“不能坏的种子”（彼前 1:23）。<br>
 Speaking of his own death, Jesus said, “unless a grain of wheat falls into the earth and dies, it remains by itself alone. But if it dies, it bears much fruit” (John 12:24). Isaiah says of the suffering servant, “it pleased Yahweh to bruise him ... he will see his offspring. He will prolong his days” (Isaiah 53:10). Paul uses the picture of seed for resurrection: “The body is sown perishable; it is raised imperishable” (1 Corinthians 15:42). Peter says believers are born again “through the word of God, which lives and remains forever,” an incorruptible seed (1 Peter 1:23).
 
-从伊甸园的应许，到亚伯拉罕和大卫的后裔，再到落在地里的一粒麦子，这条线讲的是神怎样借着一个后裔，带来许多的生命。“怎样读耶稣的比喻”一课讨论撒种的比喻，“圣约主线”一课讲到给亚伯拉罕和大卫的约。<br>
-From the promise in Eden, through the offspring of Abraham and David, to the grain of wheat that falls into the ground, this thread tells how God brings much life through one offspring. The lesson on reading the parables discusses the sowing parables further, and the lesson on the covenant thread covers the covenants with Abraham and David.
+从伊甸园里的话，到亚伯拉罕和大卫的后裔，再到落在地里的一粒麦子，把这些经文连起来读的基督徒看到，神怎样借着一个后裔带来许多的生命。“怎样读耶稣的比喻”一课讨论撒种的比喻，“圣约主线”一课讲到给亚伯拉罕和大卫的约。<br>
+Christians who read these passages together, from the words in Eden, through the offspring of Abraham and David, to the grain of wheat that falls into the ground, see how God brings much life through one offspring. The lesson on reading the parables discusses the sowing parables further, and the lesson on the covenant thread covers the covenants with Abraham and David.

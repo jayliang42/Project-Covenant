@@ -22,7 +22,7 @@ scripture:
     text:
       zh: "所以，你们或吃或喝，无论做什么，都要为荣耀神而行。"
       en: "Whether therefore you eat, or drink, or whatever you do, do all to the glory of God."
-before: { zh: "第 8–10 章讨论祭过偶像的食物：哥林多的肉多半经过庙宇，宴会常在庙里举行。有的信徒说“偶像算不得什么”，就随意赴宴。第 10 章有三段：1–13 节旷野的鉴戒，14–22 节逃避拜偶像，23–33 节为别人着想。读 1–5 节时，留意“都”字出现了几次。", en: "Chapters 8–10 discuss food offered to idols: most meat in Corinth passed through temples, and banquets were often held in them. Some believers said idols are nothing and attended freely. Chapter 10 has three parts: wilderness warnings in verses 1–13, fleeing idolatry in verses 14–22, and considering others in verses 23–33. In verses 1–5, count how often “all” appears." }
+before: { zh: "第 8–10 章讨论祭过偶像的食物：市上卖的肉，有些可能祭过偶像（10:25、28），也有人在偶像的庙里坐席（8:10）。有的信徒说“偶像算不得什么”，就随意赴宴。第 10 章有三段：1–13 节旷野的鉴戒，14–22 节逃避拜偶像，23–33 节为别人着想。读 1–5 节时，留意“都”字出现了几次。", en: "Chapters 8–10 discuss food offered to idols: some of the meat sold in the market may have been offered to idols (10:25, 28), and some people dined in an idol's temple (8:10). Some believers said idols are nothing and attended freely. Chapter 10 has three parts: wilderness warnings in verses 1–13, fleeing idolatry in verses 14–22, and considering others in verses 23–33. In verses 1–5, count how often “all” appears." }
 study:
   observe:
     - { zh: "1–5 节说以色列人“都”经历了什么？结果怎样？", en: "What did “all” the Israelites experience according to verses 1–5, and what was the outcome?" }
@@ -65,6 +65,27 @@ check:
       - { zh: "信徒不可吃任何市上所卖的肉", en: "Believers may eat no meat sold in the market" }
     answer: 0
     explain: { zh: "或吃或喝，无论做什么，都要为荣耀神而行，也不要使人跌倒。保罗求的是众人的益处，叫他们得救。", en: "Whether eating or drinking or anything else, do all to the glory of God, and give no occasion for stumbling. Paul seeks the profit of the many, that they may be saved." }
+sources:
+  - label: { zh: "《天主教教理》1374 条：基督的临在（梵蒂冈）", en: "Catechism of the Catholic Church, 1374: The presence of Christ (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3/v_the_sacramental_sacrifice_thanksgiving_memorial_presence.index.html"
+    kind: primary
+    supports: { zh: "天主教：基督的身体和血真实临在", en: "Catholic: Christ's body and blood are really present" }
+  - label: { zh: "圣体圣事（美国东正教会）", en: "Holy Eucharist (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-eucharist"
+    kind: primary
+    supports: { zh: "东正教：基督的身体和血真实临在", en: "Orthodox: the real presence of Christ's body and blood" }
+  - label: { zh: "《奥斯堡信条》第 10 条：主的晚餐（Book of Concord）", en: "Augsburg Confession, Article X: Of the Lord's Supper (Book of Concord)" }
+    url: "https://bookofconcord.org/augsburg-confession/article-x/"
+    kind: primary
+    supports: { zh: "信义宗：基督的身体和血真实临在", en: "Lutheran: Christ's body and blood are truly present" }
+  - label: { zh: "《威斯敏斯特信条》第 29 章（美国正统长老会）", en: "Westminster Confession of Faith, chapter 29 (Orthodox Presbyterian Church)" }
+    url: "https://www.opc.org/wcf.html"
+    kind: primary
+    supports: { zh: "信徒凭信心真实地、属灵地领受基督", en: "Believers receive Christ by faith, really and spiritually" }
+  - label: { zh: "《浸信会信仰与信息》2000 年版，第 7 条（美南浸信会）", en: "Baptist Faith and Message 2000, Article VII (Southern Baptist Convention)" }
+    url: "https://bfm.sbc.net/bfm2000/"
+    kind: primary
+    supports: { zh: "主的晚餐是象征性的顺服行动，记念主的死", en: "The Lord's Supper is a symbolic act of obedience that remembers the Lord's death" }
 ---
 
 ## 旷野的鉴戒（1–13 节） | The warning from the wilderness (verses 1–13)
@@ -74,8 +95,8 @@ Some in Corinth think that since they have knowledge and have been baptized and 
 
 ## 主的筵席和鬼的筵席（14–22 节） | The Lord's table and the table of demons (verses 14–22)
 
-所以保罗说：你们要逃避拜偶像的事（14 节）。他从主的晚餐讲起。我们所祝福的杯，是同领基督的血；所擘开的饼，是同领基督的身体（16 节）。吃这饼的人因此是一个身体（17 节）。吃祭物的人就是在祭坛上有分的，以色列人是这样，外邦人献祭的筵席也是这样。保罗并没有说偶像真是什么，8:4 他已经说过偶像算不得什么。他说的是，外邦人所献的祭是祭鬼，不是祭神，他不愿意信徒与鬼相交（20 节）。所以不能喝主的杯又喝鬼的杯（21 节）。坐在谁的席上，就是与谁有分，这件事不看坐席的人心里怎样想。最后他问：我们可惹主的愤恨吗？我们比他还有能力吗（22 节）？<br>
-So Paul says: flee from idolatry (verse 14). He begins from the Lord's Supper. The cup of blessing which we bless is a sharing of the blood of Christ, and the bread which we break is a sharing of the body of Christ (verse 16). Those who eat this bread are therefore one body (verse 17). Those who eat the sacrifices share in the altar; this holds for Israel and it holds for the sacrificial feasts of the Gentiles. Paul does not say that an idol is anything real, and in 8:4 he has already said an idol is nothing. What he says is that the things the Gentiles sacrifice they sacrifice to demons and not to God, and he does not want believers to have fellowship with demons (verse 20). So one cannot drink the cup of the Lord and the cup of demons (verse 21). To sit at someone's table is to share with that one, and this does not depend on what the guest is thinking. He ends by asking: do we provoke the Lord to jealousy? Are we stronger than he (verse 22)?
+所以保罗说：你们要逃避拜偶像的事（14 节）。他从主的晚餐讲起。我们所祝福的杯，是同领基督的血；所擘开的饼，是同领基督的身体（16 节）。吃这饼的人因此是一个身体（17 节）。吃祭物的人就是在祭坛上有分的，以色列人是这样，外邦人献祭的筵席也是这样。保罗并没有说偶像真是什么，8:4 他已经说过偶像算不得什么。他说的是，外邦人所献的祭是祭鬼，不是祭神，他不愿意信徒与鬼相交（20 节）。所以不能喝主的杯又喝鬼的杯（21 节）。坐在谁的席上，就是与谁有分。领主的杯和饼是怎样的“同领”，各传统看法不同。天主教、东正教和信义宗认为，基督的身体和血真实临在。《威斯敏斯特信条》说，信徒凭信心真实地领受基督，这领受是属灵的，不是肉体上的。许多浸信会信徒看重的是用这象征的行动记念主的死。最后他问：我们可惹主的愤恨吗？我们比他还有能力吗（22 节）？<br>
+So Paul says: flee from idolatry (verse 14). He begins from the Lord's Supper. The cup of blessing which we bless is a sharing of the blood of Christ, and the bread which we break is a sharing of the body of Christ (verse 16). Those who eat this bread are therefore one body (verse 17). Those who eat the sacrifices share in the altar; this holds for Israel and it holds for the sacrificial feasts of the Gentiles. Paul does not say that an idol is anything real, and in 8:4 he has already said an idol is nothing. What he says is that the things the Gentiles sacrifice they sacrifice to demons and not to God, and he does not want believers to have fellowship with demons (verse 20). So one cannot drink the cup of the Lord and the cup of demons (verse 21). To sit at someone's table is to share with that one. Traditions differ on what kind of “sharing” the Lord's cup and bread are. Catholics, Orthodox and Lutherans hold that Christ's body and blood are really present. The Westminster Confession says that believers receive Christ by faith, “really and indeed,” in a spiritual and not a bodily way. Many Baptists stress that this symbolic act remembers the Lord's death. He ends by asking: do we provoke the Lord to jealousy? Are we stronger than he (verse 22)?
 
 ## 凡事都可行，但不都有益处（23–30 节） | All things are lawful, but not all are profitable (verses 23–30)
 
@@ -84,5 +105,5 @@ The saying “All things are lawful” has already appeared in 6:12. Paul adds a
 
 ## 为荣耀神而行（10:31–33） | Do all to the glory of God (10:31–33)
 
-这场关于祭肉的讨论，最后归结成一条可以用在一切事上的原则：你们或吃或喝，无论做什么，都要为荣耀神而行（31 节）。接着是另一条：不拘是犹太人，是希腊人，是神的教会，你们都不要使他跌倒（32 节）。保罗说他自己就是这样行的，不求自己的益处，只求众人的益处，叫他们得救（33 节）。一条向着神，一条向着人，目的都是叫人得救。<br>
-The whole discussion of sacrificial meat comes down at the end to a principle that applies to everything: whether you eat or drink, or whatever you do, do all to the glory of God (verse 31). Another follows: give no occasion for stumbling, whether to Jews, or to Greeks, or to the assembly of God (verse 32). Paul says this is how he himself lives, seeking the profit of the many and setting his own aside, that they may be saved (verse 33). One principle faces God and the other faces people, and the aim of both is that people be saved.
+这场关于祭肉的讨论，最后归结成一条可以用在一切事上的原则：你们或吃或喝，无论做什么，都要为荣耀神而行（31 节）。接着是另一条：不拘是犹太人，是希腊人，是神的教会，你们都不要使他跌倒（32 节）。保罗说他自己就是这样行的，不求自己的益处，只求众人的益处，叫他们得救（33 节）。一条向着神，一条向着人。保罗求众人的益处，是要叫他们得救。<br>
+The whole discussion of sacrificial meat comes down at the end to a principle that applies to everything: whether you eat or drink, or whatever you do, do all to the glory of God (verse 31). Another follows: give no occasion for stumbling, whether to Jews, or to Greeks, or to the assembly of God (verse 32). Paul says this is how he himself lives, seeking the profit of the many and setting his own aside, that they may be saved (verse 33). One principle faces God and the other faces people. Paul seeks the good of the many so that they may be saved.

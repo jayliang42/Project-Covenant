@@ -28,7 +28,7 @@ reflect:
 check:
   - q: { zh: "在何烈山上，摩西看见的荆棘有什么奇特的地方？", en: "What was unusual about the bush Moses saw at Horeb?" }
     options:
-      - { zh: "火从荆棘里发出声音", en: "A voice came from the fire" }
+      - { zh: "不到时令就结满了果子", en: "Full of fruit out of season" }
       - { zh: "火在夜里照亮整座山", en: "The fire lit the whole mountain" }
       - { zh: "被火烧着，却没有烧毁", en: "Burning but not consumed" }
     answer: 2
@@ -68,13 +68,16 @@ Malachi says, “But who can endure the day of his coming? ... For he is like a 
 
 ## 在火中同行 | Walking in the fire
 
-神应许：“你从火中行过，必不被烧，火焰也不着在你身上”（赛 43:2）。但以理的三个朋友被扔进烈火的窑中，王却说：“我见有四个人，并没有捆绑，在火中游行，也没有受伤”（但 3:25）。<br>
-God promises, “When you walk through the fire, you will not be burned, and flame will not scorch you” (Isaiah 43:2). When Daniel's three friends were thrown into the blazing furnace, the king said, “I see four men loose, walking in the middle of the fire, and they are unharmed” (Daniel 3:25).
+神对以色列说：“你从火中行过，必不被烧，火焰也不着在你身上”（赛 43:2）。但以理的三个朋友被扔进烈火的窑中，王却说：“我见有四个人，并没有捆绑，在火中游行，也没有受伤”（但 3:25）。<br>
+God said to Israel, “When you walk through the fire, you will not be burned, and flame will not scorch you” (Isaiah 43:2). When Daniel's three friends were thrown into the blazing furnace, the king said, “I see four men loose, walking in the middle of the fire, and they are unharmed” (Daniel 3:25).
+
+三个朋友进火窑以前对王说，神能救他们，“即或不然”，他们也不拜金像（但 3:17-18）。以赛亚书的这句话是对以色列说的，没有应许每一个读的人都不受伤害。如果你受了伤，或者在火灾里失去了亲人，这不表示神离开了你，也不表示你信心不够。<br>
+Before they were thrown in, the three friends told the king that God was able to deliver them, “But if not,” they still would not worship the golden image (Daniel 3:17-18). The words in Isaiah were spoken to Israel, and they do not promise every reader that no harm will come. If you have been hurt, or have lost someone in a fire, this does not mean that God has left you or that your faith was too small.
 
 ## 圣灵与火 | The Spirit and fire
 
-施洗约翰说，耶稣“要用圣灵与火给你们施洗”（路 3:16）。耶稣说：“我来要把火丢在地上”（路 12:49）。五旬节那天，“又有舌头如火焰显现出来，分开落在他们各人头上”，他们就都被圣灵充满（徒 2:3-4）。从前在西奈山上和坛上的火，如今落在神的子民身上。<br>
-John the Baptist said Jesus “will baptize you in the Holy Spirit and fire” (Luke 3:16). Jesus said, “I came to throw fire on the earth” (Luke 12:49). At Pentecost, “Tongues like fire appeared and were distributed to them, and one sat on each of them,” and they were all filled with the Holy Spirit (Acts 2:3-4). The fire once seen on Sinai and on the altar now rested on God's people.
+施洗约翰说，耶稣“要用圣灵与火给你们施洗”（路 3:16）。下一节约翰又讲到把糠烧尽的火，那是审判的图画（路 3:17）。耶稣说：“我来要把火丢在地上”（路 12:49）。五旬节那天，“又有舌头如火焰显现出来，分开落在他们各人头上”，他们就都被圣灵充满（徒 2:3-4）。很多基督徒在这里想起西奈山上和坛上的火。<br>
+John the Baptist said Jesus “will baptize you in the Holy Spirit and fire” (Luke 3:16). In the next verse John also speaks of fire that burns up the chaff, a picture of judgment (Luke 3:17). Jesus said, “I came to throw fire on the earth” (Luke 12:49). At Pentecost, “Tongues like fire appeared and were distributed to them, and one sat on each of them,” and they were all filled with the Holy Spirit (Acts 2:3-4). Many Christians are reminded here of the fire at Sinai and on the altar.
 
 ## 烈火的神 | A consuming fire
 

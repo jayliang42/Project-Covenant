@@ -59,11 +59,14 @@ David's dynasty was like a tree cut down. Isaiah promised, “A shoot will come 
 
 ## 挂在木头上 | Hanged on a tree
 
-律法说：“被挂的人是在神面前受咒诅的”（申 21:23）。新约的作者用这句话来讲十字架。彼得对公会说：“你们挂在木头上杀害的耶稣，我们祖宗的神已经叫他复活”（徒 5:30）。保罗说：“基督既为我们受了咒诅，就赎出我们脱离律法的咒诅；因为经上记着：凡挂在木头上都是被咒诅的”（加 3:13）。彼得说：“他被挂在木头上，亲身担当了我们的罪”（彼前 2:24）。<br>
-The law says, “He who is hanged is accursed of God” (Deuteronomy 21:23). New Testament writers apply this to the cross. Peter told the council, “The God of our fathers raised up Jesus, whom you killed, hanging him on a tree” (Acts 5:30). Paul writes, “Christ redeemed us from the curse of the law, having become a curse for us. For it is written, ‘Cursed is everyone who hangs on a tree’” (Galatians 3:13). Peter says, “He himself bore our sins in his body on the tree” (1 Peter 2:24).
+律法讲到因死罪被处死、尸首又被挂在木头上的罪犯，说：“被挂的人是在神面前受咒诅的”（申 21:22-23）。这条律法没有讲到自杀的人。新约的作者用“被挂的人”这句话来讲十字架。彼得对公会说：“你们挂在木头上杀害的耶稣，我们祖宗的神已经叫他复活”（徒 5:30）。保罗说：“基督既为我们受了咒诅，就赎出我们脱离律法的咒诅；因为经上记着：凡挂在木头上都是被咒诅的”（加 3:13）。彼得说：“他被挂在木头上，亲身担当了我们的罪”（彼前 2:24）。<br>
+Speaking of a criminal who was put to death and whose body was then hung on a tree, the law says, “He who is hanged is accursed of God” (Deuteronomy 21:22-23). This law is not about people who die by suicide. New Testament writers apply the words about the hanged man to the cross. Peter told the council, “The God of our fathers raised up Jesus, whom you killed, hanging him on a tree” (Acts 5:30). Paul writes, “Christ redeemed us from the curse of the law, having become a curse for us. For it is written, ‘Cursed is everyone who hangs on a tree’” (Galatians 3:13). Peter says, “He himself bore our sins in his body on the tree” (1 Peter 2:24).
 
-在伊甸园里，人从一棵树上摘果子，罪就进入了世界。在十字架这“木头”上，基督担当了罪。<br>
-In Eden, people took fruit from a tree, and sin entered the world. On the “tree” of the cross, Christ bore that sin.
+如果你有亲友因自杀离世，或者你自己有这样的念头，请不要把“受咒诅”这句话当成神对他或对你的咒诅，也请今天就告诉一个你信任的人，或者联系当地的危机热线。<br>
+If you have lost someone to suicide, or have such thoughts yourself, please do not take the words about a curse as God's curse on that person or on you, and talk today with someone you trust or a local crisis line.
+
+在伊甸园里，人从一棵树上摘果子，罪就进入了世界。在十字架这“木头”上，基督担当了我们的罪。<br>
+In Eden, people took fruit from a tree, and sin entered the world. On the “tree” of the cross, Christ bore our sins.
 
 ## 葡萄树和枝子 | The vine and the branches
 

@@ -28,7 +28,7 @@ reflect:
 check:
   - q: { zh: "希西家病重祷告以后，神借以赛亚对他说了什么？", en: "After Hezekiah prayed in his illness, what did God say to him through Isaiah?" }
     options:
-      - { zh: "你当安心，你的病必不至死，必得痊愈", en: "Be at peace; your illness is not unto death, you will recover" }
+      - { zh: "你要差人往亚述去，请一位医生来", en: "Send for a physician from Assyria" }
       - { zh: "你要把家里的事都安排好", en: "Set all the affairs of your house in order" }
       - { zh: "我听见了你的祷告，看见了你的眼泪", en: "I have heard your prayer, I have seen your tears" }
     answer: 2
@@ -39,7 +39,7 @@ check:
       - { zh: "赐他们永远的喜乐歌", en: "Give them an everlasting song" }
       - { zh: "擦去他们一切的眼泪", en: "Wipe away every tear" }
     answer: 2
-    explain: { zh: "启示录 21:4 说：“神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛”，这是以赛亚书 25:8 应许的成就。神亲手擦去眼泪。", en: "Revelation 21:4: he will wipe away every tear from their eyes; death will be no more, nor mourning, crying or pain, fulfilling Isaiah 25:8. God wipes the tears away himself." }
+    explain: { zh: "启示录 21:4 说：“神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛”，这和以赛亚书 25:8 的应许用词相近。", en: "Revelation 21:4: he will wipe away every tear from their eyes; death will be no more, nor mourning, crying or pain. The wording is close to the promise in Isaiah 25:8." }
 ---
 
 ## 神听见了 | God heard
