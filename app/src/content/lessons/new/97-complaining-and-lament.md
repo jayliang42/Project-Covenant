@@ -82,8 +82,8 @@ Such a prayer is called a lament. The people in the wilderness complained at Mos
 雅各说：“你们不要彼此埋怨”（雅 5:9）。在背后越说越气，事情常常没有变好。你可以和那个人谈，或者找能处理的人。<br>
 James says, “Don’t grumble, brothers, against one another” (James 5:9). When people talk behind someone's back and grow angrier, things often do not get better. You can talk with that person, or with someone who can deal with the matter.
 
-求助不是发怨言。有人打你、威胁你，你可以告诉人，也可以报警。你不用单独去见他。先到安全的地方。<br>
-Asking for help is not grumbling. If someone beats or threatens you, you can tell others, and you can call the police. You do not have to meet him alone. Get to a safe place first.
+求助不是发怨言。有人打你、威胁你，你可以告诉信得过的人，也可以报警。你不用单独去见他。先到安全的地方。<br>
+Asking for help is not grumbling. If someone beats or threatens you, you can tell someone you trust, and you can call the police. You do not have to meet him alone. Get to a safe place first.
 
 ## 写几句给神 | A few lines to God
 

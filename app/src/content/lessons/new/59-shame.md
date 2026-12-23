@@ -94,8 +94,8 @@ God called to Adam, “Where are you?” (Genesis 3:9). He told them their wrong
 耶稣在西门家里吃饭。一个女人在他身后哭，眼泪湿了他的脚。西门心里想，她是个罪人（路 7:36-39）。<br>
 Jesus was eating at Simon's house. A woman stood behind him weeping, and her tears wet his feet. Simon thought to himself that she was a sinner (Luke 7:36-39).
 
-耶稣转过来向着她，问西门：“你看见这女人吗？”（路 7:44）。他对她说：“你的罪赦免了”，又说：“平平安安回去吧！”（路 7:48、50）。<br>
-Jesus turned to her and asked Simon, “Do you see this woman?” (Luke 7:44). He told her, “Your sins are forgiven,” and, “Go in peace” (Luke 7:48, 50).
+耶稣转过来向着她，问西门：“你看见这女人吗？”（路 7:44）。他对她说：“你的罪赦免了”，又说：“平平安安回去吧！”（路 7:48、50）。她有自己的罪要得赦免。别人对你做的事，不是你的罪。<br>
+Jesus turned to her and asked Simon, “Do you see this woman?” (Luke 7:44). He told her, “Your sins are forgiven,” and, “Go in peace” (Luke 7:48, 50). She had sins of her own to be forgiven. What someone else did to you is not your sin.
 
 耶稣自己也被人羞辱，死在十字架上（来 12:2）。他知道被人看不起是什么滋味。<br>
 Jesus himself was shamed and died on a cross (Hebrews 12:2). He knows what it is to be despised.
