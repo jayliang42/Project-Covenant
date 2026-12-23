@@ -3,14 +3,15 @@ title:
   zh: 洗礼、圣餐与教会生活
   en: Baptism, Communion, and life in the church
 summary:
-  zh: 基督徒为什么需要教会？洗礼和圣餐是什么意思？怎样在地方教会里彼此相爱、一同成长？
-  en: Why do Christians need the church? What do Baptism and the Lord's Supper mean? How do believers love one another and grow together in a local church?
+  zh: "教会、洗礼和圣餐是什么意思？这一课先看几节经文，再听天主教、东正教、信义宗、改革宗、浸信会和五旬节派各自怎样说。"
+  en: "What do church, baptism and communion mean? This lesson looks at a few Bible verses and then listens to what Catholic, Orthodox, Lutheran, Reformed, Baptist and Pentecostal churches each say."
 unit: church
 order: 1
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: bread-cup
+steps: true
 scripture:
   - ref: 使徒行传 2:41-42
     refEn: Acts 2:41-42
@@ -23,32 +24,33 @@ scripture:
       zh: "你们每逢吃这饼，喝这杯，是表明主的死，直等到他来。"
       en: "For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until he comes."
 reflect:
-  - zh: 有人说“我自己在家看圣经就好了，不需要去教会”。根据新约（如《使徒行传》2:42 和“基督的身体”的比喻），为什么基督徒需要群体？
-    en: Some say, "I can follow Jesus alone at home without a church." In light of Acts 2:42 and Paul's image of "one body," why do believers need a community?
-  - zh: 洗礼和圣餐被称为“看得见的话语”（Visible Words）。水、饼和杯怎样让人看见、摸到神的应许？
-    en: Baptism and the Lord's Supper have been called "visible words." How do water, bread, and cup make God's promise something we can see and touch?
+  - { zh: "你去的教会，或者你认识的信徒，怎样讲洗礼和圣餐？你想问他们什么？", en: "How does the church you visit, or a believer you know, explain baptism and communion? What would you like to ask them?" }
+  - { zh: "许多人分吃一个饼。这个画面让你想到什么？", en: "Many people share one loaf of bread. What does this picture bring to your mind?" }
 check:
-  - q: { zh: "洗礼（Baptism）和圣餐（The Lord's Supper / Communion）在基督教信仰里共同指向什么？", en: "What do Baptism and the Lord's Supper both point to?" }
+  - q: { zh: "有的教会施洗时，把人整个浸在水里，再扶起来。照罗马书 6:3-4，这个动作像什么？", en: "In some churches the person is put fully under the water and then raised up. Going by Romans 6:3-4, what does this resemble?" }
+    section: 2
     options:
-      - { zh: "都是靠仪式本身自动赚取功德的方法", en: "Ways to earn merit automatically by ritual" }
-      - { zh: "都是教会为了联谊而安排的聚餐活动", en: "Social meals arranged for fellowship" }
-      - { zh: "都是主所设立的，表明基督的死与复活", en: "Christ instituted both, and they show his death and resurrection" }
-    answer: 2
-    explain: { zh: "洗礼是归入基督、进入圣约群体的起点记号。圣餐是此后反复举行的立约筵席：记念主的死，领受喂养，盼望主再来。", en: "Baptism is the sign that marks the start, being joined to Christ and entering his covenant people. The Lord's Supper is the covenant meal repeated afterward, in which believers remember his death, are fed, and look for his return." }
-  - q: { zh: "新约里的“教会”（希腊文 ekklesia）首先指的是什么？", en: "In the New Testament, what does the word \"church\" (Greek ekklesia) primarily refer to?" }
-    options:
-      - { zh: "由少数神职人员组成的管理机构", en: "An administrative body of a few clergy" }
-      - { zh: "奉基督的名聚集在一起的一群人", en: "A group of people gathered in Christ's name" }
-      - { zh: "一栋有尖顶和彩色玻璃窗的建筑物", en: "A building with a steeple and stained glass" }
+      - { zh: "像洗去身上的灰尘，让身体干净", en: "Dust being washed off, so that the body is clean" }
+      - { zh: "像被埋葬，然后活过来，过新的生活", en: "Being buried, and then rising to live a new life" }
+      - { zh: "像做一次考试，看人的胆量够不够", en: "A test, to see whether the person is brave enough" }
     answer: 1
-    explain: { zh: "教堂是建筑，教会是人。教会是一群蒙恩的罪人，他们聚在基督的话语和圣礼周围，彼此建造。", en: "A church building is a building, and the church is people. It is a company of forgiven sinners who gather around Christ's word and sacraments and build one another up." }
-  - q: { zh: "这一课用烧红的炭说明什么？", en: "What does this lesson use glowing coals to show?" }
+    explain: { zh: "保罗说，信徒借着洗礼和基督一同埋葬，好有新的生活。用倒水或洒水施洗的教会，也从这段经文讲洗礼的意思。", en: "Paul says that believers are buried with Christ through baptism, so that they may live a new life. Churches that pour or sprinkle water also explain baptism from this passage." }
+  - q: { zh: "一间教会里，工厂的老板和工厂的清洁工分吃同一个饼。照哥林多前书 10:17，这表明什么？", en: "In a church, the owner of a factory and its cleaner share the same loaf. Going by 1 Corinthians 10:17, what does this show?" }
+    section: 4
     options:
-      - { zh: "信徒需要和别的信徒在一起", en: "Believers need to be with other believers" }
-      - { zh: "信仰靠个人的热心，不必聚会", en: "Faith depends on personal zeal, so gathering is unnecessary" }
-      - { zh: "信主的热心过一阵子总会冷掉", en: "Zeal for the faith always cools after a while" }
+      - { zh: "他们两个人同属一个身体", en: "The two of them belong to one body" }
+      - { zh: "老板在教会里也管着清洁工", en: "The owner is over the cleaner in church too" }
+      - { zh: "他们在工厂里也领一样的工资", en: "They earn the same wages at the factory too" }
     answer: 0
-    explain: { zh: "这一课说，炉子里烧红的炭挤在一起能保持热度，单独夹出来放在地上，很快就凉了。新约里许多“彼此”的命令，只有在实际的教会生活里才能做到。", en: "The lesson says glowing coals kept together in a stove stay hot, while one taken out and set on the ground soon cools. The New Testament's many “one another” commands can only be lived out in actual church life." }
+    explain: { zh: "保罗说“我们虽多”，仍是一个身体，因为大家都分受一个饼。在下一章，保罗责备哥林多教会，因为他们吃主的晚餐时不理会穷人（林前 11:22）。", en: "Paul says that “we, who are many, are one body,” because all share one loaf. In the next chapter he rebukes the church in Corinth because its members ignored the poor at the Lord's Supper (1 Corinthians 11:22)." }
+  - type: match
+    q: { zh: "三位信徒各自说明圣餐里的饼。哪句话合乎哪一种教会的教导？", en: "Three believers each explain the bread of communion. Which words go with which church's teaching?" }
+    section: 5
+    pairs:
+      - { left: { zh: "“看起来是饼，其实已经变成基督的身体”", en: "“It looks like bread, but it has become the body of Christ”" }, right: { zh: "天主教", en: "Catholic" } }
+      - { left: { zh: "“饼没有变，我凭信心领受基督自己”", en: "“The bread has not changed. By faith I receive Christ himself”" }, right: { zh: "改革宗", en: "Reformed" } }
+      - { left: { zh: "“饼是记号，帮助我记念主的死”", en: "“The bread is a sign that helps me remember the Lord's death”" }, right: { zh: "浸信会", en: "Baptist" } }
+    explain: { zh: "三种教会都照着耶稣的吩咐，拿起饼和杯来记念他。它们不同的地方，是怎样理解“这是我的身体”这句话。", en: "All three take bread and cup in memory of Jesus, as he told his disciples to do. They differ on how to understand his words, “This is my body.”" }
 further:
   - label: { zh: "教会作为神的家与使命（双语讲道研读笔记）", en: "Church as Family and Mission" }
     path: Bilingual_Notes/2026-01-04_Sunday_Church_as_Family_and_Mission.md
@@ -57,89 +59,118 @@ further:
     path: Christian_Traditions/01_How_to_Name_the_Groups.md
     why: { zh: "介绍不同基督教传统在教会治理和礼仪上的异同，以及它们共同承认的大公信仰。", en: "Explains how Christian traditions differ on church government and sacramental practice, and the creedal faith they share." }
 sources:
-  - label: { zh: "《协同信条》详述篇第七条：圣餐（英译，Book of Concord）", en: "Formula of Concord, Solid Declaration VII: The Holy Supper (English translation, Book of Concord)" }
-    url: "https://bookofconcord.org/solid-declaration/the-holy-supper/"
-    kind: primary
-    supports: { zh: "第 35、38 段：“在饼里、在饼下、与饼同在”的说法", en: "Paragraphs 35 and 38: the phrases “in the bread, under the bread, with the bread”" }
-  - label: { zh: "天特会议第 13 次会议（英译，Hanover Historical Texts）", en: "Council of Trent, Session 13 (English translation, Hanover Historical Texts)" }
-    url: "https://history.hanover.edu/texts/trent/CT13.html"
-    kind: primary
-    supports: { zh: "第 4 章：饼的全部本质变成基督身体的本质，称为“变质”", en: "Chapter 4: the whole substance of the bread is converted into the substance of Christ's body, called transubstantiation" }
-  - label: { zh: "圣餐神学（维基百科）", en: "Eucharistic theology (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Eucharistic_theology"
-  - label: { zh: "《贵格会信仰与实践》第 27 章（英国年会）", en: "Quaker Faith and Practice, chapter 27 (Britain Yearly Meeting)" }
-    url: "https://qfp.quaker.org.uk/chapter/27/"
-    kind: primary
-    supports: { zh: "“圣礼”一节：贵格会不举行洗礼和圣餐，也不论断举行的人", en: "The section on sacraments: Friends do not baptize or take the supper, and do not judge those who do" }
-  - label: { zh: "救世军怎样看圣餐（救世军英国）", en: "Holy Communion explained (The Salvation Army, UK)" }
-    url: "https://www.salvationist.org.uk/articles/holy-communion-explained"
-    kind: primary
-    supports: { zh: "救世军认为，基督徒不必举行圣餐也能领受神的恩典", en: "The Salvation Army holds that Christians do not need to practise Holy Communion to receive God's grace" }
-  - label: { zh: "《天主教教理》1275–1284：洗礼摘要（梵蒂冈）", en: "Catechism of the Catholic Church 1275–1284: Baptism in brief (Vatican)" }
-    url: "https://www.vatican.va/archive/ENG0015/__P3O.HTM"
-    kind: primary
-    supports: { zh: "第 1279 条：洗礼的果效包括罪得赦免和进入新生命", en: "Paragraph 1279: the fruit of baptism includes forgiveness of sins and birth into new life" }
-  - label: { zh: "圣事（美国东正教会，信经讲解）", en: "Sacraments (Orthodox Church in America, on the Creed)" }
-    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/sacraments"
-    kind: primary
-    supports: { zh: "洗礼：与基督同死、重生，罪得赦免", en: "Baptism: death and rebirth in Christ, and the remission of sins" }
-  - label: { zh: "路德《小问答》：洗礼（英译，Book of Concord）", en: "Luther, Small Catechism: Holy Baptism (English translation, Book of Concord)" }
-    url: "https://bookofconcord.org/small-catechism/part-iv/"
-    kind: primary
-    supports: { zh: "洗礼使罪得赦免，赐永远的救恩给相信的人", en: "Baptism works forgiveness of sins and gives eternal salvation to those who believe" }
-  - label: { zh: "《奥斯堡信条》第 9 条：洗礼（英译，Book of Concord）", en: "Augsburg Confession, Article IX: Of Baptism (English translation, Book of Concord)" }
-    url: "https://bookofconcord.org/augsburg-confession/article-ix/"
-    kind: primary
-    supports: { zh: "路德宗为儿童施洗", en: "Lutherans baptize children" }
-  - label: { zh: "《威斯敏斯特信条》第 28 章：洗礼（Bible Presbyterian Church）", en: "Westminster Confession of Faith, chapter 28: Of Baptism (Bible Presbyterian Church)" }
-    url: "https://bpc.org/wcf-ch-28"
-    kind: primary
-    supports: { zh: "第 1 条：恩典之约的记号和印证；第 4 条：为信徒的婴孩施洗", en: "Section 1: a sign and seal of the covenant of grace; section 4: infants of believing parents are baptized" }
-  - label: { zh: "《三十九条信纲》（加拿大圣公会）", en: "The Articles of Religion (Anglican Church of Canada)" }
-    url: "https://www.anglican.ca/resources/articles-of-religion/"
-    kind: primary
-    supports: { zh: "第 27 条：保留为儿童施洗", en: "Article 27: the baptism of young children is retained" }
-  - label: { zh: "什么是洗礼？（英国循道公会）", en: "What is Baptism? (The Methodist Church in Britain)" }
-    url: "https://www.methodist.org.uk/exploring-faith/answers-to-questions/life-events/what-is-baptism/"
-    kind: primary
-    supports: { zh: "循道公会为婴孩施洗，也为成人施洗；坚信礼是公开表明洗礼时的应许", en: "Methodists baptize infants and also adults; confirmation publicly declares the promises made at baptism" }
-  - label: { zh: "《浸信会信仰与信息》2000 年版（美南浸信会）", en: "The Baptist Faith and Message, 2000 (Southern Baptist Convention)" }
-    url: "https://bfm.sbc.net/bfm2000/"
-    kind: primary
-    supports: { zh: "第 7 条：为信徒施浸礼，是顺服的行动，象征信徒的信心", en: "Article VII: the immersion of a believer, an act of obedience symbolizing the believer's faith" }
   - label: { zh: "ekklēsia（Mounce 希腊文词典）", en: "ekklēsia (Mounce Greek Dictionary)" }
     url: "https://www.billmounce.com/greek-dictionary/ekklesia"
     kind: reference
-    supports: { zh: "意思是教会、会众、聚集在一起的一群人", en: "The word means church, congregation, or assembly: a group of people gathered together" }
+    supports: { zh: "意思是教会、会众、聚集在一起的一群人", en: "The word means church, congregation or assembly: a group of people gathered together" }
+  - label: { zh: "《我们怎样相信圣餐》（美国神召会 Influence 杂志）", en: "What We Believe About Communion (Influence, Assemblies of God, United States)" }
+    url: "https://influencemagazine.com/en/Practice/What-We-Believe-About-Communion"
+    kind: primary
+    supports: { zh: "使徒行传 2:42 的擘饼很可能指教会的圣餐", en: "The breaking of bread in Acts 2:42 likely refers to the church's communion" }
+  - label: { zh: "《天主教教理》1275-1284 条：洗礼摘要（梵蒂冈网站）", en: "Catechism of the Catholic Church, 1275-1284: Baptism in brief (Vatican website)" }
+    url: "https://www.vatican.va/archive/ENG0015/__P3O.HTM"
+    kind: primary
+    supports: { zh: "1279 条：罪得赦免，生入新生命，并入教会", en: "Paragraph 1279: forgiveness of sins, birth into new life, incorporation into the Church" }
+  - label: { zh: "圣事（美国东正教会，信经讲解）", en: "Sacraments (Orthodox Church in America, on the Creed)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/sacraments"
+    kind: primary
+    supports: { zh: "洗礼：在基督里死而重生，罪得赦免", en: "Baptism: death and rebirth in Christ, and the remission of sins" }
+  - label: { zh: "路德《小问答》：洗礼（英译，Book of Concord）", en: "Luther, Small Catechism: Holy Baptism (English translation, Book of Concord)" }
+    url: "https://bookofconcord.org/small-catechism/part-iv/"
+    kind: primary
+    supports: { zh: "洗礼使罪得赦免，赐永远的救恩给相信的人；使它有功效的是神的话", en: "Baptism works forgiveness of sins and gives eternal salvation to those who believe; the word of God does this" }
+  - label: { zh: "《威斯敏斯特信条》第 28 章：洗礼（Bible Presbyterian Church）", en: "Westminster Confession of Faith, chapter 28: Of Baptism (Bible Presbyterian Church)" }
+    url: "https://bpc.org/wcf-ch-28"
+    kind: primary
+    supports: { zh: "第 1 条：接纳人进入看得见的教会，也是恩典之约的记号和印证", en: "Section 1: admission into the visible church, and a sign and seal of the covenant of grace" }
+  - label: { zh: "《浸信会信仰与信息》2000 年版（美南浸信会）", en: "The Baptist Faith and Message, 2000 (Southern Baptist Convention)" }
+    url: "https://bfm.sbc.net/bfm2000/"
+    kind: primary
+    supports: { zh: "第 7 条：洗礼是顺服的行动，象征信徒的信心；圣餐记念救主的死，盼望他再来", en: "Article VII: baptism is an act of obedience symbolizing the believer's faith; the Supper memorializes the Redeemer's death and anticipates his coming" }
+  - label: { zh: "《神召会章程》（美国，2021）：基本真理第 6 条", en: "Constitution of the Assemblies of God (United States, 2021): Fundamental Truths, 6" }
+    url: "https://ag.org/-/media/AGORG/Downloads/Constitution-and-Bylaws/2021-Constitution-and-Bylaws.pdf"
+    kind: primary
+    supports: { zh: "受洗的人向世人宣告自己与基督同死同复活；圣餐是记号，记念基督受死，预言他再来", en: "The baptized declare to the world that they have died and been raised with Christ; the Supper is a symbol, a memorial of his death and a prophecy of his coming" }
+  - label: { zh: "天特会议第 13 次会议（英译，Hanover Historical Texts）", en: "Council of Trent, Session 13 (English translation, Hanover Historical Texts)" }
+    url: "https://history.hanover.edu/texts/trent/CT13.html"
+    kind: primary
+    supports: { zh: "第 4 章：饼和酒的本质变成基督的身体和血；第 2 条法规：外形仍在", en: "Chapter 4: the substance of the bread and wine is converted into Christ's body and blood; canon 2: the outward forms remain" }
+  - label: { zh: "圣体圣事（美国东正教会）", en: "Holy Eucharist (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/holy-eucharist"
+    kind: primary
+    supports: { zh: "基督真实的身体和血；不能用理性和逻辑完全解释", en: "Christ's true body and blood; it defies explanation in purely rational and logical terms" }
+  - label: { zh: "路德《小问答》：圣坛圣礼（英译，Book of Concord）", en: "Luther, Small Catechism: The Sacrament of the Altar (English translation, Book of Concord)" }
+    url: "https://bookofconcord.org/small-catechism/part-vi/"
+    kind: primary
+    supports: { zh: "在饼和酒之下，是基督真实的身体和血", en: "The true body and blood of Christ under the bread and wine" }
+  - label: { zh: "《威斯敏斯特信条》第 29 章：主的晚餐（Bible Presbyterian Church）", en: "Westminster Confession of Faith, chapter 29: Of the Lord's Supper (Bible Presbyterian Church)" }
+    url: "https://bpc.org/wcf-ch-29"
+    kind: primary
+    supports: { zh: "第 5、7 条：饼和酒的本质不变；信徒凭信心，以属灵的方式真实领受基督", en: "Sections 5 and 7: bread and wine remain what they were; believers receive Christ by faith, really and spiritually" }
+  - label: { zh: "《贵格会信仰与实践》第 27 章（英国年会）", en: "Quaker Faith and Practice, chapter 27 (Britain Yearly Meeting)" }
+    url: "https://qfp.quaker.org.uk/chapter/27/"
+    kind: primary
+    supports: { zh: "不举行外在的圣礼，也不论断举行的人", en: "Friends do not observe outward sacraments, and do not judge those who do" }
+  - label: { zh: "救世军怎样看圣餐（救世军英国）", en: "Holy Communion explained (The Salvation Army, UK)" }
+    url: "https://www.salvationist.org.uk/articles/holy-communion-explained"
+    kind: primary
+    supports: { zh: "基督徒不必举行圣礼，也能领受神的恩典", en: "Christians do not need to practise sacraments to receive God's grace" }
 ---
 
-## 基督徒需要教会 | Christians need the church
+## 教会是一群人 | The church is people
 
-在看重个人的今天，人很容易觉得：“信仰是我和神之间的私事，我自己在家读经就够了。”新约的说法不同：一个人信靠基督，就与元首基督连结，同时也成为<strong>基督的身体（林前 12:12-27）</strong>的一部分，成为<strong>“神家里的人”（弗 2:19）</strong>。新约里的“教会”（希腊文 ekklesia）指的是聚集在一起的一群人，不是建筑物。<br>
-In a culture that prizes the individual, it is easy to think: "Faith is a private matter between me and God, and reading the Bible at home is enough." The New Testament says otherwise. A person who trusts Christ is joined to Christ the Head, and at the same time becomes part of **"the body of Christ" (1 Corinthians 12:12–27)** and a member of **"the household of God" (Ephesians 2:19)**. In the New Testament the word for church (Greek ekklesia) means a group of people gathered together; it does not mean a building.
+新约里译作“教会”的希腊文 ekklēsia，意思是聚集在一起的一群人。保罗对哥林多的信徒说：“你们就是基督的身子，并且各自作肢体”（林前 12:27）。肢体就是身体的各部分。<br>
+The Greek word for church in the New Testament, ekklēsia, means a group of people gathered together. Paul told the believers in Corinth, “you are the body of Christ, and members individually” (1 Corinthians 12:27). Members are the parts of a body.
 
-炉子里烧红的炭挤在一起能保持热度，单独夹出来放在地上，很快就凉了。新约里有许多“彼此”的命令，如彼此相爱、彼此担当、彼此劝勉。这些命令只有在实际的教会群体里才能实行。<br>
-A glowing coal stays hot among the others in the stove. Taken out alone and set on the ground, it soon cools. The New Testament has many "one another" commands, such as love one another, bear one another's burdens, and encourage one another. They can only be carried out in an actual church community.
+五旬节那天，许多人信了，就受了洗。以后他们一起听使徒教导，彼此来往，擘饼，祷告（徒 2:41-42）。擘饼，就是把饼掰开，分着吃。有些教会认为，这里说的就是圣餐。<br>
+On the day of Pentecost many people believed and were baptized. After that they listened to the apostles together, shared their lives, broke bread and prayed (Acts 2:41-42). To break bread is to tear a loaf and share it. Some churches think that this is about communion.
 
-## 洗礼：公开归入基督的记号 | Baptism: the public sign of belonging to Christ
+## 洗礼 | Baptism
 
-主耶稣升天前吩咐门徒：“奉父、子、圣灵的名给他们施洗”（太 28:19）。洗礼用水表明两件事：**罪被洗净**，以及**与基督同死、同埋葬、同复活，进入新生命**（罗 6:3-4）。<br>
-Before he ascended, the Lord Jesus told his disciples to baptize "in the name of the Father and of the Son and of the Holy Spirit" (Matthew 28:19). Baptism uses water to show two things: **cleansing from sin**, and **dying, being buried, and rising with Christ into new life** (Romans 6:3–4).
+耶稣吩咐门徒，“奉父、子、圣灵的名”给人施洗（太 28:19）。使徒行传里，门徒用水施洗（徒 10:47-48）。<br>
+Jesus told his disciples to baptize people “in the name of the Father and of the Son and of the Holy Spirit” (Matthew 28:19). In Acts the disciples baptize with water (Acts 10:47-48).
 
-（各基督教传统的洗礼做法有所不同。浸信会和许多福音派教会为信徒施浸礼。改革宗／长老会、路德宗、圣公宗、卫理公会等传统为初信的成人施洗，也为信徒家庭的婴孩施洗，等孩子长大后再公开承认信仰（有的传统称为坚信礼）。各传统对洗礼成就什么，看法也不同。天主教、东正教和路德宗相信，神借着洗礼赐下赦罪和新生命。改革宗／长老会称洗礼为恩典之约的记号和印证。许多浸信会把洗礼看作顺服的行动，用来象征信徒已有的信心。）<br>
-(Christian traditions differ in how they baptize. Baptist and many evangelical churches baptize believers by immersion. Reformed and Presbyterian, Lutheran, Anglican, Methodist, and other traditions baptize adult converts and also the infants of believing families, who profess the faith for themselves when they are older (some traditions call this confirmation). Traditions also differ on what baptism does. Catholics, Orthodox, and Lutherans believe that God gives forgiveness and new life through it. Reformed and Presbyterian churches call it a sign and seal of the covenant of grace. Many Baptists see it as an act of obedience that symbolizes the faith a believer already has.)
+保罗说，信徒借着洗礼和基督一同埋葬。基督从死里复活，信徒也要过新的生活（罗 6:4）。彼得在五旬节讲洗礼，也讲到罪得赦免（徒 2:38）。<br>
+Paul says that believers are buried with Christ through baptism. As Christ was raised from the dead, they too are to live a new life (Romans 6:4). When Peter spoke of baptism at Pentecost, he also spoke of the forgiveness of sins (Acts 2:38).
 
-## 圣餐（主餐）：记念主，领受喂养 | The Lord's Supper (Communion): remembering the Lord and being fed
+## 各教会怎样讲洗礼 | What churches say about baptism
 
-耶稣被卖的那一夜，拿起饼和杯，设立了圣餐：“你们应当如此行，为的是记念我”（路 22:19；林前 11:24-26）。教会一同领圣餐的时候，同时在做三件事：<br>
-On the night he was betrayed, Jesus took bread and the cup and instituted the Lord's Supper: "Do this in memory of me" (Luke 22:19; 1 Corinthians 11:24–26). When the church takes the Supper together, it does three things at once:
+- **天主教**：洗礼使人的罪得赦免，得到新生命，成为教会的一员。<br>
+  **Catholic**: Through baptism a person's sins are forgiven, and he or she receives new life and becomes part of the Church.
+- **东正教**：人在洗礼中和基督同死，得到重生。<br>
+  **Orthodox**: In baptism a person dies with Christ and is born anew.
+- **信义宗**：神的话和水在一起，使罪得赦免，把永远的救恩赐给相信的人。<br>
+  **Lutheran**: God's word with the water brings forgiveness of sins, and gives eternal salvation to those who believe.
+- **改革宗**：洗礼是记号，也是印证：它指向神的恩典，也向人确认这恩典。<br>
+  **Reformed**: Baptism is a sign and a seal: it points to God's grace and confirms it.
+- **浸信会**：信的人顺服主而受洗，用它表明自己的信心。<br>
+  **Baptist**: A believer is baptized in obedience to the Lord, and baptism pictures the faith he or she has.
+- **五旬节派**：例如神召会说，受洗的人向世人宣告，自己和基督同死、同复活。<br>
+  **Pentecostal**: The Assemblies of God, for example, say that the baptized declare to the world that they have died and been raised with Christ.
 
-1. **向后看，感恩记念**：记念基督在十字架上为我们舍身流血，重温新约里赦罪的应许。<br>
-   **Looking back in thanks**: Remembering that Christ gave his body and shed his blood for us on the cross, and recalling the new covenant's promise of forgiveness.
-2. **向内看，也看身边的人**：来到主面前，用信心领受（各传统怎样理解这领受，见下文）。分领同一个饼的时候，也省察自己，与弟兄姊妹和好（林前 10:16-17）。<br>
-   **Looking within and around**: Coming to the Lord and receiving in faith (the note below explains how traditions understand this). In sharing the one loaf we also examine ourselves and are reconciled with our brothers and sisters (1 Corinthians 10:16–17).
-3. **向前看，盼望等候**：“表明主的死，直等到他来”，预先尝到将来羔羊婚筵的喜乐。<br>
-   **Looking ahead in hope**: Proclaiming the Lord's death "until he comes," with a foretaste of the joy of the coming marriage supper of the Lamb.
+## 圣餐 | Communion
 
-（各传统对圣餐的理解也不同。天主教相信饼和酒的本质变成基督的身体和血，外在的样子不变（“变质说”）。路德宗相信基督的身体和血实在地“在、同、下”饼和酒里。改革宗相信信徒借着信心，在圣灵里领受基督，这领受是实在的，也是属灵的。许多浸信会和福音派教会把圣餐主要看作记念，饼和杯是记号。这些传统都按主的吩咐守圣餐。也有少数团体，例如贵格会和救世军，不举行圣餐。）<br>
-(Christian traditions also understand the Lord's Supper differently. Catholics believe the substance of the bread and wine becomes the body and blood of Christ while their outward appearance remains (“transubstantiation”). Lutherans believe Christ's body and blood are really present “in, with, and under” the bread and wine. Reformed churches hold that believers receive Christ by faith through the Spirit, in a real but spiritual manner. Many Baptist and evangelical churches see the Supper mainly as a memorial, with the bread and cup as signs. These traditions all keep the Supper at the Lord's command. A few groups, such as the Quakers and the Salvation Army, do not hold it.)
+耶稣被卖的那一夜，拿起饼来擘开，递给门徒，说：“这是我的身体，为你们舍的”。他又拿起杯来，说到他的血所立的新约。他叫门徒也这样做，来记念他（路 22:19-20；林前 11:23-25）。<br>
+On the night when he was betrayed, Jesus took bread, broke it, gave it to his disciples and said, “This is my body which is given for you.” He took the cup and spoke of the new covenant in his blood. He told them to do this in memory of him (Luke 22:19-20; 1 Corinthians 11:23-25).
+
+信徒这样吃喝，是表明主的死，也等候他再来（林前 11:26）。保罗又说，大家分受一个饼，所以人虽然多，仍是一个身体（林前 10:17）。<br>
+When believers eat and drink like this, they proclaim the Lord's death and wait for him to come again (1 Corinthians 11:26). Paul adds that because all share one loaf, they are one body, though they are many (1 Corinthians 10:17).
+
+## 各教会怎样讲圣餐 | What churches say about communion
+
+- **天主教**：饼和酒变成基督的身体和血，外形不变。<br>
+  **Catholic**: The bread and wine become the body and blood of Christ, and their outward form stays the same.
+- **东正教**：饼和酒是基督真实的身体和血。这是奥秘，道理说不尽。<br>
+  **Orthodox**: The bread and wine are the true body and blood of Christ. This is a mystery, and reason alone cannot explain it.
+- **信义宗**：基督真实的身体和血，就在饼和酒之下。<br>
+  **Lutheran**: The true body and blood of Christ are there under the bread and wine.
+- **改革宗**：饼和酒没有变。信徒凭信心，在灵里真实地领受基督。<br>
+  **Reformed**: The bread and wine do not change. By faith, believers really receive Christ in a spiritual way.
+- **浸信会和神召会**：饼和杯是记号。信徒记念主的死，盼望他再来。<br>
+  **Baptist and Assemblies of God**: The bread and the cup are signs. Believers remember the Lord's death and look forward to his coming.
+
+贵格会和救世军不举行洗礼和圣餐。救世军说，人照样能领受神的恩典。<br>
+Quakers and the Salvation Army do not practise baptism or communion. The Salvation Army says that people can receive God's grace without them.
+
+谁对，不用今天决定。<br>
+You do not have to decide today who is right.
