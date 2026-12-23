@@ -87,8 +87,8 @@ A priest came down that road, saw him, and passed by on the other side (Luke 10:
 
 ## 停下来的撒马利亚人 | The Samaritan who stopped
 
-接着来了一个撒马利亚人。撒马利亚在犹太和加利利中间（约 4:3-4）。那里的人也敬拜神，敬拜的地方和犹太人的不同（约 4:20）。犹太人和撒马利亚人没有来往（约 4:9），许多犹太人讨厌他们。所以听故事的人很难想到，停下来的会是他。<br>
-Next came a Samaritan. Samaria lay between Judea and Galilee (John 4:3-4). The people there worshiped God too, in a different place from the Jews (John 4:20). Jews and Samaritans had no dealings with each other (John 4:9), and many Jews hated Samaritans. So the hearers would hardly have expected him to be the one who stopped.
+接着来了一个撒马利亚人。撒马利亚在犹太和加利利中间（约 4:3-4）。那里的人也敬拜神，敬拜的地方和犹太人的不同（约 4:20）。犹太人和撒马利亚人没有来往（约 4:9），两边的人常常彼此敌视（路 9:52-54）。所以听故事的人很难想到，停下来的会是他。<br>
+Next came a Samaritan. Samaria lay between Judea and Galilee (John 4:3-4). The people there worshiped God too, in a different place from the Jews (John 4:20). Jews and Samaritans had no dealings with each other (John 4:9), and there was often hostility on both sides (Luke 9:52-54). So the hearers would hardly have expected him to be the one who stopped.
 
 他看见受伤的人，就动了慈心。他包裹那人的伤处，扶他骑上自己的牲口，带他到店里照应他（路 10:33-34）。<br>
 He saw the wounded man and was moved with compassion. He bound up his wounds, set him on his own animal, brought him to an inn and took care of him (Luke 10:33-34).

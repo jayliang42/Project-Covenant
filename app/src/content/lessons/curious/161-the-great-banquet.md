@@ -3,8 +3,8 @@ title:
   zh: "大筵席的比喻：“请来吧！样样都齐备了”"
   en: "The parable of the great banquet: “Come, for everything is ready now”"
 summary:
-  zh: "筵席预备好了，请来的客人却一个个推辞。主人把城里贫穷的人和城外的人都请来，坐满他的屋子。"
-  en: "The meal is ready, but the invited guests all make excuses. The host brings in the poor of the city and people from outside it, until his house is full."
+  zh: "筵席预备好了，请来的客人却一个个推辞。主人还是要坐满他的屋子。"
+  en: "The meal is ready, but the invited guests all make excuses. The host still wants his house to be full."
 unit: jesus-parables
 order: 3
 minutes: 6
@@ -61,7 +61,7 @@ sources:
   - label: { zh: "路加福音 14:23 各家注释（Bible Hub）", en: "Commentaries on Luke 14:23 (Bible Hub)" }
     url: "https://biblehub.com/commentaries/luke/14-23.htm"
     kind: reference
-    supports: { zh: "Barnes、Gill 和 Cambridge Bible 都把“勉强”解释为劝说；Ellicott 说，有人用这句话为强迫人信教辩护，他反对这样用", en: "Barnes, Gill and the Cambridge Bible take “compel” as urging and persuading; Ellicott says that people have used the words to justify forcing others to believe, and he rejects that" }
+    supports: { zh: "Barnes、Gill 和 Cambridge Bible 都把“勉强”解释为劝说；Ellicott 说，有人用这句话为强迫人信教辩护，他反对这样用；Gill、Vincent 和 Cambridge Bible 也说这里不是用武力", en: "Barnes, Gill and the Cambridge Bible take “compel” as urging and persuading; Ellicott says that people have used the words to justify forcing others to believe, and he rejects that; Gill, Vincent and the Cambridge Bible also say that force is not meant" }
 ---
 
 ## 安息日的饭桌 | A Sabbath meal
@@ -88,8 +88,8 @@ But they all made excuses. One had bought a field and had to go and see it. One 
 仆人从大街小巷领来了城里贫穷和有残疾的人，屋里还有空座（路 14:21-22）。主人又叫他到路上和篱笆那里去，“勉强人进来，坐满我的屋子”（路 14:23）。<br>
 The servant brought in the poor and people with disabilities from the streets and lanes, and there was still room (Luke 14:21-22). The master then sent him out to the highways and hedges: “compel them to come in, that my house may be filled” (Luke 14:23).
 
-好几位解经者说，“勉强”在这里是恳切地劝。历史上有人用这句话为强迫人信教辩护，注释家埃利科特（Ellicott）反对这样用。<br>
-Several commentators say that “compel” here means to urge people earnestly. In history some have used these words to defend forcing people to believe. The commentator Ellicott rejected that use.
+好几位解经者说，“勉强”在这里是恳切地劝。历史上有人用这句话为强迫人信教辩护，埃利科特（Ellicott）等几位注释家反对这样用。<br>
+Several commentators say that “compel” here means to urge people earnestly. In history some have used these words to defend forcing people to believe. Ellicott and other commentators rejected that use.
 
 ## 谁坐在席上 | Who sits at the table
 

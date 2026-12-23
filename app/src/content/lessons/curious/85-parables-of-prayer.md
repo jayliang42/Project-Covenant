@@ -34,7 +34,7 @@ check:
       - { zh: "一直看守大门的仆人", en: "Servants who keep watch at the door" }
       - { zh: "把饼卖给邻舍的商人", en: "Merchants who sell bread to their neighbors" }
     answer: 0
-    explain: { zh: "耶稣说，人尚且知道拿好东西给儿女，何况天父（路 11:13）。天父比作父亲的更愿意给。", en: "Jesus said that if human fathers know how to give good gifts to their children, how much more will the heavenly Father give (Luke 11:13)." }
+    explain: { zh: "耶稣说，人尚且知道拿好东西给儿女，何况天父（路 11:13）。天父比作父亲的更愿意给。", en: "Jesus said that if human fathers know how to give good gifts to their children, how much more will the heavenly Father give (Luke 11:13). The heavenly Father is more willing to give than any human father." }
   - q: { zh: "有一个官不惧怕神，也不尊重世人。寡妇常来求他，他多日不准，后来却答应给她伸冤。他自己说是什么原因（路 18:4-5）？", en: "A judge did not fear God or respect people. A widow kept coming to him, and for a while he refused. What reason did he give himself when he decided to help her (Luke 18:4-5)?" }
     section: 3
     options:

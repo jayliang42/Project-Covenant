@@ -59,8 +59,8 @@ check:
 有许多人到海边来听耶稣讲道。他上船坐下，用比喻对他们说话（太 13:1-3）。比喻是用平常的事来说明道理的故事。<br>
 Many people came to the shore to hear Jesus. He sat in a boat and spoke to them in parables (Matthew 13:1-3). A parable is a story that uses everyday things to explain something.
 
-这些比喻讲的是“天国”。同样的话，马可福音写作“神的国”（太 13:11，可 4:11）。耶稣教人祷告说：“愿你的国降临；愿你的旨意行在地上，如同行在天上”（太 6:10）。<br>
-These parables are about “the Kingdom of Heaven.” In the same saying Mark's Gospel has “God’s Kingdom” (Matthew 13:11, Mark 4:11). Jesus taught people to pray, “Let your Kingdom come. Let your will be done on earth as it is in heaven” (Matthew 6:10).
+这些比喻讲的是“天国”。同样的话，马可福音写作“神的国”（太 13:11，可 4:11），意思是神作王掌权。耶稣教人祷告说：“愿你的国降临；愿你的旨意行在地上，如同行在天上”（太 6:10）。<br>
+These parables are about “the Kingdom of Heaven.” In the same saying Mark's Gospel has “God’s Kingdom” (Matthew 13:11, Mark 4:11). It means God ruling as king. Jesus taught people to pray, “Let your Kingdom come. Let your will be done on earth as it is in heaven” (Matthew 6:10).
 
 ## 四种土 | Four kinds of soil
 

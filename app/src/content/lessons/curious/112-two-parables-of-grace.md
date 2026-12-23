@@ -3,8 +3,8 @@ title:
   zh: "葡萄园的工人和不饶恕人的仆人：两个讲恩典的比喻"
   en: "The vineyard workers and the unforgiving servant: two parables of grace"
 summary:
-  zh: "一个仆人被免了大债，却不肯免同伴的小债。一些工人看见后来的人工钱一样，就埋怨。两个比喻都讲神的恩典。"
-  en: "A servant is forgiven a huge debt and will not forgive a small one. Workers grumble when latecomers are paid the same. Both parables speak of God's grace."
+  zh: "一个仆人被免了大债，却不肯免同伴的小债。一些工人看见后来的人得的工钱，就埋怨。两个比喻都讲神的恩典。"
+  en: "A servant is forgiven a huge debt and will not forgive a small one. Workers grumble about what the latecomers are paid. Both parables speak of God's grace."
 unit: jesus-parables
 order: 5
 minutes: 6
@@ -72,7 +72,7 @@ The king ordered him sold, with his wife and children, to pay the debt. Creditor
 
 ## 不肯免的小债 | A small debt not forgiven
 
-同伴欠他的，大约是一百天的工钱，他却不肯免。王听见了，就说：“我就把你所欠的都免了，你不应当怜恤你的同伴，像我怜恤你吗？”（太 18:32-33）。<br>
+同伴欠他的，大约是一百天的工钱，他却不肯免。王听见了，就说：“你央求我，我就把你所欠的都免了，你不应当怜恤你的同伴，像我怜恤你吗？”（太 18:32-33）。<br>
 His fellow servant owed him about a hundred days' wages, and he would not forgive it. When the king heard, he said, “I forgave you all that debt, because you begged me. Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?” (Matthew 18:32-33).
 
 王发怒，把他交给掌刑的。耶稣说，人若不从心里饶恕弟兄，天父也要这样待他（太 18:34-35）。<br>

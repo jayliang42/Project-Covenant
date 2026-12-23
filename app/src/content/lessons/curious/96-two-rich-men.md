@@ -90,8 +90,8 @@ Then both men died. Angels carried Lazarus to the side of Abraham, the ancestor 
 
 ## 亚伯拉罕的回答 | What Abraham answered
 
-财主求亚伯拉罕打发拉撒路来，用一点水凉凉他的舌头（路 16:24）。亚伯拉罕说，他们中间有深渊，谁也过不来（路 16:26）。<br>
-The rich man asked Abraham to send Lazarus with a little water to cool his tongue (Luke 16:24). Abraham said that a great gulf lay between them and that no one could cross it (Luke 16:26).
+财主求亚伯拉罕打发拉撒路来，用一点水凉凉他的舌头（路 16:24）。亚伯拉罕说，财主生前享过福，拉撒路受过苦，现在拉撒路得安慰，财主受痛苦（路 16:25）。他又说，他们中间有深渊，谁也过不来（路 16:26）。<br>
+The rich man asked Abraham to send Lazarus with a little water to cool his tongue (Luke 16:24). Abraham said that the rich man had received good things in his life and Lazarus bad things. Now Lazarus was comforted and the rich man was in anguish (Luke 16:25). He also said that a great gulf lay between them and that no one could cross it (Luke 16:26).
 
 财主又求他打发拉撒路去警告自己的五个弟兄（路 16:27-28）。亚伯拉罕说，他们有摩西和先知的话，就是圣经（路 16:29）。他们若不听，“就是有一个从死里复活的，他们也是不听劝”（路 16:31）。<br>
 Then he asked Abraham to send Lazarus to warn his five brothers (Luke 16:27-28). Abraham said that they had Moses and the prophets, that is, the Scriptures (Luke 16:29). If they do not listen to these, “neither will they be persuaded if one rises from the dead” (Luke 16:31).

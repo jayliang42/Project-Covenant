@@ -59,7 +59,7 @@ check:
       - { left: { zh: "领五千银子的仆人", en: "The servant with five talents" }, right: { zh: "又赚了五千", en: "Gained five more" } }
       - { left: { zh: "领一千银子的仆人", en: "The servant with one talent" }, right: { zh: "把银子埋在地里", en: "Hid the money in the ground" } }
       - { left: { zh: "王右边的人", en: "Those on the King's right" }, right: { zh: "看望生病的人", en: "Visited the sick" } }
-    explain: { zh: "见马太福音 25:4、25:16、25:18 和 25:36。三个比喻都讲主人或王来到以前，人做了什么。", en: "See Matthew 25:4, 25:16, 25:18 and 25:36. All three tell what people did before the bridegroom, the master or the King came." }
+    explain: { zh: "见马太福音 25:4、25:16、25:18 和 25:36。三个比喻都讲新郎、主人或王来到以前，人做了什么。", en: "See Matthew 25:4, 25:16, 25:18 and 25:36. All three tell what people did before the bridegroom, the master or the King came." }
 sources:
   - label: { zh: "马太福音 25 章，NET 译本和脚注（Bible Gateway）", en: "Matthew 25, NET Bible with notes (Bible Gateway)" }
     url: "https://www.biblegateway.com/passage/?search=Matthew%2025%3A1-46&version=NET"
@@ -76,7 +76,7 @@ sources:
   - label: { zh: "马太福音 25:46 各家注释（Bible Hub）", en: "Commentaries on Matthew 25:46 (Bible Hub)" }
     url: "https://biblehub.com/commentaries/matthew/25-46.htm"
     kind: reference
-    supports: { zh: "Ellicott 列出两方面的理由：有人认为永刑没有尽头，有人认为这里的希腊文词本身没有说到没有尽头", en: "Ellicott sets out both sides: some hold that the punishment has no end; others say that the Greek word does not in itself mean endless" }
+    supports: { zh: "Ellicott 列出两方面的理由：有人认为永刑没有尽头，有人认为这里的希腊文词本身没有说到没有尽头。Expositor's Greek Testament 说，有人因此盼望受罚的人最后得救", en: "Ellicott sets out both sides: some hold that the punishment has no end; others say that the Greek word does not in itself mean endless. The Expositor's Greek Testament says that some therefore hope for ultimate salvation" }
 ---
 
 ## 门徒的问题 | The disciples' question
@@ -119,8 +119,8 @@ The King tells those on his right that he was hungry and they gave him food. He 
 王说，这些事“既做在我这弟兄中一个最小的身上，就是做在我身上了”（太 25:40）。左边的人没有这样做。他们往永刑里去，义人往永生里去（太 25:45-46）。<br>
 The King says, “because you did it to one of the least of these my brothers, you did it to me” (Matthew 25:40). Those on his left had not done so. They go away into eternal punishment, and the righteous into eternal life (Matthew 25:45-46).
 
-“最小的弟兄”是谁，有不同的读法。有人认为是传福音的门徒，因为耶稣说过：“人接待你们就是接待我”（太 10:40）。也有人认为包括所有受苦的人。<br>
-Readers differ on who “the least of these my brothers” are. Some think of the disciples who carry the gospel, because Jesus had said, “He who receives you receives me” (Matthew 10:40). Others include everyone who suffers.
+“最小的弟兄”是谁，有不同的读法。有人认为是传福音的门徒，因为耶稣说过：“人接待你们就是接待我”（太 10:40）。有人认为是有需要的基督徒。也有人认为包括所有受苦的人。<br>
+Readers differ on who “the least of these my brothers” are. Some think of the disciples who carry the gospel, because Jesus had said, “He who receives you receives me” (Matthew 10:40). Some think of Christians in need. Others include everyone who suffers.
 
-基督徒对“永刑”也有不同的理解。有人认为它没有尽头，有人认为这个希腊文词本身没有这样说。<br>
-Christians also understand “eternal punishment” in different ways. Some hold that it has no end. Others say that the Greek word does not in itself say so.
+基督徒对“永刑”也有不同的理解。有人认为它没有尽头，因为同一节用同一个词说永生。有人说这个希腊文词本身没有这个意思，所以盼望受罚的人最后仍能得救。<br>
+Christians also understand “eternal punishment” in different ways. Some hold that it has no end, because the same verse uses the same word for eternal life. Others say that the Greek word does not in itself mean this, and they hope that those punished may be saved in the end.

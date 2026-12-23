@@ -3,8 +3,8 @@ title:
   zh: "浪子的比喻：一位父亲和两个儿子"
   en: "The parable of the lost son: a father and two sons"
 summary:
-  zh: "小儿子花光家产以后回家，父亲跑去迎接他。大儿子却生气，不肯进门。耶稣把这个故事讲给两种人听。"
-  en: "The younger son comes home after spending all he had, and his father runs to meet him. The older son is angry and will not go in. Jesus tells the story to two kinds of hearers."
+  zh: "小儿子花光家产以后，决定回家找父亲。大儿子却生气，不肯进门。耶稣把这个故事讲给两种人听。"
+  en: "The younger son spends all he had and decides to go home to his father. The older son is angry and will not go in. Jesus tells the story to two kinds of hearers."
 unit: jesus-parables
 order: 4
 minutes: 6
