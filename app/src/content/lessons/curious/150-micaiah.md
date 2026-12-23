@@ -11,6 +11,7 @@ minutes: 6
 status: published
 review: checked
 art: weighing-evidence
+steps: true
 scripture:
   - ref: 列王纪上 22:14
     refEn: 1 Kings 22:14
@@ -26,27 +27,39 @@ reflect:
   - { zh: "亚哈只想听吉言。你有没有只想听自己爱听的话的时候？", en: "Ahab wanted to hear only good news. Have there been times when you wanted to hear only what you liked?" }
   - { zh: "米该雅坚持说神的话，付了代价。在你的生活里，什么时候说真话需要勇气？", en: "Micaiah held to God's word and paid a price. When does telling the truth take courage in your life?" }
 check:
-  - q: { zh: "米该雅对劝他说吉言的使者怎样回答？", en: "How did Micaiah answer the messenger who urged him to speak favourably?" }
+  - q: { zh: "以色列王亚哈对约沙法说，还有一个先知米该雅，只是他恨这个人。他说是为什么（王上 22:8）？", en: "Ahab, king of Israel, told Jehoshaphat that there was one more prophet, Micaiah, but that he hated him. What reason did he give (1 Kings 22:8)?" }
+    section: 1
     options:
-      - { zh: "我要先求王赦免我，再说话", en: "I will first ask the king's pardon, then speak" }
-      - { zh: "耶和华对我说什么，我就说什么", en: "What Yahweh says to me, that I will speak" }
-      - { zh: "我会先看看众先知怎样说，再说", en: "I will hear what the other prophets say first" }
+      - { zh: "米该雅常和四百个先知争吵", en: "Micaiah kept quarreling with the four hundred" }
+      - { zh: "米该雅说到他时，只说凶言", en: "Micaiah spoke only evil about him" }
+      - { zh: "米该雅曾经劝约沙法离开他", en: "Micaiah had urged Jehoshaphat to leave him" }
     answer: 1
-    explain: { zh: "使者劝米该雅和众先知一样说吉言，米该雅说：“我指着永生的耶和华起誓，耶和华对我说什么，我就说什么”（王上 22:14）。四百个先知都说王会得胜，只有他说了实话，因此被下在监里。", en: "The messenger urged Micaiah to agree with the other prophets; he said, “As Yahweh lives, what Yahweh says to me, that I will speak” (1 Kings 22:14). Four hundred prophets promised victory; he alone told the truth and was put in prison." }
-  - q: { zh: "亚哈最后怎样了？", en: "What finally happened to Ahab?" }
+    explain: { zh: "亚哈说，米该雅指着他说的预言，不说吉语，单说凶言（王上 22:8）。他没有说米该雅讲的不是真话。", en: "Ahab said that Micaiah never prophesied good about him, only evil (1 Kings 22:8). He did not say that what Micaiah told him was untrue." }
+  - q: { zh: "先知米该雅对亚哈说，他看见以色列众民散在山上，如同没有牧人的羊群。这对亚哈是什么意思（王上 22:17、20）？", en: "The prophet Micaiah told Ahab that he had seen all Israel scattered on the mountains like sheep with no shepherd. What did this mean for Ahab (1 Kings 22:17, 20)?" }
+    section: 3
     options:
-      - { zh: "改装上阵，仍被随便射的箭射中而死", en: "He disguised himself but was killed by a random arrow" }
-      - { zh: "得胜回来，照约定把米该雅放了出来", en: "He returned victorious and freed Micaiah as promised" }
-      - { zh: "中途听了劝，撤兵回家，免了一死", en: "He heeded advice, withdrew midway, went home and escaped death" }
-    answer: 0
-    explain: { zh: "亚哈改装上阵，想躲开米该雅的预言，“有一人随便开弓，恰巧射入以色列王的甲缝里”，他当晚就死了（王上 22:30-37）。人不能用伪装躲开神的话。", en: "Ahab disguised himself to evade Micaiah's word, but a man drew his bow at random and struck the king between the joints of his armor, and he died that evening (1 Kings 22:30-37). No disguise could escape God's word." }
-  - q: { zh: "亚哈为什么恨先知米该雅？", en: "Why did Ahab hate the prophet Micaiah?" }
+      - { zh: "他的百姓会起来反对他", en: "His people would rise up against him" }
+      - { zh: "他会得胜，赶散亚兰人", en: "He would win and scatter the Arameans" }
+      - { zh: "他会死在基列的拉末", en: "He would die at Ramoth Gilead" }
+    answer: 2
+    explain: { zh: "神说这民没有主人（王上 22:17），接着又讲到亚哈要在基列的拉末阵亡（王上 22:20）。牧人指的是王，王死了，百姓就失去了带领的人。", en: "God said that the people had no master (1 Kings 22:17), and the vision then speaks of Ahab falling at Ramoth Gilead (1 Kings 22:20). The shepherd stands for the king. When he died, the people would have no one to lead them." }
+  - q: { zh: "亚哈要把先知米该雅下在监里，等自己平安回来。米该雅说，发生什么事，就表示耶和华没有借他说话（王上 22:28）？", en: "Ahab was sending the prophet Micaiah to prison until he himself came back in peace. What did Micaiah say would show that Yahweh had not spoken by him (1 Kings 22:28)?" }
+    section: 4
     options:
-      - { zh: "他总不说吉语，单说凶言", en: "He never prophesied good, only bad" }
-      - { zh: "他从来都不肯来见亚哈王", en: "He never came to see King Ahab" }
-      - { zh: "他是犹大王派来的探子", en: "He was a spy sent by Judah's king" }
+      - { zh: "亚哈平平安安地回来", en: "Ahab coming back in peace" }
+      - { zh: "亚兰王先派人来求和", en: "The king of Aram asking for peace" }
+      - { zh: "四百个先知改口认错", en: "The four hundred prophets admitting they were wrong" }
     answer: 0
-    explain: { zh: "亚哈说还有一个人，是音拉的儿子米该雅，“只是我恨他；因为他指着我所说的预言，不说吉语，单说凶言。”（王上 22:8）。这一课说，亚哈不想知道真相，只想听人说他会赢。", en: "Ahab said there was one more man, Micaiah son of Imlah, but he hated him, because he never prophesied good concerning him, only evil (1 Kings 22:8). The lesson says Ahab did not want the truth; he only wanted to hear that he would win." }
+    explain: { zh: "米该雅说，王若能平安回来，就是耶和华没有借他说这话。他还叫众民都听（王上 22:28）。这样，人人都能看见他说的话是不是真的。", en: "Micaiah said that if the king came back in peace, Yahweh had not spoken by him, and he called on all the people to listen (1 Kings 22:28). Everyone would then be able to see whether his words were true." }
+  - type: match
+    q: { zh: "亚哈要去攻打基列的拉末。那时谁说了哪句话？", en: "Ahab was about to attack Ramoth Gilead. Who said what?" }
+    section: 5
+    pairs:
+      - { left: { zh: "约沙法", en: "Jehoshaphat" }, right: { zh: "请你先求问耶和华", en: "Please inquire first for Yahweh's word" } }
+      - { left: { zh: "召米该雅的使者", en: "The messenger sent for Micaiah" }, right: { zh: "你也说吉言", en: "Speak good, as they do" } }
+      - { left: { zh: "米该雅", en: "Micaiah" }, right: { zh: "耶和华说什么，我就说什么", en: "What Yahweh says, I will speak" } }
+      - { left: { zh: "亚哈", en: "Ahab" }, right: { zh: "我要改装上阵", en: "I will disguise myself for battle" } }
+    explain: { zh: "见列王纪上 22:5、22:13、22:14 和 22:30。约沙法要先求问神，后来却还是同亚哈去打仗了。", en: "See 1 Kings 22:5, 22:13, 22:14 and 22:30. Jehoshaphat wanted to ask God first, and yet he still went to war with Ahab." }
 sources:
   - label: { zh: "列王纪上 22 章注释（Jamieson、Fausset 与 Brown，Bible Study Tools）", en: "Commentary on 1 Kings 22 (Jamieson, Fausset and Brown, Bible Study Tools)" }
     url: "https://www.biblestudytools.com/commentaries/jamieson-fausset-brown/1-kings/1-kings-22.html"
@@ -60,33 +73,40 @@ sources:
 
 ## 四百个先知 | Four hundred prophets
 
-犹大王约沙法来见以色列王亚哈，亚哈想请他一起去攻打亚兰人占着的基列的拉末。约沙法说：“请你先求问耶和华。”（王上 22:5）。亚哈就招聚了约四百个先知，他们都说：“可以上去，因为主必将那城交在王的手里。”（王上 22:6）。“约沙法：“我们的眼目单仰望你””一课讲了约沙法。<br>
-King Jehoshaphat of Judah came to see King Ahab of Israel, and Ahab wanted him to join an attack on Ramoth Gilead, held by the Arameans. Jehoshaphat said, “Please inquire first for Yahweh’s word” (1 Kings 22:5). Ahab gathered about four hundred prophets, who all said to go up, for the Lord would give the city into the king's hand (1 Kings 22:6). The lesson on Jehoshaphat tells his story.
+以色列王亚哈要从亚兰人手里夺回基列的拉末，请犹大王约沙法同去。约沙法答应了，又说：“请你先求问耶和华”（王上 22:3-5）。<br>
+Ahab, king of Israel, wanted to take Ramoth Gilead back from the Arameans, and he asked Jehoshaphat, king of Judah, to go with him. Jehoshaphat agreed, and said, “Please inquire first for Yahweh’s word” (1 Kings 22:3-5).
 
-## 只是我恨他 | But I hate him
+亚哈招聚了约四百个先知，他们都说可以去，那城必交在王的手里（王上 22:6）。约沙法又问，这里还有没有耶和华的先知（王上 22:7）。<br>
+Ahab gathered about four hundred prophets, and they all told him to go, for the city would be given into the king's hand (1 Kings 22:6). Jehoshaphat asked whether there was not also a prophet of Yahweh there (1 Kings 22:7).
 
-约沙法问：“这里不是还有耶和华的先知，我们可以求问他吗？”亚哈说还有一个人，是音拉的儿子米该雅，“只是我恨他；因为他指着我所说的预言，不说吉语，单说凶言。”（王上 22:7-8）。亚哈不想知道真相，只想听人说他会赢。<br>
-Jehoshaphat asked, “Isn’t there here a prophet of Yahweh, that we may inquire of him?” Ahab said there was one more, Micaiah the son of Imlah, but he hated him because Micaiah never prophesied anything good about him (1 Kings 22:7-8). Ahab did not want the truth; he wanted to hear that he would win.
+## 还有一个人 | One more man
 
-## 一口同音 | With one voice
+亚哈打发人去召米该雅。那时，众先知在两个王面前说，耶和华必将那城交在王的手中（王上 22:9-12）。<br>
+Ahab sent for Micaiah. Meanwhile the prophets were telling the two kings that Yahweh would give the city into the king's hand (1 Kings 22:9-12).
 
-去召米该雅的使者对他说：“众先知一口同音地都向王说吉言，你不如与他们说一样的话，也说吉言。”米该雅说：“我指着永生的耶和华起誓，耶和华对我说什么，我就说什么。”（王上 22:13-14）。在众人都说同一句话的时候，要说不一样的话，需要勇气。<br>
-The messenger sent to call Micaiah told him, “See now, the prophets declare good to the king with one mouth. Please let your word be like the word of one of them, and speak good.” Micaiah said, “As Yahweh lives, what Yahweh says to me, that I will speak” (1 Kings 22:13-14). When everyone is saying the same thing, it takes courage to say something different.
+使者对米该雅说，众先知一口同音地向王说吉言，他不如也说同样的话（王上 22:13）。米该雅说：“耶和华对我说什么，我就说什么”（王上 22:14）。<br>
+The messenger told Micaiah that the prophets were all promising the king good, and asked him to say the same (1 Kings 22:13). Micaiah said, “what Yahweh says to me, that I will speak” (1 Kings 22:14).
 
-## 如同没有牧人的羊 | Like sheep without a shepherd
+## 没有牧人的羊 | Sheep with no shepherd
 
-米该雅先照着众先知的话说了一遍，王听出来不对，要他说实话。米该雅就说：“我看见以色列众民散在山上，如同没有牧人的羊群一般。”（王上 22:16-17）。意思是王要阵亡，百姓要失去带领他们的人。米该雅又讲到他看见的异象：耶和华坐在宝座上，问谁去引诱亚哈出战。有一个灵说，他愿意去，在众先知口中说谎言。耶和华就叫他去（王上 22:19-23）。<br>
-Micaiah first repeated what the other prophets said; the king sensed something was wrong and demanded the truth. Then Micaiah said, “I saw all Israel scattered on the mountains, as sheep that have no shepherd” (1 Kings 22:16-17), meaning the king would die and the people would lose their leader. Micaiah also described a vision. Yahweh sat on his throne and asked who would entice Ahab into battle. A spirit offered to go and speak lies through the prophets, and Yahweh told him to go (1 Kings 22:19-23).
+亚哈问他可不可以去，米该雅先说了和众先知一样的话。亚哈不信，要他说实话（王上 22:15-16）。<br>
+Ahab asked him whether to go, and Micaiah first said the same as the other prophets. Ahab did not believe him and told him to speak the truth (1 Kings 22:15-16).
 
-这段异象很难懂，因为差这灵去的是耶和华。基督徒解经的人有不同看法。有人认为，异象借用了地上君王朝廷的画面，意思是神容许这灵说谎。也有人认为，异象讲的是真实发生的事，这灵就是撒但，神容许他迷惑众先知。米该雅把这一切当面告诉了亚哈，亚哈还是去打仗了。<br>
-This vision is hard to understand, because Yahweh is the one who sends the spirit. Christian interpreters differ. Some think that the vision borrows the picture of an earthly king's court, and that it means God allowed the spirit to lie. Others think that the vision shows something that really happened, that the spirit is Satan, and that God allowed him to deceive the prophets. Micaiah told Ahab all of this to his face, and Ahab still went to battle.
+米该雅就说：“我看见以色列众民散在山上，如同没有牧人的羊群一般”（王上 22:17）。亚哈对约沙法说，他早就说过，这人单说凶言（王上 22:18）。<br>
+Then Micaiah said, “I saw all Israel scattered on the mountains, as sheep that have no shepherd” (1 Kings 22:17). Ahab said to Jehoshaphat that he had told him so: this man spoke only evil about him (1 Kings 22:18).
 
-## 说实话的代价 | The cost of telling the truth
+## 米该雅看见的异象 | What Micaiah saw
 
-有一个先知打了米该雅的脸，亚哈下令把他下在监里，“使他受苦，吃不饱喝不足”，等王平安回来（王上 22:24-27）。米该雅说：“你若能平平安安地回来，那就是耶和华没有借我说这话了”（王上 22:28）。亚哈改装上阵，想躲开危险，可是“有一人随便开弓，恰巧射入以色列王的甲缝里”，亚哈那天晚上就死了（王上 22:34-35）。“拿伯的葡萄园：贪心、假见证和神的公义”一课讲了亚哈以前做的事。<br>
-One of the prophets struck Micaiah on the face, and Ahab ordered him put in prison and fed scant bread and water until the king returned in peace (1 Kings 22:24-27). Micaiah said, “If you return at all in peace, Yahweh has not spoken by me” (1 Kings 22:28). Ahab went into battle in disguise to avoid danger, yet “A certain man drew his bow at random, and struck the king of Israel between the joints of the armor,” and Ahab died that evening (1 Kings 22:34-35). The lesson on Naboth's vineyard tells of Ahab's earlier deeds.
+米该雅又讲了一个异象。耶和华坐在宝座上，问谁去引诱亚哈上阵。有一个灵说，他要在众先知口中说谎言，耶和华就叫他去（王上 22:19-23）。<br>
+Micaiah also described a vision. Yahweh sat on his throne and asked who would entice Ahab into battle. A spirit said that he would speak lies through the prophets, and Yahweh told him to go (1 Kings 22:19-23).
 
-## 今天的我们 | Us today
+这个异象很难懂，解经的人看法不同。有人认为，它借用了地上君王朝廷的画面，意思是神容许这灵说谎。也有人认为，它讲的是真实发生的事，这灵就是撒但，神容许他迷惑众先知。米该雅把这一切都当面告诉了亚哈。<br>
+This vision is hard to understand, and interpreters differ. Some think that it borrows the picture of an earthly king's court, and that it means God allowed the spirit to lie. Others think that it shows something that really happened, that the spirit is Satan, and that God allowed him to deceive the prophets. Micaiah told Ahab all of this to his face.
 
-许多人和亚哈一样，喜欢听好听的话。神借耶利米说，假先知“所说的异象是出于自己的心，不是出于耶和华的口”（耶 23:16）。保罗也提醒，有一天人会“耳朵发痒，就随从自己的情欲增添好些师傅”（提后 4:3）。愿我们欢迎说真话的朋友，因为“朋友加的伤痕出于忠诚”（箴 27:6）；也愿我们像米该雅一样，按着神的话说真话，同时存着爱心。“被批评的时候：受教的心，也不被话压垮”一课讲了怎样听进逆耳的话。<br>
-Many people, like Ahab, prefer pleasant words. Through Jeremiah God said that false prophets “speak a vision of their own heart, and not out of the mouth of Yahweh” (Jeremiah 23:16). Paul warned that people would gather teachers “having itching ears” (2 Timothy 4:3). May we welcome friends who tell us the truth, for “The wounds of a friend are faithful” (Proverbs 27:6); and may we, like Micaiah, speak the truth according to God's word, with love. The lesson on receiving criticism discusses how to hear unwelcome words.
+## 亚哈去打仗 | Ahab goes to war
+
+先知西底家打了米该雅的脸。亚哈下令把米该雅关在监里，不让他吃饱喝足（王上 22:24-27）。亚哈改装上阵，“有一人随便开弓”，射中了他，他当天晚上就死了（王上 22:30-35）。<br>
+The prophet Zedekiah struck Micaiah in the face. Ahab had Micaiah put in prison on scant bread and water (1 Kings 22:24-27). Ahab went into battle in disguise, but “A certain man drew his bow at random” and hit him, and he died that evening (1 Kings 22:30-35).
+
+经文没有说米该雅后来怎样了。他说了实话，却挨打、坐监。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
+The text does not say what became of Micaiah. He told the truth, and he was struck and put in prison. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help.

@@ -7,10 +7,13 @@ summary:
   en: "Elijah defeats the prophets of Baal on Mount Carmel, then flees and asks to die; God first gives him food and sleep, then speaks in a still small voice."
 unit: story-divided
 order: 1
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: carmel-altar
+steps: true
+figures:
+  - { id: elijah-road, section: 5 }
 scripture:
   - ref: 列王纪上 18:21
     refEn: 1 Kings 18:21
@@ -26,89 +29,89 @@ reflect:
   - { zh: "以利亚在大胜以后反而跌到谷底。你有没有在一件大事过后，突然觉得很累、很灰心？", en: "Elijah hit rock bottom right after a great victory. Have you ever felt suddenly exhausted and discouraged after something big?" }
   - { zh: "神先让以利亚吃饭、睡觉，然后才和他谈话。你现在的身体和心灵需要怎样的照顾？", en: "God let Elijah eat and sleep before talking with him. What kind of care do your body and spirit need right now?" }
 check:
-  - q: { zh: "以利亚在旷野求死的时候，神先做了什么？", en: "When Elijah asked to die in the wilderness, what did God do first?" }
+  - q: { zh: "几年没有下雨，亚哈王见了以利亚，说他就是使以色列遭灾的人。以利亚说灾祸是谁招来的（王上 18:18）？", en: "After years without rain, King Ahab met Elijah and called him the troubler of Israel. Who had brought the trouble, according to Elijah (1 Kings 18:18)?" }
+    section: 1
     options:
-      - { zh: "差天使叫他起来吃，再让他睡", en: "Sent an angel to feed him and let him sleep" }
-      - { zh: "在烈风中向他说话，责备他", en: "Spoke to him in the wind and rebuked him" }
-      - { zh: "差他立刻回去面对耶洗别", en: "Sent him straight back to face Jezebel" }
-    answer: 0
-    explain: { zh: "见列王纪上 19:5-8。天使说：“起来吃吧！因为你当走的路甚远。”", en: "See 1 Kings 19:5-8. The angel said, “Arise and eat, because the journey is too great for you.”" }
-  - q: { zh: "新约在哪个场合说以利亚出现了？", en: "On what occasion does the New Testament say Elijah appeared?" }
+      - { zh: "撒勒法的寡妇，因为她收留了以利亚", en: "The widow of Zarephath, because she took Elijah in" }
+      - { zh: "亚哈和他父家，因为他们离弃神的诫命", en: "Ahab and his father's house, because they had forsaken God's commandments" }
+      - { zh: "以利亚自己，因为他说了不下雨的话", en: "Elijah himself, because he had spoken of no rain" }
+    answer: 1
+    explain: { zh: "以利亚说，使以色列遭灾的是亚哈和他父家，因为他们离弃耶和华的诫命，去随从巴力（王上 18:18）。", en: "Elijah said that Ahab and his father's house had troubled Israel, because they had forsaken Yahweh's commandments and followed Baal (1 Kings 18:18)." }
+  - type: order
+    q: { zh: "以利亚和巴力的先知在迦密山上。把那天的事按先后排好。", en: "Elijah and the prophets of Baal were on Mount Carmel. Put the events of that day in order." }
+    section: 3
+    items:
+      - { zh: "巴力的先知求告巴力", en: "Baal's prophets call on Baal" }
+      - { zh: "以利亚修好耶和华的坛", en: "Elijah repairs Yahweh's altar" }
+      - { zh: "人往祭物上倒了三次水", en: "Water is poured on the offering three times" }
+      - { zh: "以利亚向耶和华祷告", en: "Elijah prays to Yahweh" }
+      - { zh: "火降下来，烧尽祭物", en: "Fire falls and burns up the offering" }
+    explain: { zh: "见列王纪上 18:26、18:30、18:33-34、18:36-37 和 18:38。祭物已经被水湿透，火还是把它烧尽了。", en: "See 1 Kings 18:26, 18:30, 18:33-34, 18:36-37 and 18:38. The offering had been drenched with water, and the fire still burned it up." }
+  - q: { zh: "以利亚在旷野睡着了，天使两次叫他起来吃。天使第二次来的时候，说他为什么要吃（王上 19:7）？", en: "Elijah fell asleep in the wilderness, and an angel twice told him to get up and eat. What reason did the angel give the second time (1 Kings 19:7)?" }
+    section: 4
     options:
-      - { zh: "耶稣在约旦河受洗的时候", en: "At Jesus' baptism in the Jordan" }
-      - { zh: "耶稣在十字架上的时候", en: "When Jesus was on the cross" }
-      - { zh: "耶稣登山变像的时候", en: "At Jesus' transfiguration" }
+      - { zh: "耶洗别的人快要追上他了", en: "Jezebel's men were about to catch him" }
+      - { zh: "他要赶快回去见亚哈", en: "He had to hurry back to Ahab" }
+      - { zh: "他当走的路甚远", en: "The journey was too great for him" }
     answer: 2
-    explain: { zh: "马太福音 17:3 说，摩西和以利亚在山上同耶稣说话。耶稣在十字架上呼喊时，旁边的人以为他在呼叫以利亚（太 27:47），以利亚并没有出现。施洗约翰被说成有“以利亚的心志能力”（路 1:17）。", en: "Matthew 17:3 says Moses and Elijah talked with Jesus on the mountain. At the cross bystanders thought Jesus was calling Elijah (Matthew 27:47), but Elijah did not appear. John the Baptist is said to come in “the spirit and power of Elijah” (Luke 1:17)." }
-  - q: { zh: "以利亚在迦密山上问百姓什么？", en: "What did Elijah ask the people on Mount Carmel?" }
+    explain: { zh: "天使说：“起来吃吧！因为你当走的路甚远。”以利亚吃了喝了，靠着这饮食的力量走到何烈山（王上 19:7-8）。经文没有记天使责备他。", en: "The angel said, “Arise and eat, because the journey is too great for you.” Elijah ate and drank, and in the strength of that food he went on to Horeb (1 Kings 19:7-8). The text records no rebuke from the angel." }
+  - q: { zh: "以利亚在何烈山对神说，只剩下他一个人了。神告诉他以色列人中还有什么人（王上 19:18）？", en: "On Mount Horeb Elijah told God that he was the only one left. Whom did God say there still was in Israel (1 Kings 19:18)?" }
+    section: 5
     options:
-      - { zh: "你们心持两意要到几时呢", en: "How long will you waver between two opinions?" }
-      - { zh: "你们愿意给我多少银子", en: "How much silver will you give me?" }
-      - { zh: "你们谁愿意跟我走呢", en: "Who will come with me?" }
+      - { zh: "七千个没有向巴力屈膝的人", en: "Seven thousand who had not bowed to Baal" }
+      - { zh: "四百个不肯听耶洗别的先知", en: "Four hundred prophets who defied Jezebel" }
+      - { zh: "一个会带兵来救他的新王", en: "A new king who would come with an army to save him" }
     answer: 0
-    explain: { zh: "以利亚对百姓说：“你们心持两意要到几时呢？若耶和华是神，就当顺从耶和华；若巴力是神，就当顺从巴力”（王上 18:21）。", en: "Elijah said to the people, How long will you waver between two opinions? If the LORD is God, follow him; if Baal, follow him (1 Kings 18:21)." }
+    explain: { zh: "神说，他在以色列人中为自己留下七千人，是未曾向巴力屈膝的（王上 19:18）。以利亚以为只剩自己一个人，其实还有许多人。", en: "God said that he had reserved seven thousand in Israel who had not bowed to Baal (1 Kings 19:18). Elijah thought that he was the only one, and there were many more." }
 sources:
   - label: { zh: "“巴力”（Neal H. Walls，《宗教百科全书》，Encyclopedia.com）", en: "“Baal” (Neal H. Walls, Encyclopedia of Religion, on Encyclopedia.com)" }
     url: "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/baal"
     kind: reference
     supports: { zh: "巴力在迦南宗教里是风暴和丰饶之神，他的雨水使地有出产", en: "In Canaanite religion Baal was a god of storms and fertility whose rains made the earth fruitful" }
-  - label: { zh: "库尔赫石碑（主前 853 年，网上犹太研究中心）", en: "The Kurkh Stele, 853 BCE (Center for Online Judaic Studies)" }
-    url: "https://cojs.org/?p=6525"
-    kind: primary
-    supports: { zh: "撒缦以色三世的石碑说，联军里有以色列人亚哈的两千辆战车", en: "Shalmaneser III's stele lists 2,000 chariots of Ahab of Israel among the allied forces" }
-  - label: { zh: "库尔克石碑（维基百科）", en: "Kurkh Monoliths (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Kurkh_Monoliths"
 ---
 
-## 亚哈王的时代 | In the days of King Ahab
+## 亚哈王和巴力 | King Ahab and Baal
 
-以色列分裂成南北两国以后，北国有一位王叫亚哈。圣经说他“行耶和华眼中看为恶的事，比他以前的列王更甚”（王上 16:30）。他娶了西顿的公主耶洗别，在国中推广敬拜巴力。巴力是迦南人的神，人们相信他掌管风暴和雨水，使土地有出产。<br>
-After Israel split into two kingdoms, the northern kingdom had a king named Ahab. The Bible says he “did that which was evil in Yahweh's sight above all that were before him” (1 Kings 16:30). He married Jezebel, a princess of Sidon, and promoted the worship of Baal across the land. Baal was a Canaanite god. People believed that he controlled storms and rain and made the land fruitful.
+以色列分成了南北两国。北国的王亚哈娶了西顿的公主耶洗别，又去敬拜巴力（王上 16:31）。巴力是迦南人的神，人们相信他掌管风暴和雨水。<br>
+Israel had split into a southern and a northern kingdom. Ahab, king of the north, married Jezebel, a princess of Sidon, and worshiped Baal (1 Kings 16:31). Baal was a Canaanite god, and people believed that he controlled storms and rain.
 
-亚哈在圣经以外也留下了名字。亚述王撒缦以色三世的一块石碑记载了他在主前 9 世纪中叶的一场战役，敌方的联军里有“以色列人亚哈”的两千辆战车。这块石碑现藏大英博物馆。也有学者对这个名字是否就是圣经里的亚哈有不同看法。<br>
-Ahab's name also appears outside the Bible. A stela of the Assyrian king Shalmaneser III records a battle in the mid-ninth century BC in which the opposing coalition included 2,000 chariots of “Ahab the Israelite.” The stela is now in the British Museum. Some scholars dispute whether the name refers to the biblical Ahab.
+先知以利亚对亚哈说：“这几年我若不祷告，必不降露，不下雨”（王上 17:1）。神先叫他藏在基立溪旁，又差他到西顿的撒勒法，住在一个寡妇家里（王上 17:3-9）。<br>
+The prophet Elijah told Ahab, “there shall not be dew nor rain these years, but according to my word” (1 Kings 17:1). God first told him to hide by the brook Cherith, and then sent him to Zarephath in Sidon, to stay with a widow (1 Kings 17:3-9).
 
-## 三年不下雨 | Three years without rain
+## 迦密山上 | On Mount Carmel
 
-先知以利亚突然出现，对亚哈说：“这几年我若不祷告，必不降露，不下雨”（王上 17:1）。这是直接挑战巴力：如果巴力掌管雨水，就让他下雨吧。在饥荒中，神差以利亚到外邦地西顿的撒勒法，一个寡妇照顾他，她家里“坛内的面果不减少，瓶里的油也不缺短”（王上 17:16）。后来耶稣在家乡讲道时特别提到这个外邦寡妇（路 4:25-26）。<br>
-The prophet Elijah suddenly appeared and told Ahab, “There shall not be dew nor rain these years, but according to my word” (1 Kings 17:1). This was a direct challenge to Baal: if Baal controlled the rain, let him send it. During the famine God sent Elijah to Zarephath in Sidon, foreign territory, where a widow looked after him and “the jar of meal didn't run out, and the jar of oil didn't fail” (1 Kings 17:16). Jesus later singled out this foreign widow when he preached in his hometown (Luke 4:25-26).
+到第三年，以利亚叫亚哈把百姓和巴力的先知都招聚到迦密山（王上 18:1、19）。他对百姓说：“若耶和华是神，就当顺从耶和华；若巴力是神，就当顺从巴力”（王上 18:21）。<br>
+In the third year Elijah told Ahab to gather the people and the prophets of Baal on Mount Carmel (1 Kings 18:1, 19). He said to the people, “If Yahweh is God, follow him; but if Baal, then follow him” (1 Kings 18:21).
 
-## 迦密山上的对决 | The contest on Mount Carmel
+双方各预备一只牛犊，放在柴上，不点火。哪一位降火，哪一位就是神（王上 18:23-24）。<br>
+Each side was to lay a bull on the wood and light no fire. The one who answered by fire would be God (1 Kings 18:23-24).
 
-三年以后，以利亚召集百姓和巴力的先知到迦密山。他对百姓说：“你们心持两意要到几时呢？若耶和华是神，就当顺从耶和华；若巴力是神，就当顺从巴力”（王上 18:21）。<br>
-Three years later Elijah gathered the people and the prophets of Baal on Mount Carmel. He told the people, “How long will you waver between the two sides? If Yahweh is God, follow him; but if Baal, then follow him” (1 Kings 18:21).
+## 降下来的火 | The fire that fell
 
-双方各预备一头牛放在坛上，不点火，看哪一位神降火。巴力的先知从早上求到中午，没有回应。以利亚嬉笑他们：“他或默想，或走到一边，或行路，或睡觉，你们当叫醒他”（王上 18:27）。轮到以利亚，他叫人在祭物上浇水，然后简短地祷告。“于是，耶和华降下火来，烧尽燔祭、木柴、石头、尘土，又烧干沟里的水。众民看见了，就俯伏在地，说：耶和华是神！耶和华是神！”（王上 18:38-39）。<br>
-Each side prepared a bull on an altar without lighting a fire, to see which god would send fire. Baal's prophets called out from morning until noon with no answer. Elijah mocked them: “Either he is deep in thought, or he has gone somewhere, or he is on a journey, or perhaps he sleeps and must be awakened” (1 Kings 18:27). When it was his turn, Elijah had water poured over the offering and then prayed briefly. “Then Yahweh's fire fell, and consumed the burnt offering, the wood, the stones, and the dust, and licked up the water that was in the trench. When all the people saw it, they fell on their faces. They said, ‘Yahweh, he is God! Yahweh, he is God!’” (1 Kings 18:38-39).
+巴力的先知从早晨求告到下午，没有回应（王上 18:26-29）。以利亚修好耶和华的坛，叫人往祭物上倒了三次水，然后祷告。耶和华降下火来，烧尽了祭物。百姓俯伏在地，说：“耶和华是神！”（王上 18:30-39）。<br>
+Baal's prophets called out from morning into the afternoon, and nobody answered (1 Kings 18:26-29). Elijah repaired Yahweh's altar, had water poured on the offering three times, and prayed. Yahweh sent fire that burned up the offering. The people fell on their faces and said, “Yahweh, he is God!” (1 Kings 18:30-39).
+
+以利亚叫人拿住巴力的先知，在基顺河边把他们杀了（王上 18:40）。今天的人不可照着做。耶稣的两个门徒曾想叫火从天上降下来，烧灭不接待他的人，耶稣责备了他们（路 9:53-55）。<br>
+Elijah had the prophets of Baal seized and killed them by the brook Kishon (1 Kings 18:40). This is not for people today to copy. Two of Jesus' disciples once wanted to call down fire from heaven on people who would not receive him, and Jesus rebuked them (Luke 9:53-55).
 
 ## 罗腾树下 | Under the juniper tree
 
-经文接着说，以利亚下令拿住巴力的先知，把他们杀了（王上 18:40）。耶洗别听说这事，就扬言要杀以利亚（王上 19:1-2）。<br>
-The text then says that Elijah had the prophets of Baal seized and killed (1 Kings 18:40). When Jezebel heard of it, she threatened to kill Elijah (1 Kings 19:1-2).
+耶洗别听说这事，就扬言要杀以利亚。他起来逃命，到了别是巴，又独自走进旷野（王上 19:1-4）。他坐在一棵罗腾树下求死，说：“耶和华啊，罢了！求你取我的性命”（王上 19:4）。<br>
+When Jezebel heard of this, she threatened to kill Elijah. He ran for his life to Beersheba, and then went alone into the wilderness (1 Kings 19:1-4). He sat down under a juniper tree and asked to die. “It is enough. Now, O Yahweh, take away my life,” he said (1 Kings 19:4).
 
-接下来的事很出人意料。以利亚逃到旷野，“坐在那里求死，说：耶和华啊，罢了！求你取我的性命”（王上 19:4）。刚刚经历了大胜利的先知，忽然灰心到想死。<br>
-What happened next is surprising. Elijah fled into the wilderness, “sat down under a juniper tree. Then he requested for himself that he might die, and said, ‘It is enough. Now, O Yahweh, take away my life’” (1 Kings 19:4). The prophet who had just seen a great victory was suddenly so discouraged that he wanted to die.
-
-神没有责备他。天使拍醒他，说：“起来吃吧！”他吃了又睡。天使第二次来，说：“起来吃吧！因为你当走的路甚远”（王上 19:5-7）。神先照顾他的身体。<br>
-God did not scold him. An angel woke him and said, “Arise and eat!” He ate and slept again. The angel came a second time: “Arise and eat, because the journey is too great for you” (1 Kings 19:5-7). God cared for his body first.
+以利亚睡着了。有一个天使拍他，叫他起来吃，他头旁有饼和水。他吃了喝了，又躺下（王上 19:5-6）。<br>
+Elijah fell asleep. An angel touched him and told him to get up and eat, and there was bread and water by his head. He ate and drank, and lay down again (1 Kings 19:5-6).
 
 如果你或你身边的人也有过不想活下去的念头，请不要一个人承担。可以告诉信任的人，联系当地的心理援助热线或紧急服务。<br>
 If you or someone near you has had thoughts of not wanting to live, please do not carry it alone. Tell someone you trust, and contact a local crisis line or emergency services.
 
 ## 微小的声音 | A still small voice
 
-以利亚走到何烈山，就是神从前向摩西显现的西奈山。神叫他站在山上。“有烈风大作，崩山碎石，耶和华却不在风中；风后地震，耶和华却不在其中；地震后有火，耶和华也不在火中；火后有微小的声音”（王上 19:11-12）。<br>
-Elijah went to Horeb, the mountain of God where God had appeared to Moses at Sinai. God told him to stand on the mountain. “A great and strong wind tore the mountains ... but Yahweh was not in the wind. After the wind there was an earthquake; but Yahweh was not in the earthquake. After the earthquake a fire passed; but Yahweh was not in the fire. After the fire, there was a still small voice” (1 Kings 19:11-12).
+以利亚走到何烈山，对神说，只剩下他一个人了（王上 19:8-10）。神叫他站在山上。烈风、地震和火接连过去，经文说，耶和华都不在其中。火后有微小的声音（王上 19:11-12）。<br>
+Elijah went to Mount Horeb and told God that he was the only one left (1 Kings 19:8-10). God told him to stand on the mountain. A great wind, an earthquake and a fire passed, and the text says that Yahweh was in none of them. After the fire there was a still small voice (1 Kings 19:11-12).
 
-以利亚以为只剩下自己一个人忠于神。神告诉他：“我在以色列人中为自己留下七千人，是未曾向巴力屈膝的”（王上 19:18）。神还给了他新的任务，又给他一个同伴和接班人以利沙。<br>
-Elijah thought he was the only one left who was faithful to God. God told him, “I reserved seven thousand in Israel, all the knees of which have not bowed to Baal” (1 Kings 19:18). God also gave him new tasks, and a companion and successor, Elisha.
+神在那里给了先知以利亚新的任务（王上 19:15-16）。这个故事没有教我们等一个声音来替自己作决定。<br>
+There God gave the prophet Elijah new tasks (1 Kings 19:15-16). The story does not teach us to wait for a voice to make our decisions.
 
-## 火车火马 | Chariots of fire
-
-以利亚没有经过死亡。他和以利沙“正走着说话，忽有火车火马将二人隔开，以利亚就乘旋风升天去了”（王下 2:11）。<br>
-Elijah did not die. As he and Elisha “continued on and talked, behold, a chariot of fire and horses of fire separated them, and Elijah went up by a whirlwind into heaven” (2 Kings 2:11).
-
-## 新约里的以利亚 | Elijah in the New Testament
-
-旧约的最后一卷书说：“耶和华大而可畏之日未到以前，我必差遣先知以利亚到你们那里去”（玛 4:5）。新约说施洗约翰“有以利亚的心志能力”（路 1:17）。耶稣登山变像的时候，“有摩西、以利亚向他们显现，同耶稣说话”（太 17:3）。雅各书说：“以利亚与我们是一样性情的人，他恳切祷告”（雅 5:17）。这位火一样的先知，也是会疲倦、会灰心的普通人。<br>
-The last book of the Old Testament says, “Behold, I will send you Elijah the prophet before the great and terrible day of Yahweh comes” (Malachi 4:5). The New Testament says John the Baptist would come “in the spirit and power of Elijah” (Luke 1:17). At the transfiguration, “Moses and Elijah appeared to them talking with him” (Matthew 17:3). James writes, “Elijah was a man with a nature like ours, and he prayed earnestly” (James 5:17). This fiery prophet was also an ordinary man who could grow tired and discouraged.
+以利亚离开那里以后，遇见以利沙，以利沙来跟随他，服事他（王上 19:19-21）。雅各书说，以利亚“与我们是一样性情的人”（雅 5:17）。<br>
+Elijah left that place and found Elisha, and Elisha followed him and served him (1 Kings 19:19-21). James says that Elijah was “a man with a nature like ours” (James 5:17).
