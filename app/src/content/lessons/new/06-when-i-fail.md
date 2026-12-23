@@ -89,16 +89,16 @@ But before this Jesus had already told him, “I prayed for you, that your faith
 耶稣说，你献礼物的时候，如果想起有人对你不满，就先去和他和好（太 5:23-24）。所以伤害了人，除了向神认罪，也要向那个人道歉，能弥补的就弥补。<br>
 Jesus said that if you are bringing a gift to God and remember that someone has something against you, you should first go and make peace (Matthew 5:23-24). So when you have hurt someone, confess to God, and also apologize to that person and repair what you can.
 
-如果对方怕你，或者不想见你，就不要去找他。也不要打电话、发信息，或者托人传话。如果你打过人或者侵犯过人，也一样不要联系对方。犯法的事，要向警方说实话，承担后果。你可以先问律师。不可叫任何人替你隐瞒。<br>
-If that person is afraid of you or does not want to see you, do not go to them. Do not call, write, or send someone with a message either. If you have beaten or assaulted someone, the same is true: do not contact that person. If you broke the law, tell the police the truth and accept the consequences. You can ask a lawyer first. Do not ask anyone to hide it for you.
+如果对方怕你，或者不想见你，就不要去找他。也不要打电话、发信息，或者托人传话。如果你打过人或者侵犯过人，也一样不要联系对方。如果你对别人做的事犯了法，要向警方说实话，承担后果。你可以先问律师。不可叫任何人替你隐瞒。<br>
+If that person is afraid of you or does not want to see you, do not go to them. Do not call, write, or send someone with a message either. If you have beaten or assaulted someone, the same is true: do not contact that person. If what you did to someone was a crime, tell the police the truth and accept the consequences. You can ask a lawyer first. Do not ask anyone to hide it for you.
 
 ## 这是我的错吗 | Was it my fault?
 
 有时候错的是别人，却有人叫你觉得都怪你。那不是你的罪，不用为它认罪。<br>
 Sometimes another person did the wrong, and someone makes you feel that it was all your fault. That is not your sin, and you do not need to confess it.
 
-也有时候，你已经认了罪，心里的责备还是停不下来。这时候可以找医生或心理咨询师，这不说明你的信心小。“已经认罪了，心里还是不安的时候”一课会多讲这两种情形。<br>
-At other times you have confessed, and the blame inside you still does not stop. Then you can see a doctor or a counselor, and this does not mean that your faith is weak. The lesson “When guilt lingers after confession” says more about both.
+也有时候，你已经认了罪，心里的责备还是停不下来。这时候可以找医生或心理咨询师，这不说明你的信心小。如果你有伤害自己的念头，请现在就告诉身边的人，或者马上联系当地的紧急服务或危机热线。“已经认罪了，心里还是不安的时候”一课会多讲这两种情形。<br>
+At other times you have confessed, and the blame inside you still does not stop. Then you can see a doctor or a counselor, and this does not mean that your faith is weak. If you have thoughts of harming yourself, tell someone near you now, or contact your local emergency services or a crisis line right away. The lesson “When guilt lingers after confession” says more about both.
 
 这个星期，你可以用一句话，把一件做错的事告诉神。不做也可以。<br>
 This week you can tell God, in one sentence, about one thing you did wrong. You can also leave it.
