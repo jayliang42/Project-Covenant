@@ -46,8 +46,10 @@ The part of the Christian Bible that tells of creation and Israel before Jesus. 
 <a id="new-testament"></a>
 ### New Testament | 新约
 
-The collection of twenty-seven Christian books about Jesus and the early church.
-记述耶稣与早期教会的二十七卷基督教书卷。
+The collection of twenty-seven Christian books about Jesus and the early church. “Testament” here means covenant: at his last supper Jesus spoke of “the new covenant” (Luke 22:20).
+记述耶稣与早期教会的二十七卷基督教书卷。这里的“约”是立约的约：耶稣在最后的晚餐上说到“新约”（路加福音 22:20）。
+
+**Sources | 来源：** [Catholic Encyclopedia: New Testament / 《天主教百科全书》：新约](https://www.newadvent.org/cathen/14530a.htm)
 
 [First use in First Steps | 入门路线首次使用](../Bible_Timeline/First_Steps_Bilingual.md#stop-jesus)
 
@@ -62,8 +64,8 @@ God brings the world into being and gives it order and purpose. The word can als
 <a id="fall"></a>
 ### Fall | 堕落
 
-A short name for the human turn away from trust in God in Genesis 3 and the broken life that follows.
-对创世记第三章中人离开对神的信任，以及其后生命破裂的简短说法。
+A short name Christians use for the human turn away from trust in God in Genesis 3 and the broken life that follows.
+基督徒对创世记第三章中人离开对神的信任，以及其后生命破裂的简短说法。
 
 [First use in First Steps | 入门路线首次使用](../Bible_Timeline/First_Steps_Bilingual.md#stop-fall)
 
@@ -71,7 +73,7 @@ A short name for the human turn away from trust in God in Genesis 3 and the brok
 ### Sin | 罪
 
 Turning from God in ways that harm people, relationships, and the world. It includes what people do and the broken condition they share.
-人背离神，伤害自己、别人和受造世界；既指具体过错，也指共同面对的破裂处境。
+人背离神，伤害人、人与人的关系和世界；既指具体过错，也指共同面对的破裂处境。
 
 [First use in First Steps | 入门路线首次使用](../Bible_Timeline/First_Steps_Bilingual.md#stop-fall)
 
@@ -94,8 +96,8 @@ Something God commits himself to do. Much of the Bible’s story follows how God
 <a id="blessing"></a>
 ### Blessing | 祝福
 
-God gives life and good gifts so that people can live well and share good with others. It is more than wealth or comfort.
-神赐下生命与美善，使人得以生活并惠及别人；不等于财富或舒适。
+God gives life and good gifts so that people can live well and share good with others. It is more than wealth or comfort. People also bless others by asking God to do them good.
+神赐下生命与美善，使人得以生活并惠及别人；不只是财富或舒适。人也可以祝福别人，就是求神善待他们。
 
 [First use in First Steps | 入门路线首次使用](../Bible_Timeline/First_Steps_Bilingual.md#stop-covenant)
 
@@ -129,16 +131,16 @@ Turning from a wrong direction toward God, with a changed way of living. It invo
 <a id="forgiveness"></a>
 ### Forgiveness | 赦免
 
-God deals with wrongdoing and opens a way for restored relationship. It does not call the harm good.
-神处理人的过错，使关系能够恢复；这不把伤害说成好事。
+God no longer holds a person’s wrongdoing against them, and opens a way for restored relationship. It does not call the harm good.
+神不再追究人的过错，使关系能够恢复；这不把伤害说成好事。
 
 [First use in First Steps | 入门路线首次使用](../Bible_Timeline/First_Steps_Bilingual.md#stop-jesus)
 
 <a id="salvation"></a>
 ### Salvation | 救恩
 
-God rescues people from sin and death and brings them into life with him.
-神拯救人脱离罪与死亡，使人与祂一同生活。
+God rescues people from sin and death and brings them into life with him. In the Old Testament the word can also mean rescue from danger or enemies (Exodus 14:13).
+神拯救人脱离罪与死亡，使人与祂一同生活。在旧约里，这个词也可以指脱离危险或仇敌（出埃及记 14:13）。
 
 [First use in First Steps | 入门路线首次使用](../Bible_Timeline/First_Steps_Bilingual.md#stop-exodus)
 
@@ -186,7 +188,7 @@ The four New Testament books Matthew, Mark, Luke, and John. They tell of Jesus�
 ### Kingdom of God | 国度（神的国）
 
 God’s own rule, putting things right. It is more than the name of a place.
-神掌权并使生命归正；这个词不只是一个地域名称。
+神亲自掌权，把事情纠正过来；这个词不只是一个地域名称。
 
 [First use in First Steps | 入门路线首次使用](../Bible_Timeline/First_Steps_Bilingual.md#stop-kingdom)
 
@@ -292,8 +294,8 @@ The center of worship in Jerusalem in the biblical story. More than one temple s
 <a id="sacrifice"></a>
 ### Sacrifice | 献祭
 
-An offering in worship, used in different passages for thanksgiving, fellowship, or dealing with wrongdoing.
-敬拜中的奉献；在不同经文中用于感恩、相交或处理过错。
+An offering in worship, used in different passages for thanksgiving, fellowship, purification, or dealing with wrongdoing.
+敬拜中的奉献；在不同经文中用于感恩、相交、洁净或处理过错。
 
 [First use in First Steps | 入门路线首次使用](../Bible_Timeline/First_Steps_Bilingual.md#stop-exodus)
 
@@ -330,8 +332,8 @@ Forced removal from one’s homeland, especially the deportations of Israel and 
 <a id="return"></a>
 ### Return | 归回
 
-The return of some exiles and the rebuilding of community and worship. It did not immediately resolve every problem.
-部分被掳者归乡，并重建群体和敬拜；并不是所有问题立刻结束。
+The return of some exiles from Babylon to Judah and Jerusalem, and the rebuilding of community and worship. It did not immediately resolve every problem.
+部分被掳者从巴比伦回到犹大和耶路撒冷，并重建群体和敬拜；并不是所有问题立刻结束。
 
 [First use in First Steps | 入门路线首次使用](../Bible_Timeline/First_Steps_Bilingual.md#stop-exile)
 
@@ -357,8 +359,8 @@ See [Parables of Jesus](../Bible_Timeline/Parables_of_Jesus_Bilingual.md) for ni
 <a id="psalm"></a>
 ### Psalm | 诗篇
 
-A song or prayer, often expressing praise, grief, trust, or complaint before God.
-向神表达赞美、悲伤、信任或申诉的诗歌与祷告。
+A song or prayer, often expressing praise, grief, trust, or complaint before God. The book of Psalms is a collection of them.
+诗歌或祷告，常在神面前表达赞美、悲伤、信任或申诉。圣经里的《诗篇》就是这类作品的合集。
 
 [First use in First Steps | 入门路线首次使用](../Bible_Timeline/First_Steps_Bilingual.md#stop-kingdom)
 
@@ -392,8 +394,8 @@ A Jewish festival that forms the setting of Acts 2, where the Spirit equips Jesu
 <a id="new-creation"></a>
 ### New creation | 新创造
 
-God’s final renewal, with evil and death overcome and God dwelling with his people. It is a hope to live by, not a puzzle for predicting dates.
-神最终更新万有，胜过罪恶与死亡，与子民同住。这是一份让人据以生活的盼望，不是用来推算日期的谜题。
+God’s final renewal, with evil and death overcome and God dwelling with his people. It is a hope to live by, not a puzzle for predicting dates. Paul also calls a person who is in Christ a new creation (2 Corinthians 5:17).
+神最终更新万有，胜过罪恶与死亡，与子民同住。这是一份让人据以生活的盼望，不是用来推算日期的谜题。保罗也说，在基督里的人是“新造的人”（哥林多后书 5:17）。
 
 [First use in First Steps | 入门路线首次使用](../Bible_Timeline/First_Steps_Bilingual.md#stop-new-creation)
 
@@ -423,8 +425,10 @@ Honoring God as God. It includes gathered praise, prayer, and hearing Scripture,
 <a id="baptism"></a>
 ### Baptism | 洗礼
 
-A washing with water that marks a person’s entry into the community of Jesus’ followers. Churches differ on whether infants are baptized and on how water is used.<br>
-用水施行的礼仪，标志一个人加入跟随耶稣的群体。各教会在是否为婴儿施洗，以及用水的方式上看法不同。
+A washing with water that marks a person’s entry into the community of Jesus’ followers. When Paul writes of baptism, he speaks of sharing in Christ’s death and of living a new life (Romans 6:4). Churches differ on what baptism does, on whether infants are baptized, and on how water is used.<br>
+用水施行的礼仪，标志一个人加入跟随耶稣的群体。保罗讲洗礼的时候，说到人与基督同死，也说到过新的生活（罗马书 6:4）。各教会对洗礼有什么功效、是否为婴儿施洗，以及怎样用水，看法不同。
+
+**Sources | 来源：** [Catechism of the Catholic Church 1213 / 《天主教教理》1213 条](https://www.vatican.va/archive/ENG0015/__P3G.HTM) · [Luther’s Small Catechism: Baptism / 路德《小教理问答》：洗礼](https://bookofconcord.org/small-catechism/the-sacrament-of-holy-baptism/) · [Baptist Faith and Message, article VII / 《浸信会信仰与信息》第 7 条](https://bfm.sbc.net/bfm2000/)
 
 [Related stop in First Steps | 入门路线相关站点](../Bible_Timeline/First_Steps_Bilingual.md#stop-church)
 
@@ -432,14 +436,14 @@ A washing with water that marks a person’s entry into the community of Jesus�
 ### Lord’s Supper | 圣餐
 
 A shared meal of bread and cup that remembers Jesus’ death until he comes (1 Corinthians 11:23–26). It is also called Communion or the Eucharist, and traditions explain Christ’s presence in it differently.<br>
-以饼和杯共同领受的记念，纪念耶稣的死，直等到祂来（哥林多前书 11:23–26）。它也称为“圣餐礼”或“感恩祭”；各传统对基督在其中如何同在的理解不同。
+信徒一同领受饼和杯的一餐，记念耶稣的死，直等到祂来（哥林多前书 11:23–26）。它也称为“圣餐礼”或“感恩祭”；各传统对基督在其中如何同在的理解不同。
 
 [Related stop in First Steps | 入门路线相关站点](../Bible_Timeline/First_Steps_Bilingual.md#stop-church)
 
 <a id="cross"></a>
 ### Cross | 十字架
 
-A Roman method of execution, used for Jesus’ death. Christians see the cross as the place where God’s love meets human sin; see also [atonement](#atonement).<br>
+An instrument the Romans used for execution. Jesus died on a cross. Christians see the cross as the place where God’s love meets human sin; see also [atonement](#atonement).<br>
 罗马人的一种处决刑具，耶稣就死在十字架上。基督徒视十字架为神的爱与人的罪相遇之处；另见[赎罪](#atonement)。
 
 [Related stop in First Steps | 入门路线相关站点](../Bible_Timeline/First_Steps_Bilingual.md#stop-jesus)
@@ -455,8 +459,8 @@ Being set apart for God. It describes God’s own purity and difference from eve
 <a id="righteousness"></a>
 ### Righteousness | 义
 
-Being in right relationship with God and acting rightly toward others, as God defines what is right. Paul also uses the word for God’s faithful action to put people right; see [justification](#justification).<br>
-按神所定义的“正确”，与神有正确的关系，并以正直对待他人。保罗也用这个词表达神使人与祂和好的信实作为；另见[称义](#justification)。
+Being in right relationship with God and acting rightly toward others, as God defines what is right. Paul also uses the word for God’s own right action in putting people right with him (Romans 3:25–26), and for the righteousness people receive from God by faith (Philippians 3:9); see [justification](#justification).<br>
+按神所定义的“正确”，与神有正确的关系，并以正直对待他人。保罗也用这个词指神使人与祂的关系归正的公义作为（罗马书 3:25–26），以及人因信从神领受的义（腓立比书 3:9）；另见[称义](#justification)。
 
 [Related stop in First Steps | 入门路线相关站点](../Bible_Timeline/First_Steps_Bilingual.md#stop-jesus)
 
@@ -471,10 +475,12 @@ Compassion shown to people who are suffering or in the wrong. [Grace](#grace) st
 <a id="sabbath"></a>
 ### Sabbath | 安息日
 
-The seventh day of rest in Israel’s law (Exodus 20:8–11). Most Christians gather on Sunday, the Lord’s Day, to remember the resurrection; some keep Saturday.<br>
-以色列律法中第七日的休息（出埃及记 20:8–11）。多数基督徒在星期日、即“主日”聚会，记念复活；也有些基督徒守星期六。
+The seventh day, a day of rest in Israel’s law (Exodus 20:8–11). Jewish people still keep it. Most Christians gather on Sunday, the Lord’s Day, to remember the resurrection; some keep Saturday.<br>
+第七日，是以色列律法中休息的日子（出埃及记 20:8–11）。犹太人至今仍守安息日。多数基督徒在星期日、即“主日”聚会，记念复活；也有些基督徒守星期六。
 
-[Read more | 延伸阅读](../Bilingual_Notes/2026-02-15_Sunday_Rest_and_Peace_in_Christ.md)
+[Read more | 延伸阅读](../Bible_Timeline/Feasts_of_the_Bible_Bilingual.md#sabbath)
+
+**Sources | 来源：** [Judaism 101: Shabbat / 犹太教入门：安息日](https://www.jewfaq.org/shabbat) · [Wikipedia: Lord’s Day / 维基百科：主日](https://en.wikipedia.org/wiki/Lord%27s_Day) · [Catechism of the Catholic Church 2174–2175 / 《天主教教理》2174–2175 条](https://www.vatican.va/archive/ENG0015/__P7O.HTM) · [Seventh-day Adventist Fundamental Belief 20 / 基督复临安息日会基本信仰第 20 条](https://ssnet.org/about-us/fundamental-beliefs-seventh-day-adventists/)
 
 <a id="lord"></a>
 ### Lord | 主
@@ -487,18 +493,18 @@ A title meaning master. Early Christians confessed “Jesus is Lord” (Romans 1
 <a id="amen"></a>
 ### Amen | 阿们
 
-A Hebrew word meaning “it is true” or “so be it,” said to agree with a prayer or a truth.<br>
-希伯来词，意思是“诚然如此”或“愿是这样”，用来认同一个祷告或一项真理。
+A Hebrew word meaning “it is true” or “so be it,” said to agree with a prayer or a truth (Nehemiah 8:6; 1 Corinthians 14:16).<br>
+希伯来词，意思是“诚然如此”或“愿是这样”，用来认同一个祷告或一项真理（尼希米记 8:6；哥林多前书 14:16）。
 
-[Read more | 延伸阅读](../Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md#four-questions)
+**Sources | 来源：** [Blue Letter Bible: Strong’s H543 / Blue Letter Bible：希伯来词 H543](https://www.blueletterbible.org/lexicon/h543/kjv/wlc/0-1/)
 
 <a id="hallelujah"></a>
 ### Hallelujah | 哈利路亚
 
-A Hebrew call meaning “praise the LORD.” It appears often in the last psalms (Psalms 146–150).<br>
-希伯来语的呼召，意思是“你们要赞美耶和华”，常见于最后几篇诗篇（诗篇 146–150 篇）。
+A Hebrew call meaning “praise the LORD.” It appears often in the last psalms (Psalms 146–150), where some Bibles print its meaning, such as “Praise Yah.” Revelation 19:1 keeps the word Hallelujah.<br>
+希伯来语的呼召，意思是“你们要赞美耶和华”，常见于最后几篇诗篇（诗篇 146–150 篇）。有些圣经在那里直接把意思译出来。启示录 19:1 保留了“哈利路亚”这个词。
 
-[Read more | 延伸阅读](../Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md#genre-poetry)
+**Sources | 来源：** [Blue Letter Bible: Strong’s G239 / Blue Letter Bible：希腊词 G239](https://www.blueletterbible.org/lexicon/g239/kjv/tr/0-1/)
 
 <a id="pharisee"></a>
 ### Pharisee | 法利赛人
@@ -511,8 +517,8 @@ A member of a Jewish group in Jesus’ day devoted to careful keeping of the law
 <a id="epistle"></a>
 ### Epistle | 书信
 
-A formal word for a letter. Twenty-one New Testament books, Romans through Jude, are letters to churches or individuals.<br>
-“书信”的正式说法。新约中从罗马书到犹大书共 21 卷，都是写给教会或个人的信。
+A letter. “Epistle” is a formal English word for it. Twenty-one New Testament books, Romans through Jude, are letters to churches or individuals.<br>
+书信就是信件，英文里较正式的说法是 Epistle。新约中从罗马书到犹大书共 21 卷，都是写给教会或个人的信。
 
 [Read more | 延伸阅读](../Bible_Timeline/Bible_Reading_Toolkit_Bilingual.md#genre-letters)
 
@@ -527,8 +533,8 @@ A kind of writing that uses visions and symbols to reveal God’s rule over hist
 <a id="terms-59"></a>
 ## More Words from the Lessons | 课程里的更多词语
 
-These words come up often in the lessons. Each explanation stays with what the listed verses say, so you can read them and check.<br>
-这些词在课程里常出现。每条解释只写所列经文说到的内容，你可以读这些经文核对。
+These words come up often in the lessons. Each explanation stays with what the listed verses say, so you can read them and check. A point from outside those verses names its source.<br>
+这些词在课程里常出现。每条解释只写所列经文说到的内容，你可以读这些经文核对。经文以外的内容会注明来源。
 
 <a id="angel"></a>
 ### Angel | 天使
@@ -565,24 +571,24 @@ The life God gives that does not end. In John’s Gospel it is knowing the only 
 <a id="witness"></a>
 ### Witness | 见证
 
-Telling what you have seen or know to be true. Jesus sent his disciples to be his witnesses.<br>
-把自己看见或确知的事说出来。耶稣差门徒去作他的见证。
+Telling what you have seen or know to be true; also, a person who does this. Jesus sent his disciples to be his witnesses.<br>
+把自己看见或确知的事说出来；也指这样作见证的人。耶稣差门徒去作他的见证。
 
 **Read | 阅读：** Acts 1:8 / 使徒行传 1:8
 
 <a id="elder"></a>
 ### Elder | 长老
 
-In Israel, the leaders of a town or of the whole people. In the early church, leaders appointed in each church to teach and care for it.<br>
-在以色列，指一城或全民的领袖。在初期教会，指各教会选立、教导和照管会众的领袖。
+In Israel, the leaders of a town or of the whole people. In the early church, leaders appointed in each church to lead it; some of them also worked at preaching and teaching.<br>
+在以色列，指一城或全民的领袖。在初期教会，指在各教会中被设立、带领会众的领袖，其中有些人也劳苦传道教导人。
 
-**Read | 阅读：** Exodus 3:16; Acts 14:23; Titus 1:5 / 出埃及记 3:16；使徒行传 14:23；提多书 1:5
+**Read | 阅读：** Exodus 3:16; Ruth 4:2; Acts 14:23; 1 Timothy 5:17; Titus 1:5 / 出埃及记 3:16；路得记 4:2；使徒行传 14:23；提摩太前书 5:17；提多书 1:5
 
 <a id="deacon"></a>
 ### Deacon | 执事
 
-Someone who serves. In the New Testament churches, deacons served alongside the overseers, and Paul lists what is required of them.<br>
-服事人的人。在新约的教会里，执事和监督一起服事，保罗列出了作执事的条件。
+Someone who serves. In the New Testament churches, deacons served alongside the overseers, and Paul lists what is required of them. Some English Bibles, such as the World English Bible, translate the word as “servants.”<br>
+服事人的人。在新约的教会里，执事和监督一起服事，保罗列出了作执事的条件。有些英文圣经，例如 World English Bible，把这个词译作“仆人”（servants）。
 
 **Read | 阅读：** Philippians 1:1; 1 Timothy 3:8–10 / 腓立比书 1:1；提摩太前书 3:8–10
 
@@ -613,8 +619,8 @@ A pull or pressure toward doing wrong. Jesus was tempted in every way as people 
 <a id="lamb"></a>
 ### Lamb | 羔羊
 
-A young sheep, offered in sacrifices such as the Passover. John the Baptist called Jesus the Lamb of God.<br>
-小羊，用在逾越节等献祭里。施洗约翰称耶稣为神的羔羊。
+A young sheep, offered in sacrifices. The Passover lamb could be taken from the sheep or from the goats. John the Baptist called Jesus the Lamb of God.<br>
+小绵羊，用在献祭里。逾越节的羊羔可以从绵羊里取，也可以从山羊里取。施洗约翰称耶稣为神的羔羊。
 
 **Read | 阅读：** Exodus 12:3–5; John 1:29 / 出埃及记 12:3–5；约翰福音 1:29
 
@@ -637,10 +643,12 @@ Cutting off the foreskin, given to Abraham as the sign of God’s covenant. When
 <a id="synagogue"></a>
 ### Synagogue | 会堂
 
-A Jewish meeting place where people prayed and read Scripture. Jesus and Paul taught in synagogues.<br>
-犹太人聚会的地方，在那里读经、祷告。耶稣和保罗都在会堂里教导人。
+A place where Jewish people meet to pray and read Scripture, in Jesus’ time and today. Jesus and Paul taught in synagogues.<br>
+犹太人聚会祷告、读经的地方，耶稣的时代是这样，今天也是这样。耶稣和保罗都在会堂里教导人。
 
-**Read | 阅读：** Luke 4:16; Acts 17:1–2 / 路加福音 4:16；使徒行传 17:1–2
+**Read | 阅读：** Matthew 6:5; Luke 4:15–16; Acts 17:1–2 / 马太福音 6:5；路加福音 4:15–16；使徒行传 17:1–2
+
+**Sources | 来源：** [Judaism 101: Synagogues, Shuls and Temples / 犹太教入门：会堂](https://www.jewfaq.org/synagogues_and_temples)
 
 <a id="sanhedrin"></a>
 ### Sanhedrin | 公会
@@ -760,7 +768,7 @@ A member of the tribe of Levi, set apart to help the priests and to serve at the
 An animal offered to God and burned whole on the altar.<br>
 献给神、在坛上全部烧掉的祭牲。
 
-**Read | 阅读：** Leviticus 1:3–9; Genesis 22:2 / 利未记 1:3–9；创世记 22:2
+**Read | 阅读：** Leviticus 1:3–9; Genesis 22:13 / 利未记 1:3–9；创世记 22:13
 
 <a id="born-again"></a>
 ### Born again | 重生
@@ -813,30 +821,34 @@ A member of a Jewish group connected with the high priest in Jerusalem. They did
 <a id="festival-of-booths"></a>
 ### Festival of Booths | 住棚节
 
-A yearly festival when Israel lived in booths for seven days, to remember that God made them live in booths after he brought them out of Egypt.<br>
-以色列每年的节期，要住在棚里七天，记念神领他们出埃及以后，曾使他们住在棚里。
+A yearly festival when Israel was to live in booths for seven days, to remember that God made them live in booths after he brought them out of Egypt. Jewish people still keep it.<br>
+以色列每年的节期，要住在棚里七天，记念神领他们出埃及以后，曾使他们住在棚里。犹太人至今仍守这个节期。
 
 **Read | 阅读：** Leviticus 23:42–43 / 利未记 23:42–43
+
+**Sources | 来源：** [Judaism 101: Sukkot / 犹太教入门：住棚节](https://www.jewfaq.org/sukkot)
 
 <a id="day-of-atonement"></a>
 ### Day of Atonement | 赎罪日
 
-The yearly day when the high priest made atonement for himself and the people. Israel did no work that day and humbled themselves before God.<br>
-每年一次的日子，大祭司为自己和百姓赎罪。以色列人这一天不做工，要刻苦己心。
+The yearly day when the high priest made atonement for himself and the people. Israel was to do no work that day and to humble themselves before God. Jewish people still keep this day.<br>
+每年一次的日子，大祭司为自己和百姓赎罪。以色列人这一天不做工，要刻苦己心。犹太人至今仍守这一天。
 
 **Read | 阅读：** Leviticus 16:29–34; Leviticus 23:27 / 利未记 16:29–34；利未记 23:27
+
+**Sources | 来源：** [Judaism 101: Yom Kippur / 犹太教入门：赎罪日](https://www.jewfaq.org/yom_kippur)
 
 <a id="terms-96"></a>
 ## More Words from the Lessons, Second Set | 课程里的更多词语（第二组）
 
-A second set of words the lessons use often. As in the first set, each explanation stays with what the listed verses say.<br>
-课程里常用的第二组词。和第一组一样，每条解释只写所列经文说到的内容。
+A second set of words the lessons use often. As in the first set, each explanation stays with what the listed verses say, or names its source.<br>
+课程里常用的第二组词。和第一组一样，每条解释只写所列经文说到的内容，经文以外的会注明来源。
 
 <a id="fear-of-the-lord"></a>
 ### Fear of the Lord | 敬畏
 
-Deep respect and awe toward God, shown in trusting and obeying him. Proverbs calls the fear of the LORD the beginning of knowledge.<br>
-对神深深的尊敬和畏惧，表现在信靠和顺服他。箴言说，敬畏耶和华是知识的开端。
+Deep respect and awe toward God, shown in loving, obeying and serving him. Proverbs calls the fear of the LORD the beginning of knowledge.<br>
+对神深深的尊敬和畏惧，表现在爱他、顺服他、事奉他。箴言说，敬畏耶和华是知识的开端。
 
 **Read | 阅读：** Deuteronomy 10:12; Proverbs 1:7 / 申命记 10:12；箴言 1:7
 
@@ -883,10 +895,12 @@ Giving to God, with money and goods and with one’s whole self. Paul says God l
 <a id="lords-day"></a>
 ### Lord’s Day | 主日
 
-Sunday, the first day of the week, the day Jesus rose from the dead. Believers met on that day, and John calls it the Lord’s Day.<br>
-星期日，就是七日的第一日，耶稣在这一天复活。信徒在这一天聚会，约翰称它为主日。
+Sunday, the first day of the week, the day Jesus rose from the dead. Acts tells of believers meeting on that day. John writes of “the Lord’s day” without saying which day it is; many churches understand it as Sunday, and some keep the seventh day ([Sabbath](#sabbath)) instead.<br>
+星期日，就是七日的第一日，耶稣在这一天复活。使徒行传记载信徒在这一天聚会。约翰写到“主日”，没有说明是哪一天；许多教会理解为星期日，也有些教会守第七日（[安息日](#sabbath)）。
 
 **Read | 阅读：** John 20:1; Acts 20:7; Revelation 1:10 / 约翰福音 20:1；使徒行传 20:7；启示录 1:10
+
+**Sources | 来源：** [Catholic Encyclopedia: Sunday / 《天主教百科全书》：星期日](https://www.newadvent.org/cathen/14335a.htm) · [Seventh-day Adventist Fundamental Belief 20 / 基督复临安息日会基本信仰第 20 条](https://ssnet.org/about-us/fundamental-beliefs-seventh-day-adventists/)
 
 <a id="intercession"></a>
 ### Intercession | 代求
@@ -934,7 +948,7 @@ Being made holy and set apart for God. Paul tells the Corinthians that they were
 The last day, when the dead will be raised and judged. Jesus says he will raise up on the last day everyone who believes in him.<br>
 最后的日子，那时死人要复活、受审判。耶稣说，凡信他的人，在末日他要叫他复活。
 
-**Read | 阅读：** John 6:40; John 12:48 / 约翰福音 6:40；约翰福音 12:48
+**Read | 阅读：** John 5:28–29; John 6:40; John 12:48 / 约翰福音 5:28–29；约翰福音 6:40；约翰福音 12:48
 
 <a id="altar"></a>
 ### Altar | 祭坛
@@ -963,8 +977,8 @@ Dry, open country with few people. Israel wandered in the wilderness for forty y
 <a id="sin-offering"></a>
 ### Sin offering | 赎罪祭
 
-An offering for sin. When a person had sinned, the priest offered it to make atonement, and the person was forgiven.<br>
-为罪献的祭。人犯了罪，祭司献上赎罪祭为他赎罪，他就必蒙赦免。
+An offering for sin. When a person had sinned without meaning to, the priest offered it to make atonement, and the person was forgiven.<br>
+为罪献的祭。人误犯了罪，祭司献上赎罪祭为他赎罪，他就必蒙赦免。
 
 **Read | 阅读：** Leviticus 4:27–31 / 利未记 4:27–31
 
@@ -1075,8 +1089,8 @@ Matthew’s usual way to say the kingdom of God. Where Mark writes “the kingdo
 <a id="terms-126"></a>
 ## More Words from the Lessons, Third Set | 课程里的更多词语（第三组）
 
-A third set of words the lessons use often. As in the first two sets, each explanation stays with what the listed verses say.<br>
-课程里常用的第三组词。和前两组一样，每条解释只写所列经文说到的内容。
+A third set of words the lessons use often. As in the first two sets, each explanation stays with what the listed verses say, or names its source.<br>
+课程里常用的第三组词。和前两组一样，每条解释只写所列经文说到的内容，经文以外的会注明来源。
 
 <a id="glory"></a>
 ### Glory | 荣耀
@@ -1129,18 +1143,18 @@ The seat of a king. Isaiah saw the Lord sitting on a high throne, and John saw a
 <a id="rock"></a>
 ### Rock | 磐石
 
-A large, solid rock. The Bible calls God a rock, someone to take refuge in. Jesus compared a person who hears and does his words to a man who built his house on the rock, and Paul says the rock that followed Israel was Christ.<br>
-又大又坚固的石头。圣经称神为磐石，是人可以投靠的。耶稣说，听了他的话就去行的人，好比把房子盖在磐石上；保罗说，随着以色列人的那灵磐石就是基督。
+A large, solid rock. The Bible calls God a rock, someone to take refuge in. Jesus compared a person who hears and does his words to a man who built his house on the rock, and Paul says the spiritual rock that followed Israel was Christ.<br>
+又大又坚固的石头。圣经称神为磐石，是人可以投靠的。耶稣说，听了他的话就去行的人，好比把房子盖在磐石上；保罗说，随着以色列人的那块属灵的磐石就是基督。
 
 **Read | 阅读：** Deuteronomy 32:4; Psalm 18:2; Matthew 7:24; 1 Corinthians 10:4 / 申命记 32:4；诗篇 18:2；马太福音 7:24；哥林多前书 10:4
 
 <a id="pharaoh"></a>
 ### Pharaoh | 法老
 
-The title of the king of Egypt. In Exodus a new king made the Israelites build storage cities for Pharaoh, and Pharaoh refused to let Israel go.<br>
-埃及王的称号。出埃及记里，新王起来，叫以色列人为法老建造积货城；法老不容以色列人去。
+The title of the king of Egypt. In Exodus a new Pharaoh came to power, and the Israelites were forced to build storage cities for him. After a king of Egypt died, the Pharaoh whom Moses faced refused to let Israel go.<br>
+埃及王的称号。出埃及记里，有一位新法老起来，以色列人被迫为他建造积货城。后来埃及王死了，摩西所面对的法老不容以色列人去。
 
-**Read | 阅读：** Exodus 1:8; Exodus 1:11; Exodus 5:2 / 出埃及记 1:8；出埃及记 1:11；出埃及记 5:2
+**Read | 阅读：** Exodus 1:8; Exodus 1:11; Exodus 2:23; Exodus 5:1–2 / 出埃及记 1:8；出埃及记 1:11；出埃及记 2:23；出埃及记 5:1–2
 
 <a id="members"></a>
 ### Members of the body | 肢体
@@ -1154,7 +1168,7 @@ The parts of one body. Paul compares believers to the members of one body: many 
 ### Conscience | 良心
 
 The inner sense of right and wrong. Paul said he always tried to keep a clear conscience toward God and people. Hebrews says the blood of Christ cleanses the conscience.<br>
-人里面分辨是非的心。保罗说，他对神对人常存无亏的良心。希伯来书说，基督的血能洗净人的良心。
+人里面分辨是非的心。保罗说，他勉励自己，对神对人常存无亏的良心。希伯来书说，基督的血能洗净人的良心。
 
 **Read | 阅读：** Acts 24:16; 1 Timothy 1:5; Hebrews 9:14 / 使徒行传 24:16；提摩太前书 1:5；希伯来书 9:14
 
@@ -1169,10 +1183,10 @@ A crown worn on the head. Soldiers mocked Jesus with a crown of thorns. The New 
 <a id="manna"></a>
 ### Manna | 吗哪
 
-The food God gave Israel in the wilderness. It was white like coriander seed and tasted like wafers with honey, and Israel ate it for forty years. Jesus spoke of the manna and called himself the bread of life.<br>
-神在旷野赐给以色列人的食物。它颜色白，像芫荽子，滋味像搀蜜的薄饼；以色列人吃了四十年。耶稣提到吗哪，并说自己是生命的粮。
+The food God gave Israel in the wilderness. It looked like coriander seed, was white, and tasted like wafers with honey, and Israel ate it for forty years. Jesus spoke of the manna and called himself the bread of life.<br>
+神在旷野赐给以色列人的食物。它样子像芫荽子，颜色是白的，滋味像搀蜜的薄饼；以色列人吃了四十年。耶稣提到吗哪，并说自己是生命的粮。
 
-**Read | 阅读：** Exodus 16:15; Exodus 16:31; Exodus 16:35; John 6:31; John 6:35 / 出埃及记 16:15；出埃及记 16:31；出埃及记 16:35；约翰福音 6:31；约翰福音 6:35
+**Read | 阅读：** Exodus 16:15; Exodus 16:31; Exodus 16:35; John 6:35; John 6:49 / 出埃及记 16:15；出埃及记 16:31；出埃及记 16:35；约翰福音 6:35；约翰福音 6:49
 
 <a id="noahs-ark"></a>
 ### Noah’s ark | 方舟
@@ -1233,10 +1247,12 @@ The prayer Jesus taught his disciples, which begins by calling God our Father in
 <a id="immanuel"></a>
 ### Immanuel | 以马内利
 
-A name that means God with us. Isaiah said the virgin would bear a son and call his name Immanuel. Matthew says this was fulfilled in the birth of Jesus.<br>
-意思是神与我们同在。以赛亚说，童女要怀孕生子，给他起名叫以马内利。马太福音说，这话应验在耶稣的降生上。
+A name that means God with us. Isaiah said the virgin would bear a son and call his name Immanuel. Matthew says this was fulfilled in the birth of Jesus. In Isaiah some translations have “young woman,” such as the Jewish Publication Society’s English Bible of 1917.<br>
+意思是神与我们同在。以赛亚说，童女要怀孕生子，给他起名叫以马内利。马太福音说，这话应验在耶稣的降生上。以赛亚书这一节，有些译本译作“年轻女子”，例如犹太出版协会 1917 年的英译本。
 
 **Read | 阅读：** Isaiah 7:14; Matthew 1:22–23 / 以赛亚书 7:14；马太福音 1:22–23
+
+**Sources | 来源：** [Mechon-Mamre: Isaiah 7 / Mechon-Mamre：以赛亚书 7 章](https://mechon-mamre.org/p/pt/pt1007.htm) · [Mechon-Mamre: the site’s English text is the JPS 1917 Edition / Mechon-Mamre：说明英文采用犹太出版协会 1917 年版](https://mechon-mamre.org/p/pt/pt0.htm)
 
 <a id="unclean-spirit"></a>
 ### Unclean spirit | 污鬼
@@ -1250,7 +1266,7 @@ A spirit that takes hold of a person. In the synagogue at Capernaum Jesus comman
 ### Laying on of hands | 按手
 
 Placing hands on a person or an animal. In the law a worshiper laid a hand on the head of the burnt offering, and Moses laid hands on Joshua. Jesus laid his hands on the sick and healed them. The apostles laid hands on the seven chosen to serve, and the church at Antioch did so before sending out Barnabas and Saul.<br>
-把手按在人或牲畜头上。律法规定献燔祭的人要按手在燔祭牲的头上；摩西按手在约书亚头上。耶稣按手在病人身上，治好他们。使徒按手在选出来管理事务的七个人头上；安提阿的教会按手在巴拿巴和扫罗头上，打发他们出去。
+把手按在人或牲畜身上。律法规定献燔祭的人要按手在燔祭牲的头上；摩西按手在约书亚头上。耶稣按手在病人身上，治好他们。使徒按手在选出来管理事务的七个人头上；安提阿的教会按手在巴拿巴和扫罗头上，打发他们出去。
 
 **Read | 阅读：** Leviticus 1:4; Numbers 27:22–23; Mark 6:5; Acts 6:3–6; Acts 13:1–3 / 利未记 1:4；民数记 27:22–23；马可福音 6:5；使徒行传 6:3–6；使徒行传 13:1–3
 
@@ -1281,8 +1297,8 @@ A title meaning teacher. Disciples called Jesus Rabbi. Jesus said some love to b
 <a id="son-of-david"></a>
 ### Son of David | 大卫的子孙
 
-A descendant of King David. The angel called Joseph son of David. It is also a title for Jesus: Matthew’s genealogy opens with it, and two blind men and the crowds in Jerusalem called Jesus by it.<br>
-大卫王的后代。天使称约瑟为大卫的子孙。这也是对耶稣的称呼：马太福音的家谱以它开头；两个瞎子和耶路撒冷的众人，都这样称呼耶稣。
+A descendant of King David. The angel called Joseph son of David. It is also a title for Jesus: Matthew’s genealogy opens with it, and two blind men and the crowds going with Jesus toward Jerusalem called him by it.<br>
+大卫王的后代。天使称约瑟为大卫的子孙。这也是对耶稣的称呼：马太福音的家谱以它开头；两个瞎子，以及和耶稣一起往耶路撒冷去的众人，都这样称呼他。
 
 **Read | 阅读：** Matthew 1:1; Matthew 1:6; Matthew 1:20; Matthew 9:27; Matthew 21:9–10 / 马太福音 1:1；马太福音 1:6；马太福音 1:20；马太福音 9:27；马太福音 21:9–10
 
@@ -1319,8 +1335,10 @@ God deals with sin and opens the way to restored relationship. Read the passage 
 <a id="justification"></a>
 ### Justification | 称义
 
-God’s declaration that people are right with him through Christ, received by faith. These notes distinguish this acceptance from the changed life that follows.<br>
-神借着基督接纳人，宣告人与祂的关系归正，人凭信领受。本库笔记把这份接纳，与随后生命的改变分开说明。
+God puts people right with him through Christ, and they receive this by faith. Protestant teaching usually calls it God’s declaration and distinguishes it from the changed life that follows, as these notes do. Catholic teaching includes inner renewal in it.<br>
+神借着基督使人与祂的关系归正，人凭信领受。新教的教导通常说这是神的宣告，并把它与随后生命的改变分开说明，本库笔记也是这样。天主教的教导把内在的更新也包括在称义之内。
+
+**Sources | 来源：** [Westminster Larger Catechism 77 / 《威斯敏斯特大要理问答》第 77 问](https://biblehub.com/library/anonymous/the_westminster_larger_catechism/question_77_0_0_wherein_do_justification.htm) · [Joint Declaration on Justification 23, 26 / 《关于称义教义的联合声明》第 23、26 段](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-occidentale/luterani/dialogo/documenti-di-dialogo/1999-dichiarazione-congiunta-sulla-dottrina-della-giustificazion/en.html) · [Catechism of the Catholic Church 1989 / 《天主教教理》1989 条](https://www.vatican.va/archive/ENG0015/__P6Y.HTM)
 
 [Use in the study route | 在研读路线中查看](../Bilingual_Notes/2026-03-15_Sunday_Hunger_Mercy_and_Purity.md)
 
