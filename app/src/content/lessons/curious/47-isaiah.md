@@ -25,7 +25,7 @@ scripture:
       en: "But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed."
 reflect:
   - { zh: "以赛亚看见神的圣洁，第一个反应是“祸哉！我灭亡了！”你对神的圣洁有什么感受？", en: "When Isaiah saw God's holiness, his first response was, “Woe is me! For I am undone!” How do you respond to God's holiness?" }
-  - { zh: "“但那等候耶和华的必重新得力。”你现在在哪件事上需要等候神、重新得力？", en: "“Those who wait for Yahweh will renew their strength.” Where do you need to wait on God and be renewed now?" }
+  - { zh: "“但那等候耶和华的必重新得力。”（赛 40:31）你现在在哪件事上需要等候神、重新得力？", en: "“Those who wait for Yahweh will renew their strength” (Isaiah 40:31). Where do you need to wait on God and be renewed now?" }
 check:
   - q: { zh: "以赛亚看见主坐在宝座上，就说自己是嘴唇不洁的人，要灭亡了。一个撒拉弗怎样待他（赛 6:6-7）？", en: "Isaiah saw the Lord on his throne and said that he was undone, a man of unclean lips. What did one of the seraphim do for him (Isaiah 6:6-7)?" }
     section: 1
@@ -51,7 +51,7 @@ check:
       - { left: { zh: "9 章", en: "Chapter 9" }, right: { zh: "一个婴孩，坐大卫的宝座", en: "A child for David's throne" } }
       - { left: { zh: "40 章", en: "Chapter 40" }, right: { zh: "安慰神的百姓", en: "Comfort for God's people" } }
       - { left: { zh: "53 章", en: "Chapter 53" }, right: { zh: "受苦的仆人", en: "The suffering servant" } }
-    explain: { zh: "见以赛亚书 6:8、9:6-7、40:1 和 53:3-5。40 章开始，说话的对象是被掳到巴比伦的人。", en: "See Isaiah 6:8, 9:6-7, 40:1 and 53:3-5. From chapter 40 on, the words are for the people exiled in Babylon." }
+    explain: { zh: "见以赛亚书 6:8、9:6-7、40:1 和 53:3-5。40 到 55 章主要是对被掳到巴比伦的人说的。", en: "See Isaiah 6:8, 9:6-7, 40:1 and 53:3-5. Chapters 40 to 55 speak mainly to the people exiled in Babylon." }
 sources:
   - label: { zh: "Charles Souvay，“以赛亚”（《天主教百科全书》1910，New Advent）", en: "Charles Souvay, “Isaias” (Catholic Encyclopedia, 1910, New Advent)" }
     url: "https://www.newadvent.org/cathen/08179b.htm"
@@ -75,8 +75,8 @@ sources:
 
 ## 看见圣者 | Seeing the Holy One
 
-乌西雅王死的那年，以赛亚看见主坐在高高的宝座上。撒拉弗在上面侍立，彼此呼喊：“圣哉！圣哉！圣哉！万军之耶和华；他的荣光充满全地！”（赛 6:1-3）。<br>
-In the year King Uzziah died, Isaiah saw the Lord sitting on a high throne. Seraphim stood above him and called to one another, “Holy, holy, holy, is Yahweh of Armies! The whole earth is full of his glory!” (Isaiah 6:1-3).
+乌西雅王死的那年，以赛亚看见主坐在高高的宝座上。撒拉弗是有六个翅膀的天上侍者，他们在上面侍立，彼此呼喊：“圣哉！圣哉！圣哉！万军之耶和华；他的荣光充满全地！”（赛 6:1-3）。<br>
+In the year King Uzziah died, Isaiah saw the Lord sitting on a high throne. Seraphim, heavenly attendants with six wings, stood above him and called to one another, “Holy, holy, holy, is Yahweh of Armies! The whole earth is full of his glory!” (Isaiah 6:1-3).
 
 以赛亚说：“祸哉！我灭亡了！因为我是嘴唇不洁的人，又住在嘴唇不洁的民中”（赛 6:5）。<br>
 Isaiah said, “Woe is me! For I am undone, because I am a man of unclean lips, and I dwell among a people of unclean lips” (Isaiah 6:5).
@@ -105,8 +105,8 @@ The medieval Jewish commentator Rashi understood the child as Hezekiah, king of 
 40 章开始，语气变了：“你们要安慰，安慰我的百姓”（赛 40:1）。后面几章对被掳到巴比伦的人说话，还提到波斯王塞鲁士的名字（赛 45:1）。<br>
 From chapter 40 the tone changes: “Comfort, comfort my people” (Isaiah 40:1). The chapters that follow speak to the people exiled in Babylon, and they name Cyrus, king of Persia (Isaiah 45:1).
 
-这些话是谁写的，读者看法不同。有人认为全书都出于以赛亚，因为神能让先知预先说到将来的事。许多现代学者认为，40 章以后出于后来的作者，因为这些话是对已经被掳的人说的。<br>
-Readers differ on who wrote these words. Some hold that the whole book comes from Isaiah, because God can let a prophet speak of things far ahead. Many modern scholars hold that chapter 40 onward comes from later writers, because these words speak to people already in exile.
+这些话是谁写的，读者看法不同。有人认为全书都出于以赛亚，因为神能让先知预先说到将来的事。大多数现代学者认为，40 章以后出于后来的作者，因为 40 到 55 章是对已经被掳的人说的，56 章以后又像是对已经回乡的人说的。<br>
+Readers differ on who wrote these words. Some hold that the whole book comes from Isaiah, because God can let a prophet speak of things far ahead. Most modern scholars hold that chapter 40 onward comes from later writers, because chapters 40 to 55 speak to people already in exile, and chapter 56 onward seems to speak to people who have returned.
 
 ## 受苦的仆人 | The suffering servant
 

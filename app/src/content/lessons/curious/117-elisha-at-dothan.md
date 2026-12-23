@@ -97,5 +97,5 @@ Elisha said that the king must not strike them. He was to give them food and wat
 和平没有一直保持下去。经文接着说，此后亚兰王便哈达聚集全军，围困撒马利亚（王下 6:24）。<br>
 The peace did not last for good. The text goes on to say that after this Benhadad king of Syria gathered all his army and besieged Samaria (2 Kings 6:24).
 
-保罗后来也对信徒说：“你的仇敌若饿了，就给他吃，若渴了，就给他喝”（罗 12:20）。<br>
-Paul later also told believers, “If your enemy is hungry, feed him. If he is thirsty, give him a drink” (Romans 12:20).
+保罗后来也对信徒说：“你的仇敌若饿了，就给他吃，若渴了，就给他喝”（罗 12:20）。善待仇敌，不等于要留在伤害你的人身边。你可以先保护自己的安全。<br>
+Paul later also told believers, “If your enemy is hungry, feed him. If he is thirsty, give him a drink” (Romans 12:20). Being kind to an enemy does not mean staying with someone who hurts you. You may keep yourself safe first.

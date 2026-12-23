@@ -24,7 +24,7 @@ scripture:
       zh: "耶何耶大死后，犹大的众首领来朝拜王；王就听从他们。"
       en: "Now after the death of Jehoiada, the princes of Judah came, and bowed down to the king. Then the king listened to them."
 reflect:
-  - { zh: "约阿施的信仰好像是借来的，耶何耶大一死就不见了。你的信仰有多少是靠着别人，有多少是你自己和神的关系？", en: "Joash's faith seems to have been borrowed, and it vanished when Jehoiada died. How much of your faith rests on others, and how much is your own relationship with God?" }
+  - { zh: "耶何耶大在世的时候，约阿施行正事；耶何耶大死后，他听从了别人。你的信仰有多少是靠着别人，有多少是你自己和神的关系？", en: "Joash did right while Jehoiada lived, and he listened to others after Jehoiada died. How much of your faith rests on others, and how much is your own relationship with God?" }
   - { zh: "约示巴冒险藏起婴孩约阿施，耶何耶大教导他多年。你可以怎样保护和教导身边的下一代？", en: "Jehosheba risked her life to hide the infant Joash, and Jehoiada taught him for years. How could you protect and teach the next generation around you?" }
 check:
   - q: { zh: "亚她利雅篡了犹大的王位，约阿施藏在圣殿里。第七年，祭司耶何耶大先做了什么（王下 11:4）？", en: "Athaliah had seized the throne of Judah, and the boy Joash was hidden in the temple. In the seventh year, what did the priest Jehoiada do first (2 Kings 11:4)?" }

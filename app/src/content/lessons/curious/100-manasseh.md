@@ -89,8 +89,8 @@ Manasseh took away the foreign gods and the idol in the temple, and he threw the
 
 ## 两卷书怎样说 | What the two books say
 
-列王纪没有记玛拿西的祷告。列王纪说，犹大后来受祸，是因为他的罪和他所流无辜人的血（王下 24:3-4）。历代志记下他的祷告，也记下神垂听了他。<br>
-Kings does not record Manasseh's prayer. It says that disaster came on Judah later because of his sins and the innocent blood he had shed (2 Kings 24:3-4). Chronicles records his prayer, and that God heard him.
+列王纪没有记玛拿西的祷告。列王纪说，犹大后来受祸，是因为他的罪和他所流无辜人的血（王下 24:3）。它还说，耶和华决不肯赦免这流血的罪（王下 24:4）。历代志记下他的祷告，也记下神垂听了他。两卷书没有解释这两件事怎样合在一起。<br>
+Kings does not record Manasseh's prayer. It says that disaster came on Judah later because of his sins and the innocent blood he had shed (2 Kings 24:3). It also says that Yahweh would not pardon this bloodshed (2 Kings 24:4). Chronicles records his prayer, and that God heard him. The books do not explain how these two things fit together.
 
 神听了玛拿西，被他害死的人却没有活过来。今天，伤害过你的人说自己悔改了，你也不必因此回到危险里。<br>
 God heard Manasseh, but the people he had killed did not come back to life. Today, if someone who hurt you says that he has repented, you do not have to go back into danger because of it.
@@ -100,5 +100,5 @@ God heard Manasseh, but the people he had killed did not come back to life. Toda
 神借先知以西结说，他不喜悦恶人死亡，他喜悦恶人回头离开所行的道存活（结 18:23）。以赛亚书也说：“你们的罪虽像朱红，必变成雪白”（赛 1:18）。<br>
 Through the prophet Ezekiel God said that he has no pleasure in the death of the wicked; he wants them to turn from their way and live (Ezekiel 18:23). Isaiah also says, “Though your sins are as scarlet, they shall be as white as snow” (Isaiah 1:18).
 
-做过许多恶事的玛拿西向神祷告，神听了他。一个人觉得自己坏到没有盼望的时候，也可以这样来到神面前。<br>
-Manasseh had done much evil, and when he prayed, God heard him. A person who feels too bad to have any hope can come to God in the same way.
+做过许多恶事的玛拿西向神祷告，神听了他。一个人觉得自己坏到没有盼望的时候，也可以这样来到神面前。如果你在绝望中想过伤害自己，请马上联系当地的紧急服务或危机热线，也告诉身边可信任的人。<br>
+Manasseh had done much evil, and when he prayed, God heard him. A person who feels too bad to have any hope can come to God in the same way. If you have thought of hurting yourself in despair, contact your local emergency services or a crisis line right away, and tell someone you trust.

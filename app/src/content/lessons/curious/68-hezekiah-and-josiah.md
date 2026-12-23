@@ -75,7 +75,7 @@ sources:
 ## 希西家除掉偶像 | Hezekiah removes the idols
 
 希西家作犹大王，倚靠耶和华。他废去邱坛，毁坏柱像，砍下木偶（王下 18:3-5）。邱坛是人在圣殿以外献祭烧香的地方（王下 14:4；18:22）。<br>
-Hezekiah was king of Judah, and he trusted Yahweh. He removed the high places, broke the pillars and cut down the Asherah (2 Kings 18:3-5). The high places were sites away from the temple where people sacrificed and burned incense (2 Kings 14:4; 18:22).
+Hezekiah was king of Judah, and he trusted Yahweh. He removed the high places, broke the pillars and cut down the Asherah, a wooden idol (2 Kings 18:3-5). The high places were sites away from the temple where people sacrificed and burned incense (2 Kings 14:4; 18:22).
 
 他还打碎了一条铜蛇。那是摩西在旷野照神的吩咐造的，被蛇咬的人望它就活了（民 21:8-9）。<br>
 He also broke a bronze serpent in pieces. Moses had made it in the wilderness at God's command, and people bitten by snakes looked at it and lived (Numbers 21:8-9).
@@ -86,7 +86,7 @@ He also broke a bronze serpent in pieces. Moses had made it in the wilderness at
 Sennacherib king of Assyria took the fortified cities of Judah. Hezekiah gave him all the silver in the temple and the palace, and he cut the gold from the temple doors and sent it too (2 Kings 18:13-16). The king of Assyria still sent a great army to Jerusalem, and later a threatening letter. Hezekiah went up to the temple with the letter, “spread it before Yahweh,” and asked God to save them (2 Kings 18:17; 19:14-19).
 
 列王纪说，耶和华的使者当夜击杀亚述营中的人，西拿基立就回尼尼微去了（王下 19:35-36）。<br>
-Kings says that Yahweh's angel struck the Assyrian camp that night, and Sennacherib went back to Nineveh (2 Kings 19:35-36).
+Kings says that Yahweh's angel struck down the men in the Assyrian camp that night, and Sennacherib went back to Nineveh (2 Kings 19:35-36).
 
 西拿基立自己的年鉴说，他攻取了希西家 46 座坚固城。年鉴没有说他攻下了耶路撒冷。<br>
 Sennacherib's own annals say that he took 46 of Hezekiah's fortified cities. They do not say that he took Jerusalem.
@@ -101,8 +101,8 @@ Shaphan the scribe read the book to the king. When Josiah heard its words, he to
 
 ## 约西亚带领百姓 | Josiah leads the people
 
-约西亚叫人去求问耶和华，他们就去见女先知户勒大（王下 22:12-14）。神借她说，约西亚在神面前自卑，神已经应允他（王下 22:18-19）。约西亚把约书念给百姓听，和他们一同立约（王下 23:2-3）。<br>
-Josiah sent men to inquire of Yahweh, and they went to the prophetess Huldah (2 Kings 22:12-14). Through her God said that Josiah had humbled himself and that God had heard him (2 Kings 22:18-19). Josiah read the book of the covenant to the people, and they joined in the covenant (2 Kings 23:2-3).
+约西亚叫人去求问耶和华，他们就去见女先知户勒大（王下 22:12-14）。神借她说，灾祸仍要临到这地。约西亚在神面前自卑，所以他不会亲眼看见这灾祸（王下 22:16-20）。约西亚把约书念给百姓听，和他们一同立约（王下 23:2-3）。<br>
+Josiah sent men to inquire of Yahweh, and they went to the prophetess Huldah (2 Kings 22:12-14). Through her God said that disaster would still come on the land. Because Josiah had humbled himself, he would not see it himself (2 Kings 22:16-20). Josiah read the book of the covenant to the people, and they joined in the covenant (2 Kings 23:2-3).
 
 他除掉殿里为别神所造的东西，拆了各处的坛，也杀了撒马利亚各城邱坛的祭司（王下 23:4-20）。然后他吩咐百姓守逾越节（王下 23:21）。<br>
 He removed the things made for other gods from the temple, tore down altars in many places, and also killed the priests of the high places in the cities of Samaria (2 Kings 23:4-20). Then he told the people to keep the Passover (2 Kings 23:21).

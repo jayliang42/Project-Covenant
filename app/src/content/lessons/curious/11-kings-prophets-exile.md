@@ -124,8 +124,8 @@ About 586 BC the Babylonians burned Jerusalem and the temple and carried away ma
 
 ## 回乡以后 | After the return
 
-后来波斯灭了巴比伦。大约主前 538 年，波斯王塞鲁士准许犹太人回去重建圣殿（拉 1:1-4）。尼希米又带领百姓修完了耶路撒冷的城墙（尼 6:15）。<br>
-Later Persia conquered Babylon. About 538 BC the Persian king Cyrus let the Jews go back and rebuild the temple (Ezra 1:1-4). Nehemiah then led the people until the wall of Jerusalem was finished (Nehemiah 6:15).
+后来波斯灭了巴比伦。大约主前 538 年，波斯王塞鲁士准许犹太人回去重建圣殿（拉 1:1-4）。圣殿后来重建完工（拉 6:15）。到了另一位波斯王亚达薛西的时候，尼希米带领百姓修完了耶路撒冷的城墙（尼 2:1；6:15）。<br>
+Later Persia conquered Babylon. About 538 BC the Persian king Cyrus let the Jews go back and rebuild the temple (Ezra 1:1-4). The temple was later finished (Ezra 6:15). In the time of another Persian king, Artaxerxes, Nehemiah led the people until the wall of Jerusalem was finished (Nehemiah 2:1; 6:15).
 
-百姓回了家，可是先知应许的那位王还没有来。基督徒相信，耶稣就是这位王。犹太教不这样认为。<br>
-The people were home, but the king whom the prophets had promised had not yet come. Christians believe that Jesus is this king. Judaism does not hold this belief.
+一部分百姓回了家，可是先知应许的那位王还没有来。基督徒相信，耶稣就是这位王。犹太教不这样认为。<br>
+Some of the people were home, but the king whom the prophets had promised had not yet come. Christians believe that Jesus is this king. Judaism does not hold this belief.

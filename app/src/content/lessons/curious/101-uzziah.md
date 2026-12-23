@@ -35,14 +35,14 @@ check:
       - { zh: "他没有先问过先知以赛亚", en: "He had not asked the prophet Isaiah first" }
     answer: 1
     explain: { zh: "祭司说，给耶和华烧香不是乌西雅的事，是亚伦子孙祭司的事，他们为此分别为圣。乌西雅是王，可是他不是祭司。", en: "The priests said that burning incense to Yahweh was not for Uzziah. It was for the priests, the sons of Aaron, who were consecrated for it. Uzziah was the king, but he was not a priest." }
-  - q: { zh: "历代志说，神降灾给乌西雅，他就长了大痲疯。耶稣遇见一个生来瞎眼的人，门徒问是谁犯了罪。耶稣怎样回答（约 9:3）？", en: "Chronicles says that God struck Uzziah, and he became leprous. When Jesus met a man born blind, his disciples asked who had sinned. What did he answer (John 9:3)?" }
+  - q: { zh: "历代志说，神降灾给乌西雅，他就长了大痲疯。耶稣遇见一个生来瞎眼的人，门徒问，是谁犯了罪，使他生来瞎眼。耶稣怎样回答（约 9:3）？", en: "Chronicles says that God struck Uzziah, and he became leprous. When Jesus met a man born blind, his disciples asked whose sin had caused him to be born blind. What did he answer (John 9:3)?" }
     section: 3
     options:
       - { zh: "这个人自己犯了罪", en: "The man himself" }
       - { zh: "他的父母犯了罪", en: "The man's parents" }
       - { zh: "两者都没有犯罪", en: "Neither he nor his parents" }
     answer: 2
-    explain: { zh: "耶稣说，也不是这人犯了罪，也不是他父母犯了罪。乌西雅的故事讲的是他一个人的事，我们不能用它判断别的病人。", en: "Jesus said that neither the man nor his parents had sinned. Uzziah's story is about one king, and we cannot use it to judge other people who are ill." }
+    explain: { zh: "耶稣说，也不是这人犯了罪，也不是他父母犯了罪。他的意思是，这人瞎眼不是因为谁犯了罪。乌西雅的故事讲的是他一个人的事，我们不能用它判断别的病人。", en: "Jesus said that neither the man nor his parents had sinned. He meant that no one's sin had caused the blindness. Uzziah's story is about one king, and we cannot use it to judge other people who are ill." }
   - type: order
     q: { zh: "犹大王乌西雅一生的几件事，请按先后排好。", en: "Put these events from the life of Uzziah, king of Judah, in order." }
     section: 5
