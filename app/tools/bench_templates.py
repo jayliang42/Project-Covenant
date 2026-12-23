@@ -165,7 +165,7 @@ TEMPLATES = [
         "kind": "date", "lesson": "deeper/286-william-carey", "where": "body",
         "old": ("1793 年 11 月，克理一家到了加尔各答", "In November 1793 Carey and his family arrived in Calcutta"),
         "new": ("1783 年 11 月，克理一家到了加尔各答", "In November 1783 Carey and his family arrived in Calcutta"),
-        "proof": ("这时他到印度已经七年了", "He had been in India seven years"),
+        "proof": ("这时克理到印度已经七年了", "Carey had been in the country seven years"),
         "note": "He arrived in 1793, after the society was founded in 1792 and seven years before December 1800.",
     },
     {
