@@ -55,7 +55,7 @@ check:
 米非波设是约拿单的儿子，扫罗王的孙子。他五岁那年，扫罗和约拿单在同一天战死了（撒上 31:2-6）。消息传来，乳母抱起他就逃。她跑得太急，孩子掉在地上，腿就瘸了（撒下 4:4）。<br>
 Mephibosheth was Jonathan's son and King Saul's grandson. When he was five, Saul and Jonathan died in battle on the same day (1 Samuel 31:2-6). When the news came, his nurse picked him up and fled. In her hurry he fell, and he became lame (2 Samuel 4:4).
 
-许多年以后，大卫作了王。米非波设已经有了一个小儿子（撒下 9:12），住在罗·底巴，在一个叫玛吉的人家里（撒下 9:4）。<br>
+许多年以后，大卫已经作王了。米非波设有了一个小儿子（撒下 9:12），住在罗·底巴，在一个叫玛吉的人家里（撒下 9:4）。<br>
 Years later David was king. By then Mephibosheth had a young son of his own (2 Samuel 9:12). He was living in Lo Debar, in the house of a man named Machir (2 Samuel 9:4).
 
 ## 大卫记得的约 | The covenant David remembered
@@ -74,7 +74,7 @@ Mephibosheth came and bowed to the ground. David told him not to be afraid. He g
 米非波设说自己“不过如死狗一般”（撒下 9:8）。这是在王面前谦卑的说法，大卫从前对扫罗也这样说过自己（撒上 24:14）。<br>
 Mephibosheth called himself “such a dead dog as I am” (2 Samuel 9:8). It was a humble way to speak before a king. David had once spoken of himself to Saul in the same way (1 Samuel 24:14).
 
-从此他坐在王的桌边，像王的儿子一样（撒下 9:11）。他的腿仍然是瘸的（撒下 9:13）。大卫没有要他先好起来，才给他这个位置。<br>
+他坐在王的桌边，像王的儿子一样（撒下 9:11）。他的腿仍然是瘸的（撒下 9:13）。大卫没有要他先好起来，才给他这个位置。<br>
 From then on he sat at the king's table like one of the king's sons (2 Samuel 9:11). He was still lame (2 Samuel 9:13). David did not ask him to be healed before giving him that place.
 
 ## 两个人的说法 | Two accounts

@@ -55,12 +55,12 @@ check:
 所罗门接续父亲大卫作王。神在梦里向他显现，对他说：“你愿我赐你什么？你可以求”（王上 3:5）。<br>
 Solomon became king after his father David. God appeared to him in a dream and said, “Ask for what I should give you” (1 Kings 3:5).
 
-所罗门说自己像个幼童，不知道该怎样作王。他求神给他智慧，好判断百姓的事（王上 3:7-9）。他没有求长寿、财富，也没有求仇敌的性命。神喜悦他所求的，赐他智慧，又加给他富足和尊荣（王上 3:10-13）。<br>
-Solomon said that he was like a little child and did not know how to be king. He asked for wisdom to judge the people (1 Kings 3:7-9). He did not ask for long life, riches or the lives of his enemies. God was pleased, gave him wisdom, and added riches and honour (1 Kings 3:10-13).
+所罗门说自己像个幼童。他求神给他智慧，好判断百姓的事（王上 3:7-9）。他没有求长寿、财富，也没有求仇敌的性命。神喜悦他所求的，赐他智慧，又加给他富足和尊荣（王上 3:10-13）。<br>
+Solomon said that he was like a little child. He asked for wisdom to judge the people (1 Kings 3:7-9). He did not ask for long life, riches or the lives of his enemies. God was pleased, gave him wisdom, and added riches and honour (1 Kings 3:10-13).
 
 ## 两个妇人和一个孩子 | Two women and one child
 
-有两个妇人来见所罗门。她们住在一起，各生了一个男孩。一个孩子夜里死了，两个人都说活着的孩子是自己的，屋里也没有别人可以作证（王上 3:16-22）。<br>
+有两个妇人来见所罗门。她们住在一起，各生了一个男孩。一个孩子夜里死了，两个人都说活着的孩子是自己的，也没有人作证（王上 3:16-22）。<br>
 Two women came to Solomon. They lived in the same house, and each had given birth to a son. One baby died in the night. Both women said that the living child was theirs, and no one else had been in the house to say (1 Kings 3:16-22).
 
 所罗门叫人拿刀来，说：“将活孩子劈成两半，一半给那妇人，一半给这妇人”（王上 3:25）。<br>
@@ -82,8 +82,8 @@ The queen of Sheba heard of his fame and came to test him with hard questions. S
 申命记吩咐以色列的王，不可多立妃嫔，恐怕他的心偏邪（申 17:17）。所罗门却有七百个妃、三百个嫔（王上 11:3）。他年老的时候，跟着妃嫔去拜她们的神，又为那些神建筑邱坛（王上 11:4-8）。<br>
 Deuteronomy tells Israel's king not to take many wives, so that his heart will not turn away (Deuteronomy 17:17). Solomon had seven hundred wives and three hundred concubines (1 Kings 11:3). When he was old, he followed them in worshipping their gods, and he built high places for those gods (1 Kings 11:4-8).
 
-耶和华曾经两次向所罗门显现，吩咐他不可随从别的神。所以耶和华向他发怒，说要把国夺回，但不在他活着的日子（王上 11:9-12）。<br>
-Yahweh had appeared to Solomon twice and had told him not to follow other gods. So Yahweh was angry with him. He said that he would tear the kingdom away, but not in Solomon's lifetime (1 Kings 11:9-12).
+耶和华曾经两次向所罗门显现，吩咐他不可随从别的神。所以耶和华向他发怒，说要把国夺回，但不在他活着的日子，也要给他的儿子留下一个支派（王上 11:9-13）。<br>
+Yahweh had appeared to Solomon twice and had told him not to follow other gods. So Yahweh was angry with him. He said that he would tear the kingdom away, but not in Solomon's lifetime, and that he would leave one tribe to Solomon's son (1 Kings 11:9-13).
 
 ## 比所罗门更大的 | Someone greater than Solomon
 

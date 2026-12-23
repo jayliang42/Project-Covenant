@@ -29,7 +29,7 @@ check:
       - { zh: "他听说了大卫做的事", en: "He had heard what David had done" }
       - { zh: "约押吩咐他守在宫门外", en: "Joab had ordered him to guard the palace door" }
     answer: 0
-    explain: { zh: "乌利亚说，约柜和以色列兵都住在棚里，同伴在田野安营，他不能自己回家吃喝，与妻子同寝。大卫接着要害死的，就是这个人。", en: "Uriah said that the ark and the army were in tents and his companions were camped in the open field, so he could not go home to eat, drink and be with his wife. This was the man David was about to harm." }
+    explain: { zh: "乌利亚说，约柜和以色列兵都住在棚里，同伴在田野安营，他不能自己回家吃喝，与妻子同寝。大卫接着要害死的，就是这个人。", en: "Uriah said that the ark and the army were in tents and his companions were camped in the open field, so he could not go home to eat, drink and be with his wife. This was the man David was about to have killed." }
   - q: { zh: "拿单对大卫讲，有个富户夺了穷人唯一的羊羔来待客。大卫听了，怎样说那个富户（撒下 12:5-6）？", en: "Nathan told David of a rich man who took a poor man's only lamb to feed a guest. What did David say about the rich man (2 Samuel 12:5-6)?" }
     section: 2
     options:
@@ -52,8 +52,8 @@ check:
 
 ## 大卫作的恶 | The evil David did
 
-以色列军兵出去打仗，大卫自己住在耶路撒冷。一天傍晚，他从王宫平顶上看见一个妇人沐浴。有人告诉他，那是乌利亚的妻子拔示巴（撒下 11:1-3）。乌利亚正在前线为他打仗。<br>
-Israel's army went out to war, and David stayed in Jerusalem. One evening, from the palace roof, he saw a woman bathing. He was told that she was Bathsheba, the wife of Uriah (2 Samuel 11:1-3). Uriah was away at the front, fighting for David.
+军兵出去打仗，大卫住在耶路撒冷。一天傍晚，他从王宫平顶上看见一个妇人沐浴。有人告诉他，那是乌利亚的妻子拔示巴（撒下 11:1-3）。乌利亚正在前线为他打仗。<br>
+The army went out to war, and David stayed in Jerusalem. One evening, from the palace roof, he saw a woman bathing. He was told that she was Bathsheba, the wife of Uriah (2 Samuel 11:1-3). Uriah was away at the front, fighting for David.
 
 大卫仍然差人把她接来，与她同房，她就怀了孕（撒下 11:4-5）。经文责备的是大卫，没有责备拔示巴（撒下 11:27；12:9）。<br>
 David still sent messengers to bring her, and he slept with her. She became pregnant (2 Samuel 11:4-5). The text blames David for this. It does not blame Bathsheba (2 Samuel 11:27; 12:9).
@@ -66,8 +66,8 @@ David tried to cover it up. He called Uriah back and told him to go home, but Ur
 乌利亚说，军兵还在田野安营，他不能回家享受（撒下 11:11）。大卫就写信给约押，叫他把乌利亚派到阵势极险之处，然后退后，使他被杀（撒下 11:14-15）。乌利亚死了，大卫娶了拔示巴。“但大卫所行的这事，耶和华甚不喜悦”（撒下 11:27）。<br>
 Uriah said that he could not go home to enjoy himself while the army was camped in the field (2 Samuel 11:11). So David wrote to Joab. He told him to put Uriah where the fighting was fiercest and then draw back, so that Uriah would be killed (2 Samuel 11:14-15). Uriah died, and David married Bathsheba. “But the thing that David had done displeased Yahweh” (2 Samuel 11:27).
 
-耶和华差遣先知拿单去见大卫。拿单讲了一个故事：富户有许多牛羊，穷人只有一只小母羊羔，看它像女儿一样。富户来了客人，他舍不得自己的羊，就取了穷人的羊羔（撒下 12:1-4）。<br>
-Yahweh sent the prophet Nathan to David. Nathan told a story. A rich man had many flocks and herds. A poor man had one little ewe lamb, and it was like a daughter to him. When a guest came, the rich man would not use a sheep of his own. He took the poor man's lamb (2 Samuel 12:1-4).
+耶和华差遣先知拿单去见大卫。拿单讲了一个故事：富户有许多牛羊，穷人只有一只小母羊羔，看它像女儿一样。富户来了客人，却取了穷人的羊羔（撒下 12:1-4）。<br>
+Yahweh sent the prophet Nathan to David. Nathan told a story. A rich man had many flocks and herds. A poor man had one little ewe lamb, and it was like a daughter to him. When a guest came, the rich man took the poor man's lamb (2 Samuel 12:1-4).
 
 ## “你就是那人！” | “You are the man”
 
@@ -77,21 +77,21 @@ David was very angry. He said that the rich man deserved to die and must repay f
 大卫没有辩解，说：“我得罪耶和华了！”拿单说，耶和华已经除掉他的罪，他必不至于死（撒下 12:13）。<br>
 David made no excuse. He said, “I have sinned against Yahweh.” Nathan told him that Yahweh had put away his sin and that he would not die (2 Samuel 12:13).
 
-他得了赦免，他做的事仍然有后果。乌利亚已经死了。拿单又说，刀剑必不离开大卫的家（撒下 12:10）。<br>
-He was forgiven, and what he had done still had consequences. Uriah was dead. Nathan also said that the sword would not depart from David's house (2 Samuel 12:10).
+他得了赦免，他做的事仍有后果。拿单在大卫认罪以前就说过，刀剑必不离开大卫的家（撒下 12:10）。<br>
+He was forgiven, and what he had done still had consequences. Before David confessed, Nathan had already said that the sword would not depart from David's house (2 Samuel 12:10).
 
 ## 孩子的死 | The death of the child
 
-拿单说，拔示巴生的这个孩子会死。孩子得了重病，大卫禁食，恳求神，终夜躺在地上。到第七日，孩子死了（撒下 12:14-18）。大卫安慰了拔示巴（撒下 12:24）。<br>
-Nathan said that the child Bathsheba bore would die. The child became very sick. David fasted, begged God for him and lay all night on the ground. On the seventh day the child died (2 Samuel 12:14-18). David comforted Bathsheba (2 Samuel 12:24).
+拔示巴生的孩子得了重病。大卫禁食，恳求神。第七日，孩子死了（撒下 12:15-18）。大卫安慰了拔示巴（撒下 12:24）。孩子生病以前，拿单对大卫说过：“只是你行这事，叫耶和华的仇敌大得亵渎的机会，故此，你所得的孩子必定要死”（撒下 12:14）。<br>
+The child Bathsheba bore became very sick. David fasted and begged God for him. On the seventh day the child died (2 Samuel 12:15-18). David comforted Bathsheba (2 Samuel 12:24). Before the child was sick, Nathan had told David, “because by this deed you have given great occasion to Yahweh’s enemies to blaspheme, the child also who is born to you will surely die” (2 Samuel 12:14).
 
 拿单的话是针对这一个孩子对大卫说的，不能用来解释别的孩子为什么去世。有人问耶稣，一个人生来瞎眼是因为谁犯了罪，耶稣说，不是这人犯了罪，也不是他父母犯了罪（约 9:1-3）。如果你失去过孩子，请不要把这个故事理解成是你造成的。你的伤痛很重，可以找一个信任的人陪着你。<br>
 Nathan spoke these words to David about this one child. They do not explain why other children die. When people asked Jesus whose sin had caused a man to be born blind, he said it was neither the man's sin nor his parents' (John 9:1-3). If you have lost a child, please do not take this story to mean that you caused it. Your grief is heavy, and you can ask someone you trust to be with you.
 
 ## 诗篇 51 篇 | Psalm 51
 
-和合本诗篇 51 篇的标题说，拿单来见大卫以后，大卫作了这首诗。诗里求神涂抹他的过犯（诗 51:1），也求神为他造清洁的心（诗 51:10）。他说，忧伤痛悔的心，神必不轻看（诗 51:17）。<br>
-The heading of Psalm 51 in the Chinese Union Version says that David wrote it after Nathan came to him. The psalm asks God to blot out his transgressions (Psalm 51:1) and to create in him a clean heart (Psalm 51:10). It says that God will not despise a broken and contrite heart (Psalm 51:17).
+诗篇 51 篇的标题把这首诗和拿单来见大卫的事连在一起。诗人求神为他造清洁的心（诗 51:10）。<br>
+The heading of Psalm 51 links it to the time when Nathan came to David. The psalmist asks God to create in him a clean heart (Psalm 51:10).
 
-新约也说，我们若认自己的罪，神必赦免（约壹 1:9）。认罪也包括面对我们伤害过的人。大卫伤害了乌利亚和拔示巴。<br>
-The New Testament also says that if we confess our sins, God will forgive us (1 John 1:9). Confession also means facing the people we have harmed. David had harmed Uriah and Bathsheba.
+新约说，我们若认自己的罪，神必赦免（约壹 1:9）。认罪也包括承认我们伤害了谁，并且承担后果。受伤害的人不必因此去见伤害他的人。<br>
+The New Testament says that if we confess our sins, God will forgive us (1 John 1:9). Confession also means admitting whom we have harmed and accepting the consequences. A person who was harmed does not have to meet the one who harmed them.

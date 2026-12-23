@@ -49,10 +49,10 @@ check:
     section: 3
     options:
       - { zh: "说得很对，只是太严厉", en: "It was right but too harsh" }
-      - { zh: "不如约伯说的是", en: "It was not right, as Job's words were" }
+      - { zh: "说得不对，约伯说得对", en: "It was wrong; Job had spoken rightly" }
       - { zh: "和约伯说的一样，都错了", en: "It was as wrong as what Job said" }
     answer: 1
-    explain: { zh: "神对以利法说，他的怒气向他和他两个朋友发作。他们替神讲道理，却说得不对。", en: "God told Eliphaz that he was angry with him and his two friends. They had argued on God's behalf, and what they said was not right." }
+    explain: { zh: "神对以利法说，他的怒气向他和他两个朋友发作。和合本把神的话译作“你们议论我不如我的仆人约伯说的是”。", en: "God told Eliphaz that he was angry with him and his two friends. He said, “you have not spoken of me the thing that is right, as my servant Job has.”" }
   - type: match
     q: { zh: "约伯记里，这些话是谁说的？", en: "In the book of Job, who said what?" }
     section: 4
@@ -74,27 +74,27 @@ In one day Job lost his livestock, his servants and his ten children (Job 1:13-1
 
 ## 约伯和朋友的辩论 | Job and his friends argue
 
-三个朋友来了，陪约伯坐了七天，没有说话（伯 2:13）。后来约伯开口咒诅自己的生日（伯 3:1-3）。朋友们就讲起道理来。以利法说：“无辜的人有谁灭亡？”（伯 4:7）。他们的意思是，约伯受苦，证明他有罪。<br>
-Three friends came and sat with Job for seven days without speaking (Job 2:13). Then Job spoke and cursed the day of his birth (Job 3:1-3). His friends began to argue with him. Eliphaz said, “whoever perished, being innocent?” (Job 4:7). They meant that Job's suffering proved his guilt.
+三个朋友陪约伯坐了七天，没有说话（伯 2:13）。后来约伯咒诅自己的生日（伯 3:1-3）。朋友们就讲起道理来。以利法说：“无辜的人有谁灭亡？”（伯 4:7）。他们的意思是，约伯受苦，证明他有罪。<br>
+Three friends sat with Job for seven days without speaking (Job 2:13). Then Job cursed the day of his birth (Job 3:1-3). His friends began to argue with him. Eliphaz said, “whoever perished, being innocent?” (Job 4:7). They meant that Job's suffering proved his guilt.
 
-约伯不肯承认没有犯过的罪（伯 27:5）。他想到神面前去问个明白（伯 23:3-5）。他也说：“我知道我的救赎主活着”（伯 19:25）。后来年轻的以利户也说了很长的话（伯 32:6）。<br>
+约伯不肯承认没有犯过的罪（伯 27:5）。他想到神面前去问（伯 23:3-5）。他也说：“我知道我的救赎主活着”（伯 19:25）。后来年轻的以利户也说了很长的话（伯 32:6）。<br>
 Job would not admit to sins he had not committed (Job 27:5). He wanted to come before God and ask him (Job 23:3-5). He also said, “I know that my Redeemer lives” (Job 19:25). Later a younger man, Elihu, spoke at length too (Job 32:6).
 
 ## 神从旋风中说话 | God speaks from the whirlwind
 
-神从旋风中回答约伯，问他：“我立大地根基的时候，你在哪里呢？”（伯 38:4）。神讲到他所造的大地、海洋、星辰和野兽（伯 38-39 章）。他没有提起天上的对话，也没有说约伯为什么受苦。<br>
-God answered Job from the whirlwind. He asked, “Where were you when I laid the foundations of the earth?” (Job 38:4). He spoke of the earth, the sea, the stars and the wild animals that he had made (Job 38-39). He did not mention the conversation in heaven or tell Job why he had suffered.
+神从旋风中回答约伯，问他：“我立大地根基的时候，你在哪里呢？”（伯 38:4）。他又讲到海洋、星辰和野兽（伯 38-39 章）。他没有提起天上的对话，也没有说约伯为什么受苦。<br>
+God answered Job from the whirlwind. He asked, “Where were you when I laid the foundations of the earth?” (Job 38:4). He went on to speak of the sea, the stars and the wild animals (Job 38-39). He did not mention the conversation in heaven or tell Job why he had suffered.
 
 约伯说：“我从前风闻有你，现在亲眼看见你”（伯 42:5）。他承认自己说了不明白的事（伯 42:3）。他没有得到解释，却遇见了神。<br>
 Job said, “I had heard of you by the hearing of the ear, but now my eye sees you” (Job 42:5). He admitted that he had spoken of things he did not understand (Job 42:3). He received no explanation, but he met God.
 
 ## 故事的结局 | How the story ends
 
-神向以利法和另外两个朋友发怒，说他们议论神，不如约伯说的是（伯 42:7）。所以，人不能用这卷书对受苦的人说：“你一定犯了罪。”<br>
+神向以利法和另外两个朋友发怒，说他们议论神说得不对，约伯说得对（伯 42:7）。所以，人不能用这卷书对受苦的人说：“你一定犯了罪。”<br>
 God was angry with Eliphaz and the other two friends. He said that they had not spoken rightly of him, as Job had (Job 42:7). So no one can use this book to tell a suffering person, “You must have sinned.”
 
-约伯为朋友祷告。神使他从苦境转回，赐给他的比从前加倍（伯 42:10）。他的弟兄姊妹来安慰他（伯 42:11）。这卷书没有告诉我们，别的受苦的人为什么受苦。<br>
-Job prayed for his friends. God restored him and gave him twice as much as before (Job 42:10). His brothers and sisters came and comforted him (Job 42:11). The book does not tell us why other people suffer.
+约伯为朋友祷告。神赐给他的比从前加倍（伯 42:10）。他后来又有了十个儿女（伯 42:13）。经文没有说，他们能代替死去的孩子。这卷书没有告诉我们，别的受苦的人为什么受苦。<br>
+Job prayed for his friends. God gave him twice as much as before (Job 42:10). Later he had ten more children (Job 42:13). The text does not say that they took the place of the children who died. The book does not tell us why other people suffer.
 
 ## 如果你正在受苦 | If you are suffering now
 
