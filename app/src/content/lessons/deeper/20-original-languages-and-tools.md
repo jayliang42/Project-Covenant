@@ -25,7 +25,7 @@ scripture:
   - ref: 马可福音 5:41
     refEn: Mark 5:41
     text:
-      zh: "就拉着孩子的手，对她说：“大利大，古米！”"
+      zh: "就拉着孩子的手，对她说：“大利大，古米！”（翻出来就是说：“闺女，我吩咐你起来！”）"
       en: "Taking the child by the hand, he said to her, “Talitha cumi!” which means, being interpreted, “Girl, I tell you, get up!”"
 reflect:
   - { zh: "你平时用几个译本读经？挑一段经文，对照两个译本，看看有哪些地方不同。", en: "How many translations do you use when you read? Pick a passage, compare two translations, and see where they differ." }

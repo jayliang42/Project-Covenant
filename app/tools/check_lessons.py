@@ -77,7 +77,7 @@ def cjk(t: str) -> str:
 
 
 def zhcore(t: str) -> str:
-    return cjk(re.sub(r"（[^）]*）", "", t))
+    return cjk(bible.zh_without_notes(t))
 
 
 def contained(part: str, whole: str) -> bool:

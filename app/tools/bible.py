@@ -129,6 +129,17 @@ def web(name: str, ch: int, v: int) -> str:
     return _pair(name, ch, v)[0]
 
 
+# The Union Version uses round brackets for two things: notes of its translators, and words that belong to the verse.
+ZH_NOTE = re.compile(
+    r"或译|或作|或名|或无|约有|原文|古卷|原有|有译|又名|又作|下同|细拉|就是|意思|的诗|伶长|诗歌|第?[一二三四五六七八九十百]+章|[一二三四五六七八九十]+节"
+)
+
+
+def zh_without_notes(t: str) -> str:
+    """Chinese verse text without the translators' notes. Bracketed words of the verse itself stay (Luke 8:2, Mark 5:41)."""
+    return re.sub(r"（[^（）]*）", lambda m: "" if ZH_NOTE.search(m[0]) and "翻出来" not in m[0] else m[0], t)
+
+
 def chi(name: str, ch: int, v: int) -> str:
     return _pair(name, ch, v)[1]
 

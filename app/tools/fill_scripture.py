@@ -18,7 +18,7 @@ import bible  # noqa: E402
 
 def zh_text(vs) -> str:
     t = "".join(bible.chi(n, c, v) for n, c, v in vs)
-    t = re.sub(r"（[^）]*）", "", t)
+    t = bible.zh_without_notes(t)
     t = bible.zh_quotes(t).replace("•", "·")
     if t.count("（") != t.count("）"):
         t = t.replace("（", "").replace("）", "")
