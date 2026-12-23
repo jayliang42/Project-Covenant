@@ -3,14 +3,15 @@ title:
   zh: "马可福音（一）：这到底是谁？（1:1–8:26）"
   en: "Mark (1): Who then is this? (1:1–8:26)"
 summary:
-  zh: "马可福音是最短的福音书，适合第一次从头读到尾。这卷书的背景，以及前半部分耶稣在加利利的教导和作为。"
-  en: "Mark, the shortest Gospel, is a good one to read straight through first. Its background, and the first half: Jesus' teaching and deeds in Galilee."
+  zh: "马可福音是四卷福音书里最短的一卷。这一课陪你读前半卷，分成四份。每一份都说明读哪几章，可以留意什么。"
+  en: "Mark is the shortest of the four Gospels. This lesson goes with you through the first half, in four parts. For each part it says which chapters to read and what to look out for."
 unit: gospel
 order: 1
-minutes: 8
+minutes: 7
 status: published
 review: checked
 art: galilee-boat
+steps: true
 scripture:
   - ref: 马可福音 1:14-15
     refEn: Mark 1:14-15
@@ -28,30 +29,46 @@ scripture:
       zh: "他们就大大地惧怕，彼此说：“这到底是谁，连风和海也听从他了。”"
       en: "They were greatly afraid, and said to one another, “Who then is this, that even the wind and the sea obey him?”"
 reflect:
-  - { zh: "读马可福音 1–8 章的时候，哪一件事最让你想问“这到底是谁”？", en: "As you read Mark 1–8, which event most makes you ask, “Who then is this?”" }
-  - { zh: "耶稣开口讲的第一句话是“当悔改，信福音”。这句话今天对你是什么意思？", en: "The first words Jesus speaks are “Repent, and believe in the Good News.” What do they mean for you today?" }
+  - { zh: "读马可福音 1:1–8:26 的时候，哪一件事最让你想问“这到底是谁”？", en: "As you read Mark 1:1–8:26, which event most makes you ask, “Who then is this”?" }
+  - { zh: "耶稣传道的时候说：“你们当悔改，信福音！”（可 1:15）这句话今天对你是什么意思？", en: "Jesus preached, “Repent, and believe in the Good News” (Mark 1:15). What do these words mean for you today?" }
 check:
-  - q: { zh: "在马可福音 2 章，耶稣对瘫子说“你的罪赦了”，文士为什么不满？", en: "In Mark 2, Jesus tells the paralysed man, “your sins are forgiven.” Why do the scribes object?" }
+  - type: match
+    q: { zh: "马可福音开头两章里，不同的声音讲到耶稣。这些话是谁说的？", en: "In the first two chapters of Mark, different voices speak about Jesus. Who says each of these things?" }
+    section: 2
+    pairs:
+      - left: { zh: "“你是我的爱子”", en: "“You are my beloved Son”" }
+        right: { zh: "天上来的声音", en: "A voice from the sky" }
+      - left: { zh: "“乃是神的圣者”", en: "“the Holy One of God”" }
+        right: { zh: "会堂里的污鬼", en: "An unclean spirit in the synagogue" }
+      - left: { zh: "“他说僭妄的话了”", en: "“Why does this man speak blasphemies like that?”" }
+        right: { zh: "几个文士", en: "Some of the scribes" }
+      - left: { zh: "“我们从来没有见过这样的事！”", en: "“We never saw anything like this!”" }
+        right: { zh: "看见瘫子行走的众人", en: "The people who saw the paralysed man walk" }
+    explain: { zh: "见马可福音 1:11、1:24、2:7 和 2:12。耶稣叫那个污鬼不要作声（可 1:25）。马可后来说，耶稣不许鬼说话，因为鬼认识他（可 1:34）。", en: "See Mark 1:11, 1:24, 2:7 and 2:12. Jesus tells the unclean spirit to be quiet (Mark 1:25). Mark later says that Jesus did not let the demons speak, because they knew him (Mark 1:34)." }
+  - q: { zh: "许多人来找耶稣，他连饭也顾不得吃。他的亲属听见，就出来要拉住他。他们说他怎样了（可 3:21）？", en: "So many people came to Jesus that he could not even eat. When his family heard this, they went out to take hold of him. What did they say about him (Mark 3:21)?" }
+    section: 3
     options:
-      - { zh: "因为他们认为只有神能赦罪", en: "Because they hold that only God can forgive sins" }
-      - { zh: "因为那天是安息日，不可治病", en: "Because it was the Sabbath, when healing was not allowed" }
-      - { zh: "因为瘫子没有先献祭", en: "Because the man had not offered a sacrifice first" }
-    answer: 0
-    explain: { zh: "文士心里说：“除了神以外，谁能赦罪呢？”耶稣就叫瘫子起来行走，“要叫你们知道，人子在地上有赦罪的权柄”（可 2:10）。", en: "The scribes reason in their hearts that no one can forgive sins but God. Jesus then tells the man to get up and walk, “that you may know that the Son of Man has authority on earth to forgive sins” (Mark 2:10)." }
-  - q: { zh: "早期教会的传统认为，马可写的内容主要来自谁的讲述？", en: "According to early church tradition, whose preaching lies behind what Mark wrote?" }
-    options:
-      - { zh: "保罗", en: "Paul" }
-      - { zh: "彼得", en: "Peter" }
-      - { zh: "约翰", en: "John" }
+      - { zh: "他靠着鬼王赶鬼", en: "That he drove out demons by their prince" }
+      - { zh: "他已经癫狂了", en: "That he was out of his mind" }
+      - { zh: "他得罪了会堂里的人", en: "That he had offended the synagogue" }
     answer: 1
-    explain: { zh: "2 世纪初的帕皮亚说，马可是彼得的传译，把彼得讲述的主的言行准确地写了下来，只是没有按次序。这段话保存在优西比乌的《教会史》里。", en: "Papias, in the early 2nd century, says that Mark was Peter's interpreter and wrote down accurately what Peter related of the Lord's words and deeds, though not in order. The statement is preserved in Eusebius's Church History." }
-  - q: { zh: "耶稣平静风浪以后，门徒彼此说什么？", en: "After Jesus calmed the storm, what did the disciples say to one another?" }
+    explain: { zh: "说他靠鬼王赶鬼的，是从耶路撒冷来的文士（可 3:22）。后来耶稣的母亲和弟兄也来找他（可 3:31）。按使徒行传，耶稣升天以后，他们和门徒一同祷告（徒 1:14）。", en: "Those who said that he drove out demons by their prince were scribes from Jerusalem (Mark 3:22). Later his mother and brothers came looking for him (Mark 3:31). According to Acts, they prayed together with the disciples after Jesus ascended (Acts 1:14)." }
+  - q: { zh: "耶稣回到家乡，在会堂里教训人。同乡听了希奇，却厌弃他。他们提起他的什么（可 6:3）？", en: "Jesus came back to his home town and taught in the synagogue. The people were amazed, and yet they took offence at him. What did they bring up about him (Mark 6:3)?" }
+    section: 4
     options:
-      - { zh: "这到底是谁，连风和海也听从他", en: "Who is this, that even wind and sea obey him?" }
-      - { zh: "我们以后再也不要坐船出海了", en: "We should never go out in a boat again" }
-      - { zh: "这只是一场偶然的天气变化", en: "It was only a chance change in the weather" }
+      - { zh: "他的手艺和他的家人", en: "His trade and his family" }
+      - { zh: "他的门徒从前是渔夫", en: "That his disciples had been fishermen" }
+      - { zh: "他和税吏一同吃过饭", en: "That he had eaten with tax collectors" }
     answer: 0
-    explain: { zh: "耶稣平静风浪，门徒彼此说：“这到底是谁，连风和海也听从他了”（可 4:41）。这一课说，1–8 章记的事，每一件都显出耶稣的权柄。", en: "After Jesus calmed the storm, the disciples asked one another who this was, since even the wind and the sea obeyed him (Mark 4:41). The lesson says the events in chapters 1 to 8 each show Jesus' authority." }
+    explain: { zh: "他们说：“这不是那木匠吗？”又数出他母亲和弟兄的名字。耶稣说，先知在本地、亲属和本家当中不受尊敬（可 6:4）。", en: "They say, “Isn’t this the carpenter?” and they name his mother and brothers. Jesus says that a prophet is without honour in his own country, among his relatives and in his own house (Mark 6:4)." }
+  - q: { zh: "门徒在船上议论没有带饼。耶稣问他们，记不记得一件事。他问的是哪件事（可 8:18-20）？", en: "In the boat the disciples talked about having no bread. Jesus asked whether they remembered something. What was it (Mark 8:18-20)?" }
+    section: 5
+    options:
+      - { zh: "那天晚上，海上的风怎样停了", en: "How the wind on the sea stopped that evening" }
+      - { zh: "他差他们出去，叫他们不带食物", en: "How he sent them out without food" }
+      - { zh: "两次分饼，零碎收拾了多少", en: "How much was gathered up after he twice shared out bread" }
+    answer: 2
+    explain: { zh: "他们答得出来：十二个篮子和七个筐子。耶稣却问：“你们还是不明白吗？”（可 8:21）门徒跟着耶稣，看见了这些事，还需要时间才明白。", en: "They know the answer: twelve baskets, and seven. Yet Jesus asks, “Don’t you understand yet?” (Mark 8:21). The disciples followed Jesus and saw these things, and they still needed time to understand." }
 further:
   - label: { zh: "耶稣的神迹", en: "Miracles of Jesus" }
     path: Bible_Timeline/Miracles_of_Jesus_Bilingual.md
@@ -60,62 +77,62 @@ further:
     path: Bible_Timeline/Bible_By_Book_Bilingual.md
     why: { zh: "查看《马可福音》的概要和它在新约里的位置。", en: "See the outline of Mark and its place in the New Testament." }
 sources:
-  - label: { zh: "帕皮亚残篇和相关说明（Early Christian Writings）", en: "Papias: fragments and notes (Early Christian Writings)" }
-    url: "https://earlychristianwritings.com/papias.html"
+  - label: { zh: "优西比乌《教会史》3.39（New Advent）", en: "Eusebius, Church History 3.39 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/250103.htm"
+    kind: primary
+    supports: { zh: "帕皮亚转述一位长老的话：马可作彼得的翻译，准确地写下所记得的，只是不按次序", en: "Papias passes on the words of an elder: Mark, the interpreter of Peter, wrote down accurately what he remembered, though not in order" }
+  - label: { zh: "《新约简介》第 4 章摘要（叶尔曼，牛津大学出版社）", en: "A Brief Introduction to the New Testament, chapter 4 summary (Ehrman, Oxford University Press)" }
+    url: "https://learninglink.oup.com/access/content/ehrman_briefnt5e-student-resources/ehrman_briefnt5e-chapter-4-summary"
+    kind: reference
+    supports: { zh: "马可福音约写于 70 年", en: "Mark was written around 70 CE" }
   - label: { zh: "《马可福音的独特贡献》（杨百翰大学 Religious Studies Center）", en: "Mark's Unique Contribution (BYU Religious Studies Center)" }
     url: "https://rsc.byu.edu/vol-17-no-2-2016/marks-unique-contribution"
-  - label: { zh: "斯特劳斯《马可福音是谁写的？》（Zondervan Academic）", en: "Mark L. Strauss, Who Wrote the Gospel of Mark? (Zondervan Academic)" }
-    url: "https://zondervanacademic.com/blog/who-wrote-the-gospel-of-mark"
     kind: reference
-    supports: { zh: "早期教会的见证都说作者是马可；传统上认为他就是约翰·马可", en: "The early witnesses name Mark as the author; he is traditionally identified with John Mark" }
+    supports: { zh: "“立刻”这个希腊词在全书出现 41 次，第 1 章里特别多", en: "The Greek word for “immediately” occurs 41 times in the book, especially often in chapter 1" }
 ---
 
-## 这卷书的背景 | About this book
+## 怎样读这卷书 | How to read this book
 
-《马可福音》共 16 章，是四福音里最短的一卷。许多学者认为它也是最早写成的一卷，写作时间在主后 70 年前后。书里没有写作者的名字。早期教会的传统认为作者是马可，传统上也认为他就是《使徒行传》里“称呼马可的约翰”。<br>
-Mark has 16 chapters and is the shortest of the four Gospels. Many scholars think it was also the first to be written, around AD 70. The book does not name its author. Early church tradition names Mark as the writer, and he has traditionally been identified with the “John who was called Mark” of Acts.
+马可福音有 16 章，是四卷福音书里最短的。书里没有写作者的名字。二世纪的帕皮亚转述一位长老的话，说马可记下了彼得所讲的。许多学者估计，它约写于 70 年。<br>
+Mark has 16 chapters and is the shortest of the four Gospels. The book does not name its writer. In the second century Papias passed on the words of an elder, that Mark wrote down what Peter told. Many scholars think that it was written around the year 70.
 
-2 世纪初的帕皮亚说，马可是彼得的传译，他把彼得所讲的主的言行准确地写下来。这卷书的节奏很快，“立刻”一词在希腊文里出现了 41 次，光是第 1 章就有 10 次。<br>
-Papias, in the early 2nd century, says that Mark was Peter's interpreter and wrote down accurately what Peter related of the Lord's words and deeds. The book moves fast. The Greek word for “immediately” occurs 41 times, ten of them in chapter 1 alone.
+这一课把前半卷分成四份，每一份大约十分钟。停在哪里都可以，下次从那里接着读。一边读，一边问两件事：这里说耶稣是谁？人们怎样回应他？<br>
+This lesson divides the first half into four parts of about ten minutes each. You can stop anywhere and go on from there next time. As you read, ask two things. Who does this passage say Jesus is? How do people respond to him?
 
-读的方法很简单：这四课每课读一段，每次读的时候问两个问题。第一，这段经文说耶稣是谁？第二，人们怎样回应他？<br>
-The method is simple. Read one section with each of these four lessons, and ask two questions each time. First, who does this passage say Jesus is? Second, how do people respond to him?
+## 第一份：1:1–3:6 | Part 1: 1:1–3:6
 
-## 开头就说明了主题 | The opening states the theme
+马可第一句就称耶稣为“神的儿子”（可 1:1）。读者一开头就知道了，故事里的人却要慢慢去认识他。<br>
+In his first sentence Mark calls Jesus “the Son of God” (Mark 1:1). The reader knows it from the start, but the people in the story come to know him slowly.
 
-第一句话是：“神的儿子，耶稣基督福音的起头”（可 1:1）。马可一开始就把结论告诉了读者，然后让读者看书里的人怎样一步一步认出这件事。<br>
-The first sentence reads, “The beginning of the Good News of Jesus Christ, the Son of God” (Mark 1:1). Mark gives the reader the conclusion at the outset, and then lets the reader watch people in the story come to see it step by step.
+这几章的事一件接着一件。希腊文里“立刻”这个词，全书有 41 次，第 1 章里特别多。留意有哪些声音讲到耶稣。文士是研究和教导律法的人。3:6 已经有人商议要除灭他。<br>
+In these chapters one event quickly follows another. The Greek word for “immediately” occurs 41 times in the book, and especially often in chapter 1. Notice which voices speak about Jesus. Scribes were people who studied and taught the law. By 3:6 some are already planning to destroy him.
 
-耶稣受洗的时候，有声音从天上来说：“你是我的爱子，我喜悦你”（可 1:11）。然后他开始传道：“日期满了，神的国近了。你们当悔改，信福音！”（可 1:15）<br>
-At Jesus' baptism a voice comes from the sky: “You are my beloved Son, in whom I am well pleased” (Mark 1:11). Then he begins to preach: “The time is fulfilled, and God’s Kingdom is at hand! Repent, and believe in the Good News” (Mark 1:15).
+## 第二份：3:7–4:41 | Part 2: 3:7–4:41
 
-## 他有权柄 | He has authority
+第 3 章讲到亵渎圣灵的罪，有人读了很害怕。耶稣先说：“我实在告诉你们，世人一切的罪和一切亵渎的话都可得赦免”（可 3:28）。接着他说，亵渎圣灵的，永不得赦免（可 3:29）。他这样说，是因为有人说他被污鬼附着（可 3:30）。“认真思考信仰”路径里有一课讲这几节：“什么是‘不得赦免的罪’？我会不会犯了？”如果害怕停不下来，请告诉信得过的人，也可以找医生。<br>
+Chapter 3 speaks of the sin against the Holy Spirit, and some people are frightened by it. Jesus first says, “Most certainly I tell you, all sins of the descendants of man will be forgiven, including their blasphemies with which they may blaspheme” (Mark 3:28). Then he says that whoever blasphemes against the Holy Spirit never has forgiveness (Mark 3:29). He says this because some said that he had an unclean spirit (Mark 3:30). A lesson in the Seeking path is about these verses: “What is the ‘unforgivable sin’? Could I have committed it?” If the fear does not stop, please tell someone you trust. You can also see a doctor.
 
-1–8 章记了一连串的事，每一件都显出耶稣的权柄：<br>
-Chapters 1–8 record a series of events, each showing Jesus' authority:
+第 4 章多半是比喻，就是用日常的事讲神的国。留意末了门徒在船上问的话（可 4:41）。<br>
+Chapter 4 is mostly parables, which use everyday things to speak of God's Kingdom. Notice what the disciples ask in the boat at the end (Mark 4:41).
 
-- **教导**：众人希奇他的教训，因为他教训他们像有权柄的人（1:22）。<br>
-  **Teaching**: The people are astonished, because he teaches as one who has authority (1:22).
-- **污鬼和疾病**：他赶出污鬼，医好许多病人（1:21-34）。<br>
-  **Unclean spirits and illness**: He drives out unclean spirits and heals many who are sick (1:21-34).
-- **赦罪**：他对瘫子说“你的罪赦了”。文士心里议论：“除了神以外，谁能赦罪呢？”（2:7）耶稣又叫他起来行走，证明“人子在地上有赦罪的权柄”（可 2:10）。<br>
-  **Forgiving sins**: He tells a paralysed man that his sins are forgiven. The scribes object in their hearts, “Who can forgive sins but God alone?” (2:7). Jesus then tells the man to get up and walk, to show “that the Son of Man has authority on earth to forgive sins” (Mark 2:10).
-- **安息日**：他说人子是安息日的主（2:28）。<br>
-  **The Sabbath**: He says the Son of Man is lord of the Sabbath (2:28).
-- **风和海**：他平静风浪，门徒彼此说：“这到底是谁，连风和海也听从他了”（可 4:41）。<br>
-  **Wind and sea**: He stills a storm, and the disciples say to one another, “Who then is this, that even the wind and the sea obey him?” (Mark 4:41).
-- **死亡**：他叫睚鲁的女儿从死里起来（5:35-43）。<br>
-  **Death**: He raises Jairus's daughter from death (5:35-43).
-- **饥饿的人群**：他用五个饼两条鱼喂饱五千人（6:30-44）。<br>
-  **Hungry crowds**: He feeds five thousand people with five loaves and two fish (6:30-44).
+## 第三份：5:1–6:29 | Part 3: 5:1–6:29
 
-## 人们的回应 | How people respond
+第 5 章的几个人都走投无路：没有人能制伏的那个人，病了十二年的女人，女儿快要死的父亲。留意耶稣对他们每个人说的话。<br>
+The people in chapter 5 have no way out: a man whom nobody can restrain, a woman who has been ill for twelve years, a father whose daughter is dying. Notice what Jesus says to each of them.
 
-回应各不相同。众人希奇，跟着他走。宗教领袖起初质疑，后来商议怎样除掉他（3:6）。他的家人一度以为他癫狂了（3:21）。门徒跟随他，却一再不明白（8:17-21）。<br>
-The responses vary. The crowds are amazed and follow him. The religious leaders question him at first and later plot how to destroy him (3:6). His own family at one point thinks he is out of his mind (3:21). The disciples follow him and yet again and again fail to understand (8:17-21).
+也许你也祷告过，你自己或者你的亲人却没有好起来。请不要因此断定，是谁的信心不够。<br>
+Perhaps you have prayed too, and you or someone you love did not get well. Please do not conclude from this that somebody's faith was too weak.
 
-耶稣讲的撒种的比喻（4:1-20）正好说明这些不同的回应：同样的种子落在不同的土里，结果不同。读的时候可以问自己：我是哪一种土？<br>
-Jesus' parable of the sower (4:1-20) fits these different responses: the same seed falls on different soils with different results. As you read, you can ask yourself which soil you are.
+第 6 章里，耶稣回到家乡。接着是施洗约翰被杀的事（可 6:14-29），这一段读起来很沉重。<br>
+In chapter 6 Jesus goes back to his home town. Then comes the killing of John the Baptist (Mark 6:14-29), which is hard to read.
 
-这一周请读马可福音 1:1–8:26，大约需要 40 分钟。可以分成几天读。<br>
-This week, read Mark 1:1–8:26. It takes about 40 minutes and can be spread over several days.
+## 第四份：6:30–8:26 | Part 4: 6:30–8:26
+
+这一份里，耶稣两次叫许多人吃饱（可 6:30-44，8:1-9）。两次的人数不一样，读的时候可以比一比。<br>
+In this part Jesus twice gives a large crowd enough to eat (Mark 6:30-44, 8:1-9). The number of people differs, and you can compare the two as you read.
+
+7:27 那句关于狗的话，听起来刺耳。请接着读完：那位外族的母亲回答了他，耶稣说，她的女儿已经好了（可 7:28-30）。<br>
+What Jesus says about dogs in 7:27 sounds harsh. Please read on to the end. The foreign mother answers him, and Jesus tells her that her daughter has been freed (Mark 7:28-30).
+
+末了，一个瞎子分两步才看得清楚（可 8:22-26）。读到这里，前半卷就读完了。<br>
+At the end a blind man comes to see clearly in two steps (Mark 8:22-26). With this you have read the first half of the book.
