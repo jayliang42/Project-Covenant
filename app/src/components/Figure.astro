@@ -1,0 +1,6 @@
+---
+// One original drawing (a map, a timeline or a family tree), looked up by its id in src/data/figures.
+interface Props { id: string }
+const { id } = Astro.props;
+---
+<figure class="lesson-figure" data-figure={id}></figure>

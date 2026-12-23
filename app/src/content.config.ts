@@ -52,6 +52,8 @@ const question = z.object({
   verse: z.string().optional(), // cloze: refEn of one of this lesson's scripture blocks
   blank: text.optional(), // cloze: the words taken out of that verse
   explain: text.optional(),
+  /** In a lesson with `steps: true`: ask this question after the nth `##` section (1 = the first). Without it the question comes at the end. */
+  section: z.number().int().min(1).optional(),
 });
 
 /**
@@ -83,6 +85,10 @@ const lessons = defineCollection({
     hard: z.object({ q: text, a: text }).optional(),
     reflect: z.array(text).default([]),
     check: z.array(question).default([]),
+    /** Read the lesson one section at a time, with a question after a section. */
+    steps: z.boolean().default(false),
+    /** Drawings from src/data/figures, each shown with the nth `##` section (1 = the first). */
+    figures: z.array(z.object({ id: z.string(), section: z.number().int().min(1) })).default([]),
     further: z
       .array(z.object({ label: text, path: z.string(), why: text.optional() }))
       .default([]),
