@@ -10,7 +10,7 @@ const both = arts.flatMap((a) => [{ id: `${a.id} wide`, art: a.wide, box: WIDE }
 const count = (art: string, what: RegExp) => [...art.matchAll(what)].length;
 
 test('the opening pictures belong to lessons that exist', () => {
-  assert.equal(OPENING_IDS.length, 222);
+  assert.equal(OPENING_IDS.length, 229);
   for (const id of OPENING_IDS) assert.ok(existsSync(new URL(`../src/content/lessons/${id}.md`, import.meta.url)), id);
   assert.ok(hasOpening('curious/52-hagar'));
   for (const id of ['curious/no-such-lesson', '52-hagar', 'toString', '']) assert.equal(hasOpening(id), false, id);
@@ -47,7 +47,7 @@ test('the counts agree with Genesis 18:24-32 and 24:10', () => {
 
 test('the pictures from Joseph on are smaller, and their counts agree with the text', () => {
   const later = arts.slice(arts.findIndex((a) => a.id === 'curious/29-joseph'));
-  assert.equal(later.length, 212);
+  assert.equal(later.length, 219);
   for (const a of later) assert.ok(a.wide.length + a.tall.length < 100_000, `${a.id}: ${a.wide.length + a.tall.length}`);
   // Matthew 10:29: two sparrows for one coin.
   for (const { id, art } of both) if (id.includes('63-does-god-care')) assert.equal(count(art, /data-c="sparrow"/g), 2, id);
@@ -59,6 +59,8 @@ test('the pictures from Joseph on are smaller, and their counts agree with the t
   for (const { id, art } of both) if (id.includes('39-the-unforgivable-sin')) assert.equal(count(art, /data-c="fisher"/g), 7, id);
   // John 20:24-25: Thomas and the other disciples. Without Judas and Thomas ten of the twelve are left.
   for (const { id, art } of both) if (id.includes('27-can-miracles')) assert.deepEqual([count(art, /data-c="disciple"/g), count(art, /data-c="thomas"/g)], [10, 1], id);
+  // Galatians 1:18-19: Paul stays with Peter, and of the other apostles he sees only James.
+  for (const { id, art } of both) if (id.includes('53-did-jesus-exist')) assert.deepEqual([count(art, /data-c="talks"/g), count(art, /data-c="james"/g)], [2, 1], id);
   // John 11:19: Martha and Mary, with their friends round them.
   for (const { id, art } of both) if (id.includes('25-what-happens-after')) assert.equal(count(art, /data-c="sister"/g), 2, id);
   // Leviticus 5:7: two turtledoves or two young pigeons. Numbers 27:1: five daughters of Zelophehad. 1 Samuel 1:4: Peninnah has sons and daughters, so at least four children eat.
