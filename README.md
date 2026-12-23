@@ -58,6 +58,7 @@
 - [Chronological Index | 时间索引](./Bilingual_Notes/INDEX_Chronological.md)
 - [Teaching Summary | 全部 Teaching 总结](./Bilingual_Notes/All_Notes_Summary_Chronological.md)
 - [Christian Book Studies | 基督教书籍研读](./Book_Studies/README.md)
+- [Reading Lists: Six Topics, Thirty-six Books | 推荐书单：六个题目，三十六本书](./Book_Studies/README.md#reading-lists)
 - [Song of a Wanderer: An Eternal Call — Whole-Book Guide | 《游子吟：永恒在召唤》全书解读](./Book_Studies/游子吟_永恒在召唤_全书解读与阅读指南.md)
 - [Seek the Truth, Find the Way — Study Guide | 《求真寻道：约翰福音研经问答》使用指南](./Book_Studies/求真寻道_约翰福音研经问答_使用指南.md)
 - [Evidence That Demands a Verdict — Edition-Aware Whole-Book Guide | 《铁证待判》版本辨析与全书研读指南](./Book_Studies/铁证待判_版本辨析与全书研读指南.md)

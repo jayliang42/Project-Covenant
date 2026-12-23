@@ -53,7 +53,7 @@ function abraham(): SheetFigure {
     tasks: [
       { ask: t('点一点亚伯兰在迦南筑第一座坛的地方。', 'Tap where Abram built his first altar in Canaan.'), tap: 'Shechem', refs: ['Genesis 12:6-7'], view: near(large),
         yes: t('对，是示剑。神在那里说，要把这地赐给他的后裔。', 'Yes, Shechem. There God said he would give this land to Abram’s offspring.'),
-        no: t('不对。那是他进迦南以后，经文写到的第一个地方。', 'is not the place. It is the first place the text names after he enters Canaan.') },
+        no: t('不对。要找他进迦南以后，经文写到的第一个地方。', 'is not the place. Look for the first place the text names after he enters Canaan.') },
     ],
     title: t('亚伯兰走过的路', 'The road Abram travelled'),
     lead: t('从吾珥到希伯仑，创世记 11:31 到 13:18。下面的图把迦南放大了。', 'From Ur to Hebron, Genesis 11:31 to 13:18. The lower map shows Canaan close up.'),
@@ -113,7 +113,7 @@ function jacob(): SheetFigure {
         no: t('不对。那时他刚离开别是巴，要往哈兰去。', 'is not the place. He had just left Beersheba for Haran.') },
       { ask: t('点一点他最早得名“以色列”的地方。', 'Tap where he was first given the name Israel.'), tap: 'Peniel', refs: ['Genesis 32:28-30'], view: near(large),
         yes: t('对，是毘努伊勒。这个名字的意思是“神的面”。', 'Yes, Peniel. The name means “face of God.”'),
-        no: t('不对。那地方在约旦河东边。', 'is not the place. It is east of the Jordan.') },
+        no: t('不对。要在约旦河东边找。', 'is not the place. Look east of the Jordan.') },
     ],
     title: t('雅各逃走，又回来', 'Jacob flees and returns'),
     lead: t('针脚是逃走的路，实线是二十年后回来的路。', 'Stitches: the road out. Solid line: the road home, twenty years later.'),

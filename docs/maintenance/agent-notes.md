@@ -15,6 +15,7 @@ Agents working in this repository add one line here when something slowed them d
 | 2026-12 | The privacy audit stops Bible verses written in the first person, and English text shaped like a street address. / 隐私审计会拦第一人称的经文自述句，以及形状像街道地址的英文。 | Retell the verse in the third person. / 改成第三人称转述。 |
 | 2026-12 | The style check stops some words even inside a Bible quotation. / 文风检查连经文引文里的某些词也会拦。 | Paraphrase the verse. / 把那一节转述出来。 |
 | 2026-12 | The Markdown audit reads a line that starts with `#` inside a code block as a page title. / Markdown 审计把代码块里以 `#` 开头的行当成页面标题。 | Put no comment at the start of a line in a code block. / 代码块里不要在行首写注释。 |
+| 2026-12 | A link to GitHub in `CREDITS.md` passed the local audits and stopped the build of the reading site. / `CREDITS.md` 里一条指向 GitHub 的链接通过了本地审计，却让阅读网站构建失败。 | Link to the project's own page. Run the guard tests in `scripts/` before a push that changes a public page. / 链接到那个项目自己的网页。改过公开页面的提交，推送前先跑 `scripts/` 里的测试。 |
 
 <a id="settled"></a>
 ## Settled | 已处理

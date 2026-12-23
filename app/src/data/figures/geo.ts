@@ -43,6 +43,26 @@ export const PLACE = {
   ebal: [35.273042, 32.232938] as P,
   gerizim: [35.272852, 32.199562] as P,
   bethlehem: [35.210266, 31.705361] as P,
+  // For the maps of David's flight and of the two kingdoms. Each place below was looked up in two lists: OpenBible.info's
+  // current data (openbible.info/geo, the site with the most support) and the article on the place in Wikipedia.
+  // For Hachilah there is only the first list. For Nob the two disagree: Wikipedia names Shuafat, nearby. Mizpeh of Moab is set by hand, since its site is not known.
+  ramah: [35.23161, 31.85434] as P, // er-Ram
+  nob: [35.244167, 31.7925] as P, // Mount Scopus, one of several hills proposed
+  gath: [34.84694, 31.69972] as P, // Tell es-Safi
+  adullam: [35.001667, 31.651667] as P,
+  keilah: [35.0036, 31.6137] as P,
+  ziph: [35.13514, 31.47475] as P,
+  maon: [35.133839, 31.409448] as P,
+  engedi: [35.383333, 31.45] as P,
+  hachilah: [35.2228, 31.4703] as P,
+  ziklag: [34.6816, 31.3912] as P, // Tel Sera, one of many sites proposed
+  jerusalem: [35.234167, 31.776667] as P,
+  dan: [35.652, 33.249] as P,
+  // For Elijah's road. Cherith and Jezreel as above, in both lists. Zarephath is the point given in the Wikipedia article on
+  // Sarepta, since OpenBible.info's own point there comes from OpenStreetMap.
+  cherith: [35.591389, 32.394722] as P, // Wadi al-Yabis, the site with the most support of several
+  zarephath: [35.295833, 33.4575] as P,
+  jezreel: [35.327953, 32.557853] as P, // Tel Jezreel
 };
 
 /** Modern courses of the rivers, drawn by eye through a few towns that stand on them. */

@@ -10,6 +10,8 @@ import { curve, dot, ink, nib, thread, wash, at, type P } from './pen.ts';
 import { house, star, tent, thorn } from './motifs.ts';
 import { corner, field, move, n1, person, rnd, rough, shape, strokes, type Opening } from './openings-kit.ts';
 import { MORE } from './openings2.ts';
+import { KINGS } from './openings3.ts';
+import { DIVIDED } from './openings4.ts';
 
 export { TALL, WIDE, type Opening } from './openings-kit.ts';
 
@@ -333,6 +335,8 @@ const DRAWINGS: Record<string, () => Opening> = {
   'curious/63-isaac-and-rebekah': caravan,
   'curious/39-jacob': ladder,
   ...MORE,
+  ...KINGS,
+  ...DIVIDED,
 };
 export const OPENING_IDS = Object.keys(DRAWINGS);
 
