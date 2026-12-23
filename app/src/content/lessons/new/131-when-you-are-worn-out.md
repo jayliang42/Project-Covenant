@@ -58,8 +58,8 @@ check:
 以利亚在迦密山上看见神降火（王上 18:38）。后来王后要杀他，他就逃命，一个人走进旷野。他坐在一棵罗腾树下，求神取去他的性命，说：“罢了！”（王上 19:2-4）。<br>
 On Mount Carmel Elijah had seen God send fire (1 Kings 18:38). Then the queen wanted to kill him. He ran for his life and went alone into the wilderness. He sat down under a juniper tree, asked God to take his life, and said, “It is enough” (1 Kings 19:2-4).
 
-如果你也不想活下去，请现在就告诉身边的人，并马上联系当地的紧急服务或危机热线。<br>
-If you too do not want to go on living, tell someone near you now, and contact your local emergency services or a crisis line right away.
+如果你也不想活下去，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+If you too do not want to go on living, tell someone you trust now, and contact your local emergency services or a crisis line right away.
 
 ## 先睡，先吃 | Sleep and food first
 

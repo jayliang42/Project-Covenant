@@ -105,5 +105,5 @@ Jesus himself was shamed and died on a cross (Hebrews 12:2). He knows what it is
 你可以先告诉神：“这件事让我觉得羞耻。”也可以告诉一个不会责备你的人。不用一次说完。<br>
 You can first tell God, “This makes me feel ashamed.” You can also tell a person who will not blame you. You do not have to tell everything at once.
 
-羞耻一直压着你，可以找医生或心理咨询师。如果你有伤害自己的念头，请现在就告诉身边的人，并马上联系当地的紧急服务或危机热线。<br>
-If shame keeps weighing on you, you can see a doctor or a counselor. If you have thoughts of harming yourself, tell someone near you now, and contact your local emergency services or a crisis line right away.
+羞耻一直压着你，可以找医生或心理咨询师。如果你有伤害自己的念头，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+If shame keeps weighing on you, you can see a doctor or a counselor. If you have thoughts of harming yourself, tell someone you trust now, and contact your local emergency services or a crisis line right away.

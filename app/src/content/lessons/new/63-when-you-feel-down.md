@@ -74,8 +74,8 @@ A psalmist says, “My tears have been my food day and night” (Psalm 42:3). He
 心情低落，不说明你的信心小。<br>
 Feeling low does not show that your faith is small.
 
-如果你不想活下去，请先不要往下读。现在就告诉身边的人，并马上联系当地的紧急服务或危机热线。<br>
-If you do not want to go on living, please stop reading here for now. Tell someone near you now, and contact your local emergency services or a crisis line right away.
+如果你不想活下去，请先不要往下读。现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+If you do not want to go on living, please stop reading here for now. Tell someone you trust now, and contact your local emergency services or a crisis line right away.
 
 ## 一首很暗的诗 | A very dark psalm
 
@@ -98,8 +98,8 @@ You can say to someone you trust, “I have been feeling very low. Could you com
 如果低落了很久，睡觉、吃饭、上班上学都受影响，这可能是抑郁症。请去看医生。治疗可以帮助多数得这种病的人。已经在吃药，就照医生说的继续吃。<br>
 If you have been low for a long time, and it affects your sleep, your eating, your work or your studies, this may be depression. Please see a doctor. Treatment helps most people who have this illness. If you already take medicine, go on taking it as your doctor told you.
 
-如果出现伤害自己或者结束生命的念头，请不要等，也不要一个人待着。马上告诉身边的人，联系当地的紧急服务或危机热线。<br>
-If thoughts of harming yourself or ending your life come, please do not wait, and do not stay alone. Tell someone near you at once, and contact your local emergency services or a crisis line.
+如果出现伤害自己或者结束生命的念头，请不要等，也不要一个人待着。马上告诉一个你信任的人，联系当地的紧急服务或危机热线。<br>
+If thoughts of harming yourself or ending your life come, please do not wait, and do not stay alone. Tell someone you trust at once, and contact your local emergency services or a crisis line.
 
 ## 今天做一件小事 | One small thing today
 

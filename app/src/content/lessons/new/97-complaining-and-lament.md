@@ -90,5 +90,5 @@ Asking for help is not grumbling. If someone beats or threatens you, you can tel
 诗篇 13 篇先诉苦，再求神帮助，最后说倚靠神的慈爱（诗 13:5）。你可以照这个次序写三句。只写得出诉苦的话，也是祷告。诗篇 88 篇的最后一句还是黑暗（诗 88:18）。<br>
 Psalm 13 first tells the trouble, then asks for help, and at last trusts in God's love (Psalm 13:5). You can write three sentences in this order. If you can write only about the trouble, that is prayer too. The last line of Psalm 88 is still dark (Psalm 88:18).
 
-如果难过很久都不过去，请告诉信得过的人，也去看医生。如果你有伤害自己的念头，请现在就告诉身边的人，并马上联系当地的紧急服务或危机热线。<br>
-If the sadness does not pass for a long time, please tell someone you trust, and see a doctor. If you have thoughts of harming yourself, tell someone near you now, and contact your local emergency services or a crisis line right away.
+如果难过很久都不过去，请告诉信得过的人，也去看医生。如果你有伤害自己的念头，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+If the sadness does not pass for a long time, please tell someone you trust, and see a doctor. If you have thoughts of harming yourself, tell someone you trust now, and contact your local emergency services or a crisis line right away.

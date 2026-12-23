@@ -92,8 +92,8 @@ You can write down what worries you. If there is one thing you can do today, do 
 有人很久都睡不好，吃不下，不能上班上学；有人常常突然恐慌。这时候请去看医生。得了焦虑的病，不说明你的信心小。如果你已经在吃药，不要自己停，先问医生。<br>
 Some people sleep and eat badly for a long time and cannot go to work or school. Some often have sudden panic. If this is so with you, please see a doctor. Being ill with anxiety does not show that your faith is small. If you already take medicine, do not stop it on your own. Ask your doctor first.
 
-如果你有伤害自己的念头，请现在就告诉身边的人，并马上联系当地的紧急服务或危机热线。<br>
-If you have thoughts of harming yourself, tell someone near you now, and contact your local emergency services or a crisis line right away.
+如果你有伤害自己的念头，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+If you have thoughts of harming yourself, tell someone you trust now, and contact your local emergency services or a crisis line right away.
 
 ## 现在可以说一句 | One sentence for now
 
