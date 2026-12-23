@@ -12,12 +12,21 @@ status: published
 review: checked
 art: basin-towel
 sources:
-  - label: { zh: "I. Howard Marshall，“腓立比书 2:5–11 的基督颂”，《廷代尔学报》", en: "I. Howard Marshall, “The Christ-Hymn in Philippians 2:5–11,” Tyndale Bulletin" }
-    url: "https://tyndalebulletin.org/article/30672-the-christ-hymn-in-philippians-2-5-11.pdf"
+  - label: { zh: "Crispin Fletcher-Louis，《神学研究杂志》论腓立比书 2:6 的文章（作者定稿，格洛斯特郡大学）", en: "Crispin Fletcher-Louis, article on Philippians 2:6, Journal of Theological Studies (accepted version, University of Gloucestershire)" }
+    url: "https://eprints.glos.ac.uk/9193/1/9193_Fletcher-Louis_2020_The_Being_that_is_in_a_Manner_%5BAccepted_version%5D.pdf"
     kind: reference
-    supports: { zh: "Lohmeyer 的开创性研究确立了这段经文的诗歌性质；这首诗可能是另外写成的，未必出自保罗", en: "Lohmeyer's seminal work established the passage as a hymn; it may be a separate composition not written by Paul" }
+    supports: { zh: "引言：自 Lohmeyer 以来，多数学者认为这段是颂赞基督的诗歌，可能在写信之前已有；这些看法目前有争议", en: "Introduction: since Lohmeyer most have held that the passage is a hymn-like piece, probably composed before the letter; these points are now disputed" }
+  - label: { zh: "天主教百科全书：虚己（New Advent）", en: "Catholic Encyclopedia: Kenosis (New Advent)" }
+    url: "https://www.newadvent.org/cathen/08617a.htm"
+    kind: reference
+    supports: { zh: "一些近代新教神学家认为道放下或限制了某些神的属性；天主教的教导是神性隐藏，并取了人性", en: "Some modern Protestant theologians held that the Word gave up or limited divine attributes; Catholic teaching speaks of the divinity being hidden and humanity assumed" }
+  - label: { zh: "迦克墩会议的信仰定义（New Advent）", en: "Council of Chalcedon, definition of faith (New Advent)" }
+    url: "https://www.newadvent.org/fathers/3811.htm"
+    kind: primary
+    supports: { zh: "基督的神性是完全的，人性也是完全的", en: "Christ is perfect in Godhead and perfect in manhood" }
   - label: { zh: "维基百科：腓立比书第 2 章（英文）", en: "Wikipedia: Philippians 2" }
     url: "https://en.wikipedia.org/wiki/Philippians_2"
+    supports: { zh: "第 6 节“强夺”一词的两种读法；有学者不同意称这段为诗歌", en: "Two readings of “grasped” in verse 6; some scholars object to calling the passage a hymn" }
 scripture:
   - ref: 腓立比书 2:5-8
     refEn: Philippians 2:5-8
@@ -29,7 +38,7 @@ scripture:
     text:
       zh: "所以，神将他升为至高，又赐给他那超乎万名之上的名，叫一切在天上的、地上的，和地底下的，因耶稣的名无不屈膝，无不口称“耶稣基督为主”，使荣耀归与父神。"
       en: "Therefore God also highly exalted him, and gave to him the name which is above every name, that at the name of Jesus every knee should bow, of those in heaven, those on earth, and those under the earth, and that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father."
-before: { zh: "第 1 章末尾保罗劝他们“同有一个心志”。第 2 章说明怎样合一：学基督的样式。6–11 节节奏整齐，许多学者认为是早期教会的诗歌。全章有四段：1–4 节劝合一，5–11 节基督的降卑与升高，12–18 节作成得救的工夫，19–30 节两位同工。读 6–11 节时，画一条先往下、再往上的线。", en: "At the end of chapter 1 Paul urged them to stand in one spirit. Chapter 2 shows how: by following Christ's pattern. Verses 6–11 are evenly measured, and many scholars think they are an early hymn. There are four parts: a plea for unity in verses 1–4, Christ's descent and exaltation in verses 5–11, working out salvation in verses 12–18, and two fellow workers in verses 19–30. As you read verses 6–11, draw a line that goes down and then up." }
+before: { zh: "第 1 章末尾保罗劝他们“同有一个心志”。第 2 章说明怎样合一：学基督的样式。许多学者认为 6–11 节是早期教会的诗歌，也有学者不同意这个说法。全章有四段：1–4 节劝合一，5–11 节基督的降卑与升高，12–18 节作成得救的工夫，19–30 节两位同工。读 6–11 节时，画一条先往下、再往上的线。", en: "At the end of chapter 1 Paul urged them to stand in one spirit. Chapter 2 shows how: by following Christ's pattern. Many scholars think verses 6–11 are an early hymn, though some question that label. There are four parts: a plea for unity in verses 1–4, Christ's descent and exaltation in verses 5–11, working out salvation in verses 12–18, and two fellow workers in verses 19–30. As you read verses 6–11, draw a line that goes down and then up." }
 study:
   observe:
     - { zh: "6–8 节里，基督一步一步降到哪里？列出每一步。", en: "In verses 6–8, step by step, how far down does Christ go? List each step." }
@@ -42,7 +51,7 @@ study:
     - { zh: "保罗说要“凡所行的，都不要发怨言起争论”（14 节）。你最常在什么事上发怨言？", en: "Paul says to do all things without complaining or arguing (verse 14). What do you most often complain about?" }
 hard:
   q: { zh: "“他本有神的形像，不以自己与神同等为强夺的”（6 节）该怎样理解？", en: "How should verse 6 be understood: “who, existing in the form of God, didn’t consider equality with God a thing to be grasped”?" }
-  a: { zh: "多数解经者认为，这句话说基督本来就与神同等，他没有把这个地位当作要紧抓不放、为自己使用的东西，反倒取了奴仆的形像。“虚己”在历史上引起过讨论：有人认为他放下了某些神的属性，教会主流的看法是他没有停止作神，他放下的是荣耀和权利，取了人的样式。这首诗的重点在于他甘愿降卑，所以神将他升为至高。", en: "Most interpreters take it to mean that Christ was already equal with God and did not treat that position as something to hold on to for his own use; he took the form of a servant. “Emptied himself” has been debated: some have held that he laid aside certain divine attributes, while the main tradition of the church holds that he never ceased to be God and laid aside glory and privilege in taking human likeness. The poem's point is his willing humility, and that God therefore highly exalted him." }
+  a: { zh: "许多解经者认为，这句话说基督本来就与神同等，他没有把这个地位用来为自己取利，反倒取了奴仆的形像。也有学者读作：基督没有去夺取他还没有的、与神同等的地位。“虚己”也引起过讨论。有些近代神学家认为，他放下或限制了某些神的属性。迦克墩会议说基督的神性是完全的，人性也是完全的。照这个教导，他虚己的时候没有停止作神；他取了人的样式，他的神性隐藏了。这段话的重点在于他甘愿降卑，所以神将他升为至高。", en: "Many interpreters take it to mean that Christ was already equal with God and did not use that position for his own advantage; he took the form of a servant. Some scholars read it as saying that Christ did not reach for an equality with God that he did not yet have. “Emptied himself” has also been debated. Some modern theologians held that he laid aside or limited certain divine attributes. The Council of Chalcedon says that Christ is perfect in Godhead and perfect in manhood. On that teaching he did not cease to be God when he emptied himself; he took human likeness, and his divinity was hidden. The passage's point is his willing humility, and that God therefore highly exalted him." }
 check:
   - type: order
     q: { zh: "把 6–9 节里基督所经过的几步按先后排好。", en: "Put the steps Christ passes through in verses 6–9 in order." }
@@ -77,13 +86,13 @@ check:
 
 ## 同心和谦卑（1–4 节） | One mind and humility (verses 1–4)
 
-保罗先提到他们在基督里已经有的：劝勉，爱心的安慰，圣灵的交通，慈悲怜悯（1 节）。从这些出发，他求他们意念相同，爱心相同，有一样的心思（2 节）。同心的拦阻写在第 3 节：结党和贪图虚浮的荣耀。对付的办法是存心谦卑，各人看别人比自己强。第 4 节说得更具体：各人不要单顾自己的事，也要顾别人的事。4:2 提到教会里有两位姊妹不和，这些话是有所指的。<br>
-Paul first names what they already have in Christ: exhortation, the consolation of love, fellowship of the Spirit, tender mercies and compassion (verse 1). Starting from these he asks them to be like-minded, to have the same love, and to be of one accord (verse 2). What hinders one mind is written in verse 3: rivalry and conceit. The remedy is humility, each counting others better than himself. Verse 4 is more concrete: each of you should look to the things of others as well as to his own. Chapter 4:2 mentions two sisters in the church who are at odds, so these words have a target.
+保罗先提到他们在基督里已经有的：劝勉，爱心的安慰，圣灵的交通，慈悲怜悯（1 节）。从这些出发，他求他们意念相同，爱心相同，有一样的心思（2 节）。同心的拦阻写在第 3 节：结党和贪图虚浮的荣耀。对付的办法是存心谦卑，各人看别人比自己强。第 4 节说得更具体：各人不要单顾自己的事，也要顾别人的事。4:2 提到教会里有两位姊妹不和，这些话可能和这件事有关。<br>
+Paul first names what they already have in Christ: exhortation, the consolation of love, fellowship of the Spirit, tender mercies and compassion (verse 1). Starting from these he asks them to be like-minded, to have the same love, and to be of one accord (verse 2). What hinders one mind is written in verse 3: rivalry and conceit. The remedy is humility, each counting others better than himself. Verse 4 is more concrete: each of you should look to the things of others as well as to his own. Chapter 4:2 mentions two sisters in the church who are at odds, so these words may have that situation in view.
 
 ## 基督耶稣的心（5–11 节） | The mind of Christ Jesus (verses 5–11)
 
-保罗没有只讲道理，他指给他们看一个人：你们当以基督耶稣的心为心（5 节）。接下来的几节分成向下和向上两段。向下的一段，主语是基督，每一步都是他自己走的。他本有神的形像，不以自己与神同等为强夺的；反倒虚己，取了奴仆的形像，成为人的样式；既有人的样子，就自己卑微，存心顺服，以至于死，且死在十字架上（6–8 节）。从与神同等，到奴仆，到死，到十字架上的死，一步低过一步。“虚己”的意思，本课的“难点”有说明。向上的一段，主语换成了神。所以神将他升为至高，又赐给他那超乎万名之上的名（9 节）。叫一切在天上的、地上的和地底下的，因耶稣的名无不屈膝，无不口称耶稣基督为主，使荣耀归与父神（10–11 节）。万膝跪拜、万口承认，在以赛亚书 45:23 是神论到自己说的话。保罗讲这段话，是要腓立比人照这个心彼此相待。有地位的不抓住自己的地位，这是那位主走过的路。<br>
-Paul does not stay with reasoning; he points them to a person: have this in your mind, which was also in Christ Jesus (verse 5). The verses that follow fall into a downward part and an upward part. In the downward part the subject is Christ, and every step is one he takes himself. Existing in the form of God, he did not consider equality with God a thing to be grasped; he emptied himself, taking the form of a servant, being made in the likeness of men; and being found in human form he humbled himself, becoming obedient to the point of death, even the death of the cross (verses 6–8). From equality with God, to a servant, to death, to death on a cross: each step is lower than the last. The hard spot in this lesson explains what “emptied himself” means. In the upward part the subject changes to God. Therefore God highly exalted him and gave to him the name which is above every name (verse 9), that at the name of Jesus every knee should bow, of those in heaven, those on earth and those under the earth, and that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father (verses 10–11). Every knee bowing and every tongue confessing are, in Isaiah 45:23, what God says of himself. Paul tells this so that the Philippians will treat one another with this mind. Not clinging to one's rank is the path their Lord walked.
+保罗没有只讲道理，他指给他们看一个人：你们当以基督耶稣的心为心（5 节）。接下来的几节分成向下和向上两段。向下的一段，主语是基督，每一步都是他自己走的。他本有神的形像，不以自己与神同等为强夺的；反倒虚己，取了奴仆的形像，成为人的样式；既有人的样子，就自己卑微，存心顺服，以至于死，且死在十字架上（6–8 节）。从与神同等，到奴仆，到死，到十字架上的死，一步低过一步。“虚己”的意思，本课的“难点”有说明。向上的一段，主语换成了神。所以神将他升为至高，又赐给他那超乎万名之上的名（9 节）。叫一切在天上的、地上的和地底下的，因耶稣的名无不屈膝，无不口称耶稣基督为主，使荣耀归与父神（10–11 节）。以赛亚书 45:23 里，神论到自己说，万膝必向他跪拜，万口必凭他起誓。保罗讲这段话，是要腓立比人照这个心彼此相待。有地位的不抓住自己的地位，这是那位主走过的路。<br>
+Paul does not stay with reasoning; he points them to a person: have this in your mind, which was also in Christ Jesus (verse 5). The verses that follow fall into a downward part and an upward part. In the downward part the subject is Christ, and every step is one he takes himself. Existing in the form of God, he did not consider equality with God a thing to be grasped; he emptied himself, taking the form of a servant, being made in the likeness of men; and being found in human form he humbled himself, becoming obedient to the point of death, even the death of the cross (verses 6–8). From equality with God, to a servant, to death, to death on a cross: each step is lower than the last. The hard spot in this lesson explains what “emptied himself” means. In the upward part the subject changes to God. Therefore God highly exalted him and gave to him the name which is above every name (verse 9), that at the name of Jesus every knee should bow, of those in heaven, those on earth and those under the earth, and that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father (verses 10–11). In Isaiah 45:23 God says of himself that every knee will bow to him and every tongue will take an oath. Paul tells this so that the Philippians will treat one another with this mind. Not clinging to one's rank is the path their Lord walked.
 
 ## 作成得救的工夫（12–18 节） | Work out your salvation (verses 12–18)
 

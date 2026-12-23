@@ -59,8 +59,8 @@ check:
 
 ## “先生，求你……就下去” | “Sir, come down”
 
-耶稣先说：“若不看见神迹奇事，你们总是不信。”（约 4:48）。这句话是对“你们”说的，指着当时只想看神迹的众人。<br>
-Jesus first said, “Unless you see signs and wonders, you will in no way believe” (John 4:48). The words are addressed to “you” in the plural, the crowds who only wanted to see signs.
+耶稣先说：“若不看见神迹奇事，你们总是不信。”（约 4:48）。耶稣是对大臣说这句话的，但用的是“你们”，所以也可能指当时想看神迹的加利利人。<br>
+Jesus first said, “Unless you see signs and wonders, you will in no way believe” (John 4:48). Jesus said this to the official, but the “you” is plural, so it may also include the Galileans who wanted to see signs.
 
 这位父亲没有辩论，只是再求：“先生，求你趁着我的孩子还没有死就下去。”（约 4:49）。他心里只有一件事：孩子快不行了。<br>
 The father did not argue; he only pleaded again: “Sir, come down before my child dies” (John 4:49). He had only one thing on his mind: his child was dying.
@@ -82,3 +82,8 @@ The father did not argue; he only pleaded again: “Sir, come down before my chi
 
 约翰说：“这是耶稣在加利利行的第二件神迹”（约 4:54）。约翰福音称耶稣行的这些事为“神迹”，英文 WEB 译本作 sign，就是“记号”；它们指向耶稣是谁。这一次，耶稣的话隔着一段路也有能力。“耶稣说“我是……”：约翰福音里的七句话”一课和“逐卷导读：约翰福音”一课介绍约翰福音的写法。<br>
 John says, “This is again the second sign that Jesus did, having come out of Judea into Galilee” (John 4:54). John calls Jesus' miracles “signs,” pointing to who Jesus is. This time Jesus' word had power across a distance. The lesson on the seven “I am” sayings and the book guide to John introduce how John's Gospel is written.
+
+## 如果孩子没有好起来 | When a child does not recover
+
+这个故事里的孩子好了。今天，有的父母也为孩子恳切祷告，孩子却没有好起来，或者去世了。这不表示父母的信心太小。这样的父母可以哭，也可以请信任的人陪伴自己。<br>
+The child in this story recovered. Today some parents also pray hard for a child, and the child does not recover, or dies. This does not mean that the parents had too little faith. They may weep, and they can ask people they trust to be with them.

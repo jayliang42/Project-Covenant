@@ -24,7 +24,7 @@ scripture:
       en: "The nations will see your righteousness, and all kings your glory. You will be called by a new name, which Yahweh’s mouth will name."
 reflect:
   - { zh: "别人给你起过什么“名字”或标签？神怎样称呼你？", en: "What names or labels have others given you? What does God call you?" }
-  - { zh: "“我曾提你的名召你，你是属我的。”这句话今天对你有什么意义？", en: "“I have called you by your name. You are mine.” What does this mean to you today?" }
+  - { zh: "神对以色列人说：“我曾提你的名召你，你是属我的。”这句话今天对你有什么意义？", en: "God said to Israel, “I have called you by your name. You are mine.” What does this mean to you today?" }
 check:
   - q: { zh: "神把亚伯兰改名为亚伯拉罕的时候，说明了什么原因？", en: "When God renamed Abram as Abraham, what reason did he give?" }
     options:
@@ -49,8 +49,8 @@ In the creation story God brought every creature to Adam “to see what he would
 
 ## 亚伯拉罕和撒拉 | Abraham and Sarah
 
-神与亚伯兰立约的时候说：“从此以后，你的名不再叫亚伯兰，要叫亚伯拉罕，因为我已立你作多国的父”（创 17:5）。神也说：“你的妻子撒莱不可再叫撒莱，她的名要叫撒拉”（创 17:15）。那时他们还没有儿子，新名字却已经说出了神的应许。<br>
-When God made his covenant with Abram he said that his name would no longer be Abram, but Abraham, “for I have made you the father of a multitude of nations” (Genesis 17:5). God also renamed Sarai as Sarah (Genesis 17:15). At that time they still had no son, yet the new names already spoke God's promise.
+神与亚伯兰立约的时候说：“从此以后，你的名不再叫亚伯兰，要叫亚伯拉罕，因为我已立你作多国的父”（创 17:5）。神也说：“你的妻子撒莱不可再叫撒莱，她的名要叫撒拉”（创 17:15）。那时撒拉还没有生儿子，新名字却已经说出了神的应许。<br>
+When God made his covenant with Abram he said that his name would no longer be Abram, but Abraham, “for I have made you the father of a multitude of nations” (Genesis 17:5). God also renamed Sarai as Sarah (Genesis 17:15). At that time Sarah had not yet borne a son, yet the new names already spoke God's promise.
 
 ## 雅各成为以色列 | Jacob becomes Israel
 
@@ -77,11 +77,11 @@ The angel told Joseph, “You shall name him Jesus, for it is he who shall save 
 
 ## 新名 | A new name
 
-神对他的百姓说：“我曾提你的名召你，你是属我的”（赛 43:1）。先知又应许：“你必得新名的称呼，是耶和华亲口所起的”（赛 62:2）。启示录里，耶稣应许得胜的人：“我必……赐他一块白石，石上写着新名”（启 2:17）。<br>
-God says to his people, “I have called you by your name. You are mine” (Isaiah 43:1). The prophet also promises, “You will be called by a new name, which Yahweh’s mouth will name” (Isaiah 62:2). In Revelation, Jesus promises the one who overcomes “a white stone, and on the stone a new name written” (Revelation 2:17).
+神对他的百姓以色列说：“我曾提你的名召你，你是属我的”（赛 43:1）。先知又对锡安应许：“你必得新名的称呼，是耶和华亲口所起的”（赛 62:2）。启示录里，耶稣应许得胜的人：“我必……赐他一块白石，石上写着新名”（启 2:17）。<br>
+God says to his people Israel, “I have called you by your name. You are mine” (Isaiah 43:1). The prophet also promises Zion, “You will be called by a new name, which Yahweh’s mouth will name” (Isaiah 62:2). In Revelation, Jesus promises the one who overcomes “a white stone, and on the stone a new name written” (Revelation 2:17).
 
-别人给我们的名字和标签，不是最后的定论。神认识我们，按名呼召我们，还要给我们新的名字。<br>
-The names and labels others give us are not the final word. God knows us, calls us by name, and will give us a new name.
+别人给我们的名字和标签，不是最后的定论。基督徒也从这些话里得安慰：神认识属他的人，按名呼召他们。<br>
+The names and labels others give us are not the final word. Christians too take comfort from these words: God knows those who are his and calls them by name.
 
 “亚伯拉罕：一个家族和一个应许”“雅各：抓住脚跟的人，后来叫以色列”和“巴拿巴：劝慰子”几课讲这几个人的故事，“神的名字：神、耶和华、全能者和阿爸父”一课讲神自己的名字。<br>
 The lessons on Abraham, Jacob, and Barnabas tell these people's stories, and the lesson on the names of God discusses God's own names.

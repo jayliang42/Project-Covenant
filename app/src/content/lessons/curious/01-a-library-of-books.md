@@ -3,8 +3,8 @@ title:
   zh: 圣经是一座小图书馆
   en: The Bible is a small library
 summary:
-  zh: 66 卷书，前后写了上千年，作者有几十位。先了解它的样子，再打开来读。
-  en: Sixty-six books by dozens of authors, written across a thousand years. Get to know its shape before you open it.
+  zh: 66 卷书，由许多作者在很长的时间里写成。先了解它的样子，再打开来读。
+  en: Sixty-six books by many authors, written over a long time. Get to know its shape before you open it.
 unit: what-is-it
 order: 1
 minutes: 5
@@ -48,7 +48,7 @@ check:
       - { zh: "一本书的约定价格", en: "An agreed price for a book" }
       - { zh: "古代的一种书写材料", en: "An ancient writing material" }
     answer: 0
-    explain: { zh: "这一课说，“约”指神与人立的盟约。旧约和新约是这段盟约关系的两个历史阶段：旧约 39 卷，新约 27 卷。", en: "The lesson says testament refers to the covenant God made with people. The Old and New Testaments are two historical stages of that covenant relationship: 39 books in the Old and 27 in the New." }
+    explain: { zh: "这一课说，“约”指神与人立的盟约。基督徒把旧约和新约看作这段盟约关系的两个历史阶段：旧约 39 卷，新约 27 卷。", en: "The lesson says testament refers to the covenant God made with people. Christians see the Old and New Testaments as two historical stages of that covenant relationship: 39 books in the Old and 27 in the New." }
 further:
   - label: { zh: "第一步：怎样开始读圣经", en: "First Steps: How to Start Reading" }
     path: Bible_Timeline/First_Steps_Bilingual.md
@@ -56,28 +56,40 @@ further:
   - label: { zh: "66 卷书一页总览", en: "All 66 Books at a Glance" }
     path: Bible_Timeline/Bible_By_Book_Bilingual.md
     why: { zh: "每卷书用一句话说明主题和位置，方便随时查。", en: "One sentence on the theme and place of each of the 66 books, for quick lookup." }
+sources:
+  - label: { zh: "“圣经”（《天主教百科全书》，New Advent）", en: "“The Bible” (Catholic Encyclopedia, New Advent)" }
+    url: "https://www.newadvent.org/cathen/02543a.htm"
+    kind: reference
+    supports: { zh: "“Bible”这个名称来自希腊文 biblia，意思是“那些书卷”", en: "The name “Bible” comes from the Greek biblia, “the books”" }
+  - label: { zh: "Jacob Edson，“新教、天主教和东正教的圣经为什么不同？”（Bible Gateway）", en: "Jacob Edson, “Why Are Protestant, Catholic, and Orthodox Bibles Different?” (Bible Gateway)" }
+    url: "https://www.biblegateway.com/learn/bible-101/choosing-a-bible/protestant-catholic-orthodox-bibles/"
+    supports: { zh: "犹太人的圣经和新教旧约书卷相同，算作 24 卷；新教 66 卷，天主教 73 卷，东正教的总数各教会不同", en: "The Jewish Bible has the same books as the Protestant Old Testament, counted as 24; Protestant Bibles have 66 books, Catholic Bibles 73, and Orthodox totals vary by church" }
+  - label: { zh: "John D. Meade，“新教和天主教的圣经为什么不同？”（Text & Canon Institute）", en: "John D. Meade, “Why Are Protestant and Catholic Bibles Different?” (Text & Canon Institute)" }
+    url: "https://textandcanon.org/why-the-catholic-bible-has-more-books-than-the-protestant-bible/"
+    kind: reference
+    supports: { zh: "新教旧约 39 卷，内容和希伯来圣经一致；天主教旧约 46 卷，多出第二正典", en: "The Protestant Old Testament has 39 books and agrees with the contents of the Hebrew canon; the Catholic one has 46, with the deuterocanonical books" }
 ---
 
 ## 为什么说它是图书馆 | Why call it a library
 
-很多人第一次读圣经，会像读小说一样从第一页读起。《创世记》的故事读得很顺，到了《出埃及记》后半段和《利未记》，满篇是会幕尺寸、献祭条例和家谱，就读不下去了。<br>
-Many first-time readers start the Bible on page one, as they would a novel. The stories in Genesis go well. Then the second half of Exodus and Leviticus bring tent measurements, sacrifice rules, and genealogies, and they stall.
+很多人第一次读圣经，会像读小说一样从第一页读起。《创世记》的故事读得很顺，到了《出埃及记》后半段和《利未记》，满篇是会幕尺寸、献祭条例和各种规定，就读不下去了。<br>
+Many first-time readers start the Bible on page one, as they would a novel. The stories in Genesis go well. Then the second half of Exodus and Leviticus bring tent measurements, sacrifice rules, and other regulations, and they stall.
 
 这很正常。圣经里有很多种文体，各卷的读法不一样。“Bible”这个词来自希腊文 *ta biblia*，意思是“那些书卷”。圣经是把 66 卷书装在一个封面里的小图书馆。<br>
 This is normal. The Bible holds many kinds of writing, and each kind is read differently. The word "Bible" comes from the Greek *ta biblia*, "the books." It is a small library of 66 books bound in one cover.
 
 ## 旧约和新约 | Old and New Testaments
 
-“约”（Covenant / Testament）指神与人立的盟约。旧约和新约是这段盟约关系的两个历史阶段。<br>
-"Testament" means covenant, the bond God makes with people. The Old and New Testaments are two historical stages of that relationship.
+“约”（Covenant / Testament）指神与人立的盟约。基督徒把旧约和新约看作这段盟约关系的两个历史阶段。<br>
+"Testament" means covenant, the bond God makes with people. Christians see the Old and New Testaments as two historical stages of that relationship.
 
-- **旧约（39 卷）**：主要用希伯来文写成，有少量亚兰文。内容是耶稣降生之前的以色列历史、律法、诗歌（如《诗篇》）、智慧书（如《箴言》《传道书》）和先知的信息。<br>
-  **Old Testament (39 books)**: Written mostly in Hebrew, with a little Aramaic. It holds Israel's history before Jesus, the law, poetry (such as Psalms), wisdom books (such as Proverbs and Ecclesiastes), and the prophets.
+- **旧约（39 卷）**：主要用希伯来文写成，有少量亚兰文。内容是耶稣降生之前的以色列历史、律法、诗歌（如《诗篇》）、智慧书（如《箴言》《传道书》）和先知的信息。这些书卷也是犹太人的圣经。<br>
+  **Old Testament (39 books)**: Written mostly in Hebrew, with a little Aramaic. It holds Israel's history before Jesus, the law, poetry (such as Psalms), wisdom books (such as Proverbs and Ecclesiastes), and the prophets. These books are also the Jewish Bible.
 - **新约（27 卷）**：用第一世纪通行的希腊文写成。包括四卷《福音书》（从四个角度记述耶稣的生平、死与复活）、《使徒行传》（早期教会怎样传开）、21 封书信和《启示录》。<br>
   **New Testament (27 books)**: Written in the common Greek of the first century. It holds the four Gospels (Jesus' life, death, and resurrection from four angles), Acts (how the early church spread), twenty-one letters, and Revelation.
 
-（补充：天主教和东正教的旧约还包含“次经／第二正典”书卷，所以总卷数更多。这是历史传统上的差异，“基督教传统”专题里有说明。）<br>
-(Note: Catholic and Eastern Orthodox Bibles include additional Old Testament books known as the Deuterocanon or Apocrypha, so they have more books in total. This is a difference of historical tradition, explained in the Christian Traditions section of the library.)
+（补充：各传统的书目不完全相同。犹太人的圣经和新教的旧约书卷相同，只是算作 24 卷。天主教和东正教的旧约还包含“次经／第二正典”书卷，所以总卷数更多。东正教各教会的卷数也不都一样。这是历史传统上的差异，“基督教传统”专题里有说明。）<br>
+(Note: The lists are not all the same. The Jewish Bible has the same books as the Protestant Old Testament but counts them as 24. Catholic and Eastern Orthodox Bibles include additional Old Testament books known as the Deuterocanon or Apocrypha, so they have more books in total. The number also varies among Orthodox churches. This is a difference of historical tradition, explained in the Christian Traditions section of the library.)
 
 ## 第一次读，从哪里开始 | Where to start
 

@@ -25,7 +25,7 @@ scripture:
 before: { zh: "第 3 章结尾讲从上头来的智慧带来和平。第 4 章开头正相反：争战和纷争。全章有三段：1–10 节私欲和亲近神，11–12 节不可彼此批评，13–17 节不要为明天夸口。第 7–10 节连着有十个命令，读的时候数一数。", en: "Chapter 3 ended with wisdom from above bringing peace. Chapter 4 opens with the opposite: fights and quarrels. There are three parts: desires and drawing near to God in verses 1–10, not judging one another in verses 11–12, and not boasting about tomorrow in verses 13–17. Verses 7–10 contain ten commands in a row; count them." }
 study:
   observe:
-    - { zh: "1–3 节说争战的根源是什么？人为什么求也得不着？", en: "What do verses 1–3 say is the source of fighting? Why do people ask and not receive?" }
+    - { zh: "1–3 节说争战的根源是什么？第 3 节里的人为什么求也得不着？", en: "What do verses 1–3 say is the source of fighting? Why do the people in verse 3 ask and not receive?" }
     - { zh: "13–16 节里，那些人怎样计划明天？他们漏掉了什么？", en: "In verses 13–16, how do those people plan for tomorrow, and what do they leave out?" }
   interpret:
     - { zh: "第 4 节说“与世俗为友就是与神为敌”。这里的“世俗”指什么？", en: "Verse 4 says friendship with the world is enmity with God. What does “the world” mean here?" }
@@ -34,7 +34,7 @@ study:
     - { zh: "你最近和谁有过争执？它背后是哪一种“私欲”？", en: "With whom have you recently quarrelled? What desire lay beneath it?" }
     - { zh: "“主若愿意”（15 节）：你接下来的计划里，哪一个最需要加上这句话？", en: "“If the Lord wills” (verse 15): which of your coming plans most needs those words?" }
 hard:
-  q: { zh: "雅各叫有钱人“不要说明天要做什么”，是不是说基督徒不该做计划？", en: "Does James's warning about saying what we will do tomorrow mean Christians should not plan?" }
+  q: { zh: "雅各责备那些说“今天明天我们要往某城里去”的人（13 节），是不是说基督徒不该做计划？", en: "James rebukes those who say, “Today or tomorrow let's go into this city” (verse 13). Does he mean that Christians should not plan?" }
   a: { zh: "雅各批评的是“张狂夸口”（16 节），好像未来完全在自己手里。他提出的说法是“主若愿意，我们就可以活着，也可以做这事，或做那事”（15 节），这里仍然有计划，只是把计划放在神的手下。保罗也常这样说（徒 18:21；林前 16:7），同时他会仔细安排行程。箴言也说：“人心筹算自己的道路，惟耶和华指引他的脚步。”（箴 16:9）", en: "James criticizes arrogant boasting (verse 16), as if the future were wholly in one's own hands. His alternative, “If the Lord wills, we will both live, and do this or that” (verse 15), still contains plans, placed under God's hand. Paul spoke this way too (Acts 18:21; 1 Corinthians 16:7) while planning his journeys carefully. Proverbs says, “A man’s heart plans his course, but Yahweh directs his steps” (Proverbs 16:9)." }
 check:
   - q: { zh: "雅各说人中间的争战斗殴是从哪里来的（1 节）？", en: "Where does James say fights and quarrels come from (verse 1)?" }
@@ -69,8 +69,8 @@ check:
 
 ## 争战从哪里来（1–6 节） | Where fights come from (verses 1–6)
 
-上一章末了说从上头来的智慧带来和平。这一章开头问相反的事：你们中间的争战斗殴是从哪里来的呢（1 节）？雅各的回答指向里面，是从百体中战斗的私欲来的。人与人争，是因为人里面先有东西在争。贪恋而得不着，就嫉妒、斗殴（2 节）。他接着讲到祷告的两种失败。一是不求：你们得不着，是因为你们不求。二是妄求：求也得不着，因为所求的是要浪费在自己的宴乐中（3 节）。然后是很重的一句话，他称读者为“淫乱的人”，这是旧约先知责备以色列离弃神时用的说法。与世俗为友就是与神为敌（4 节）。人不能两边都要。神要人专一地归他（5 节），并且他赐更多的恩典。雅各引箴言 3:34：神阻挡骄傲的人，赐恩给谦卑的人（6 节）。<br>
-The last chapter ended by saying the wisdom from above brings peace. This chapter opens by asking about the opposite: where do wars and fightings among you come from (verse 1)? James's answer points inward: from the pleasures that war in your members. People fight one another because something is first at war inside them. They lust and do not have, and so they envy and fight (verse 2). He then names two failures of prayer. One is not asking: you do not have, because you do not ask. The other is asking wrongly: you ask and do not receive, because what is asked is to be spent on your own pleasures (verse 3). Then comes a heavy word; he calls the readers adulterers, the language Old Testament prophets used when rebuking Israel for forsaking God. Friendship with the world is enmity with God (verse 4). A person cannot have both. God wants people to belong to him wholly (verse 5), and he gives more grace. James cites Proverbs 3:34: God resists the proud and gives grace to the humble (verse 6).
+上一章末了说从上头来的智慧带来和平。这一章开头问相反的事：你们中间的争战斗殴是从哪里来的呢（1 节）？雅各的回答指向里面，是从百体中战斗的私欲来的。人与人争，是因为人里面先有东西在争。贪恋而得不着，就嫉妒、斗殴（2 节）。他接着讲到祷告的两种失败。一是不求：你们得不着，是因为你们不求。二是妄求：求也得不着，因为所求的是要浪费在自己的宴乐中（3 节）。祷告没有得着所求的，不一定是因为动机不对：保罗三次求主挪去身上的刺，刺也没有挪去（林后 12:8–9）。然后是很重的一句话，他称读者为“淫乱的人”，这是旧约先知责备以色列离弃神时用的说法。与世俗为友就是与神为敌（4 节）。人不能两边都要。神要人专一地归他（5 节），并且他赐更多的恩典。雅各引箴言 3:34：神阻挡骄傲的人，赐恩给谦卑的人（6 节）。<br>
+The last chapter ended by saying the wisdom from above brings peace. This chapter opens by asking about the opposite: where do wars and fightings among you come from (verse 1)? James's answer points inward: from the pleasures that war in your members. People fight one another because something is first at war inside them. They lust and do not have, and so they envy and fight (verse 2). He then names two failures of prayer. One is not asking: you do not have, because you do not ask. The other is asking wrongly: you ask and do not receive, because what is asked is to be spent on your own pleasures (verse 3). A prayer that is not granted does not always mean a wrong motive: Paul asked the Lord three times to take away his thorn, and it was not taken away (2 Corinthians 12:8–9). Then comes a heavy word; he calls the readers adulterers, the language Old Testament prophets used when rebuking Israel for forsaking God. Friendship with the world is enmity with God (verse 4). A person cannot have both. God wants people to belong to him wholly (verse 5), and he gives more grace. James cites Proverbs 3:34: God resists the proud and gives grace to the humble (verse 6).
 
 ## 亲近神（7–10 节） | Draw near to God (verses 7–10)
 
@@ -79,8 +79,8 @@ Since God gives grace to the humble, James sets out in a chain of short commands
 
 ## 不可彼此论断（11–12 节） | Do not judge one another (verses 11–12)
 
-争战的一种形式是用话语。雅各说，弟兄们不可彼此批评（11 节）。他的理由有些出人意料：批评弟兄就是批评律法，论断律法。律法说要爱人如己。说弟兄坏话的人，实际上是把自己放在这条律法之上，决定它不必遵守。设立律法和判断人的只有一位，就是那能救人也能灭人的（12 节）。你是谁，竟敢论断别人呢？论断人是坐到了神的位子上，这是骄傲的又一种样子。<br>
-One form of fighting is with words. James says: do not speak against one another, brothers (verse 11). His reason is somewhat unexpected: whoever speaks against a brother speaks against the law and judges the law. The law says to love your neighbor as yourself. A person who speaks evil of a brother is in effect placing himself above this law and deciding it need not be kept. Only one is the lawgiver and judge, he who is able to save and to destroy (verse 12). Who are you to judge another? To judge others is to sit in God's seat, and this is one more form of pride.
+争战的一种形式是用话语。雅各说，弟兄们不可彼此批评（11 节）。他的理由有些出人意料：批评弟兄就是批评律法，论断律法。律法说要爱人如己。说弟兄坏话的人，实际上是把自己放在这条律法之上，决定它不必遵守。设立律法和判断人的只有一位，就是那能救人也能灭人的（12 节）。你是谁，竟敢论断别人呢？论断人是坐到了神的位子上，这是骄傲的又一种样子。这不是叫人对伤害闭口不说：雅各自己也指出富人的恶行（5:1–6），受到伤害的人可以说出来，向可信任的人和有关部门求助。<br>
+One form of fighting is with words. James says: do not speak against one another, brothers (verse 11). His reason is somewhat unexpected: whoever speaks against a brother speaks against the law and judges the law. The law says to love your neighbor as yourself. A person who speaks evil of a brother is in effect placing himself above this law and deciding it need not be kept. Only one is the lawgiver and judge, he who is able to save and to destroy (verse 12). Who are you to judge another? To judge others is to sit in God's seat, and this is one more form of pride. This does not ask anyone to keep silent about harm: James himself names the wrongs of the rich (5:1–6), and a person who has been harmed may speak up and seek help from trusted people and the authorities.
 
 ## 主若愿意（13–17 节） | If the Lord wills (verses 13–17)
 

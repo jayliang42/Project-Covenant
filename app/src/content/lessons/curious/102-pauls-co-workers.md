@@ -69,16 +69,16 @@ Epaphras came from Colossae. Paul says he is “always striving for you in his p
 
 ## 阿尼色弗：不以锁链为耻 | Onesiphorus: unashamed of the chains
 
-保罗在最后一封信里说，在亚细亚的众人都离弃了他（提后 1:15）。他又写道：“愿主怜悯阿尼色弗一家的人；因他屡次使我畅快，不以我的锁链为耻”。阿尼色弗在罗马“殷勤地找我，并且找着了”（提后 1:16-17）。在一座大城里寻找一个囚犯，需要时间，也需要勇气。<br>
-In his last letter Paul says that all those in Asia had turned away from him (2 Timothy 1:15). He then wrote, “May the Lord grant mercy to the house of Onesiphorus, for he often refreshed me.” In Rome, Onesiphorus “sought me diligently and found me” (2 Timothy 1:16-17). Searching a great city for a prisoner took time and courage.
+保罗在提摩太后书里说，在亚细亚的众人都离弃了他（提后 1:15）。他又写道：“愿主怜悯阿尼色弗一家的人；因他屡次使我畅快，不以我的锁链为耻”。阿尼色弗在罗马“殷勤地找我，并且找着了”（提后 1:16-17）。在一座大城里寻找一个囚犯，需要时间，也需要勇气。<br>
+In 2 Timothy Paul says that all those in Asia had turned away from him (2 Timothy 1:15). He then wrote, “May the Lord grant mercy to the house of Onesiphorus, for he often refreshed me, and was not ashamed of my chain.” In Rome, Onesiphorus “sought me diligently and found me” (2 Timothy 1:16-17). Searching a great city for a prisoner took time and courage.
 
 ## 马可：离开以后又回来 | Mark: turning back, then returning
 
 马可曾经跟保罗和巴拿巴出去，却在旁非利亚离开了。后来巴拿巴要再带他同去，“保罗因为马可从前在旁非利亚离开他们，不和他们同去做工，就以为不可带他去。于是二人起了争论，甚至彼此分开”（徒 15:38-39）。<br>
 Mark once set out with Paul and Barnabas but left them in Pamphylia. Later Barnabas wanted to take him again, “But Paul didn't think that it was a good idea to take with them someone who had withdrawn from them in Pamphylia, and didn't go with them to do the work. Then the contention grew so sharp that they separated from each other” (Acts 15:38-39).
 
-多年以后，马可又出现在保罗的同工名单里（门 1:24）。保罗在最后一封信里说：“你来的时候，要把马可带来”，因为马可“于我有益处”（提后 4:11）。一个曾经半路离开的人，后来成了有用的同工。<br>
-Years later, Mark appears again among Paul's fellow workers (Philemon 1:24). In his last letter Paul writes, “Take Mark, and bring him with you, for he is useful to me for service” (2 Timothy 4:11). A man who had once turned back became a useful co-worker.
+多年以后，马可又出现在保罗的同工名单里（门 1:24）。保罗在提摩太后书里说：“你来的时候，要把马可带来”，因为马可“于我有益处”（提后 4:11）。一个曾经半路离开的人，后来成了有用的同工。<br>
+Years later, Mark appears again among Paul's fellow workers (Philemon 1:24). In 2 Timothy Paul writes, “Take Mark, and bring him with you, for he is useful to me for service” (2 Timothy 4:11). A man who had once turned back became a useful co-worker.
 
 ## 底马：贪爱现今的世界 | Demas: loving this present world
 

@@ -32,7 +32,7 @@ check:
       - { zh: "三百块钱", en: "Three hundred pieces" }
       - { zh: "三十块钱", en: "Thirty pieces of silver" }
     answer: 2
-    explain: { zh: "犹大问祭司长：“我把他交给你们，你们愿意给我多少钱？”他们就给了他三十块钱（太 26:15）。马太说这应验了撒迦利亚书 11:12-13 的话。二十块钱是约瑟被卖的价钱，三百钱是那瓶香膏的价值。", en: "Judas asked the chief priests what they would give him, and they weighed out thirty pieces of silver (Matthew 26:15), which Matthew connects with Zechariah 11:12-13. Twenty pieces was Joseph's price; three hundred denarii the value of the perfume." }
+    explain: { zh: "犹大问祭司长：“我把他交给你们，你们愿意给我多少钱？”他们就给了他三十块钱（太 26:15）。撒迦利亚书 11:12-13 也提到三十块钱。二十块钱是约瑟被卖的价钱，三百钱是那瓶香膏的价值。", en: "Judas asked the chief priests what they would give him, and they weighed out thirty pieces of silver (Matthew 26:15). Zechariah 11:12-13 also speaks of thirty pieces of silver. Twenty pieces was Joseph's price; three hundred denarii the value of the perfume." }
   - q: { zh: "彼得三次不认主以后做了什么？", en: "What did Peter do after denying Jesus three times?" }
     options:
       - { zh: "出去痛哭", en: "Went out and wept bitterly" }
@@ -40,13 +40,13 @@ check:
       - { zh: "跑到坟墓去等", en: "Ran to wait at the tomb" }
     answer: 0
     explain: { zh: "鸡叫以后，主转过身来看彼得，彼得想起主的话，“就出去痛哭”（路 22:61-62）。犹大后悔以后把钱丢在殿里（太 27:3-5），两人都失败了，结局却不同：彼得后来被挽回。", en: "After the rooster crowed, the Lord turned and looked at Peter, and Peter remembered and “went out, and wept bitterly” (Luke 22:61-62). Judas, in remorse, threw the money into the temple (Matthew 27:3-5). Both failed, but Peter was later restored." }
-  - q: { zh: "这一课说，犹大和彼得失败以后的差别在哪里？", en: "According to this lesson, what was the difference between Judas and Peter after they failed?" }
+  - q: { zh: "这一课说，许多基督徒怎样看犹大和彼得失败以后的差别？", en: "According to this lesson, how do many Christians see the difference between Judas and Peter after they failed?" }
     options:
       - { zh: "有没有回到耶稣面前", en: "Whether they came back to Jesus" }
       - { zh: "谁犯的罪更大一些", en: "Whose sin was greater" }
       - { zh: "谁跟随耶稣的时间更长", en: "Who followed Jesus longer" }
     answer: 0
-    explain: { zh: "这一课说，犹大把自己的罪带到祭司长那里，他们不在乎；彼得的失败最后被带到耶稣面前，耶稣挽回了他。差别在于失败以后，有没有回到那位愿意赦免的主面前。无论你做过什么，都可以回到耶稣那里。", en: "The lesson says Judas took his sin to the chief priests, who did not care; Peter's failure was finally brought before Jesus, who restored him. The difference was whether, after failing, they came back to the Lord who is willing to forgive. Whatever you have done, you can come back to Jesus." }
+    explain: { zh: "这一课说，犹大把自己的罪带到祭司长那里，他们不在乎；彼得的失败最后被带到耶稣面前，耶稣挽回了他。许多基督徒认为，差别在于失败以后，有没有回到耶稣面前。福音书没有直接比较这两个人。", en: "The lesson says Judas took his sin to the chief priests, who did not care; Peter's failure was finally brought before Jesus, who restored him. Many Christians see the difference in whether they came back to Jesus after failing. The Gospels do not directly compare the two men." }
 ---
 
 ## 十二个人中的一个 | One of the Twelve
@@ -71,8 +71,8 @@ That same night Peter denied Jesus three times. When the rooster crowed, “The 
 
 ## 失败以后往哪里去 | Where to go after failure
 
-犹大把自己的罪带到祭司长那里，他们不在乎；彼得的失败最后被带到耶稣面前，耶稣挽回了他。犹大和彼得的差别，是失败以后，有没有回到那位愿意赦免的主面前。无论你做过什么，都可以回到耶稣那里。“我做过很坏的事，神还会接纳我吗？”一课讲了这一点。<br>
-Judas took his sin to the chief priests, and they did not care; Peter's failure was finally brought before Jesus, and Jesus restored him. The difference between Judas and Peter lies in whether, after failing, they came back to the Lord who forgives. Whatever you have done, you can come back to Jesus. The lesson on whether God will accept someone who has done terrible things discusses this.
+犹大把自己的罪带到祭司长那里，他们不在乎；彼得的失败最后被带到耶稣面前，耶稣挽回了他。福音书没有直接比较这两个人。许多基督徒这样看他们的差别：失败以后，有没有回到耶稣面前。基督徒相信，无论你做过什么，都可以回到耶稣那里。“我做过很坏的事，神还会接纳我吗？”一课讲了这一点。<br>
+Judas took his sin to the chief priests, and they did not care; Peter's failure was finally brought before Jesus, and Jesus restored him. The Gospels do not directly compare the two men. Many Christians see the difference this way: whether they came back to Jesus after failing. Christians believe that whatever you have done, you can come back to Jesus. The lesson on whether God will accept someone who has done terrible things discusses this.
 
-如果你因为做错了事，觉得活不下去，或者有伤害自己的念头，请马上告诉身边可信的人，或者联系当地的危机热线或紧急服务。你不需要一个人承担这些。<br>
-If you feel you cannot go on living because of something you have done, or have thoughts of harming yourself, please tell someone you trust right away, or contact a local crisis line or emergency services. You do not have to carry this alone.
+如果你因为做错了事，觉得活不下去，或者有伤害自己的念头，请马上告诉身边可信的人，或者联系当地的危机热线或紧急服务。你不需要一个人承担这些。如果你有亲友因自杀离世，这一课不是在评判他，也没有说他不能得赦免，你可以把心里的难过告诉信任的人。<br>
+If you feel you cannot go on living because of something you have done, or have thoughts of harming yourself, please tell someone you trust right away, or contact a local crisis line or emergency services. You do not have to carry this alone. If someone you love died by suicide, this lesson is not judging them or saying that they cannot be forgiven, and you can share your grief with someone you trust.

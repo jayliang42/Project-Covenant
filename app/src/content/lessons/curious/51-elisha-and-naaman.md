@@ -61,8 +61,8 @@ Many of Elisha's miracles helped ordinary people. The widow of one of the prophe
 
 ## 乃缦的故事 | The story of Naaman
 
-“亚兰王的元帅乃缦在他主人面前为尊为大……他又是大能的勇士，只是长了大痲疯”（王下 5:1）。亚兰人曾从以色列掳来一个小女孩，她服事乃缦的妻子。她说：“巴不得我主人去见撒马利亚的先知，必能治好他的大痲疯”（王下 5:3）。<br>
-“Naaman, captain of the army of the king of Syria, was a great man with his master ... he was also a mighty man of valor, but he was a leper” (2 Kings 5:1). The Arameans had carried off a young girl from Israel, and she served Naaman's wife. She said, “I wish that my lord were with the prophet who is in Samaria! Then he would heal him of his leprosy” (2 Kings 5:3).
+“亚兰王的元帅乃缦在他主人面前为尊为大……他又是大能的勇士，只是长了大痲疯”（王下 5:1）。亚兰也叫叙利亚，那里的人叫亚兰人。亚兰人曾从以色列掳来一个小女孩，她服事乃缦的妻子。她说：“巴不得我主人去见撒马利亚的先知，必能治好他的大痲疯”（王下 5:3）。<br>
+“Naaman, captain of the army of the king of Syria, was a great man with his master ... he was also a mighty man of valor, but he was a leper” (2 Kings 5:1). Syria is also called Aram, and its people are called Arameans. The Arameans had carried off a young girl from Israel, and she served Naaman's wife. She said, “I wish that my lord were with the prophet who is in Samaria! Then he would heal him of his leprosy” (2 Kings 5:3).
 
 乃缦带着很多礼物来到以利沙门前。以利沙留在屋里，打发人说：“你去在约旦河中沐浴七回，你的肉就必复原，而得洁净。”乃缦很生气：“我想他必定出来见我，站着求告耶和华他神的名，在患处以上摇手……大马士革的河亚罢拿和法珥法岂不比以色列的一切水更好吗？”（王下 5:10-12）。<br>
 Naaman came with many gifts to Elisha's door. Elisha stayed inside and sent a messenger: “Go and wash in the Jordan seven times, and your flesh shall come again to you, and you shall be clean.” Naaman was furious: “I thought, ‘He will surely come out to me, and stand, and call on the name of Yahweh his God, and wave his hand over the place.’ ... Aren't Abanah and Pharpar, the rivers of Damascus, better than all the waters of Israel?” (2 Kings 5:10-12).

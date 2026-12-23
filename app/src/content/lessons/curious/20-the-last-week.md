@@ -31,7 +31,7 @@ reflect:
   - { zh: "周日欢呼迎接耶稣的人群，到周五有人喊“钉他十字架”。你怎样理解这种变化？", en: "On Sunday the crowd welcomed Jesus with shouts, and by Friday some were crying “Crucify him.” How do you understand the change?" }
   - { zh: "耶稣在十字架上为钉他的人祷告。这句祷告让你想到什么？", en: "On the cross Jesus prayed for those who crucified him. What does that prayer bring to mind?" }
 check:
-  - q: { zh: "耶稣和门徒吃最后的晚餐，是在哪个节期？", en: "During which feast did Jesus eat the last supper with his disciples?" }
+  - q: { zh: "按马太、马可和路加的记载，耶稣和门徒吃最后的晚餐，是在哪个节期？", en: "According to Matthew, Mark and Luke, during which feast did Jesus eat the last supper with his disciples?" }
     options:
       - { zh: "逾越节", en: "Passover" }
       - { zh: "住棚节", en: "The Feast of Booths" }
@@ -62,6 +62,17 @@ further:
 sources:
   - label: { zh: "东西方教会的复活节日期为什么不同（EWTN News）", en: "Why Eastern and Western Easter dates differ (EWTN News)" }
     url: "https://ewtnnews.com/vatican/cna-explains-why-eastern-and-western-easter-dates-differ-and-why-2025-is-different"
+  - label: { zh: "圣周的纪念（PBS，1999）", en: "Holy Week Observances (PBS, 1999)" }
+    url: "https://www.pbs.org/wnet/religionandethics/1999/04/02/april-2-1999-holy-week-observances/15686/"
+    kind: reference
+    supports: { zh: "棕枝主日、濯足节的洗脚礼、受难日和复活节", en: "Palm Sunday, foot-washing on Maundy Thursday, Good Friday and Easter" }
+  - label: { zh: "浸信会传统：神圣的时间（Patheos）", en: "Baptist: Sacred Time (Patheos)" }
+    url: "https://www.patheos.com/library/baptist/ritual-worship-devotion-symbolism/sacred-time"
+    kind: reference
+    supports: { zh: "很多浸信会教会不按教会年历，守复活节，对受难日的重视各有不同", en: "Many Baptist churches do not follow the church calendar; they keep Easter and give varying attention to Good Friday" }
+  - label: { zh: "圣周（维基百科）", en: "Holy Week (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Holy_Week"
+    supports: { zh: "天主教、东正教、圣公会和信义宗的圣周礼仪", en: "Holy Week liturgies in Catholic, Orthodox, Anglican and Lutheran churches" }
 ---
 
 ## 为什么这一周这样重要 | Why this week matters so much
@@ -78,14 +89,14 @@ The days below follow the traditional arrangement of the church. The Gospels do 
   **Sunday: the entry into Jerusalem.** Jesus rides into the city on a colt. The people spread cloaks and branches on the road and shout, “Blessed is he who comes in the name of the Lord!” (Matthew 21:9).
 - **周一到周三：在圣殿里**。耶稣赶出殿里做买卖的人，在殿里教训人，回答宗教领袖的质问。领袖们商议要捉拿他，门徒犹大答应把他交给他们。<br>
   **Monday to Wednesday: in the temple.** Jesus drives out those trading in the temple, teaches there, and answers the challenges of the religious leaders. The leaders plan to arrest him, and the disciple Judas agrees to hand him over.
-- **周四：最后的晚餐**。耶稣和门徒吃逾越节的筵席。他为门徒洗脚，又拿起饼和杯说：“这是我的身体，为你们舍的”（路 22:19）。饭后，他在客西马尼园祷告，当夜被捕。<br>
-  **Thursday: the last supper.** Jesus eats the Passover meal with the disciples. He washes their feet, and he takes bread and a cup, saying, “This is my body which is given for you” (Luke 22:19). After the meal he prays in the garden of Gethsemane, and that night he is arrested.
+- **周四：最后的晚餐**。马太、马可和路加说，这是逾越节的筵席。耶稣拿起饼和杯，说：“这是我的身体，为你们舍的”（路 22:19）。约翰记载耶稣为门徒洗脚，并说这顿饭在逾越节以前（约 13:1-5）。饭后，他在客西马尼园祷告，当夜被捕。<br>
+  **Thursday: the last supper.** Matthew, Mark and Luke say this is the Passover meal. Jesus takes bread and a cup, saying, “This is my body which is given for you” (Luke 22:19). John tells how Jesus washes the disciples' feet, and places the supper before the Passover (John 13:1-5). After the meal he prays in the garden of Gethsemane, and that night he is arrested.
 - **周五：受审和钉十字架**。耶稣先在犹太公会受审，又被带到罗马巡抚彼拉多面前。彼拉多把他交给兵丁钉十字架。耶稣在十字架上说：“父啊！赦免他们；因为他们所做的，他们不晓得”（路 23:34）。下午他断了气，当天被安放在一座石头坟墓里。<br>
   **Friday: the trials and the crucifixion.** Jesus is tried before the Jewish council and then brought to the Roman governor Pilate, who hands him over to soldiers to be crucified. On the cross Jesus says, “Father, forgive them, for they don’t know what they are doing” (Luke 23:34). In the afternoon he dies, and the same day he is laid in a rock tomb.
-- **周六：安息日**。门徒都躲了起来。坟墓有兵丁看守。<br>
-  **Saturday: the Sabbath.** The disciples are in hiding. The tomb is under guard.
-- **周日：空坟墓**。清早，几位妇女来到坟墓，发现石头已经滚开，有声音对她们说：“为什么在死人中找活人呢？他不在这里，已经复活了”（路 24:5-6）。<br>
-  **Sunday: the empty tomb.** Early in the morning several women come to the tomb and find the stone rolled away. They are told, “Why do you seek the living among the dead? He isn’t here, but is risen” (Luke 24:5-6).
+- **周六：安息日**。跟随耶稣的妇女遵着诫命安息（路 23:56）。坟墓有兵丁看守（太 27:65-66）。<br>
+  **Saturday: the Sabbath.** The women who followed Jesus rest, as the commandment says (Luke 23:56). The tomb is under guard (Matthew 27:65-66).
+- **周日：空坟墓**。清早，几位妇女来到坟墓，发现石头已经滚开，有两个衣服放光的人对她们说：“为什么在死人中找活人呢？他不在这里，已经复活了”（路 24:5-6）。<br>
+  **Sunday: the empty tomb.** Early in the morning several women come to the tomb and find the stone rolled away. Two men in dazzling clothing say to them, “Why do you seek the living among the dead? He isn’t here, but is risen” (Luke 24:5-6).
 
 ## 教会怎样纪念这一周 | How churches remember the week
 
@@ -101,8 +112,8 @@ Many churches call this week Holy Week or Passion Week and mark its days each ye
 - **复活节（周日）**：纪念耶稣复活，是教会一年里最重要的日子。<br>
   **Easter Sunday**: remembers the resurrection and is the chief day of the church's year.
 
-天主教、东正教、圣公会和信义宗等教会有完整的圣周礼仪。很多浸信会和独立教会只特别纪念受难日和复活节。东方教会和西方教会的复活节日期常常不同：两边推算的规则相同，但东方教会按较旧的儒略历计算，西方教会按 1582 年开始使用的格里高利历计算。<br>
-Catholic, Orthodox, Anglican, and Lutheran churches keep a full Holy Week liturgy. Many Baptist and independent churches mark only Good Friday and Easter. Eastern and Western churches often keep Easter on different dates. They use the same rule, but Eastern churches reckon by the older Julian calendar and Western churches by the Gregorian calendar introduced in 1582.
+天主教、东正教、圣公会和信义宗等教会有完整的圣周礼仪。很多浸信会教会不按教会年历过节期，他们守复活节，有的也守受难日。东方教会和西方教会的复活节日期常常不同：两边推算的规则相同，但东方教会按较旧的儒略历计算，西方教会按 1582 年开始使用的格里高利历计算。<br>
+Catholic, Orthodox, Anglican, and Lutheran churches keep a full Holy Week liturgy. Many Baptist churches do not follow the church calendar. They keep Easter, and some also keep Good Friday. Eastern and Western churches often keep Easter on different dates. They use the same rule, but Eastern churches reckon by the older Julian calendar and Western churches by the Gregorian calendar introduced in 1582.
 
 下面两课分别讲这一周的两件大事：耶稣为什么死，以及第三天早晨发生了什么。<br>
 The next two lessons take up the two great events of this week: why Jesus died, and what happened on the morning of the third day.

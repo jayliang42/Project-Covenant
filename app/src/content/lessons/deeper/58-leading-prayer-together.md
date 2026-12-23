@@ -44,11 +44,20 @@ check:
       - { zh: "给他们一份写好的祷告词照着念", en: "Give them a written prayer to read" }
       - { zh: "说明可以只说一句或默祷，不点名", en: "Explain they can say one line or pray silently; no naming" }
     answer: 2
-    explain: { zh: "保罗提醒，祷告要让在座的人听得懂，能一同说“阿们”（林前 14:16）。简单、清楚的祷告帮助所有人参与。", en: "Paul notes that prayer should be understandable so that others can say “Amen” (1 Corinthians 14:16). Simple, clear prayers help everyone join in." }
+    explain: { zh: "新来的人知道可以只说一句话或默祷，也不会被点名，就不那么紧张。", en: "Newcomers are less nervous when they know that one sentence or silent prayer is fine and that no one will call on them." }
 further:
   - label: { zh: "圣经中的祷告", en: "Prayers in the Bible" }
     path: Bible_Timeline/Prayers_in_the_Bible_Bilingual.md
     why: { zh: "可以用来引导集体祷告的圣经祷文。", en: "Biblical prayers you can use to guide group prayer." }
+sources:
+  - label: { zh: "thirtyone:eight（基督教安全保护机构）：怎样回应虐待的指控（英文）", en: "thirtyone:eight (Christian safeguarding charity): How to respond to an allegation of abuse" }
+    url: "https://thirtyoneeight.org/help-and-resources/help-guides/how-to-respond-to-an-allegation-of-abuse"
+    kind: reference
+    supports: { zh: "不答应保密，说明可能要让别人知道；过早告诉别人，可能惊动被指的人", en: "Do not promise secrecy; explain that others may need to know; telling others too early may alert the alleged abuser" }
+  - label: { zh: "世界卫生组织：你认识的人可能在考虑自杀吗？（英文 PDF）", en: "World Health Organization: Do you know someone who may be considering suicide? (PDF)" }
+    url: "https://cdn.who.int/media/docs/default-source/campaigns-and-initiatives/world-mental-health-day/2021/4_suicide_for_friend_family_members_2021.pdf"
+    kind: reference
+    supports: { zh: "有立即的危险时，不让他一个人待着，联系紧急服务或危机热线", en: "In immediate danger, do not leave the person alone; contact emergency services or a crisis line" }
 ---
 
 ## 一起祷告 | Praying together
@@ -70,7 +79,7 @@ Jesus said, “if two of you will agree on earth concerning anything that they w
 - **用经文引导**：读一篇诗篇，例如诗篇 23 篇或 103 篇，然后按经文的内容祷告：先赞美，再感谢，再求。<br>
   **Guide it with Scripture**: Read a psalm such as Psalm 23 or 103, then pray along its lines: praise first, then thanks, then requests.
 - **按主题分段**：带领者说出一个主题，大家用短句祷告，然后进入下一个主题。例如：赞美神 → 认罪（可以默祷）→ 为组员的需要 → 为教会 → 为世界和城市。<br>
-  **Divide it by theme**: The leader names a theme, people pray short sentences, then move to the next. For example: praising God → confession (silently) → members' needs → the church → the world and the city.
+  **Divide it by theme**: The leader names a theme, people pray short sentences, then move to the next. For example: praising God → confession (this can be silent) → members' needs → the church → the world and the city.
 - **短句祷告**：鼓励每人每次只说一两句，可以多次开口。这样新来的人也容易参与，祷告也更像一场对话。<br>
   **Short sentences**: Encourage each person to pray only a sentence or two at a time, and as often as they like. This makes it easier for newcomers and more like a conversation.
 - **分小组**：人多的时候，两三个人一组彼此代祷。<br>
@@ -86,8 +95,8 @@ Jesus said, “if two of you will agree on earth concerning anything that they w
   Pray in ordinary words, not elaborate phrases. Jesus said not to “use vain repetitions,” as the Gentiles do, who “think that they will be heard for their much speaking” (Matthew 6:7).
 - 祷告要让别人听得懂，能一同说“阿们”（林前 14:16）。<br>
   Pray so that others can understand and say “Amen” together (1 Corinthians 14:16).
-- 对私人的代祷事项保密。<br>
-  Keep personal prayer requests confidential.
+- 对私人的代祷事项保密。只有一种例外：有人处在危险中（例如想伤害自己），或者有孩子或弱势的成年人正在受伤害。这时要告诉能保护他们的人。把你的打算告诉向你倾诉的人或者受伤害的人。绝不要事先惊动可能伤害人的一方，即使他就是向你倾诉的人。有立即的危险时，不要让有危险的人一个人待着，马上联系紧急服务。“小组里遇到难处时怎么办”一课讲到具体的步骤。<br>
+  Keep personal prayer requests confidential. There is one exception: when someone is in danger (for example, thinking of harming themselves), or a child or vulnerable adult is being harmed, tell the people who can protect them. Say so to the one who confided in you or who is being harmed. Never warn the one who may be doing the harm, even if that is the person who confided in you. If the danger is immediate, stay with the person at risk and call emergency services at once. The lesson on handling hard moments in a small group gives the steps.
 
 保罗说：“你们要恒切祷告，在此警醒感恩”（西 4:2）。集体祷告重要的是一同来到神面前，说得好不好是次要的。<br>
 Paul says, “Continue steadfastly in prayer, watching in it with thanksgiving” (Colossians 4:2). What matters in group prayer is coming before God together; eloquence is secondary.

@@ -77,5 +77,5 @@ Daniel says, “Those who turn many to righteousness will shine as the stars for
 
 ## 明亮的晨星 | The Bright and Morning Star
 
-晨星在天快亮的时候出现。彼得说，要留意先知的预言，“直等到天发亮，晨星在你们心里出现的时候”（彼后 1:19）。圣经的最后一章，耶稣说：“我是大卫的根，又是他的后裔。我是明亮的晨星。”（启 22:16）。基督徒相信，巴兰远远看见的那颗星就是这一位。“光的主线：从“要有光”到“不再有黑夜””一课讲了相近的主题。<br>
-The morning star appears just before dawn. Peter says to heed the prophetic word “until the day dawns, and the morning star arises in your hearts” (2 Peter 1:19). In the Bible's last chapter Jesus says, “I am the root and the offspring of David, the Bright and Morning Star” (Revelation 22:16). Christians believe the star Balaam saw from far off is this one. The lesson on the light thread explores a related theme.
+晨星在天快亮的时候出现。彼得说，要留意先知的预言，“直等到天发亮，晨星在你们心里出现的时候”（彼后 1:19）。圣经的最后一章，耶稣说：“我是大卫的根，又是他的后裔。我是明亮的晨星。”（启 22:16）。许多基督徒认为，巴兰远远看见的那颗星就是这一位；启示录没有明说。“光的主线：从“要有光”到“不再有黑夜””一课讲了相近的主题。<br>
+The morning star appears just before dawn. Peter says to heed the prophetic word “until the day dawns, and the morning star arises in your hearts” (2 Peter 1:19). In the Bible's last chapter Jesus says, “I am the root and the offspring of David, the Bright and Morning Star” (Revelation 22:16). Many Christians think the star Balaam saw from far off is this one; Revelation does not say so. The lesson on the light thread explores a related theme.

@@ -59,6 +59,27 @@ further:
   - label: { zh: "历史与考古旁证索引", en: "Index of Historical and Archaeological Evidence" }
     path: Bible_Timeline/史料与考古旁证索引.md
     why: { zh: "想查证的读者可以看福音书以外的史料怎样提到耶稣。", en: "For readers who want to check, this shows how sources outside the Gospels mention Jesus." }
+sources:
+  - label: { zh: "神迹（斯坦福哲学百科，McGrew、Larmer）", en: "Miracles (Stanford Encyclopedia of Philosophy, McGrew and Larmer)" }
+    url: "https://plato.stanford.edu/entries/miracles/"
+    kind: reference
+    supports: { zh: "有人认为自然规律不变，所以神迹不可能；休谟认为见证几乎不足以证实神迹", en: "The view that nature's laws are fixed, so miracles are impossible; Hume's argument that testimony is hardly ever enough to establish a miracle" }
+  - label: { zh: "施特劳斯出版《耶稣传》（EBSCO Research Starters）", en: "Strauss Publishes The Life of Jesus Critically Examined (EBSCO Research Starters)" }
+    url: "https://www.ebsco.com/research-starters/history/strauss-publishes-life-jesus-critically-examined"
+    kind: reference
+    supports: { zh: "有人用自然的原因解释福音书的神迹，施特劳斯则把它们看作早期信徒表达信仰的故事", en: "Some explained the Gospel miracles by natural causes; Strauss read them as stories expressing the faith of early believers" }
+  - label: { zh: "鲍克汉《耶稣与见证人》第二版（Eerdmans 出版社）", en: "Richard Bauckham, Jesus and the Eyewitnesses, 2nd ed. (Eerdmans)" }
+    url: "https://www.eerdmans.com/9780802874313/jesus-and-the-eyewitnesses/"
+    kind: reference
+    supports: { zh: "鲍克汉主张四福音根据亲身认识耶稣的人的见证，这个问题一直有争论", en: "Bauckham argues that the four Gospels rest on the testimony of people who knew Jesus; the question has long been debated" }
+  - label: { zh: "神迹性的恩赐和“恩赐终止”的问题（福音联盟）", en: "The Miraculous Gifts and the Question of Cessationism (The Gospel Coalition)" }
+    url: "https://www.thegospelcoalition.org/essay/miraculous-gifts-question-cessationism/"
+    kind: reference
+    supports: { zh: "五旬节派和灵恩派认为神迹性的恩赐今天仍有；另一种看法认为这类恩赐是为了在使徒时代证实福音", en: "Pentecostals and charismatics hold that the miraculous gifts continue; the other view holds that they served to confirm the gospel in the time of the apostles" }
+  - label: { zh: "很多人误解了恩赐终止论（Josh Buice，《基督邮报》）", en: "Too many misunderstand Cessationism (Josh Buice, The Christian Post)" }
+    url: "https://www.christianpost.com/voices/too-many-misunderstand-cessationism.html"
+    kind: reference
+    supports: { zh: "认为这类恩赐已经停止的教会，仍相信神能行神迹，也求神医治病人", en: "Churches that believe these gifts have ceased still believe God can work miracles, and they pray for the sick to be healed" }
 ---
 
 ## 神迹有哪几类 | The kinds of miracles
@@ -93,15 +114,15 @@ Most of the miracles in the Gospels are like this. They are done for the sick, t
 
 ## 人们怎样看这些记载 | How people regard these accounts
 
-- **当时反对耶稣的人**：福音书记载，他们没有否认耶稣行了这些事，只是说他是靠鬼王赶鬼（太 12:24）。<br>
-  **Jesus' opponents at the time**: According to the Gospels, they did not deny that he did these things. They said he drove out demons by the ruler of the demons (Matthew 12:24).
-- **不相信的人**：很多人认为神迹不可能发生，这些故事是后来加上去的，或者有自然的解释。这种看法的前提是：自然规律不会被打破。<br>
-  **Sceptics**: Many people hold that miracles cannot happen, and that these stories were added later or have a natural explanation. This view assumes that the laws of nature are never broken.
-- **基督徒**：相信创造世界的神能在世界里行事，所以神迹是可能的。他们也指出，福音书成书的时候，还有见过这些事的人活着。<br>
-  **Christians**: They believe that the God who made the world can act within it, so miracles are possible. They also point out that the Gospels were written while people who had seen these events were still alive.
+- **当时反对耶稣的人**：马太记载，有一次耶稣医好了一个被鬼附、又瞎又哑的人。法利赛人没有否认他赶了鬼。他们说，他是靠着鬼王赶鬼（太 12:22-24）。<br>
+  **Jesus' opponents at the time**: Matthew records that Jesus once healed a man who was possessed, blind and mute. The Pharisees did not deny that he had driven out a demon. They said he did it by the prince of the demons (Matthew 12:22-24).
+- **不相信的人**：有人认为自然规律不会改变，所以神迹不可能发生。也有人主要看证据：18 世纪的哲学家休谟说，人的经验一直支持自然规律，所以几乎没有什么见证足以证实神迹。对福音书里的神迹故事，有人用自然的原因来解释，也有人认为是早期信徒用来表达信仰的故事。<br>
+  **Sceptics**: Some hold that the laws of nature do not change, so miracles cannot happen. Others look mainly at the evidence. The 18th-century philosopher David Hume said that human experience always supports the laws of nature, so hardly any testimony could be strong enough to prove a miracle. Some explain the Gospel miracle stories by natural causes. Others see them as stories by which early believers expressed their faith.
+- **基督徒**：相信创造世界的神能在世界里行事，所以神迹是可能的。很多基督徒也认为，福音书是根据亲眼见过耶稣的人的见证写成的。新约学者鲍克汉（Richard Bauckham）写过一本书为这个看法辩护，但学者的意见并不一致。<br>
+  **Christians**: They believe that the God who made the world can act within it, so miracles are possible. Many also hold that the Gospels rest on the testimony of people who had seen Jesus. The New Testament scholar Richard Bauckham wrote a book defending this view, but scholars do not all agree.
 
-至于今天还有没有这样的神迹，基督徒当中也有不同的看法。五旬节派和灵恩派的教会认为，医病等神迹今天仍然经常发生。另一些教会认为，这类神迹主要是为了在使徒时代证实福音，后来就很少了。两方都相信神垂听祷告，也都为病人祷告。<br>
-Christians also differ on whether such miracles still happen today. Pentecostal and charismatic churches hold that healings and other miracles still occur often. Other churches hold that such miracles served mainly to confirm the gospel in the time of the apostles and became rare afterwards. Both sides believe that God hears prayer, and both pray for the sick.
+至于今天还有没有这样的神迹，基督徒当中也有不同的看法。五旬节派和灵恩派的教会认为，医病等神迹今天仍然会发生。另一些教会认为，这类神迹主要是为了在使徒时代证实福音，后来就很少了。持后一种看法的教会也相信神今天能行神迹，也为病人祷告。<br>
+Christians also differ on whether such miracles still happen today. Pentecostal and charismatic churches hold that healings and other miracles still occur. Other churches hold that such miracles served mainly to confirm the gospel in the time of the apostles and became rare afterwards. Churches that hold the second view also believe that God can work miracles today, and they pray for the sick.
 
 这一课不要求你现在就下结论。你可以先读一读这些记载，看看其中的耶稣是怎样的人。<br>
 This lesson does not ask you to decide now. You can begin by reading the accounts and seeing what kind of person Jesus is in them.

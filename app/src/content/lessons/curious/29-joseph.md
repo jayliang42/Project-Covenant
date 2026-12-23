@@ -47,7 +47,7 @@ check:
     explain: { zh: "见出埃及记 1:8。约瑟临死前还嘱咐，将来离开埃及时要把他的骸骨带走（创 50:25）。", en: "See Exodus 1:8. Before he died, Joseph asked that his bones be carried up when Israel left Egypt (Genesis 50:25)." }
   - q: { zh: "这一课说，约瑟的故事有没有说他受的苦是好事？", en: "According to this lesson, does Joseph's story call his suffering a good thing?" }
     options:
-      - { zh: "没有，神在恶意中仍然工作", en: "No; God works even through evil intent" }
+      - { zh: "没有，神在恶意中仍然工作", en: "No; God was still at work in the midst of evil intent" }
       - { zh: "有，受苦本身就是好事", en: "Yes; suffering is good in itself" }
       - { zh: "有，哥哥们做得没有错", en: "Yes; the brothers did nothing wrong" }
     answer: 0
@@ -56,8 +56,8 @@ check:
 
 ## 偏爱和嫉妒 | Favouritism and envy
 
-约瑟是雅各的第十一个儿子。“以色列原来爱约瑟过于爱他的众子……他给约瑟做了一件彩衣”（创 37:3）。约瑟还做梦，梦见哥哥们向他下拜。哥哥们“就恨约瑟，不与他说和睦的话”（创 37:4）。有一天约瑟去田野找他们，他们把他丢进坑里，又卖给了往埃及去的商人，然后拿沾了血的彩衣回去，让父亲以为他被野兽吃了。<br>
-Joseph was Jacob's eleventh son. “Israel loved Joseph more than all his children ... and he made him a tunic of many colors” (Genesis 37:3). Joseph also dreamed that his brothers bowed down to him. His brothers “hated him, and couldn't speak peaceably to him” (Genesis 37:4). One day Joseph went to find them in the fields; they threw him into a pit, sold him to traders going to Egypt, and took his bloodstained coat home so their father would think a wild animal had killed him.
+约瑟是雅各的第十一个儿子。“以色列原来爱约瑟过于爱他的众子……他给约瑟做了一件彩衣”（创 37:3）。哥哥们“就恨约瑟，不与他说和睦的话”（创 37:4）。后来约瑟梦见哥哥们向他下拜，他们就更恨他（创 37:5-8）。有一天约瑟去田野找他们，他们把他丢进坑里，又卖给了往埃及去的商人，然后拿沾了血的彩衣回去，让父亲以为他被野兽吃了。<br>
+Joseph was Jacob's eleventh son. “Israel loved Joseph more than all his children ... and he made him a tunic of many colors” (Genesis 37:3). His brothers “hated him, and couldn't speak peaceably to him” (Genesis 37:4). Later Joseph dreamed that his brothers bowed down to him, and they hated him all the more (Genesis 37:5-8). One day Joseph went to find them in the fields; they threw him into a pit, sold him to traders going to Egypt, and took his bloodstained coat home so their father would think a wild animal had killed him.
 
 创世记没有把这个家庭写得很完美。偏爱、嫉妒、欺骗，在亚伯拉罕的家族里一代一代出现。神的应许就是在这样的家庭里往前推进的。<br>
 Genesis does not portray this family as ideal. Favouritism, envy, and deception appear generation after generation in Abraham's family. God's promise moved forward through just such a family.

@@ -3,8 +3,8 @@ title:
   zh: "“你就是那人！”拿单、大卫和诗篇 51 篇"
   en: "“You are the man!” Nathan, David, and Psalm 51"
 summary:
-  zh: "大卫犯了奸淫和谋杀，先知拿单用一个比喻揭露他，大卫认罪，写下诗篇 51 篇。这个故事说明罪怎样被揭露，认罪和赦免是什么样子。"
-  en: "David commits adultery and murder; the prophet Nathan exposes him with a parable, and David confesses, linked to Psalm 51. How sin is exposed, and what confession and forgiveness look like."
+  zh: "大卫犯了奸淫和谋杀，先知拿单用一个比喻揭露他，大卫认罪。诗篇 51 篇的标题把这首诗和这件事连在一起。这个故事说明罪怎样被揭露，认罪和赦免是什么样子。"
+  en: "David commits adultery and murder; the prophet Nathan exposes him with a parable, and David confesses. The heading of Psalm 51 links that psalm to this event. How sin is exposed, and what confession and forgiveness look like."
 unit: story-kings
 order: 9
 minutes: 7
@@ -51,8 +51,8 @@ check:
 
 ## 王宫平顶上 | On the palace roof
 
-“过了一年，到列王出战的时候，大卫又差派约押……出战……大卫仍住在耶路撒冷。一日，太阳平西，大卫从床上起来，在王宫的平顶上游行，看见一个妇人沐浴”（撒下 11:1-2）。这个妇人是拔示巴，她的丈夫乌利亚正在前线为大卫打仗。大卫派人把她接进宫来，后来她怀了孕。<br>
-“At the return of the year, at the time when kings go out, David sent Joab ... But David stayed at Jerusalem. At evening, David arose from his bed and walked on the roof of the king's house. From the roof, he saw a woman bathing” (2 Samuel 11:1-2). The woman was Bathsheba, whose husband Uriah was at the front fighting for David. David sent for her and took her, and she became pregnant.
+“过了一年，到列王出战的时候，大卫又差派约押……出战……大卫仍住在耶路撒冷。一日，太阳平西，大卫从床上起来，在王宫的平顶上游行，看见一个妇人沐浴”（撒下 11:1-2）。这个妇人是拔示巴，她的丈夫乌利亚正在前线为大卫打仗。大卫派人把她接进宫来，与她同房，后来她怀了孕。经文责备的是大卫，没有责备拔示巴（撒下 11:27，12:9）。<br>
+“At the return of the year, at the time when kings go out, David sent Joab ... But David stayed at Jerusalem. At evening, David arose from his bed and walked on the roof of the king's house. From the roof, he saw a woman bathing” (2 Samuel 11:1-2). The woman was Bathsheba, whose husband Uriah was at the front fighting for David. David sent for her, took her and slept with her, and she became pregnant. The text blames David for this. It does not blame Bathsheba (2 Samuel 11:27; 12:9).
 
 大卫想掩盖这件事，叫乌利亚回家，乌利亚却不肯在战时回家享受。大卫就写信给约押，把乌利亚派到阵势最险的地方，让他死在敌人手里（撒下 11:6-17）。“但大卫所行的这事，耶和华甚不喜悦”（撒下 11:27）。<br>
 David tried to cover it up by calling Uriah home, but Uriah would not go home to comfort while the army was in the field. So David wrote to Joab to put Uriah where the fighting was fiercest, so that he would be killed by the enemy (2 Samuel 11:6-17). “But the thing that David had done displeased Yahweh” (2 Samuel 11:27).
@@ -70,13 +70,16 @@ David tried to cover it up by calling Uriah home, but Uriah would not go home to
 大卫没有辩解，也没有杀拿单。“大卫对拿单说”：“我得罪耶和华了！”“拿单说”：“耶和华已经除掉你的罪，你必不至于死”（撒下 12:13）。罪得了赦免，后果却仍然存在：拿单说孩子要死，后来孩子果然死了，大卫的家里也接连出事（撒下 12:10-18）。<br>
 David did not make excuses, and he did not kill Nathan. “David said to Nathan,” “I have sinned against Yahweh.” “Nathan said to David,” “Yahweh also has put away your sin. You will not die” (2 Samuel 12:13). His sin was forgiven, yet consequences remained: Nathan said the child would die, the child did die, and trouble followed in David's household (2 Samuel 12:10-18).
 
+拿单的话是针对这一个孩子对大卫说的，不能用来解释别的孩子为什么去世。有人问耶稣，一个人生来瞎眼是因为谁犯了罪，耶稣说，不是这人犯了罪，也不是他父母犯了罪（约 9:1-3）。如果你失去过孩子，请不要把这个故事理解成是你造成的。你的伤痛很重，可以找一个信任的人陪着你。<br>
+Nathan spoke these words to David about this one child. They do not explain why other children die. When people asked Jesus whose sin had caused a man to be born blind, he said it was neither the man's sin nor his parents' (John 9:1-3). If you have lost a child, please do not take this story to mean that you caused it. Your grief is heavy, and you can ask someone you trust to be with you.
+
 ## 诗篇 51 篇 | Psalm 51
 
 和合本诗篇 51 篇的标题说明，这首诗是大卫与拔示巴同室以后、先知拿单来见他的时候作的。诗中说：“神啊，求你按你的慈爱怜恤我！按你丰盛的慈悲涂抹我的过犯！……我知道我的过犯；我的罪常在我面前”（诗 51:1-3）。<br>
 The heading of Psalm 51 in the Chinese Union Version links it to the time Nathan came to David after he had been with Bathsheba. The psalm says, “Have mercy on me, God, according to your loving kindness. According to the multitude of your tender mercies, blot out my transgressions ... For I know my transgressions. My sin is constantly before me” (Psalm 51:1-3).
 
 他除了求神赦免，也求一颗新的心：“神啊，求你为我造清洁的心……求你使我仍得救恩之乐”（诗 51:10-12）。“神所要的祭就是忧伤的灵；神啊，忧伤痛悔的心，你必不轻看”（诗 51:17）。<br>
-He asked for a new heart as well as release from punishment: “Create in me a clean heart, O God. Renew a right spirit within me ... Restore to me the joy of your salvation” (Psalm 51:10-12). “The sacrifices of God are a broken spirit. O God, you will not despise a broken and contrite heart” (Psalm 51:17).
+He asked for a new heart as well as forgiveness: “Create in me a clean heart, O God. Renew a right spirit within me ... Restore to me the joy of your salvation” (Psalm 51:10-12). “The sacrifices of God are a broken spirit. O God, you will not despise a broken and contrite heart” (Psalm 51:17).
 
 ## 今天的认罪 | Confession today
 

@@ -37,7 +37,7 @@ check:
       - { zh: "要选耶西的长子以利押", en: "Choose Jesse's firstborn, Eliab" }
       - { zh: "人是看外貌，耶和华是看内心", en: "Man looks at appearance; Yahweh looks at the heart" }
     answer: 2
-    explain: { zh: "大卫是耶西最小的儿子，当时在放羊，连被叫来见撒母耳的资格都没有。", en: "David was the youngest of Jesse's sons and was out with the sheep. He had not even been called in to meet Samuel." }
+    explain: { zh: "神对撒母耳说：“人是看外貌；耶和华是看内心”（撒上 16:7）。大卫是耶西最小的儿子，当时在放羊，起初没有人叫他来见撒母耳。", en: "God told Samuel, “man looks at the outward appearance, but Yahweh looks at the heart” (1 Samuel 16:7). David was the youngest of Jesse's sons and was out with the sheep. At first no one had called him in to meet Samuel." }
   - q: { zh: "神在撒母耳记下 7 章应许大卫什么？", en: "What did God promise David in 2 Samuel 7?" }
     options:
       - { zh: "他的国位要坚定直到永远", en: "His throne would be established forever" }
@@ -64,6 +64,10 @@ sources:
     url: "https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"
   - label: { zh: "《诗篇》导论（美国天主教主教团）", en: "Introduction to the Psalms (United States Conference of Catholic Bishops)" }
     url: "https://bible.usccb.org/bible/psalms/0"
+  - label: { zh: "大卫王（波士顿大学网站，耶路撒冷年表）", en: "King David (Jerusalem timeline, Boston University website)" }
+    url: "https://www.bu.edu/mzank/Jerusalem/p/period2-1-1.htm"
+    kind: reference
+    supports: { zh: "大卫在耶路撒冷作王，约主前 1000 年至 970 年", en: "David's reign in Jerusalem, about 1000 to 970 BC" }
 ---
 
 ## 从牧童到君王 | From shepherd to king
@@ -71,11 +75,11 @@ sources:
 以色列的第一位王扫罗不听从神，神就差先知撒母耳到伯利恒，从耶西的儿子里另选一位。耶西让七个儿子一一从撒母耳面前经过，神都没有拣选。神说：“人是看外貌；耶和华是看内心”（撒上 16:7）。最后，人把在野地放羊的小儿子大卫叫了回来，撒母耳就膏他作王。<br>
 Saul, the first king of Israel, did not obey God, so God sent the prophet Samuel to Bethlehem to choose another from among the sons of Jesse. Jesse brought seven sons before Samuel, and God chose none of them. God said, “man looks at the outward appearance, but Yahweh looks at the heart” (1 Samuel 16:7). At last the youngest, David, was called in from keeping the sheep, and Samuel anointed him king.
 
-大卫年轻的时候用机弦和石子打倒了非利士的巨人歌利亚，后来被扫罗追杀多年。扫罗死后，他作了全以色列的王，在位约四十年，时间大约在主前 1000 年前后。他攻取了耶路撒冷，把它定为都城。<br>
-As a youth David struck down the Philistine giant Goliath with a sling and a stone, and then spent years as a fugitive from Saul. After Saul's death he became king over all Israel and reigned about forty years, around 1000 BC. He captured Jerusalem and made it his capital.
+大卫年轻的时候用机弦和石子打倒了非利士的巨人歌利亚，后来被扫罗追杀多年。扫罗死后，他先作犹大的王，七年多以后作了全以色列的王，前后在位四十年（撒下 5:4-5），时间大约在主前 1000 年前后。他攻取了耶路撒冷，把它定为都城。<br>
+As a youth David struck down the Philistine giant Goliath with a sling and a stone, and then spent years as a fugitive from Saul. After Saul's death he became king of Judah, and more than seven years later king over all Israel. He reigned forty years in all (2 Samuel 5:4-5), around 1000 BC. He captured Jerusalem and made it his capital.
 
-1993 年，考古学家在以色列北部的但丘发现了一块亚兰文石碑的残片，上面有“大卫家”的字样。多数学者认为这是圣经以外最早提到大卫王朝的文字。<br>
-In 1993 archaeologists at Tel Dan in northern Israel found fragments of an Aramaic stone inscription bearing the words “House of David.” Most scholars regard it as the earliest reference to David's dynasty outside the Bible.
+1993 年，考古学家在以色列北部的但丘发现了一块亚兰文石碑的残片，上面有“大卫家”的字样。多数学者认为，这是在圣经以外首次发现的、提到大卫王朝的文字。<br>
+In 1993 archaeologists at Tel Dan in northern Israel found fragments of an Aramaic stone inscription bearing the words “House of David.” Most scholars regard it as the first evidence of David's dynasty to be found outside the Bible.
 
 ## 大卫的罪 | David's sin
 
@@ -101,5 +105,5 @@ The Psalms are the Bible's book of songs, 150 in all, used by Israel in worship 
 诗篇里有各种情绪：赞美、感谢、认罪、求救、愤怒、疑惑。数量最多的一类是哀歌，就是人在难处里向神呼求的诗。最为人熟悉的是 23 篇：“耶和华是我的牧者，我必不致缺乏……我虽然行过死荫的幽谷，也不怕遭害，因为你与我同在”（诗 23:1，4）。<br>
 The Psalms hold every kind of feeling: praise, thanks, confession, cries for help, anger, and doubt. The largest group is the laments, in which people call out to God from trouble. The best known is Psalm 23: “Yahweh is my shepherd: I shall lack nothing... Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me” (Psalm 23:1, 4).
 
-耶稣和门徒都熟悉诗篇，新约引用最多的旧约书卷就是《诗篇》。两千多年来，犹太人和基督徒一直用这些诗祷告。<br>
-Jesus and his disciples knew the Psalms well, and the Psalms are the Old Testament book most often quoted in the New Testament. For more than two thousand years Jews and Christians have prayed with these songs.
+耶稣和门徒都熟悉诗篇，新约也多次引用《诗篇》。两千多年来，犹太人和基督徒一直用这些诗祷告。<br>
+Jesus and his disciples knew the Psalms well, and the New Testament quotes the Psalms many times. For more than two thousand years Jews and Christians have prayed with these songs.

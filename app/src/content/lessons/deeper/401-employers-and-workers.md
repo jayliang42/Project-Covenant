@@ -59,7 +59,7 @@ Paul wrote to believers who had slaves (the WEB says “servants”): “Masters
 
 ## 从心里做工 | Working from the heart
 
-歌罗西书 3 章的这段话是写给作奴仆的信徒的（西 3:22）。保罗对他们说：“无论做什么，都要从心里做，像是给主做的，不是给人做的，因你们知道从主那里必得着基业为赏赐；你们所事奉的乃是主基督。”（西 3:23-24）。保罗这样劝他们，不等于说奴隶制是对的。他为奴仆阿尼西母写信给腓利门，请他接纳阿尼西母，“不再是奴仆，乃是高过奴仆，是亲爱的兄弟”（门 16）。<br>
+歌罗西书 3 章的这段话是写给作奴仆的信徒的（西 3:22）。保罗对他们说：“无论做什么，都要从心里做，像是给主做的，不是给人做的，因你们知道从主那里必得着基业为赏赐；你们所事奉的乃是主基督。”（西 3:23-24）。保罗这样劝他们，不等于说奴隶制是对的。他为奴仆阿尼西谋写信给腓利门，请他接纳阿尼西谋，“不再是奴仆，乃是高过奴仆，是亲爱的兄弟”（门 16）。<br>
 This part of Colossians 3 was written to believers who were slaves (Colossians 3:22). Paul told them, “And whatever you do, work heartily, as for the Lord, and not for men, knowing that from the Lord you will receive the reward of the inheritance; for you serve the Lord Christ” (Colossians 3:23-24). Paul's advice to them does not mean that slavery was right. He wrote to Philemon on behalf of the slave Onesimus, asking him to receive Onesimus “no longer as a slave, but more than a slave, a beloved brother” (Philemon 16).
 
 为主做事的原则也可以用在今天的工作上，但不能用来要求人忍受欺压。员工在老板看不见的时候也认真做事，因为他们最终是事奉主。施洗约翰也对兵丁说：“自己有钱粮就当知足。”（路 3:14）。“工作和学业也是事奉”一课谈了怎样把工作当作事奉。<br>

@@ -32,7 +32,7 @@ check:
       - { zh: "万军之耶和华", en: "Yahweh of Armies" }
       - { zh: "全能的神", en: "God Almighty" }
     answer: 0
-    explain: { zh: "夏甲逃到旷野，耶和华的使者在水泉旁遇见她。她就称那对她说话的耶和华为“看顾人的神”（创 16:13）。一个被赶走的使女在旷野被神看见。", en: "Hagar fled into the wilderness, and the angel of Yahweh found her by a spring. She called Yahweh who spoke to her “a God who sees” (Genesis 16:13). A slave woman driven away was seen by God in the wilderness." }
+    explain: { zh: "夏甲逃到旷野，耶和华的使者在水泉旁遇见她。她就称那对她说话的耶和华为“看顾人的神”（创 16:13）。一个受了苦待而逃走的使女，在旷野被神看见。", en: "Hagar fled into the wilderness, and the angel of Yahweh found her by a spring. She called Yahweh who spoke to her “a God who sees” (Genesis 16:13). A slave woman who had fled harsh treatment was seen by God in the wilderness." }
   - q: { zh: "申命记 8 章说，神在旷野引导以色列四十年，是为了什么？", en: "According to Deuteronomy 8, why did God lead Israel forty years in the wilderness?" }
     options:
       - { zh: "因为摩西在旷野里找不到去迦南的路", en: "Because Moses could not find the way to Canaan in the wilderness" }
@@ -44,8 +44,8 @@ check:
 
 ## 旷野里的水泉 | A spring in the wilderness
 
-夏甲逃到旷野，“耶和华的使者在旷野书珥路上的水泉旁遇见她”（创 16:7）。她就称那对她说话的耶和华为“看顾人的神”（创 16:13）。一个被赶出来、孤单无助的女人，在旷野里被神看见了。“夏甲：看顾人的神”一课讲了她的故事。<br>
-Hagar fled into the wilderness, and “Yahweh’s angel found her by a fountain of water in the wilderness” (Genesis 16:7). She called Yahweh who spoke to her, “You are a God who sees” (Genesis 16:13). A woman driven out and alone was seen by God in the wilderness. The lesson on Hagar tells her story.
+撒莱苦待夏甲，夏甲就逃走了（创 16:6）。“耶和华的使者在旷野书珥路上的水泉旁遇见她”（创 16:7）。她就称那对她说话的耶和华为“看顾人的神”（创 16:13）。一个受了苦待、独自逃出来的女人，在旷野里被神看见了。使者当时叫夏甲回去（创 16:9），那是对她一个人说的话，不是叫受伤害的人回到伤害他的人那里。如果有人伤害你，你可以先到安全的地方，并向可信任的人和有关部门求助。“夏甲：看顾人的神”一课讲了她的故事。<br>
+Sarai treated Hagar harshly, and Hagar fled (Genesis 16:6). “Yahweh’s angel found her by a fountain of water in the wilderness” (Genesis 16:7). She called Yahweh who spoke to her, “You are a God who sees” (Genesis 16:13). A woman who had been treated harshly and had fled alone was seen by God in the wilderness. The angel told Hagar to go back (Genesis 16:9). That was said to her alone. It does not tell people who are being hurt to return to the one hurting them. If someone is hurting you, you can first go somewhere safe and ask people you trust and the authorities for help. The lesson on Hagar tells her story.
 
 ## 旷野四十年 | Forty years in the wilderness
 
@@ -64,8 +64,8 @@ Isaiah speaks of a voice that calls out, “Prepare the way of Yahweh in the wil
 
 ## 耶稣在旷野 | Jesus in the wilderness
 
-耶稣受洗以后，“圣灵就把耶稣催到旷野里去。他在旷野四十天，受撒但的试探”（可 1:12-13）。以色列在旷野四十年失败的地方，耶稣在四十天里得胜。后来他也常常“退到旷野去祷告”（路 5:16）。“旷野四十天：耶稣受试探”一课讲了这件事。<br>
-After his baptism, “the Spirit drove him out into the wilderness. He was there in the wilderness forty days tempted by Satan” (Mark 1:12-13). Where Israel failed during forty years in the wilderness, Jesus prevailed in forty days. Later he often “withdrew himself into the desert, and prayed” (Luke 5:16). The lesson on the temptation in the wilderness tells this story.
+耶稣受洗以后，“圣灵就把耶稣催到旷野里去。他在旷野四十天，受撒但的试探”（可 1:12-13）。许多基督徒把这四十天和以色列的四十年对照着读：以色列在旷野多次跌倒，耶稣胜过了试探（太 4:1-11）。后来他也常常“退到旷野去祷告”（路 5:16）。“旷野四十天：耶稣受试探”一课讲了这件事。<br>
+After his baptism, “the Spirit drove him out into the wilderness. He was there in the wilderness forty days tempted by Satan” (Mark 1:12-13). Many Christians read these forty days alongside Israel's forty years: Israel stumbled many times in the wilderness, and Jesus withstood the temptation (Matthew 4:1-11). Later he often “withdrew himself into the desert, and prayed” (Luke 5:16). The lesson on the temptation in the wilderness tells this story.
 
 ## 旷野要开花 | The wilderness will blossom
 

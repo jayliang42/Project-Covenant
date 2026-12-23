@@ -64,8 +64,8 @@ She asked the spies, “please swear to me by Yahweh, since I have dealt kindly 
 
 ## 城墙倒塌的那一天 | The day the walls fell
 
-耶利哥城倒塌以后，“约书亚却把妓女喇合与她父家，并她所有的，都救活了……她就住在以色列中，直到今日”（书 6:25）。一个外邦女人和她全家，成了神百姓中间的一份子。<br>
-After Jericho fell, “Rahab the prostitute, her father's household, and all that she had, Joshua saved alive. She lives in the middle of Israel to this day” (Joshua 6:25). A foreign woman and her whole family became part of God's people.
+耶利哥城倒塌以后，以色列人杀了城里的人，男女老少都有（书 6:21）。许多读者觉得这段记载很难接受。“约书亚却把妓女喇合与她父家，并她所有的，都救活了……她就住在以色列中，直到今日”（书 6:25）。一个外邦女人和她全家，成了神百姓中间的一份子。<br>
+After Jericho fell, Israel killed the people of the city, men and women, young and old (Joshua 6:21). Many readers find this account hard. But “Rahab the prostitute, her father's household, and all that she had, Joshua saved alive. She lives in the middle of Israel to this day” (Joshua 6:25). A foreign woman and her whole family became part of God's people.
 
 ## 新约里的喇合 | Rahab in the New Testament
 

@@ -56,13 +56,13 @@ Korah was a Levite of the family of Kohath. He joined with Dathan and Abiram of 
 
 ## 这岂为小事？ | Is it a small thing to you?
 
-摩西对可拉说：“以色列的神从以色列会中将你们分别出来，使你们亲近他，办耶和华帐幕的事，并站在会众面前替他们当差……这岂为小事？你们还要求祭司的职任吗？”（民 16:9-10）。可拉已经被神分别出来服事，却看不起自己所得的，想要亚伦的位置。摩西没有自己辩护，他把这件事交给神来判断（民 16:5）。<br>
-Moses said to Korah, “Is it a small thing to you that the God of Israel has separated you from the congregation of Israel, to bring you near to himself, to do the service of Yahweh’s tabernacle, and to stand before the congregation to minister to them ... Do you seek the priesthood also?” (Numbers 16:9-10). Korah had already been set apart by God to serve, yet he looked down on what he had and wanted Aaron's place. Moses did not defend himself; he left the matter for God to decide (Numbers 16:5).
+摩西对可拉说：“以色列的神从以色列会中将你们分别出来，使你们亲近他，办耶和华帐幕的事，并站在会众面前替他们当差……这岂为小事？你们还要求祭司的职任吗？”（民 16:9-10）。可拉已经被神分别出来服事，却看不起自己所得的，想要亚伦的位置。摩西把这件事交给神来判断（民 16:5）。<br>
+Moses said to Korah, “Is it a small thing to you that the God of Israel has separated you from the congregation of Israel, to bring you near to himself, to do the service of Yahweh’s tabernacle, and to stand before the congregation to minister to them ... Do you seek the priesthood also?” (Numbers 16:9-10). Korah had already been set apart by God to serve, yet he looked down on what he had and wanted Aaron's place. Moses left the matter for God to decide (Numbers 16:5).
 
 ## 地开了口 | The ground opened
 
-“摩西刚说完了这一切话，他们脚下的地就开了口，把他们和他们的家眷，并一切属可拉的人丁、财物，都吞下去。”（民 16:31-32）。这是一个令人震惊的审判。第二天，全会众反而向摩西、亚伦发怨言，瘟疫在百姓中发作。摩西叫亚伦拿着香炉跑到会众中间，“他站在活人死人中间，瘟疫就止住了。”（民 16:48）。被攻击的大祭司，站在中间为百姓赎罪。犹大书后来提到有人“在可拉的背叛中灭亡了”，用这件事警戒教会（犹 11）。<br>
-“As he finished speaking all these words, the ground that was under them split apart. The earth opened its mouth and swallowed them up with their households, all of Korah’s men, and all their goods” (Numbers 16:31-32). It was a shocking judgment. The next day the whole congregation grumbled against Moses and Aaron, and a plague broke out among the people. Moses told Aaron to take his censer and run into the assembly, and “He stood between the dead and the living; and the plague was stayed” (Numbers 16:48). The high priest who had been attacked stood in between to make atonement for the people. Jude later speaks of those who “perished in Korah’s rebellion,” as a warning to the church (Jude 11).
+“摩西刚说完了这一切话，他们脚下的地就开了口，把他们和他们的家眷，并一切属可拉的人丁、财物，都吞下去。”（民 16:31-32）。这是一个令人震惊的审判。家眷也一同死去，这是很难读的一段。第二天，全会众反而向摩西、亚伦发怨言，瘟疫在百姓中发作。摩西叫亚伦拿着香炉跑到会众中间，“他站在活人死人中间，瘟疫就止住了。”（民 16:48）。被攻击的大祭司，站在中间为百姓赎罪。犹大书后来提到有人“在可拉的背叛中灭亡了”，用这件事警戒教会（犹 11）。<br>
+“As he finished speaking all these words, the ground that was under them split apart. The earth opened its mouth and swallowed them up with their households, all of Korah’s men, and all their goods” (Numbers 16:31-32). It was a shocking judgment. Whole households died too, and this is hard to read. The next day the whole congregation grumbled against Moses and Aaron, and a plague broke out among the people. Moses told Aaron to take his censer and run into the assembly, and “He stood between the dead and the living; and the plague was stayed” (Numbers 16:48). The high priest who had been attacked stood in between to make atonement for the people. Jude later speaks of those who “perished in Korah’s rebellion,” as a warning to the church (Jude 11).
 
 ## 然而可拉的众子没有死亡 | Yet the sons of Korah did not die
 
@@ -71,5 +71,5 @@ Some chapters later, when the people were counted, the text adds a special note:
 
 ## 宁可在我神殿中看门 | Rather a doorkeeper in God's house
 
-可拉想要更高的位置，他的后裔却唱：“在你的院宇住一日，胜似在别处住千日；宁可在我神殿中看门，不愿住在恶人的帐棚里。”（诗 84:10）。神的恩典没有让父亲的罪决定孩子的一生。“读诗篇 84 篇：你的居所何等可爱”和“读诗篇 42–43 篇：我的心哪，你为何忧闷？”两课读了可拉后裔的诗，“巴兰和他的驴：想咒诅，却说出了祝福”一课接着讲旷野的故事。<br>
-Korah wanted a higher position, but his descendants sang, “For a day in your courts is better than a thousand. I would rather be a doorkeeper in the house of my God, than to dwell in the tents of wickedness” (Psalm 84:10). God's grace did not let a father's sin decide his children's lives. The lessons on Psalm 84 and Psalms 42–43 read psalms of the sons of Korah, and the lesson on Balaam continues the wilderness story.
+可拉想要更高的位置，他的后裔却唱：“在你的院宇住一日，胜似在别处住千日；宁可在我神殿中看门，不愿住在恶人的帐棚里。”（诗 84:10）。可拉的罪没有决定他众子的一生。“读诗篇 84 篇：你的居所何等可爱”和“读诗篇 42–43 篇：我的心哪，你为何忧闷？”两课读了可拉后裔的诗，“巴兰和他的驴：想咒诅，却说出了祝福”一课接着讲旷野的故事。<br>
+Korah wanted a higher position, but his descendants sang, “For a day in your courts is better than a thousand. I would rather be a doorkeeper in the house of my God, than to dwell in the tents of wickedness” (Psalm 84:10). Korah's sin did not decide the lives of his sons. The lessons on Psalm 84 and Psalms 42–43 read psalms of the sons of Korah, and the lesson on Balaam continues the wilderness story.

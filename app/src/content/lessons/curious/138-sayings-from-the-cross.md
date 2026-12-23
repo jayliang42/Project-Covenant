@@ -3,7 +3,7 @@ title:
   zh: "十字架上的七句话：从“父啊，赦免他们”到“成了”"
   en: "Seven sayings from the cross: from “Father, forgive them” to “It is finished”"
 summary:
-  zh: "四卷福音书记下耶稣在十字架上的七句话，包括赦免、应许、照顾、呼求和交托。一句一句地默想。"
+  zh: "四卷福音书记下耶稣在十字架上的七句话，包括赦免、应许、照顾、呼求、口渴、完成和交托。一句一句地默想。"
   en: "The four Gospels record seven sayings of Jesus from the cross: forgiveness, promise, care, a cry, thirst, completion and trust. A meditation on each."
 unit: jesus-cross
 order: 9
@@ -32,21 +32,21 @@ check:
       - { zh: "今日你要同我在乐园里了", en: "Today you will be with me in Paradise" }
       - { zh: "你的信救了你，平平安安地去吧", en: "Your faith has saved you; go in peace" }
     answer: 1
-    explain: { zh: "一个犯人讥诮耶稣，另一个责备他，说：“耶稣啊，你得国降临的时候，求你记念我！”耶稣对他说：“我实在告诉你，今日你要同我在乐园里了”（路 23:42-43）。“父啊，赦免他们”是耶稣为钉他的人祷告（23:34）。", en: "One criminal mocked Jesus; the other rebuked him and said, “Jesus, remember me when you come into your Kingdom.” Jesus said, “Assuredly I tell you, today you will be with me in Paradise” (Luke 23:42-43). “Father, forgive them” was his prayer for those crucifying him (23:34)." }
+    explain: { zh: "一个犯人讥诮耶稣，另一个责备他，说：“耶稣啊，你得国降临的时候，求你记念我！”耶稣对他说：“我实在告诉你，今日你要同我在乐园里了”（路 23:42-43）。“父啊，赦免他们”是耶稣为钉他的人祷告（23:34）。", en: "One criminal mocked Jesus; the other rebuked him and said, “Lord, remember me when you come into your Kingdom.” Jesus said, “Assuredly I tell you, today you will be with me in Paradise” (Luke 23:42-43). “Father, forgive them” was his prayer for those crucifying him (23:34)." }
   - q: { zh: "“我的神！我的神！为什么离弃我？”这句话出自旧约哪一处？", en: "Where in the Old Testament do the words “My God, my God, why have you forsaken me?” come from?" }
     options:
       - { zh: "以赛亚书 53 章", en: "Isaiah 53" }
       - { zh: "诗篇 22 篇", en: "Psalm 22" }
       - { zh: "诗篇 23 篇", en: "Psalm 23" }
     answer: 1
-    explain: { zh: "耶稣用亚兰话呼喊“以利！以利！拉马撒巴各大尼？”（太 27:46），这是诗篇 22:1 的话。这篇诗从被离弃的呼喊开始，后半却转向赞美和万国归向神。以赛亚书 53 章讲受苦的仆人，但这句话出自诗篇 22。", en: "Jesus cried in Aramaic, “Eli, Eli, lima sabachthani?” (Matthew 27:46), the words of Psalm 22:1. The psalm begins with a cry of abandonment but turns to praise and the nations turning to God. Isaiah 53 speaks of the suffering servant, but this line is from Psalm 22." }
-  - q: { zh: "耶稣被钉的时候，第一句话是为谁求赦免？", en: "When Jesus was crucified, for whom did his first words ask forgiveness?" }
+    explain: { zh: "耶稣呼喊“以利！以利！拉马撒巴各大尼？”（太 27:46），这是诗篇 22:1 的话。这篇诗从被离弃的呼喊开始，后半却转向赞美和万国归向神。以赛亚书 53 章讲受苦的仆人，但这句话出自诗篇 22。", en: "Jesus cried, “Eli, Eli, lima sabachthani?” (Matthew 27:46), the words of Psalm 22:1. The psalm begins with a cry of abandonment but turns to praise and the nations turning to God. Isaiah 53 speaks of the suffering servant, but this line is from Psalm 22." }
+  - q: { zh: "按传统的次序，耶稣在十字架上的第一句话是为谁求赦免？", en: "In the traditional order, for whom does Jesus' first saying from the cross ask forgiveness?" }
     options:
       - { zh: "为钉他的人", en: "Those crucifying him" }
       - { zh: "为他自己", en: "Himself" }
       - { zh: "为他的门徒", en: "His disciples" }
     answer: 0
-    explain: { zh: "“当下耶稣说”：“父啊！赦免他们；因为他们所做的，他们不晓得。”（路 23:34）。这一课说，他被钉的时候，第一句是为钉他的人求赦免。", en: "Jesus said, Father, forgive them, for they do not know what they are doing (Luke 23:34). The lesson says that as he was crucified, his first words asked forgiveness for those crucifying him." }
+    explain: { zh: "“当下耶稣说”：“父啊！赦免他们；因为他们所做的，他们不晓得。”（路 23:34）。这一课说，按传统的次序，第一句是为钉他的人求赦免。", en: "Jesus said, Father, forgive them, for they do not know what they are doing (Luke 23:34). The lesson says that in the traditional order, the first saying asks forgiveness for those crucifying him." }
 ---
 
 ## 七句话从哪里来 | Where the seven sayings come from
@@ -56,8 +56,8 @@ Matthew and Mark record one saying, Luke three, and John three, seven in all. Ar
 
 ## 一、赦免 | 1. Forgiveness
 
-“当下耶稣说”：“父啊！赦免他们；因为他们所做的，他们不晓得。”（路 23:34）。他被钉的时候，第一句是为钉他的人求赦免。<br>
-“Jesus said,” “Father, forgive them, for they don’t know what they are doing” (Luke 23:34). Being crucified, his first words were a prayer for forgiveness for those who crucified him.
+“当下耶稣说”：“父啊！赦免他们；因为他们所做的，他们不晓得。”（路 23:34）。按传统的次序，第一句是为钉他的人求赦免。<br>
+“Jesus said,” “Father, forgive them, for they don’t know what they are doing” (Luke 23:34). In the traditional order, the first saying is a prayer for forgiveness for those who crucified him.
 
 ## 二、应许 | 2. Promise
 
@@ -76,8 +76,8 @@ Seeing his mother and the disciple whom he loved standing by, Jesus said to his 
 
 ## 五、口渴 | 5. Thirst
 
-“这事以后，耶稣知道各样的事已经成了，为要使经上的话应验，就说”：“我渴了。”（约 19:28）。诗篇说：“我渴了，他们拿醋给我喝”（诗 69:21）。神的儿子也是真实的人，他也会口渴。<br>
-“After this, Jesus, seeing that all things were now finished, that the Scripture might be fulfilled, said,” “I am thirsty” (John 19:28). A psalm says, “In my thirst, they gave me vinegar to drink” (Psalm 69:21). The Son of God was also a real human being, and he thirsted.
+“这事以后，耶稣知道各样的事已经成了，为要使经上的话应验，就说”：“我渴了。”（约 19:28）。诗篇说：“我渴了，他们拿醋给我喝”（诗 69:21）。基督徒相信，神的儿子也是真实的人，他也会口渴。<br>
+“After this, Jesus, seeing that all things were now finished, that the Scripture might be fulfilled, said,” “I am thirsty” (John 19:28). A psalm says, “In my thirst, they gave me vinegar to drink” (Psalm 69:21). Christians believe that the Son of God was also a real human being, and he thirsted.
 
 ## 六、完成 | 6. Completion
 

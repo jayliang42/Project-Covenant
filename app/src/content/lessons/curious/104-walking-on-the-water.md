@@ -62,8 +62,8 @@ Jesus was praying on the mountain, and he also saw his disciples struggling on t
 “夜里四更天，耶稣在海面上走，往门徒那里去。门徒看见他在海面上走，就惊慌了”，说：“是个鬼怪！”他们害怕得喊叫起来。“耶稣连忙对他们说”：“你们放心，是我，不要怕！”（太 14:25-27）。<br>
 “In the fourth watch of the night, Jesus came to them, walking on the sea. When the disciples saw him walking on the sea, they were troubled,” saying, “It's a ghost!” They cried out for fear. “But immediately Jesus spoke to them, saying,” “Cheer up! It is I! Don't be afraid” (Matthew 14:25-27).
 
-旧约说，神“独自铺张苍天，步行在海浪之上”（伯 9:8）。门徒看见耶稣做了只有神才做的事。<br>
-The Old Testament says God “alone stretches out the heavens, and treads on the waves of the sea” (Job 9:8). The disciples saw Jesus do what only God does.
+旧约说，神“独自铺张苍天，步行在海浪之上”（伯 9:8）。基督徒常把这两处经文连起来读：耶稣做了旧约说神所做的事。<br>
+The Old Testament says God “alone stretches out the heavens, and treads on the waves of the sea” (Job 9:8). Christians often read the two passages together: Jesus does what the Old Testament says God does.
 
 ## 彼得的一步 | Peter's step
 

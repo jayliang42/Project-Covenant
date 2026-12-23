@@ -23,7 +23,7 @@ scripture:
       zh: "各人要随本心所酌定的，不要作难，不要勉强，因为捐得乐意的人是神所喜爱的。"
       en: "Let each man give according as he has determined in his heart, not grudgingly or under compulsion, for God loves a cheerful giver."
 reflect:
-  - { zh: "亚拿尼亚想要别人以为他很慷慨。你有没有在信仰的事上，想让别人对你有比实际更好的印象？", en: "Ananias wanted others to think him generous. Have you ever wanted others to think better of your faith than is true?" }
+  - { zh: "许多读者认为，亚拿尼亚想要别人以为他很慷慨。你有没有在信仰的事上，想让别人对你有比实际更好的印象？", en: "Many readers think Ananias wanted others to see him as generous. Have you ever wanted others to think better of your faith than is true?" }
   - { zh: "彼得说，田地和价银本来都是他自己作主的。这对你怎样看奉献有什么帮助？", en: "Peter said the land and the money had been his to decide about. How does that shape the way you think about giving?" }
 check:
   - q: { zh: "彼得说亚拿尼亚的罪是什么？", en: "According to Peter, what was Ananias's sin?" }
@@ -46,7 +46,7 @@ check:
       - { zh: "有义务，因为人人都要卖田", en: "Yes; everyone had to sell land" }
       - { zh: "有义务，必须全部献给使徒", en: "Yes; all of it had to go to the apostles" }
     answer: 0
-    explain: { zh: "这一课说，彼得的话说明，他们没有义务卖田，也没有义务把全部价银献上。问题在于他们说谎，想要得到全部献上的名声。", en: "The lesson says Peter's words show they did not have to sell the land or give all the money. The problem was that they lied, wanting credit for giving everything." }
+    explain: { zh: "这一课说，彼得的话说明，他们没有义务卖田，也没有义务把全部价银献上。问题在于他们说谎。经文没有说明他们为什么说谎。", en: "The lesson says Peter's words show they did not have to sell the land or give all the money. The problem was the lie. The passage does not say why they lied." }
 ---
 
 ## 一心一意的教会 | A church of one heart
@@ -62,8 +62,8 @@ After Pentecost, “The multitude of those who believed were of one heart and so
 彼得说：“亚拿尼亚！为什么撒但充满了你的心，叫你欺哄圣灵，把田地的价银私自留下几分呢？田地还没有卖，不是你自己的吗？既卖了，价银不是你作主吗？……你不是欺哄人，是欺哄神了”（徒 5:3-4）。<br>
 Peter said, “Ananias, why has Satan filled your heart to lie to the Holy Spirit and to keep back part of the price of the land? While you kept it, didn't it remain your own? After it was sold, wasn't it in your power? ... You haven't lied to men, but to God” (Acts 5:3-4).
 
-彼得的话说明，他们没有义务卖田，也没有义务把全部价银献上。问题在于他们说谎，想要得到全部献上的名声。<br>
-Peter's words show that they were under no obligation to sell the land or to give the whole price. The problem was the lie: they wanted the reputation of having given everything.
+彼得的话说明，他们没有义务卖田，也没有义务把全部价银献上。问题在于他们说谎。经文没有说明原因；许多读者认为，他们想要得到全部献上的名声。<br>
+Peter's words show that they were under no obligation to sell the land or to give the whole price. The problem was the lie. The passage does not say why they lied; many readers think they wanted the reputation of having given everything.
 
 ## 令人惧怕的结局 | A fearful ending
 

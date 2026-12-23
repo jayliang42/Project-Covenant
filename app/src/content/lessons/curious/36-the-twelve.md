@@ -52,12 +52,16 @@ sources:
     url: "https://www.biblegateway.com/resources/ivp-nt/First-Missionaries"
     kind: reference
     supports: { zh: "同一群门徒里有税吏，也可能有革命分子，这一点很特别", en: "That one group included a tax collector and possibly a revolutionary was noteworthy" }
-  - label: { zh: "十二使徒（维基百科）", en: "Apostles (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Apostles"
+  - label: { zh: "《权柄、宣教和殉道》（《基督教历史》杂志第 156 期）", en: "“Authority, missions, and martyrdom” (Christian History magazine, issue 156)" }
+    url: "https://christianhistoryinstitute.org/magazine/article/ch156-authority-missions-martyrdom"
+    kind: reference
+    supports: { zh: "后世有许多关于使徒传道和殉道的故事；这些故事有的互相矛盾，有的是传奇", en: "Many later stories tell of the apostles' missions and martyrdoms; some contradict each other and some are legends" }
   - label: { zh: "奋锐党（维基百科）", en: "Zealots (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Zealots"
-  - label: { zh: "税吏（维基百科）", en: "Publican (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Publican"
+  - label: { zh: "“税”条目（《国际标准圣经百科》1915，Bible Study Tools）", en: "“Tax; Taxing” (International Standard Bible Encyclopedia, 1915, Bible Study Tools)" }
+    url: "https://www.biblestudytools.com/dictionary/tax-taxing/"
+    kind: reference
+    supports: { zh: "税吏收关税和通行费；迦百农收的归希律·安提帕；犹太税吏被同胞看不起", en: "Tax collectors took customs and tolls; those collected at Capernaum went to Herod Antipas; Jewish tax collectors were despised by their countrymen" }
 ---
 
 ## 十二个人的名字 | The names of the twelve
@@ -70,10 +74,10 @@ The number twelve recalls the twelve tribes of Israel. Jesus said that in the re
 
 ## 很不一样的一群人 | A very mixed group
 
-- **打鱼的**：彼得、安得烈、雅各、约翰都在加利利海打鱼。耶稣对他们说：“来跟从我，我要叫你们得人如得鱼一样”，“他们就立刻舍了网，跟从了他”（太 4:19-20）。<br>
-  **Fishermen**: Peter, Andrew, James, and John fished on the Sea of Galilee. Jesus told them, “Come after me, and I will make you fishers for men,” and “they immediately left their nets and followed him” (Matthew 4:19-20).
-- **收税的**：马太“坐在税关上”，耶稣对他说“你跟从我来”，他就起来跟从了耶稣（太 9:9）。税吏替当时的统治者收税，常被同胞看不起。<br>
-  **A tax collector**: Matthew was “sitting at the tax collection office” when Jesus said, “Follow me,” and he got up and followed (Matthew 9:9). Tax collectors gathered taxes for the ruling powers and were often despised by their own people.
+- **打鱼的**：彼得、安得烈、雅各、约翰都在加利利海打鱼。耶稣对彼得和安得烈说：“来跟从我，我要叫你们得人如得鱼一样”，“他们就立刻舍了网，跟从了他”（太 4:19-20）。接着他也呼召了雅各和约翰，他们就离开船和父亲，跟从了他（太 4:21-22）。<br>
+  **Fishermen**: Peter, Andrew, James, and John fished on the Sea of Galilee. Jesus told Peter and Andrew, “Come after me, and I will make you fishers for men,” and “they immediately left their nets and followed him” (Matthew 4:19-20). Then he called James and John, and they left the boat and their father and followed him (Matthew 4:21-22).
+- **收税的**：马太“坐在税关上”，耶稣对他说“你跟从我来”，他就起来跟从了耶稣（太 9:9）。税吏替当时的统治者收税，常被同胞看不起。耶稣和税吏一同吃饭，法利赛人就质问他的门徒（太 9:10-11）。<br>
+  **A tax collector**: Matthew was “sitting at the tax collection office” when Jesus said, “Follow me,” and he got up and followed (Matthew 9:9). Tax collectors gathered taxes for the ruling powers and were often despised by their own people. When Jesus ate with tax collectors, the Pharisees questioned his disciples about it (Matthew 9:10-11).
 - **奋锐党的西门**：“奋锐党”也可以理解为“热心的人”。如果西门真的来自反对罗马统治的群体，那么他和收过税的马太，竟然成了同伴。<br>
   **Simon the Zealot**: “Zealot” may also mean simply “zealous.” If Simon did come from a movement opposed to Roman rule, then he and Matthew, a former tax collector, became companions.
 
@@ -92,8 +96,8 @@ Mark says Jesus “appointed twelve, that they might be with him, and that he mi
 
 ## 后来 | Afterwards
 
-复活的耶稣重新招聚了他们。犹大死后，门徒摇签选出马提亚，“他就和十一个使徒同列”（徒 1:26）。西庇太的儿子雅各是新约记载的第一位殉道的使徒，希律“用刀杀了约翰的哥哥雅各”（徒 12:2）。新约对大多数使徒后来的事记载很少；后世有许多关于他们去哪里传道、怎样殉道的传说，不同的传说可信程度也不一样。<br>
-The risen Jesus gathered them again. After Judas died, the disciples cast lots and chose Matthias, “and he was counted with the eleven apostles” (Acts 1:26). James the son of Zebedee is the first apostle whose martyrdom the New Testament records: Herod “killed James, the brother of John, with the sword” (Acts 12:2). The New Testament records little about what most of the apostles did later; there are many later traditions about where they preached and how they died, and these vary in how reliable they are.
+复活的耶稣重新招聚了他们。犹大死后，门徒摇签选出马提亚，“他就和十一个使徒同列”（徒 1:26）。西庇太的儿子雅各是新约记载的第一位殉道的使徒，希律“用刀杀了约翰的哥哥雅各”（徒 12:2）。新约对大多数使徒后来的事记载很少；后世有许多关于他们去哪里传道、怎样殉道的传说，其中有些互相矛盾，有些很难确定是不是真事。<br>
+The risen Jesus gathered them again. After Judas died, the disciples cast lots and chose Matthias, “and he was counted with the eleven apostles” (Acts 1:26). James the son of Zebedee is the first apostle whose martyrdom the New Testament records: Herod “killed James, the brother of John, with the sword” (Acts 12:2). The New Testament records little about what most of the apostles did later; there are many later traditions about where they preached and how they died, and some of these contradict each other or are hard to confirm.
 
 “彼得：跌倒又被挽回的门徒”一课讲了其中一位的故事。<br>
 The lesson on Peter tells the story of one of them.

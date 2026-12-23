@@ -83,7 +83,7 @@ sources:
   - label: { zh: "新约里的政治人物：证据（Lawrence Mykytiuk，圣经考古学会）", en: "New Testament Political Figures: The Evidence (Lawrence Mykytiuk, Biblical Archaeology Society)" }
     url: "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/new-testament-political-figures-the-evidence/"
     kind: reference
-    supports: { zh: "1961 年在该撒利亚发现的石碑刻有彼拉多的名字和“犹太巡抚”的头衔", en: "The stone found at Caesarea in 1961 bears Pilate's name and the title prefect of Judea" }
+    supports: { zh: "1961 年在凯撒利亚发现的石碑刻有彼拉多的名字和“犹太巡抚”的头衔", en: "The stone found at Caesarea in 1961 bears Pilate's name and the title prefect of Judea" }
   - label: { zh: "迦百农（犹太虚拟图书馆）", en: "Capernaum (Jewish Virtual Library)" }
     url: "https://jewishvirtuallibrary.org/history-wing/ancient-jewish-history/miscellaneous/capernaum"
     kind: reference
@@ -120,7 +120,7 @@ Because it is written this way, later readers can check its historical setting a
    **Tel Dan Stele (9th century BC)**: Some scholars once doubted that King David was a historical figure. In 1993 a broken Aramaic inscription was found in northern Israel bearing the words "House of David" (*bytdwd*). It shows that neighboring kingdoms of the time knew of a dynasty of David.
 2. **希西家水道与西罗亚铭文（约主前 8 世纪末）**：《列王纪下》20:20 记载犹大王希西家挖水道引水入城；《历代志下》32:2-4、30 说，亚述王来攻的时候，他塞住城外的水源，又把基训的水引到大卫城。这条凿穿岩石的隧道今天还在耶路撒冷地下，里面发现过一段古希伯来文铭文。<br>
    **Hezekiah's Tunnel and the Siloam Inscription (about the late 8th century BC)**: 2 Kings 20:20 records that King Hezekiah of Judah made a conduit to bring water into the city. 2 Chronicles 32:2-4, 30 says that when the king of Assyria came, he stopped the springs outside the city, and that he brought the waters of Gihon to David's city. The rock-cut tunnel still runs beneath Jerusalem, and an inscription in ancient Hebrew was found inside it.
-3. **彼拉多石碑与迦百农**：1961 年在该撒利亚发现的一块石碑刻有本丢·彼拉多的名字和“犹太巡抚”的头衔。迦百农现存的白色会堂，发掘者定在主后 4–5 世纪，不少学者把这类会堂定得更早（2–3 世纪）。会堂下面压着更早的黑色玄武岩地基，发掘者认为属于第一世纪的会堂，学者对此还在讨论。新约提到的罗马长官、加利利城镇、税吏和公会制度，与第一世纪罗马和犹太的历史资料大体相符。<br>
+3. **彼拉多石碑与迦百农**：1961 年在凯撒利亚发现的一块石碑刻有本丢·彼拉多的名字和“犹太巡抚”的头衔。迦百农现存的白色会堂，发掘者定在主后 4–5 世纪，不少学者把这类会堂定得更早（2–3 世纪）。会堂下面压着更早的黑色玄武岩地基，发掘者认为属于第一世纪的会堂，学者对此还在讨论。新约提到的罗马长官、加利利城镇、税吏和公会制度，与第一世纪罗马和犹太的历史资料大体相符。<br>
    **The Pilate Stone and Capernaum**: A stone found at Caesarea in 1961 bears the name of Pontius Pilate and the title “prefect of Judea.” The excavators date the white synagogue now standing at Capernaum to the 4th–5th century AD, while many scholars date synagogues of this type earlier, to the 2nd–3rd century. It stands over older black basalt foundations, which the excavators assign to a first-century synagogue; scholars are still discussing this. The Roman officials, Galilean towns, tax collectors, and council system mentioned in the New Testament broadly agree with what is known of first-century Roman and Jewish history.
 
 ## 圣经以外的古代作者怎样提到耶稣 | Ancient writers outside the Bible who mention Jesus

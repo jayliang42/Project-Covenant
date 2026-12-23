@@ -39,7 +39,7 @@ check:
       - { zh: "马拉那他", en: "Maranatha" }
       - { zh: "大利大，古米", en: "Talitha cumi" }
     answer: 2
-    explain: { zh: "耶稣拉着孩子的手说：“大利大，古米！”翻出来就是“闺女，我吩咐你起来！”（可 5:41）。马可保留了耶稣说的亚兰话。“以法大”是耶稣医治耳聋舌结的人时说的（可 7:34），“马拉那他”意思是“主必要来”（林前 16:22）。", en: "Jesus took the child's hand and said, “Talitha cumi!” meaning “Girl, I tell you, get up!” (Mark 5:41). Mark preserves Jesus' Aramaic words. “Ephphatha” is what Jesus said healing a deaf man (Mark 7:34); “Maranatha” means “Come, Lord” (1 Corinthians 16:22)." }
+    explain: { zh: "耶稣拉着孩子的手说：“大利大，古米！”翻出来就是“闺女，我吩咐你起来！”（可 5:41）。马可保留了耶稣说的亚兰话。“以法大”是耶稣医治耳聋舌结的人时说的（可 7:34），“马拉那他”也是亚兰话，出现在哥林多前书 16:22：和合本译作“主必要来”，也可以译作“主啊，来吧”。", en: "Jesus took the child's hand and said, “Talitha cumi!” meaning “Girl, I tell you, get up!” (Mark 5:41). Mark preserves Jesus' Aramaic words. “Ephphatha” is what Jesus said healing a deaf man (Mark 7:34); “Maranatha” is also Aramaic and comes from 1 Corinthians 16:22. The WEB translates it “Come, Lord!”; the Chinese Union Version has “The Lord will come.”" }
   - q: { zh: "耶稣当着众人怎样称呼那个患血漏的女人？", en: "What did Jesus call the woman with the bleeding in front of the crowd?" }
     options:
       - { zh: "女儿", en: "Daughter" }
@@ -47,6 +47,11 @@ check:
       - { zh: "罪人", en: "Sinner" }
     answer: 0
     explain: { zh: "耶稣对她说：“女儿，你的信救了你，平平安安地回去吧！你的灾病痊愈了”（可 5:34）。这一课说，她的身体得了医治，耶稣也当着众人称她为“女儿”。", en: "Jesus said to her, Daughter, your faith has made you well; go in peace and be healed of your disease (Mark 5:34). The lesson says her body was healed, and Jesus also called her daughter in front of everyone." }
+sources:
+  - label: { zh: "Maranatha 词条（《圣经百科全书》，Bible Gateway）", en: "Maranatha (Encyclopedia of the Bible, Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Maranatha"
+    kind: reference
+    supports: { zh: "“马拉那他”是哥林多前书 16:22 的亚兰话，可以有不同的译法", en: "“Maranatha” is Aramaic in 1 Corinthians 16:22 and can be translated in more than one way" }
 ---
 
 ## 一位父亲的请求 | A father's plea
@@ -85,8 +90,8 @@ Mark notes that the woman had been ill for twelve years, and Jairus's daughter w
 
 ## 生病和失去的时候 | In illness and loss
 
-这个女人曾经看过许多医生。生病的时候，看医生和祷告可以一起进行。圣经里也不是每个人的病都像这样得医治，有的人仍然要带着病痛生活，有的家庭仍然要面对亲人的离去。如果你正在这样的处境里，可以像睚鲁和这个女人一样，把实情全告诉耶稣，也让身边的人陪伴你。<br>
-This woman had seen many physicians. In illness, seeing a doctor and praying can go together. Not everyone in Scripture is healed like this; some still live with illness, and some families still face the death of someone they love. If you are in such a place, you can tell Jesus the whole truth, as Jairus and this woman did, and let people around you walk with you.
+这个女人曾经看过许多医生。生病的时候，看医生和祷告可以一起进行。圣经里也不是每个人的病都像这样得医治，有的人仍然要带着病痛生活，有的家庭仍然要面对亲人的离去。这不表示他们的信心太小。如果你正在这样的处境里，可以像睚鲁和这个女人一样，把实情全告诉耶稣，也让身边的人陪伴你。<br>
+This woman had seen many physicians. In illness, seeing a doctor and praying can go together. Not everyone in Scripture is healed like this; some still live with illness, and some families still face the death of someone they love. This does not mean that their faith is too small. If you are in such a place, you can tell Jesus the whole truth, as Jairus and this woman did, and let people around you walk with you.
 
 “耶稣的神迹：这些故事想说明什么？”一课讲耶稣的神迹，“生病的时候：祷告，也看医生”一课讲生病时怎样面对，“失去亲人的时候”一课讲哀伤。<br>
 The lesson on the miracles of Jesus explains what they are for, the lesson on illness discusses how to face sickness, and the lesson on grief speaks to those who have lost someone.

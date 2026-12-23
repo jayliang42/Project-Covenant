@@ -52,14 +52,20 @@ sources:
     url: "https://www.newadvent.org/cathen/07097a.htm"
     kind: reference
     supports: { zh: "先知很可能活动于主前 7 世纪末，书中迦勒底人的情形最符合主前 605–600 年", en: "The prophet probably flourished toward the end of the seventh century BC; the picture of the Chaldeans fits 605–600 BC best" }
-  - label: { zh: "哈巴谷书（维基百科）", en: "Book of Habakkuk (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Book_of_Habakkuk"
+  - label: { zh: "David G. Firth，《哈巴谷书》注释（The Gospel Coalition）", en: "David G. Firth, Habakkuk commentary (The Gospel Coalition)" }
+    url: "https://www.thegospelcoalition.org/commentary/habakkuk/"
+    kind: reference
+    supports: { zh: "本书很可能写于主前 605 年到 597 年之间；全书分为对话、五个“祸哉”和诗歌", en: "The book was likely written between 605 and 597 BC; it has a dialogue, five woes and a psalm" }
+  - label: { zh: "Mario M. C. Melendez，《宗教改革时期怎样解释信心》（Themelios 45.2，2020）", en: "Mario M. C. Melendez, “Interpreting Faith in the Reformation” (Themelios 45.2, 2020)" }
+    url: "https://www.thegospelcoalition.org/themelios/article/interpreting-faith-in-the-reformation-catholic-and-protestant-interpretations-of-habakkuk-24b-and-its-new-testament-quotations/"
+    kind: reference
+    supports: { zh: "路德等改教家教导唯独因信称义，根据是罗马书 1:17 引用的哈巴谷书 2:4", en: "Luther and other Reformers taught justification by faith alone, based on Habakkuk 2:4 as quoted in Romans 1:17" }
 ---
 
 ## 先知向神发问 | A prophet questions God
 
-哈巴谷一般被认为写于主前 7 世纪中后期，大约在尼尼微陷落（主前 612 年）以后、巴比伦围攻耶路撒冷以前。全书分三部分：先知和神的对话，一连串的“祸哉”，最后是哈巴谷的诗歌。<br>
-Habakkuk is generally thought to have been written in the mid-to-late seventh century BC, probably after the fall of Nineveh (612 BC) and before Babylon besieged Jerusalem. The book has three parts: a dialogue between the prophet and God, a series of woes, and finally Habakkuk's song.
+学者对哈巴谷书的写作时间看法不一。一种看法是主前 605 年到 597 年之间，就是巴比伦在主前 597 年攻取耶路撒冷以前不久。全书分三部分：先知和神的对话，一连串的“祸哉”，最后是哈巴谷的诗歌。<br>
+Scholars differ on when Habakkuk was written. One view places it between 605 and 597 BC, shortly before Babylon captured Jerusalem in 597 BC. The book has three parts: a dialogue between the prophet and God, a series of woes, and finally Habakkuk's song.
 
 他一开始就问：“耶和华啊！我呼求你，你不应允，要到几时呢？我因强暴哀求你，你还不拯救。你为何使我看见罪孽？你为何看着奸恶而不理呢？”（哈 1:2-3）。<br>
 He begins, “Yahweh, how long will I cry, and you will not hear? I cry out to you ‘Violence!’ and will you not save? Why do you show me iniquity, and look at perversity?” (Habakkuk 1:2-3).
@@ -74,8 +80,8 @@ God said, “I raise up the Chaldeans, that bitter and hasty nation” (Habakkuk
 哈巴谷说：“我要站在守望所，立在望楼上观看，看耶和华对我说什么话”（哈 2:1）。神回答：“这默示有一定的日期……虽然迟延，还要等候；因为必然临到”（哈 2:3）。“惟义人因信得生”（哈 2:4）。将来，“认识耶和华荣耀的知识要充满遍地，好像水充满洋海一般”（哈 2:14）。“惟耶和华在他的圣殿中；全地的人都当在他面前肃敬静默”（哈 2:20）。<br>
 Habakkuk said, “I will stand at my watch, and set myself on the ramparts, and will look out to see what he will say to me” (Habakkuk 2:1). God answered, “the vision is yet for the appointed time ... Though it takes time, wait for it; because it will surely come” (Habakkuk 2:3). “The righteous will live by his faith” (Habakkuk 2:4). One day “the earth will be filled with the knowledge of Yahweh's glory, as the waters cover the sea” (Habakkuk 2:14). “Yahweh is in his holy temple. Let all the earth be silent before him!” (Habakkuk 2:20).
 
-保罗在罗马书和加拉太书里引用“义人必因信得生”（罗 1:17；加 3:11），希伯来书也引用了（来 10:38）。马丁·路德认为哈巴谷书 2:4 教导的就是唯独因信。<br>
-Paul quotes “the righteous shall live by faith” in Romans and Galatians (Romans 1:17; Galatians 3:11), and Hebrews quotes it too (Hebrews 10:38). Martin Luther believed Habakkuk 2:4 taught faith alone.
+保罗在罗马书和加拉太书里引用“义人必因信得生”（罗 1:17；加 3:11），希伯来书也引用了（来 10:38）。马丁·路德和别的改教家教导说，人唯独因信被神称为义。他们的根据就是罗马书 1:17 引用的哈巴谷书 2:4。<br>
+Paul quotes “the righteous shall live by faith” in Romans and Galatians (Romans 1:17; Galatians 3:11), and Hebrews quotes it too (Hebrews 10:38). Martin Luther and other Reformers taught that God counts people righteous by faith alone. They based this on Habakkuk 2:4 as quoted in Romans 1:17.
 
 ## 虽然……然而…… | Though ... yet ...
 

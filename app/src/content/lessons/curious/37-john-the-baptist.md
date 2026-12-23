@@ -52,14 +52,18 @@ sources:
     url: "https://livius.org/sources/content/josephus/jewish-antiquities/josephus-on-john-the-baptist"
     kind: primary
     supports: { zh: "约瑟夫说约翰是好人，劝犹太人行义、受洗，后来被押到 Machaerus 处死", en: "Josephus calls John a good man who urged the Jews to virtue and baptism, and says he was taken to Machaerus and put to death" }
+  - label: { zh: "“尽诸般的义”：耶稣是什么意思？（Duane Litfin，《福音派神学协会期刊》65.4，PDF）", en: "“To Fulfill All Righteousness”: What Did Jesus Mean? (Duane Litfin, Journal of the Evangelical Theological Society 65.4, PDF)" }
+    url: "https://etsjets.org/wp-content/uploads/JETS_65.4_667-88_Litfin.pdf"
+    kind: reference
+    supports: { zh: "“和罪人站在一起”是今天最常见的两种解释之一；作者本人不同意这种解释", en: "Standing with sinners is one of the two explanations most commonly offered today; the author himself does not accept it" }
   - label: { zh: "施洗约翰（维基百科）", en: "John the Baptist (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/John_the_Baptist"
 ---
 
 ## 旷野里的声音 | A voice in the wilderness
 
-约翰是祭司撒迦利亚和伊利莎白的儿子。天使对撒迦利亚说，这孩子“必有以利亚的心志能力，行在主的前面”（路 1:17）。旧约最后一卷先知书玛拉基书说：“耶和华大而可畏之日未到以前，我必差遣先知以利亚到你们那里去”（玛 4:5）。福音书说，约翰应验了这些话。<br>
-John was the son of the priest Zacharias and his wife Elizabeth. An angel told Zacharias the child “will go before him in the spirit and power of Elijah” (Luke 1:17). Malachi, the last of the Old Testament prophets, had said, “Behold, I will send you Elijah the prophet before the great and terrible day of Yahweh comes” (Malachi 4:5). The Gospels present John as the fulfilment of these words.
+约翰是祭司撒迦利亚和伊利莎白的儿子。天使对撒迦利亚说，这孩子“必有以利亚的心志能力，行在主的前面”（路 1:17）。旧约最后一卷先知书玛拉基书说：“耶和华大而可畏之日未到以前，我必差遣先知以利亚到你们那里去”（玛 4:5）。马太福音里，耶稣说约翰就是那要来的以利亚（太 11:14）。约翰福音里，约翰说自己不是以利亚（约 1:21）。<br>
+John was the son of the priest Zacharias and his wife Elizabeth. An angel told Zacharias the child “will go before him in the spirit and power of Elijah” (Luke 1:17). Malachi, the last of the Old Testament prophets, had said, “Behold, I will send you Elijah the prophet before the great and terrible day of Yahweh comes” (Malachi 4:5). In Matthew, Jesus says that John is the Elijah who was to come (Matthew 11:14). In John's Gospel, John says that he is not Elijah (John 1:21).
 
 约翰住在旷野，“穿骆驼毛的衣服，腰束皮带，吃的是蝗虫、野蜜”（可 1:6）。马太福音说，他就是以赛亚所说的那一位：“在旷野有人声喊着说：预备主的道，修直他的路！”（太 3:3）。<br>
 John lived in the wilderness. He “was clothed with camel's hair and a leather belt around his waist. He ate locusts and wild honey” (Mark 1:6). Matthew says he was the one Isaiah spoke of: “The voice of one crying in the wilderness, make the way of the Lord ready! Make his paths straight!” (Matthew 3:3).
@@ -77,23 +81,23 @@ John also made clear again and again that he was only preparing the way: “Afte
 
 ## 约翰为耶稣施洗 | John baptizes Jesus
 
-耶稣来到约旦河，要受约翰的洗。约翰想拦住他，说：“我当受你的洗，你反倒上我这里来吗？”耶稣说：“你暂且许我，因为我们理当这样尽诸般的义”（太 3:14-15）。耶稣受了洗，从水里上来，“他就看见神的灵仿佛鸽子降下，落在他身上。从天上有声音说：这是我的爱子，我所喜悦的”（太 3:16-17）。在这里，父、子、圣灵都出现了。<br>
-Jesus came to the Jordan to be baptized by John. John tried to stop him: “I need to be baptized by you, and you come to me?” Jesus answered, “Allow it now, for this is the fitting way for us to fulfill all righteousness” (Matthew 3:14-15). When Jesus came up out of the water, “he saw the Spirit of God descending as a dove, and coming on him. Behold, a voice out of the heavens said, ‘This is my beloved Son, with whom I am well pleased’” (Matthew 3:16-17). Here Father, Son, and Holy Spirit all appear together.
+耶稣来到约旦河，要受约翰的洗。约翰想拦住他，说：“我当受你的洗，你反倒上我这里来吗？”耶稣说：“你暂且许我，因为我们理当这样尽诸般的义”（太 3:14-15）。耶稣受了洗，从水里上来，“他就看见神的灵仿佛鸽子降下，落在他身上。从天上有声音说：这是我的爱子，我所喜悦的”（太 3:16-17）。基督徒在这里看到父、子、圣灵一同出现。<br>
+Jesus came to the Jordan to be baptized by John. John tried to stop him: “I need to be baptized by you, and you come to me?” Jesus answered, “Allow it now, for this is the fitting way for us to fulfill all righteousness” (Matthew 3:14-15). When Jesus came up out of the water, “he saw the Spirit of God descending as a dove, and coming on him. Behold, a voice out of the heavens said, ‘This is my beloved Son, with whom I am well pleased’” (Matthew 3:16-17). Christians see Father, Son, and Holy Spirit together here.
 
-耶稣没有罪，为什么还要受悔改的洗？福音书没有详细解释。很多解经家认为，耶稣这样做，是和他要拯救的罪人站在一起。<br>
-Jesus had no sin, so why did he receive a baptism of repentance? The Gospels do not explain at length. Many interpreters think that in doing this Jesus stood alongside the sinners he came to save.
+耶稣没有罪，为什么还要受悔改的洗？福音书没有详细解释。一种常见的解释是，耶稣这样做，是和他要拯救的罪人站在一起。<br>
+Jesus had no sin, so why did he receive a baptism of repentance? The Gospels do not explain at length. One common explanation is that in doing this Jesus stood alongside the sinners he came to save.
 
 ## “他必兴旺，我必衰微” | “He must increase, but I must decrease”
 
-约翰看见耶稣，就对身边的人说：“看哪，神的羔羊，除去世人罪孽的！”（约 1:29）。他的两个门徒听见了，就去跟从耶稣，其中一个是安得烈。后来有人告诉约翰，大家都去耶稣那里了。约翰没有嫉妒，他说：“他必兴旺，我必衰微”（约 3:30）。<br>
-When John saw Jesus, he told those around him, “Behold, the Lamb of God, who takes away the sin of the world!” (John 1:29). Two of his disciples heard and followed Jesus; one of them was Andrew. Later John was told that everyone was going to Jesus. John was not jealous. He said, “He must increase, but I must decrease” (John 3:30).
+约翰看见耶稣，就对身边的人说：“看哪，神的羔羊，除去世人罪孽的！”（约 1:29）。第二天，约翰又称耶稣为神的羔羊。他的两个门徒听见了，就去跟从耶稣，其中一个是安得烈（约 1:35-40）。后来有人告诉约翰，大家都去耶稣那里了。约翰没有嫉妒，他说：“他必兴旺，我必衰微”（约 3:30）。<br>
+When John saw Jesus, he told those around him, “Behold, the Lamb of God, who takes away the sin of the world!” (John 1:29). The next day John again called Jesus the Lamb of God. Two of his disciples heard and followed Jesus; one of them was Andrew (John 1:35-40). Later John was told that everyone was going to Jesus. John was not jealous. He said, “He must increase, but I must decrease” (John 3:30).
 
 ## 监里的疑问 | A question from prison
 
 约翰责备分封的王希律安提帕：“你娶你兄弟的妻子是不合理的”（可 6:18），因此被关进监里。在监里，他打发门徒去问耶稣：“那将要来的是你吗？还是我们等候别人呢？”<br>
 John rebuked the ruler Herod Antipas: “It is not lawful for you to have your brother's wife” (Mark 6:18), and was put in prison for it. From prison he sent his disciples to ask Jesus, “Are you he who comes, or should we look for another?”
 
-耶稣没有责怪他。他叫他们回去，把看见的告诉约翰：“瞎子看见，瘸子行走，长大痲疯的洁净，聋子听见，死人复活，穷人有福音传给他们”（太 11:2-5）。这些都是以赛亚书讲到神来拯救时的记号（赛 35:5-6；61:1）。耶稣还称赞约翰：“凡妇人所生的，没有一个兴起来大过施洗约翰的”（太 11:11）。<br>
+耶稣没有责怪他。他叫他们回去，把看见的告诉约翰：“瞎子看见，瘸子行走，长大痲疯的洁净，聋子听见，死人复活，穷人有福音传给他们”（太 11:2-5）。这些话让人想起以赛亚书讲到神来拯救时的记号（赛 35:5-6；61:1）。耶稣还称赞约翰：“凡妇人所生的，没有一个兴起来大过施洗约翰的”（太 11:11）。<br>
 Jesus did not rebuke him. He told them to go back and tell John what they saw: “the blind receive their sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised up, and the poor have good news preached to them” (Matthew 11:2-5). These echo signs in Isaiah of God coming to save (Isaiah 35:5-6; 61:1). Jesus also praised John: “Among those who are born of women there has not arisen anyone greater than John the Baptizer” (Matthew 11:11).
 
 后来希律把约翰斩首了（可 6:14-29）。1 世纪的犹太历史学家约瑟夫也在《犹太古史》里写到约翰，说他是一个好人，劝犹太人行义、受洗，后来被希律安提帕关在一座名叫 Machaerus 的要塞里处死。<br>

@@ -88,5 +88,5 @@ The tablet helps us read Acts 21, where people cried out that Paul had “brough
 耶稣说：“你们拆毁这殿，我三日内要再建立起来。”约翰解释说：“但耶稣这话是以他的身体为殿”（约 2:19-21）。圣经从帐幕到圣殿，再到耶稣自己，一直在讲神要与人同住。<br>
 Jesus said, “Destroy this temple, and in three days I will raise it up.” John explains, “But he spoke of the temple of his body” (John 2:19-21). From the tabernacle to the temple, and then to Jesus himself, Scripture keeps telling of God's desire to dwell with people.
 
-“圣殿主线：神要与人同住”一课把这条线从头读到尾，“会堂：耶稣和保罗讲道的地方”一课讲各地的会堂，“西面和亚拿：在圣殿里等候的两位老人”一课讲发生在圣殿里的一段故事。<br>
+“圣殿主线：神要与人同住”一课把这条线从头读到尾，“会堂：耶稣和保罗讲道的地方”一课讲各地的会堂，“西面和亚拿：等候的两个人”一课讲发生在圣殿里的一段故事。<br>
 The lesson on the temple thread traces this theme from beginning to end, the lesson on the synagogue describes local synagogues, and the lesson on Simeon and Anna tells a story set in the temple.

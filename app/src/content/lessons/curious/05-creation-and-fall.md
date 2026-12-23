@@ -23,27 +23,27 @@ reflect:
   - zh: 当人犯罪躲藏之后，神说的第一句话是“你在哪里？”（创 3:9）。这显明神怎样的心意？
     en: After humanity hid in shame, God's first question was "Where are you?" (Genesis 3:9). What does that question reveal about God's heart?
 check:
-  - q: { zh: "在《创世记》第 1 章里，“人按着神的形像被造”最重要的含义是什么？", en: "In Genesis 1, what is a central meaning of humans being made \"in the image of God\"?" }
+  - q: { zh: "在《创世记》第 1 章里，“人按着神的形像被造”包含哪一个重要的意思？", en: "In Genesis 1, what is a central meaning of humans being made \"in the image of God\"?" }
     options:
-      - { zh: "每个人都有尊严，受托照管受造的世界", en: "Every person has dignity and is entrusted with caring for creation" }
+      - { zh: "每个人都有尊严，无论男女贫富", en: "Every person has dignity, male or female, rich or poor" }
       - { zh: "只有君王和祭司才代表神治理世界", en: "Only kings and priests represent God in ruling the world" }
       - { zh: "人的外貌和身材跟神的样子相像", en: "Humans look like God in face and body" }
     answer: 0
-    explain: { zh: "在古代近东，通常只有君王被称为神明的“形像”。《创世记》却说每一个人，无论男女和出身，都有神的形像。", en: "In the ancient Near East, usually only the king was called a god's \"image.\" Genesis says that every human being, male and female, bears God's image." }
+    explain: { zh: "在古代近东的王权观念里，君王被看作神明的“形像”。《创世记》却说人都是按着神的形像造的，有男有女。", en: "In ancient Near Eastern ideas about kingship, the king was seen as a god's \"image.\" Genesis says that humans, male and female, are made in God's image." }
   - q: { zh: "《创世记》第 3 章里，人背离神之后，哪几重关系同时出现了裂痕？", en: "According to Genesis 3, which relationships fractured when humanity turned away from God?" }
     options:
       - { zh: "人与神、与自己、与别人、与大地", en: "With God, with oneself, with others, and with the land" }
       - { zh: "只有人与神的关系", en: "Only the relationship with God" }
       - { zh: "只有亚当和夏娃之间的关系", en: "Only the relationship between Adam and Eve" }
     answer: 0
-    explain: { zh: "圣经里的“罪”包括违反规矩，但根本上是人与神之间信任的破裂，由此带来人生和世界的失序。", en: "In Scripture, sin includes breaking rules, but at root it is a break of trust with God, and from it disorder spreads into ourselves, our relationships, and creation." }
+    explain: { zh: "《创世记》第 3 章里，人躲避神，因赤身露体而害怕（3:8-10），把责任推给别人（3:12），地也受了咒诅（3:17-19）。所以受损的有四重关系，另外两个选项都只说了一重。", en: "In Genesis 3 the humans hide from God and are afraid because they are naked (3:8-10), the man passes the blame (3:12), and the ground is cursed (3:17-19). Four relationships are damaged, and each of the other options names only one." }
   - q: { zh: "人躲起来之后，神说的第一句话是什么？", en: "After the man and woman hid, what was the first thing God said?" }
     options:
       - { zh: "你在哪里？", en: "Where are you?" }
       - { zh: "你为什么犯罪？", en: "Why did you sin?" }
       - { zh: "你马上离开园子！", en: "Leave the garden at once!" }
     answer: 0
-    explain: { zh: "这一课说，人躲起来之后，神来到园中，他说的第一句话是“你在哪里？”，是在找人。圣经后面的故事，讲的就是神怎样一步步把躲藏的人找回来。", en: "The lesson says that after they hid, God came into the garden, and his first words were, Where are you? He was looking for them. The rest of the Bible's story tells how God step by step brings hiding people back." }
+    explain: { zh: "人听见神在园中行走，就躲了起来（创 3:8）。神对他们说的第一句话是“你在哪里？”（创 3:9）。这一课说，神是在找人。", en: "The man and woman heard God walking in the garden and hid (Genesis 3:8). His first words to them were, Where are you? (Genesis 3:9). The lesson says he was looking for them." }
 further:
   - label: { zh: "三一之爱中的创造（双语研读笔记 Part 1）", en: "Creation from Triune Love (Part 1)" }
     path: Bilingual_Notes/2026-01-28_Wednesday_Creation_from_Triune_Love_Part_1.md
@@ -51,6 +51,19 @@ further:
   - label: { zh: "创造、美善与恶的问题（双语研读笔记 Part 2）", en: "Creation, Beauty, and Evil (Part 2)" }
     path: Bilingual_Notes/2026-01-28_Wednesday_Creation_Beauty_and_Evil_Part_2.md
     why: { zh: "接着讨论：受造界原本「甚好」，罪怎样扭曲了人与神、人与自然的关系。", en: "Looks at how sin distorted a 'very good' creation in its human, social, and ecological relationships." }
+sources:
+  - label: { zh: "神的形像（圣安德鲁斯神学百科）", en: "Image of God (St Andrews Encyclopaedia of Theology)" }
+    url: "https://www.saet.ac.uk/Christianity/ImageofGod"
+    kind: reference
+    supports: { zh: "在古代近东的王权观念里，君王是神明的形像和代表", en: "In ancient Near Eastern royal ideology the king was the image and representative of the deity" }
+  - label: { zh: "《天主教教理》第 410-411 条", en: "Catechism of the Catholic Church, 410-411" }
+    url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_7_the_fall.html"
+    kind: primary
+    supports: { zh: "把创世记 3:15 读作第一次预告弥赛亚", en: "Reads Genesis 3:15 as the first announcement of the Messiah" }
+  - label: { zh: "大卫·金希（Radak）注释创世记 3:15（Sefaria）", en: "David Kimhi (Radak) on Genesis 3:15 (Sefaria)" }
+    url: "https://www.sefaria.org/Radak_on_Genesis.3.15"
+    kind: primary
+    supports: { zh: "把这节经文读作蛇和人类之间的敌对", en: "Reads the verse as hostility between the serpent and the human species" }
 ---
 
 ## 世界的两面 | Two sides of the world
@@ -58,16 +71,16 @@ further:
 看看这个世界，会看到两面。一面很美：星空、海洋、母爱、音乐、舍己救人的事。另一面很痛：自私、欺骗、家庭里的伤害、战争和死亡。<br>
 Look at the world and you see two sides. One is beautiful: the night sky, the sea, a mother's love, music, people who risk themselves to save others. The other is painful: selfishness, deceit, harm within families, war, and death.
 
-如果世界只是物质偶然碰撞的结果，美和道德尊严很难解释。如果世界没有出过问题，苦难和邪恶又说不通。《创世记》第 1–3 章对这两面都有交代。<br>
-If the world is only the result of matter colliding by chance, beauty and moral dignity are hard to explain. If nothing has gone wrong with the world, suffering and evil make no sense. Genesis 1–3 gives an account of both.
+许多基督徒认为，如果世界只是物质偶然碰撞的结果，美和道德尊严就很难解释。他们也认为，如果世界没有出过问题，苦难和邪恶又说不通。《创世记》第 1–3 章对这两面都有交代。<br>
+Many Christians think that if the world is only the result of matter colliding by chance, beauty and moral dignity are hard to explain. They also think that if nothing has gone wrong with the world, suffering and evil make no sense. Genesis 1–3 gives an account of both.
 
 ## 受造的美善和人的尊严 | The goodness of creation and human dignity
 
 《创世记》第 1 章里，神创造万物，一再说“神看着是好的”。造人的时候，经文说神“照着自己的形像造人……造男造女”。<br>
 In Genesis 1, God creates all things and says again and again that it is "good." When he makes humans, the text says God made them "in his own image... male and female."
 
-在古代近东，通常只有帝国的君王才被称为神明的“形像”或代表。《创世记》却说，**每一个普通人，无论男女、贫富、强弱，都有创造主的形像**。人的尊严、平等和良心都以此为根基。<br>
-In the ancient Near East, usually only an empire's king was called the "image" or representative of a god. Genesis says that **every ordinary person, male or female, rich or poor, strong or weak, bears the Creator's image**. Human dignity, equality, and conscience rest on this.
+在古代近东的王权观念里，君王被看作神明的“形像”和代表。《创世记》却说，**每一个普通人，无论男女、贫富、强弱，都有创造主的形像**。人的尊严、平等和良心都以此为根基。<br>
+In ancient Near Eastern ideas about kingship, the king was seen as the "image" and representative of a god. Genesis says that **every ordinary person, male or female, rich or poor, strong or weak, bears the Creator's image**. Human dignity, equality, and conscience rest on this.
 
 ## 信任破裂，四种关系受损 | Trust breaks and four relationships are damaged
 
@@ -85,5 +98,11 @@ Genesis 3 tells how things went wrong: humans stopped trusting God's goodness an
 
 ## 神问：“你在哪里？” | God asks, "Where are you?"
 
-人躲起来之后，神来到园中。他说的第一句话是<strong>“你在哪里？”</strong>，是在找人。神还应许，将来有一位“女人的后裔”要伤蛇的头（创 3:15）。圣经后面的故事，讲的就是神怎样一步步把躲藏的人找回来。<br>
-After the humans hid, God came into the garden. His first words were **"Where are you?"** He was looking for them. God also promised that one day an offspring of the woman would crush the serpent's head (Genesis 3:15). The rest of the Bible tells how God, step by step, brings back the people who hid.
+人听见神在园中行走，就躲了起来（创 3:8）。神对他们说的第一句话是<strong>“你在哪里？”</strong>，是在找人。<br>
+The humans heard God walking in the garden and hid (Genesis 3:8). His first words to them were **"Where are you?"** He was looking for them.
+
+神又对蛇说，女人的后裔要伤它的头，它要伤他的脚跟（创 3:15）。这句话有不同的读法。许多基督徒认为它指向耶稣，《天主教教理》说这是第一次预告弥赛亚。中世纪的犹太解经家大卫·金希（David Kimhi）认为，它讲的是蛇和人类彼此为敌。<br>
+God also told the serpent that the woman's offspring would bruise its head, and that it would bruise his heel (Genesis 3:15). People read this verse in different ways. Many Christians think it points to Jesus, and the Catechism of the Catholic Church calls it the first announcement of the Messiah. The medieval Jewish commentator David Kimhi took it to be about hostility between snakes and humankind.
+
+基督徒读圣经后面的故事，看见神一步步把躲藏的人找回来。<br>
+As Christians read it, the rest of the Bible tells how God, step by step, brings back the people who hid.

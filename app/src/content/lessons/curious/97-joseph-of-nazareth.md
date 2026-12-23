@@ -42,11 +42,11 @@ check:
     explain: { zh: "天使说希律要寻找孩子除灭他，约瑟“就起来，夜间带着小孩子和他母亲往埃及去”（太 2:14），直到希律死了。马太说这应验了“我从埃及召出我的儿子”。", en: "The angel warned that Herod would seek to kill the child, and Joseph rose and took the child and his mother by night into Egypt (Matthew 2:14), staying until Herod died. Matthew says this fulfilled “Out of Egypt I called my son.”" }
   - q: { zh: "这一课说，约瑟每次在梦中得到指示以后怎样做？", en: "According to this lesson, what did Joseph do each time he was instructed in a dream?" }
     options:
-      - { zh: "起来照着去做", en: "Got up and did it" }
+      - { zh: "照着去做", en: "Did as he was told" }
       - { zh: "先找人商量再说", en: "Talked it over with others first" }
       - { zh: "等第二个梦再决定", en: "Waited for a second dream" }
     answer: 0
-    explain: { zh: "这一课说，马太福音的这几章里，约瑟三次在梦中得到指示，每一次都是“起来”照着去做。“约瑟醒了，起来，就遵着主使者的吩咐把妻子娶过来”（太 1:24）。", en: "The lesson says that in these chapters of Matthew, Joseph is instructed in dreams three times, and each time he gets up and does it. When Joseph woke, he did as the angel of the Lord commanded and took Mary as his wife (Matthew 1:24)." }
+    explain: { zh: "这一课说，马太福音的这几章里，约瑟四次在梦中得到指示，每一次都照着去做。“约瑟醒了，起来，就遵着主使者的吩咐把妻子娶过来”（太 1:24）。", en: "The lesson says that in these chapters of Matthew, Joseph is instructed in dreams four times, and each time he does as he is told. When Joseph woke, he did as the angel of the Lord commanded and took Mary as his wife (Matthew 1:24)." }
 ---
 
 ## 一个义人的难题 | A righteous man's dilemma
@@ -62,13 +62,13 @@ Joseph faced something he could not understand and that put him in a painful pos
 “正思念这事的时候，有主的使者向他梦中显现”，说：“大卫的子孙约瑟，不要怕！只管娶过你的妻子马利亚来，因她所怀的孕是从圣灵来的。”天使又说：“你要给他起名叫耶稣，因他要将自己的百姓从罪恶里救出来”（太 1:20-21）。<br>
 “But when he thought about these things, behold, an angel of the Lord appeared to him in a dream,” saying, “Joseph, son of David, don't be afraid to take to yourself Mary, your wife, for that which is conceived in her is of the Holy Spirit.” The angel added, “You shall name him Jesus, for it is he who shall save his people from their sins” (Matthew 1:20-21).
 
-“约瑟醒了，起来，就遵着主使者的吩咐把妻子娶过来”（太 1:24）。马太福音的这几章里，约瑟三次在梦中得到指示，每一次都是“起来”照着去做（太 1:24；2:14；2:21）。<br>
-“Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself” (Matthew 1:24). In these chapters of Matthew, Joseph receives guidance in dreams three times, and each time he “arose” and did what he was told (Matthew 1:24; 2:14; 2:21).
+“约瑟醒了，起来，就遵着主使者的吩咐把妻子娶过来”（太 1:24）。马太福音的这几章里，约瑟四次在梦中得到指示（太 1:20；2:13；2:19；2:22），每一次都照着去做。前三次，经文都说他“起来”（太 1:24；2:14；2:21）。<br>
+“Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself” (Matthew 1:24). In these chapters of Matthew, Joseph receives guidance in dreams four times (Matthew 1:20; 2:13; 2:19; 2:22), and each time he does what he is told. The first three times, the text says he “arose” (Matthew 1:24; 2:14; 2:21).
 
 ## 夜里逃往埃及 | Fleeing to Egypt by night
 
-天使说：“起来！带着小孩子同他母亲逃往埃及，住在那里，等我吩咐你；因为希律必寻找小孩子，要除灭他。”“约瑟就起来，夜间带着小孩子和他母亲往埃及去”（太 2:13-14）。希律死了以后，他又照着指示带他们回到以色列地（太 2:19-21）。<br>
-The angel said, “Arise and take the young child and his mother, and flee into Egypt, and stay there until I tell you, for Herod will seek the young child to destroy him.” “He arose and took the young child and his mother by night, and departed into Egypt” (Matthew 2:13-14). After Herod died, he again followed instructions and brought them back to the land of Israel (Matthew 2:19-21).
+天使说：“起来！带着小孩子同他母亲逃往埃及，住在那里，等我吩咐你；因为希律必寻找小孩子，要除灭他。”“约瑟就起来，夜间带着小孩子和他母亲往埃及去”（太 2:13-14）。希律死了以后，他又照着指示带他们回到以色列地（太 2:19-21）。他在梦中又得到指示，就往加利利去，住在拿撒勒（太 2:22-23）。<br>
+The angel said, “Arise and take the young child and his mother, and flee into Egypt, and stay there until I tell you, for Herod will seek the young child to destroy him.” “He arose and took the young child and his mother by night, and departed into Egypt” (Matthew 2:13-14). After Herod died, he again followed instructions and brought them back to the land of Israel (Matthew 2:19-21). Warned in another dream, he went to Galilee and settled in Nazareth (Matthew 2:22-23).
 
 ## 普通的家，敬虔的生活 | An ordinary home, a godly life
 

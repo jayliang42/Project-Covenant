@@ -52,8 +52,8 @@ When God made the man and the woman, the man said, “This is now bone of my bon
 先知常用婚姻来描写神和他子民的关系。神对耶路撒冷说：“你幼年的恩爱，婚姻的爱情，你怎样在旷野，在未曾耕种之地跟随我，我都记得”（耶 2:2）。以赛亚说：“因为造你的是你的丈夫；万军之耶和华是他的名”（赛 54:5）；“新郎怎样喜悦新妇，你的神也要照样喜悦你”（赛 62:5）。<br>
 The prophets often use marriage to describe the relationship between God and his people. God says to Jerusalem, “I remember for you the kindness of your youth, the love of your weddings; how you went after me in the wilderness” (Jeremiah 2:2). Isaiah says, “For your Maker is your husband; Yahweh of Armies is his name” (Isaiah 54:5), and “As a bridegroom rejoices over his bride, so your God will rejoice over you” (Isaiah 62:5).
 
-这个比喻也说明，拜别的神就像婚姻里的不忠。神吩咐先知何西阿：“你再去爱一个淫妇……好像以色列人，虽然偏向别神……耶和华还是爱他们”（何 3:1）。神应许：“我必聘你永远归我为妻，以仁义、公平、慈爱、怜悯聘你归我；也以诚实聘你归我，你就必认识我耶和华”（何 2:19-20）。<br>
-The image also shows that worshipping other gods is like unfaithfulness in marriage. God told the prophet Hosea, “Go again, love a woman loved by another, and an adulteress, even as Yahweh loves the children of Israel, though they turn to other gods” (Hosea 3:1). God promised, “I will betroth you to me forever. Yes, I will betroth you to me in righteousness, in justice, in loving kindness, and in compassion. I will even betroth you to me in faithfulness; and you shall know Yahweh” (Hosea 2:19-20).
+这个比喻也说明，拜别的神就像婚姻里的不忠。神吩咐先知何西阿：“你再去爱一个淫妇……好像以色列人，虽然偏向别神……耶和华还是爱他们”（何 3:1）。这是神给何西阿一个人的吩咐，没有要求别人回到背叛或伤害自己的配偶身边。神应许：“我必聘你永远归我为妻，以仁义、公平、慈爱、怜悯聘你归我；也以诚实聘你归我，你就必认识我耶和华”（何 2:19-20）。<br>
+The image also shows that worshipping other gods is like unfaithfulness in marriage. God told the prophet Hosea, “Go again, love a woman loved by another, and an adulteress, even as Yahweh loves the children of Israel, though they turn to other gods” (Hosea 3:1). This command was given to Hosea alone; it is no rule that anyone must return to a spouse who betrays or harms them. God promised, “I will betroth you to me forever. Yes, I will betroth you to me in righteousness, in justice, in loving kindness, and in compassion. I will even betroth you to me in faithfulness; and you shall know Yahweh” (Hosea 2:19-20).
 
 ## 耶稣是新郎 | Jesus the bridegroom
 

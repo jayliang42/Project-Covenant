@@ -23,7 +23,7 @@ scripture:
       zh: "我栽种了，亚波罗浇灌了，惟有神叫他生长。"
       en: "I planted. Apollos watered. But God gave the increase."
 reflect:
-  - { zh: "亚波罗已经很会讲道，却仍然肯听百基拉和亚居拉的指正。你愿意从谁那里学习？", en: "Apollos was already a gifted preacher, yet he accepted correction from Priscilla and Aquila. From whom are you willing to learn?" }
+  - { zh: "亚波罗已经很会讲道，似乎仍然肯听百基拉和亚居拉的讲解。你愿意从谁那里学习？", en: "Apollos was already a gifted preacher, yet he seems to have listened to Priscilla and Aquila. From whom are you willing to learn?" }
   - { zh: "你在教会里，有没有不知不觉地说“我是属某某的”？", en: "In church, have you ever found yourself saying, in effect, “I follow so-and-so”?" }
 check:
   - q: { zh: "百基拉和亚居拉听了亚波罗讲道以后，怎样做？", en: "What did Priscilla and Aquila do after hearing Apollos preach?" }
@@ -46,7 +46,7 @@ check:
       - { zh: "在那里开设了一间学房", en: "Opened a school there" }
       - { zh: "和保罗争夺带领的位置", en: "Competed with Paul for leadership" }
     answer: 0
-    explain: { zh: "这一课说，亚波罗到了亚该亚，多帮助那蒙恩信主的人，又引圣经证明耶稣是基督（徒 18:27-28）。他有口才，也肯受教。", en: "The lesson says that when Apollos reached Achaia, he greatly helped those who through grace had believed, showing from the Scriptures that Jesus was the Christ (Acts 18:27-28). He was eloquent and also teachable." }
+    explain: { zh: "这一课说，亚波罗到了亚该亚，多帮助那蒙恩信主的人，又引圣经证明耶稣是基督（徒 18:27-28）。他有口才，似乎也肯受教。", en: "The lesson says that when Apollos reached Achaia, he greatly helped those who through grace had believed, showing from the Scriptures that Jesus was the Christ (Acts 18:27-28). He was eloquent and, it seems, also teachable." }
 ---
 
 ## 有学问的亚历山大人 | A learned man from Alexandria
@@ -54,10 +54,10 @@ check:
 “有一个犹太人，名叫亚波罗，来到以弗所。他生在亚历山大，是有学问……最能讲解圣经。这人已经在主的道上受了教训，心里火热，将耶稣的事详细讲论教训人；只是他单晓得约翰的洗礼”（徒 18:24-25）。<br>
 “Now a certain Jew named Apollos, an Alexandrian by race, an eloquent man, came to Ephesus. He was mighty in the Scriptures. This man had been instructed in the way of the Lord; and being fervent in spirit, he spoke and taught accurately the things concerning Jesus, although he knew only the baptism of John” (Acts 18:24-25).
 
-## 在家里讲解 | Explained at home
+## 私下讲解 | Explained in private
 
-“他在会堂里放胆讲道；百基拉、亚居拉听见，就接他来，将神的道给他讲解更加详细”（徒 18:26）。百基拉和亚居拉是做帐棚的夫妇（徒 18:3）。他们没有当众批评他，他们私下接他来，耐心地讲解。亚波罗也肯听。<br>
-“He began to speak boldly in the synagogue. But when Priscilla and Aquila heard him, they took him aside, and explained to him the way of God more accurately” (Acts 18:26). Priscilla and Aquila were tentmakers (Acts 18:3). They did not criticise him in public; they took him aside and patiently explained. And Apollos was willing to listen.
+“他在会堂里放胆讲道；百基拉、亚居拉听见，就接他来，将神的道给他讲解更加详细”（徒 18:26）。百基拉和亚居拉是做帐棚的夫妇（徒 18:3）。他们没有当众批评他，他们私下接他来，给他讲解。经文没有写亚波罗怎样回应。从他后来的服事看，他似乎听进去了。<br>
+“He began to speak boldly in the synagogue. But when Priscilla and Aquila heard him, they took him aside, and explained to him the way of God more accurately” (Acts 18:26). Priscilla and Aquila were tentmakers (Acts 18:3). They did not criticise him in public; they took him aside and explained. The text does not record how Apollos responded. His later work suggests that he listened.
 
 箴言说：“教导智慧人，他就越发有智慧；指示义人，他就增长学问”（箴 9:9）。<br>
 Proverbs says, “Instruct a wise person, and he will be still wiser. Teach a righteous person, and he will increase in learning” (Proverbs 9:9).
@@ -77,9 +77,9 @@ Paul did not treat Apollos as a rival. He called Apollos “the brother” and u
 
 ## 今天的提醒 | A reminder for today
 
-- **有恩赐，也要肯受教**：亚波罗有口才、熟悉圣经，仍然愿意被人指正。<br>
-  **Gifted and teachable**: Apollos was eloquent and knew the Scriptures well, yet he was willing to be corrected.
-- **指正人可以私下、温和**：百基拉和亚居拉接他到家里讲解。<br>
+- **有恩赐，也要肯受教**：亚波罗有口才、熟悉圣经，似乎仍然愿意听别人讲解。<br>
+  **Gifted and teachable**: Apollos was eloquent and knew the Scriptures well, yet he seems to have been willing to let others explain more to him.
+- **指正人可以私下、温和**：百基拉和亚居拉私下接他来讲解。<br>
   **Correct privately and gently**: Priscilla and Aquila took him aside to explain.
 - **不要按照喜欢的传道人分派别**：栽种的、浇灌的，都是神的仆人。<br>
   **Do not form factions around favourite preachers**: those who plant and those who water are all God's servants.

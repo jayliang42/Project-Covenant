@@ -32,7 +32,7 @@ check:
       - { zh: "为摩押求问雨水", en: "Ask the gods for rain for Moab" }
       - { zh: "咒诅以色列人", en: "Curse the Israelites" }
     answer: 2
-    explain: { zh: "巴勒怕以色列人多，就派人请巴兰来，说：“求你来为我咒诅这民”，因为他听说巴兰祝福谁，谁就得福，咒诅谁，谁就受咒诅（民 22:6）。", en: "Balak feared Israel's numbers and sent for Balaam, asking him to come and curse this people, for he had heard that whom Balaam blessed was blessed and whom he cursed was cursed (Numbers 22:6)." }
+    explain: { zh: "巴勒怕以色列人多，就派人请巴兰来，说：“现在求你来为我咒诅他们”，因为他说自己知道巴兰祝福谁，谁就得福，咒诅谁，谁就受咒诅（民 22:6）。", en: "Balak feared Israel's numbers and sent for Balaam, asking him to come and curse this people, for he said he knew that whom Balaam blessed was blessed and whom he cursed was cursed (Numbers 22:6)." }
   - q: { zh: "巴兰三次张口，结果怎样？", en: "What happened the three times Balaam opened his mouth?" }
     options:
       - { zh: "前两次祝福，第三次咒诅", en: "He blessed twice and cursed the third time" }
@@ -61,8 +61,8 @@ sources:
 以色列人走了四十年的旷野，来到约旦河东边摩押的平原。摩押王巴勒看见他们人多，就派人去请比珥的儿子巴兰：“这民比我强盛，现在求你来为我咒诅他们……因为我知道，你为谁祝福，谁就得福；你咒诅谁，谁就受咒诅”（民 22:6）。<br>
 After forty years in the wilderness, Israel came to the plains of Moab east of the Jordan. Balak king of Moab saw how many they were and sent for Balaam son of Beor: “Please come now therefore, and curse this people for me; for they are too mighty for me ... for I know that he whom you bless is blessed, and he whom you curse is cursed” (Numbers 22:6).
 
-神对巴兰说：“你不可同他们去，也不可咒诅那民，因为那民是蒙福的”（民 22:12）。巴兰回答说：“巴勒就是将他满屋的金银给我，我行大事小事也不得越过耶和华─我神的命”（民 22:18）。巴勒再次派人来请，神对巴兰说：“这些人若来召你，你就起来同他们去，你只要遵行我对你所说的话”（民 22:20）。<br>
-God said to Balaam, “You shall not go with them. You shall not curse the people, for they are blessed” (Numbers 22:12). Balaam answered, “If Balak would give me his house full of silver and gold, I can't go beyond the word of Yahweh my God, to do less or more” (Numbers 22:18). When Balak sent for him again, God said to Balaam, “If the men have come to call you, rise up, go with them; but only the word which I speak to you, that you shall do” (Numbers 22:20).
+神对巴兰说：“你不可同他们去，也不可咒诅那民，因为那民是蒙福的”（民 22:12）。巴兰就没有去。巴勒再次派人来请，这次的使臣更多，也更尊贵（民 22:15）。巴兰回答说：“巴勒就是将他满屋的金银给我，我行大事小事也不得越过耶和华─我神的命”（民 22:18）。当夜，神对巴兰说：“这些人若来召你，你就起来同他们去，你只要遵行我对你所说的话”（民 22:20）。<br>
+God said to Balaam, “You shall not go with them. You shall not curse the people, for they are blessed” (Numbers 22:12). So Balaam did not go. Balak sent for him again, with more messengers of higher rank (Numbers 22:15). Balaam answered, “If Balak would give me his house full of silver and gold, I can't go beyond the word of Yahweh my God, to do less or more” (Numbers 22:18). That night God said to Balaam, “If the men have come to call you, rise up, go with them; but only the word which I speak to you, that you shall do” (Numbers 22:20).
 
 ## 会说话的驴 | The donkey that spoke
 
@@ -87,8 +87,8 @@ Balaam's story does not end well. Numbers later says Israel's sin at Peor came a
 
 ## 古代铭文里的巴兰 | Balaam in an ancient inscription
 
-1967 年，考古学家在约旦河谷的代尔阿拉挖掘，发现一面倒塌的灰泥墙，上面用黑色和红色的墨写着字。这段铭文大约写于主前 9 世纪，提到“比珥的儿子巴兰”，称他为“众神的先见”。铭文讲众神夜里来见他，他禁食哭泣，又说到一场将要来的灾难。<br>
-In 1967 excavators at Deir Alla in the Jordan Valley found a collapsed plaster wall with writing in black and red ink. The inscription dates to roughly the 9th century BC and names “Balaam son of Beor,” calling him a “seer of the gods.” It tells how gods came to him at night, how he fasted and wept, and how he spoke of a coming disaster.
+1967 年，考古学家在约旦河谷的代尔阿拉挖掘，发现一面倒塌的灰泥墙，上面用黑色和红色的墨写着字。这段铭文写于主前 800 年前后，提到“比珥的儿子巴兰”，称他为“众神的先见”。铭文讲众神夜里来见他，他禁食哭泣，又说到一场将要来的灾难。<br>
+In 1967 excavators at Deir Alla in the Jordan Valley found a collapsed plaster wall with writing in black and red ink. The inscription dates to around 800 BC and names “Balaam son of Beor,” calling him a “seer of the gods.” It tells how gods came to him at night, how he fasted and wept, and how he spoke of a coming disaster.
 
 这段铭文写的巴兰和民数记里的不一样，残片也很破碎，很多字要靠学者推测补上。它说明，在圣经以外，这一带的人也记得一位叫巴兰的先见。<br>
 The inscription portrays Balaam differently from Numbers, and its fragments are damaged, so many readings are uncertain reconstructions. It shows that people of this region outside the Bible also remembered a seer named Balaam.

@@ -60,10 +60,10 @@ Joshua and Caleb tore their clothes and said to the whole congregation, “If Ya
 ## 另有一个心志 | Another spirit
 
 神说：“惟独我的仆人迦勒，因他另有一个心志，专一跟从我，我就把他领进他所去过的那地”（民 14:24）。那一代的人在旷野飘流，“惟有耶孚尼的儿子迦勒和嫩的儿子约书亚才能进去”（民 14:30）。<br>
-God said, “But my servant Caleb, because he had another spirit with him, and has followed me fully, him I will bring into the land into which he went” (Numbers 14:24). That generation wandered in the wilderness, “except Caleb the son of Jephunneh, and Joshua the son of Nun” (Numbers 14:30).
+God said, “But my servant Caleb, because he had another spirit with him, and has followed me fully, him I will bring into the land into which he went” (Numbers 14:24). That generation wandered in the wilderness, and none of them would enter the land “except Caleb the son of Jephunneh, and Joshua the son of Nun” (Numbers 14:30).
 
-迦勒也在旷野走了四十年。他没有因为别人的不信而得到优待，却一直记得神的应许。<br>
-Caleb also walked those forty years in the wilderness. He received no special exemption because of others' unbelief, yet he kept holding on to God's promise.
+迦勒也在旷野走了四十年。因为别人不信，他也得一同在旷野等候，却一直记得神的应许。<br>
+Caleb also walked those forty years in the wilderness. Because others did not believe, he too had to wait in the wilderness, yet he kept holding on to God's promise.
 
 ## 八十五岁的请求 | A request at eighty-five
 

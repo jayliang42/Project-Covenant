@@ -70,8 +70,11 @@ Jesus called the temple “my Father’s house.” Near the start of John's Gosp
 
 ## “你们拆毁这殿” | “Destroy this temple”
 
-犹太人问他：“你既做这些事，还显什么神迹给我们看呢？”耶稣回答：“你们拆毁这殿，我三日内要再建立起来。”他们说：“这殿是四十六年才造成的，你三日内就再建立起来吗？”（约 2:18-20）。<br>
-The Jews asked him, “What sign do you show us, seeing that you do these things?” Jesus answered, “Destroy this temple, and in three days I will raise it up.” They said, “It took forty-six years to build this temple! Will you raise it up in three days?” (John 2:18-20).
+在场的一些犹太人问他：“你既做这些事，还显什么神迹给我们看呢？”耶稣回答：“你们拆毁这殿，我三日内要再建立起来。”他们说：“这殿是四十六年才造成的，你三日内就再建立起来吗？”（约 2:18-20）。<br>
+Some of the Jews who were there asked him, “What sign do you show us, seeing that you do these things?” Jesus answered, “Destroy this temple, and in three days I will raise it up.” They said, “It took forty-six years to build this temple! Will you raise it up in three days?” (John 2:18-20).
+
+耶稣和他的门徒也是犹太人。约翰在这里说的“犹太人”，是当时在圣殿里质问耶稣的那些人。同一个逾越节期间，在耶路撒冷也有许多人信了耶稣的名（约 2:23）。<br>
+Jesus and his disciples were Jews too. When John says “the Jews” here, he means the people who questioned Jesus in the temple that day. During the same Passover many people in Jerusalem believed in Jesus' name (John 2:23).
 
 约翰接着解释：“但耶稣这话是以他的身体为殿。所以到他从死里复活以后，门徒就想起他说过这话，便信了圣经和耶稣所说的”（约 2:21-22）。圣殿是神与人相会的地方；耶稣说，他自己的身体就是这样的殿。<br>
 John explains: “But he spoke of the temple of his body. When therefore he was raised from the dead, his disciples remembered that he said this, and they believed the Scripture, and the word which Jesus had said” (John 2:21-22). The temple was where God met his people; Jesus spoke of his own body as such a temple.

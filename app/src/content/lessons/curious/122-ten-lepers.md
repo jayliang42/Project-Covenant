@@ -59,13 +59,13 @@ Under the law of Moses, a person with leprosy was to “dwell alone” outside t
 
 ## 去的时候就洁净了 | Cleansed as they went
 
-耶稣没有先医治他们，只说：“你们去把身体给祭司察看。”“他们去的时候就洁净了”（路 17:14）。按律法，得了洁净的人要去见祭司（利 14:2）。他们照着耶稣的话出发，还没有看见结果，就已经信了他的话。<br>
+耶稣没有先医治他们，只说：“你们去把身体给祭司察看。”“他们去的时候就洁净了”（路 17:14）。按律法，得了洁净的人要去见祭司（利 14:2）。他们还没有看见结果，就照着耶稣的话出发了。<br>
 Jesus did not heal them on the spot; he said only, “Go and show yourselves to the priests.” “As they went, they were cleansed” (Luke 17:14). Under the law, those who were cleansed went to the priest (Leviticus 14:2). They set out on Jesus' word before they saw any result.
 
 ## 一个回来了 | One came back
 
-“内中有一个见自己已经好了，就回来大声归荣耀与神，又俯伏在耶稣脚前感谢他；这人是撒马利亚人”（路 17:15-16）。犹太人和撒马利亚人一向不和；“撒马利亚人：近邻和外人”一课讲了这段关系。偏偏是这个“外族人”回来了。<br>
-“One of them, when he saw that he was healed, turned back, glorifying God with a loud voice. He fell on his face at Jesus’ feet, giving him thanks; and he was a Samaritan” (Luke 17:15-16). Jews and Samaritans had long been at odds; the lesson on the Samaritans explains this relationship. Yet it was this “foreigner” who came back.
+“内中有一个见自己已经好了，就回来大声归荣耀与神，又俯伏在耶稣脚前感谢他；这人是撒马利亚人”（路 17:15-16）。约翰福音说，犹太人和撒马利亚人没有来往（约 4:9）；“撒马利亚人：近邻和外人”一课讲了这段关系。偏偏是这个“外族人”回来了。<br>
+“One of them, when he saw that he was healed, turned back, glorifying God with a loud voice. He fell on his face at Jesus’ feet, giving him thanks; and he was a Samaritan” (Luke 17:15-16). John's Gospel says that Jews had no dealings with Samaritans (John 4:9); the lesson on the Samaritans explains this relationship. Yet it was this “foreigner” who came back.
 
 ## 那九个在哪里呢？ | Where are the nine?
 

@@ -3,8 +3,8 @@ title:
   zh: "夏甲：看顾人的神"
   en: "Hagar: the God who sees"
 summary:
-  zh: "埃及使女夏甲两次被赶到旷野，神的使者找到她，神听见孩子的哭声，她称神为“看顾人的神”。神怎样看见被边缘化的人。"
-  en: "The Egyptian slave Hagar is twice driven into the wilderness; an angel finds her, God hears her child, and she names him the God who sees. How God sees the marginalized."
+  zh: "埃及使女夏甲先是逃到旷野，后来又被打发到旷野。神的使者找到她，神听见孩子的哭声，她称神为“看顾人的神”。神怎样看见被边缘化的人。"
+  en: "The Egyptian slave Hagar first flees into the wilderness and is later sent away there; an angel finds her, God hears her child, and she names him the God who sees. How God sees the marginalized."
 unit: story-beginnings
 order: 6
 minutes: 6
@@ -59,16 +59,16 @@ When Hagar conceived, “her mistress was despised in her eyes.” Abram told Sa
 
 ## 旷野里的水泉 | A spring in the wilderness
 
-“耶和华的使者在旷野书珥路上的水泉旁遇见她，对她说：撒莱的使女夏甲，你从哪里来？要往哪里去？”（创 16:7-8）。神的使者叫出她的名字。他应许她要生一个儿子，“可以给他起名叫以实玛利（就是神听见的意思），因为耶和华听见了你的苦情”（创 16:11）。<br>
-“Yahweh's angel found her by a fountain of water in the wilderness ... He said, ‘Hagar, Sarai's servant, where did you come from? Where are you going?’” (Genesis 16:7-8). The angel called her by name. He promised she would bear a son: “You shall call his name Ishmael, because Yahweh has heard your affliction” (Genesis 16:11).
+“耶和华的使者在旷野书珥路上的水泉旁遇见她，对她说：撒莱的使女夏甲，你从哪里来？要往哪里去？”（创 16:7-8）。神的使者叫出她的名字。他应许她要生一个儿子，“可以给他起名叫以实玛利（就是神听见的意思），因为耶和华听见了你的苦情”（创 16:11）。使者也叫她回到撒莱那里，服在她手下（创 16:9）。这句话是当时对夏甲说的，并没有叫今天受伤害的人回到伤害他们的人那里。<br>
+“Yahweh's angel found her by a fountain of water in the wilderness ... He said, ‘Hagar, Sarai's servant, where did you come from? Where are you going?’” (Genesis 16:7-8). The angel called her by name. He promised she would bear a son: “You shall call his name Ishmael, because Yahweh has heard your affliction” (Genesis 16:11). The angel also told her to go back to Sarai and submit to her (Genesis 16:9). Those words were spoken to Hagar then; they do not tell people who are being hurt today to return to those who hurt them.
 
 “夏甲就称那对她说话的耶和华为看顾人的神”（创 16:13）。一个被主人苦待、逃到旷野的使女，发现神看见了她。<br>
 “She called the name of Yahweh who spoke to her, ‘You are a God who sees’” (Genesis 16:13). A servant mistreated by her mistress and fleeing into the wilderness found that God saw her.
 
 ## 第二次在旷野 | In the wilderness again
 
-多年以后，撒拉生了以撒，又要亚伯拉罕赶走夏甲和以实玛利。“亚伯拉罕清早起来，拿饼和一皮袋水，给了夏甲……打发她走。夏甲就走了，在别是巴的旷野走迷了路”（创 21:14）。水喝完了，她把孩子放在小树底下，自己走开，说：“我不忍见孩子死”，就放声大哭（创 21:16）。<br>
-Years later, after Sarah bore Isaac, she demanded that Abraham send Hagar and Ishmael away. “Abraham rose up early in the morning, and took bread and a container of water, and gave it to Hagar ... and sent her away. She departed, and wandered in the wilderness of Beersheba” (Genesis 21:14). When the water ran out, she left the boy under a shrub and sat at a distance, saying, “Don't let me see the death of the child,” and wept aloud (Genesis 21:16).
+多年以后，撒拉生了以撒，又要亚伯拉罕赶走夏甲和以实玛利。亚伯拉罕很忧愁。神叫他听从撒拉的话，也应许使以实玛利的后裔成立一国（创 21:11-13）。“亚伯拉罕清早起来，拿饼和一皮袋水，给了夏甲……打发她走。夏甲就走了，在别是巴的旷野走迷了路”（创 21:14）。水喝完了，她把孩子放在小树底下，自己走开，说：“我不忍见孩子死”，就放声大哭（创 21:16）。<br>
+Years later, after Sarah bore Isaac, she demanded that Abraham send Hagar and Ishmael away. Abraham was very troubled. God told him to listen to Sarah, and promised to make a nation of Ishmael too (Genesis 21:11-13). “Abraham rose up early in the morning, and took bread and a container of water, and gave it to Hagar ... and sent her away. She departed, and wandered in the wilderness of Beersheba” (Genesis 21:14). When the water ran out, she left the boy under a shrub and sat at a distance, saying, “Don't let me see the death of the child,” and wept aloud (Genesis 21:16).
 
 “神听见童子的声音；神的使者从天上呼叫夏甲说：夏甲，你为何这样呢？不要害怕，神已经听见童子的声音了”（创 21:17）。“神使夏甲的眼睛明亮，她就看见一口水井”（创 21:19）。神也应许使以实玛利的后裔成为大国（创 21:18）。<br>
 “God heard the voice of the boy. The angel of God called to Hagar out of the sky, and said to her, ‘What troubles you, Hagar? Don't be afraid. For God has heard the voice of the boy where he is’” (Genesis 21:17). “God opened her eyes, and she saw a well of water” (Genesis 21:19). God also promised to make Ishmael's descendants a great nation (Genesis 21:18).

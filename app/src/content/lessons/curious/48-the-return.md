@@ -3,8 +3,8 @@ title:
   zh: "回到耶路撒冷：重建圣殿、城墙和信仰"
   en: "Returning to Jerusalem: rebuilding the temple, the walls, and faith"
 summary:
-  zh: "被掳的人回到耶路撒冷，重建圣殿和城墙，以斯拉教导律法。旧约在等候一位更大的王中结束。"
-  en: "The exiles return to Jerusalem, rebuild the temple and walls, and Ezra teaches the law. The Old Testament ends waiting for a greater king."
+  zh: "被掳的人回到耶路撒冷，重建圣殿和城墙，以斯拉教导律法。基督徒读旧约的结尾，看到百姓仍在等候一位更大的王。"
+  en: "The exiles return to Jerusalem, rebuild the temple and walls, and Ezra teaches the law. Christians read the end of the Old Testament as still waiting for a greater king."
 unit: story-exile
 order: 15
 minutes: 7
@@ -47,12 +47,17 @@ check:
       - { zh: "禁食、献祭、再回到波斯", en: "Fast, sacrifice, and return to Persia" }
     answer: 0
     explain: { zh: "“以斯拉定志考究遵行耶和华的律法，又将律例典章教训以色列人”（拉 7:10）。这一课说，他先考究，再遵行，然后教导。", en: "Ezra had set his heart to study the law of the LORD, to do it, and to teach its statutes and rules in Israel (Ezra 7:10). The lesson notes the order: first study, then do, then teach." }
+sources:
+  - label: { zh: "牛津大学出版社《旧约简介》第 4 版学生资源，第 21 章摘要", en: "Chapter 21 Summary, A Brief Introduction to the Old Testament, 4th ed., student resources (Oxford University Press)" }
+    url: "https://learninglink.oup.com/access/content/coogan-brief-4e-student-resources/coogan-brief-4e-chapter-21-summary"
+    kind: reference
+    supports: { zh: "塞鲁士征服巴比伦以后，许多犹太人从主前 538 年开始回去", en: "After Cyrus conquered Babylon, many Jews returned, beginning in 538 BC" }
 ---
 
 ## 塞鲁士的诏书 | Cyrus's decree
 
-先知耶利米曾说，被掳要满七十年（耶 29:10）。“波斯王塞鲁士元年，耶和华为要应验借耶利米口所说的话，就激动波斯王塞鲁士的心”，让犹太人回耶路撒冷建造圣殿（拉 1:1-2）。第一批人在主前 538 年左右回去。<br>
-The prophet Jeremiah had said the exile would last seventy years (Jeremiah 29:10). “In the first year of Cyrus king of Persia, that Yahweh's word by Jeremiah's mouth might be accomplished, Yahweh stirred up the spirit of Cyrus king of Persia,” and he allowed the Jews to return and rebuild the temple in Jerusalem (Ezra 1:1-2). The first group returned around 538 BC.
+先知耶利米曾说，被掳要满七十年（耶 29:10）。“波斯王塞鲁士元年，耶和华为要应验借耶利米口所说的话，就激动波斯王塞鲁士的心”，让犹太人回耶路撒冷建造圣殿（拉 1:1-2）。大约从主前 538 年开始，许多被掳的人回去了。<br>
+The prophet Jeremiah had said the exile would last seventy years (Jeremiah 29:10). “In the first year of Cyrus king of Persia, that Yahweh's word by Jeremiah's mouth might be accomplished, Yahweh stirred up the spirit of Cyrus king of Persia,” and he allowed the Jews to return and rebuild the temple in Jerusalem (Ezra 1:1-2). From about 538 BC, many of the exiles went back.
 
 ## 欢呼和哭泣 | Shouts and weeping
 
@@ -64,7 +69,7 @@ The work met opposition and stopped for years. The prophet Haggai encouraged the
 
 ## 以斯拉：教导神的律法 | Ezra: teaching God's law
 
-后来，祭司和文士以斯拉回到耶路撒冷。“以斯拉定志考究遵行耶和华的律法，又将律例典章教训以色列人”（拉 7:10）。他先考究，再遵行，然后教导。<br>
+后来，祭司和文士以斯拉来到耶路撒冷。“以斯拉定志考究遵行耶和华的律法，又将律例典章教训以色列人”（拉 7:10）。他先考究，再遵行，然后教导。<br>
 Later the priest and scribe Ezra came to Jerusalem. “Ezra had set his heart to seek Yahweh's law, and to do it, and to teach statutes and ordinances in Israel” (Ezra 7:10). He studied, then practised, then taught.
 
 ## 尼希米：先祷告，再建造 | Nehemiah: praying, then building
@@ -72,8 +77,8 @@ Later the priest and scribe Ezra came to Jerusalem. “Ezra had set his heart to
 尼希米是波斯王的酒政。他听说耶路撒冷城墙拆毁，“就坐下哭泣，悲哀几日，在天上的神面前禁食祈祷”（尼 1:4）。王问他要什么，他先“默祷天上的神”，再回答王（尼 2:4-5）。<br>
 Nehemiah was cupbearer to the Persian king. When he heard that Jerusalem's walls were broken down, “I sat down and wept, and mourned several days; and I fasted and prayed before the God of heaven” (Nehemiah 1:4). When the king asked what he wanted, he first “prayed to the God of heaven,” then answered the king (Nehemiah 2:4-5).
 
-他回到耶路撒冷，对百姓说：“来吧，我们重建耶路撒冷的城墙，免得再受凌辱！”百姓说：“我们起来建造吧！”（尼 2:17-18）。周围的人嘲笑、威胁，修城墙的人就“一手做工一手拿兵器”（尼 4:17）。“以禄月二十五日，城墙修完了，共修了五十二天”（尼 6:15）。<br>
-Back in Jerusalem he told the people, “Come, let's build up the wall of Jerusalem, that we won't be disgraced.” They said, “Let's rise up and build” (Nehemiah 2:17-18). Neighbouring peoples mocked and threatened, so the builders worked “with one of his hands ... and with the other held his weapon” (Nehemiah 4:17). “The wall was finished in the twenty-fifth day of Elul, in fifty-two days” (Nehemiah 6:15).
+他到了耶路撒冷，对百姓说：“来吧，我们重建耶路撒冷的城墙，免得再受凌辱！”百姓说：“我们起来建造吧！”（尼 2:17-18）。周围的人嘲笑、威胁，修城墙的人就“一手做工一手拿兵器”（尼 4:17）。“以禄月二十五日，城墙修完了，共修了五十二天”（尼 6:15）。<br>
+When he came to Jerusalem, he told the people, “Come, let's build up the wall of Jerusalem, that we won't be disgraced.” They said, “Let's rise up and build” (Nehemiah 2:17-18). Neighbouring peoples mocked and threatened, so the builders worked “with one of his hands ... and with the other held his weapon” (Nehemiah 4:17). “The wall was finished in the twenty-fifth day of Elul, in fifty-two days” (Nehemiah 6:15).
 
 ## 听神的话 | Hearing God's word
 
@@ -82,5 +87,5 @@ When the wall was done, the people gathered, and Ezra stood on a platform readin
 
 ## 在等候中结束 | Ending in waiting
 
-圣殿和城墙重建了，可是以色列没有自己的王，仍在外邦的统治下。旧约最后一卷先知书玛拉基书说：“向你们敬畏我名的人必有公义的日头出现，其光线有医治之能”（玛 4:2）。旧约就在这样的等候中结束。新约开头的第一句是：“亚伯拉罕的后裔，大卫的子孙，耶稣基督的家谱”（太 1:1）。“逐卷导读：以斯拉记和尼希米记”一课更详细地介绍这两卷书。<br>
-The temple and walls were rebuilt, yet Israel had no king of its own and remained under foreign rule. Malachi, the last prophetic book of the Old Testament, says, “But to you who fear my name shall the sun of righteousness arise with healing in its wings” (Malachi 4:2). The Old Testament ends in such waiting. The New Testament's first line reads, “The book of the genealogy of Jesus Christ, the son of David, the son of Abraham” (Matthew 1:1). The book guide to Ezra and Nehemiah introduces these books in more detail.
+圣殿和城墙重建了，可是以色列没有自己的王，仍在外邦的统治下。旧约最后一卷先知书玛拉基书说：“向你们敬畏我名的人必有公义的日头出现，其光线有医治之能”（玛 4:2）。基督徒读旧约的结尾，看到的就是这样的等候。新约开头的第一句是：“亚伯拉罕的后裔，大卫的子孙，耶稣基督的家谱”（太 1:1）。“逐卷导读：以斯拉记和尼希米记”一课更详细地介绍这两卷书。<br>
+The temple and walls were rebuilt, yet Israel had no king of its own and remained under foreign rule. Malachi, the last prophetic book of the Old Testament, says, “But to you who fear my name shall the sun of righteousness arise with healing in its wings” (Malachi 4:2). Christians see this kind of waiting at the end of the Old Testament. The New Testament's first line reads, “The book of the genealogy of Jesus Christ, the son of David, the son of Abraham” (Matthew 1:1). The book guide to Ezra and Nehemiah introduces these books in more detail.

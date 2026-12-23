@@ -51,13 +51,13 @@ check:
 
 ## 殿门口的人 | The man at the gate
 
-“申初祷告的时候，彼得、约翰上圣殿去。有一个人，生来是瘸腿的，天天被人抬来”，放在殿的一个门口，那门名叫美门，要求进殿的人赒济（徒 3:1-2）。他一生都在门口，进不了殿里。“从耶路撒冷到地极：教会是怎样开始的”一课讲了这件事以前的经过。<br>
-“Peter and John were going up into the temple at the hour of prayer, the ninth hour. A certain man who was lame from his mother’s womb was being carried,” and was laid daily at the temple gate called Beautiful to beg from those going in (Acts 3:1-2). All his life he had been at the gate, never able to go in. The lesson on how the church began tells what came before.
+“申初祷告的时候，彼得、约翰上圣殿去。有一个人，生来是瘸腿的，天天被人抬来”，放在殿的一个门口，那门名叫美门，要求进殿的人赒济（徒 3:1-2）。他天天在门口求人周济。“从耶路撒冷到地极：教会是怎样开始的”一课讲了这件事以前的经过。<br>
+“Peter and John were going up into the temple at the hour of prayer, the ninth hour. A certain man who was lame from his mother’s womb was being carried,” and was laid daily at the temple gate called Beautiful to beg from those going in (Acts 3:1-2). Day after day he begged at the gate. The lesson on how the church began tells what came before.
 
 ## 只把我所有的给你 | What I have, I give you
 
-那人向彼得、约翰要钱。彼得说：“金银我都没有，只把我所有的给你：我奉拿撒勒人耶稣基督的名，叫你起来行走！”（徒 3:6）。那人“就跳起来，站着，又行走，同他们进了殿，走着，跳着，赞美神”（徒 3:8）。他终于和大家一起进了殿。<br>
-The man asked Peter and John for money. Peter said, “I have no silver or gold, but what I have, that I give you. In the name of Jesus Christ of Nazareth, get up and walk!” (Acts 3:6). “Leaping up, he stood and began to walk. He entered with them into the temple, walking, leaping, and praising God” (Acts 3:8). At last he went into the temple with everyone else.
+那人向彼得、约翰要钱。彼得说：“金银我都没有，只把我所有的给你：我奉拿撒勒人耶稣基督的名，叫你起来行走！”（徒 3:6）。那人“就跳起来，站着，又行走，同他们进了殿，走着，跳着，赞美神”（徒 3:8）。他和彼得、约翰一起进了殿。<br>
+The man asked Peter and John for money. Peter said, “I have no silver or gold, but what I have, that I give you. In the name of Jesus Christ of Nazareth, get up and walk!” (Acts 3:6). “Leaping up, he stood and began to walk. He entered with them into the temple, walking, leaping, and praising God” (Acts 3:8). He went into the temple with Peter and John.
 
 ## 不是凭我们的能力 | Not by our own power
 
@@ -66,13 +66,13 @@ A crowd ran to see, and Peter said to them, “Why do you fasten your eyes on us
 
 ## 在公会面前 | Before the council
 
-祭司长和撒都该人把彼得、约翰关起来，第二天带到公会。彼得说：“除他以外，别无拯救；因为在天下人间，没有赐下别的名，我们可以靠着得救。”（徒 4:12）。官长们“见彼得、约翰的胆量，又看出他们原是没有学问的小民，就希奇，认明他们是跟过耶稣的”（徒 4:13）。<br>
-The priests and Sadducees jailed Peter and John and brought them before the council the next day. Peter said, “There is salvation in no one else, for there is no other name under heaven that is given among men, by which we must be saved!” (Acts 4:12). The rulers “saw the boldness of Peter and John, and had perceived that they were unlearned and ignorant men, they marveled. They recognized that they had been with Jesus” (Acts 4:13).
+祭司们、守殿官和撒都该人把彼得、约翰关起来，第二天带到公会。彼得说：“除他以外，别无拯救；因为在天下人间，没有赐下别的名，我们可以靠着得救。”（徒 4:12）。官长们“见彼得、约翰的胆量，又看出他们原是没有学问的小民，就希奇，认明他们是跟过耶稣的”（徒 4:13）。<br>
+The priests, the captain of the temple and the Sadducees jailed Peter and John and brought them before the council the next day. Peter said, “There is salvation in no one else, for there is no other name under heaven that is given among men, by which we must be saved!” (Acts 4:12). The rulers “saw the boldness of Peter and John, and had perceived that they were unlearned and ignorant men, they marveled. They recognized that they had been with Jesus” (Acts 4:13).
 
 公会恐吓他们，不许再奉耶稣的名讲论。彼得、约翰说：“听从你们，不听从神，这在神面前合理不合理，你们自己酌量吧！我们所看见所听见的，不能不说。”（徒 4:19-20）。<br>
 The council threatened them and forbade them to speak in Jesus' name. Peter and John answered, “Whether it is right in the sight of God to listen to you rather than to God, judge for yourselves, for we can’t help telling the things which we saw and heard” (Acts 4:19-20).
 
 ## 教会一同祷告 | The church prays together
 
-彼得、约翰回到信徒那里，大家一同祷告。他们没有求神除去逼迫，反倒求神“叫你仆人大放胆量讲你的道”。“祷告完了，聚会的地方震动，他们就都被圣灵充满，放胆讲论神的道”（徒 4:29-31）。“那许多信的人都是一心一意的”，彼此分享所有的（徒 4:32）。“亚拿尼亚和撒非喇：在奉献上说谎”一课接着讲教会里发生的事。<br>
+彼得、约翰回到信徒那里，大家一同祷告。他们没有求神除去这些恐吓，反倒求神“叫你仆人大放胆量讲你的道”。“祷告完了，聚会的地方震动，他们就都被圣灵充满，放胆讲论神的道”（徒 4:29-31）。“那许多信的人都是一心一意的”，彼此分享所有的（徒 4:32）。“亚拿尼亚和撒非喇：在奉献上说谎”一课接着讲教会里发生的事。<br>
 Peter and John returned to the believers, and they prayed together. They did not ask God to remove the threats; they asked him to “grant to your servants to speak your word with all boldness.” “When they had prayed, the place was shaken where they were gathered together. They were all filled with the Holy Spirit, and they spoke the word of God with boldness” (Acts 4:29-31). “The multitude of those who believed were of one heart and soul,” and they shared what they had (Acts 4:32). The lesson on Ananias and Sapphira continues the story of the church.

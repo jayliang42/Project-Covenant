@@ -51,15 +51,15 @@ sources:
   - label: { zh: "司可福串珠圣经启示录 1 章注释（1917，Bible Study Tools）", en: "Scofield Reference Notes on Revelation 1 (1917, Bible Study Tools)" }
     url: "https://www.biblestudytools.com/commentaries/scofield-reference-notes/revelation/revelation-1.html"
     kind: primary
-    supports: { zh: "历史派读法的一例：七封信显示从约主后 96 年到末了教会历史的七个阶段", en: "An example of the historicist reading: seven phases of church history from about AD 96 to the end" }
+    supports: { zh: "一种读法的例子：七封信显示从约主后 96 年到末了教会历史的七个阶段", en: "An example of one reading: the letters show seven phases of church history from about AD 96 to the end" }
   - label: { zh: "亚细亚的七个教会（维基百科）", en: "Seven churches of Asia (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Seven_churches_of_Asia"
 ---
 
 ## 写给七个教会 | To seven churches
 
-“你所看见的当写在书上，达与以弗所、士每拿、别迦摩、推雅推喇、撒狄、非拉铁非、老底嘉那七个教会”（启 1:11）。这七个教会都在当时说希腊话的安纳托利亚，今天在土耳其境内。每封信都有类似的结构：耶稣说“我知道你的行为”，然后称赞或者责备，最后应许“得胜的”人，并说“圣灵向众教会所说的话，凡有耳的，就应当听”（启 2:7）。<br>
-“What you see, write in a book and send to the seven assemblies: to Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and to Laodicea” (Revelation 1:11). These seven churches were all in Greek-speaking Anatolia, within today's Turkey. Each letter follows a similar pattern: Jesus says, “I know your works,” then praises or rebukes, and finally makes a promise to “him who overcomes,” saying, “He who has an ear, let him hear what the Spirit says to the assemblies” (Revelation 2:7).
+“你所看见的当写在书上，达与以弗所、士每拿、别迦摩、推雅推喇、撒狄、非拉铁非、老底嘉那七个教会”（启 1:11）。这七个教会都在当时说希腊话的安纳托利亚，今天在土耳其境内。每封信都有类似的结构：耶稣说他知道这个教会的情形（例如“我知道你的行为”），然后称赞或者责备，最后应许“得胜的”人，并说“圣灵向众教会所说的话，凡有耳的，就应当听”（启 2:7）。<br>
+“What you see, write in a book and send to the seven assemblies: to Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and to Laodicea” (Revelation 1:11). These seven churches were all in Greek-speaking Anatolia, within today's Turkey. Each letter follows a similar pattern: Jesus says that he knows the church (for example, “I know your works”), then praises or rebukes, and finally makes a promise to “him who overcomes,” saying, “He who has an ear, let him hear what the Spirit says to the assemblies” (Revelation 2:7).
 
 ## 七封信 | The seven letters
 
@@ -85,5 +85,5 @@ To Laodicea, the most rebuked, Jesus says, “Behold, I stand at the door and kn
 
 ## 怎样读这七封信 | How to read the seven letters
 
-这些信首先是写给当时实际存在的教会的。很多读者也认为，这些信的内容超出了当时的地方教会，对各时代的教会都有提醒。还有一些历史主义的解释者把七个教会看作教会历史上的七个时期。“怎样读启示录”一课介绍读这卷书的几种方法。<br>
-These letters were first written to real churches of the time. Many readers also hold that their message goes beyond those local churches and speaks to churches in every age. Some historicist interpreters read the seven churches as seven periods of church history. The lesson on reading Revelation introduces several ways of reading the book.
+这些信首先是写给当时实际存在的教会的。很多读者也认为，这些信的内容超出了当时的地方教会，对各时代的教会都有提醒。还有一些解释者把七个教会看作教会历史上的七个时期。“怎样读启示录”一课介绍读这卷书的几种方法。<br>
+These letters were first written to real churches of the time. Many readers also hold that their message goes beyond those local churches and speaks to churches in every age. Some interpreters read the seven churches as seven periods of church history. The lesson on reading Revelation introduces several ways of reading the book.
