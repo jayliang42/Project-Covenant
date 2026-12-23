@@ -63,8 +63,8 @@ Jesus also told a parable. One man built his house on rock, and another built hi
 保罗走过许多地方，向人讲耶稣。他身上有一样痛苦，他叫它“一根刺”（林后 12:7）。他没有说明那是什么。他三次求主叫这刺离开（林后 12:8）。<br>
 Paul travelled to many places and told people about Jesus. He had a suffering that he called “a thorn in the flesh” (2 Corinthians 12:7). He did not explain what it was. Three times he begged the Lord to take it away (2 Corinthians 12:8).
 
-保罗有一个同伴叫特罗非摩。他病了，保罗就把他留在米利都（提后 4:20）。所以，生病或贫穷不能证明一个人信心小。如果你病了，请照常看医生，照常吃药。<br>
-Trophimus, a companion of Paul, fell ill, and Paul left him at Miletus (2 Timothy 4:20). So illness or poverty is no proof that a person has little faith. If you are ill, go on seeing your doctor and taking your medicine.
+保罗有一个同伴叫特罗非摩。他病了，保罗就把他留在米利都（提后 4:20）。保罗自己也挨过饿，缺过东西（腓 4:12）。所以，生病或贫穷不能证明一个人信心小。如果你病了，请照常看医生，照常吃药。<br>
+Trophimus, a companion of Paul, fell ill, and Paul left him at Miletus (2 Timothy 4:20). Paul himself had known hunger and need (Philippians 4:12). So illness or poverty is no proof that a person has little faith. If you are ill, go on seeing your doctor and taking your medicine.
 
 ## 圣经应许了什么 | What the Bible promises
 
