@@ -54,6 +54,15 @@ check:
       - { left: { zh: "扫罗", en: "Saul" }, right: { zh: "你年纪太轻，不能去", en: "You are too young to go" } }
       - { left: { zh: "大卫", en: "David" }, right: { zh: "神救过我脱离狮子和熊", en: "God has saved me from the lion and the bear" } }
     explain: { zh: "见撒母耳记上 17:17、17:10、17:33 和 17:37。扫罗听了大卫的话，就让他去，并说耶和华必与他同在。", en: "See 1 Samuel 17:17, 17:10, 17:33 and 17:37. After hearing David, Saul let him go and said that Yahweh would be with him." }
+sources:
+  - label: { zh: "撒母耳记上 17:4-7，NET 译本脚注（Bible Gateway）", en: "1 Samuel 17:4-7, notes of the NET Bible (Bible Gateway)" }
+    url: "https://www.biblegateway.com/passage/?search=1%20Samuel%2017%3A4-7&version=NET"
+    kind: reference
+    supports: { zh: "希伯来文写歌利亚高六肘零一虎口；古希腊文译本、一份库姆兰抄本和约瑟夫写四肘零一虎口", en: "The Hebrew text gives Goliath six cubits and a span; the old Greek translation, a Qumran manuscript and Josephus give four cubits and a span" }
+  - label: { zh: "撒母耳记上 17:4-7，NIV 译本脚注（Bible Gateway）", en: "1 Samuel 17:4-7, notes of the NIV (Bible Gateway)" }
+    url: "https://www.biblegateway.com/passage/?search=1%20Samuel%2017%3A4-7&version=NIV"
+    kind: reference
+    supports: { zh: "铠甲约 58 公斤，枪头约 6.9 公斤", en: "The coat of armor weighs about 58 kg, the spear head about 6.9 kg" }
 ---
 
 ## 骂阵的人 | The challenger

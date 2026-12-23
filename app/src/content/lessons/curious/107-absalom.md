@@ -90,8 +90,8 @@ After this, Absalom would stand by the city gate. He stopped people who came for
 押沙龙在希伯仑自立为王，大卫逃离耶路撒冷（撒下 15:10-14）。先前大卫害死了乌利亚，拿单对他说过，刀剑必不离开他的家（撒下 12:9-10）。<br>
 Absalom had himself declared king in Hebron, and David fled from Jerusalem (2 Samuel 15:10-14). Earlier, after David had Uriah killed, Nathan had told him that the sword would not depart from his house (2 Samuel 12:9-10).
 
-大卫嘱咐过众将宽待押沙龙，约押和手下的人还是在交战时把他杀了（撒下 18:5-15）。大卫哭着说：“我恨不得替你死”（撒下 18:33）。<br>
-David had told his commanders to deal gently with Absalom, yet Joab and his men killed him in the battle (2 Samuel 18:5-15). David wept and said, “I wish I had died for you” (2 Samuel 18:33).
+大卫嘱咐过众将宽待押沙龙，约押和手下的人还是在交战时把他杀了（撒下 18:5-15）。大卫坐在城门那里等消息，两个报信的人先后跑来（撒下 18:24-31）。大卫哭着说：“我恨不得替你死”（撒下 18:33）。<br>
+David had told his commanders to deal gently with Absalom, yet Joab and his men killed him in the battle (2 Samuel 18:5-15). David sat at the gate and waited for news, and two messengers came running, one after the other (2 Samuel 18:24-31). David wept and said, “I wish I had died for you” (2 Samuel 18:33).
 
 ## 如果你的家里也有伤害 | If your family carries harm too
 
