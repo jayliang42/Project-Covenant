@@ -84,8 +84,8 @@ The spies who would not go up said that the people there were very tall: “We w
 那夜百姓都哭号。他们怕自己倒在刀下，也怕妻子和孩子被掳掠，就说要回埃及去（民 14:1-4）。<br>
 That night the people wept. They were afraid that they would fall by the sword and that their wives and children would be captured, so they spoke of going back to Egypt (Numbers 14:1-4).
 
-只有约书亚和迦勒劝他们不要背叛耶和华，说：“有耶和华与我们同在，不要怕他们！”（民 14:9）。<br>
-Only Joshua and Caleb urged them not to rebel against Yahweh, and said, “Yahweh is with us. Don't fear them” (Numbers 14:9).
+探子里只有约书亚和迦勒劝百姓不要背叛耶和华，说：“有耶和华与我们同在，不要怕他们！”（民 14:9）。<br>
+Of the spies, only Joshua and Caleb urged the people not to rebel against Yahweh, and said, “Yahweh is with us. Don't fear them” (Numbers 14:9).
 
 ## 四十年 | Forty years
 

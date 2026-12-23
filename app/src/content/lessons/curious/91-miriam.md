@@ -68,8 +68,8 @@ check:
 法老吩咐，把以色列人所生的男孩都丢在河里（出 1:22）。那时有一个婴孩，后来名叫摩西。母亲把他藏了三个月，到不能再藏的时候，就把他放在蒲草箱里，搁在河边（出 2:2-3）。<br>
 Pharaoh had ordered that every baby boy born to the Israelites be thrown into the river (Exodus 1:22). At that time a baby was born who was later named Moses. His mother hid him for three months, and when she could hide him no longer, she put him in a papyrus basket and laid it by the river (Exodus 2:2-3).
 
-孩子的姊姊远远站着，要看他会怎么样。法老的女儿来洗澡，叫人把箱子拿来打开。孩子哭了，她就可怜他（出 2:4-6）。<br>
-The baby's sister stood at a distance to see what would happen to him. Pharaoh's daughter came to bathe, and had the basket brought and opened. The baby cried, and she had compassion on him (Exodus 2:4-6).
+孩子的姊姊远远站着，要看他会怎么样。法老的女儿来洗澡，叫人把箱子拿来，她就打开了。孩子哭了，她就可怜他（出 2:4-6）。<br>
+The baby's sister stood at a distance to see what would happen to him. Pharaoh's daughter came to bathe, sent a servant to get the basket, and opened it. The baby cried, and she had compassion on him (Exodus 2:4-6).
 
 ## 找来的奶妈 | The nurse she found
 
