@@ -6,7 +6,7 @@ type Who = [number, number, number];
 /** Small light spots, the same in both colour modes: stars and dew. */
 const spots = (all: [number, number, number][]) => `<g class="salt">${all.map(([x, y, r]) => dot(x, y, r).replace('class="ink"', 'class="wash paper"')).join('')}</g>`;
 /** Stars in a box. */
-const stars = (x0: number, x1: number, y0: number, y1: number, n: number, r = 1.4) => spots(Array.from({ length: n }, (_, i): [number, number, number] => [x0 + (x1 - x0) * rnd(i + 3), y0 + (y1 - y0) * rnd(i + 61), r * (0.8 + rnd(i) * 0.7)]));
+export const stars = (x0: number, x1: number, y0: number, y1: number, n: number, r = 1.4) => spots(Array.from({ length: n }, (_, i): [number, number, number] => [x0 + (x1 - x0) * rnd(i + 3), y0 + (y1 - y0) * rnd(i + 61), r * (0.8 + rnd(i) * 0.7)]));
 /** Colour for the sky, from the top down to a line. */
 const sky = (cls: string, top: number, land: P[]) => shape(`wash ${cls}`, [[land[0][0], top], [land[land.length - 1][0], top], ...[...curve(land, false, 8)].reverse()], false);
 /** Rows of writing, as one line: small uneven strokes, right to left, and back. */
