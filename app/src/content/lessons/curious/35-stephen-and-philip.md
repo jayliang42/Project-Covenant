@@ -102,5 +102,5 @@ He was reading the prophet Isaiah. Philip ran up and asked whether he understood
 腓利从这段经文讲起，向他传讲耶稣（徒 8:35）。他们来到有水的地方，官员问，有什么妨碍他受洗（徒 8:36）。腓利就给他施洗（徒 8:38）。他欢欢喜喜地继续上路（徒 8:39）。<br>
 Philip began from this passage and told him about Jesus (Acts 8:35). They came to some water, and the official asked what was keeping him from being baptized (Acts 8:36). So Philip baptized him (Acts 8:38). He went on his way rejoicing (Acts 8:39).
 
-从前的律法说，受过阉割的人不可入耶和华的会（申 23:1）。他手里的以赛亚书却写着神的应许：守神的约的太监，在神的殿中有名号，“比有儿女的更美”（赛 56:4-5）。2 世纪的爱任纽说，他回到衣索匹亚去传扬基督。<br>
-The law had said that a man who had been castrated could not enter Yahweh's assembly (Deuteronomy 23:1). Yet the book of Isaiah, which he was reading, has a promise from God: eunuchs who keep God's covenant will have in his house a name “better than of sons and of daughters” (Isaiah 56:4-5). In the second century Irenaeus wrote that he went back to Ethiopia to tell of Christ.
+从前的律法说，受过阉割的人不可加入神子民的会众（申 23:1）。他手里的以赛亚书却写着神的应许：守神的约的太监，在神的殿中有名号，“比有儿女的更美”（赛 56:4-5）。2 世纪的爱任纽说，这位官员回到衣索匹亚去传扬基督。<br>
+The law had said that a man who had been castrated could not join the assembly of God's people (Deuteronomy 23:1). Yet the book of Isaiah, which he was reading, has a promise from God: eunuchs who keep God's covenant will have in his house a name “better than of sons and of daughters” (Isaiah 56:4-5). In the second century Irenaeus wrote that the official went back to Ethiopia to tell of Christ.
