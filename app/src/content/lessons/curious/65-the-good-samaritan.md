@@ -3,89 +3,111 @@ title:
   zh: "好撒马利亚人的比喻：谁是我的邻舍？"
   en: "The parable of the Good Samaritan: who is my neighbour?"
 summary:
-  zh: "一个人被强盗打个半死，祭司和利未人走过去，撒马利亚人停下来照顾他。耶稣怎样把谁是邻舍这个问题翻转过来。"
-  en: "A man is left half dead; a priest and a Levite pass by, and a Samaritan stops to help. How Jesus turns around the question of who my neighbor is."
+  zh: "一个人被强盗打伤，三个人从他身边经过，只有一个停下来照顾他。耶稣用这个故事回答谁是邻舍的问题。"
+  en: "Robbers leave a man wounded. Three people come by, and one stops to care for him. With this story Jesus answers the question of who a neighbor is."
 unit: jesus-parables
 order: 1
 minutes: 6
 status: published
 review: checked
 art: well-cup
+steps: true
+figures:
+  - { id: jericho-road, section: 3 }
 scripture:
-  - ref: 路加福音 10:36-37
-    refEn: Luke 10:36-37
-    text:
-      zh: "你想，这三个人哪一个是落在强盗手中的邻舍呢？”他说：“是怜悯他的。”耶稣说：“你去照样行吧。”"
-      en: "Now which of these three do you think seemed to be a neighbor to him who fell among the robbers?” He said, “He who showed mercy on him.” Then Jesus said to him, “Go and do likewise.”"
   - ref: 利未记 19:18
     refEn: Leviticus 19:18
     text:
       zh: "不可报仇，也不可埋怨你本国的子民，却要爱人如己。我是耶和华。"
-      en: "“ ‘You shall not take vengeance, nor bear any grudge against the children of your people; but you shall love your neighbor as yourself. I am Yahweh."
+      en: " ‘You shall not take vengeance, nor bear any grudge against the children of your people; but you shall love your neighbor as yourself. I am Yahweh."
+  - ref: 路加福音 10:29
+    refEn: Luke 10:29
+    text:
+      zh: "那人要显明自己有理，就对耶稣说：“谁是我的邻舍呢？”"
+      en: "But he, desiring to justify himself, asked Jesus, “Who is my neighbor?”"
 reflect:
-  - { zh: "在你的生活里，有没有一些人，你很容易“从那边过去”？", en: "In your life, are there people you find it easy to “pass by on the other side”?" }
-  - { zh: "耶稣把“谁是我的邻舍”换成“谁做了他的邻舍”。这个转变对你有什么提醒？", en: "Jesus turned “Who is my neighbor?” into “Who was a neighbor to him?” What does this shift say to you?" }
+  - { zh: "你最近有没有看见一个需要帮助的人？当时你做了什么？", en: "Have you seen someone in need lately? What did you do?" }
+  - { zh: "有没有人在你没有想到的时候帮助过你？", en: "Has anyone helped you when you did not expect it?" }
 check:
-  - q: { zh: "律法师问耶稣的问题是什么？", en: "What did the lawyer ask Jesus?" }
+  - q: { zh: "在好撒马利亚人的比喻里，祭司和利未人看见受伤的人，都从那边过去了。故事说他们为什么不停下来（路 10:31-32）？", en: "In the parable of the Good Samaritan, a priest and a Levite saw the wounded man and passed by on the other side. What reason does the story give (Luke 10:31-32)?" }
+    section: 2
     options:
-      - { zh: "哪一条诫命是最大的？", en: "Which commandment is the greatest?" }
-      - { zh: "我当怎样爱我的仇敌？", en: "How should I love my enemy?" }
-      - { zh: "谁是我的邻舍呢？", en: "Who is my neighbor?" }
+      - { zh: "他们赶着去圣殿供职", en: "They were hurrying to serve in the temple" }
+      - { zh: "他们害怕强盗还在附近", en: "They feared that the robbers were near" }
+      - { zh: "故事没有说是什么原因", en: "The story gives no reason" }
     answer: 2
-    explain: { zh: "律法师先问怎样承受永生，耶稣问他律法怎样写，他答爱神、爱人如己。他“要显明自己有理”，就问：“谁是我的邻舍呢？”（路 10:29）。耶稣用好撒马利亚人的故事回答。", en: "The lawyer first asked how to inherit eternal life; Jesus asked what the law said, and he answered with love for God and neighbor. “Desiring to justify himself,” he asked, “Who is my neighbor?” (Luke 10:29). Jesus answered with the story of the good Samaritan." }
-  - q: { zh: "故事最后，耶稣对律法师说什么？", en: "At the end of the story, what did Jesus say to the lawyer?" }
+    explain: { zh: "路加福音只说他们看见他，就从那边过去了。人们作过许多猜测，经文没有告诉我们原因。", en: "Luke says only that they saw him and passed by on the other side. People have made many guesses, but the text gives no reason." }
+  - q: { zh: "律法师问耶稣：“谁是我的邻舍呢？”耶稣讲完好撒马利亚人的故事，反过来问他什么（路 10:36）？", en: "The lawyer asked Jesus, “Who is my neighbor?” After the story of the Good Samaritan, what did Jesus ask him in return (Luke 10:36)?" }
+    section: 3
     options:
-      - { zh: "你要先去和撒马利亚人和好", en: "First go and make peace with the Samaritans" }
-      - { zh: "你要变卖所有的分给穷人", en: "Sell all you have and give to the poor" }
-      - { zh: "你去照样行吧", en: "Go and do likewise" }
-    answer: 2
-    explain: { zh: "耶稣问三个人中哪一个是落在强盗手中那人的邻舍，律法师答“是怜悯他的”，耶稣说：“你去照样行吧”（路 10:36-37）。问题从“谁是我的邻舍”变成“我要作谁的邻舍”。", en: "Jesus asked which of the three proved a neighbor to the man attacked by robbers; the lawyer said, “He who showed mercy,” and Jesus said, “Go and do likewise” (Luke 10:36-37). The question shifted from “who is my neighbor” to “whose neighbor will I be.”" }
-  - q: { zh: "这一课说，耶稣把律法师的问题换成了什么？", en: "According to this lesson, what did Jesus turn the lawyer's question into?" }
-    options:
-      - { zh: "我愿不愿意做别人的邻舍", en: "Am I willing to be a neighbor to someone?" }
-      - { zh: "律法里哪条诫命最大", en: "Which commandment in the law is greatest?" }
-      - { zh: "强盗应该受什么刑罚", en: "How should the robbers be punished?" }
-    answer: 0
-    explain: { zh: "律法师问：“谁是我的邻舍？”耶稣最后问：“这三个人哪一个是落在强盗手中的邻舍呢？”律法师回答：“是怜悯他的。”耶稣说：“你去照样行吧”（路 10:36-37）。这一课说，问题从“谁值得我去爱”，变成了“我愿不愿意做有需要的人的邻舍”。", en: "The lawyer asked, Who is my neighbor? Jesus finally asked which of the three proved to be a neighbor to the man who fell among robbers. The lawyer said, The one who showed him mercy. Jesus said, Go and do likewise (Luke 10:36-37). The lesson says the question changed from who deserves my love to whether I am willing to be a neighbor to someone in need." }
+      - { zh: "强盗应当受什么刑罚", en: "How the robbers should be punished" }
+      - { zh: "哪一个作了那人的邻舍", en: "Which of the three was a neighbor to the man" }
+      - { zh: "哪一个最懂摩西的律法", en: "Which of the three knew the law best" }
+    answer: 1
+    explain: { zh: "耶稣问，这三个人哪一个是落在强盗手中的人的邻舍（路 10:36）。律法师问谁是他的邻舍，耶稣问的是谁作了别人的邻舍。", en: "Jesus asked which of the three seemed to be a neighbor to the man who fell among the robbers (Luke 10:36). The lawyer had asked who his neighbor was. Jesus asked who had been a neighbor to someone else." }
+  - type: order
+    q: { zh: "把好撒马利亚人的故事按先后排好。", en: "Put the story of the Good Samaritan in order." }
+    section: 5
+    items:
+      - { zh: "强盗打伤那人，丢下他走了", en: "Robbers beat the man and leave him" }
+      - { zh: "祭司看见他，从那边过去", en: "A priest sees him and passes by" }
+      - { zh: "利未人看见他，也过去了", en: "A Levite sees him and passes by too" }
+      - { zh: "撒马利亚人包裹他的伤处", en: "A Samaritan binds up his wounds" }
+      - { zh: "店主收下二钱银子", en: "The innkeeper is given two denarii" }
+    explain: { zh: "见路加福音 10:30-35。撒马利亚人还答应店主，如果再有花费，他回来的时候必还。", en: "See Luke 10:30-35. The Samaritan also promised the innkeeper to repay anything more when he came back." }
 sources:
+  - label: { zh: "路加福音 10:32-33，NET 译本脚注（Bible Gateway）", en: "Luke 10:32-33, notes of the NET Bible (Bible Gateway)" }
+    url: "https://www.biblegateway.com/passage/?search=Luke%2010%3A32-33&version=NET"
+    kind: reference
+    supports: { zh: "当时的人把祭司和利未人看作敬虔的榜样，却讨厌撒马利亚人", en: "Society saw the priest and the Levite as examples of piety, and the Samaritan was hated" }
   - label: { zh: "俄利根《路加福音讲道》第 34 篇（英译节选，Verbum）", en: "Origen, Homilies on Luke 34 (English excerpt, Verbum)" }
     url: "https://blog.verbum.com/2021/08/origen-on-the-parable-of-the-good-samaritan/"
     kind: primary
-    supports: { zh: "俄利根转述一位长老的解释：下去的人是亚当，耶路撒冷是乐园，撒玛利亚人是基督，客店是教会", en: "Origen reports an elder's reading: the man is Adam, Jerusalem paradise, the Samaritan Christ, the inn the church" }
-  - label: { zh: "好撒马利亚人的比喻（维基百科）", en: "Parable of the Good Samaritan (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Parable_of_the_Good_Samaritan"
+    supports: { zh: "俄利根转述一位长老的解释：撒马利亚人是基督，客店是教会", en: "Origen reports an elder's reading: the Samaritan is Christ and the inn is the church" }
 ---
 
-## 一个问题引出的故事 | A story that begins with a question
+## 律法师的问题 | The lawyer's question
 
-一个律法师问耶稣：“夫子！我该做什么才可以承受永生？”耶稣反问他律法上怎样写。他回答：“你要尽心、尽性、尽力、尽意爱主你的神；又要爱邻舍如同自己”（路 10:25-27）。这两句话来自申命记 6:5 和利未记 19:18。耶稣说：“你回答的是；你这样行，就必得永生。”<br>
-A lawyer asked Jesus, “Teacher, what shall I do to inherit eternal life?” Jesus asked him what the law said. He answered, “You shall love the Lord your God with all your heart, with all your soul, with all your strength, and with all your mind; and your neighbor as yourself” (Luke 10:25-27). These words come from Deuteronomy 6:5 and Leviticus 19:18. Jesus said, “You have answered correctly. Do this, and you will live.”
+有一个律法师要试探耶稣。律法师是熟悉摩西律法的人。他问，该做什么才可以承受永生（路 10:25）。耶稣问他，律法上写的是什么（路 10:26）。<br>
+A lawyer wanted to test Jesus. A lawyer here is someone who knew the law of Moses well. He asked what he should do to inherit eternal life (Luke 10:25). Jesus asked him what was written in the law (Luke 10:26).
 
-“那人要显明自己有理，就对耶稣说：谁是我的邻舍呢？”（路 10:29）。他想知道，爱的范围到哪里为止。<br>
-“But he, desiring to justify himself, asked Jesus, ‘Who is my neighbor?’” (Luke 10:29). He wanted to know where the circle of love ends.
+律法师回答说，要尽心爱神，“又要爱邻舍如同自己”（路 10:27）。耶稣说他回答得对，叫他照这样行（路 10:28）。<br>
+The lawyer answered that people should love God with all their heart, “and your neighbor as yourself” (Luke 10:27). Jesus said that he had answered correctly and told him to do this (Luke 10:28).
 
-## 路上的三个人 | Three people on the road
+律法师又问：“谁是我的邻舍呢？”（路 10:29）。耶稣就讲了一个故事。<br>
+The lawyer asked again, “Who is my neighbor?” (Luke 10:29). Jesus then told a story.
 
-“有一个人从耶路撒冷下耶利哥去，落在强盗手中。他们剥去他的衣裳，把他打个半死，就丢下他走了。”一个祭司经过，“看见他就从那边过去了”。一个利未人也“照样从那边过去了”（路 10:30-32）。经文没有说他们为什么不停下来。<br>
-“A certain man was going down from Jerusalem to Jericho, and he fell among robbers, who both stripped him and beat him, and departed, leaving him half dead.” A priest came by, and “When he saw him, he passed by on the other side.” A Levite also “passed by on the other side” (Luke 10:30-32). The text does not say why they did not stop.
+## 从那边过去的两个人 | Two who passed by
 
-“惟有一个撒马利亚人行路来到那里，看见他就动了慈心，上前用油和酒倒在他的伤处，包裹好了，扶他骑上自己的牲口，带到店里去照应他”（路 10:33-34）。第二天他拿出二钱银子交给店主，还说：“此外所费用的，我回来必还你”（路 10:35）。在马太福音的一个比喻里，一钱银子是工人一天的工钱（太 20:2）。<br>
-“But a certain Samaritan, as he traveled, came where he was. When he saw him, he was moved with compassion, came to him, and bound up his wounds, pouring on oil and wine. He set him on his own animal, brought him to an inn, and took care of him” (Luke 10:33-34). The next day he gave the innkeeper two denarii and said, “Whatever you spend beyond that, I will repay you when I return” (Luke 10:35). In a parable in Matthew, one denarius is a labourer's pay for a day (Matthew 20:2).
+有一个人从耶路撒冷下耶利哥去，落在强盗手中。强盗把他打个半死，就丢下他走了（路 10:30）。耶稣没有说他是哪里人。<br>
+A man was going down from Jerusalem to Jericho, and he fell among robbers. They beat him, left him half dead and went away (Luke 10:30). Jesus did not say where the man was from.
 
-## 为什么是撒马利亚人 | Why a Samaritan?
+一个祭司从这条路下来，看见他，就从那边过去了（路 10:31）。又来了一个利未人，也从那边过去了（路 10:32）。祭司在圣殿里供职，利未人在圣殿里帮助祭司（代上 23:28）。<br>
+A priest came down that road, saw him, and passed by on the other side (Luke 10:31). Then a Levite came, and he passed by on the other side too (Luke 10:32). Priests served in the temple, and Levites helped them there (1 Chronicles 23:28).
 
-那时犹太人和撒马利亚人关系很紧张。约翰福音说：“原来犹太人和撒马利亚人没有来往”（约 4:9）。在耶稣的故事里，照顾受伤的人的，是听众心目中的外人。“撒马利亚人：近邻和外人”一课介绍更多的背景。<br>
-Relations between Jews and Samaritans were tense at the time. John's Gospel says, “Jews have no dealings with Samaritans” (John 4:9). In Jesus' story, the one who cared for the wounded man was someone the listeners saw as an outsider. The lesson on the Samaritans gives more background.
+## 停下来的撒马利亚人 | The Samaritan who stopped
 
-## 问题换了方向 | The question turned around
+接着来了一个撒马利亚人。撒马利亚在犹太和加利利中间（约 4:3-4）。那里的人也敬拜神，敬拜的地方和犹太人的不同（约 4:20）。犹太人和撒马利亚人没有来往（约 4:9），许多犹太人讨厌他们。所以听故事的人很难想到，停下来的会是他。<br>
+Next came a Samaritan. Samaria lay between Judea and Galilee (John 4:3-4). The people there worshiped God too, in a different place from the Jews (John 4:20). Jews and Samaritans had no dealings with each other (John 4:9), and many Jews hated Samaritans. So the hearers would hardly have expected him to be the one who stopped.
 
-律法师问：“谁是我的邻舍？”耶稣最后问：“这三个人哪一个是落在强盗手中的邻舍呢？”律法师回答：“是怜悯他的。”耶稣说：“你去照样行吧”（路 10:36-37）。问题从“谁值得我去爱”，变成了“我愿不愿意做有需要的人的邻舍”。<br>
-The lawyer asked, “Who is my neighbor?” Jesus finally asked, “Which of these three do you think seemed to be a neighbor to him who fell among the robbers?” The lawyer answered, “He who showed mercy on him.” Jesus said, “Go and do likewise” (Luke 10:36-37). The question moved from “Who deserves my love?” to “Will I be a neighbour to the person in need?”
+他看见受伤的人，就动了慈心。他包裹那人的伤处，扶他骑上自己的牲口，带他到店里照应他（路 10:33-34）。<br>
+He saw the wounded man and was moved with compassion. He bound up his wounds, set him on his own animal, brought him to an inn and took care of him (Luke 10:33-34).
 
-## 历史上的两种读法 | Two readings in history
+第二天，他交给店主二钱银子，请他照应那人（路 10:35）。一钱银子是工人一天的工钱（太 20:2）。<br>
+The next day he gave the innkeeper two denarii and asked him to take care of the man (Luke 10:35). One denarius was a worker's pay for a day (Matthew 20:2).
 
-早期教会里，俄利根、奥古斯丁等很多作者把这个比喻读成救恩的寓意：受伤的人代表人类，撒马利亚人代表基督，客店代表教会。后来加尔文等人不接受这样的寓意解释，认为比喻的重点是人与人之间当有的怜悯。托马斯·阿奎那从这个比喻里看到三件事：人的困苦、基督的怜悯，以及效法基督的命令。“惟有基督在我们还作罪人的时候为我们死，神的爱就在此向我们显明了”（罗 5:8）。“怎样读耶稣的比喻”一课介绍读比喻的方法。<br>
-In the early church many writers, including Origen and Augustine, read this parable as an allegory of salvation: the wounded man stands for humanity, the Samaritan for Christ, and the inn for the church. Later Calvin and others rejected such allegorical readings and held that the parable teaches the compassion people owe one another. Thomas Aquinas drew three points from it: human misery, Christ's compassion, and the command to imitate him. “But God commends his own love toward us, in that while we were yet sinners, Christ died for us” (Romans 5:8). The lesson on how to read Jesus' parables introduces ways of reading them.
+## “你去照样行吧” | “Go and do likewise”
 
-约翰说：“我们相爱，不要只在言语和舌头上，总要在行为和诚实上”（约壹 3:18）。“爱邻舍：关心身边有需要的人”一课谈到一些实际的做法。<br>
-John says we are to love “in deed and truth” (1 John 3:18). The lesson on loving your neighbour discusses some practical steps.
+耶稣问，这三个人哪一个是那人的邻舍（路 10:36）。律法师说：“是怜悯他的。”耶稣说：“你去照样行吧”（路 10:37）。<br>
+Jesus asked which of the three was a neighbor to the man (Luke 10:36). The lawyer said, “He who showed mercy on him.” Jesus said, “Go and do likewise” (Luke 10:37).
+
+律法师想知道谁算他的邻舍。耶稣叫他去作别人的邻舍。<br>
+The lawyer wanted to know who counted as his neighbor. Jesus told him to go and be a neighbor to others.
+
+## 早期教会的一种读法 | A reading from the early church
+
+早期教会的教师俄利根（Origen）转述过一位长老的解释：撒马利亚人代表基督，就是耶稣，客店代表教会。照这样读，故事讲的是耶稣怎样救人。<br>
+Origen, a teacher in the early church, passed on the reading of an elder: the Samaritan stands for Christ, that is, Jesus, and the inn stands for the church. Read this way, the story tells how Jesus saves people.
+
+路加福音没有这样解释。在那里，耶稣讲完故事，就叫律法师去怜悯人。<br>
+Luke's Gospel does not explain it this way. There Jesus ends the story by telling the lawyer to go and show mercy.

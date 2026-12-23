@@ -3,83 +3,106 @@ title:
   zh: "耶稣讲的两个财主：无知的财主、财主和拉撒路"
   en: "Two rich men in Jesus' parables: the rich fool, and the rich man and Lazarus"
 summary:
-  zh: "无知的财主要盖更大的仓房，另一个财主天天宴乐却不理门口的拉撒路。耶稣怎样讲财富、贪心和对穷人的冷漠。"
-  en: "One rich fool plans bigger barns; another feasts daily while ignoring Lazarus at his gate. What Jesus says about wealth, greed and indifference to the poor."
+  zh: "一个财主打算盖更大的仓房，另一个财主天天宴乐，门口躺着讨饭的拉撒路。耶稣用两个比喻讲人怎样看待财物。"
+  en: "One rich man plans bigger barns. Another feasts every day while the beggar Lazarus lies at his gate. In two parables Jesus speaks about how people treat what they own."
 unit: jesus-parables
 order: 7
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: barley-harvest
+steps: true
 scripture:
   - ref: 路加福音 12:15
     refEn: Luke 12:15
     text:
       zh: "于是对众人说：“你们要谨慎自守，免去一切的贪心，因为人的生命不在乎家道丰富。”"
       en: "He said to them, “Beware! Keep yourselves from covetousness, for a man’s life doesn’t consist of the abundance of the things which he possesses.”"
-  - ref: 路加福音 12:34
-    refEn: Luke 12:34
+  - ref: 申命记 15:11
+    refEn: Deuteronomy 15:11
     text:
-      zh: "因为，你们的财宝在哪里，你们的心也在那里。”"
-      en: "For where your treasure is, there will your heart be also."
+      zh: "原来那地上的穷人永不断绝；所以我吩咐你说：‘总要向你地上困苦穷乏的弟兄松开手。’"
+      en: "For the poor will never cease out of the land. Therefore I command you to surely open your hand to your brother, to your needy, and to your poor, in your land."
 reflect:
-  - { zh: "如果今晚就要见神，你所预备的“要归谁”？", en: "If you were to meet God tonight, “whose will” the things you have prepared be?" }
-  - { zh: "你家门口有没有“拉撒路”，是你每天经过却没有看见的人？", en: "Is there a “Lazarus” at your gate, someone you pass every day without really seeing?" }
+  - { zh: "你为以后作的打算里，除了自己还有谁？", en: "In your plans for the future, who is there besides yourself?" }
+  - { zh: "有没有一个人，你常常经过他身边，却不知道他的名字？", en: "Is there someone you often pass by whose name you do not know?" }
 check:
-  - q: { zh: "无知的财主打算怎样处理丰盛的出产？", en: "What did the rich fool plan to do with his abundant crops?" }
+  - q: { zh: "耶稣的比喻里，一个财主要盖更大的仓房，打算以后多年吃喝快乐。神对他说了什么（路 12:20）？", en: "In a parable of Jesus, a rich man planned bigger barns and many years of eating and drinking. What did God say to him (Luke 12:20)?" }
+    section: 1
     options:
-      - { zh: "借给邻舍，按月收取利息", en: "Lend it to neighbors at monthly interest" }
-      - { zh: "拆了仓房，盖更大的收藏起来", en: "Tear down his barns and build bigger ones" }
-      - { zh: "把多余的粮食卖掉换成金银", en: "Sell the surplus grain for gold and silver" }
+      - { zh: "你的田地明年不再出产", en: "Your fields will yield nothing next year" }
+      - { zh: "今夜你的生命就要结束", en: "Your life will be required tonight" }
+      - { zh: "你的仓房盖得还不够大", en: "Your barns are still not big enough" }
     answer: 1
-    explain: { zh: "财主说：“我要把这仓房拆了，另盖更大的，在那里好收藏我一切的粮食和财物”，然后对自己的灵魂说可以安安逸逸地吃喝快乐。神却说：“今夜必要你的灵魂”（路 12:18-20）。", en: "The rich man said he would pull down his barns and build bigger ones to store all his grain and goods, then tell his soul to eat, drink and be merry. God said, “tonight your soul is required of you” (Luke 12:18-20)." }
-  - q: { zh: "在财主和拉撒路的比喻里，亚伯拉罕说，如果人不听摩西和先知的话会怎样？", en: "In the parable of the rich man and Lazarus, what did Abraham say about those who do not listen to Moses and the prophets?" }
+    explain: { zh: "神说：“今夜必要你的灵魂；你所预备的要归谁呢？”（路 12:20）。财主计划了许多年，却没有想到这一点。", en: "God said, “tonight your soul is required of you. The things which you have prepared—whose will they be?” (Luke 12:20). The rich man had planned for many years and had not thought of this." }
+  - q: { zh: "讨饭的拉撒路躺在财主门口，想吃他桌子上掉下来的零碎。路加福音 16:19-21 说财主对拉撒路做了什么？", en: "The beggar Lazarus lay at a rich man's gate and longed for the crumbs from his table. What does Luke 16:19-21 say that the rich man did to him?" }
+    section: 3
     options:
-      - { zh: "看见神迹以后，他们就会悔改", en: "After seeing a miracle they would repent" }
-      - { zh: "死后他们还有悔改的机会", en: "They would get another chance after death" }
-      - { zh: "有人从死里复活，他们也不听", en: "Even if someone rose from the dead, they would not listen" }
+      - { zh: "叫仆人把他赶走了", en: "He had his servants drive him away" }
+      - { zh: "每天给他一点零碎", en: "He gave him some crumbs each day" }
+      - { zh: "没有说他做过什么", en: "It does not say that he did anything" }
     answer: 2
-    explain: { zh: "财主求亚伯拉罕打发拉撒路去警告他的弟兄。亚伯拉罕说他们有摩西和先知的话，“若不听从摩西和先知的话，就是有一个从死里复活的，他们也是不听劝”（路 16:31）。", en: "The rich man asked Abraham to send Lazarus to warn his brothers. Abraham said they had Moses and the prophets: “If they don’t listen to Moses and the prophets, neither will they be persuaded if one rises from the dead” (Luke 16:31)." }
-  - q: { zh: "这一课说，这两个比喻提醒我们财富可能怎样？", en: "According to this lesson, what do these two parables warn that wealth can do?" }
-    options:
-      - { zh: "让人忘记神，看不见有需要的人", en: "Make us forget God and overlook people in need" }
-      - { zh: "让人更加爱神，也更爱邻舍", en: "Make us love God and neighbor more" }
-      - { zh: "让人一生都不会遇到难处", en: "Keep us from all trouble in life" }
-    answer: 0
-    explain: { zh: "这一课说，这两个比喻提醒我们：财富可能让人忘记神，也看不见身边有需要的人。箴言里有一个祷告：“使我也不贫穷也不富足”（箴 30:8）。", en: "The lesson says these parables warn that wealth can make us forget God and fail to see people in need around us. Proverbs has a prayer: give me neither poverty nor riches (Proverbs 30:8)." }
+    explain: { zh: "经文写了财主的衣服和筵席，也写了门口的拉撒路，没有写财主为他做过什么。后来财主叫得出拉撒路的名字（路 16:24）。", en: "The text describes the rich man's clothes and feasts, and Lazarus at the gate. It names nothing that he did for him. Later the rich man calls Lazarus by name (Luke 16:24)." }
+  - type: order
+    q: { zh: "把财主和拉撒路的比喻按先后排好。", en: "Put the parable of the rich man and Lazarus in order." }
+    section: 4
+    items:
+      - { zh: "拉撒路躺在财主门口", en: "Lazarus lies at the rich man's gate" }
+      - { zh: "天使带走拉撒路", en: "Angels carry Lazarus away" }
+      - { zh: "财主求一点水", en: "The rich man asks for a little water" }
+      - { zh: "财主求人警告他的弟兄", en: "The rich man asks that his brothers be warned" }
+      - { zh: "亚伯拉罕说他们有摩西和先知", en: "Abraham says that they have Moses and the prophets" }
+    explain: { zh: "见路加福音 16:20、16:22、16:24、16:27-28 和 16:29。财主先为自己求，后来才为弟兄求。", en: "See Luke 16:20, 16:22, 16:24, 16:27-28 and 16:29. The rich man asked first for himself and then for his brothers." }
+sources:
+  - label: { zh: "路加福音 16:19 各家注释（Bible Hub）", en: "Commentaries on Luke 16:19 (Bible Hub)" }
+    url: "https://biblehub.com/commentaries/luke/16-19.htm"
+    kind: reference
+    supports: { zh: "许多人认为财主和拉撒路是真事，不是比喻；Barnes 认为是比喻", en: "Many have held that the rich man and Lazarus is a real history; Barnes takes it as a parable" }
+  - label: { zh: "路加福音 16:26 各家注释（Bible Hub）", en: "Commentaries on Luke 16:26 (Bible Hub)" }
+    url: "https://biblehub.com/commentaries/luke/16-26.htm"
+    kind: reference
+    supports: { zh: "一种看法：这段描写的细节不能逐字看作死后世界的样子", en: "One view: no single detail of the description can be pressed as a literal picture of the unseen world" }
 ---
 
-## 分家产的请求 | A request about an inheritance
+## 更大的仓房 | Bigger barns
 
-众人中有一个人对耶稣说：“夫子！请你吩咐我的兄长和我分开家业。”耶稣说：“你这个人！谁立我作你们断事的官，给你们分家业呢？”于是对众人说：“你们要谨慎自守，免去一切的贪心，因为人的生命不在乎家道丰富”（路 12:13-15）。<br>
-One of the multitude said to him, “Teacher, tell my brother to divide the inheritance with me.” Jesus said, “Man, who made me a judge or an arbitrator over you?” Then he said to them, “Beware! Keep yourselves from covetousness, for a man's life doesn't consist of the abundance of the things which he possesses” (Luke 12:13-15).
+有人求耶稣，叫他的兄长和他分开家业（路 12:13）。耶稣叫众人防备贪心，“因为人的生命不在乎家道丰富”（路 12:15）。他讲了一个比喻。<br>
+Someone asked Jesus to tell his brother to divide the inheritance with him (Luke 12:13). Jesus warned the crowd against greed, “for a man’s life doesn’t consist of the abundance of the things which he possesses” (Luke 12:15). Then he told a parable.
 
-## 无知的财主 | The rich fool
+有一个财主田产丰盛，收成没有地方放。他要拆了仓房，另盖更大的。他对自己说，他的财物够用多年，可以安逸地吃喝快乐了（路 12:16-19）。<br>
+A rich man's land produced so much that he had no room for the crops. He would pull down his barns and build bigger ones. He told himself that he had enough for many years and could take his ease, eat, drink and be merry (Luke 12:16-19).
 
-耶稣讲了一个比喻：“有一个财主田产丰盛；自己心里思想说：‘我的出产没有地方收藏，怎么办呢？’”他决定把仓房拆了，另盖更大的，然后对自己说：“灵魂哪，你有许多财物积存，可作多年的费用，只管安安逸逸地吃喝快乐吧！”（路 12:16-19）。<br>
-Jesus told a parable: “The ground of a certain rich man produced abundantly. He reasoned within himself, saying, ‘What will I do, because I don't have room to store my crops?’” He decided to pull down his barns and build bigger ones, then said to himself, “Soul, you have many goods laid up for many years. Take your ease, eat, drink, and be merry” (Luke 12:16-19).
+## 要归谁呢 | Whose will they be?
 
-“神却对他说：‘无知的人哪，今夜必要你的灵魂；你所预备的要归谁呢？’凡为自己积财，在神面前却不富足的，也是这样”（路 12:20-21）。这个财主心里只有“我”：我的出产、我的仓房、我的灵魂。<br>
-“But God said to him, ‘You foolish one, tonight your soul is required of you. The things which you have prepared—whose will they be?’ So is he who lays up treasure for himself, and is not rich toward God” (Luke 12:20-21). This rich man thought only of “my”: my crops, my barns, my soul.
+神问他：“你所预备的要归谁呢？”（路 12:20）。耶稣说，人为自己积财，在神面前却不富足，也是这样（路 12:21）。他又叫门徒赒济人，把财宝存在天上（路 12:33）。<br>
+God asked him, “The things which you have prepared—whose will they be?” (Luke 12:20). Jesus said that this is how it is with those who lay up treasure for themselves and are not rich toward God (Luke 12:21). He told his disciples to give to the needy and to keep their treasure in heaven (Luke 12:33).
 
-耶稣接着说：“你们要变卖所有的赒济人，为自己预备永不坏的钱囊，用不尽的财宝在天上……因为，你们的财宝在哪里，你们的心也在那里”（路 12:33-34）。<br>
-Jesus went on, “Sell that which you have, and give gifts to the needy. Make for yourselves purses which don't grow old, a treasure in the heavens that doesn't fail ... For where your treasure is, there will your heart be also” (Luke 12:33-34).
+这个比喻说的是这一个财主。它没有说，突然去世的人是因为贪心。<br>
+The parable is about this one rich man. It does not say that people who die suddenly die because of greed.
 
-## 财主和拉撒路 | The rich man and Lazarus
+## 门口的拉撒路 | Lazarus at the gate
 
-另一个比喻里，“有一个财主穿着紫色袍和细麻布衣服，天天奢华宴乐。又有一个讨饭的，名叫拉撒路，浑身生疮，被人放在财主门口，要得财主桌子上掉下来的零碎充饥；并且狗来舔他的疮”（路 16:19-21）。拉撒路就躺在财主自己家的门口。<br>
-In another parable, “there was a certain rich man, and he was clothed in purple and fine linen, living in luxury every day. A certain beggar, named Lazarus, was taken to his gate, full of sores, and desiring to be fed with the crumbs that fell from the rich man's table. Yes, even the dogs came and licked his sores” (Luke 16:19-21). Lazarus lay at the rich man's own gate.
+路加福音 16 章有另一个财主。他穿着贵重的衣服，天天奢华宴乐（路 16:19）。讨饭的拉撒路浑身生疮，被人放在他门口，想吃他桌子上掉下来的零碎（路 16:20-21）。<br>
+Luke 16 tells of another rich man. He wore costly clothes and feasted every day (Luke 16:19). A beggar named Lazarus, covered with sores, was laid at his gate. He longed for the crumbs that fell from the table (Luke 16:20-21).
 
-两人都死了。拉撒路“被天使带去放在亚伯拉罕的怀里”，财主却在阴间受痛苦（路 16:22-23）。亚伯拉罕对财主说：“儿啊，你该回想你生前享过福，拉撒路也受过苦；如今他在这里得安慰，你倒受痛苦”（路 16:25）。<br>
-Both men died. Lazarus “was carried away by the angels to Abraham's bosom,” while the rich man was in torment in Hades (Luke 16:22-23). Abraham said to the rich man, “Son, remember that you, in your lifetime, received your good things, and Lazarus, in the same way, bad things. But here he is now comforted, and you are in anguish” (Luke 16:25).
+后来两个人都死了。天使把拉撒路带到亚伯拉罕的怀里。亚伯拉罕是以色列人的祖先。财主在阴间受痛苦，远远望见他们（路 16:22-23）。阴间是死人所在的地方。<br>
+Then both men died. Angels carried Lazarus to the side of Abraham, the ancestor of the people of Israel. The rich man was in torment in Hades, the place of the dead, and saw them far off (Luke 16:22-23).
 
-财主求亚伯拉罕派拉撒路去警告他的兄弟。亚伯拉罕说：“若不听从摩西和先知的话，就是有一个从死里复活的，他们也是不听劝”（路 16:31）。比喻里，穷人有名字，财主没有。<br>
-The rich man begged Abraham to send Lazarus to warn his brothers. Abraham said, “If they don't listen to Moses and the prophets, neither will they be persuaded if one rises from the dead” (Luke 16:31). In the parable, the poor man has a name; the rich man does not.
+## 亚伯拉罕的回答 | What Abraham answered
 
-## 今天的提醒 | A reminder for today
+财主求亚伯拉罕打发拉撒路来，用一点水凉凉他的舌头（路 16:24）。亚伯拉罕说，他们中间有深渊，谁也过不来（路 16:26）。<br>
+The rich man asked Abraham to send Lazarus with a little water to cool his tongue (Luke 16:24). Abraham said that a great gulf lay between them and that no one could cross it (Luke 16:26).
 
-这两个比喻都没有说钱本身是坏的，却提醒我们：财富可能让人忘记神，也看不见身边有需要的人。箴言里有一个祷告：“使我也不贫穷也不富足；赐给我需用的饮食，恐怕我饱足不认你”（箴 30:8-9）。<br>
-Neither parable says money itself is evil, yet both warn that wealth can make us forget God and overlook people in need around us. Proverbs contains a prayer: “Give me neither poverty nor riches. Feed me with the food that is needful for me, lest I be full, deny you” (Proverbs 30:8-9).
+财主又求他打发拉撒路去警告自己的五个弟兄（路 16:27-28）。亚伯拉罕说，他们有摩西和先知的话，就是圣经（路 16:29）。他们若不听，“就是有一个从死里复活的，他们也是不听劝”（路 16:31）。<br>
+Then he asked Abraham to send Lazarus to warn his five brothers (Luke 16:27-28). Abraham said that they had Moses and the prophets, that is, the Scriptures (Luke 16:29). If they do not listen to these, “neither will they be persuaded if one rises from the dead” (Luke 16:31).
 
-“金钱和奉献”一课讲金钱的用法，“孤儿、寡妇和寄居的：圣经怎样关心穷人”一课讲神怎样关心穷人，“地狱和审判：慈爱的神怎么会定人的罪？”一课讨论审判的问题。<br>
-The lesson on money and giving discusses how to use money, the lesson on the fatherless, the widow, and the foreigner explains God's care for the poor, and the lesson on hell and judgment discusses the question of judgment.
+## 摩西说过什么 | What Moses had said
+
+摩西的律法早就说：“总要向你地上困苦穷乏的弟兄松开手”（申 15:11）。<br>
+Long before, the law of Moses had said, “surely open your hand to your brother, to your needy, and to your poor, in your land” (Deuteronomy 15:11).
+
+比喻没有说拉撒路为什么贫穷、为什么生病。没有人可以用这个比喻叫穷人忍着，只等来世。<br>
+The parable does not say why Lazarus was poor or why he was ill. No one may use it to tell poor people to put up with their need and wait for the next life.
+
+基督徒对这段故事有不同的读法。有人认为是真事，有人认为是比喻。也有人说，里面的细节不能逐字看作死后的情形。<br>
+Christians read this story in different ways. Some hold that it really happened, and others take it as a parable. Some also say that its details should not be taken word for word as a picture of life after death.
