@@ -13,6 +13,8 @@ import { MORE } from './openings2.ts';
 import { KINGS } from './openings3.ts';
 import { DIVIDED } from './openings4.ts';
 import { JESUS } from './openings7.ts';
+import { EXILE } from './openings5.ts';
+import { END } from './openings6.ts';
 
 export { TALL, WIDE, type Opening } from './openings-kit.ts';
 
@@ -339,6 +341,8 @@ const DRAWINGS: Record<string, () => Opening> = {
   ...KINGS,
   ...DIVIDED,
   ...JESUS,
+  ...EXILE,
+  ...END,
 };
 export const OPENING_IDS = Object.keys(DRAWINGS);
 

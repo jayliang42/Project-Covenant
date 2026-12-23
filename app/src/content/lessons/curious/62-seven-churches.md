@@ -3,14 +3,16 @@ title:
   zh: "启示录里的七封信：写给七个教会"
   en: "The seven letters of Revelation: to seven churches"
 summary:
-  zh: "启示录开头，复活的耶稣写信给小亚细亚的七个教会，有称赞也有责备。一封一封地读。"
-  en: "At the start of Revelation the risen Jesus writes to seven churches in Asia Minor, with praise and rebuke. A letter-by-letter reading."
+  zh: "启示录开头，约翰照着他所看见的，写信给亚细亚的七个教会。信里有称赞、有责备，也有安慰。"
+  en: "At the start of Revelation John writes what he has seen to seven churches in Asia. The letters hold praise, rebuke and comfort."
 unit: story-end
 order: 15
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: seven-lamps
+steps: true
+figures: [{ id: seven-letters, section: 5 }]
 scripture:
   - ref: 启示录 3:20
     refEn: Revelation 3:20
@@ -23,67 +25,92 @@ scripture:
       zh: "你将要受的苦你不用怕。魔鬼要把你们中间几个人下在监里，叫你们被试炼，你们必受患难十日。你务要至死忠心，我就赐给你那生命的冠冕。"
       en: "Don’t be afraid of the things which you are about to suffer. Behold, the devil is about to throw some of you into prison, that you may be tested; and you will have oppression for ten days. Be faithful to death, and I will give you the crown of life."
 reflect:
-  - { zh: "如果耶稣给你的教会写一封信，你觉得他会称赞什么、提醒什么？", en: "If Jesus wrote a letter to your church, what might he praise, and what might he warn about?" }
+  - { zh: "如果耶稣给你认识的一间教会写信，你觉得他会称赞什么、提醒什么？", en: "If Jesus wrote a letter to a church you know of, what might he praise, and what might he warn about?" }
   - { zh: "“你把起初的爱心离弃了。”一段关系里的“起初的爱”是怎样慢慢冷下来的？", en: "“You left your first love.” How does first love in any relationship slowly grow cold?" }
 check:
-  - q: { zh: "耶稣责备以弗所教会什么？", en: "What did Jesus rebuke the church in Ephesus for?" }
+  - q: { zh: "约翰在拔摩岛上看见复活的耶稣，就仆倒在他脚前。耶稣用右手按着他，先说了什么（启 1:17）？", en: "On the island of Patmos John saw the risen Jesus and fell at his feet. Jesus laid his right hand on him. What did he say first (Revelation 1:17)?" }
+    section: 1
     options:
-      - { zh: "不冷不热，像温水", en: "They were lukewarm" }
-      - { zh: "离弃了起初的爱心", en: "They had left their first love" }
-      - { zh: "容让假先知耶洗别", en: "They tolerated the false prophet Jezebel" }
+      - { zh: "脱下鞋", en: "Take off your shoes" }
+      - { zh: "不要惧怕", en: "Don't be afraid" }
+      - { zh: "起来快走", en: "Get up and go quickly" }
     answer: 1
-    explain: { zh: "耶稣称赞以弗所教会劳碌忍耐、不容恶人，却责备他们“把起初的爱心离弃了”，要他们回想、悔改，行起初所行的事（启 2:2-5）。容让耶洗别的是推雅推喇教会（2:20），不冷不热的是老底嘉（3:16）。", en: "Jesus praised Ephesus for toil, endurance and intolerance of evil, but rebuked them for leaving their first love, calling them to remember, repent and do the first works (Revelation 2:2-5). Thyatira tolerated Jezebel (2:20); Laodicea was lukewarm (3:16)." }
-  - q: { zh: "耶稣说老底嘉教会是什么样子？", en: "How did Jesus describe the church in Laodicea?" }
+    explain: { zh: "约翰像死了一样仆倒，耶稣说：“不要惧怕！”接着说，他曾死过，现在又活了（启 1:17-18）。", en: "John fell down like a dead man, and Jesus said, “Don’t be afraid.” Then he said that he had been dead and is alive (Revelation 1:17-18)." }
+  - q: { zh: "士每拿的教会受苦，又贫穷。耶稣在给他们的信里怎样说他们（启 2:9）？", en: "The church at Smyrna was suffering and poor. What did Jesus say about them in his letter (Revelation 2:9)?" }
+    section: 3
     options:
-      - { zh: "为主的名受苦，却没有退后", en: "Suffering for his name without falling back" }
-      - { zh: "有一点力量，也遵守了主的道", en: "Having a little power and keeping his word" }
-      - { zh: "不冷也不热，如温水", en: "Neither cold nor hot, but lukewarm" }
-    answer: 2
-    explain: { zh: "见启示录 3:15-16。接着耶稣说：“我站在门外叩门”（启 3:20）。", en: "See Revelation 3:15-16. Then Jesus says, “I stand at the door and knock” (Revelation 3:20)." }
-  - q: { zh: "对最受责备的老底嘉教会，耶稣说他站在哪里？", en: "To the church in Laodicea, the most rebuked, where did Jesus say he was standing?" }
-    options:
-      - { zh: "站在门外叩门", en: "At the door, knocking" }
-      - { zh: "坐在宝座上审判", en: "On a throne judging" }
-      - { zh: "站在远处观望", en: "Far off, watching" }
+      - { zh: "他们其实是富足的", en: "They are in fact rich" }
+      - { zh: "他们不久就会发财", en: "They will soon be wealthy" }
+      - { zh: "他们应当搬到别的城", en: "They should move to another city" }
     answer: 0
-    explain: { zh: "对最受责备的老底嘉，耶稣说：“看哪，我站在门外叩门，若有听见我声音就开门的，我要进到他那里去，我与他，他与我一同坐席”（启 3:20）。这一课说，责备的后面是邀请。", en: "To Laodicea, the most rebuked, Jesus said he stands at the door and knocks; if anyone hears his voice and opens the door, he will come in and eat with them, and they with him (Revelation 3:20). The lesson says the rebuke is followed by an invitation." }
+    explain: { zh: "耶稣说，他知道他们的患难和贫穷，他们却是富足的（启 2:9）。老底嘉正好相反，他们说自己富足，耶稣说他们贫穷（启 3:17）。", en: "Jesus said that he knew their suffering and their poverty, and yet they were rich (Revelation 2:9). Laodicea was the other way round: they called themselves rich, and Jesus called them poor (Revelation 3:17)." }
+  - type: match
+    q: { zh: "启示录 2 至 3 章的信里，哪个教会听见哪句话？", en: "In the letters of Revelation 2 and 3, which church hears which words?" }
+    section: 4
+    pairs:
+      - { left: { zh: "以弗所", en: "Ephesus" }, right: { zh: "你把起初的爱心离弃了", en: "You left your first love" } }
+      - { left: { zh: "撒狄", en: "Sardis" }, right: { zh: "按名你是活的，其实是死的", en: "You have a reputation of being alive, but you are dead" } }
+      - { left: { zh: "非拉铁非", en: "Philadelphia" }, right: { zh: "你面前有一个敞开的门", en: "There is an open door before you" } }
+      - { left: { zh: "老底嘉", en: "Laodicea" }, right: { zh: "你不冷也不热", en: "You are neither cold nor hot" } }
+    explain: { zh: "见启示录 2:4、3:1、3:8 和 3:15。每个教会的情形不同，听见的话也不同。", en: "See Revelation 2:4, 3:1, 3:8 and 3:15. The churches were in different situations, and they heard different words." }
 sources:
   - label: { zh: "司可福串珠圣经启示录 1 章注释（1917，Bible Study Tools）", en: "Scofield Reference Notes on Revelation 1 (1917, Bible Study Tools)" }
     url: "https://www.biblestudytools.com/commentaries/scofield-reference-notes/revelation/revelation-1.html"
     kind: primary
-    supports: { zh: "一种读法的例子：七封信显示从约主后 96 年到末了教会历史的七个阶段", en: "An example of one reading: the letters show seven phases of church history from about AD 96 to the end" }
+    supports: { zh: "司可福的读法：信先是写给当时的教会，也对各时代的教会说话，又显示从约主后 96 年到末了教会历史的七个阶段", en: "Scofield's reading: the letters address the churches of that time, speak to churches in every age, and show seven phases of church history from about AD 96 to the end" }
   - label: { zh: "亚细亚的七个教会（维基百科）", en: "Seven churches of Asia (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Seven_churches_of_Asia"
+    supports: { zh: "七个教会都在今天的土耳其境内；东正教神父 Dimitri Cozby 批评“七个时期”的读法把历史看得过于简单", en: "All seven churches were in what is now Turkey; the Eastern Orthodox priest Dimitri Cozby says that the reading as seven periods oversimplifies history" }
+  - label: { zh: "撒但一会（维基百科）", en: "Synagogue of Satan (Wikipedia)" }
+    url: "https://en.wikipedia.org/wiki/Synagogue_of_Satan"
+    supports: { zh: "两种看法：指不信耶稣的犹太人（主流看法），或指偏离信仰的基督徒；后来有人用启示录 2:9 和 3:9 的这句话攻击犹太人", en: "Two views: Jews who did not believe in Jesus (the dominant view), or heretical Christians; the words of Revelation 2:9 and 3:9 were later used against Jews" }
 ---
 
-## 写给七个教会 | To seven churches
+## 灯台中间的那一位 | The one among the lampstands
 
-“你所看见的当写在书上，达与以弗所、士每拿、别迦摩、推雅推喇、撒狄、非拉铁非、老底嘉那七个教会”（启 1:11）。这七个教会都在当时说希腊话的安纳托利亚，今天在土耳其境内。每封信都有类似的结构：耶稣说他知道这个教会的情形（例如“我知道你的行为”），然后称赞或者责备，最后应许“得胜的”人，并说“圣灵向众教会所说的话，凡有耳的，就应当听”（启 2:7）。<br>
-“What you see, write in a book and send to the seven assemblies: to Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and to Laodicea” (Revelation 1:11). These seven churches were all in Greek-speaking Anatolia, within today's Turkey. Each letter follows a similar pattern: Jesus says that he knows the church (for example, “I know your works”), then praises or rebukes, and finally makes a promise to “him who overcomes,” saying, “He who has an ear, let him hear what the Spirit says to the assemblies” (Revelation 2:7).
+约翰因为给耶稣作见证，曾在拔摩岛上（启 1:9）。他听见有声音叫他把看见的写下来，寄给亚细亚的七个教会（启 1:4、10-11）。这七座城都在今天的土耳其。<br>
+John was on the island of Patmos because of his testimony about Jesus (Revelation 1:9). He heard a voice telling him to write down what he saw and send it to seven churches in Asia (Revelation 1:4, 10-11). All seven towns were in what is now Turkey.
 
-## 七封信 | The seven letters
+他转过身来，看见七个金灯台，中间有一位“好像人子”（启 1:12-13）。这一位死过，现在又活了，他就是耶稣。七个灯台就是七个教会（启 1:18、20）。耶稣叫约翰给每个教会写一封信，信里的话是耶稣说的（启 1:19；2:1）。<br>
+He turned and saw seven golden lampstands, and among them one “like a son of man” (Revelation 1:12-13). This one had died and is alive again: he is Jesus. The seven lampstands are the seven churches (Revelation 1:18, 20). Jesus tells John to write a letter to each church, and the words in the letters are his (Revelation 1:19; 2:1).
 
-- **以弗所**：勤劳、忍耐，“然而有一件事我要责备你，就是你把起初的爱心离弃了”（启 2:4）。<br>
-  **Ephesus**: hardworking and patient, “But I have this against you, that you left your first love” (Revelation 2:4).
-- **士每拿**：受苦、贫穷，“你务要至死忠心，我就赐给你那生命的冠冕”（启 2:10）。<br>
-  **Smyrna**: suffering and poor, “Be faithful to death, and I will give you the crown of life” (Revelation 2:10).
-- **别迦摩**：在困难的地方“还坚守我的名，没有弃绝我的道”，但有人跟从错误的教导（启 2:13-15）。<br>
-  **Pergamum**: in a hard place they “hold firmly to my name,” yet some followed false teaching (Revelation 2:13-15).
-- **推雅推喇**：“末后所行的善事，比起初所行的更多”，却容让错误的教导（启 2:19-20）。<br>
-  **Thyatira**: “your last works are more than the first,” yet they tolerated false teaching (Revelation 2:19-20).
-- **撒狄**：“按名你是活的，其实是死的。你要警醒”（启 3:1-2）。<br>
-  **Sardis**: “you have a reputation of being alive, but you are dead. Wake up” (Revelation 3:1-2).
-- **非拉铁非**：“你略有一点力量，也曾遵守我的道……我在你面前给你一个敞开的门，是无人能关的”（启 3:8）。<br>
-  **Philadelphia**: “you have a little power, and kept my word ... I have set before you an open door, which no one can shut” (Revelation 3:8).
-- **老底嘉**：“你也不冷也不热……你既如温水，也不冷也不热，所以我必从我口中把你吐出去”（启 3:15-16）。<br>
-  **Laodicea**: “you are neither cold nor hot ... because you are lukewarm, and neither hot nor cold, I will vomit you out of my mouth” (Revelation 3:15-16).
+## 称赞和责备 | Praise and rebuke
 
-## 站在门外叩门 | Standing at the door and knocking
+- **以弗所**：他们劳碌忍耐，不容忍恶人，却离弃了起初的爱心（启 2:2-4）。<br>
+  **Ephesus**: they work hard, endure and refuse to put up with evil people. Yet they have left their first love (Revelation 2:2-4).
+- **别迦摩**：他们中间有一个人为信仰被杀，他们仍然坚守耶稣的名。可是有些人跟从错误的教导（启 2:13-15）。<br>
+  **Pergamum**: one of them was killed for his faith, and they still hold to Jesus' name. But some follow false teaching (Revelation 2:13-15).
+- **推雅推喇**：他们有爱心，做的善事比起初更多，却容让一个自称先知的人引诱信徒行恶（启 2:19-20）。<br>
+  **Thyatira**: they are loving, and do more good works than at first, but they tolerate a self-styled prophet who leads believers into wrong (Revelation 2:19-20).
+- **撒狄**：别人以为他们是活的，其实是死的。那里还有几个人没有这样（启 3:1、4）。<br>
+  **Sardis**: people think that they are alive, but they are dead. A few there are different (Revelation 3:1, 4).
 
-对最受责备的老底嘉，耶稣说：“看哪，我站在门外叩门，若有听见我声音就开门的，我要进到他那里去，我与他，他与我一同坐席”（启 3:20）。责备的后面是邀请。<br>
-To Laodicea, the most rebuked, Jesus says, “Behold, I stand at the door and knock. If anyone hears my voice and opens the door, then I will come in to him, and will dine with him, and he with me” (Revelation 3:20). Behind the rebuke is an invitation.
+这四封信都讲到悔改，就是回转过来（启 2:5、16、21-22；3:3）。<br>
+All four letters speak of repenting, which means turning back (Revelation 2:5, 16, 21-22; 3:3).
 
-## 怎样读这七封信 | How to read the seven letters
+## 受苦的和力量小的 | The suffering and the weak
 
-这些信首先是写给当时实际存在的教会的。很多读者也认为，这些信的内容超出了当时的地方教会，对各时代的教会都有提醒。还有一些解释者把七个教会看作教会历史上的七个时期。“怎样读启示录”一课介绍读这卷书的几种方法。<br>
-These letters were first written to real churches of the time. Many readers also hold that their message goes beyond those local churches and speaks to churches in every age. Some interpreters read the seven churches as seven periods of church history. The lesson on reading Revelation introduces several ways of reading the book.
+给士每拿和非拉铁非的信里没有责备。士每拿的信徒受苦、贫穷，有几个人快要被关进监里。耶稣叫他们不用怕（启 2:9-10）。非拉铁非的信徒只有一点力量，却没有弃绝耶稣的名（启 3:8）。<br>
+The letters to Smyrna and Philadelphia contain no rebuke. The believers at Smyrna are suffering and poor, and some of them will soon be put in prison. Jesus tells them not to be afraid (Revelation 2:9-10). The believers at Philadelphia have only a little power, but they have not denied Jesus' name (Revelation 3:8).
+
+这两封信里有“撒但一会”这句话，说的是当时这两座城里某些自称犹太人的人（启 2:9；3:9）。经文说他们其实不是犹太人。他们是谁，学者看法不同。许多人认为是当地不信耶稣的犹太人：他们是犹太人，信里却不承认他们配用这个名称。也有人认为是偏离信仰的基督徒。<br>
+These two letters use the words “synagogue of Satan” about certain people in those two towns at that time who called themselves Jews (Revelation 2:9; 3:9). The text says that they are not Jews. Scholars differ on who they were. Many think of local Jews who did not believe in Jesus. These people were Jews, and the letters deny them the name. Others think of Christians who had gone astray.
+
+后来有人用这句话攻击犹太人，这是误用。这句话没有说到整个犹太民族，也没有说到今天的犹太人。<br>
+Later the words were used to attack Jews. That is a misuse. They do not speak of the Jewish people as a whole, or of Jews today.
+
+## 站在门外叩门 | Standing at the door
+
+老底嘉的信徒说自己富足，什么都不缺，却不知道自己贫穷、瞎眼（启 3:17）。耶稣说他们像温水，要把他们从口中吐出去（启 3:16）。<br>
+The believers at Laodicea say that they are rich and need nothing, and do not know that they are poor and blind (Revelation 3:17). Jesus says that they are like lukewarm water, and that he will spit them out (Revelation 3:16).
+
+他又说，凡他所疼爱的，他就责备管教，所以他们也要悔改（启 3:19）。“看哪，我站在门外叩门，若有听见我声音就开门的，我要进到他那里去”，与他一同坐席（启 3:20）。<br>
+Then he says that he reproves and disciplines those whom he loves, and that they too should repent (Revelation 3:19). “Behold, I stand at the door and knock. If anyone hears my voice and opens the door, then I will come in to him” and eat with him (Revelation 3:20).
+
+## 信是写给谁的 | Who the letters are for
+
+每封信都给“得胜的”一个应许，又叫凡有耳的都听圣灵“向众教会所说的话”（启 2:7）。<br>
+Each letter holds a promise for the one “who overcomes,” and calls on everyone who has an ear to hear what the Spirit says to the churches (Revelation 2:7).
+
+信是写给当时那七个教会的（启 1:4、11），后来各时代的信徒也读这些信。圣经教师司可福（C. I. Scofield）还把七封信看作教会历史的七个阶段。东正教神父科兹比（Dimitri Cozby）批评说，这样读把历史看得太简单。<br>
+The letters were written to those seven churches (Revelation 1:4, 11), and believers in later ages have read them too. The Bible teacher C. I. Scofield also read them as seven phases of church history. Dimitri Cozby, an Eastern Orthodox priest, says that this way of reading makes history too simple.

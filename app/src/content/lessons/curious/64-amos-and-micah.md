@@ -7,10 +7,11 @@ summary:
   en: "In an age of busy religion and oppressed poor, Amos and Micah say God wants justice and righteousness. Micah also foretells a ruler from Bethlehem."
 unit: story-exile
 order: 5
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: sunrise-field
+steps: true
 scripture:
   - ref: 弥迦书 6:8
     refEn: Micah 6:8
@@ -26,59 +27,72 @@ reflect:
   - { zh: "阿摩司说神不喜悦只有热闹、没有公平的敬拜。你的敬拜和你一周的生活有什么关系？", en: "Amos says God takes no pleasure in worship that is busy but lacks justice. How does your worship relate to the rest of your week?" }
   - { zh: "行公义、好怜悯、存谦卑的心与神同行。这三样里，哪一样是你这个星期可以操练的？", en: "Act justly, love mercy, walk humbly with God. Which of these three could you practise this week?" }
 check:
-  - q: { zh: "阿摩司被神呼召以前是做什么的？", en: "What did Amos do before God called him?" }
+  - q: { zh: "先知阿摩司说，他的同胞中有些卖粮的人盼望安息日快点过去（摩 8:5）。他们为什么这样盼望？", en: "The prophet Amos said that some grain sellers among his own people longed for the Sabbath to be over (Amos 8:5). Why?" }
+    section: 1
     options:
-      - { zh: "牧人，又是修理桑树的", en: "A herdsman and a tender of sycamore figs" }
-      - { zh: "伯特利圣所的祭司", en: "A priest at the Bethel sanctuary" }
-      - { zh: "耶路撒冷王宫的书记", en: "A scribe in the Jerusalem palace" }
-    answer: 0
-    explain: { zh: "阿摩司对伯特利的祭司亚玛谢说：“我原不是先知，也不是先知的门徒。我是牧人，又是修理桑树的”，是耶和华叫他去说预言（摩 7:14-15）。他来自南国的提哥亚，却被差到北国传讲。", en: "Amos told Amaziah, the priest of Bethel, that he was neither a prophet nor a prophet's son, but a herdsman and a tender of sycamore figs whom Yahweh sent to prophesy (Amos 7:14-15). He came from Tekoa in the south but was sent to the northern kingdom." }
-  - q: { zh: "弥迦书 5:2 说将来的掌权者要从哪里出来？马太福音怎样引用这节？", en: "Where does Micah 5:2 say the future ruler will come from? How does Matthew use this verse?" }
+      - { zh: "好赶快回到田里去收割", en: "So that they could go back to the harvest" }
+      - { zh: "好开市，用假秤欺哄人", en: "So that they could trade with false scales" }
+      - { zh: "好出门去别的国家做买卖", en: "So that they could trade in other lands" }
+    answer: 1
+    explain: { zh: "阿摩司是犹大人，他为自己同胞中的穷人说话。那些商人守安息日，心里却想着卖粮：升斗用小的，收银用大的砝码，天平也是诡诈的。吃亏的是穷人（摩 8:4-6）。", en: "Amos came from Judah and spoke up for the poor among his own people. These merchants kept the Sabbath while thinking about selling grain with a small measure, a heavy weight and dishonest scales. The poor were the ones who paid for it (Amos 8:4-6)." }
+  - q: { zh: "弥迦预言耶路撒冷必变为乱堆。多年以后，犹大的长老还记得希西家王听了以后怎样做（耶 26:18-19）。他怎样做？", en: "Micah prophesied that Jerusalem would become heaps of rubble. Years later the elders of Judah still remembered what King Hezekiah did when he heard it (Jeremiah 26:18-19). What did he do?" }
+    section: 3
     options:
-      - { zh: "拿撒勒；马太用它说明耶稣在拿撒勒长大", en: "Nazareth; Matthew uses it of Jesus' hometown" }
-      - { zh: "耶路撒冷；马太用它说明耶稣在那里受死", en: "Jerusalem; Matthew uses it of Jesus' death" }
-      - { zh: "伯利恒；马太用它说明耶稣生在伯利恒", en: "Bethlehem; Matthew uses it of Jesus' birthplace" }
+      - { zh: "把弥迦抓起来治死", en: "He had Micah put to death" }
+      - { zh: "把弥迦赶到北国去", en: "He sent Micah away to the north" }
+      - { zh: "敬畏神，求神施恩", en: "He feared God and asked for his favor" }
     answer: 2
-    explain: { zh: "弥迦书 5:2 说，伯利恒以法他虽然在犹大诸城中为小，将来却有一位掌权的从那里出来。马太福音 2:5-6 记载，希律问基督当生在哪里，祭司长和文士就引用这节，回答在伯利恒。", en: "Micah 5:2 says that though Bethlehem Ephrathah is small among Judah's clans, a ruler will come from it. In Matthew 2:5-6, when Herod asked where the Christ would be born, the chief priests and scribes quoted this verse: in Bethlehem." }
-  - q: { zh: "阿摩司责备以色列怎样对待穷人？", en: "How did Amos accuse Israel of treating the poor?" }
-    options:
-      - { zh: "为一双鞋卖了穷人", en: "Selling the needy for a pair of sandals" }
-      - { zh: "把粮食分给穷人", en: "Sharing grain with the poor" }
-      - { zh: "请穷人来参加节期", en: "Inviting the poor to the feasts" }
-    answer: 0
-    explain: { zh: "阿摩司责备以色列“为银子卖了义人，为一双鞋卖了穷人”（摩 2:6）。这一课说，那时节期和献祭照样进行。", en: "Amos accused Israel of selling the righteous for silver and the needy for a pair of sandals (Amos 2:6). The lesson notes that festivals and sacrifices went on as usual at the time." }
+    explain: { zh: "希西家没有治死弥迦。他敬畏耶和华，恳求他的恩，神就没有降下所说的灾祸。先知说警告的话，是要人回转。", en: "Hezekiah did not put Micah to death. He feared Yahweh and asked for his favor, and God did not send the disaster. A prophet's warning was meant to turn people back." }
+  - type: match
+    q: { zh: "阿摩司书和弥迦书的时代，谁配哪件事？", en: "In the days of Amos and Micah, who goes with which event?" }
+    section: 5
+    pairs:
+      - { left: { zh: "阿摩司", en: "Amos" }, right: { zh: "本来牧羊，蒙召去北国", en: "Kept a flock and was called to go north" } }
+      - { left: { zh: "亚玛谢", en: "Amaziah" }, right: { zh: "不许先知在伯特利说预言", en: "Told a prophet to stop speaking at Bethel" } }
+      - { left: { zh: "弥迦", en: "Micah" }, right: { zh: "说将来的掌权者出自伯利恒", en: "Said that a ruler would come from Bethlehem" } }
+      - { left: { zh: "希西家", en: "Hezekiah" }, right: { zh: "听了警告，就恳求神施恩", en: "Heard the warning and asked God for favor" } }
+    explain: { zh: "依次见阿摩司书 7:14-15、7:12-13，弥迦书 5:2 和耶利米书 26:18-19。同样是听先知的话，亚玛谢和希西家的回应不一样。", en: "See Amos 7:14-15 and 7:12-13, Micah 5:2 and Jeremiah 26:18-19. Amaziah and Hezekiah both heard a prophet, and they answered in different ways." }
 ---
 
-## 两个普通人 | Two ordinary men
+## 两位先知 | Two prophets
 
-阿摩司是“提哥亚牧人中的”一个，在犹大王乌西雅和以色列王耶罗波安的时候得了默示（摩 1:1）。他说：“我原不是先知，也不是先知的门徒。我是牧人，又是修理桑树的。耶和华选召我，使我不跟从羊群”（摩 7:14-15）。<br>
-Amos was “among the herdsmen of Tekoa,” and he received his message in the days of Uzziah king of Judah and Jeroboam king of Israel (Amos 1:1). He said, “I was no prophet, neither was I a prophet's son; but I was a herdsman, and a farmer of sycamore figs; and Yahweh took me from following the flock” (Amos 7:14-15).
+阿摩司是提哥亚的牧人，提哥亚在南国犹大（代下 11:6）。神叫他离开羊群，去对北国以色列说预言（摩 7:14-15）。北国和南国同属神的百姓，阿摩司责备的是同胞中欺压穷人的事。那时乌西雅作犹大王，耶罗波安作以色列王（摩 1:1）。<br>
+Amos was a herdsman from Tekoa, a town in the southern kingdom of Judah (2 Chronicles 11:6). God took him from his flock and sent him to prophesy to the northern kingdom of Israel (Amos 7:14-15). The north and the south were both God's people, and Amos rebuked wrongs done to the poor among his own people. Uzziah was king of Judah then, and Jeroboam was king of Israel (Amos 1:1).
 
-弥迦是“摩利沙人”，在犹大王约坦、亚哈斯、希西家的时候说预言（弥 1:1），和以赛亚说预言的年代有重叠（赛 1:1）。<br>
-Micah was “the Morashtite,” and he prophesied in the days of Jotham, Ahaz, and Hezekiah, kings of Judah (Micah 1:1), overlapping with the years of Isaiah (Isaiah 1:1).
+弥迦是犹大的摩利沙人。他在约坦、亚哈斯、希西家作犹大王的时候说预言，论到撒马利亚和耶路撒冷，就是北国和南国的首都（弥 1:1）。<br>
+Micah came from Moresheth in Judah. He prophesied when Jotham, Ahaz and Hezekiah were kings of Judah. His words were about Samaria and Jerusalem, the capitals of the north and the south (Micah 1:1).
 
-## 热闹的敬拜，被卖的穷人 | Busy worship, the poor sold
+## 穷人被卖 | The poor were sold
 
-阿摩司责备以色列“为银子卖了义人，为一双鞋卖了穷人”（摩 2:6）。那时节期和献祭照样进行。神借阿摩司说：“我厌恶你们的节期，也不喜悦你们的严肃会……要使你们歌唱的声音远离我……惟愿公平如大水滚滚，使公义如江河滔滔”（摩 5:21-24）。<br>
-Amos rebuked Israel because “they have sold the righteous for silver, and the needy for a pair of sandals” (Amos 2:6). Meanwhile the feasts and sacrifices went on. Through Amos God said, “I hate, I despise your feasts, and I can't stand your solemn assemblies ... Take away from me the noise of your songs! ... But let justice roll on like rivers, and righteousness like a mighty stream” (Amos 5:21-24).
+阿摩司说，以色列人“为银子卖了义人，为一双鞋卖了穷人”（摩 2:6）。商人用假秤，有人收贿赂，穷乏人在城门口审案的地方得不到公道（摩 5:12，8:5）。<br>
+Amos said that the people of Israel “have sold the righteous for silver, and the needy for a pair of sandals” (Amos 2:6). Merchants used false scales, people took bribes, and the needy got no justice in the courts (Amos 5:12; 8:5).
 
-伯特利的祭司亚玛谢叫阿摩司“逃往犹大地去……却不要在伯特利再说预言”（摩 7:12-13）。阿摩司还说，将来有一种饥荒，人缺的是听耶和华的话（摩 8:11）。<br>
-Amaziah, the priest at Bethel, told Amos, “flee away into the land of Judah ... but don't prophesy again any more at Bethel” (Amos 7:12-13). Amos also warned of a coming famine in which people would lack the hearing of Yahweh's words (Amos 8:11).
+节期和献祭却照样举行。神说，他厌恶这样的节期，不听他们的歌。他要的是：“惟愿公平如大水滚滚，使公义如江河滔滔”（摩 5:21-24）。<br>
+Yet the feasts and sacrifices went on. God said that he hated such feasts and would not listen to their songs. What he wanted was this: “Let justice roll on like rivers, and righteousness like a mighty stream” (Amos 5:21-24).
 
-## 神向你所要的 | What God requires
+## 不受欢迎的话 | Words nobody wanted
 
-弥迦问：“我朝见耶和华，在至高神面前跪拜，当献上什么呢？”是一岁的牛犊，千千的公羊，还是万万的油河？他回答：“世人哪，耶和华已指示你何为善。他向你所要的是什么呢？只要你行公义，好怜悯，存谦卑的心，与你的神同行”（弥 6:6-8）。<br>
-Micah asks, “How shall I come before Yahweh, and bow myself before the exalted God?” With calves a year old, thousands of rams, or rivers of oil? He answers, “He has shown you, O man, what is good. What does Yahweh require of you, but to act justly, to love mercy, and to walk humbly with your God?” (Micah 6:6-8).
+伯特利的祭司亚玛谢叫阿摩司逃回犹大，不要再在伯特利说预言（摩 7:12-13）。<br>
+Amaziah, the priest of Bethel, told Amos to flee to Judah and never prophesy at Bethel again (Amos 7:12-13).
 
-弥迦也警告：“锡安必被耕种像一块田，耶路撒冷必变为乱堆”（弥 3:12）。后来耶利米受审时，有长老引用这句话，说希西家王听了以后“敬畏耶和华、恳求他的恩”（耶 26:18-19）。<br>
-Micah also warned, “Zion ... will be plowed like a field, and Jerusalem will become heaps of rubble” (Micah 3:12). Later, when Jeremiah was on trial, elders quoted these words and said that King Hezekiah had responded: “Didn't he fear Yahweh, and entreat the favor of Yahweh?” (Jeremiah 26:18-19).
+在南国，弥迦看见有权的人贪图别人的田地和房屋，就去抢夺（弥 2:1-2）。首领审案收贿赂，却说灾祸不会临到他们（弥 3:11）。弥迦说，因为他们，“耶路撒冷必变为乱堆”（弥 3:12）。<br>
+In the south, Micah saw people with power who wanted the fields and houses of others and seized them (Micah 2:1-2). Leaders judged for bribes, yet said that no disaster would come on them (Micah 3:11). Because of them, Micah said, “Jerusalem will become heaps of rubble” (Micah 3:12).
 
-## 审判以后的盼望 | Hope after judgment
+## 神要什么 | What God wants
 
-两卷书都以盼望结束。阿摩司说：“到那日，我必建立大卫倒塌的帐幕”（摩 9:11）。后来雅各在耶路撒冷的会议上引用这段话，说外邦人也要寻求主（徒 15:16-17）。弥迦说，人“要将刀打成犁头，把枪打成镰刀”（弥 4:3），又说：“神啊，有何神像你，赦免罪孽……又将我们的一切罪投于深海”（弥 7:18-19）。<br>
-Both books end with hope. Amos says, “In that day I will raise up the tent of David who is fallen” (Amos 9:11). Later, at the council in Jerusalem, James quoted this passage to say that the Gentiles too would seek the Lord (Acts 15:16-17). Micah says, “They will beat their swords into plowshares, and their spears into pruning hooks” (Micah 4:3), and, “Who is a God like you, who pardons iniquity ... you will cast all their sins into the depths of the sea” (Micah 7:18-19).
+希西家王听了弥迦的警告，就敬畏神，求神施恩（耶 26:18-19）。<br>
+King Hezekiah heard Micah's warning, feared God and asked for his favor (Jeremiah 26:18-19).
 
-## 从小小的伯利恒 | From little Bethlehem
+弥迦问，朝见神当献上什么？要献一岁的牛犊，千千的公羊，还是万万的油河（弥 6:6-7）？<br>
+Micah asks what a person should bring to God. Calves a year old, thousands of rams, or rivers of oil (Micah 6:6-7)?
 
-弥迦说：“伯利恒的以法他啊，你在犹大诸城中为小，将来必有一位从你那里出来，在以色列中为我作掌权的”（弥 5:2）。耶稣出生时，祭司长和文士就用这节经文回答希律，说基督要生在“犹太的伯利恒”（太 2:4-6）。“耶稣的降生：圣诞节在纪念什么？”一课讲这件事。<br>
-Micah says, “But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me that is to be ruler in Israel” (Micah 5:2). When Jesus was born, the chief priests and scribes used this verse to answer Herod, saying the Christ would be born “In Bethlehem of Judea” (Matthew 2:4-6). The lesson on the birth of Jesus tells this story.
+他回答说，神已经指示人什么是善：“只要你行公义，好怜悯，存谦卑的心，与你的神同行”（弥 6:8）。<br>
+He answers that God has already shown people what is good: “to act justly, to love mercy, and to walk humbly with your God” (Micah 6:8).
+
+## 审判以后 | After the judgment
+
+两卷书的末了都有盼望。阿摩司说，神要使被掳的以色列人归回，重修荒废的城（摩 9:14）。弥迦说，神赦免罪孽，喜爱施恩（弥 7:18）。<br>
+Both books end with hope. Amos says that God will bring the captives of Israel back, and they will rebuild the ruined cities (Amos 9:14). Micah says that God pardons sin and delights in loving kindness (Micah 7:18).
+
+弥迦还说，将来有一位掌权者要从小小的伯利恒出来（弥 5:2）。耶稣降生的时候，希律王问基督当生在哪里，祭司长和文士就引用这句话回答他（太 2:4-6）。<br>
+Micah also says that a ruler will come from little Bethlehem (Micah 5:2). When Jesus was born, King Herod asked where the Christ would be born, and the chief priests and scribes answered with these words (Matthew 2:4-6).

@@ -2110,7 +2110,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'new/98-when-you-dont-understand', reason: { zh: '相关一课 · 读经遇到看不懂的地方，怎么办？', en: "Related lesson · What to do when you don't understand a passage" } },
   ],
   'curious/78-nahum': [
-    { id: 'curious/57-hosea', reason: { zh: '接着读 · 何西阿：不肯放手的爱', en: "Next · Hosea: a love that will not let go" } },
+    { id: 'curious/57-hosea', reason: { zh: '接着读 · 何西阿：神仍然爱他的百姓', en: "Next · Hosea: God still loved his people" } },
     { id: 'curious/28-jonah', reason: { zh: '背景 · 约拿：一个不愿意去的先知', en: "Background · Jonah: the prophet who did not want to go" } },
     { id: 'deeper/152-the-wrath-of-god', reason: { zh: '读深一点 · 神的忿怒：慈爱的神为什么会发怒？', en: "Going deeper · The wrath of God: why would a loving God be angry?" } },
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve Minor Prophets" } },
@@ -3354,7 +3354,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/162-the-unknown-god', reason: { zh: '接着读 · 亚略巴古的讲论：保罗向雅典人讲“未识之神”', en: "Next · The speech at the Areopagus: Paul tells the Athenians about the “unknown god”" } },
   ],
   'curious/128-corinth': [
-    { id: 'curious/88-apollos', reason: { zh: '接着读 · 亚波罗：有口才、也肯受教的传道人', en: "Next · Apollos: an eloquent preacher who was willing to learn" } },
+    { id: 'curious/88-apollos', reason: { zh: '接着读 · 亚波罗：有口才的传道人', en: "Next · Apollos: an eloquent preacher" } },
     { id: 'curious/45-early-believers', reason: { zh: '相关一课 · 早期教会里的普通人：多加、吕底亚、百基拉和亚居拉', en: "Related lesson · Ordinary people in the early church: Dorcas, Lydia, Priscilla, and Aquila" } },
     { id: 'deeper/67-guide-1-corinthians', reason: { zh: '读深一点 · 逐卷导读：哥林多前书', en: "Going deeper · Book guide: 1 Corinthians" } },
     { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
@@ -3889,7 +3889,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'new/118-receiving-criticism': [
     { id: 'new/77-making-amends', reason: { zh: '相关一课 · 我得罪了别人：认错、道歉和弥补', en: "Related lesson · When I have wronged someone: admitting it, apologising, and making amends" } },
     { id: 'new/73-where-worth-comes-from', reason: { zh: '相关一课 · 我的价值从哪里来？', en: "Related lesson · Where does my worth come from?" } },
-    { id: 'curious/88-apollos', reason: { zh: '背景 · 亚波罗：有口才、也肯受教的传道人', en: "Background · Apollos: an eloquent preacher who was willing to learn" } },
+    { id: 'curious/88-apollos', reason: { zh: '背景 · 亚波罗：有口才的传道人', en: "Background · Apollos: an eloquent preacher" } },
     { id: 'new/119-judging-others', reason: { zh: '相关一课 · 论断人的时候：先去掉自己眼中的梁木', en: "Related lesson · When we judge others: first remove the beam from your own eye" } },
   ],
   'seeking/70-reincarnation-and-karma': [
@@ -3990,7 +3990,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/36-the-twelve', reason: { zh: '相关一课 · 十二使徒：耶稣选了什么样的人', en: "Related lesson · The twelve apostles: the kind of people Jesus chose" } },
   ],
   'deeper/347-the-love-of-god': [
-    { id: 'curious/57-hosea', reason: { zh: '相关一课 · 何西阿：不肯放手的爱', en: "Related lesson · Hosea: a love that will not let go" } },
+    { id: 'curious/57-hosea', reason: { zh: '相关一课 · 何西阿：神仍然爱他的百姓', en: "Related lesson · Hosea: God still loved his people" } },
     { id: 'new/60-love', reason: { zh: '动手做 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Try it · Love is patient: reading 1 Corinthians 13" } },
     { id: 'deeper/356-the-faithfulness-of-god', reason: { zh: '接着读 · 神的信实：他应许的，一句也没有落空', en: "Next · The faithfulness of God: not one of his promises has failed" } },
   ],
@@ -4192,7 +4192,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/373-when-you-dont-know': [
     { id: 'deeper/169-sharing-the-load', reason: { zh: '接着读 · 分担服事：叶忒罗给摩西的建议', en: "Next · Sharing the load: Jethro's advice to Moses" } },
-    { id: 'curious/88-apollos', reason: { zh: '相关一课 · 亚波罗：有口才、也肯受教的传道人', en: "Related lesson · Apollos: an eloquent preacher who was willing to learn" } },
+    { id: 'curious/88-apollos', reason: { zh: '相关一课 · 亚波罗：有口才的传道人', en: "Related lesson · Apollos: an eloquent preacher" } },
     { id: 'deeper/20-original-languages-and-tools', reason: { zh: '动手做 · 原文和工具书：不懂希伯来文、希腊文也能用的方法', en: "Try it · Original languages and study tools: methods you can use without Hebrew or Greek" } },
   ],
   'curious/158-jesus-on-trial': [
@@ -4325,7 +4325,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/386-1-corinthians-1-2': [
     { id: 'deeper/67-guide-1-corinthians', reason: { zh: '背景 · 逐卷导读：哥林多前书', en: "Background · Book guide: 1 Corinthians" } },
-    { id: 'curious/88-apollos', reason: { zh: '相关一课 · 亚波罗：有口才、也肯受教的传道人', en: "Related lesson · Apollos: an eloquent preacher who was willing to learn" } },
+    { id: 'curious/88-apollos', reason: { zh: '相关一课 · 亚波罗：有口才的传道人', en: "Related lesson · Apollos: an eloquent preacher" } },
     { id: 'deeper/428-1-corinthians-10', reason: { zh: '接着读 · 读哥林多前书 10 章：神是信实的，总要给你们开一条出路', en: "Next · Reading 1 Corinthians 10: God is faithful and will make the way of escape" } },
   ],
   'deeper/387-luke-2': [
@@ -4589,7 +4589,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
   ],
   'deeper/424-hosea-11': [
-    { id: 'curious/57-hosea', reason: { zh: '背景 · 何西阿：不肯放手的爱', en: "Background · Hosea: a love that will not let go" } },
+    { id: 'curious/57-hosea', reason: { zh: '背景 · 何西阿：神仍然爱他的百姓', en: "Background · Hosea: God still loved his people" } },
     { id: 'deeper/347-the-love-of-god', reason: { zh: '读深一点 · 神的爱：“神就是爱”是什么意思', en: "Going deeper · The love of God: what “God is love” means" } },
     { id: 'seeking/34-same-god-in-both-testaments', reason: { zh: '相关问题 · 旧约的神和新约的神是同一位吗？', en: "Related question · Is the God of the Old Testament the same as the God of the New?" } },
     { id: 'deeper/520-joel-2', reason: { zh: '接着读 · 读约珥书 2 章：撕裂心肠，我要将我的灵浇灌', en: "Next · Reading Joel 2: tear your heart; I will pour out my Spirit" } },
@@ -4707,7 +4707,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'curious/170-achan': [
     { id: 'curious/93-caleb', reason: { zh: '接着读 · 迦勒：八十五岁还说“求你将这山地给我”', en: "Next · Caleb: at eighty-five, still saying “give me this hill country”" } },
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
-    { id: 'curious/57-hosea', reason: { zh: '相关一课 · 何西阿：不肯放手的爱', en: "Related lesson · Hosea: a love that will not let go" } },
+    { id: 'curious/57-hosea', reason: { zh: '相关一课 · 何西阿：神仍然爱他的百姓', en: "Related lesson · Hosea: God still loved his people" } },
   ],
   'curious/171-korah': [
     { id: 'curious/82-balaam', reason: { zh: '接着读 · 巴兰和他的驴：受雇来咒诅，却说出了祝福', en: "Next · Balaam and his donkey: hired to curse, he spoke blessing" } },
@@ -5061,7 +5061,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/485-hosea-6': [
     { id: 'deeper/424-hosea-11', reason: { zh: '接着读 · 读何西阿书 11 章：以法莲哪，我怎能舍弃你？', en: "Next · Reading Hosea 11: how can I give you up, Ephraim?" } },
-    { id: 'curious/57-hosea', reason: { zh: '背景 · 何西阿：不肯放手的爱', en: "Background · Hosea: a love that will not let go" } },
+    { id: 'curious/57-hosea', reason: { zh: '背景 · 何西阿：神仍然爱他的百姓', en: "Background · Hosea: God still loved his people" } },
     { id: 'new/142-when-faith-grows-cold', reason: { zh: '相关一课 · 信心变冷淡的时候：回想、悔改，行起初所行的事', en: "Related lesson · When your faith grows cold: remember, repent, and do the first works" } },
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '背景 · 逐卷导读：十二小先知书', en: "Background · Book guide: the Twelve Minor Prophets" } },
   ],
