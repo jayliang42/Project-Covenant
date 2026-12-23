@@ -48,6 +48,8 @@ const STATIONS = [
   { hour: 'noon', pos: [3.35, 1.5, 6.15], look: [1.65, 0.62, 1.9], fit: [2.05, 1.8], max: 1.1, sh: [2, 0, 2, 8], show: 'yard parted path open inner walker' },
 ];
 const OPENING = { pos: [24, 7.5, 58], look: [1, 0.6, 12], fit: [24, 13], hour: 'dawn', sh: [2, 0, 22, 30], show: 'shore' };
+// in the room, when the mat nears the floor: the visitor looks down at the man on it
+const DOWN = { pos: [4.7, 1.66, 4.0], look: [2.95, 0.42, 3.72], fit: [1.35, 1.2] };
 // where the page puts the names in the view from above
 const PLACES = { shore: [-6.6, 0, 33], lane: [10.7, 0, 8], courtyard: [-2.6, 0.5, -3.6], door: [0.95, 1, -0.7], four: [8.2, 0.5, -3], steps: [4.4, 1.4, -1], roof: [5.0, 2.8, 5.8], opening: [2.9, 2.5, 3.8], room: [4.6, 0.4, 5.3], out: [1.0, 0.2, 1.4] };
 
@@ -222,10 +224,10 @@ const POSES = {
   roll: { chest: [0.03, 1.31, 0], head: [0.08, 1.63, 0.03], kneeL: [0.22, 0.52, 0.09], footL: [0.3, 0.06, 0.1], kneeR: [-0.02, 0.5, -0.09], footR: [-0.28, 0.1, -0.1], elbowR: [0.24, 1.3, -0.26], handR: [0.2, 1.56, -0.2], elbowL: [-0.1, 1.12, 0.27], handL: [0.02, 0.9, 0.28] }, // a rolled mat on the shoulder
   jar: { elbowR: [0.1, 1.5, -0.32], handR: [0.04, 1.86, -0.14] },
   grind: { pelvis: [-0.22, 0.3, 0], chest: [0.12, 0.62, 0], head: [0.36, 0.86, 0], kneeL: [0.14, 0.08, 0.14], footL: [-0.3, 0.07, 0.14], kneeR: [0.14, 0.08, -0.14], footR: [-0.3, 0.07, -0.14], elbowL: [0.32, 0.42, 0.22], handL: [0.52, 0.34, 0.1], elbowR: [0.32, 0.42, -0.22], handR: [0.52, 0.34, -0.1] },
-  lie: { pelvis: [0, 0.15, 0], chest: [0.36, 0.17, 0], head: [0.7, 0.24, 0], kneeL: [-0.44, 0.2, 0.08], footL: [-0.82, 0.1, 0.09], kneeR: [-0.43, 0.16, -0.09], footR: [-0.83, 0.08, -0.1], elbowL: [0.14, 0.12, 0.25], handL: [0.02, 0.2, 0.1], elbowR: [0.14, 0.12, -0.25], handR: [-0.08, 0.16, -0.22] },
+  lie: { pelvis: [0, 0.94, 0], chest: [0, 1.3, 0], head: [0.05, 1.63, 0], elbowL: [0, 1.08, 0.29], handL: [0.19, 1.02, 0.07], elbowR: [-0.05, 1.08, -0.31], handR: [-0.02, 0.83, -0.3], kneeL: [0.07, 0.5, 0.1], footL: [-0.07, 0.06, 0.11], kneeR: [0.02, 0.5, -0.1], footR: [-0.07, 0.06, -0.14] }, // modelled upright like the others; laid() turns him onto his back
 };
 const LOOKS = { man: { mantle: 0.62 }, plain: { mantle: 0 }, cloth: { mantle: 0.62, hood: true }, woman: { mantle: 0.62, hood: true, long: true }, child: { mantle: 0 } };
-const LOW = ['sit', 'sitUp', 'bench', 'bench2', 'rope', 'rope2', 'grind', 'lie'], STRIDE = ['walk', 'hurry', 'climb', 'push', 'roll'];
+const LOW = ['sit', 'sitUp', 'bench', 'bench2', 'rope', 'rope2', 'grind'], STRIDE = ['walk', 'hurry', 'climb', 'push', 'roll'];
 const WOOL = ['#e6dac2', '#c8a26a', '#a24a34', '#3f5a78', '#c58b3c', '#7a7c50', '#8c5736', '#dccdaa', '#5b4434', '#b06e62', '#6f828a', '#94795a', '#8a3440', '#d8b98a', '#56697a', '#a8865c'], HAIR = ['#2b1f18', '#1d1613', '#3a281c', '#2a2422', '#8d857c', '#4a3324'];
 /** list: {pose, look, x, y, z, to: [x, z] or r, s, robe, cloak, hair, twist, nod, pack}. What is not given is chosen from the place of the person. */
 /** Marks each point as skin, hair, tunic or cloak, and evens out the borders, so that they run in smooth lines. */
@@ -235,14 +237,24 @@ function parted(g) {
   for (let pass = 0; pass < 5; pass++) { const s = w.slice(), m = new Float32Array(n).fill(1); for (let i = 0; i < ix.length; i += 3) for (let e = 0; e < 3; e++) { const a = ix[i + e], b = ix[i + ((e + 1) % 3)]; for (let k = 0; k < 4; k++) { s[a * 4 + k] += w[b * 4 + k]; s[b * 4 + k] += w[a * 4 + k]; } m[a]++; m[b]++; } for (let i = 0; i < n * 4; i++) s[i] /= m[i >> 2]; w = s; }
   g.setAttribute('aPart', new T.BufferAttribute(w, 4)); g.deleteAttribute('aTint'); return g;
 }
+/** Lays an upright body on its back: the face and the toes up, the head towards -x, the back flat on y = 0. The face is bare skin above the beard, and his cloak lies over his legs. */
+function laid(g, [hx, hy]) {
+  const P = g.attributes.position, N = g.attributes.normal, C = g.attributes.color, A = g.attributes.aTint;
+  for (let i = 0; i < P.count; i++) {
+    const x = P.getX(i), y = P.getY(i), z = P.getZ(i);
+    if (x > hx + 0.015 && Math.hypot((y - hy - 0.012) / 0.074, z / 0.075) < 1) { C.setXYZ(i, 0.4, 0.2, 0.1); A.setX(i, 0); }
+    if (A.getX(i) > 0.5 && y > 0.36 && y < 0.89 + 0.025 * Math.sin(z * 19) && x > -0.12) { C.setXYZ(i, 0.62, 0.62, 0.62); P.setXYZ(i, x + N.getX(i) * 0.014, y, z + N.getZ(i) * 0.014); }
+  }
+  g.rotateZ(PI / 2).translate(0, 0.14, 0); for (let i = 0; i < P.count; i++) if (P.getY(i) < 0.02) P.setY(i, Math.max(0, 0.02 + (P.getY(i) - 0.02) * 0.25)); g.computeVertexNormals(); return g;
+}
 function folk(parent, M, list, cell, shapes, { cast = true } = {}) {
   const by = {}; for (const p of list) (by[`${p.pose}:${p.look ?? 'man'}:${p.cell ?? cell}`] ??= []).push(p);
   for (const [k, all] of Object.entries(by)) {
     const [pose, look, size] = k.split(':'), g = (shapes[k] ??= (() => {
       let P = POSES[pose]; const o = { ...LOOKS[look] };
       if (look === 'child') P = Object.fromEntries(Object.entries({ ...STAND, ...P }).map(([n, v]) => [n, [v[0] * 0.8, v[1] * 0.75, v[2] * 0.85]])); // a child has a larger head for its height
-      if (LOW.includes(pose) || STRIDE.includes(pose)) o.long = false; if (['hurry', 'climb', 'push', 'lie'].includes(pose) && look !== 'woman') o.bare = true;
-      return parted(person(P, +size, o));
+      if (LOW.includes(pose) || STRIDE.includes(pose)) o.long = false; if (['hurry', 'climb', 'push'].includes(pose) && look !== 'woman') o.bare = true;
+      return parted(pose === 'lie' ? laid(person(P, +size, o), P.head) : person(P, +size, o));
     })()).clone(), tall = ({ ...STAND, ...POSES[pose] }.head[1] + 0.13) * (look === 'child' ? 0.77 : 1), cloak = [], head = [], v = [];
     const at = all.map((p, i) => {
       const h = (n) => hash(p.x * 3.7 + i * 0.13, p.z * 5.1 + n), pick = (l, n) => l[Math.floor(h(n) * l.length)], robe = p.robe ?? pick(WOOL, 1), other = p.cloak ?? pick(WOOL, 2), wrap = other === robe ? '#e6dac2' : other;
@@ -512,7 +524,7 @@ const fishers = () => onGround([P('sit', 'man', 9.0, 32.1, [9.9, 33], { robe: '#
 function matGroup(M, shapes, cell) {
   const g = new T.Group(), b = new Batch(); b.add(sheet(16, 8, (u, v) => [(u - 0.5) * MAT.l, 0.05 + 0.035 * Math.pow(Math.abs(v * 2 - 1), 3) + 0.012 * Math.sin(u * 9) * Math.sin(v * 6), (v - 0.5) * MAT.w, u * 1.8, v * 0.7]), M.linen); b.add(sheet(16, 8, (u, v) => [(u - 0.5) * (MAT.l + 0.06), 0.01 + 0.035 * Math.pow(Math.abs(v * 2 - 1), 3) - 0.03 * Math.cos((u - 0.5) * PI) * Math.cos((v - 0.5) * PI), (v - 0.5) * (MAT.w + 0.06), u * 1.7, v * 0.6]), M.weave);
   for (const s of [1, -1]) b.add(spar([[-MAT.l / 2 - 0.05, 0.05, s * 0.32], [MAT.l / 2 + 0.05, 0.05, s * 0.32]], () => 0.02, 4, 6), M.wood); b.add(softBox(0.24, 0.09, 0.36, 0.04, 2), M.linen, { p: [-0.7, 0.13, 0] }, 1.4); b.build(g);
-  folk(g, M, [{ pose: 'lie', look: 'man', x: 0.02, y: 0.1, z: 0, r: PI, robe: '#c4ae86', cloak: '#a86658', twist: 0, nod: 0, s: 0.98 }], cell, shapes); return g;
+  folk(g, M, [{ pose: 'lie', look: 'plain', hair: '#4a3324', x: 0.87, y: 0.055, z: 0, r: 0, robe: '#c4ae86', cloak: '#a86658', twist: 0, nod: 0, s: 0.98 }], cell * 0.6, shapes); return g;
 }
 /** The rolled mat on the shoulder of the man who goes out. */
 const rolled = (M) => { const b = new Batch(), g = new T.Group(); b.add(new T.CylinderGeometry(0.115, 0.115, 0.64, 14).rotateZ(PI / 2), M.weave, { p: [0.02, 1.58, -0.2], r: [0, 0.35, 0.1] }, 1.4); b.build(g); return g; };
@@ -596,7 +608,7 @@ export function mountCapernaum(canvas, options = {}) {
   group('climb', (g) => { crowd(g, onStairs()); const m = matGroup(M, shapes, fine ? 0.045 : 0.06); m.position.set(4.62, 2.54, -1.02); m.rotation.z = -0.02; g.add(m); });
   group('layers', (g, r) => roofLayers(g, M, r, lay)); group('top', (g, r) => roofThings(g, M, r)); group('open', (g, r) => roofOpen(g, M, r)); group('bearers', (g) => crowd(g, atHole()));
   const ropes = {}, matAt = new T.Matrix4(); group('mat', (g) => { ropes.mat = matGroup(M, shapes, fine ? 0.042 : 0.06); ropes.line = rods(HANDS.map(() => [[0, 0, 0], [1, 0, 0], 0.014]), M.pole); g.add(ropes.mat, ropes.line); });
-  group('inner', (g) => { stones(g, M, stone.inn); roomThings(g, M, clock, noise); }); group('walker', (g) => { const w = [0.6, -1.3]; folk(g, M, [P('roll', 'man', w[0], w[1], [1.0, -6], { robe: '#c4ae86', cloak: '#a86658', twist: 0, nod: 0, cell: 0.05, s: 0.93 })], cell, shapes); const m = rolled(M); m.scale.setScalar(0.93); m.position.set(w[0], 0, w[1]); m.rotation.y = -Math.atan2(-6 - w[1], 1.0 - w[0]); g.add(m); });
+  group('inner', (g) => { stones(g, M, stone.inn); roomThings(g, M, clock, noise); }); group('walker', (g) => { const w = [0.6, -1.3]; folk(g, M, [P('roll', 'man', w[0], w[1], [1.0, -6], { robe: '#c4ae86', cloak: '#a86658', hair: '#4a3324', twist: 0, nod: 0, cell: 0.05, s: 0.93 })], cell, shapes); const m = rolled(M); m.scale.setScalar(0.93); m.position.set(w[0], 0, w[1]); m.rotation.y = -Math.atan2(-6 - w[1], 1.0 - w[0]); g.add(m); });
   const beamO = shaft(U), dustO = dust(fine ? 900 : 420, U, rnd); root.add(beamO, dustO);
 
   // ---- state
@@ -649,7 +661,10 @@ export function mountCapernaum(canvas, options = {}) {
     const f = free(), ratio = f.w / f.h;
     if (aerial) { const tall = ratio < 1, half = 0.42, cx = tall ? 3.4 : 2.4, cz = 15, d = tall ? Math.max(25 / half, 12 / half / ratio) : Math.max(24 / half, 13 / half / ratio); view.pos.set(cx, d * 0.93, cz + d * 0.36); v1.set(cx, 0, cz); view.quat.setFromRotationMatrix(m1.lookAt(view.pos, v1, up.set(0, 1, 0))); view.half = half; } else if (station < 0) {
       const a = reducedMotion ? 0 : clock.value * 0.02, o = OPENING; v1.set(o.pos[0] - 9 * Math.sin(a), o.pos[1] + 0.8 * Math.sin(a * 0.7), o.pos[2] - 2 * Math.sin(a)); view.pos.copy(v1); v2.set(...o.look); view.quat.setFromRotationMatrix(m1.lookAt(v1, v2, up.set(0, 1, 0))); view.half = lens({ pos: v1, look: v2, fit: ratio < 1 ? [15, 17] : o.fit }, ratio);
-    } else { walk.at(s, ratio, view); if (!reducedMotion) { const k = t < 1 ? Math.sin(PI * t) : 0; view.pos.y += Math.sin(clock.value * 0.9) * 0.006 + Math.abs(Math.sin(clock.value * 4.2)) * 0.018 * k; } }
+    } else {
+      walk.at(s, ratio, view); const low = dial.on === 'room' ? smooth(0.7, 1, dial.now) : 0;
+      if (low > 0) { v1.set(...DOWN.pos); v2.set(...DOWN.look); view.quat.slerp(q1.setFromRotationMatrix(m1.lookAt(v1, v2, up.set(0, 1, 0))), low); view.half = mix(view.half, lens({ pos: v1, look: v2, fit: DOWN.fit }, ratio), low); view.pos.lerp(v1, low); }
+      if (!reducedMotion) { const k = t < 1 ? Math.sin(PI * t) : 0; view.pos.y += Math.sin(clock.value * 0.9) * 0.006 + Math.abs(Math.sin(clock.value * 4.2)) * 0.018 * k; } }
     look.scale = clamp(view.half * 1.5, 0.35, 1); look.step(dt); cam.position.copy(view.pos); cam.quaternion.copy(view.quat);
     if (Math.abs(look.yaw) + Math.abs(look.pitch) > 1e-4) { if (aerial) { q1.setFromAxisAngle(v1.set(1, 0, 0), look.pitch * 0.35); cam.quaternion.multiply(q1); q1.setFromAxisAngle(v1.set(0, 1, 0), look.yaw * 0.35); cam.quaternion.multiply(q1); } else { euler.setFromQuaternion(view.quat); euler.y += look.yaw; euler.x = clamp(euler.x + look.pitch, -1.35, 1.35); euler.z = 0; cam.quaternion.setFromEuler(euler); } }
     lensTo(view.half); cam.updateMatrixWorld();
