@@ -65,22 +65,16 @@ check:
 
 ## 河边的箱子 | A basket by the river
 
-法老吩咐，把以色列人所生的男孩都丢在河里（出 1:22）。那时有一个婴孩，后来名叫摩西。母亲把他藏了三个月，到不能再藏的时候，就把他放在蒲草箱里，搁在河边的芦荻中（出 2:2-3）。<br>
-Pharaoh had ordered that every baby boy born to the Israelites be thrown into the river (Exodus 1:22). At that time a baby was born who was later named Moses. His mother hid him for three months, and when she could hide him no longer, she put him in a papyrus basket and laid it in the reeds by the river's bank (Exodus 2:2-3).
+法老吩咐，把以色列人所生的男孩都丢在河里（出 1:22）。那时有一个婴孩，后来名叫摩西。母亲把他藏了三个月，到不能再藏的时候，就把他放在蒲草箱里，搁在河边（出 2:2-3）。<br>
+Pharaoh had ordered that every baby boy born to the Israelites be thrown into the river (Exodus 1:22). At that time a baby was born who was later named Moses. His mother hid him for three months, and when she could hide him no longer, she put him in a papyrus basket and laid it by the river (Exodus 2:2-3).
 
-孩子的姊姊远远站着，要看他会怎么样（出 2:4）。<br>
-The baby's sister stood at a distance to see what would happen to him (Exodus 2:4).
-
-法老的女儿来洗澡，看见箱子，叫人拿来打开。孩子哭了，她可怜他，说这是希伯来人的一个孩子（出 2:5-6）。<br>
-Pharaoh's daughter came to bathe, saw the basket, and had it brought and opened. The baby cried, and she had compassion on him and said that he was one of the Hebrews' children (Exodus 2:5-6).
+孩子的姊姊远远站着，要看他会怎么样。法老的女儿来洗澡，叫人把箱子拿来打开。孩子哭了，她就可怜他（出 2:4-6）。<br>
+The baby's sister stood at a distance to see what would happen to him. Pharaoh's daughter came to bathe, and had the basket brought and opened. The baby cried, and she had compassion on him (Exodus 2:4-6).
 
 ## 找来的奶妈 | The nurse she found
 
-姊姊上前问，要不要去叫一个希伯来妇人来奶这孩子。法老的女儿说可以，姊姊就去叫了孩子的母亲来（出 2:7-8）。<br>
-The sister came and asked whether she should call a Hebrew woman to nurse the baby. Pharaoh's daughter said yes, and the girl went and called the baby's mother (Exodus 2:7-8).
-
-母亲把孩子抱回去奶，还得了工价。孩子长大些，法老的女儿收他作儿子，给他起名叫摩西（出 2:9-10）。<br>
-The mother took her baby and nursed him, and was paid for it. When he had grown, Pharaoh's daughter took him as her son and named him Moses (Exodus 2:9-10).
+姊姊上前问，要不要去叫一个希伯来妇人来奶这孩子。法老的女儿说可以，姊姊就去叫了孩子的母亲来。母亲把孩子抱回去奶，还得了工价（出 2:7-9）。<br>
+The sister came and asked whether she should call a Hebrew woman to nurse the baby. Pharaoh's daughter said yes, and the girl went and called the baby's mother. The mother took her baby and nursed him, and was paid for it (Exodus 2:7-9).
 
 经文在这里没有写姊姊的名字。圣经提到名字的摩西的姊姊，只有米利暗（民 26:59），所以一般认为就是她。<br>
 The text does not name the sister here. The only sister of Moses whom the Bible names is Miriam (Numbers 26:59), so she is generally taken to be this girl.
@@ -90,36 +84,24 @@ The text does not name the sister here. The only sister of Moses whom the Bible 
 许多年以后，摩西带以色列人离开埃及。法老的车马追进海里，海水回流，淹没了他们。以色列人在海中走干地（出 15:19）。<br>
 Many years later Moses led Israel out of Egypt. Pharaoh's horses and chariots followed into the sea, and the water came back over them. The Israelites walked through the sea on dry land (Exodus 15:19).
 
-经文在这里写出了米利暗的名字，称她为女先知。她拿着鼓，众妇女也跟她出去，拿鼓跳舞（出 15:20）。<br>
-Here the text gives Miriam's name and calls her a prophetess. She took a tambourine, and all the women went out after her with tambourines and with dances (Exodus 15:20).
-
-米利暗应声说：“你们要歌颂耶和华，因他大大战胜，将马和骑马的投在海中”（出 15:21）。<br>
-Miriam sang to them, “Sing to Yahweh, for he has triumphed gloriously. The horse and his rider he has thrown into the sea” (Exodus 15:21).
+女先知米利暗拿着鼓，众妇女也跟她出去，拿鼓跳舞。她应声说：“你们要歌颂耶和华，因他大大战胜”（出 15:20-21）。<br>
+Miriam the prophetess took a tambourine, and all the women went out after her with tambourines and with dances. She sang to them, “Sing to Yahweh, for he has triumphed gloriously” (Exodus 15:20-21).
 
 ## 毁谤摩西 | Speaking against Moses
 
-后来在旷野，米利暗和亚伦因为摩西娶了一个古实女子，就毁谤他（民 12:1）。他们又说：“难道耶和华单与摩西说话，不也与我们说话吗？”（民 12:2）。<br>
-Later, in the wilderness, Miriam and Aaron spoke against Moses because he had married a Cushite woman (Numbers 12:1). They also said, “Has Yahweh indeed spoken only with Moses? Hasn't he spoken also with us?” (Numbers 12:2).
+后来，米利暗和亚伦因为摩西娶了一个古实女子，就毁谤他。他们又说：“难道耶和华单与摩西说话，不也与我们说话吗？”（民 12:1-2）。<br>
+Later, Miriam and Aaron spoke against Moses because he had married a Cushite woman. They also said, “Has Yahweh indeed spoken only with Moses? Hasn't he spoken also with us?” (Numbers 12:1-2).
 
-神听见了，叫他们三个人到会幕来。神说，他对别的先知用异象和梦说话，对摩西却是明说。他问米利暗和亚伦，毁谤摩西为什么不惧怕（民 12:4-8）。<br>
-God heard it and called the three of them to the Tent of Meeting. He said that he speaks to other prophets in visions and dreams, but to Moses plainly. He asked Miriam and Aaron why they had not been afraid to speak against Moses (Numbers 12:4-8).
-
-神向他们二人发怒。云彩离开以后，米利暗长了大痲疯。亚伦承认他们两个人都犯了罪，为米利暗恳求摩西（民 12:9-12）。<br>
-God's anger burned against them both. When the cloud had gone, Miriam was leprous. Aaron admitted that the two of them had sinned, and pleaded with Moses for Miriam (Numbers 12:9-12).
+神说，他对摩西是面对面明说的，他们为什么不怕毁谤摩西（民 12:8）？神向他们二人发怒。米利暗长了大痲疯，亚伦就为她恳求摩西（民 12:9-12）。<br>
+God said that he spoke with Moses directly and plainly; why were they not afraid to speak against him (Numbers 12:8)? God's anger burned against them both. Miriam became leprous, and Aaron pleaded with Moses for her (Numbers 12:9-12).
 
 经文没有说为什么只有米利暗得病。这个故事也没有说，别人生病是因为犯了罪。耶稣说，有一个人生来瞎眼，不是因为他或他父母犯了罪（约 9:3）。<br>
-The text does not say why only Miriam became ill. Nor does this story say that other people are ill because they have sinned. Jesus said of a man born blind that neither he nor his parents had sinned (John 9:3).
+The text does not say why only Miriam became ill. Nor does this story say that other people are ill because they have sinned. Jesus said that a man born blind was not blind because he or his parents had sinned (John 9:3).
 
 ## 全营等她 | The whole camp waited
 
-摩西为她哀求：“神啊，求你医治她！”（民 12:13）。神说，要把她在营外关锁七天，然后才可以领她进来（民 12:14）。<br>
-Moses cried out for her, “Heal her, God, I beg you!” (Numbers 12:13). God said that she was to be shut outside the camp for seven days and then brought in again (Numbers 12:14).
+摩西为她哀求：“神啊，求你医治她！”（民 12:13）。神说，要把她在营外关锁七天，然后领她进来（民 12:14）。全体百姓都没有行路，“直等到把米利暗领进来”（民 12:15）。<br>
+Moses cried out for her, “Heal her, God, I beg you!” (Numbers 12:13). God said that she was to be shut outside the camp for seven days and then brought in again (Numbers 12:14). All the people stayed where they were: they “didn't travel until Miriam was brought in again” (Numbers 12:15).
 
-那七天，全体百姓都没有行路，“直等到把米利暗领进来”（民 12:15）。<br>
-For those seven days none of the people moved on: “the people didn't travel until Miriam was brought in again” (Numbers 12:15).
-
-米利暗后来死在加低斯，葬在那里（民 20:1）。<br>
-Miriam later died at Kadesh and was buried there (Numbers 20:1).
-
-很久以后，神借先知弥迦对以色列人说：“我也差遣摩西、亚伦，和米利暗在你前面行”（弥 6:4）。神提到带领百姓出埃及的人，米利暗的名字也在里面。<br>
-Long afterwards God said to Israel through the prophet Micah, “I sent before you Moses, Aaron, and Miriam” (Micah 6:4). When God named those who had led the people out of Egypt, Miriam was among them.
+米利暗后来死在加低斯（民 20:1）。很久以后，神借先知弥迦对以色列人说：“我也差遣摩西、亚伦，和米利暗在你前面行”（弥 6:4）。<br>
+Miriam later died at Kadesh (Numbers 20:1). Long afterwards God said to Israel through the prophet Micah, “I sent before you Moses, Aaron, and Miriam” (Micah 6:4).

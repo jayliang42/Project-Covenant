@@ -1,6 +1,6 @@
 ---
 title:
-  zh: "巴兰和他的驴：想咒诅，却说出了祝福"
+  zh: "巴兰和他的驴：受雇来咒诅，却说出了祝福"
   en: "Balaam and his donkey: hired to curse, he spoke blessing"
 summary:
   zh: "摩押王请巴兰来咒诅以色列，巴兰的驴看见天使开口说话，巴兰三次张口都说出祝福。也介绍一块提到巴兰的古代铭文。"
@@ -74,70 +74,55 @@ sources:
 
 ## 摩押王害怕了 | The king of Moab is afraid
 
-以色列人来到约旦河东边的摩押平原。摩押王巴勒见他们人多，十分惧怕。他派人带着占卜的酬金去请巴兰，说：“这民比我强盛，现在求你来为我咒诅他们”（民 22:6）。<br>
-Israel came to the plains of Moab, east of the Jordan. Balak king of Moab saw how many they were and was very afraid. He sent men to Balaam with a fee for divination, saying, “Please come now therefore, and curse this people for me; for they are too mighty for me” (Numbers 22:6).
+以色列人来到约旦河东边。摩押王巴勒见他们人多，十分惧怕，就派人带着酬金去请巴兰，要他来咒诅他们（民 22:1-7）。<br>
+Israel came to the east side of the Jordan. Balak king of Moab was very afraid because they were so many, and he sent men with a fee to ask Balaam to come and curse them (Numbers 22:1-7).
 
 神对巴兰说：“你不可同他们去，也不可咒诅那民，因为那民是蒙福的”（民 22:12）。巴兰就不肯去。<br>
 God said to Balaam, “You shall not go with them. You shall not curse the people, for they are blessed” (Numbers 22:12). So Balaam refused to go.
 
-巴勒又派更尊贵的使臣来，答应给他极大的尊荣。巴兰说，就是满屋的金银，也不能叫他越过神的命。他还是留使臣住了一夜，要听神再说什么（民 22:15-19）。<br>
-Balak sent men of higher rank and promised him great honor. Balaam said that even a house full of silver and gold could not make him go beyond God's word. Still, he asked them to stay the night while he waited for what else God would say (Numbers 22:15-19).
+巴勒又派更尊贵的使臣来。巴兰说，满屋的金银也不能叫他越过神的命（民 22:15-18）。那夜神准他去，但只可照神的话行（民 22:20）。<br>
+Balak sent men of higher rank. Balaam said that even a house full of silver and gold could not make him go beyond God's word (Numbers 22:15-18). That night God let him go, but he was to do only what God told him (Numbers 22:20).
 
-那夜神说，他可以同他们去，但只可照神的话行（民 22:20）。巴兰早晨骑驴去了。神因他去就发怒，耶和华的使者站在路上敌挡他（民 22:21-22）。<br>
-That night God said that he could go with them, but must do only what God told him (Numbers 22:20). In the morning Balaam set out on his donkey. God was angry because he went, and Yahweh's angel stood in the road against him (Numbers 22:21-22).
+巴兰骑驴去了。神因他去就发怒，耶和华的使者站在路上敌挡他（民 22:21-22）。<br>
+Balaam set out on his donkey. God was angry because he went, and Yahweh's angel stood in the road against him (Numbers 22:21-22).
 
 ## 会说话的驴 | The donkey that spoke
 
-驴看见使者手里拿着拔出来的刀，就跨进田间。巴兰打驴，要它回到路上（民 22:23）。<br>
-The donkey saw the angel with his sword drawn and turned off into the field. Balaam struck her to bring her back to the road (Numbers 22:23).
+驴看见使者手里拿着拔出来的刀，巴兰却没有看见。驴躲开三次，巴兰就打它三次（民 22:23-27）。<br>
+The donkey saw the angel with his sword drawn, but Balaam did not. Three times she turned aside, and three times he struck her (Numbers 22:23-27).
 
-第二次，使者站在两道墙中间的窄路上。驴贴着墙走，挤伤了巴兰的脚，巴兰又打它（民 22:24-25）。第三次，驴无处可转，就卧下，巴兰用杖打它（民 22:26-27）。<br>
-The second time, the angel stood in a narrow path between two walls. The donkey pressed against the wall and crushed Balaam's foot, and he struck her again (Numbers 22:24-25). The third time there was no room to turn, so she lay down, and Balaam struck her with his staff (Numbers 22:26-27).
+耶和华叫驴开口，它问巴兰为什么打它。然后耶和华使巴兰的眼目明亮，他才看见使者（民 22:28-31）。<br>
+Yahweh opened the donkey's mouth, and she asked Balaam why he had struck her. Then Yahweh opened Balaam's eyes, and he saw the angel (Numbers 22:28-31).
 
-耶和华叫驴开口，它说：“我向你行了什么，你竟打我这三次呢？”（民 22:28）。然后耶和华使巴兰的眼目明亮。他这才看见使者，就俯伏在地（民 22:31）。<br>
-Yahweh opened the donkey's mouth, and she said, “What have I done to you, that you have struck me these three times?” (Numbers 22:28). Then Yahweh opened Balaam's eyes. Only now did he see the angel, and he fell on his face (Numbers 22:31).
+使者说，驴若没有躲开，他早把巴兰杀了。他叫巴兰继续去，只可说神叫他说的话（民 22:33-35）。<br>
+The angel said that if the donkey had not turned away, he would have killed Balaam. He told Balaam to go on, and to say only what he was told (Numbers 22:33-35).
 
-使者说，驴若没有躲开，他早把巴兰杀了。巴兰说可以回去，使者却叫他继续走，只可说神叫他说的话（民 22:33-35）。<br>
-The angel said that if the donkey had not turned away, he would have killed Balaam. Balaam offered to go back, but the angel told him to go on and say only what he was told (Numbers 22:33-35).
-
-神先准巴兰去，为什么又发怒？使者只说，巴兰所行的在他面前偏僻（民 22:32）。经文没有再多解释。<br>
-Why was God angry after he had let Balaam go? The angel said only that Balaam's way was perverse before him (Numbers 22:32). The text explains no further.
+神先准巴兰去，为什么又发怒？使者只说，巴兰所行的在他面前偏僻（民 22:32）。<br>
+Why was God angry after he had let Balaam go? The angel said only that Balaam's way was perverse before him (Numbers 22:32).
 
 ## 三次祝福 | Three blessings
 
-巴勒把巴兰领到高处，从那里看得见以色列人。他们筑了七座坛，献上祭物（民 22:41-23:2）。巴兰却说：“神没有咒诅的，我焉能咒诅？”（民 23:8）。<br>
-Balak took Balaam up to a high place from which he could see the Israelites. They built seven altars and offered sacrifices (Numbers 22:41-23:2). But Balaam said, “How shall I curse whom God has not cursed?” (Numbers 23:8).
+巴勒把巴兰领到高处，筑坛献祭。巴兰却说：“神没有咒诅的，我焉能咒诅？”（民 23:8）。<br>
+Balak took Balaam up to a high place, and they built altars and offered sacrifices. But Balaam said, “How shall I curse whom God has not cursed?” (Numbers 23:8).
 
-巴勒带他换了地方，再筑坛献祭。巴兰说：“神非人，必不致说谎”（民 23:19）。神已经赐福，巴兰不能翻转（民 23:20）。<br>
-Balak took him to another place and sacrificed again. Balaam said, “God is not a man, that he should lie” (Numbers 23:19). God had blessed, and Balaam could not reverse it (Numbers 23:20).
-
-第三个地方也是这样。巴勒生气地说：“我召你来为我咒诅仇敌，不料，你这三次竟为他们祝福”（民 24:10）。<br>
-At the third place it was the same. Balak said angrily, “I called you to curse my enemies, and, behold, you have altogether blessed them these three times” (Numbers 24:10).
-
-巴兰临走前又讲到日后的事：“有星要出于雅各，有杖要兴于以色列”（民 24:17）。<br>
-Before he left, Balaam also spoke of days to come: “A star will come out of Jacob. A scepter will rise out of Israel” (Numbers 24:17).
+巴勒两次带他换地方，结果都一样。巴勒生气地说：“我召你来为我咒诅仇敌，不料，你这三次竟为他们祝福”（民 24:10）。<br>
+Twice Balak took him to another place, and the outcome was the same. Balak said angrily, “I called you to curse my enemies, and, behold, you have altogether blessed them these three times” (Numbers 24:10).
 
 摩西后来对以色列人说，神把咒诅变为祝福，因为神爱他们（申 23:5）。<br>
 Moses later told Israel that God had turned the curse into a blessing because he loved them (Deuteronomy 23:5).
 
 ## 故事的后来 | What came after
 
-以色列人住在什亭的时候，和摩押女子行淫，又吃她们的祭物，跪拜她们的神（民 25:1-3）。后来摩西说，这件毘珥的事出于“巴兰的计谋”（民 31:16）。<br>
-While Israel stayed at Shittim, the people were sexually immoral with women of Moab, ate their sacrifices and bowed down to their gods (Numbers 25:1-3). Later Moses said that this matter of Peor had come about “through the counsel of Balaam” (Numbers 31:16).
+以色列人和摩押女子行淫，又跪拜她们的神（民 25:1-3）。后来摩西说，这件毘珥的事出于“巴兰的计谋”（民 31:16）。以色列人和米甸争战的时候，巴兰也被杀了（民 31:8）。<br>
+The people of Israel were sexually immoral with women of Moab and bowed down to their gods (Numbers 25:1-3). Later Moses said that this matter of Peor had come about “through the counsel of Balaam” (Numbers 31:16). When Israel fought against Midian, Balaam was killed too (Numbers 31:8).
 
-以色列人和米甸争战的时候，巴兰也被杀了（民 31:8）。<br>
-When Israel fought against Midian, Balaam was killed too (Numbers 31:8).
-
-新约用巴兰来警戒信徒，说他是“贪爱不义之工价的先知”（彼后 2:15）。他先前说，满屋的金银也不能叫他越过神的命。<br>
-The New Testament uses Balaam as a warning to believers and says that he “loved the wages of wrongdoing” (2 Peter 2:15). Earlier he had said that a house full of silver and gold could not make him go beyond God's word.
+新约用巴兰来警戒信徒，说他贪爱不义的工价（彼后 2:15）。<br>
+The New Testament uses Balaam as a warning to believers and says that he loved the wages of wrongdoing (2 Peter 2:15).
 
 ## 古代铭文里的巴兰 | Balaam in an ancient inscription
 
-1967 年，考古学家在约旦河谷的代尔阿拉发现一面倒塌的灰泥墙，上面用黑色和红色的墨写着字。铭文写于主前 800 年前后，提到“比珥的儿子巴兰”，称他为“众神的先见”。<br>
-In 1967 excavators at Deir Alla in the Jordan Valley found a collapsed plaster wall with writing in black and red ink. The inscription dates to around 800 BC. It names “Balaam son of Beor” and calls him a “seer of the gods.”
+1967 年，考古学家在约旦河谷的代尔阿拉发现一面倒塌的灰泥墙，上面写着字。铭文写于主前 800 年前后，提到“比珥的儿子巴兰”，称他为“众神的先见”。<br>
+In 1967 excavators at Deir Alla in the Jordan Valley found a collapsed plaster wall with writing on it. The inscription dates to around 800 BC. It names “Balaam son of Beor” and calls him a “seer of the gods.”
 
-铭文说，众神夜里来见他，他禁食哭泣，又讲到一场将要来的灾难。这和民数记里的故事不一样。残片很破碎，很多字是学者推测补上的。<br>
-It says that gods came to him at night, that he fasted and wept, and that he spoke of a coming disaster. This differs from the story in Numbers. The fragments are damaged, and many words are scholars' reconstructions.
-
-所以这段铭文不能证明民数记里的每一件事。它说明，在圣经以外，这一带的人也记得一位叫巴兰的先见。<br>
-So the inscription cannot prove each event in Numbers. It shows that outside the Bible, too, people of this region remembered a seer named Balaam.
+铭文里的故事和民数记的不一样，残片也很破碎，所以它不能证明民数记里的每一件事。它说明，在圣经以外，这一带的人也记得一位叫巴兰的先见。<br>
+Its story differs from the one in Numbers, and the fragments are damaged, so it cannot prove each event in Numbers. It shows that outside the Bible, too, people of this region remembered a seer named Balaam.

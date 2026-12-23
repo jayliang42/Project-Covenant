@@ -1985,6 +1985,10 @@
    "Moses said to him, “Are you jealous for my sake? I wish that all Yahweh’s people were prophets, that Yahweh would put his Spirit on them!”",
    "摩西对他说：「你为我的缘故嫉妒人吗？惟愿耶和华的百姓都受感说话！愿耶和华把他的灵降在他们身上！」"
   ],
+  "Numbers 12:1": [
+   "Miriam and Aaron spoke against Moses because of the Cushite woman whom he had married; for he had married a Cushite woman.",
+   "摩西娶了古实女子为妻。米利暗和亚伦因他所娶的古实女子就毁谤他，说："
+  ],
   "Numbers 12:2": [
    "They said, “Has Yahweh indeed spoken only with Moses? Hasn’t he spoken also with us?” And Yahweh heard it.",
    "「难道耶和华单与摩西说话，不也与我们说话吗？」这话耶和华听见了。"
@@ -2009,17 +2013,13 @@
    "Caleb stilled the people before Moses, and said, “Let’s go up at once, and possess it; for we are well able to overcome it!”",
    "迦勒在摩西面前安抚百姓，说：「我们立刻上去得那地吧！我们足能得胜。」"
   ],
+  "Numbers 13:32": [
+   "They brought up an evil report of the land which they had spied out to the children of Israel, saying, “The land, through which we have gone to spy it out, is a land that eats up its inhabitants; and all the people who we saw in it are men of great stature.",
+   "探子中有人论到所窥探之地，向以色列人报恶信，说：「我们所窥探、经过之地是吞吃居民之地，我们在那里所看见的人民都身量高大。"
+  ],
   "Numbers 13:33": [
    "There we saw the Nephilim, the sons of Anak, who come from the Nephilim. We were in our own sight as grasshoppers, and so we were in their sight.”",
    "我们在那里看见亚衲族人，就是伟人；他们是伟人的后裔。据我们看，自己就如蚱蜢一样；据他们看，我们也是如此。」"
-  ],
-  "Numbers 14:6": [
-   "Joshua the son of Nun and Caleb the son of Jephunneh, who were of those who spied out the land, tore their clothes.",
-   "窥探地的人中，嫩的儿子约书亚和耶孚尼的儿子迦勒撕裂衣服，"
-  ],
-  "Numbers 14:7": [
-   "They spoke to all the congregation of the children of Israel, saying, “The land, which we passed through to spy it out, is an exceedingly good land.",
-   "对以色列全会众说：「我们所窥探、经过之地是极美之地。"
   ],
   "Numbers 14:8": [
    "If Yahweh delights in us, then he will bring us into this land, and give it to us: a land which flows with milk and honey.",
@@ -2093,17 +2093,9 @@
    "Moses made a serpent of bronze, and set it on the pole. If a serpent had bitten any man, when he looked at the serpent of bronze, he lived.",
    "摩西便制造一条铜蛇，挂在杆子上；凡被蛇咬的，一望这铜蛇就活了。"
   ],
-  "Numbers 22:6": [
-   "Please come now therefore, and curse this people for me; for they are too mighty for me. Perhaps I shall prevail, that we may strike them, and that I may drive them out of the land; for I know that he whom you bless is blessed, and he whom you curse is cursed.”",
-   "这民比我强盛，现在求你来为我咒诅他们，或者我能得胜，攻打他们，赶出此地。因为我知道，你为谁祝福，谁就得福；你咒诅谁，谁就受咒诅。」"
-  ],
   "Numbers 22:12": [
    "God said to Balaam, “You shall not go with them. You shall not curse the people, for they are blessed.”",
    "神对巴兰说：「你不可同他们去，也不可咒诅那民，因为那民是蒙福的。」"
-  ],
-  "Numbers 22:28": [
-   "Yahweh opened the mouth of the donkey, and she said to Balaam, “What have I done to you, that you have struck me these three times?”",
-   "耶和华叫驴开口，对巴兰说：「我向你行了什么，你竟打我这三次呢？」"
   ],
   "Numbers 23:8": [
    "How shall I curse whom God has not cursed? How shall I defy whom Yahweh has not defied?",
@@ -2680,6 +2672,10 @@
   "Joshua 24:13": [
    "I gave you a land on which you had not labored, and cities which you didn’t build, and you live in them. You eat of vineyards and olive groves which you didn’t plant.’",
    "我赐给你们地土，非你们所修治的；我赐给你们城邑，非你们所建造的。你们就住在其中，又得吃非你们所栽种的葡萄园、橄榄园的果子。』"
+  ],
+  "Joshua 24:14": [
+   "“Now therefore fear Yahweh, and serve him in sincerity and in truth. Put away the gods which your fathers served beyond the River, in Egypt; and serve Yahweh.",
+   "「现在你们要敬畏耶和华，诚心实意地事奉他，将你们列祖在大河那边和在埃及所事奉的神除掉，去事奉耶和华。"
   ],
   "Joshua 24:15": [
    "If it seems evil to you to serve Yahweh, choose today whom you will serve; whether the gods which your fathers served that were beyond the River, or the gods of the Amorites, in whose land you dwell; but as for me and my house, we will serve Yahweh.”",
@@ -20096,10 +20092,6 @@
   "II Peter 2:9": [
    "the Lord knows how to deliver the godly out of temptation and to keep the unrighteous under punishment for the day of judgment,",
    "主知道搭救敬虔的人脱离试探，把不义的人留在刑罚之下，等候审判的日子。"
-  ],
-  "II Peter 2:15": [
-   "forsaking the right way, they went astray, having followed the way of Balaam the son of Beor, who loved the wages of wrongdoing;",
-   "他们离弃正路，就走差了，随从比珥之子巴兰的路。巴兰就是那贪爱不义之工价的先知，"
   ],
   "II Peter 3:8": [
    "But don’t forget this one thing, beloved, that one day is with the Lord as a thousand years, and a thousand years as one day.",

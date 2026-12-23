@@ -74,64 +74,49 @@ further:
 
 ## 进入迦南 | Entering Canaan
 
-摩西死后，神叫约书亚带以色列人过约旦河，进入他向列祖起誓应许的地（书 1:2-6）。神对他说：“你当刚强壮胆！”（书 1:9）。<br>
-After Moses died, God told Joshua to lead Israel over the Jordan, into the land he had promised to their ancestors (Joshua 1:2-6). God said to him, “Be strong and courageous” (Joshua 1:9).
+摩西死后，神叫约书亚带以色列人过约旦河，进入他向列祖起誓应许的地（书 1:2-6）。<br>
+After Moses died, God told Joshua to lead Israel over the Jordan, into the land he had promised to their ancestors (Joshua 1:2-6).
 
-以色列人过了河，和住在那里的各族争战，又把土地分给各支派。约书亚记说，神应许以色列的好事“一句也没有落空，都应验了”（书 21:45）。<br>
-Israel crossed the river, fought the peoples who lived there, and divided the land among the tribes. The book of Joshua says of God's good promises to Israel that nothing failed: “All came to pass” (Joshua 21:45).
+以色列人和住在那里的各族争战，又把土地分给各支派。约书亚记说，神应许以色列的好事“一句也没有落空，都应验了”（书 21:45）。<br>
+Israel fought the peoples who lived there and divided the land among the tribes. The book of Joshua says of God's good promises to Israel that nothing failed: “All came to pass” (Joshua 21:45).
 
 在有的城里，男女老少都被杀了（书 6:21），许多读者觉得这些记载很难接受。这些命令是给那时的以色列人的，不能拿来作今天动武的理由。“旧约里的战争和审判：神为什么下这样的命令？”一课讨论了这个问题。<br>
 In some cities men and women, young and old, were killed (Joshua 6:21), and many readers find these accounts hard. The commands were given to Israel at that time and cannot serve as a reason for violence today. The lesson on war and judgment in the Old Testament discusses this question.
 
 ## 你们要事奉谁？ | Whom will you serve?
 
-约书亚年老的时候，召集以色列各支派。他把神为他们做过的事讲了一遍：从呼召亚伯拉罕，到领他们出埃及，再到把这地给他们（书 24:1-13）。<br>
-In his old age Joshua called the tribes of Israel together. He went over what God had done for them, from calling Abraham, to bringing them out of Egypt, to giving them this land (Joshua 24:1-13).
+约书亚年老的时候，召集以色列各支派，叫他们选择要事奉谁。他说：“至于我和我家，我们必定事奉耶和华”（书 24:15）。<br>
+In his old age Joshua called the tribes of Israel together and told them to choose whom they would serve. He said, “but as for me and my house, we will serve Yahweh” (Joshua 24:15).
 
-然后他叫百姓选择：“今日就可以选择所要事奉的……至于我和我家，我们必定事奉耶和华”（书 24:15）。<br>
-Then he told the people to choose: “choose today whom you will serve ... but as for me and my house, we will serve Yahweh” (Joshua 24:15).
-
-百姓回答说，他们也必事奉耶和华（书 24:18）。约书亚在世的时候，和那些见过神大事的长老还在的时候，他们都这样做了（士 2:7）。<br>
-The people answered that they too would serve Yahweh (Joshua 24:18). They did so as long as Joshua lived, and as long as the elders lived who had seen the great things God had done (Judges 2:7).
+百姓回答说，他们也必事奉耶和华（书 24:18）。约书亚和他那一代的长老在世的时候，他们都这样做了（士 2:7）。<br>
+The people answered that they too would serve Yahweh (Joshua 24:18). They did so as long as Joshua and the elders of his generation lived (Judges 2:7).
 
 ## 士师时代 | The time of the judges
 
-后来兴起的一代人不知道耶和华，也不知道他为以色列人所行的事（士 2:10）。他们离弃耶和华，去拜四围各族的神（士 2:12）。<br>
-The generation that grew up after them did not know Yahweh or what he had done for Israel (Judges 2:10). They left him and followed the gods of the peoples around them (Judges 2:12).
+后来兴起的一代人不知道耶和华，也不知道他为以色列人所行的事。他们离弃耶和华，去拜四围各族的神（士 2:10-12）。<br>
+The generation that grew up after them did not know Yahweh or what he had done for Israel. They left him and followed the gods of the peoples around them (Judges 2:10-12).
 
 神把他们交在仇敌手中。他们受欺压，哀声叹气，神就兴起士师来拯救他们。士师一死，他们又去行恶，比列祖更坏（士 2:14-19）。<br>
 God gave them into the hands of their enemies. They groaned under oppression, and God raised up judges who saved them. When a judge died, they turned to evil again and did worse than their fathers (Judges 2:14-19).
 
-士师是那时带领百姓、拯救百姓的人，例如底波拉、基甸和参孙。有的士师自己也犯了大错，神仍然用他们救百姓。<br>
-The judges were people who led and rescued Israel, such as Deborah, Gideon and Samson. Some of them did serious wrong themselves, and God still used them to save the people.
-
-士师记最后一句话说：“那时，以色列中没有王，各人任意而行”（士 21:25）。<br>
-The last words of Judges are, “In those days there was no king in Israel. Everyone did that which was right in his own eyes” (Judges 21:25).
+底波拉、基甸和参孙都是士师。士师记最后说：“那时，以色列中没有王，各人任意而行”（士 21:25）。<br>
+Deborah, Gideon and Samson were all judges. The book of Judges ends, “In those days there was no king in Israel. Everyone did that which was right in his own eyes” (Judges 21:25).
 
 ## 路得跟着婆婆走 | Ruth goes with Naomi
 
-士师时代，国中有饥荒。伯利恒的一家人搬到摩押，两个儿子娶了摩押女子。后来父亲和儿子都死了，留下母亲拿俄米和两个儿媳（得 1:1-5）。<br>
-In the time of the judges there was a famine in the land. A family from Bethlehem moved to Moab, and the two sons married Moabite women. Then the father and sons died, and the mother, Naomi, was left with her two daughters-in-law (Ruth 1:1-5).
+士师时代有一次饥荒，伯利恒的一家人就搬到摩押。父亲死在那里。两个儿子娶了摩押女子，后来也都死了，留下母亲拿俄米和两个儿媳（得 1:1-5）。<br>
+In the time of the judges there was a famine, and a family from Bethlehem moved to Moab. The father died there. The two sons married Moabite women, and later they died too, and the mother, Naomi, was left with her two daughters-in-law (Ruth 1:1-5).
 
-拿俄米听说家乡又有粮食了，就动身回去。她劝两个儿媳各回娘家，希望她们再嫁，有安稳的家（得 1:6-9）。<br>
-Naomi heard that there was food at home again and set out to return. She urged both of them to go back to their mothers' houses, hoping that they would marry again and find rest (Ruth 1:6-9).
-
-俄珥巴回去了。路得却说：“你往哪里去，我也往那里去……你的国就是我的国，你的神就是我的神”（得 1:16）。<br>
-Orpah went back. But Ruth said, “where you go, I will go ... Your people will be my people, and your God my God” (Ruth 1:16).
-
-她们到伯利恒的时候，正动手割大麦（得 1:22）。<br>
-They came to Bethlehem at the beginning of the barley harvest (Ruth 1:22).
+拿俄米听说家乡又有粮食了，就动身回去，劝两个儿媳各回娘家（得 1:6-8）。路得却说：“你往哪里去，我也往那里去……你的国就是我的国，你的神就是我的神”（得 1:16）。<br>
+Naomi heard that there was food at home again, set out to return, and urged both of them to go back to their mothers' houses (Ruth 1:6-8). But Ruth said, “where you go, I will go ... Your people will be my people, and your God my God” (Ruth 1:16).
 
 ## 路得和大卫王 | Ruth and King David
 
-路得到田里去，在收割的人身后拾麦穗，恰巧到了波阿斯的田里（得 2:2-3）。波阿斯是拿俄米丈夫的亲族。他听说过路得怎样待婆婆，就好好照顾她（得 2:8-11）。<br>
-Ruth went out to gather grain behind the reapers, and she happened to come to the field of Boaz (Ruth 2:2-3). Boaz was a relative of Naomi's husband. He had heard how Ruth had treated Naomi, and he looked after her (Ruth 2:8-11).
+路得去拾麦穗，恰巧到了波阿斯的田里（得 2:2-3）。波阿斯是拿俄米丈夫的亲族。他听说过路得怎样待婆婆，就好好照顾她（得 2:8-11）。<br>
+Ruth went to gather grain, and she happened to come to the field of Boaz (Ruth 2:2-3). Boaz was a relative of Naomi's husband. He had heard how Ruth had treated Naomi, and he looked after her (Ruth 2:8-11).
 
-后来波阿斯以至近亲属的身分，买下拿俄米丈夫家的产业，也娶了路得，好使死去的人留下名字（得 4:9-10）。<br>
-Later, as a near kinsman, Boaz bought what had belonged to Naomi's husband and married Ruth, so that the name of the dead would be kept (Ruth 4:9-10).
+后来波阿斯娶了路得，好使她死去的丈夫留下名字（得 4:10）。<br>
+Later Boaz married Ruth, so that the name of her dead husband would be kept (Ruth 4:10).
 
-他们生了俄备得，俄备得“是耶西的父，耶西是大卫的父”（得 4:17）。摩押女子路得就成了大卫王的曾祖母。马太福音的耶稣家谱里也有她的名字（太 1:5）。<br>
-They had a son, Obed, who “is the father of Jesse, the father of David” (Ruth 4:17). So Ruth, a Moabite, became the great-grandmother of King David. Her name also stands in Matthew's genealogy of Jesus (Matthew 1:5).
-
-后来先知撒母耳年老了，以色列人就要求立一个王，像列国一样（撒上 8:5）。<br>
-Later, when the prophet Samuel was old, Israel asked for a king like all the nations (1 Samuel 8:5).
+他们的儿子俄备得“是耶西的父，耶西是大卫的父”（得 4:17）。摩押女子路得就成了大卫王的曾祖母。马太福音的耶稣家谱里也有她的名字（太 1:5）。<br>
+Their son Obed “is the father of Jesse, the father of David” (Ruth 4:17). So Ruth, a Moabite, became the great-grandmother of King David. Her name also stands in Matthew's genealogy of Jesus (Matthew 1:5).
