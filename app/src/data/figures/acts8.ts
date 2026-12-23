@@ -9,8 +9,11 @@ const t = (zh: string, en: string): Text => ({ zh, en });
 const fact = (name: Text, text: Text, refs: string[], ask?: Text): Fact => ({ name, text, refs, ...(ask ? { ask } : {}) });
 type Paint = 'paper' | 'shade' | 'ochre' | 'water';
 const box = (cls: Paint, pts: P[], w = 1.4) => wash(cls, pts, false, [0, 0]) + edges([...pts, pts[0]], w);
+const rect = (cls: Paint, x: number, y: number, w: number, h: number, pen = 1.4) => box(cls, [[x, y], [x + w, y], [x + w, y + h], [x, y + h]], pen);
 /** Someone in a long robe, about 50 units high. */
 const robe = (arms: P[][]) => solid([[-9, 0], [-8, -18], [-7, -36], [-3, -41], [3, -41], [7, -36], [8, -18], [9, 0], [0, 1]]) + dot(0, -47, 5.6) + arms.map((a) => ink(a, { w: 3.6, taper: 0.15 })).join('');
+/** Someone who sits. */
+const sits = () => solid([[-7, 0], [-7, -8], [-4, -14], [0, -16], [4, -14], [7, -8], [7, 0], [0, 1]]) + dot(0, -19.4, 3);
 const LOW: P[] = [[-6, -35], [-10, -25], [-6, -17]];
 const DOWN: P[] = [[6, -35], [10, -26], [7, -18]];
 const OUT: P[] = [[5, -35], [14, -32], [22, -34]];
@@ -41,8 +44,8 @@ export function twelve(): Sheet {
   const names = [
     fact(t('彼得', 'Peter'), t('每一份名单都从他开始。他本来叫西门，耶稣给他起名叫彼得。', 'Every list begins with him. His name was Simon, and Jesus gave him the name Peter.'), ['Mark 3:16']),
     fact(t('安得烈', 'Andrew'), t('彼得的兄弟，也打鱼。他领彼得去见耶稣。', 'Peter’s brother, a fisherman too. He brought Peter to Jesus.'), ['Mark 1:16', 'John 1:40-42']),
-    fact(t('雅各', 'James'), t('西庇太的儿子，约翰的兄弟，也打鱼。后来希律用刀杀了他。', 'The son of Zebedee and brother of John, a fisherman too. Later Herod killed him.'), ['Mark 1:19-20', 'Acts 12:1-2']),
-    fact(t('约翰', 'John'), t('雅各的兄弟，也打鱼。耶稣给他们两个人起名叫“雷子”。', 'The brother of James. Jesus called the two of them “Sons of Thunder.”'), ['Mark 1:19-20', 'Mark 3:17']),
+    fact(t('雅各', 'James'), t('西庇太的儿子，约翰的兄弟，也打鱼。后来希律用刀杀了他。', 'The son of Zebedee and brother of John, a fisherman too. Later Herod killed him with the sword.'), ['Mark 1:19-20', 'Acts 12:1-2']),
+    fact(t('约翰', 'John'), t('雅各的兄弟，也打鱼。耶稣给他们两个人起名叫“雷子”。', 'The brother of James, a fisherman too. Jesus called the two of them “Sons of Thunder.”'), ['Mark 1:19-20', 'Mark 3:17']),
     fact(t('腓力', 'Philip'), t('他是伯赛大人。他对拿但业讲到耶稣，说：“你来看！”', 'He came from Bethsaida. He told Nathanael about Jesus and said, “Come and see.”'), ['John 1:44-46']),
     fact(t('巴多罗买', 'Bartholomew'), t('新约只在这四份名单里写到这个名字。', 'The New Testament has this name only in these four lists.'), ['Matthew 10:3']),
     fact(t('多马', 'Thomas'), t('他说，不看见钉痕就不信。后来他对耶稣说：“我的主！我的神！”', 'He would not believe without seeing the print of the nails. Later he said to Jesus, “My Lord and my God!”'), ['John 20:24-28']),
@@ -65,7 +68,7 @@ export function twelve(): Sheet {
     walk: t('点一个人', 'Tap one of the men'),
     title: t('十二个人，四份名单', 'Twelve men, four lists'),
     lead: t('每一行是一份名单。看看哪几个人总是站在同一种颜色里。', 'Each row is one list. See which men always stand on the same colour.'),
-    note: t('四份名单在马太福音 10:2-4、马可福音 3:16-19、路加福音 6:14-16 和使徒行传 1:13。名单先写谁，谁就站在左边。人下面的数字是他在马太福音里的位置。颜色是画图的时候加的：在每份名单里，头四个、中间四个和后面几个都是同样的人，先后有些不同。10 号有两个名字。许多人认为这是同一个人，经文没有这样说。', 'The four lists are in Matthew 10:2-4, Mark 3:16-19, Luke 6:14-16 and Acts 1:13. The man who is named first stands on the left. The number under a man is his place in Matthew. The colours were added for the drawing: in every list the first four, the next four and the last ones are the same men, in a somewhat different order. Number 10 has two names. Many take them for one man, but the text does not say so.'),
+    note: t('四份名单在马太福音 10:2-4、马可福音 3:16-19、路加福音 6:14-16 和使徒行传 1:13。名单先写谁，谁就站在左边。人下面的数字是他在马太福音里的位置。颜色是画图的时候加的：在每份名单里，头四个、中间四个和后面几个都是同样的人，先后有些不同。10 号有两个名字。许多人认为这是同一个人，经文没有这样说。英文译本 WEB 在马太福音 10:3 还写了 Lebbaeus 这个名字。使徒行传少了加略人犹大。', 'The four lists are in Matthew 10:2-4, Mark 3:16-19, Luke 6:14-16 and Acts 1:13. The man who is named first stands on the left. The number under a man is his place in Matthew. The colours were added for the drawing: in every list the first four, the next four and the last ones are the same men, in a somewhat different order. Number 10 has two names. Many take them for one man, but the text does not say so. In Matthew 10:3 the World English Bible also gives him the name Lebbaeus. Acts leaves out Judas Iscariot.'),
     facts: names,
   };
 }
@@ -82,7 +85,7 @@ export function seven(): Sheet {
     // A door that stands open.
     [[196, A], [212, A], [214.5, A - 3], [214, 17], [216, 14.6], [246, 14], [248.6, 16.6], [249, 40], [249, A - 2], [251, A + 1], [268, A + 7], [270.6, A + 5], [270, 26], [268, 23], [252, 17], [251.6, 20], [252, 40], [254, A - 6], [262, A], [300, A], [314, 74], [317, 100], [316, 126], [306, B]],
     // A shepherd’s staff and a sheep.
-    [[306, B], [299, B - 2], [298, 112], [296, 94], [289, 83], [279, 84], [277, 94], [282, 96], [284, 90], [289, 93], [292, 112], [292, B - 2], [286, B], [272, B], [267, B - 3], [266, 128], [270, 120], [267, 111], [260, 110], [257, 102], [251, 107], [246, 100], [239, 106], [232, 100], [226, 107], [219, 106], [214, 101], [205, 106], [200, 114], [205, 118], [215, 117], [220, 126], [222, B - 1], [227, B - 1], [229, 128], [243, 130], [257, 128], [258, B - 1], [254, B + 4], [230, B + 5], [196, B]],
+    [[306, B], [299, B - 2], [298, 112], [296, 94], [289, 83], [279, 84], [277, 94], [282, 96], [284, 90], [289, 93], [292, 112], [292, B - 2], [286, B], [272, B], [267, B - 3], [266, 128], ...[[263, 116], [254, 110], [243, 107.5], [232, 107.5], [222, 109.5]].flatMap(([x, y], i): P[] => oval(x, y, 6, 7.5, i ? -20 : 40, -165, 8)), [214, 101], [205, 106], [200, 114], [205, 118], [215, 117], [220, 126], [222, B - 1], [227, B - 1], [229, 128], [243, 130], [257, 128], [258, B - 1], [254, B + 4], [230, B + 5], [196, B]],
     // The mouth of a tomb, open, and the round stone beside it.
     [[196, B], [178, B], [176, 113], [166, 95], [150, 90], [134, 97], [127, 114], [125, B - 1], [112, B], [98, 136], [91, 124], [97, 111], [110, 108], [119, 118], [117, 131], [105, B - 1], [84, B], [52, B]],
     // A road that runs out to the hills.
@@ -113,7 +116,7 @@ export function seven(): Sheet {
     fact(t('道路', 'The way'), t('“我就是道路、真理、生命。”多马问，怎么知道那条路。这是耶稣被捕的那个晚上。', '“I am the way, the truth, and the life.” Thomas has asked how they can know the way. It is the night of the arrest.'), ['John 14:5-6']),
     fact(t('葡萄树', 'A vine'), t('“我是葡萄树，你们是枝子。”同一个晚上，他对门徒说。', '“I am the vine. You are the branches.” He says it to his disciples on the same night.'), ['John 15:1-5']),
   ];
-  const spots: [number, number, string][] = [[44, 15, '6:35'], [134, 14, '8:12'], [232, 44, '10:9'], [238, 84, '10:11'], [151, 118, '11:25'], [34, 156, '14:6'], [168, 158, '15:5']];
+  const spots: [number, number, string][] = [[44, 12, '6:35'], [134, 14, '8:12'], [293, 25, '10:9'], [238, 84, '10:11'], [151, 118, '11:25'], [34, 153, '14:6'], [168, 158, '15:5']];
   return {
     id: 'seven-i-am', kind: 'sheet', w: 320, h: 226, whole: true, art: css + lines.map((p, i) => step(i + 1, under[i] + pull(p, i + 1))).join(''),
     labels: spots.map(([x, y, knot], i): Label => ({ x, y, text: facts[i].name, side: 'c', bare: true, knot, facts: [i + 1] })),
@@ -129,7 +132,8 @@ export function seven(): Sheet {
 export function asked(): Sheet {
   const [CX, CY, RX, RY] = [160, 150, 118, 40]; // the ring on the ground, seen from a little above
   const flat = RY / RX;
-  const learned = () => robe([LOW, DOWN]) + [-3, 3].map((x) => wash('paper', [[x - 1.2, -36], [x + 1.2, -36], [x + 1.4, -4], [x - 1.4, -4]], false, [0, 0])).join('');
+  // In a long robe with one light hem.
+  const learned = () => robe([LOW, DOWN]) + wash('paper', [[-8.5, -8], [8.5, -8], [8.8, -4.4], [-8.8, -4.4]], false, [0, 0]);
   const three = () => at(-17, -2, learned(), 0.66) + at(17, -2, learned(), 0.68) + at(0, 2, learned(), 0.72);
   const groups = [
     row([[-21, 1.4], [21, 1.45]], -2) + row([[-7, 1.5], [8, 1.4]], 2), three(), row([[-8, 1.6], [9, 1.5]], 0), three(), at(0, 0, robe([LOW, OUT]), 0.98),
@@ -161,8 +165,8 @@ export function asked(): Sheet {
     labels: [said(56, 92, '“名叫耶稣”', '“a man called Jesus”', 1), said(110, 56, '“是个先知”', '“a prophet”', 2), said(256, 66, '“问他吧”', '“Ask him”', 3), said(264, 190, '“如今能看见了”', '“now I see”', 4), said(172, 172, '“主啊，我信！”', '“Lord, I believe!”', 5)],
     walk: t('你来问', 'You ask the questions'),
     title: t('一次又一次被问', 'Asked again and again'),
-    lead: t('中间的人生来看不见，洗了以后能看见了。别人轮流来问他。', 'The man in the middle was born blind. He washed, and now he can see. Others take turns to ask him.'),
-    note: t('约翰没有说他们站成一圈；画成一圈，是为了看出他们一个接一个来问。人的样子和多少是猜的。约翰福音 9:18 和 9:22 说问父母的是“犹太人”，这里指一些有权的人；这个人和他父母也都是犹太人。短的红线从说话的人那里出来，上面的话是缩短的。', 'John does not say that they stood in a ring. The ring shows that they come one after another. How the people look, and how many there are, is a guess. In John 9:18 and 9:22 it is “the Jews” who question the parents; here that means some people in power. The man and his parents were Jews too. The short red line comes from the one who speaks, and the words above it are shortened.'),
+    lead: t('中间的人生来看不见，现在能看见了。别人轮流来问他，也问他的父母。', 'The man in the middle was born blind. Now he can see. Others take turns to ask him, and they question his parents too.'),
+    note: t('约翰没有说他们站成一圈；画成一圈，是为了看出他们一个接一个出场。人的样子和多少是猜的。约翰福音 9:18 和 9:22 说问父母的是“犹太人”，这里指一些有权的人；这个人和他父母也都是犹太人。短的红线从说话的人那里出来，上面的话是缩短的。', 'John does not say that they stood in a ring. The ring shows that they come one after another. How the people look, and how many there are, is a guess. In John 9:18 and 9:22 it is “the Jews” who question the parents; here that means some people in power. The man and his parents were Jews too. The short red line comes from the one who speaks, and the words above it are shortened.'),
     facts: [
       fact(t('邻舍', 'The neighbors'), t('他说，有一个人名叫耶稣，和泥抹他的眼睛。他去一洗，就看见了。', 'He says that “a man called Jesus” made mud and put it on his eyes. He washed, and then he could see.'), ['John 9:8-11'], t('眼睛怎么开的？', 'How were your eyes opened?')),
       fact(t('法利赛人', 'The Pharisees'), t('他们说到耶稣，起了纷争，就问他怎样看。他说：“是个先知。”', 'They do not agree about Jesus, and they ask the man. He says, “He is a prophet.”'), ['John 9:13-17'], t('他是怎样的人？', 'What do you say?')),
@@ -186,7 +190,7 @@ export function bethany(): Sheet {
   const cave = wash('shade', rock, false, [0, 0]) + ink(rock, 1.7) + `<path class="door" d="M279 ${S}L280 ${S - 23}L287 ${S - 32}L297 ${S - 32}L304 ${S - 23}L305 ${S}Z"/>`;
   const stone = (x: number) => wash('paper', oval(x, S - 15, 16, 15.6, 0, 340, 16), true, [0, 0]) + ink(oval(x, S - 15, 16, 15.6, 0, 360, 17), { w: 1.7, taper: 0 }) + ink([[x - 6, S - 21], [x + 2, S - 23]], 1);
   const paths: P[][] = [
-    [[44, S - 6], [60, 142], [66, 104], [76, 76], [92, 62]], [[92, 62], [116, 71], [146, 70], [178, 71]], [[178, 71], [188, 76], [186, 92], [178, 108], [174, 126]], [[174, 126], [173, 142], [176, 158], [180, S - 4]],
+    [[52, S - 6], [72, 146], [79, 108], [82, 80], [92, 62]], [[92, 62], [116, 71], [146, 70], [178, 71]], [[178, 71], [188, 76], [186, 92], [178, 108], [174, 126]], [[174, 126], [173, 142], [176, 158], [180, S - 4]],
   ];
   const line = (i: number) => thread(paths[i], { w: 3, taper: 0.05 });
   const until = (n: number, art: string, more = ' a8-pass') => `<g data-gone="${n}" class="a8-off${more}">${art}</g>`;
@@ -198,16 +202,15 @@ export function bethany(): Sheet {
     until(3, stone(246)),
     // Beyond the Jordan: Jesus and those with him. When he has gone, no one is left there.
     until(3, at(128, N, jesus(), 0.84) + row([[147, 1.2], [159, 1.3], [171, 1.2]], N)),
-    until(4, row([[66, 1.45], [79, 1.4]], S)),
+    until(4, row([[70, 1.45], [83, 1.4]], S)),
     step(1, line(0) + until(3, at(92, N, person(), 1.2))), step(2, line(1) + sun(30, 15) + sun(58, 15)),
     step(3, line(2) + arrow(paths[2], 0.8, 8) + until(4, at(194, 148, flip(jesus()), 0.74) + row([[211, 1.05], [222, 1.1], [233, 1]], 148)) + until(6, stone(292))),
-    step(4, line(3) + [62, 92, 194, 224].map((x) => sun(x, S + 27)).join('') + until(5, at(180, S, flip(jesus(OUT)), 0.92) + row([[204, 1.35], [217, 1.25]], S) + at(144, S, person(), 1.5) + at(66, S, person(), 1.45))),
+    step(4, line(3) + [62, 92, 194, 224].map((x) => sun(x, S + 27)).join('') + until(5, at(180, S, flip(jesus(OUT)), 0.92) + row([[204, 1.35], [217, 1.25]], S) + at(144, S, person(), 1.5) + rect('paper', 25, S - 21, 11, 21, 1.2) + at(30.5, S, sits(), 0.86))),
     // Mary at his feet, and those who came with her. He weeps too.
     step(5, until(6, at(180, S, flip(jesus([[5, -35], [10, -38], [4.6, -45]])), 0.92) + at(153, S, kneels(), 1.15) + row([[112, 1.3], [127, 1.4]], S, weeping) + row([[204, 1.35], [217, 1.25]], S))),
-    step(6, stone(246) + at(200, S, jesus(OUT), 0.92) + at(292, S - 1, wash('paper', wrapped, true, [0, 0]) + ink(wrapped, 1.3) + [-17, -11, -5].map((y) => ink([[-6.2, y], [6.2, y - 2.2]], 0.9)).join('') + dot(0, -31, 4.4))),
-    step(6, until(7, row([[124, 1.35], [138, 1.45], [154, 1.4], [170, 1.35]], S))),
-    // Some lift up their hands; others go away and tell it.
-    step(7, row([[118, 1.25], [135, 1.35], [152, 1.25], [169, 1.3]], S, calling) + row([[72, 1.3], [87, 1.35]], S, () => flip(person()))),
+    step(6, stone(246) + until(7, at(200, S, jesus(OUT), 0.92) + at(292, S - 1, wash('paper', wrapped, true, [0, 0]) + ink(wrapped, 1.3) + [-17, -11, -5].map((y) => ink([[-6.2, y], [6.2, y - 2.2]], 0.9)).join('') + dot(0, -31, 4.4)) + row([[124, 1.35], [138, 1.45], [154, 1.4], [170, 1.35]], S))),
+    // Lazarus stands outside between two others. Some lift up their hands; others go away and tell it.
+    step(7, at(182, S, jesus(), 0.92) + row([[203, 1.4], [214, 1.55], [225, 1.4]], S) + row([[108, 1.25], [123, 1.35], [138, 1.25], [154, 1.3]], S, calling) + row([[70, 1.3], [84, 1.35]], S, () => flip(person()))),
   ].join('');
   const word = (x: number, y: number, zh: string, en: string, f: number): Label => ({ x, y, text: t(zh, en), side: 'c', bare: true, facts: [f] });
   return {
@@ -225,9 +228,9 @@ export function bethany(): Sheet {
       fact(t('口信', 'The message'), t('他的两个姊妹打发人去告诉耶稣：“主啊，你所爱的人病了。”', 'His two sisters send word to Jesus: “Lord, behold, he for whom you have great affection is sick.”'), ['John 11:1-3'], t('送信去', 'Send word')),
       fact(t('又住了两天', 'Two more days'), t('约翰说，耶稣爱马大、马利亚和拉撒路。他在所在的地方又住了两天。', 'John says that Jesus loved Martha, Mary and Lazarus. He stayed two more days where he was.'), ['John 11:5-6'], t('他来吗？', 'Is he coming?')),
       fact(t('往犹太去', 'Back to Judea'), t('耶稣说，再往犹太去。他告诉门徒，拉撒路死了。', 'Jesus says that they will go to Judea again. He tells his disciples that Lazarus is dead.'), ['John 11:7-15'], t('两天以后', 'After two days')),
-      fact(t('已经四天', 'Four days already'), t('拉撒路在坟墓里已经四天。马大出来迎接耶稣。耶稣说：“你兄弟必然复活。”', 'Lazarus has been in the tomb four days. Martha goes out to meet Jesus. He says, “Your brother will rise again.”'), ['John 11:17-23'], t('到了伯大尼', 'Reach Bethany')),
+      fact(t('已经四天', 'Four days already'), t('拉撒路在坟墓里已经四天。马大出来迎接耶稣。耶稣说：“你兄弟必然复活。”', 'Lazarus has been in the tomb four days. Martha goes out to meet Jesus. He says, “Your brother will rise again.”'), ['John 11:17-23'], t('快到伯大尼', 'Near Bethany')),
       fact(t('耶稣哭了', 'Jesus wept'), t('马利亚俯伏在他脚前。她哭，和她同来的人也哭。耶稣也哭了。', 'Mary falls down at his feet. She weeps, and those who came with her weep. Jesus weeps too.'), ['John 11:32-35'], t('马利亚来了', 'Mary comes')),
-      fact(t('“拉撒路出来！”', '“Lazarus, come out!”'), t('石头挪开了。耶稣大声叫他，他就出来了，手脚裹着布。', 'The stone is taken away. Jesus calls him in a loud voice, and he comes out, his hands and feet wrapped.'), ['John 11:41-44'], t('到坟墓去', 'To the tomb')),
+      fact(t('“拉撒路出来！”', '“Lazarus, come out!”'), t('石头挪开了。耶稣大声叫他，他就出来了，手脚裹着布。耶稣说：“解开，叫他走！”', 'The stone is taken away. Jesus calls him, and he comes out, wrapped in cloths. Jesus says, “Free him, and let him go.”'), ['John 11:41-44'], t('到坟墓去', 'To the tomb')),
       fact(t('那日以后', 'After that day'), t('来看马利亚的犹太人，有许多信了耶稣。祭司长和法利赛人却商议要杀他。', 'Many of the Jews who had come to Mary believed in Jesus. The chief priests and the Pharisees planned to put him to death.'), ['John 11:45-53'], t('以后呢？', 'And then?')),
     ],
   };
