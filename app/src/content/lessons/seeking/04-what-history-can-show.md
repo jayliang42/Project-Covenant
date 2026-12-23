@@ -47,7 +47,7 @@ check:
     section: 4
     options:
       - { zh: "路加福音里别的记载也都不可信", en: "Nothing else in the Gospel of Luke can be trusted either" }
-      - { zh: "更早的那次登记一定没有发生过", en: "An earlier census certainly never took place at all" }
+      - { zh: "更早的那次登记并没有发生过", en: "An earlier census in Judea did not take place" }
       - { zh: "这是一个难处，解释还没有证实", en: "This is a difficulty, and no explanation is confirmed" }
     answer: 2
     explain: { zh: "说路加写错了，理由很实在。说有一次更早的登记，目前缺少别的证据，可是没有找到证据也不等于没有发生。一处有难处，别处还要一处一处地查。", en: "There are solid reasons for saying that Luke made a mistake. An earlier census has no other evidence so far, though a lack of evidence does not show that it never happened. One difficulty does not settle the rest of the book, which has to be checked place by place." }
@@ -58,7 +58,7 @@ check:
       - left: { zh: "一位亚兰王立碑夸耀战功", en: "A king of Aram boasted of his victories on a stone" }
         right: { zh: "有实物，可以去博物馆看", en: "The object exists and can be seen in a museum" }
       - left: { zh: "居里扭在叙利亚办过登记", en: "Quirinius held a census in Syria" }
-        right: { zh: "没有实物，要比较古人的记载", en: "Ancient writings have to be compared" }
+        right: { zh: "要比较古人留下的几种记载", en: "Ancient writings have to be compared" }
       - left: { zh: "基督为我们的罪死了", en: "Christ died for our sins" }
         right: { zh: "历史的方法不能判断", en: "The methods of history cannot decide" }
     explain: { zh: "三句话讲的事不同，查的方法也不同。第三句讲的是耶稣的死在神面前有什么意义，这不是历史学能量度的。", en: "The three statements are of different kinds, so they are examined in different ways. The third is about what the death of Jesus means before God, and history has no way to measure that." }
@@ -74,7 +74,7 @@ sources:
   - label: { zh: "耶利哥的青铜时代城墙（Kennedy，Religions 期刊，2023）", en: "The Bronze Age Destruction of Jericho, Archaeology, and the Book of Joshua (Kennedy, Religions, 2023)" }
     url: "https://www.mdpi.com/2077-1444/14/6/796"
     kind: reference
-    supports: { zh: "现代考古学者中流行的看法是，约书亚记的记载与耶利哥的发掘不合；作者本人不同意这个看法", en: "The prevailing view among modern archaeologists is that the account in Joshua contradicts the finds at Jericho; the author himself disagrees" }
+    supports: { zh: "现代考古学者中流行的看法是，约书亚记的记载与耶利哥的发掘不合；凯尼恩把城的毁灭定在主前 1550 年左右；作者本人反对，定在主前 1400 年左右", en: "The prevailing view among modern archaeologists is that the account in Joshua contradicts the finds at Jericho; Kenyon dated the destruction to around 1550 BC; the author himself argues for about 1400 BC" }
   - label: { zh: "约瑟夫《犹太古史》18.1-5（Whiston 英译）", en: "Josephus, Antiquities 18.1-5 (Whiston translation)" }
     url: "https://lexundria.com/j_aj/18.1-18.5/wst"
     kind: primary
@@ -103,19 +103,19 @@ He boasts that he killed the king of Israel, and also a king of “the house of 
 
 ## 对不上的地方 | Where things do not fit
 
-博物馆也说，碑文和列王纪的记载互相矛盾。列王纪下说，约兰王和哈薛打仗受了伤，回去养伤。以色列的将领耶户背叛他，用箭射死了他。犹大王亚哈谢也被耶户的人击伤，后来死了（王下 9:14-27）。两位王是谁杀的，两边说得不一样。<br>
-The museum also says that the stone contradicts the account in Kings. 2 Kings says that King Joram was wounded in battle with Hazael and went home to recover. Jehu, a commander of Israel, rebelled and shot him with an arrow. Jehu’s men also struck Ahaziah, king of Judah, who died later (2 Kings 9:14-27). The two accounts disagree about who killed the two kings.
+博物馆也说，碑文和列王纪的记载互相矛盾。列王纪下说，以色列的将领耶户射死了约兰王，他的人又击伤犹大王亚哈谢，亚哈谢后来死了（王下 9:14-27）。两位王是谁杀的，两边说得不一样。<br>
+The museum also says that the stone contradicts the account in Kings. 2 Kings says that Jehu, a commander of Israel, shot King Joram, and that his men struck Ahaziah, king of Judah, who died later (2 Kings 9:14-27). The two accounts disagree about who killed the two kings.
 
-耶利哥城的难处更大。现代考古学者多半认为，那里挖出来的东西和约书亚记的记载不合。<br>
-The city of Jericho is a harder case. The prevailing view among modern archaeologists is that what was dug up there does not agree with the book of Joshua.
+现代考古学者多半认为，耶利哥的发现也和约书亚记不合。凯尼恩发掘以后说，那座城在主前 1550 年左右就毁了，比约书亚的时候早。来源里列出的那篇文章反对这个看法。<br>
+The prevailing view among modern archaeologists is that the finds at Jericho do not agree with the book of Joshua either. Kathleen Kenyon, who dug there, said that the city was destroyed in about 1550 BC, before the time of Joshua. The article listed in the sources argues against this view.
 
 ## 路加写的登记 | The census in Luke
 
 路加福音说，耶稣出生的时候有一次人口登记，那时居里扭作叙利亚巡抚（路 2:1-7）。马太福音说，耶稣生在希律王的时候（太 2:1）；路加的故事也从希律的时候讲起（路 1:5）。<br>
 The Gospel of Luke says that there was a census when Jesus was born, while Quirinius was governor of Syria (Luke 2:1-7). The Gospel of Matthew says that Jesus was born in the days of King Herod (Matthew 2:1), and Luke’s own story also begins in Herod’s time (Luke 1:5).
 
-一般认为，希律大约死在主前 4 年。犹太史家约瑟夫也写到居里扭的登记，那是在主后 6 年左右。许多人的结论是路加写错了。<br>
-Herod is commonly thought to have died around 4 BC. The Jewish historian Josephus also writes of a census under Quirinius, and it was in about AD 6. Many people conclude that Luke made a mistake.
+一般认为，希律大约死在主前 4 年。犹太史家约瑟夫写到的居里扭登记，在主后 6 年左右。许多人的结论是路加写错了。<br>
+Herod is commonly thought to have died around 4 BC. The census under Quirinius that the Jewish historian Josephus describes was in about AD 6. Many people conclude that Luke made a mistake.
 
 有些学者说，路加那句希腊文可以译成居里扭作巡抚“以前”的登记。另一些学者觉得这样读很勉强。<br>
 Some scholars say that Luke’s Greek can mean a census “before” Quirinius was governor. Others find this reading strained.

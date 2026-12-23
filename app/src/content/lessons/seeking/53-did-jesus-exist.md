@@ -3,7 +3,7 @@ title:
   zh: "耶稣在历史上真的存在过吗？"
   en: "Did Jesus exist in history?"
 summary:
-  zh: "这一课看最早提到耶稣的几份文字，也听一位不相信耶稣活过的学者怎样说。最后问，历史能把我们带到多远。"
+  zh: "这一课看最早提到耶稣的几份文字，也听一位怀疑耶稣是否活过的学者怎样说。最后问，历史能把我们带到多远。"
   en: "This lesson looks at the earliest writings that mention Jesus, and listens to a scholar who doubts that he ever lived. It ends by asking how far history can take us."
 unit: history
 order: 4
@@ -51,15 +51,15 @@ check:
       - { zh: "是帮助：这说明彼得不是一个信徒", en: "It is a help: it shows that Peter was not really a believer" }
       - { zh: "没有影响：这一节没有提到主的弟兄", en: "It has no effect: the verse does not mention the Lord’s brothers" }
     answer: 0
-    explain: { zh: "如果所有信徒都是“主的弟兄”，就不必把他们同使徒和彼得分开来说。这是把这句话理解为耶稣家人的一个理由。卡里尔在他的书里另有解释。", en: "If every believer were a “brother of the Lord”, there would be no need to name them apart from the apostles and Peter. This is one reason for taking the words to mean the family of Jesus. Carrier offers his own explanation in his book." }
-  - q: { zh: "有历史学者说，早期的信徒不会编出一位被钉死的弥赛亚。这个理由能支持哪一句话？", en: "Some historians say that early believers would not have made up a crucified Messiah. Which statement does this support?" }
+    explain: { zh: "如果所有信徒都是“主的弟兄”，就不必把他们同使徒和彼得分开来说。这是把这句话理解为耶稣家人的一个理由。卡里尔说，别人可能提出的反对，他的书里都有回答；这里列出的文章没有讲到这一节。", en: "If every believer were a “brother of the Lord”, there would be no need to name them apart from the apostles and Peter. This is one reason for taking the words to mean the family of Jesus. Carrier says that his book answers the objections people might raise; the article listed here does not discuss this verse." }
+  - q: { zh: "叶尔曼说，没有人会编出一位被仇敌杀死的弥赛亚。这个理由能支持哪一句话？", en: "Bart Ehrman says that nobody would make up a Messiah who was killed by his enemies. Which statement does this support?" }
     section: 4
     options:
       - { zh: "耶稣就是犹太人等候的弥赛亚", en: "Jesus was the Messiah whom the Jewish people awaited" }
       - { zh: "耶稣死后第三天从坟墓里复活", en: "Jesus rose from the grave on the third day after he died" }
       - { zh: "耶稣被处死不像是编造出来的", en: "The execution of Jesus does not look like an invention" }
     answer: 2
-    explain: { zh: "这个理由只讲到他的死。人不愿意编的事，多半是真的发生过，因为他们没有办法绕开。它不能说明他是不是弥赛亚，也不能说明他有没有复活。", en: "The argument reaches only as far as his death. People tend to report an awkward fact because they cannot avoid it. It does not show whether he was the Messiah or whether he rose." }
+    explain: { zh: "这个理由只讲到他的死。让自己为难的事，人还是会讲出来，往往是因为绕不开。它不能说明他是不是弥赛亚，也不能说明他有没有复活。", en: "The argument reaches only as far as his death. People tend to report an awkward fact because they cannot avoid it. It does not show whether he was the Messiah or whether he rose." }
   - q: { zh: "从“耶稣确实活过”可以直接推出什么？", en: "What follows directly from “Jesus really lived”?" }
     section: 5
     options:
@@ -88,7 +88,7 @@ sources:
   - label: { zh: "重新评估约瑟夫论雅各（N. P. L. Allen，西北大学）", en: "Josephus on James the Just? A re-evaluation (N. P. L. Allen, North-West University)" }
     url: "https://repository.nwu.ac.za/handle/10394/28352"
     kind: reference
-    supports: { zh: "少数看法：提到雅各的那一句可能也是基督徒加上的", en: "A minority view: the sentence about James may also be a Christian addition" }
+    supports: { zh: "作者认为，提到雅各的那一句可能是基督徒加上的", en: "The author argues that the sentence about James may be a Christian addition" }
   - label: { zh: "塔西佗《编年史》15.44（Perseus）", en: "Tacitus, Annals 15.44 (Perseus)" }
     url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0078%3Abook%3D15%3Achapter%3D44"
     kind: primary
@@ -104,7 +104,7 @@ sources:
   - label: { zh: "耶稣存在过吗？历史学者叶尔曼的看法（NPR，2012）", en: "Did Jesus Exist? A Historian Makes His Case (NPR, 2012)" }
     url: "https://www.nhpr.org/2012-04-01/did-jesus-exist-a-historian-makes-his-case"
     kind: primary
-    supports: { zh: "各种信仰的学者大多接受耶稣活过；保罗认识雅各和彼得；没有人会编造被仇敌杀死的弥赛亚；福音书有些地方不合历史", en: "Widely accepted among scholars of all faiths; Paul knew James and Peter; nobody would invent a Messiah killed by his enemies; the Gospels portray Jesus in some ways that are not historical" }
+    supports: { zh: "报道说，各种信仰的学者大多接受耶稣活过；叶尔曼说，保罗认识雅各和彼得，没有人会编造被仇敌杀死的弥赛亚；福音书有些地方不合历史", en: "The report says that this is widely accepted among scholars of all faiths; Ehrman says that Paul knew James and Peter; nobody would invent a Messiah killed by his enemies; the Gospels portray Jesus in some ways that are not historical" }
   - label: { zh: "叶尔曼访谈（INDY Week）", en: "Interview with Bart Ehrman (INDY Week)" }
     url: "https://indyweek.com/news/culture/books/complete-interview-bart-ehrman/"
     kind: primary
@@ -125,8 +125,8 @@ Paul says that he stayed with Peter in Jerusalem for fifteen days, and that he a
 
 ## 两位教外的作者 | Two writers outside the church
 
-犹太史家约瑟夫的《犹太古史》大约写于主后 94 年。书里说，有一个人被处死，他是“称为基督的耶稣的兄弟，名叫雅各”。少数学者怀疑这一句。书里还有一段专讲耶稣。多数学者认为，那一段原是约瑟夫写的，基督徒后来加了一些话。<br>
-The Jewish historian Josephus wrote his Antiquities in about AD 94. He says that a man was put to death who was “the brother of Jesus, who was called Christ, whose name was James”. A few scholars doubt this sentence. The book also has a passage about Jesus himself. Most scholars think that Josephus wrote it and that Christians later added some words.
+犹太史家约瑟夫的《犹太古史》大约写于主后 94 年。书里说，有一个人被处死，他是“称为基督的耶稣的兄弟，名叫雅各”。有的学者怀疑这一句。书里还有一段专讲耶稣。多数学者认为，那一段原是约瑟夫写的，基督徒后来加了一些话。<br>
+The Jewish historian Josephus wrote his Antiquities in about AD 94. He says that a man was put to death who was “the brother of Jesus, who was called Christ, whose name was James”. Some scholars doubt this sentence. The book also has a passage about Jesus himself. Most scholars think that Josephus wrote it and that Christians later added some words.
 
 罗马史家塔西佗的《编年史》，在 115 到 120 年左右发表。他说，基督在提庇留作皇帝的时候被彼拉多处死。他没有说这是从哪里知道的。<br>
 The Roman historian Tacitus published his Annals between 115 and about 120. He says that Christ was put to death by Pilate when Tiberius was emperor. He does not say how he knew this.
@@ -138,8 +138,8 @@ The scholar Richard Carrier doubts that Jesus ever lived. He thinks it more like
 
 ## 多数学者的理由 | Why most scholars disagree
 
-叶尔曼是研究新约的历史学者，他自己已经不信基督教。他说，各种信仰的学者大多接受耶稣活过。他的一个理由是，犹太人盼望的弥赛亚是得胜的王，没有人会编出一位受辱、被仇敌杀死的弥赛亚。<br>
-Bart Ehrman is a historian of the New Testament who no longer holds the Christian faith. He says that scholars of all faiths widely accept that Jesus lived. One of his reasons is this: the Messiah was expected to be a king who wins, and nobody would invent one who was humiliated and killed by his enemies.
+研究新约的学者叶尔曼写书说明耶稣活过，他自己已经不信基督教。一篇 NPR 电台的报道说，各种信仰的学者大多接受这个结论。叶尔曼的一个理由是，犹太人盼望的弥赛亚是得胜的王，没有人会编出一位受辱、被仇敌杀死的弥赛亚。<br>
+Bart Ehrman, a New Testament scholar who no longer holds the Christian faith, wrote a book to show that Jesus lived. An NPR radio report says that scholars of all faiths widely accept this conclusion. One of Ehrman’s reasons is this: the Messiah was expected to be a king who wins, and nobody would invent one who was humiliated and killed by his enemies.
 
 ## 历史能走多远 | How far history goes
 

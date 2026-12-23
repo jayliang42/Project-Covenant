@@ -34,15 +34,15 @@ check:
       - { zh: "看译者译的时候，手边用的是哪种文字", en: "See which language the translators had in front of them" }
       - { zh: "看译本出版得早不早，年代越早就越准", en: "See how old a translation is, since older is more exact" }
     answer: 1
-    explain: { zh: "译者若照希伯来文和希腊文来译，中间就没有几十层。若照另一种译本来译，就多了一层。译本的前言常常写明这一点。", en: "If translators work from the Hebrew and Greek, there are no dozens of steps in between. If they work from another translation, there is one more step. The preface of a Bible often says which it was." }
+    explain: { zh: "译者若照希伯来文和希腊文来译或核对，中间就没有几十层。若只照另一种译本来译，就多了一层。译本的前言常常写明这一点。", en: "If translators work from the Hebrew and Greek, or check against them, there are no dozens of steps in between. If they work only from another translation, there is one more step. The preface of a Bible often says which it was." }
   - q: { zh: "有人争论《和合本》是不是从英文译的。根据当时大会和委员会的记录，哪一句最稳妥？", en: "People have argued over whether the Chinese Union Version was made from English. Going by the records of the conference and the committee, which statement is safest?" }
     section: 2
     options:
-      - { zh: "它完全照英文译，没有查过希腊文", en: "It was made wholly from English, with no use of Greek" }
-      - { zh: "它完全照原文译，没有看过英文本", en: "It was made wholly from the originals, with no English" }
-      - { zh: "它以原文为根据，也很看重英文本", en: "It was based on the originals, with much use of English" }
+      - { zh: "它照英文本译，没有查对希腊文", en: "It was made from an English version, and the Greek was not consulted" }
+      - { zh: "它照原文译，没有参考英文译本", en: "It was made from the originals, and no English version was used" }
+      - { zh: "它依据原文，也参考了别的译本", en: "It followed the originals, and other versions were used as well" }
     answer: 2
-    explain: { zh: "大会定下了依据的原文；当时也有建议，要在起稿时看重英文《修订本》对原文的理解。委员会里又有人专门讨论希腊文。两种极端的说法都和记录不合。", en: "The conference settled which original text to follow. It was also recommended that weight be given to the English Revised Version as a guide to its meaning. A committee dealt with the Greek text. Neither extreme fits the records." }
+    explain: { zh: "大会定下了依据的原文；当时也有建议，要在起稿时看重英文《修订本》对原文的理解。另有委员会讨论希腊文。实际起稿又多用北京官话译本。两种极端的说法都和记录不合。", en: "The conference settled which original text to follow. It was also recommended that weight be given to the English Revised Version as a guide to its meaning. A committee dealt with the Greek text. In practice the drafts also leaned on the Peking Version. Neither extreme fits the records." }
   - type: order
     q: { zh: "《钦定本》约翰一书 5:7 讲“父、道、圣灵”的那句话是怎样来的？请按先后排好。", en: "How did the words about “the Father, the Word, and the Holy Ghost” come into 1 John 5:7 in the King James Version? Put the steps in order." }
     section: 3
@@ -51,7 +51,7 @@ check:
       - { zh: "这句话进了拉丁文圣经的抄本", en: "The words enter copies of the Latin Bible" }
       - { zh: "这句话印进希腊文新约", en: "The words are printed in the Greek New Testament" }
       - { zh: "《钦定本》把它译成英文", en: "The King James translators put it into English" }
-    explain: { zh: "走样的地方在抄写，不在翻译：《钦定本》的译者照手里的希腊文译得没有错。后来的人比较了更多抄本，才把这句话拿掉。基督徒相信三位一体，另有别的经文作根据。", en: "The change came in through copying. The King James translators rendered the Greek in front of them correctly. The words were removed when people had compared more manuscripts. Christians who believe in the Trinity base it on other passages." }
+    explain: { zh: "这句话先加进拉丁文圣经，又从拉丁文进了希腊文。《钦定本》的译者照手里的希腊文译，译得没有错。后来的人比较了更多抄本，才把这句话拿掉。基督徒相信三位一体，另有别的经文作根据。", en: "The words first entered the Latin Bible, and passed from Latin into Greek. The King James translators rendered the Greek in front of them correctly. The words were removed when people had compared more manuscripts. Christians who believe in the Trinity base it on other passages." }
   - q: { zh: "《和合本》在路加福音 2:14 用小字注明“有古卷：喜悦归与人”。译者这样做，是告诉读者什么？", en: "At Luke 2:14 the Chinese Union Version notes in small print that some ancient copies read “good will toward men”. What are the translators telling the reader?" }
     section: 4
     options:
@@ -75,11 +75,11 @@ sources:
   - label: { zh: "《ESV》译本前言（Crossway）", en: "Preface to the English Standard Version (Crossway)" }
     url: "https://www.esv.org/preface/"
     kind: primary
-    supports: { zh: "译文依据希伯来文的马所拉经文和希腊文新约的校勘本", en: "The translation is based on the Masoretic Hebrew text and on critical editions of the Greek New Testament" }
+    supports: { zh: "以 1971 年的《RSV》为起点，逐字对照原文；依据希伯来文的马所拉经文和希腊文新约的校勘本", en: "The 1971 RSV was the starting point, and each word was weighed against the original languages; based on the Masoretic Hebrew text and on critical editions of the Greek New Testament" }
   - label: { zh: "纪念《和合本》一百周年（Joseph K. Ma，JETS 2019，PDF）", en: "Commemorating the 100th Anniversary of the Chinese Union Version (Joseph K. Ma, JETS 2019, PDF)" }
     url: "https://etsjets.org/wp-content/uploads/2019/09/files_JETS-PDFs_62_62-3_JETS_62.3_453-462_Ma.pdf"
     kind: reference
-    supports: { zh: "大会定下以英文《修订本》背后的原文为依据；有人建议起稿时看重英文《修订本》；另设委员会讨论希腊文；是否译自英文，学者有争论", en: "The conference made the text underlying the English Revised Version the basis; it was recommended that first drafts give it great weight; there was a committee on the Greek text; whether it was translated from English has been debated" }
+    supports: { zh: "大会定下以英文《修订本》背后的原文为依据；实际上主要的底本是 1874 年的北京官话译本；有人建议起稿时看重英文《修订本》；另设委员会讨论希腊文；是否译自英文，学者有争论", en: "The conference made the text underlying the English Revised Version the basis; in practice the Peking Version of 1874 was the primary basis; it was recommended that first drafts give it great weight; there was a committee on the Greek text; whether it was translated from English has been debated" }
   - label: { zh: "约翰一书 5:7 的文本注释（NET 圣经，Bible Gateway）", en: "Text note on 1 John 5:7 (NET Bible, Bible Gateway)" }
     url: "https://www.biblegateway.com/passage/?search=1+John+5%3A7-8&version=NET"
     kind: reference
@@ -96,10 +96,10 @@ sources:
     url: "https://ccat.sas.upenn.edu/nets/edition/30-sirach-nets.pdf"
     kind: primary
     supports: { zh: "希伯来文的话译成别的语言，力量就不同了；律法书和先知书也是这样", en: "What was said in Hebrew does not have the same force in another language; the same is true of the Law and the Prophets" }
-  - label: { zh: "《便西拉智训》导论（美国天主教主教团）", en: "Introduction to Sirach (United States Conference of Catholic Bishops)" }
-    url: "https://bible.usccb.org/bible/sirach/0"
+  - label: { zh: "《便西拉智训》（《天主教百科全书》，New Advent）", en: "Ecclesiasticus (Sirach) (Catholic Encyclopedia, New Advent)" }
+    url: "https://www.newadvent.org/cathen/05263a.htm"
     kind: reference
-    supports: { zh: "作者的孙子在主前 117 年以后把书译成希腊文", en: "The author’s grandson translated the book into Greek after 117 BC" }
+    supports: { zh: "作者的孙子在主前 132 年到埃及，不久以后把书译成希腊文", en: "The author’s grandson came to Egypt in 132 BC and translated the book into Greek not long after" }
 ---
 
 ## 像不像传话游戏 | Is it like the telephone game?
@@ -107,13 +107,13 @@ sources:
 玩传话游戏的时候，每个人只听见前一个人的话，所以越传越走样。许多人以为圣经也是这样，一种语言译成另一种，再译成下一种。<br>
 In the telephone game each player hears only the player before, so the message drifts. Many people think that the Bible came to us in the same way, from one language to the next and then the next.
 
-译本的前言常常写明译者用的是什么。比如英文的《ESV》说，它依据的是希伯来文和希腊文。不过，这些原文也是靠手抄的本子传下来的。<br>
-The preface of a Bible often says what the translators worked from. The English Standard Version, for example, says that it is based on the Hebrew and Greek texts. Those texts, however, have themselves come down to us in handwritten copies.
+译本的前言常常写明译者用的是什么。比如英文的《ESV》说，它从 1971 年的英文译本《RSV》出发，再逐字对照希伯来文、亚兰文和希腊文。这些原文也是靠手抄的本子传下来的。<br>
+The preface of a Bible often says what the translators worked from. The English Standard Version, for example, says that it started from an earlier English version, the RSV of 1971, and was checked word by word against the Hebrew, Aramaic and Greek. Those texts have themselves come down to us in handwritten copies.
 
 ## 《和合本》怎样译成 | How the Chinese Union Version was made
 
-《和合本》在 1919 年出版。1890 年的宣教士大会定下，要以英文《修订本》背后的希伯来文和希腊文为根据。也有人建议，起稿的时候要看重英文《修订本》怎样理解原文。译经的人又有一个专门讨论希腊文的委员会。<br>
-The Chinese Union Version came out in 1919. A conference of missionaries in 1890 decided to base it on the Hebrew and Greek texts behind the English Revised Version. It was also advised that the first drafts give great weight to how the English version understood them. There was a committee for questions about the Greek text.
+《和合本》在 1919 年出版。1890 年的宣教士大会定下，要以英文《修订本》背后的希伯来文和希腊文为根据。实际上，主要的底本是一部更早的中文译本，就是 1874 年译成的北京官话译本。也有人建议，起稿时要看重英文《修订本》的理解。另有委员会专门讨论希腊文。<br>
+The Chinese Union Version came out in 1919. A conference of missionaries in 1890 decided to base it on the Hebrew and Greek texts behind the English Revised Version. In practice, the main basis was an earlier Chinese translation, the Peking Version of 1874. It was also advised that the first drafts give great weight to how the English version understood the text. A committee dealt with questions about the Greek.
 
 ## 一句后来加上的话 | A sentence that was added
 
@@ -133,7 +133,7 @@ The two come from different Greek manuscripts, and the difference is a single le
 
 ## 译者自己的难处 | What a translator admitted
 
-主前二世纪末，便西拉的孙子把祖父的书从希伯来文译成希腊文。他在序言里请读者原谅，因为希伯来文的话译成别的语言，就“没有同样的力量”。他说，律法书和先知书也是这样。<br>
+主前二世纪后期，便西拉的孙子把祖父的书从希伯来文译成希腊文。他在序言里请读者原谅，因为希伯来文的话译成别的语言，就“没有同样的力量”。他说，律法书和先知书也是这样。<br>
 Late in the second century BC, the grandson of Ben Sira translated his grandfather’s book from Hebrew into Greek. In his preface he asks readers to be patient, because what was said in Hebrew “does not have the same force” in another language. He says that this is true of the Law and the Prophets too.
 
 他说的难处今天还在。你可以把两三种译本放在一起读，也可以留意页边的小字。<br>

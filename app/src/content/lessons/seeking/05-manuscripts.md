@@ -50,7 +50,7 @@ check:
       - { zh: "因为后来找到了马可的原稿", en: "Because Mark’s own original was found later" }
       - { zh: "因为抄写的人签名承认加过", en: "Because the copyists signed a confession" }
     answer: 0
-    explain: { zh: "抄本多，差别的总数就多。也因为抄本多，后来加上的话才看得出来。叶尔曼的数字和这一点都是真的，两样要一起看。", en: "More copies means more differences in total. It is also because there are many copies that later additions can be noticed. Ehrman’s point and this one are both true, and they belong together." }
+    explain: { zh: "抄本多，差别的总数就多。也因为抄本多，后来加上的话才看得出来。叶尔曼的数字和这一点都是真的，两样要一起看。", en: "More copies means more differences in total. It is also because there are many copies that later additions can be noticed. Ehrman’s number and this point are both true, and they belong together." }
   - type: match
     q: { zh: "这三个问题，抄本能不能回答？请配对。", en: "Can manuscripts answer these questions? Match them." }
     section: 5
@@ -90,7 +90,7 @@ sources:
   - label: { zh: "叶尔曼访谈（INDY Week）", en: "Interview with Bart Ehrman (INDY Week)" }
     url: "https://indyweek.com/news/culture/books/complete-interview-bart-ehrman/"
     kind: primary
-    supports: { zh: "没有新约的原稿；抄本多半晚了几个世纪，彼此都不同，有时差别很大，多半很小", en: "There are no originals of the New Testament; the copies are usually centuries later and all differ, sometimes in big ways, mostly in little ways" }
+    supports: { zh: "没有新约的原稿；抄本多半晚了几个世纪，彼此都不同；几千份抄本里有几十万处差别，多半很小，有时很大", en: "There are no originals of the New Testament; the copies are usually centuries later and all differ; thousands of manuscripts have hundreds of thousands of differences, mostly small, sometimes big" }
   - label: { zh: "华莱士访谈（The Gospel Coalition）", en: "Interview with Daniel Wallace (The Gospel Coalition)" }
     url: "https://www.thegospelcoalition.org/blogs/justin-taylor/interview-with-daniel-b-wallace-part-4/"
     kind: primary
@@ -120,16 +120,16 @@ You can look through the scroll on the museum’s website.
 
 ## 反对的意见 | The objection
 
-研究新约的学者叶尔曼说，我们没有原稿，只有后来的抄本，多半晚了几个世纪，而且“这些抄本彼此都不同”。他说差别多半很小，有时却很大。<br>
-Bart Ehrman, a New Testament scholar, says that we have no originals, only later copies, usually centuries later, and “these copies are all different from each other”. He says that most of the differences are small, and that some are big.
+研究新约的学者叶尔曼说，我们没有原稿，只有后来的抄本，多半晚了几个世纪，而且“这些抄本彼此都不同”。他说，几千份抄本里有几十万处差别，多半很小，有的很大。<br>
+Bart Ehrman, a New Testament scholar, says that we have no originals, only later copies, usually centuries later, and “these copies are all different from each other”. He says that there are hundreds of thousands of differences in these thousands of copies. Most are small, and some are big.
 
-马可福音的结尾就是大的一处。两部四世纪的抄本到 16:8 就结束了，后来的多数抄本还有 16:9-20。《和合本》也印了这几节。<br>
-The end of Mark is one of the big ones. Two manuscripts of the fourth century stop at 16:8, while most later ones go on with 16:9-20. The Chinese Union Version prints these verses too.
+马可福音的结尾就是大的一处。两部四世纪的抄本到 16:8 就结束了，后来的多数抄本和《和合本》还有 16:9-20。<br>
+The end of Mark is one of the big ones. Two manuscripts of the fourth century stop at 16:8, while most later ones, and the Chinese Union Version, go on with 16:9-20.
 
 福音派学者华莱士说，既改变意思、又可能是原文的差别不到百分之一。它们会影响那一段的教导，不动摇主要的信仰。<br>
 Daniel Wallace, an evangelical scholar, answers that differences which change the meaning and might be original are less than one percent. They affect what that passage teaches, he says, but no main belief depends on them.
 
 ## 经文被人改过吗 | Was the text changed?
 
-有人听说，圣经的经文早就被人改掉了。抄本里确实有改动，也有后来加上的话。四世纪的抄本今天还在，可以拿来和现在的圣经一节一节地对照。<br>
-Some people have heard that the text of the Bible was changed long ago. There are indeed changes in the copies, and words that were added later. Copies from the fourth century still exist, and they can be compared with today’s Bible verse by verse.
+有人听说，圣经的经文早就被人改掉了。抄本里确实有改动，也有后来加上的话。四世纪的抄本今天还在，可以拿来和现在的圣经一节一节地对照。更早的改动比较难查，因为那以前的抄本留下来的很少。<br>
+Some people have heard that the text of the Bible was changed long ago. There are indeed changes in the copies, and words that were added later. Copies from the fourth century still exist, and they can be compared with today’s Bible verse by verse. Changes made before then are harder to trace, because few copies survive from that time.

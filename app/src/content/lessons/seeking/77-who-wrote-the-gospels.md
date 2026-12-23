@@ -46,7 +46,7 @@ check:
   - q: { zh: "马太福音 9:9 讲到马太的时候，称他为“他”。单凭这一点，能不能断定作者不是马太？", en: "Matthew 9:9 speaks of Matthew as “he”. Does this alone show that Matthew was not the writer?" }
     section: 3
     options:
-      - { zh: "能，写自己的人一定会说“我”", en: "Yes, a man writing about himself always says “I”" }
+      - { zh: "能，写自己的人会用“我”字", en: "Yes, a man writing about himself says “I”" }
       - { zh: "能，这一节说作者另有其人", en: "Yes, the verse says that someone else wrote the book" }
       - { zh: "不能，写自己也可以用“他”", en: "No, a writer can also call himself “he”" }
     answer: 2
@@ -103,10 +103,10 @@ sources:
     url: "https://bible.usccb.org/bible/mark/0"
     kind: reference
     supports: { zh: "传统说法是写于 70 年以前不久；现代研究常说作者不详，可能在 70 年以后不久", en: "Traditionally dated shortly before 70; modern research often proposes an unknown author, perhaps shortly after 70" }
-  - label: { zh: "新约导论第 10 讲（Dale Martin，耶鲁公开课）", en: "Introduction to the New Testament, lecture 10 (Dale Martin, Open Yale Courses)" }
-    url: "https://oyc.yale.edu/religious-studies/rlst-152/lecture-10"
+  - label: { zh: "新约导论第 6 讲（Dale Martin，耶鲁公开课）", en: "Introduction to the New Testament, lecture 6 (Dale Martin, Open Yale Courses)" }
+    url: "https://oyc.yale.edu/religious-studies/rlst-152/lecture-6"
     kind: reference
-    supports: { zh: "比较马可福音 13 章和路加福音 21:20 讲耶路撒冷的话", en: "Compares what Mark 13 and Luke 21:20 say about Jerusalem" }
+    supports: { zh: "路加用了马可的这段话，又写进圣殿被毁的事，因为他写书时已经知道；马可还不知道", en: "Luke uses this passage from Mark and adds the destruction, because he knew that the temple had been destroyed; Mark did not yet know" }
 ---
 
 ## 书里自己怎样说 | What the books themselves say
@@ -127,16 +127,16 @@ Irenaeus, a bishop of the second century, says that the four writers were Matthe
 
 ## 为什么有人怀疑 | Why some doubt it
 
-叶尔曼说，这些名字是“编书和抄书的人”加的。他指出，耶稣的门徒讲亚兰语，四本书却是用希腊文写的。帕皮亚说马太用希伯来文写书，可是今天的马太福音不像是译出来的。<br>
-Bart Ehrman says that the names were “provided by editors and scribes”. He points out that the disciples of Jesus spoke Aramaic, while the four books are in Greek. Papias says that Matthew wrote in Hebrew, but the Matthew we have does not read like a translation.
+研究新约的学者叶尔曼说，这些名字是“编书和抄书的人”加的。他指出，耶稣的门徒讲亚兰语，四本书却是用希腊文写的。帕皮亚说马太用希伯来文写书，可是今天的马太福音不像是译出来的。<br>
+Bart Ehrman, a New Testament scholar, says that the names were “provided by editors and scribes”. He points out that the disciples of Jesus spoke Aramaic, while the four books are in Greek. Papias says that Matthew wrote in Hebrew, but the Matthew we have does not read like a translation.
 
 天主教作者霍恩为传统说法辩护。他说，有书名的抄本写的都是这几个名字。若是冒名，为什么挑马可和路加这样不出名的人？<br>
 Trent Horn, a Catholic writer, defends the tradition. He says that wherever manuscripts have titles, these are the names. If the names were made up, why choose men as little known as Mark and Luke?
 
 ## 怎样估计年代 | How the dates are estimated
 
-70 年，罗马军队毁了耶路撒冷的圣殿。马可福音里，耶稣说圣殿将被拆毁（可 13:2）。路加福音说得更具体，提到城“被兵围困”（路 21:20）。学者从这样的地方推算年代。<br>
-In 70 the Roman army destroyed the temple in Jerusalem. In Mark, Jesus says that the temple will be torn down (Mark 13:2). Luke is more specific, and speaks of the city “surrounded by armies” (Luke 21:20). Scholars work out the dates from places like these.
+70 年，罗马军队毁了耶路撒冷的圣殿。马可福音里，耶稣说圣殿将被拆毁（可 13:2）。路加福音说得更具体，提到城“被兵围困”（路 21:20）。耶鲁的马丁由此推想，路加写书的时候，已经知道圣殿毁了。<br>
+In 70 the Roman army destroyed the temple in Jerusalem. In Mark, Jesus says that the temple will be torn down (Mark 13:2). Luke is more specific, and speaks of the city “surrounded by armies” (Luke 21:20). From this Dale Martin of Yale infers that when Luke wrote, he already knew that the temple had been destroyed.
 
 常见的估计是，马可约在 70 年，马太和路加约在 80 到 85 年，约翰再晚十年左右。传统说法把马可定在 70 年以前不久。<br>
 A common estimate puts Mark at about 70, Matthew and Luke at about 80 to 85, and John some ten years later. The traditional view puts Mark shortly before 70.

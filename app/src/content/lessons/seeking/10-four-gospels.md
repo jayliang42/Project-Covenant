@@ -27,7 +27,7 @@ reflect:
   - { zh: "你和家人讲起同一件往事，有没有讲得不一样的时候？后来怎样看？", en: "Have you and your family ever told the same old story differently? What did you make of it?" }
   - { zh: "四本书放在一起，比只有一本多了什么，又带来什么难处？", en: "What do four books give that one would not, and what difficulties do they bring?" }
 check:
-  - q: { zh: "施洗约翰责备众人的话，马太福音和路加福音记得几乎一字不差。这说明什么？", en: "Matthew and Luke give John the Baptist’s rebuke in almost the same words. What does this suggest?" }
+  - q: { zh: "施洗约翰责备人的话，马太福音和路加福音记得几乎一字不差。这说明什么？", en: "Matthew and Luke give John the Baptist’s rebuke in almost the same words. What does this suggest?" }
     section: 2
     options:
       - { zh: "两位作者都在河边亲耳听见", en: "Both writers stood by the river and heard him" }
@@ -39,8 +39,8 @@ check:
     section: 3
     options:
       - { zh: "罪状的大意相同，原来的字句不能确定", en: "The charge is the same, but the exact words are uncertain" }
-      - { zh: "写得最长的那一种，就是原来的字句", en: "The longest version must be what the sign said" }
-      - { zh: "字句既然不同，就从来没有这块牌子", en: "As the words differ, there never was such a sign" }
+      - { zh: "写得最长的那一种，就是原来的字句", en: "The longest version is what the sign really said" }
+      - { zh: "字句既然不同，当时就没有这块牌子", en: "As the words differ, there was no such sign" }
     answer: 0
     explain: { zh: "四处都有“犹太人的王”。耶鲁的马丁说，多数学者认为这块牌子是真有的，因为在受难的故事里，这样叫耶稣的是戏弄他的人，不像是基督徒编的。", en: "All four have “the King of the Jews”. Dale Martin of Yale says that most scholars think the sign was real, because in the story of his death it is those who mock Jesus who use this title, and Christian writers would hardly have made it up." }
   - q: { zh: "马可福音和约翰福音讲耶稣的死，在哪一点上对不上？", en: "On what point do Mark and John not match when they tell of the death of Jesus?" }
@@ -118,16 +118,16 @@ On the cross of Jesus there was a sign with the charge against him. In the four 
 
 ## 逾越节的难处 | The difficulty of the Passover
 
-逾越节是犹太人记念祖先离开埃及的节日，要宰羊羔，吃筵席。马可福音说，耶稣和门徒吃了这筵席，第二天被钉十字架（可 14:12-17；15:25）。约翰福音说，那晚餐是在逾越节以前（约 13:1-2）；第二天早晨，带耶稣去见彼拉多的人还等着吃逾越节的筵席（约 18:28）。<br>
-Passover is the feast at which the Jewish people remember how their ancestors left Egypt, with a lamb and a festive meal. In Mark, Jesus eats this meal with his disciples and is crucified the next day (Mark 14:12-17; 15:25). In John, the supper comes before the Passover (John 13:1-2), and the next morning those who bring Jesus to Pilate are still waiting to eat the Passover (John 18:28).
+逾越节是犹太人记念祖先离开埃及的节日，那时要宰羊羔，吃筵席。马可福音说，耶稣和门徒吃了这筵席，第二天被钉十字架（可 14:12-17；15:25）。约翰福音说，那晚餐是在逾越节以前（约 13:1-2）；第二天早晨，带耶稣去见彼拉多的人还等着吃逾越节的筵席（约 18:28）。<br>
+Passover is the feast at which the Jewish people remember how their ancestors left Egypt. In those days it was kept with a lamb and a festive meal. In Mark, Jesus eats this meal with his disciples and is crucified the next day (Mark 14:12-17; 15:25). In John, the supper comes before the Passover (John 13:1-2), and the next morning those who bring Jesus to Pilate are still waiting to eat the Passover (John 18:28).
 
 有的学者认为约翰的日子对，有的认为马可的对，也有人说当时用着两种历法。学者没有共识。<br>
 Some scholars think that John has the right day, some think that Mark has it, and some say that two calendars were in use. There is no consensus.
 
 ## 怎样看待差别 | How to weigh the differences
 
-叶尔曼说，福音书里“大大小小的出入”很多。他说，两个证人在法庭上若差得像马太和约翰那样多，就很难作出判断。<br>
-Bart Ehrman says that the Gospels are filled with “discrepancies large and small”. If two witnesses in court differed as much as Matthew and John, he says, it would be hard to reach a judgment.
+研究新约的学者叶尔曼说，福音书里“大大小小的出入”很多。他说，两个证人在法庭上若差得像马太和约翰那样多，就很难作出判断。<br>
+Bart Ehrman, a New Testament scholar, says that the Gospels are filled with “discrepancies large and small”. If two witnesses in court differed as much as Matthew and John, he says, it would be hard to reach a judgment.
 
 四本书都说，耶稣在彼拉多手下被钉十字架。细节上的出入没有推翻这一点。反过来，这一点也不能保证每个细节都准确。<br>
 All four books say that Jesus was crucified under Pilate. The differences in detail do not overturn this. Nor does this guarantee that every detail is exact.

@@ -49,15 +49,15 @@ check:
   - q: { zh: "以弗所书 6:22 和歌罗西书 4:8 有一句话几乎相同。这最能说明什么？", en: "Ephesians 6:22 and Colossians 4:8 share a sentence that is almost the same. What does this best suggest?" }
     section: 3
     options:
-      - { zh: "两封信一定都不是保罗写的", en: "Neither letter can have been written by Paul" }
-      - { zh: "两封信一定是同一天写成的", en: "Both letters must have been written on one day" }
+      - { zh: "两封信都不是保罗写的", en: "Neither letter was written by Paul" }
+      - { zh: "两封信是在同一天写成的", en: "Both letters were written on the same day" }
       - { zh: "两封信在写的时候就有关联", en: "The two letters were connected in the writing" }
     answer: 2
     explain: { zh: "同一个人可以在两封信里写同样的话，后来的人也可以照着一封写另一封。这个线索说明两封信有关联，不能说明是谁写的。", en: "One man can put the same words in two letters, and a later writer can use one letter as a model for another. The clue shows a connection. It does not show who the writer was." }
   - q: { zh: "帖撒罗尼迦后书 3:17 说，保罗的亲笔问安是每封信的记号。为什么两边的学者都能引用这一节？", en: "2 Thessalonians 3:17 says that Paul’s greeting in his own hand is the sign in every letter. Why can scholars on both sides appeal to this verse?" }
     section: 4
     options:
-      - { zh: "保罗在别的信里从来没有亲笔写过", en: "Paul never wrote in his own hand in any other letter" }
+      - { zh: "保罗在别的信里没有提到过亲笔", en: "Paul does not mention his own hand in other letters" }
       - { zh: "保罗会这样写，冒名的人也会这样写", en: "Paul would write this, and so would an imitator" }
       - { zh: "这一节在多数古代抄本里都找不到了", en: "The verse is missing from most of the old copies" }
     answer: 1
@@ -117,15 +117,15 @@ Scholars today roughly sort the thirteen letters into three groups.
 ## 自己比一比 | Compare them yourself
 
 请看以弗所书 6:21-22 和歌罗西书 4:7-8。两处都讲推基古，就是保罗要打发去的人。两处都有这一句：“我特意打发他到你们那里去，好叫你们知道我们的光景，又叫他安慰你们的心。”<br>
-Look at Ephesians 6:21-22 and Colossians 4:7-8. Both speak of Tychicus, the man Paul is sending. Both say that Paul sends him “for this very purpose”, so that the readers may know how things are and he may comfort their hearts.
+Look at Ephesians 6:21-22 and Colossians 4:7-8. Both speak of Tychicus, the man Paul is sending. Both say that he will tell the readers how Paul is. Both say that Paul sends him “to you for this very purpose”, and that he is to comfort their hearts.
 
 耶鲁的马丁还指出，这两封信有些句子特别长，和保罗别的信不同。他认为，以弗所书的作者用了歌罗西书作样本。<br>
 Dale Martin of Yale also points out that these two letters have some very long sentences, unlike Paul’s other letters. He thinks that the writer of Ephesians used Colossians as a model.
 
 ## 如果是冒名的 | If someone used his name
 
-叶尔曼认为有几封是冒名的，他说古时候的人“把这叫作说谎”。马丁认为，歌罗西书和以弗所书是保罗的门徒照他的思想写的。支持传统说法的人回答，代笔的人换了，文笔就会不同。<br>
-Bart Ehrman thinks that several were written in Paul’s name by others, and says that in ancient times “people called this lying”. Martin thinks that disciples of Paul wrote Colossians and Ephesians, building on his ideas. Those who hold the traditional view answer that a different scribe would explain a different style.
+研究新约的学者叶尔曼认为有几封是冒名的，他说古时候的人“把这叫作说谎”。马丁认为，歌罗西书和以弗所书是保罗的门徒照他的思想写的。支持传统说法的人回答，代笔的人换了，文笔就会不同。<br>
+Bart Ehrman, a New Testament scholar, thinks that several were written in Paul’s name by others, and says that in ancient times “people called this lying”. Martin thinks that disciples of Paul wrote Colossians and Ephesians, building on his ideas. Those who hold the traditional view answer that a different scribe would explain a different style.
 
 那时的信徒也要提防冒名的信。帖撒罗尼迦后书提醒读者，不要因“冒我名的书信”惊慌（帖后 2:2）。末了又说，保罗的亲笔问安是每封信的记号（帖后 3:17）。<br>
 Believers at that time also had to watch for letters in a false name. 2 Thessalonians warns its readers not to be troubled by a “letter as if from us” (2 Thessalonians 2:2). At the end it says that Paul’s own handwriting is the sign in every letter (2 Thessalonians 3:17).
