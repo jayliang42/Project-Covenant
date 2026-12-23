@@ -3,14 +3,15 @@ title:
   zh: "简短的祷告：“主啊，救我！”"
   en: "Short prayers: “Lord, save me!”"
 summary:
-  zh: "祷告不一定要长。彼得快沉下去时喊救命，税吏只说一句，尼希米在王面前先默祷。圣经里的简短祷告，以及怎样在一天当中随时向神说话。"
-  en: "Prayer need not be long. Sinking Peter cried for help, the tax collector said one sentence, and Nehemiah prayed silently before the king. Short prayers in Scripture, and speaking to God through the day."
+  zh: "祷告可以很短。彼得快沉下去的时候喊了一句，尼希米在王面前默祷。这一课看圣经里的短祷告，也讲说不出话的时候怎么办。"
+  en: "A prayer can be short. Peter cried out one sentence as he began to sink, and Nehemiah prayed before he answered the king. This lesson looks at short prayers in the Bible, and at what to do when words fail."
 unit: daily-practice
 order: 5
 minutes: 6
 status: published
 review: checked
 art: morning-prayer
+steps: true
 scripture:
   - ref: 马太福音 14:30
     refEn: Matthew 14:30
@@ -23,96 +24,84 @@ scripture:
       zh: "况且，我们的软弱有圣灵帮助；我们本不晓得当怎样祷告，只是圣灵亲自用说不出来的叹息替我们祷告。"
       en: "In the same way, the Spirit also helps our weaknesses, for we don’t know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can’t be uttered."
 reflect:
-  - { zh: "今天有哪个时刻，你可以停下来说一句短短的祷告？", en: "At what moment today could you pause and say a short prayer?" }
-  - { zh: "本课的几句祷告里，哪一句最像你现在想对神说的话？", en: "Of the short prayers in this lesson, which is closest to what you want to say to God right now?" }
+  - { zh: "今天有哪个时刻，你想停下来对神说一句话？", en: "At what moment today would you like to stop and say a sentence to God?" }
+  - { zh: "这一课里，哪一句短祷告最像你现在想说的话？", en: "Which short prayer in this lesson is closest to what you want to say now?" }
 check:
-  - q: { zh: "尼希米在王问他“你要求什么”以后，先做了什么？", en: "When the king asked Nehemiah, “What is your request?”, what did he do first?" }
+  - q: { zh: "阿兰求神帮助她的孩子，昨天求了，今天又用同样的话求。她怕神听烦了。从路加福音 18:38-42 看，耶稣怎样对待那个瞎眼的人？", en: "Lan asked God to help her child yesterday, and today she asks again in the same words. She fears that God is tired of hearing it. In Luke 18:38-42, how does Jesus treat the blind man?" }
+    section: 1
     options:
-      - { zh: "请王给他三天时间", en: "Asked for three days" }
-      - { zh: "默祷天上的神", en: "Prayed silently to the God of heaven" }
-      - { zh: "立刻离开王宫", en: "Left the palace at once" }
+      - { zh: "耶稣等他换了一种说法，才停下来听他", en: "Jesus waited until he put it differently, and then stopped to listen" }
+      - { zh: "耶稣没有怪他又喊一次，还停下来听他", en: "Jesus did not blame him for crying out again, and stopped to listen" }
+      - { zh: "耶稣叫他先安静下来，后来才回去找他", en: "Jesus told him to be quiet first, and came back to him later" }
     answer: 1
-    explain: { zh: "王问尼希米要求什么，尼希米就默祷天上的神，然后回答王（尼 2:4-5）。一句短短的祷告，就可以在关键时刻把事情交托给神。", en: "When the king asked what he wanted, Nehemiah prayed to the God of heaven and then answered (Nehemiah 2:4-5). A brief prayer can entrust a key moment to God." }
-  - q: { zh: "耶稣说祷告不可像外邦人那样怎样？", en: "What did Jesus say not to do in prayer, as the Gentiles do?" }
+    explain: { zh: "耶稣叫门徒不要以为“话多了必蒙垂听”（太 6:7）。阿兰再求一次，是因为她心里着急，和耶稣提醒的那种情形不一样。福音书里也有父亲和母亲为孩子恳求耶稣（可 9:22；太 15:22）。", en: "Jesus told his disciples not to think that “they will be heard for their much speaking” (Matthew 6:7). Lan asks again because she is worried, and that is a different matter. In the Gospels a father and a mother also plead with Jesus for their children (Mark 9:22; Matthew 15:22)." }
+  - q: { zh: "小陈去面试，对方忽然问了一个很难的问题。他怎样做，最像尼希米在王面前的做法？", en: "Chen is at a job interview, and he is suddenly asked a very hard question. What would be most like what Nehemiah did before the king?" }
+    section: 3
     options:
-      - { zh: "用许多重复话，以为话多必蒙垂听", en: "Babble, thinking many words are heard" }
-      - { zh: "只用很短、很平常的几句话", en: "Use only a few short, plain words" }
-      - { zh: "只在心里默默地祷告，一声都不出", en: "Pray only silently, without a sound" }
-    answer: 0
-    explain: { zh: "耶稣说，祷告不可像外邦人用许多重复话，他们以为话多了必蒙垂听；父在你们祈求以前，早已知道你们需要什么（太 6:7-8）。短祷告完全可以。", en: "Jesus said not to babble like the Gentiles, who think many words get heard; the Father knows what you need before you ask (Matthew 6:7-8). Short prayers are fine." }
-  - q: { zh: "彼得在水上快要沉下去的时候，怎样祷告？", en: "How did Peter pray when he began to sink in the water?" }
+      - { zh: "请对方等一等，出去祷告完了再回来", en: "Ask them to wait, and go out to pray before coming back" }
+      - { zh: "不用准备回答，等神替他把话说出来", en: "Prepare no answer, and wait for God to speak for him" }
+      - { zh: "心里对神说一句，然后尽力回答问题", en: "Say a word to God silently, and then answer as well as he can" }
+    answer: 2
+    explain: { zh: "尼希米回答得很具体：他要去犹大，重新建造那城（尼 2:5）。王又问他去多少日子，他就定了日期（尼 2:6）。祷告以后，他也用心想，用心说。", en: "Nehemiah's answer was clear: he wanted to go to Judah and rebuild the city (Nehemiah 2:5). When the king asked how long he would be away, he set a time (Nehemiah 2:6). He prayed, and he also thought and spoke with care." }
+  - q: { zh: "老周中风以后说不出话。他很难过，以为自己不能再祷告了。罗马书 8:26 可以怎样安慰他？", en: "Since his stroke Zhou cannot speak. He is sad and thinks that he can no longer pray. How can Romans 8:26 comfort him?" }
+    section: 4
     options:
-      - { zh: "主啊，救我！", en: "Lord, save me!" }
-      - { zh: "主啊，我要回船上！", en: "Lord, I want to go back to the boat!" }
-      - { zh: "主啊，这都是你的错！", en: "Lord, this is all your fault!" }
+      - { zh: "圣灵在人软弱的时候，亲自替人祷告", en: "The Spirit himself prays for people in their weakness" }
+      - { zh: "他的家人替他念出来，祷告就有了声音", en: "His family can say the words, and then his prayer has a voice" }
+      - { zh: "他的病好了以后，还可以重新开始祷告", en: "He can begin to pray again once he has recovered" }
     answer: 0
-    explain: { zh: "彼得在水上快要沉下去，便喊着说：“主啊，救我！”（太 14:30）。这一课说，圣经里这些祷告都很短，都是从心里发出的呼求。", en: "As Peter began to sink in the water, he cried out, Lord, save me (Matthew 14:30). The lesson says these prayers in the Bible are all short cries from the heart." }
+    explain: { zh: "保罗接着说，鉴察人心的神，知道圣灵的意思（罗 8:27）。老周可以在心里对神说话，也可以什么都不说。别人也可以坐在他旁边，慢慢念一节诗篇给他听。", en: "Paul goes on to say that God, who searches the hearts, knows what the Spirit means (Romans 8:27). Zhou can speak to God in his heart, or say nothing at all. Someone could also sit beside him and slowly read him a verse from the Psalms." }
 sources:
   - label: { zh: "《天主教教理》：祈祷的道路（梵蒂冈）", en: "Catechism of the Catholic Church: the way of prayer (Vatican)" }
     url: "https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_two/article_2.html"
     kind: primary
     supports: { zh: "第 2667 条提到耶稣祷文：“主耶稣基督，神的儿子，求你怜悯我们罪人”", en: "Paragraph 2667 on the Jesus Prayer: “Lord Jesus Christ, Son of God, have mercy on us sinners”" }
-  - label: { zh: "耶稣祷文（维基百科）", en: "Jesus Prayer (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Jesus_Prayer"
+further:
+  - label: { zh: "书单：祷告与日常生活", en: "Reading list: prayer and daily life" }
+    path: Book_Studies/Reading_List_6_Prayer_and_Daily_Life_Bilingual.md
+    why: { zh: "介绍《俄羅斯朝聖者之旅與朝聖者的再出發》等讲祷告的书，写明难度、立场和中文版。", en: "Introduces The Way of a Pilgrim and other books on prayer, with their level, standpoint and Chinese editions." }
 ---
 
-## 圣经里的短祷告 | Short prayers in Scripture
+## 只有一句话的祷告 | Prayers of one sentence
 
-圣经里有不少只有一两句话的祷告：<br>
-Scripture contains many prayers of only a sentence or two:
+彼得在水面上走，看见风很大，就害怕，往下沉。他喊着说：“主啊，救我！”耶稣赶紧伸手拉住他（太 14:30-31）。<br>
+Peter was walking on the water. He saw the strong wind, became afraid and began to sink. He cried out, “Lord, save me!” Jesus at once stretched out his hand and took hold of him (Matthew 14:30-31).
 
-- 彼得在水上快要沉下去，便喊着说：“主啊，救我！”（太 14:30）。<br>
-  Peter, beginning to sink, cried out, “Lord, save me!” (Matthew 14:30).
-- 迦南妇人为女儿求耶稣：“主啊，帮助我！”（太 15:25）。<br>
-  The Canaanite woman, pleading for her daughter, said, “Lord, help me” (Matthew 15:25).
-- 税吏只捶着胸说：“神啊，开恩可怜我这个罪人！”（路 18:13）。<br>
-  The tax collector beat his breast, saying, “God, be merciful to me, a sinner!” (Luke 18:13).
-- 瞎眼的人呼叫：“大卫的子孙耶稣啊，可怜我吧！”（路 18:38）。<br>
-  The blind man cried out, “Jesus, you son of David, have mercy on me!” (Luke 18:38).
-- 和耶稣同钉的一个犯人说：“耶稣啊，你得国降临的时候，求你记念我！”（路 23:42）。<br>
-  One of the men crucified with Jesus said, “Lord, remember me when you come into your Kingdom” (Luke 23:42).
-- 诗人说：“神啊，求你快快搭救我！耶和华啊，求你速速帮助我！”（诗 70:1）。<br>
-  The psalmist prayed, “Hurry, God, to deliver me. Come quickly to help me, Yahweh” (Psalm 70:1).
+一个瞎眼的人喊着说：“大卫的子孙耶稣啊，可怜我吧！”别人叫他不要作声，他又喊了一次。耶稣就站住，问他要什么（路 18:38-41）。<br>
+A blind man cried out, “Jesus, you son of David, have mercy on me!” Others told him to be quiet, and he cried out again. Jesus stopped and asked him what he wanted (Luke 18:38-41).
 
-这些祷告都很短，都是从心里发出的呼求。<br>
-These prayers were all short, and each was a cry from the heart.
+## 短的，长的 | Short and long
 
-## 话多不一定好 | More words are not always better
+传道书说，在神面前不要急着说很多话（传 5:2）。耶稣也有整夜祷告的时候（路 6:12）。所以祷告可以短，也可以长。耶稣讲过一个税吏，他只用一句话求神可怜他，神就接纳了他（路 18:13-14）。<br>
+Ecclesiastes says not to rush into many words before God (Ecclesiastes 5:2). There was also a time when Jesus prayed all night (Luke 6:12). So a prayer can be short, and it can be long. Jesus told of a tax collector who asked God for mercy in one sentence, and God accepted him (Luke 18:13-14).
 
-耶稣说：“你们祷告，不可像外邦人，用许多重复话，他们以为话多了必蒙垂听……因为你们没有祈求以先，你们所需用的，你们的父早已知道了”（太 6:7-8）。传道书说：“神在天上，你在地下，所以你的言语要寡少”（传 5:2）。神看重的是心，不在于话的长短。<br>
-Jesus said, “In praying, don't use vain repetitions, as the Gentiles do; for they think that they will be heard for their much speaking ... your Father knows what things you need, before you ask him” (Matthew 6:7-8). Ecclesiastes says, “God is in heaven, and you on earth. Therefore let your words be few” (Ecclesiastes 5:2). God looks at the heart, whatever the length of our words.
+## 事情正在发生的时候 | In the middle of things
 
-长时间的祷告也有它的位置，耶稣自己曾“整夜祷告神”（路 6:12）。短祷告和长祷告可以一起，成为祷告生活的一部分。<br>
-Long prayer has its place too; Jesus himself “continued all night in prayer to God” (Luke 6:12). Short and long prayers can both be part of a life of prayer.
+尼希米听说耶路撒冷荒凉，就哭了，在神面前禁食祷告了几日（尼 1:3-4）。后来有一天，他给波斯王倒酒。王看出他心里愁烦，和他说了几句，就问他：“你要求什么？”尼希米说：“于是我默祷天上的神。”他祷告完，就回答王（尼 2:4-5）。<br>
+When Nehemiah heard that Jerusalem lay in ruins, he wept, and he fasted and prayed before God for some days (Nehemiah 1:3-4). Later, one day, he was serving wine to the Persian king. The king saw that he was sad, spoke with him, and asked, “What is your request?” Nehemiah writes, “So I prayed to the God of heaven.” Then he answered the king (Nehemiah 2:4-5).
 
-## 在事情当中默祷 | Praying in the middle of things
+开会以前，考试的时候，听到坏消息的时候，你也可以在心里说一句。<br>
+Before a meeting, during an exam or when you hear bad news, you too can say one sentence silently.
 
-尼希米是波斯王的酒政。王问他：“你要求什么？”尼希米说：“于是我默祷天上的神。”然后他才回答王（尼 2:4-5）。他没有时间离开去长时间祷告，就在那一刻把事情交给神。<br>
-Nehemiah was cupbearer to the Persian king. The king asked him, “What is your request?” Nehemiah writes, “So I prayed to the God of heaven,” and only then did he answer the king (Nehemiah 2:4-5). He had no time to go away and pray at length, so he committed the matter to God in that moment.
+## 说不出话的时候 | When you have no words
 
-保罗说：“不住地祷告”（帖前 5:17）。在一天当中，可以随时向神说一句话：开会以前、考试以前、和人说话以前、听到坏消息的时候、看见美好事物的时候。<br>
-Paul says, “Pray without ceasing” (1 Thessalonians 5:17). Throughout the day we can speak a sentence to God at any time: before a meeting, before an exam, before a conversation, on hearing bad news, or on seeing something beautiful.
+有个父亲为生病的孩子来求耶稣。他喊着说：“我信！但我信不足，求主帮助”（可 9:24）。相信和怀疑都在他这一句话里。<br>
+A father came to Jesus because of his sick child. He cried out, “I believe. Help my unbelief!” (Mark 9:24). His one sentence holds both faith and doubt.
 
-## 不知道说什么的时候 | When you don't know what to say
+有时候你连一句也说不出来。保罗说，我们不知道怎样祷告的时候，圣灵“用说不出来的叹息替我们祷告”（罗 8:26）。<br>
+Sometimes you cannot say even one sentence. Paul says that when we do not know how to pray, the Spirit prays for us “with groanings which can’t be uttered” (Romans 8:26).
 
-有时候我们痛苦、疲倦或混乱，连一句完整的话也说不出来。保罗说：“我们本不晓得当怎样祷告，只是圣灵亲自用说不出来的叹息替我们祷告”（罗 8:26）。一个孩子的父亲对耶稣喊：“我信！但我信不足，求主帮助”（可 9:24）。这样的祷告也是真实的祷告。<br>
-Sometimes we are in pain, exhausted, or confused, and cannot form a full sentence. Paul says, “we don't know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can't be uttered” (Romans 8:26). A boy's father cried out to Jesus, “I believe. Help my unbelief!” (Mark 9:24). Prayers like this count as prayer too.
+## 现在说一句 | Say one sentence now
 
-## 耶稣祷文 | The Jesus Prayer
+选一句，现在慢慢对神说一次：<br>
+Choose one, and say it slowly to God once now:
 
-东方教会有一个流传很久的短祷告，叫“耶稣祷文”：“主耶稣基督，神的儿子，求你怜悯我这个罪人。”它的根源是税吏和瞎眼之人的祷告（路 18:13、38）。5 世纪埃及旷野一间修道小屋的遗迹里，发现了刻着这类祷文的字。最早的形式没有“这个罪人”几个字，是后来加上的。今天东正教会最常用这个祷告，天主教的教理问答也提到它。<br>
-The Eastern church has a long-used short prayer called the Jesus Prayer: “Lord Jesus Christ, Son of God, have mercy on me, a sinner.” Its roots are the prayers of the tax collector and the blind man (Luke 18:13, 38). A fifth-century inscription of the prayer was found in the ruins of a cell in the Egyptian desert. The ancient form lacked the words “a sinner,” which were added later. Today it is most widely used in the Eastern Orthodox Church, and the Catholic Catechism also mentions it.
+- “主啊，救我！”<br>
+  “Lord, save me!”
+- “主啊，帮助我！”（太 15:25）<br>
+  “Lord, help me.” (Matthew 15:25)
+- “主耶稣基督，神的儿子，求你怜悯我。”<br>
+  “Lord Jesus Christ, Son of God, have mercy on me.”
 
-## 几个可以试试的做法 | Some things to try
-
-- **选一句经文作祷告**：例如“主啊，帮助我”或者“神啊，求你快快搭救我”，在一天当中随时说。<br>
-  **Choose a line of Scripture as a prayer**: for example, “Lord, help me” or “Hurry, God, to deliver me,” and say it at any time during the day.
-- **把日常的事变成提醒**：喝水、等车、手机响的时候，向神说一句话。<br>
-  **Turn ordinary moments into reminders**: when you drink water, wait for a bus, or hear your phone ring, say a sentence to God.
-- **为眼前的人祷告**：和人说话的时候，在心里为对方说一句祝福。<br>
-  **Pray for the person in front of you**: while talking with someone, silently bless them.
-- **说完也要听**：短短的祷告以后，可以安静一会儿。<br>
-  **Listen as well as speak**: after a short prayer, be still for a moment.
-
-“怎样祷告：从耶稣教的主祷文开始”一课讲祷告的基础，“安静和独处：在神面前静下来”一课讲怎样在神面前安静。<br>
-The lesson on learning to pray with the Lord's Prayer covers the basics of prayer, and the lesson on silence and solitude discusses being still before God.
+最后一句来自“耶稣祷文”，《天主教教理》提到它。你现在说一次就可以。<br>
+The last one comes from the Jesus Prayer. The Catechism of the Catholic Church mentions it. For now, saying it once is enough.
