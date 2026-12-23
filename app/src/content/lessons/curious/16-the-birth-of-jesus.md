@@ -23,8 +23,8 @@ scripture:
   - ref: 马太福音 1:21-23
     refEn: Matthew 1:21-23
     text:
-      zh: "“她将要生一个儿子，你要给他起名叫耶稣，因他要将自己的百姓从罪恶里救出来。”这一切的事成就是要应验主借先知所说的话，说：必有童女怀孕生子；人要称他的名为以马内利。"
-      en: "She shall give birth to a son. You shall name him Jesus, for it is he who shall save his people from their sins.” Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet, saying, “Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel;” which is, being interpreted, “God with us."
+      zh: "“她将要生一个儿子，你要给他起名叫耶稣，因他要将自己的百姓从罪恶里救出来。”这一切的事成就是要应验主借先知所说的话，说：必有童女怀孕生子；人要称他的名为以马内利。（以马内利翻出来就是“神与我们同在”。）"
+      en: "“She shall give birth to a son. You shall name him Jesus, for it is he who shall save his people from their sins.” Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet, saying, “Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel;” which is, being interpreted, “God with us.”"
 reflect:
   - { zh: "路加福音说，救主生下来，放在马槽里，天使把消息告诉了夜里看羊的牧人。这和你印象中“大人物出场”的方式有什么不同？", en: "Luke says that the Savior was laid in a feeding trough and that an angel brought the news to shepherds on night watch. How does that differ from the way you expect an important person to arrive?" }
   - { zh: "“以马内利”的意思是“神与我们同在”。如果这是真的，它对你意味着什么？", en: "“Immanuel” means “God with us.” If that is true, what would it mean for you?" }
@@ -74,10 +74,6 @@ sources:
     url: "https://www.liverpool.ac.uk/history/blog/2023/first-noel"
     kind: reference
     supports: { zh: "已知最早提到 12 月 25 日圣诞节的，是罗马的一份年历；一般认为它最初编于主后 336 年", en: "The first known reference to Christmas on December 25 is in a Roman calendar generally thought to have been first produced in 336" }
-  - label: { zh: "为什么有些人在一月庆祝圣诞节（National Geographic）", en: "Why some people celebrate Christmas in January (National Geographic)" }
-    url: "https://www.nationalgeographic.com/history/article/why-celebrate-christmas-january"
-    kind: reference
-    supports: { zh: "俄罗斯、埃及等地的一些东方教会按旧历在 1 月 7 日庆祝", en: "Some Eastern churches, such as those of Russia and Egypt, keep the older calendar and celebrate on January 7" }
   - label: { zh: "《天主教教理》496–501：童贞马利亚（梵蒂冈）", en: "Catechism of the Catholic Church 496–501: the Virgin Mary (Vatican)" }
     url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/artcile_3/paragraph_2_conceived_by_the_power_of_the_holy_spirit_and_born_of_the_virgin_mary.html"
     kind: primary
@@ -94,8 +90,8 @@ sources:
 
 ## 马槽里的婴孩 | A baby in a feeding trough
 
-新约开头有四卷福音书，讲耶稣的生平。其中马太和路加讲到他的出生。路加讲耶稣的出生，从马利亚讲起。她住在拿撒勒，已经许配给约瑟，还没有出嫁。天使告诉她，圣灵，就是神的灵，要临到她，她要生一个儿子（路 1:26-35）。<br>
-The New Testament opens with four Gospels, which tell the life of Jesus. Two of them, Matthew and Luke, tell of his birth. Luke's account of the birth of Jesus begins with Mary. She lived in Nazareth and was engaged to Joseph, but not yet married. An angel told her that the Holy Spirit, God's own Spirit, would come on her, and that she would have a son (Luke 1:26-35).
+马太福音和路加福音讲到耶稣的出生。路加从马利亚讲起。她住在拿撒勒，已经许配给约瑟，还没有出嫁。天使告诉她，圣灵，就是神的灵，要临到她，她要生一个儿子（路 1:26-35）。<br>
+Matthew and Luke tell of the birth of Jesus. Luke begins with Mary. She lived in Nazareth and was engaged to Joseph, but not yet married. An angel told her that the Holy Spirit, God's own Spirit, would come on her, and that she would have a son (Luke 1:26-35).
 
 后来罗马皇帝叫人人登记户口。约瑟是大卫王的后代，要到大卫的城伯利恒去登记。马利亚和他同去（路 2:1-5）。她在那里生了儿子，把他包好，放在马槽里，因为客店里没有地方（路 2:7）。<br>
 Later the Roman emperor ordered everyone to register. Joseph was a descendant of King David, so he had to register in David's city, Bethlehem. Mary went with him (Luke 2:1-5). There she gave birth to a son. She wrapped him up and laid him in a feeding trough, because there was no room in the inn (Luke 2:7).
@@ -130,11 +126,11 @@ After Herod died, Joseph brought them back, and they lived in Nazareth (Matthew 
 
 ## 经文没有写的事 | What the text does not say
 
-马太没有写博士有几个，只写了三样礼物：黄金、乳香、没药（太 2:11）。圣经也没有写耶稣生在哪一天。12 月 25 日过圣诞节，已知最早的记录在罗马的一份年历里，一般认为它编于主后 336 年。俄罗斯、埃及等地有些教会在 1 月 7 日庆祝。<br>
-Matthew does not say how many wise men there were; he names three gifts, gold, frankincense and myrrh (Matthew 2:11). Nor does the Bible say on what day Jesus was born. The earliest known record of Christmas on December 25 is in a Roman calendar, generally thought to date from AD 336. Some churches, such as those of Russia and Egypt, celebrate on January 7.
+圣经没有写耶稣生在哪一天。已知最早提到 12 月 25 日过圣诞节的，是罗马的一份年历。一般认为，它编于主后 336 年。<br>
+The Bible does not say on what day Jesus was born. The earliest known record of Christmas on December 25 is in a Roman calendar. That calendar is generally thought to date from AD 336.
 
-马太和路加都说，马利亚怀孕的时候是童女（太 1:18-23；路 1:34）。<br>
-Matthew and Luke both say that Mary was a virgin when she conceived (Matthew 1:18-23; Luke 1:34).
+马太和路加都说，马利亚怀孕的时候是童女（太 1:18-23；路 1:27、34）。<br>
+Matthew and Luke both say that Mary was a virgin when she conceived (Matthew 1:18-23; Luke 1:27, 34).
 
 以后的事，基督徒的看法不同。天主教和东正教相信，她终身是童贞女。福音书提到耶稣的“弟兄”（太 13:55）。天主教认为他们是耶稣的近亲。东正教传统上认为，他们多半是约瑟前一次婚姻的孩子。多数新教徒认为，他们是马利亚和约瑟后来生的孩子。<br>
 Christians differ about what came later. Catholic and Orthodox Christians believe that she remained a virgin all her life. The Gospels mention “brothers” of Jesus (Matthew 13:55). Catholics hold that they were close relatives of his. The traditional Orthodox view is that they were most likely Joseph's children from an earlier marriage. Most Protestants think that they were children Mary and Joseph had later.

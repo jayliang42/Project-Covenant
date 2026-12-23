@@ -24,8 +24,8 @@ scripture:
       zh: "凡等候耶和华，心里寻求他的，耶和华必施恩给他。人仰望耶和华，静默等候他的救恩，这原是好的。"
       en: "Yahweh is good to those who wait for him, to the soul who seeks him. It is good that a man should hope and quietly wait for the salvation of Yahweh."
 reflect:
-  - { zh: "西面和亚拿都在等候。你在等候神做什么？", en: "Simeon and Anna were both waiting. What are you waiting for God to do?" }
-  - { zh: "亚拿看见耶稣以后，就去告诉别人。你可以把神的作为告诉谁？", en: "After seeing Jesus, Anna went and told others. Whom could you tell about what God has done?" }
+  - { zh: "西面和亚拿都在等候。你在等候什么？", en: "Simeon and Anna were both waiting. What are you waiting for?" }
+  - { zh: "亚拿看见耶稣以后，就去告诉别人。你有好消息的时候，会先告诉谁？", en: "After seeing Jesus, Anna went and told others. When you have good news, whom do you tell first?" }
 check:
   - q: { zh: "西面在圣殿里抱着婴孩耶稣，称颂神。他接着告诉马利亚，她会遇见什么事（路 2:35）？", en: "In the temple Simeon held the baby Jesus and praised God. What did he then tell Mary would happen to her (Luke 2:35)?" }
     section: 2
@@ -84,16 +84,16 @@ Simeon, Mary and Joseph were all Jews. His words may not be used to blame the Je
 
 ## 昼夜祷告的亚拿 | Anna, who prayed night and day
 
-圣殿里还有一位女先知，名叫亚拿。先知是替神说话的人。她结婚七年，丈夫就去世了（路 2:36）。现在她年纪很大。和合本说她八十四岁，另一种译法说她守寡八十四年（路 2:37）。<br>
-There was also a prophetess in the temple, named Anna. A prophet is someone who speaks for God. Her husband had died after seven years of marriage (Luke 2:36). Now she was very old. The English version used here says that she had been a widow for about eighty-four years, and the Chinese Union Version says that she was eighty-four (Luke 2:37).
+圣殿里还有一位女先知，名叫亚拿。先知是替神说话的人。她结婚七年，丈夫就去世了（路 2:36）。现在她年纪很大。和合本说她八十四岁。另一种译法说她守寡八十四年（路 2:37）。<br>
+There was also a prophetess in the temple, named Anna. A prophet is someone who speaks for God. Her husband had died after seven years of marriage (Luke 2:36). Now she was very old. The Chinese Union Version says that she was eighty-four. The English version used here says that she had been a widow for about eighty-four years (Luke 2:37).
 
 她不离开圣殿，常常禁食祷告，昼夜事奉神（路 2:37）。禁食就是为了祷告而不吃东西。就在那时，她也走过来，称谢神（路 2:38）。<br>
 She did not leave the temple. She fasted and prayed, and served God night and day (Luke 2:37). To fast is to go without food in order to pray. At that very hour she too came up and thanked God (Luke 2:38).
 
 ## 等候的人 | People who wait
 
-亚拿对一切盼望耶路撒冷得救赎的人讲说这孩子。约瑟和马利亚办完了事，就回加利利的拿撒勒去了（路 2:38-39）。<br>
-Anna spoke of the child to all who were looking for redemption in Jerusalem. When Joseph and Mary had done everything, they went back to Nazareth in Galilee (Luke 2:38-39).
+亚拿对一切盼望耶路撒冷得救赎的人讲说这孩子。约瑟和马利亚办完了事，就回加利利的拿撒勒去了（路 2:38-39）。路加没有讲到他们去埃及的事，那是马太讲的（太 2:13-14）。<br>
+Anna spoke of the child to all who were looking for redemption in Jerusalem. When Joseph and Mary had done everything, they went back to Nazareth in Galilee (Luke 2:38-39). Luke does not mention the journey to Egypt; Matthew tells of it (Matthew 2:13-14).
 
 人们常把西面看作老人，路加没有说他的年龄。他也没有说，等候对这两个人容易不容易。<br>
 People often think of Simeon as old, but Luke does not give his age. Nor does Luke say whether waiting was easy or hard for the two of them.

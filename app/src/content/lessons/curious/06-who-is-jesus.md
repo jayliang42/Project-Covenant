@@ -81,8 +81,8 @@ sources:
 
 ## 一个真实的人 | A man who lived
 
-耶稣是犹太人（约翰福音 4:9），大约两千年前在加利利的拿撒勒长大（路加福音 4:16）。可靠的历史学者都承认，历史上真的有他这个人。<br>
-Jesus was a Jew (John 4:9). He grew up about two thousand years ago in Nazareth, in Galilee (Luke 4:16). Reputable historians all accept that he existed.
+耶稣是犹太人（约翰福音 4:9），大约两千年前在加利利的拿撒勒长大（路加福音 4:16）。历史学者普遍承认，历史上真的有他这个人。<br>
+Jesus was a Jew (John 4:9). He grew up about two thousand years ago in Nazareth, in Galilee (Luke 4:16). Historians widely agree that he existed.
 
 多数学者也同意，他被钉在十字架上处死。罗马历史学家塔西佗也写到，巡抚彼拉多处死了基督。他活过，这一点争论不大。他是谁，人们的回答就不一样了。<br>
 Most scholars also agree that he was put to death on a cross. The Roman historian Tacitus also wrote that the governor Pontius Pilate had Christ executed. There is little dispute that he lived. When people say who he was, their answers differ.

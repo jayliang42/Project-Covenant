@@ -24,7 +24,7 @@ scripture:
       zh: "主─以色列的神是应当称颂的！因他眷顾他的百姓，为他们施行救赎，"
       en: "Blessed be the Lord, the God of Israel, for he has visited and redeemed his people;"
 reflect:
-  - { zh: "撒迦利亚和伊利莎白在没有孩子的年日里，仍然“遵行主的一切诫命”。你在等候中怎样继续忠心？", en: "In the years without a child, Zechariah and Elizabeth kept “walking blamelessly in all the commandments.” How do you stay faithful while you wait?" }
+  - { zh: "撒迦利亚和伊利莎白等了很多年。等候很难的时候，什么人或什么事帮助过你？", en: "Zechariah and Elizabeth waited for many years. When waiting has been hard, who or what has helped you?" }
   - { zh: "撒迦利亚哑了好几个月，开口以后的第一件事是称颂神。如果你今天开口，你想为什么称颂神？", en: "Zechariah was silent for months, and the first thing he did when he could speak was bless God. What would you bless God for today?" }
 check:
   - q: { zh: "天使说撒迦利亚要有一个儿子，撒迦利亚问，他凭着什么可以知道。天使说，他会遇见什么事（路 1:20）？", en: "An angel told Zechariah that he would have a son, and Zechariah asked how he could be sure. What did the angel say would happen to him (Luke 1:20)?" }
@@ -60,8 +60,8 @@ check:
 路加福音从一对老夫妇讲起。撒迦利亚是祭司，就是在耶路撒冷的圣殿里事奉神的人。路加说，他和妻子伊利莎白“在神面前都是义人”（路 1:6）。然后路加才说，他们没有孩子，又都老了（路 1:7）。<br>
 Luke's Gospel begins with an elderly couple. Zechariah (Zacharias in the English version used here) was a priest, a man who served God in the temple in Jerusalem. Luke says that he and his wife Elizabeth “were both righteous before God” (Luke 1:6). Only then does he say that they had no child and were old (Luke 1:7).
 
-所以，没有孩子不表示他们做错了什么。如果你想要孩子却没有，怀孕以后失去了孩子，或者没有结婚，这也不是对你的惩罚。这一课讲到怀孕和生孩子。你如果难过，可以停下来，也可以找信任的人或医生谈谈。<br>
-So having no child does not mean that they had done wrong. If you long for a child and have none, have lost a baby during pregnancy, or are not married, it is not a punishment for you either. This lesson speaks of pregnancy and birth. If it hurts, you can stop here, or talk with someone you trust or with a doctor.
+所以，没有孩子不表示他们做错了什么。你也许想要孩子却没有，也许怀孕以后失去了孩子，也许没有结婚。这些也不是对你的惩罚。这一课讲到怀孕和生孩子。你如果难过，可以停下来，也可以找信任的人或医生谈谈。<br>
+So having no child does not mean that they had done wrong. You may long for a child and have none, you may have lost a baby during pregnancy, or you may not be married. None of this is a punishment for you either. This lesson speaks of pregnancy and birth. If it hurts, you can stop here, or talk with someone you trust or with a doctor.
 
 ## 香坛旁的天使 | The angel by the altar of incense
 
@@ -88,7 +88,7 @@ In her sixth month, an angel told her relative Mary that Mary would give birth t
 ## 孩子叫什么名字 | What to call the child
 
 伊利莎白生了一个儿子，邻居和亲族都和她一同欢乐（路 1:57-58）。第八天，他们来给孩子行割礼。割礼是以色列男孩身上的记号，表示他属于神和亚伯拉罕所立的约（创 17:10-12）。<br>
-Elizabeth gave birth to a son, and her neighbors and relatives rejoiced with her (Luke 1:57-58). On the eighth day they came to circumcise the child. Circumcision was a sign on the body of the boys of Israel that they belonged to the covenant God had made with Abraham (Genesis 17:10-12).
+Elizabeth gave birth to a son, and her neighbors and relatives rejoiced with her (Luke 1:57-58). On the eighth day they came to circumcise the child. Circumcision is a sign on a boy's body that he belongs to the covenant God made with Abraham (Genesis 17:10-12).
 
 亲族要照父亲的名字，叫他撒迦利亚。伊利莎白说：“不可！要叫他约翰”（路 1:59-60）。亲族就打手势，问撒迦利亚要给孩子起什么名字（路 1:61-62）。<br>
 The relatives wanted to name him Zechariah after his father. Elizabeth said, “Not so; but he will be called John” (Luke 1:59-60). So they made signs to Zechariah to ask what name he wanted (Luke 1:61-62).

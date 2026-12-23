@@ -88,8 +88,8 @@ The devil said that if Jesus was the Son of God, he could turn stones into bread
 魔鬼又带他站在圣殿的顶上，叫他跳下去。这一次魔鬼也引用圣经。诗篇是圣经里的一卷诗歌，有一首说，神的使者要用手托着人（太 4:5-6；诗 91:11-12）。耶稣没有跳。<br>
 Then the devil set him on the top of the temple and told him to jump. This time the devil quoted Scripture too. The Psalms are a book of songs in the Bible, and one of them says that God's angels will hold a person up in their hands (Matthew 4:5-6; Psalm 91:11-12). Jesus did not jump.
 
-如果你有伤害自己的念头，请现在就告诉信任的人，或者拨打当地的急救电话或危机热线。<br>
-If you have thoughts of harming yourself, please tell someone you trust now, or call your local emergency number or a crisis line.
+如果你有伤害自己的念头，或者听见声音叫你伤害自己，请现在就告诉信任的人，或者拨打当地的急救电话或危机热线。<br>
+If you have thoughts of harming yourself, or hear a voice telling you to, please tell someone you trust now, or call your local emergency number or a crisis line.
 
 ## 世上的万国 | The kingdoms of the world
 
@@ -110,8 +110,8 @@ All three quotations come from Deuteronomy, the words that Moses spoke to Israel
 第一句讲到神在旷野赐给他们的食物（申 8:3）。第二句讲到玛撒。他们在那里没有水喝，就问，神到底在不在他们中间（申 6:16；出 17:1-7）。第三句叫他们事奉神（申 6:13）。<br>
 The first is about the food God gave them in the wilderness (Deuteronomy 8:3). The second is about Massah. They had no water there, and they asked whether God was among them or not (Deuteronomy 6:16; Exodus 17:1-7). The third tells them to serve God (Deuteronomy 6:13).
 
-有解经家说，马太让人把两个故事放在一起看：以色列人在旷野没有守住这些话，耶稣守住了。以色列人的失败，记在他们自己的圣经里。圣经没有说，别的民族会做得更好。<br>
-Some interpreters say that Matthew sets the two stories side by side. In the wilderness Israel did not keep these words, and Jesus did. It is Israel's own Scriptures that record Israel's failures. The Bible does not say that another people would have done better.
+有解经家说，马太让人把两个故事放在一起看。以色列人在旷野没有这样信靠神（出 17:7），耶稣做到了。以色列人的失败，记在他们自己的圣经里。圣经没有说，别的民族会做得更好。<br>
+Some interpreters say that Matthew sets the two stories side by side. In the wilderness Israel did not trust God in this way (Exodus 17:7), and Jesus did. It is Israel's own Scriptures that record Israel's failures. The Bible does not say that another people would have done better.
 
 ## 受过试探的人 | One who was tempted
 

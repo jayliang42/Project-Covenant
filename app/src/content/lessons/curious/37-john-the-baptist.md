@@ -25,7 +25,7 @@ scripture:
       en: "He must increase, but I must decrease."
 reflect:
   - { zh: "约翰说：“他必兴旺，我必衰微。”在你的生活里，这句话可以怎样实践？", en: "John said, “He must increase, but I must decrease.” How might you live this out?" }
-  - { zh: "约翰在监里也有疑问，就打发人直接去问耶稣。你有疑问的时候，会怎样做？", en: "Even John had doubts in prison, and he sent to ask Jesus directly. What do you do when you have doubts?" }
+  - { zh: "约翰在监里有一个问题，就打发人直接去问耶稣。你对信仰有问题的时候，会怎样做？", en: "In prison John had a question, and he sent people to ask Jesus directly. What do you do when you have questions about faith?" }
 check:
   - q: { zh: "税吏来受洗，问施洗约翰，他们当做什么。约翰怎样回答（路 3:12-13）？", en: "Tax collectors came to be baptized and asked John the Baptist what they should do. What did he say (Luke 3:12-13)?" }
     section: 1

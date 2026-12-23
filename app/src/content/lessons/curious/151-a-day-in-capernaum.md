@@ -27,7 +27,7 @@ scripture:
       en: "They were astonished at his teaching, for he taught them as having authority, and not as the scribes."
 reflect:
   - { zh: "忙碌的一天以后，耶稣清早起来，到旷野地方去祷告。你觉得他为什么这样做？", en: "After a crowded day Jesus rose early and went to a deserted place to pray. Why do you think he did that?" }
-  - { zh: "彼得的岳母病好了，就服事他们。耶稣为你做过的事，可以怎样变成你服事别人的动力？", en: "When Peter's mother-in-law was healed, she served them. How might what Jesus has done for you move you to serve others?" }
+  - { zh: "彼得的岳母病好了，就服事他们。别人帮助过你以后，你想怎样做？", en: "When Peter's mother-in-law was healed, she served them. When someone has helped you, what do you want to do?" }
 check:
   - q: { zh: "在迦百农的会堂里，一个被污鬼附着的人喊着说，他知道耶稣是神的圣者。耶稣怎样做（可 1:25）？", en: "In the synagogue at Capernaum a man with an unclean spirit shouted that he knew Jesus was the Holy One of God. What did Jesus do (Mark 1:25)?" }
     section: 1
@@ -58,8 +58,8 @@ check:
 
 ## 海边和会堂 | By the sea and in the synagogue
 
-本课跟着马可福音讲。耶稣在加利利海边看见西门（就是彼得）和安得烈撒网。耶稣叫他们来跟从他，他们就离开了渔网。雅各和约翰也跟从了他（可 1:16-20；3:16）。<br>
-This lesson follows Mark's Gospel. By the Sea of Galilee Jesus saw Simon, also called Peter, and Andrew casting a net. Jesus told them to come after him, and they left their nets. James and John followed him too (Mark 1:16-20; 3:16).
+本课跟着马可福音讲。耶稣在加利利海边看见西门（就是彼得）和安得烈撒网。耶稣叫他们来跟从他，他们就离开了渔网。另外两个打鱼的兄弟，雅各和约翰，也跟从了他（可 1:16-20；3:16）。这个约翰不是施洗约翰。<br>
+This lesson follows Mark's Gospel. By the Sea of Galilee Jesus saw Simon, also called Peter, and Andrew casting a net. Jesus told them to come after him, and they left their nets. Two other fishermen, the brothers James and John, followed him too (Mark 1:16-20; 3:16). This John is not John the Baptist.
 
 到了迦百农，耶稣在安息日进会堂教训人。安息日是犹太人每周休息、敬拜神的日子，会堂是他们聚集听圣经的地方。众人很希奇，因为耶稣说话有权柄，不像教导律法的文士（可 1:21-22）。<br>
 In Capernaum, on the Sabbath, Jesus went into the synagogue and taught. The Sabbath is the weekly day when Jews rest and worship God, and the synagogue is where they gather to hear the Scriptures. The people were astonished, because Jesus taught with authority, unlike the scribes, the teachers of God's law (Mark 1:21-22).
@@ -72,8 +72,11 @@ In the synagogue was a man with an unclean spirit, an evil spirit that harms peo
 耶稣对污鬼说：“不要作声！从这人身上出来吧。”污鬼就出来了。众人都惊讶，说连污鬼也听从他（可 1:25-27）。<br>
 Jesus said to the spirit, “Be quiet, and come out of him!” The spirit came out. The people were amazed that even the unclean spirits obeyed him (Mark 1:25-27).
 
-生病和被污鬼附着是两回事，马可也分开来写（可 1:32）。这个故事不是治疗精神疾病的方法。如果你或身边的人心里很痛苦，或者听见别人听不见的声音，请找医生。听见这样的声音，不表示人被污鬼附着。如果有人想伤害自己，请马上拨打当地的急救电话或危机热线。<br>
-Being ill and having an unclean spirit are different things, and Mark names them separately (Mark 1:32). This story is not a treatment for mental illness. If you or someone near you is in great distress, or hears voices that others do not hear, please see a doctor. Hearing such voices does not mean that a person has an unclean spirit. If someone is thinking of self-harm, call your local emergency number or a crisis line at once.
+生病和被污鬼附着是两回事，马可也分开来写（可 1:32）。这个故事不是治疗精神疾病的方法。<br>
+Being ill and having an unclean spirit are different things, and Mark names them separately (Mark 1:32). This story is not a treatment for mental illness.
+
+如果你或身边的人心里很痛苦，请找医生。如果有人听见别人听不见的声音，也请找医生。听见这样的声音，不表示人被污鬼附着。如果有人想伤害自己，请马上拨打当地的急救电话或危机热线。<br>
+If you or someone near you is in great distress, please see a doctor. If someone hears voices that others do not hear, please see a doctor about that too. Hearing such voices does not mean that a person has an unclean spirit. If someone is thinking of self-harm, call your local emergency number or a crisis line at once.
 
 ## 西门的家 | Simon's house
 

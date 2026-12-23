@@ -1,7 +1,7 @@
 ---
 title:
-  zh: "拿撒勒的约瑟：一个安静顺服的义人"
-  en: "Joseph of Nazareth: a quiet, obedient, righteous man"
+  zh: "拿撒勒的约瑟：照神的话去做的义人"
+  en: "Joseph of Nazareth: a righteous man who did what God told him"
 summary:
   zh: "马利亚的丈夫约瑟一次次照着神的指示去做，保护了她和耶稣。福音书没有记下他说的一句话，只记下他做的事。"
   en: "Mary's husband Joseph does what God tells him again and again, and protects her and Jesus. The Gospels quote no word of his. They tell what he did."
@@ -20,7 +20,7 @@ scripture:
       en: "Now the birth of Jesus Christ was like this: After his mother, Mary, was engaged to Joseph, before they came together, she was found pregnant by the Holy Spirit."
 reflect:
   - { zh: "约瑟在还不明白的时候，先想到不要羞辱马利亚。你在困难中怎样顾及别人的尊严？", en: "Before he understood what was happening, Joseph's first thought was not to shame Mary. How do you protect others' dignity in hard situations?" }
-  - { zh: "约瑟在福音书里没有留下一句话，只留下了行动。你认识这样安静做事的人吗？", en: "Joseph speaks no word in the Gospels; only his actions remain. Do you know someone who acts quietly like that?" }
+  - { zh: "约瑟在福音书里没有留下一句话，只留下了行动。你认识这样用行动帮助别人的人吗？", en: "Joseph speaks no word in the Gospels; only his actions remain. Do you know someone who helps others in this way, by what they do?" }
 check:
   - q: { zh: "约瑟知道和他订婚的马利亚怀了孕，孩子不是他的。他起初打算怎样做（太 1:19）？", en: "Joseph learned that Mary, who was engaged to him, was pregnant, and the child was not his. What did he first intend to do (Matthew 1:19)?" }
     section: 1
@@ -60,8 +60,8 @@ check:
 
 ## 一个很难的决定 | A hard decision
 
-马利亚和约瑟订了婚，还没有一同住。这时马利亚怀了孕。马太福音告诉读者，这是从圣灵，就是神的灵来的（太 1:18）。约瑟还不知道这一点。<br>
-Mary and Joseph were engaged and not yet living together. Then Mary was found to be pregnant. Matthew's Gospel tells the reader that this was by the Holy Spirit, God's own Spirit (Matthew 1:18). Joseph did not know this yet.
+马利亚和约瑟订了婚，还没有一同住。这时马利亚怀了孕。马太福音告诉读者，这是从圣灵，就是神的灵来的（太 1:18）。后来天使才把这一点告诉约瑟（太 1:20）。<br>
+Mary and Joseph were engaged and not yet living together. Then Mary was found to be pregnant. Matthew's Gospel tells the reader that this was by the Holy Spirit, God's own Spirit (Matthew 1:18). Only later did an angel tell Joseph this (Matthew 1:20).
 
 他们的订婚很郑重，马太已经称约瑟为“她丈夫”（太 1:19）。马太又说约瑟是个义人，就是愿意照神的心意生活的人。现在他要决定怎么办。<br>
 Their engagement was a serious bond, and Matthew already calls Joseph “her husband” (Matthew 1:19). Matthew also says that Joseph was a righteous man, one who wanted to live as God wishes. Now he had to decide what to do.
@@ -93,8 +93,8 @@ Joseph was guided by another dream. He went to Galilee, and they lived in Nazare
 路加福音也讲到这个家。耶稣还是婴孩的时候，约瑟和马利亚带他到耶路撒冷的圣殿去，献上两只鸟（路 2:22-24）。他们每年上耶路撒冷去过逾越节，就是记念以色列人出埃及的节期（路 2:41；出 12:14、17）。<br>
 Luke's Gospel also tells of this family. When Jesus was a baby, Joseph and Mary took him to the temple in Jerusalem and offered two birds (Luke 2:22-24). Every year they went to Jerusalem for the Passover, the feast that remembers how Israel left Egypt (Luke 2:41; Exodus 12:14, 17).
 
-耶稣十二岁那年留在圣殿里，约瑟和马利亚伤心地找他（路 2:42-48）。后来有人称耶稣为“木匠的儿子”（太 13:55）。<br>
-The year Jesus was twelve, he stayed behind in the temple, and Joseph and Mary searched for him anxiously (Luke 2:42-48). Later people called Jesus “the carpenter’s son” (Matthew 13:55).
+耶稣十二岁那年留在耶路撒冷。约瑟和马利亚伤心地找他，三天后在圣殿里找到了他（路 2:42-48）。后来有人称耶稣为“木匠的儿子”（太 13:55）。<br>
+The year Jesus was twelve, he stayed behind in Jerusalem. Joseph and Mary searched for him anxiously, and after three days they found him in the temple (Luke 2:42-48). Later people called Jesus “the carpenter’s son” (Matthew 13:55).
 
 ## 没有留下话的人 | A man whose words are not recorded
 
