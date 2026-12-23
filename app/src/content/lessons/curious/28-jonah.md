@@ -11,6 +11,9 @@ minutes: 6
 status: published
 review: checked
 art: jonah
+steps: true
+figures:
+  - { id: jonah-turns, section: 3 }
 scripture:
   - ref: 约拿书 1:3
     refEn: Jonah 1:3
@@ -31,27 +34,31 @@ reflect:
   - { zh: "约拿不愿意尼尼微人蒙怜悯。你心里有没有一些人，你不太希望他们得到神的恩典？", en: "Jonah did not want Nineveh to receive mercy. Are there people you would rather not see receive God's grace?" }
   - { zh: "全书以神的一个问题结束，没有写约拿怎样回答。如果你是约拿，你会怎样回答？", en: "The book ends with a question from God and does not record Jonah's answer. If you were Jonah, how would you answer?" }
 check:
-  - q: { zh: "约拿为什么逃往他施？", en: "Why did Jonah flee to Tarshish?" }
+  - q: { zh: "约拿坐船躲避耶和华，海上起了狂风。他叫水手把他抛进海里，海就会平静。水手先怎样做（拿 1:13）？", en: "Jonah was on a ship, fleeing from Yahweh, when a great storm came. He told the sailors to throw him into the sea so that it would grow calm. What did they do first (Jonah 1:13)?" }
+    section: 1
     options:
-      - { zh: "他想先去他施传神的信息", en: "He wanted to preach God's message there first" }
-      - { zh: "他知道神有怜悯，会饶恕尼尼微", en: "He knew God was merciful and would spare Nineveh" }
-      - { zh: "他怕尼尼微人会杀害他", en: "He feared the Ninevites would kill him" }
+      - { zh: "马上把约拿抬起来抛下去", en: "They threw him in at once" }
+      - { zh: "竭力荡桨，要把船拢岸", en: "They rowed hard to reach land" }
+      - { zh: "把约拿关在船舱的底下", en: "They locked him below deck" }
     answer: 1
-    explain: { zh: "约拿自己说：“我知道你是有恩典、有怜悯的神……所以我急速逃往他施去”（拿 4:2）。他不愿意敌人得到怜悯。", en: "Jonah says so himself: “I knew that you are a gracious God, and merciful ... Therefore I hurried to flee to Tarshish” (Jonah 4:2). He did not want his enemies to receive mercy." }
-  - q: { zh: "耶稣怎样提到约拿？", en: "How did Jesus refer to Jonah?" }
+    explain: { zh: "水手竭力荡桨，要把船拢岸，因为浪越来越大，做不到。他们求耶和华不要把流无辜人血的罪归给他们，然后才把约拿抛进海里（拿 1:13-15）。", en: "They rowed hard for land but could not reach it, because the sea grew worse. They begged Yahweh not to charge them with innocent blood, and only then threw Jonah into the sea (Jonah 1:13-15)." }
+  - q: { zh: "尼尼微人悔改，神没有降灾，约拿却发怒了。他说出自己当初为什么逃往他施（拿 4:2）。是什么原因？", en: "The people of Nineveh turned from evil, God sent no disaster, and Jonah was angry. He then said why he had fled to Tarshish in the first place (Jonah 4:2). What was the reason?" }
+    section: 3
     options:
-      - { zh: "人子要像约拿一样被丢进海里", en: "The Son of Man will be thrown into the sea like Jonah" }
-      - { zh: "人子要去尼尼微传道", en: "The Son of Man will preach in Nineveh" }
-      - { zh: "人子要三日三夜在地里头", en: "The Son of Man will be three days and nights in the earth" }
+      - { zh: "他怕尼尼微人会杀害他", en: "He feared that the people would kill him" }
+      - { zh: "他以为神说的话不算数", en: "He thought that God did not keep his word" }
+      - { zh: "他知道神有怜悯，会不降灾", en: "He knew that God is merciful and relents" }
     answer: 2
-    explain: { zh: "耶稣说：“约拿三日三夜在大鱼肚腹中，人子也要这样三日三夜在地里头”（太 12:40），又说尼尼微人听了约拿所传的就悔改了，“在这里有一人比约拿更大”（太 12:41）。", en: "Jesus said, as Jonah was three days and three nights in the belly of the huge fish, so the Son of Man will be three days and three nights in the heart of the earth (Matthew 12:40), and that the Ninevites repented at Jonah's preaching while “someone greater than Jonah is here” (Matthew 12:41)." }
-  - q: { zh: "这一课说，约拿书里谁比先知更快回应神？", en: "According to this lesson, who responds to God faster than the prophet in Jonah?" }
-    options:
-      - { zh: "外邦水手和尼尼微人", en: "The foreign sailors and the Ninevites" }
-      - { zh: "以色列的祭司和长老", en: "Israel's priests and elders" }
-      - { zh: "约拿的家人和朋友", en: "Jonah's family and friends" }
-    answer: 0
-    explain: { zh: "这一课说，约拿书里，外邦水手和尼尼微人都比先知更快回应神。神的怜悯临到以色列，也临到以色列的敌人，甚至顾念城里的牲畜。", en: "The lesson says that in Jonah the foreign sailors and the people of Nineveh respond to God faster than the prophet does. God's mercy reaches Israel and Israel's enemies too, and he cares even for the city's animals." }
+    explain: { zh: "约拿早就知道神有恩典、有怜悯，不轻易发怒。他料到神会放过尼尼微，他不愿意看见这事。", en: "Jonah already knew that God is gracious, merciful and slow to anger. He expected God to spare Nineveh, and he did not want to see it." }
+  - type: match
+    q: { zh: "约拿书里，谁配哪件事？", en: "In the book of Jonah, who goes with which event?" }
+    section: 5
+    pairs:
+      - { left: { zh: "船上的水手", en: "The sailors" }, right: { zh: "向耶和华献祭许愿", en: "Offer a sacrifice and make vows to Yahweh" } }
+      - { left: { zh: "尼尼微王", en: "The king of Nineveh" }, right: { zh: "下了宝座，坐在灰中", en: "Leaves his throne and sits in ashes" } }
+      - { left: { zh: "约拿", en: "Jonah" }, right: { zh: "坐在城外，看那城究竟如何", en: "Sits outside the city to see what will become of it" } }
+      - { left: { zh: "神", en: "God" }, right: { zh: "爱惜城里的人和牲畜", en: "Cares about the city's people and animals" } }
+    explain: { zh: "依次见约拿书 1:16、3:6、4:5 和 4:11。水手和尼尼微王都敬畏神，发怒的是神所差的先知。", en: "See Jonah 1:16, 3:6, 4:5 and 4:11. The sailors and the king both honored God. The one who was angry was the prophet whom God had sent." }
 sources:
   - label: { zh: "Shawn Zelig Aster，《主前 8 世纪上半叶以色列派往亚述的使团》（Biblica 97，2016），第 191 页", en: "Shawn Zelig Aster, “Israelite Embassies to Assyria in the First Half of the Eighth Century” (Biblica 97, 2016), p. 191" }
     url: "https://www.bsw.org/biblica/vol-97-2016/israelite-embassies-to-assyria-in-the-first-half-of-the-eighth-century/614/article-p191.html"
@@ -63,39 +70,45 @@ further:
     why: { zh: "看看亚述帝国和以色列北国在同一时期的位置。", en: "See where the Assyrian empire and the northern kingdom of Israel stand in the same period." }
 ---
 
-## 一个奇怪的任务 | A strange assignment
+## 上了反方向的船 | On a ship going the other way
 
-约拿是以色列北国的先知。列王纪下 14:25 提到他，说他在耶罗波安二世的时候预言以色列要收回边界。神对他说：“你起来往尼尼微大城去，向其中的居民呼喊，因为他们的恶达到我面前”（拿 1:2）。<br>
-Jonah was a prophet of the northern kingdom of Israel. Second Kings 14:25 mentions him, saying that under Jeroboam II he prophesied that Israel would recover its borders. God told him, “Arise, go to Nineveh, that great city, and preach against it, for their wickedness has come up before me” (Jonah 1:2).
+约拿是以色列的先知（王下 14:25）。神对他说：“你起来往尼尼微大城去，向其中的居民呼喊，因为他们的恶达到我面前”（拿 1:2）。尼尼微是亚述的大城，那时亚述比以色列强大。约拿却上了一只往他施去的船，躲避耶和华（拿 1:3）。<br>
+Jonah was a prophet in Israel (2 Kings 14:25). God told him, “Arise, go to Nineveh, that great city, and preach against it, for their wickedness has come up before me” (Jonah 1:2). Nineveh was a great city of Assyria, and at that time Assyria was stronger than Israel. But Jonah boarded a ship to Tarshish to get away from Yahweh (Jonah 1:3).
 
-尼尼微是亚述的大城。亚述当时比以色列强大，后来灭了以色列北国。对约拿来说，这等于叫他去敌人的大城传道。<br>
-Nineveh was a great city of Assyria. Assyria was stronger than Israel at that time, and it later destroyed the northern kingdom of Israel. For Jonah, this meant preaching in a great city of the enemy.
+海上起了狂风，船几乎破坏。船上的人掣签，掣出约拿来。约拿叫他们把他抛进海里（拿 1:4-12）。<br>
+A great storm came, and the ship was about to break up. The people on board cast lots, and the lot fell on Jonah. He told them to throw him into the sea (Jonah 1:4-12).
 
-## 往反方向逃 | Running the other way
+## 在鱼腹中 | Inside the fish
 
-尼尼微在东边。约拿却“起来，逃往他施去躲避耶和华”（拿 1:3），坐船往西边去。海上起了大风，船快要破了。外邦水手各自求告自己的神，约拿却在船舱底下睡觉。抽签抽出了约拿，他承认：“我是希伯来人。我敬畏耶和华那创造沧海旱地之天上的神”（拿 1:9）。他叫水手把他抛进海里，海就平静了，水手们反倒敬畏耶和华。<br>
-Nineveh lay to the east. But Jonah “rose up to flee to Tarshish from the presence of Yahweh” (Jonah 1:3), sailing west. A great storm rose and the ship was about to break up. The foreign sailors each cried to their own gods, while Jonah slept below deck. The lot fell on Jonah, and he confessed, “I am a Hebrew, and I fear Yahweh, the God of heaven, who has made the sea and the dry land” (Jonah 1:9). He told them to throw him into the sea, and the sea grew calm; the sailors ended up fearing Yahweh.
+水手竭力荡桨，还是靠不了岸，最后把约拿抛进海里。海就平静了，他们大大敬畏耶和华，向他献祭许愿（拿 1:13-16）。<br>
+The sailors rowed hard but could not reach land, and in the end they threw Jonah into the sea. The sea grew calm. They feared Yahweh greatly, offered him a sacrifice and made vows (Jonah 1:13-16).
 
-“耶和华安排一条大鱼吞了约拿，他在鱼腹中三日三夜”（拿 1:17）。原文说的是“大鱼”，没有说是哪一种。约拿在鱼腹中祷告，最后一句是：“救恩出于耶和华”（拿 2:9）。<br>
-“Yahweh prepared a great fish to swallow up Jonah, and Jonah was in the belly of the fish three days and three nights” (Jonah 1:17). The text says “a great fish” and does not say what kind. Jonah prayed inside the fish, ending with the words, “Salvation belongs to Yahweh” (Jonah 2:9).
+耶和华安排一条大鱼吞了约拿，他在鱼腹中三日三夜（拿 1:17）。约拿在那里祷告说：“救恩出于耶和华”（拿 2:9）。鱼就把他吐在旱地上（拿 2:10）。<br>
+Yahweh prepared a great fish to swallow Jonah, and he was inside it for three days and three nights (Jonah 1:17). There Jonah prayed, “Salvation belongs to Yahweh” (Jonah 2:9). Then the fish put him out on dry land (Jonah 2:10).
 
-## 整座城悔改 | A whole city repents
+耶稣后来用这三日三夜，说到自己要三日三夜在地里头（太 12:40）。<br>
+Jesus later used these three days and three nights to speak of his own three days and three nights in the earth (Matthew 12:40).
 
-神第二次对约拿说话，这一次他去了。他只传了一句话：“再等四十日，尼尼微必倾覆了！”（拿 3:4）结果，“尼尼微人信服神，便宣告禁食，从最大的到至小的都穿麻衣”（拿 3:5）。“神察看他们的行为，见他们离开恶道，他就后悔，不把所说的灾祸降与他们了”（拿 3:10）。<br>
-God spoke to Jonah a second time, and this time he went. His message was one sentence: “In forty days, Nineveh will be overthrown!” (Jonah 3:4). Then “the people of Nineveh believed God; and they proclaimed a fast, and put on sackcloth, from their greatest even to their least” (Jonah 3:5). “God saw their works, that they turned from their evil way. God relented of the disaster which he said he would do to them, and he didn't do it” (Jonah 3:10).
+## 整座城回转 | A whole city turns
 
-## 先知生气了 | The prophet gets angry
+神第二次差约拿，这一次他去了。他宣告说：“再等四十日，尼尼微必倾覆了！”（拿 3:4）。尼尼微人信服神，就禁食，披上麻布。王也下了宝座，坐在灰中，叫各人离开恶道（拿 3:5-8）。<br>
+God sent Jonah a second time, and this time he went. He cried out, “In forty days, Nineveh will be overthrown!” (Jonah 3:4). The people of Nineveh believed God, fasted and put on sackcloth. The king left his throne, sat in ashes, and told everyone to turn from evil (Jonah 3:5-8).
 
-故事到这里本来可以结束，但第 4 章才是重点。约拿非常不高兴，对神说出他当初逃跑的原因：“我知道你是有恩典、有怜悯的神，不轻易发怒，有丰盛的慈爱，并且后悔不降所说的灾，所以我急速逃往他施去”（拿 4:2）。他甚至说：“我死了比活着还好”（拿 4:3）。神没有丢下他，继续和他说话（拿 4:4）。如果你也有不想活的念头，请现在就告诉一个你信任的人，或者联系当地的紧急服务或危机热线。<br>
-The story could have ended there, but chapter 4 is the point. Jonah was very displeased and told God why he had run in the first place: “Therefore I hurried to flee to Tarshish, for I knew that you are a gracious God, and merciful, slow to anger, and abundant in loving kindness, and you relent of doing harm” (Jonah 4:2). He even said, “It is better for me to die than to live” (Jonah 4:3). God did not leave him, and kept talking with him (Jonah 4:4). If you also have thoughts of not wanting to live, please tell someone you trust now, or contact your local emergency service or a crisis line.
+神见他们离开恶道，就不把灾祸降给他们（拿 3:10）。约拿却大大不悦，而且发怒（拿 4:1）。<br>
+God saw that they turned from their evil way, and he did not send the disaster (Jonah 3:10). But Jonah was very displeased, and he was angry (Jonah 4:1).
 
-约拿坐在城外，等着看城怎样。神让一棵蓖麻长起来给他遮阴，第二天又让它枯干，约拿又发怒。神说：这蓖麻不是你栽种的，“一夜发生，一夜干死，你尚且爱惜”；“何况这尼尼微大城，其中不能分辨左手右手的有十二万多人，并有许多牲畜，我岂能不爱惜呢？”（拿 4:10-11）全书就停在这个问题上。<br>
-Jonah sat outside the city to see what would happen. God made a vine grow to give him shade, then made it wither the next day, and Jonah was angry again. God said that Jonah cared about a vine he had not planted, which “came up in a night, and perished in a night”; “Shouldn't I be concerned for Nineveh, that great city, in which are more than one hundred twenty thousand persons who can't discern between their right hand and their left hand; and also much livestock?” (Jonah 4:10-11). The book stops on that question.
+## 约拿发怒 | Jonah is angry
 
-## 这卷书想说什么 | What the book is saying
+约拿对神说：“我知道你是有恩典、有怜悯的神”，所以他当初逃往他施（拿 4:2）。他求神取他的命（拿 4:3）。神没有丢下他，问他说：“你这样发怒合乎理吗？”（拿 4:4）。<br>
+Jonah told God, “I knew that you are a gracious God, and merciful,” and that was why he had fled to Tarshish (Jonah 4:2). He asked God to take his life (Jonah 4:3). God did not leave him. He asked, “Is it right for you to be angry?” (Jonah 4:4).
 
-约拿书里，外邦水手和尼尼微人都比先知更快回应神。神的怜悯临到以色列，也临到以色列的敌人，甚至顾念城里的牲畜。这卷书也让读者照镜子：我们可能像约拿一样，自己领受了恩典，却不愿意别人也得到。<br>
-In Jonah, the foreign sailors and the people of Nineveh respond to God more readily than the prophet does. God's mercy reaches beyond Israel to its enemies, and even cares for the city's animals. The book also holds up a mirror: like Jonah, we may receive grace ourselves and still resent it when others receive it.
+如果你或你身边的人也有过不想活下去的念头，请不要一个人承担。可以告诉信任的人，联系当地的心理援助热线或紧急服务。<br>
+If you or someone near you has had thoughts of not wanting to live, please do not carry it alone. Tell someone you trust, and contact a local crisis line or emergency services.
 
-耶稣也提到约拿。他说：“约拿三日三夜在大鱼肚腹中，人子也要这样三日三夜在地里头”（太 12:40）。他还说，尼尼微人听了约拿所传的就悔改了，“在这里有一人比约拿更大！”（太 12:41）<br>
-Jesus also spoke of Jonah. He said, “As Jonah was three days and three nights in the belly of the whale, so will the Son of Man be three days and three nights in the heart of the earth” (Matthew 12:40). He added that the people of Nineveh repented at Jonah's preaching, “and behold, someone greater than Jonah is here” (Matthew 12:41).
+## 神的问题 | God's question
+
+约拿坐在城外，要看那城究竟如何。神安排一棵蓖麻给他遮阴，第二天又使它枯槁，约拿又发怒（拿 4:5-9）。<br>
+Jonah sat outside the city to see what would become of it. God made a vine grow to give him shade. The next day he made it wither, and Jonah was angry again (Jonah 4:5-9).
+
+神说，约拿尚且爱惜这棵蓖麻，“何况这尼尼微大城，其中不能分辨左手右手的有十二万多人，并有许多牲畜，我岂能不爱惜呢？”（拿 4:10-11）。书就停在这里，没有写约拿怎样回答。<br>
+God said that Jonah cared about the vine. “Shouldn't I be concerned for Nineveh, that great city, in which are more than one hundred twenty thousand persons who can't discern between their right hand and their left hand; and also much livestock?” (Jonah 4:10-11). The book stops there and does not say how Jonah answered.

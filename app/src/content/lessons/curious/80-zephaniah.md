@@ -7,10 +7,11 @@ summary:
   en: "Zephaniah warns those who think God will do nothing and announces the great day of the Lord, yet ends with a song of God rejoicing over his people."
 unit: story-exile
 order: 1
-minutes: 6
+minutes: 5
 status: published
 review: checked
 art: lyre-dawn
+steps: true
 scripture:
   - ref: 西番雅书 3:17
     refEn: Zephaniah 3:17
@@ -26,56 +27,64 @@ reflect:
   - { zh: "“耶和华必不降福，也不降祸”。你有没有在生活中不知不觉地觉得神和你的事无关？", en: "“Yahweh will not do good, neither will he do evil.” Have you ever quietly felt that God has nothing to do with your life?" }
   - { zh: "神“因你喜乐而欢呼”。想到神因你欢喜，你有什么感受？", en: "God “will rejoice over you with singing.” How do you feel when you think of God rejoicing over you?" }
 check:
-  - q: { zh: "西番雅在哪位王在位的时候说预言？", en: "Under which king did Zephaniah prophesy?" }
+  - q: { zh: "西番雅说，神要用灯巡查耶路撒冷，惩罚一些人。这些人心里怎样说（番 1:12）？", en: "Zephaniah said that God would search Jerusalem with lamps and punish some of its people. What did these people say in their heart (Zephaniah 1:12)?" }
+    section: 1
     options:
-      - { zh: "约西亚", en: "Josiah" }
-      - { zh: "希西家", en: "Hezekiah" }
-      - { zh: "玛拿西", en: "Manasseh" }
-    answer: 0
-    explain: { zh: "西番雅书 1:1 说他在“犹大王亚们的儿子约西亚在位的时候”说预言。他的信息和约西亚的宗教改革大约同时，呼召百姓离开偶像、寻求耶和华。", en: "Zephaniah 1:1 dates his prophecy to the days of Josiah son of Amon, king of Judah. His message came around the time of Josiah's reforms, calling the people from idols to seek Yahweh." }
-  - q: { zh: "西番雅书 3:17 说神因他的百姓怎样？", en: "According to Zephaniah 3:17, how does God respond to his people?" }
+      - { zh: "耶和华很快就要降福给我们", en: "Yahweh will soon do us good" }
+      - { zh: "耶和华必不降福，也不降祸", en: "Yahweh will not do good or evil" }
+      - { zh: "耶和华的力量比不过巴力", en: "Yahweh is not as strong as Baal" }
+    answer: 1
+    explain: { zh: "他们以为神什么也不会做，所以怎样生活都没有关系。西番雅回答说，耶和华的大日临近（番 1:14）。", en: "They thought that God would do nothing, so it did not matter how they lived. Zephaniah's answer was that the great day of Yahweh was near (Zephaniah 1:14)." }
+  - q: { zh: "西番雅书快到末了的时候，先知叫耶路撒冷的民歌唱（番 3:14）。番 3:17 说，还有谁也在欢呼？", en: "Near the end of the book, Zephaniah tells the people of Jerusalem to sing (Zephaniah 3:14). Who else is singing in Zephaniah 3:17?" }
+    section: 3
     options:
-      - { zh: "暂时转脸不看他们", en: "Hides his face from them for a while" }
-      - { zh: "要用火炼净他们", en: "Will refine them with fire" }
-      - { zh: "欢欣喜乐，并且欢呼", en: "Rejoices over them with joy and singing" }
+      - { zh: "列国的君王", en: "The kings of the nations" }
+      - { zh: "圣殿的祭司", en: "The priests of the temple" }
+      - { zh: "耶和华自己", en: "Yahweh himself" }
     answer: 2
-    explain: { zh: "西番雅书前面多讲审判，结尾却说：耶和华在你中间，是施行拯救、大有能力的，必因你欢欣喜乐，默然爱你，且因你喜乐而欢呼（番 3:17）。神喜悦他的百姓。", en: "Zephaniah speaks much of judgment, yet ends by saying Yahweh is in your midst, a mighty one who saves; he will rejoice over you with joy, quiet you in his love, and rejoice over you with singing (Zephaniah 3:17). God delights in his people." }
-  - q: { zh: "西番雅书 1:12 说，有些人心里怎样想？", en: "According to Zephaniah 1:12, what did some people say in their hearts?" }
-    options:
-      - { zh: "神必不降福，也不降祸", en: "The LORD will do neither good nor harm" }
-      - { zh: "神天天都在看着我们", en: "God watches us every day" }
-      - { zh: "神很快就要降福给我们", en: "God will soon bless us" }
-    answer: 0
-    explain: { zh: "神说，他必惩罚那些心里说“耶和华必不降福，也不降祸”的人（番 1:12）。这一课说，这些人不一定公开否认神，只是觉得神和他们的生活没有关系。", en: "God said he would punish those who say in their hearts that the LORD will do neither good nor harm (Zephaniah 1:12). The lesson says these people may not openly deny God; they simply feel he has nothing to do with their lives." }
+    explain: { zh: "神在他的百姓中间，因他们欢欣喜乐，并且欢呼。书的前面说神发怒的日子，书的末了说神的喜乐。", en: "God is among his people. He rejoices over them with joy and with singing. The book begins with the day of God's anger and ends with his joy." }
+  - type: match
+    q: { zh: "西番雅书说到下面几种人。哪一句话是说他们的？", en: "Zephaniah speaks about these people. Which words go with whom?" }
+    section: 4
+    pairs:
+      - { left: { zh: "以为神不会做什么的人", en: "Those who think God will do nothing" }, right: { zh: "神要用灯把他们找出来", en: "God will search them out with lamps" } }
+      - { left: { zh: "耶路撒冷的首领", en: "The princes of Jerusalem" }, right: { zh: "好像咆哮的狮子", en: "They are like roaring lions" } }
+      - { left: { zh: "地上的谦卑人", en: "The humble of the land" }, right: { zh: "你们都当寻求耶和华", en: "Seek Yahweh, all of you" } }
+      - { left: { zh: "瘸腿的和被赶出的", en: "The lame and those driven away" }, right: { zh: "神要拯救他们，聚集他们", en: "God will save them and gather them" } }
+    explain: { zh: "依次见西番雅书 1:12、3:3、2:3 和 3:19。同一位神责备欺压人的，也聚集受羞辱的。", en: "See Zephaniah 1:12, 3:3, 2:3 and 3:19. The same God rebukes those who oppress and gathers those who were put to shame." }
 ---
 
-## 约西亚时代的先知 | A prophet in Josiah's day
+## 约西亚作王的时候 | When Josiah was king
 
-“当犹大王亚们的儿子约西亚在位的时候，耶和华的话临到希西家的玄孙……西番雅”（番 1:1）。约西亚是一位带领百姓归向神的王。西番雅的信息说明，百姓中间仍然有很多问题。<br>
-“Yahweh's word which came to Zephaniah, the son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hezekiah, in the days of Josiah, the son of Amon, king of Judah” (Zephaniah 1:1). Josiah was a king who led the people back to God. Zephaniah's message shows there were still many problems among the people.
+约西亚作犹大王的时候，神的话临到西番雅（番 1:1）。他的信息先对犹大和耶路撒冷说。那里有人拜巴力，也有人在房顶上敬拜天上万象（番 1:4-5）。约西亚王也动手除去这些事（王下 23:4-5）。<br>
+God's word came to Zephaniah when Josiah was king of Judah (Zephaniah 1:1). His message was first of all for Judah and Jerusalem. Some people there worshipped Baal, and some worshipped the army of the sky on their housetops (Zephaniah 1:4-5). King Josiah also worked to remove these things (2 Kings 23:4-5).
 
-## 觉得神不会做什么的人 | Those who think God will do nothing
+## 神用灯巡查 | God searches with lamps
 
-神说：“那时，我必用灯巡查耶路撒冷；我必惩罚那些如酒在渣滓上澄清的；他们心里说：耶和华必不降福，也不降祸”（番 1:12）。这些人不一定公开否认神，只是觉得神和他们的生活没有关系。<br>
-God said, “I will search Jerusalem with lamps, and I will punish the men who are settled on their dregs, who say in their heart, ‘Yahweh will not do good, neither will he do evil’” (Zephaniah 1:12). These people did not necessarily deny God openly. They simply felt God had nothing to do with their lives.
+神说，他要用灯巡查耶路撒冷。有些人心里说：“耶和华必不降福，也不降祸”（番 1:12）。他们以为神什么也不会做。<br>
+God said that he would search Jerusalem with lamps. Some people said in their heart, “Yahweh will not do good, neither will he do evil” (Zephaniah 1:12). They thought that God would do nothing.
 
-西番雅宣告：“耶和华的大日临近，临近而且甚快”（番 1:14）。<br>
-Zephaniah announced, “The great day of Yahweh is near. It is near, and hurries greatly” (Zephaniah 1:14).
+西番雅也责备有权的人。他说这城欺压人，首领好像咆哮的狮子，审判官好像晚上的豺狼，什么也不留下（番 3:1-3）。<br>
+Zephaniah also rebuked people with power. He said that the city oppressed people. Its princes were like roaring lions, and its judges were like evening wolves that leave nothing (Zephaniah 3:1-3).
 
-## 寻求谦卑 | Seek humility
+他宣告“耶和华的大日临近”（番 1:14）。到那日，金银救不了他们（番 1:18）。<br>
+He announced, “The great day of Yahweh is near” (Zephaniah 1:14). On that day their silver and gold would not save them (Zephaniah 1:18).
 
-在审判的警告中，先知呼召：“世上遵守耶和华典章的谦卑人哪，你们都当寻求耶和华！当寻求公义谦卑，或者在耶和华发怒的日子可以隐藏起来”（番 2:3）。神说：“我却要在你中间留下困苦贫寒的民；他们必投靠我耶和华的名”（番 3:12）。<br>
-Amid the warning of judgment, the prophet calls, “Seek Yahweh, all you humble of the land, who have kept his ordinances. Seek righteousness. Seek humility. It may be that you will be hidden in the day of Yahweh's anger” (Zephaniah 2:3). God says, “I will leave among you an afflicted and poor people, and they will take refuge in Yahweh's name” (Zephaniah 3:12).
+## 还有时间寻求神 | There is still time to seek God
 
-## 万民求告神的名 | All peoples calling on his name
+那日子还没有到，先知叫人先来寻求神。他对谦卑的人说：“你们都当寻求耶和华！当寻求公义谦卑”，他们或者可以在那日子隐藏起来（番 2:3）。<br>
+That day had not yet come, and the prophet called people to seek God first. He said to the humble, “Seek righteousness. Seek humility.” It might be that they would be hidden on that day (Zephaniah 2:3).
 
-神应许：“那时，我必使万民用清洁的言语好求告我耶和华的名，同心合意地事奉我”（番 3:9）。神的救恩要临到列国。<br>
-God promises, “For then I will purify the lips of the peoples, that they may all call on Yahweh's name, to serve him shoulder to shoulder” (Zephaniah 3:9). God's salvation will reach the nations.
+神说，他要除掉骄傲的人，留下困苦贫寒的民，他们必投靠他的名（番 3:11-12）。他还要使万民都来求告他（番 3:9）。<br>
+God said that he would take away the proud and leave an afflicted and poor people, who would take refuge in his name (Zephaniah 3:11-12). He would also bring all peoples to call on him (Zephaniah 3:9).
 
-## 因你欢呼的神 | The God who sings over you
+## 神因他们欢呼 | God sings over them
 
-书的最后是一首喜乐的歌：“锡安的民哪，应当歌唱！以色列啊，应当欢呼！……以色列的王耶和华在你中间；你必不再惧怕灾祸”（番 3:14-15）。然后是：“耶和华你的神是施行拯救、大有能力的主。他在你中间必因你欢欣喜乐，默然爱你，且因你喜乐而欢呼”（番 3:17）。<br>
-The book ends with a song of joy: “Sing, daughter of Zion! Shout, Israel! ... The King of Israel, Yahweh, is among you. You will not be afraid of evil any more” (Zephaniah 3:14-15). Then: “Yahweh, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing” (Zephaniah 3:17).
+到了书的末了，先知叫耶路撒冷的民歌唱，因为耶和华已经除去他们的刑罚，就在他们中间（番 3:14-15）。<br>
+At the end of the book the prophet tells the people of Jerusalem to sing, because Yahweh has taken away their judgments and is among them (Zephaniah 3:14-15).
 
-先知书里常有这样的转折：从审判到盼望。在这里，唱歌的是神自己。“希西家和约西亚：两位归向神的王”一课讲西番雅那个时代的背景，“逐卷导读：十二小先知书”一课介绍其他小先知书。<br>
-The prophets often turn like this, from judgment to hope. Here it is God himself who sings. The lesson on Hezekiah and Josiah gives the background of Zephaniah's time, and the book guide to the Twelve introduces the other minor prophets.
+神也喜乐。“他在你中间必因你欢欣喜乐，默然爱你，且因你喜乐而欢呼”（番 3:17）。<br>
+God rejoices too. “He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing” (Zephaniah 3:17).
+
+神还要拯救瘸腿的，聚集被赶出的，使受羞辱的人得称赞（番 3:19）。<br>
+He will also save the lame, gather those who were driven away, and give honor to those who were put to shame (Zephaniah 3:19).

@@ -3,14 +3,15 @@ title:
   zh: "那鸿：尼尼微的第二个故事"
   en: "Nahum: the second story of Nineveh"
 summary:
-  zh: "约拿书里尼尼微悔改得救，那鸿书却宣告这城要倾覆。同一座城为什么有两个结局？把两卷书放在一起读。"
-  en: "In Jonah, Nineveh repents and is spared; in Nahum, the city is doomed. Why two endings for one city? Reading the books together."
+  zh: "约拿书里尼尼微悔改，免了灾祸，那鸿书却宣告这城要倾覆。那鸿对谁说话？受亚述欺压的犹大人听见了什么？"
+  en: "In Jonah, Nineveh repents and is spared; Nahum announces that the city will fall. Whom does Nahum speak to, and what did Judah, oppressed by Assyria, hear?"
 unit: story-exile
 order: 3
-minutes: 6
+minutes: 5
 status: published
 review: checked
 art: ruined-city
+steps: true
 scripture:
   - ref: 那鸿书 1:7
     refEn: Nahum 1:7
@@ -26,52 +27,61 @@ reflect:
   - { zh: "你比较容易只想到神的怜悯，还是只想到神的公义？", en: "Do you tend to think only of God's mercy, or only of his justice?" }
   - { zh: "“耶和华本为善，在患难的日子为人的保障。”这句话对你现在的处境有什么意义？", en: "“Yahweh is good, a stronghold in the day of trouble.” What does this mean for your situation now?" }
 check:
-  - q: { zh: "约拿书 4:2 和那鸿书 1:3 都引用了哪一段经文的话？", en: "Jonah 4:2 and Nahum 1:3 both echo which passage?" }
+  - q: { zh: "约拿书 4:2 和那鸿书 1:3 都说到神是怎样的神。哪一句话两处都有？", en: "Jonah 4:2 and Nahum 1:3 both say what God is like. Which words are in both verses?" }
+    section: 1
     options:
-      - { zh: "申命记 6:4-5", en: "Deuteronomy 6:4-5" }
-      - { zh: "诗篇 103:8-10", en: "Psalm 103:8-10" }
-      - { zh: "出埃及记 34:6-7", en: "Exodus 34:6-7" }
-    answer: 2
-    explain: { zh: "出埃及记 34:6-7 说神不轻易发怒，又说他万不以有罪的为无罪。约拿书 4:2 引了前一半，那鸿书 1:3 两半都提到。", en: "Exodus 34:6-7 says God is slow to anger and that he will by no means clear the guilty. Jonah 4:2 quotes the first half, and Nahum 1:3 mentions both." }
-  - q: { zh: "那鸿书 1:15 说有报好信传平安之人的脚登山。哪一处经文有相似的话？", en: "Nahum 1:15 speaks of the feet of one who brings good news on the mountains. Which passage has similar words?" }
+      - { zh: "有丰盛的慈爱", en: "Abundant in loving kindness" }
+      - { zh: "不轻易发怒", en: "Slow to anger" }
+      - { zh: "大有能力", en: "Great in power" }
+    answer: 1
+    explain: { zh: "“丰盛的慈爱”只在约拿书 4:2，“大有能力”只在那鸿书 1:3。“不轻易发怒”两处都有，这句话出自出埃及记 34:6。", en: "Of these two verses, “abundant in loving kindness” is only in Jonah 4:2, and “great in power” is only in Nahum 1:3. “Slow to anger” is in both, and it comes from Exodus 34:6." }
+  - q: { zh: "那鸿书最后一节说，听见尼尼微倾覆的人都拍掌。这一节说出了什么原因（鸿 3:19）？", en: "The last verse of Nahum says that all who hear of Nineveh's fall clap their hands. What reason does the verse give (Nahum 3:19)?" }
+    section: 2
     options:
-      - { zh: "以赛亚书 52:7", en: "Isaiah 52:7" }
-      - { zh: "利未记 1:1", en: "Leviticus 1:1" }
-      - { zh: "路得记 1:1", en: "Ruth 1:1" }
+      - { zh: "他们都受过亚述的恶待", en: "They had all suffered from Assyria's cruelty" }
+      - { zh: "他们都想得到城里的金银", en: "They all wanted the silver in the city" }
+      - { zh: "他们都怕城里的人搬过来", en: "They all feared that its people would move in" }
     answer: 0
-    explain: { zh: "那鸿书 1:15 和以赛亚书 52:7 都说到报好信、传平安之人的脚登山。", en: "Nahum 1:15 and Isaiah 52:7 both speak of the feet on the mountains of one who brings good news and publishes peace." }
-  - q: { zh: "这一课说，神“不轻易发怒”是为了什么？", en: "According to this lesson, why is God slow to anger?" }
-    options:
-      - { zh: "给人悔改的机会", en: "To give people time to repent" }
-      - { zh: "表示神不在乎罪", en: "Because he does not care about sin" }
-      - { zh: "表示神没有能力", en: "Because he lacks power" }
-    answer: 0
-    explain: { zh: "这一课说，神“不轻易发怒”，给人悔改的机会。可是神的忍耐不是放任，持续的残暴最后会受审判。", en: "The lesson says God is slow to anger, giving people the chance to repent. Yet his patience is not permissiveness; persistent cruelty is finally judged." }
+    explain: { zh: "那一节对亚述王说，他所行的恶，谁没有时常遭遇呢？拍掌的是受过害的人，他们的苦难到了尽头。", en: "The verse asks the king of Assyria who has not felt his endless cruelty. Those who clap are people who had been hurt, and their suffering was coming to an end." }
+  - type: match
+    q: { zh: "那鸿书用了下面几个画面。每个画面说的是什么？", en: "The book of Nahum uses these pictures. What does each one speak of?" }
+    section: 4
+    pairs:
+      - { left: { zh: "患难日子的保障", en: "A stronghold in the day of trouble" }, right: { zh: "耶和华自己", en: "Yahweh himself" } }
+      - { left: { zh: "从颈项上折断的轭", en: "A yoke that is broken off" }, right: { zh: "犹大不再受压制", en: "Judah will no longer be held down" } }
+      - { left: { zh: "登山之人的脚", en: "Feet on the mountains" }, right: { zh: "有人来传平安的好信", en: "Someone is bringing good news of peace" } }
+      - { left: { zh: "流人血的城", en: "The bloody city" }, right: { zh: "尼尼微", en: "Nineveh" } }
+    explain: { zh: "依次见那鸿书 1:7、1:13、1:15 和 3:1。前三个画面都是给受亚述欺压的犹大人听的好消息。", en: "See Nahum 1:7, 1:13, 1:15 and 3:1. The first three were good news for the people of Judah, whom Assyria had oppressed." }
 ---
 
-## 同一座城，两个故事 | One city, two stories
+## 约拿以后的尼尼微 | Nineveh after Jonah
 
-尼尼微是亚述的大城（鸿 3:18）。约拿书里，约拿去传神的警告，尼尼微人悔改，“神察看他们的行为，见他们离开恶道，他就后悔，不把所说的灾祸降与他们了”（拿 3:10）。约拿不高兴，神问他：“这尼尼微大城……我岂能不爱惜呢？”（拿 4:11）。<br>
-Nineveh was the great city of Assyria (Nahum 3:18). In Jonah, Jonah preached God's warning, Nineveh repented, and “God saw their works, that they turned from their evil way. God relented of the disaster which he said he would do to them, and he didn't do it” (Jonah 3:10). Jonah was displeased, and God asked him, “Shouldn't I be concerned for Nineveh, that great city?” (Jonah 4:11).
+尼尼微是亚述的大城（鸿 3:18）。约拿书说，这城的人离开恶道，神就没有降灾（拿 3:10）。<br>
+Nineveh was the great city of Assyria (Nahum 3:18). The book of Jonah says that its people turned from their evil way, and God did not send the disaster (Jonah 3:10).
 
-那鸿书是“论尼尼微的默示”（鸿 1:1），宣告的是审判：“祸哉！这流人血的城，充满谎诈和强暴，抢夺的事总不止息”（鸿 3:1）。“凡看见你的，都必逃跑离开你，说：尼尼微荒凉了！”（鸿 3:7）。<br>
-Nahum is “A revelation about Nineveh” (Nahum 1:1), and it announces judgment: “Woe to the bloody city! It is all full of lies and robbery. The prey doesn't depart” (Nahum 3:1). “All those who look at you will flee from you, and say, ‘Nineveh is laid waste!’” (Nahum 3:7).
+那鸿书是另一篇“论尼尼微的默示”（鸿 1:1），书里没有写明年代。它说，城里“充满谎诈和强暴”，抢夺的事总不止息（鸿 3:1）。那鸿宣告，这城要倾覆。他的话也是说给犹大人听的（鸿 1:15）。<br>
+Nahum is another message, “A revelation about Nineveh” (Nahum 1:1). The book does not give its date. It says that the city “is all full of lies and robbery” (Nahum 3:1). Nahum announces that it will fall. His words are also meant for the people of Judah (Nahum 1:15).
 
-## 神的名字的两面 | Two sides of God's name
+## 不轻易发怒的神 | A God slow to anger
 
-神在西奈山向摩西宣告：“耶和华，耶和华，是有怜悯有恩典的神，不轻易发怒，并有丰盛的慈爱和诚实……赦免罪孽、过犯，和罪恶，万不以有罪的为无罪”（出 34:6-7）。<br>
-At Sinai God proclaimed to Moses, “Yahweh! Yahweh, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth ... forgiving iniquity and disobedience and sin; and who will by no means clear the guilty” (Exodus 34:6-7).
+神向摩西宣告自己的名，说他有怜悯、有恩典，“不轻易发怒”，又说他“万不以有罪的为无罪”（出 34:6-7）。<br>
+When God proclaimed his name to Moses, he said that he is merciful and gracious, “slow to anger,” and also that he “will by no means clear the guilty” (Exodus 34:6-7).
 
-约拿抱怨说：“我知道你是有恩典、有怜悯的神，不轻易发怒，有丰盛的慈爱”（拿 4:2）。那鸿说：“耶和华不轻易发怒，大有能力，万不以有罪的为无罪”（鸿 1:3）。可以比较这两句话：约拿说到神的怜悯，那鸿说到神的公义，两者都出自神向摩西宣告的同一个名。<br>
-Jonah complained, “I knew that you are a gracious God, and merciful, slow to anger, and abundant in loving kindness” (Jonah 4:2). Nahum says, “Yahweh is slow to anger, and great in power, and will by no means leave the guilty unpunished” (Nahum 1:3). Compare the two: Jonah speaks of God's mercy and Nahum of his justice, and both come from the same name God proclaimed to Moses.
+约拿想到前半句，抱怨神有怜悯（拿 4:2）。那鸿说：“耶和华不轻易发怒，大有能力，万不以有罪的为无罪”（鸿 1:3）。神愿意等人回转。人一直行强暴，神也不会当作没有看见。<br>
+Jonah thought of the first part and complained that God is merciful (Jonah 4:2). Nahum says, “Yahweh is slow to anger, and great in power, and will by no means leave the guilty unpunished” (Nahum 1:3). God is willing to wait for people to turn back. When they go on being violent, he does not act as if he had not seen it.
 
-神“不轻易发怒”，给人悔改的机会。可是神的忍耐不是放任，持续的残暴最后会受审判。<br>
-God is “slow to anger,” giving people the opportunity to repent. Yet God's patience is not permissiveness, and persistent cruelty will finally be judged.
+## 受过害的人听见了 | Those who had been hurt hear it
 
-## 给受欺压的人的好消息 | Good news for the oppressed
+那鸿问亚述王：“你所行的恶谁没有时常遭遇呢？”（鸿 3:19）。犹大也在亚述的轭下。神说，他要折断这轭（鸿 1:13）。<br>
+Nahum asks the king of Assyria, “Who hasn't felt your endless cruelty?” (Nahum 3:19). Judah too was under Assyria's yoke. God said that he would break it (Nahum 1:13).
 
-那鸿书对受亚述欺压的人来说是安慰：“耶和华本为善，在患难的日子为人的保障，并且认得那些投靠他的人”（鸿 1:7）。“看哪，有报好信传平安之人的脚登山”（鸿 1:15）。以赛亚书也有相似的话：“那报佳音，传平安……这人的脚登山何等佳美！”（赛 52:7）。<br>
-For those oppressed by Assyria, Nahum is a comfort: “Yahweh is good, a stronghold in the day of trouble; and he knows those who take refuge in him” (Nahum 1:7). “Behold, on the mountains the feet of him who brings good news, who publishes peace!” (Nahum 1:15). Isaiah has similar words: “How beautiful on the mountains are the feet of him who brings good news, who publishes peace” (Isaiah 52:7).
+所以，对受欺压的人，那鸿书是安慰。“耶和华本为善，在患难的日子为人的保障，并且认得那些投靠他的人”（鸿 1:7）。有人登山来报好信，传平安（鸿 1:15）。<br>
+So for people who were oppressed, Nahum is a comfort. “Yahweh is good, a stronghold in the day of trouble; and he knows those who take refuge in him” (Nahum 1:7). Someone comes over the mountains with good news of peace (Nahum 1:15).
 
-“约拿：一个不愿意去的先知”一课讲尼尼微的第一个故事，“神的忿怒：慈爱的神为什么会发怒？”一课讲神的公义和慈爱的关系。<br>
-The lesson on Jonah tells Nineveh's first story, and the lesson on the wrath of God discusses how God's justice and love relate.
+## 不拿它来恨人 | Not a reason to hate
+
+那鸿书把城破的惨状写得很重（鸿 2:10，3:3）。死的也是人。圣经别处说：“你仇敌跌倒，你不要欢喜”（箴 24:17）。神也为这城里的十二万多人说过：“我岂能不爱惜呢？”（拿 4:11）。<br>
+Nahum describes the fall of the city in heavy words (Nahum 2:10; 3:3). The dead were people too. Elsewhere the Bible says, “Don't rejoice when your enemy falls” (Proverbs 24:17). God had also said of the more than one hundred twenty thousand people in this city, “Shouldn't I be concerned for Nineveh?” (Jonah 4:11).
+
+那鸿说的是当时的尼尼微。我们不能拿他的话去咒诅今天的任何民族。<br>
+Nahum was speaking of the Nineveh of that time. We may not use his words to curse any people today.
