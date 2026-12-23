@@ -50,7 +50,7 @@ check:
       - { zh: "半年不短了，你要为孩子坚强。", en: "Half a year is long. Be strong for the children." }
       - { zh: "他在天上看见你哭，会难过的。", en: "He sees you cry from heaven, and it makes him sad." }
     answer: 0
-    explain: { zh: "叫人坚强，或者说离世的人会难过，都会叫她觉得不该哭。约瑟为父亲哀哭（创 50:10），圣经没有说他哭得太久。如果她很久都不能吃、不能睡，或者说不想活了，就陪她去找医生。", en: "To tell her to be strong, or that her husband is sad, makes her feel that she should not cry. Joseph mourned for his father (Genesis 50:10), and the Bible does not say that he wept too long. If for a long time she cannot eat or sleep, or if she says that she does not want to live, go with her to a doctor." }
+    explain: { zh: "叫人坚强，或者说离世的人会难过，都会叫她觉得不该哭。保罗说“与哀哭的人要同哭”（罗 12:15），他没有定下期限。如果她很久都不能吃、不能睡，可以陪她去看医生。如果她说不想活了，请留在她身边，马上和她一起联系医生或危机热线；现在有危险，就联系当地的紧急服务。", en: "To tell her to be strong, or that her husband is sad, makes her feel that she should not cry. Paul says, “Weep with those who weep” (Romans 12:15), and he sets no time limit. If for a long time she cannot eat or sleep, you can go with her to a doctor. If she says that she does not want to live, stay with her, and contact a doctor or a crisis line with her right away. If there is danger now, contact the local emergency services." }
 ---
 
 ## 耶稣哭了 | Jesus wept

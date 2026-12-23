@@ -34,6 +34,7 @@ import { NEW_GOSPELS } from './openings24.ts';
 import { ZERO } from './openings-zero.ts';
 import { NEW_CHURCH } from './openings25.ts';
 import { NEW_LETTERS } from './openings-letters.ts';
+import { NEW_SUFFERING } from './openings-suffering.ts';
 import { HISTORY } from './openings20.ts';
 
 export { TALL, WIDE, type Opening } from './openings-kit.ts';
@@ -383,6 +384,7 @@ const DRAWINGS: Record<string, () => Opening> = {
   ...ZERO,
   ...NEW_CHURCH,
   ...NEW_LETTERS,
+  ...NEW_SUFFERING,
 };
 export const OPENING_IDS = Object.keys(DRAWINGS);
 

@@ -81,7 +81,7 @@ A psalm also speaks of those who sow in tears (Psalm 126:5). They weep and sow, 
 
 - 晚上写下今天一件值得感谢的事，很小的事也可以。想不出来，就空着。<br>
   In the evening write down one thing from the day for which you are thankful. A very small thing will do. If nothing comes to mind, leave it blank.
-- 和别人分享。尼希米叫百姓吃喝快乐，也叫他们分给没有预备的人（尼 8:10）。<br>
+- 和别人分享。尼希米叫百姓去吃喝，也叫他们分给没有预备的人（尼 8:10）。<br>
   Share with others. Nehemiah told the people to eat and drink, and to send portions to those who had nothing prepared (Nehemiah 8:10).
 - 唱不出来的时候，听别人唱也可以。<br>
   When you cannot sing, you can listen while others sing.

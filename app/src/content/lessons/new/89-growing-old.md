@@ -38,11 +38,11 @@ check:
   - q: { zh: "一位年老的姊妹说：“我什么都做不了，只会拖累人。”哪一句话最合这几处经文？", en: "An elderly believer says, “I can do nothing any more. I am only a burden.” Which answer fits these passages best?" }
     section: 3
     options:
-      - { zh: "你不用做什么，神也没有放下你", en: "You need not do anything, and God has not put you down" }
+      - { zh: "你不用做什么，神也仍然抱着你", en: "You need not do anything, and God still carries you" }
       - { zh: "你该学迦勒，再去做年轻时的事", en: "You should be like Caleb and do what you did when young" }
       - { zh: "你年轻时做得多，现在不欠谁了", en: "You did much when you were young, so now you owe nobody" }
     answer: 0
-    explain: { zh: "以赛亚书 46:4 里，抱着人的是神，经文没有要求被抱的人做什么。迦勒那样的力气，很多老人没有，巴西莱就没有。如果她说不想活了，请认真对待，不要让她一个人待着，陪她找医生。", en: "In Isaiah 46:4 it is God who carries, and nothing is asked of those he carries. Many old people do not have the strength of Caleb, and Barzillai did not. If she says that she does not want to live, take it seriously, do not leave her alone, and go with her to a doctor." }
+    explain: { zh: "以赛亚书 46:4 里，抱着人的是神，经文没有要求被抱的人做什么。迦勒那样的力气，很多老人没有，巴西莱就没有。如果她说不想活了，请认真对待，留在她身边，马上和她一起联系医生或危机热线。如果现在有危险，就联系当地的紧急服务。", en: "In Isaiah 46:4 it is God who carries, and nothing is asked of those he carries. Many old people do not have the strength of Caleb, and Barzillai did not. If she says that she does not want to live, take it seriously, stay with her, and contact a doctor or a crisis line with her right away. If there is danger now, contact the local emergency services." }
   - q: { zh: "父亲最近常常忘记事情，有一次找不到回家的路。家人先做什么比较好？", en: "Lately a father often forgets things, and once he could not find his way home. What is a good first step for the family?" }
     section: 4
     options:
@@ -61,10 +61,13 @@ A psalmist prayed to God, “Don't reject me in my old age. Don't forsake me whe
 大卫请八十岁的巴西莱到耶路撒冷去住。巴西莱说，他尝不出饮食的滋味，也听不清歌声了，何必去拖累王呢（撒下 19:33-35）？圣经写下了老人的这些话。你有同样的担心，也可以告诉神。<br>
 David invited Barzillai, who was eighty, to live in Jerusalem. Barzillai answered that he could no longer taste his food or hear singing well. Why should he be a burden to the king (2 Samuel 19:33-35)? The Bible keeps these words of old people. If you have the same worries, you can tell God too.
 
+如果你觉得自己是拖累，不想活下去，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。<br>
+If you feel that you are a burden and do not want to go on living, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room.
+
 ## 神仍然抱着你 | God still carries you
 
-神对以色列人说：“直到你们年老，我仍这样；直到你们发白，我仍怀搋”（赛 46:4）。“怀搋”的意思是抱在怀里。上一节说，他们自从出生就蒙神怀抱。<br>
-God says to Israel, “Even to old age I am he, and even to gray hairs I will carry you” (Isaiah 46:4). The old Chinese word here means to hold someone in one's arms. The verse before says that God has carried them from their birth.
+神对以色列人说：“直到你们年老，我仍这样；直到你们发白，我仍怀搋”（赛 46:4）。“怀搋”的意思是抱在怀里，像抱孩子一样。上一节说，他们自从出生就蒙神怀抱。<br>
+God says to Israel, “Even to old age I am he, and even to gray hairs I will carry you” (Isaiah 46:4). It is a picture of someone who carries a child close. The verse before says that God has carried them from their birth.
 
 有的人老了，记忆变差，连祷告的话也想不起来。这节经文说的是神抱着人。人忘记了，神没有忘记他。<br>
 Some people lose their memory in old age and cannot even recall the words of a prayer. This verse speaks of God, who carries people. When someone forgets, God has not forgotten that person.
@@ -86,6 +89,8 @@ For older believers:
   Tell your family or church when you need help. You need not wait until you cannot go on.
 - 身体、记忆或心情有变化，早一点看医生。<br>
   When your body, memory, or mood changes, see a doctor early.
+- 如果有人打骂你，或者拿走你的钱财，那不是你的错。请告诉信得过的人或医生。有危险就联系紧急服务。<br>
+  If someone beats you, insults you, or takes your money, it is not your fault. Tell someone you trust or a doctor. In danger, contact the emergency services.
 
 给照顾老人的人：<br>
 For those who care for older people:
@@ -94,5 +99,5 @@ For those who care for older people:
   Visit often and let them finish what they want to say. The Law says, “honor the face of the elderly” (Leviticus 19:32).
 - 你自己也需要休息。请别人和你轮流照顾。<br>
   You need rest too. Ask others to take turns with you.
-- 老人受到打骂，或者被人拿走钱财，请告诉信得过的人或当地的保护机构。有危险就联系紧急服务。<br>
-  If an old person is beaten, insulted, or robbed of money, tell someone you trust or a local protection agency. In danger, contact the emergency services.
+- 看见老人受人打骂，或者被人拿走钱财，请告诉当地的保护机构。有危险就联系紧急服务。<br>
+  If you see that an old person is beaten, insulted, or robbed of money, tell a local protection agency. In danger, contact the emergency services.

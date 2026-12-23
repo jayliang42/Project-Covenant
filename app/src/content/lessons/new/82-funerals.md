@@ -87,5 +87,5 @@ When family or friends hold a funeral by traditional customs, you can attend wit
 丧礼过后，客人都走了，家里就安静下来。过几个星期再去问候一次。记下离世的日子，第二年那天发一句话给他们。<br>
 After the funeral the guests leave, and the house grows quiet. Ask after the family again some weeks later. Note the date of the death, and send them a word on that day the next year.
 
-如果你自己或者你陪伴的人不想活下去，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。如果哀伤很久都很重，可以找医生或辅导员。“失去亲人的时候”一课也讲到这一点。<br>
-If you, or the person you stand by, do not want to go on living, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room. If grief stays heavy for a long time, a doctor or counsellor can help. The lesson on when someone you love dies also speaks of this.
+如果你不想活下去，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。如果你陪伴的人这样说，请留在他身边，和他一起联系这些地方。如果哀伤很久都很重，可以找医生或辅导员。“失去亲人的时候”一课也讲到这一点。<br>
+If you do not want to go on living, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room. If the person you stand by says this, stay with them and contact these places together. If grief stays heavy for a long time, a doctor or counsellor can help. The lesson on when someone you love dies also speaks of this.

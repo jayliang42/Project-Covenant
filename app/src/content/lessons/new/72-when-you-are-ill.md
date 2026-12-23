@@ -58,8 +58,8 @@ check:
 雅各说，生病的人“该请教会的长老来”，他们可以用油抹他，为他祷告（雅 5:14）。在这里，是病人开口请人来。你也可以告诉信得过的信徒，请他们为你祷告。如果你还没有教会，你自己的祷告神也听。<br>
 James says that someone who is sick should “call for the elders of the assembly”, who can anoint him with oil and pray over him (James 5:14). Here it is the sick person who asks others to come. You too can tell believers you trust and ask them to pray for you. If you have no church yet, God also hears your own prayer.
 
-接下来一节说：“他若犯了罪，也必蒙赦免”（雅 5:15）。请留意“若”字。雅各没有说人生病都是因为犯了罪。<br>
-The next verse says, “If he has committed sins, he will be forgiven” (James 5:15). Notice the word “if”. James does not say that people are always ill because they have sinned.
+接下来一节的末了说：“他若犯了罪，也必蒙赦免”（雅 5:15）。请留意“若”字。雅各没有说人生病都是因为犯了罪。<br>
+The next verse ends, “If he has committed sins, he will be forgiven” (James 5:15). Notice the word “if”. James does not say that people are always ill because they have sinned.
 
 ## 看医生也是好的 | Seeing a doctor is good too
 
@@ -76,6 +76,9 @@ Paul says that a thorn was given to him in the flesh, and he does not say what i
 
 保罗的同工也会生病。以巴弗提“几乎要死；然而神怜恤他”（腓 2:27），他后来好了。特罗非摩病了，保罗就留他在米利都（提后 4:20）。<br>
 Paul's co-workers fell ill too. Epaphroditus “was sick, nearly to death, but God had mercy on him” (Philippians 2:27), and he recovered. Trophimus was sick, and Paul left him at Miletus (2 Timothy 4:20).
+
+雅各写道，出于信心的祈祷要救那病人（雅 5:15）。所以信徒求医治。保罗也求了，刺还在。如果你的病还没有好，不要用这一节责怪自己。<br>
+James writes that the prayer of faith will heal the sick person (James 5:15). So believers ask for healing. Paul asked too, and the thorn remained. If you are still ill, do not use this verse to blame yourself.
 
 ## 身体还在等候 | The body still waits
 

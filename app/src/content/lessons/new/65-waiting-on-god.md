@@ -43,14 +43,14 @@ check:
       - { zh: "十年都没有，说明你求的是错的", en: "After ten years it is clear that your request was wrong" }
     answer: 0
     explain: { zh: "圣经没有应许每个信徒都会结婚，保罗就没有妻子（林前 7:7-8）。盼望结婚是好的，可以一直告诉神。没有得到，不说明信心小，也不说明求错了。", en: "The Bible does not promise that every believer will marry, and Paul had no wife (1 Corinthians 7:7-8). The wish to marry is good, and it can be told to God again and again. Not receiving it does not show weak faith or a wrong request." }
-  - q: { zh: "一位信徒失业了，说：“我在等候神。”哪一种做法最像雅各书 5:7 里的农夫？", en: "A believer has lost his job and says, “I am waiting on God.” What would be most like the farmer in James 5:7?" }
+  - q: { zh: "一位信徒失业了，说：“我在等候神。”他可以怎样等候？", en: "A believer has lost his job and says, “I am waiting on God.” What is a good way to wait?" }
     section: 4
     options:
       - { zh: "一边祷告，一边投简历，也请人留意", en: "Pray, send out applications, and ask others to look out" }
       - { zh: "只在家里祷告，等工作自己找上门来", en: "Stay home and pray until a job comes to him by itself" }
       - { zh: "先不祷告，等自己找到了工作再感谢", en: "Leave prayer for now, and give thanks once he has a job" }
     answer: 0
-    explain: { zh: "农夫不能叫天下雨，不过地里的活他可以做。找工作也有做得到和做不到的部分。有些日子没有力气投简历，也可以歇一天，请人陪你一起找。", en: "The farmer cannot make it rain, but he can do the work in the field. Looking for a job also has parts you can do and parts you cannot. On days without strength for it, you can rest, and you can ask someone to look with you." }
+    explain: { zh: "等候神的人可以祷告，也可以做事。找工作有做得到的部分，也有做不到的部分，就像农夫不能叫天下雨。有些日子没有力气投简历，也可以歇一天，请人陪你一起找。", en: "People who wait on God can pray, and they can also act. Looking for a job has parts you can do and parts you cannot, just as a farmer cannot make it rain. On days without strength for it, you can rest, and you can ask someone to look with you." }
 ---
 
 ## 圣经里等候的人 | People in the Bible who waited
@@ -83,8 +83,8 @@ Some of the things we ask for God has never promised. Paul asked the Lord three 
   Pray with Psalm 13 or Psalm 130. When you have no words, one line is enough.
 - 和别人一起等。门徒在耶路撒冷等候圣灵的时候，是在一起祷告的（徒 1:14）。<br>
   Wait with others. While the disciples waited in Jerusalem for the Holy Spirit, they prayed together (Acts 1:14).
-- 做今天能做的事。雅各说到农夫，他忍耐等候秋雨春雨（雅 5:7）。<br>
-  Do what you can do today. James speaks of the farmer, who waits patiently for the early and late rain (James 5:7).
+- 做今天能做的事。雅各说，农夫忍耐等候秋雨春雨（雅 5:7）。雨不由农夫决定，地里的活他还是可以做。<br>
+  Do what you can do today. James says that the farmer waits patiently for the early and late rain (James 5:7). The farmer does not decide about the rain. He can still do the work in the field.
 
 等候神，不等于拖着不看医生，也不等于留在伤害你的人身边。请悄悄告诉信得过的人，和他们一起计划怎样离开。如果现在有危险，请立刻联系当地的紧急服务。如果你等得不想活下去，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。<br>
 Waiting on God does not mean putting off a doctor, and it does not mean staying with someone who harms you. Quietly tell people you trust, and plan with them how to leave. If there is danger now, contact your local emergency services at once. If the waiting makes you not want to go on living, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room.
