@@ -3,90 +3,94 @@ title:
   zh: "失业或找工作的时候"
   en: "When you are out of work or looking for a job"
 summary:
-  zh: "失业或久找不到工作，带来经济压力，也让人怀疑自己的价值。路得拾麦穗，保罗知道缺乏。怎样在没有工作的日子倚靠神、照顾自己、寻找出路。"
-  en: "Losing work or searching long without success brings financial strain and self-doubt. Ruth gleaned and Paul knew want. Trusting God in seasons without work, caring for yourself and finding a way forward."
+  zh: "失业不是惩罚，也不说明你失败了。这一课看等人来雇的工人和拾麦穗的路得，也讲今天可以找谁帮助。"
+  en: "Being out of work is no punishment, and it does not mean that you have failed. This lesson looks at workers waiting to be hired and at Ruth who gleaned, and says who can help today."
 unit: living
 order: 10
 minutes: 6
 status: published
 review: checked
 art: winding-path
+steps: true
 scripture:
-  - ref: 马太福音 6:33-34
-    refEn: Matthew 6:33-34
+  - ref: 马太福音 6:34
+    refEn: Matthew 6:34
     text:
-      zh: "你们要先求他的国和他的义，这些东西都要加给你们了。所以，不要为明天忧虑，因为明天自有明天的忧虑；一天的难处一天当就够了。”"
-      en: "But seek first God's Kingdom, and his righteousness; and all these things will be given to you as well. Therefore don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient."
+      zh: "所以，不要为明天忧虑，因为明天自有明天的忧虑；一天的难处一天当就够了。”"
+      en: "Therefore don’t be anxious for tomorrow, for tomorrow will be anxious for itself. Each day’s own evil is sufficient."
   - ref: 彼得前书 5:7
     refEn: 1 Peter 5:7
     text:
       zh: "你们要将一切的忧虑卸给神，因为他顾念你们。"
       en: "casting all your worries on him, because he cares for you."
 reflect:
-  - { zh: "没有工作的时候，你最担心的是什么？你可以怎样把这份担心具体地告诉神？", en: "When you are without work, what worries you most? How could you tell God about it specifically?" }
-  - { zh: "你的价值来自工作，还是来自神？这段时间你可以怎样提醒自己？", en: "Does your worth come from your job or from God? How could you remind yourself of this during this season?" }
+  - { zh: "没有工作的时候，你最担心什么？可以怎样告诉神？", en: "When you are without work, what worries you most? How could you tell God about it?" }
+  - { zh: "你认识没有工作的人吗？你可以怎样帮助他，又不叫他难堪？", en: "Do you know someone who is out of work? How could you help without making that person feel ashamed?" }
 check:
-  - q: { zh: "保罗说他学会了什么样的秘诀？", en: "What secret did Paul say he had learned?" }
+  - q: { zh: "邻居说：“没工作的人，都是自己懒。”耶稣讲过一个葡萄园的比喻，傍晚还有人闲站着，家主问他们为什么。他们的回答（太 20:6-7）说明什么？", en: "A neighbour says, “People without work are all lazy.” In a parable of Jesus about a vineyard, some still stand idle toward evening, and the owner asks them why. What does their answer show (Matthew 20:6-7)?" }
+    section: 1
     options:
-      - { zh: "饱足饥饿、有余缺乏，都能知足", en: "Content in plenty and in need" }
-      - { zh: "怎样让自己永远不缺钱", en: "How never to lack money" }
-      - { zh: "怎样很快找到最好的工作", en: "How to find the best job fast" }
+      - { zh: "有人想做工，可是没有人雇他们", en: "Some people want to work, and nobody hires them" }
+      - { zh: "有人嫌工钱太少，所以不肯去做", en: "Some find the pay too low and refuse to go" }
+      - { zh: "有人早上贪睡，所以错过了时间", en: "Some slept late and missed the right time" }
     answer: 0
-    explain: { zh: "保罗说，他知道怎样处卑贱，也知道怎样处丰富；或饱足，或饥饿，或有余，或缺乏，随事随在都得了秘诀，靠着那加给他力量的，凡事都能做（腓 4:12-13）。", en: "Paul said he knew how to be abased and how to abound; in fullness or hunger, plenty or need, he had learned the secret, and could do all things through him who strengthens him (Philippians 4:12-13)." }
-  - q: { zh: "彼得说要把忧虑卸给神，为什么？", en: "Why does Peter say to cast our worries on God?" }
+    explain: { zh: "家主没有责备他们，还叫他们进葡萄园去，给了一整天的工钱（太 20:9）。这个比喻讲的是天国，耶稣用了大家都熟悉的事：有人等了一天，没有工做。", en: "The owner does not blame them. He sends them into his vineyard and pays them for a whole day (Matthew 20:9). The parable is about the Kingdom of Heaven, and Jesus uses something that people knew: some wait all day and find no work." }
+  - q: { zh: "路得没有田，也没有收入，就到别人的田里拾麦穗。照利未记 19:9-10，她这样做是什么？", en: "Ruth had no field and no income, and she gleaned in someone else's field. Going by Leviticus 19:9-10, what was she doing?" }
+    section: 2
     options:
-      - { zh: "因为忧虑本身就是罪", en: "Because worry is sin" }
-      - { zh: "因为工作并不重要", en: "Because work does not matter" }
-      - { zh: "因为他顾念你们", en: "Because he cares for you" }
+      - { zh: "她先借了粮食，收成以后还要归还", en: "She borrowed grain and had to return it after the harvest" }
+      - { zh: "她拿了律法留给穷人和外人的那份", en: "She took the share that the law left for the poor and foreigners" }
+      - { zh: "她拿了别人的东西，主人没有追究", en: "She took what was not hers, and the owner let it pass" }
+    answer: 1
+    explain: { zh: "神的律法叫田主不要收尽，给穷人留一些。所以路得不用觉得丢脸。今天领失业救济或者食物，也一样不用觉得丢脸。", en: "God's law tells landowners not to harvest everything, and to leave something for the poor. So Ruth had no need to be ashamed. Today nobody need be ashamed of accepting unemployment benefits or food." }
+  - q: { zh: "小高失业三个月了，每天夜里都在想，明年怎么办。照马太福音 6:34，他今天可以怎样做？", en: "Gao has been out of work for three months. Every night he wonders what will happen next year. Going by Matthew 6:34, what could he do today?" }
+    section: 3
+    options:
+      - { zh: "不再找工作，等神把工作送上门来", en: "Stop looking, and wait for God to bring a job to the door" }
+      - { zh: "今晚就把明年的每一个难处想清楚", en: "Think through every trouble of next year tonight" }
+      - { zh: "先做今天能做的一件事，然后去睡", en: "Do one thing that can be done today, and then go to sleep" }
     answer: 2
-    explain: { zh: "彼得前书 5:7 说，你们要将一切的忧虑卸给神，因为他顾念你们。失业时的焦虑是真实的，可以向神说，也可以找人帮忙。", en: "1 Peter 5:7: cast all your anxiety on him, because he cares for you. Worry during unemployment is real; we can tell God and also ask people for help." }
-  - q: { zh: "路得和拿俄米一无所有地回到伯利恒，神怎样供应她们？", en: "When Ruth and Naomi came back to Bethlehem with nothing, how did God provide for them?" }
-    options:
-      - { zh: "借着波阿斯的善待", en: "Through Boaz's kindness" }
-      - { zh: "从天上降下吗哪", en: "By sending manna from heaven" }
-      - { zh: "让她们挖到宝藏", en: "By letting them dig up treasure" }
-    answer: 0
-    explain: { zh: "这一课说，路得和婆婆拿俄米回到伯利恒时，一无所有。路得去田里拾取麦穗，神借着波阿斯的善待供应了她们（得 2 章）。", en: "The lesson says Ruth and Naomi came back to Bethlehem with nothing. Ruth gleaned grain in the fields, and God provided for them through Boaz's kindness (Ruth 2)." }
+    explain: { zh: "耶稣没有说明天没有难处，他说一天的难处一天当。前面他也说，你们的天父知道你们需要这一切东西（太 6:32）。小高还是会担心，他可以把这话告诉神，也告诉朋友。", en: "Jesus does not say that tomorrow will have no trouble. He says that each day's trouble is enough for that day. Just before, he says that your heavenly Father knows that you need all these things (Matthew 6:32). Gao may still worry, and he can tell God and a friend about it." }
 ---
 
-## 失业带来的压力 | The pressure of being out of work
+## 失去了什么 | What is lost
 
-失去工作，就少了收入；很多人也会觉得失去了身份、失去了别人的尊重，开始怀疑自己。这些感受都是真实的，可以向神说出来。“你们要将一切的忧虑卸给神，因为他顾念你们”（彼前 5:7）。<br>
-Losing a job means losing income, and for many people it also feels like losing identity and respect, and they begin to doubt themselves. These feelings are real, and we can tell them to God. “casting all your worries on him, because he cares for you” (1 Peter 5:7).
+没有了工作，就少了收入，也少了每天要去的地方和见面的人。有人会觉得丢脸，不敢告诉家里人。<br>
+Without a job there is less income, and there is no place to go each day and no colleagues to see. Some feel ashamed and do not dare to tell their family.
 
-## 你的价值不在于工作 | Your worth does not rest on your job
+失业有许多原因：公司关门，行业变了，自己病了，要照顾家人。它不是神在惩罚你，也不说明你的信心小。你的价值没有变少。<br>
+There are many reasons for being out of work: a company closes, an industry changes, a person falls ill or has to care for the family. God is not punishing you by it, and it does not mean that your faith is small. You are not worth less than before.
 
-工作是神给的好事，可是人的价值来自神，不来自职位或收入。在没有工作的日子里，你仍然是神所爱的儿女。“我的价值从哪里来？”一课讲这个题目。<br>
-Work is a good gift from God, yet a person's worth comes from God, not from a position or a salary. Even without a job, you remain a beloved child of God. The lesson on where our worth comes from discusses this further.
+## “不肯做工”说的是谁 | Who is “not willing to work”?
 
-## 一天的难处一天当 | Each day's trouble is enough for the day
+有人会引用保罗的话：“若有人不肯做工，就不可吃饭”（帖后 3:10）。保罗说的是能做却不肯做、专管闲事的人（帖后 3:11）。找不到工作的人，生病不能做的人，不在这句话里。<br>
+Some people may quote Paul: “If anyone is not willing to work, don’t let him eat” (2 Thessalonians 3:10). Paul means people who could work, refused to, and meddled in the affairs of others (2 Thessalonians 3:11). The words do not speak of people who cannot find a job or are too ill to work.
 
-耶稣说：“你们要先求他的国和他的义，这些东西都要加给你们了。所以，不要为明天忧虑，因为明天自有明天的忧虑；一天的难处一天当就够了”（太 6:33-34）。保罗说：“应当一无挂虑，只要凡事借着祷告、祈求，和感谢，将你们所要的告诉神。神所赐、出人意外的平安必在基督耶稣里保守你们的心怀意念”（腓 4:6-7）。<br>
-Jesus said, “But seek first God's Kingdom, and his righteousness; and all these things will be given to you as well. Therefore don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient” (Matthew 6:33-34). Paul says, “In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus” (Philippians 4:6-7).
+## 路得拾麦穗 | Ruth gleans
 
-## 圣经里经历缺乏的人 | People in Scripture who knew want
+拿俄米和儿媳妇路得空空地回到伯利恒（得 1:21-22）。路得说：“容我往田间去”，她跟在收割的人后面拾麦穗（得 2:2-3）。<br>
+Naomi came back to Bethlehem empty, with her daughter-in-law Ruth (Ruth 1:21-22). Ruth said, “Let me now go to the field,” and she gleaned behind the harvesters (Ruth 2:2-3).
 
-路得和婆婆拿俄米回到伯利恒时，一无所有。路得去田里拾取麦穗，神借着波阿斯的善待供应了她们（得 2）。保罗也经历过缺乏，他说：“或饱足，或饥饿；或有余，或缺乏，随事随在，我都得了秘诀。我靠着那加给我力量的，凡事都能做”（腓 4:12-13）。<br>
-When Ruth and her mother-in-law Naomi returned to Bethlehem, they had nothing. Ruth went to glean in the fields, and God provided for them through Boaz's kindness (Ruth 2). Paul also knew want: “both to be filled and to be hungry, both to abound and to be in need. I can do all things through Christ, who strengthens me” (Philippians 4:12-13).
+田主波阿斯叫她坐下来一起吃饭，又吩咐仆人多留一些给她，不可羞辱她（得 2:14-16）。她做了能做的，也接受了别人的帮助。<br>
+Boaz, who owned the field, asked her to sit down and eat with them. He told his men to leave more for her and not to shame her (Ruth 2:14-16). She did what she could, and she accepted help from others.
 
-## 几个实际的做法 | Some practical steps
+## 今天可以做什么 | What you can do today
 
-- **保持每天的节奏**：按时起床，安排找工作、运动、读经和祷告的时间。<br>
-  **Keep a daily rhythm**: get up on time and set aside time for job-seeking, exercise, Bible reading, and prayer.
-- **告诉教会和朋友**：让弟兄姊妹知道你的需要，他们可以为你祷告，也可能知道工作机会。<br>
-  **Tell your church and friends**: let fellow believers know your need; they can pray, and they may know of openings.
-- **认真准备**：整理简历，学习新技能，“无论做什么，都要从心里做，像是给主做的”（西 3:23）。<br>
-  **Prepare diligently**: update your résumé and learn new skills. “And whatever you do, work heartily, as for the Lord” (Colossians 3:23).
-- **把计划交给神**：“人心筹算自己的道路；惟耶和华指引他的脚步”（箴 16:9）。<br>
-  **Entrust your plans to God**: “A man's heart plans his course, but Yahweh directs his steps” (Proverbs 16:9).
+- 查一查当地有没有失业救济、食物援助和免费的就业服务。<br>
+  Find out whether there are unemployment benefits, food aid and free job services where you live.
+- 告诉两三个信任的人，你在找什么工作。<br>
+  Tell two or three people you trust what kind of work you are looking for.
+- 每天定一个时间找工作，过了时间就停下来，出去走走。<br>
+  Set a time each day for the job search. When it is over, stop and go for a walk.
+- 有人要你先交钱才给工作，不要给。<br>
+  If someone asks you to pay before he gives you a job, do not pay.
+- 有债还不了，找正规的债务咨询机构谈，不要再借高利的钱。<br>
+  If you cannot pay your debts, talk with a reputable debt advice service, and do not borrow more at high interest.
 
-## 如果压力太大 | If the pressure becomes too much
+## 压力太大的时候 | When it is too much
 
-如果你有不想活的念头，请马上告诉身边的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。<br>
-If you have thoughts of ending your life, tell someone near you right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room.
+你可以把忧虑告诉神，“因为他顾念你们”（彼前 5:7）。如果心情低落了很久，或者一直吃不下、睡不好，请去看医生。<br>
+You can tell God your worries, “because he cares for you” (1 Peter 5:7). If you have felt low for a long time, or keep eating and sleeping badly, please see a doctor.
 
-如果你因为失业背上了沉重的债务，或者长时间心情低落、睡不好，请不要一个人扛。可以向教会、信任的朋友、正规的理财或债务咨询机构，以及医生或心理咨询师寻求帮助。也可以查一查当地有没有失业救济和食物援助。“耶和华必在你前面行；他必与你同在，必不撇下你，也不丢弃你”（申 31:8）。<br>
-If losing work has left you with heavy debt, or you have felt low or slept poorly for a long time, please do not carry it alone. Seek help from your church, trusted friends, reputable financial or debt counselling services, and a doctor or counsellor. Also check whether unemployment benefits and food assistance are available where you live. “Yahweh himself is who goes before you. He will be with you. He will not fail you nor forsake you” (Deuteronomy 31:8).
-
-“工作和学业也是事奉”一课讲工作，“忧虑的时候”一课讲忧虑，“我的价值从哪里来？”一课讲人的价值。<br>
-The lesson on work and study as service discusses work, the lesson on anxiety speaks to worry, and the lesson on where our worth comes from discusses human value.
+如果你有不想活的念头，请马上告诉一个你信任的人，不要一个人待着。如果你现在有危险，请立刻联系当地的紧急服务或危机热线，或者去最近的急诊室。<br>
+If you have thoughts of ending your life, tell someone you trust right away, and do not stay alone. If you are in danger now, contact your local emergency services or a crisis line at once, or go to the nearest emergency room.
