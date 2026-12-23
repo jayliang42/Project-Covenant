@@ -80,6 +80,9 @@ In the south, Micah saw people with power who wanted the fields and houses of ot
 
 ## 神要什么 | What God wants
 
+希西家王听了弥迦的警告，就敬畏神，求神施恩（耶 26:18-19）。<br>
+King Hezekiah heard Micah's warning, feared God and asked for his favor (Jeremiah 26:18-19).
+
 弥迦问，朝见神当献上什么？要献一岁的牛犊，千千的公羊，还是万万的油河（弥 6:6-7）？<br>
 Micah asks what a person should bring to God. Calves a year old, thousands of rams, or rivers of oil (Micah 6:6-7)?
 
@@ -91,5 +94,5 @@ He answers that God has already shown people what is good: “to act justly, to 
 两卷书的末了都有盼望。阿摩司说，神要使被掳的以色列人归回，重修荒废的城（摩 9:14）。弥迦说，神赦免罪孽，喜爱施恩（弥 7:18）。<br>
 Both books end with hope. Amos says that God will bring the captives of Israel back, and they will rebuild the ruined cities (Amos 9:14). Micah says that God pardons sin and delights in loving kindness (Micah 7:18).
 
-弥迦还说，将来有一位掌权者要从小小的伯利恒出来（弥 5:2）。耶稣降生的时候，祭司长和文士就引用这句话，回答希律王（太 2:4-6）。<br>
-Micah also says that a ruler will come from little Bethlehem (Micah 5:2). When Jesus was born, the chief priests and scribes quoted these words to answer King Herod (Matthew 2:4-6).
+弥迦还说，将来有一位掌权者要从小小的伯利恒出来（弥 5:2）。耶稣降生的时候，希律王问基督当生在哪里，祭司长和文士就引用这句话回答他（太 2:4-6）。<br>
+Micah also says that a ruler will come from little Bethlehem (Micah 5:2). When Jesus was born, King Herod asked where the Christ would be born, and the chief priests and scribes answered with these words (Matthew 2:4-6).

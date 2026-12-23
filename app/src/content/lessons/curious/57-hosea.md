@@ -90,21 +90,24 @@ Many interpreters hold that this was Hosea's real experience. Others, such as th
 歌篾生了三个孩子。神给他们起名，作为对全国的信息。耶斯列这个名字，说到王室流人血的罪；罗路哈玛的意思是“不蒙怜悯”；罗阿米的意思是“非我民”（何 1:4-9）。<br>
 Gomer had three children. God named them as messages to the nation. Jezreel spoke of the bloodshed of the royal house. Lo-Ruhamah means “not shown mercy,” and Lo-Ammi means “not my people” (Hosea 1:4-9).
 
-可是神接着就应许，将来以色列人要称为“永生神的儿子”（何 1:10）。彼得后来也用这些话，对信耶稣的人说，他们现在是神的子民，蒙了怜恤（彼前 2:10）。<br>
-Yet God went on at once to promise that the people of Israel would be called “sons of the living God” (Hosea 1:10). Peter later used these words for those who believe in Jesus: now they are God's people and have received mercy (1 Peter 2:10).
+可是神接着就应许，将来以色列人要称为“永生神的儿子”（何 1:10）。彼得后来用“非我民”和“不蒙怜悯”这两个名字的意思，对信耶稣的人说，他们现在是神的子民，蒙了怜恤（彼前 2:10）。<br>
+Yet God went on at once to promise that the people of Israel would be called “sons of the living God” (Hosea 1:10). Peter later used the meaning of the names “not my people” and “not shown mercy” for those who believe in Jesus: now they are God's people and have received mercy (1 Peter 2:10).
 
 ## 又一个吩咐 | Another command
 
 神又叫何西阿去爱一个不忠的女人。以色列人偏向别神，耶和华还是爱他们，何西阿也要这样爱她（何 3:1）。经文没有说她是不是歌篾。<br>
 Again God spoke to Hosea and told him to go and love an unfaithful woman. The people of Israel turned to other gods, and Yahweh still loved them. Hosea was to love her in the same way (Hosea 3:1). The text does not say whether she was Gomer.
 
-这是给何西阿一个人的吩咐，用来说明神的爱。它没有要求任何人留在伤害自己的人身边，或者回到那人身边。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。如果你现在还走不了，可以联系当地的家庭暴力求助热线，请他们帮你想安全的办法。<br>
-This was a command to Hosea alone, to show God's love. It does not ask anyone to stay with a person who hurts them, or to go back to that person. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help. If you cannot leave now, a local domestic violence helpline can help you plan a safe way.
+这是给何西阿一个人的吩咐，用来说明神的爱。它没有要求任何人留在伤害自己的人身边，或者回到那人身边。何西阿书第二章有很重的话，那是神对以色列国说的，没有准许任何人这样对待配偶。<br>
+This was a command to Hosea alone, to show God's love. It does not ask anyone to stay with a person who hurts them, or to go back to that person. Hosea 2 has very harsh words. God speaks them to the nation of Israel, and they do not permit anyone to treat a husband or wife in that way.
+
+如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。如果你现在还走不了，可以联系当地的家庭暴力求助热线，请他们帮你想安全的办法。<br>
+If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help. If you cannot leave now, a local domestic violence helpline can help you plan a safe way.
 
 ## 我怎能舍弃你 | How can I give you up?
 
 何西阿书还有一幅父亲的画面。神说，以色列年幼的时候，他从埃及召他出来，教他行走，用膀臂抱着他（何 11:1-3）。<br>
 Hosea also has the picture of a father. God says that when Israel was a child, he called him out of Egypt, taught him to walk and took him by the arms (Hosea 11:1-3).
 
-百姓还是一再走开。神说：“以法莲哪，我怎能舍弃你？”（何 11:8）。以法莲就是指北国。书的末了，神应许说：“我必医治他们背道的病，甘心爱他们”（何 14:4）。<br>
-The people still kept walking away. God said, “How can I give you up, Ephraim?” (Hosea 11:8). Ephraim here means the northern kingdom. At the end of the book God promises, “I will heal their waywardness. I will love them freely” (Hosea 14:4).
+百姓还是一再走开。神说：“以法莲哪，我怎能舍弃你？”（何 11:8）。以法莲就是指北国。神说，他是神，不是世人（何 11:9）。书的末了，神应许说：“我必医治他们背道的病，甘心爱他们”（何 14:4）。<br>
+The people still kept walking away. God said, “How can I give you up, Ephraim?” (Hosea 11:8). Ephraim here means the northern kingdom. God said that he is God and not a man (Hosea 11:9). At the end of the book God promises, “I will heal their waywardness. I will love them freely” (Hosea 14:4).

@@ -80,8 +80,8 @@ So for people who were oppressed, Nahum is a comfort. “Yahweh is good, a stron
 
 ## 不拿它来恨人 | Not a reason to hate
 
-那鸿书把城破的惨状写得很重（鸿 2:10，3:3）。死的也是人。圣经别处说：“你仇敌跌倒，你不要欢喜”（箴 24:17）。这城里有十二万多人，神曾说到他们：“我岂能不爱惜呢？”（拿 4:11）。<br>
-Nahum describes the fall of the city in heavy words (Nahum 2:10; 3:3). The dead were people too. Elsewhere the Bible says, “Don't rejoice when your enemy falls” (Proverbs 24:17). The city had more than one hundred twenty thousand people. God had said of them, “Shouldn't I be concerned for Nineveh?” (Jonah 4:11).
+那鸿书把城破的惨状写得很重（鸿 2:10，3:3）。城里的人也是人。圣经别处说：“你仇敌跌倒，你不要欢喜”（箴 24:17）。约拿的时候，这城里有十二万多人，神说到他们：“我岂能不爱惜呢？”（拿 4:11）。<br>
+Nahum describes the fall of the city in heavy words (Nahum 2:10; 3:3). The people of the city were people too. Elsewhere the Bible says, “Don't rejoice when your enemy falls” (Proverbs 24:17). In Jonah's time the city had more than one hundred twenty thousand people, and God said of them, “Shouldn't I be concerned for Nineveh?” (Jonah 4:11).
 
 那鸿说的是当时的尼尼微。我们不能拿他的话去咒诅今天的任何民族。<br>
 Nahum was speaking of the Nineveh of that time. We may not use his words to curse any people today.

@@ -3,7 +3,7 @@ title:
   zh: "约拿：一个不愿意去的先知"
   en: "Jonah: the prophet who did not want to go"
 summary:
-  zh: "约拿不愿去敌国尼尼微传警告，坐船逃跑。这卷书的重点在神的怜悯有多宽，以及人多不愿意别人蒙怜悯。"
+  zh: "约拿不愿去敌国的大城尼尼微传警告，坐船逃跑。这卷书的重点在神的怜悯有多宽，以及人多不愿意别人蒙怜悯。"
   en: "Jonah runs from God's call to warn the enemy city of Nineveh. The book is about how wide God's mercy is, and how reluctant people are to see others receive it."
 unit: story-exile
 order: 2
@@ -75,8 +75,8 @@ further:
 约拿是以色列的先知（王下 14:25）。神对他说：“你起来往尼尼微大城去，向其中的居民呼喊，因为他们的恶达到我面前”（拿 1:2）。尼尼微是亚述的大城，那时亚述比以色列强大。约拿却上了一只往他施去的船，躲避耶和华（拿 1:3）。<br>
 Jonah was a prophet in Israel (2 Kings 14:25). God told him, “Arise, go to Nineveh, that great city, and preach against it, for their wickedness has come up before me” (Jonah 1:2). Nineveh was a great city of Assyria, and at that time Assyria was stronger than Israel. But Jonah boarded a ship to Tarshish to get away from Yahweh (Jonah 1:3).
 
-海上起了狂风，船几乎破坏。船上的人掣签，掣出约拿来。约拿叫他们把他抛进海里（拿 1:4-12）。<br>
-A great storm came, and the ship was about to break up. The people on board cast lots, and the lot fell on Jonah. He told them to throw him into the sea (Jonah 1:4-12).
+海上起了狂风，船几乎破坏。船上的人掣签，掣出约拿来。约拿说，这风暴是因他而来的；把他抛进海里，海就会平静（拿 1:4-12）。<br>
+A great storm came, and the ship was about to break up. The people on board cast lots, and the lot fell on Jonah. Jonah said that the storm had come because of him, and that the sea would grow calm if they threw him in (Jonah 1:4-12).
 
 ## 在鱼腹中 | Inside the fish
 
@@ -86,13 +86,13 @@ The sailors rowed hard but could not reach land, and in the end they threw Jonah
 耶和华安排一条大鱼吞了约拿，他在鱼腹中三日三夜（拿 1:17）。约拿在那里祷告说：“救恩出于耶和华”（拿 2:9）。鱼就把他吐在旱地上（拿 2:10）。<br>
 Yahweh prepared a great fish to swallow Jonah, and he was inside it for three days and three nights (Jonah 1:17). There Jonah prayed, “Salvation belongs to Yahweh” (Jonah 2:9). Then the fish put him out on dry land (Jonah 2:10).
 
-耶稣后来用这三日三夜，说到自己要三日三夜在地里头（太 12:40）。<br>
-Jesus later used these three days and three nights to speak of his own three days and three nights in the earth (Matthew 12:40).
+耶稣后来用这三日三夜，说到自己要三日三夜在地里头，就是他死后被埋葬的时候（太 12:40）。<br>
+Jesus later used these three days and three nights to speak of his own three days and three nights in the earth, that is, when he was dead and buried (Matthew 12:40).
 
 ## 整座城回转 | A whole city turns
 
-神第二次差约拿，这一次他去了。他宣告说：“再等四十日，尼尼微必倾覆了！”（拿 3:4）。尼尼微人信服神，就禁食，披上麻布。王也下了宝座，坐在灰中，叫各人离开恶道（拿 3:5-8）。<br>
-God sent Jonah a second time, and this time he went. He cried out, “In forty days, Nineveh will be overthrown!” (Jonah 3:4). The people of Nineveh believed God, fasted and put on sackcloth. The king left his throne, sat in ashes, and told everyone to turn from evil (Jonah 3:5-8).
+神第二次差约拿，这一次他去了。他宣告说：“再等四十日，尼尼微必倾覆了！”（拿 3:4）。尼尼微人信服神，就禁食，披上麻布。王也下了宝座，坐在灰中，叫各人离开恶道（拿 3:5-8）。麻布和灰是当时表示悲伤的方式。<br>
+God sent Jonah a second time, and this time he went. He cried out, “In forty days, Nineveh will be overthrown!” (Jonah 3:4). The people of Nineveh believed God, fasted and put on sackcloth. The king left his throne, sat in ashes, and told everyone to turn from evil (Jonah 3:5-8). Sackcloth and ashes were a way to show grief.
 
 神见他们离开恶道，就不把灾祸降给他们（拿 3:10）。约拿却大大不悦，而且发怒（拿 4:1）。<br>
 God saw that they turned from their evil way, and he did not send the disaster (Jonah 3:10). But Jonah was very displeased, and he was angry (Jonah 4:1).

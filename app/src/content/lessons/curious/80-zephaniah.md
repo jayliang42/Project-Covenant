@@ -56,8 +56,8 @@ check:
 
 ## 约西亚作王的时候 | When Josiah was king
 
-约西亚作犹大王的时候，神的话临到西番雅（番 1:1）。他的信息先对犹大和耶路撒冷说。那里有人拜巴力，就是周围民族的神，也有人在房顶上敬拜天上万象（番 1:4-5）。约西亚王也动手除去这些事（王下 23:4-5）。<br>
-God's word came to Zephaniah when Josiah was king of Judah (Zephaniah 1:1). His message was first of all for Judah and Jerusalem. Some people there worshipped Baal, a god of the nations around them, and some worshipped the army of the sky on their housetops (Zephaniah 1:4-5). King Josiah also worked to remove these things (2 Kings 23:4-5).
+约西亚作犹大王的时候，神的话临到西番雅（番 1:1）。犹大就是南国。他的信息先对犹大和耶路撒冷说。那里有人拜巴力，就是周围民族的神，也有人在房顶上敬拜天上万象，就是日月星辰（番 1:4-5）。约西亚王也动手除去这些事（王下 23:4-5）。<br>
+God's word came to Zephaniah when Josiah was king of Judah, the southern kingdom (Zephaniah 1:1). His message was first of all for Judah and Jerusalem. Some people there worshipped Baal, a god of the nations around them, and some worshipped the army of the sky, that is, the sun, moon and stars, on their housetops (Zephaniah 1:4-5). King Josiah also worked to remove these things (2 Kings 23:4-5).
 
 ## 神用灯巡查 | God searches with lamps
 
@@ -67,8 +67,8 @@ God said that he would search Jerusalem with lamps. Some people said in their he
 西番雅也责备有权的人。他说这城欺压人，首领好像咆哮的狮子，审判官好像晚上的豺狼，什么也不留下（番 3:1-3）。<br>
 Zephaniah also rebuked people with power. He said that the city oppressed people. Its princes were like roaring lions, and its judges were like evening wolves that leave nothing (Zephaniah 3:1-3).
 
-他宣告“耶和华的大日临近”（番 1:14）。到那日，金银救不了他们（番 1:18）。<br>
-He announced, “The great day of Yahweh is near” (Zephaniah 1:14). On that day their silver and gold would not save them (Zephaniah 1:18).
+他宣告“耶和华的大日临近”（番 1:14）。这是神发怒、施行审判的日子（番 1:15）。到那日，金银救不了他们（番 1:18）。<br>
+He announced, “The great day of Yahweh is near” (Zephaniah 1:14). This is the day when God is angry and judges (Zephaniah 1:15). On that day their silver and gold would not save them (Zephaniah 1:18).
 
 ## 还有时间寻求神 | There is still time to seek God
 

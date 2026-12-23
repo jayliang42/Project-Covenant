@@ -59,8 +59,8 @@ check:
 约珥书没有写明年代。先知对全国的居民说话，因为一场大蝗灾刚毁了这地：“剪虫剩下的，蝗虫来吃；蝗虫剩下的，蝻子来吃”（珥 1:4）。<br>
 The book of Joel does not say when it was written. The prophet speaks to everyone in the land, because a great locust plague has ruined it: “What the swarming locust has left, the great locust has eaten. What the great locust has left, the grasshopper has eaten” (Joel 1:4).
 
-大麦、小麦、葡萄树和无花果树都毁了，牲畜没有草吃（珥 1:11-12、18）。约珥说，“耶和华的日子临近了”（珥 1:15）。<br>
-The wheat, barley, vines and fig trees are gone, and the animals have no pasture (Joel 1:11-12, 18). Joel says, “The day of Yahweh is at hand” (Joel 1:15).
+大麦、小麦、葡萄树和无花果树都毁了，牲畜没有草吃（珥 1:11-12、18）。约珥说，“耶和华的日子临近了”（珥 1:15）。这是指神施行审判的日子。<br>
+The wheat, barley, vines and fig trees are gone, and the animals have no pasture (Joel 1:11-12, 18). Joel says, “The day of Yahweh is at hand” (Joel 1:15). This means the day when God judges.
 
 ## 撕裂心肠 | Tear your heart
 
@@ -72,8 +72,8 @@ Old people, children and even nursing babies are to be gathered (Joel 2:16). In 
 
 ## 神的回答 | God's answer
 
-神怜恤他的百姓，应许再赐给他们五谷、新酒和油（珥 2:18-19）。蝗虫“那些年所吃的，我要补还你们”（珥 2:25）。<br>
-God has pity on his people and promises them grain, new wine and oil again (Joel 2:18-19). He says, “I will restore to you the years that the swarming locust has eaten” (Joel 2:25).
+约珥说，神或者会转意（珥 2:14）。神怜恤他的百姓，应许再赐给他们五谷、新酒和油（珥 2:18-19）。蝗虫“那些年所吃的，我要补还你们”（珥 2:25）。<br>
+Joel said that God might relent (Joel 2:14). God has pity on his people and promises them grain, new wine and oil again (Joel 2:18-19). He says, “I will restore to you the years that the swarming locust has eaten” (Joel 2:25).
 
 那时他们必吃得饱足，赞美神的名，也必知道神在他们中间（珥 2:26-27）。<br>
 Then they will eat and be satisfied. They will praise God's name and know that he is among them (Joel 2:26-27).
@@ -83,5 +83,5 @@ Then they will eat and be satisfied. They will praise God's name and know that h
 神又应许：“以后，我要将我的灵浇灌凡有血气的”（珥 2:28）。儿子和女儿，老年人和少年人，仆人和使女，都在里面（珥 2:28-29）。“凡求告耶和华名的就必得救”（珥 2:32）。<br>
 God also promises, “It will happen afterward, that I will pour out my Spirit on all flesh” (Joel 2:28). Sons and daughters, old and young, servants and handmaids are all included (Joel 2:28-29). “Whoever will call on Yahweh's name shall be saved” (Joel 2:32).
 
-五旬节是逾越节后第五十天的犹太节期。后来在这一天，圣灵降在耶稣的门徒身上。彼得站起来说，这正是约珥所说的（徒 2:16-17）。<br>
-Pentecost is a Jewish feast held fifty days after Passover. Later, on that day, the Holy Spirit came on the disciples of Jesus. Peter stood up and said that this was what Joel had spoken of (Acts 2:16-17).
+五旬节是犹太人的节期，在逾越节以后大约五十天（利 23:15-16）。耶稣复活以后，在这个节期，圣灵降在耶稣的门徒身上。彼得站起来说，这正是约珥所说的（徒 2:16-17）。<br>
+Pentecost is a Jewish feast, about fifty days after Passover (Leviticus 23:15-16). After Jesus rose from the dead, on the day of this feast, the Holy Spirit came on the disciples of Jesus. Peter stood up and said that this was what Joel had spoken of (Acts 2:16-17).

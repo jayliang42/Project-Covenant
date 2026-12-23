@@ -34,7 +34,7 @@ check:
       - { zh: "再取一卷，照样写上", en: "Take another scroll and write it again" }
       - { zh: "亲自去见王，向他求情", en: "Go to the king himself and plead with him" }
     answer: 1
-    explain: { zh: "耶利米又取一书卷，巴录把烧掉的话都写上，还添了许多相仿的话（耶 36:32）。王烧得了书卷，神的话还在。", en: "Jeremiah took another scroll, and Baruch wrote down all the words that had been burned, with many more like them (Jeremiah 36:32). The king could burn the scroll, and God's words were still there." }
+    explain: { zh: "耶利米又取一书卷，文士巴录把烧掉的话都写上，还添了许多相仿的话（耶 36:32）。王烧得了书卷，神的话还在。", en: "Jeremiah took another scroll, and the scribe Baruch wrote down all the words that had been burned, with many more like them (Jeremiah 36:32). The king could burn the scroll, and God's words were still there." }
   - q: { zh: "巴比伦军队围困耶路撒冷，耶利米被囚。他叔叔的儿子来见他，耶利米照神的话做了什么（耶 32:8-9）？", en: "Babylon's army was besieging Jerusalem, and Jeremiah was a prisoner. His cousin came to see him. What did Jeremiah do, following God's word (Jeremiah 32:8-9)?" }
     section: 3
     options:
@@ -85,11 +85,17 @@ His words were written on a scroll and read to King Jehoiakim. After every three
 
 ## 流泪的先知 | The weeping prophet
 
+神叫耶利米再写一卷（耶 36:28）。<br>
+God told Jeremiah to write another scroll (Jeremiah 36:28).
+
 耶利米巴不得能为百姓昼夜哭泣（耶 9:1）。祭司巴施户珥打他，用枷枷住他（耶 20:2）。他天天被人讥笑，也想过不再传讲，可是神的话好像火烧在他骨中（耶 20:7-9）。<br>
 Jeremiah wished that he could weep day and night for his people (Jeremiah 9:1). The priest Pashhur struck him and put him in the stocks (Jeremiah 20:2). People laughed at him all day. He wanted to stop speaking, but God's word was like a fire in his bones (Jeremiah 20:7-9).
 
-他甚至说，巴不得自己没有出生（耶 20:14-18）。圣经把这些话留了下来，那一章没有记神责备他。如果你或你身边的人也有过不想活下去的念头，请不要一个人承担。可以告诉信任的人，联系当地的心理援助热线或紧急服务。<br>
-He even said that he wished he had not been born (Jeremiah 20:14-18). The Bible keeps these words, and that chapter records no rebuke from God. If you or someone near you has had thoughts of not wanting to live, please do not carry it alone. Tell someone you trust, and contact a local crisis line or emergency services.
+他甚至说，巴不得自己没有出生（耶 20:14-18）。圣经把这些话留了下来，那一章没有记神责备他。<br>
+He even said that he wished he had not been born (Jeremiah 20:14-18). The Bible keeps these words, and that chapter records no rebuke from God.
+
+如果你或你身边的人也有过不想活下去的念头，请不要一个人承担。可以告诉信任的人，联系当地的心理援助热线或紧急服务。<br>
+If you or someone near you has had thoughts of not wanting to live, please do not carry it alone. Tell someone you trust, and contact a local crisis line or emergency services.
 
 ## 围城里买地 | A field in a besieged city
 
@@ -101,8 +107,8 @@ Jeremiah paid the silver and signed the deed. God said, “Houses and fields and
 
 ## 神应许新约 | God promises a new covenant
 
-主前 586 年，巴比伦人攻破耶路撒冷，烧了圣殿（耶 52:12-13）。可是神已经借耶利米应许，要与以色列家和犹大家另立新约。神说：“我要将我的律法放在他们里面，写在他们心上”（耶 31:31-33）。<br>
-In 586 BC the Babylonians captured Jerusalem and burned the temple (Jeremiah 52:12-13). But through Jeremiah God had already promised a new covenant with the house of Israel and the house of Judah. God said, “I will put my law in their inward parts, and I will write it in their heart” (Jeremiah 31:31-33).
+主前 586 年，巴比伦人攻破耶路撒冷，烧了圣殿（耶 52:12-13）。神也借耶利米应许，要与以色列家和犹大家另立新约。神说：“我要将我的律法放在他们里面，写在他们心上”（耶 31:31-33）。<br>
+In 586 BC the Babylonians captured Jerusalem and burned the temple (Jeremiah 52:12-13). Through Jeremiah God also promised a new covenant with the house of Israel and the house of Judah. God said, “I will put my law in their inward parts, and I will write it in their heart” (Jeremiah 31:31-33).
 
 耶稣在最后的晚餐上拿起杯来，说：“这杯是用我血所立的新约”（路 22:20）。希伯来书引用耶利米的这段话，说耶稣是这更美之约的中保（来 8:6-12）。<br>
 At the Last Supper Jesus took the cup and said, “This cup is the new covenant in my blood” (Luke 22:20). Hebrews quotes these words of Jeremiah and calls Jesus the mediator of this better covenant (Hebrews 8:6-12).

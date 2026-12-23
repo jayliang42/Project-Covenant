@@ -56,11 +56,11 @@ check:
 
 ## 两兄弟，两个民族 | Two brothers, two peoples
 
-以东人是以扫的后代，以色列人是雅各的后代，两人是双生兄弟（创 25:24-26，36:1）。他们曾经和好，抱在一起哭了（创 33:4）。<br>
-The Edomites came from Esau, and the Israelites came from Jacob. The two men were twin brothers (Genesis 25:24-26; 36:1). They had once made peace, embraced and wept (Genesis 33:4).
+以东人是以扫的后代，以色列人是雅各的后代，两人是双生兄弟（创 25:24-26，36:1）。两人结过仇，后来和好，抱在一起哭了（创 27:41，33:4）。<br>
+The Edomites came from Esau, and the Israelites came from Jacob. The two men were twin brothers (Genesis 25:24-26; 36:1). They had been enemies, but later they made peace, embraced and wept (Genesis 27:41; 33:4).
 
-后来以色列人出了埃及，请求从以东经过，以东王不答应，率领许多人出来拦阻（民 20:14-21）。律法仍然对以色列人说：“不可憎恶以东人，因为他是你的弟兄”（申 23:7）。<br>
-Later, when Israel had left Egypt and asked to pass through Edom, the king of Edom refused and came out against them with many people (Numbers 20:14-21). Still, the law told Israel, “You shall not abhor an Edomite, for he is your brother” (Deuteronomy 23:7).
+后来以色列人出了埃及，请求从以东经过。以东王不答应，率领许多人出来拦阻（民 20:14-21）。律法仍然对以色列人说：“不可憎恶以东人，因为他是你的弟兄”（申 23:7）。<br>
+Later, Israel left Egypt and asked to pass through Edom. The king of Edom refused and came out against them with many people (Numbers 20:14-21). Still, the law told Israel, “You shall not abhor an Edomite, for he is your brother” (Deuteronomy 23:7).
 
 ## 住在高处的以东 | Edom on the heights
 

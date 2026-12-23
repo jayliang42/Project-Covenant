@@ -62,6 +62,15 @@ check:
       - { zh: "我与你立约", en: "I make a covenant with you" }
     answer: 0
     explain: { zh: "万军之耶和华说：我与你为敌。攻城的是别国的军队，定意要它倒的是耶和华。", en: "“Behold, I am against you,” says Yahweh of Armies. Other nations storm the city, and the one who has determined its fall is Yahweh." }
+sources:
+  - label: { zh: "耶路撒冷作犹大国的首都，主前 930–722 年（Michael Zank，波士顿大学）", en: "Jerusalem as the Capital of the Judahite Kingdom, 930–722 (Michael Zank, Boston University)" }
+    url: "https://www.bu.edu/mzank/Jerusalem/p/period2-2-1.htm"
+    kind: reference
+    supports: { zh: "北国以色列在主前 722 年被亚述所灭", en: "Assyria destroyed the northern kingdom of Israel in 722 BC" }
+  - label: { zh: "尼尼微陷落编年史（ABC 3，英译和导言，Livius.org）", en: "Fall of Nineveh Chronicle (ABC 3, English translation with introduction, Livius.org)" }
+    url: "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/"
+    kind: primary
+    supports: { zh: "尼尼微在主前 612 年被玛代人和巴比伦人攻陷", en: "Nineveh fell to the Medes and the Babylonians in 612 BC" }
 ---
 
 ## 耶和华是怎样的神（1:1–8） | What kind of God Yahweh is (1:1–8)
