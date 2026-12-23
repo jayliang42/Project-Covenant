@@ -20,7 +20,7 @@ Each row says what to do, where, and how to tell it is done. “Done when” mus
 | No. / 编号 | Work / 工作 | Done when / 做完的标准 | Progress / 进度 |
 | --- | --- | --- | --- |
 | B9 | More walk-through scenes, as `.claude/skills/build-scene/SKILL.md` describes. / 更多走进去看的场景，照 `.claude/skills/build-scene/SKILL.md` 做。 | The scene is merged, its history lines are checked, and the pull request says on which devices it was tried. / 场景已合并，史料核对过，PR 里写明在哪些设备上试过。 | Merged: the tabernacle, the shipwreck, the temple of Solomon, Noah's ark. / 已合并：会幕、船难、所罗门圣殿、挪亚方舟。 |
-| B11 | Carry the new way of reading over to the path `seeking`, one unit at a time, as `app/CONTENT_GUIDE.md#step-lessons` describes. After it, the path `new`. / 把新的读法推到 `seeking` 这条路径，一次一个单元，照 `app/CONTENT_GUIDE.md#step-lessons` 做。做完以后是 `new` 这条路径。 | Every lesson of the unit has `steps: true`, an opening picture and a review row. / 单元里每一课都有 `steps: true`、开场图和审阅记录。 | None yet. / 还没有开始。 |
+| B11 | Carry the new way of reading over to the path `seeking`, one unit at a time, as `app/CONTENT_GUIDE.md#step-lessons` describes. After it, the path `new`. / 把新的读法推到 `seeking` 这条路径，一次一个单元，照 `app/CONTENT_GUIDE.md#step-lessons` 做。做完以后是 `new` 这条路径。 | Every lesson of the unit has `steps: true`, an opening picture and a review row. / 单元里每一课都有 `steps: true`、开场图和审阅记录。 | `invitation` (15 lessons) is done. Ideas for drawings to work with, not made yet: the vineyard day in 12, the road home in 30, the tower in 13, the two houses in 71. / `invitation`（15 课）做完了。可以动手的图还没有做，想法是：12 课葡萄园的一天，30 课回家的路，13 课盖楼，71 课两座房子。 |
 
 <a id="waiting"></a>
 ## Waiting for the Maintainer | 等维护者决定
@@ -50,6 +50,6 @@ An agent does not start these. It may add the options and what each would cost, 
 | 2026-12 | B7: the reviewer can read glossary entries and word cards, and all 159 entries have been reviewed. / B7：审的 agent 能审词汇表和词语卡，159 条都审完了。 |
 | 2026-12 | B8: in the 296 lessons whose text points to the hard spot, the note now covers what the text promises. / B8：正文指向“难点”的 296 课，难点讲的都和正文说的一致。 |
 | 2026-12 | B8, the new way of reading: all 171 lessons of `curious` are read one section at a time. Each has an opening picture and questions between the sections, and many have a map or a drawing to work with. / B8 新的读法：`curious` 全部 171 课都一节一节地读。每课有开场图，各节之间有题目，许多课有地图或可以动手的图。 |
-| 2026-12 | B10: four small faults of the step view. Drawings are larger on small phones, the button of the whole-lesson view stands on its own strip, print has fewer gaps, and the course review uses the matching cards. / B10：分步读法的四个小毛病。小手机上的图变大了，整课视图的按钮有了自己的位置，打印的空白少了，课程总复习用上了配对的卡片。 |
+| 2026-12 | B10: four small faults of the step view. Drawings are larger on small phones, the button of the whole-lesson view stands on its own strip, print has fewer gaps, and the course review uses the matching cards. One thing stays: on a 320 px phone in both languages the list of ten generations is a little longer than one screen, because its names must stay large enough to tap. / B10：分步读法的四个小毛病。小手机上的图变大了，整课视图的按钮有了自己的位置，打印的空白少了，课程总复习用上了配对的卡片。有一处保留：320 像素的手机上中英对照时，十代人的那张表比一屏长一点，因为名字要够大才点得到。 |
 
 [Back to the review plan | 返回审阅计划](../../app/REVIEW_PLAN.md)

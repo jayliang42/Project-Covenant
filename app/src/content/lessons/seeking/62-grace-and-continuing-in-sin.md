@@ -3,92 +3,88 @@ title:
   zh: "恩典既然白白赐下，那我可以继续犯罪吗？"
   en: "If grace is free, can I just keep on sinning?"
 summary:
-  zh: "得救靠恩典，那可以随便犯罪吗？保罗在罗马书 6 章自己问，回答是断乎不可。保罗为什么这样答，以及想改却一再跌倒的人从圣经得的安慰。"
-  en: "If salvation is by grace, may we sin freely? Paul asks this in Romans 6 and says no. Why he answers so, and what comfort Scripture gives those who want to change yet keep falling."
+  zh: "如果得救靠恩典，是不是就可以随便犯罪？保罗自己也提过这个问题。这一课看他怎样回答，也看圣经对一再跌倒的人说什么。"
+  en: "If people are saved by grace, may they sin as they like? Paul raised this question himself. This lesson looks at how he answers it, and at what the Bible says to people who keep falling."
 unit: invitation
 order: 4
-minutes: 6
+minutes: 5
 status: published
 review: checked
 art: open-cage
+steps: true
 scripture:
-  - ref: 罗马书 6:1-2
-    refEn: Romans 6:1-2
+  - ref: 罗马书 5:20
+    refEn: Romans 5:20
     text:
-      zh: "这样，怎么说呢？我们可以仍在罪中、叫恩典显多吗？断乎不可！我们在罪上死了的人岂可仍在罪中活着呢？"
-      en: "What shall we say then? Shall we continue in sin, that grace may abound? May it never be! We who died to sin, how could we live in it any longer?"
-  - ref: 约翰一书 1:9
-    refEn: 1 John 1:9
+      zh: "律法本是外添的，叫过犯显多；只是罪在哪里显多，恩典就更显多了。"
+      en: "The law came in that the trespass might abound; but where sin abounded, grace abounded more exceedingly;"
+  - ref: 提多书 2:11-12
+    refEn: Titus 2:11-12
     text:
-      zh: "我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。"
-      en: "If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness."
+      zh: "因为神救众人的恩典已经显明出来，教训我们除去不敬虔的心和世俗的情欲，在今世自守、公义、敬虔度日，"
+      en: "For the grace of God has appeared, bringing salvation to all men, instructing us to the intent that, denying ungodliness and worldly lusts, we would live soberly, righteously, and godly in this present age;"
 reflect:
-  - { zh: "保罗说恩典“教训我们”过敬虔的生活。你觉得被饶恕的经历，会怎样改变一个人想要的东西？", en: "Paul says grace instructs us to live godly lives. How might being forgiven change what a person wants?" }
-  - { zh: "你有没有一个一再跌倒的地方？罗马书 7 章和约翰一书 1 章对这样的经历怎么说？", en: "Is there a place where you fall again and again? What do Romans 7 and 1 John 1 say about that experience?" }
+  - { zh: "你有没有被人原谅过？那件事对你有什么影响？", en: "Has someone ever forgiven you? What effect did it have on you?" }
+  - { zh: "一个人想改，却一再做不到。你会对他说什么？", en: "Someone wants to change and fails again and again. What would you say to that person?" }
 check:
-  - q: { zh: "保罗问“我们可以仍在罪中、叫恩典显多吗？”他怎样回答？", en: "Paul asks, “Shall we continue in sin, that grace may abound?” How does he answer?" }
+  - q: { zh: "有人听了保罗讲恩典，可能会问：“我们可以仍在罪中、叫恩典显多吗？”（罗 6:1）。如果保罗讲的是下面哪一句，就不会有人这样问？", en: "Some who heard Paul speak of grace might ask, “Shall we continue in sin, that grace may abound?” (Romans 6:1). If Paul had said one of these instead, no one would ask this. Which one?" }
+    section: 1
     options:
-      - { zh: "这个问题不重要", en: "It doesn't matter" }
-      - { zh: "断乎不可！", en: "By no means!" }
-      - { zh: "可以，反正会被赦免", en: "Yes, we will be forgiven" }
+      - { zh: "罪显多的地方，恩典就更多", en: "Where there is more sin, there is more grace" }
+      - { zh: "人要多行善，才能得到恩典", en: "People must do much good to receive grace" }
+      - { zh: "恩典是神白白给的", en: "God gives grace freely" }
     answer: 1
-    explain: { zh: "罗马书 6:1-2 说，我们可以仍在罪中，叫恩典显多吗？断乎不可！我们在罪上死了的人岂可仍在罪中活着呢？恩典带来新的生命，也不容许人继续犯罪。", en: "Romans 6:1-2: shall we continue in sin that grace may abound? May it never be! How can we who died to sin still live in it? Grace brings new life; it is no license to sin." }
-  - q: { zh: "约翰一书说，我们若认自己的罪，神会怎样？", en: "According to 1 John, what does God do if we confess our sins?" }
+    explain: { zh: "保罗说：“罪在哪里显多，恩典就更显多了”（罗 5:20）。如果他说恩典要靠行善来换，就没有人会这样问。", en: "Paul said, “where sin abounded, grace abounded more exceedingly” (Romans 5:20). If he had said that grace is earned by doing good, no one would have asked this." }
+  - q: { zh: "保罗写信给加拉太的信徒，说他们蒙召是要得自由。他说，这自由应当怎样用（加 5:13）？", en: "Paul wrote to the believers in Galatia that they were called for freedom. How did he say they should use it (Galatians 5:13)?" }
+    section: 2
     options:
-      - { zh: "必要赦免，洗净一切不义", en: "Forgive and cleanse us" }
-      - { zh: "要我们先补偿才赦免", en: "Forgive after we repay" }
-      - { zh: "只赦免第一次犯的罪", en: "Forgive only first offenses" }
-    answer: 0
-    explain: { zh: "约翰一书 1:9 说，我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。", en: "1 John 1:9: if we confess our sins, he is faithful and just to forgive us and cleanse us from all unrighteousness." }
-  - q: { zh: "有人会问“可以仍在罪中、叫恩典显多吗”。这一课说这说明保罗传的恩典怎样？", en: "Someone may ask whether we can go on sinning so that grace may abound. What does this lesson say that shows about the grace Paul preached?" }
-    options:
-      - { zh: "确实白白赐下，听的人才会这样问", en: "It really was given freely, which is why people would ask" }
-      - { zh: "要靠行为换来，所以没人这样问", en: "It had to be earned by works, so no one would ask" }
-      - { zh: "只给犹太人，外邦人不能领受", en: "It was only for Jews and not for Gentiles" }
-    answer: 0
-    explain: { zh: "这一课说，保罗所传的恩典，确实让人听了会以为“那就可以随便了”。如果他传的是靠行为得救，就不会有人这样问。", en: "The lesson says the grace Paul preached really could make people think anything goes. If he had preached salvation by works, no one would have asked this question." }
+      - { zh: "随着自己的情欲生活", en: "To follow their own desires" }
+      - { zh: "用爱心互相服事", en: "To serve one another in love" }
+      - { zh: "不必再顾到别人", en: "To stop caring about others" }
+    answer: 1
+    explain: { zh: "保罗说，不可把自由当作放纵情欲的机会，“总要用爱心互相服事”（加 5:13）。", en: "Paul said not to use freedom as a chance to indulge themselves, and he went on, “through love be servants to one another” (Galatians 5:13)." }
+  - type: match
+    q: { zh: "三个人说了三句话。新约对每个人怎样回答？", en: "Three people say three different things. How does the New Testament answer each of them?" }
+    section: 4
+    pairs:
+      - { left: { zh: "“恩典这么多，我可以放心犯罪”", en: "“There is so much grace that I can sin freely”" }, right: { zh: "断乎不可（罗 6:2）", en: "May it never be (Romans 6:2)" } }
+      - { left: { zh: "“我没有什么罪”", en: "“I have no sin”" }, right: { zh: "这是自欺（约壹 1:8）", en: "You deceive yourself (1 John 1:8)" } }
+      - { left: { zh: "“我想改，可是又跌倒了”", en: "“I want to change, and I fell again”" }, right: { zh: "认罪，神必赦免（约壹 1:9）", en: "Confess, and God forgives (1 John 1:9)" } }
+    explain: { zh: "约翰写信，是要叫人不犯罪。他也说，若有人犯罪，在父那里有耶稣基督作中保（约壹 2:1），就是替人说话的那一位。", en: "John writes so that people may not sin. He also says that if anyone sins, there is a Counselor with the Father, Jesus Christ (1 John 2:1), the one who speaks for them." }
+sources:
+  - label: { zh: "为什么我认为罗马书 7:14-25 讲信主以前的人（Gary Manning Jr，Biola 大学）", en: "Why I take the “pre-Christian” reading of Romans 7:14-25 (Gary Manning Jr, Biola University)" }
+    url: "https://www.biola.edu/blogs/good-book-blog/2012/paul-is-not-talking-about-himself-why-i-take-the-pre-christian-reading-of-romans-7-14-25"
+    kind: reference
+    supports: { zh: "罗马书 7 章的“我”有两种主要读法：基督徒的经历，或者信主以前努力遵守律法的犹太人", en: "Two main readings of the “I” in Romans 7: the Christian's experience, or a Jew before faith in Christ trying to keep the Law" }
 ---
 
-## 保罗自己提出的问题 | A question Paul raised himself
+## 保罗自己提的问题 | A question Paul raised himself
 
-保罗在罗马书前几章说，人得救是本乎恩、因着信；他甚至说：“罪在哪里显多，恩典就更显多了”（罗 5:20）。“恩典：为什么得救不能靠自己挣？”一课讲了这一点。<br>
-In the early chapters of Romans, Paul says that people are saved by grace through faith; he even says, “where sin abounded, grace abounded more” (Romans 5:20). The lesson on grace explains this.
+保罗写信给罗马的信徒，说罪在哪里显多，恩典就更显多（罗 5:20）。恩典是神白白给人的好处。<br>
+Paul wrote to the believers in Rome that where sin abounded, grace abounded more (Romans 5:20). Grace is the kindness that God gives freely.
 
-保罗知道会有人这样推论：既然这样，多犯罪不就显出更多恩典吗？所以他自己问：“这样，怎么说呢？我们可以仍在罪中、叫恩典显多吗？断乎不可！”（罗 6:1-2）。几节以后他又问了一次：“我们在恩典之下，不在律法之下，就可以犯罪吗？断乎不可！”（罗 6:15）。<br>
-Paul knew someone would reason: then doesn't more sin show more grace? So he asks, “What shall we say then? Shall we continue in sin, that grace may abound? May it never be!” (Romans 6:1-2). A few verses later he asks again whether being under grace means we may sin, and again answers, “May it never be!” (Romans 6:15).
+他知道有人会问：“我们可以仍在罪中、叫恩典显多吗？”（罗 6:1）。这个问题问得很自然。<br>
+He knew that someone would ask, “Shall we continue in sin, that grace may abound?” (Romans 6:1). It is a natural question.
 
-这说明，保罗所传的恩典，确实让人听了会以为“那就可以随便了”。如果他传的是靠行为得救，就不会有人这样问。<br>
-This shows that the grace Paul preached could sound as though it meant “then anything goes.” If he had preached salvation by works, no one would have asked this question.
+## 离开旧的生活 | Leaving the old life
 
-## 在罪上死了的人 | Those who died to sin
+保罗回答：“断乎不可！我们在罪上死了的人岂可仍在罪中活着呢？”（罗 6:2）。他的意思是，信基督的人已经离开旧的生活，开始新的生活（罗 6:4）。好像一个人从牢里放出来，不会想再搬回去住。<br>
+Paul answers, “May it never be! We who died to sin, how could we live in it any longer?” (Romans 6:2). He means that those who believe in Christ have left the old life and begun a new one (Romans 6:4). A person released from prison would not want to move back in.
 
-保罗的回答是：“我们在罪上死了的人岂可仍在罪中活着呢？”（罗 6:2）。他接着说，受洗归入基督的人，是“和他一同埋葬，原是叫我们一举一动有新生的样式，像基督借着父的荣耀从死里复活一样”（罗 6:4）。<br>
-Paul's answer is: “We who died to sin, how could we live in it any longer?” (Romans 6:2). He goes on to say that those baptized into Christ were “buried therefore with him through baptism into death, that just as Christ was raised from the dead through the glory of the Father, so we also might walk in newness of life” (Romans 6:4).
+## 恩典教人怎样生活 | Grace teaches people how to live
 
-恩典赦免人的罪，也把人带进一个新的生命。保罗写信给提多说：“神救众人的恩典已经显明出来，教训我们除去不敬虔的心和世俗的情欲，在今世自守、公义、敬虔度日”（多 2:11-12）。恩典本身会“教训”人怎样生活。<br>
-Grace forgives sin, and it also brings a person into new life. Paul wrote to Titus, “For the grace of God has appeared, bringing salvation to all men, instructing us to the intent that, denying ungodliness and worldly lusts, we would live soberly, righteously, and godly in this present age” (Titus 2:11-12). Grace itself “instructs” us how to live.
+保罗说，得了自由的人要用爱心服事别人（加 5:13）。他又说，神的恩典教训人离开不敬虔的事，过自守、公义的生活（多 2:11-12）。基督徒相信，蒙赦免的人，想要的东西会慢慢改变。<br>
+Paul says that people who are free should serve others in love (Galatians 5:13). He also says that God's grace teaches people to turn from ungodly ways and to live with self-control and justice (Titus 2:11-12). Christians believe that when people are forgiven, what they want slowly changes.
 
-## 自由，用来服事 | Freedom for serving
+## 如果一再跌倒 | When someone keeps falling
 
-保罗对加拉太的信徒说：“弟兄们，你们蒙召是要得自由，只是不可将你们的自由当作放纵情欲的机会，总要用爱心互相服事”（加 5:13）。<br>
-Paul told the Galatians, “For you, brothers, were called for freedom. Only don’t use your freedom for gain to the flesh, but through love be servants to one another” (Galatians 5:13).
+也有人问：我不想犯罪，却一再跌倒，怎么办？保罗写过这样的话：“我所愿意的善，我反不做；我所不愿意的恶，我倒去做”（罗 7:19）。有人认为，他讲的是信徒的挣扎。也有人认为，他讲的是还没有信基督、努力遵守律法的人。不管怎样读，保罗接下去都感谢神，因为耶稣基督能救这样的人（罗 7:24-25）。<br>
+Others ask: what if I do not want to sin and still keep falling? Paul once wrote, “the good which I desire, I don’t do; but the evil which I don’t desire, that I practice” (Romans 7:19). Some think that he is describing a believer's struggle. Others think that he is describing a person who does not yet believe in Christ and tries to keep the law. On either reading, Paul goes on to thank God, because Jesus Christ can rescue such a person (Romans 7:24-25).
 
-耶稣说到一个被赦免很多的女人：“她许多的罪都赦免了，因为她的爱多；但那赦免少的，他的爱就少”（路 7:47）。知道自己被饶恕了多少，人会更爱那位饶恕他的。“法利赛人家里的女人：赦免多的，爱也多”一课讲了这个故事。<br>
-Jesus said of a woman who had been forgiven much, “her sins, which are many, are forgiven, for she loved much. But one to whom little is forgiven, loves little” (Luke 7:47). Knowing how much we have been forgiven leads us to love the one who forgave us. The lesson on the woman in the Pharisee's house tells this story.
+## 可以再回来 | The way back is open
 
-## 如果我一再跌倒呢？ | What if I keep falling?
+约翰写信给信徒，叫他们不要犯罪，也不要说自己没有罪（约壹 1:8；2:1）。他说，人若认自己的罪，神必要赦免，洗净人一切的不义（约壹 1:9）。所以基督徒跌倒了，可以一次又一次回到神面前。<br>
+John wrote to believers not to sin, and also not to say that they have no sin (1 John 1:8; 2:1). He says that if people confess their sins, God will forgive them and cleanse them from all unrighteousness (1 John 1:9). So when Christians fall, they can come back to God again and again.
 
-“断乎不可”是对那些想利用恩典的人说的。可是另一种人会问：我不想犯罪，可是还是一再跌倒，这样还算蒙恩吗？<br>
-“May it never be” is addressed to those who would exploit grace. But another kind of person asks: I don't want to sin, yet I keep falling; am I still under grace?
-
-保罗在罗马书 7 章写道：“我所愿意的善，我反不做；我所不愿意的恶，我倒去做。”又说：“我真是苦啊！谁能救我脱离这取死的身体呢？感谢神，靠着我们的主耶稣基督就能脱离了。”（罗 7:19、24-25）。这段经文里的“我”，有人认为是保罗描写信主以后的挣扎，也有人认为是描写在律法之下、还没有信主的人。不管哪一种读法，保罗都把答案指向耶稣基督。<br>
-In Romans 7 Paul writes, “For the good which I desire, I don’t do; but the evil which I don’t desire, that I practice.” And: “What a wretched man I am! Who will deliver me out of the body of this death? I thank God through Jesus Christ, our Lord!” (Romans 7:19, 24-25). Some read the “I” in this passage as Paul describing a believer's struggle; others read it as describing a person under the law before faith. Either way, Paul points to Jesus Christ as the answer.
-
-约翰也说：“我们若说自己无罪，便是自欺……我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义”（约壹 1:8-9）。他写信是“要叫你们不犯罪。若有人犯罪，在父那里我们有一位中保，就是那义者耶稣基督”（约壹 2:1）。<br>
-John also says, “If we say that we have no sin, we deceive ourselves ... If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness” (1 John 1:8-9). He writes “so that you may not sin. If anyone sins, we have a Counselor with the Father, Jesus Christ, the righteous” (1 John 2:1).
-
-所以，为自己的罪难过、想要改变，本身就是好的记号。可以一次又一次回到神面前认罪，也可以请成熟的信徒陪你祷告、帮助你。如果某个习惯已经伤害到你或别人，比如成瘾，也请寻求专业的帮助。<br>
-So grief over your sin and a desire to change are themselves good signs. You can return to God and confess again and again, and you can ask a mature believer to pray with you and help you. If a habit is already harming you or others, such as an addiction, please seek professional help as well.
-
-“称义和成圣：神的宣告和一生的改变”一课讲得救以后的成长，“信主以后又犯错了，怎么办？”一课讲跌倒以后怎样回来。<br>
-The lesson on justification and sanctification discusses growth after salvation, and the lesson “What if I fail after coming to faith?” discusses how to come back after falling.
+如果一个习惯正在伤害你或别人，例如成瘾，请寻求专业的帮助，也可以请信任的人陪着你。如果是别人在伤害你，那不是你的罪。请告诉信任的人，也可以报警。<br>
+If a habit is harming you or others, such as an addiction, please seek professional help, and you can ask someone you trust to stand by you. If someone else is hurting you, that is not your sin. Please tell someone you trust, and you can go to the police.
