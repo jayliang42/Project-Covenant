@@ -78,8 +78,8 @@ Someone may say that people who do not believe in God can also give up bad habit
 
 ## 要放下什么 | What believers lay down
 
-信的人不再自己定对错的标准。保罗讲到淫乱的时候，对信徒说：“你们不是自己的人”（林前 6:18-19）。信徒在性的事上要听从神，在别的事上也一样。保罗还说，他们作了神的奴仆（罗 6:22）。<br>
-Those who believe no longer set the standard of right and wrong for themselves. When Paul was speaking of sexual immorality, he told believers, “You are not your own” (1 Corinthians 6:18-19). They are to obey God in sexual matters, and in other matters as well. Paul also said that they had become servants of God (Romans 6:22).
+信的人不再自己定对错的标准。保罗讲到淫乱的时候，对信徒说：“你们不是自己的人”（林前 6:18-19）。信徒在性的事上要听从神，在别的事上也一样。保罗说的是他们属于神，没有说他们属于哪个人。保罗还说，他们作了神的奴仆（罗 6:22）。<br>
+Those who believe no longer set the standard of right and wrong for themselves. When Paul was speaking of sexual immorality, he told believers, “You are not your own” (1 Corinthians 6:18-19). They are to obey God in sexual matters, and in other matters as well. Paul means that they belong to God. He does not say that they belong to any other person. Paul also said that they had become servants of God (Romans 6:22).
 
 这话很重。有人因此说，这只是换了一个主人，人要自己定方向，才算自由。基督徒承认自己有主人，又说这位主人和别的不同。你可以想一想，这个回答够不够。<br>
 These are strong words. Some therefore say that this only changes the master, and that people are free when they set their own course. Christians agree that they have a master, and say that this one is different. You may ask yourself whether that answer is enough.

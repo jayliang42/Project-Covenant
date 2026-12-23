@@ -98,8 +98,8 @@ sources:
 
 ## 十字军和异端审判 | Crusades and trials of heretics
 
-1096 年，一队十字军攻进美因茨，在今天的德国，杀害了城里的犹太人。1099 年，十字军占领耶路撒冷，屠杀城里的穆斯林和犹太人，连妇女和孩子也杀。1204 年，他们抢掠了君士坦丁堡，打伤、强奸城里的人。那是一座基督徒的城。<br>
-In 1096 a band of Crusaders broke into Mainz, in today's Germany, and killed the Jews of the city. In 1099 the Crusaders took Jerusalem and slaughtered the Muslims and Jews there, women and children too. In 1204 they plundered Constantinople, and wounded and raped its people. It was a Christian city.
+1096 年，一队十字军来到美因茨，在今天的德国。城里的人给他们开了城门，他们就杀害了城里的犹太人。1099 年，十字军占领耶路撒冷，屠杀城里的穆斯林和犹太人，连妇女和孩子也杀。1204 年，他们抢掠了君士坦丁堡，打伤、强奸城里的人。那是一座基督徒的城。<br>
+In 1096 a band of Crusaders came to Mainz, in today's Germany. Townspeople opened the gate to them, and they killed the Jews of the city. In 1099 the Crusaders took Jerusalem and slaughtered the Muslims and Jews there, women and children too. In 1204 they plundered Constantinople, and wounded and raped its people. It was a Christian city.
 
 1215 年，教会的一次大会规定，信仰被判为错误的“异端”，要受官长惩罚，没收财产。官长还要起誓，把异端从自己管的地方除尽。后来，许多这样的人受了酷刑，也有许多人被烧死。<br>
 In 1215 a council of the church ruled that “heretics”, people whose beliefs were judged to be wrong, must be punished by the rulers and lose their property. Rulers also had to swear to exterminate heretics from their lands. Later many such people were tortured, and many were burned.

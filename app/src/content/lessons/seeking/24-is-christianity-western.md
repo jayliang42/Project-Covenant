@@ -97,8 +97,8 @@ sources:
 
 ## “洋教”这个印象 | The impression of a foreign religion
 
-有人把基督教叫作“洋教”，这有历史的原因。1858 年，英国出兵打败清朝，逼清朝签了《天津条约》。里面说，传教和学教的人，中国官员都要保护，不可阻挡。后来有的传教士还插手地方上的事，替信徒争取保护。<br>
-Some Chinese people call Christianity a “foreign religion”, and history gives them a reason. In 1858, after defeating the Qing government in war, Britain made it sign the Treaty of Tientsin. It said that Chinese officials must protect those who taught or learned the religion, and must not hinder them. Later some missionaries interfered in local affairs to gain protection for their converts.
+有人把基督教叫作“洋教”，这有历史的原因。1858 年，英国和法国出兵打败清朝，英国逼清朝签了《天津条约》。里面说，传教和学教的人，中国官员都要保护，不可阻挡。后来有的传教士还插手地方上的事，替信徒争取保护。<br>
+Some Chinese people call Christianity a “foreign religion”, and history gives them a reason. In 1858 Britain and France defeated the Qing government in war, and Britain made it sign the Treaty of Tientsin. It said that Chinese officials must protect those who taught or learned the religion, and must not hinder them. Later some missionaries interfered in local affairs to gain protection for their converts.
 
 ## 从亚洲西部开始 | It began in western Asia
 

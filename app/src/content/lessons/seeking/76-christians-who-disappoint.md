@@ -47,7 +47,7 @@ check:
     section: 4
     options:
       - { zh: "等教会查清楚了，才可以报警", en: "Wait for the church, then call the police" }
-      - { zh: "和那个人单独谈，先饶恕了他", en: "Meet the person alone, and forgive him first" }
+      - { zh: "和侵犯他的人单独谈，先饶恕对方", en: "Meet the attacker alone, and forgive him first" }
       - { zh: "找外面的人帮忙，也可以报警", en: "Get help from outside, and call the police" }
     answer: 2
     explain: { zh: "侵犯人的事，不能只由教会自己处理。受伤害的人可以找外面的人帮忙，也可以报警，不用等教会同意。谁也不能催他饶恕。", en: "Assault must not be left to the church alone to handle. The person who was harmed may get help from outside and may call the police, without waiting for the church to agree. Nobody may press him to forgive." }
