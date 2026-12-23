@@ -80,6 +80,9 @@ The places on the maps of Paul's way to Corinth, of his voyage to Rome and of th
 The places on the map of the birth of Jesus and on the map of the Sea of Galilee come from the current [OpenBible.info data](https://www.openbible.info/geo/) under CC BY 4.0, except Kursi, whose point is from the Wikipedia article on [Kursi](https://en.wikipedia.org/wiki/Kursi,_Sea_of_Galilee). Bethlehem's point is from the older list of the same site. None of the points used comes from OpenStreetMap. The roads, the stop in Egypt and the stop on the lake are placed by hand. The proposed sites of Bethsaida and the different names for the country in Mark 5:1 are described in the Wikipedia articles on [Bethsaida](https://en.wikipedia.org/wiki/Bethsaida) and on the [Gerasene demoniac](https://en.wikipedia.org/wiki/Exorcism_of_the_Gerasene_demoniac).<br>
 耶稣降生的图和加利利海一带的图，地点取自 [OpenBible.info 现在的数据](https://www.openbible.info/geo/)，授权是 CC BY 4.0。只有库尔西的位置取自维基百科[库尔西条目](https://en.wikipedia.org/wiki/Kursi,_Sea_of_Galilee)。伯利恒的位置取自同一网站较早的列表。所用的点都不来自 OpenStreetMap。路线、埃及那一站和湖上那一站是手工放的。伯赛大的几个可能地点，见维基百科[伯赛大条目](https://en.wikipedia.org/wiki/Bethsaida)。马可福音 5:1 的地名有几种写法，见[格拉森被鬼附的人条目](https://en.wikipedia.org/wiki/Exorcism_of_the_Gerasene_demoniac)。
 
+The heights of Jerusalem (754 m) and Jericho (258 m below sea level) on the drawing of the road to Jericho come from the Wikipedia articles on [Jerusalem](https://en.wikipedia.org/wiki/Jerusalem) and [Jericho](https://en.wikipedia.org/wiki/Jericho), and are rounded on the drawing. That the site of Emmaus is not settled, and that several sites have been proposed, comes from the article on [Emmaus](https://en.wikipedia.org/wiki/Emmaus).<br>
+下耶利哥的路那张图上，耶路撒冷的高度（754 米）和耶利哥的高度（低于海面 258 米）取自维基百科[耶路撒冷条目](https://en.wikipedia.org/wiki/Jerusalem)和[耶利哥条目](https://en.wikipedia.org/wiki/Jericho)，图上用的是约数。以马忤斯的位置没有定论，有几个地点被提出来，这一点取自[以马忤斯条目](https://en.wikipedia.org/wiki/Emmaus)。
+
 <a id="artworks"></a>
 ## Public-Domain Artworks | 公有领域画作
 
