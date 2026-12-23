@@ -45,7 +45,7 @@ const STATIONS = [
   { hour: 'high', pos: [0.5, 5.7, -0.9], look: [3.45, 2.2, 4.2], fit: [3.3, 2.5], sh: [2.9, 0, 3.2, 8], show: 'yard layers top' },
   { hour: 'high', pos: [4.9, 6.6, 4.35], look: [2.85, 2.3, 3.75], fit: [1.9, 1.75], sh: [2.9, 0, 3.2, 7], show: 'yard few crowd open bearers mat inner top' },
   { hour: 'inside', pos: [4.42, 1.22, 3.98], look: [2.65, 2.02, 3.78], fit: [1.7, 1.75], max: 1.25, sh: [2.9, 0, 3.2, 7], show: 'yard few crowd open bearers mat inner' },
-  { hour: 'noon', pos: [3.35, 2.1, 6.15], look: [1.65, 0.62, 1.9], fit: [2.05, 1.8], max: 1.1, sh: [2, 0, 2, 8], show: 'yard parted path open bearers inner walker' },
+  { hour: 'noon', pos: [3.35, 1.5, 6.15], look: [1.65, 0.62, 1.9], fit: [2.05, 1.8], max: 1.1, sh: [2, 0, 2, 8], show: 'yard parted path open inner walker' },
 ];
 const OPENING = { pos: [24, 7.5, 58], look: [1, 0.6, 12], fit: [24, 13], hour: 'dawn', sh: [2, 0, 22, 30], show: 'shore' };
 // where the page puts the names in the view from above
@@ -217,7 +217,8 @@ const POSES = {
   climb: { chest: [0.12, 1.2, 0], head: [0.24, 1.5, 0], pelvis: [0, 0.9, 0], kneeL: [0.28, 0.7, 0.1], footL: [0.26, 0.27, 0.11], kneeR: [0.06, 0.5, -0.1], footR: [-0.08, 0.06, -0.11], elbowR: [-0.06, 0.96, -0.28], handR: [-0.16, 0.7, -0.2], elbowL: [-0.02, 0.96, 0.28], handL: [-0.14, 0.7, 0.2] }, // goes up in front, the load behind
   push: { chest: [0.08, 1.3, 0], head: [0.14, 1.62, 0], elbowL: [0.28, 1.14, 0.24], handL: [0.48, 1.06, 0.22], elbowR: [0.28, 1.14, -0.24], handR: [0.48, 1.06, -0.22], kneeL: [0.22, 0.6, 0.1], footL: [0.26, 0.27, 0.11], footR: [-0.14, 0.06, -0.11] },
   shoulder: { chest: [0.03, 1.31, 0], head: [0.06, 1.63, 0], elbowL: [0.22, 1.26, 0.25], handL: [0.34, 1.5, 0.2], elbowR: [0.22, 1.26, -0.25], handR: [0.34, 1.5, -0.2], kneeL: [0.22, 0.6, 0.1], footL: [0.26, 0.27, 0.11], footR: [-0.14, 0.06, -0.11] },
-  lift: { chest: [0.02, 1.32, 0], head: [-0.02, 1.64, 0], elbowL: [0.22, 1.5, 0.22], handL: [0.32, 1.84, 0.2], elbowR: [0.22, 1.5, -0.22], handR: [0.32, 1.84, -0.2] },
+  lift2: { chest: [0.04, 1.36, 0], head: [-0.04, 1.66, 0], elbowL: [0.18, 1.74, 0.23], handL: [0.24, 2.16, 0.19], elbowR: [0.18, 1.74, -0.23], handR: [0.24, 2.16, -0.19] },
+  lift: { chest: [0.02, 1.32, 0], head: [-0.02, 1.64, 0], elbowL: [0.22, 1.5, 0.22], handL: [0.3, 1.91, 0.18], elbowR: [0.22, 1.56, -0.22], handR: [0.3, 1.91, -0.18] },
   roll: { chest: [0.03, 1.31, 0], head: [0.08, 1.63, 0.03], kneeL: [0.22, 0.52, 0.09], footL: [0.3, 0.06, 0.1], kneeR: [-0.02, 0.5, -0.09], footR: [-0.28, 0.1, -0.1], elbowR: [0.24, 1.3, -0.26], handR: [0.2, 1.56, -0.2], elbowL: [-0.1, 1.12, 0.27], handL: [0.02, 0.9, 0.28] }, // a rolled mat on the shoulder
   jar: { elbowR: [0.1, 1.5, -0.32], handR: [0.04, 1.86, -0.14] },
   grind: { pelvis: [-0.22, 0.3, 0], chest: [0.12, 0.62, 0], head: [0.36, 0.86, 0], kneeL: [0.14, 0.08, 0.14], footL: [-0.3, 0.07, 0.14], kneeR: [0.14, 0.08, -0.14], footR: [-0.3, 0.07, -0.14], elbowL: [0.32, 0.42, 0.22], handL: [0.52, 0.34, 0.1], elbowR: [0.32, 0.42, -0.22], handR: [0.52, 0.34, -0.1] },
@@ -477,9 +478,11 @@ function standing(places, to, poses, { pack = 0.8, more } = {}) { return places.
 function inRoom(way) {
   const free = (x, z) => (way ? near(x, z, [2.5, 3.7], [0.95, 0.2]) > 0.72 && !(x > 1.6 && x < 4.2 && z > 2.75 && z < 4.6) : !(x > 1.86 && x < 4.3 && z > 3.12 && z < 4.42) && !(x > 3.1 && x < 4.3 && z > 2.6 && z < 4.9) && !(x > 1.35 && x < 4.0 && z > 1.98 && z < 2.78) && Math.hypot(x - 1.3, z - 3.35) > 0.5), corner = (x, z) => (way ? !(x > 1.2 && z > 4.4) : !(x > 3.3 && z > 4.1)), posts = (x, z) => POSTS.every((p) => Math.hypot(x - p[0], z - p[1]) > 0.38);
   const l = standing(scatter(way ? 31 : 30, way ? 44 : 46, [0.3, 5.45, 0.32, 6.1], 0.5, (x, z) => free(x, z) && corner(x, z) && posts(x, z) && Math.hypot(x - 4.5, z - 3.84) > 0.62 && !(z < 0.75 && x > 5)), way ? [1.3, 1.6] : (x, z) => (hash(x, z) < 0.55 ? [2.9, 3.8] : SEAT), way ? ['stand', 'up', 'talk', 'praise', 'stand', 'arms'] : ['up', 'stand', 'up', 'arms', 'shade', 'stand', 'talk'], { pack: 0.62 });
+  // nobody stands where the light falls at the foot of the mat: a bright figure there could be taken for Jesus
+  if (!way) l.splice(0, l.length, ...l.filter((p) => !(p.x > 0.3 && p.x < 2.0 && p.z > 2.8 && p.z < 4.45)));
   const sit = (pose, look, x, z, robe, cloak, to = SEAT) => l.push({ pose, look, x, z, to, robe, cloak, pack: 0.35, y: 0.01 });
   if (!way) { // scribes and teachers sit (Mark 2:6), others on the floor
-    sit('bench', 'cloth', 1.62, 2.62, '#e6dac2', '#3f5a78'); sit('bench2', 'cloth', 2.28, 2.36, '#d8c8a4', '#5b4434'); sit('bench', 'man', 2.98, 2.28, '#dccdaa', '#8a3440'); sit('bench2', 'cloth', 3.66, 2.34, '#e6dac2', '#7a7c50'); sit('sit', 'man', 1.3, 3.35, '#c8a26a', '#56697a'); sit('sitUp', 'plain', 1.2, 5.0, '#8c5736', '#dccdaa', [2.9, 3.8]); sit('sit', 'child', 1.85, 5.0, '#c58b3c', '#a24a34', [2.9, 3.8]); sit('sit', 'plain', 4.75, 2.75, '#7a7c50', '#e6dac2'); sit('sitUp', 'man', 2.45, 5.35, '#94795a', '#a24a34', [2.9, 3.8]);
+    sit('bench', 'cloth', 1.62, 2.62, '#e6dac2', '#3f5a78'); sit('bench2', 'cloth', 2.28, 2.36, '#d8c8a4', '#5b4434'); sit('bench', 'man', 2.98, 2.28, '#dccdaa', '#8a3440'); sit('bench2', 'cloth', 3.66, 2.34, '#e6dac2', '#7a7c50'); sit('sit', 'man', 0.58, 4.45, '#c8a26a', '#56697a'); sit('sitUp', 'plain', 1.2, 5.0, '#8c5736', '#dccdaa', [2.9, 3.8]); sit('sit', 'child', 1.85, 5.0, '#c58b3c', '#a24a34', [2.9, 3.8]); sit('sit', 'plain', 4.75, 2.75, '#7a7c50', '#e6dac2'); sit('sitUp', 'man', 2.45, 5.35, '#94795a', '#a24a34', [2.9, 3.8]);
   }
   return l;
 }
@@ -499,7 +502,7 @@ const inLane = () => {
 };
 const atGate = () => [[-0.95, 0.46, 'sideR', 'plain', '#c58b3c'], [-0.95, -0.46, 'sideL', 'man', '#3f5a78', '#c8a26a'], [0.72, 0.46, 'sideR', 'cloth', '#8c5736', '#dccdaa'], [0.72, -0.46, 'sideL', 'plain', '#7a7c50']].map(([x, z, pose, look, robe, cloak]) => P(pose, look, 8.15 + x, -4.7 - z, [0, -4.7 - z], { robe, cloak, twist: 0, nod: 0.1, cell: 0.05, r: PI }));
 // on the narrow steps the two in front hold the mat low and the two behind hold it high, so it stays level
-const onStairs = () => [[9, -0.83, 'climb', 'man', '#3f5a78', '#c8a26a'], [8, -1.2, 'climb', 'plain', '#c58b3c'], [3, -0.83, 'lift', 'cloth', '#8c5736', '#dccdaa'], [2, -1.2, 'lift', 'plain', '#7a7c50']].map(([i, z, pose, look, robe, cloak]) => P(pose, look, STAIR.foot - STAIR.run * (i + 0.5) + (pose === 'climb' ? 0.14 : 0), z, [0, z], { y: STAIR.rise * (i + 1) - (pose === 'climb' ? 0.22 : 0), robe, cloak, twist: 0, nod: 0, cell: 0.05, r: PI }));
+const onStairs = () => [[9, -0.83, 'climb', 'man', '#3f5a78', '#c8a26a'], [8, -1.2, 'climb', 'plain', '#c58b3c'], [2, -0.83, 'lift', 'cloth', '#8c5736', '#dccdaa'], [1, -1.2, 'lift2', 'plain', '#7a7c50']].map(([i, z, pose, look, robe, cloak]) => P(pose, look, STAIR.foot - STAIR.run * (i + 0.5) + (pose === 'climb' ? 0.14 : 0), z, [0, z], { y: STAIR.rise * (i + 1) - (pose === 'climb' ? 0.22 : 0), robe, cloak, twist: 0, nod: 0, cell: 0.05, r: PI, s: pose === 'climb' ? undefined : 0.96 }));
 // the four on the roof kneel at the corners of the opening
 const HANDS = [[2.05, 3.39], [3.0, 3.4], [2.08, 4.16], [2.97, 4.17]], atHole = () => [['rope', 'man', 2.02, 2.89, [2.05, 3.7], '#3f5a78', '#c8a26a'], ['rope2', 'plain', 3.03, 2.9, [3.0, 3.7], '#c58b3c'], ['rope2', 'cloth', 2.08, 4.66, [2.1, 3.8], '#8c5736', '#dccdaa'], ['rope', 'plain', 3.0, 4.67, [2.97, 3.8], '#7a7c50']].map(([pose, look, x, z, to, robe, cloak]) => P(pose, look, x, z, to, { y: TOP, robe, cloak, twist: 0, nod: 0, cell: 0.045 }));
 const daily = () => [P('grind', 'woman', MILL[0] - 0.72, MILL[1] + 0.1, MILL, { robe: '#a24a34', cloak: '#e6dac2', twist: 0, cell: 0.055 }), P('sit', 'child', MILL[0] + 0.75, MILL[1] + 0.75, MILL, { robe: '#c58b3c' }), P('hold', 'woman', OVEN[0] + 1.0, OVEN[1] + 0.75, OVEN, { robe: '#6f828a', cloak: '#d8b98a' }), P('bench', 'cloth', -0.98, 0.9, [-4, -1], { robe: '#e6dac2', cloak: '#8c5736', hair: '#cfc4b0', r: -PI + 0.4 }), P('hurry', 'child', -1.7, -2.6, [-3.2, -1.2], { robe: '#8a3440' })];
@@ -593,7 +596,7 @@ export function mountCapernaum(canvas, options = {}) {
   group('climb', (g) => { crowd(g, onStairs()); const m = matGroup(M, shapes, fine ? 0.045 : 0.06); m.position.set(4.62, 2.54, -1.02); m.rotation.z = -0.02; g.add(m); });
   group('layers', (g, r) => roofLayers(g, M, r, lay)); group('top', (g, r) => roofThings(g, M, r)); group('open', (g, r) => roofOpen(g, M, r)); group('bearers', (g) => crowd(g, atHole()));
   const ropes = {}, matAt = new T.Matrix4(); group('mat', (g) => { ropes.mat = matGroup(M, shapes, fine ? 0.042 : 0.06); ropes.line = rods(HANDS.map(() => [[0, 0, 0], [1, 0, 0], 0.014]), M.pole); g.add(ropes.mat, ropes.line); });
-  group('inner', (g) => { stones(g, M, stone.inn); roomThings(g, M, clock, noise); }); group('walker', (g) => { const w = [0.6, -1.3]; folk(g, M, [P('roll', 'man', w[0], w[1], [1.0, -6], { robe: '#c4ae86', cloak: '#a86658', twist: 0, nod: 0, cell: 0.05 })], cell, shapes); const m = rolled(M); m.position.set(w[0], 0, w[1]); m.rotation.y = -Math.atan2(-6 - w[1], 1.0 - w[0]); g.add(m); });
+  group('inner', (g) => { stones(g, M, stone.inn); roomThings(g, M, clock, noise); }); group('walker', (g) => { const w = [0.6, -1.3]; folk(g, M, [P('roll', 'man', w[0], w[1], [1.0, -6], { robe: '#c4ae86', cloak: '#a86658', twist: 0, nod: 0, cell: 0.05, s: 0.93 })], cell, shapes); const m = rolled(M); m.scale.setScalar(0.93); m.position.set(w[0], 0, w[1]); m.rotation.y = -Math.atan2(-6 - w[1], 1.0 - w[0]); g.add(m); });
   const beamO = shaft(U), dustO = dust(fine ? 900 : 420, U, rnd); root.add(beamO, dustO);
 
   // ---- state

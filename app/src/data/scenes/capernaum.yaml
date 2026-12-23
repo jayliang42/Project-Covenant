@@ -16,7 +16,7 @@ stations:
   verses: [Matthew 4:13, Luke 5:2]
   about: { zh: "加利利海是一个湖。清早，船停在岸上，渔网正晾着。看看船有多大，再找一找后面的村子。", en: "The Sea of Galilee is a lake. It is early, the boats lie on the shore, and the nets are drying. See how large a boat is, then look for the village behind it." }
   stated: { zh: "迦百农靠海，耶稣住在那里。圣经把它叫作“城”（可 1:33）。湖边的两只船和洗网的人，是路加在另一件事里写的", en: "Capernaum is by the sea, and Jesus lived there. The Bible calls it a city (Mark 1:33). The two boats and the fishermen washing their nets come from another story in Luke" }
-  guess: { zh: "岸的样子，船和渔网的数目和样子，清早的光，湖和房子隔多远", en: "The look of the shore, the number and shape of the boats and nets, the early light, and how far the lake is from the house" }
+  guess: { zh: "岸的样子，岸上有哪些人，船和渔网的数目和样子，清早的光，湖和房子隔多远", en: "The look of the shore, who is on it, the number and shape of the boats and nets, the early light, and how far the lake is from the house" }
   history:
   - text: { zh: "1世纪的迦百农是加利利海边一个没有城墙的村子。有一种估算说，那里住着1,000到1,500人，但是人数很难确定。", en: "In the first century Capernaum was a village without walls on the shore of the Sea of Galilee. One estimate gives it 1,000 to 1,500 people, but the number is uncertain." }
     source: { label: { zh: "格雷，2014 年", en: "Grey, 2014" }, url: "https://rsc.byu.edu/ministry-peter-chief-apostle/simon-peter-capernaum-archaeological-survey-first-century-village" }
@@ -76,9 +76,9 @@ stations:
   name: { zh: "抬褥子的四个人", en: "The four with the mat" }
   size: { zh: "四个人抬着，一个人躺着", en: "Four people carry, and one lies on the mat" }
   verses: [Mark 2:3, Luke 5:18]
-  about: { zh: "四个人来到院门口，抬着一个瘫痪的人。从他们身后往院子里看：到屋门口还有路吗？", en: "Four people have come to the gate, carrying a man who is paralysed. Look past them into the courtyard. Is there a way through to the door?" }
+  about: { zh: "四个人来到院门口，抬着一个瘫痪的人。从他们身后往院子里看：屋门在石阶后面。人群中间还有路过去吗？", en: "Four people have come to the gate, carrying a man who is paralysed. Look past them into the courtyard. The door of the room is behind the steps. Is there a way to it through the crowd?" }
   stated: { zh: "他们要把这个人带到耶稣面前。两卷书都没有说他们是谁，也没有说这个人叫什么名字", en: "They wanted to bring the man to Jesus. Neither book says who they were, or gives the man's name" }
-  guess: { zh: "他们停在院门口，怎样抬褥子，五个人的样子和衣服。人们常把这四个人看作他的朋友，经文没有写明", en: "That they stop at the gate, how they hold the mat, and how the five look and dress. People often think of the four as his friends. The text does not say" }
+  guess: { zh: "他们停在院门口，怎样抬褥子，五个人的样子和衣服。院门的样子，门外别的人和驴，也是推测。人们常把这四个人看作他的朋友，经文没有写明", en: "That they stop at the gate, how they hold the mat, and how the five look and dress. The look of the gate, and the other people and the donkey outside it, are guesses too. People often think of the four as his friends. The text does not say" }
   history:
   - text: { zh: "马可用的词指穷人睡的简单铺盖，只够一个人躺。", en: "Mark's word for the mat means a poor person's simple bed, big enough for one." }
     source: { label: { zh: "希腊文词典，BibleHub", en: "Greek lexicons, BibleHub" }, url: "https://biblehub.com/greek/2895.htm" }
@@ -114,7 +114,7 @@ stations:
   stated: { zh: "那时的人会上房顶，彼得在另一座城的房顶上祷告过。摩西的律法吩咐人，在新房子的房顶四围安栏杆", en: "People went up on their roofs, and Peter once prayed on one in another town. The law of Moses told people to put a railing around the roof of a new house" }
   guess: { zh: "经文没有说这座房子的房顶用什么做，泥顶是推测。每一层的厚薄，木梁的数目，撑着梁的柱子，房顶的矮边，石滚子和放在这里的别的东西，都是推测", en: "The text does not say what this roof was made of, so the earth roof is a guess. So are the thickness of each layer, the number of beams, the posts that hold them up, the low edge around the roof, and the stone roller and other things lying here" }
   history:
-  - text: { zh: "考古学家认为，这些房顶用木梁做架子，上面铺芦苇，再抹一层厚泥。压平晒干以后，房顶可以用来干轻活、睡觉、存放东西和晒农产品。", en: "Archaeologists think that these roofs had wooden beams, with reeds laid over them and a thick layer of mud on top. Once it was smooth and dry, the roof could be used for light work, sleeping, storage and drying crops." }
+  - text: { zh: "考古学家认为，这些房顶用木梁做架子，上面铺芦苇，再抹一层泥。压平晒干以后，房顶可以用来干轻活、睡觉、存放东西和晒农产品。", en: "Archaeologists think that these roofs had wooden beams, with reeds laid over them and a layer of mud on top. Once it was smooth and dry, the roof could be used for light work, sleeping, storage and drying crops." }
     source: { label: { zh: "格雷，2014 年", en: "Grey, 2014" }, url: "https://rsc.byu.edu/ministry-peter-chief-apostle/simon-peter-capernaum-archaeological-survey-first-century-village" }
   - text: { zh: "另一篇介绍说，房顶铺的是交叉的树枝，有时再抹上掺了草的泥。", en: "Another account describes tree branches laid crosswise, sometimes covered with earth mixed with straw." }
     source: { label: { zh: "Bible Odyssey，《彼得的家》", en: "Bible Odyssey, Peter's House" }, url: "https://www.bibleodyssey.org/articles/peters-house/" }
@@ -150,7 +150,7 @@ stations:
   verses: [Mark 2:5, Mark 2:6, Mark 2:7, Mark 2:9]
   about: { zh: "抬头看，光从洞口照下来。上面有几个人在往下看？耶稣先说的是赦罪。他没有说，这个人瘫痪是因为犯了罪。", en: "Look up. Light falls through the opening. How many people are looking down? Jesus speaks first of forgiveness. He does not say that the man is paralysed because he sinned." }
   stated: { zh: "耶稣看见“他们的信心”。有几个文士坐在那里，就是教导律法的人。他们心里议论，耶稣知道，就问他们哪一样容易（可 2:8-9）", en: "Jesus saw “their faith”. Some scribes, teachers of the law, were sitting there. Jesus knew what they were thinking, and he asked them which is easier (Mark 2:8-9)" }
-  guess: { zh: "屋子的大小借自村里的一间屋子，那是4世纪末改建以后的尺寸。有多少人也是推测：每平方米站两个人，大约65人；站四个人，大约130人。各人的位置，灯，撑着梁的柱子，也都是推测。场景里没有画耶稣，你站的这个角落是给他留的位置", en: "The size is borrowed from a room in the village, measured as it was after a rebuilding in the late fourth century. The number of people is a guess too: about 65 with two to a square metre, or about 130 with four. So are their places, the lamp, and the posts under the beams. Jesus is not shown. The corner where you stand is the place kept for him" }
+  guess: { zh: "屋子的大小借自村里的一间屋子，那是4世纪末改建以后的尺寸。有多少人也是推测：在耶稣面前留出4平方米空地，其余的地方每平方米站两个人，大约65人；站四个人，大约130人。各人的位置，灯，撑着梁的柱子，也都是推测。场景里没有画耶稣，你左后方的那个角落是留给他的位置", en: "The size is borrowed from a room in the village, measured as it was after a rebuilding in the late fourth century. The number of people is a guess too. With four square metres left open in front of Jesus, there is room for about 65 with two to a square metre, or about 130 with four. So are their places, the lamp, and the posts under the beams. Jesus is not shown. The corner behind you on the left is the place kept for him" }
   history:
   - text: { zh: "发掘的人公布过村里一间屋子的尺寸：里面约5.8米乘6.45米，大约37平方米。这是4世纪末改建以后的尺寸，当时北墙重砌了，另外三面还是旧墙。", en: "The excavators published the size of one room in the village: 5.8 by 6.45 m inside, about 37 square metres. This is its size after a rebuilding that they date to the late fourth century. The north wall was new then, and the other three walls were the old ones." }
     source: { label: { zh: "洛弗雷达论改建的房子，1996 年", en: "Loffreda on the rebuilt house, 1996" }, url: "https://web.archive.org/web/19970124134624/http://www.christusrex.org/www1/ofm/sites/TScpdomu.html" }
