@@ -39,7 +39,7 @@ export function athens(): Sheet {
     step(4, seg([264, A + 8], [298, A + 9], [313, A + 28], [312, B - 8], [298, B + 7], [264, B + 8]) + at(246, B, poem(), 1.25) + at(284, B, statue(), 1.02)),
     step(5, seg([264, B + 8], [214, B + 7], [168, B + 8]) + at(162, B, person(), 1.3) + thread([[182, B - 6], [192, B - 20], [184, B - 36], [166, B - 41], [148, B - 36], [139, B - 22], [140, B - 9]], { w: 2.4, taper: 0.2 }) + arrow([[139, B - 22], [139.4, B - 14], [141, B - 7]], 1, 8)),
     step(6, seg([168, B + 8], [120, B + 7], [76, B + 8]) + at(80, B, cave())),
-    step(7, seg([76, B + 8], [66, B + 13], [72, B + 24], [94, B + 30], [140, B + 31], [200, B + 30], [262, B + 31]) + [[92, 100], [180, 186], [268, 270]].map(([x, to]) => { const p: P[] = [[x, B + 30], [x + 3, B + 36], [to, B + 45]]; return seg(...p) + arrow(p, 1, 7); }).join('')
+    step(7, seg([76, B + 8], [66, B + 13], [72, B + 24], [94, B + 30], [140, B + 31], [200, B + 30], [250, B + 31], [268, B + 35]) + [[92, 100], [180, 186], [260, 272]].map(([x, to]) => { const p: P[] = [[x, B + 30], [x + 3, B + 36], [to, B + 45]]; return seg(...p) + arrow(p, 1, 7); }).join('')
       + at(84, G + 1, person(), 1.35) + at(104, G + 3, person(), 1.3) + at(119, G - 1, person(), 1.1)
       + at(166, G + 2, flip(seated()), 1.4) + at(186, G - 1, flip(seated()), 1.35) + at(204, G + 3, flip(seated()), 1.4)
       + at(254, G + 1, flip(mocker()), 1.3) + at(274, G - 1, flip(mocker()), 1.15) + at(294, G + 3, flip(mocker()), 1.35)),
@@ -52,14 +52,14 @@ export function athens(): Sheet {
     walk: t('跟着保罗的话走', 'Follow Paul’s speech'),
     title: t('保罗在雅典讲话', 'Paul speaks in Athens'),
     lead: t('红线是保罗的话。他从雅典人看得见的东西讲起。', 'The red thread is Paul’s speech. He begins with something that the Athenians can see.'),
-    note: t('经文没有描写亚略巴古的样子，也没有说有多少人听。坛、诗卷、雕像和听的人是什么样子，都是猜的。空的坟墓代表“从死里复活”，保罗在这里没有提到坟墓。天、地、海的圆图只是代表世界。', 'The text does not describe the Areopagus or say how many people listened. The look of the altar, the poem, the statue and the hearers is a guess. The empty tomb stands for “raised from the dead”; Paul does not mention a tomb here. The round picture with sky, land and sea only stands for the world.'),
+    note: t('经文没有描写亚略巴古的样子，也没有说有多少人听。坛、诗卷、雕像和听的人是什么样子，都是猜的。信了的人画在保罗旁边，因为经文说他们贴近他。空的坟墓代表“从死里复活”，保罗在这里没有提到坟墓。天、地、海的圆图只是代表世界。', 'The text does not describe the Areopagus or say how many people listened. The look of the altar, the poem, the statue and the hearers is a guess. Those who believe stand beside Paul, because the text says that they joined him. The empty tomb stands for “raised from the dead”; Paul does not mention a tomb here. The round picture with sky, land and sea only stands for the world.'),
     facts: [
       { name: t('一座坛', 'An altar'), text: t('“遇见一座坛，上面写着‘未识之神’。”保罗要把这位神告诉他们。', '“I also found an altar with this inscription: ‘TO AN UNKNOWN GOD.’” Paul will tell them about him.'), refs: ['Acts 17:23'], ask: t('从哪里讲起？', 'Where does he begin?') },
       { name: t('造万物的神', 'The God who made all'), text: t('神创造宇宙和其中万物，不住人手所造的殿。他将生命、气息赐给万人。', 'God made the world and all things in it. He does not live in temples made with hands. He gives life and breath to all.'), refs: ['Acts 17:24-25'], ask: t('他是谁？', 'Who is he?') },
       { name: t('离人不远', 'Not far away'), text: t('神造出万族的人，要叫他们寻求他。“其实他离我们各人不远。”', 'God made every nation, so that they should seek him, “though he is not far from each one of us.”'), refs: ['Acts 17:26-27'], ask: t('他在哪里？', 'Where is he?') },
       { name: t('他们的诗人', 'Their own poets'), text: t('有诗人说：“我们也是他所生的。”保罗说，所以神不像人雕刻的金、银、石。', 'Some of their poets say, “For we are also his offspring.” So, Paul says, God is not like gold, silver or stone carved by people.'), refs: ['Acts 17:28-29'], ask: t('诗人怎么说？', 'What do poets say?') },
-      { name: t('要悔改', 'Repent'), text: t('神如今吩咐各处的人都要悔改。', 'God now commands that all people everywhere should repent.'), refs: ['Acts 17:30'], ask: t('神吩咐什么？', 'What does God ask?') },
-      { name: t('从死里复活', 'Raised from the dead'), text: t('神定了日子，要借着他所设立的人按公义审判天下，并且叫他从死里复活。', 'God has set a day to judge the world in righteousness by the man he has chosen. He raised him from the dead.'), refs: ['Acts 17:31'], ask: t('为什么是现在？', 'Why now?') },
+      { name: t('要悔改', 'Repent'), text: t('神如今吩咐各处的人都要悔改。', 'God now commands that all people everywhere should repent.'), refs: ['Acts 17:30'], ask: t('神吩咐什么？', 'God’s command') },
+      { name: t('从死里复活', 'Raised from the dead'), text: t('神定了日子，要借着他所设立的人按公义审判天下，并且叫他从死里复活。', 'God has set a day to judge the world in righteousness by the man he has appointed. He raised him from the dead.'), refs: ['Acts 17:31'], ask: t('为什么是现在？', 'Why now?') },
       { name: t('三种回答', 'Three answers'), text: t('有人讥诮，有人要再听。有几个人信了，其中有丢尼修和一个妇人大马哩。', 'Some mock. Others want to hear him again. Some believe, among them Dionysius and a woman named Damaris.'), refs: ['Acts 17:32-34'], ask: t('他们怎么说？', 'What do they say?') },
     ],
   };
@@ -77,7 +77,7 @@ export function letter(): Sheet {
   };
   const small = (x: number, s = 0.82) => at(x, 0, person(), s);
   const hands = small(-8) + ink([[-6, -12], [2, -13], [9, -15.6]], { w: 1.8, taper: 0.2 }) + ink([[-6, -10], [2, -10.4], [9, -12]], { w: 1.8, taper: 0.2 });
-  const child = small(-5, 0.9) + small(7, 0.6) + ink([[-3, -13], [3, -13], [8, -9]], { w: 1.8, taper: 0.2 });
+  const heart = small(-7, 0.9) + solid([[9, 0], [2, -7.4], [2.4, -12.6], [6, -14], [9, -10.8], [12, -14], [15.6, -12.6], [16, -7.4]], 'thread');
   const brothers = small(-7, 0.86) + small(7, 0.86) + ink([[-5, -12], [0, -9], [5, -12]], { w: 1.8, taper: 0.1 });
   const bill = [-15, -9.6, -4.2].map((y, i) => ink([[-13, y], [6 - i * 2, y + 0.4]], 1.4) + dot(12, y, 1.7)).join('');
   const bed = box('ochre', [[-15, -4], [15, -4], [15, -9], [-15, -9]], 1.2) + ink([[-14, 0], [-14, -14]], 2) + ink([[14, 0], [14, -9]], 2) + solid([[-12, -9], [-11, -12.6], [-5, -12.6], [-4, -9]]);
@@ -96,7 +96,7 @@ export function letter(): Sheet {
     // The letter while it is still folded and tied.
     `<g data-gone="1" class="a6-shut">${box('paper', [[X - 30, 44], [X + 30, 44], [X + 30, 78], [X - 30, 78]], 1.6)}${ink([[X - 29, 55], [X + 29, 55.6]], 0.9)}${ink([[X - 29, 67], [X + 29, 66.6]], 0.9)}${thread([[X - 4, 42], [X - 3, 80]], { w: 2.4, taper: 0 })}${thread([[X - 32, 60], [X + 32, 61]], { w: 2.4, taper: 0 })}${dot(X - 3.4, 60.6, 5.4)}</g>`,
     '<style>@media print{.a6-shut{display:none}}@media screen{.is-live .a6-shut.is-gone{opacity:0;transition:none}.a6-shut:not(.is-live *){display:none}}</style>',
-    fold(1, sends), fold(2, hands), fold(3, child), fold(4, brothers), fold(5, bill), fold(6, bed),
+    fold(1, sends), fold(2, hands), fold(3, heart), fold(4, brothers), fold(5, bill), fold(6, bed),
     step(3, thread([[92, G + 5], [120, G + 4], [150, G + 6], [180, G + 4.6], [222, G + 5]], { w: 3, taper: 0.2 }) + arrow([[190, G + 4.6], [206, G + 5], [224, G + 5]], 1, 9) + at(196, G, person(), 1.75)),
     step(5, thread([[X - 45, TOP + 4.5 * F], [104, TOP + 4.5 * F], [84, 158], [66, 196]], { w: 2.8, taper: 0.2 }) + arrow([[80, 158], [72, 180], [66, 197]], 1, 8)),
   ].join('');
@@ -108,14 +108,14 @@ export function letter(): Sheet {
     walk: t('一折一折打开信', 'Open the letter fold by fold'),
     title: t('给腓利门的信', 'The letter to Philemon'),
     lead: t('这封信很短，只有 25 节。谁写给谁？讲的是谁？', 'This letter is short: 25 verses. Who writes to whom, and about whom?'),
-    note: t('信没有写腓利门怎样做，所以图上阿尼西谋站在门外。信没有写他当时在不在场，也没有写他自己愿意怎样。监牢、房子和信的样子都是猜的。罗马的奴仆是主人的财产，这是残酷的恶。这封信没有叫今天受人控制的人回到那人那里去。', 'The letter does not tell what Philemon did, so in the drawing Onesimus stands outside the door. It does not say if he was there when it was read, or what he himself wanted. The look of the prison, the house and the letter is a guess. In Rome a slave was the property of an owner. This was a cruel evil. The letter does not tell people today who are held by someone to go back to that person.'),
+    note: t('信没有写腓利门怎样做，所以图上阿尼西谋站在门外。信没有写读信的时候他在不在场，也没有写他自己愿意怎样。监牢、房子和信的样子都是猜的。罗马帝国的奴仆是主人的财产，这是残酷的恶。这封信没有叫今天受人控制的人回到那人那里去。', 'The letter does not tell what Philemon did, so in the drawing Onesimus stands outside the door. It does not say if he was there when it was read, or what he himself wanted. The look of the prison, the house and the letter is a guess. In the Roman Empire a slave was the property of an owner. This was a cruel evil. The letter does not tell people today who are held by someone to go back to that person.'),
     facts: [
-      { name: t('谁写给谁', 'Who writes to whom'), text: t('保罗为基督耶稣被囚。他和提摩太写信给腓利门，和在他家里的教会。', 'Paul is a prisoner of Christ Jesus. He and Timothy write to Philemon and the church in his house.'), refs: ['Philemon 1:1-2'], ask: t('打开信', 'Open the letter') },
+      { name: t('谁写给谁', 'Who writes to whom'), text: t('保罗为基督耶稣被囚。他和提摩太写信给腓利门、亚腓亚、亚基布，和在腓利门家里的教会。', 'Paul is a prisoner of Christ Jesus. He and Timothy write to Philemon, Apphia, Archippus and the church in Philemon’s house.'), refs: ['Philemon 1:1-2'], ask: t('打开信', 'Open the letter') },
       { name: t('保罗求他', 'Paul begs'), text: t('保罗说，他能放胆吩咐腓利门，但宁可凭着爱心求他。', 'Paul says that he could command Philemon, but for love’s sake he would rather beg.'), refs: ['Philemon 1:8-9'], ask: t('再打开', 'Next fold') },
-      { name: t('为谁求', 'For whom'), text: t('他为阿尼西谋求，说：“他是我心上的人。”他打发阿尼西谋回去。', 'He begs for Onesimus, his child in the faith, “my own heart.” He is sending him back.'), refs: ['Philemon 1:10-12'], ask: t('再打开', 'Next fold') },
+      { name: t('为谁求', 'For whom'), text: t('他为阿尼西谋求，称他为自己的儿子，又说：“他是我心上的人。”他打发阿尼西谋回去。', 'He begs for Onesimus. He calls him “my child” and “my own heart.” He is sending him back.'), refs: ['Philemon 1:10-12'], ask: t('再打开', 'Next fold') },
       { name: t('亲爱的兄弟', 'A beloved brother'), text: t('“不再是奴仆，乃是高过奴仆，是亲爱的兄弟。”收纳他，如同收纳保罗一样。', '“No longer as a slave, but more than a slave, a beloved brother.” Receive him as you would receive Paul.'), refs: ['Philemon 1:16-17'], ask: t('再打开', 'Next fold') },
       { name: t('归在我的帐上', 'Put it to my account'), text: t('他若亏负过腓利门，或欠他什么，保罗亲笔写着：“我必偿还。”', 'If he has wronged Philemon or owes him anything, Paul writes with his own hand, “I will repay it.”'), refs: ['Philemon 1:18-19'], ask: t('再打开', 'Next fold') },
-      { name: t('预备住处', 'A guest room'), text: t('保罗深信腓利门所行的必过于他所说的。他请腓利门预备住处，盼望能去。', 'Paul trusts that Philemon will do even more than he says. He asks for a guest room, for he hopes to come.'), refs: ['Philemon 1:21-22'], ask: t('最后一折', 'The last fold') },
+      { name: t('预备住处', 'A guest room'), text: t('保罗深信腓利门所行的必过于保罗所说的。他请腓利门预备住处，盼望能去。', 'Paul trusts that Philemon will do even more than Paul says. He asks for a guest room, for he hopes to come.'), refs: ['Philemon 1:21-22'], ask: t('最后一折', 'The last fold') },
     ],
   };
 }

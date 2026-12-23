@@ -41,7 +41,10 @@ export function bones(): Sheet {
   const loose = spread(PARTS.length * places.length * 3, 0, 0, 1, 1);
   const apart = places.map(([x, y, s], k) => at(x, y, PARTS.map((p, i) => {
     const [a, b] = loose[k * PARTS.length + i];
-    const [dx, dy] = [(a - 0.5) * 176, (b - 0.5) * 62];
+    // Inside the frame, and not on Ezekiel, who stands in the middle.
+    let [px, py] = [Math.min(302, Math.max(18, x + (a - 0.5) * 176 * s)), Math.min(220, y + (b - 0.5) * 62 * s)];
+    if (Math.abs(px - 158) < 26 && py > 116 && py < 172) px += px < 158 ? -26 : 26;
+    const [dx, dy] = [(px - x) / s, (py - y) / s];
     const r = Math.round((loose[(k + 5) * PARTS.length + i][0] - 0.5) * 300);
     return `<g class="a5-b" style="--x:${p.x}px;--y:${n1(p.y)}px;--r:${p.turn || 0}deg;transform:translate(${n1(dx)}px,${n1(dy)}px) rotate(${r}deg)"><use href="#a5-${p.id}"/></g>`;
   }).join(''), s)).join('');
@@ -51,9 +54,9 @@ export function bones(): Sheet {
     const n = Math.ceil(W / gap) + 1;
     return Array.from({ length: n }, (_, i) => { const x = 160 + (i - (n - 1) / 2) * gap + (r % 2 ? gap / 4 : -gap / 4); return x > 4 && x < W - 4 ? again('a5-man', x, y, s) : ''; }).join('');
   }).join('');
-  const winds: P[][] = [[[8, 98], [60, 96], [112, 118], [136, 146]], [[312, 98], [262, 92], [210, 112], [184, 140]], [[8, 226], [44, 188], [96, 178], [134, 164]], [[312, 226], [284, 190], [230, 182], [186, 162]]];
+  const winds: P[][] = [[[4, 88], [32, 90], [54, 104]], [[316, 88], [292, 92], [270, 106]], [[4, 230], [22, 204], [42, 174]], [[316, 230], [298, 204], [272, 172]]];
   const wind = winds.map((w) => thread(w, { w: 3.4, taper: 0.4 }) + arrow(w, 0.97, 10)).join('');
-  const seer = at(300, 90, person() + ink([[-2.4, -14], [-7, -17], [-12, -17.6]], { w: 1.9, taper: 0.2 }), 1.2);
+  const seer = at(158, 163, person() + ink([[-2.4, -14], [-7, -17], [-12, -17.6]], { w: 1.9, taper: 0.2 }), 1.6);
   // On the screen all this happens in one valley. On paper there are four small pictures, one after another.
   const small = (x: number, y: number) => `translate(${x}px,${y}px) scale(.485)`;
   const [one, two, three, four] = [small(0, 0), small(165, 0), small(0, 122), small(165, 122)];
@@ -72,17 +75,17 @@ export function bones(): Sheet {
   const word = (x: number, y: number, zh: string, en: string, ...facts: number[]): Label => ({ x, y, text: t(zh, en), side: 'c', bare: true, facts });
   return {
     id: 'dry-bones', kind: 'sheet', w: W, h: H, whole: true, asks: true, art,
-    labels: [word(80, 130, '骸骨', 'the bones', 1), word(300, 76, '以西结', 'Ezekiel', 2), word(226, 130, '骨与骨', 'bone to bone', 3), word(146, 202, '筋、肉、皮', 'sinews, flesh and skin', 4), word(160, 150, '气息', 'the breath', 5), word(160, 170, '站起来', 'on their feet', 6)],
+    labels: [word(80, 130, '骸骨', 'the bones', 1), word(158, 146, '以西结', 'Ezekiel', 2), word(226, 130, '骨与骨', 'bone to bone', 3), word(146, 202, '筋、肉、皮', 'sinews, flesh and skin', 4), word(160, 150, '气息', 'the breath', 5), word(160, 170, '站起来', 'on their feet', 6)],
     walk: t('和以西结一起看', 'Look with Ezekiel'),
     title: t('平原上的骸骨', 'The bones in the valley'),
     lead: t('这是以西结看见的异象。神把他带到一个平原。', 'This is a vision that Ezekiel saw. God brings him to a valley.'),
-    note: t('经文说骸骨甚多，没有说有多少。平原和山的样子、骸骨怎样散开、以西结站在哪里，都是猜的。红线代表气息。图只画到第 10 节。', 'The text says that there were very many bones, and gives no number. The shape of the valley and the hills, the way the bones lie and the place where Ezekiel stands are guesses. The red lines stand for the breath. The drawing goes as far as verse 10.'),
+    note: t('经文说骸骨甚多，没有说有多少。平原和山的样子、骸骨怎样散开，都是猜的。红线代表气息。图只画到第 10 节。第 11 节说明这些骸骨指的是谁。', 'The text says that there were very many bones, and gives no number. The shape of the valley and the hills and the way the bones lie are guesses. The red lines stand for the breath. The drawing goes as far as verse 10. Verse 11 says who the bones are.'),
     facts: [
       { name: t('遍满骸骨', 'Full of bones'), text: t('平原遍满骸骨。骸骨甚多，而且极其枯干。', 'The valley is full of bones. There are very many, and they are very dry.'), refs: ['Ezekiel 37:1-2'], ask: t('看平原', 'Look at the valley') },
       { name: t('神问以西结', 'God asks Ezekiel'), text: t('“人子啊，这些骸骨能复活吗？”以西结说：“主耶和华啊，你是知道的。”', '“Son of man, can these bones live?” Ezekiel answers, “Lord Yahweh, you know.”'), refs: ['Ezekiel 37:3'], ask: t('能复活吗？', 'Can they live?') },
       { name: t('骨与骨联络', 'Bone to its bone'), text: t('以西结遵命说预言。有响声，有地震，骨与骨互相联络。', 'Ezekiel prophesies as he is told. There is a noise and an earthquake, and the bones come together.'), refs: ['Ezekiel 37:4-7'], ask: t('向骸骨说', 'Tell the bones') },
       { name: t('还没有气息', 'No breath yet'), text: t('骸骨上有筋，也长了肉，又有皮遮蔽，只是还没有气息。', 'Sinews and flesh come on them, and skin covers them. But there is no breath in them.'), refs: ['Ezekiel 37:8'], ask: t('再看', 'Look again') },
-      { name: t('从四方来', 'From the four winds'), text: t('神叫以西结向风说预言，叫气息从四方而来，使他们活了。', 'God tells Ezekiel to call the breath from the four winds, so that they may live.'), refs: ['Ezekiel 37:9'], ask: t('气息呢？', 'And the breath?') },
+      { name: t('从四方来', 'From the four winds'), text: t('神叫以西结向风说预言，叫气息从四方而来，好使他们活过来。', 'God tells Ezekiel to call the breath from the four winds, so that they may live.'), refs: ['Ezekiel 37:9'], ask: t('气息呢？', 'And the breath?') },
       { name: t('站起来了', 'On their feet'), text: t('气息进入骸骨，骸骨便活了，并且站起来，成为极大的军队。', 'The breath comes into them. They live and stand up on their feet, “an exceedingly great army.”'), refs: ['Ezekiel 37:10'], ask: t('向风说', 'Tell the wind') },
     ],
   };
@@ -153,7 +156,7 @@ export function writing(): Sheet {
       { name: t('但以理来读', 'Daniel reads it'), text: t('“所写的文字是：弥尼，弥尼，提客勒，乌法珥新。”', '“This is the writing that was inscribed: MENE, MENE, TEKEL, UPHARSIN.”'), refs: ['Daniel 5:25'], ask: t('谁能读？', 'Who can read it?') },
       { name: t('弥尼', 'MENE'), text: t('“神已经数算你国的年日到此完毕。”', '“God has counted your kingdom, and brought it to an end.”'), refs: ['Daniel 5:26'], ask: t('弥尼呢？', 'What is MENE?') },
       { name: t('提客勒', 'TEKEL'), text: t('“你被称在天平里，显出你的亏欠。”', '“You are weighed in the balances, and are found wanting.”'), refs: ['Daniel 5:27'], ask: t('提客勒呢？', 'And TEKEL?') },
-      { name: t('毗勒斯', 'PERES'), text: t('“你的国分裂，归与玛代人和波斯人。”', '“Your kingdom is divided, and given to the Medes and Persians.”'), refs: ['Daniel 5:28'], ask: t('最后一个呢？', 'And the last?') },
+      { name: t('毗勒斯（乌法珥新）', 'PERES (UPHARSIN)'), text: t('“你的国分裂，归与玛代人和波斯人。”', '“Your kingdom is divided, and given to the Medes and Persians.”'), refs: ['Daniel 5:28'], ask: t('最后一个呢？', 'And the last?') },
     ],
   };
 }
@@ -163,47 +166,47 @@ const ring = () => ink(oval(0, 0, 11, 12, 0, 360, 18), { w: 4.4, taper: 0 }) + t
 /** A rolled letter with a seal. */
 const letter = () => wash('paper', [[-15, -14], [15, -14], [15, 13], [-15, 13]], false, [0, 0]) + edges([[-15, -14], [15, -14], [15, 13], [-15, 13], [-15, -14]], 1.6) + [-8, -3, 2].map((y, i) => ink([[-10, y], [10 - i * 3, y + 0.4]], 1.1)).join('') + dot(8, 8, 4.4) + dot(8, 8, 2.6, 'wash ochre');
 /** Mordecai: bent, in sackcloth; then upright, in blue and white with a crown of gold. */
-const sackcloth = () => solid([[-13, 16], [-12, 0], [-5, -11], [4, -14], [9, -8], [10, 4], [13, 16]]) + dot(11, -13, 5) + [[-7, 2], [0, -4], [5, 4], [-3, 9], [7, 11], [-8, 12]].map(([x, y]) => ink([[x - 2, y], [x + 2, y + 1]], { w: 1.6, taper: 0 }).replace('class="ink"', 'class="wash shade"')).join('') + ink([[6, -8], [14, -4], [15, -10]], { w: 3, taper: 0.1 }) + [[-17, 16], [18, 15], [22, 17], [-21, 17]].map(([x, y]) => dot(x, y, 1.2)).join('');
+const sackcloth = () => solid([[-13, 16], [-12, 0], [-5, -11], [4, -14], [9, -8], [10, 4], [13, 16]]) + dot(11, -13, 5) + [[-7, 2], [0, -4], [5, 4], [-3, 9], [7, 11], [-8, 12]].map(([x, y]) => ink([[x - 2, y], [x + 2, y + 1]], { w: 1.6, taper: 0 }).replace('class="ink"', 'class="wash shade"')).join('') + ink([[6, -8], [14, -4], [15, -10]], { w: 3, taper: 0.1 });
 const robes = () => { const p: P[] = [[-13, 17], [-9, -5], [-5, -10], [5, -10], [9, -5], [13, 17]]; return wash('water', p, false, [0, 0]) + solid([[-3, -10], [3, -10], [4.6, 17], [-4.6, 17]], 'wash paper') + edges([...p, p[0]], 1.7) + ink([[-3, -10], [-4.6, 16]], 1) + ink([[3, -10], [4.6, 16]], 1) + dot(0, -15, 5.2) + wash('ochre', [[-5, -18], [-6.6, -26], [-2.6, -22.6], [0, -28], [2.6, -22.6], [6.6, -26], [5, -18]], false, [0, 0]) + edges([[-5, -18], [-6.6, -26], [-2.6, -22.6], [0, -28], [2.6, -22.6], [6.6, -26], [5, -18], [-5, -18]], 1.2); };
 const city = () => { const p: P[] = [[-22, 16], [-22, -9], [-16, -9], [-16, -4], [-9, -4], [-9, -14], [-3, -14], [-3, -10], [3, -10], [3, -14], [9, -14], [9, -4], [16, -4], [16, -9], [22, -9], [22, 16]]; return wash('ochre', p, false, [0, 0]) + edges(p, 1.6) + `<path class="door" d="M-5 16L-5 4L0 0L5 4L5 16Z"/>`; };
 const sits = () => solid([[-7, 0], [-7, -8], [-4, -14], [0, -16], [4, -14], [7, -8], [7, 0], [0, 1]]) + dot(0, -19.4, 3);
-/** On the ground with the head down. */
-const mourner = () => solid([[-9, 0], [-9, -7], [-4, -12], [4, -10], [9, -4], [9, 0], [0, 1]]) + dot(9, -8, 3);
+/** On the knees, bent, with a hand to the face. */
+const mourner = () => solid([[-9, 0], [-9, -6], [-7, -13], [-2, -18], [3, -17], [5, -10], [10, -3], [10, 0], [0, 1]]) + dot(7.4, -20.6, 3.7) + ink([[1, -14], [8, -11], [11.6, -17]], { w: 2.3, taper: 0.2 });
 const feast = () => at(-10, 3, sits()) + at(10, 3, sits()) + at(-26, 12, sits()) + at(26, 12, sits()) + wash('paper', [[-18, 11], [0, 4], [18, 11], [0, 18]], true, [0, 0]) + ink([[-18, 11], [0, 4], [18, 11], [0, 18]], { w: 1.2, closed: true }) + [[-6, 10], [6, 11], [0, 14]].map(([x, y]) => solid(oval(x, y, 4, 2.2, 0, 330, 9), 'wash ochre') + ink(oval(x, y, 4, 2.2, 0, 330, 9), 0.9)).join('');
 
 export function turns(): Sheet {
-  const [L, R] = [104, 216];
-  const y = (row: number) => 32 + row * 52;
+  const [L, R] = [105, 216];
+  const y = (row: number) => 29 + row * 46;
   const small = (list: [number, number, string][], s: number) => list.map(([a, b, art]) => at(a, b, art, s)).join('');
   const before = [
     ring(), letter(), sackcloth(),
-    at(0, -3, city(), 0.92) + small([[-32, 19, person()], [33, 18, person()], [-20, 22, flip(person())], [21, 22, person()]], 0.72),
-    small([[-20, 14, mourner()], [4, 8, flip(mourner())], [22, 16, flip(mourner())]], 1.05),
+    at(0, -3, city(), 0.84) + small([[-24, 17, person()], [24, 16, person()], [-13, 20, flip(person())], [13, 20, person()]], 0.66),
+    small([[-20, 14, mourner()], [0, 8, mourner()], [22, 16, flip(mourner())]], 0.95),
   ];
-  const after = [ring(), letter(), at(0, 2, robes(), 0.92), at(0, -3, city(), 0.92) + small([[-32, 19, calling()], [33, 18, calling()], [-20, 22, calling()], [21, 22, calling()]], 0.72), at(0, -4, feast(), 0.92)];
+  const after = [ring(), letter(), at(0, 2, robes(), 0.92), at(0, -3, city(), 0.84) + small([[-24, 17, calling()], [24, 16, calling()], [-13, 20, calling()], [13, 20, calling()]], 0.66), at(0, -2, feast(), 0.84)];
   // One thread: from what was, over the top and round, to what came after; then down to the next.
   const loop = (r: number) => { const m = 160; const c = y(r); return thread([[L + 38, c + 8], [m - 4, c + 7], [m + 10, c - 4], [m + 4, c - 16], [m - 7, c - 14], [m - 9, c - 3], [m + 2, c + 7], [R - 38, c + 6]], { w: 3.2, taper: 0.3 }) + arrow([[m + 2, c + 7], [R - 46, c + 7], [R - 38, c + 6]], 0.94, 9); };
   const art = [
-    ...[0, 1, 2, 3].map((r) => ink([[14, y(r) + 26], [160, y(r) + 27], [306, y(r) + 26]], 0.7)),
+    ...[0, 1, 2, 3].map((r) => ink([[74, y(r) + 23], [160, y(r) + 24], [248, y(r) + 23]], 0.7)),
     ...before.map((a, r) => at(L, y(r), a)), ...after.map((a, r) => step(r + 1, loop(r) + at(R, y(r), a))),
   ].join('');
   const word = (x: number, row: number, zh: string, en: string, fact?: number): Label => ({ x, y: y(row), text: t(zh, en), side: 'c', kind: 'note', ...(fact ? { facts: [fact] } : {}) });
-  const both = (row: number, a: Text, b: Text): Label[] => [word(40, row, a.zh, a.en), word(280, row, b.zh, b.en, row + 1)];
+  const both = (row: number, a: Text, b: Text): Label[] => [word(32, row, a.zh, a.en), word(288, row, b.zh, b.en, row + 1)];
   const turned = (zhName: string, enName: string, zh: string, en: string, ...refs: string[]): Fact => ({ name: t(zhName, enName), text: t(zh, en), refs, ask: t('翻过来', 'Turn it') });
   const [haman, mordecai] = [t('哈曼', 'Haman'), t('末底改', 'Mordecai')];
   return {
-    id: 'esther-turns', kind: 'sheet', w: 320, h: 270, whole: true, asks: true, art,
+    id: 'esther-turns', kind: 'sheet', w: 320, h: 239, whole: true, asks: true, art,
     labels: [...both(0, haman, mordecai), ...both(1, haman, mordecai), ...both(2, mordecai, mordecai), ...both(3, t('书珊城', 'Susa'), t('书珊城', 'Susa')), ...both(4, t('犹太人', 'Jews'), t('犹太人', 'Jews'))],
     walk: t('一样一样翻过来', 'Turn them one by one'),
     title: t('转忧为喜', 'From sorrow to gladness'),
     lead: t('左边是哈曼得势的时候。每一样后来都翻转过来了。', 'On the left is the time when Haman had power. Each of these things was later turned round.'),
-    note: t('经文自己说，那一月“转忧为喜、转悲为乐”（斯 9:22）。末底改的信也准犹太人杀灭攻击他们的人，连这些人的妻子儿女也在内（斯 8:11）。到了那一天，死了许多人（斯 9:5-16），图上没有画。戒指、信、衣服和城的样子都是猜的。', 'The text itself says that the month was turned “from sorrow to gladness, and from mourning into a good day” (Esther 9:22). Mordecai’s letters also let the Jews kill those who attacked them, and the attackers’ women and children too (Esther 8:11). Many people died when the day came (Esther 9:5-16); that is not drawn. The look of the ring, the letters, the clothes and the city is a guess.'),
+    note: t('经文自己说，那一月“转忧为喜、转悲为乐”（斯 9:22）。末底改的信也准犹太人杀灭攻击他们的人，连这些人的妻子儿女也在内（斯 8:11）。哈曼的旨意对犹太人用过同样的话（斯 3:13）。后来到了那一天，有许多人被杀（斯 9:5-16），图上没有画。戒指、信、衣服和城的样子都是猜的。', 'The text itself says that the month was turned “from sorrow to gladness, and from mourning into a good day” (Esther 9:22). Mordecai’s letters also let the Jews kill those who attacked them, and the attackers’ women and children too (Esther 8:11). Haman’s decree had used the same words against the Jews (Esther 3:13). Later, when the day came, many people were killed (Esther 9:5-16); that is not drawn. The look of the ring, the letters, the clothes and the city is a guess.'),
     facts: [
       turned('王的戒指', 'The king’s ring', '王把戒指给了哈曼。后来王把它收回，给了末底改。', 'The king gave his ring to Haman. Later he took it back and gave it to Mordecai.', 'Esther 3:10', 'Esther 8:2'),
-      turned('盖印的信', 'The sealed letters', '哈曼奉王的名传旨，要灭绝犹太人。后来末底改奉王的名写信，准他们保护性命。', 'Haman’s letters in the king’s name were to destroy the Jews. Later Mordecai’s letters let them defend their lives.', 'Esther 3:12-13', 'Esther 8:10-11'),
+      turned('盖印的信', 'The sealed letters', '哈曼奉王的名传旨，要灭绝犹太人。后来以斯帖求王，末底改就奉王的名写信，准他们保护性命。', 'In the king’s name Haman wrote to destroy the Jews. Esther begged the king, and in his name Mordecai let them defend their lives.', 'Esther 3:12-13', 'Esther 8:3-11'),
       turned('末底改的衣服', 'Mordecai’s clothes', '末底改穿麻衣，痛哭哀号。后来他穿蓝色白色的朝服，头戴大金冠冕。', 'Mordecai wore sackcloth and wailed. Later he wore royal clothing of blue and white, and a great crown of gold.', 'Esther 4:1', 'Esther 8:15'),
       turned('书珊城', 'The city of Susa', '哈曼的旨意传出，书珊城的民都慌乱。后来他们欢呼快乐。', 'When Haman’s decree went out, Susa was perplexed. Later the city shouted and was glad.', 'Esther 3:15', 'Esther 8:15'),
-      turned('各省的犹太人', 'The Jews in every province', '他们禁食哭泣，躺在灰中。后来他们欢喜快乐，设摆筵宴。', 'They fasted and wept, and many lay in ashes. Later they had gladness, joy and a feast.', 'Esther 4:3', 'Esther 8:17'),
+      turned('各省的犹太人', 'The Jews in every province', '他们禁食哭泣，有许多人躺在灰中。后来他们欢喜快乐，设摆筵宴。', 'They fasted and wept, and many lay in ashes. Later they had gladness, joy and a feast.', 'Esther 4:3', 'Esther 8:17'),
     ],
   };
 }
