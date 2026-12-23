@@ -2407,7 +2407,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/17-miracles-of-jesus', reason: { zh: '背景 · 耶稣的神迹：这些故事想说明什么？', en: "Background · The miracles of Jesus: what are these stories for?" } },
     { id: 'curious/85-parables-of-prayer', reason: { zh: '相关一课 · 耶稣讲祷告的三个比喻：半夜借饼、寡妇和官、法利赛人和税吏', en: "Related lesson · Three parables Jesus told about prayer: the friend at midnight, the widow and the judge, the Pharisee and the tax collector" } },
     { id: 'seeking/24-is-christianity-western', reason: { zh: '相关问题 · 基督教是西方的宗教吗？', en: "Related question · Is Christianity a Western religion?" } },
-    { id: 'curious/139-ephphatha', reason: { zh: '接着读 · 耳聋舌结的人：“以法大！”就是“开了吧！”', en: "Next · The deaf man: “Ephphatha!” that is, “Be opened!”" } },
+    { id: 'curious/139-ephphatha', reason: { zh: '接着读 · 听不见的人：“以法大！”就是“开了吧！”', en: "Next · The deaf man: “Ephphatha!” that is, “Be opened!”" } },
   ],
   'deeper/181-cyril-and-methodius': [
     { id: 'deeper/32-east-and-west', reason: { zh: '接着读 · 东方和西方：1054 年的大分裂', en: "Next · East and West: the great schism of 1054" } },
