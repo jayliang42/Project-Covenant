@@ -1337,10 +1337,6 @@
    "Miriam answered them, “Sing to Yahweh, for he has triumphed gloriously. The horse and his rider he has thrown into the sea.”",
    "米利暗应声说：你们要歌颂耶和华，因他大大战胜，将马和骑马的投在海中。"
   ],
-  "Exodus 15:24": [
-   "The people murmured against Moses, saying, “What shall we drink?”",
-   "百姓就向摩西发怨言，说：「我们喝什么呢？」"
-  ],
   "Exodus 15:26": [
    "He said, “If you will diligently listen to Yahweh your God’s voice, and will do that which is right in his eyes, and will pay attention to his commandments, and keep all his statutes, I will put none of the diseases on you, which I have put on the Egyptians; for I am Yahweh who heals you.”",
    "又说：「你若留意听耶和华─你神的话，又行我眼中看为正的事，留心听我的诫命，守我一切的律例，我就不将所加与埃及人的疾病加在你身上，因为我─耶和华是医治你的。」"
@@ -1925,13 +1921,13 @@
    "“Also in the day of your gladness, and in your set feasts, and in the beginnings of your months, you shall blow the trumpets over your burnt offerings, and over the sacrifices of your peace offerings; and they shall be to you for a memorial before your God. I am Yahweh your God.”",
    "在你们快乐的日子和节期，并月朔，献燔祭和平安祭，也要吹号，这都要在你们的神面前作为纪念。我是耶和华─你们的神。」"
   ],
-  "Numbers 11:1": [
-   "The people were complaining in the ears of Yahweh. When Yahweh heard it, his anger burned; and Yahweh’s fire burned among them, and consumed some of the outskirts of the camp.",
-   "众百姓发怨言，他们的恶语达到耶和华的耳中。耶和华听见了就怒气发作，使火在他们中间焚烧，直烧到营的边界。"
-  ],
   "Numbers 11:5": [
    "We remember the fish, which we ate in Egypt for nothing; the cucumbers, and the melons, and the leeks, and the onions, and the garlic;",
    "我们记得，在埃及的时候不花钱就吃鱼，也记得有黄瓜、西瓜、韭菜、葱、蒜。"
+  ],
+  "Numbers 11:11": [
+   "Moses said to Yahweh, “Why have you treated your servant so badly? Why haven’t I found favor in your sight, that you lay the burden of all this people on me?",
+   "摩西对耶和华说：「你为何苦待仆人？我为何不在你眼前蒙恩，竟把这管理百姓的重任加在我身上呢？"
   ],
   "Numbers 11:14": [
    "I am not able to bear all this people alone, because it is too heavy for me.",
@@ -3381,6 +3377,14 @@
    "Yahweh’s hand was on Elijah; and he tucked his cloak into his belt and ran before Ahab to the entrance of Jezreel.",
    "耶和华的灵（原文是手）降在以利亚身上，他就束上腰，奔在亚哈前头，直到耶斯列的城门。"
   ],
+  "I Kings 19:2": [
+   "Then Jezebel sent a messenger to Elijah, saying, “So let the gods do to me, and more also, if I don’t make your life as the life of one of them by tomorrow about this time!”",
+   "耶洗别就差遣人去见以利亚，告诉他说：「明日约在这时候，我若不使你的性命像那些人的性命一样，愿神明重重地降罚与我。」"
+  ],
+  "I Kings 19:3": [
+   "When he saw that, he arose, and ran for his life, and came to Beersheba, which belongs to Judah, and left his servant there.",
+   "以利亚见这光景就起来逃命，到了犹大的别是巴，将仆人留在那里，"
+  ],
   "I Kings 19:4": [
    "But he himself went a day’s journey into the wilderness, and came and sat down under a juniper tree. Then he requested for himself that he might die, and said, “It is enough. Now, O Yahweh, take away my life; for I am not better than my fathers.”",
    "自己在旷野走了一日的路程，来到一棵罗腾树下（小树名，松类；下同），就坐在那里求死，说：「耶和华啊，罢了！求你取我的性命，因为我不胜于我的列祖。」"
@@ -3408,10 +3412,6 @@
   "I Kings 19:12": [
    "After the earthquake a fire passed; but Yahweh was not in the fire. After the fire, there was a still small voice.",
    "地震后有火，耶和华也不在火中；火后有微小的声音。"
-  ],
-  "I Kings 19:13": [
-   "When Elijah heard it, he wrapped his face in his mantle, went out, and stood in the entrance of the cave. Behold, a voice came to him, and said, “What are you doing here, Elijah?”",
-   "以利亚听见，就用外衣蒙上脸，出来站在洞口。有声音向他说：「以利亚啊，你在这里做什么？」"
   ],
   "I Kings 19:16": [
    "Anoint Jehu the son of Nimshi to be king over Israel; and anoint Elisha the son of Shaphat of Abel Meholah to be prophet in your place.",
@@ -4553,6 +4553,10 @@
    "Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him for the saving help of his presence.",
    "我的心哪，你为何忧闷？为何在我里面烦躁？应当仰望神，因他笑脸帮助我；我还要称赞他。"
   ],
+  "Psalms 42:6": [
+   "My God, my soul is in despair within me. Therefore I remember you from the land of the Jordan, the heights of Hermon, from the hill Mizar.",
+   "我的神啊，我的心在我里面忧闷，所以我从约旦地，从黑门岭，从米萨山记念你。"
+  ],
   "Psalms 42:11": [
    "Why are you in despair, my soul? Why are you disturbed within me? Hope in God! For I shall still praise him, the saving help of my countenance, and my God.",
    "我的心哪，你为何忧闷？为何在我里面烦躁？应当仰望神，因我还要称赞他。他是我脸上的光荣（原文是帮助），是我的神。"
@@ -5369,6 +5373,14 @@
    "Look on my right, and see; for there is no one who is concerned for me. Refuge has fled from me. No one cares for my soul.",
    "求你向我右边观看，因为没有人认识我；我无处避难，也没有人眷顾我。"
   ],
+  "Psalms 142:5": [
+   "I cried to you, Yahweh. I said, “You are my refuge, my portion in the land of the living.”",
+   "耶和华啊，我曾向你哀求。我说：你是我的避难所；在活人之地，你是我的福分。"
+  ],
+  "Psalms 142:6": [
+   "Listen to my cry, for I am in desperate need. Deliver me from my persecutors, for they are too strong for me.",
+   "求你侧耳听我的呼求，因我落到极卑之地；求你救我脱离逼迫我的人，因为他们比我强盛。"
+  ],
   "Psalms 143:8": [
    "Cause me to hear your loving kindness in the morning, for I trust in you. Cause me to know the way in which I should walk, for I lift up my soul to you.",
    "求你使我清晨得听你慈爱之言，因我倚靠你；求你使我知道当行的路，因我的心仰望你。"
@@ -5653,10 +5665,6 @@
    "A man of many companions may be ruined, but there is a friend who sticks closer than a brother.",
    "滥交朋友的，自取败坏；但有一朋友比弟兄更亲密。"
   ],
-  "Proverbs 19:11": [
-   "The discretion of a man makes him slow to anger. It is his glory to overlook an offense.",
-   "人有见识就不轻易发怒；宽恕人的过失便是自己的荣耀。"
-  ],
   "Proverbs 19:17": [
    "He who has pity on the poor lends to Yahweh; he will reward him.",
    "怜悯贫穷的，就是借给耶和华；他的善行，耶和华必偿还。"
@@ -5784,10 +5792,6 @@
   "Proverbs 28:20": [
    "A faithful man is rich with blessings; but one who is eager to be rich will not go unpunished.",
    "诚实人必多得福；想要急速发财的，不免受罚。"
-  ],
-  "Proverbs 29:11": [
-   "A fool vents all of his anger, but a wise man brings himself under control.",
-   "愚妄人怒气全发；智慧人忍气含怒。"
   ],
   "Proverbs 29:25": [
    "The fear of man proves to be a snare, but whoever puts his trust in Yahweh is kept safe.",
@@ -6445,10 +6449,6 @@
    "For you will spread out on the right hand and on the left; and your offspring will possess the nations and settle in desolate cities.",
    "因为你要向左向右开展；你的后裔必得多国为业，又使荒凉的城邑有人居住。"
   ],
-  "Isaiah 54:4": [
-   "“Don’t be afraid, for you will not be ashamed. Don’t be confounded, for you will not be disappointed. For you will forget the shame of your youth. You will remember the reproach of your widowhood no more.",
-   "不要惧怕，因你必不致蒙羞；也不要抱愧，因你必不致受辱。你必忘记幼年的羞愧，不再记念你寡居的羞辱。"
-  ],
   "Isaiah 54:5": [
    "For your Maker is your husband; Yahweh of Armies is his name. The Holy One of Israel is your Redeemer. He will be called the God of the whole earth.",
    "因为造你的是你的丈夫；万军之耶和华是他的名。救赎你的是以色列的圣者；他必称为全地之神。"
@@ -6532,10 +6532,6 @@
   "Isaiah 61:3": [
    "to provide for those who mourn in Zion, to give to them a garland for ashes, the oil of joy for mourning, the garment of praise for the spirit of heaviness, that they may be called trees of righteousness, the planting of Yahweh, that he may be glorified.",
    "赐华冠与锡安悲哀的人，代替灰尘；喜乐油代替悲哀；赞美衣代替忧伤之灵；使他们称为「公义树」，是耶和华所栽的，叫他得荣耀。"
-  ],
-  "Isaiah 61:7": [
-   "Instead of your shame you will have double. Instead of dishonor, they will rejoice in their portion. Therefore in their land they will possess double. Everlasting joy will be to them.",
-   "你们必得加倍的好处，代替所受的羞辱；分中所得的喜乐，必代替所受的凌辱。在境内必得加倍的产业；永远之乐必归与你们（原文是他们）。"
   ],
   "Isaiah 61:10": [
    "I will greatly rejoice in Yahweh! My soul will be joyful in my God, for he has clothed me with the garments of salvation. He has covered me with the robe of righteousness, as a bridegroom decks himself with a garland and as a bride adorns herself with her jewels.",
@@ -9853,10 +9849,6 @@
    "Immediately, while he was still speaking, Judas, one of the twelve, came—and with him a multitude with swords and clubs, from the chief priests, the scribes, and the elders.",
    "说话之间，忽然那十二个门徒里的犹大来了，并有许多人带着刀棒，从祭司长和文士并长老那里与他同来。"
   ],
-  "Mark 14:50": [
-   "They all left him, and fled.",
-   "门徒都离开他，逃走了。"
-  ],
   "Mark 14:55": [
    "Now the chief priests and the whole council sought witnesses against Jesus to put him to death, and found none.",
    "祭司长和全公会寻找见证控告耶稣，要治死他，却寻不着。"
@@ -10412,10 +10404,6 @@
   "Luke 7:48": [
    "He said to her, “Your sins are forgiven.”",
    "于是对那女人说：「你的罪赦免了。」"
-  ],
-  "Luke 7:49": [
-   "Those who sat at the table with him began to say to themselves, “Who is this who even forgives sins?”",
-   "同席的人心里说：「这是什么人，竟赦免人的罪呢？」"
   ],
   "Luke 7:50": [
    "He said to the woman, “Your faith has saved you. Go in peace.”",
@@ -12309,10 +12297,6 @@
    "to do whatever your hand and your council foreordained to happen.",
    "成就你手和你意旨所预定必有的事。"
   ],
-  "Acts 4:29": [
-   "Now, Lord, look at their threats, and grant to your servants to speak your word with all boldness,",
-   "他们恐吓我们，现在求主鉴察，一面叫你仆人大放胆量讲你的道，一面伸出你的手来医治疾病，并且使神迹奇事因着你圣仆（仆：或译子）耶稣的名行出来。」"
-  ],
   "Acts 4:32": [
    "The multitude of those who believed were of one heart and soul. Not one of them claimed that anything of the things which he possessed was his own, but they had all things in common.",
    "那许多信的人都是一心一意的，没有一人说他的东西有一样是自己的，都是大家公用。"
@@ -13601,10 +13585,6 @@
    "For with the heart, one believes resulting in righteousness; and with the mouth confession is made resulting in salvation.",
    "因为，人心里相信就可以称义，口里承认就可以得救。"
   ],
-  "Romans 10:11": [
-   "For the Scripture says, “Whoever believes in him will not be disappointed.”",
-   "经上说：「凡信他的人必不至于羞愧。」"
-  ],
   "Romans 10:14": [
    "How then will they call on him in whom they have not believed? How will they believe in him whom they have not heard? How will they hear without a preacher?",
    "然而，人未曾信他，怎能求他呢？未曾听见他，怎能信他呢？没有传道的，怎能听见呢？"
@@ -14121,10 +14101,6 @@
    "and all drank the same spiritual drink. For they drank of a spiritual rock that followed them, and the rock was Christ.",
    "也都喝了一样的灵水。所喝的，是出于随着他们的灵磐石；那磐石就是基督。"
   ],
-  "I Corinthians 10:10": [
-   "Don’t grumble, as some of them also grumbled, and perished by the destroyer.",
-   "你们也不要发怨言，像他们有发怨言的，就被灭命的所灭。"
-  ],
   "I Corinthians 10:11": [
    "Now all these things happened to them by way of example, and they were written for our admonition, on whom the ends of the ages have come.",
    "他们遭遇这些事都要作为鉴戒，并且写在经上，正是警戒我们这末世的人。"
@@ -14636,6 +14612,10 @@
   "II Corinthians 6:18": [
    "I will be to you a Father. You will be to me sons and daughters,’ says the Lord Almighty.”",
    "我要作你们的父；你们要作我的儿女。这是全能的主说的。"
+  ],
+  "II Corinthians 7:5": [
+   "For even when we had come into Macedonia, our flesh had no relief, but we were afflicted on every side. Fightings were outside. Fear was inside.",
+   "我们从前就是到了马其顿的时候，身体也不得安宁，周围遭患难，外有争战，内有惧怕。"
   ],
   "II Corinthians 7:6": [
    "Nevertheless, he who comforts the lowly, God, comforted us by the coming of Titus,",
@@ -15212,10 +15192,6 @@
   "Ephesians 4:30": [
    "Don’t grieve the Holy Spirit of God, in whom you were sealed for the day of redemption.",
    "不要叫神的圣灵担忧；你们原是受了他的印记，等候得赎的日子来到。"
-  ],
-  "Ephesians 4:31": [
-   "Let all bitterness, wrath, anger, outcry, and slander be put away from you, with all malice.",
-   "一切苦毒、恼恨、忿怒、嚷闹、毁谤，并一切的恶毒（或译：阴毒），都当从你们中间除掉；"
   ],
   "Ephesians 4:32": [
    "And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you.",

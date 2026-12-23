@@ -3,14 +3,15 @@ title:
   zh: "忧虑的时候"
   en: "When you are anxious"
 summary:
-  zh: "工作、学业、钱、健康和家人都可能让人忧虑。圣经说应当一无挂虑，也记下耶稣和诗人的忧伤。怎样把忧虑带到神面前。"
-  en: "Work, study, money, health and family can all bring worry. Scripture says not to be anxious, yet records the sorrow of Jesus and the psalmists. Bringing worry to God."
+  zh: "工作、学业、钱、健康和家人都可能让人忧虑。这一课读耶稣和保罗怎样讲忧虑，也讲忧虑停不下来的时候怎样找医生。"
+  en: "Work, study, money, health and family can all bring worry. This lesson reads what Jesus and Paul say about it, and tells how to turn to a doctor when worry does not stop."
 unit: living-heart
 order: 7
 minutes: 6
 status: published
 review: checked
 art: lilies-birds
+steps: true
 scripture:
   - ref: 腓立比书 4:6-7
     refEn: Philippians 4:6-7
@@ -28,65 +29,76 @@ scripture:
       zh: "你们要将一切的忧虑卸给神，因为他顾念你们。"
       en: "casting all your worries on him, because he cares for you."
 reflect:
-  - { zh: "现在最让你忧虑的是什么？试着把它具体地写下来，告诉神。", en: "What worries you most right now? Try writing it down specifically and telling God." }
-  - { zh: "这件事里，哪些是你今天可以做的？哪些是你只能交给神的？", en: "In this situation, what can you do today? What can you only entrust to God?" }
+  - { zh: "这一课的经文里，哪一句你愿意今天记住？", en: "Which verse in this lesson would you like to remember today?" }
+  - { zh: "让你担心的事里，有没有一件可以请人帮忙？", en: "Among the things that worry you, is there one that someone could help you with?" }
 check:
-  - q: { zh: "腓立比书 4:6-7 教导人怎样面对挂虑？", en: "How does Philippians 4:6-7 teach us to face worry?" }
+  - q: { zh: "小雯常常焦虑。朋友说：“保罗叫人一无挂虑，你焦虑就是犯罪。”从腓立比书 4:6-7 看，可以怎样回答？", en: "Wen is often anxious. A friend says, “Paul tells us not to be anxious, so your anxiety is a sin.” What could one answer from Philippians 4:6-7?" }
+    section: 2
     options:
-      - { zh: "凡事祷告、感谢，神的平安保守人心", en: "Pray with thanks; God's peace guards the heart" }
-      - { zh: "装作没有问题，尽量不去想它", en: "Pretend nothing is wrong" }
-      - { zh: "只要信心够大，就不会有感觉", en: "Enough faith means feeling nothing" }
+      - { zh: "保罗请忧虑的人来祷告，又讲到神的平安", en: "Paul invites anxious people to pray, and he speaks of God's peace" }
+      - { zh: "保罗要人先平静下来，然后才向神祷告", en: "Paul wants people to grow calm first and to pray after that" }
+      - { zh: "保罗说祷告以后，让人忧虑的事就会过去", en: "Paul says that after prayer the things that worry us will go away" }
     answer: 0
-    explain: { zh: "保罗写这封信的时候正在坐监。他没有说问题会马上消失。他说的是：神的平安会保守人的心。", en: "Paul wrote this letter from prison. He does not say problems will vanish at once; he says God's peace will guard the heart." }
-  - q: { zh: "下面哪种情况，除了祷告，也应当尽快寻求医生或专业人士的帮助？", en: "In which situation should you, besides praying, quickly seek help from a doctor or professional?" }
+    explain: { zh: "保罗自己也有挂心的事。他说，为众教会挂心的事天天压在他身上（林后 11:28）。小雯可以带着焦虑祷告，也可以请朋友陪着她。", en: "Paul had worries of his own. He writes that anxiety for all the churches pressed on him daily (2 Corinthians 11:28). Wen can pray while she is anxious, and she can ask her friend to stay with her." }
+  - q: { zh: "小江下星期才能拿到检查的结果，晚上很担心。怎样做和马太福音 6:34 比较相合？", en: "Jiang will get his test results next week, and at night he worries. What would fit Matthew 6:34?" }
+    section: 3
     options:
-      - { zh: "等候工作面试结果的时候有点着急", en: "Some worry while waiting for job interview results" }
-      - { zh: "焦虑长期影响生活，或有伤害自己的念头", en: "Anxiety disrupts life long-term or brings thoughts of self-harm" }
-      - { zh: "考试前一天晚上有点紧张，睡不太着", en: "Some nerves and trouble sleeping the night before an exam" }
+      - { zh: "今晚把每一种病都查清楚，好早点放心", en: "Look up every possible illness tonight, so as to feel at ease sooner" }
+      - { zh: "记下拿结果的日子，今晚找朋友一起吃饭", en: "Note the day for the results, and have supper with a friend tonight" }
+      - { zh: "对自己说不会有事，下星期不去拿结果", en: "Tell himself that all is well, and not collect the results next week" }
     answer: 1
-    explain: { zh: "寻求专业帮助并不表示信心不够。如果有伤害自己的念头，要马上联系当地的紧急服务或危机热线，并告诉一个信得过的人。", en: "Seeking professional help is not a sign of weak faith. If you have thoughts of harming yourself, contact local emergency services or a crisis line right away, and tell someone you trust." }
-  - q: { zh: "这一课建议“分开能做的和不能做的”，意思是什么？", en: "This lesson suggests separating what we can do from what we cannot. What does that mean?" }
+    explain: { zh: "拿结果是下星期的事，吃饭是今天的事。耶稣没有叫人不看医生。如果担心又回来，小江可以再告诉神，也可以告诉朋友。", en: "The results belong to next week, and supper belongs to today. Jesus does not tell people to stay away from doctors. If the worry comes back, Jiang can tell God again, and he can tell his friend." }
+  - q: { zh: "阿梅两个月来都睡不好，常常恐慌。小组为她祷告了。她问：“我还要去看医生吗？”怎样回答比较好？", en: "For two months Mei has slept badly and has often panicked. Her small group has prayed for her. She asks, “Should I still see a doctor?” What would be a good answer?" }
+    section: 4
     options:
-      - { zh: "能做的去做，做不了的交给神", en: "Do what you can; give the rest to God" }
-      - { zh: "只做容易的，难的就不去管", en: "Do the easy things and ignore the hard ones" }
-      - { zh: "什么都不做，全部交给别人", en: "Do nothing and leave it all to others" }
-    answer: 0
-    explain: { zh: "这一课建议：今天能做的一步，就去做；做不了的，用祷告交给神。耶稣也说：“一天的难处一天当就够了。”（太 6:34）", en: "The lesson suggests taking the step you can take today and handing what you cannot do to God in prayer. Jesus also said each day has enough trouble of its own (Matthew 6:34)." }
+      - { zh: "先再祷告一两个月，没有好转再去看", en: "Pray for another month or two first, and go if it is no better" }
+      - { zh: "去看吧，有了医生就不用大家祷告了", en: "Go, and once you have a doctor we need not pray any more" }
+      - { zh: "去看吧，我们也会继续为你祷告", en: "Go, and we will keep praying for you as well" }
+    answer: 2
+    explain: { zh: "保罗的同伴里就有一位医生，保罗称他“所亲爱的医生路加”（西 4:14）。小组里的人也可以陪阿梅去。", en: "One of Paul's companions was a doctor. Paul calls him “Luke the beloved physician” (Colossians 4:14). Someone from the group could also go with Mei." }
+sources:
+  - label: { zh: "英国国民保健署：抗抑郁药", en: "NHS: Antidepressants" }
+    url: "https://www.nhs.uk/medicines/antidepressants/"
+    kind: reference
+    supports: { zh: "不要突然停药，也不要没有问过医生就停药；停药可能引起停药反应", en: "Do not stop an antidepressant suddenly or without talking to a doctor; stopping can cause withdrawal symptoms" }
 ---
 
-## 圣经里的忧虑 | Worry in the Bible
+## 耶稣怎样讲忧虑 | What Jesus said about worry
 
-耶稣说：“不要为生命忧虑吃什么，喝什么；为身体忧虑穿什么……你们看那天上的飞鸟，也不种，也不收，也不积蓄在仓里，你们的天父尚且养活牠”（太 6:25-26）。他又说：“不要为明天忧虑，因为明天自有明天的忧虑；一天的难处一天当就够了”（太 6:34）。<br>
-Jesus said, “don't be anxious for your life: what you will eat, or what you will drink; nor yet for your body, what you will wear... See the birds of the sky, that they don't sow, neither do they reap, nor gather into barns. Your heavenly Father feeds them” (Matthew 6:25-26). He also said, “don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient” (Matthew 6:34).
+有人为吃什么、穿什么发愁。耶稣叫他们看天上的飞鸟：“你们的天父尚且养活牠”（太 6:26）。他说，天父知道他们需要这些东西（太 6:32）。<br>
+Some people were worried about food and clothes. Jesus told them to look at the birds: “Your heavenly Father feeds them” (Matthew 6:26). He said that the Father knows that they need these things (Matthew 6:32).
 
-圣经也没有说信徒不会有沉重的情绪。耶稣在客西马尼园说：“我心里甚是忧伤，几乎要死”（太 26:38）。诗人问自己：“我的心哪，你为何忧闷？为何在我里面烦躁？应当仰望神”（诗 42:5）。先知以利亚在旷野灰心到极点时，神先让他睡觉、吃东西，然后才对他说话（王上 19 章）。<br>
-The Bible does not say believers will never feel heavy emotions. In Gethsemane Jesus said, “My soul is exceedingly sorrowful, even to death” (Matthew 26:38). The psalmist asks himself, “Why are you in despair, my soul? Why are you disturbed within me? Hope in God!” (Psalm 42:5). When the prophet Elijah was utterly discouraged in the wilderness, God first let him sleep and eat, and only then spoke to him (1 Kings 19).
+耶稣在这里也叫他们“小信的人”（太 6:30），同时告诉他们，天父会照顾他们。这句话没有说，人得了焦虑的病，是因为信心小。<br>
+Here Jesus also calls them “you of little faith” (Matthew 6:30), and he tells them that the Father will care for them. He does not say that people become ill with anxiety because their faith is small.
 
-## 把忧虑带到神面前 | Bringing worry to God
+## 带着忧虑祷告 | Praying while you worry
 
-保罗说：“应当一无挂虑，只要凡事借着祷告、祈求，和感谢，将你们所要的告诉神。神所赐、出人意外的平安必在基督耶稣里保守你们的心怀意念”（腓 4:6-7）。彼得说：“你们要将一切的忧虑卸给神，因为他顾念你们”（彼前 5:7）。<br>
-Paul says, “In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus” (Philippians 4:6-7). Peter says, “casting all your worries on him, because he cares for you” (1 Peter 5:7).
+耶稣被捉拿以前，“忧愁起来，极其难过”（太 26:37）。他请三个门徒陪着他，也把心里的话告诉父神（太 26:38-39）。<br>
+Before his arrest Jesus “began to be sorrowful and severely troubled” (Matthew 26:37). He asked three disciples to stay with him, and he told his Father what was in his heart (Matthew 26:38-39).
 
-保罗写腓立比书的时候正在坐监。他没有说问题会马上消失。他说的是：神的平安会保守人的心。<br>
-Paul wrote Philippians from prison. He does not promise that problems will disappear at once; he says God's peace will guard the heart.
+保罗在捆锁中写道：“应当一无挂虑”（腓 1:13，4:6）。接着他说，凡事都可以祷告，把所要的告诉神，神的平安必保守人的心（腓 4:6-7）。他没有说难处马上会消失。彼得也说，可以把忧虑交给神，“因为他顾念你们”（彼前 5:7）。<br>
+Paul wrote in chains, “In nothing be anxious” (Philippians 1:13; 4:6). Then he says that we can pray about everything and tell God what we ask for, and that God's peace will guard our hearts (Philippians 4:6-7). He does not say that the trouble will vanish at once. Peter also says that we can give our worries to God, “because he cares for you” (1 Peter 5:7).
 
-## 几个实际的做法 | Some practical steps
+## 一次只过一天 | One day at a time
 
-- **具体地说出来**。把让你忧虑的事一件一件写下来，告诉神，也可以告诉一位信得过的朋友。<br>
-  **Name it specifically.** Write down what worries you, one item at a time, and tell God; you can also tell a friend you trust.
-- **分开能做的和不能做的**。今天能做的一步，就去做；做不了的，用祷告交给神。<br>
-  **Separate what you can do from what you can't.** Take the one step you can take today; entrust the rest to God in prayer.
-- **一天一天过**。“一天的难处一天当就够了。”<br>
-  **Take one day at a time.** “Each day's own evil is sufficient.”
-- **感谢**。保罗把“感谢”放在祷告里。记下几件值得感谢的事，可以帮助人看见神的看顾。<br>
-  **Give thanks.** Paul includes thanksgiving in prayer. Noting a few things to be thankful for can help you see God's care.
-- **照顾身体**。睡眠、饮食和运动都会影响情绪。以利亚的故事提醒我们，身体的需要也是神关心的。<br>
-  **Look after your body.** Sleep, food, and exercise all affect mood. Elijah's story reminds us that God cares about bodily needs too.
+耶稣说，不要为明天忧虑，“一天的难处一天当就够了”（太 6:34）。他知道今天也有难处。<br>
+Jesus says not to be anxious for tomorrow: “Each day’s own evil is sufficient” (Matthew 6:34). He knows that today has its troubles too.
 
-## 什么时候需要专业的帮助 | When to seek professional help
+你可以把担心的事写下来。有一件今天能做，就做那一件，例如打一个电话。今天做不了的，告诉神，先放在纸上。<br>
+You can write down what worries you. If there is one thing you can do today, do that one, such as making a phone call. Tell God about the things you cannot do today, and leave them on the paper for now.
 
-如果焦虑或低落长期影响睡眠、饮食、工作和人际关系，或者常常有恐慌发作，应当去看医生或找专业的心理辅导。寻求这样的帮助并不表示信心不够，就像身体生病要看医生一样。教会的关怀和专业的帮助可以同时进行。<br>
-If anxiety or low mood affects your sleep, eating, work, or relationships for a long time, or you have frequent panic attacks, see a doctor or a professional counsellor. Seeking such help is not a sign of weak faith, just as seeing a doctor for a physical illness is not. The church's care and professional help can go on together.
+## 忧虑停不下来的时候 | When worry does not stop
 
-如果你有伤害自己的念头，请马上联系当地的紧急服务或危机热线，并告诉一个信得过的人，不要一个人承担。<br>
-If you have thoughts of harming yourself, contact local emergency services or a crisis line right away and tell someone you trust. Don't carry it alone.
+有人很久都睡不好，吃不下，不能上班上学；有人常常突然恐慌。这时候请去看医生。得了焦虑的病，不说明你的信心小。如果你已经在吃药，不要自己停，先问医生。<br>
+Some people sleep and eat badly for a long time and cannot go to work or school. Some often have sudden panic. If this is so with you, please see a doctor. Being ill with anxiety does not show that your faith is small. If you already take medicine, do not stop it on your own. Ask your doctor first.
+
+如果你有伤害自己的念头，请现在就告诉身边的人，并马上联系当地的紧急服务或危机热线。<br>
+If you have thoughts of harming yourself, tell someone near you now, and contact your local emergency services or a crisis line right away.
+
+## 现在可以说一句 | One sentence for now
+
+你可以说：“神啊，我在担心______。今天求你帮助我。”说完还是担心，也没有关系。<br>
+You can say, “God, I am worried about ______. Please help me today.” It is all right if you are still worried afterwards.
+
+你也可以发信息给一个信得过的人：“我这几天很担心，可以和你说说吗？”<br>
+You can also send a message to someone you trust: “I have been worried these days. May I talk with you?”

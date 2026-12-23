@@ -3,14 +3,15 @@ title:
   zh: "生气的时候"
   en: "When you are angry"
 summary:
-  zh: "有人把怒气发出来伤人，有人压在心里变成苦毒。圣经说生气却不要犯罪，耶稣也曾发怒。怎样分辨和处理怒气。"
-  en: "Some vent anger and hurt others; some bury it until it turns bitter. Scripture says be angry and do not sin, and Jesus was angry at times. How to tell kinds of anger apart and deal with them."
+  zh: "看见不公平的事，人会生气，耶稣也生过气。这一课读该隐、约拿和保罗的话，讲怎样生气却不犯罪，也讲家里有暴力时怎样求助。"
+  en: "People grow angry when they see a wrong, and Jesus was angry too. This lesson reads about Cain and Jonah and what Paul wrote, tells how to be angry without sinning, and how to get help when there is violence at home."
 unit: living-heart
 order: 11
 minutes: 6
 status: published
 review: checked
 art: burning-coal
+steps: true
 scripture:
   - ref: 以弗所书 4:26-27
     refEn: Ephesians 4:26-27
@@ -26,76 +27,86 @@ reflect:
   - { zh: "你生气的时候，通常是把怒气发出来，还是压在心里？这对你身边的人有什么影响？", en: "When you are angry, do you usually let it out or hold it in? How does that affect the people around you?" }
   - { zh: "最近有没有一件让你生气的事，你可以今天把它告诉神？", en: "Is there something that has made you angry recently that you could tell God about today?" }
 check:
-  - q: { zh: "以弗所书 4:26 怎样讲生气？", en: "What does Ephesians 4:26 say about anger?" }
+  - q: { zh: "马可福音 3:1-5 里，耶稣为什么生气？", en: "Why was Jesus angry in Mark 3:1-5?" }
+    section: 1
     options:
-      - { zh: "信徒在任何情况下都不可以生气", en: "Believers must never be angry under any circumstances" }
-      - { zh: "生了气就一定要发出来，不然伤身", en: "Anger must always be vented, or it does harm" }
-      - { zh: "生气却不要犯罪，不可含怒到日落", en: "Be angry and do not sin; not past sunset" }
+      - { zh: "有人在众人面前取笑他，使他丢了面子", en: "Someone made fun of him in public, and he lost face" }
+      - { zh: "那个人在安息日来求医，坏了规矩", en: "The man broke a rule by coming to be healed on the Sabbath" }
+      - { zh: "有人在受苦，旁边的人却只想抓他的错", en: "A man was suffering, and others only watched for a fault in Jesus" }
     answer: 2
-    explain: { zh: "以弗所书 4:26-27 说：“生气却不要犯罪；不可含怒到日落”，也不可给魔鬼留地步。生气本身不一定是罪，要紧的是不让它停留、变成伤害。", en: "Ephesians 4:26-27: “Be angry, and don’t sin.” Don’t let the sun go down on your wrath, and give no place to the devil. Anger is not always sin; what matters is not letting it linger and turn to harm." }
-  - q: { zh: "雅各说人的怒气怎样？", en: "What does James say about human anger?" }
+    explain: { zh: "马可说，耶稣的怒气里也有忧愁。他用这个时候医好了人。那些人出去以后，却商量怎样除掉耶稣（可 3:6）。", en: "Mark says that there was grief in his anger. Jesus used that moment to heal. The others went out and planned how to destroy him (Mark 3:6)." }
+  - q: { zh: "同屋的人又没有付房租，小林很生气。怎样做和雅各书 1:19、以弗所书 4:26 比较相合？", en: "Lin's roommate has again not paid the rent, and Lin is angry. What would fit James 1:19 and Ephesians 4:26?" }
+    section: 3
     options:
-      - { zh: "总是出于公义的", en: "Is always righteous" }
-      - { zh: "和神没有关系", en: "Has nothing to do with God" }
-      - { zh: "并不成就神的义", en: "Does not produce God's righteousness" }
-    answer: 2
-    explain: { zh: "雅各书 1:19-20 说，要快快地听，慢慢地说，慢慢地动怒，“因为人的怒气并不成就神的义”。", en: "James 1:19-20: be quick to hear, slow to speak, slow to anger, “for the anger of man doesn’t produce the righteousness of God.”" }
-  - q: { zh: "约拿看见神宽恕尼尼微就生气，神问他什么？", en: "Jonah was angry that God spared Nineveh. What did God ask him?" }
-    options:
-      - { zh: "你这样发怒合乎理吗？", en: "Is it right for you to be angry?" }
-      - { zh: "你为什么不早点离开？", en: "Why didn't you leave earlier?" }
-      - { zh: "你要我也惩罚你吗？", en: "Do you want me to punish you too?" }
+      - { zh: "先出去走一走，晚上再和他谈房租", en: "Go for a walk first, and talk with him about the rent in the evening" }
+      - { zh: "什么也不说，心里记住，以后不理他", en: "Say nothing, remember it, and ignore him from now on" }
+      - { zh: "马上大声骂他，把心里的气都发出来", en: "Shout at him at once and let all the anger out" }
     answer: 0
-    explain: { zh: "约拿看见神宽恕尼尼微，就很生气。神问他：“你这样发怒合乎理吗？”（拿 4:4）。这一课说，我们的怒气常常来自自己的利益受了损失、面子受了伤，或者事情没有照着我们的意思发生。", en: "Jonah was very angry when God spared Nineveh. God asked him whether it was right for him to be angry (Jonah 4:4). The lesson says our anger often comes from losing something we wanted, wounded pride, or things not going our way." }
+    explain: { zh: "箴言说：“回答柔和，使怒消退；言语暴戾，触动怒气”（箴 15:1）。小林可以生气，也可以把房租的事说清楚。", en: "Proverbs says, “A gentle answer turns away wrath, but a harsh word stirs up anger” (Proverbs 15:1). Lin may be angry, and he can also speak clearly about the rent." }
+  - q: { zh: "丈夫打了阿玲。邻居对她说：“圣经说不可含怒到日落，你今晚就和他和好吧。”可以怎样回答？", en: "Ling's husband has beaten her. A neighbor says, “The Bible says not to let the sun go down on your wrath, so make peace with him tonight.” What could one answer?" }
+    section: 4
+    options:
+      - { zh: "她可以先向他道歉，等他气消了再说", en: "She can apologize to him first and wait until he has calmed down" }
+      - { zh: "这一节没有叫她留下，她可以先保护自己", en: "The verse does not tell her to stay, and she can protect herself first" }
+      - { zh: "她可以先告诉他她想走，让他有机会改", en: "She can tell him first that she wants to go, so that he can change" }
+    answer: 1
+    explain: { zh: "同一章也说，一切的恶毒都当除掉（弗 4:31）。打人的丈夫应当停手。如果他知道阿玲想走，她可能更危险，所以她可以悄悄计划。", en: "The same chapter says that all malice should be put away (Ephesians 4:31). It is the husband who has to stop. If he learns that Ling wants to leave, she may be in more danger, so she can plan quietly." }
+sources:
+  - label: { zh: "为什么有人留在受虐待的关系里（美国全国家庭暴力热线）", en: "Why People Stay (National Domestic Violence Hotline, United States)" }
+    url: "https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/"
+    kind: reference
+    supports: { zh: "离开施暴的人，常常是最危险的时候", en: "Leaving is often the most dangerous time for survivors of abuse" }
+  - label: { zh: "离开施暴的人（美国妇女健康办公室）", en: "Leaving an abusive relationship (Office on Women's Health, United States)" }
+    url: "https://womenshealth.gov/relationships-and-safety/domestic-violence/leaving-abusive-relationship"
+    kind: reference
+    supports: { zh: "许多施暴的人在对方离开以后更加暴力；计划只告诉不会传话的人；帮助受害者的人可以一起作安全计划", en: "Many abusers get more violent after the victim leaves; share plans only with people who will not tell the abuser; advocates can help make a safety plan" }
 ---
 
-## 怒气本身不一定是罪 | Anger itself is not always sin
+## 耶稣也生过气 | Jesus was angry too
 
-神是“有怜悯有恩典的神，不轻易发怒”（出 34:6）。“不轻易发怒”说明神也会发怒，只是他发怒很慢，而且总是公义的。<br>
-God is “a merciful and gracious God, slow to anger” (Exodus 34:6). “Slow to anger” implies that God does become angry, though slowly, and always justly.
+安息日，会堂里有一个人，一只手枯干了。有人盯着耶稣，看他医不医治，好控告他（可 3:1-2）。<br>
+On a Sabbath there was a man in the synagogue whose hand was withered. People watched whether Jesus would heal him, so that they could accuse him (Mark 3:1-2).
 
-耶稣在会堂里看见人等着控告他，“怒目周围看他们，忧愁他们的心刚硬”（可 3:5）。他在圣殿里推翻兑换银钱之人的桌子，说：“不要将我父的殿当作买卖的地方”（约 2:16）。耶稣的怒气针对的是不义和人心的刚硬。他的怒气里也有忧愁。<br>
-In the synagogue, when people watched to accuse him, Jesus “looked around at them with anger, being grieved at the hardening of their hearts” (Mark 3:5). In the temple he overturned the money changers' tables and said, “Don't make my Father's house a marketplace!” (John 2:16). Jesus' anger was directed at injustice and hardness of heart. There was grief in his anger too.
+耶稣“怒目周围看他们，忧愁他们的心刚硬”（可 3:5），然后医好了那个人。<br>
+Jesus “looked around at them with anger, being grieved at the hardening of their hearts” (Mark 3:5). Then he healed the man.
 
-保罗说：“生气却不要犯罪”（弗 4:26）。看见欺压和不公平的事而生气，可以是正常的反应。问题在于怒气接下来把我们带到哪里。<br>
-Paul says, “Be angry, and don't sin” (Ephesians 4:26). Being angry at oppression and unfairness can be a normal response. What matters is where the anger leads us next.
+你看见有人被欺负，或者自己被欺负，会生气。这样生气不一定是罪。<br>
+You grow angry when you see someone mistreated, or when you are mistreated yourself. Such anger is not always a sin.
 
-## 怒气容易带人犯罪 | Anger easily leads to sin
+## 神问生气的人 | God questions angry people
 
-该隐因为神不看中他的供物而发怒。神对他说：“你为什么发怒呢？……罪就伏在门前。它必恋慕你，你却要制伏它”（创 4:6-7）。该隐没有制伏它，后来杀了他的兄弟。<br>
-Cain was angry because God did not accept his offering. God said to him, “Why are you angry? ... sin crouches at the door. Its desire is for you, but you are to rule over it” (Genesis 4:6-7). Cain did not rule over it, and he went on to kill his brother.
+神没有看中该隐的供物，该隐很生气。神问他：“你为什么发怒呢？”又提醒他，“罪就伏在门前”（创 4:6-7）。后来该隐把弟弟杀了（创 4:8）。<br>
+God did not accept Cain's offering, and Cain was very angry. God asked him, “Why are you angry?” and warned him, “sin crouches at the door” (Genesis 4:6-7). Afterwards Cain killed his brother (Genesis 4:8).
 
-约拿看见神宽恕尼尼微，就很生气。神问他：“你这样发怒合乎理吗？”（拿 4:4）。我们的怒气常常来自自己的利益受了损失、面子受了伤，或者事情没有照着我们的意思发生。<br>
-Jonah was angry when God spared Nineveh. God asked him, “Is it right for you to be angry?” (Jonah 4:4). Our anger often comes from losing something we wanted, from wounded pride, or from things not going our way.
+神饶了尼尼微城，约拿也生气。神问他：“你这样发怒合乎理吗？”（拿 4:4）。<br>
+Jonah was angry too, because God spared the city of Nineveh. God asked him, “Is it right for you to be angry?” (Jonah 4:4).
 
-耶稣在登山宝训里说，向弟兄动怒（有古卷加“无缘无故地”）、骂弟兄，都要受审判（太 5:21-22）。雅各说：“人的怒气并不成就神的义”（雅 1:20）。<br>
-In the Sermon on the Mount Jesus said that being angry with a brother (some manuscripts add “without a cause”) and insulting him bring judgment (Matthew 5:21-22). James says, “the anger of man doesn't produce the righteousness of God” (James 1:20).
+我们也可以问自己：是有人受了伤害，还是事情没有照我的意思？<br>
+We can ask ourselves too: has someone been harmed, or did things not go my way?
 
-## 发出来和压下去 | Letting it out and holding it in
+## 生气却不要犯罪 | Angry without sinning
 
-箴言说：“愚妄人怒气全发；智慧人忍气含怒”（箴 29:11）。“言语暴戾，触动怒气”（箴 15:1）。把怒气全发出来，常常伤害身边最亲近的人。<br>
-Proverbs says, “A fool vents all of his anger, but a wise man brings himself under control” (Proverbs 29:11). “A harsh word stirs up anger” (Proverbs 15:1). Venting all our anger often hurts those closest to us.
+保罗说：“生气却不要犯罪；不可含怒到日落”（弗 4:26）。怒气一天天留在心里，会变成苦毒。保罗叫信徒把苦毒除掉（弗 4:31）。耶稣也警告人，不要向弟兄动怒，不要骂他（太 5:22）。<br>
+Paul says, “‘Be angry, and don’t sin.’ Don’t let the sun go down on your wrath” (Ephesians 4:26). Anger that stays in us day after day turns into bitterness. Paul tells believers to put bitterness away (Ephesians 4:31). Jesus too warns people about being angry with a brother and insulting him (Matthew 5:22).
 
-可是把怒气一直压在心里，也会出问题。保罗说：“不可含怒到日落，也不可给魔鬼留地步”（弗 4:26-27）。他又说：“一切苦毒、恼恨、忿怒、嚷闹、毁谤，并一切的恶毒……都当从你们中间除掉”（弗 4:31）。没有处理的怒气，会慢慢变成苦毒。<br>
-Yet holding anger inside indefinitely also causes trouble. Paul says, “Don't let the sun go down on your wrath, and don't give place to the devil” (Ephesians 4:26-27). He adds, “Let all bitterness, wrath, anger, outcry, and slander be put away from you, with all malice” (Ephesians 4:31). Anger left unaddressed slowly turns into bitterness.
+雅各叫人“慢慢地说，慢慢地动怒”（雅 1:19）。你可以先说：“我现在很生气，等一会儿再谈。”然后走开一下。<br>
+James tells people to be “slow to speak, and slow to anger” (James 1:19). You can say, “I am angry now. Let us talk later,” and step away for a while.
 
-## 怎样处理怒气 | Dealing with anger
+## 怒气不是打人的理由 | Anger is no reason to hit
 
-- **慢下来**：雅各说要“快快地听，慢慢地说，慢慢地动怒”（雅 1:19）。可以先停一下，离开现场，等冷静了再说话。<br>
-  **Slow down**: James says to be “swift to hear, slow to speak, and slow to anger” (James 1:19). Pause first, step away if needed, and speak once you are calm.
-- **告诉神**：诗篇的作者常常把自己的愤怒直接告诉神。“用诗篇祷告”一课讲到怎样这样祷告。<br>
-  **Tell God**: the psalmists often brought their anger straight to God. The lesson on praying the Psalms explains how to pray this way.
-- **问问自己为什么生气**：是因为不公平的事，还是因为自己的骄傲和失望？“人有见识就不轻易发怒；宽恕人的过失便是自己的荣耀”（箴 19:11）。<br>
-  **Ask why you are angry**: is it injustice, or your own pride and disappointment? “The discretion of a man makes him slow to anger. It is his glory to overlook an offense” (Proverbs 19:11).
-- **把伸冤交给神**：“不要自己伸冤……主说：伸冤在我，我必报应”（罗 12:19）。“你不可为恶所胜，反要以善胜恶”（罗 12:21）。把伸冤交给神，不妨碍你报警或求助；保罗接着说，掌权的是神的用人，刑罚作恶的（罗 13:4）。<br>
-  **Leave vengeance to God**: “Don't seek revenge yourselves ... ‘Vengeance belongs to me; I will repay, says the Lord’” (Romans 12:19). “Don't be overcome by evil, but overcome evil with good” (Romans 12:21). Leaving vengeance to God does not stop you from going to the police or getting help; Paul goes on to call the authorities God's servants who punish evil (Romans 13:4).
-- **主动和好**：耶稣说，如果想起弟兄向你怀怨，“先去同弟兄和好，然后来献礼物”（太 5:24）。如果对方虐待或威胁过你，那不是你的错，这一步也不要求你去找他。请先到安全的地方，向可信任的人和有关部门求助。“教会里有矛盾的时候”和“饶恕得罪我的人”两课讲到怎样去谈和饶恕。<br>
-  **Seek reconciliation**: Jesus said that if you remember a brother has something against you, “First be reconciled to your brother, and then come and offer your gift” (Matthew 5:24). If the person has abused or threatened you, it is not your fault, and this step does not ask you to go to them. Get to safety first, and seek help from people you trust and from the authorities. The lessons on conflict in church and on forgiving others discuss how to talk things through and forgive.
+有人打了家人，还说：“是你惹我生气的。”打人的人要为自己做的事负责。家里有人打你、威胁你，那不是你的错。<br>
+Some people beat a family member and say, “You made me angry.” The one who hits is responsible for what he does. If someone at home beats or threatens you, it is not your fault.
 
-## 恩慈相待 | Kind to one another
+你可以离开。离开的时候可能更危险，所以不要先让他知道。和信得过的人，或者帮助受害者的机构，悄悄计划。情况紧急，先到安全的地方，马上报警。<br>
+You may leave. Leaving can raise the danger, so do not let that person know beforehand. Plan quietly with someone you trust or with an organization that helps victims. In an emergency, get to a safe place first and call the police at once.
 
-保罗在吩咐除掉怒气以后说：“要以恩慈相待，存怜悯的心，彼此饶恕，正如神在基督里饶恕了你们一样”（弗 4:32）。“不轻易发怒的，胜过勇士；治服己心的，强如取城”（箴 16:32）。圣灵结的果子包括忍耐、温柔和节制（加 5:22-23）。“品格的成长”一课讲到圣灵怎样改变人。<br>
-After telling believers to put away anger, Paul says, “be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you” (Ephesians 4:32). “One who is slow to anger is better than the mighty; one who rules his spirit, than he who takes a city” (Proverbs 16:32). The fruit of the Spirit includes patience, gentleness, and self-control (Galatians 5:22-23). The lesson on growing in character discusses how the Spirit changes us.
+如果动手的是你，或者你快要动手了，现在就走开，去找专业的人帮助你。<br>
+If you are the one who hits, or you are about to, walk away now and get professional help.
 
-如果你的怒气让你打人、砸东西或者威胁别人，或者你在家里或别处受到这样的对待，请马上告诉可信任的人，并寻求专业的帮助。如果现在有危险，请马上联系当地的紧急服务。保护人的安全是第一位的。<br>
-If your anger leads you to hit people, break things, or threaten others, or if you are being treated this way at home or elsewhere, please tell someone you trust right away and seek professional help. If anyone is in danger now, contact your local emergency services right away. Keeping people safe comes first.
+## 告诉神 | Telling God
+
+保罗说，不要自己伸冤（罗 12:19）。他接着说，掌权的人要刑罚作恶的（罗 13:4）。所以你不去报复，也可以报警。<br>
+Paul says not to take revenge yourselves (Romans 12:19). He goes on to say that those in authority punish evildoers (Romans 13:4). So you can leave revenge alone and still go to the police.
+
+你可以对神说：“神啊，我为______很生气。求你看看这件事。”气还没有消，也可以这样说。<br>
+You can say to God, “God, I am angry about ______. Please look at this.” You can say it even while you are still angry.
