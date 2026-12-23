@@ -13,8 +13,8 @@ review: checked
 art: jacob-ladder
 steps: true
 figures:
-  - { id: jacob-journey, section: 3 }
   - { id: family-of-promise, section: 5 }
+  - { id: jacob-journey, section: 8 }
 scripture:
   - ref: 创世记 28:15
     refEn: Genesis 28:15

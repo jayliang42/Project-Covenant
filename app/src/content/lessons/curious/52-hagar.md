@@ -13,7 +13,7 @@ review: checked
 art: well-cup
 steps: true
 figures:
-  - { id: hagar-road, section: 2 }
+  - { id: hagar-road, section: 5 }
 scripture:
   - ref: 创世记 16:13
     refEn: Genesis 16:13

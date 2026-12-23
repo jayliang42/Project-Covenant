@@ -9,6 +9,7 @@
 - [52-week artwork uses | 52周计划配图](#year-plan-artworks)
 - [Second-batch map data | 第二批地图数据](#batch2-map-data)
 - [Ministry and Acts map data | 加利利事工与使徒行传地图数据](#ministry-map-data)
+- [Lesson drawing data | 课程插图的地图数据](#lesson-drawing-data)
 - [Preparation and rights boundary | 处理与权利边界](#preparation)
 
 <a id="map-data"></a>
@@ -57,6 +58,12 @@ On 2026-10-18, the [Natural Earth official terms](https://www.naturalearthdata.c
 
 All reused coordinates are unchanged. No additional modern KML points, OSM data, photographs, hillshading or map tiles are incorporated. The [Cana candidate page](https://www.openbible.info/geo/ancient/a031bda/cana) was opened to check the competing identifications of Kefr Kenna, Horbat Qana and Ain Qana; only the already committed legacy point is plotted. Neither diagram reconstructs ancient shorelines, province boundaries or roads. Their original compositions are CC BY 4.0; Natural Earth remains public domain, and the generator remains MIT-licensed repository software. No published map was copied or traced.<br>
 复用坐标未改；不引入额外现代KML点、OSM数据、照片、晕渲或地图瓦片。已打开[迦拿候选页](https://www.openbible.info/geo/ancient/a031bda/cana)，核对Kefr Kenna、Horbat Qana及Ain Qana等不同认定；图中只画已提交的旧版代表点。两图均不重建古代岸线、行省边界或道路。原创版面采用CC BY 4.0，Natural Earth保留公有领域状态，生成脚本仍属于MIT授权的仓库软件。没有复制或描摹出版地图。
+
+<a id="lesson-drawing-data"></a>
+## Lesson Drawing Data | 课程插图的地图数据
+
+The drawings in `app/src/data/figures/` are original. Their maps reuse the Natural Earth coast and lake shapes and the OpenBible.info points named above. Three points were added from the same OpenBible.info list, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): Peniel, Zoar, and Shur. The wilderness of Paran, the spring on the way to Shur, the rivers, and the roads were placed by hand and are only rough.<br>
+`app/src/data/figures/` 里的图是原创的。其中的地图复用上面写明的 Natural Earth 海岸与湖泊轮廓，以及 OpenBible.info 的地点坐标。另从同一份 OpenBible.info 列表加了三个点：毘努伊勒、琐珥和书珥，授权同为 CC BY 4.0。巴兰的旷野、书珥路上的水泉、河道和路线是手工画的，只表示大概。
 
 <a id="artworks"></a>
 ## Public-Domain Artworks | 公有领域画作

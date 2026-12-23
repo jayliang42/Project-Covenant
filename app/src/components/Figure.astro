@@ -96,7 +96,7 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
   {(fig.note || fig.mapCredit) && (
     <p class="fig-note">
       {fig.note && <span class="fig-note-line"><Bi text={fig.note} /></span>}
-      {fig.mapCredit && <span class="fig-note-line"><Bi text={{ zh: '海岸和湖用今天的轮廓，已简化。底图：Natural Earth。地点坐标：OpenBible.info，', en: 'Coasts and lakes are today’s, simplified. Base map: Natural Earth. Place points: OpenBible.info,' }} /> <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></span>}
+      {fig.mapCredit && <span class="fig-note-line"><Bi text={{ zh: '海岸和湖用今天的轮廓，已简化。河道只画出大概。底图：Natural Earth。地点坐标：OpenBible.info，', en: 'Coasts and lakes are today’s, simplified. Rivers are drawn roughly. Base map: Natural Earth. Place points: OpenBible.info,' }} /> <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a></span>}
     </p>
   )}
 </figure>
