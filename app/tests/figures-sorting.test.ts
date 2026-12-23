@@ -52,6 +52,10 @@ test('without the script and on paper every card is in its tray; on the screen i
   // The list under the drawing speaks of each card.
   const list = f.facts.map((x) => x.text.en).join(' ');
   for (const word of [/medicine/, /moon/, /forged letter/, /Pilate/, /long leave/, /broken promise/]) assert.match(list, word);
+  // It also says which picture stands for which question.
+  for (const word of ['bottle', 'moon', 'pillar', 'chair', 'two envelopes', 'clock']) assert.ok(list.includes(`(the ${word})`), word);
+  for (const word of ['药瓶', '月亮', '石柱', '椅子', '两封信', '钟']) assert.ok(f.facts.some((x) => x.text.zh.includes(`（${word}）`)), word);
+  assert.doesNotMatch(list, /Here lies?/);
 });
 
 test('the component takes the second answer, and hides the answers until the reader wants them', () => {
@@ -60,6 +64,11 @@ test('the component takes the second answer, and hides the answers until the rea
   assert.match(page, /\.fig-sorts:not\(\.is-walking\) \.fig-arrows \{ display: none; \}/);
   // In all the other drawings a thing to look for has one answer.
   for (const g of FIGURES) if (g.kind === 'sheet' && g.id !== f.id) { assert.equal(g.sorts, undefined, g.id); for (const k of g.tasks || []) assert.equal(k.also, undefined, g.id); }
+});
+
+test('an open card shows its picture and says what to do', () => {
+  assert.deepEqual(f.sorts!.tap, { zh: '点一个盘子。', en: 'Tap a tray.' });
+  for (const k of f.tasks!) assert.ok(k.art && f.art.includes(k.art), k.ask.en);
 });
 
 test('it stands after section 5, behind the question about the forged letter', () => {
