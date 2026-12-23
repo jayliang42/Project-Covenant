@@ -49,17 +49,17 @@ Choose by the question you are asking right now. Each title opens its guide. No 
 <a id="reading-lists"></a>
 ## Reading Lists | 推荐书单
 
-Each list has six books. A table at the top of each page helps you choose, and short notes give the level, the author’s standpoint and the Chinese edition.<br>
-每份书单有六本书。页面开头有一张表帮你挑选，后面的简短说明写出程度、作者的立场和中文版。
+Each list has six books. A table at the top of each page helps you choose, and short notes give the level, the length, the author’s standpoint and the Chinese edition.<br>
+每份书单有六本书。页面开头有一张表帮你挑选，后面的简短说明写出程度、页数、作者的立场和中文版。
 
 - [Starting to Read the Bible](./Reading_List_1_Starting_the_Bible_Bilingual.md): six books to help you start and keep going.<br>
   [开始读圣经](./Reading_List_1_Starting_the_Bible_Bilingual.md)：六本帮助你开始读、也读得下去的书。
-- [Meeting Jesus in the Four Gospels](./Reading_List_2_Jesus_and_the_Gospels_Bilingual.md): who Jesus is and how the four Gospels are built.<br>
-  [认识耶稣和四福音](./Reading_List_2_Jesus_and_the_Gospels_Bilingual.md)：耶稣是谁，四卷福音书怎样写成。
+- [Meeting Jesus in the Four Gospels](./Reading_List_2_Jesus_and_the_Gospels_Bilingual.md): who Jesus is and how the four Gospels are arranged.<br>
+  [认识耶稣和四福音](./Reading_List_2_Jesus_and_the_Gospels_Bilingual.md)：耶稣是谁，四卷福音书怎样安排。
 - [Hard Questions about Faith](./Reading_List_3_Hard_Questions_Bilingual.md): suffering, science and other doubts.<br>
   [信仰里的难题](./Reading_List_3_Hard_Questions_Bilingual.md)：苦难、科学和其他疑问。
-- [What Christians Believe, and Where the Traditions Differ](./Reading_List_4_Beliefs_and_Traditions_Bilingual.md): shared beliefs, and what each tradition says for itself.<br>
-  [基督徒信什么，各传统有什么不同](./Reading_List_4_Beliefs_and_Traditions_Bilingual.md)：共同的信仰，以及各传统自己的说法。
+- [What Christians Believe, and Where the Traditions Differ](./Reading_List_4_Beliefs_and_Traditions_Bilingual.md): shared beliefs, and three traditions in their own words.<br>
+  [基督徒信什么，各传统有什么不同](./Reading_List_4_Beliefs_and_Traditions_Bilingual.md)：共同的信仰，以及三个传统自己的说法。
 - [Church History, and How the Gospel Came to China](./Reading_List_5_Church_History_and_China_Bilingual.md): the wider church, then China.<br>
   [教会的历史和福音来到中国](./Reading_List_5_Church_History_and_China_Bilingual.md)：先讲各地的教会，再讲中国。
 - [Prayer and Everyday Life](./Reading_List_6_Prayer_and_Daily_Life_Bilingual.md): books on prayer for ordinary days.<br>
