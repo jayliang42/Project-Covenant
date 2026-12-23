@@ -68,8 +68,8 @@ The boat was out on the sea, with the wind against it and high waves (Matthew 14
 夜里四更天，就是天快亮的时候，耶稣在海面上走，往门徒那里去（太 14:25）。门徒以为是鬼怪，就害怕得喊叫起来（太 14:26）。耶稣连忙说：“你们放心，是我，不要怕！”（太 14:27）。<br>
 In the fourth watch of the night, shortly before morning, Jesus came toward the disciples, walking on the sea (Matthew 14:25). They thought he was a ghost and cried out in fear (Matthew 14:26). At once Jesus said, “Cheer up! It is I! Don't be afraid” (Matthew 14:27).
 
-旧约的约伯记说，神“步行在海浪之上”（伯 9:8）。许多基督徒把这两处连起来读：耶稣做了约伯记说神所做的事。<br>
-The book of Job in the Old Testament says that God “treads on the waves of the sea” (Job 9:8). Many Christians read the two passages together: Jesus does what Job says God does.
+旧约的约伯记说，神“步行在海浪之上”（伯 9:8）。把这两处放在一起读，就看到耶稣做了约伯记说神所做的事。<br>
+The book of Job in the Old Testament says that God “treads on the waves of the sea” (Job 9:8). Read side by side, the two passages show Jesus doing what Job says God does.
 
 ## 彼得下船 | Peter leaves the boat
 

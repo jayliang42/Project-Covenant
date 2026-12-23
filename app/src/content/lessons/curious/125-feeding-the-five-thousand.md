@@ -47,7 +47,7 @@ check:
       - { zh: "因为他们吃饼吃饱了", en: "Because they had eaten the bread and were filled" }
       - { zh: "因为他们要请他医病", en: "Because they wanted him to heal the sick" }
     answer: 1
-    explain: { zh: "耶稣说，他们来找他，并不是因为见了神迹。他们吃饼得饱，所以来找他。他叫他们为存到永生的食物劳力（约 6:26-27）。", en: "Jesus said that the signs were not the reason they came. They were looking for him because they had eaten and were filled. He told them to work for the food that lasts to eternal life (John 6:26-27)." }
+    explain: { zh: "耶稣说，他们来找他，并不是因为见了神迹。他们吃饼得饱，所以来找他。他叫他们为存到永生的食物劳力，这食物是人子要赐给他们的（约 6:26-27）。“人子”是耶稣对自己的称呼。", en: "Jesus said that the signs were not the reason they came. They were looking for him because they had eaten and were filled. He told them to work for the food that lasts to eternal life, which the Son of Man would give them (John 6:26-27). “The Son of Man” is a name that Jesus uses for himself." }
   - type: order
     q: { zh: "按约翰福音 6 章，把耶稣让五千多人吃饱的经过排好。", en: "Put the feeding of the five thousand in order, as John 6 tells it." }
     section: 5
@@ -88,7 +88,7 @@ In the Gospel of Mark, the disciples speak first. They ask Jesus to send the peo
 Jesus had the people sit down on the grass. They sat in groups, by hundreds and by fifties (Mark 6:39-40). There were about five thousand men, and the women and children were not counted in that number (Matthew 14:21).
 
 耶稣拿起饼来，祝谢了，就分给众人，鱼也是这样（约 6:11）。马可说，饼是由门徒递给众人的（可 6:41）。<br>
-Jesus took the loaves, gave thanks, and had them given out to the people, and he did the same with the fish (John 6:11). The disciples passed the bread to them (John 6:11; Mark 6:41).
+Jesus took the loaves, gave thanks, and had them given out to the people, and he did the same with the fish (John 6:11). Mark says that the disciples passed the bread to the people (Mark 6:41).
 
 他们吃饱以后，耶稣叫门徒把剩下的零碎收拾起来，免得糟蹋。门徒装满了十二个篮子（约 6:12-13）。<br>
 When they were filled, Jesus told the disciples to gather up the pieces that were left, so that nothing would be lost. The disciples filled twelve baskets (John 6:12-13).
@@ -103,8 +103,11 @@ Jesus knew that they were about to come and make him king by force, so he withdr
 
 ## 第二天 | The next day
 
-第二天，众人在迦百农找到了耶稣（约 6:24-25）。耶稣说，他们找他，是因为吃饼得饱。他叫他们不要为必坏的食物劳力，要为存到永生的食物劳力（约 6:26-27）。<br>
-The next day the people found Jesus in Capernaum (John 6:24-25). He said that they were looking for him because they had eaten and were filled. He told them to work for the food that lasts to eternal life, and not for food that spoils (John 6:26-27).
+那天夜里，门徒坐船往迦百农去，耶稣在海面上走到他们那里（约 6:16-21）。这件事另有一课（“耶稣在海面上走：彼得的一步和“主啊，救我！””）。第二天，众人在迦百农找到了耶稣（约 6:24-25）。<br>
+That night the disciples went by boat toward Capernaum, and Jesus came to them, walking on the sea (John 6:16-21). Another lesson tells of this (“Jesus walks on the sea: Peter's step and “Lord, save me!””). The next day the people found Jesus in Capernaum (John 6:24-25).
+
+耶稣说，他们找他，是因为吃饼得饱。他叫他们不要为必坏的食物劳力，要为存到永生的食物劳力（约 6:26-27）。他说，这食物是人子要赐给他们的。“人子”是耶稣对自己的称呼。<br>
+He said that they were looking for him because they had eaten and were filled. He told them to work for the food that lasts to eternal life, and not for food that spoils (John 6:26-27). He said that the Son of Man would give them this food. “The Son of Man” is a name that Jesus uses for himself.
 
 耶稣说：“我就是生命的粮。到我这里来的，必定不饿”（约 6:35）。前一天，他先让饿了的人吃饱。第二天，他对他们讲自己是谁。<br>
 Jesus said, “I am the bread of life. Whoever comes to me will not be hungry” (John 6:35). The day before, he had first fed people who were hungry. The next day he told them who he was.

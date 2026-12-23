@@ -91,5 +91,5 @@ One of the psalms speaks of people in ships who cry in a storm to Yahweh, the Go
 门徒是照着耶稣的话开船的，路上仍然遇到了暴风。所以，人遇到难处，不等于走错了路。<br>
 The disciples set out because Jesus told them to, and they still met a storm. So when people meet trouble, it does not mean that they have taken a wrong turn.
 
-那一夜，船上的人都活了下来。也有人祷告了，风浪却没有停，或者失去了亲人。这个故事没有说明原因，也没有说他们的信心太小。如果你正在害怕，可以把害怕告诉神，也可以告诉一个你信任的人。<br>
-That night everyone in the boat lived. Others have prayed, and the storm did not stop, or they lost someone they loved. This story does not explain why, and it does not say that their faith was too small. If you are afraid now, you can tell God, and you can also tell someone you trust.
+那一夜，船上的人都活了下来。也有人祷告了，风浪却没有停，或者失去了亲人。这个故事没有说明原因。耶稣问的是那一夜船上的门徒。他没有说失去亲人的人信心太小。如果你正在害怕，可以把害怕告诉神，也可以告诉一个你信任的人。<br>
+That night everyone in the boat lived. Others have prayed, and the storm did not stop, or they lost someone they loved. This story does not explain why. Jesus was asking the disciples in the boat that night. He did not say that people who lose someone they love have too little faith. If you are afraid now, you can tell God, and you can also tell someone you trust.

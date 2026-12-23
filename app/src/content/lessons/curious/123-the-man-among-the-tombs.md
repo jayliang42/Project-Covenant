@@ -35,7 +35,7 @@ check:
     options:
       - { zh: "没有说他们怕什么", en: "No, it does not say" }
       - { zh: "说他们怕再损失猪群", en: "Yes, they feared losing more pigs" }
-      - { zh: "说他们怕那人再发作", en: "Yes, they feared the man would relapse" }
+      - { zh: "说他们怕污鬼再回来", en: "Yes, they feared the spirits would come back" }
     answer: 0
     explain: { zh: "马可只说，他们听见了那人和猪群的事，就央求耶稣离开（可 5:16-17）。他们可能怕再有损失，也可能怕耶稣的能力，经文没有说明。", en: "Mark says only that they heard about the man and the pigs, and begged Jesus to leave (Mark 5:16-17). They may have feared more losses, or the power of Jesus. The text does not say." }
   - type: match
@@ -50,8 +50,8 @@ check:
 
 ## 海那边的人 | The man across the sea
 
-《马可福音》是新约里讲耶稣生平的一卷书。它说，耶稣和门徒坐船，来到加利利海那边格拉森人的地方（可 5:1）。<br>
-The Gospel of Mark is one of the books of the New Testament that tell the life of Jesus. It says that Jesus and his disciples came by boat to the country of the Gadarenes, on the other side of the Sea of Galilee (Mark 5:1).
+《马可福音》是新约里讲耶稣生平的一卷书。它说，耶稣和门徒坐船，来到加利利海的那边（可 5:1）。<br>
+The Gospel of Mark is one of the books of the New Testament that tell the life of Jesus. It says that Jesus and his disciples came by boat to the other side of the Sea of Galilee (Mark 5:1).
 
 耶稣一下船，就有一个人从坟茔里出来迎着他。马可说，这个人被污鬼附着，也就是邪灵。他住在坟墓中间（可 5:2-3）。人们多次用脚镣和铁链捆他，他都挣断了，没有人能制伏他（可 5:4）。他昼夜喊叫，也伤害自己（可 5:5）。<br>
 As soon as Jesus left the boat, a man came out of the tombs to meet him. Mark says that he had an unclean spirit, that is, an evil spirit. He lived among the tombs (Mark 5:2-3). People had often bound him with fetters and chains, but he broke them, and no one could control him (Mark 5:4). Night and day he cried out, and he hurt himself (Mark 5:5).

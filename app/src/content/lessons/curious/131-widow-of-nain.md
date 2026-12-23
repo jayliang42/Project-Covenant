@@ -30,7 +30,7 @@ check:
       - { zh: "路加没有写谁求他", en: "Luke does not say that anyone asked" }
     answer: 2
     explain: { zh: "路加说，主看见那寡妇，就怜悯她（路 7:13）。他没有写寡妇开口求什么，也没有写别人替她求。", en: "Luke says that when the Lord saw the widow, he had compassion on her (Luke 7:13). He does not say that she asked for anything, or that others asked for her." }
-  - q: { zh: "在拿因城，耶稣使寡妇的儿子活过来，把他交给他母亲。旧约里，哪位先知在撒勒法也把活过来的儿子交给他母亲（王上 17:23）？", en: "At Nain Jesus brought a widow's son back to life and gave him to his mother. In the Old Testament, which prophet at Zarephath also gave a son who had come back to life to his mother (1 Kings 17:23)?" }
+  - q: { zh: "在拿因城，耶稣使寡妇的儿子活过来，把他交给他母亲。旧约里，撒勒法也有一个寡妇，她的儿子死了又活过来。是哪位先知把孩子交还给她（王上 17:23）？", en: "At Nain Jesus brought a widow's son back to life and gave him to his mother. In the Old Testament, a widow at Zarephath also had a son who died and came back to life. Which prophet gave him back to her (1 Kings 17:23)?" }
     section: 3
     options:
       - { zh: "以利亚", en: "Elijah" }
@@ -79,8 +79,11 @@ The dead man sat up and began to speak. Jesus gave him to his mother (Luke 7:15)
 众人都惊奇，说：“有大先知在我们中间兴起来了！”又说：“神眷顾了他的百姓！”（路 7:16）。<br>
 Everyone was filled with awe. They said, “A great prophet has arisen among us!” and, “God has visited his people!” (Luke 7:16).
 
-以色列人知道先知以利亚的故事。撒勒法一个寡妇的儿子死了，以利亚求神使他活过来，孩子就活了，以利亚把他交给他母亲（王上 17:21-23）。在拿因城，路加没有写耶稣先祷告。他写的是，耶稣直接吩咐那少年人起来。<br>
-Israel knew the story of the prophet Elijah. When a widow's son died at Zarephath, Elijah asked God to give him life again, the child came back to life, and Elijah gave him to his mother (1 Kings 17:21-23). At Nain, Luke does not say that Jesus prayed first. He writes that Jesus spoke directly to the young man and told him to get up.
+以色列人知道先知以利亚的故事。撒勒法一个寡妇的儿子死了，以利亚求神使他活过来。孩子就活了，以利亚把他交给他母亲（王上 17:21-23）。<br>
+Israel knew the story of the prophet Elijah. A widow's son died at Zarephath, and Elijah asked God to give him life again. The child came back to life, and Elijah gave him to his mother (1 Kings 17:21-23).
+
+在拿因城，路加没有写耶稣先祷告。他写的是，耶稣直接吩咐那少年人起来。<br>
+At Nain, Luke does not say that Jesus prayed first. He writes that Jesus spoke directly to the young man and told him to get up.
 
 这件事传遍了犹太和周围的地方（路 7:17）。<br>
 The news went out through all Judea and the region around it (Luke 7:17).

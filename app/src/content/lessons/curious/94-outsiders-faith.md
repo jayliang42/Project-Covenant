@@ -85,16 +85,16 @@ The Gospel of Luke says that the centurion sent some Jewish elders to ask Jesus.
 百夫长说，耶稣到他家里，他不敢当。他说：“只要你说一句话，我的仆人就必好了”（太 8:8）。他自己带兵，他叫士兵去，士兵就去（太 8:9）。他相信耶稣的话也有这样的权柄。<br>
 The centurion said that he was not worthy to have Jesus come to his house. He said, “Just say the word, and my servant will be healed” (Matthew 8:8). He had soldiers under him, and when he told one to go, he went (Matthew 8:9). He believed that Jesus' word had authority in the same way.
 
-耶稣感到希奇，说这么大的信心，在以色列中他也没有遇见过（太 8:10）。他又说，从东从西将有许多人来，和亚伯拉罕、以撒、雅各一同坐席（太 8:11）。那三个人是以色列人的祖先。那时候，仆人就好了（太 8:13）。<br>
-Jesus marveled and said that he had not found such great faith even in Israel (Matthew 8:10). He also said that many would come from the east and the west and sit down with Abraham, Isaac and Jacob (Matthew 8:11). Those three were the ancestors of Israel. The servant was healed in that hour (Matthew 8:13).
+耶稣感到希奇，说这么大的信心，在以色列中他也没有遇见过（太 8:10）。他又说，从东从西将有许多人来，在天国里和亚伯拉罕、以撒、雅各一同坐席（太 8:11）。那三个人是以色列人的祖先。耶稣叫百夫长回去，他的仆人就在那时候好了（太 8:13）。<br>
+Jesus marveled and said that he had not found such great faith even in Israel (Matthew 8:10). He also said that many would come from the east and the west and sit down with Abraham, Isaac and Jacob in the Kingdom of Heaven (Matthew 8:11). Those three were the ancestors of Israel. Jesus told the centurion to go home, and his servant was healed in that hour (Matthew 8:13).
 
 ## 为女儿求的母亲 | A mother asks for her daughter
 
 后来耶稣到泰尔、西顿的境内去。一个迦南妇人喊着求他，因为她的女儿被鬼附得很苦（太 15:21-22）。马可说，她是希腊人，属叙利腓尼基族（可 7:26）。<br>
 Later Jesus went to the region of Tyre and Sidon. A Canaanite woman cried out to him, because a demon was tormenting her daughter (Matthew 15:21-22). Mark says that she was a Greek, a Syrophoenician by race (Mark 7:26).
 
-耶稣一言不答。门徒请他打发她走（太 15:23）。耶稣说，他奉差遣不过是到以色列家迷失的羊那里去（太 15:24）。妇人来拜他，说：“主啊，帮助我！”（太 15:25）。耶稣回答：“不好拿儿女的饼丢给狗吃”（太 15:26）。<br>
-Jesus did not answer her a word. The disciples asked him to send her away (Matthew 15:23). Jesus said that he had been sent only to the lost sheep of the house of Israel (Matthew 15:24). She came and bowed before him and said, “Lord, help me” (Matthew 15:25). Jesus answered, “It is not appropriate to take the children’s bread and throw it to the dogs” (Matthew 15:26).
+耶稣一言不答。门徒请他打发她走（太 15:23）。耶稣说，他奉差遣不过是到以色列家迷失的羊那里去（太 15:24）。妇人来拜他，说：“主啊，帮助我！”（太 15:25）。耶稣回答：“不好拿儿女的饼丢给狗吃”（太 15:26）。这句话很难听，本课最后一节会再讲它。<br>
+Jesus did not answer her a word. The disciples asked him to send her away (Matthew 15:23). Jesus said that he had been sent only to the lost sheep of the house of Israel (Matthew 15:24). She came and bowed before him and said, “Lord, help me” (Matthew 15:25). Jesus answered, “It is not appropriate to take the children’s bread and throw it to the dogs” (Matthew 15:26). This saying sounds harsh, and the last section comes back to it.
 
 ## 她的回答 | Her answer
 
@@ -104,13 +104,19 @@ She said, “Yes, Lord, but even the dogs eat the crumbs which fall from their m
 耶稣说：“妇人，你的信心是大的！照你所要的，给你成全了吧。”从那时候，她女儿就好了（太 15:28）。<br>
 Jesus said, “Woman, great is your faith! Be it done to you even as you desire.” From that hour her daughter was well (Matthew 15:28).
 
-这两个故事里的病人都好了。今天有人恳切地祷告，病却没有好，或者一直带着残疾生活。这不表示他们的信心太小。孩子没有好，也不是父母的错。<br>
-In both stories the sick person got well. Today some people pray earnestly and are not healed, or they live with a disability. This does not mean that their faith is too small. When a child does not get well, it is not the parents' fault.
+这两个故事里的仆人和女儿都好了。马太说这个女儿被鬼附着。这不等于说，今天生病或有残疾的孩子也是这样。<br>
+In these two stories the servant and the daughter both got well. Matthew says that a demon tormented this daughter. This does not mean that the same is true of a child who is ill or disabled today.
+
+今天有人恳切地祷告，病却没有好，或者一直带着残疾生活。这不表示他们的信心太小。孩子没有好，也不是父母的错。<br>
+Today some people pray earnestly and are not healed, or they live with a disability. This does not mean that their faith is too small. When a child does not get well, it is not the parents' fault.
 
 ## “狗”那句话 | The saying about the dogs
 
-这句话很难听，许多读者问过它是什么意思。人常这样理解：“儿女”指以色列人，“狗”指像她这样的外族人。有人觉得，这句话侮辱了她。有人认为，耶稣可能在试验她。也有人认为，这里指家里养的小狗，意思是以色列人先得，外族人后得。《马可福音》多一句话：“让儿女们先吃饱”（可 7:27）。<br>
-This saying sounds harsh, and many readers have asked what it means. It is often read this way: “the children” are Israel, and “the dogs” are people of other nations, like her. Some feel that it insults her. Some think that Jesus may have been testing her. Others think that it means small dogs kept in the home, and that Israel receives first and other peoples after. The Gospel of Mark has a few more words: “Let the children be filled first” (Mark 7:27).
+这句话很难听，许多读者问过它是什么意思。人常这样理解：“儿女”指以色列人，“狗”指像她这样的外族人。<br>
+This saying sounds harsh, and many readers have asked what it means. It is often read this way: “the children” are Israel, and “the dogs” are people of other nations, like her.
 
-故事的结尾是，耶稣称赞这个妇人，她的女儿也好了。所以，没有人可以用这个故事轻看外族人或妇女。在《马太福音》的末尾，复活的耶稣差门徒到万民那里去（太 28:19）。<br>
-The story ends with Jesus praising the woman, and her daughter is well. So no one may use it to look down on foreigners or on women. At the end of Matthew's Gospel, the risen Jesus sends his disciples to all nations (Matthew 28:19).
+有人觉得，这句话侮辱了她。有人认为，耶稣可能在试验她。也有人认为，这里指家里养的小狗，意思是以色列人先得，外族人后得。《马可福音》多一句话：“让儿女们先吃饱”（可 7:27）。<br>
+Some feel that it insults her. Some think that Jesus may have been testing her. Others think that it means small dogs kept in the home, and that Israel receives first and other peoples after. The Gospel of Mark has a few more words: “Let the children be filled first” (Mark 7:27).
+
+故事的结尾是，耶稣称赞这个妇人，她的女儿也好了。所以，没有人可以用这个故事轻看外族人或妇女，也不可以把任何人叫作狗。在《马太福音》的末尾，复活的耶稣差门徒到万民那里去（太 28:19）。<br>
+The story ends with Jesus praising the woman, and her daughter is well. So no one may use it to look down on foreigners or on women, or to call anyone a dog. At the end of Matthew's Gospel, the risen Jesus sends his disciples to all nations (Matthew 28:19).

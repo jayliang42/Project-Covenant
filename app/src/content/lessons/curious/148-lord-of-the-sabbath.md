@@ -18,11 +18,6 @@ scripture:
     text:
       zh: "又对他们说：“安息日是为人设立的，人不是为安息日设立的。所以，人子也是安息日的主。”"
       en: "He said to them, “The Sabbath was made for man, not man for the Sabbath. Therefore the Son of Man is lord even of the Sabbath.”"
-  - ref: 马太福音 11:28
-    refEn: Matthew 11:28
-    text:
-      zh: "凡劳苦担重担的人可以到我这里来，我就使你们得安息。"
-      en: "“Come to me, all you who labor and are heavily burdened, and I will give you rest."
 reflect:
   - { zh: "耶稣说安息日是为人设立的。休息对你来说，是一种礼物，还是一种负担？", en: "Jesus said the Sabbath was made for people. Is rest a gift to you or a burden?" }
   - { zh: "有人说，这个女人可以改天再来。你身边有没有人已经等了很久，今天就需要帮助？", en: "Someone said that this woman could come on another day. Is there someone near you who has waited a long time and needs help today?" }
@@ -72,8 +67,11 @@ It was Jesus' custom to go to the synagogue on the Sabbath (Luke 4:16). A synago
 
 ## 麦地里 | In the grain field
 
-一个安息日，耶稣和门徒从麦地经过。门徒饿了，就掐麦穗吃（太 12:1）。律法准人用手摘邻舍的穗子（申 23:25）。法利赛人却问，他们为什么在安息日这样做（可 2:24）。律法说，收割的时候，第七天也要安息（出 34:21）。他们可能把掐麦穗看作收割。法利赛人是严格守律法的一派犹太人（徒 26:5）。<br>
-One Sabbath Jesus and his disciples were walking through a grain field. The disciples were hungry and began to pluck the grain and eat it (Matthew 12:1). The law allowed people to pluck ears in a neighbor's field by hand (Deuteronomy 23:25). But the Pharisees asked why they did it on the Sabbath (Mark 2:24). The law said that people were to rest on the seventh day in harvest time too (Exodus 34:21). They may have seen plucking grain as harvesting. The Pharisees were a group of Jews who kept the law strictly (Acts 26:5).
+一个安息日，耶稣和门徒从麦地经过。门徒饿了，就掐麦穗吃（太 12:1）。律法准人用手摘邻舍的穗子（申 23:25）。<br>
+One Sabbath Jesus and his disciples were walking through a grain field. The disciples were hungry and began to pluck the grain and eat it (Matthew 12:1). The law allowed people to pluck ears in a neighbor's field by hand (Deuteronomy 23:25).
+
+法利赛人是严格守律法的一派犹太人（徒 26:5）。他们问，门徒为什么在安息日这样做（可 2:24）。律法说，收割的时候，第七天也要安息（出 34:21）。法利赛人可能把掐麦穗看作收割。<br>
+The Pharisees were a group of Jews who kept the law strictly (Acts 26:5). They asked why the disciples did this on the Sabbath (Mark 2:24). The law said that people were to rest on the seventh day in harvest time too (Exodus 34:21). The Pharisees may have seen plucking grain as harvesting.
 
 耶稣说，大卫和跟从他的人饥饿的时候，吃过只有祭司才可以吃的陈设饼（可 2:25-26）。他又说：“安息日是为人设立的，人不是为安息日设立的。所以，人子也是安息日的主”（可 2:27-28）。“人子”是耶稣对自己的称呼。<br>
 Jesus said that David and his men, when they were hungry, once ate the show bread, which only priests were allowed to eat (Mark 2:25-26). He went on, “The Sabbath was made for man, not man for the Sabbath. Therefore the Son of Man is lord even of the Sabbath” (Mark 2:27-28). “The Son of Man” is a name that Jesus uses for himself.
@@ -88,8 +86,11 @@ Jesus had the man stand up. He asked the people whether it was lawful on the Sab
 
 ## 腰弯了十八年的女人 | A woman bent over for eighteen years
 
-又一个安息日，会堂里有一个女人，病了十八年，腰直不起来。耶稣按手在她身上，她立刻直起腰来（路 13:10-13）。管会堂的生气，对众人说，另外六天可以来求医，安息日却不可（路 13:14）。<br>
-On another Sabbath there was a woman in a synagogue who had been ill for eighteen years and could not straighten her back. Jesus laid his hands on her, and at once she stood up straight (Luke 13:10-13). The ruler of the synagogue was indignant and told the people to come and be healed on the other six days, and not on the Sabbath (Luke 13:14).
+又一个安息日，会堂里有一个女人，病了十八年，腰直不起来。耶稣按手在她身上，她立刻直起腰来（路 13:10-13）。<br>
+On another Sabbath there was a woman in a synagogue who had been ill for eighteen years and could not straighten her back. Jesus laid his hands on her, and at once she stood up straight (Luke 13:10-13).
+
+管会堂的生气了。他对众人说，另外六天可以来求医，安息日却不可（路 13:14）。<br>
+The ruler of the synagogue was indignant. He told the people to come and be healed on the other six days, and not on the Sabbath (Luke 13:14).
 
 耶稣说，他们在安息日也解开牛、驴去喝水。这个女人是亚伯拉罕的后裔，就是以色列人，更应当得释放（路 13:15-16）。<br>
 Jesus said that on the Sabbath they too untied an ox or a donkey and led it to water. This woman was a daughter of Abraham, that is, one of the people of Israel, and she ought all the more to be set free (Luke 13:15-16).
@@ -99,8 +100,8 @@ Luke connects her illness with a spirit (Luke 13:11). This does not mean that il
 
 ## 他们争的是什么 | What they were arguing about
 
-犹太人自己也讨论，安息日可以做什么。犹太律法集《密西拿》在主后 200 年前后编成。它说，可能有生命危险的时候，救人先于守安息日。这两个病人没有马上的危险，争论可能就在这里。<br>
-Jews themselves discuss what may be done on the Sabbath. The Mishnah, a collection of Jewish law, was compiled around AD 200. It says that when a life may be in danger, saving it comes before keeping the Sabbath. These two people were in no immediate danger, and that may be the point they were arguing about.
+犹太人自己也讨论，安息日可以做什么。犹太律法集《密西拿》在主后 200 年前后编成，比耶稣的时候晚了一百多年。它说，可能有生命危险的时候，救人先于守安息日。这两个病人没有马上的危险，争论可能就在这里。<br>
+Jews themselves discuss what may be done on the Sabbath. The Mishnah, a collection of Jewish law, was compiled around AD 200, more than a century after Jesus. It says that when a life may be in danger, saving it comes before keeping the Sabbath. These two people were in no immediate danger, and that may be the point they were arguing about.
 
-耶稣治好那个女人的那天，反对他的人惭愧了，众人却因他所行的事欢喜（路 13:17）。在麦地的故事前面，马太写了耶稣的邀请：劳苦的人到他那里去，他就使他们得安息（太 11:28）。<br>
-On the day when Jesus healed the woman, those who opposed him were put to shame, but the crowd rejoiced at what he did (Luke 13:17). Just before the story of the grain field, Matthew records an invitation from Jesus: those who labor may come to him, and he will give them rest (Matthew 11:28).
+耶稣治好那个女人的那天，反对他的人惭愧了，众人却因他所行的事欢喜（路 13:17）。<br>
+On the day when Jesus healed the woman, those who opposed him were put to shame, but the crowd rejoiced at what he did (Luke 13:17).
