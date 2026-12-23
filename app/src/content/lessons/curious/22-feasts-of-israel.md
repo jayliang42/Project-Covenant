@@ -108,8 +108,8 @@ Three times a year the men of Israel went to the place that God chose, for the f
 - **住棚节**从七月十五日开始，那时收成已经结束。百姓在棚里住七天，记念祖先出埃及时住过棚（利 23:39-43）。<br>
   **Booths** begins on the fifteenth day of that month, when the harvest is in. The people lived in shelters for seven days, remembering how their ancestors lived after leaving Egypt (Leviticus 23:39-43).
 
-后来又增加了普珥日（斯 9:20-28）和修殿节。修殿节纪念圣殿里的坛重新奉献，今天叫光明节（约 10:22）。<br>
-Purim (Esther 9:20-28) and the Feast of Dedication were added later. The Feast of Dedication remembers the rededication of the altar in the temple. It is now called Hanukkah (John 10:22).
+后来又增加了两个节期，都不在秋天：普珥日在十二月（斯 9:20-28），修殿节在冬天（约 10:22）。修殿节纪念圣殿里的坛重新奉献，今天叫光明节。<br>
+Two feasts were added later, and neither is in autumn: Purim in the twelfth month (Esther 9:20-28) and the Feast of Dedication in winter (John 10:22-23). The Feast of Dedication remembers the rededication of the altar in the temple. It is now called Hanukkah.
 
 ## 新约怎样讲这些节期 | How the New Testament speaks of the feasts
 

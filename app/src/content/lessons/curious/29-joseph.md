@@ -106,8 +106,8 @@ There was famine in Canaan too, and ten brothers came for grain and bowed to Jos
 后来他们带着小弟弟便雅悯再来。约瑟叫人把银杯放进便雅悯的口袋，说要留他作奴仆。犹大怕父亲受不了，求约瑟留下自己，放便雅悯回家（创 44:2, 17, 33-34）。<br>
 Later they came back with their youngest brother, Benjamin. Joseph had a silver cup put in Benjamin's sack and said that he would keep him as a slave. Judah feared what this would do to their father, so he begged Joseph to keep him and let Benjamin go home (Genesis 44:2, 17, 33-34).
 
-约瑟放声大哭，说：“我是你们的兄弟约瑟”，又说神差他先来，为要保全生命（创 45:4-5）。雅各全家就搬到埃及（创 46:5-7）。<br>
-Joseph wept aloud and said, “I am Joseph, your brother.” He said that God had sent him ahead of them to preserve life (Genesis 45:4-5). Jacob's whole family then moved to Egypt (Genesis 46:5-7).
+约瑟放声大哭，说：“我是你们的兄弟约瑟”，又说神差他先来，为要保全生命（创 45:2-5）。雅各全家就搬到埃及（创 46:5-7）。<br>
+Joseph wept aloud and said, “I am Joseph, your brother.” He said that God had sent him ahead of them to preserve life (Genesis 45:2-5). Jacob's whole family then moved to Egypt (Genesis 46:5-7).
 
 ## 父亲死了以后 | After their father died
 

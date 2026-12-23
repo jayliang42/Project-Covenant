@@ -3,8 +3,8 @@ title:
   zh: "出埃及：神先拯救，再立约"
   en: "Out of Egypt: God rescues first, then makes a covenant"
 summary:
-  zh: "以色列人在埃及作奴隶，神借摩西带他们出来，在西奈山与他们立约。这段故事是旧约里最常被回想的一段。"
-  en: "Israel was enslaved in Egypt. God brought them out through Moses and made a covenant with them at Mount Sinai. The Old Testament looks back to this story more than any other."
+  zh: "以色列人在埃及作奴隶，神借摩西带他们出来，在西奈山与他们立约。旧约后来多次回想这段故事。"
+  en: "Israel was enslaved in Egypt. God brought them out through Moses and made a covenant with them at Mount Sinai. The Old Testament looks back to this story many times."
 unit: story-exodus
 order: 1
 minutes: 6
@@ -101,11 +101,11 @@ At midnight all the firstborn of Egypt died, and there was a great cry in the la
 
 ## 过海，到西奈山 | Through the sea to Sinai
 
-法老后悔了，带着军兵去追。以色列人在海边看见追兵，十分害怕（出 14:5-10）。摩西说：“不要惧怕，只管站住！”（出 14:13）。海水分开，百姓走干地过去，追进海里的埃及军兵被水淹没了（出 14:21-28）。<br>
-Pharaoh was sorry and went after them with an army. By the sea the Israelites saw the army coming, and they were very afraid (Exodus 14:5-10). Moses said, “Don't be afraid. Stand still” (Exodus 14:13). The waters parted, and the people crossed on dry ground. The Egyptian army that followed them into the sea was drowned (Exodus 14:21-28).
+法老后悔放走了他们，带着军兵去追。以色列人在海边看见追兵，十分害怕（出 14:5-10）。摩西说：“不要惧怕，只管站住！”（出 14:13）。海水分开，百姓走干地过去，追进海里的埃及军兵被水淹没了（出 14:21-28）。<br>
+Pharaoh regretted letting them go and went after them with an army. By the sea the Israelites saw the army coming, and they were very afraid (Exodus 14:5-10). Moses said, “Don't be afraid. Stand still” (Exodus 14:13). The waters parted, and the people crossed on dry ground. The Egyptian army that followed them into the sea was drowned (Exodus 14:21-28).
 
 在旷野，百姓因为没有水、没有食物发怨言，神就给他们水和吗哪（出 15:22-25；16:2-4, 31）。大约三个月以后，他们来到西奈山下（出 19:1-2）。<br>
-In the wilderness the people complained because they had no water and no food, and God gave them water and manna (Exodus 15:22-25; 16:2-4, 31). After about three months they came to Mount Sinai (Exodus 19:1-2).
+In the wilderness the people complained because they had no water and no food, and God gave them water and manna (Exodus 15:22-25; 16:2-4, 31). In the third month after leaving Egypt they came to Mount Sinai (Exodus 19:1-2).
 
 ## 西奈山的约 | The covenant at Sinai
 
