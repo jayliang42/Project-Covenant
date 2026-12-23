@@ -3,14 +3,15 @@ title:
   zh: "大卫和约拿单：立约的友谊"
   en: "David and Jonathan: a covenant friendship"
 summary:
-  zh: "扫罗的儿子约拿单冒险保护大卫，多年后大卫为他恩待他瘸腿的儿子。圣经怎样讲忠诚的朋友。"
-  en: "Saul's son Jonathan risks his life to protect David, and years later David shows kindness to Jonathan's lame son. What Scripture says about loyal friendship."
+  zh: "扫罗的儿子约拿单和大卫立约，冒险保护他。约拿单死后，大卫作了王，照着约恩待他的儿子。"
+  en: "Saul's son Jonathan makes a covenant with David and takes risks to protect him. After Jonathan's death David, now king, keeps the covenant and is kind to his son."
 unit: story-kings
 order: 4
 minutes: 6
 status: published
 review: checked
 art: shared-yoke
+steps: true
 scripture:
   - ref: 撒母耳记上 23:16
     refEn: 1 Samuel 23:16
@@ -26,53 +27,78 @@ reflect:
   - { zh: "约拿单“使他倚靠神得以坚固”。你可以怎样帮助一位朋友更倚靠神？", en: "Jonathan “strengthened his hand in God.” How could you help a friend lean more on God?" }
   - { zh: "约拿单愿意让大卫作王，自己作他的宰相。你在什么事上需要放下和朋友比较的心？", en: "Jonathan was willing for David to be king and himself to be second. Where do you need to let go of comparing yourself with a friend?" }
 check:
-  - q: { zh: "约拿单把什么给了大卫？", en: "What did Jonathan give David?" }
+  - q: { zh: "扫罗告诉儿子约拿单，他要杀大卫。约拿单怎样做（撒上 19:1-4）？", en: "Saul told his son Jonathan that he wanted David killed. What did Jonathan do (1 Samuel 19:1-4)?" }
+    section: 1
     options:
-      - { zh: "一块在基比亚的田地", en: "A field in Gibeah" }
-      - { zh: "扫罗王的王冠和印", en: "King Saul's crown and seal" }
-      - { zh: "外袍、战衣、刀、弓和腰带", en: "His robe, armor, sword, bow and belt" }
-    answer: 2
-    explain: { zh: "约拿单爱大卫如同爱自己的性命，就与他结盟，“从身上脱下外袍，给了大卫，又将战衣、刀、弓、腰带都给了他”（撒上 18:3-4）。作为王子，他好像把自己的继承权也让给了大卫。", en: "Jonathan loved David as his own soul and made a covenant with him, giving him his robe, armor, sword, bow and belt (1 Samuel 18:3-4). As crown prince he seems to have yielded his own claim to David." }
-  - q: { zh: "大卫作王以后，为什么恩待米非波设？", en: "After becoming king, why did David show kindness to Mephibosheth?" }
-    options:
-      - { zh: "因为扫罗临终嘱咐他", en: "Because Saul asked him before dying" }
-      - { zh: "因为约拿单的缘故", en: "For Jonathan's sake" }
-      - { zh: "因为米非波设立了战功", en: "Because Mephibosheth won a battle" }
+      - { zh: "怕父亲生气，什么也没有说", en: "He feared his father's anger and said nothing" }
+      - { zh: "叫大卫躲起来，又替他求情", en: "He told David to hide, and then spoke up for him" }
+      - { zh: "把大卫送到非利士人那里去", en: "He sent David away to the Philistines" }
     answer: 1
-    explain: { zh: "大卫问：“扫罗家还有剩下的人没有？我要因约拿单的缘故向他施恩”（撒下 9:1），就把扫罗的田地都归还瘸腿的米非波设，让他常与王同席吃饭（撒下 9:7）。大卫遵守了与约拿单的盟约。", en: "David asked whether anyone was left of Saul's house to whom he could show kindness for Jonathan's sake (2 Samuel 9:1), then restored Saul's land to lame Mephibosheth and had him eat at the king's table always (2 Samuel 9:7). David kept his covenant with Jonathan." }
-  - q: { zh: "扫罗要杀大卫的时候，约拿单怎样做？", en: "When Saul wanted to kill David, what did Jonathan do?" }
+    explain: { zh: "约拿单先告诉大卫小心藏身，再去对父亲说，大卫没有得罪王，不可无故流无辜人的血（撒上 19:4-5）。", en: "Jonathan first warned David to hide. Then he told his father that David had done him no wrong, and that he must not shed innocent blood without cause (1 Samuel 19:4-5)." }
+  - q: { zh: "约拿单一直维护大卫，扫罗向他发怒。扫罗说，大卫若活着，约拿单会失去什么（撒上 20:31）？", en: "Jonathan kept defending David, and Saul was angry with him. What did Saul say Jonathan would lose if David lived (1 Samuel 20:31)?" }
+    section: 2
     options:
-      - { zh: "提醒他父亲要杀他", en: "Warned David that his father meant to kill him" }
-      - { zh: "替他去向非利士人求情", en: "Pleaded with the Philistines for him" }
-      - { zh: "把扫罗关进王宫的监里", en: "Locked Saul in the palace prison" }
+      - { zh: "他的国位", en: "His kingdom" }
+      - { zh: "他的田产", en: "His land" }
+      - { zh: "他的兵器", en: "His weapons" }
     answer: 0
-    explain: { zh: "“扫罗的儿子约拿单却甚喜爱大卫。约拿单告诉大卫说：我父扫罗想要杀你，所以明日早晨你要小心，到一个僻静地方藏身”（撒上 19:1-2）。这一课说，约拿单夹在父亲和朋友之间，选择了说真话、保护无辜的人。", en: "Saul's son Jonathan delighted in David and told him that his father Saul was seeking to kill him, so he should be on guard in the morning and hide in a secret place (1 Samuel 19:1-2). The lesson says Jonathan, caught between his father and his friend, chose to tell the truth and protect the innocent." }
+    explain: { zh: "扫罗说，大卫活着，约拿单和他的国位必站立不住。约拿单仍然问父亲，大卫做了什么，为什么该死（撒上 20:32）。", en: "Saul said that while David lived, neither Jonathan nor his kingdom would be established. Jonathan still asked what David had done to deserve death (1 Samuel 20:32)." }
+  - q: { zh: "约拿单战死以后，大卫作了王。他问扫罗家还有没有剩下的人。他为什么这样问（撒下 9:1）？", en: "After Jonathan died in battle, David became king. He asked whether anyone was left of Saul's family. Why did he ask (2 Samuel 9:1)?" }
+    section: 4
+    options:
+      - { zh: "怕他们来争夺王位", en: "He feared that they would claim the throne" }
+      - { zh: "要他们归还扫罗的田地", en: "He wanted them to give back Saul's land" }
+      - { zh: "要因约拿单的缘故施恩", en: "He wanted to show kindness for Jonathan's sake" }
+    answer: 2
+    explain: { zh: "约拿单曾请大卫永远恩待他的家（撒上 20:15）。大卫把扫罗的田地都归还给约拿单的儿子（撒下 9:7）。", en: "Jonathan had asked David always to be kind to his family (1 Samuel 20:15). David gave all of Saul's land back to Jonathan's son (2 Samuel 9:7)." }
+  - type: order
+    q: { zh: "把大卫和约拿单的故事按先后排好。", en: "Put the story of David and Jonathan in order." }
+    section: 5
+    items:
+      - { zh: "约拿单把外袍给了大卫", en: "Jonathan gives David his robe" }
+      - { zh: "扫罗起誓不杀大卫", en: "Saul swears that David will not be killed" }
+      - { zh: "扫罗向约拿单抡枪", en: "Saul hurls his spear at Jonathan" }
+      - { zh: "约拿单到树林里见大卫", en: "Jonathan goes to David in the woods" }
+      - { zh: "米非波设与大卫同席吃饭", en: "Mephibosheth eats at David's table" }
+    explain: { zh: "见撒母耳记上 18:4、19:6、20:33、23:16 和撒母耳记下 9:13。扫罗没有守住他起的誓，不久又想用枪刺死大卫（撒上 19:10）。", en: "See 1 Samuel 18:4, 19:6, 20:33, 23:16 and 2 Samuel 9:13. Saul did not keep his oath; he later tried to kill David with his spear (1 Samuel 19:10)." }
 ---
 
 ## 两个人的心契合 | Two hearts knit together
 
-大卫打败歌利亚以后，“约拿单的心与大卫的心深相契合。约拿单爱大卫，如同爱自己的性命。”约拿单与大卫结盟，“从身上脱下外袍，给了大卫，又将战衣、刀、弓、腰带都给了他”（撒上 18:1-4）。约拿单是王子，他把自己的外袍和兵器给了一个牧羊出身的年轻人。<br>
-After David defeated Goliath, “the soul of Jonathan was knit with the soul of David, and Jonathan loved him as his own soul.” Jonathan made a covenant with David and “stripped himself of the robe that was on him, and gave it to David, and his clothing, even including his sword, his bow, and his sash” (1 Samuel 18:1-4). Jonathan was a prince, and he gave his robe and weapons to a young man who had been a shepherd.
+大卫打败歌利亚以后，约拿单的心与大卫的心深相契合。约拿单爱大卫，“如同爱自己的性命”，就与他结盟（撒上 18:1-3）。约拿单是王的儿子，他把自己的外袍、战衣、刀、弓和腰带都给了大卫（撒上 18:4）。<br>
+After David defeated Goliath, Jonathan's soul was knit with David's. Jonathan loved him “as his own soul” and made a covenant with him (1 Samuel 18:1-3). Jonathan was the king's son, and he gave David his robe, his clothing, his sword, his bow and his sash (1 Samuel 18:4).
 
-## 冒险保护朋友 | Risking himself for a friend
+妇女们唱歌，说大卫杀敌比扫罗多，扫罗就发怒，从那天起怒视大卫（撒上 18:7-9）。<br>
+When women sang that David had killed more enemies than Saul, Saul was angry, and from that day he kept his eye on David (1 Samuel 18:7-9).
 
-扫罗嫉妒大卫，要杀他。“扫罗的儿子约拿单却甚喜爱大卫。约拿单告诉大卫说：我父扫罗想要杀你，所以明日早晨你要小心，到一个僻静地方藏身”（撒上 19:1-2）。约拿单夹在父亲和朋友之间，选择了说真话、保护无辜的人。<br>
-Saul was jealous of David and wanted to kill him. “But Jonathan, Saul's son, greatly delighted in David. Jonathan told David, saying, ‘Saul my father seeks to kill you. Now therefore, please take care of yourself in the morning, and live in a secret place, and hide yourself’” (1 Samuel 19:1-2). Caught between his father and his friend, Jonathan chose to tell the truth and protect an innocent man.
+## 替朋友说话 | Speaking up for a friend
 
-两人分别的时候，“彼此哭泣”。约拿单说：“我们二人曾指着耶和华的名起誓说：愿耶和华在你我中间，并你我后裔中间为证，直到永远。如今你平平安安地去吧！”（撒上 20:41-42）。<br>
-When they parted, they “wept one with another.” Jonathan said, “Go in peace, because we have both sworn in Yahweh's name, saying, ‘Yahweh is between me and you, and between my offspring and your offspring, forever’” (1 Samuel 20:41-42).
+扫罗要杀大卫。约拿单叫大卫藏起来，又对父亲说，大卫没有得罪王，也曾冒着性命打败非利士人（撒上 19:1-5）。扫罗听了他的话，就起誓说不杀大卫（撒上 19:6）。<br>
+Saul wanted David killed. Jonathan told David to hide. Then he told his father that David had done him no wrong and had risked his life to defeat the Philistine (1 Samuel 19:1-5). Saul listened to him and swore that David would not be put to death (1 Samuel 19:6).
 
-## 在神里面坚固朋友 | Strengthening a friend in God
+可是后来扫罗又想用枪刺死大卫，大卫就逃走了（撒上 19:10）。约拿单答应大卫，去探明父亲的意思。他也请大卫永远恩待他的家（撒上 20:12-15）。<br>
+Yet later Saul tried to kill David with his spear, and David fled (1 Samuel 19:10). Jonathan promised David to find out what his father intended. He also asked David always to be kind to his family (1 Samuel 20:12-15).
 
-大卫逃亡的时候，“扫罗的儿子约拿单起身，往那树林里去见大卫，使他倚靠神得以坚固，对他说：不要惧怕！……你必作以色列的王，我也作你的宰相”（撒上 23:16-17）。按常理，约拿单才是王位的继承人。他却承认神拣选了大卫，甘心作第二位。他给朋友的最大帮助，是使他“倚靠神得以坚固”。<br>
-While David was a fugitive, “Jonathan, Saul's son, arose, and went to David into the woods, and strengthened his hand in God. He said to him, ‘Don't be afraid ... you will be king over Israel, and I will be next to you’” (1 Samuel 23:16-17). By ordinary reckoning, Jonathan was heir to the throne. Yet he accepted that God had chosen David and was content to be second. The greatest help he gave his friend was to strengthen “his hand in God.”
+## 田野里的告别 | Farewell in the field
 
-## 记得约的恩慈 | Remembering covenant kindness
+在筵席上，扫罗说，大卫活着，约拿单的国位就站立不住。他要约拿单把大卫交出来，约拿单不肯。扫罗向他抡枪，约拿单就知道父亲决意要杀大卫（撒上 20:31-33）。<br>
+At a feast Saul said that while David lived, Jonathan's kingdom would not stand. He told Jonathan to hand David over, and Jonathan would not. Saul hurled his spear at him, and Jonathan knew that his father was determined to kill David (1 Samuel 20:31-33).
 
-约拿单后来和扫罗一同战死（撒上 31:2）。大卫作王以后问：“扫罗家还有剩下的人没有？我要因约拿单的缘故向他施恩”（撒下 9:1）。他找到约拿单瘸腿的儿子米非波设，对他说：“你不要惧怕，我必因你父亲约拿单的缘故施恩与你……你也可以常与我同席吃饭”（撒下 9:7）。大卫守住了他和约拿单立的约。<br>
-Jonathan later died in battle along with Saul (1 Samuel 31:2). After becoming king, David asked, “Is there yet any who is left of Saul's house, that I may show him kindness for Jonathan's sake?” (2 Samuel 9:1). He found Jonathan's lame son Mephibosheth and told him, “Don't be afraid; for I will surely show you kindness for Jonathan your father's sake ... You will eat bread at my table continually” (2 Samuel 9:7). David kept the covenant he had made with Jonathan.
+第二天早晨，约拿单到田野里见大卫。两个人亲嘴，彼此哭泣。约拿单说，他们已经指着耶和华的名起誓，愿耶和华在他们两家的后代中间作证，直到永远（撒上 20:41-42）。<br>
+The next morning Jonathan met David in the field. They kissed each other and wept together. Jonathan said that they had sworn in Yahweh's name, and that Yahweh would be between their descendants forever (1 Samuel 20:41-42).
 
-## 忠诚的朋友 | Faithful friends
+## 在树林里 | In the woods
 
-“朋友乃时常亲爱，弟兄为患难而生”（箴 17:17）。“有一朋友比弟兄更亲密”（箴 18:24）。耶稣说：“人为朋友舍命，人的爱心没有比这个大的”（约 15:13）。“朋友：圣经怎样讲友谊”一课谈到怎样在生活中建立这样的友谊。<br>
-“A friend loves at all times; and a brother is born for adversity” (Proverbs 17:17). “There is a friend who sticks closer than a brother” (Proverbs 18:24). Jesus said, “Greater love has no one than this, that someone lay down his life for his friends” (John 15:13). The lesson on friendship discusses how to build such friendships in daily life.
+扫罗到处寻索大卫，大卫躲在旷野的树林里。约拿单到那里去见他，“使他倚靠神得以坚固”（撒上 23:15-16）。<br>
+Saul was searching for David, who hid in the woods in the wilderness. Jonathan went to him there “and strengthened his hand in God” (1 Samuel 23:15-16).
+
+约拿单说，大卫必作以色列的王，自己要作他的宰相。两个人又在耶和华面前立约（撒上 23:17-18）。<br>
+Jonathan said that David would be king of Israel, and that he himself would be next to him. The two made a covenant before Yahweh again (1 Samuel 23:17-18).
+
+## 守约 | Keeping the covenant
+
+约拿单和父亲扫罗都死在与非利士人的战争里（撒上 31:1-6）。大卫作王以后，找到了约拿单的儿子米非波设，他的两腿都是瘸的。大卫叫他不要怕，把扫罗的田地归还给他，又让他常与自己同席吃饭（撒下 9:6-7、13）。<br>
+Jonathan and his father Saul both died in battle against the Philistines (1 Samuel 31:1-6). After David became king, he found Jonathan's son Mephibosheth, who was lame in both feet. David told him not to be afraid, gave Saul's land back to him, and had him always eat at his own table (2 Samuel 9:6-7, 13).
+
+耶稣说：“人为朋友舍命，人的爱心没有比这个大的”（约 15:13）。<br>
+Jesus said, “Greater love has no one than this, that someone lay down his life for his friends” (John 15:13).
