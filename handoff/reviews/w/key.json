@@ -1,0 +1,118 @@
+{
+ "new/11-gifts-and-serving": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "C"
+   }
+  }
+ },
+ "new/117-telling-your-story": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "B"
+   }
+  }
+ },
+ "new/12-sharing-your-faith": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "C"
+   }
+  }
+ },
+ "new/130-inviting-friends": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "B"
+   }
+  }
+ },
+ "new/29-small-groups": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "A"
+   }
+  }
+ },
+ "new/44-listening-to-a-sermon": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "4": {
+    "type": "choice",
+    "answer": "B"
+   }
+  }
+ },
+ "new/46-singing-together": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "C"
+   }
+  }
+ }
+}

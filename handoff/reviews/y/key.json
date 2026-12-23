@@ -1,0 +1,162 @@
+{
+ "new/102-1-john-part-1": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "B"
+   }
+  }
+ },
+ "new/103-1-john-part-2": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "C"
+   }
+  }
+ },
+ "new/104-james-part-1": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "3": {
+    "type": "match",
+    "answer": {
+     "1": "d",
+     "2": "a",
+     "3": "c",
+     "4": "b"
+    }
+   },
+   "4": {
+    "type": "choice",
+    "answer": "B"
+   }
+  }
+ },
+ "new/105-james-part-2": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "4": {
+    "type": "choice",
+    "answer": "A"
+   }
+  }
+ },
+ "new/107-1-peter-part-1": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "3": {
+    "type": "match",
+    "answer": {
+     "1": "d",
+     "2": "b",
+     "3": "a",
+     "4": "c"
+    }
+   }
+  }
+ },
+ "new/108-1-peter-part-2": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "A"
+   }
+  }
+ },
+ "new/115-philippians-part-1": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "3": {
+    "type": "order",
+    "answer": [
+     "D",
+     "B",
+     "E",
+     "C",
+     "A"
+    ]
+   },
+   "4": {
+    "type": "choice",
+    "answer": "C"
+   }
+  }
+ },
+ "new/116-philippians-part-2": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "4": {
+    "type": "choice",
+    "answer": "C"
+   }
+  }
+ }
+}

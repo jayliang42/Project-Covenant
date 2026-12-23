@@ -1,0 +1,15 @@
+{
+  "lesson": "new/146-joining-a-church",
+  "answers": {"1": "B", "2": "C", "3": "B"},
+  "findings": [
+    {
+      "kind": "tone",
+      "severity": "warn",
+      "where": "body, section 1, second paragraph",
+      "quote": "圣经没有写这样的会友制度。教会用它来说清楚：谁属于这里，彼此答应了什么。 / The Bible does not describe membership of this kind. Churches use it to make clear who belongs here and what people have promised one another.",
+      "problem": "The first sentence is true. But churches that keep a membership, many Baptist and Reformed churches among them, give reasons from the Bible for it, and the lesson leaves the reader with a practical reason only. Together with the first quiz question, membership looks like a custom without any support in Scripture.",
+      "evidence": "1 Corinthians 5:12 speaks of people inside and outside the church (教内的人 / ‘those who are within’). Hebrews 13:17, which the lesson quotes in section 4, says that leaders give account for the believers in their care.",
+      "fix": "Add one sentence. zh: 有这种制度的教会也看重圣经里的几处话：保罗分开说教内和教外的人（林前 5:12），希伯来书说带领的人要为信徒交帐（来 13:17）。这样就需要知道谁属于这里。 / en: Churches that have it also point to passages in the Bible: Paul speaks of those who are inside and those who are outside (1 Corinthians 5:12), and Hebrews says that leaders will give account for the believers (Hebrews 13:17). For this, they say, people need to know who belongs here."
+    }
+  ]
+}

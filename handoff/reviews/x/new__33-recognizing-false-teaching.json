@@ -1,0 +1,33 @@
+{
+  "lesson": "new/33-recognizing-false-teaching",
+  "answers": {"1": "A", "2": "B", "3": "C"},
+  "findings": [
+    {
+      "kind": "tone",
+      "severity": "error",
+      "where": "body, section 2, third mark",
+      "quote": "说信靠基督还不够，要加入他们、交钱，才能得救（加 1:6-7） / It says that trust in Christ is not enough, and that you must join them or pay to be saved (Galatians 1:6-7).",
+      "problem": "As worded, this mark can be laid on churches that section 3 says are not to be called false. A reader of the finished lessons has learned that the Catholic Church holds baptism to be necessary for salvation, and that a person joins the Church through baptism. Put together, that is “trust is not enough, you must join them”. The languages also differ: Chinese reads as join and pay, English says join or pay. Galatians 1:6-7 speaks of a different gospel and does not mention joining a group or paying.",
+      "evidence": "Lesson 76: “The Catholic Church says that baptism is necessary for the salvation of those who have heard the gospel and are able to ask for it.” Lesson 146: “A person joins the Church through baptism.” Lesson 33 itself, section 3, counts Catholic churches among those that confess the same about Jesus.",
+      "fix": "Name the exclusive claim and the payment. zh: “说只有他们这一群人能得救，别的信徒都不能；或者说交了钱才能得救（比较加 1:6-7）；” en: “It says that only its own members are saved and no other believers are, or that you must pay to be saved (compare Galatians 1:6-7).”"
+    },
+    {
+      "kind": "zh-en",
+      "severity": "warn",
+      "where": "summary",
+      "quote": "讲不同的教会为什么不等于异端 / explains why a different church is not a false one",
+      "problem": "Chinese says that being different does not amount to false teaching. English says flatly that a different church is not a false one, which is more than the lesson teaches.",
+      "evidence": "Section 3 says “do not call it a false teaching at once” and tells the reader to ask for the statement of faith, so the question stays open until that is checked.",
+      "fix": "en: “explains why being different does not make a church false”. The Chinese can stay."
+    },
+    {
+      "kind": "sensitive",
+      "severity": "warn",
+      "where": "body, section 5",
+      "quote": "先悄悄收好证件和钱，告诉外面一个你信任的人。 / First put your papers and some money in a safe place, quietly, and tell someone outside whom you trust.",
+      "problem": "“First” makes papers and money a step before leaving. A reader who is in danger, or whose papers have already been taken, may stay in order to get them back.",
+      "evidence": "Section 4 of the same lesson says that such groups “take your papers, your phone or your wages”. Lesson 48 puts safety first: “If you are in danger now, get to a safe place and call the police.”",
+      "fix": "Add one sentence. zh: “如果有危险，或者证件被拿走了，就先离开，证件以后再想办法。” en: “If you are in danger, or they have taken your papers, leave first and see about the papers later.”"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "lesson": "new/46-singing-together",
+  "answers": {"1": "B", "2": "A", "3": "C"},
+  "findings": [
+    {"kind": "fact", "severity": "warn",
+     "where": "body, section 4 (How churches sing), item 4",
+     "quote": "多数五旬节派信徒接受在聚会里用乐器。 / Most Pentecostals accept the use of instruments in their services.",
+     "problem": "The lesson speaks of most Pentecostals today, with no place or date. The source is one past-tense sentence in an article about a 1957 songbook of the Assemblies of God in the United States. It gives no survey and says nothing of Pentecostals in other countries or today.",
+     "evidence": "The listed page: “Most Pentecostals embraced the use of instruments in worship and, for the first time…”, in its account of the 1957 orchestrated edition of Melodies of Praise.",
+     "fix": "美国的神召会（五旬节派）在聚会里用乐器，1957 年的诗歌本就有乐器配谱。 / The Assemblies of God in the United States (Pentecostal) use instruments in their services, and their songbook of 1957 had arrangements for them."},
+    {"kind": "tone", "severity": "warn",
+     "where": "body, section 4 (How churches sing), item 2",
+     "quote": "正教会的传统是只用人声 / The tradition of the Orthodox Church is to use voices alone",
+     "problem": "One answer on the website of the Orthodox Church in America is given as the tradition of every church called Orthodox, without saying who says it. The lesson also leaves out that the same page calls the organs a recent innovation, so the two practices look equally accepted.",
+     "evidence": "The listed OCA page names the OCA, Greece, Mount Athos, and Greek and Antiochian parishes in the US. It does not mention the Ethiopian, Coptic or other Oriental Orthodox churches. It says “the use of organs in some churches in the US is an innovation of recent origin.”",
+     "fix": "美国正教会说，正教会的传统是在教堂里只用人声；美国有些正教堂用管风琴，是近来才有的做法。 / The Orthodox Church in America says that the Orthodox tradition is to use voices alone in church, and that the organs in some parishes in the United States are a recent development."}
+  ]
+}

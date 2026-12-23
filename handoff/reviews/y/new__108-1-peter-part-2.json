@@ -1,0 +1,17 @@
+{"lesson": "new/108-1-peter-part-2", "answers": {"1": "A", "2": "A", "3": "A"}, "findings": [
+  {"kind": "sensitive", "severity": "error", "where": "body, sections 'To whom is this said?' and 'If someone beats you'",
+   "quote": "彼得称他们受的苦是冤屈的（彼前 2:19） / Peter says that they are “suffering unjustly” (1 Peter 2:19); 也没有叫你留在打你的人身边 / they do not tell you to stay with someone who beats you",
+   "problem": "Half verse, on the point where a beaten reader is most at risk. 2:18-20 tells servants to submit even to harsh masters, speaks of being beaten, and calls patient endurance of unjust suffering commendable before God. The lesson sends the reader to these verses, reports only 'suffering unjustly', and then says that they do not tell you to stay. The reader sees the other half in the Bible, cannot fit it to the lesson, and may take it as a duty to endure. The body also never says 'you may leave'; only the explanation of quiz 1 does.",
+   "evidence": "1 Peter 2:18 (乖僻的 / harsh masters), 2:19 (这是可喜爱的 / commendable), 2:20 (受责打 / beaten); 1 Corinthians 7:21, quoted in the lesson; explanation of quiz 1: 她可以离开 / She may leave",
+   "fix": "In the servants paragraph add, zh: 2:18-20 叫他们忍耐，也说神看重他们。这话是对很难离开主人的奴隶说的。 en: 2:18-20 tells them to endure, and says that God values this. It is said to slaves, who could hardly leave their masters. In 'If someone beats you' add, zh: 2:20 不是叫你忍受殴打的命令。你可以离开。 en: 2:20 is not a command for you to bear beatings. You may leave."},
+  {"kind": "tone", "severity": "warn", "where": "quiz 2, explanation",
+   "quote": "也可以不说，这没有违背彼得的话 / you may keep silent, and this does not go against Peter's words",
+   "problem": "The advice is safe and should stay, but the last clause claims more than the passage gives. 3:15 says to be ready always, to everyone who asks, and 3:14 has just told the readers not to fear those who threaten them.",
+   "evidence": "1 Peter 3:14-15",
+   "fix": "zh: 如果说出来会给你带来危险，可以先不说，等安全的时候再说。彼得叫人常作准备，没有说每次都要马上回答。 en: If speaking would put you in danger, you may wait until it is safe. Peter tells people to be ready; he does not say that they must answer at once every time."},
+  {"kind": "fact", "severity": "warn", "where": "body, section 'If someone beats you', second paragraph",
+   "quote": "因为有的人在这时候会更加凶暴 / because some become more violent then",
+   "problem": "The listed source could not be opened, so the safety advice was not checked against it.",
+   "evidence": "https://womenshealth.gov/relationships-and-safety/partner-violence/leaving-abusive-relationship returned HTTP 500 on two tries",
+   "fix": "Open the page again before release; replace the link if it still fails."}
+]}

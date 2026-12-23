@@ -1,0 +1,15 @@
+{
+  "lesson": "new/10-finding-a-church",
+  "answers": {"1": "C", "2": "A", "3": "A"},
+  "findings": [
+    {
+      "kind": "sensitive",
+      "severity": "warn",
+      "where": "body, section 4, second paragraph",
+      "quote": "先到安全的地方，告诉可靠的人，并且报警。 / Get to a safe place, tell someone reliable, and call the police.",
+      "problem": "The advice is right for most readers. The lesson also speaks to people who cannot go to church openly for their own safety, and for them calling the police can bring a new danger. Other lessons of this path add a caution; this one does not.",
+      "evidence": "Section 5 of the same lesson (‘some cannot go openly for their own safety’); new/110-thanks-at-meals: ‘If calling the police is dangerous where you live, turn first to someone you trust, or to an organization that helps victims.’",
+      "fix": "Add after the sentence. zh: 如果在你那里报警也有危险，就先找你信任的人，或者帮助受害者的机构。 / en: If calling the police is dangerous where you live, turn first to someone you trust, or to an organization that helps victims."
+    }
+  ]
+}

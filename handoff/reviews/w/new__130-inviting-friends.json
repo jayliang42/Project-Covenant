@@ -1,0 +1,12 @@
+{
+  "lesson": "new/130-inviting-friends",
+  "answers": {"1": "A", "2": "B", "3": "B"},
+  "findings": [
+    {"kind": "quiz", "severity": "warn",
+     "where": "quiz 3, question and explanation",
+     "quote": "娜娜的家人不许她接触基督徒。 / Nana's family forbids her any contact with Christians.",
+     "problem": "Nana's age is not given, and a family that forbids contact suggests a young person. If she is under age, the key leaves out the rule of the lesson: her parents have to agree, she must not be taken in secret, and someone who knows how to protect children should be asked. The explanation even suggests meeting her somewhere else.",
+     "evidence": "Section 5 of the lesson: “If your friend is under age, his parents need to agree first… do not take him there in secret. First talk with someone who knows how to protect children.”",
+     "fix": "二十六岁的娜娜想认识耶稣，家人不许她接触基督徒。 / Nana is twenty-six. Her family forbids her any contact with Christians."}
+  ]
+}

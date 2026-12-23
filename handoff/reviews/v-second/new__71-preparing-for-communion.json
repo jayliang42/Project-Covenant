@@ -1,0 +1,24 @@
+{
+  "lesson": "new/71-preparing-for-communion",
+  "answers": {"1": "C", "2": "A", "3": "B"},
+  "findings": [
+    {
+      "kind": "fact",
+      "severity": "error",
+      "where": "body, section 3 (Who may receive), Reformed",
+      "quote": "美国长老会邀请受过洗的人，也说心里有疑惑的人可以来。 / The Presbyterian Church (U.S.A.) invites those who have been baptized, and says that even those who doubt may come.",
+      "problem": "The listed source does not limit the invitation to the baptized. A new believer who is not baptized yet would learn that this church does not offer him communion, and the source says that it does.",
+      "evidence": "Book of Order 2025-2027, W-3.0409, printed page 101: “All who come to the table are offered the bread and cup, regardless of their age or understanding. If some of those who come have not yet been baptized, an invitation, when appropriate, to baptismal preparation and Baptism should be graciously extended.” Then: “Even those who doubt may come to the table”.",
+      "fix": "zh: 美国长老会把饼和杯给凡来领的人，心里有疑惑的人也可以来；还没有受洗的人，教会会请他预备受洗。 / en: The Presbyterian Church (U.S.A.) offers the bread and cup to all who come, even to those who doubt, and it invites those who are not yet baptized to prepare for baptism."
+    },
+    {
+      "kind": "sensitive",
+      "severity": "warn",
+      "where": "body, section 5 (How you can prepare)",
+      "quote": "就照常吃，再告诉神父或牧者。 / eat as usual and tell the priest or pastor.",
+      "problem": "Two points. For a person with an eating disorder, “as usual” can mean not eating. And “tell the priest or pastor” reads as a duty to disclose a pregnancy or an illness, which can put a reader in a controlling church or an unsafe family at risk. The explanation of question 2 says the opposite: he owes nobody an explanation.",
+      "evidence": "The explanation of question 2: “他也不必向别人说明原因 / He does not owe anyone an explanation either”. Canon 919 §3 lets the infirm receive after eating and asks for no report to a priest.",
+      "fix": "zh: 就不要禁食，按身体的需要吃。你不必向别人说明原因；有疑问，可以问神父或牧者。 / en: do not fast, and eat what your body needs. You do not owe anyone an explanation. If you have a question, you can ask the priest or pastor."
+    }
+  ]
+}

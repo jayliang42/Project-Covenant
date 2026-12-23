@@ -1,0 +1,24 @@
+{
+  "lesson": "new/05-baptism-and-communion",
+  "answers": {"1": "B", "2": "C", "3": {"1": "b", "2": "c", "3": "a"}},
+  "findings": [
+    {
+      "kind": "scripture",
+      "severity": "warn",
+      "where": "body, section 2, first paragraph",
+      "quote": "耶稣吩咐门徒，“奉父、子、圣灵的名”用水给人施洗（太 28:19）。 / Jesus told his disciples to baptize people with water “in the name of the Father and of the Son and of the Holy Spirit” (Matthew 28:19).",
+      "problem": "Matthew 28:19 does not mention water. The lesson puts it into the command of Jesus. This matters here, because the lesson later names Quakers and the Salvation Army, who do not baptize with water.",
+      "evidence": "Matthew 28:19 in both Bibles has no word for water. Acts 10:47 does: 谁能禁止用水给他们施洗呢.",
+      "fix": "zh: 耶稣吩咐门徒，“奉父、子、圣灵的名”给人施洗（太 28:19）。使徒行传里，门徒用水施洗（徒 10:47-48）。 / en: Jesus told his disciples to baptize people “in the name of the Father and of the Son and of the Holy Spirit” (Matthew 28:19). In Acts the disciples baptize with water (Acts 10:47-48)."
+    },
+    {
+      "kind": "zh-en",
+      "severity": "warn",
+      "where": "quiz 2, explanation",
+      "quote": "哥林多教会后来在吃主的晚餐时不理会穷人，保罗就责备他们 / In the next chapter he rebukes the church in Corinth because its members ignored the poor at the Lord's Supper",
+      "problem": "The Chinese says that the church did this later, after Paul had written chapter 10. The English says that the rebuke stands in the next chapter. The English is right: both chapters are one letter, and the fault had already happened.",
+      "evidence": "1 Corinthians 10:17 and 11:20-22 belong to the same letter; 11:21 describes what is already going on.",
+      "fix": "zh: 在下一章，保罗责备哥林多教会，因为他们吃主的晚餐时不理会穷人（林前 11:22）。 / en: no change."
+    }
+  ]
+}

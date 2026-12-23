@@ -1,0 +1,7 @@
+{"lesson": "new/103-1-john-part-2", "answers": {"1": "A", "2": "C", "3": "C"}, "findings": [
+  {"kind": "sensitive", "severity": "warn", "where": "body, section 3:11-24, second paragraph",
+   "quote": "请停在 3:20：“神比我们的心大，一切事没有不知道的。” / stop at 3:20: “God is greater than our heart, and knows all things.”",
+   "problem": "The verse is offered as comfort without saying why it comforts. A reader who keeps blaming himself can hear 'God knows all things' as a threat: God knows even more against me. The comfort is stated in the verse before, which the lesson does not name.",
+   "evidence": "1 John 3:19 speaks of our hearts being at rest (安稳) before God; 3:20 carries on that sentence",
+   "fix": "zh: 请把 3:19-20 连起来读：约翰写这话，是要叫我们的心在神面前安稳。 en: read 3:19-20 together: John writes this so that our hearts may be at rest before God."}
+]}

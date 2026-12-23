@@ -1,0 +1,12 @@
+{
+  "lesson": "new/44-listening-to-a-sermon",
+  "answers": {"1": "A", "2": "A", "3": "B", "4": "B"},
+  "findings": [
+    {"kind": "sensitive", "severity": "warn",
+     "where": "body, section 5 (When a sermon frightens you)",
+     "quote": "先问医生，或者另一位你信任的信徒。 / Ask your doctor, or another believer whom you trust.",
+     "problem": "The sentence before names three things, and one is stopping medicine. The “or” lets a reader settle the question of medicine with another believer and no doctor. The body also never says to keep taking the medicine; only quiz 4 does.",
+     "evidence": "The listed NHS page: “Do not stop taking an antidepressant suddenly or without talking to your doctor first.”",
+     "fix": "吃药的事，照常吃，去问医生。别的事，可以问另一位你信任的信徒。 / Go on taking your medicine, and ask your doctor about it. About the other things you can ask another believer whom you trust."}
+  ]
+}

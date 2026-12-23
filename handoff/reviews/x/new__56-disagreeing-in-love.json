@@ -1,0 +1,15 @@
+{
+  "lesson": "new/56-disagreeing-in-love",
+  "answers": {"1": "B", "2": "A", "3": "C"},
+  "findings": [
+    {
+      "kind": "scripture",
+      "severity": "warn",
+      "where": "body, section 3",
+      "quote": "他说，为了这个人，你可以不做。 / For the sake of that person, he says, you can leave it.",
+      "problem": "Paul is quoted as giving a mere permission. In the verses named he says more: he warns that to wound a weak conscience is to sin against Christ, and in Romans 14:21 he calls it good not to do the thing. The lesson's own quiz explanation is stronger than its body.",
+      "evidence": "1 Corinthians 8:12 (sinning against the brothers and wounding their weak conscience is sinning against Christ). Romans 14:21, as told in quiz 2: “Paul says that it is good not to do anything that makes a brother stumble.”",
+      "fix": "zh: “他说，为了这个人，不做才好（罗 14:21）。” en: “For the sake of that person, he says, it is good to leave it (Romans 14:21).”"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "lesson": "<id>",
+  "answers": {"1": "B", "2": ["C", "A", "B"], "3": {"1": "b", "2": "a"}},
+  "findings": [
+    {"kind": "scripture|fact|zh-en|quiz|tone|sensitive", "severity": "error|warn",
+     "where": "body, section 2", "quote": "the words at fault", "problem": "what is wrong",
+     "evidence": "the verse or source that shows it", "fix": "the smallest change that fixes it"}
+  ]
+}

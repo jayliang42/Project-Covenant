@@ -1,0 +1,118 @@
+{
+ "new/05-baptism-and-communion": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "3": {
+    "type": "match",
+    "answer": {
+     "1": "b",
+     "2": "c",
+     "3": "a"
+    }
+   }
+  }
+ },
+ "new/10-finding-a-church": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "A"
+   }
+  }
+ },
+ "new/146-joining-a-church": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "B"
+   }
+  }
+ },
+ "new/28-why-gather-every-week": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "B"
+   }
+  }
+ },
+ "new/71-preparing-for-communion": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "B"
+   }
+  }
+ },
+ "new/76-preparing-for-baptism": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "C"
+   }
+  }
+ },
+ "new/79-online-and-in-person": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "B"
+   }
+  }
+ }
+}

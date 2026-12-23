@@ -1,0 +1,15 @@
+{
+  "lesson": "new/28-why-gather-every-week",
+  "answers": {"1": "A", "2": "C", "3": "B"},
+  "findings": [
+    {
+      "kind": "fact",
+      "severity": "warn",
+      "where": "body, section 3, after the list (also section 2)",
+      "quote": "大约主后 155 年，殉道者游斯丁向罗马皇帝说明基督徒星期天做什么 / About AD 155 Justin Martyr explained to the Roman emperor what Christians did on Sunday",
+      "problem": "The summary asks why Christians gather mostly on Sunday, and the lesson never answers it in words. Section 2 tells what happened on the first day and leaves the reader to guess the link. Justin gives the reason in the very chapter that the lesson uses, and the source note even says that the chapter tells why the day was chosen.",
+      "evidence": "Justin, First Apology 67 (listed source): they gather on Sunday because on that day God began to make the world, and because Jesus Christ rose from the dead on the same day.",
+      "fix": "Add after the list. zh: 游斯丁也说明为什么选这一天：神在这一天开始造世界，耶稣也在这一天从死里复活。 / en: Justin also says why they chose this day: on it God began to make the world, and on it Jesus rose from the dead."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "lesson": "new/120-changing-churches",
+  "answers": {"1": "A", "2": "A", "3": "B"},
+  "findings": [
+    {
+      "kind": "quiz",
+      "severity": "error",
+      "where": "quiz 3, explanation",
+      "quote": "第二个回答会使人猜疑，第三个不是实话。 / The second answer makes people suspicious, and the third is not true.",
+      "problem": "The explanation names the options by position, but the app shuffles the options on every visit. In this packet the second answer on the page is the right one (“没有，是路太远了” / “No, it was too far away”), so the reader is told that the right answer makes people suspicious.",
+      "evidence": "setupChoice in app/src/scripts/app.ts shuffles the display order (“Shuffle the display order so the position of the right answer carries no hint”). The packet shows the right answer as B, the second option.",
+      "fix": "Name the answers by their words. zh: “‘你别问了’会使人猜疑；说唱诗和讲道都不行，这不是实话。” en: “‘Do not ask’ makes people suspicious, and to say that the singing and preaching were poor is not true.”"
+    }
+  ]
+}

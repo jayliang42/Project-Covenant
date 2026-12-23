@@ -1,0 +1,33 @@
+{
+  "lesson": "new/48-hurt-in-church",
+  "answers": {"1": "C", "2": "A", "3": "B"},
+  "findings": [
+    {
+      "kind": "scripture",
+      "severity": "warn",
+      "where": "body, section 3, first point",
+      "quote": "马太福音 18 章没有这样要求受害的人。 / Matthew 18 does not ask this of someone who was harmed.",
+      "problem": "The statement is right in intent but gives no reason. Matthew 18:15 opens with “if your brother sins against you, go”, so someone who presses the victim can show the verse, and the lesson will seem to be wrong. This is the sentence the victim most needs to be able to rely on.",
+      "evidence": "Matthew 18:15. The listed source (Thirtyone:eight, Matthew 18 and abuse) gives the reason: in the case of harmful behaviour and abuse “this places the victim at considerable risk”. Lesson 38, quiz 1, also gives the reason, and lesson 48 does not.",
+      "fix": "zh: “马太福音 18:15 讲的是弟兄之间的过犯，没有叫受虐待的人单独去见伤害他的人。” en: “Matthew 18:15 speaks of a wrong between brothers. It does not send someone who was abused to meet the person who did it.”"
+    },
+    {
+      "kind": "sensitive",
+      "severity": "warn",
+      "where": "body, section 4",
+      "quote": "想保留证据，先不要洗澡换衣服。 / To keep evidence, do not wash or change your clothes first.",
+      "problem": "A reader who has already washed may think that it is too late to see a doctor or go to the police.",
+      "evidence": "The listed NHS page (opened) says “Try not to wash or change your clothes immediately”, and adds that having washed does not stop a person from going to the police.",
+      "fix": "Add: zh: “已经洗了，也可以去医院，也可以报警。” en: “If you have already washed, you can still go to a hospital and to the police.”"
+    },
+    {
+      "kind": "sensitive",
+      "severity": "warn",
+      "where": "quiz 3, option B and explanation",
+      "quote": "告诉他说出来是对的，然后马上去报警 / Tell him that he was right to speak, and then call the police at once",
+      "problem": "The police are the only help named for the child. The exception that the body gives for places where the police are a danger is missing, and so are child protection agencies.",
+      "evidence": "The listed guide (Thirtyone:eight, How to respond to an allegation) names children's services or the police. Lesson 10, quiz 3, says “tell the police or a child protection agency”. Section 4 of this lesson says that where the police are dangerous an organization that helps victims comes first.",
+      "fix": "Keep the option and add to the explanation. zh: “也可以找保护儿童的机构；如果报警有危险，就先找这样的机构。” en: “You can also turn to a child protection agency. If the police are a danger where you live, go to such an agency first.”"
+    }
+  ]
+}

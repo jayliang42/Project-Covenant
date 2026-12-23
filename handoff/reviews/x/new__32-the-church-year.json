@@ -1,0 +1,15 @@
+{
+  "lesson": "new/32-the-church-year",
+  "answers": {"1": "C", "2": {"1": "b", "2": "c", "3": "a"}, "3": "A"},
+  "findings": [
+    {
+      "kind": "fact",
+      "severity": "warn",
+      "where": "body, section 3, Reformed",
+      "quote": "《第二瑞士信条》赞成记念主的降生、受死和复活。 / The Second Helvetic Confession approves of days for the birth, death and resurrection of the Lord.",
+      "problem": "The document approves these days on a condition and with limits, and the lesson drops all of them. Under the heading “What churches that keep them say”, and in a lesson that teaches Lent, a reader will think that this confession supports the whole church year.",
+      "evidence": "Second Helvetic Confession, chapter 24 (opened): it approves “if in Christian liberty the churches religiously celebrate the memory of the Lord's nativity” and the rest; “we do not approve of feasts instituted for men and for saints”; of the fast of Lent, “it ought not, and cannot, be imposed on the faithful”.",
+      "fix": "zh: “《第二瑞士信条》赞成教会凭自由记念主的降生、受死和复活，也说不可强迫信徒守大斋期的禁食。” en: “The Second Helvetic Confession approves when churches freely keep days for the birth, death and resurrection of the Lord, and says that the fast of Lent must not be imposed on believers.”"
+    }
+  ]
+}

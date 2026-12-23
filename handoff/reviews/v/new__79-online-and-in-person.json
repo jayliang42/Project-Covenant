@@ -1,0 +1,15 @@
+{
+  "lesson": "new/79-online-and-in-person",
+  "answers": {"1": "C", "2": "A", "3": "B"},
+  "findings": [
+    {
+      "kind": "fact",
+      "severity": "warn",
+      "where": "body, section 2, second paragraph",
+      "quote": "美国东正教会一位主教说，直播能帮助人，人也要关上屏幕，自己安静祷告。 / A bishop of the Orthodox Church in America says that livestreams help people, and that people also need to turn off the screen and pray quietly by themselves.",
+      "problem": "The bishop says both things, so the report is right. But he wrote in Holy Week of 2020, when many people could not go to church. Every other church statement in the lesson has its year, and this one does not. An Orthodox reader could take it as general advice that a livestream and private prayer are enough.",
+      "evidence": "Bishop Alexei, Orthodox Church in America (listed source), dated 9 April 2020: he praises the use of technology ‘to meet the faithful's need for corporate worship’ in ‘uncertain times’ and speaks of following the Holy Week services at home.",
+      "fix": "zh: 2020 年疫情中，许多人不能去教堂，美国东正教会一位主教说，直播能帮助人，人也要关上屏幕，自己安静祷告。 / en: During the pandemic of 2020, when many could not go to church, a bishop of the Orthodox Church in America said that livestreams help people, and that people also need to turn off the screen and pray quietly by themselves."
+    }
+  ]
+}

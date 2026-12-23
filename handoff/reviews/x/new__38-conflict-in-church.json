@@ -1,0 +1,24 @@
+{
+  "lesson": "new/38-conflict-in-church",
+  "answers": {"1": "C", "2": "A", "3": "C"},
+  "findings": [
+    {
+      "kind": "sensitive",
+      "severity": "warn",
+      "where": "body, section 2",
+      "quote": "有人打你、威胁你、侵犯你，或者骗你的钱，这是伤害 / If someone beats, threatens or molests you, or cheats you of money, this is harm",
+      "problem": "Control by a leader is missing from the list of harm. A reader whose leader demands obedience, forbids questions and frightens him in the name of God finds no place for this under harm, and may take the steps below, alone with that leader, as meant for him.",
+      "evidence": "Lesson 48 lists control as a kind of hurt of its own (“You can stop going, and talk with someone outside that church”), and lesson 120 lists “controls you” with beating and threats. The listed source (Thirtyone:eight, Matthew 18 and abuse) speaks of “harmful behaviours and abuse” and says that the chapter is “often used as a means of silencing victims”.",
+      "fix": "zh: “有人打你、威胁你、侵犯你、控制你，或者骗你的钱，这是伤害”。 en: “If someone beats, threatens, molests or controls you, or cheats you of money, this is harm”."
+    },
+    {
+      "kind": "scripture",
+      "severity": "warn",
+      "where": "body, section 4",
+      "quote": "还是不行，就告诉教会（太 18:17）。 / If that does not help either, tell the church (Matthew 18:17).",
+      "problem": "Only the first half of the verse is told. The second half is a hard saying about a person who will not listen to the church either. A new believer who opens the verse meets it with no help, and could treat the other person as shut out on his own authority.",
+      "evidence": "Matthew 18:17 goes on: if he refuses to hear the church also, “let him be to you as a Gentile or a tax collector” (若是不听教会，就看他像外邦人和税吏一样).",
+      "fix": "Add one sentence. zh: “这一节后半句讲到连教会也不听的人。这由教会一起处理，你不用一个人决定。” en: “The rest of the verse speaks of someone who will not listen even to the church. That is for the church to deal with together, and you need not decide it alone.”"
+    }
+  ]
+}

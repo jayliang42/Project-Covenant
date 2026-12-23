@@ -1,0 +1,15 @@
+{
+  "lesson": "new/146-joining-a-church",
+  "answers": {"1": "B", "2": "C", "3": "B"},
+  "findings": [
+    {
+      "kind": "zh-en",
+      "severity": "warn",
+      "where": "quiz 2, explanation",
+      "quote": "同一位彼得叫长老不可贪财，不可辖制人。 / Peter tells elders not to be greedy and not to lord it over people.",
+      "problem": "The Chinese says “the same Peter”; the English does not. The words that the leader quotes just before are from Hebrews 13:17, so a Chinese reader can take it that Peter wrote Hebrews.",
+      "evidence": "In the question the leader quotes only Hebrews 13:17. Nothing that Peter said comes before “同一位”.",
+      "fix": "zh: 彼得叫长老不可贪财，不可辖制人。 / en: no change."
+    }
+  ]
+}

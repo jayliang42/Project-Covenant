@@ -1,0 +1,15 @@
+{
+  "lesson": "new/10-finding-a-church",
+  "answers": {"1": "C", "2": "A", "3": "A"},
+  "findings": [
+    {
+      "kind": "quiz",
+      "severity": "warn",
+      "where": "quiz 1, the option that begins “都可以 / Either is fine”",
+      "quote": "都可以，圣经没有讲过教会里的钱 / Either is fine, since the Bible never speaks of money in churches",
+      "problem": "The question asks about one answer, so “Either” and “都可以” refer to nothing. The reader has to guess what is meant.",
+      "evidence": "The question: “这个回答怎么样？ / what about this answer?” Only one answer is given in it.",
+      "fix": "zh: 没有关系，圣经没有讲过教会里的钱 / en: It does not matter, since the Bible never speaks of money in churches"
+    }
+  ]
+}

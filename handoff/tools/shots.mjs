@@ -1,0 +1,6 @@
+// shots.mjs base outdir slug,.. : pictures of the start and of every stop
+import {launch,graphics} from './browser.mjs';import fs from 'node:fs';
+const [,,base,out,list]=process.argv;fs.mkdirSync(out,{recursive:true});const b=await launch(graphics);
+await Promise.all(list.split(',').map(async s=>{const c=await b.newContext({viewport:{width:1100,height:640},reducedMotion:'reduce',serviceWorkers:'block'});const p=await c.newPage();const err=[];p.on('pageerror',e=>err.push(e.message.slice(0,160)));p.on('console',m=>['error','warning'].includes(m.type())&&err.push(m.text().slice(0,200)));
+await p.addInitScript(()=>{globalThis.sceneCheck=true});await p.goto(base+s+'/');await p.waitForFunction(()=>document.querySelector('#start')?.disabled===false,null,{timeout:25000}).catch(()=>err.push('NOT READY'));await p.waitForTimeout(700);await p.screenshot({path:`${out}/${s}-00.png`});await p.click('#start');let i=1;for(;i<14;i++){await p.waitForTimeout(1500);await p.screenshot({path:`${out}/${s}-${String(i).padStart(2,'0')}.png`});await p.keyboard.press('ArrowRight')}
+console.log(s,'mode',await p.evaluate(()=>document.body.dataset.mode),'errors',JSON.stringify(err));await c.close()}));await Promise.race([b.close(),new Promise(r=>setTimeout(r,2000))]);process.exit(0);

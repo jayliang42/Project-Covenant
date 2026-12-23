@@ -1,0 +1,7 @@
+{"lesson": "new/107-1-peter-part-1", "answers": {"1": "B", "2": "C", "3": {"1": "d", "2": "b", "3": "a", "4": "c"}}, "findings": [
+  {"kind": "quiz", "severity": "warn", "where": "quiz 2, option C and explanation",
+   "quote": "也照常孝敬他们 / and go on caring for them; 4:3 举了一些例子 / 4:3 gives some examples",
+   "problem": "The question is set on the day of the ancestor rites, but neither the key nor the explanation says that taking part in the rites is a separate question. In a Chinese family 照常孝敬 can be heard as 'go on with the rites as before'; the English 'caring for them' does not carry that sense. The explanation points to 4:3 for examples without saying that its list ends with idolatry, which is the point a young believer will ask about.",
+   "evidence": "1 Peter 4:3 ends its list with 拜偶像 / idolatries; 1:18; the wording of option C in the two languages",
+   "fix": "Option C zh: 先私下告诉父母他信什么，也照常关心、照顾他们. Add to the explanation, zh: 祭祖的时候哪些事可以做，要另外想清楚；4:3 也提到拜偶像。 en: Which parts of the rites he can join is a separate question to think through; 4:3 also names idolatry. Point to the lesson on ancestor rites if the app has one."}
+]}

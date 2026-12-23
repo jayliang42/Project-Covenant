@@ -1,0 +1,51 @@
+{
+  "lesson": "new/71-preparing-for-communion",
+  "answers": {"1": "C", "2": "A", "3": "B"},
+  "findings": [
+    {
+      "kind": "scripture",
+      "severity": "error",
+      "where": "body, section 2, first paragraph",
+      "quote": "保罗接着说，“不按理”吃喝的人得罪主，是吃喝自己的罪（林前 11:27、29）。 / Paul goes on to say that whoever eats and drinks in an unworthy way sins against the Lord, and eats and drinks judgment to himself (1 Corinthians 11:27, 29).",
+      "problem": "Verse 29 gives a condition for the judgment: not discerning the Lord's body. The lesson cites the verse, keeps the judgment and drops the condition, so the warning is wider than Paul's own sentence. In the Chinese Bible verse 29 does not contain 不按理 at all; its only condition is the one left out. The frightened reader for whom the section is written will find the missing words when he opens the verse. The traditions also read these words differently, and the lesson does not say so.",
+      "evidence": "1 Corinthians 11:29: 因为人吃喝，若不分辨是主的身体，就是吃喝自己的罪了 / ‘if he doesn’t discern the Lord’s body’. Two listed sources deal with the words: the Catechism 1385 quotes the verse for examining one's conscience before receiving Christ's body, and Influence (Assemblies of God) reads it as ‘failing to discern the body of Christ to which we all belong’.",
+      "fix": "zh: 保罗接着说，“不按理”吃喝的人得罪主；人吃喝的时候若不分辨主的身体，就是吃喝自己的罪（林前 11:27、29）。他写这话，是因为有人只顾自己吃，不理会挨饿的人。“主的身体”指什么，各教会的解释不同：有的说是圣餐里基督的身体，有的说是教会，就是同领圣餐的人。 / en: Paul goes on to say that whoever eats and drinks in an unworthy way sins against the Lord, and that a person who does not discern the Lord's body eats and drinks judgment to himself (1 Corinthians 11:27, 29). He wrote this because some thought of their own food and ignored those who were hungry. Churches explain “the Lord's body” differently: some say that it is the body of Christ in communion, and some say that it is the church, the people who share the meal."
+    },
+    {
+      "kind": "fact",
+      "severity": "warn",
+      "where": "body, section 3, Reformed",
+      "quote": "美国长老会说，心里有疑惑的人也可以来。 / The Presbyterian Church (U.S.A.) says that even those who doubt may come.",
+      "problem": "The section answers ‘who may receive’, but this line gives only the word to those who doubt. The church's own rule says whom it invites: the baptized. A reader who is not baptized yet would think that nothing is asked here. ‘Reformed’ also stands for one church body, while the Lutheran line says that churches differ.",
+      "evidence": "Book of Order 2025-2027 (listed source), G-1.0404: ‘The invitation to the Lord's Supper is extended to all who have been baptized’, a privilege for those ‘who come in faith, repentance, and love’. W-3.0409: those who come and are not yet baptized are offered the bread and cup and are invited to prepare for baptism; even those who doubt may come.",
+      "fix": "zh: **改革宗**：各教会不同。美国长老会邀请受过洗的人，也说心里有疑惑的人可以来。 / en: **Reformed**: Churches differ. The Presbyterian Church (U.S.A.) invites those who have been baptized, and says that even those who doubt may come."
+    },
+    {
+      "kind": "scripture",
+      "severity": "warn",
+      "where": "body, section 2, third paragraph",
+      "quote": "保罗说，那里有人因此生病、去世 / Paul says that for this reason some in Corinth were ill and some had died",
+      "problem": "Paul says that there were many. The lesson makes the number smaller. A reader who fears this verse will notice that when he looks it up, and will trust the comfort less.",
+      "evidence": "1 Corinthians 11:30: 有好些软弱的与患病的，死的也不少 / ‘many among you are weak and sickly, and not a few sleep’.",
+      "fix": "zh: 保罗说，那里有好些人因此生病，去世的也不少；主管教他们，免得他们被定罪 / en: Paul says that for this reason many in Corinth were weak and ill and not a few had died, and that the Lord disciplined them so that they would not be condemned"
+    },
+    {
+      "kind": "tone",
+      "severity": "warn",
+      "where": "quiz 3, explanation",
+      "quote": "她可以把这件事告诉牧者，照样来领。 / She can tell the pastor about it, and she may still come to communion.",
+      "problem": "The lesson cannot promise this. It has just said that several churches receive only their own members or people baptized in a certain way, and we do not know Mei's church. What can be said is that these two verses do not keep her away.",
+      "evidence": "Section 3 of the same lesson, ‘Who may receive’.",
+      "fix": "zh: 她可以把这件事告诉牧者。这两节没有拦阻她领圣餐。 / en: She can tell the pastor about it. These two verses do not keep her from communion."
+    },
+    {
+      "kind": "tone",
+      "severity": "warn",
+      "where": "body, section 5, first paragraph",
+      "quote": "安静一会儿，把心里的事告诉神。 / Be quiet for a moment and tell God what is on your heart.",
+      "problem": "The section says how to prepare, and it does not mention that some churches ask people to fast first. A Catholic reader misses a rule of his church, and someone who is ill does not learn that he should ask about it.",
+      "evidence": "Catechism 1387 (listed source, 1384-1401): the faithful should observe the fast required in their Church.",
+      "fix": "Add one sentence. zh: 有些教会，例如天主教，请人领圣餐以前先禁食一段时间；生病、吃药或者怀孕的人先问神父。 / en: Some churches, the Catholic Church for example, ask people to fast for a time before communion. If you are ill, take medicine or are pregnant, ask the priest first."
+    }
+  ]
+}

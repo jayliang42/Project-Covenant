@@ -1,0 +1,33 @@
+{
+  "lesson": "new/76-preparing-for-baptism",
+  "answers": {"1": "C", "2": "A", "3": "C"},
+  "findings": [
+    {
+      "kind": "sensitive",
+      "severity": "error",
+      "where": "body, section 4, last paragraph",
+      "quote": "悄悄告诉一个可靠的大人。有人打你，就找援助受害者的机构；紧急时报警。 / Quietly tell an adult you can rely on. If someone beats you, turn to an organization that helps victims, and in an emergency call the police.",
+      "problem": "The same paragraph speaks to a reader whom baptism would bring to court (吃官司). For that reader the police may be the danger, and the lesson sends him to them without a caution. It also does not say that the adult must be someone who will not pass the matter on to the family.",
+      "evidence": "The paragraph itself names being taken to court as one of the dangers. Two lessons of the same path already give the caution: new/110-thanks-at-meals (‘If calling the police is dangerous where you live, turn first to someone you trust, or to an organization that helps victims’ and ‘a reliable person who will not report it back’) and new/36-reading-and-praying-at-home (‘可靠、不会传话的人’, ‘报警也有危险，就先找这样的机构’).",
+      "fix": "zh: 悄悄告诉一个可靠、不会传话的大人。有人打你，就找援助受害者的机构；情况紧急，先到安全的地方，再报警。如果在你那里报警也有危险，就先找你信任的人或者这样的机构。 / en: Quietly tell an adult you can rely on, who will not pass it on. If someone beats you, turn to an organization that helps victims. In an emergency, get to a safe place and then call the police. If calling the police is dangerous where you live, turn first to someone you trust or to such an organization."
+    },
+    {
+      "kind": "tone",
+      "severity": "warn",
+      "where": "body, section 4, second paragraph",
+      "quote": "天主教说，洗礼是得救所必需的；慕道者受洗前去世，神也拯救他。 / The Catholic Church says that baptism is necessary for salvation, and also that God saves a person who was preparing for baptism and died first.",
+      "problem": "The Catechism states the necessity with a limit and adds that God is not bound by his sacraments. The lesson drops both. The next paragraph is for someone who must wait because of danger, and that reader meets ‘necessary for salvation’ without the words that the Catholic Church itself sets beside it.",
+      "evidence": "Catechism 1257 (listed source): necessary for those to whom the Gospel has been proclaimed and who have had the possibility of asking for the sacrament; God himself is not bound by his sacraments. The lesson's own note on this source keeps the limit; the body does not.",
+      "fix": "zh: 天主教说，听过福音、又能求洗的人，需要受洗才能得救。它也说，神自己不受圣事的限制；慕道者还没有受洗就去世，神也拯救他。 / en: The Catholic Church says that baptism is necessary for the salvation of those who have heard the gospel and are able to ask for it. It also says that God himself is not bound by the sacraments, and that he saves a person who was preparing for baptism and died first."
+    },
+    {
+      "kind": "tone",
+      "severity": "warn",
+      "where": "body, section 3, first paragraph",
+      "quote": "许多浸信会看洗礼是信徒自己认信的行动，所以可能请你先受浸，再作会友。 / Many Baptists see baptism as the act of a believer who confesses faith, so they may ask you to be immersed before you become a member.",
+      "problem": "Three churches are reported as saying that a person is baptized once. Placed after them, the Baptists look as if they baptize a second time. The Baptist view is that the baptism of an infant is not yet baptism, so in their eyes the immersion is the first one. Without this, a Baptist reader does not find his own reason here, and a person baptized as a baby does not learn why he is asked.",
+      "evidence": "Baptist Faith and Message, Article VII (listed source): Christian baptism is the immersion of a believer in water. Declaration of Principle (listed source): immersion of those who have professed repentance and faith.",
+      "fix": "zh: 许多浸信会说，洗礼是信徒自己认信的行动。在他们看来，给婴孩施的还不是这样的洗礼，所以信了以后受浸不算第二次。他们可能请你先受浸，再作会友。 / en: Many Baptists say that baptism is the act of a believer who confesses faith. In their view the baptism of a baby is not yet that baptism, so to be immersed after coming to faith is not a second one. They may ask you to be immersed before you become a member."
+    }
+  ]
+}

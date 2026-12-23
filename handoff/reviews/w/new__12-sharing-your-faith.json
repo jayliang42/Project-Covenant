@@ -1,0 +1,30 @@
+{
+  "lesson": "new/12-sharing-your-faith",
+  "answers": {"1": "C", "2": "C", "3": "C"},
+  "findings": [
+    {"kind": "tone", "severity": "warn",
+     "where": "body, section 4 (When it is dangerous to speak)",
+     "quote": "没有开口，还不是不认他。 / To keep silent is not yet to deny him.",
+     "problem": "“还不是 / not yet” tells a frightened reader that silence is a step on the way to denial, and this is pressure. The sentence is also given as a plain fact beside Matthew 10:33, while the verse does not speak about silence at all.",
+     "evidence": "Matthew 10:33 speaks of a person who denies Jesus before others. Ten verses earlier Jesus tells the same disciples to flee (Matthew 10:23). John 19:38 calls Joseph of Arimathea a disciple of Jesus, though a secret one because he was afraid.",
+     "fix": "这一节说的是不认他的人，没有说暂时不开口就是不认他。 / This verse speaks of people who deny him. It does not say that keeping silent for a time is the same as denying him."},
+    {"kind": "sensitive", "severity": "warn",
+     "where": "body, section 4; quiz 3, explanation",
+     "quote": "在有些家庭和地方，说出来会挨打、丢工作，或者被抓。你可以先不说。 / In some families and places, people who speak are beaten, lose their work, or are arrested. You may say nothing for now.",
+     "problem": "The section and quiz 3 describe a family that threatens to beat the reader. The only help named is a reliable believer. A reader who is already threatened or beaten finds no word about getting to safety or about an organization that helps victims.",
+     "evidence": "The finished lessons 76 (section 5) and 10 (section 4) give this for the same danger: get to a safe place, call the police, or turn to someone you trust or an organization that helps victims where calling the police is dangerous.",
+     "fix": "Add to section 4: 有人打你或者威胁你，先到安全的地方，再找信得过的人或者帮助受害者的机构。 / If someone beats or threatens you, first get to a safe place, then turn to someone you trust or to an organization that helps victims."},
+    {"kind": "scripture", "severity": "warn",
+     "where": "body, section 4; quiz 3, explanation",
+     "quote": "耶稣叫门徒灵巧像蛇 / Jesus told his disciples to be wise as serpents",
+     "problem": "Only half of the saying is given, both times. The other half guards against reading it as leave to deceive people.",
+     "evidence": "Matthew 10:16: 灵巧像蛇，驯良像鸽子 / wise as serpents, and harmless as doves.",
+     "fix": "耶稣叫门徒灵巧像蛇，驯良像鸽子，受逼迫就逃 / Jesus told his disciples to be wise as serpents and harmless as doves, and to flee when they were persecuted"},
+    {"kind": "zh-en", "severity": "warn",
+     "where": "body, section 5",
+     "quote": "又把羊托付给他 / gave his sheep into Peter's care again",
+     "problem": "The Chinese 又 most naturally reads “and also”. The English “again” says that Jesus had given Peter the sheep before, and the cited verses do not say this.",
+     "evidence": "John 21:15-17: Jesus tells Peter to feed and tend his sheep; no earlier charge is mentioned.",
+     "fix": "English: he met Peter and gave his sheep into Peter's care. The Chinese can stay."}
+  ]
+}

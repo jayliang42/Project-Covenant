@@ -1,0 +1,7 @@
+{"lesson": "new/102-1-john-part-1", "answers": {"1": "B", "2": "B", "3": "B"}, "findings": [
+  {"kind": "scripture", "severity": "warn", "where": "body, section 2:18-27, last paragraph",
+   "quote": "2:27 说，他们不用人教训。…… / 2:27 says that they do not need anyone to teach them.",
+   "problem": "Half of the verse is left out. 2:27 gives its own reason: the anointing they received from God stays in them and teaches them. The lesson explains the line only by 2:26 and never mentions the anointing, so a new reader meets the word (also in 2:20) without help, and the group leader in quiz 3 could use it.",
+   "evidence": "1 John 2:27 (恩膏 / anointing); 2:20",
+   "fix": "Add one sentence after the first. zh: 约翰的理由是，他们从主所受的恩膏住在他们心里，教训他们。 en: John's reason is that the anointing they received from God remains in them and teaches them."}
+]}

@@ -1,0 +1,134 @@
+{
+ "new/120-changing-churches": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "B"
+   }
+  }
+ },
+ "new/32-the-church-year": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "2": {
+    "type": "match",
+    "answer": {
+     "1": "b",
+     "2": "c",
+     "3": "a"
+    }
+   },
+   "3": {
+    "type": "choice",
+    "answer": "A"
+   }
+  }
+ },
+ "new/33-recognizing-false-teaching": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "C"
+   }
+  }
+ },
+ "new/38-conflict-in-church": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "C"
+   }
+  }
+ },
+ "new/48-hurt-in-church": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "B"
+   }
+  }
+ },
+ "new/56-disagreeing-in-love": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "C"
+   }
+  }
+ },
+ "new/68-praying-for-leaders": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "A"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "C"
+   }
+  }
+ },
+ "new/88-generations-in-church": {
+  "quiz": {
+   "1": {
+    "type": "choice",
+    "answer": "B"
+   },
+   "2": {
+    "type": "choice",
+    "answer": "C"
+   },
+   "3": {
+    "type": "choice",
+    "answer": "C"
+   }
+  }
+ }
+}

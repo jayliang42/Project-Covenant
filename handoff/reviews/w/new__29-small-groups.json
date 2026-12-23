@@ -1,0 +1,18 @@
+{
+  "lesson": "new/29-small-groups",
+  "answers": {"1": "A", "2": "C", "3": "A"},
+  "findings": [
+    {"kind": "sensitive", "severity": "warn",
+     "where": "body, section 4 (Keeping confidences, and the exceptions)",
+     "quote": "有人正在受伤害，或者想结束自己的生命，就要找能保护他的人。 / If someone is being harmed, or is thinking of ending his life, find people who can protect him.",
+     "problem": "The rule makes no difference between a child and an adult. Someone who follows it may report an adult who is beaten at home without asking her, and word may reach the person who beats her. The section also does not say to tell the person whose confidence is being broken.",
+     "evidence": "The explanation of quiz 2 says that word getting out may put her in more danger, and that “you should tell Mei that you will do this.” The listed Methodist page says: “Don’t promise secrecy – instead, reassure them that you will help by passing the concern on in the right way.”",
+     "fix": "Add: 受伤害的是成年人，没有眼前的危险，就先问他想怎样做，再一起找人。受伤害的是孩子，就要告诉保护孩子的机构。要告诉别人以前，尽量先让他知道。 / If the person is an adult and there is no immediate danger, first ask what he or she wants, and look for help together. If a child is being harmed, tell people who protect children. Where you can, let the person know before you tell anyone."},
+    {"kind": "sensitive", "severity": "warn",
+     "where": "body, section 5 (When a group is used to control people)",
+     "quote": "告诉组外可靠的人，留着他发来的信息。 / Tell someone reliable outside the group, and keep the messages he has sent.",
+     "problem": "The paragraph before describes a leader who checks the reader's phone. Saved messages, and a message to someone outside, can then be seen by him. The advice needs this warning.",
+     "evidence": "The same section: “checks your phone” and “forbids you to tell outsiders”.",
+     "fix": "告诉组外可靠的人，把他发来的信息留一份在他看不到的地方。他会查你的手机，就当面说，或者用别人的电话。 / Tell someone reliable outside the group, and keep a copy of his messages where he cannot see it. If he checks your phone, speak in person or use someone else's phone."}
+  ]
+}

@@ -1,0 +1,17 @@
+{"lesson": "new/105-james-part-2", "answers": {"1": "B", "2": "C", "3": "C", "4": "A"}, "findings": [
+  {"kind": "scripture", "severity": "warn", "where": "body, sections 'Prayer for the sick' and 'When someone does not get well'",
+   "quote": "5:15 说“主必叫他起来” ... 病没有好也不证明他信心小 / 5:15 says, “the Lord will raise him up” ... this does not prove that the person's faith is small",
+   "problem": "Half verse. 5:15 begins with the prayer of faith that will save the sick person, and this is the half used to blame the sick. The lesson does not mention it, so the reader finds it alone. The lesson also draws 'does not prove small faith' with 'So' from 'If he has committed sins', which supports only the point about sin.",
+   "evidence": "James 5:15 (出于信心的祈祷 / the prayer of faith); the first half is quoted in CCC 1510, a listed source. James 5:14: the elders are the ones who pray.",
+   "fix": "Give the small-faith point its own reason. zh: 5:15 也说到“出于信心的祈祷”。祷告的是长老，雅各没有说病不好是因为病人信心小。 en: 5:15 also speaks of the prayer of faith. The elders are the ones who pray, and James does not say that a sick person stays ill because of small faith."},
+  {"kind": "tone", "severity": "warn", "where": "body, last paragraph",
+   "quote": "5:16 叫信徒彼此认罪。向谁说、说多少，你可以自己决定。 / 5:16 tells believers to confess to one another. You may decide whom you tell, and how much.",
+   "problem": "This is written as if it holds for all Christians. Catholics and Orthodox have confession to a priest as a sacrament, and for them whom to tell is not left wholly to the person. The lesson names their practice for anointing one paragraph earlier but is silent here.",
+   "evidence": "The packet itself: the traditions are named for anointing and not for confession, and no listed source covers confession",
+   "fix": "Keep the protection and add the practice, with a source. zh: 天主教和东正教也有向神父认罪的圣事。在小组里，没有人可以逼你说；向谁说、说多少，你可以自己决定。 en: Catholics and Orthodox also have a sacrament of confession to a priest. In a group nobody may force you to speak: you may decide whom you tell, and how much."},
+  {"kind": "scripture", "severity": "warn", "where": "body, section 5:1-12, second paragraph",
+   "quote": "所以忍耐的人也可以诉苦 / So patient people may complain too",
+   "problem": "A rule without its exception. In the same section James says not to complain against one another. A reader who has just read 5:9 will think that the lesson contradicts it.",
+   "evidence": "James 5:9 (你们不要彼此埋怨 / do not grumble against one another); Job 7:11 is said to God",
+   "fix": "zh: 所以忍耐的人也可以向神诉苦，也可以说出不公平的事。5:9 说的是信徒不要彼此埋怨。 en: So patient people may also complain to God, and they may speak of what is unjust. 5:9 is about believers grumbling against one another."}
+]}
