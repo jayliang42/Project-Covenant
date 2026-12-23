@@ -20,6 +20,7 @@ import { PARABLES } from './openings10.ts';
 import { WEEK } from './openings9.ts';
 import { FIRST } from './openings11.ts';
 import { SENT } from './openings12.ts';
+import { GUESTS } from './openings13.ts';
 
 export { TALL, WIDE, type Opening } from './openings-kit.ts';
 
@@ -353,6 +354,7 @@ const DRAWINGS: Record<string, () => Opening> = {
   ...WEEK,
   ...FIRST,
   ...SENT,
+  ...GUESTS,
 };
 export const OPENING_IDS = Object.keys(DRAWINGS);
 

@@ -3,14 +3,15 @@ title:
   zh: "圣经说的“罪”是什么意思？"
   en: "What does the Bible mean by “sin”?"
 summary:
-  zh: "中文的“罪”常让人想到犯法。圣经说的罪，指的是人和神的关系出了问题。本课看罪是什么，它带来什么后果。"
-  en: "The Chinese word for sin often makes people think of crime. In the Bible, sin means something has gone wrong in our relationship with God. This lesson looks at what sin is and what it leads to."
+  zh: "中文的“罪”常让人想到犯法。圣经用这个词，讲的是人和神的关系。这一课看它的意思，也看它给人带来什么。"
+  en: "The Chinese word for sin often makes people think of crime. In the Bible the word is about people and their relationship with God. This lesson looks at what it means and what it does to people."
 unit: invitation
 order: 1
-minutes: 9
+minutes: 6
 status: published
 review: checked
 art: lost-sheep
+steps: true
 scripture:
   - ref: 罗马书 3:23
     refEn: Romans 3:23
@@ -22,36 +23,42 @@ scripture:
     text:
       zh: "但你们的罪孽使你们与神隔绝；你们的罪恶使他掩面不听你们。"
       en: "But your iniquities have separated you and your God, and your sins have hidden his face from you, so that he will not hear."
-  - ref: 约翰一书 1:8-9
-    refEn: 1 John 1:8-9
-    text:
-      zh: "我们若说自己无罪，便是自欺，真理不在我们心里了。我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义。"
-      en: "If we say that we have no sin, we deceive ourselves, and the truth is not in us. If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness."
 reflect:
-  - { zh: "耶稣说最大的诫命是爱神和爱人。用这两条来衡量，你觉得自己做得怎样？", en: "Jesus said the greatest commandments are to love God and to love your neighbour. Measured by these two, how do you think you are doing?" }
-  - { zh: "保罗说：“我所愿意的善，我反不做；我所不愿意的恶，我倒去做。”你有过这样的经历吗？", en: "Paul wrote, “The good which I desire, I don’t do; but the evil which I don’t desire, that I practice.” Have you known that experience?" }
+  - { zh: "耶稣说最大的诫命是爱神和爱人。你怎样看这两条？", en: "Jesus said that the greatest commandments are to love God and to love other people. What do you think of these two?" }
+  - { zh: "“愧疚”和“羞耻”，你觉得有什么不同？答“我不知道”也可以。", en: "How would you describe the difference between guilt and shame? “I do not know” is a fine answer." }
 check:
-  - q: { zh: "《罗马书》3:23 说“世人都犯了罪”。这句话的下半句是什么？", en: "Romans 3:23 says “all have sinned.” How does the verse continue?" }
+  - q: { zh: "圣经说“世人都犯了罪”（罗 3:23）。圣经里的“罪”带有没射中目标的意思。基督徒这样说的时候，指的是什么？", en: "The Bible says that “all have sinned” (Romans 3:23). The word for sin there carries the sense of missing the mark. What do Christians mean when they say this?" }
+    section: 1
     options:
-      - { zh: "所以世人都要受罚，没有出路", en: "So everyone will be punished, with no way out" }
-      - { zh: "亏缺了神的荣耀", en: "And fall short of the glory of God" }
-      - { zh: "只有少数人例外", en: "With a few exceptions" }
+      - { zh: "每个人都触犯过国家的法律", en: "Everyone has broken the law of the land" }
+      - { zh: "没有人完全做到爱神和爱人", en: "No one has fully loved God and other people" }
+      - { zh: "每个人做的坏事都一样严重", en: "Everyone's wrongs are equally serious" }
     answer: 1
-    explain: { zh: "“亏缺”的意思是达不到。人被造是要反映神的荣耀，罪使人达不到这个目的。下一节接着说，人可以“蒙神的恩典……白白地称义”（罗 3:24）。", en: "To fall short is to fail to reach something. People were made to reflect God's glory, and sin keeps them from it. The next verse goes on to say people are “justified freely by his grace” (Romans 3:24)." }
-  - q: { zh: "耶稣说，恶念、凶杀、偷盗、妄证这些事是从哪里出来的？", en: "Where did Jesus say evil thoughts, murders, thefts, and false testimony come from?" }
+    explain: { zh: "耶稣说，最大的诫命是爱神，其次是爱人如己（太 22:37-39）。基督徒说人人都有罪，是说没有人完全做到这两条。", en: "Jesus said that the greatest commandment is to love God, and the second is to love your neighbor as yourself (Matthew 22:37-39). When Christians say that everyone has sinned, they mean that no one has fully done these two things." }
+  - type: match
+    q: { zh: "圣经讲到罪的几种样子。下面这些事，各是哪一种？", en: "The Bible speaks of several kinds of sin. Which kind is each of these?" }
+    section: 2
+    pairs:
+      - { left: { zh: "在法庭上作假见证", en: "Giving false testimony in court" }, right: { zh: "做了不该做的", en: "Doing what is wrong" } }
+      - { left: { zh: "帮得上受伤的人，却走开了", en: "Walking past a hurt person one could help" }, right: { zh: "没做该做的", en: "Leaving the good undone" } }
+      - { left: { zh: "暗暗盼着弟兄倒霉", en: "Secretly wishing harm on a brother" }, right: { zh: "心里的事", en: "In the heart" } }
+    explain: { zh: "作假见证是诫命禁止的（出 20:16）。知道该行善却不去行，也是罪（雅 4:17）。耶稣说，恶念从心里发出来（太 15:19）。", en: "A commandment forbids false testimony (Exodus 20:16). Knowing the good to do and not doing it is sin too (James 4:17). Jesus said that evil thoughts come out of the heart (Matthew 15:19)." }
+  - q: { zh: "《创世记》3 章里，那人和他妻子违背了神的命令，就藏在树木中。神接着做了什么（创 3:9）？", en: "In Genesis 3 the man and his wife disobey God's command and hide among the trees. What does God do next (Genesis 3:9)?" }
+    section: 3
     options:
-      - { zh: "从坏的环境", en: "From a bad environment" }
-      - { zh: "从人的心里", en: "From the heart" }
-      - { zh: "从不洁净的食物", en: "From unclean food" }
-    answer: 1
-    explain: { zh: "耶稣说：“因为从心里发出来的，有恶念、凶杀、奸淫、苟合、偷盗、妄证、谤讟”（太 15:19）。环境会影响人，但圣经说问题的根在人心里。", en: "Jesus said, “For out of the heart come evil thoughts, murders, adulteries, sexual sins, thefts, false testimony, and blasphemies” (Matthew 15:19). Surroundings affect people, but the Bible locates the root of the problem in the heart." }
-  - q: { zh: "按这一课，雅各书 4:17 说什么也是罪？", en: "According to this lesson, what does James 4:17 also call sin?" }
-    options:
-      - { zh: "知道行善，却不去行", en: "Knowing the good to do and not doing it" }
-      - { zh: "行善的时候让别人知道", en: "Letting others see your good deeds" }
-      - { zh: "为了得赏赐才去行善", en: "Doing good only to gain a reward" }
+      - { zh: "呼唤那人，问他在哪里", en: "He calls to the man and asks where he is" }
+      - { zh: "不理他们，离开了园子", en: "He ignores them and leaves the garden" }
+      - { zh: "叫他们先把自己洗干净", en: "He tells them to wash themselves first" }
     answer: 0
-    explain: { zh: "这一课列出罪的几种样子，其中一种是没做该做的。雅各说：“人若知道行善，却不去行，这就是他的罪了”（雅 4:17）。", en: "One kind of sin the lesson lists is failing to do what we should. James says that whoever knows the good he ought to do and does not do it sins (James 4:17)." }
+    explain: { zh: "神呼唤那人，对他说：“你在哪里？”（创 3:9）。后来他们要离开园子（创 3:23），但神先来找他们，和他们说话。", en: "God called to the man and said to him, “Where are you?” (Genesis 3:9). Later they had to leave the garden (Genesis 3:23), but first God came to them and spoke with them." }
+  - q: { zh: "耶稣和税吏、罪人一同吃饭，有人不满。耶稣说，健康的人用不着医生，有病的人才用得着（可 2:17）。他用这个比方说明什么？", en: "Jesus was eating with tax collectors and sinners, and some people objected. He said that the healthy have no need of a doctor, and the sick do (Mark 2:17). What was he explaining with this picture?" }
+    section: 5
+    options:
+      - { zh: "罪人应当先改好，再来见他", en: "Sinners should improve before they come to him" }
+      - { zh: "人生病都是因为自己犯了罪", en: "People fall ill because of their own sins" }
+      - { zh: "他来，就是要召这样的罪人", en: "He came to call sinners like these" }
+    answer: 2
+    explain: { zh: "耶稣接着说，他来是召罪人（可 2:17）。医生说出病情，是为了治病。这是一个比方，没有说生病是因为犯罪。有一次门徒问，一个人生来瞎眼是谁犯了罪，耶稣说，不是他，也不是他父母（约 9:3）。", en: "Jesus went on to say that he came to call sinners (Mark 2:17). A doctor names an illness in order to treat it. This is a comparison, and it does not say that illness comes from sin. When the disciples asked whose sin had made a man blind from birth, Jesus said it was neither his nor his parents' (John 9:3)." }
 further:
   - label: { zh: "神圣洁的爱与公义的忿怒（双语讲道研读笔记）", en: "God's Holy Love and Righteous Wrath (Bilingual Study)" }
     path: Bilingual_Notes/2026-02-25_Wednesday_Gods_Holy_Love_and_Righteous_Wrath.md
@@ -79,61 +86,48 @@ sources:
   - label: { zh: "圣奥古斯丁与原罪（美国东正教会）", en: "St. Augustine and Original Sin (Orthodox Church in America)" }
     url: "https://oca.org/questions/teaching/st.-augustine-original-sin"
     supports: { zh: "东正教的看法，以及和西方教会的不同", en: "The Orthodox view and how it differs from the West" }
-  - label: { zh: "罪（《圣安德鲁斯神学百科全书》）", en: "Sin (St Andrews Encyclopaedia of Theology)" }
-    url: "https://www.saet.ac.uk/Christianity/Sin"
-    kind: reference
-    supports: { zh: "奥古斯丁怎样阐发原罪的教义，以及各传统的不同讲法", en: "Augustine’s account of original sin and how traditions differ" }
-  - label: { zh: "荀子（斯坦福哲学百科）", en: "Xunzi (Stanford Encyclopedia of Philosophy)" }
-    url: "https://plato.stanford.edu/entries/xunzi/"
-  - label: { zh: "孟子（斯坦福哲学百科）", en: "Mencius (Stanford Encyclopedia of Philosophy)" }
-    url: "https://plato.stanford.edu/entries/mencius/"
 ---
 
 ## “罪”这个字 | The word “sin”
 
-听到“罪”，很多人会想到犯法、坐牢。“我没杀人放火，怎么是罪人？”这是很自然的反应。<br>
-When people hear the word “sin,” many think of crime and prison. “I haven't killed anyone or burned anything down. How am I a sinner?” That is a natural reaction.
+听到“罪”，很多人会想到犯法、坐牢。“我没杀人放火，怎么是罪人？”这样想很自然。<br>
+When people hear the word “sin,” many think of crime and prison. “I have not killed anyone or burned anything down. How am I a sinner?” It is natural to think so.
 
-圣经里常译作“罪”的希伯来文和希腊文词，带有“没有射中目标”的意思。人被造是要爱神、爱人，反映神的样子。罪就是没有达到这个目标。保罗说：“世人都犯了罪，亏缺了神的荣耀”（罗 3:23）。<br>
-The Hebrew and Greek words often translated “sin” in the Bible carry the sense of “missing the mark.” People were made to love God, love others, and reflect what God is like. Sin is falling short of that. Paul says, “All have sinned, and fall short of the glory of God” (Romans 3:23).
+圣经里常译作“罪”的希伯来文和希腊文词，带有“没射中目标”的意思。耶稣说，最大的诫命是爱神，其次是爱人如己（太 22:37-39）。基督徒相信，这就是人活着的目标。<br>
+The Hebrew and Greek words often translated “sin” in the Bible carry the sense of “missing the mark.” Jesus said that the greatest commandment is to love God, and the second is to love your neighbor as yourself (Matthew 22:37-39). Christians believe that this is the mark people were made for.
 
 ## 罪的几种样子 | What sin looks like
 
-- **做了不该做的**：说谎、偷窃、伤害人、奸淫。这是大家最容易想到的。<br>
-  **Doing what we should not**: lying, stealing, hurting others, adultery. These are what most people think of first.
-- **没做该做的**：看见有需要的人，转身走开。雅各说：“人若知道行善，却不去行，这就是他的罪了”（雅 4:17）。<br>
-  **Not doing what we should**: seeing someone in need and walking away. James writes, “To him therefore who knows to do good, and doesn’t do it, to him it is sin” (James 4:17).
-- **心里的事**：耶稣说，恶念、凶杀、偷盗都是“从心里发出来的”（太 15:19）。他还说，向弟兄动怒的人，和杀人的一样要受审判（太 5:21-22）。<br>
-  **What happens in the heart**: Jesus said evil thoughts, murders, and thefts come “out of the heart” (Matthew 15:19). He also said that anyone who is angry with his brother will face judgment, just as a murderer does (Matthew 5:21–22).
-- **把别的东西放在神的位置上**：钱、成就、别人的认可、甚至家人，都可能成了人活着最看重的东西。圣经把这叫作拜偶像。<br>
-  **Putting something else in God's place**: money, success, approval, even family can become what a person lives for most. The Bible calls this idolatry.
+- **做了不该做的**，例如说谎、偷窃、伤害人。<br>
+  **Doing what is wrong**, such as lying, stealing and hurting others.
+- **没做该做的**。耶稣讲过一个故事：有人被强盗打伤，躺在路上，两个人看见他，都从那边过去了（路 10:30-32）。<br>
+  **Leaving the good undone**. Jesus told a story of a man whom robbers left wounded on the road, and two people saw him and passed by on the other side (Luke 10:30-32).
+- **心里的事**，例如恶念。耶稣说，它们从人的心里发出来（太 15:19）。<br>
+  **What is in the heart**, such as evil thoughts. Jesus said that they come out of the heart (Matthew 15:19).
+
+圣经也说，人会把别的东西放在神的位置上。保罗说，贪婪就和拜偶像一样（西 3:5）。<br>
+The Bible also says that people put other things in God's place. Paul says that greed is idolatry (Colossians 3:5).
 
 ## 罪从哪里来 | Where sin came from
 
-创世记说，神“照着自己的形像造人”，又看着一切所造的“都甚好”（创 1:27，31）。罪是后来进入的。创世记 3 章讲人违背神的命令以后，就躲起来。亚当说：“我就害怕；因为我赤身露体，我便藏了”（创 3:10）。保罗说：“罪是从一人入了世界，死又是从罪来的；于是死就临到众人，因为众人都犯了罪”（罗 5:12）。<br>
-Genesis says God “created man in his own image” and saw that everything he had made “was very good” (Genesis 1:27, 31). Sin came in afterwards. Genesis 3 tells how, after disobeying God's command, the man hid. Adam said, “I was afraid, because I was naked; so I hid myself” (Genesis 3:10). Paul writes, “Sin entered into the world through one man, and death through sin; so death passed to all men, because all sinned” (Romans 5:12).
+《创世记》说，神看一切所造的都甚好（创 1:31）。后来那人亚当和他妻子违背了神的命令。他们听见神的声音，就藏在园里的树木中（创 3:6-8）。<br>
+Genesis says that God saw everything he had made, and it was very good (Genesis 1:31). Later the man, Adam, and his wife disobeyed God's command. When they heard God's voice, they hid among the trees of the garden (Genesis 3:6-8).
 
-基督教常把这叫作“原罪”：人一生下来就处在罪的影响之下。这个教义在西方主要由奥古斯丁阐发。至于亚当的罪怎样影响后人，各教会传统的讲法不完全一样。例如，信义宗的《奥格斯堡信条》说人生来就有罪，这本身就是罪，没有借着洗礼和圣灵重生的人会因此被定罪。天主教说，人生来失去了起初的圣洁，这不算各人自己犯的过错。东正教说，人承受亚当犯罪的后果，主要是死亡，并不承受他个人的罪责。也有基督徒把亚当夏娃的故事读成比喻。这些传统都同意：罪是普遍的，每个人都需要神的拯救。<br>
-Christians often call this “original sin”: every person is born under sin's influence. In the West the doctrine was developed above all by Augustine. Church traditions explain differently how Adam's sin affects his descendants. For example, the Lutheran Augsburg Confession says that people are born with sin, that this counts as sin in the full sense, and that it condemns those who are not born again through baptism and the Holy Spirit. The Catholic Church says that people are born without the holiness humanity had at first, and that this is not a fault each person has committed. The Orthodox Church says that people inherit the consequences of Adam's sin, chiefly death, and do not inherit his personal guilt. Some Christians read the story of Adam and Eve as a figurative account. These traditions agree that sin is universal and everyone needs God's rescue.
+基督徒相信，从那以后，人人都受到罪的影响。这叫“原罪”，各教会的讲法不同。信义宗的《奥格斯堡信条》说，人生来就带着它，它本身就是罪。天主教说，人生来缺少起初的圣洁，这不算他自己犯的过错。东正教说，人承受亚当犯罪的后果，不承受他个人的罪责。<br>
+Christians believe that sin has affected everyone since then. This is called “original sin,” and churches explain it differently. The Lutheran Augsburg Confession says that people are born with it and that it is itself sin. The Catholic Church says that people are born without the holiness of the beginning, and that this is not a fault of their own. The Orthodox Church says that people bear the consequences of Adam's sin and do not bear his personal guilt.
 
-亚当的反应也显出罪带来的两种感受：一种是做错事的愧疚，一种是想躲起来的羞耻。也有人感到羞耻，是因为别人伤害了他。那不是他的罪。新约说耶稣“轻看羞辱，忍受了十字架的苦难”（来 12:2）。福音既处理人的罪责，也处理人的羞耻。<br>
-Adam's response also shows two feelings that sin brings: the guilt of having done wrong, and the shame that makes people want to hide. Some people also feel shame because someone else has hurt them. That is not their sin. The New Testament says Jesus “endured the cross, despising its shame” (Hebrews 12:2). The gospel deals with both guilt and shame.
+## 愧疚和羞耻 | Guilt and shame
 
-## 人性本善还是本恶？ | Is human nature good or bad?
+神呼唤那人：“你在哪里？”那人说，他害怕，就藏了（创 3:9-10）。做错了事，人会愧疚，也会想躲起来。<br>
+God called to the man, “Where are you?” The man said that he was afraid and hid (Genesis 3:9-10). When people have done wrong, they may feel guilty, and they may want to hide.
 
-中国读者会想到孟子和荀子的争论。孟子认为人性善，人心里有恻隐、羞恶、辞让、是非“四端”，好好培养就能成德。荀子写《性恶》篇，说“人之性恶，其善者伪也”。他说的“伪”是人为的努力：人生来好利，顺着本性走就会争夺，所以要靠圣王的礼义和老师的教化来改变本性。两人都认为人人可以成为善人，也都认为需要下功夫。<br>
-Chinese readers will think of the debate between Mencius and Xunzi. Mencius held that human nature is good: the heart has “four beginnings” of compassion, shame, deference, and a sense of right and wrong, which grow into virtue when cultivated. Xunzi wrote a chapter titled “Human Nature Is Bad,” saying, “Human nature is bad; what is good in people is artifice.” By “artifice” he meant deliberate human effort: people are born fond of profit, and following that nature leads to strife, so it must be transformed through the rituals of the sage kings and the teaching of a teacher. Both thinkers held that anyone can become good, and both held that it takes effort.
+也有人感到羞耻，是因为别人伤害了他。那不是他的罪，错在伤害他的人。<br>
+Some people feel shame because someone else has hurt them. That is not their sin, and the fault lies with the one who hurt them.
 
-圣经的看法和两人都有相通的地方，也有不同。和孟子相通的是：人是照神的形像造的，人有尊严，也有良心。和荀子相通的是：人心有一种往坏处去的倾向，“人心比万物都诡诈”（耶 17:9）。保罗也说：“我所愿意的善，我反不做；我所不愿意的恶，我倒去做”（罗 7:19）。不同的地方在出路：圣经说，单靠修身和教化改不了人心，需要神亲自更新。神应许：“我也要赐给你们一个新心，将新灵放在你们里面”（结 36:26）。<br>
-The Bible has points in common with both, and points of difference. With Mencius it shares this: people are made in God's image, and they have dignity and a conscience. With Xunzi it shares this: the human heart leans toward wrong. “The heart is deceitful above all things” (Jeremiah 17:9). Paul also says, “The good which I desire, I don't do; but the evil which I don't desire, that I practice” (Romans 7:19). The difference lies in the way out. The Bible says that self-cultivation and teaching alone cannot change the heart; God himself must renew it. God promises, “I will also give you a new heart, and I will put a new spirit within you” (Ezekiel 36:26).
+## 圣经为什么讲罪 | Why the Bible speaks of sin
 
-## 罪带来什么 | What sin leads to
+先知以赛亚说，罪使人与神隔绝（赛 59:2）。先知是替神说话的人。圣经讲罪，也讲神怎样叫人回来。<br>
+The prophet Isaiah says that sins have separated people from God (Isaiah 59:2). A prophet is a person who speaks for God. The Bible speaks of sin, and it also tells how God calls people back.
 
-先知以赛亚说：“你们的罪孽使你们与神隔绝”（赛 59:2）。罪最根本的后果，是人和神的关系断了。从这里又带出别的破裂：人和人互相伤害，人心里不安、羞愧。圣经还说：“罪的工价乃是死”（罗 6:23）。<br>
-The prophet Isaiah says, “Your iniquities have separated you and your God” (Isaiah 59:2). The deepest result of sin is a broken relationship with God. Other breaks follow from it: people hurt one another, and people feel restless and ashamed inside. The Bible also says, “The wages of sin is death” (Romans 6:23).
-
-这些话听起来很重。圣经讲罪，目的是带人回到神那里。约翰写道：“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪，洗净我们一切的不义”（约壹 1:9）。耶稣说：“康健的人用不着医生，有病的人才用得着”（可 2:17）。<br>
-These are heavy words. The Bible speaks about sin in order to bring people back to God. John writes, “If we confess our sins, he is faithful and righteous to forgive us the sins, and to cleanse us from all unrighteousness” (1 John 1:9). Jesus said, “Those who are healthy have no need for a physician, but those who are sick” (Mark 2:17).
-
-医生说出病情，是为了治病。下一课讲的是圣经给的出路：恩典。<br>
-A doctor names the illness in order to treat it. The next lesson is about the way out the Bible offers: grace.
+有一次，耶稣和许多税吏、罪人一同吃饭。税吏是替官府收税的人，常被人看不起。有人问，他为什么和这样的人吃喝（可 2:15-16）。耶稣说：“康健的人用不着医生，有病的人才用得着”（可 2:17）。<br>
+Once Jesus was eating with many tax collectors and sinners. Tax collectors worked for the rulers, and people often looked down on them. Some asked why he ate and drank with such people (Mark 2:15-16). Jesus said, “Those who are healthy have no need for a physician, but those who are sick” (Mark 2:17).
