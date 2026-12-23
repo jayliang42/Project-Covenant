@@ -54,7 +54,7 @@ Until a person has reviewed a lesson, an agent that did not write it reviews it.
 在有人审过一课之前，先由一个没有写这一课的 agent 来审。这不会让一课变成 `reviewed`；这个值仍然表示有人读过。
 
 - The reviewer gets the passage, the lesson and the quiz without its key. It answers the quiz first, and `tools/review_packet.py` compares its answers with the key. It then checks the six points above and files findings with the verse or source for each.<br>审的 agent 拿到经文、课文和没有答案的测验。它先做题，`tools/review_packet.py` 把它的答案和标准答案对照。然后它照上面六条检查，每个问题都写出经节或来源。
-- Every changed lesson is reviewed before its pull request is merged. A lesson on a sensitive topic is merged only when the review has no error and no open item.<br>每一课改动以后，PR 合并之前都要审。敏感题目的课，审阅没有错误、也没有未决事项，才能合并。
+- Every changed lesson is reviewed before its pull request is merged. A lesson on a sensitive topic is merged only when the review has no error and no open item, and the maintainer has then reviewed the lesson. Merging publishes it.<br>每一课改动以后，PR 合并之前都要审。敏感题目的课，要等审阅没有错误、也没有未决事项，维护者又审过，才能合并。合并就是上线。
 - `tools/review_bench.py` plants known errors in copies of lessons and counts how many the reviewer finds. The results are in [agent-reviews.md](../docs/maintenance/agent-reviews.md).<br>`tools/review_bench.py` 在课文的副本里埋进已知的错误，数审的 agent 找出了几个。成绩记在 [agent-reviews.md](../docs/maintenance/agent-reviews.md)。
 - What two reviewers cannot settle goes to [review-queue.md](../docs/maintenance/review-queue.md).<br>两个审的 agent 定不下来的事，记进 [review-queue.md](../docs/maintenance/review-queue.md)。
 
