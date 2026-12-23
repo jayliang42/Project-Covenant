@@ -44,7 +44,7 @@ const chariot = (pen: Pen) => [
 export function naaman(): Sheet {
   const [CX, CY] = [160, 146];
   // One thread runs outward from him in seven turns, like the rings on the water after each time.
-  const ringAt = (turns: number): P => { const a = (90 + turns * 360) * RAD; const r = 32 + turns * 16.4; return [CX + Math.cos(a) * r, CY + Math.sin(a) * r * 0.5]; };
+  const ringAt = (turns: number): P => { const a = (90 + turns * 360) * RAD; const r = 32 + turns * 16.4; return [CX + Math.cos(a) * r, CY + Math.sin(a) * r * 0.42]; };
   const ring = (k: number) => thread(Array.from({ length: 34 }, (_, i) => ringAt(k - 1 + i / 33)), { w: 2.9, taper: k === 1 || k === 7 ? 0.4 : 0.05 });
   /** What is under the water cannot be seen, also while he goes down. */
   const body = (ill: boolean) => `<g clip-path="url(#a4-over)"><g class="a4-dip">${at(CX, CY, again(ill ? 'a4-ill' : 'a4-well', 0, 0))}</g></g>`;
@@ -78,7 +78,7 @@ export function naaman(): Sheet {
     walk: t('和他一起下水', 'Go down with him'),
     title: t('约旦河里七回', 'Seven times in the Jordan'),
     lead: t('先知叫乃缦在约旦河里沐浴七回，就必洁净。乃缦来到河边。', 'The prophet has told Naaman to wash in the Jordan seven times, and he will be clean. Naaman comes to the river.'),
-    note: t('经文写他沐浴七回，然后写他洁净了。前六回以后他的皮肤怎样，经文没有写，图上画成没有变化。经文也没有描写他的皮肤，斑点只是示意。', 'The text says that he dipped himself seven times, and then that he was clean. It does not say how his skin was after the first six times; the drawing shows no change. It does not describe his skin either, so the patches only give an idea.'),
+    note: t('经文写他沐浴七回，然后写他洁净了。前六回以后他的皮肤怎样，经文没有写，图上画成没有变化。这一节也没有描写他的皮肤，斑点只是示意。岸上的人和车马有多少，乃缦穿什么，经文也没有写。这是神那一次医治乃缦的方式，不是治皮肤病的方法。生病的人仍然应当看医生。', 'The text says that he dipped himself seven times, and then that he was clean. It does not say how his skin was after the first six times; the drawing shows no change. This verse does not describe his skin either, so the patches only give an idea. The text does not say how many people, horses and chariots were on the bank, or what Naaman wore. This was how God healed Naaman that time. It is not a treatment for skin disease. People who are ill should still see a doctor.'),
     facts: [
       { name: t('第一回', 'Once'), text: t('他照着神人的话下到河里。还差六回。', 'He goes down, as the man of God said. Six more to go.'), refs: ['2 Kings 5:10-14'], ask: t('下到水里', 'Go down') },
       { name: t('第二回', 'Twice'), text: t('还差五回。', 'Five more to go.'), refs, ask: down },
@@ -143,11 +143,11 @@ export function dothan(): Sheet {
     walk: t('看城外有什么', 'Look out from the city'),
     title: t('仆人看见什么？', 'What does the servant see?'),
     lead: t('亚兰王要捉拿先知以利沙。以利沙在多坍城里。', 'The king of Syria wants to seize the prophet Elisha. Elisha is in the city of Dothan.'),
-    note: t('图上的两个人站在城墙上。经文没有说他们站在哪里，也没有说有多少火车火马。', 'In the drawing the two stand on the city wall. The text does not say where they stood, or how many chariots of fire there were.'),
+    note: t('图上只画了城的一边。敌军围着整座城，火车火马围绕以利沙。火车火马是火的战车和马，经文没有说有多少。经文也没有说两个人站在哪里。敌军的人数、山的样子和祷告的姿势都是猜的。', 'The drawing shows only one side of the city. The army was all around it, and the chariots of fire were around Elisha. The text does not say how many chariots of fire there were, or where the two men stood. The size of the army, the shape of the hill and the way Elisha prays are guesses.'),
     facts: [
       { name: t('夜间', 'By night'), text: t('亚兰王打发车马和大军来。他们夜间到了，围困那城。', 'The king sends horses, chariots and a great army. They come by night and surround the city.'), refs: ['2 Kings 6:14'], ask: t('夜里', 'That night') },
       { name: t('清早', 'Early in the morning'), text: t('仆人出去，看见车马军兵围困了城。他说：“哀哉！我主啊，我们怎样行才好呢？”', 'The servant goes out and sees the army around the city. He says, “Alas, my master! What shall we do?”'), refs: ['2 Kings 6:15'], ask: t('天亮了', 'Morning comes') },
-      { name: t('以利沙回答', 'Elisha answers'), text: t('“不要惧怕！与我们同在的比与他们同在的更多。”仆人还看不见。', '“Don’t be afraid; for those who are with us are more than those who are with them.” The servant cannot see them yet.'), refs: ['2 Kings 6:16'], ask: t('怎么办？', 'What shall they do?') },
+      { name: t('以利沙回答', 'Elisha answers'), text: t('“不要惧怕！与我们同在的比与他们同在的更多。”仆人还看不见与他们同在的是谁。', '“Don’t be afraid; for those who are with us are more than those who are with them.” The servant does not yet see who is with them.'), refs: ['2 Kings 6:16'], ask: t('怎么办？', 'What shall they do?') },
       { name: t('以利沙祷告', 'Elisha prays'), text: t('“耶和华啊，求你开这少年人的眼目，使他能看见。”', '“Yahweh, please open his eyes, that he may see.”'), refs: ['2 Kings 6:17'], ask: t('他们在哪里？', 'Where are they?') },
       { name: t('仆人看见了', 'The servant sees'), text: t('耶和华开他的眼目，他就看见满山有火车火马围绕以利沙。', 'Yahweh opens his eyes. He sees the mountain full of horses and chariots of fire around Elisha.'), refs: ['2 Kings 6:17'], ask: t('再看一次', 'Look again') },
     ],
@@ -167,6 +167,8 @@ const king = (arms: P[][]) => {
   const crown: P[] = [[-6.6, -55], [-7.4, -64], [-3.4, -60], [0, -66], [3.4, -60], [7.4, -64], [6.6, -55]];
   return solid([[-12, 0], [-10, -20], [-9, -38], [-4, -44], [4, -44], [9, -38], [10, -20], [12, 0]]) + dot(0, -51.4, 6.6) + wash('ochre', crown, false, [0, 0]) + edges([...crown, crown[0]], 1.3) + arms.map((a) => ink(a, { w: 4.6, taper: 0.1 })).join('');
 };
+/** Shaphan, facing left, with both hands forward. */
+const robedMan = () => solid([[-9, 0], [-8, -16], [-7, -32], [-3, -37], [3, -37], [7, -32], [8, -16], [9, 0]]) + dot(0, -42.6, 5.4) + ink([[-5, -32], [-11, -26], [-15, -25]], { w: 3.6, taper: 0.1 });
 const tablets = () => [-7, 7].map((x) => { const p: P[] = [[x - 6.4, 0], [x - 6.4, -13], [x - 3, -18], [x + 3, -18], [x + 6.4, -13], [x + 6.4, 0]]; return wash('paper', p, false, [0, 0]) + edges([...p, p[0]], 1.4) + [-12, -8, -4].map((y) => ink([[x - 3.6, y], [x + 3.4, y + 0.3]], 0.9)).join(''); }).join('');
 /** An open scroll. */
 const book = () => wash('paper', [[-15, -9], [15, -9], [15, 9], [-15, 9]], false, [0, 0]) + ink([[-15, -9], [15, -9.4]], 1.3) + ink([[-15, 9], [15, 9.4]], 1.3) + [-5, -1.6, 1.8, 5.2].map((y, i) => ink([[-10, y], [10 - (i % 2) * 5, y + 0.3]], 1)).join('') + [-16, 16].map((x) => ink([[x, -13], [x, 13]], { w: 4.4, taper: 0.15 })).join('');
@@ -185,40 +187,40 @@ export function reforms(): Sheet {
   const hill = (y: number) => { const p: P[] = [[-4, y - 8], [10, y - 24], [40, y - 33], [80, y - 34], [112, y - 22], [134, y]]; return wash('ochre', [...p, [-4, y]], false, [0, 0]) + ink(p, 1.7) + ink([[30, y - 14], [40, y - 18], [52, y - 15]], 0.9) + ink([[74, y - 12], [84, y - 16], [94, y - 12]], 0.9); };
   const high = (y: number) => at(30, y - 30, altar(), 1.1) + at(62, y - 33, pillar(), 1.05) + at(92, y - 30, pole(), 1.05);
   const ground = (y: number) => ink([[-4, y], [100, y + 1.4], [220, y], [324, y + 1]], 1.6);
-  const crowd = [[262, 0, 1.15], [276, 3, 1.25], [291, 0, 1.15], [305, 3, 1.25], [284, 12, 0.9], [269, 9, 1.3], [298, 11, 1.3]].map(([x, y, s]) => at(x, B + y, person(), s)).join('');
+  const crowd = [[281, 0, 1.15], [294, 2, 1.25], [308, 0, 1.15], [287, 10, 1.3], [301, 12, 0.9], [312, 11, 1.25]].map(([x, y, s]) => at(x, B + y, person(), s)).join('');
   const art = [
     `<defs>${store('a4-kin', family())}</defs>`,
-    hill(A), ground(A), `<g data-gone="1">${high(A)}</g>`, `<g data-gone="2">${at(150, A, serpent(), 1.1)}</g>`,
+    hill(A), ground(A), `<g data-gone="1">${high(A)}</g>`, `<g data-gone="2">${at(144, A, serpent(), 1.1)}</g>`,
     at(260, A, king([[[-8, -38], [-13, -26], [-9, -18]], [[8, -38], [16, -30], [24, -31]]]), 1.12),
     thread([[-4, A + 7], [60, A + 9], [140, A + 7], [240, A + 9], [300, A + 8]], { w: 3 }),
     step(3, at(299, A - 24, tablets(), 1.1) + ink([[282, A - 35], [290, A - 28], [294, A - 24]], { w: 4.4, taper: 0.2 })),
     // The years between the two kings: the thread is sewn in stitches.
-    step(4, stitches([[298, A + 8], [315, A + 12], [306, A + 24], [220, A + 26], [100, A + 25], [14, A + 28], [4, A + 44], [6, B - 60], [2, B + 4]], 2.6, 7, 6) + hill(B) + ground(B) + at(178, B, temple())),
-    step(4, `<g data-gone="8">${high(B)}</g><g data-gone="7">${at(178, B, pole(), 0.95)}${at(152, B + 4, jar(), 0.85)}${at(204, B + 4, altar(), 0.7)}</g>`),
-    step(5, thread([[-2, B + 7], [60, B + 9], [150, B + 8], [226, B + 9]], { w: 3 }) + at(234, B + 5, king([[[-8, -38], [-13, -28], [-8, -24]], [[8, -38], [13, -28], [8, -24]]]), 1.12) + at(234, B - 24, book(), 0.8)),
-    step(6, thread([[222, B + 9], [270, B + 17], [324, B + 16]], { w: 3 }) + crowd),
+    step(4, stitches([[298, A + 8], [315, A + 12], [306, A + 18], [220, A + 19], [100, A + 18], [14, A + 21], [4, A + 38], [6, B - 60], [2, B + 4]], 2.6, 7, 6) + hill(B) + ground(B) + at(178, B, temple())),
+    step(4, `<g data-gone="8">${high(B)}</g><g data-gone="7">${at(184, B - 1, pole().replace(/class="ink"/g, 'style="fill:#e9dfca"'), 0.75)}${at(171, B - 1, jar(), 0.72)}${at(204, B + 4, altar(), 0.7)}</g>`),
+    step(5, thread([[-2, B + 7], [60, B + 9], [150, B + 8], [226, B + 9]], { w: 3 }) + at(234, B + 5, king([[[-8, -38], [-13, -28], [-8, -24]], [[8, -38], [13, -28], [8, -24]]]), 1.12) + at(265, B + 5, robedMan(), 1) + `<g data-gone="6">${at(256, B - 20, book(), 0.6)}</g>`),
+    step(6, thread([[222, B + 9], [270, B + 17], [324, B + 16]], { w: 3 }) + at(234, B - 24, book(), 0.8) + crowd),
     step(9, [[42, 32], [120, 34], [198, 32], [276, 35]].map(([x, y]) => again('a4-kin', x, B + y)).join('')),
   ].join('');
   const knot = (x: number, y: number, n: number, zh: string, en: string): Label => ({ x, y, text: t(zh, en), side: 'c', knot: true, bare: true, facts: [n] });
   return {
     id: 'two-reforms', kind: 'sheet', w: 320, h: 264, whole: true, asks: true, art,
     labels: [
-      knot(116, 52, 1, '邱坛', 'the high places'), knot(149, 18, 2, '铜蛇', 'the bronze serpent'), knot(299, 40, 3, '诫命', 'the commandments'), knot(24, 142, 4, '又有了', 'back again'), knot(234, 140, 5, '一卷书', 'a book'), knot(292, 182, 6, '百姓', 'the people'), knot(178, 140, 7, '圣殿里', 'in the temple'), knot(118, 164, 8, '邱坛', 'the high places'), knot(81, 226, 9, '逾越节', 'the Passover'),
-      { x: 204, y: 58, text: t('希西家', 'Hezekiah'), side: 'c', kind: 'note' }, { x: 288, y: 142, text: t('约西亚', 'Josiah'), side: 'c', kind: 'note', facts: [5] },
+      knot(117, 60, 1, '邱坛', 'the high places'), knot(143, 18, 2, '铜蛇', 'the bronze serpent'), knot(299, 40, 3, '诫命', 'the commandments'), knot(24, 142, 4, '又有了', 'back again'), knot(234, 140, 5, '一卷书', 'a book'), knot(298, 185, 6, '百姓', 'the people'), knot(178, 140, 7, '圣殿里', 'in the temple'), knot(118, 164, 8, '邱坛', 'the high places'), knot(81, 226, 9, '逾越节', 'the Passover'),
+      { x: 195, y: 58, text: t('希西家', 'Hezekiah'), side: 'c', kind: 'note' }, { x: 288, y: 143, text: t('约西亚', 'Josiah'), side: 'c', kind: 'note', facts: [5] },
     ],
-    walk: t('一步一步看两位王', 'Follow the two kings'),
+    walk: t('一步一步看两位王', 'Look at the two kings step by step'),
     title: t('除掉的和恢复的', 'Taken away and restored'),
     lead: t('希西家和约西亚都作犹大王。这是希西家的时候：山上有邱坛，百姓向铜蛇烧香。', 'Hezekiah and Josiah were both kings of Judah. This is Hezekiah’s time: there are high places on the hills, and people burn incense to a bronze serpent.'),
-    note: t('图上只有一部分。历代志还写，希西家修理圣殿，又叫百姓守逾越节（代下 29:3；30:1）。约西亚也杀了邱坛的祭司（王下 23:20），图上没有画。经文记下这些事，没有叫今天的人照样做。', 'The drawing shows only a part. Chronicles adds that Hezekiah repaired the temple and called the people to keep the Passover (2 Chronicles 29:3; 30:1). Josiah also killed the priests of the high places (2 Kings 23:20); that is not drawn. The text records these events and does not tell people today to do the same.'),
+    note: t('图上的先后照列王纪下。历代志下 34:3-8 说，约西亚在得书以前已经开始除掉邱坛和偶像。历代志还写，希西家修理圣殿，又叫百姓守逾越节（代下 29:3；30:1）。约西亚也杀了撒马利亚各城邱坛的祭司（王下 23:19-20），图上没有画。经文记下这些事，没有叫今天的人照样做。柱像、亚舍拉像、圣殿的样子和人数都是猜的。经文没有说那时铜蛇还挂在杆子上。希西家手里的两块石版只代表诫命。逾越节是在耶路撒冷守的，图上只画了几家人和饼。', 'The order follows 2 Kings. 2 Chronicles 34:3-8 says that Josiah had begun to remove the high places and idols before the book was found. Chronicles also tells that Hezekiah repaired the temple and called the people to keep the Passover (2 Chronicles 29:3; 30:1). Josiah also killed the priests of the high places in the cities of Samaria (2 Kings 23:19-20); that is not drawn. The text records these events and does not tell people today to do the same. The shapes of the pillars, the Asherah and the temple, and the number of people, are guesses. The text does not say that the serpent was still on a pole. The two tablets in Hezekiah’s hand only stand for the commandments. The Passover was kept in Jerusalem; the drawing shows only a few families and bread.'),
     facts: [
       { name: t('邱坛', 'The high places'), text: t('希西家废去邱坛，毁坏柱像，砍下亚舍拉的木像。', 'Hezekiah removes the high places, breaks the pillars and cuts down the Asherah.'), refs: ['2 Kings 18:4'], ask: t('他除掉什么？', 'What does he remove?') },
       { name: t('铜蛇', 'The bronze serpent'), text: t('他打碎摩西所造的铜蛇，因为百姓向它烧香。', 'He breaks in pieces the bronze serpent that Moses had made, because the people burn incense to it.'), refs: ['2 Kings 18:4'], ask: t('还有呢？', 'What else?') },
       { name: t('诫命', 'The commandments'), text: t('他倚靠耶和华，谨守耶和华所吩咐摩西的诫命。', 'He trusts Yahweh and keeps the commandments that Yahweh gave Moses.'), refs: ['2 Kings 18:5-6'], ask: t('他谨守什么？', 'What does he keep?') },
       { name: t('又有了', 'Back again'), text: t('下一个王重新建筑邱坛，又在耶和华的殿里筑坛，立亚舍拉像。', 'The next king builds the high places again. He puts altars and an image of Asherah in Yahweh’s house.'), refs: ['2 Kings 21:3-7'], ask: t('他死了以后呢？', 'After he dies?') },
-      { name: t('一卷书', 'A book'), text: t('约西亚作王的时候，大祭司在殿里得了律法书。约西亚听见书上的话，就撕裂衣服。', 'When Josiah is king, the high priest finds the book of the law in the temple. Josiah hears its words and tears his clothes.'), refs: ['2 Kings 22:8-11'], ask: t('约西亚呢？', 'And Josiah?') },
+      { name: t('一卷书', 'A book'), text: t('大祭司在殿里得了律法书。书记沙番读给约西亚听，约西亚就撕裂衣服。', 'The high priest finds the book of the law in the temple. Shaphan the scribe reads it to Josiah, and he tears his clothes.'), refs: ['2 Kings 22:8-11'], ask: t('约西亚呢？', 'And Josiah?') },
       { name: t('念给众人听', 'Read to everyone'), text: t('王把约书念给百姓听，无论大小。他在耶和华面前立约，众民都服从这约。', 'He reads the book to all the people, small and great. He makes a covenant before Yahweh, and they all agree to it.'), refs: ['2 Kings 23:2-3'], ask: t('他怎样做？', 'What does he do?') },
-      { name: t('圣殿里', 'In the temple'), text: t('他叫人把为巴力和亚舍拉造的器皿搬出圣殿，又把亚舍拉搬出去，拆了院中的坛。', 'He has the vessels made for Baal and the Asherah carried out of the temple. He brings out the Asherah and breaks down the altars in the courts.'), refs: ['2 Kings 23:4-12'], ask: t('殿里的呢？', 'In the temple?') },
-      { name: t('各处的邱坛', 'The high places again'), text: t('他污秽邱坛，从迦巴直到别是巴，又打碎柱像，砍下木像。', 'He defiles the high places from Geba to Beersheba, breaks the pillars and cuts down the Asherah poles.'), refs: ['2 Kings 23:8-14'], ask: t('山上的呢？', 'On the hills?') },
+      { name: t('圣殿里', 'In the temple'), text: t('他叫人把别神巴力和亚舍拉的器皿搬出圣殿，又搬出亚舍拉，拆了院中的坛。', 'He clears out the vessels of the other gods Baal and Asherah, and the Asherah too. He breaks down the altars in the courts.'), refs: ['2 Kings 23:4-12'], ask: t('殿里的呢？', 'In the temple?') },
+      { name: t('各处的邱坛', 'The high places again'), text: t('他从迦巴到别是巴污秽邱坛，使人不能再用。他又打碎柱像，砍下亚舍拉的木像。', 'From Geba to Beersheba he defiles the high places, so that no one can use them. He breaks the pillars and cuts down the Asherah poles.'), refs: ['2 Kings 23:8-14'], ask: t('山上的呢？', 'On the hills?') },
       { name: t('逾越节', 'The Passover'), text: t('王吩咐众民，照约书上所写的守逾越节。', 'The king tells all the people to keep the Passover, as it is written in the book of the covenant.'), refs: ['2 Kings 23:21-23'], ask: t('恢复什么？', 'What is restored?') },
     ],
   };
