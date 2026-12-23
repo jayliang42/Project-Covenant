@@ -94,8 +94,8 @@ David accepted the food and killed no one (1 Samuel 25:35). The next morning, wh
 过了十天，耶和华击打拿八，他就死了（撒上 25:38）。这里说的是拿八一个人的事。经文没有说别人生病或者突然去世是神的惩罚。<br>
 About ten days later Yahweh struck Nabal, and he died (1 Samuel 25:38). This is about Nabal alone. The text does not say that other people's illness or sudden death is a punishment from God.
 
-大卫称颂神，因为神阻止了他行恶。后来他娶了亚比该为妻（撒上 25:39-42）。<br>
-David praised God for keeping him from doing evil. Later he took Abigail as his wife (1 Samuel 25:39-42).
+大卫听见拿八死了，就称颂神，因为神为他伸了冤，又阻止了他行恶。后来他娶了亚比该为妻（撒上 25:39-42）。<br>
+When David heard that Nabal was dead, he praised God for taking up his case and for keeping him from doing evil. Later he took Abigail as his wife (1 Samuel 25:39-42).
 
 ## 怒气和劝和 | Anger and making peace
 

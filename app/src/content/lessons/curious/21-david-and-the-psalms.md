@@ -119,8 +119,8 @@ David saw Bathsheba and was told that she was Uriah's wife. David still sent men
 大卫把乌利亚从战场召回来，叫他回家，乌利亚没有回去。许多读者认为，他想让人以为孩子是乌利亚的，经文没有写明。大卫后来写信给约押，使乌利亚在战场上被杀（撒下 11:6-17）。<br>
 David called Uriah back from the war and told him to go home, but Uriah did not go. Many readers think that David wanted people to believe the child was Uriah's, though the text does not say so. David then wrote to Joab and had Uriah killed in battle (2 Samuel 11:6-17).
 
-神差先知拿单去责备大卫杀了乌利亚、娶了他的妻子（撒下 12:9）。拿单没有责备拔示巴。大卫说：“我得罪耶和华了！”神赦免了他，可是祸患要从他家里兴起（撒下 12:11-13）。<br>
-God sent the prophet Nathan to rebuke David for killing Uriah and taking his wife (2 Samuel 12:9). Nathan spoke no word of blame against Bathsheba. David said, “I have sinned against Yahweh.” God forgave him, but trouble would rise up from his own house (2 Samuel 12:11-13).
+神差先知拿单去责备大卫杀了乌利亚、娶了他的妻子（撒下 12:9）。拿单没有责备拔示巴。他说，祸患要从大卫家里兴起。大卫说：“我得罪耶和华了！”拿单说，神已经除掉他的罪（撒下 12:11-13）。<br>
+God sent the prophet Nathan to rebuke David for killing Uriah and taking his wife (2 Samuel 12:9). Nathan spoke no word of blame against Bathsheba. He said that trouble would rise up from David's own house. David said, “I have sinned against Yahweh.” Nathan told him that God had put away his sin (2 Samuel 12:11-13).
 
 ## 诗篇 | The Psalms
 

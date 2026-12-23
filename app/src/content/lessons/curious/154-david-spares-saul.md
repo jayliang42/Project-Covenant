@@ -101,5 +101,5 @@ Saul admitted that he was wrong and asked David to come back (1 Samuel 26:21). D
 保罗说，不要自己伸冤，因为神说：“伸冤在我，我必报应”（罗 12:19）。大卫没有说扫罗待他是对的。他当面说出扫罗的错，却不亲手报复。<br>
 Paul says not to take revenge, because God says, “Vengeance belongs to me; I will repay” (Romans 12:19). David did not say that Saul was treating him rightly. He told Saul to his face what was wrong, and he took no revenge.
 
-不报复的人也可以离开危险。大卫逃离了扫罗。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
-A person who takes no revenge may still get away from danger. David fled from Saul. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help.
+不报复的人也可以离开危险，也可以报警。求助不是报复。大卫逃离了扫罗。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
+A person who takes no revenge may still get away from danger and may still go to the police. Asking for help is not revenge. David fled from Saul. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help.

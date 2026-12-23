@@ -58,16 +58,16 @@ check:
 
 ## 骂阵的人 | The challenger
 
-非利士人和以色列人隔着山谷对阵。非利士营里出来一个讨战的人，名叫歌利亚，身高六肘零一虎口（撒上 17:3-4）。他说，以色列人可以派一个人来和他战斗，输的一方就作另一方的仆人（撒上 17:8-10）。<br>
-The Philistines and Israel faced each other across a valley. A champion named Goliath came out of the Philistine camp. He was six cubits and a span tall (1 Samuel 17:3-4). He said that Israel could send one man to fight him, and that the losing side would serve the other (1 Samuel 17:8-10).
+非利士人和以色列人隔着山谷对阵。非利士营里出来一个讨战的人，名叫歌利亚。他非常高，有六肘零一虎口（撒上 17:3-4）。他说，以色列人可以派一个人来和他战斗，输的一方就作另一方的仆人（撒上 17:8-10）。<br>
+The Philistines and Israel faced each other across a valley. A champion named Goliath came out of the Philistine camp. He was very tall: six cubits and a span (1 Samuel 17:3-4). He said that Israel could send one man to fight him, and that the losing side would serve the other (1 Samuel 17:8-10).
 
 扫罗和以色列众人都非常害怕。歌利亚早晚都出来，一连四十天（撒上 17:11、16）。<br>
 Saul and all Israel were very much afraid. Goliath came out every morning and evening for forty days (1 Samuel 17:11, 16).
 
 ## 来送饭的大卫 | David brings food
 
-大卫在家放羊，三个哥哥在军中。父亲耶西叫他去给哥哥们送食物（撒上 17:13-18）。大卫听见歌利亚的话，就问，这人是谁，竟敢“向永生神的军队骂阵”（撒上 17:26）。<br>
-David kept sheep at home, and three of his brothers were in the army. His father Jesse sent him to take them food (1 Samuel 17:13-18). When David heard Goliath, he asked who this man was, “that he should defy the armies of the living God” (1 Samuel 17:26).
+大卫有时离开扫罗，回家放羊。他的三个哥哥在军中。父亲耶西叫他去给哥哥们送食物（撒上 17:13-18）。大卫听见歌利亚的话，就问，这人是谁，竟敢“向永生神的军队骂阵”（撒上 17:26）。<br>
+David went back and forth between Saul and his father's sheep. Three of his brothers were in the army. His father Jesse sent him to take them food (1 Samuel 17:13-18). When David heard Goliath, he asked who this man was, “that he should defy the armies of the living God” (1 Samuel 17:26).
 
 大卫对扫罗说，他愿意去迎战。扫罗说，他年纪太轻，不能去。大卫说，他放羊的时候打死过狮子和熊。耶和华救他脱离了狮子和熊，也必救他脱离这个非利士人（撒上 17:32-37）。<br>
 David told Saul that he would go and fight. Saul said that he was too young to go. David said that he had killed a lion and a bear while keeping sheep. Yahweh had saved him from the lion and the bear, and would save him from this Philistine too (1 Samuel 17:32-37).
