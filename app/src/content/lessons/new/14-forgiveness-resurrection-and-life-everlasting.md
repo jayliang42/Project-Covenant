@@ -55,7 +55,7 @@ check:
       - { zh: "他去了更好的地方，没有什么可难过", en: "They are in a better place, so there is no reason to be sad" }
       - { zh: "你们想哭就哭，我在这里陪着你们", en: "Cry if you need to. I am here with you" }
     answer: 2
-    explain: { zh: "旁边的人看见耶稣哭，就说：“你看他爱这人是何等恳切”（约 11:36）。哀伤的时间有长有短。如果很久都吃不下、睡不着，请去看医生。如果你不想活下去，请马上告诉身边的人，并打当地的危机热线。", en: "When people saw Jesus weep, they said, “See how much affection he had for him!” (John 11:36). Grief can be short or long. If you cannot eat or sleep for a long time, please see a doctor. If you do not want to go on living, tell someone near you right away and call a local crisis line." }
+    explain: { zh: "旁边的人看见耶稣哭，就说：“你看他爱这人是何等恳切”（约 11:36）。哀伤的时间有长有短。如果很久都吃不下、睡不着，请去看医生。如果你不想活下去，请马上告诉一个你信任的人，并打当地的危机热线。", en: "When people saw Jesus weep, they said, “See how much affection he had for him!” (John 11:36). Grief can be short or long. If you cannot eat or sleep for a long time, please see a doctor. If you do not want to go on living, tell someone you trust right away and call a local crisis line." }
 further:
   - label: { zh: "使徒信经逐句读", en: "The Apostles’ Creed, Phrase by Phrase" }
     path: Bible_Timeline/Apostles_Creed_Bilingual.md

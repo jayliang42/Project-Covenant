@@ -93,8 +93,8 @@ Then he speaks of his chains. Some people preach Christ in order to give him mor
 保罗不知道自己会被释放还是被处死。他说：“因我活着就是基督，我死了就有益处”（腓 1:21）。活着，他可以服事基督；死了，他与基督同在。请读到 1:25，看他相信会怎样。<br>
 Paul does not know whether he will be released or put to death. He says, “For to me to live is Christ, and to die is gain” (Philippians 1:21). If he lives, he can serve Christ. If he dies, he is with Christ. Please read on to 1:25 to see which of these he expects.
 
-保罗没有叫人寻死。如果你有伤害自己的念头，请马上告诉身边信任的人，或者联系当地的紧急服务或危机热线。<br>
-Paul is not telling anyone to seek death. If you have thoughts of harming yourself, tell someone near you now or contact your local emergency services or a crisis line right away.
+保罗没有叫人寻死。如果你有伤害自己的念头，请马上告诉一个你信任的人，或者联系当地的紧急服务或危机热线。<br>
+Paul is not telling anyone to seek death. If you have thoughts of harming yourself, tell someone you trust now or contact your local emergency services or a crisis line right away.
 
 ## 2:1-18：基督的心 | 2:1-18: The mind of Christ
 

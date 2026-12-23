@@ -3,85 +3,106 @@ title:
   zh: "读经觉得枯燥的时候"
   en: "When Bible reading feels dry"
 summary:
-  zh: "读经一段时间后常觉得枯燥，读不进去，读完就忘，这很常见。读经枯燥的几个原因，实际的方法，以及神的话怎样像雨水慢慢滋润人。"
-  en: "After a while Bible reading often feels dry: hard to focus, quickly forgotten. This is common. Some reasons, practical steps, and how God's word waters us slowly, like rain."
+  zh: "读经读不进去，读完就忘，这很常见。这一课讲几个原因，看以赛亚怎样把神的话比作雨，也介绍几种换一换的读法。"
+  en: "It is common that you cannot take in what you read in the Bible, or soon forget it. This lesson looks at some causes, at how Isaiah compares God's word to rain, and at some other ways to read."
 unit: daily-practice
 order: 14
 minutes: 6
 status: published
 review: checked
 art: open-bible
+steps: true
 scripture:
-  - ref: 诗篇 119:18
-    refEn: Psalm 119:18
+  - ref: 诗篇 119:28
+    refEn: Psalm 119:28
     text:
-      zh: "求你开我的眼睛，使我看出你律法中的奇妙。"
-      en: "Open my eyes, that I may see wondrous things out of your law."
-  - ref: 诗篇 1:2-3
-    refEn: Psalm 1:2-3
+      zh: "我的心因愁苦而消化；求你照你的话使我坚立！"
+      en: "My soul is weary with sorrow: strengthen me according to your word."
+  - ref: 以赛亚书 55:10-11
+    refEn: Isaiah 55:10-11
     text:
-      zh: "惟喜爱耶和华的律法，昼夜思想，这人便为有福！他要像一棵树栽在溪水旁，按时候结果子，叶子也不枯干。凡他所做的尽都顺利。"
-      en: "but his delight is in Yahweh’s law. On his law he meditates day and night. He will be like a tree planted by the streams of water, that produces its fruit in its season, whose leaf also does not wither. Whatever he does shall prosper."
+      zh: "雨雪从天而降，并不返回，却滋润地土，使地上发芽结实，使撒种的有种，使要吃的有粮。我口所出的话也必如此，决不徒然返回，却要成就我所喜悦的，在我发他去成就的事上必然亨通。"
+      en: "For as the rain comes down and the snow from the sky, and doesn’t return there, but waters the earth, and makes it grow and bud, and gives seed to the sower and bread to the eater; so is my word that goes out of my mouth: it will not return to me void, but it will accomplish that which I please, and it will prosper in the thing I sent it to do."
 reflect:
-  - { zh: "你最近读经的状态是怎样的？什么让你觉得枯燥？", en: "How has your Bible reading been lately? What makes it feel dry?" }
-  - { zh: "这个星期你可以试一试哪一个新方法？", en: "Which new approach could you try this week?" }
+  - { zh: "你最近读经的时候，是累了，看不懂，还是心里有别的事？", en: "When you have read the Bible lately, were you tired, did you not understand it, or was something else on your mind?" }
+  - { zh: "有没有哪一段经文，你从前读的时候很喜欢？", en: "Is there a passage that you once loved to read?" }
 check:
-  - q: { zh: "诗篇 1 篇说，昼夜思想神律法的人像什么？", en: "According to Psalm 1, what is the person who meditates on God's law like?" }
+  - q: { zh: "朋友对小杨说：“你读经没有感觉，说明你不爱神。”用诗篇 119:25、28 来看，怎样回答比较合适？", en: "A friend tells Yang, “You feel nothing when you read the Bible, so you do not love God.” What is a fitting answer in the light of Psalm 119:25 and 28?" }
+    section: 1
     options:
-      - { zh: "一阵被风吹散、什么都不结的糠秕", en: "Chaff driven by the wind" }
-      - { zh: "一座盖在沙土上、风一吹就倒的房子", en: "A house built on sand that falls in the wind" }
-      - { zh: "一棵栽在溪水旁、按时结果子的树", en: "A tree by streams, fruitful in season" }
-    answer: 2
-    explain: { zh: "诗篇 1:2-3 说，惟喜爱耶和华的律法、昼夜思想的人，要像一棵树栽在溪水旁，按时候结果子，叶子也不枯干。被风吹散的糠是恶人的样子（1:4）。树长大需要时间，读经也是。", en: "Psalm 1:2-3: the one who delights in Yahweh's law and meditates on it day and night is like a tree planted by streams, bearing fruit in season. Chaff blown away describes the wicked (1:4). Trees take time to grow; so does Bible reading." }
-  - q: { zh: "以赛亚书 55 章把神的话比作什么？", en: "In Isaiah 55, what is God's word compared to?" }
-    options:
-      - { zh: "刺入人心的两刃剑", en: "A two-edged sword" }
-      - { zh: "降下滋润地土的雨雪", en: "Rain and snow watering the earth" }
-      - { zh: "照亮脚前路的灯", en: "A lamp for the path" }
-    answer: 1
-    explain: { zh: "以赛亚书 55:10-11 说，雨雪从天降下，滋润地土，使地发芽结实；神口所出的话也必不徒然返回，要成就他所喜悦的。读的时候不觉得什么，神的话仍在工作。“剑”和“灯”是别处的比喻（来 4:12；诗 119:105）。", en: "Isaiah 55:10-11: as rain and snow water the earth and make it sprout, so God's word will accomplish his purpose and not return empty. Even when reading feels dry, the word is at work. Sword and lamp are images from elsewhere (Hebrews 4:12; Psalm 119:105)." }
-  - q: { zh: "以马忤斯路上的两个门徒说，耶稣给他们讲解圣经的时候，他们的心怎样？", en: "The two disciples on the road to Emmaus said what happened to their hearts as Jesus explained the Scriptures?" }
-    options:
-      - { zh: "心里火热", en: "Their hearts burned" }
-      - { zh: "很想睡觉", en: "They grew sleepy" }
-      - { zh: "觉得无聊", en: "They felt bored" }
+      - { zh: "“爱神话语的诗人，也有心里很低落的时候”", en: "“A psalmist who loved God's word had times of low spirits too”" }
+      - { zh: "“诗人的心从来没有低落过，我应当学他”", en: "“The psalmist never had low spirits, and I should be like him”" }
+      - { zh: "“感觉不要紧，读得够多，就说明我爱神”", en: "“Feelings do not matter. If I read enough, it shows that I love God”" }
     answer: 0
-    explain: { zh: "这一课建议和别人一起读经。以马忤斯路上的两个门徒说：“他……给我们讲解圣经的时候，我们的心岂不是火热的吗？”（路 24:32）", en: "The lesson suggests reading the Bible with others. The two disciples on the road to Emmaus said their hearts burned within them as he opened the Scriptures to them (Luke 24:32)." }
+    explain: { zh: "诗人说的是愁苦，和小杨的枯燥不完全一样。不过他在低谷里仍然对神说话，求神照他的话使他坚立。小杨也可以对神说：“我今天读不进去。”", en: "The psalmist speaks of sorrow, which is not quite the same as Yang's dryness. Even so, he goes on speaking to God in that low time and asks to be strengthened. Yang too can say to God, “Today I cannot take it in.”" }
+  - q: { zh: "读了以赛亚书 55:10-11，有人担心：“我读的时候没有感动，神的话就白说了。”这两节怎样回答他？", en: "After reading Isaiah 55:10-11, someone worries, “I was not moved when I read it, so God's word was spoken in vain.” How do these two verses answer him?" }
+    section: 3
+    options:
+      - { zh: "读的人要用力感动自己，神的话才有用", en: "God's word works when the reader makes an effort to be moved" }
+      - { zh: "神说，他会使自己的话成就他所喜悦的", en: "God says that he will make his word do what he pleases" }
+      - { zh: "一场雨以后没有发芽，就不会再发芽了", en: "If nothing sprouts after one rain, nothing will sprout later" }
+    answer: 1
+    explain: { zh: "耶稣也讲过一个比喻：人撒了种，晚上睡觉，白天起来，种子就长起来，那人却不知道是怎样长的（可 4:26-27）。", en: "Jesus also told a parable: a man sows seed, sleeps at night and gets up by day, and the seed grows, though he does not know how (Mark 4:26-27)." }
+  - q: { zh: "小林一个人读利未记，读了三个星期，很累，也读不下去了。哪个办法比较合适？", en: "For three weeks Lin has been reading Leviticus alone. She is tired and cannot go on. What is a fitting thing to do?" }
+    section: 4
+    options:
+      - { zh: "每天多读两章，早一点把利未记读完", en: "Read two more chapters a day, to be done with Leviticus sooner" }
+      - { zh: "把圣经收起来，等有了感动再打开", en: "Put the Bible away until she feels moved to open it again" }
+      - { zh: "先换一卷福音书，再约一个朋友一起读", en: "Change to one of the Gospels, and ask a friend to read with her" }
+    answer: 2
+    explain: { zh: "利未记以后还可以回来读。里面也有容易明白的话，例如“要爱人如己”（利 19:18）。如果她几天没有读，也不用补。", en: "She can come back to Leviticus later. It too has words that are easy to understand, such as “you shall love your neighbor as yourself” (Leviticus 19:18). If she misses some days, there is no need to make them up." }
+sources:
+  - label: { zh: "抑郁症（美国国家精神卫生研究所）", en: "Depression (National Institute of Mental Health)" }
+    url: "https://www.nimh.nih.gov/health/publications/depression"
+    kind: reference
+    supports: { zh: "抑郁症是可以治疗的病；多数患者能从治疗得到帮助", en: "Depression is an illness that can be treated; most people with depression benefit from treatment" }
 ---
 
-## 这很常见 | This is common
+## 诗人也有低谷 | A psalmist had low times too
 
-读经觉得枯燥，并不表示你的信仰出了大问题。诗篇 119 篇是讲神的话最长的一篇，作者也说：“我的性命几乎归于尘土；求你照你的话将我救活！”（诗 119:25），“我的心因愁苦而消化；求你照你的话使我坚立！”（诗 119:28）。这两节讲的是愁苦，没有说读经枯燥。不过可以看出，爱神话语的人也有低谷。大卫在旷野说：“在干旱疲乏无水之地，我渴想你”（诗 63:1）。<br>
-Feeling that Bible reading is dry does not mean something is badly wrong with your faith. Psalm 119, the longest psalm about God's word, says, “My soul is laid low in the dust. Revive me according to your word!” (Psalm 119:25) and, “My soul is weary with sorrow: strengthen me according to your word” (Psalm 119:28). Here the psalmist is speaking of sorrow rather than dull reading. Even so, his words show that people who love God's word have low times too. In the wilderness David said, “My soul thirsts for you ... in a dry and weary land, where there is no water” (Psalm 63:1).
+诗篇 119 篇讲的是神的话，写这篇诗的人很爱这些话。他却说：“我的心因愁苦而消化；求你照你的话使我坚立！”（诗 119:28）。<br>
+Psalm 119 is about God's word, and its writer loves that word. Yet he says, “My soul is weary with sorrow: strengthen me according to your word” (Psalm 119:28).
 
-## 几个可能的原因 | Some possible reasons
+他说的是愁苦，没有说读经枯燥。不过我们可以看见，爱神话语的人也有低谷。你读经没有感觉，不说明你没有信心。<br>
+He speaks of sorrow. He does not say that reading was dry. Still, we can see that people who love God's word have low times too. If you feel nothing when you read, it does not show that you have no faith.
 
-- **太累或太赶**：睡眠不足、匆忙读完，很难专心。<br>
-  **Too tired or rushed**: lack of sleep or reading in a hurry makes focus hard.
-- **读的方法一直不变**：同样的方式读久了，容易变成例行公事。<br>
-  **The same method for too long**: reading the same way for a long time can become routine.
-- **读到难懂的部分**：例如利未记的条例或先知书，读起来比较吃力。<br>
-  **Reaching difficult parts**: Leviticus's regulations or the prophets can be hard going.
-- **生活里有别的事**：压力、忧虑、没有处理的罪，都会影响我们安静下来听神说话。<br>
-  **Other things in life**: stress, worry, or unaddressed sin can all affect our ability to be still and listen.
+## 可能是什么原因 | What the cause may be
 
-## 一些实际的方法 | Some practical steps
+- 太累了，或者读得太赶。<br>
+  You are too tired, or you read in too much of a hurry.
+- 一直用同一个办法读。<br>
+  You have been reading in the same way for a long time.
+- 正读到难懂的地方。<br>
+  You have come to a part that is hard to understand.
+- 心里有放不下的事。<br>
+  Something else weighs on your mind.
 
-- **先祷告**：“求你开我的眼睛，使我看出你律法中的奇妙”（诗 119:18）。<br>
-  **Pray first**: “Open my eyes, that I may see wondrous things out of your law” (Psalm 119:18).
-- **读少一点，读慢一点**：一段经文读两三遍，抓住一节就够了。<br>
-  **Read less, read slower**: read a passage two or three times and hold on to one verse.
-- **换一个方式**：出声读、听有声圣经、抄写一节、用自己的话写下来，或者换一卷书读。<br>
-  **Change the approach**: read aloud, listen to an audio Bible, copy out a verse, rewrite it in your own words, or switch to another book.
-- **和别人一起读**：以马忤斯路上的两个门徒说：“他……给我们讲解圣经的时候，我们的心岂不是火热的吗？”（路 24:32）。一起读常常带来新的发现。<br>
-  **Read with others**: the two disciples on the road to Emmaus said, “Weren't our hearts burning within us, while he spoke to us along the way, and while he opened the Scriptures to us?” (Luke 24:32). Reading together often brings fresh discoveries.
-- **用经文祷告**：把读到的话变成对神说的话。<br>
-  **Pray the text**: turn what you read into words spoken to God.
+如果你对平常喜欢的事也没有兴趣，这样过了一阵子，可能是抑郁症。这种病可以治疗，去看医生是对的。“心情低落的时候”一课也谈到这件事。<br>
+If for some time you have lost interest in other things you usually enjoy as well, it may be depression. This illness can be treated, and it is right to see a doctor. The lesson “When you feel low” speaks about this too.
 
-## 神的话像雨水 | God's word is like rain
+## 像雨一样 | Like rain
 
-神说，雨雪从天降下，“滋润地土，使地上发芽结实……我口所出的话也必如此，决不徒然返回”（赛 55:10-11）。雨水落进土里，常常看不出马上的变化，种子却在慢慢生长。诗篇说，昼夜思想神律法的人，“要像一棵树栽在溪水旁，按时候结果子”（诗 1:3）。<br>
-God says that rain and snow come down and water the earth, “and makes it grow and bud ... so is my word that goes out of my mouth: it will not return to me void” (Isaiah 55:10-11). When rain soaks into the ground, there is often no immediate change to see, yet the seed is slowly growing. The psalm says that one who meditates on God's law day and night “will be like a tree planted by the streams of water, that produces its fruit in its season” (Psalm 1:3).
+以赛亚传神的话说，雨雪从天上降下来，滋润地土，使地上发芽结实。“我口所出的话也必如此，决不徒然返回”（赛 55:10-11）。<br>
+Isaiah passes on God's words: rain and snow come down from the sky, water the earth, and make it grow and bud. “So is my word that goes out of my mouth: it will not return to me void” (Isaiah 55:10-11).
 
-即使没有特别的感动，也可以继续读。何西阿书里，百姓彼此说：“我们务要认识耶和华，竭力追求认识他。他出现确如晨光”（何 6:3）。“怎样开始每天读一点圣经（观察 · 解释 · 应用）”和“默想和背诵经文”两课有更多方法。<br>
-Even without any special feeling, you can keep reading. In Hosea the people say to one another, “Let's press on to know Yahweh. As surely as the sun rises, Yahweh will appear” (Hosea 6:3). The lessons on reading a little every day and on meditating on and memorising Scripture offer more approaches.
+前面几节讲到，神必广行赦免（赛 55:7）。神说了，就会做到。雨刚落下的时候，地面上还看不见什么。<br>
+A few verses earlier it says that God will freely pardon (Isaiah 55:7). What God says, he will do. When rain has just fallen, there is nothing to see on the ground yet.
+
+## 换一个办法 | Another way to read
+
+- 读少一点，念出声来。<br>
+  Read less, and read it aloud.
+- 听别人念，或者抄一节。<br>
+  Listen to someone reading, or copy out one verse.
+- 先换一卷书，例如一卷福音书。<br>
+  Change to another book for now, such as one of the Gospels.
+- 和别人一起读。耶稣复活那天，两个门徒走在路上，脸上带着愁容。耶稣和他们同行，给他们讲解圣经。后来他们说，那时候心里是火热的（路 24:17、32）。<br>
+  Read with others. On the day Jesus rose, two disciples were walking along the road, and they were sad. Jesus walked with them and explained the Scriptures. Later they said that their hearts had been burning within them (Luke 24:17, 32).
+
+## 现在读一句 | One sentence now
+
+诗篇 63 篇的标题说，大卫那时在犹大的旷野。你可以慢慢念这一句：“在干旱疲乏无水之地，我渴想你”（诗 63:1）。<br>
+The title of Psalm 63 says that David was in the wilderness of Judah. You can read this slowly: “My soul thirsts for you. My flesh longs for you, in a dry and weary land, where there is no water” (Psalm 63:1).
+
+然后停一会儿。如果你愿意，就对神说一句你现在的情形。没有话说，念过这一句就够了。明天想休息，也可以休息。<br>
+Then pause for a while. If you like, tell God in one sentence how things are with you now. If you have nothing to say, it is enough to have read the verse. If you want to rest tomorrow, you can.
