@@ -1,4 +1,4 @@
-// The opening pictures of the path for new believers (new), unit "living-heart": fourteen lessons on what goes on inside us. The rules are at the top of openings.ts.
+// The opening pictures of the path for new believers (new), unit "living-heart": lessons on what goes on inside us. The rules are at the top of openings.ts.
 // Some readers are afraid, worn out or ashamed, or have been hurt by others: the pictures are calm, nobody is alone in the dark, and nobody here stands over anyone else.
 // God and Jesus are not drawn, and no picture answers a question of its lesson.
 import { curve, type P } from './pen.ts';
@@ -6,7 +6,7 @@ import { blot, box, corner, field, ink, line, move, n1, ring, rnd, shape, slab, 
 import { flat, slimmed } from './openings7.ts';
 import { path, sun, tree } from './openings13.ts';
 import { far, folds, on, reach, rock, sleeve, soft, stands, strides, type At, type Side } from './openings19.ts';
-import { TALL_X, WIDE_X, flame, house, lamp, rests, sits, sky, veil, wound } from './openings22.ts';
+import { TALL_X, WIDE_X, house, lamp, rests, sits, veil, wound } from './openings22.ts';
 import { jar } from './openings24.ts';
 
 type Pair = [number, number];
@@ -29,28 +29,11 @@ const bread = ([x, y, s]: Spot, cls = 'ochre') => soft(move([[-30, 0], [-28, -11
 /** An open hand seen from the side, about 130 long, that points to the left with the palm up. */
 const upward = (put: (o: P[]) => P[], w: number) => blot(put([...corner(66, -10), [40, -15], [22, -17], [10, -27], [-1, -36], [-9, -35], [-8, -27], [0, -15], [-4, -8], [-22, -5], [-44, -7], [-64, -11], [-70, -8], [-68, -2], [-46, 7], [-22, 14], [6, 19], [34, 17], ...corner(66, 12)]), true, 3) + strokes([put([[-10, 4], [-34, 1], [-58, -4]]), put([[4, -6], [12, 2], [14, 8]])], w, 'wash paper');
 
-// ---------- Matthew 6:26: birds fly over a field that has been reaped, others pick up grains among the stubble, and the barn stands far back; the thread is the stalk of the ear of grain that one bird carries ----------
-/** A bird that flies to the right, about 60 long. */
-const flies = (at: Spot, dir: Side, deg: number, cls: string, up = 1) => { const put = thing(at, deg, dir); return soft(put([[1, -4], [10, -16 * up], [22, -30 * up], [25, -22 * up], [20, -11 * up], [11, -3]]), 'shade', 1.6, 5 + 1.5 * at[2])
-  + soft(put([[-17, 0], [-32, -5], [-34, 0], [-31, 5], [-16, 3], [-4, 7], [8, 6], [16, 1], [21, -1], ...corner(28, -2.6), [21, -6.4], [15, -8.6], [6, -6], [-6, -3]]), cls, 1.9, 5 + 1.5 * at[2]) + blot(put(ring(17, -4.2, 1.5, 1.5, 6)))
-  + soft(put([[-8, -2], [-16, -14 * up], [-26, -33 * up], [-22, -36 * up], [-10, -29 * up], [2, -18 * up], [8, -3]]), cls === 'deeper' ? 'water' : 'deeper', 1.8, 5 + 1.5 * at[2]) + folds([put([[-19, -29 * up], [-8, -16 * up]]), put([[-15, -17 * up], [-6, -9 * up]])], 1.3); };
 /** A sparrow that sits, about 60 long, with its feet on (x, y); `look` turns the head: 1 forward, -1 back over the shoulder, and `bow` lowers it. */
 const sparrow = (at: Spot, dir: Side, look: Side = 1, bow = 0) => { const put = thing(at, 0, dir); const h = (o: P[]) => put(move(turn(o, bow), 9 + bow * 0.12, -31 + bow * 0.24, look, 1)); return strokes([put([[-3, -4], [-4, 1]]), put([[5, -4], [6, 1]])], 2)
   + soft(put([[-15, -10], [-34, -4], [-38, 1], [-34, 4], [-14, -2]]), 'shade', 1.7, 5 + 1.5 * at[2]) + soft(put([[-18, -10], [-12, -23], [0, -32], [12, -33], [19, -24], [18, -12], [9, -4], [-4, -3]]), 'glow', 1.9, 5 + 1.5 * at[2])
   + soft(h([[-11, 1], [-9, -8], [0, -12], [9, -8], [11, 0], [6, 8], [-5, 8]]), 'glow', 1.8, 5 + 1.5 * at[2]) + shape('wash shade', h([[-10, -2], [-8, -9], [0, -11.4], [8, -8], [9.6, -3.4], [0, -4]])) + soft(h([...corner(9.6, -4), ...corner(18, -0.6), ...corner(10, 2.6)]), 'ochre', 1.4, 5 + 1.5 * at[2]) + blot(h(ring(5, -2.4, 1.7, 1.7, 7)))
   + soft(put([[-26, -7], [-15, -20], [0, -26], [7, -19], [2, -11], [-10, -8]]), 'ochre', 1.8, 5 + 1.5 * at[2]) + folds([put([[-18, -10], [-6, -17]]), put([[-10, -10], [0, -16]])], 1.4); };
-const birdsOverTheField = (): Opening => {
-  const draw = (X: Pair, hills: P[], barn: Frame, woods: Spot[], land: P[], bottom: number, rows: number, air: [Spot, Side, number, string, number][], ground: [Spot, Side, number][], k: number, w: number) => { const [first] = air; const beak = thing(first[0], first[2], first[1]); const top = land[1][1];
-    return [flat('day', ...X, -140, hills[0][1] + 40), far('water', hills, bottom), ...woods.map((o) => tree(...o)), house(...barn, 'glow'), slab(box(barn[0] + barn[2] * 0.36, barn[1], barn[2] * 0.26, barn[3] * 0.56), 'shade', 1.7), far('ochre', land, bottom),
-      // The stubble stands in rows that grow larger towards us.
-      folds(Array.from({ length: rows }, (_, r) => { const t = (r + 0.7) / rows; const y = top + 10 * k + (bottom - top - 24 * k) * t ** 1.5; const gap = (18 + 20 * t) * k; return Array.from({ length: Math.ceil((X[1] - X[0] - 100 * k) / gap) }, (_, i): P[] => { const x = X[0] + 50 * k + (i + rnd(i + r * 9) * 0.5) * gap; const h = (4 + 7 * t) * k; return [[x, y], [x + (rnd(i * 3 + r) - 0.5) * 3 * k, y - h]]; }); }).flat(), 1.7 * Math.sqrt(k)),
-      ...ground.map(([p, d, b]) => sparrow(p, d, 1, b)), ...air.map(([p, d, a, c, u]) => flies(p, d, a, c, u)), thread(beak([[21, 5], [27, -2.6], [33, -8]]), { w: w * 0.8, taper: 0 }), slab(beak([[32, -7], [31, -11], [34, -12], [33, -16], [37, -16], [37, -20], [41, -22], [41, -18], [39, -16], [40, -12], [36, -12], [36, -8]]), 'ochre', 1.5), folds([[40, -22, 45, -31], [40, -20, 50, -27], [38, -18, 40, -29], [39, -14, 49, -19]].map(([a, b, c, d]) => beak([[a, b], [c, d]])), 1.4)].join(''); };
-  return {
-    ref: 'Matthew 6:26',
-    wide: draw(WIDE_X, [[-130, 168], [-20, 148], [90, 164], [210, 142], [340, 160], [520, 144]], [298, 200, 62, 42], [[382, 202, 0.5], [30, 200, 0.42]], [[-130, 202], [100, 196], [300, 201], [520, 194]], 289, 5, [[[196, 86, 1.75], 1, -10, 'glow', 1], [[72, 62, 1.15], 1, -16, 'deeper', -0.7], [[318, 48, 1.1], 1, -20, 'glow', 1], [[110, 132, 0.8], 1, 4, 'shade', 1], [[348, 116, 0.8], 1, 8, 'deeper', -0.6], [[142, 22, 0.7], 1, -8, 'shade', 1]], [[[82, 264, 1.05], 1, 40], [[150, 248, 0.86], -1, 34], [[302, 270, 1.1], -1, 0]], 1, 3.6),
-    tall: draw(TALL_X, [[-150, 420], [-20, 384], [90, 412], [210, 374], [340, 404], [600, 372]], [310, 474, 104, 72], [[442, 478, 0.9], [40, 474, 0.8]], [[-150, 476], [100, 466], [300, 474], [600, 464]], 689, 6, [[[214, 236, 2.5], 1, -10, 'glow', 1], [[92, 116, 1.7], 1, -16, 'deeper', -0.7], [[356, 124, 1.6], 1, -20, 'glow', 1], [[84, 338, 1.2], 1, 4, 'shade', 1], [[378, 312, 1.2], 1, 8, 'deeper', -0.6], [[226, 56, 1.1], 1, -8, 'shade', 1]], [[[96, 622, 1.6], 1, 40], [[212, 568, 1.3], -1, 34], [[346, 646, 1.7], -1, 0]], 1.6, 5),
-  };
-};
 
 // ---------- Ephesians 4:26, the evening: the low sun stands in the open gate of a village, just above the hills, and nobody is in the street; the thread is the rim of the sun ----------
 const sunInTheGate = (): Opening => {
@@ -73,44 +56,6 @@ const sunInTheGate = (): Opening => {
   };
 };
 
-// ---------- Genesis 3:7: in the garden, in the evening, fig leaves that have been sewn together lie over a low branch and the needle hangs from them, and nobody is there; the thread sews the leaves ----------
-const sewnFigLeaves = (): Opening => {
-  const FIG = both([[3, -3], [12, -7], [24, -4], [29, 5], [24, 14], [15, 18], [28, 18], [40, 27], [39, 39], [29, 43], [15, 36], [18, 48], [12, 62]], [0, 70]);
-  const leaf = (at: Spot, deg: number, cls: string) => { const put = thing(at, deg); return soft(put(FIG), cls, 1.9, 6 * Math.sqrt(at[2])) + folds([put([[0, 0], [0.6, 30], [0, 58]]), ...([1, -1] as Side[]).flatMap((d) => [put([[0, 6], [d * 10, 5], [d * 20, 3]]), put([[0, 18], [d * 14, 24], [d * 28, 32]])])], 1.5); };
-  const draw = (X: Pair, light: Spot, hills: P[], lawn: P[], bottom: number, trees: [number, number, number, number, string][], trunk: P[], fat: Pair, bough: P[], sprigs: [Spot, number, string][], leaves: [Spot, number, string][], seam: P[], needle: [P, P], grass: Pair[], k: number, w: number) => [flat('glow', ...X, -140, lawn[0][1] + 20), sun(...light), far('water', hills, bottom), ...trees.map((o) => tree(...o)), far('deep', lawn, bottom), tufts(grass, k),
-    limb(bough, 27 * k, 14 * k, 'shade', 2.2 * Math.sqrt(k)), limb(trunk, ...fat, 'shade', 2.3 * Math.sqrt(k)), folds([trunk.map(([a, b]): P => [a - 6 * k, b - 6 * k]), trunk.map(([a, b]): P => [a + 9 * k, b + 4 * k])], 1.6), ...sprigs.map((o) => leaf(...o)),
-    ...leaves.map((o) => leaf(...o)), thread(seam, { w: w * 0.62, taper: 0.1 }),
-    // The stitches: short strokes across the seam.
-    ...leaves.flatMap(([[x, y, s], deg]) => [-14, 1, 16].map((u) => thread(thing([x, y, s], deg)([[u - 2.4, -1], [u + 2.4, 9]]), { w: w * 0.8, taper: 0 }))),
-    limb([needle[0], needle[1]], 8 * k, 2 * k, 'paper', 1.8 * k)].join('');
-  return {
-    ref: 'Genesis 3:7',
-    wide: draw(WIDE_X, [280, 186, 24], [[-130, 206], [-20, 190], [90, 204], [210, 186], [340, 200], [520, 186]], [[-130, 246], [100, 238], [300, 246], [520, 236]], 289, [[116, 250, 0.6, 5, 'deep'], [224, 246, 0.46, 3, 'deeper'], [362, 260, 0.86, 7, 'deeper']], [[30, 274], [24, 230], [32, 130], [22, 20], [30, -140]], [62, 40], [[30, 98], [90, 106], [200, 112], [310, 100], [520, 88]], [[[350, 94, 0.5], 200, 'deeper'], [[62, 92, 0.5], 160, 'deeper']], [[[112, 116, 1.3], 5, 'deeper'], [[246, 114, 1.3], -2, 'deeper'], [[180, 116, 1.38], 1, 'water'], [[310, 110, 1.24], -6, 'water']], [[74, 119], [112, 121], [180, 122], [246, 120], [312, 115], [342, 114], [354, 132], [350, 158]], [[350, 156], [347, 198]], [[24, 262], [370, 250], [18, 210]], 1, 3.8),
-    tall: draw(TALL_X, [316, 432, 44], [[-150, 490], [-20, 460], [90, 484], [210, 452], [340, 476], [600, 450]], [[-150, 560], [100, 548], [300, 560], [600, 544]], 689, [[150, 566, 1.1, 5, 'deep'], [262, 560, 0.86, 3, 'deeper'], [404, 588, 1.7, 7, 'deeper']], [[36, 662], [26, 540], [40, 340], [24, 100], [36, -140]], [92, 56], [[34, 262], [120, 282], [240, 290], [360, 270], [600, 244]], [[[412, 250, 0.8], 200, 'deeper'], [[92, 262, 0.8], 165, 'deeper']], [[[118, 298, 1.72], 6, 'deeper'], [[284, 296, 1.72], -2, 'deeper'], [[200, 300, 1.84], 1, 'water'], [[364, 288, 1.6], -7, 'water']], [[70, 302], [118, 305], [200, 308], [284, 304], [366, 295], [406, 294], [424, 322], [418, 366]], [[418, 362], [412, 432]], [[20, 666], [410, 672], [12, 480]], 1.5, 5.4),
-  };
-};
-
-// ---------- Psalm 42:1: early in the day a deer has come to the brook and bends down towards the water; the thread is the edge of the bank ----------
-const deerAtTheBrook = (): Opening => {
-  const deer = (at: Spot, dir: Side) => { const put = thing(at, 0, dir); const s = at[2]; const q = Math.sqrt(s); const leg = (o: P[], cls: string) => limb(put(o), 13 * s, 5 * s, cls, 1.7 * q);
-    const horn = (u: number, h: number) => strokes([[[71 + u, -27], [66 + u, -45 * h], [68 + u, -66 * h], [80 + u, -84 * h]], [[66 + u, -44 * h], [78 + u, -49 * h], [84 + u, -58 * h]], [[67.6 + u, -63 * h], [60 + u, -72 * h], [59 + u, -84 * h]]].map((o) => put(o as P[])), 3.4 * s);
-    return leg([[-34, -58], [-36, -34], [-29, -22], [-31, -1]], 'shade') + leg([[30, -56], [35, -28], [40, 1]], 'shade') + horn(13, 0.96)
-      + soft(put([[-49, -72], [-60, -68], [-62, -58], [-55, -54], [-48, -60]]), 'paper', 1.7 * q, 4)
-      + soft(put([[-50, -66], [-44, -76], [-28, -81], [-4, -77], [16, -81], [30, -78], [44, -62], [56, -44], [68, -30], [80, -22], [92, -8], [97, 3], [93, 9], [85, 7], [74, -2], [62, -8], [50, -20], [40, -36], [28, -43], [8, -40], [-14, -41], [-32, -44], [-46, -52]]), 'ochre', 2.2 * q, 5)
-      + leg([[-42, -58], [-46, -34], [-39, -22], [-43, 1]], 'ochre') + leg([[20, -54], [22, -26], [20, 1]], 'ochre') + shape('wash ochre', put([[-46, -68], [-34, -74], [-30, -60], [-34, -48], [-44, -54]])) + shape('wash ochre', put([[12, -66], [26, -66], [30, -54], [22, -47], [14, -50]]))
-      + folds([put([[-30, -70], [-24, -60], [-28, -50]]), put([[34, -60], [44, -48], [50, -36]])], 1.5 * q) + horn(0, 1) + soft(put([[70, -27], [60, -34], [52, -32], [56, -26], [66, -22]]), 'ochre', 1.7 * q, 4) + blot(put(ring(80, -13, 2, 2, 7))) + blot(put([[92, 1], [97, 2], [95, 7], [90, 6]]))
-      + strokes([[-20, -68], [-10, -64], [2, -68], [-14, -56], [-2, -55]].map(([a, b]): P[] => put([[a, b], [a + 3, b + 0.6]])), 3 * s, 'wash paper'); };
-  const draw = (X: Pair, light: Spot, hills: P[], land: P[], bank: P[], bottom: number, trees: Spot[], at: Spot, dir: Side, reeds: Spot[], drops: [number, number, number][], grass: Pair[], k: number, w: number) => {
-    return [flat('day', ...X, -140, hills[0][1] + 40), field('glow', [[X[0], light[1] - light[2] * 2], [light[0], light[1] - light[2] * 2.4], [X[1], light[1] - light[2] * 2]], hills[0][1] + 40), sun(...light), far('water', hills, bottom), ...trees.map((o) => tree(...o)), far('glow', land, bank[0][1] + 8 * k), tufts(grass, k),
-      field('deep', bank, bottom), thread(bank, { w, taper: 0 }), folds([...drops.map(([a, b, l]): P[] => [[a, b], [a + l * 0.5, b - 2 * k], [a + l, b + 0.6]])], 1.5),
-      deer(at, dir), ...reeds.map(([x, y, s]) => strokes([[[-9, 0], [-12, -28], [-20, -46]], [[0, 0], [1, -32], [-2, -62]], [[8, 0], [12, -26], [20, -42]], [[4, 0], [7, -34], [11, -54]]].map((o) => move(o as P[], x, y, s)), 2.2 * Math.sqrt(s)) + soft(move([[-3, 4], [-3, -9], [0, -13], [3, -9], [3, 4]], x - 2 * s, y - 64 * s, s), 'ochre', 1.4, 5))].join(''); };
-  return {
-    ref: 'Psalm 42:1',
-    wide: draw(WIDE_X, [312, 78, 23], [[-130, 118], [-20, 96], [90, 114], [220, 88], [340, 108], [520, 92]], [[-130, 164], [100, 156], [300, 164], [520, 154]], [[-130, 257], [-10, 253], [120, 256], [230, 252], [330, 254], [520, 248]], 289, [[48, 168, 0.86], [372, 166, 0.6]], [150, 232, 1.36], 1, [[352, 274, 0.94], [30, 280, 0.8]], [[70, 270, 44], [160, 275, 60], [246, 266, 40]], [[36, 206], [330, 200], [246, 186]], 1, 2.3),
-    tall: draw(TALL_X, [338, 226, 40], [[-150, 316], [-20, 276], [90, 306], [220, 264], [340, 298], [600, 272]], [[-150, 400], [100, 388], [300, 400], [600, 384]], [[-150, 594], [-10, 588], [120, 592], [240, 586], [350, 588], [600, 580]], 689, [[66, 410, 1.6], [420, 404, 1.1]], [170, 552, 1.95], 1, [[406, 650, 1.5], [40, 668, 1.3]], [[90, 622, 70], [200, 648, 90], [250, 610, 60], [130, 658, 40]], [[40, 500], [390, 476], [290, 440]], 1.6, 3.8),
-  };
-};
-
 // ---------- John 20:19, "the doors were locked": in the evening four friends sit close together round a lamp, and behind them the door is shut with a plain bar; the thread is the hem of the blanket round one of them ----------
 const behindTheBar = (): Opening => {
   const draw = (X: Pair, floor: number, bottom: number, [x, y, a, b]: Frame, light: Spot, glow: number, friends: [At, Side, string, string, number][], k: number, w: number) => { const [lx, ly, ls] = light;
@@ -125,42 +70,6 @@ const behindTheBar = (): Opening => {
     ref: 'John 20:19',
     wide: draw(WIDE_X, 196, 289, [148, 198, 94, 128], [180, 246, 1.1], 60, [[[112, 252, 142], 1, 'deeper', 'paper', 0], [[284, 252, 142], -1, 'ochre', 'deeper', 1], [[56, 282, 164], 1, 'water', 'ochre', 2], [[340, 282, 164], -1, 'water', 'paper', 0]], 1, 4.6),
     tall: draw(TALL_X, 470, 689, [160, 474, 130, 206], [194, 584, 1.6], 92, [[[124, 584, 200], 1, 'deeper', 'paper', 0], [[328, 584, 200], -1, 'ochre', 'deeper', 1], [[62, 664, 226], 1, 'water', 'ochre', 2], [[390, 664, 226], -1, 'water', 'paper', 0]], 1.5, 6.6),
-  };
-};
-
-// ---------- Numbers 11, the camp in the wilderness: at dusk the tents of Israel stand in rows before the hills, light shines under them and three people sit at a fire; the thread is the rope of the nearest tent ----------
-const tentsAtDusk = (): Opening => {
-  /** A low, wide tent of dark goat hair, about 190 wide, open along its front, with light under its roof. */
-  const tent = (at: Spot, cls: string, far = false) => { const put = thing(at); const q = Math.sqrt(at[2]); const roof = put([[-96, 0], [-72, -30], [-40, -46], [-4, -38], [36, -48], [72, -30], [96, 0], [72, -1], [62, -21], [0, -24], [-62, -21], [-72, -1]]); const under = put([[-72, 0], [-62, -21], [0, -24], [62, -21], [72, 0]]); if (far) { const hut = put([[-96, 0], [-72, -30], [-40, -46], [-4, -38], [36, -48], [72, -30], [96, 0]]); return shape(`wash ${cls}`, hut, false) + shape('wash ochre', put([[-30, 0], [-24, -22], [20, -22], [26, 0]]), false) + strokes([[...hut, hut[0]]], 1.6 * q); }
-    return shape('wash ochre', under, false) + slab(roof, cls, 1.9 * q) + folds([put([[-40, -44], [-44, -24]]), put([[-4, -36], [-3, -25]]), put([[36, -46], [40, -24]])], 1.5 * q) + strokes([-38, 2, 40].map((u) => put([[u, -22], [u, 0]])), 3.4 * at[2]); };
-  const draw = (X: Pair, stars: number, glow: number, hills: P[], ridge: P[], plain: P[], bottom: number, rows: [number, number, number, number, number][], big: Spot, fire: Spot, grass: Pair[], stones: Spot[], k: number, w: number) => { const put = thing(big); const cls = ['roast', 'shade', 'roast', 'deeper']; const [fx, fy, fs] = fire; const friends: [At, Side, string, string][] = [[[fx + 4 * fs, fy - 13 * fs, 56 * fs], 1, 'water', 'paper'], [[fx - 34 * fs, fy + 2 * fs, 62 * fs], 1, 'deeper', 'glow'], [[fx + 38 * fs, fy + 2 * fs, 62 * fs], -1, 'shade', 'deeper']];
-    return [flat('night', ...X, -140, glow + 8), sky(X[0], X[1], glow - 30 * k, stars, k, () => false), field('ochre', [[X[0], glow], [200, glow - 9 * k], [X[1], glow + 3 * k]], ridge[0][1] + 20), far('deeper', hills, bottom), far('deep', ridge, bottom), far('glow', plain, bottom),
-      ...rows.flatMap(([x0, y, s, gap, n], r) => Array.from({ length: n }, (_, i) => tent([x0 + i * gap, y + rnd(i + r * 5) * 3 * s, s], cls[(i * 3 + r) % 4], true))), tufts(grass, k), ...stones.map((o) => rock(...o)),
-      tent(big, 'roast'), ...[-1, 1].flatMap((d) => [slab(put([[d * 122, 5], [d * 125, -7], [d * 129, -6], [d * 126, 6]]), 'shade', 1.6), thread(put([[d * 74, -30], [d * 100, -14], [d * 125, -2]]), { w: w * 0.75, taper: 0 })]),
-      // Three people sit at a small fire.
-      ...friends.map(([a, d, robe, cloth]) => rests(a, d, robe) + wound(a, cloth, 0.6 * d, 5) + reach(a, d, [[1.6, -9.8], [3, -6.8], [6.8, -8.8]], 2)), ...[-9, 9, 0].map((u, i) => rock(fx + u * fs, fy + (i === 2 ? 5 : 1) * fs, 0.42 * fs)), flame(fx, fy, fs * 1.15), flame(fx + 5 * fs, fy + 1, fs * 0.7)].join(''); };
-  return {
-    ref: 'Numbers 11:10-11',
-    wide: draw(WIDE_X, 50, 46, [[-130, 100], [-30, 78], [40, 88], [120, 58], [190, 84], [270, 68], [350, 90], [520, 72]], [[-130, 126], [60, 116], [200, 124], [380, 112], [520, 120]], [[-130, 146], [100, 140], [300, 146], [520, 138]], 289, [[-80, 157, 0.19, 45, 13], [-90, 178, 0.3, 72, 8], [-20, 208, 0.46, 112, 5]], [276, 264, 0.82], [84, 262, 1.24], [[20, 282], [170, 280]], [], 1, 3.8),
-    tall: draw(TALL_X, 60, 212, [[-150, 306], [-30, 262], [40, 282], [140, 226], [230, 272], [320, 244], [400, 284], [600, 254]], [[-150, 352], [60, 336], [230, 348], [420, 330], [600, 342]], [[-150, 388], [100, 378], [300, 388], [600, 374]], 689, [[-90, 404, 0.28, 66, 11], [-70, 440, 0.44, 106, 7], [-60, 488, 0.66, 160, 5]], [246, 566, 1.24], [214, 654, 1.7], [[40, 640], [400, 650]], [], 1.6, 5.8),
-  };
-};
-
-// ---------- 1 Kings 19:6: Elijah sits up against the trunk of a broom tree in the wilderness and eats bread, with the jar of water beside him and another loaf on the coals; the thread is the glow of the coals ----------
-const underTheBroomTree = (): Opening => {
-  const CROWN: [number, number, number][] = [[-70, -92, 32], [66, -88, 30], [-34, -120, 36], [38, -112, 36], [2, -92, 34], [8, -138, 26]];
-  const broom = (at: Spot) => { const put = thing(at); const s = at[2]; const twigs: P[][] = CROWN.flatMap(([u, v, r], c) => Array.from({ length: 6 }, (_, i): P[] => { const a = -Math.PI / 2 + u * 0.007 + (i - 2.5) * 0.13; const l = r * (0.62 + rnd(c + i * 5) * 0.5); const [p, q] = [u + (i - 2.5) * r * 0.27, v + r * (0.42 + (rnd(c * 7 + i) - 0.5) * 0.4)]; return [[p, q], [p + Math.cos(a) * l * 0.55, q + Math.sin(a) * l * 0.5 - 3], [p + Math.cos(a) * l, q + Math.sin(a) * l * 0.94]]; }));
-    return limb(put([[-3, -20], [-14, -44], [-36, -66], [-60, -84]]), 9 * s, 4 * s, 'shade', 1.6) + limb(put([[3, -22], [16, -48], [34, -66], [60, -82]]), 9 * s, 4 * s, 'shade', 1.6) + limb(put([[0, 3], [-3, -24], [3, -50], [0, -84]]), 17 * s, 8 * s, 'shade', 1.8)
-      + CROWN.map(([u, v, r], c) => soft(put(Array.from({ length: 11 }, (_, i): P => { const a = (i / 11) * Math.PI * 2; const z = r * (0.92 + rnd(c * 11 + i) * 0.34); return [u + Math.cos(a) * z * 1.12, v + Math.sin(a) * z * 0.84]; })), 'deeper', 1.7, 7)).join('') + strokes(twigs.map(put), 1.3 * Math.sqrt(s)) + lit(twigs.filter((_, i) => i % 2).map((o) => { const [x, y] = put([o[2]])[0]; return shape('wash paper', ring(x, y, 2.6 * s, 2.4 * s, 6)); }).join('')); };
-  const draw = (X: Pair, light: Spot, hills: P[], dune: P[], land: P[], bottom: number, bush: Spot, elijah: At, pitcher: Spot, loaf: Spot, grass: Pair[], k: number, w: number) => { const [x, y, s] = loaf; const p = thing(loaf); const e = on(elijah); const b = thing(bush);
-    return [flat('day', ...X, -140, hills[0][1] + 40), sun(...light), far('water', hills, bottom), far('ochre', dune, bottom), far('glow', land, bottom), shape('wash shade', b([[-14, 1], [-52, 6], [-78, 14], [-60, 23], [-10, 27], [50, 28], [96, 20], [82, 9], [40, 4], [12, 1]])), broom(bush), tufts(grass, k),
-      ...[[-28, 5, 1], [28, 5, 1], [0, 8, 1.1]].map(([u, v, z]) => rock(x + u * s, y + v * s, z * s)), ...[[-16, -2], [14, -3]].map(([u, v]) => thread(p([[u - 8, v + 3], [u - 2, v], [u + 3, v + 3], [u + 9, v]]), { w, taper: 0.1 })), bread([x, y - 5 * s, s * 0.86]), jar(...pitcher, 'deeper'),
-      rests(elijah, 1, 'water'), soft(e([[-5.2, 0], [-5.4, -5.4], [-4.4, -10.8], [-1.4, -12.8], [0.6, -12.2], [-0.4, -8], [-2, -3.6], [-2.2, 0.2]]), 'ochre', 1.9, 6), wound(elijah, 'paper', 0.6, 5), lit(soft(e([[0.8, -14.4], [2.4, -13.4], [3.9, -14.4], [4, -12], [2.8, -9.8], [1.4, -10.6]]), 'shade', 1.5, 4)),
-      reach(elijah, 1, [[1.4, -10], [4.6, -7.8], [7.4, -11.6]], 2.1), bread([...e([[8.2, -11.9]])[0], elijah[2] / 200], 'ochre'), reach(elijah, 1, [[0.6, -9.6], [3, -6.4], [7, -8.4]], 2)].join(''); };
-  return {
-    ref: '1 Kings 19:6',
-    wide: draw(WIDE_X, [336, 56, 24], [[-130, 142], [-20, 122], [90, 138], [220, 116], [340, 132], [520, 118]], [[-130, 170], [60, 160], [240, 172], [520, 156]], [[-130, 212], [100, 204], [300, 212], [520, 202]], 289, [146, 246, 1.34], [188, 266, 142], [264, 268, 1.1], [336, 262, 0.82], [[34, 270], [374, 284]], 1, 4),
-    tall: draw(TALL_X, [370, 130, 42], [[-150, 372], [-20, 334], [90, 362], [220, 322], [340, 352], [600, 326]], [[-150, 424], [60, 404], [240, 424], [600, 396]], [[-150, 500], [100, 488], [300, 500], [600, 484]], 689, [186, 560, 1.9], [240, 600, 206], [348, 606, 1.7], [330, 656, 1.2], [[30, 664], [420, 640], [150, 672]], 1.6, 5.8),
   };
 };
 
@@ -297,14 +206,9 @@ const DRAWN: Record<string, () => Opening> = {
   'new/73-where-worth-comes-from': fiveSparrows,
   'new/75-inside-and-outside': insideOfTheCup,
   'new/60-love': cupOfWater,
-  'new/30-worry-and-anxiety': birdsOverTheField,
   'new/80-courage': behindTheBar,
-  'new/63-when-you-feel-down': deerAtTheBrook,
-  'new/131-when-you-are-worn-out': underTheBroomTree,
   'new/51-anger': sunInTheGate,
   'new/101-patience': theyWaitForHim,
-  'new/97-complaining-and-lament': tentsAtDusk,
-  'new/59-shame': sewnFigLeaves,
 };
 /** The pictures of the unit "living-heart" for new believers, by lesson id. */
 export const NEW_HEART = slimmed(DRAWN);
