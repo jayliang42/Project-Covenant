@@ -22,7 +22,7 @@ reflect:
   - { zh: "约瑟因为害怕，没有让人知道他是耶稣的门徒。有什么事是你相信、却不敢说出来的？", en: "Joseph was afraid, and did not let people know that he was a disciple of Jesus. Is there something that you believe and are afraid to say?" }
   - { zh: "耶稣死后，约瑟和尼哥底母为他做了一件实在的事。有人去世的时候，别人为你或你的家人做过什么？", en: "After Jesus died, Joseph and Nicodemus did something practical for him. When someone died, what did others do for you or your family?" }
 check:
-  - q: { zh: "祭司长和一些法利赛人想捉拿耶稣。尼哥底母也在他们中间。他对他们说了什么（约 7:51）？", en: "The chief priests and some Pharisees wanted Jesus arrested. Nicodemus was one of them. What did he say to them (John 7:51)?" }
+  - q: { zh: "祭司长和一些法利赛人想捉拿耶稣。尼哥底母也在他们中间。他对他们说了什么（约 7:51）？", en: "The chief priests and some Pharisees wanted Jesus arrested. Nicodemus was there with them. What did he say to them (John 7:51)?" }
     section: 1
     options:
       - { zh: "应当把耶稣赶回加利利", en: "That Jesus should be sent back to Galilee" }
@@ -89,8 +89,8 @@ In a garden nearby was Joseph's own new tomb, cut in the rock (John 19:41, Matth
 
 ## 他们为耶稣做的事 | What they did for Jesus
 
-福音书没有写约瑟和尼哥底母那天晚上说了什么，也没有写他们后来怎样。它们写下了他们做的事。<br>
-The Gospels do not tell what Joseph and Nicodemus said that evening, or what became of them. They tell what the two men did.
+福音书没有写约瑟和尼哥底母安葬耶稣的时候说了什么，也没有写他们后来怎样。它们写下了他们做的事。<br>
+The Gospels do not tell what Joseph and Nicodemus said while they buried Jesus, or what became of them. They tell what the two men did.
 
 约瑟害怕的时候，约翰福音也叫他门徒（约 19:38）。今天也有人因为危险，不能公开说自己信耶稣。<br>
 John's Gospel calls Joseph a disciple even in the time when he was afraid (John 19:38). Today, too, there are people who cannot say openly that they believe in Jesus, because it would put them in danger.

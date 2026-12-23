@@ -85,8 +85,8 @@ Then he said to Jesus, “Lord, remember me when you come into your Kingdom” (
 耶稣对那犯人说：“今日你要同我在乐园里了”（路 23:43）。<br>
 Jesus told the man, “today you will be with me in Paradise” (Luke 23:43).
 
-耶稣的母亲站在十字架旁边，还有几个妇女和耶稣所爱的那门徒（约 19:25-26）。耶稣对母亲说：“看，你的儿子！”（约 19:26）。他又对那门徒说：“看，你的母亲！”从此，那门徒接她到自己家里去了（约 19:27）。约翰福音没有写出这个门徒的名字。<br>
-Jesus' mother stood by the cross with some other women and the disciple whom Jesus loved (John 19:25-26). Jesus said to his mother, “behold, your son!” (John 19:26). He said to the disciple, “Behold, your mother!” From then on the disciple took her into his own home (John 19:27). John's Gospel does not give this disciple's name.
+耶稣的母亲站在十字架旁边，还有几个妇女和耶稣所爱的那门徒（约 19:25-26）。耶稣对母亲说：“看，你的儿子！”（约 19:26）。他又对那门徒说：“看，你的母亲！”从此，那门徒接她到自己家里去了（约 19:27）。这一课把这两句算作一句。约翰福音没有写出这个门徒的名字。<br>
+Jesus' mother stood by the cross with some other women and the disciple whom Jesus loved (John 19:25-26). Jesus said to his mother, “behold, your son!” (John 19:26). He said to the disciple, “Behold, your mother!” From then on the disciple took her into his own home (John 19:27). This lesson counts these two as one saying. John's Gospel does not give this disciple's name.
 
 ## 一首诗篇里的呼喊 | A cry from a psalm
 
