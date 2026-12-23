@@ -65,14 +65,14 @@ check:
 
 ## 哈该：先顾自己的房子 | Haggai: their own houses first
 
-犹太人被掳回来以后，开始重建圣殿，工程却停了（拉 4:24）。大流士王第二年，神借哈该对省长所罗巴伯、大祭司约书亚和百姓说话（该 1:1-3）。<br>
-After the exile the Jews began to rebuild the temple, but the work stopped (Ezra 4:24). In the second year of King Darius, God spoke through Haggai to the governor Zerubbabel, the high priest Joshua and the people (Haggai 1:1-3).
+犹太人被掳回来以后，开始重建圣殿，工程却停了（拉 4:24）。大流士王第二年，神借哈该对省长所罗巴伯、大祭司约书亚（以斯拉记写作耶书亚）和百姓说话（该 1:1-3）。<br>
+After the exile the Jews began to rebuild the temple, but the work stopped (Ezra 4:24). In the second year of King Darius, God spoke through Haggai to the governor Zerubbabel, the high priest Joshua (called Jeshua in Ezra) and the people (Haggai 1:1-3).
 
-百姓说，建殿的时候还没有到。哈该问，神的殿仍然荒凉，他们自己还住天花板的房屋吗（该 1:2-4）？他们撒的种多，收的却少。神说：“你们要省察自己的行为”（该 1:5-6）。<br>
-The people said that the time to build had not come. Haggai asked whether they should live in paneled houses while God's house lay in ruins (Haggai 1:2-4). They sowed much and harvested little. God said, “Consider your ways” (Haggai 1:5-6).
+百姓说，建殿的时候还没有到。哈该问，神的殿仍然荒凉，他们自己还住天花板的房屋吗（该 1:2-4）？他们撒的种多，收的却少（该 1:6）。神说，这是因为他的殿仍然荒凉（该 1:9-11）。他两次说：“你们要省察自己的行为”（该 1:5、7）。<br>
+The people said that the time to build had not come. Haggai asked whether they should live in paneled houses while God's house lay in ruins (Haggai 1:2-4). They sowed much and harvested little (Haggai 1:6). God said that this was because his house lay in ruins (Haggai 1:9-11). Twice he said, “Consider your ways” (Haggai 1:5, 7).
 
-这话是对当时的百姓说的。我们不能用它断定，今天贫穷的人都是得罪了神。<br>
-This was said to the people of that time. We cannot use it to claim that people who are poor today have offended God.
+这话是对当时的百姓说的。我们不能用它来说，今天有人贫穷是因为得罪了神。<br>
+This was said to the people of that time. We cannot use it to say that people today are poor because they have offended God.
 
 ## 撒迦利亚：王要来 | Zechariah: a king will come
 

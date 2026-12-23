@@ -83,8 +83,8 @@ In Isaiah, God speaks of this Persian king by name: “He is my shepherd, and sh
 神又称他为受膏的（赛 45:1）。在以色列，祭司和君王是受膏的人（利 4:3；撒上 24:6）。古列却是外邦的王。神两次说，古列不认识他（赛 45:4-5）。<br>
 God also calls him his anointed (Isaiah 45:1). In Israel, priests and kings were anointed (Leviticus 4:3; 1 Samuel 24:6), but Cyrus was a foreign king. Twice God says that Cyrus had not known him (Isaiah 45:4-5).
 
-以赛亚书这一部分写于什么时候，学者看法不一。有些人认为作者就是以赛亚，有些人认为作者是后来被掳时期的一位先知。<br>
-Scholars differ on when this part of Isaiah was written. Some hold that Isaiah himself wrote it. Others hold that the writer was a later prophet who lived during the exile.
+以赛亚书这一部分写于什么时候，学者看法不一。许多学者认为，作者是被掳时期将近结束时的一位先知。1908 年，天主教的宗座圣经委员会裁定，现有的理由不足以证明作者不是以赛亚。<br>
+Scholars differ on when this part of Isaiah was written. Many hold that the writer was a prophet who lived near the end of the exile. In 1908 the Catholic Church's Pontifical Biblical Commission ruled that the arguments did not prove that Isaiah was not the author.
 
 ## 古列的诏书 | The decree of Cyrus
 
@@ -96,8 +96,8 @@ Those whose spirit God had stirred got ready to go and build. The people around 
 
 ## 神怎样使用这位王 | How God used this king
 
-古列不认识耶和华，神却借着他的诏书，让百姓回家。箴言说：“王的心在耶和华手中，好像陇沟的水随意流转”（箴 21:1）。<br>
-Cyrus did not know Yahweh, yet through his decree God let the people go home. Proverbs says, “The king’s heart is in Yahweh’s hand like the watercourses. He turns it wherever he desires” (Proverbs 21:1).
+以赛亚书说，古列不认识耶和华。神却借着他的诏书，让百姓回家。箴言说：“王的心在耶和华手中，好像陇沟的水随意流转”（箴 21:1）。<br>
+Isaiah says that Cyrus did not know Yahweh. Yet through his decree God let the people go home. Proverbs says, “The king’s heart is in Yahweh’s hand like the watercourses. He turns it wherever he desires” (Proverbs 21:1).
 
 这不表示掌权的人做的每件事都对。圣经也记下了许多君王的罪。保罗劝信徒为君王和一切在位的人祷告（提前 2:1-2）。<br>
 This does not mean that everything rulers do is right. The Bible also records the sins of many kings. Paul urged believers to pray for kings and all who are in authority (1 Timothy 2:1-2).

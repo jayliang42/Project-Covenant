@@ -12,6 +12,8 @@ status: published
 review: checked
 art: lions-den
 steps: true
+figures:
+  - { id: wall-writing, section: 5 }
 scripture:
   - ref: 但以理书 4:34
     refEn: Daniel 4:34
@@ -73,21 +75,21 @@ Daniel told him that he was the tree. He would be driven away from people and ea
 
 ## 王的夸口 | The king's boast
 
-过了十二个月，王在王宫里游行。他说：“这大巴比伦不是我用大能大力建为京都，要显我威严的荣耀吗？”（但 4:29-30）。<br>
+过了十二个月，王在王宫里散步。他说：“这大巴比伦不是我用大能大力建为京都，要显我威严的荣耀吗？”（但 4:29-30）。<br>
 Twelve months later the king was walking in his palace. He said, “Is not this great Babylon, which I have built for the royal dwelling place, by the might of my power and for the glory of my majesty?” (Daniel 4:29-30).
 
 话还没有说完，就有声音从天上来，说他的国位离开他了（但 4:31）。他被赶出离开世人，吃草如牛，身上被露水滴湿，头发和指甲都长得很长（但 4:33）。<br>
 Before he had finished speaking, a voice from heaven said that the kingdom had left him (Daniel 4:31). He was driven away from people and ate grass like an ox. His body was wet with dew, and his hair and nails grew long (Daniel 4:33).
 
-经文没有给这件事起病名，讲的也只是这一位王。今天有人精神上生病，我们不能说这是因为骄傲。生病的人需要治疗，也需要有人陪伴、尊重他们。<br>
-The text does not name this as an illness, and it speaks of this one king. When someone today has a mental illness, we cannot say that pride caused it. People who are ill need treatment, and they need company and respect.
+经文没有给这件事起病名，讲的也只是这一位王。今天有人精神上生病，我们不能说这是因为骄傲。病一直没有好，也不能说是因为这人不够仰望神。生病的人需要治疗，也需要有人陪伴、尊重他们。<br>
+The text does not name this as an illness, and it speaks of this one king. When someone today has a mental illness, we cannot say that pride caused it. And when an illness does not go away, we cannot say that the person has not looked to God enough. People who are ill need treatment, and they need company and respect.
 
 ## 举目望天 | Lifting his eyes to heaven
 
 日子满足，尼布甲尼撒举目望天，他的聪明就复归了。他称颂神说：“他的权柄是永有的；他的国存到万代”（但 4:34）。<br>
 At the end of that time Nebuchadnezzar lifted his eyes to heaven, and his understanding came back. He praised God: “his dominion is an everlasting dominion, and his kingdom from generation to generation” (Daniel 4:34).
 
-这一章用王自己的口吻写成。他最后说：“那行动骄傲的，他能降为卑”（但 4:37）。<br>
+这一章大部分用王自己的口吻写成。他最后说：“那行动骄傲的，他能降为卑”（但 4:37）。<br>
 Much of this chapter is told in the king's own voice. He ends, “those who walk in pride he is able to abase” (Daniel 4:37).
 
 ## 伯沙撒的筵席 | Belshazzar's feast
@@ -110,7 +112,7 @@ Daniel turned down the king's gifts and still read the writing to him (Daniel 5:
 - 毗勒斯：你的国分裂，归给玛代人和波斯人。<br>
   PERES: Your kingdom is divided and given to the Medes and Persians.
 
-当夜伯沙撒被杀，米底亚人大利乌得了国（但 5:30-31）。<br>
+当夜伯沙撒被杀，玛代人（又译米底亚人）大利乌得了国（但 5:30-31）。<br>
 That night Belshazzar was killed, and Darius the Mede received the kingdom (Daniel 5:30-31).
 
 尼布甲尼撒被降卑以后，承认神掌权。伯沙撒知道这件事，自己却没有谦卑下来。<br>

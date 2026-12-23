@@ -67,8 +67,8 @@ check:
 
 ## 河边的祭司 | A priest by the river
 
-以西结是祭司。约雅斤王被掳去第五年，以西结在迦勒底人之地的迦巴鲁河边，和被掳的人在一起（结 1:1-3）。<br>
-Ezekiel was a priest. In the fifth year of King Jehoiachin's captivity, he was among the captives by the river Chebar, in the land of the Chaldeans (Ezekiel 1:1-3).
+以西结是祭司。约雅斤王被掳去第五年，以西结在巴比伦（迦勒底人之地）的迦巴鲁河边，和被掳的人在一起（结 1:1-3）。<br>
+Ezekiel was a priest. In the fifth year of King Jehoiachin's captivity, he was among the captives by the river Chebar in Babylon, the land of the Chaldeans (Ezekiel 1:1-3).
 
 在那里天开了，他看见耶和华荣耀的形像。那光辉像云中的虹，他就俯伏在地（结 1:28）。<br>
 There the heavens were opened, and he saw the likeness of Yahweh's glory. Its brightness was like a rainbow in the clouds, and he fell on his face (Ezekiel 1:28).
@@ -97,6 +97,9 @@ God still called people to turn back: “I have no pleasure in the death of him 
 
 ## 新心和枯骨 | A new heart and dry bones
 
+后来有人从耶路撒冷逃来报信，说城已攻破（结 33:21）。<br>
+Later a man who had escaped from Jerusalem brought the news that the city had fallen (Ezekiel 33:21).
+
 神应许百姓，要除掉他们的石心，赐给他们肉心，把自己的灵放在他们里面（结 36:26-27）。<br>
 God promised to take away the people's heart of stone, to give them a heart of flesh, and to put his Spirit within them (Ezekiel 36:26-27).
 
@@ -108,8 +111,8 @@ He prophesied as God told him. The bones came together, and sinews, flesh and sk
 
 ## 神要住在他们中间 | God will live among them
 
-以色列的首领像牧人，却只牧养自己（结 34:2）。神说，他要亲自寻找他的羊，又要立他的仆人大卫作他们的牧人（结 34:11、23）。后来耶稣说：“我是好牧人；好牧人为羊舍命”（约 10:11）。<br>
-Israel's leaders were like shepherds who fed only themselves (Ezekiel 34:2). God said that he himself would search for his sheep and would set his servant David over them as their shepherd (Ezekiel 34:11, 23). Later Jesus said, “I am the good shepherd. The good shepherd lays down his life for the sheep” (John 10:11).
+在这以前，以西结传神的话说，以色列的首领像牧人，却只牧养自己（结 34:2）。神说，他要亲自寻找他的羊，又要立他的仆人大卫作他们的牧人（结 34:11、23）。后来耶稣说：“我是好牧人；好牧人为羊舍命”（约 10:11）。<br>
+Earlier in the book, Ezekiel gave God's message that Israel's leaders were like shepherds who fed only themselves (Ezekiel 34:2). God said that he himself would search for his sheep and would set his servant David over them as their shepherd (Ezekiel 34:11, 23). Later Jesus said, “I am the good shepherd. The good shepherd lays down his life for the sheep” (John 10:11).
 
 耶路撒冷被攻破以后十四年，以西结在异象里看见一座新的殿（结 40:1-5）。耶和华的荣光回来，充满了殿（结 43:4-5）。书的最后说，那城的名字要叫“耶和华的所在”（结 48:35）。<br>
 Fourteen years after Jerusalem fell, Ezekiel saw a new temple in a vision (Ezekiel 40:1-5). Yahweh's glory came back and filled it (Ezekiel 43:4-5). The book ends with the name of the city: “Yahweh is there” (Ezekiel 48:35).

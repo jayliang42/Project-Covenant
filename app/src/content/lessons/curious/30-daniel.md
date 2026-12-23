@@ -12,8 +12,6 @@ status: published
 review: checked
 art: lions-den
 steps: true
-figures:
-  - { id: wall-writing, section: 4 }
 scripture:
   - ref: 但以理书 3:17-18
     refEn: Daniel 3:17-18
@@ -41,7 +39,7 @@ check:
     section: 3
     options:
       - { zh: "窑里的火灭了，看不见一个人", en: "The fire was out, and no one was there" }
-      - { zh: "四个人没有捆绑，在火中游行", en: "Four men, not tied up, walking in the fire" }
+      - { zh: "四个人没有捆绑，在火中走动", en: "Four men, not tied up, walking in the fire" }
       - { zh: "三个人仍捆着，跪在火中祷告", en: "Three men, still tied up, praying in the fire" }
     answer: 1
     explain: { zh: "王就叫他们出来。火没有伤他们的身体，头发也没有烧焦（但 3:26-27）。王说，神差遣使者救了倚靠他的仆人（但 3:28）。", en: "The king called them out. The fire had not harmed their bodies, and their hair was not singed (Daniel 3:26-27). The king said that God had sent his angel and delivered his servants who trusted in him (Daniel 3:28)." }
@@ -74,8 +72,8 @@ King Nebuchadnezzar of Babylon besieged Jerusalem, and he had some young nobles 
 但以理和三个朋友就在其中。太监长给他们都起了新名字，三个朋友叫沙得拉、米煞、亚伯尼歌（但 1:6-7）。<br>
 Daniel and three friends were among them. The chief official gave them all new names, and the three friends became Shadrach, Meshach and Abednego (Daniel 1:6-7).
 
-先知耶利米曾经写信，叫被掳的人为所到的城求平安（耶 29:7）。但以理和朋友们也为巴比伦王做事。<br>
-The prophet Jeremiah had written to exiles and told them to seek the peace of the city where they were (Jeremiah 29:7). Daniel and his friends, too, worked for the king of Babylon.
+后来先知耶利米写信给被掳到巴比伦的人，叫他们为所到的城求平安（耶 29:7）。但以理和朋友们也为巴比伦王做事。<br>
+Later the prophet Jeremiah wrote to the exiles in Babylon and told them to seek the peace of the city where they were (Jeremiah 29:7). Daniel and his friends, too, worked for the king of Babylon.
 
 ## 王的膳 | The king's food
 
@@ -98,11 +96,11 @@ The king had the three men tied up and thrown into the furnace. Then he rose up 
 
 ## 狮子坑 | The lions' den
 
-后来巴比伦王伯沙撒被杀，米底亚人大利乌得了国（但 5:30-31）。但以理办事忠心，大利乌想立他治理通国（但 6:3-4）。<br>
+后来巴比伦王伯沙撒被杀，玛代人（又译米底亚人）大利乌得了国（但 5:30-31）。但以理办事忠心，大利乌想立他治理通国（但 6:3-4）。<br>
 Later King Belshazzar of Babylon was killed, and Darius the Mede received the kingdom (Daniel 5:30-31). Daniel was faithful in his work, and Darius planned to set him over the whole kingdom (Daniel 6:3-4).
 
-别的官员想告他，却找不到他的错。他们就求王立一道禁令：三十天内，谁向王以外的神或人求什么，就扔在狮子坑中（但 6:4-7）。<br>
-Other officials wanted to accuse him but could find no fault. So they asked the king for a decree: for thirty days, anyone who asked anything of any god or man except the king would be thrown into the lions' den (Daniel 6:4-7).
+别的官员想告他，却找不到他的错。他们就求王立一道禁令：三十天内，除了王以外，谁也不可向别的神或人求什么。违反的人，要扔在狮子坑中（但 6:4-7）。<br>
+Other officials wanted to accuse him but could find no fault. So they asked the king for a decree. For thirty days no one could ask anything of any god or man except the king. Anyone who did would be thrown into the lions' den (Daniel 6:4-7).
 
 但以理知道了，仍然一日三次跪下祷告，“与素常一样”（但 6:10）。王想救他，却救不了，只好把他扔进坑里。第二天清早，但以理说，神的使者封住了狮子的口（但 6:14-22）。<br>
 Daniel knew of it and still knelt to pray three times a day, “as he did before” (Daniel 6:10). The king wanted to rescue him but could not, and Daniel was thrown into the den. Early the next morning Daniel said that God's angel had shut the lions' mouths (Daniel 6:14-22).

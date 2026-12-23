@@ -102,8 +102,8 @@ Martin Luther and other Reformers taught that God counts people righteous by fai
 
 ## 虽然……然而…… | Though ... yet ...
 
-书的最后一章是哈巴谷的祷告，也是一首可以唱的诗歌（哈 3:1、19）。他说，虽然无花果树不发旺，田地不出粮食，圈里没有羊，棚里没有牛，“然而，我要因耶和华欢欣，因救我的神喜乐”（哈 3:17-18）。<br>
-The last chapter is Habakkuk's prayer, and it is also a song set to music (Habakkuk 3:1, 19). Though the fig tree does not flourish, the fields give no food, and there are no sheep in the fold and no cattle in the stalls, he says, “yet I will rejoice in Yahweh. I will be joyful in the God of my salvation!” (Habakkuk 3:17-18).
+书的最后一章是哈巴谷的祷告，也是一首可以唱的诗歌（哈 3:1、19）。他说，无花果树可能不发旺，田地可能不出粮食，圈里可能没有羊，棚里可能没有牛。他接着说：“然而，我要因耶和华欢欣，因救我的神喜乐”（哈 3:17-18）。<br>
+The last chapter is Habakkuk's prayer, and it is also a song set to music (Habakkuk 3:1, 19). He says that the fig tree may not flourish and the fields may give no food. There may be no sheep in the fold and no cattle in the stalls. He goes on, “yet I will rejoice in Yahweh. I will be joyful in the God of my salvation!” (Habakkuk 3:17-18).
 
 他说，神是他的力量，使他的脚快如母鹿的蹄，稳行在高处（哈 3:19）。<br>
 He says that God is his strength, makes his feet like deer's feet, and enables him to go in high places (Habakkuk 3:19).
