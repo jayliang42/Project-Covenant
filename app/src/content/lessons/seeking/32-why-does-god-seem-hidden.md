@@ -3,114 +3,94 @@ title:
   zh: "如果有神，为什么他好像藏起来了？"
   en: "If God exists, why does he seem hidden?"
 summary:
-  zh: "如果神存在，为什么不清楚地显明自己？哲学上叫神的隐藏问题，先知和诗人也问过。介绍哲学讨论，看圣经怎样说神显明自己。"
-  en: "If God exists, why not show himself clearly? Philosophers call this divine hiddenness, and prophets and psalmists asked it too. The philosophical debate, and how Scripture says God makes himself known."
+  zh: "如果有神，他为什么不让人看清楚？这一课看圣经里的人怎样说神隐藏，看一个反对信神的理由，也看基督徒怎样回应。"
+  en: "If there is a God, why does he not make himself plain? This lesson looks at how people in the Bible speak of God being hidden, at one argument against belief in God, and at how Christians respond."
 unit: big-questions
 order: 4
-minutes: 8
+minutes: 6
 status: published
 review: checked
 art: lamp-path
+steps: true
 scripture:
-  - ref: 以赛亚书 45:15
-    refEn: Isaiah 45:15
+  - ref: 诗篇 22:1-2
+    refEn: Psalms 22:1-2
     text:
-      zh: "救主─以色列的神啊，你实在是自隐的神。"
-      en: "Most certainly you are a God who has hidden yourself, God of Israel, the Savior.’ ”"
-  - ref: 约翰福音 1:18
-    refEn: John 1:18
+      zh: "我的神，我的神！为什么离弃我？为什么远离不救我？不听我唉哼的言语？我的神啊，我白日呼求，你不应允，夜间呼求，并不住声。"
+      en: "My God, my God, why have you forsaken me? Why are you so far from helping me, and from the words of my groaning? My God, I cry in the daytime, but you don’t answer; in the night season, and am not silent."
+  - ref: 约翰福音 14:8
+    refEn: John 14:8
     text:
-      zh: "从来没有人看见神，只有在父怀里的独生子将他表明出来。"
-      en: "No one has seen God at any time. The one and only Son, who is in the bosom of the Father, has declared him."
+      zh: "腓力对他说：“求主将父显给我们看，我们就知足了。”"
+      en: "Philip said to him, “Lord, show us the Father, and that will be enough for us.”"
 reflect:
-  - { zh: "你有没有希望神给你一个清楚的记号？如果真的有了，你觉得自己的生活会有什么改变？", en: "Have you wished God would give you a clear sign? If he did, how do you think your life would change?" }
-  - { zh: "耶稣说：“寻找，就寻见。”你现在愿意怎样寻找神？", en: "Jesus said, “Seek, and you will find.” How are you willing to seek God now?" }
+  - { zh: "如果神真的在，你希望他用什么方式让你知道？不确定也可以。", en: "If God is there, how would you want him to let you know? It is fine not to be sure." }
+  - { zh: "你有没有觉得神，或者一个你在乎的人，一直没有回应你？", en: "Have you ever felt that God, or a person you care about, was not answering you?" }
 check:
-  - q: { zh: "哲学家 Schellenberg 的“隐藏论证”大意是什么？", en: "What is the gist of Schellenberg's hiddenness argument?" }
+  - q: { zh: "哲学家舍伦伯格认为，有一种人的存在说明没有一位完全慈爱的神。他说的是哪一种人？", en: "The philosopher J. L. Schellenberg argues that one kind of person shows that there is no perfectly loving God. Which kind does he mean?" }
+    section: 2
     options:
-      - { zh: "完全慈爱的神不会让真诚寻求的人找不到他", en: "A perfectly loving God would not let sincere seekers miss him" }
-      - { zh: "世上多数人都相信有神，所以神一定存在", en: "Most people in the world believe, so God must exist" }
-      - { zh: "神存在，但他从来没有用任何方式向人说过话", en: "God exists but has never spoken to people" }
-    answer: 0
-    explain: { zh: "这个论证见于他 1993 年的书《神的隐藏和人的理性》。很多基督教哲学家对它作了回应。", en: "The argument appears in his 1993 book Divine Hiddenness and Human Reason. Many Christian philosophers have responded to it." }
-  - q: { zh: "约翰福音说谁把看不见的神“表明出来”？", en: "According to John's Gospel, who has made the unseen God known?" }
+      - { zh: "读过圣经，却读不懂的人", en: "People who read the Bible and cannot follow it" }
+      - { zh: "相信神，却常常作恶的人", en: "People who believe in God and often do evil" }
+      - { zh: "对神不抗拒，却仍然不信的人", en: "People who do not resist God and still do not believe" }
+    answer: 2
+    explain: { zh: "他的理由是，慈爱的神会让每个愿意的人都能认识他。可是有人并不抗拒，仍然不相信有神。", en: "His reason is that a loving God would let everyone who is willing come to know him. Yet some people do not resist and still do not believe that there is a God." }
+  - type: match
+    q: { zh: "这几句话的意思是谁说的？请配对。", en: "Who says something like this? Match them." }
+    section: 3
+    pairs:
+      - left: { zh: "以赛亚书 45:15", en: "Isaiah 45:15" }
+        right: { zh: "神把自己隐藏起来", en: "God has hidden himself" }
+      - left: { zh: "诗篇 19 篇的诗人", en: "The poet of Psalm 19" }
+        right: { zh: "天空说出神的荣耀", en: "The sky speaks of God's glory" }
+      - left: { zh: "门徒腓力", en: "Philip, a disciple" }
+        right: { zh: "让我们看见父吧", en: "Let us see the Father" }
+      - left: { zh: "耶稣", en: "Jesus" }
+        right: { zh: "看见我就是看见父", en: "To see me is to see the Father" }
+    explain: { zh: "这几句话写在以赛亚书 45:15、诗篇 19:1 和约翰福音 14:8-9。圣经里既有人说神隐藏，也有人说神让人认识他。", en: "These words stand in Isaiah 45:15, Psalm 19:1 and John 14:8-9. In the Bible some people say that God hides, and some say that he makes himself known." }
+  - q: { zh: "耶稣在十字架上喊：“为什么离弃我？”（可 15:34）。许多基督徒为什么从这句话得到安慰？", en: "On the cross Jesus cries, “why have you forsaken me?” (Mark 15:34). Why do many Christians find comfort in these words?" }
+    section: 4
     options:
-      - { zh: "在父怀里的独生子", en: "The only Son at the Father's side" }
-      - { zh: "领受律法的摩西", en: "Moses, who received the law" }
-      - { zh: "在宝座前的天使", en: "An angel before the throne" }
-    answer: 0
-    explain: { zh: "见约翰福音 1:18。耶稣也说：“人看见了我，就是看见了父”（约 14:9）。", en: "See John 1:18. Jesus also said, “He who has seen me has seen the Father” (John 14:9)." }
-  - q: { zh: "以赛亚书 45:15 怎样称呼神？这一课用它说明什么？", en: "What does Isaiah 45:15 call God, and what does this lesson use it to show?" }
-    options:
-      - { zh: "自隐的神；圣经承认神有时好像藏起来", en: "A God who hides himself; Scripture admits God can seem hidden" }
-      - { zh: "大能的神；神总是让人很容易看见", en: "The mighty God; God is always easy to see" }
-      - { zh: "忌邪的神；神只向以色列人显明自己", en: "The jealous God; God reveals himself only to Israel" }
-    answer: 0
-    explain: { zh: "以赛亚说：“救主以色列的神啊，你实在是自隐的神”（赛 45:15）。这一课说，圣经没有假装神总是很容易被看见；诗篇 22 篇的作者也呼喊神为什么离弃他。", en: "Isaiah calls the God of Israel a God who hides himself (Isaiah 45:15). The lesson says the Bible does not pretend God is always easy to see; the writer of Psalm 22 also cries out asking why God has forsaken him." }
+      - { zh: "这句话说明他没有受苦", en: "They show that he felt no pain" }
+      - { zh: "耶稣也这样向神呼喊过", en: "Jesus too cried out to God this way" }
+      - { zh: "这句话说明了神为什么不出声", en: "They explain why God is silent" }
+    answer: 1
+    explain: { zh: "耶稣用诗篇 22:1 的话呼喊（可 15:34）。基督徒觉得神不出声的时候，想到耶稣也说过这样的话。马可福音没有说明神为什么不出声。", en: "Jesus cries out in the words of Psalm 22:1 (Mark 15:34). When God seems silent to Christians, they remember that Jesus said such words too. The Gospel of Mark does not explain why God was silent." }
 sources:
-  - label: { zh: "帕斯卡《思想录》（Trotter 英译，古腾堡计划）", en: "Pascal, Pensées (Trotter translation, Project Gutenberg)" }
-    url: "https://gutenberg.org/files/18269/18269-h/18269-h.htm"
-    kind: primary
-    supports: { zh: "第 194、242 条：圣经称神为“隐藏的神”", en: "Fragments 194 and 242: Scripture calls God a hidden God" }
-  - label: { zh: "不信论证（维基百科）", en: "Argument from nonbelief (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Argument_from_nonbelief"
-  - label: { zh: "帕斯卡《思想录》（维基百科）", en: "Pensées (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Pens%C3%A9es"
+  - label: { zh: "神的隐藏（斯坦福哲学百科）", en: "Divine Hiddenness (Stanford Encyclopedia of Philosophy)" }
+    url: "https://plato.stanford.edu/entries/divine-hiddenness/"
+    kind: reference
+    supports: { zh: "舍伦伯格 1993 年的论证；有人用人的自由来回应；相关的争论", en: "Schellenberg's argument of 1993; the reply that appeals to human freedom; the debate about it" }
 ---
 
-## 一个常见的问题 | A common question
+## 圣经里也有人这样说 | People in the Bible say it too
 
-很多人说：如果真的有神，他为什么不在天上写几个大字，或者每天显一个神迹，让人不得不信？为什么有那么多人真诚地寻找过，仍然觉得找不到？<br>
-Many people ask: if God really exists, why doesn't he write in the sky or perform a miracle every day, so that people have to believe? Why do so many who have sincerely searched still feel they cannot find him?
+有一位诗人祷告说：“我的神啊，我白日呼求，你不应允”（诗 22:2）。以赛亚书里也有一句话对神说：“你实在是自隐的神”（赛 45:15）。<br>
+One poet prays, “My God, I cry in the daytime, but you don’t answer” (Psalm 22:2). In the book of Isaiah too, someone says to God, “you are a God who has hidden yourself” (Isaiah 45:15).
 
-这个问题值得认真对待。“圣经欢迎人提问”一课讲到，带着问题来寻找是可以的。<br>
-The question deserves to be taken seriously. The lesson on the Bible welcoming questions explains that it is fine to come searching with questions.
+说这些话的人觉得神是隐藏的。他们仍然对神说话。<br>
+Those who said these words found God hidden. They still spoke to him.
 
-## 哲学家的论证 | The philosophers' argument
+## 一个反对的理由 | An argument against belief
 
-1993 年，哲学家 J. L. Schellenberg 出版了《神的隐藏和人的理性》。他的论证大意是：如果有一位完全慈爱的神，他会让每一个愿意和他建立关系的人都能知道他存在；可是确实有真诚、并不抗拒神、却仍然不信的人；所以这样一位神不存在。<br>
-In 1993 the philosopher J. L. Schellenberg published Divine Hiddenness and Human Reason. His argument, in brief: if a perfectly loving God existed, he would make his existence known to everyone open to a relationship with him; yet there are sincere people, not resisting God, who still do not believe; so no such God exists.
+哲学家舍伦伯格在 1993 年提出一个理由。如果有一位完全慈爱的神，他会愿意和每个人来往。可是有些人并不抗拒神，仍然不相信有神。他认为，这说明没有这样的神。<br>
+In 1993 the philosopher J. L. Schellenberg set out an argument. A perfectly loving God would want a relationship with every person. Yet some people do not resist God and still do not believe that he exists. He concludes that there is no such God.
 
-基督教哲学家提出了几种回应：<br>
-Christian philosophers have offered several responses:
+有些基督徒回答，神如果叫人不得不信，人就少了选择的自由。可是有人很想认识神，也找了很久。对他们来说，这个回答说明不了多少。这个争论今天还没有结束。<br>
+Some Christians reply that if God made people believe, they would have less freedom to choose. But some people very much want to know God and have searched for a long time. For them this reply explains little. The debate is still going on today.
 
-- **更大的好处**：神暂时的隐藏，可能是为了我们看不到的更大好处，就像父母有时不马上出手帮孩子。<br>
-  **A greater good**: God's hiddenness for a time may serve a greater good we cannot see, much as parents sometimes hold back from stepping in at once.
-- **留出自由的空间**：哲学家 Michael Murray 认为，如果神完全显明，人想要按自己意思去信、去行的心愿就会被压倒，人就没有自由回应神的空间。<br>
-  **Room for freedom**: the philosopher Michael Murray argues that if God were fully revealed, any desire to believe or act otherwise would be overwhelmed, leaving no room for a free response to God.
-- **要求证据的方式**：哲学家 Paul Moser 把要求神按照人定的条件提供证明，称为一种“认知上的偶像崇拜”。<br>
-  **The kind of evidence we demand**: the philosopher Paul Moser calls the demand that God supply proof on our own terms “cognitive idolatry.”
+## 基督徒说可以往哪里看 | Where Christians say to look
 
-Schellenberg 和其他哲学家也回应了这些看法，讨论还在继续。<br>
-Schellenberg and others have replied to these views, and the discussion continues.
+有一首诗说：“诸天述说神的荣耀”（诗 19:1）。不过，也有人看着同样的星空，没有看到神。<br>
+One psalm says, “The heavens declare the glory of God” (Psalm 19:1). Still, others look at the same stars and do not see God there.
 
-## 圣经承认神“自隐” | Scripture admits God “hides”
+门徒腓力对耶稣说：“求主将父显给我们看”。“父”指的是神。耶稣说：“人看见了我，就是看见了父”（约 14:8-9）。所以基督徒想认识神，就去看耶稣说过什么，做过什么。今天的人只能从书上读到他，这些书可不可信，也可以查考。<br>
+Philip, a disciple, said to Jesus, “Lord, show us the Father”. By “the Father” he meant God. Jesus said, “He who has seen me has seen the Father” (John 14:8-9). So when Christians want to know God, they look at what Jesus said and did. People today can only read about him in books, and whether those books can be trusted is something you can look into.
 
-圣经没有假装神总是很容易被看见。以赛亚说：“救主以色列的神啊，你实在是自隐的神”（赛 45:15）。诗人呼喊：“我的神，我的神！为什么离弃我？……我白日呼求，你不应允”（诗 22:1-2）。神对摩西说：“你不能看见我的面，因为人见我的面不能存活”（出 33:20）。以利亚在山上等候，神不在烈风、地震、火中，“火后有微小的声音”（王上 19:12）。<br>
-The Bible does not pretend God is always easy to see. Isaiah says, “Most certainly you are a God who has hidden yourself, God of Israel, the Savior” (Isaiah 45:15). The psalmist cries, “My God, my God, why have you forsaken me? ... I cry in the daytime, but you don't answer” (Psalm 22:1-2). God told Moses, “You cannot see my face, for man may not see me and live” (Exodus 33:20). When Elijah waited on the mountain, God was not in the wind, the earthquake, or the fire; “after the fire, there was a still small voice” (1 Kings 19:12).
+## 神好像不出声的时候 | When God seems silent
 
-1670 年出版的帕斯卡《思想录》说，圣经把神描述为“隐藏的神”，人被留在黑暗中，只有借着耶稣基督才能走出来。<br>
-Pascal's Pensées, published in 1670, says that Scripture describes God as a hidden God, and that people are left in a darkness from which they can escape only through Jesus Christ.
+耶稣在十字架上大声喊：“我的神！我的神！为什么离弃我？”（可 15:34）。这是诗篇 22 篇的第一句。那首诗后来说，神听了受苦之人的呼求（诗 22:24）。也有一首诗，到最后一句还在说黑暗（诗 88:18）。<br>
+On the cross Jesus cried out, “My God, my God, why have you forsaken me?” (Mark 15:34). This is the first line of Psalm 22. That psalm later says that God heard the one who suffered (Psalm 22:24). Another psalm is still speaking of darkness in its last line (Psalm 88:18).
 
-## 神怎样显明自己 | How God has made himself known
-
-圣经也说，神并没有完全藏起来：<br>
-Scripture also says that God has not hidden himself completely:
-
-- **借着所造的万物**：“自从造天地以来，神的永能和神性是明明可知的，虽是眼不能见，但借着所造之物就可以晓得”（罗 1:20）。<br>
-  **Through creation**: “For the invisible things of him since the creation of the world are clearly seen, being perceived through the things that are made, even his everlasting power and divinity” (Romans 1:20).
-- **借着耶稣**：“从来没有人看见神，只有在父怀里的独生子将他表明出来”（约 1:18）。腓力求耶稣“将父显给我们看”，耶稣说：“人看见了我，就是看见了父”（约 14:8-9）。<br>
-  **Through Jesus**: “No one has seen God at any time. The one and only Son, who is in the bosom of the Father, has declared him” (John 1:18). When Philip asked, “Show us the Father,” Jesus said, “He who has seen me has seen the Father” (John 14:8-9).
-- **向寻求的人**：保罗在雅典说，神要人“寻求神，或者可以揣摩而得，其实他离我们各人不远”（徒 17:27）。神借先知说：“你们寻求我，若专心寻求我，就必寻见”（耶 29:13）。<br>
-  **To those who seek**: Paul told the Athenians that God wants people to “seek the Lord, if perhaps they might reach out for him and find him, though he is not far from each one of us” (Acts 17:27). Through the prophet God said, “You shall seek me, and find me, when you search for me with all your heart” (Jeremiah 29:13).
-
-耶稣讲过一个比喻，里面的亚伯拉罕说：“若不听从摩西和先知的话，就是有一个从死里复活的，他们也是不听劝”（路 16:31）。更多的神迹不一定带来信心。“现代人还能相信神迹吗？”一课也讲到神迹。<br>
-In one of Jesus' parables, Abraham says, “If they don't listen to Moses and the prophets, neither will they be persuaded if one rises from the dead” (Luke 16:31). More miracles do not necessarily produce faith. The lesson on whether a modern person can believe in miracles discusses miracles further.
-
-## 神好像沉默的时候 | When God seems silent
-
-信徒也会感到神隐藏。很多信徒有过这样的日子：祷告好像没有回应，读经好像没有感觉。诗篇 22 篇的作者没有停止祷告，他把“为什么”直接说给神听。耶稣在十字架上也用这篇诗的第一句呼喊。<br>
-Believers also feel that God is hidden. Many go through seasons when prayer seems unanswered and Scripture reading feels empty. The writer of Psalm 22 did not stop praying; he brought his “why” straight to God. Jesus on the cross cried out with the first line of this psalm.
-
-如果你正在寻找，可以直接对神说：“如果你在，请让我认识你。”耶稣应许：“寻找，就寻见；叩门，就给你们开门”（太 7:7）。也可以和一位愿意陪你一起寻找的基督徒朋友谈一谈，一起读一卷福音书。<br>
-If you are searching, you can simply say to God, “If you are there, please let me know you.” Jesus promised, “Seek, and you will find. Knock, and it will be opened for you” (Matthew 7:7). You might also talk with a Christian friend willing to search alongside you, and read one of the Gospels together.
+如果你祷告过，觉得没有回应，没有人能告诉你原因，或者还要等多久。请不要因此责怪自己。你可以把这件事告诉一个愿意听的人。<br>
+If you have prayed and felt no answer, nobody can tell you the reason, or how long it will last. Please do not blame yourself for it. You can tell someone who is willing to listen.
