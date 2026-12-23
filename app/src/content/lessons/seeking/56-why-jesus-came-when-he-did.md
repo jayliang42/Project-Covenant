@@ -110,16 +110,13 @@ Augustine said of those who never heard the gospel that Christ knew beforehand t
 《希伯来书》称赞亚伯、挪亚和亚伯拉罕的信心。他们没有得着神所应许的，只“从远处望见”（来 11:13）。奥古斯丁也说，从人类开始就有人信基督，别的民族里可能也有，只是名字没有写下来。<br>
 Hebrews praises the faith of Abel, Noah and Abraham. They did not receive what God had promised, and only saw it “from afar” (Hebrews 11:13). Augustine also said that from the beginning of humankind some had believed in Christ, perhaps among other nations too, though their names were not written down.
 
-对别的民族，保罗在路司得城说，神从前任凭他们走自己的路，却也为自己留下了证据（徒 14:16-17）。他在雅典又说，世人蒙昧无知的时候，神并不监察，如今却吩咐各处的人都要悔改（徒 17:30）。神会怎样审判早已去世的人，他没有说明。<br>
-Of the other nations Paul said, in the town of Lystra, that God had let them go their own ways, and yet had left evidence of himself (Acts 14:16-17). In Athens he also said that God overlooked the times of ignorance, and now commands people everywhere to repent (Acts 17:30). How God will judge those who died long before, he did not explain.
+对别的民族，保罗在路司得城说，神从前任凭他们走自己的路，却也为自己留下了证据（徒 14:16-17）。他在雅典又说，世人蒙昧无知的时候，神并不监察，如今却吩咐各处的人都要悔改（徒 17:30）。他说神要按公义审判天下（徒 17:31），却没有说明会怎样审判早已去世的人。<br>
+Of the other nations Paul said, in the town of Lystra, that God had let them go their own ways, and yet had left evidence of himself (Acts 14:16-17). In Athens he also said that God overlooked the times of ignorance, and now commands people everywhere to repent (Acts 17:30). He said that God will judge the world in righteousness (Acts 17:31), but he did not explain how God will judge those who died long before.
 
 ## 还不知道的 | What we do not know
-
-有人引用“主看一日如千年”（彼后 3:8）。那一节讲的是等候耶稣再来。对神来说也许很短，对只活几十年的人来说却很长。<br>
-Some quote the words “one day is with the Lord as a thousand years” (2 Peter 3:8). That verse is about waiting for Jesus to come again. To God the time may be short. To people who live only a few decades it is long.
 
 为什么有的人生得那么早，圣经没有回答。如果你想到从前的亲人，谁也不能告诉你，他们现在在哪里。<br>
 Why some people were born so early, the Bible does not answer. If you are thinking of people in your family who lived before you, nobody can tell you where they are now.
 
-诗人也问过神：“你忘记我要到几时呢？”（诗 13:1）。如果你自己等了很久，也可以这样问。<br>
-A poet in the Bible asked God, “How long, Yahweh? Will you forget me forever?” (Psalm 13:1). If you yourself have waited a long time, you may ask in the same way.
+《诗篇》的诗人也问过神，还要等多久：“你忘记我要到几时呢？”（诗 13:1）。<br>
+A poet in the Psalms also asked God how long he must wait: “How long, Yahweh? Will you forget me forever?” (Psalm 13:1).

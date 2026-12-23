@@ -71,11 +71,8 @@ sources:
 
 ## 有人说了出来 | Someone said it aloud
 
-有人伤害了你，你可能恨他，也可能为自己的恨害怕。圣经里也有带着恨的祷告。《诗篇》109 篇的诗人说，有人向他以恶报善（诗 109:5）。他求神叫那人早死，叫那人的孩子讨饭，没有人可怜他们（诗 109:8-12）。<br>
-If someone has hurt you, you may hate him, and you may be frightened by your own hatred. The Bible also holds prayers spoken out of hatred. The writer of Psalm 109 says that someone repaid him evil for good (Psalm 109:5). He asks God to let that man die early, and his children beg with nobody to pity them (Psalm 109:8-12).
-
-诗人把这些话说给神听，没有说自己要动手。可是诗里没有说，那些孩子做错过什么。<br>
-The poet says these things to God, and does not say that he will act himself. Yet the psalm does not say that those children had done anything wrong.
+圣经里有带着恨的祷告。《诗篇》109 篇的诗人说，有人向他以恶报善（诗 109:5）。他求神叫那人早死，叫那人的孩子讨饭，没有人可怜他们（诗 109:8-12）。可是诗里没有说，那些孩子做错过什么。<br>
+The Bible holds prayers spoken out of hatred. The writer of Psalm 109 says that someone repaid him evil for good (Psalm 109:5). He asks God to let that man die early, and his children beg with nobody to pity them (Psalm 109:8-12). Yet the psalm does not say that those children had done anything wrong.
 
 ## 最难读的一首 | The hardest one
 
@@ -85,8 +82,8 @@ The second paragraph below mentions the killing of infants, and you may skip tha
 巴比伦人毁了耶路撒冷，把许多人掳走。《诗篇》137 篇说，他们坐在河边哭，掳掠他们的人还要他们唱歌取乐（诗 137:1-3）。<br>
 The Babylonians destroyed Jerusalem and carried many people off. Psalm 137 says that they sat by the rivers and wept, and their captors demanded cheerful songs (Psalm 137:1-3).
 
-诗的结尾对巴比伦说：“拿你的婴孩摔在磐石上的，那人便为有福”（诗 137:9）。前一句说，要照巴比伦待他们的样子报复（诗 137:8）。古代的奥古斯丁说，婴孩指刚生出来的恶念。可是这首诗讲的是一场真的战争。在《以赛亚书》里，神也借先知说，巴比伦的婴孩必被摔碎（赛 13:16）。这一课不替这些话辩解。谁也不可以伤害孩子。<br>
-At its end the psalm says to Babylon, “Happy shall he be, who takes and dashes your little ones against the rock” (Psalm 137:9). The line before it speaks of paying Babylon back for what it did to them (Psalm 137:8). Augustine, long ago, said that the little ones are evil desires just born. But this psalm speaks of a real war. In Isaiah God too says, through the prophet, that the infants of Babylon will be dashed in pieces (Isaiah 13:16). This lesson does not excuse these words. Nobody may harm a child.
+诗的结尾对巴比伦说：“拿你的婴孩摔在磐石上的，那人便为有福”（诗 137:9）。古代的奥古斯丁说，婴孩指刚生出来的恶念。可是这首诗讲的是一场真的战争。在《以赛亚书》里，神也借先知说，巴比伦的婴孩必被摔碎（赛 13:16）。谁也不可以伤害孩子。<br>
+At its end the psalm says to Babylon, “Happy shall he be, who takes and dashes your little ones against the rock” (Psalm 137:9). Augustine, long ago, said that the little ones are evil desires just born. But this psalm speaks of a real war. In Isaiah God too says, through the prophet, that the infants of Babylon will be dashed in pieces (Isaiah 13:16). Nobody may harm a child.
 
 ## 基督徒怎样读 | How Christians read them
 

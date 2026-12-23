@@ -80,13 +80,13 @@ In a letter Paul wrote of Gentiles, that is, people who are not Jews. They do no
 
 ## 一句难听的话 | Hard words
 
-《诗篇》14 篇却说，心里说没有神的人是愚顽人，又说他们邪恶，没有一个人行善（诗 14:1）。你如果不信神，读到这里可能觉得受了侮辱。<br>
-Yet Psalm 14 calls the one who says in his heart that there is no God a fool. It says that such people are corrupt, and that no one does good (Psalm 14:1). If you do not believe in God, you may feel insulted when you read this.
+《诗篇》14 篇却说，心里说没有神的人是愚顽人，又说他们邪恶，没有一个人行善（诗 14:1）。<br>
+Yet Psalm 14 calls the one who says in his heart that there is no God a fool. It says that such people are corrupt, and that no one does good (Psalm 14:1).
 
 ## 善事算什么 | What are good deeds worth?
 
-保罗读这首诗，把人人都算在内（罗 3:9-12）。所以谁也不可以拿它轻看不信神的人。那么，他们做的善事在神面前算什么？基督徒的回答不一样。<br>
-When Paul reads this psalm, he counts everyone in (Romans 3:9-12). So nobody may use it to look down on people who do not believe. What, then, are their good deeds worth before God? Christians answer differently.
+保罗读这首诗，把人人都算在内（罗 3:9-12）。所以谁也不可以拿它轻看不信神的人。那么，他们做的善事在神面前算什么？<br>
+When Paul reads this psalm, he counts everyone in (Romans 3:9-12). So nobody may use it to look down on people who do not believe. What, then, are their good deeds worth before God?
 
 1547 年，天主教的特兰托会议说，人称义以前做的事，包括不信的人做的事，不都是罪。可是没有神的恩典，谁也不能靠自己的行为称义。照它的说法，称义是罪得赦免，人也被更新，成为义人。有人问：既然是善事，为什么还不够？<br>
 In 1547 the Catholic Council of Trent said that what people do before they are justified is not all sin. This covers what unbelievers do as well. Yet without God's grace no one can be justified by his own works. By the council's account, to be justified is to have one's sins forgiven and also to be made new and righteous. Some ask: if these deeds are good, why are they not enough?
@@ -96,8 +96,8 @@ The Westminster Confession, used by Presbyterians, speaks of people whose hearts
 
 ## 标准从哪里来 | Where does the standard come from?
 
-国际人文主义组织在 2022 年说，道德是人本来就有的，因为生命会受苦，也能活得好。它不需要人以外的来源。有些基督徒问：如果标准只从人来，对和错会跟着人的看法变吗？<br>
-In 2022 Humanists International said that morality belongs to being human, because living things can suffer and can flourish. It needs no source outside humanity. Some Christians ask: if the standard comes only from people, do right and wrong change when people change their minds?
+国际人文主义组织在 2022 年说，道德是人本来就有的，因为生命会受苦，也能活得好，不需要人以外的来源。有些基督徒问：如果标准只从人来，对和错会跟着人的看法变吗？<br>
+In 2022 Humanists International said that morality belongs to being human, because living things can suffer and can flourish, and that it needs no source outside humanity. Some Christians ask: if the standard comes only from people, do right and wrong change when people change their minds?
 
 基督徒也要回答一个问题：善是神随意规定的吗？哲学家奥尔斯顿说，不是，神自己就是善的标准。反对的人说，拿某一位作标准，仍然像是随意的。<br>
 Christians have a question to answer too: is good simply whatever God decides? The philosopher William Alston said no: God himself is the standard of goodness. Critics say that to take one particular being as the standard still looks arbitrary.
