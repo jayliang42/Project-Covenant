@@ -3,15 +3,14 @@ title:
   zh: "羞耻感：神怎样遮盖和医治"
   en: "Shame: how God covers and heals"
 summary:
-  zh: "内疚说我做错了一件事，羞耻说我这个人不好。这一课读亚当夏娃和一个流泪的女人，讲神怎样待羞耻的人，也讲受害的人没有罪。"
-  en: "Guilt says that I did something wrong, and shame says that I am bad. This lesson reads about Adam and Eve and about a woman in tears, tells how God treats people who are ashamed, and says that victims bear no guilt."
+  zh: "罪疚感说我做错了，羞耻感常说我不配被爱。神寻找躲起来的亚当夏娃，为他们做衣服，耶稣接纳被人看不起的人。神怎样遮盖和医治羞耻。"
+  en: "Guilt says I did wrong; shame often says I am unworthy of love. God sought hiding Adam and Eve and clothed them, and Jesus welcomed the despised. How God covers and heals shame."
 unit: living-heart
 order: 14
 minutes: 7
 status: published
 review: checked
 art: open-hands
-steps: true
 scripture:
   - ref: 诗篇 34:5
     refEn: Psalm 34:5
@@ -24,86 +23,64 @@ scripture:
       zh: "仰望为我们信心创始成终的耶稣（或译：仰望那将真道创始成终的耶稣）。他因那摆在前面的喜乐，就轻看羞辱，忍受了十字架的苦难，便坐在神宝座的右边。"
       en: "looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God."
 reflect:
-  - { zh: "神问亚当：“你在哪里？”你觉得他是用什么样的语气问的？", en: "God asked Adam, “Where are you?” In what tone do you think he asked it?" }
-  - { zh: "你身边有没有一个安全的人，你可以和他说心里的话？", en: "Is there a safe person near you with whom you can talk about what is in your heart?" }
+  - { zh: "你心里有没有一件让你想“躲起来”的事？听见神问“你在哪里”，你有什么感受？", en: "Is there something that makes you want to “hide”? How do you feel hearing God ask, “Where are you?”" }
+  - { zh: "耶稣对那个女人说“平平安安回去吧”。你需要听见这句话吗？", en: "Jesus told the woman, “Go in peace.” Do you need to hear those words?" }
 check:
-  - q: { zh: "小兰小时候被亲戚性侵。她信耶稣以后问：“这件事我要向神认罪吗？”怎样回答比较好？", en: "As a child Lan was sexually abused by a relative. Now she believes in Jesus and asks, “Do I need to confess this to God?” What would be a good answer?" }
-    section: 2
+  - q: { zh: "亚当和夏娃犯罪以后，神为他们做了什么？", en: "After Adam and Eve sinned, what did God do for them?" }
     options:
-      - { zh: "可以认一次罪，以后就不要再提起了", en: "You can confess it once and then not bring it up again" }
-      - { zh: "不用，这是伤害你的人犯的罪", en: "No, this was the sin of the person who harmed you" }
-      - { zh: "不用，不过为了家人，最好不要说出去", en: "No, but for your family's sake it is best to tell no one" }
-    answer: 1
-    explain: { zh: "当时没有喊，没有逃，或者很久以后才说，也都不是她的罪。小兰可以找医生或心理咨询师，也可以报警，由她自己决定。", en: "If she did not cry out or run away, or told of it long afterwards, that is no sin of hers either. Lan can see a doctor or a counselor, and she can go to the police. She decides." }
-  - q: { zh: "有人说：“神不理做错事的人，要等他们自己变好。”从创世记 3:8-9、21 看，可以怎样回答？", en: "Someone says, “God ignores people who have done wrong until they become better.” What could one answer from Genesis 3:8-9 and 21?" }
-    section: 3
-    options:
-      - { zh: "亚当还躲着，神就来找他，后来又给他衣服", en: "God came to look for Adam while he was hiding, and later clothed him" }
-      - { zh: "亚当先出来认错，神才开口和他说话", en: "Adam came out and admitted his fault, and then God spoke to him" }
-      - { zh: "神看亚当没有做错什么，所以来找他", en: "God saw that Adam had done nothing wrong, and so came to him" }
-    answer: 0
-    explain: { zh: "亚当已经有树叶做的裙子，还是觉得自己赤身露体（创 3:7、10）。神另外给他们做了衣服。做错事的后果还在，神也还在照顾他们。", en: "Adam already had a covering of leaves, and he still felt naked (Genesis 3:7, 10). God made other clothes for them. The results of their wrong remained, and God still cared for them." }
-  - q: { zh: "路加福音 7:44 里，西门早就看见那个女人了。耶稣为什么还问他：“你看见这女人吗？”", en: "In Luke 7:44 Simon had seen the woman long before. Why does Jesus still ask him, “Do you see this woman?”" }
-    section: 4
-    options:
-      - { zh: "耶稣不认识她，想请西门说出她的名字", en: "Jesus did not know her and wanted Simon to tell him her name" }
-      - { zh: "耶稣要西门注意，她把屋里的地弄湿了", en: "Jesus wanted Simon to notice that she had made the floor wet" }
-      - { zh: "耶稣要西门看她做的事，不再只看她的名声", en: "Jesus wanted Simon to look at what she did, and not at her reputation alone" }
+      - { zh: "让他们自己想办法遮盖", en: "Left them to cover themselves" }
+      - { zh: "立刻把他们赶走，什么也不给", en: "Drove them out with nothing" }
+      - { zh: "用皮子做衣服给他们穿", en: "Made garments of skin for them" }
     answer: 2
-    explain: { zh: "西门没有给耶稣水洗脚，这个女人却用眼泪湿了他的脚（路 7:44）。在西门眼里她是个罪人，耶稣却当众讲了她的爱。", en: "Simon had given Jesus no water for his feet, and this woman wet them with her tears (Luke 7:44). Simon saw a sinner. Jesus spoke of her love in front of everyone." }
-sources:
-  - label: { zh: "为什么有人留在受虐待的关系里（美国全国家庭暴力热线）", en: "Why People Stay (National Domestic Violence Hotline, United States)" }
-    url: "https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/"
-    kind: reference
-    supports: { zh: "离开施暴的人，常常是最危险的时候", en: "Leaving is often the most dangerous time for survivors of abuse" }
-  - label: { zh: "离开施暴的人（美国妇女健康办公室）", en: "Leaving an abusive relationship (Office on Women's Health, United States)" }
-    url: "https://womenshealth.gov/relationships-and-safety/domestic-violence/leaving-abusive-relationship"
-    kind: reference
-    supports: { zh: "许多施暴的人在对方离开以后更加暴力；计划只告诉不会传话的人；帮助受害者的人可以一起作安全计划", en: "Many abusers get more violent after the victim leaves; share plans only with people who will not tell the abuser; advocates can help make a safety plan" }
+    explain: { zh: "亚当和夏娃犯罪后用无花果树叶为自己编裙子。耶和华神却为他们用皮子做衣服给他们穿（创 3:21）。神在审判中仍然遮盖他们的羞耻。", en: "After sinning, Adam and Eve sewed fig leaves together. But Yahweh God made garments of skin for them and clothed them (Genesis 3:21). Even in judgment God covered their shame." }
+  - q: { zh: "耶稣怎样对待那个用眼泪湿他脚的女人？", en: "How did Jesus treat the woman who wet his feet with her tears?" }
+    options:
+      - { zh: "说她的罪赦免了，叫她平平安安回去", en: "Said her sins were forgiven and sent her in peace" }
+      - { zh: "叫人立刻把她带出法利赛人的家", en: "Had her put out of the Pharisee's house at once" }
+      - { zh: "要她先去圣殿献上赎罪祭再说", en: "Told her to offer a sin offering at the temple first" }
+    answer: 0
+    explain: { zh: "那女人在法利赛人西门家里用眼泪湿耶稣的脚。西门心里轻看她，耶稣却对她说：“你的罪赦免了”，又说她的信救了她，叫她平平安安地回去（路 7:48, 50）。", en: "A woman wet Jesus' feet with her tears at Simon the Pharisee's house. Simon looked down on her, but Jesus said, “Your sins are forgiven,” and “Your faith has saved you. Go in peace” (Luke 7:48, 50)." }
+  - q: { zh: "这一课说，罪疚感和羞耻感有什么不同？", en: "According to this lesson, how does guilt differ from shame?" }
+    options:
+      - { zh: "罪疚针对一件事，羞耻针对整个人", en: "Guilt is about an act; shame is about the whole person" }
+      - { zh: "罪疚只有大人有，羞耻只有小孩有", en: "Only adults feel guilt; only children feel shame" }
+      - { zh: "两者完全一样，没有任何分别", en: "They are the same with no difference" }
+    answer: 0
+    explain: { zh: "这一课说，罪疚感常常针对一件事：“我做错了。”羞耻感常常针对整个人：“我这个人不好，不配被爱。”罪疚感可以带我们去认罪。", en: "The lesson says guilt usually focuses on an act: I did something wrong. Shame usually focuses on the whole person: I am bad and not worth loving. Guilt can lead us to confess." }
 ---
 
-## 内疚和羞耻 | Guilt and shame
+## 罪疚和羞耻 | Guilt and shame
 
-内疚说：“我做错了一件事。”羞耻说：“我这个人不好，没有人会爱我。”两种感觉常常混在一起。<br>
-Guilt says, “I did something wrong.” Shame says, “I am bad, and no one will love me.” The two feelings are often mixed.
+罪疚感常常针对一件事：“我做错了。”羞耻感常常针对整个人：“我这个人不好，不配被爱。”两者常常交织在一起，但不完全一样。罪疚感可以带我们去认罪，“我们若认自己的罪，神是信实的，是公义的，必要赦免我们的罪”（约壹 1:9）。羞耻感却常常让人想躲起来。<br>
+Guilt usually concerns an act: “I did something wrong.” Shame often concerns the whole self: “I am bad, unworthy of love.” The two are often intertwined, yet they differ. Guilt can lead us to confession: “If we confess our sins, he is faithful and righteous to forgive us the sins” (1 John 1:9). Shame often makes people want to hide.
 
-做错了事，可以向神认罪，他必赦免（约壹 1:9）。可是觉得羞耻，不等于你做错了什么。<br>
-If you did something wrong, you can confess it to God, and he will forgive (1 John 1:9). But to feel ashamed does not mean that you did anything wrong.
+## 躲起来的人，寻找的神 | People who hide, a God who seeks
 
-## 别人加给你的羞耻 | Shame that others put on you
+起初，“夫妻二人赤身露体，并不羞耻”（创 2:25）。犯罪以后，“他们二人的眼睛就明亮了，才知道自己是赤身露体，便拿无花果树的叶子为自己编做裙子”，又“藏在园里的树木中，躲避耶和华神的面”（创 3:7-8）。<br>
+In the beginning “The man and his wife were both naked, and they were not ashamed” (Genesis 2:25). After sinning, “they both knew that they were naked. They sewed fig leaves together, and made coverings for themselves,” and “hid themselves from the presence of Yahweh God among the trees of the garden” (Genesis 3:7-8).
 
-有人被打、被侵犯、被当众羞辱，以后一直觉得抬不起头。做错事的是伤害他的人。受害的人没有罪，不用为这件事认罪。<br>
-Some people were beaten, sexually abused or humiliated in public, and ever since they cannot hold up their heads. The one who harmed them did the wrong. The victim bears no guilt and has nothing to confess in this.
+可是神来找他们：“你在哪里？”那人说：“我就害怕；因为我赤身露体，我便藏了”（创 3:9-10）。审判以后，“耶和华神为亚当和他妻子用皮子做衣服给他们穿”（创 3:21）。神亲自遮盖了他们的羞耻。<br>
+But God came looking for them: “Where are you?” The man said, “I was afraid, because I was naked; so I hid myself” (Genesis 3:9-10). After the judgment, “Yahweh God made garments of animal skins for Adam and for his wife, and clothed them” (Genesis 3:21). God himself covered their shame.
 
-神向耶路撒冷应许，要对付苦待他们的人，使受羞辱的人“得称赞，有名声”（番 3:19）。<br>
-God promised Jerusalem to deal with those who mistreated its people, and to give “praise and honor” to those who had been shamed (Zephaniah 3:19).
+## 耶稣接纳被看不起的人 | Jesus welcomes the despised
 
-如果伤害还没有停，你可以离开。离开的时候可能更危险，所以先不要让对方知道，和信得过的人或者帮助受害者的机构计划。情况紧急，先到安全的地方，马上报警。<br>
-If the harm is still going on, you may leave. Leaving can raise the danger, so do not let that person know beforehand. Plan with someone you trust or with an organization that helps victims. In an emergency, get to a safe place first and call the police at once.
+耶稣在法利赛人家里吃饭，“那城里有一个女人，是个罪人”，站在他背后哭，眼泪湿了他的脚，用头发擦干，又用香膏抹上（路 7:37-38）。主人心里看不起她。耶稣却说：“她许多的罪都赦免了，因为她的爱多。”又对她说：“你的信救了你；平平安安回去吧！”（路 7:47-50）。<br>
+While Jesus was dining at a Pharisee's house, “a woman in the city who was a sinner” stood behind him weeping, wet his feet with her tears, wiped them with her hair, and anointed them (Luke 7:37-38). The host looked down on her. Jesus said, “her sins, which are many, are forgiven, for she loved much,” and told her, “Your faith has saved you. Go in peace” (Luke 7:47-50).
 
-## 神来找躲起来的人 | God looks for people who hide
+## 十字架上的羞辱 | The shame of the cross
 
-亚当和夏娃吃了神吩咐不可吃的果子。他们知道自己赤身露体，就用无花果树的叶子编了裙子。他们害怕，躲在树木中间（创 3:7-10）。这一次，他们做错了事。<br>
-Adam and Eve ate the fruit that God had told them not to eat. They knew that they were naked, and they sewed fig leaves together to cover themselves. They were afraid and hid among the trees (Genesis 3:7-10). This time they had done wrong.
+希伯来书说耶稣“轻看羞辱，忍受了十字架的苦难，便坐在神宝座的右边”（来 12:2）。他承受了羞辱，使信他的人“必不至于羞愧”（罗 10:11）。“如今，那些在基督耶稣里的就不定罪了”（罗 8:1）。<br>
+Hebrews says Jesus “endured the cross, despising its shame, and has sat down at the right hand of the throne of God” (Hebrews 12:2). He bore shame so that whoever believes in him “will not be disappointed” (Romans 10:11). “There is therefore now no condemnation to those who are in Christ Jesus” (Romans 8:1).
 
-神呼唤亚当：“你在哪里？”（创 3:9）。他说出他们的错和后果，也用皮子做衣服给他们穿（创 3:21）。<br>
-God called to Adam, “Where are you?” (Genesis 3:9). He told them their wrong and its results, and he also made clothes of skins for them (Genesis 3:21).
+神借先知应许：“你必忘记幼年的羞愧”（赛 54:4）；“你们必得加倍的好处，代替所受的羞辱”（赛 61:7）。诗人说：“凡仰望他的，便有光荣；他们的脸必不蒙羞”（诗 34:5）。<br>
+Through the prophets God promised, “you will forget the shame of your youth” (Isaiah 54:4); “Instead of your shame you will have double” (Isaiah 61:7). The psalmist says, “They looked to him, and were radiant. Their faces shall never be covered with shame” (Psalm 34:5).
 
-## 耶稣转过来看她 | Jesus turned to her
+## 别人造成的羞耻 | Shame caused by others
 
-耶稣在西门家里吃饭。一个女人在他身后哭，眼泪湿了他的脚。西门心里想，她是个罪人（路 7:36-39）。<br>
-Jesus was eating at Simon's house. A woman stood behind him weeping, and her tears wet his feet. Simon thought to himself that she was a sinner (Luke 7:36-39).
+有些羞耻来自别人对我们做的事，例如被欺负、被虐待、被公开羞辱。这不是你的错。神应许要拯救被赶出的人，“那些在全地受羞辱的，我必使他们得称赞，有名声”（番 3:19）。如果你带着这样的伤，请告诉一个信任的人，并寻求专业的帮助。<br>
+Some shame comes from what others have done to us: being bullied, abused, or publicly humiliated. That is not your fault. God promises to gather those who were driven away: “I will give them praise and honor, whose shame has been in all the earth” (Zephaniah 3:19). If you carry wounds like this, please tell someone you trust and seek professional help.
 
-耶稣转过来向着她，问西门：“你看见这女人吗？”（路 7:44）。他对她说：“你的罪赦免了”，又说：“平平安安回去吧！”（路 7:48、50）。她有自己的罪要得赦免。别人对你做的事，不是你的罪。<br>
-Jesus turned to her and asked Simon, “Do you see this woman?” (Luke 7:44). He told her, “Your sins are forgiven,” and, “Go in peace” (Luke 7:48, 50). She had sins of her own to be forgiven. What someone else did to you is not your sin.
+## 从躲藏走向光中 | From hiding into the light
 
-耶稣自己也被人羞辱，死在十字架上（来 12:2）。他知道被人看不起是什么滋味。<br>
-Jesus himself was shamed and died on a cross (Hebrews 12:2). He knows what it is to be despised.
-
-## 说给一个安全的人听 | Telling someone safe
-
-你可以先告诉神：“这件事让我觉得羞耻。”也可以告诉一个不会责备你的人。不用一次说完。<br>
-You can first tell God, “This makes me feel ashamed.” You can also tell a person who will not blame you. You do not have to tell everything at once.
-
-羞耻一直压着你，可以找医生或心理咨询师。如果你有伤害自己的念头，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
-If shame keeps weighing on you, you can see a doctor or a counselor. If you have thoughts of harming yourself, tell someone you trust now, and contact your local emergency services or a crisis line right away.
+可以把羞耻的事告诉神，就像诗人在诗篇里那样。也可以找一个安全、可信任的人说出来。“信主以后又犯错了，怎么办？”一课讲到认罪和饶恕，“得儿子的名分”一课讲到信徒在神面前的新身份。<br>
+You can tell God about what shames you, as the psalmists did. You can also speak about it with a safe, trusted person. The lesson on failing after coming to faith discusses confession and forgiveness, and the lesson on adoption discusses believers' new identity before God.
