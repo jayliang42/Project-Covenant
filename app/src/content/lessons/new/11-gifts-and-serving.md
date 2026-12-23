@@ -59,7 +59,7 @@ sources:
   - label: { zh: "神召会《章程》：基本真理宣言", en: "Assemblies of God: Constitution and Bylaws (2023), Statement of Fundamental Truths" }
     url: "https://ag.org/-/media/AGORG/Downloads/Constitution-and-Bylaws/2023-Constitution-and-Bylaws.pdf"
     kind: primary
-    supports: { zh: "第 7、8 条：圣灵的洗和恩赐是给今天信徒的；说方言是圣灵的洗的最初记号，和说方言的恩赐本质相同，目的和用法不同；这经历与重生有分别", en: "Articles 7 and 8: the baptism in the Spirit and its gifts are for believers today; tongues are the initial sign of that baptism, the same in essence as the gift of tongues but different in purpose and use; the baptism is distinct from the new birth" }
+    supports: { zh: "第 7、8 条：圣灵的洗和恩赐是给今天信徒的；说方言是圣灵的洗的最初记号；这经历与重生有分别", en: "Articles 7 and 8: the baptism in the Spirit and its gifts are for believers today; tongues are the initial sign of that baptism, which is distinct from the new birth" }
   - label: { zh: "神迹的恩赐与停止论（Thomas Schreiner，福音联盟）", en: "The Miraculous Gifts and the Question of Cessationism (Thomas Schreiner, The Gospel Coalition)" }
     url: "https://www.thegospelcoalition.org/essay/miraculous-gifts-question-cessationism/"
     kind: reference
@@ -87,17 +87,17 @@ So gifts cannot be used to measure whom God loves more.
 保罗提到教导、施舍、怜悯人、医病、说方言（罗 12:6-8；林前 12:28）。他问：“岂都是说方言的吗？”（林前 12:30）<br>
 Paul names teaching, giving, showing mercy, healings, and tongues (Romans 12:6-8; 1 Corinthians 12:28). He asks, “Do all speak with various languages?” (1 Corinthians 12:30).
 
-说方言这类恩赐今天还有吗？教会看法不同：<br>
-Are gifts such as tongues still given today? Churches differ:
+各教会怎样看说方言这类恩赐？<br>
+How do churches see gifts such as tongues?
 
-- 神召会（五旬节派）：有。说方言是受圣灵的洗的最初记号，这个洗和重生是两件事。这个记号和林前 12 章的方言恩赐本质相同，目的和用法不同。<br>
-  The Assemblies of God (Pentecostal): yes. Tongues are the initial sign of the baptism in the Holy Spirit, which is distinct from the new birth. This sign is the same in essence as the gift of tongues in 1 Corinthians 12, but different in purpose and use.
+- 神召会（五旬节派）：今天还有。说方言是受圣灵的洗的最初记号，这个洗和重生是两件事。<br>
+  The Assemblies of God (Pentecostal): they are still given today. Tongues are the initial sign of the baptism in the Holy Spirit, which is distinct from the new birth.
 - 有些新教教师：已经停止了，不过神仍然可以行神迹。<br>
   Some Protestant teachers: they have ceased, though God can still do wonders.
-- 天主教：特别的和平常的恩赐都有，由牧者分辨。<br>
-  The Catholic Church: there are extraordinary and simple gifts, and its shepherds discern them.
-- 美国正教会：保罗有说方言的恩赐，今天也有信徒得到；但教会后来的属灵传统里，没有证据说圣徒这样祷告。<br>
-  The Orthodox Church in America: Paul had the gift of tongues, and some believers have it today, but the later spiritual tradition of the church has no evidence of saints who prayed in this way.
+- 天主教：恩赐有特别的，也有平常的，都由牧者分辨。<br>
+  The Catholic Church: some gifts are extraordinary and some are simple, and its shepherds discern them all.
+- 美国正教会：保罗有说方言的恩赐，今天也有信徒得到；但教会的属灵传统里，没有证据说圣徒这样祷告。<br>
+  The Orthodox Church in America: Paul had the gift of tongues, and some believers have it today, but the spiritual tradition of the church has no evidence of saints who prayed in this way.
 
 “属灵恩赐今天还有吗？方言、预言和医病”一课讲得更多。<br>
 The lesson “Are the spiritual gifts still given today? Tongues, prophecy, and healing” says more.
@@ -112,16 +112,16 @@ If you want to look after children, a church may check your background first and
 
 ## 能做的很少 | When you can do little
 
-有人生病，有人要照顾家人，有人忧郁得出不了门。保罗说，身上看来软弱的肢体，“更是不可少的”（林前 12:22）。<br>
-Some are ill, some care for their family, and some are too depressed to go out. Paul says that the parts of the body “which seem to be weaker are necessary” (1 Corinthians 12:22).
+有人生病，有人要照顾家人，有人忧郁得出不了门。保罗把信徒比作一个身体，说身上看来软弱的肢体，“更是不可少的”（林前 12:22，27）。<br>
+Some are ill, some care for their family, and some are too depressed to go out. Paul compares believers to one body, and says that the parts “which seem to be weaker are necessary” (1 Corinthians 12:22, 27).
 
-有一个女人用贵重的香膏浇耶稣，别人生气，说这是浪费。耶稣说：“她所做的，是尽她所能的”（可 14:3-8）。他没有定下一个人要做多少。你现在只能接受别人的帮助，也一样属于这个身体。<br>
-When a woman poured costly ointment on Jesus, others were angry and called it a waste. Jesus said, “She has done what she could” (Mark 14:3-8). He did not set an amount that a person has to do. If all you can do now is receive help, you belong to this body just the same.
+有一个女人用贵重的香膏浇耶稣，别人生气，说这是浪费。耶稣说：“她所做的，是尽她所能的”（可 14:3-8）。你现在只能接受别人的帮助，也一样属于这个身体。<br>
+When a woman poured costly ointment on Jesus, others were angry and called it a waste. Jesus said, “She has done what she could” (Mark 14:3-8). If all you can do now is receive help, you belong to this body just the same.
 
 ## 可以说“不” | You may say no
 
-耶稣自己来“服事人”（可 10:45），也叫忙得没工夫吃饭的门徒去歇一歇（可 6:31）。摩西一个人做得太多，他的岳父说：“这事太重，你独自一人办理不了”（出 18:18）。<br>
-Jesus himself came “to serve” (Mark 10:45), and he told his disciples to rest when they had no time even to eat (Mark 6:31). When Moses did too much alone, his father-in-law said, “the thing is too heavy for you. You are not able to perform it yourself alone” (Exodus 18:18).
+耶稣叫忙得没工夫吃饭的门徒去歇一歇（可 6:31）。摩西一个人做得太多，他的岳父说：“这事太重，你独自一人办理不了”（出 18:18）。<br>
+Jesus told his disciples to rest when they had no time even to eat (Mark 6:31). When Moses did too much alone, his father-in-law said, “the thing is too heavy for you. You are not able to perform it yourself alone” (Exodus 18:18).
 
 累了可以停，不合适可以换。如果有人说，不服事就是不爱神，或者叫你丢下工作、学业和家人，你可以拒绝，也可以告诉别的信徒。<br>
 You may stop when you are tired, and change when a task does not suit you. If someone says that you do not love God unless you serve, or tells you to neglect your job, your studies, or your family, you may refuse, and you can tell other believers.

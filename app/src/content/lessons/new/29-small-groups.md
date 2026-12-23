@@ -72,21 +72,21 @@ sources:
 最早的信徒在圣殿里聚会，也在家里一起吃饭（徒 2:46）。<br>
 The first believers met in the temple, and they also ate together in their homes (Acts 2:46).
 
-传道书说，两个人在一起，一个跌倒了，另一个可以扶他起来（传 4:9-10）。人少的时候，谁没有来，谁心里难过，比较容易看出来。<br>
-Ecclesiastes says that when two are together and one falls, the other can lift him up (Ecclesiastes 4:9-10). When there are only a few, it is easier to notice who is missing and who is sad.
+传道书说，两个人在一起，一个跌倒了，另一个可以扶他起来（传 4:9-10）。<br>
+Ecclesiastes says that when two are together and one falls, the other can lift him up (Ecclesiastes 4:9-10).
 
 ## 通常做什么 | What usually happens
 
 常见的是一起喝茶，读一段圣经，谈一谈，再为彼此祷告。有人生病或者搬家，大家去帮忙。<br>
 Often people drink tea, read a passage of the Bible, talk about it, and pray for each other. When someone is ill or moving house, they help.
 
-你可以先去一两次，只听不说。不想读出声，不想祷告，说一声“今天我听就好”。这个小组不合适，可以换一个；没有时间参加，也不说明你信心小。<br>
-You can go once or twice and just listen. If you do not want to read aloud or pray, say, “I will just listen today.” If the group does not suit you, you can try another. If you have no time for one, it does not mean that your faith is small.
+你可以先去一两次，只听不说。不想读出声，不想祷告，说一声“今天我听就好”。这个小组不合适，可以换一个。<br>
+You can go once or twice and just listen. If you do not want to read aloud or pray, say, “I will just listen today.” If the group does not suit you, you can try another.
 
 ## 讲多少，由你决定 | You decide how much to tell
 
-保罗说：“你们各人的重担要互相担当”（加 6:2）。几节以后他又说，“各人必担当自己的担子”（加 6:5）。你可以请人帮忙，别人不能替你过日子。<br>
-Paul says, “Bear one another’s burdens” (Galatians 6:2). A few verses later he says that “each man will bear his own burden” (Galatians 6:5). You can ask others for help, and they cannot live your life for you.
+保罗说：“你们各人的重担要互相担当”（加 6:2）。<br>
+Paul says, “Bear one another’s burdens” (Galatians 6:2).
 
 雅各叫信徒彼此认罪，互相代求（雅 5:16）。他没有说要在全组面前讲，也没有说每件事都要讲。你可以只告诉一个信得过的人。<br>
 James tells believers to confess their sins to one another and to pray for one another (James 5:16). He does not say that it must be before the whole group, or that everything must be told. You can tell just one person whom you trust.
@@ -96,8 +96,8 @@ James tells believers to confess their sins to one another and to pray for one a
 别人在小组里讲的事，不要传出去，也不要当作代祷消息告诉别人。<br>
 Do not pass on what people say in the group, and do not share it with others as a prayer request.
 
-有人正在受伤害，或者想结束自己的生命，就要找能保护他的人。受伤害的是成年人，又没有眼前的危险，先问他想怎样做，再一起找人。受伤害的是孩子，就告诉保护孩子的机构。告诉别人以前，尽量先让受伤害的人知道。<br>
-If someone is being harmed, or is thinking of ending his life, find people who can protect him. If an adult is being harmed and there is no immediate danger, first ask what he or she wants to do, and then look for help together. If a child is being harmed, tell an organization that protects children. Where you can, let the person who is being harmed know before you tell anyone else.
+有人正在受伤害，或者想结束自己的生命，就要找能保护他的人。受伤害的是成年人，又没有眼前的危险，先问他想怎样做，再一起找人。受伤害的是孩子，就告诉保护孩子的机构；当地没有这样的机构，或者联系它不安全，就找信得过、懂得保护孩子的人。告诉别人以前，尽量先让受伤害的人知道。<br>
+If someone is being harmed, or is thinking of ending his life, find people who can protect him. If an adult is being harmed and there is no immediate danger, first ask what he or she wants to do, and then look for help together. If a child is being harmed, tell an organization that protects children. If there is none where you live, or if it is not safe to contact it, go to someone you trust who knows how to protect children. Where you can, let the person who is being harmed know before you tell anyone else.
 
 危险就在眼前，联系当地的紧急服务。在报警会带来危险的地方，先找信得过的人，或者帮助受害者的机构。想结束生命的人，不要让他一个人待着。不要惊动那个可能伤害人的人。<br>
 If the danger is immediate, contact the local emergency services. Where calling the police brings danger, first turn to someone you trust, or to an organization that helps victims. Do not leave someone alone who is thinking of ending his life. Do not alert the person who may be doing the harm.
@@ -107,5 +107,5 @@ If the danger is immediate, contact the local emergency services. Where calling 
 带领的人问你下次来不来，这很平常。可是，如果他要你说出所有的罪，查你的手机，逼你给钱，替你决定工作和婚姻，不许你告诉外人，或者说你离开就会受神惩罚，这就是控制。<br>
 It is normal for a leader to ask whether you are coming next time. But a leader is controlling people if he demands to hear all your sins, checks your phone, presses you for money, or decides about your work and marriage for you. It is also control if he forbids you to tell outsiders, or says that God will punish you if you leave.
 
-你可以不再去，不用等他准许。告诉组外可靠的人，把他发来的信息留一份在他看不到的地方。如果他查你的手机，就当面说，或者用别人的电话。如果离开会有危险，先悄悄安排，再走。“怎样分辨异端和有害的团体”“在教会里受了伤怎么办？”两课讲得更多。<br>
-You may stop going without waiting for his permission. Tell someone reliable outside the group, and keep a copy of his messages where he cannot see it. If he checks your phone, speak in person or use someone else's phone. If leaving is dangerous, plan it quietly before you go. The lessons “How to recognise false teaching and harmful groups” and “What if you have been hurt in church?” say more.
+你可以不再去，不用等他准许。告诉组外可靠的人，把他发来的信息留一份在他看不到的地方。如果带领的人查你的手机，就和组外的那个人见面谈，或者用别人的电话联系。不要去和带领的人对质。如果离开会有危险，先悄悄安排，再走。“怎样分辨异端和有害的团体”“在教会里受了伤怎么办？”两课讲得更多。<br>
+You may stop going without waiting for his permission. Tell someone reliable outside the group, and keep a copy of his messages where he cannot see it. If the leader checks your phone, meet that person outside the group face to face, or use someone else's phone to reach them. Do not confront the leader. If leaving is dangerous, plan it quietly before you go. The lessons “How to recognise false teaching and harmful groups” and “What if you have been hurt in church?” say more.

@@ -82,8 +82,8 @@ You can tell how God helped you. You do not know whether he will help someone el
 病情、受过的伤害、家里的事，你可以不讲。讲了一半想停，也可以停。有人催你，你可以拒绝。<br>
 You may leave out your illness, harm that was done to you, and family matters. If you want to stop halfway, you may stop. If someone presses you, you may refuse.
 
-讲到别人的事，先问过他。他不同意，就不讲。别人向你讲了自己的经历，你也不要传出去。可是如果你听见有人正在受伤害，就要找可靠的人帮助。<br>
-Before you tell something about another person, ask first, and leave it out if the person does not agree. When people tell you their own story, do not pass it on. But if you hear that someone is being harmed now, look for reliable help.
+讲到别人的事，先问过他。他不同意，就不讲。可是有人伤害过你，你找人帮助的时候，不用先问他。别人向你讲了自己的经历，你也不要传出去。如果你听见有人正在受伤害，就要找可靠的人帮助。<br>
+Before you tell something about another person, ask first, and leave it out if the person does not agree. But if someone has harmed you, you do not need to ask him before you go to someone for help. When people tell you their own story, do not pass it on. If you hear that someone is being harmed now, look for reliable help.
 
 ## 讲了可能有危险的时候 | When telling it could be dangerous
 

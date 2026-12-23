@@ -27,14 +27,14 @@ reflect:
   - { zh: "最近听过的讲道里，有哪一句话你还记得？它对你有什么意思？", en: "Which sentence do you still remember from a sermon you heard lately? What does it mean to you?" }
   - { zh: "听到不明白的地方，你可以问谁？", en: "Whom could you ask when you do not understand something in a sermon?" }
 check:
-  - q: { zh: "阿明上完夜班去聚会，听讲道时睡着了，醒来很羞愧。使徒行传 20:9-12 里，犹推古听保罗讲道时睡着了。保罗怎样对他？", en: "Ming goes to church after a night shift, falls asleep during the sermon, and feels ashamed. In Acts 20:9-12 Eutychus falls asleep while Paul is speaking. How does Paul treat him?" }
+  - q: { zh: "阿明上完夜班去聚会，听讲道时睡着了，醒来很羞愧。使徒行传 20:9-12 里，犹推古听保罗讲道时睡着了，从三层楼掉下去。保罗怎样对他？", en: "Ming goes to church after a night shift, falls asleep during the sermon, and feels ashamed. In Acts 20:9-12 Eutychus falls asleep while Paul is speaking, and falls from the third floor. How does Paul treat him?" }
     section: 2
     options:
       - { zh: "叫他站到前面，向大家认错", en: "He makes him stand in front and say that he was wrong" }
       - { zh: "下楼去抱着他，叫众人不要慌", en: "He goes down, holds him, and tells people not to be troubled" }
       - { zh: "吩咐他先回家，睡够了再来听", en: "He sends him home to sleep before he listens again" }
     answer: 1
-    explain: { zh: "犹推古从三层楼的窗台掉下去，后来活着被领回来，大家都得了安慰。这段经文没有写谁责备他睡着。人累了会睡着，阿明可以和别人说说夜班的事，也可以另找时间听录音。", en: "Eutychus fell from a window on the third floor, and later he was brought in alive, and people were comforted. The passage tells of nobody who blamed him for sleeping. Tired people fall asleep. Ming can tell someone about his night shifts, or listen to a recording at another time." }
+    explain: { zh: "犹推古被扶起来的时候已经死了，后来活着被领回来，大家都得了安慰。这段经文没有写谁责备他睡着。人累了会睡着，阿明可以和别人说说夜班的事，也可以另找时间听录音。", en: "Eutychus was taken up dead, and later he was brought in alive, and people were comforted. The passage tells of nobody who blamed him for sleeping. Tired people fall asleep. Ming can tell someone about his night shifts, or listen to a recording at another time." }
   - q: { zh: "雅各说，有一种人像照了镜子，走开就忘了自己的样子（雅 1:23-24）。下面谁最像这种人？", en: "James speaks of a person who looks in a mirror, goes away and forgets what he looks like (James 1:23-24). Who is most like that person?" }
     section: 3
     options:
@@ -58,7 +58,7 @@ check:
       - { zh: "照常吃药，把听到的话告诉医生", en: "Go on taking it, and tell her doctor what she heard" }
       - { zh: "把药减一半，两边的话都听一些", en: "Take half of it, and so listen a little to both sides" }
     answer: 1
-    explain: { zh: "突然停这类药，身体会有停药的反应，所以要先和医生商量。保罗的同工路加就是医生（西 4:14）。吃药不说明她信心小。她也可以找别的信徒谈这篇讲道。", en: "Stopping such medicine suddenly can cause withdrawal symptoms, so a change should first be discussed with a doctor. Paul's co-worker Luke was a physician (Colossians 4:14). Taking medicine does not mean that her faith is small. She can also talk about the sermon with other believers." }
+    explain: { zh: "突然停这类药，身体可能有停药的反应，所以要先和医生商量。保罗的同工路加就是医生（西 4:14）。吃药不说明她信心小。她也可以找别的信徒谈这篇讲道。", en: "Stopping such medicine suddenly can cause withdrawal symptoms, so a change should first be discussed with a doctor. Paul's co-worker Luke was a physician (Colossians 4:14). Taking medicine does not mean that her faith is small. She can also talk about the sermon with other believers." }
 sources:
   - label: { zh: "共同经课（Consultation on Common Texts）", en: "Revised Common Lectionary (Consultation on Common Texts)" }
     url: "https://www.commontexts.org/rcl/"
@@ -104,8 +104,8 @@ So you can open the Bible at home and look at the verses before and after. If yo
 
 ## 听了害怕的时候 | When a sermon frightens you
 
-圣经有的话使人看见自己做错了，也叫人回到神那里去。可是如果有人在台上说，你生病是因为信心小，叫你停药，或者说不捐钱就会遭灾，你不用照着做。药照常吃，想改就先问医生。别的事，可以问另一位你信任的信徒。<br>
-Some words of the Bible show us that we have done wrong, and call us back to God. But if someone in the pulpit says that you are ill because your faith is small, tells you to stop your medicine, or says that disaster will come if you do not give money, you do not have to do it. Go on taking your medicine, and ask your doctor before you change anything. About the other things you can ask another believer whom you trust.
+圣经有的话使人看见自己做错了，也叫人回到神那里去。可是如果有人在台上说，你生病是因为信心小，叫你停药，或者说不捐钱就会遭灾，你不用相信，也不用照着做。药照常吃，想改就先问医生。别的事，可以问另一位你信任的信徒。<br>
+Some words of the Bible show us that we have done wrong, and call us back to God. But if someone in the pulpit says that you are ill because your faith is small, tells you to stop your medicine, or says that disaster will come if you do not give money, you do not have to believe it or do it. Go on taking your medicine, and ask your doctor before you change anything. About the other things you can ask another believer whom you trust.
 
 一直害怕，停不下来，也可以请人帮助。“怎样分辨异端和有害的团体”一课讲到更多的信号。<br>
 If the fear does not stop, it is right to ask for help. The lesson “How to recognise false teaching and harmful groups” names more signs.

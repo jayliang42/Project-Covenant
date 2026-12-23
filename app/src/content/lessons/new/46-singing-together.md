@@ -67,7 +67,7 @@ sources:
   - label: { zh: "神召会历史资料中心：《赞美之歌》", en: "Flower Pentecostal Heritage Center: Melodies of Praise" }
     url: "https://ifphc.wordpress.com/2017/02/02/melodies-of-praise-60th-anniversary-of-a-favorite-assemblies-of-god-songbook/"
     kind: primary
-    supports: { zh: "美国神召会 1957 年的诗歌本有乐器配谱", en: "The 1957 songbook of the Assemblies of God in the United States had arrangements for instruments" }
+    supports: { zh: "多数五旬节派信徒接受了在敬拜中用乐器；美国神召会 1957 年的诗歌本有乐器配谱", en: "Most Pentecostals embraced the use of instruments in worship; the 1957 songbook of the Assemblies of God in the United States had arrangements for instruments" }
 ---
 
 ## 圣经里的人唱歌 | People in the Bible sing
@@ -99,16 +99,16 @@ A proverb says that singing songs to someone with a heavy heart is like taking a
   The Orthodox Church in America says that the Orthodox tradition is to use voices alone in church, and that the organs in some parishes in the United States are a recent development.
 - 有的改革宗教会只唱诗篇，不用乐器。<br>
   Some Reformed churches sing only the Psalms, without instruments.
-- 美国的神召会（五旬节派）1957 年的诗歌本，配有乐器的乐谱。<br>
-  The songbook of the Assemblies of God in the United States (Pentecostal) from 1957 had arrangements for instruments.
+- 美国的神召会（五旬节派）唱诗用乐器，1957 年的诗歌本就配有乐器的乐谱。<br>
+  The Assemblies of God in the United States (Pentecostal) sing with instruments, and their songbook of 1957 had arrangements for them.
 
-别的教会各有自己的做法。诗篇 150 篇提到角、琴、鼓和箫。这些教会对它怎样用在今天的聚会里，看法不同。<br>
-Other churches have their own ways. Psalm 150 names trumpets, harps, tambourines, and flutes. These churches differ on how it applies to their services today.
+别的教会各有自己的做法。诗篇 150 篇提到角、琴、鼓和箫。各教会对这篇诗怎样用在今天的聚会里，看法不同。<br>
+Other churches have their own ways. Psalm 150 names trumpets, harps, tambourines, and flutes. Churches differ on how this psalm applies to their services today.
 
 ## 不会唱，或者不能唱 | If you do not or cannot sing
 
 你可以听，可以看着歌词在心里说，也可以用手语。听不见、说不出话、病了没有力气的人，也能这样赞美神。唱不准没有关系，不想唱的时候安静坐着也可以。<br>
 You can listen, follow the words silently, or use sign language. People who cannot hear or speak, or who are too ill to sing, can praise God in this way too. It does not matter if you sing off key. You may also sit quietly when you do not want to sing.
 
-在有些地方，邻居听见歌声，信徒会有危险。你们可以小声读歌词，或者不出声。<br>
-In some places believers are in danger if neighbors hear them sing. You can read the words softly together, or stay silent.
+如果邻居听见歌声会给你们带来危险，可以小声读歌词，或者不出声。<br>
+If it is dangerous for neighbors to hear you sing, you can read the words softly together, or stay silent.
