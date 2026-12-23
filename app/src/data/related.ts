@@ -2110,7 +2110,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'new/98-when-you-dont-understand', reason: { zh: '相关一课 · 读经遇到看不懂的地方，怎么办？', en: "Related lesson · What to do when you don't understand a passage" } },
   ],
   'curious/78-nahum': [
-    { id: 'curious/57-hosea', reason: { zh: '接着读 · 何西阿：不肯放手的爱', en: "Next · Hosea: a love that will not let go" } },
+    { id: 'curious/57-hosea', reason: { zh: '接着读 · 何西阿：神仍然爱他的百姓', en: "Next · Hosea: God still loved his people" } },
     { id: 'curious/28-jonah', reason: { zh: '背景 · 约拿：一个不愿意去的先知', en: "Background · Jonah: the prophet who did not want to go" } },
     { id: 'deeper/152-the-wrath-of-god', reason: { zh: '读深一点 · 神的忿怒：慈爱的神为什么会发怒？', en: "Going deeper · The wrath of God: why would a loving God be angry?" } },
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '读深一点 · 逐卷导读：十二小先知书', en: "Going deeper · Book guide: the Twelve Minor Prophets" } },
@@ -3990,7 +3990,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/36-the-twelve', reason: { zh: '相关一课 · 十二使徒：耶稣选了什么样的人', en: "Related lesson · The twelve apostles: the kind of people Jesus chose" } },
   ],
   'deeper/347-the-love-of-god': [
-    { id: 'curious/57-hosea', reason: { zh: '相关一课 · 何西阿：不肯放手的爱', en: "Related lesson · Hosea: a love that will not let go" } },
+    { id: 'curious/57-hosea', reason: { zh: '相关一课 · 何西阿：神仍然爱他的百姓', en: "Related lesson · Hosea: God still loved his people" } },
     { id: 'new/60-love', reason: { zh: '动手做 · 爱是恒久忍耐：读哥林多前书 13 章', en: "Try it · Love is patient: reading 1 Corinthians 13" } },
     { id: 'deeper/356-the-faithfulness-of-god', reason: { zh: '接着读 · 神的信实：他应许的，一句也没有落空', en: "Next · The faithfulness of God: not one of his promises has failed" } },
   ],
@@ -4589,7 +4589,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/24-paul', reason: { zh: '背景 · 保罗：从逼迫教会的人到使徒', en: "Background · Paul: from persecutor of the church to apostle" } },
   ],
   'deeper/424-hosea-11': [
-    { id: 'curious/57-hosea', reason: { zh: '背景 · 何西阿：不肯放手的爱', en: "Background · Hosea: a love that will not let go" } },
+    { id: 'curious/57-hosea', reason: { zh: '背景 · 何西阿：神仍然爱他的百姓', en: "Background · Hosea: God still loved his people" } },
     { id: 'deeper/347-the-love-of-god', reason: { zh: '读深一点 · 神的爱：“神就是爱”是什么意思', en: "Going deeper · The love of God: what “God is love” means" } },
     { id: 'seeking/34-same-god-in-both-testaments', reason: { zh: '相关问题 · 旧约的神和新约的神是同一位吗？', en: "Related question · Is the God of the Old Testament the same as the God of the New?" } },
     { id: 'deeper/520-joel-2', reason: { zh: '接着读 · 读约珥书 2 章：撕裂心肠，我要将我的灵浇灌', en: "Next · Reading Joel 2: tear your heart; I will pour out my Spirit" } },
@@ -4707,7 +4707,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'curious/170-achan': [
     { id: 'curious/93-caleb', reason: { zh: '接着读 · 迦勒：八十五岁还说“求你将这山地给我”', en: "Next · Caleb: at eighty-five, still saying “give me this hill country”" } },
     { id: 'seeking/14-old-testament-wars', reason: { zh: '相关问题 · 旧约里的战争和审判：神为什么下这样的命令？', en: "Related question · War and judgment in the Old Testament: why would God command this?" } },
-    { id: 'curious/57-hosea', reason: { zh: '相关一课 · 何西阿：不肯放手的爱', en: "Related lesson · Hosea: a love that will not let go" } },
+    { id: 'curious/57-hosea', reason: { zh: '相关一课 · 何西阿：神仍然爱他的百姓', en: "Related lesson · Hosea: God still loved his people" } },
   ],
   'curious/171-korah': [
     { id: 'curious/82-balaam', reason: { zh: '接着读 · 巴兰和他的驴：受雇来咒诅，却说出了祝福', en: "Next · Balaam and his donkey: hired to curse, he spoke blessing" } },
@@ -5061,7 +5061,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/485-hosea-6': [
     { id: 'deeper/424-hosea-11', reason: { zh: '接着读 · 读何西阿书 11 章：以法莲哪，我怎能舍弃你？', en: "Next · Reading Hosea 11: how can I give you up, Ephraim?" } },
-    { id: 'curious/57-hosea', reason: { zh: '背景 · 何西阿：不肯放手的爱', en: "Background · Hosea: a love that will not let go" } },
+    { id: 'curious/57-hosea', reason: { zh: '背景 · 何西阿：神仍然爱他的百姓', en: "Background · Hosea: God still loved his people" } },
     { id: 'new/142-when-faith-grows-cold', reason: { zh: '相关一课 · 信心变冷淡的时候：回想、悔改，行起初所行的事', en: "Related lesson · When your faith grows cold: remember, repent, and do the first works" } },
     { id: 'deeper/77-guide-the-twelve', reason: { zh: '背景 · 逐卷导读：十二小先知书', en: "Background · Book guide: the Twelve Minor Prophets" } },
   ],
