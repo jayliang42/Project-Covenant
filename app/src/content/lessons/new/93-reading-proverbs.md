@@ -64,8 +64,8 @@ sources:
 
 ## 智慧从哪里开始 | Where wisdom begins
 
-箴言第一章说：“敬畏耶和华是知识的开端”（箴 1:7）。敬畏神，就是尊重他，听他的话。箴言讲说话、工作、朋友和钱，都从这里开始。<br>
-The first chapter of Proverbs says, “The fear of Yahweh is the beginning of knowledge” (Proverbs 1:7). To fear God is to honor him and listen to him. Proverbs speaks about words, work, friends and money, and all of it begins here.
+箴言第一章说：“敬畏耶和华是知识的开端”（箴 1:7）。敬畏神，就是尊重他，听他的话。箴言讲说话、工作、朋友和钱，都从这里开始。接着，书里劝儿子听父亲的训诲，也不要丢掉母亲的法则（箴 1:8）。<br>
+The first chapter of Proverbs says, “The fear of Yahweh is the beginning of knowledge” (Proverbs 1:7). To fear God is to honor him and listen to him. Proverbs speaks about words, work, friends and money, and all of it begins here. Next, the book tells a son to listen to his father's instruction and to keep his mother's teaching (Proverbs 1:8).
 
 缺少智慧的人，也可以求神。雅各说，神赐给人，并且不责备人（雅 1:5）。<br>
 If you lack wisdom, you can ask God. James says that God gives, and that he does not reproach those who ask (James 1:5).
