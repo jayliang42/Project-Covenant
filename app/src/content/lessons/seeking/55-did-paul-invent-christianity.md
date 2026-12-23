@@ -87,8 +87,8 @@ The scholar James Tabor holds a similar view today. He says that the main doctri
 
 ## 保罗以前的教会 | Churches before Paul
 
-学者公认《加拉太书》是保罗写的，时间在约 50 年以后。保罗在里面说，他从前极力逼迫教会（加 1:13）。那时已经有比他先作使徒的人（加 1:17），犹太也有几处教会，那里的人没有见过他（加 1:22）。<br>
-Scholars agree that Paul wrote Galatians, in about 50 or later. In it he says that he had once persecuted the church (Galatians 1:13). There were already apostles before him (Galatians 1:17), and churches in Judea where nobody had seen his face (Galatians 1:22).
+学者公认《加拉太书》是保罗写的，大约写于公元 50 年或更晚。保罗在里面说，他从前极力逼迫教会（加 1:13）。那时已经有比他先作使徒的人（加 1:17），犹太也有几处教会，那里的人没有见过他（加 1:22）。<br>
+Scholars agree that Paul wrote Galatians, around AD 50 or later. In it he says that he had once persecuted the church (Galatians 1:13). There were already apostles before him (Galatians 1:17), and churches in Judea where nobody had seen his face (Galatians 1:22).
 
 罗马的教会也不是保罗建立的。他写信的时候，还没有去过那里（罗 1:13）。<br>
 The church in Rome was not founded by Paul either. When he wrote to them, he had not yet been there (Romans 1:13).

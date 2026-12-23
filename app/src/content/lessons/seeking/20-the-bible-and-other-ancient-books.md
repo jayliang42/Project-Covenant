@@ -31,7 +31,7 @@ check:
     answer: 2
     explain: { zh: "口传可以很准，也可能有变化，只知道先口传后写下还不能判断。福音书也是耶稣去世几十年以后才写的，要问同样的问题。", en: "Passing on by mouth can be exact, and it can change things. To know that a text was spoken first does not settle it. The Gospels were also written some decades after Jesus died, and the same question has to be asked of them." }
   - q: { zh: "路加福音的开头（路 1:1-4）和约瑟夫《驳阿皮翁》的开头很像。这说明什么？", en: "The opening of Luke (Luke 1:1-4) is much like the opening of Against Apion by Josephus. What does this show?" }
-    section: 3
+    section: 4
     options:
       - { zh: "路加照着当时人熟悉的写法来写", en: "Luke wrote in a way that people of his day knew" }
       - { zh: "路加书里讲的事因此都查证过了", en: "The events in Luke have therefore been confirmed" }
@@ -39,7 +39,7 @@ check:
     answer: 0
     explain: { zh: "两位作者都先向一位尊贵的人说明为什么写书。这让我们看出路加想让人怎样读他的书。书里的事对不对，要一件一件另外查。", en: "Both writers first explain to an honored person why they write. This shows how Luke wanted his book to be read. Whether the events happened has to be checked one by one." }
   - q: { zh: "基督徒看重圣经由许多人写成，穆斯林看重《古兰经》由一位先知领受。怎样说对双方都公平？", en: "Christians value that many people wrote the Bible. Muslims value that one prophet received the Qur'an. Which statement is fair to both?" }
-    section: 4
+    section: 5
     options:
       - { zh: "作者比较多的那一本，说的才可靠", en: "The book with more writers is the reliable one" }
       - { zh: "这两点都不能单独证明书出于神", en: "Neither point alone shows that a book is from God" }
@@ -88,7 +88,7 @@ sources:
     supports: { zh: "第 1 卷第 1 节称呼“最尊贵的以巴弗提”，说明写书的原因；译注说写于 93 年以后", en: "Book 1, section 1 addresses “most excellent Epaphroditus” and gives the reason for writing; a note places the work after 93" }
 ---
 
-## 几部经典怎样写成 | How some classics were written
+## 孔子和佛陀的话 | The words of Confucius and the Buddha
 
 《论语》记孔子和弟子说的话。东汉的班固说，这部书是弟子和弟子的学生编的。今天有学者怀疑它成书没有那么早。<br>
 The Analects record what Confucius and his disciples said. Ban Gu, a historian of the Han dynasty, says that his disciples and their students compiled it. Some scholars today doubt that the book is so early.
@@ -96,13 +96,15 @@ The Analects record what Confucius and his disciples said. Ban Gu, a historian o
 上座部佛教的巴利三藏记佛陀的教导和僧人的规矩。照传统，佛陀去世以后，弟子聚在一起背诵，以后靠口传，主前一世纪才写成文字。<br>
 The Pali Canon of Theravada Buddhism holds the teachings of the Buddha and the rules for monks. By tradition his disciples met after his death and recited them. They were then passed on by mouth, and written down only in the first century BC.
 
+## 《古兰经》怎样成书 | How the Qur'an became a book
+
 照伊斯兰教的传统，《古兰经》在 610 到 632 年间降示给穆罕默德，信徒把它背下来，也写下来。第一任哈里发艾布·伯克尔叫人收集成一册。约 650 年，各地的诵读有了争执，第三任哈里发奥斯曼就把统一的本子送到各地，又叫人烧掉其他抄本。<br>
 By Islamic tradition, the Qur'an was revealed to Muhammad between 610 and 632, and believers learned it by heart and wrote it down. Abu Bakr, the first caliph, had it gathered into one collection. Around 650 people in different places disputed over how to recite it. Uthman, the third caliph, sent out one standard text and had other copies burned.
 
 ## 圣经是一部文集 | The Bible is a collection
 
-圣经由许多人写成，里面有历史、律法、诗歌和书信。前面的一大半也是犹太人的圣经，基督徒叫它旧约。照传统的算法，约有四十位作者，前后写了约一千五百年。有些书卷没有写明作者，学者对谁写了哪一卷也有不同看法。<br>
-The Bible was written by many people. It holds history, law, poetry and letters. The first and larger part is also the Bible of the Jews. Christians call it the Old Testament. By a traditional count there were about forty writers over some 1,500 years. Some of the books do not name their writer, and scholars differ over who wrote some of them.
+圣经由许多人写成，里面有历史、律法、诗歌和书信。前面的一大半也是犹太人的圣经，基督徒叫它旧约。照传统的算法，约有四十位作者，前后写了约一千五百年。有些书卷没有写明作者，学者对谁写了哪一卷、什么时候写的，也有不同看法。<br>
+The Bible was written by many people. It holds history, law, poetry and letters. The first and larger part is also the Bible of the Jews. Christians call it the Old Testament. By a traditional count there were about forty writers over some 1,500 years. Some of the books do not name their writer, and scholars differ over who wrote some of them and when.
 
 ## 两段开场白 | Two opening lines
 

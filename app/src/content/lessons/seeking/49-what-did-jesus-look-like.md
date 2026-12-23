@@ -39,7 +39,7 @@ check:
     answer: 1
     explain: { zh: "头骨是另一个人的。尼夫自己也没有说这是耶稣的脸，他想让人记得耶稣是那个时代、那个地方的人。", en: "The skull belonged to somebody else. Neave did not claim that this was the face of Jesus. It was meant to remind people that Jesus was a man of his time and place." }
   - q: { zh: "1957 年有人问：世上多数人不是白人，神为什么让耶稣是白人？回答以前，为什么要先查一查“耶稣是白人”这一点？", en: "In 1957 someone asked why God had made Jesus white, when most people in the world are not white. Before answering, why should one first check the point that Jesus was white?" }
-    section: 4
+    section: 5
     options:
       - { zh: "这一点没有根据，却被当成了事实", en: "It was taken as a fact, but no evidence supports it" }
       - { zh: "圣经不准人谈论耶稣是什么肤色", en: "The Bible forbids people to speak about his color" }
@@ -106,8 +106,10 @@ People in many places have also painted him like themselves, in Ethiopia and Ind
 1940 年，美国人萨尔曼（Warner Sallman）画了一幅浅色头发、浅色眼睛的耶稣，后来卖出约五亿份。这样的画没有历史根据，也伤过人。豪斯写道，在拉丁美洲的殖民地，白皮肤的耶稣像巩固了一种等级，肤色深的人在下面。<br>
 In 1940 the American Warner Sallman painted a Jesus with light hair and light eyes, and about 500 million copies were later sold. Such pictures have no basis in history, and they have done harm. House writes that in colonial Latin America images of a white Jesus reinforced a system of rank, with darker-skinned people below.
 
-1957 年，有人问马丁·路德·金：世上多数人不是白人，神为什么让耶稣是白人？金说，肤色没有什么要紧。耶稣的皮肤如果是黑的，他不会更重要；他的皮肤是白的，他也没有因此不重要。看来金也把耶稣当作白人。另一位读者写信问，他凭什么这样认定。金没有回答。<br>
-In 1957 someone asked Martin Luther King, Jr. why God had made Jesus white, when most people in the world are not white. King said that skin color is of little or no consequence. Jesus would not have been more significant if his skin had been black, and he was not less significant because it was white. So King, it seems, also took Jesus to be white. Another reader wrote to ask what basis he had for this. King did not reply.
+## 金怎样回答 | How King answered
+
+1957 年，有人问马丁·路德·金：世上多数人不是白人，神为什么让耶稣是白人？金说，肤色没有什么要紧，耶稣重要，在于他对神的独特意识，也在于他愿意让自己的意思顺服神的意思。耶稣的皮肤如果是黑的，他不会更重要；他的皮肤是白的，他也没有因此不重要。看来金也把耶稣当作白人。另一位读者写信问，他这样认定有什么根据。金没有回答。<br>
+In 1957 someone asked Martin Luther King, Jr. why God had made Jesus white, when most people in the world are not white. King said that skin color is of little or no consequence, and that Jesus was significant for his unique awareness of God and his willingness to surrender his will to God's will. Jesus would not have been more significant if his skin had been black, and he was not less significant because it was white. So King, it seems, also took Jesus to be white. Another reader wrote to ask what basis he had for this. King did not reply.
 
 ## 没有一幅是他的样子 | No picture is his likeness
 
