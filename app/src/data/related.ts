@@ -34,6 +34,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/65-the-good-samaritan', reason: { zh: '相关一课 · 好撒马利亚人的比喻：谁是我的邻舍？', en: "Related lesson · The parable of the Good Samaritan: who is my neighbour?" } },
   ],
   'seeking/01-questions-are-welcome': [
+    { id: 'seeking/81-i-do-not-believe-in-god', reason: { zh: "从头想起 · 我不信神，可以从这里开始吗？", en: "From the start · I do not believe in God. Can I start here?" } },
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '最常问 · 良善的神和苦难', en: 'Most asked · A good God and suffering' } },
     { id: 'curious/01-a-library-of-books', reason: { zh: '入门 · 圣经是一本怎样的书', en: 'First look · What kind of book the Bible is' } },
   ],
@@ -42,6 +43,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'new/02-learning-to-pray', reason: { zh: '动手做 · 在困惑和眼泪中怎样祷告', en: 'Try it · Praying in confusion and tears' } },
   ],
   'seeking/03-does-god-exist': [
+    { id: 'seeking/81-i-do-not-believe-in-god', reason: { zh: "从头想起 · 我不信神，可以从这里开始吗？", en: "From the start · I do not believe in God. Can I start here?" } },
     { id: 'new/03-i-believe-in-god-the-father', reason: { zh: '相关一课 · 圣经所说的神是怎样的一位', en: 'Related lesson · Who is the God the Bible speaks of?' } },
     { id: 'seeking/31-what-is-life-for', reason: { zh: '接着想 · 人活着是为了什么？', en: "Thinking further · What is life for?" } },
     { id: 'seeking/32-why-does-god-seem-hidden', reason: { zh: '接着想 · 如果有神，为什么他好像藏起来了？', en: "Thinking further · If God exists, why does he seem hidden?" } },
@@ -155,6 +157,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'seeking/70-reincarnation-and-karma', reason: { zh: '相关问题 · 轮回和因果报应：圣经怎样看？', en: "Related question · Reincarnation and karma: what does the Bible say?" } },
   ],
   'seeking/08-science-and-faith': [
+    { id: 'seeking/82-what-science-can-answer', reason: { zh: "从头想起 · 科学能回答什么，不能回答什么？", en: "From the start · What can science answer, and what can it not?" } },
     { id: 'seeking/03-does-god-exist', reason: { zh: '相关问题 · 有神吗', en: 'Related question · Does God exist?' } },
     { id: 'curious/05-creation-and-fall', reason: { zh: '背景 · 创造和堕落', en: 'Background · Creation and fall' } },
     { id: 'seeking/27-can-miracles-happen', reason: { zh: '接着想 · 现代人还能相信神迹吗？', en: "Thinking further · Can a modern person believe in miracles?" } },
@@ -4743,6 +4746,55 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'seeking/74-is-god-punishing-me', reason: { zh: '接着读 · 遇到不好的事，是不是神在惩罚我？', en: "Next · When bad things happen, is God punishing me?" } },
     { id: 'seeking/02-why-is-there-suffering', reason: { zh: '相关问题 · 如果神是良善的，为什么有苦难？', en: "Related question · If God is good, why is there suffering?" } },
     { id: 'new/20-when-suffering-comes', reason: { zh: '相关一课 · 受苦的时候', en: "Related lesson · When suffering comes" } },
+  ],
+  'seeking/81-i-do-not-believe-in-god': [
+    { id: 'seeking/82-what-science-can-answer', reason: { zh: "接着读 · 科学能回答什么，不能回答什么？", en: "Next · What can science answer, and what can it not?" } },
+    { id: 'seeking/32-why-does-god-seem-hidden', reason: { zh: "读深一点 · 如果有神，为什么他好像藏起来了？", en: "Going deeper · If God exists, why does he seem hidden?" } },
+    { id: 'seeking/65-who-made-god', reason: { zh: "读深一点 · 如果万物都是神造的，那神是谁造的？", en: "Going deeper · If God made everything, who made God?" } },
+  ],
+  'seeking/82-what-science-can-answer': [
+    { id: 'seeking/83-believers-who-built-science', reason: { zh: "接着读 · 相信神的人，也建立了现代科学", en: "Next · People who believed in God helped to build modern science" } },
+    { id: 'seeking/27-can-miracles-happen', reason: { zh: "读深一点 · 现代人还能相信神迹吗？", en: "Going deeper · Can a modern person believe in miracles?" } },
+    { id: 'seeking/08-science-and-faith', reason: { zh: "读深一点 · 科学和信仰一定有冲突吗？", en: "Going deeper · Must science and faith be in conflict?" } },
+  ],
+  'seeking/83-believers-who-built-science': [
+    { id: 'seeking/84-big-bang-and-evolution', reason: { zh: "接着读 · 大爆炸和进化论，推翻了神吗？", en: "Next · Have the big bang and evolution done away with God?" } },
+    { id: 'seeking/08-science-and-faith', reason: { zh: "读深一点 · 科学和信仰一定有冲突吗？", en: "Going deeper · Must science and faith be in conflict?" } },
+  ],
+  'seeking/84-big-bang-and-evolution': [
+    { id: 'seeking/85-why-is-there-anything', reason: { zh: "接着读 · 为什么有世界，而且世界有规律？", en: "Next · Why is there a world, and why does it have laws?" } },
+    { id: 'seeking/02-why-is-there-suffering', reason: { zh: "读深一点 · 如果神是良善的，为什么有苦难？", en: "Going deeper · If God is good, why is there suffering?" } },
+    { id: 'seeking/08-science-and-faith', reason: { zh: "读深一点 · 科学和信仰一定有冲突吗？", en: "Going deeper · Must science and faith be in conflict?" } },
+  ],
+  'seeking/85-why-is-there-anything': [
+    { id: 'seeking/86-conscience-and-meaning', reason: { zh: "接着读 · 良心和意义，从哪里来？", en: "Next · Where do conscience and meaning come from?" } },
+    { id: 'seeking/03-does-god-exist', reason: { zh: "读深一点 · 有神吗？可以从哪里开始想这个问题", en: "Going deeper · Does God exist? Where to start thinking about it" } },
+    { id: 'seeking/65-who-made-god', reason: { zh: "读深一点 · 如果万物都是神造的，那神是谁造的？", en: "Going deeper · If God made everything, who made God?" } },
+  ],
+  'seeking/86-conscience-and-meaning': [
+    { id: 'seeking/87-if-there-is-a-god-which-one', reason: { zh: "接着读 · 如果有神，怎么知道是哪一位？", en: "Next · If there is a God, how can we know which one?" } },
+    { id: 'seeking/33-good-without-god', reason: { zh: "读深一点 · 不信神也能做好人吗？", en: "Going deeper · Can people be good without God?" } },
+  ],
+  'seeking/87-if-there-is-a-god-which-one': [
+    { id: 'seeking/88-the-man-jesus', reason: { zh: "接着读 · 耶稣是谁？先看这个人", en: "Next · Who is Jesus? First look at the man" } },
+    { id: 'seeking/07-are-all-religions-the-same', reason: { zh: "读深一点 · 所有宗教不都差不多吗？", en: "Going deeper · Aren't all religions basically the same?" } },
+    { id: 'seeking/79-confucius-and-jesus', reason: { zh: "读深一点 · 孔子和耶稣：儒家传统和福音有什么相通、有什么不同？", en: "Going deeper · Confucius and Jesus: where do the Confucian tradition and the gospel meet, and where do they differ?" } },
+  ],
+  'seeking/88-the-man-jesus': [
+    { id: 'seeking/89-why-the-cross-and-the-empty-tomb', reason: { zh: "接着读 · 他死了，后来呢？", en: "Next · He died. What happened then?" } },
+    { id: 'seeking/53-did-jesus-exist', reason: { zh: "读深一点 · 耶稣在历史上真的存在过吗？", en: "Going deeper · Did Jesus exist in history?" } },
+    { id: 'seeking/22-who-did-jesus-say-he-was', reason: { zh: "读深一点 · 耶稣自己说他是谁？", en: "Going deeper · Who did Jesus say he was?" } },
+    { id: 'deeper/588-mark-13', reason: { zh: "读深一点 · 读马可福音 13 章：要警醒", en: "Going deeper · Reading Mark 13: watch" } },
+  ],
+  'seeking/89-why-the-cross-and-the-empty-tomb': [
+    { id: 'seeking/90-what-can-i-do-now', reason: { zh: "接着读 · 我可以怎样往前走一步？", en: "Next · What next step could I take?" } },
+    { id: 'seeking/09-did-jesus-rise', reason: { zh: "读深一点 · 耶稣真的复活了吗？历史学家怎样看证据", en: "Going deeper · Did Jesus really rise? How historians look at the evidence" } },
+    { id: 'seeking/04-what-history-can-show', reason: { zh: "读深一点 · 历史与考古能说明什么、不能说明什么", en: "Going deeper · What history and archaeology can and cannot show" } },
+  ],
+  'seeking/90-what-can-i-do-now': [
+    { id: 'seeking/50-praying-before-believing', reason: { zh: "读深一点 · 还没信，可以祷告吗？", en: "Going deeper · Can I pray before I believe?" } },
+    { id: 'seeking/32-why-does-god-seem-hidden', reason: { zh: "读深一点 · 如果有神，为什么他好像藏起来了？", en: "Going deeper · If God exists, why does he seem hidden?" } },
+    { id: 'seeking/21-how-do-i-become-a-christian', reason: { zh: "读深一点 · 怎样才算信了？", en: "Going deeper · How does someone become a Christian?" } },
   ],
   'deeper/441-leviticus-16': [
     { id: 'deeper/74-guide-leviticus', reason: { zh: '背景 · 逐卷导读：利未记', en: "Background · Book guide: Leviticus" } },

@@ -31,6 +31,7 @@ import { HISTORY_TOO } from './openings21.ts';
 import { NEW_LIFE } from './openings22.ts';
 import { NEW_DAYS } from './openings23.ts';
 import { NEW_GOSPELS } from './openings24.ts';
+import { ZERO } from './openings-zero.ts';
 import { NEW_CHURCH } from './openings25.ts';
 import { HISTORY } from './openings20.ts';
 
@@ -378,6 +379,7 @@ const DRAWINGS: Record<string, () => Opening> = {
   ...NEW_LIFE,
   ...NEW_DAYS,
   ...NEW_GOSPELS,
+  ...ZERO,
   ...NEW_CHURCH,
 };
 export const OPENING_IDS = Object.keys(DRAWINGS);

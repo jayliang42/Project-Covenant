@@ -21,11 +21,12 @@ import { jesusMaps } from './maps7.ts';
 import { crossSheets } from './maps8.ts';
 import { bookSheets } from './maps9.ts';
 import { seeking } from './seeking.ts';
+import { threeTrays } from './sorting.ts';
 import { lives, spread, story } from './scrolls.ts';
 import { BOOK_ROWS } from '../../lib/bible-books.mjs';
 
 export type { Fact, Figure, Go, Label, Lives, Ref, Scroll, Sheet, Text } from './types.ts';
-export const FIGURES: Figure[] = [story(), spread(), lives(), ...maps(), family(), count(), bonds(), ...laterMaps(), ...acts2(), ...acts3(), ...kingMaps(), ...acts4(), ...dividedMaps(), ...acts5(), ...acts6(), ...acts7(), ...exileDrawings(), ...storyEndMaps(), ...jesusMaps(), ...acts8(), ...acts9(), ...crossSheets(), ...acts10(), ...bookSheets(), ...seeking()];
+export const FIGURES: Figure[] = [story(), spread(), lives(), ...maps(), family(), count(), bonds(), ...laterMaps(), ...acts2(), ...acts3(), ...kingMaps(), ...acts4(), ...dividedMaps(), ...acts5(), ...acts6(), ...acts7(), ...exileDrawings(), ...storyEndMaps(), ...jesusMaps(), ...acts8(), ...acts9(), ...crossSheets(), ...acts10(), ...bookSheets(), ...seeking(), threeTrays()];
 
 export function figureById(id: string): Figure {
   const found = FIGURES.find((f) => f.id === id);

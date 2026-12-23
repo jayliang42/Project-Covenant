@@ -10,6 +10,12 @@ const tracks = await loadTracks();
 
 const bigQuestions = [
   {
+    id: 'seeking/81-i-do-not-believe-in-god',
+    tag: { zh: '第零课 · 约 5 分钟', en: 'Lesson Zero · 5 min' },
+    title: { zh: '我不信神，可以从这里开始吗？', en: 'I do not believe in God. Can I start here?' },
+    summary: { zh: '十小课。先看科学和信神为什么不冲突，再看基督徒为什么说耶稣就是那位神。', en: 'Ten short lessons. First why science and belief in God do not conflict, then why Christians say that Jesus is that God.' },
+  },
+  {
     id: 'seeking/02-why-is-there-suffering',
     tag: { zh: '大问题 · 约 7 分钟', en: 'Big Question · 7 min' },
     title: { zh: '如果有一位良善的神，为什么世界上有苦难？', en: 'If God is good, why is there suffering?' },
@@ -21,14 +27,8 @@ const bigQuestions = [
     title: { zh: '圣经是一本怎样的书？', en: 'What kind of book is the Bible?' },
     summary: { zh: '圣经有 66 卷书，有故事，有诗歌，也有书信，像一座小图书馆。', en: 'The Bible has 66 books, with stories, poems and letters. It is like a small library.' },
   },
-  {
-    id: 'seeking/03-does-god-exist',
-    tag: { zh: '大问题 · 约 7 分钟', en: 'Big Question · 7 min' },
-    title: { zh: '有神吗？可以从哪里开始想这个问题？', en: 'Does God exist? Where can we begin?' },
-    summary: { zh: '宇宙的秩序、人的道德直觉和历史上的耶稣，各自能说明什么，不能说明什么？', en: 'What can the order of the universe, our moral sense, and Jesus in history show, and what can they not show?' },
-  },
 ];
-const firstLook = bigQuestions[1];
+const firstLook = bigQuestions[2];
 ---
 <AppLayout wide>
   <a class="card half-read" data-half-read hidden></a>

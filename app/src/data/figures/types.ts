@@ -45,11 +45,11 @@ export interface Label {
 
 /** A small thing to look for on a drawing. It is not graded. `tap` is the English word on the drawing that
  * answers it; `no` follows the word the reader tapped ("Hebron" + "is not the place…"). */
-export interface Task { ask: Text; tap: string; yes: Text; no: Text; refs: Ref[]; /** The words on the button to the next thing to find, if they are not “Find one more”. */ go?: Text; /** The part of the sheet to show, top and bottom in drawing units. */ view: [number, number] }
+export interface Task { ask: Text; /** A small picture beside the question, 40 by 48 round (0, 0). */ art?: string; tap: string; yes: Text; no: Text; refs: Ref[]; /** The words on the button to the next thing to find, if they are not “Find one more”. */ go?: Text; /** A second word that is right as well, and what to say when the reader taps it. */ also?: { tap: string; yes: Text }; /** The part of the sheet to show, top and bottom in drawing units. */ view: [number, number] }
 
 interface Base { id: string; title: Text; lead: Text; note?: Text; mapCredit?: boolean }
 /** A drawing on one sheet with words placed on it: the maps and the family tree. */
-export interface Sheet extends Base { kind: 'sheet'; w: number; h: number; art: string; labels: Label[]; facts: Fact[]; walk: Text; tasks?: Task[]; /** Show all of it at every stop. */ whole?: boolean; /** The reader goes on with a button that asks the next question. */ asks?: boolean; /** With `asks`: the choices at the opening. */ go?: Go[] }
+export interface Sheet extends Base { kind: 'sheet'; w: number; h: number; art: string; labels: Label[]; facts: Fact[]; walk: Text; tasks?: Task[]; /** Show all of it at every stop. */ whole?: boolean; /** The reader goes on with a button that asks the next question. */ asks?: boolean; /** With `asks`: the choices at the opening. */ go?: Go[]; /** The tasks are the point of the drawing: cards to sort. The words on the button that begins, and on the one that shows the answers. Until then the stops are out of reach. */ sorts?: { start: Text; key: Text; /** What to do while a card is open. */ tap: Text } }
 /** Small scenes in order. `beside` is a list of rows that fold, `under` is a strip that moves sideways. */
 export interface Scroll extends Base { kind: 'scroll'; layout: 'beside' | 'under'; w: number; h: number; scenes: (Fact & { art: string })[] }
 /** One line for each life, as long as the years the text gives. */
