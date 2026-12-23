@@ -22,7 +22,7 @@ reflect:
   - { zh: "你以前听过“君士坦丁决定了圣经”吗？这一课里，哪一件事是你没有想到的？", en: "Had you heard that “Constantine decided the Bible”? What in this lesson did you not expect?" }
   - { zh: "一个有权力的人支持一方，这一方的看法就一定错吗？一定对吗？", en: "When someone in power supports one side, does that make the side wrong? Does it make it right?" }
 check:
-  - q: { zh: "约 407 年，哲罗姆说 325 年的尼西亚会议把《犹滴传》算在圣经里。单凭这句话，能知道什么？", en: "Around 407 Jerome says that the council of Nicaea, held in 325, had counted Judith as Scripture. What can we know from this statement alone?" }
+  - q: { zh: "约 407 年，哲罗姆写道，据说 325 年的尼西亚会议把《犹滴传》算在圣经里。单凭这句话，能知道什么？", en: "Around 407 Jerome wrote that the council of Nicaea, held in 325, was said to have counted Judith as Scripture. What can we know from this statement alone?" }
     section: 1
     options:
       - { zh: "会议投票决定了整本圣经的书目", en: "The council voted on the whole list of the Bible" }
@@ -58,7 +58,7 @@ sources:
   - label: { zh: "尼西亚真的造出了圣经吗？（John D. Meade，Text & Canon Institute，2021）", en: "Did Nicaea Really Create the Bible? (John D. Meade, Text & Canon Institute, 2021)" }
     url: "https://textandcanon.org/?p=34"
     kind: reference
-    supports: { zh: "圣桌故事出自九世纪末的希腊文书 Synodicon Vetus，后来传到伏尔泰；会议的早期记录都没有讲到定书目", en: "The story of the table comes from the late ninth-century Greek Synodicon Vetus and later reached Voltaire; no early record of the council mentions a decision on the canon" }
+    supports: { zh: "圣桌故事出自九世纪末的希腊文书 Synodicon Vetus，后来传到伏尔泰；哲罗姆的原文是“据读到的”（legitur）；会议的早期记录都没有讲到定书目", en: "The story of the table comes from the late ninth-century Greek Synodicon Vetus and later reached Voltaire; Jerome's word is legitur, “is read”; no early record of the council mentions a decision on the canon" }
   - label: { zh: "伏尔泰《哲学辞典》第 3 卷“会议”（古腾堡计划）", en: "Voltaire, A Philosophical Dictionary, vol. 3, “Councils” (Project Gutenberg)" }
     url: "https://www.gutenberg.org/cache/epub/35623/pg35623-images.html"
     kind: primary
@@ -98,8 +98,8 @@ sources:
 325 年，君士坦丁皇帝请许多主教到尼西亚开会，那里在今天的土耳其。会议的信经、二十条规定和一封信留到了今天。它们讲到阿里乌，他说神的儿子曾经有不存在的时候；又讲到大家在同一天守复活节。规定多半讲教会怎样管理。这些文件没有讲圣经该有哪些书。<br>
 In 325 Emperor Constantine called many bishops to a meeting at Nicaea, in what is now Turkey. The creed of the council, twenty rules and a letter still exist. They deal with Arius, who said that there was a time when the Son of God did not exist, and with keeping Easter on the same day. The rules are mostly about how churches are run. These papers say nothing about which books belong in the Bible.
 
-不过，约 407 年，翻译圣经的哲罗姆写道，这次会议把《犹滴传》算在圣经里。这卷书在天主教的旧约里。会议的详细记录已经失传，这句话没有办法查证。<br>
-Around 407, however, Jerome, who translated the Bible, wrote that this council had counted Judith as Scripture. This book is in the Catholic Old Testament. The full record of the council is lost, so his statement cannot be checked.
+不过，约 407 年，翻译圣经的哲罗姆写道，据说这次会议把《犹滴传》算在圣经里。这卷书在天主教的旧约里。会议的详细记录已经失传，这句话没有办法查证。<br>
+Around 407, however, Jerome, who translated the Bible, wrote that this council was said to have counted Judith as Scripture. This book is in the Catholic Old Testament. The full record of the council is lost, so his statement cannot be checked.
 
 ## 圣桌上的故事 | The story of the table
 

@@ -86,15 +86,15 @@ sources:
   - label: { zh: "圣经文学：新约（Dale C. Allison Jr.，《宗教百科全书》，2005 年）", en: "Biblical Literature: New Testament (Dale C. Allison Jr., Encyclopedia of Religion, 2005)" }
     url: "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/biblical-literature-new-testament"
     kind: reference
-    supports: { zh: "马可福音在 70 年前后；约翰福音在 90 年代或二世纪初", en: "Mark shortly before or after 70; John in the 90s or shortly after the turn of the century" }
+    supports: { zh: "马可福音在 70 年前后；多数学者把约翰福音定在 80 到 100 年之间", en: "Mark shortly before or after 70; most now date John to between 80 and 100" }
 ---
 
 ## 垃圾堆里的一页纸草 | A page from a rubbish heap
 
-1896 到 1897 年，两位牛津学者在埃及一座古城的垃圾堆里，挖出一页写了字的纸草。它大约是 200 年前后抄的，写着耶稣的话。有一句讲自己眼中的梁木和弟兄眼中的刺，路加福音里也有（路 6:42）。另一句是新约里没有的：“劈开木头，我就在那里。”<br>
-In 1896 and 1897 two Oxford scholars, digging in the rubbish heaps of an ancient town in Egypt, found a page of papyrus with writing on it. It was copied around 200, and it holds sayings of Jesus. One is about the beam in your own eye and the speck in your brother's, and Luke has it too (Luke 6:42). Another is not in the New Testament: “Split the wood and there I am.”
+1896 到 1897 年，两位牛津学者在埃及一座古城的垃圾堆里，挖出一页纸草。它抄于 200 年前后，上面的话都说是耶稣讲的。有一句讲自己眼中的梁木和弟兄眼中的刺，路加福音里也有（路 6:42）。另一句是新约里没有的：“劈开木头，我就在那里。”<br>
+In 1896 and 1897 two Oxford scholars, digging in the rubbish heaps of an ancient town in Egypt, found a page of papyrus. It was copied around 200, and it holds sayings, each introduced as a saying of Jesus. One is about the beam in your own eye and the speck in your brother's, and Luke has it too (Luke 6:42). Another is not in the New Testament: “Split the wood and there I am.”
 
-1945 年，在埃及的拿戈玛第附近，有人找到了这本书的全本，是译成埃及的科普特文的。书名叫“多马福音”，有 114 条话，将近一半是从前没有人知道的。<br>
+1945 年，有人在埃及的拿戈玛第附近找到了这本书的全本，是埃及的科普特文译本。书名叫“多马福音”，有 114 条话，将近一半从前没有人知道。<br>
 In 1945 the whole book was found near Nag Hammadi in Egypt, in a translation into Coptic, a language of Egypt. It is called the Gospel of Thomas. It has 114 sayings, and nearly half of them had been unknown.
 
 ## 多马福音有多早 | How early is Thomas?
@@ -102,12 +102,12 @@ In 1945 the whole book was found near Nag Hammadi in Egypt, in a translation int
 多马福音只有一条一条的话，没有讲耶稣怎样死，也没有讲他复活。许多学者认为它和马可福音一样早，因为它的话比较短，像是还没有经过加长。<br>
 The Gospel of Thomas has only sayings, one after another. It does not tell how Jesus died, or that he rose. Many scholars think it is as early as Mark, because its sayings are shorter, as if nothing had been added to them yet.
 
-古德克（Mark Goodacre）和加瑟科尔（Simon Gathercole）的看法相反。他们认为，写的人把四福音里的话缩短了，所以这本书大概写于二世纪。学者到现在还没有一致的看法。<br>
+古德克（Mark Goodacre）和加瑟科尔（Simon Gathercole）的看法相反。他们认为，写的人把四福音里的话缩短了，所以这本书大概写于二世纪。学者还没有一致的看法。<br>
 Mark Goodacre and Simon Gathercole argue the reverse. They think that the writer shortened sayings from the four Gospels, so the book was probably written in the second century. Scholars have not reached agreement.
 
 ## 犹大福音 | The Gospel of Judas
 
-在犹大福音里，耶稣笑门徒吃饭时的感谢祷告，又单独向犹大讲天上的秘密。现在只有一部四世纪抄的科普特文译本，大约一成的文字已经缺了。<br>
+在犹大福音里，耶稣笑门徒吃饭时的感谢祷告，又单独向犹大讲天上的秘密。现在只有一部四世纪抄的科普特文译本，约有一成已经缺了。<br>
 In the Gospel of Judas, Jesus mocks the prayer of thanks that the disciples say over a meal, and tells Judas alone the secrets of heaven. Only one copy survives. It is a Coptic translation, copied in the fourth century, and about a tenth of the text is missing.
 
 学者布拉克（David Brakke）认为，原书是二世纪中间的几十年用希腊文写的。约 180 年，主教爱任纽已经写文章反对它。<br>
@@ -115,16 +115,16 @@ The scholar David Brakke thinks that the book was first written in Greek, in the
 
 ## 是教会禁了它们吗 | Did the church ban them?
 
-研究这些古书的佩格尔斯（Elaine Pagels）说，是的。她写道，君士坦丁皇帝信教以后，主教有了官府的力量，藏有这类书就是犯罪，书也被烧掉。她又说，从这些书看，早期的基督徒比人们从前所想的多样得多。<br>
-Elaine Pagels, who studies these books, says yes. She writes that after Emperor Constantine became a Christian, bishops had the power of the state behind them. To own such books was a crime, and copies were burned. She adds that these books show early Christians to have been far more diverse than people had thought.
+研究这些古书的佩格尔斯（Elaine Pagels）说，是的。她写道，君士坦丁皇帝信教以后，主教有了官府的力量，藏有这类书就是犯罪，书也被烧掉。她又说，早期的基督徒比人们从前所想的多样得多。<br>
+Elaine Pagels, who studies these books, says yes. She writes that after Emperor Constantine became a Christian, bishops had the power of the state behind them. To own such books was a crime, and copies were burned. She adds that early Christians were far more diverse than people had thought.
 
-在君士坦丁以前，也有主教反对某一本书。约 200 年，安提阿的主教塞拉皮翁准许一间教会念“彼得福音”。后来他自己读了，说多半合乎正确的教导，可是有些话是加上去的，就写文章反对。<br>
+在君士坦丁以前，也有主教反对某一本书。约 200 年，安提阿的主教塞拉皮翁准许一间教会念“彼得福音”。后来他自己读了，说里面有许多话合乎正确的教导，可是有些是加上去的，就写文章反对。<br>
 Before Constantine, too, a bishop might oppose a book. Around 200 Serapion, bishop of Antioch, let a church read the “Gospel of Peter”. Later he read it himself. He said that much of it agreed with the true teaching but that some things had been added, and he wrote against it.
 
 ## 历史能说到哪里 | How far history can go
 
-学者一般认为，马可福音写于 70 年前后，约翰福音写于 90 年代或稍后。要查耶稣的生平，年代近是先看四福音的一个理由。可是写得早，不等于写得对。<br>
-Scholars generally date Mark to around 70, and John to the 90s or a little later. If we want to know about the life of Jesus, this nearness is one reason to look at the four Gospels first. But an early book is not for that reason a true one.
+许多学者把马可福音定在 70 年前后，把约翰福音定在 80 到 100 年之间。要查耶稣的生平，年代近是先看四福音的一个理由。多马福音如果和马可一样早，这个理由对它也适用。可是写得早，不等于写得对。<br>
+Many scholars date Mark to around 70, and John to between 80 and 100. If we want to know about the life of Jesus, this nearness is one reason to look at the four Gospels first. If Thomas is as early as Mark, the same reason holds for Thomas. But an early book is not for that reason a true one.
 
-哪几本书出于神，历史回答不了。教会相信是新约里的四本。你可以把多马福音找来，和它们放在一起读，自己比较。<br>
-Which books come from God is a question that history cannot answer. The church believes that the four in the New Testament do. You can find the Gospel of Thomas, read it beside them, and compare for yourself.
+哪几本书出于神，历史回答不了。教会相信是新约里的四本。你可以把多马福音和它们对着读。<br>
+Which books come from God is a question that history cannot answer. The church believes that the four in the New Testament do. You can read the Gospel of Thomas side by side with them.

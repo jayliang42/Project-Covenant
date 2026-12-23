@@ -54,26 +54,30 @@ sources:
   - label: { zh: "孔子（斯坦福哲学百科）", en: "Confucius (Stanford Encyclopedia of Philosophy)" }
     url: "https://plato.stanford.edu/entries/confucius/"
     kind: reference
-    supports: { zh: "传统生卒年主前 551–479 年；班固说《论语》由弟子和再传弟子编成；朱维铮等现代学者的疑问", en: "Traditional dates 551-479 BC; Ban Gu's account that disciples and their students compiled the Analects; the doubts of Zhu Weizheng and other modern scholars" }
+    supports: { zh: "班固说《论语》由弟子和再传弟子编成；朱维铮等现代学者的疑问", en: "Ban Gu's account that disciples and their students compiled the Analects; the doubts of Zhu Weizheng and other modern scholars" }
   - label: { zh: "巴利文献（EBSCO）", en: "Pali Literature (EBSCO)" }
     url: "https://www.ebsco.com/research-starters/literature-and-writing/pali-literature"
     kind: reference
-    supports: { zh: "三藏起初只靠口传，主前一世纪写成文字", en: "The three parts were at first passed on only by mouth and were written down in the first century BC" }
+    supports: { zh: "佛陀去世后五百弟子聚会，背诵规矩和讲道；三藏起初只靠口传，主前一世纪写成文字", en: "Five hundred disciples met after the Buddha's death, and the rules and sermons were recited; the three parts were at first passed on only by mouth and were written down in the first century BC" }
   - label: { zh: "伯明翰《古兰经》残页（伯明翰大学卡德伯里研究图书馆）", en: "What is the Birmingham Qur'an? (Cadbury Research Library, University of Birmingham)" }
     url: "https://www.birmingham.ac.uk/facilities/cadbury/birmingham-quran-mingana-collection/birmingham-quran/what-is.aspx"
     kind: reference
-    supports: { zh: "照伊斯兰传统，启示在 610 至 632 年间；约 650 年在奥斯曼时定本；残页的羊皮纸测定在 568–645 年（概率 95.4%）", en: "By Islamic tradition the revelations came between 610 and 632; codified under Uthman around 650; the parchment of the leaves is dated to 568-645 (95.4% probability)" }
+    supports: { zh: "照伊斯兰传统，启示在 610 至 632 年间；约 650 年在奥斯曼时定本；可以看很早的残页", en: "By Islamic tradition the revelations came between 610 and 632; codified under Uthman around 650; very early leaves can be seen there" }
   - label: { zh: "奥斯曼定本：《古兰经》怎样保存下来（Yaqeen 伊斯兰研究所）", en: "The Uthmanic Codex: Understanding how the Qur'an was Preserved (Yaqeen Institute)" }
     url: "https://yaqeeninstitute.org/read/paper/the-uthmanic-codex-understanding-how-the-quran-was-preserved"
     kind: reference
-    supports: { zh: "各地诵读有争执，所以奥斯曼把定本送往各地，并下令烧掉其他抄本", en: "Because of disputes over recitation, Uthman sent copies to the provinces and ordered other written copies burned" }
+    supports: { zh: "信徒背诵，也有笔录；艾布·伯克尔叫人第一次正式汇集；各地诵读有争执，所以奥斯曼把定本送往各地，并下令烧掉其他抄本", en: "Kept by memorizing and by writing; first official compilation under Abu Bakr; because of disputes over recitation, Uthman sent copies to the provinces and ordered other written copies burned" }
   - label: { zh: "《古兰经》4:82（马坚中译和英译，quran.com）", en: "Qur'an 4:82 (Chinese by Ma Jian, and English, quran.com)" }
     url: "https://quran.com/4/82?translations=20,56"
     kind: primary
     supports: { zh: "假如它不是真主所启示的，他们必定发现其中有许多差别", en: "Had it been from other than Allah, they would have found much contradiction in it" }
-  - label: { zh: "圣经是谁写的？（Robert Elmer，Logos）", en: "Who Wrote the Bible? (Robert Elmer, Logos)" }
-    url: "https://www.logos.com/grow/nook-who-wrote-the-bible/"
-    supports: { zh: "约四十位作者、约一千五百年的传统算法；四十这个数字有争议；几卷书的作者不详", en: "The traditional reckoning of about 40 writers over some 1,500 years; the number is disputed; some books have no known writer" }
+  - label: { zh: "圣经各卷的作者是谁？（Got Questions，福音派网站）", en: "Who were the authors of the books of the Bible? (Got Questions, an evangelical site)" }
+    url: "https://www.gotquestions.org/Bible-authors.html"
+    supports: { zh: "传统的算法：约四十人，前后约一千五百年", en: "The traditional count: approximately 40 men over the course of 1500 years" }
+  - label: { zh: "圣经文学：新约（Dale C. Allison Jr.，《宗教百科全书》，2005 年）", en: "Biblical Literature: New Testament (Dale C. Allison Jr., Encyclopedia of Religion, 2005)" }
+    url: "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/biblical-literature-new-testament"
+    kind: reference
+    supports: { zh: "几封保罗书信等书卷的作者有争议", en: "The authorship of several letters under Paul's name, and of other books, is disputed" }
   - label: { zh: "《威斯敏斯特信条》第 1 章第 5 节（正统长老会）", en: "Westminster Confession of Faith 1.5 (Orthodox Presbyterian Church)" }
     url: "https://opc.org/wcf.html"
     kind: primary
@@ -86,19 +90,19 @@ sources:
 
 ## 几部经典怎样写成 | How some classics were written
 
-《论语》记孔子和弟子说的话。孔子的生卒年，传统上说是主前 551 到 479 年。东汉的班固说，这部书是弟子和弟子的学生编的。今天有学者怀疑，它成书没有那么早。<br>
-The Analects record what Confucius and his disciples said. The traditional dates of his life are 551 to 479 BC. Ban Gu, a historian of the Han dynasty, says that his disciples and their students compiled it. Some scholars today doubt that the book is so early.
+《论语》记孔子和弟子说的话。东汉的班固说，这部书是弟子和弟子的学生编的。今天有学者怀疑它成书没有那么早。<br>
+The Analects record what Confucius and his disciples said. Ban Gu, a historian of the Han dynasty, says that his disciples and their students compiled it. Some scholars today doubt that the book is so early.
 
-上座部佛教的巴利三藏先由人口传，主前一世纪才写成文字。<br>
-The Pali Canon of Theravada Buddhism was first passed on by mouth. It was written down in the first century BC.
+上座部佛教的巴利三藏记佛陀的教导和僧人的规矩。照传统，佛陀去世以后，弟子聚在一起背诵，以后靠口传，主前一世纪才写成文字。<br>
+The Pali Canon of Theravada Buddhism holds the teachings of the Buddha and the rules for monks. By tradition his disciples met after his death and recited them. They were then passed on by mouth, and written down only in the first century BC.
 
-照伊斯兰教的传统，《古兰经》在 610 到 632 年间降示给穆罕默德。约 650 年，各地的诵读有了争执，第三任哈里发奥斯曼就把统一的本子送到各地，又叫人烧掉其他抄本。英国伯明翰大学藏有几页很早的《古兰经》，羊皮纸测定在 568 到 645 年间。<br>
-By Islamic tradition, the Qur'an was revealed to Muhammad between 610 and 632. Around 650 people in different places disputed over how to recite it. Uthman, the third caliph, sent out one standard text and had other copies burned. The University of Birmingham in England keeps some very early leaves of the Qur'an, on parchment dated to between 568 and 645.
+照伊斯兰教的传统，《古兰经》在 610 到 632 年间降示给穆罕默德，信徒把它背下来，也写下来。第一任哈里发艾布·伯克尔叫人收集成一册。约 650 年，各地的诵读有了争执，第三任哈里发奥斯曼就把统一的本子送到各地，又叫人烧掉其他抄本。<br>
+By Islamic tradition, the Qur'an was revealed to Muhammad between 610 and 632, and believers learned it by heart and wrote it down. Abu Bakr, the first caliph, had it gathered into one collection. Around 650 people in different places disputed over how to recite it. Uthman, the third caliph, sent out one standard text and had other copies burned.
 
 ## 圣经是一部文集 | The Bible is a collection
 
-圣经由许多人写成，里面有历史、律法、诗歌和书信。前面的一大半也是犹太人的圣经，基督徒叫它旧约。照传统的算法，约有四十位作者，前后写了约一千五百年。四十这个数字有争议，有些书卷也没有写明作者。<br>
-The Bible was written by many people. It holds history, law, poetry and letters. The first and larger part is also the Bible of the Jews. Christians call it the Old Testament. By a traditional count there were about forty writers over some 1,500 years. The number is disputed, and some of the books do not name their writer.
+圣经由许多人写成，里面有历史、律法、诗歌和书信。前面的一大半也是犹太人的圣经，基督徒叫它旧约。照传统的算法，约有四十位作者，前后写了约一千五百年。有些书卷没有写明作者，学者对谁写了哪一卷也有不同看法。<br>
+The Bible was written by many people. It holds history, law, poetry and letters. The first and larger part is also the Bible of the Jews. Christians call it the Old Testament. By a traditional count there were about forty writers over some 1,500 years. Some of the books do not name their writer, and scholars differ over who wrote some of them.
 
 ## 两段开场白 | Two opening lines
 
@@ -121,5 +125,5 @@ The Qur'an invites people to examine it: had it come from anyone other than God,
 这样的比较能告诉我们，一本书怎样写成，写的人想让人怎样读它。书里讲到神的话对不对，比较回答不了。<br>
 Such a comparison can tell us how a book was written and how its writers wanted it to be read. It cannot tell us whether what the book says about God is true.
 
-基督徒相信圣经是神的话。他们说，要判断这一点，先要看圣经讲的耶稣是谁。<br>
-Christians believe that the Bible is God's word. To judge that, they say, one should first look at who Jesus is in the Bible.
+基督徒相信圣经是神的话。他们中许多人说，要判断这一点，可以先看圣经讲的耶稣是谁。<br>
+Christians believe that the Bible is God's word. To judge that, many of them say, one can first look at who Jesus is in the Bible.

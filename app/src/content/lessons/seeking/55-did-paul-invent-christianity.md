@@ -26,7 +26,7 @@ check:
     section: 2
     options:
       - { zh: "保罗到处传的，每一句都是彼得教他的", en: "Peter had taught Paul every word that he preached" }
-      - { zh: "保罗信以前，已经有人在传这个信仰", en: "Others held this faith before Paul came to believe" }
+      - { zh: "保罗信以前，已经有别人信这个信仰", en: "Others held this faith before Paul came to believe" }
       - { zh: "保罗信了以后，教会里再没有过争论", en: "Once Paul believed, the churches never argued again" }
     answer: 1
     explain: { zh: "他从前要残害的，就是他现在传的。所以这个信仰在他以前就有了。至于他后来有没有加上自己的理解，这一句没有讲。", en: "What he preaches now is what he had tried to destroy, so it was there before him. Whether he later added an understanding of his own, this verse does not say." }
@@ -38,14 +38,14 @@ check:
       - { zh: "很早就有人说，耶稣死了又复活了", en: "People said very early that Jesus died and rose" }
     answer: 2
     explain: { zh: "年代早，能说明人们很早就这样相信、这样传。他们信的事有没有发生，要另外看证据，各人的判断也不同。", en: "An early date shows that people believed and passed this on early. Whether what they believed took place is a further question of evidence, and people judge it differently." }
-  - q: { zh: "在安提阿，保罗当面抵挡彼得。他们争的是哪一件事？（加 2:11-14）", en: "At Antioch Paul opposed Peter to his face. What was the dispute about? (Galatians 2:11-14)" }
+  - q: { zh: "保罗说，他在安提阿当面抵挡彼得，因为彼得不再和外邦信徒一同吃饭（加 2:11-14）。从这段话可以知道什么？", en: "Paul says that at Antioch he opposed Peter to his face, because Peter had stopped eating with gentile believers (Galatians 2:11-14). What can we learn from this?" }
     section: 4
     options:
-      - { zh: "犹太信徒要不要和外邦信徒一同吃饭", en: "Whether Jewish believers should eat with gentiles" }
-      - { zh: "耶稣有没有在十字架上死，又复活了", en: "Whether Jesus had died on the cross and risen" }
-      - { zh: "彼得和保罗两个人，谁先见过耶稣", en: "Which of the two, Peter or Paul, first saw Jesus" }
+      - { zh: "他们为怎样对待外邦信徒有过争执", en: "They disagreed over how to treat gentile believers" }
+      - { zh: "他们为耶稣有没有复活也有过争执", en: "They disagreed over whether Jesus had risen" }
+      - { zh: "他们从此以后再也没有一起传道了", en: "They never preached together again after it" }
     answer: 0
-    explain: { zh: "彼得本来和外邦人一同吃饭，后来因为怕人就退开了。争的是外邦信徒的地位。保罗没有说彼得在耶稣的死和复活上讲得不同。", en: "Peter had been eating with gentiles, and then drew back out of fear. The dispute was about the place of gentile believers. Paul does not say that Peter taught otherwise about the death and resurrection of Jesus." }
+    explain: { zh: "从雅各那里来的人到了，彼得因为怕奉割礼的人就退开了。有人用这件事说明雅各和保罗不合；雅各自己怎样看，这里没有说。保罗也没有说，他和彼得为耶稣的死和复活争论过。", en: "Peter drew back when people came from James, because he feared those who were circumcised. Some use this to show that James and Paul were at odds; what James himself thought is not said here. Nor does Paul say that he and Peter argued about the death and resurrection of Jesus." }
 sources:
   - label: { zh: "爱任纽《驳异端》第 1 卷第 26 章（New Advent）", en: "Irenaeus, Against Heresies 1.26 (New Advent)" }
     url: "https://www.newadvent.org/fathers/0103126.htm"
@@ -90,7 +90,7 @@ The scholar James Tabor holds a similar view today. He says that the main doctri
 学者公认《加拉太书》是保罗写的，时间在约 50 年以后。保罗在里面说，他从前极力逼迫教会（加 1:13）。那时已经有比他先作使徒的人（加 1:17），犹太也有几处教会，那里的人没有见过他（加 1:22）。<br>
 Scholars agree that Paul wrote Galatians, in about 50 or later. In it he says that he had once persecuted the church (Galatians 1:13). There were already apostles before him (Galatians 1:17), and churches in Judea where nobody had seen his face (Galatians 1:22).
 
-罗马的教会也不是保罗建立的。他写信给他们的时候，还没有去过那里（罗 1:13）。<br>
+罗马的教会也不是保罗建立的。他写信的时候，还没有去过那里（罗 1:13）。<br>
 The church in Rome was not founded by Paul either. When he wrote to them, he had not yet been there (Romans 1:13).
 
 ## 他领受的话 | Words he received
@@ -98,7 +98,7 @@ The church in Rome was not founded by Paul either. When he wrote to them, he had
 保罗说，他把自己“所领受”的传给人：基督为我们的罪死了，埋葬了，第三天复活了，又显给彼得和十二使徒看（林前 15:3-5）。学者韦尔（James Ware）认为，这几句话在保罗以前就有了。卡里尔（Richard Carrier）不信耶稣复活，他也这样认为。<br>
 Paul says that he passed on what he himself had received: Christ died for our sins, was buried, was raised on the third day, and appeared to Peter and the twelve (1 Corinthians 15:3-5). The scholar James Ware holds that these words are older than Paul. Richard Carrier, who does not believe that Jesus rose, thinks so too.
 
-可是保罗又说，他的福音不是从人领受的，是从耶稣基督启示来的（加 1:12）。泰伯认为这两句话合不起来。邓雅各（James Dunn）回答，保罗直接从基督得到的，多半是向外邦人传道的使命。<br>
+可是保罗又说，他的福音不是从人领受的，是从耶稣基督启示来的（加 1:12）。泰伯认为这两句话不容易放在一起。邓雅各（James Dunn）回答，保罗直接从基督得到的，多半是向外邦人传道的使命。<br>
 But Paul also says that he did not receive his gospel from man, and that it came through revelation of Jesus Christ (Galatians 1:12). Tabor finds the two statements in tension. James Dunn answers that what Paul had directly from Christ was probably the task of preaching to the gentiles, the peoples who are not Jews.
 
 ## 说的一样吗 | Did they say the same?
@@ -106,13 +106,13 @@ But Paul also says that he did not receive his gospel from man, and that it came
 耶稣多讲神的国（可 1:15），保罗多讲耶稣的死和复活，很少引用耶稣的话。《雅各书》说：“人称义是因着行为，不是单因着信”（雅 2:24）。保罗说：“人称义是因着信，不在乎遵行律法”（罗 3:28）。学者弗雷德里克森（Paula Fredriksen）说，保罗这样讲，是对外邦人说的。<br>
 Jesus speaks much of God's kingdom (Mark 1:15). Paul speaks much of the death and resurrection of Jesus, and seldom quotes his words. James says that “by works, a man is justified, and not only by faith” (James 2:24). Paul says that “a man is justified by faith apart from the works of the law” (Romans 3:28). The scholar Paula Fredriksen says that Paul meant this for gentiles.
 
-保罗也记下，雅各、彼得、约翰和他握手，认可他向外邦人传道（加 2:9）。后来在安提阿，他又当面抵挡彼得（加 2:11）。这些都是保罗一方的话，彼得怎样说，没有留下来。<br>
-Paul also records that James, Peter and John gave him their right hand and accepted his work among gentiles (Galatians 2:9). Later, at Antioch, he opposed Peter to his face (Galatians 2:11). All this is Paul's side. What Peter said has not been preserved.
+保罗也记下，雅各、彼得、约翰和他握手，认可他向外邦人传道（加 2:9）。后来在安提阿，彼得本来和外邦人一同吃饭。从雅各那里来的人到了，他就退开，保罗当面抵挡他（加 2:11-12）。这些都是保罗的话，彼得怎样说，没有留下来。<br>
+Paul also records that James, Peter and John gave him their right hand and accepted his work among gentiles (Galatians 2:9). Later, at Antioch, Peter was eating with gentiles. When some people came from James he drew back, and Paul opposed him to his face (Galatians 2:11-12). All this is Paul's side. What Peter said has not been preserved.
 
 ## 历史能说到哪里 | How far history can go
 
 说保罗从头发明了基督教，和他自己的书信对不上：信耶稣死而复活的人，在他以前就有。说他只是照样转述，也不够。他影响了许多外邦人，也用自己的话解释耶稣。<br>
 That Paul invented Christianity from nothing does not fit his own letters: before him there were people who believed that Jesus had died and risen. That he only repeated others is not enough either. He reached many gentiles, and he explained Jesus in his own words.
 
-他解释得对不对，历史回答不了。你可以先读《马可福音》，再读《加拉太书》，自己比较。<br>
+他解释得对不对，历史回答不了。你可以先读《马可福音》，再读《加拉太书》，比一比。<br>
 Whether he understood Jesus rightly is something history cannot answer. You can read the Gospel of Mark and then Galatians, and compare them for yourself.
