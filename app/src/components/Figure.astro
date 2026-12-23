@@ -18,7 +18,7 @@ const fig = figureById(id);
 const href = (ref: Ref) => { const p = refPath(ref); return p ? url(p) : passageUrl(ref); };
 const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
 ---
-<figure class:list={['lesson-figure', `fig-${fig.kind}`, fig.kind === 'sheet' && fig.asks && 'fig-asks']} data-figure={id} aria-labelledby={`fig-${id}`}>
+<figure class:list={['lesson-figure', `fig-${fig.kind}`, fig.kind === 'sheet' && fig.asks && 'fig-asks', fig.kind === 'sheet' && fig.sorts && 'fig-sorts']} data-figure={id} aria-labelledby={`fig-${id}`}>
   <figcaption>
     <strong class="fig-title" id={`fig-${id}`}><Bi text={fig.title} /></strong>
     {fig.kind !== 'sheet' && <span class="fig-lead"><Bi text={fig.lead} /></span>}
@@ -41,7 +41,8 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
       <div class="fig-strip">
         <p class="fig-panel fig-open is-now"><strong class="fig-hint" hidden><Bi text={fig.walk} /></strong><span class="fig-text"><Bi text={fig.lead} /></span>
           <span class="fig-do" hidden>
-            {fig.tasks && <button type="button" class="fig-pill" data-fig-try><Bi text={{ zh: '找一找', en: 'Find it' }} /></button>}
+            {fig.tasks && <button type="button" class="fig-pill" data-fig-try><Bi text={fig.sorts ? fig.sorts.start : { zh: '找一找', en: 'Find it' }} /></button>}
+            {fig.sorts && <button type="button" class="fig-pill" data-fig-go="1"><Bi text={fig.sorts.key} /></button>}
             {fig.asks && waysOn(fig, 0).map((g) => <button type="button" class="fig-pill" data-fig-go={g.to}><Bi text={g.text} /></button>)}
           </span>
         </p>
@@ -62,14 +63,16 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
           ))}
         </ol>
         {fig.tasks?.map((k, i) => (
-          <div class="fig-panel fig-task" data-task={k.tap} data-view={k.view.join(' ')} hidden>
+          <div class="fig-panel fig-task" data-task={k.tap} data-also={k.also?.tap} data-n={i + 1} data-view={k.view.join(' ')} hidden>
             <strong><Bi text={k.ask} /></strong>
             <div class="fig-reply">
               <span class="fig-no"><Bi text={k.no} /></span>
-              <span class="fig-yes"><Bi text={k.yes} /></span>
+              <span class="fig-yes fig-first"><Bi text={k.yes} /></span>
+              {k.also && <span class="fig-yes fig-second"><Bi text={k.also.yes} /></span>}
             </div>
             <span class="fig-refs fig-yes">{k.refs.map((r) => <a href={href(r)}><Bi text={{ zh: refZh(r), en: r.replace('-', '–') }} /></a>)}</span>
             {i + 1 < fig.tasks!.length && <span class="fig-do fig-yes"><button type="button" class="fig-pill" data-fig-try><Bi text={k.go || { zh: '再找一个', en: 'Find one more' }} /></button></span>}
+            {fig.sorts && i + 1 === fig.tasks!.length && <span class="fig-do fig-yes"><button type="button" class="fig-pill" data-fig-go="1"><Bi text={fig.sorts.key} /></button></span>}
           </div>
         ))}
         {!fig.asks && <FigArrows />}
@@ -353,6 +356,17 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     .is-live .fig-reply { display: grid; }
     .is-live .fig-reply > * { grid-area: 1 / 1; }
     .is-live .fig-reply .bi-en { font-size: 0.92em; }
+    /* A card that fits two trays has an answer for each. */
+    .is-live .fig-task[data-by="also"] .fig-first, .is-live .fig-task:not([data-by="also"]) .fig-second { visibility: hidden; }
+    /* Cards to sort: the arrows would lead to the answers, so they wait until the reader has asked for them. */
+    .is-live.fig-sorts:not(.is-walking) .fig-arrows { display: none; }
+    /* The trays keep their size, so that their words stay apart on the smallest phone. A long answer goes on down the page. */
+    .is-live.fig-sorts .fig-tool { max-height: none; }
+    .is-live.fig-sorts .fig-window { flex: none; }
+    .is-live.fig-sorts .fig-stage { min-width: 100%; }
+    .is-live.fig-sorts .fig-task { scroll-margin: 128px 0 92px; }
+    .is-live.fig-sorts .fig-task:not([data-reply="no"]) .fig-no, .is-live.fig-sorts .fig-task:not([data-reply="yes"]) .fig-yes,
+    .is-live.fig-sorts .fig-task[data-by="also"] .fig-first, .is-live.fig-sorts .fig-task:not([data-by="also"]) .fig-second { display: none; }
     .is-live .fig-task:not([data-reply="no"]) .fig-no, .is-live .fig-task:not([data-reply="yes"]) .fig-yes { visibility: hidden; }
 
     /* Two languages on a short phone: the words take fewer lines, so that the drawing gets the room. */
@@ -447,6 +461,7 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
     const status = fig.querySelector<HTMLElement>('[data-fig-status]')!;
     const stage = fig.querySelector<HTMLElement>('.fig-stage')!;
     const close = fig.querySelector<HTMLButtonElement>('[data-fig-close]');
+    const sorts = fig.classList.contains('fig-sorts');
     const [prev, next] = arrowsOf(fig);
     const factsOf = (a: HTMLElement) => a.dataset.facts!.split(' ').map(Number);
     let now = 0; // 0 is the opening panel
@@ -520,7 +535,9 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
       tool.scrollIntoView({ block: 'nearest', behavior: behavior() });
     };
     const answer = (a: HTMLAnchorElement) => {
-      const right = a.dataset.word === task!.dataset.task;
+      const also = a.dataset.word === task!.dataset.also;
+      const right = also || a.dataset.word === task!.dataset.task;
+      task!.dataset.by = also ? 'also' : 'task';
       task!.dataset.reply = right ? 'yes' : 'no';
       mark(right ? [a] : []);
       // "Hebron" + "is not the place…", in each language.
@@ -529,11 +546,13 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
         const b = line.querySelector('b') || line.insertAdjacentElement('afterbegin', document.createElement('b'))!;
         b.textContent = `${a.querySelector(lang)!.textContent!.trim().replace(/[?？]$/, '')} `;
       }
-      status.textContent = task!.querySelector<HTMLElement>(right ? '.fig-reply .fig-yes' : '.fig-no')!.innerText;
+      status.textContent = task!.querySelector<HTMLElement>(also ? '.fig-second' : right ? '.fig-first' : '.fig-no')!.innerText;
+      if (sorts) task!.scrollIntoView({ block: 'nearest', behavior: behavior() });
     };
     labels.forEach((a) => a.addEventListener('click', (e) => {
       e.preventDefault();
       if (task) return answer(a);
+      if (sorts && !now) return ask(0);
       // A place visited twice opens its first visit, then its second.
       const facts = factsOf(a);
       show(facts[(facts.indexOf(now) + 1) % facts.length], 'reader');
@@ -545,7 +564,11 @@ const pct = (v: number, of: number) => `${Math.round((v / of) * 10000) / 100}%`;
       show(n, 'reader');
       panels[n].querySelector<HTMLElement>('[data-fig-go]')?.focus({ preventScroll: true });
     }));
-    all<SVGElement>(fig, '[data-tap]').forEach((g) => g.addEventListener('click', () => show(Number(g.dataset.tap), 'reader')));
+    all<SVGElement>(fig, '[data-tap]').forEach((g) => g.addEventListener('click', () => {
+      // A tray is as good as the word on it.
+      if (sorts) return of(Number(g.dataset.tap))[0].click();
+      show(Number(g.dataset.tap), 'reader');
+    }));
     view.addEventListener('scroll', edges, { passive: true });
     // The window gets its size when the reader opens this screen, and again when the phone is turned
     // or the title takes another number of lines.
