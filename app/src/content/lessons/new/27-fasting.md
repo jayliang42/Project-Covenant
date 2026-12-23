@@ -3,7 +3,7 @@ title:
   zh: "禁食：为什么，怎样做"
   en: "Fasting: why and how"
 summary:
-  zh: "禁食是什么，谁不要不吃饭，不饿肚子怎样参加？这一课也看以赛亚和耶稣怎样讲禁食，以及几个教会传统的做法。"
+  zh: "禁食是什么，谁应当照常吃饭，不饿肚子怎样参加？这一课也看以赛亚和耶稣怎样讲禁食，以及几个教会传统的做法。"
   en: "What is fasting, who should not go without food, and how can you take part without going hungry? This lesson also looks at what Isaiah and Jesus say about fasting, and at the customs of several church traditions."
 unit: daily
 order: 9
@@ -141,8 +141,8 @@ The people in Isaiah ask God, “Why have we fasted ... and you don’t see?” 
 耶稣叫门徒禁食的时候梳头洗脸，不叫人看出来（太 6:16-18）。他说父会报答，没有说报答是什么。所以，不要用禁食来量自己或别人的信心。<br>
 Jesus tells his disciples to wash their faces and tend their hair when they fast, so that nobody notices (Matthew 6:16-18). He says that the Father will reward them, and he does not say what the reward is. So do not use fasting to measure your own faith or anyone else's.
 
-如果你身体健康，前面说的那几种情况你都没有，也想试一试，可以少吃一顿，照常喝水。头晕或者不舒服，就马上吃东西。<br>
-If you are healthy, belong to none of the groups listed earlier, and would like to try, you can leave out one meal and drink water as usual. If you feel dizzy or unwell, eat at once.
+如果你身体健康，没有在吃药，前面说的那几种情况也都没有，可以试一试少吃一顿，照常喝水。头晕或者不舒服，就马上吃东西。<br>
+If you are healthy, take no medicine, and none of the cases above applies to you, you can try leaving out one meal, and drink water as usual. If you feel dizzy or unwell, eat at once.
 
 ## 各教会的做法 | What the churches do
 

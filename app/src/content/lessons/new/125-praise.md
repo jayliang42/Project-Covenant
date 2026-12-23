@@ -50,7 +50,7 @@ check:
       - { zh: "“诗篇里的人也有唱不出来的时候”", en: "“People in the Psalms could not always sing either”" }
       - { zh: "“等心情好了再来，免得影响别人”", en: "“Come back when you feel better, so as not to disturb others”" }
     answer: 1
-    explain: { zh: "诗篇 137 篇没有唱锡安的歌，它自己却成了圣经里的一首诗。小芸可以坐着听，也可以出去走一走，请一个人陪她。", en: "Psalm 137 tells of people who did not sing the songs of Zion, and it became a song in the Bible itself. Yun can sit and listen, or go outside for a while and ask someone to come with her." }
+    explain: { zh: "诗篇 137 篇里的人没有唱锡安的歌，这篇诗自己却成了圣经里的一首歌。小芸可以坐着听，也可以出去走一走，请一个人陪她。", en: "Psalm 137 tells of people who did not sing the songs of Zion, and it became a song in the Bible itself. Yun can sit and listen, or go outside for a while and ask someone to come with her." }
 ---
 
 ## 感谢和赞美 | Thanks and praise
