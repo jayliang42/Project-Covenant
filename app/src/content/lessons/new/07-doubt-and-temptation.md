@@ -3,14 +3,15 @@ title:
   zh: "有疑惑、受试探的时候"
   en: "When doubts and temptations come"
 summary:
-  zh: "信主以后，疑惑和试探还会来。本课看圣经里的人怎样面对疑惑，耶稣怎样胜过试探，以及我们可以怎样做。"
-  en: "Doubts and temptations still come after you believe. This lesson looks at how people in the Bible faced doubt, how Jesus resisted temptation, and what we can do."
+  zh: "疑惑和试探是两件事。这一课看施洗约翰在监里怎样问耶稣，耶稣怎样面对试探，也讲两种时候各可以做什么。"
+  en: "Doubt and temptation are two different things. This lesson looks at the question John the Baptist asked from prison, at how Jesus met temptation, and at what you can do in each case."
 unit: daily
 order: 6
 minutes: 6
 status: published
 review: checked
 art: lamp-light
+steps: true
 scripture:
   - ref: 哥林多前书 10:13
     refEn: 1 Corinthians 10:13
@@ -23,30 +24,33 @@ scripture:
       zh: "因我们的大祭司并非不能体恤我们的软弱。他也曾凡事受过试探，与我们一样，只是他没有犯罪。所以，我们只管坦然无惧地来到施恩的宝座前，为要得怜恤，蒙恩惠，作随时的帮助。"
       en: "For we don’t have a high priest who can’t be touched with the feeling of our infirmities, but one who has been in all points tempted like we are, yet without sin. Let’s therefore draw near with boldness to the throne of grace, that we may receive mercy and may find grace for help in time of need."
 reflect:
-  - { zh: "你最近有什么疑惑，是还没有对任何人说过的？你可以找谁谈一谈？", en: "Is there a doubt you have had lately that you have not told anyone? Who could you talk to about it?" }
-  - { zh: "你在什么时候、什么地方最容易受试探？可以提前做些什么安排？", en: "When and where are you most easily tempted? What could you arrange ahead of time?" }
+  - { zh: "你有没有一个疑问，还没有对谁说过？你可以找谁谈一谈？", en: "Do you have a question that you have not told anyone? With whom could you talk about it?" }
+  - { zh: "你在什么时候、什么地方最容易受试探？可以提前做什么？", en: "When and where are you most easily tempted? What could you do ahead of time?" }
 check:
-  - q: { zh: "耶稣在旷野受试探时，每一次是怎样回应的？", en: "How did Jesus answer each temptation in the wilderness?" }
+  - q: { zh: "有人说：“信徒一有疑问，耶稣就不喜欢他。”从马太福音 11:2-5 看，耶稣怎样对待约翰的疑问？", en: "Someone says, “When a believer has questions, Jesus is displeased with him.” In Matthew 11:2-5, how does Jesus treat John's question?" }
+    section: 2
     options:
-      - { zh: "用神迹证明自己", en: "By performing a miracle to prove himself" }
-      - { zh: "引用经上的话", en: "By quoting Scripture" }
-      - { zh: "不说话，直接离开", en: "By leaving without a word" }
+      - { zh: "叫约翰先信，信了以后再来问", en: "He tells John to believe first and ask later" }
+      - { zh: "给约翰看得见的事，作为回答", en: "He answers with things that people could see" }
+      - { zh: "派一个门徒去代替约翰传道", en: "He sends a disciple to preach in John's place" }
     answer: 1
-    explain: { zh: "三次试探，耶稣都用“经上记着说”来回答（太 4:1-11）。他引的都是《申命记》的经文。", en: "All three times Jesus answered with “It is written” (Matthew 4:1–11). Each time he quoted from Deuteronomy." }
-  - q: { zh: "《哥林多前书》10:13 关于试探说了什么？", en: "What does 1 Corinthians 10:13 say about temptation?" }
+    explain: { zh: "耶稣叫人把听见、看见的事告诉约翰（太 11:4）。送信的人走了以后，耶稣对众人说，凡妇人所生的，没有一个大过约翰（太 11:11）。", en: "Jesus had the messengers tell John what they heard and saw (Matthew 11:4). After they had left, he told the crowd that among those born of women no one greater than John had arisen (Matthew 11:11)." }
+  - q: { zh: "有人想到偷东西，马上走开了，没有偷。他说：“我有这种念头，已经犯了偷窃的罪。”希伯来书 4:15 可以怎样帮助他？", en: "Someone had the thought of stealing, walked away at once and stole nothing. He says, “With such a thought I am already guilty of stealing.” How can Hebrews 4:15 help him?" }
+    section: 4
     options:
-      - { zh: "受了试探本身就已经是犯罪", en: "Being tempted is already sin" }
-      - { zh: "神必不叫人受试探过于所能受的", en: "God won't let you be tempted beyond what you can bear" }
-      - { zh: "信主以后就不会再受任何试探", en: "Believers are no longer tempted" }
-    answer: 1
-    explain: { zh: "受试探不等于犯罪，耶稣自己也受过试探（来 4:15）。圣经应许在试探中有出路。", en: "Being tempted is not the same as sinning. Jesus himself was tempted (Hebrews 4:15). The Bible promises a way out in every temptation." }
-  - q: { zh: "这一课说疑惑和试探有什么分别？", en: "According to this lesson, how do doubt and temptation differ?" }
-    options:
-      - { zh: "疑惑多关乎想法，试探多关乎欲望", en: "Doubt is mostly about thoughts, temptation mostly about desires" }
-      - { zh: "疑惑本身就是罪，试探却不是罪", en: "Doubt itself is sin, but temptation is not" }
-      - { zh: "两者完全是一回事，没有分别", en: "They are exactly the same thing" }
+      - { zh: "耶稣受过试探却没有犯罪，可见受试探不等于犯罪", en: "Jesus was tempted and did not sin, so being tempted is not the same as sinning" }
+      - { zh: "耶稣没有受过试探，所以这样的人很难得他的体恤", en: "Jesus was never tempted, so he can hardly feel for such a person" }
+      - { zh: "耶稣受过试探，所以信他的人就不会再受试探", en: "Jesus was tempted, so those who believe in him are tempted no longer" }
     answer: 0
-    explain: { zh: "这一课说，疑惑多半和想法有关，试探多半和欲望有关：明知不对，却很想去做。两种时候都不要一个人待着。", en: "The lesson says doubt mostly has to do with thoughts, and temptation mostly with desires: wanting to do what one knows is wrong. In both cases it helps not to be alone." }
+    explain: { zh: "希伯来书说，耶稣凡事受过试探，与我们一样，只是没有犯罪，所以他能体恤人的软弱（来 4:15）。人可以坦然来到神面前，求随时的帮助（来 4:16）。", en: "Hebrews says that Jesus was tempted in all points as we are, yet without sin, and so he can feel for people in their weakness (Hebrews 4:15). People can come to God with boldness and ask for help in time of need (Hebrews 4:16)." }
+  - type: match
+    q: { zh: "三个人各有自己的处境。哪一种做法适合谁？", en: "Three people are in three different situations. Which step fits each of them?" }
+    section: 5
+    pairs:
+      - { left: { zh: "“祷告了很久，神真的在听吗？”", en: "“I have prayed for a long time. Is God really listening?”" }, right: { zh: "写下来，找人一起谈", en: "Write it down and talk it over with someone" } }
+      - { left: { zh: "“我知道不该赌，手机又跳出广告”", en: "“I know that I should not gamble, and my phone shows me an advertisement again”" }, right: { zh: "删掉它，离开那里", en: "Delete it and get away" } }
+      - { left: { zh: "“我昨晚又去赌了”", en: "“Last night I went gambling again”" }, right: { zh: "向神承认，找人帮助", en: "Tell God, and get help" } }
+    explain: { zh: "第一个是疑惑，第二个是试探，第三个是已经做了的事。三种情形需要的不一样，三个人都可以把话告诉神，也都不必一个人承担。", en: "The first is a doubt, the second a temptation, and the third something already done. They need different things. All three can tell God, and none of them has to carry it alone." }
 further:
   - label: { zh: "胜过忧虑（双语讲道研读笔记）", en: "Overcoming Worry (Bilingual Study)" }
     path: Bilingual_Notes/2026-05-31_Sunday_Overcoming_Worry.md
@@ -56,39 +60,46 @@ further:
     why: { zh: "有怀疑、灰心时可以读的诗篇，例如第 42 篇和第 73 篇。", en: "Includes psalms for times of doubt and discouragement, such as Psalms 42 and 73." }
 ---
 
-## 有疑惑的时候 | When doubts come
+## 两件不同的事 | Two different things
 
-很多基督徒都有过疑惑的时候：神真的在吗？祷告有用吗？我是不是信错了？有人因此很害怕，不敢说出来。<br>
-Many Christians go through times of doubt. Is God really there? Does prayer make any difference? Did I believe the wrong thing? Some are frightened by this and do not dare to say it out loud.
+疑惑是不确定：神在吗？我信的对吗？试探是明知道不对，还是很想去做。<br>
+To doubt is to be unsure: is God there? Is what I believe right? To be tempted is to know that something is wrong and still want to do it.
 
-圣经里有很多这样的人。《诗篇》73 篇的作者看见恶人顺利，“我的脚几乎失闪”，直到他“进了神的圣所”才想明白（诗 73:2，17）。施洗约翰在监狱里差人去问耶稣：“那将要来的是你吗？”（太 11:3）。耶稣没有责备他，叫人把自己做的事告诉约翰。<br>
-The Bible is full of people like this. The writer of Psalm 73 saw the wicked prosper and said, “My feet were almost gone,” until he “entered God’s sanctuary” and understood (Psalm 73:2, 17). From prison John the Baptist sent people to ask Jesus, “Are you he who comes?” (Matthew 11:3). Jesus did not rebuke him. He told them to report to John what he was doing.
+疑惑不是罪，它是一个还没有回答的问题。有疑惑的人需要时间，也需要有人一起谈。受试探的人需要离开那个地方，也需要帮助。这两样来了，都不说明你没有信。<br>
+A doubt is not a sin. It is a question that has no answer yet. People who doubt need time, and someone to talk with. People who are tempted need to get away from that place, and they need help. When either of these comes, it does not show that you have no faith.
 
-有疑惑的时候，可以这样做：<br>
-When doubts come, here are some things you can do:
+## 约翰在监里问 | John asks from prison
 
-- **把疑惑说出来**：告诉神，也告诉一位成熟的基督徒。一位父亲对耶稣说：“我信！但我信不足，求主帮助”（可 9:24）。<br>
-  **Say it out loud**: Tell God, and tell a mature Christian. One father said to Jesus, “I believe. Help my unbelief!” (Mark 9:24).
-- **去查**：疑惑常常来自不了解。把问题写下来，去读圣经，读可靠的书，问懂的人。<br>
-  **Look into it**: Doubt often comes from not knowing enough. Write the question down, read the Bible, read reliable books, and ask people who know.
-- **不要一个人待着**：疑惑的时候更需要和其他基督徒一起聚会、祷告。<br>
-  **Do not stay on your own**: Times of doubt are when you most need to meet and pray with other Christians.
+施洗约翰曾经告诉众人耶稣是谁。后来他坐了监，打发门徒去问耶稣：“那将要来的是你吗？还是我们等候别人呢？”（太 11:3）。<br>
+John the Baptist had told people who Jesus was. Later he was in prison, and he sent disciples to ask Jesus, “Are you he who comes, or should we look for another?” (Matthew 11:3).
+
+耶稣说，去把你们听见、看见的事告诉约翰：瞎子看见，瘸子行走，穷人有福音传给他们（太 11:4-5）。<br>
+Jesus said: go and tell John what you hear and see. The blind see, the lame walk, and good news is preached to the poor (Matthew 11:4-5).
+
+## 有疑惑的时候 | When you doubt
+
+- **告诉神**：一位父亲对耶稣说：“我信！但我信不足，求主帮助”（可 9:24）。<br>
+  **Tell God**: a father said to Jesus, “I believe. Help my unbelief!” (Mark 9:24).
+- **去查**：庇哩亚人听了保罗的话，天天查考圣经，要知道是不是这样（徒 17:11）。<br>
+  **Look into it**: when the people of Beroea heard Paul, they searched the Scriptures daily to see whether it was so (Acts 17:11).
+- **找人谈**：找一位肯听你说的信徒。如果有人不许你问，可以另外找人。<br>
+  **Talk with someone**: find a believer who will listen. If someone forbids you to ask, you can turn to someone else.
+
+雅各劝人祈求的时候不要疑惑，他说的是心怀二意的人（雅 1:6-8）。你把疑问带到神面前，就是在找他。有的问题可能很久都没有答案，你可以带着它继续祷告。<br>
+James urges people to ask without doubting, and he is speaking of a double-minded person (James 1:6-8). When you bring your question to God, you are looking for him. Some questions may stay without an answer for a long time, and you can go on praying with them.
 
 ## 耶稣也受过试探 | Jesus was tempted too
 
-疑惑多半和想法有关，试探多半和欲望有关：明知不对，却很想去做。耶稣开始传道以前，在旷野受了魔鬼的试探（太 4:1-11）。魔鬼叫他把石头变成食物，耶稣回答：“经上记着说：人活着，不是单靠食物，乃是靠神口里所出的一切话”（太 4:4）。<br>
-Doubt mostly has to do with our thinking. Temptation mostly has to do with our desires: we know something is wrong and still want to do it. Before Jesus began his ministry, he was tempted by the devil in the wilderness (Matthew 4:1–11). The devil told him to turn stones into bread, and Jesus answered, “It is written, ‘Man shall not live by bread alone, but by every word that proceeds out of God’s mouth’” (Matthew 4:4).
+耶稣在旷野禁食四十昼夜，饿了。魔鬼叫他把石头变成食物。耶稣引用经上的话说，人活着不是单靠食物，还要靠神口里所出的话（太 4:2-4）。<br>
+Jesus fasted in the wilderness for forty days and nights, and he was hungry. The devil told him to turn stones into bread. Jesus quoted the Scriptures: people do not live by bread alone, and they need the words that come from God (Matthew 4:2-4).
 
-《希伯来书》说，耶稣“也曾凡事受过试探，与我们一样，只是他没有犯罪”（来 4:15）。所以我们受试探的时候，可以“坦然无惧地来到施恩的宝座前”（来 4:16）求帮助。<br>
-Hebrews says Jesus “has been in all points tempted like we are, yet without sin” (Hebrews 4:15). So when we are tempted, we can “draw near with boldness to the throne of grace” (Hebrews 4:16) for help.
+希伯来书说，耶稣“也曾凡事受过试探，与我们一样，只是他没有犯罪”（来 4:15）。<br>
+Hebrews says that Jesus “has been in all points tempted like we are, yet without sin” (Hebrews 4:15).
 
-## 面对试探的几个办法 | Some ways to face temptation
+## 受试探的时候 | When you are tempted
 
-- **记住出路是有的**：“神是信实的，必不叫你们受试探过于所能受的；在受试探的时候，总要给你们开一条出路”（林前 10:13）。<br>
-  **Remember there is a way out**: “God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape” (1 Corinthians 10:13).
-- **事先避开**：知道自己在哪里容易跌倒，就少去那里。例如晚上容易乱看手机，就把手机放在卧室外面。<br>
-  **Avoid it ahead of time**: If you know where you tend to fall, stay away from it. For example, if you tend to scroll on your phone late at night, leave it outside the bedroom.
-- **记几句经文**：耶稣用经上的话回答试探。可以把一两节相关的经文背下来。<br>
-  **Memorize a few verses**: Jesus answered temptation with Scripture. You can learn one or two relevant verses by heart.
-- **用主祷文祷告**：耶稣教我们求：“不叫我们遇见试探；救我们脱离凶恶”（太 6:13）。<br>
-  **Pray the Lord's Prayer**: Jesus taught us to ask, “Bring us not into temptation, but deliver us from the evil one” (Matthew 6:13).
+保罗说，人受试探的时候，神“总要给你们开一条出路”（林前 10:13）。这条出路，有时就是走开，或者给朋友打一个电话。如果是赌博、喝酒这样停不下来的习惯，也可以找专业的人帮助。<br>
+Paul says that when people are tempted, God “will with the temptation also make the way of escape” (1 Corinthians 10:13). Sometimes that way is to walk away, or to call a friend. If it is a habit you cannot stop, such as gambling or drinking, you can also seek professional help.
+
+这个星期，你可以提前避开一次。例如晚上容易看不该看的东西，就把手机放在卧室外面。不做也可以。<br>
+This week you can avoid one temptation ahead of time. If you tend to look at harmful things at night, for example, leave your phone outside the bedroom. You can also leave this.

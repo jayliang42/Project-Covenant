@@ -3,14 +3,15 @@ title:
   zh: "吃饭以前的感谢：一天三次想起神的供应"
   en: "Giving thanks before meals: remembering God's provision three times a day"
 summary:
-  zh: "吃饭前简短地感谢神，不是规定，是一个好习惯：耶稣分饼前祝谢，保罗在风浪中当众祝谢。一天三次想起神的供应。"
-  en: "Brief thanks before meals is a good habit, not a rule: Jesus gave thanks before breaking bread, and Paul gave thanks aboard a storm-tossed ship. Remembering God's provision three times a day."
+  zh: "许多基督徒吃饭以前感谢神。这一课看耶稣和保罗怎样做，也讲和不信的家人或同事一起吃饭时可以怎样做。"
+  en: "Many Christians thank God before they eat. This lesson looks at how Jesus and Paul did it, and at what you can do when you eat with family or colleagues who do not believe."
 unit: daily
 order: 13
 minutes: 5
 status: published
 review: checked
 art: table-fellowship
+steps: true
 scripture:
   - ref: 提摩太前书 4:4-5
     refEn: 1 Timothy 4:4-5
@@ -23,62 +24,71 @@ scripture:
       zh: "万民都举目仰望你；你随时给他们食物。你张手，使有生气的都随愿饱足。"
       en: "The eyes of all wait for you. You give them their food in due season. You open your hand, and satisfy the desire of every living thing."
 reflect:
-  - { zh: "你今天吃的饭，从种地到端上桌，经过了多少人的手？想到这些，你想怎样感谢神？", en: "Think about how many hands your food passed through today, from the field to your table. How would you like to thank God for it?" }
-  - { zh: "和不信主的家人一起吃饭的时候，你可以怎样感谢神，又不让他们觉得被冒犯？", en: "When you eat with family who do not share your faith, how could you give thanks to God without making them feel uncomfortable?" }
+  - { zh: "你今天吃的饭，经过了哪些人的手？", en: "Through whose hands did your food pass today?" }
+  - { zh: "你平时和谁一起吃饭？在他们中间，怎样感谢神对你合适？", en: "With whom do you usually eat? Among them, what way of thanking God would suit you?" }
 check:
-  - q: { zh: "耶稣用五个饼两条鱼喂饱众人以前做了什么？", en: "What did Jesus do before feeding the crowd with five loaves and two fish?" }
+  - q: { zh: "有人对一个信徒说：“基督徒不可以吃这种肉，吃了就不洁净。”从提摩太前书 4:3-5 看，保罗会怎样说？", en: "Someone tells a believer, “Christians may not eat this kind of meat. It makes you unclean.” Going by 1 Timothy 4:3-5, what would Paul say?" }
+    section: 3
     options:
-      - { zh: "望着天祝福", en: "Looked up to heaven and blessed" }
-      - { zh: "先问门徒要钱", en: "Asked for money" }
-      - { zh: "先打发众人散去", en: "Sent the crowds away" }
+      - { zh: "食物是神造的，可以感谢着吃", en: "God made food, and it can be eaten with thanks" }
+      - { zh: "先禁食一天，然后可以吃", en: "Fast for a day first, and then eat it" }
+      - { zh: "吃素的人，在神面前更洁净", en: "Those who eat no meat are cleaner before God" }
     answer: 0
-    explain: { zh: "耶稣拿着五个饼两条鱼，望着天祝福，擘开饼，递给门徒，门徒又递给众人（太 14:19）。饭前感谢是耶稣自己的习惯。", en: "Jesus took the five loaves and two fish, looked up to heaven, blessed, broke and gave to the disciples, who gave to the crowds (Matthew 14:19). Giving thanks before meals was Jesus' own practice." }
-  - q: { zh: "提摩太前书说食物若怎样领受，就没有一样可弃的？", en: "According to 1 Timothy, if food is received how, nothing is to be rejected?" }
+    explain: { zh: "当时有人禁止信徒吃某些食物，保罗回答说，神所造的都是好的（提前 4:3-4）。拜偶像用过的食物是另一个问题，保罗在哥林多前书 10:25-28 讲到。", en: "Some people at the time forbade believers certain foods, and Paul answers that everything God created is good (1 Timothy 4:3-4). Food that has been offered to idols is a separate question, which Paul discusses in 1 Corinthians 10:25-28." }
+  - q: { zh: "耶稣说，不要为了叫人看见而祷告（太 6:5）。保罗却在船上当着众人祝谢（徒 27:33-36）。这两件事为什么不冲突？", en: "Jesus said not to pray in order to be seen (Matthew 6:5). Yet Paul gave thanks on the ship in front of everyone (Acts 27:33-36). Why do these two not conflict?" }
+    section: 4
     options:
-      - { zh: "感谢着领受", en: "Received with thanksgiving" }
-      - { zh: "在节期里领受", en: "Received at feasts" }
-      - { zh: "按律法领受", en: "Received by the law" }
-    answer: 0
-    explain: { zh: "提摩太前书 4:4-5 说，凡神所造的物都是好的，若感谢着领受，就没有一样可弃的，都因神的道和人的祈求成为圣洁了。", en: "1 Timothy 4:4-5: everything God created is good, and nothing is to be rejected if received with thanksgiving, for it is sanctified by the word of God and prayer." }
-  - q: { zh: "保罗在风浪中的船上做了什么？", en: "What did Paul do on the ship in the storm?" }
+      - { zh: "船上的人都信耶稣，所以看见也没有关系", en: "Everyone on the ship believed in Jesus, so it did no harm to be seen" }
+      - { zh: "在危险的时候，耶稣讲的这句话就不用守了", en: "In danger, what Jesus said there no longer has to be kept" }
+      - { zh: "保罗关心的是众人肯吃饭，没有求人称赞他", en: "Paul cared that the others would eat, and sought no praise for himself" }
+    answer: 2
+    explain: { zh: "保罗说，吃饭关乎他们的性命（徒 27:34）。他祝谢，吃了，众人就放下心，也吃了（徒 27:36）。耶稣说的是人祷告的目的，没有禁止在别人面前祷告。", en: "Paul said that eating was for their safety (Acts 27:34). He gave thanks and ate, and they all cheered up and ate too (Acts 27:36). Jesus speaks about why people pray, and he does not forbid praying in front of others." }
+  - q: { zh: "一个女孩信了耶稣。父亲说，再看见她祷告就打她。吃饭的时候，她可以怎样做？", en: "A girl has come to believe in Jesus. Her father says that he will beat her if he sees her pray again. What can she do at meals?" }
+    section: 5
     options:
-      - { zh: "拿着饼，在众人面前祝谢了神", en: "Took bread and gave thanks to God in front of everyone" }
-      - { zh: "叫大家先禁食，等风浪过去", en: "Told everyone to fast until the storm passed" }
-      - { zh: "独自躲起来祷告，不和别人吃饭", en: "Hid away to pray alone and ate with no one" }
-    answer: 0
-    explain: { zh: "这一课说，保罗劝船上的人吃饭，然后“就拿着饼，在众人面前祝谢了神，擘开吃”（徒 27:35）。在危险中，他仍然为饮食感谢神。", en: "The lesson says Paul urged those on the ship to eat, then took bread, gave thanks to God in front of everyone, broke it and ate (Acts 27:35). In danger he still thanked God for food." }
+      - { zh: "大声谢饭，叫父亲看见她不怕", en: "Give thanks aloud, so that her father sees she is not afraid" }
+      - { zh: "在心里谢饭，把威胁告诉可靠的人", en: "Give thanks in her heart, and tell a reliable person about the threat" }
+      - { zh: "从此不再谢饭，等离开家以后再说", en: "Stop giving thanks until the day she leaves home" }
+    answer: 1
+    explain: { zh: "圣经也讲到但以理，他知道有危险，仍旧照常祷告（但 6:10）。这是他的选择，经文没有吩咐每个人都这样冒险。打人是错的，她可以找人帮助。", en: "The Bible also tells of Daniel, who knew the danger and went on praying as before (Daniel 6:10). That was his choice, and the text does not tell everyone to take such a risk. Beating her is wrong, and she can get help." }
 ---
 
-## 耶稣吃饭以前祝谢 | Jesus gave thanks before eating
+## 耶稣先祝谢 | Jesus gave thanks first
 
-耶稣用五个饼两条鱼喂饱众人的时候，“拿着这五个饼，两条鱼，望着天祝福，擘开饼，递给门徒”（太 14:19）。复活以后在以马忤斯，他和两个门徒坐席，“耶稣拿起饼来，祝谢了，擘开，递给他们。他们的眼睛明亮了，这才认出他来”（路 24:30-31）。“五个饼两条鱼：分给这许多人还算什么呢？”一课讲了那次喂饱众人。<br>
-When Jesus fed the crowd with five loaves and two fish, “he took the five loaves and the two fish, and looking up to heaven, he blessed, broke and gave the loaves to the disciples” (Matthew 14:19). After his resurrection, at table with two disciples in Emmaus, “he took the bread and gave thanks. Breaking it, he gave it to them. Their eyes were opened and they recognized him” (Luke 24:30-31). The lesson on the feeding of the five thousand tells that story.
+耶稣拿着五个饼、两条鱼，“望着天祝福”，然后擘开饼，叫门徒分给众人（太 14:19）。祝福，就是称颂、感谢神。<br>
+Jesus took five loaves and two fish and, “looking up to heaven, he blessed.” Then he broke the loaves and had the disciples give them to the crowd (Matthew 14:19). To bless here is to praise and thank God.
 
-## 在风浪中的船上 | On a ship in the storm
+他复活以后，和两个门徒一起吃饭，也是先祝谢，再擘饼给他们（路 24:30）。<br>
+After he had risen, he ate with two disciples. There too he gave thanks first, and then broke the bread and gave it to them (Luke 24:30).
 
-保罗坐船去罗马，遇到大风浪，船上的人很多天没有吃东西。保罗劝大家吃饭，然后“就拿着饼，在众人面前祝谢了神，擘开吃”（徒 27:35）。在危险中，在不信主的人面前，他也照样感谢神。“保罗到罗马：风暴、船难和一个敞开的结尾”一课讲了这次航行。<br>
-Paul was sailing to Rome when a great storm struck, and those on board had not eaten for many days. Paul urged everyone to eat, and “When he had said this, and had taken bread, he gave thanks to God in the presence of all, then he broke it and began to eat” (Acts 27:35). In danger, and in front of people who did not believe, he still gave thanks to God. The lesson on Paul's voyage to Rome tells of this journey.
+## 风浪里的一餐 | A meal in the storm
 
-## 为什么要感谢 | Why give thanks
+保罗坐船去罗马，遇到大风浪，船上的人十四天没有好好吃饭（徒 27:33）。天快亮的时候，保罗劝大家吃一点。他“拿着饼，在众人面前祝谢了神，擘开吃”（徒 27:35）。船上有兵丁、水手和囚犯，一共二百七十六人（徒 27:37）。<br>
+Paul was on his way to Rome by ship when a great storm came, and for fourteen days the people on board had hardly eaten (Acts 27:33). As day was breaking, Paul urged them all to eat something. He took bread, “gave thanks to God in the presence of all, then he broke it and began to eat” (Acts 27:35). There were soldiers, sailors and prisoners on board, two hundred seventy-six people in all (Acts 27:37).
 
-食物是神的供应：“万民都举目仰望你；你随时给他们食物”（诗 145:15）。摩西对以色列人说：“你吃得饱足，就要称颂耶和华─你的神”（申 8:10）。耶稣教我们求“我们日用的饮食，今日赐给我们”（太 6:11），饭前的感谢就是在说：神真的赐下了。<br>
-Food is God's provision: “The eyes of all wait for you. You give them their food in due season” (Psalm 145:15). Moses told Israel, “You shall eat and be full, and you shall bless Yahweh your God” (Deuteronomy 8:10). Jesus taught us to pray, “Give us today our daily bread” (Matthew 6:11), and giving thanks before a meal says: God has given it.
+## 为什么感谢 | Why give thanks
 
-保罗说：“凡神所造的物都是好的，若感谢着领受，就没有一样可弃的”（提前 4:4）。又说：“你们或吃或喝，无论做什么，都要为荣耀神而行”（林前 10:31）。一天三顿饭，就是一天三次想起神的机会。“感恩：不可忘记他的一切恩惠”一课讲了感恩的习惯。<br>
-Paul says, “For every creature of God is good, and nothing is to be rejected, if it is received with thanksgiving” (1 Timothy 4:4). And, “Whether therefore you eat, or drink, or whatever you do, do all to the glory of God” (1 Corinthians 10:31). Three meals a day are three chances a day to remember God. The lesson on giving thanks discusses the habit of thankfulness.
+诗人对神说，万民都仰望你，“你随时给他们食物”（诗 145:15）。摩西也叫以色列人吃饱了要称颂神（申 8:10）。保罗说，神所造的都是好的，可以“感谢着领受”（提前 4:4）。<br>
+A psalmist says to God that the eyes of all wait for him, and “You give them their food in due season” (Psalm 145:15). Moses too told the people of Israel to bless God when they had eaten and were full (Deuteronomy 8:10). Paul says that everything God created is good and can be “received with thanksgiving” (1 Timothy 4:4).
 
-## 简单的做法 | Simple ways to do it
+世上也有人今天没有饭吃。这不说明他们信心小，也不说明神在罚他们。你谢饭的时候可以记念他们，能帮的就帮一点。<br>
+There are also people who have nothing to eat today. That does not show that their faith is weak or that God is punishing them. When you give thanks, you can pray for them, and help a little where you can.
 
-- 祷告可以很短。例如：“主啊，谢谢你赐给我们今天的饮食，也记念那些没有饭吃的人。奉耶稣的名，阿们。”<br>
-  The prayer can be short. For example: “Lord, thank you for today's food, and remember those who have nothing to eat. In Jesus' name, Amen.”
-- 也可以为做饭的人、种粮食的人感谢。<br>
-  You can also give thanks for the person who cooked and for those who grew the food.
-- 和家人一起的时候，可以轮流带领，孩子也可以学着开口。“在家里一起读经祷告”一课讲了家庭的祷告。<br>
-  With family, take turns leading; children can learn to pray aloud too. The lesson on reading and praying together at home discusses family prayer.
-- 在外面吃饭，可以安静地在心里感谢，不必引人注目。<br>
-  When eating out, you can give thanks quietly in your heart without drawing attention.
+## 桌上只有你信 | The only believer at the table
 
-## 和不信主的人一起吃饭 | Eating with people who do not share your faith
+在家里或者食堂，你可以在心里说：“主啊，谢谢你给我这顿饭。”不必出声，也不必闭眼。别人问起，说出来又安全，就温和地照实回答（彼前 3:15）。<br>
+At home or in a canteen, you can say in your heart, “Lord, thank you for this meal.” You do not have to speak aloud or close your eyes. If someone asks and it is safe to say, answer gently and truthfully (1 Peter 3:15).
 
-和不信主的家人、同事一起吃饭，可以在心里默默感谢，也可以简短地低头一下。如果别人问起，就温和地说明。不要让饭前的祷告成了一种表演，也不要因此和人争执。保罗说，吃的人和不吃的人都是“为主”，也都“感谢神”（罗 14:6）；感谢的心比形式更要紧。“清明、春节和祭祖：信徒怎样尊敬祖先”一课讲到家里一起吃饭时的一些处境。<br>
-When eating with family or colleagues who do not believe, you can give thanks silently, or simply bow your head briefly. If someone asks, explain gently. Do not let a prayer before meals become a performance, nor a cause for argument. Paul says that both the one who eats and the one who does not do so “to the Lord” and give God thanks (Romans 14:6); a thankful heart matters more than the form. The lesson on Qingming, Spring Festival, and honouring ancestors discusses some family mealtime situations.
+不要用谢饭来教训别人，也不要让大家等着你。也可以对做饭的人说一声谢谢。<br>
+Do not use the prayer to teach others a lesson, and do not make everyone wait for you. You can also say thank you to the person who cooked.
+
+## 如果会有危险 | If it could be dangerous
+
+有的人被家里发现祷告，会挨打，或者被赶出去。如果你也这样，在心里感谢就好。耶稣说，父在暗中察看（太 6:6）。你没有义务让自己受伤。<br>
+Some people would be beaten or thrown out if their family found them praying. If this is so for you, it is enough to give thanks in your heart. Jesus said that the Father sees in secret (Matthew 6:6). You have no duty to let yourself be hurt.
+
+有人威胁你，请告诉一位可靠的人。情况紧急就报警。<br>
+If someone threatens you, please tell a reliable person. In an emergency, call the police.
+
+这个星期，你可以选一顿饭，在心里感谢神一次。不做也可以。<br>
+This week you can choose one meal and thank God once in your heart. You can also leave it.
