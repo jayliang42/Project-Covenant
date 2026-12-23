@@ -73,8 +73,8 @@ When women sang that David had killed more enemies than Saul, Saul was angry, an
 
 ## 替朋友说话 | Speaking up for a friend
 
-扫罗要杀大卫。约拿单叫大卫藏起来，又对父亲说，大卫没有得罪王，也曾冒着性命打败非利士人（撒上 19:1-5）。扫罗听了他的话，就起誓说不杀大卫（撒上 19:6）。<br>
-Saul wanted David killed. Jonathan told David to hide. Then he told his father that David had done him no wrong and had risked his life to defeat the Philistine (1 Samuel 19:1-5). Saul listened to him and swore that David would not be put to death (1 Samuel 19:6).
+扫罗要杀大卫。约拿单叫大卫藏起来，又对父亲说，大卫没有得罪王，也曾冒着性命打败歌利亚（撒上 19:1-5）。扫罗听了他的话，就起誓说不杀大卫（撒上 19:6）。<br>
+Saul wanted David killed. Jonathan told David to hide. Then he told his father that David had done him no wrong and had risked his life to defeat Goliath the Philistine (1 Samuel 19:1-5). Saul listened to him and swore that David would not be put to death (1 Samuel 19:6).
 
 可是后来扫罗又想用枪刺死大卫，大卫就逃走了（撒上 19:10）。约拿单答应大卫，去探明父亲的意思。他也请大卫永远恩待他的家（撒上 20:12-15）。<br>
 Yet later Saul tried to kill David with his spear, and David fled (1 Samuel 19:10). Jonathan promised David to find out what his father intended. He also asked David always to be kind to his family (1 Samuel 20:12-15).
@@ -84,8 +84,11 @@ Yet later Saul tried to kill David with his spear, and David fled (1 Samuel 19:1
 在筵席上，扫罗说，大卫活着，约拿单的国位就站立不住。他要约拿单把大卫交出来，约拿单不肯。扫罗向他抡枪，约拿单就知道父亲决意要杀大卫（撒上 20:31-33）。<br>
 At a feast Saul said that while David lived, Jonathan's kingdom would not stand. He told Jonathan to hand David over, and Jonathan would not. Saul hurled his spear at him, and Jonathan knew that his father was determined to kill David (1 Samuel 20:31-33).
 
-第二天早晨，约拿单到田野里见大卫。两个人亲嘴，彼此哭泣。约拿单说，他们已经指着耶和华的名起誓，愿耶和华在他们两家的后代中间作证，直到永远（撒上 20:41-42）。<br>
-The next morning Jonathan met David in the field. They kissed each other and wept together. Jonathan said that they had sworn in Yahweh's name, and that Yahweh would be between their descendants forever (1 Samuel 20:41-42).
+第二天早晨，约拿单到田野里见大卫。两个人互相亲吻，一同哭泣。约拿单说，他们已经指着耶和华的名起誓，愿耶和华在他们两个人中间，也在他们的后代中间作证，直到永远（撒上 20:41-42）。<br>
+The next morning Jonathan met David in the field. They kissed each other and wept together. Jonathan said that they had sworn in Yahweh's name, and that Yahweh would be between the two of them, and between their descendants, forever, as a witness to their oath (1 Samuel 20:41-42).
+
+扫罗抡枪要刺自己的儿子，这是错的。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
+Saul hurled a spear at his own son, and that was wrong. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help.
 
 ## 在树林里 | In the woods
 
@@ -97,8 +100,5 @@ Jonathan said that David would be king of Israel, and that he himself would be n
 
 ## 守约 | Keeping the covenant
 
-约拿单和父亲扫罗都死在与非利士人的战争里（撒上 31:1-6）。大卫作王以后，找到了约拿单的儿子米非波设，他的两腿都是瘸的。大卫叫他不要怕，把扫罗的田地归还给他，又让他常与自己同席吃饭（撒下 9:6-7、13）。<br>
-Jonathan and his father Saul both died in battle against the Philistines (1 Samuel 31:1-6). After David became king, he found Jonathan's son Mephibosheth, who was lame in both feet. David told him not to be afraid, gave Saul's land back to him, and had him always eat at his own table (2 Samuel 9:6-7, 13).
-
-耶稣说：“人为朋友舍命，人的爱心没有比这个大的”（约 15:13）。<br>
-Jesus said, “Greater love has no one than this, that someone lay down his life for his friends” (John 15:13).
+约拿单和父亲扫罗都死在与非利士人的战争里（撒上 31:1-6）。大卫作王以后，找到了约拿单的儿子米非波设，他的两腿都是瘸的。大卫把扫罗的田地归还给他，又让他常与自己同席吃饭（撒下 9:7、13）。<br>
+Jonathan and his father Saul both died in battle against the Philistines (1 Samuel 31:1-6). After David became king, he found Jonathan's son Mephibosheth, who was lame in both feet. David gave Saul's land back to him and had him always eat at his own table (2 Samuel 9:7, 13).

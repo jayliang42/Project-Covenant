@@ -91,16 +91,16 @@ The garrison saw them, said that the Hebrews were coming out of their holes, and
 
 ## 躲藏的人出来了 | The people come out of hiding
 
-非利士营里大大惶乱，敌人互相击杀，四散奔逃（撒上 14:15-20）。扫罗查点人数，才知道约拿单不在（撒上 14:17）。扫罗和跟随他的人来到战场，藏在以法莲山地的以色列人也出来追赶敌人（撒上 14:20-22）。<br>
-There was great confusion in the Philistine camp. The enemy struck each other and scattered (1 Samuel 14:15-20). Saul counted his men, and only then learned that Jonathan was gone (1 Samuel 14:17). Saul and his men came to the battle, and the Israelites who had hidden in the hills of Ephraim also came out to pursue the enemy (1 Samuel 14:20-22).
+非利士营里大大战兢，扫罗的守望兵看见他们四散乱窜（撒上 14:15-16）。扫罗查点人数，才知道约拿单不在（撒上 14:17）。扫罗和跟随他的人来到战场，看见敌人用刀互相击杀。藏在以法莲山地的以色列人也出来追赶敌人（撒上 14:20-22）。<br>
+There was great trembling in the Philistine camp, and Saul's watchmen saw the army scatter (1 Samuel 14:15-16). Saul counted his men, and only then learned that Jonathan was gone (1 Samuel 14:17). When Saul and his men came to the battle, they saw the enemy striking each other with their swords. The Israelites who had hidden in the hills of Ephraim also came out to pursue the enemy (1 Samuel 14:20-22).
 
 经文说：“那日，耶和华使以色列人得胜”（撒上 14:23）。<br>
 The text says, “So Yahweh saved Israel that day” (1 Samuel 14:23).
 
 ## 今天怎样读 | Reading it today
 
-这是古代的一场战争。这个故事没有叫今天的人用暴力对付别人，也没有叫人冒失地去冒险。约拿单先等候记号，然后才爬上去。<br>
-This was an ancient battle. The story does not tell people today to use violence, and it does not tell them to take reckless risks. Jonathan waited for a sign before he climbed.
+这是古代的一场战争。记号是约拿单在那场战争里定的。这个故事没有叫今天的人用暴力对付别人，也没有叫人凭记号去做危险的事。<br>
+This was an ancient battle. Jonathan chose the sign for that one battle. The story does not tell people today to use violence, and it does not tell them to do something dangerous because they have seen a sign.
 
 许多读者记住的是约拿单的信心。人少，兵器也少，他仍然相信神能帮助。<br>
 Many readers remember Jonathan's faith. The people were few and had few weapons, and he still trusted that God could help.

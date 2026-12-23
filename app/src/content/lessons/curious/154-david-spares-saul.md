@@ -85,13 +85,13 @@ Afterward David's heart troubled him. He said that Saul was Yahweh's anointed, t
 大卫也出了洞，呼叫扫罗，向他下拜。他说：“愿耶和华在你我中间判断是非，在你身上为我伸冤，我却不亲手加害于你”（撒上 24:8、12）。<br>
 David came out too, called to Saul, and bowed to him. He said, “May Yahweh judge between me and you, and may Yahweh avenge me of you; but my hand will not be on you” (1 Samuel 24:8, 12).
 
-扫罗放声大哭，说：“你比我公义；因为你以善待我，我却以恶待你”（撒上 24:16-17）。他知道大卫必要作王，就求大卫不剪除他的后裔，大卫起了誓（撒上 24:20-22）。<br>
-Saul wept aloud and said, “You are more righteous than I; for you have done good to me, whereas I have done evil to you” (1 Samuel 24:16-17). He knew that David would be king, and asked him not to cut off his descendants. David swore it (1 Samuel 24:20-22).
+扫罗放声大哭，说：“你比我公义；因为你以善待我，我却以恶待你”（撒上 24:16-17）。他也说，自己知道大卫必要作王（撒上 24:20）。<br>
+Saul wept aloud and said, “You are more righteous than I; for you have done good to me, whereas I have done evil to you” (1 Samuel 24:16-17). He also said that he knew David would be king (1 Samuel 24:20).
 
 ## 第二次 | A second time
 
-一天夜里，大卫和亚比筛进了扫罗的营，扫罗正在睡觉。亚比筛要用枪刺死他，大卫说：“不可害死他”（撒上 26:7-9）。大卫把扫罗的死期交给神，只拿走了他头旁的枪和水瓶（撒上 26:10-12）。<br>
-One night David and Abishai went into Saul's camp while Saul was asleep. Abishai wanted to kill him with a spear, but David said, “Don’t destroy him” (1 Samuel 26:7-9). David left the time of Saul's death to God, and took only the spear and the water jar beside his head (1 Samuel 26:10-12).
+后来扫罗又带着三千人出来寻索大卫（撒上 26:2）。一天夜里，大卫和亚比筛进了扫罗的营，扫罗正在睡觉。亚比筛要用枪刺死他，大卫说：“不可害死他”（撒上 26:7-9）。大卫把扫罗的死期交给神，只拿走了他头旁的枪和水瓶（撒上 26:10-12）。<br>
+Later Saul came out again with three thousand men to look for David (1 Samuel 26:2). One night David and Abishai went into Saul's camp while Saul was asleep. Abishai wanted to kill him with a spear, but David said, “Don’t destroy him” (1 Samuel 26:7-9). David left the time of Saul's death to God, and took only the spear and the water jar beside his head (1 Samuel 26:10-12).
 
 扫罗承认自己错了，叫大卫回来（撒上 26:21）。大卫没有回去。他想，自己总有一天会死在扫罗手里，就投奔了迦特王（撒上 27:1-2）。<br>
 Saul admitted that he was wrong and asked David to come back (1 Samuel 26:21). David did not go back. He thought that one day he would die by Saul's hand, so he went over to the king of Gath (1 Samuel 27:1-2).
@@ -101,5 +101,5 @@ Saul admitted that he was wrong and asked David to come back (1 Samuel 26:21). D
 保罗说，不要自己伸冤，因为神说：“伸冤在我，我必报应”（罗 12:19）。大卫没有说扫罗待他是对的。他当面说出扫罗的错，却不亲手报复。<br>
 Paul says not to take revenge, because God says, “Vengeance belongs to me; I will repay” (Romans 12:19). David did not say that Saul was treating him rightly. He told Saul to his face what was wrong, and he took no revenge.
 
-不报复的人也可以离开危险。大卫逃离了扫罗。如果有人伤害你或威胁你，请先到安全的地方，告诉信任的人，并且报警或向有关部门举报。<br>
-A person who takes no revenge may still get away from danger. David fled from Saul. If someone is hurting or threatening you, get to safety, tell someone you trust, and report it to the police or the proper authorities.
+不报复的人也可以离开危险。大卫逃离了扫罗。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
+A person who takes no revenge may still get away from danger. David fled from Saul. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help.

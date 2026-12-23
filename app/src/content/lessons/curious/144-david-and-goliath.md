@@ -85,8 +85,8 @@ Goliath saw how young he was and despised him, and he cursed David by his own go
 大卫说，歌利亚靠着刀枪来，自己靠着耶和华的名来（撒上 17:45）。他又说：“耶和华使人得胜，不是用刀用枪，因为争战的胜败全在乎耶和华”（撒上 17:47）。<br>
 David said that Goliath came with a sword and a spear, and that he himself came in the name of Yahweh (1 Samuel 17:45). He also said, “Yahweh doesn’t save with sword and spear; for the battle is Yahweh’s” (1 Samuel 17:47).
 
-大卫跑上前去，用机弦甩出一块石子，打中歌利亚的额，他就仆倒在地。大卫手里没有刀（撒上 17:48-50）。非利士人看见他们的勇士死了，就都逃跑（撒上 17:51）。<br>
-David ran forward and slung a stone. It struck Goliath on the forehead, and he fell to the ground. David had no sword in his hand (1 Samuel 17:48-50). When the Philistines saw that their champion was dead, they fled (1 Samuel 17:51).
+大卫跑上前去，用机弦甩出一块石子，打中歌利亚的额，他就仆倒在地。大卫手里没有刀，就拔出歌利亚的刀，杀死他，割了他的头（撒上 17:48-51）。非利士人看见他们的勇士死了，就都逃跑（撒上 17:51）。<br>
+David ran forward and slung a stone. It struck Goliath on the forehead, and he fell to the ground. David had no sword, so he drew Goliath's own, killed him and cut off his head (1 Samuel 17:48-51). When the Philistines saw that their champion was dead, they fled (1 Samuel 17:51).
 
 ## 怎样读这个故事 | How to read this story
 

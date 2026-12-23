@@ -36,7 +36,7 @@ check:
     section: 1
     options:
       - { zh: "善于弹琴的人", en: "Someone who played the harp well" }
-      - { zh: "医术高明的人", en: "Someone skilled in medicine" }
+      - { zh: "会解梦的人", en: "Someone who could explain dreams" }
       - { zh: "年长的先知", en: "An old prophet" }
     answer: 0
     explain: { zh: "一个少年人推荐了耶西的儿子大卫。扫罗很喜爱大卫，叫他留在身边（撒上 16:18-22）。", en: "One of the young men named David, the son of Jesse. Saul loved David and kept him at his side (1 Samuel 16:18-22)." }
@@ -76,11 +76,15 @@ sources:
   - label: { zh: "《诗篇》导论（美国天主教主教团）", en: "Introduction to the Psalms (United States Conference of Catholic Bishops)" }
     url: "https://bible.usccb.org/bible/psalms/0"
     kind: reference
-    supports: { zh: "诗篇共 150 篇；73 篇归在大卫名下；哀歌比别的类型多；没有可靠的办法确定各篇的年代", en: "150 psalms; 73 attributed to David; more laments than any other type; no sure way of dating any psalm" }
+    supports: { zh: "诗篇共 150 篇；73 篇归在大卫名下；哀歌比别的类型多", en: "150 psalms; 73 attributed to David; more laments than any other type" }
   - label: { zh: "大卫王（波士顿大学网站，耶路撒冷年表）", en: "King David (Jerusalem timeline, Boston University website)" }
     url: "https://www.bu.edu/mzank/Jerusalem/p/period2-1-1.htm"
     kind: reference
     supports: { zh: "大卫在耶路撒冷作王，约主前 1000 年至 970 年", en: "David's reign in Jerusalem, about 1000 to 970 BC" }
+  - label: { zh: "犹太人怎样看耶稣？（My Jewish Learning）", en: "What Do Jews Believe About Jesus? (My Jewish Learning)" }
+    url: "https://www.myjewishlearning.com/article/what-do-jews-believe-about-jesus/"
+    kind: reference
+    supports: { zh: "1 世纪时，有些犹太人根据撒母耳记下 7 章，盼望弥赛亚出自大卫的后代；犹太教不认为耶稣是弥赛亚", en: "In the first century some Jews, on the basis of 2 Samuel 7, expected the messiah to be a descendant of David; Judaism does not hold that Jesus was the messiah" }
 ---
 
 ## 最小的儿子 | The youngest son
@@ -96,32 +100,32 @@ Seven sons passed by, and God chose none of them. David, the youngest, was out w
 经文说，有恶魔从耶和华那里来扰乱扫罗。大卫弹琴，扫罗就舒畅（撒上 16:14、23）。经文没有说这是不是一种病，也没有说生病的人是受恶魔搅扰。<br>
 The text says that an evil spirit from Yahweh troubled Saul. When David played the harp, Saul was refreshed (1 Samuel 16:14, 23). The text does not say whether this was an illness, and it does not say that people who are ill are troubled by evil spirits.
 
-后来扫罗要杀大卫，大卫逃亡。扫罗死后，大卫先作犹大的王，又作全以色列的王，一共四十年（撒下 5:4-5），时间约在主前 1000 年前后。他攻取了耶路撒冷，住在那里（撒下 5:7、9）。<br>
-Later Saul tried to kill David, and David fled. After Saul's death David was king of Judah, and then of all Israel, forty years in all (2 Samuel 5:4-5), around 1000 BC. He captured Jerusalem and lived there (2 Samuel 5:7, 9).
+后来扫罗要杀大卫，大卫逃亡。扫罗死后，大卫先作犹大的王，又作全以色列的王，一共四十年（撒下 5:4-5），时间约在主前 1000 年前后。他攻取了耶路撒冷（撒下 5:7）。<br>
+Later Saul tried to kill David, and David fled. After Saul's death David was king of Judah, and then of all Israel, forty years in all (2 Samuel 5:4-5), around 1000 BC. He captured Jerusalem (2 Samuel 5:7).
 
 ## 神给大卫的应许 | God's promise to David
 
 神应许大卫，要坚定他后裔的国位，“直到永远”（撒下 7:12-13）。大卫的儿子所罗门建了圣殿，可是王国后来分裂，又灭亡了。<br>
 God promised David to establish the throne of his offspring “forever” (2 Samuel 7:12-13). David's son Solomon built the temple, but later the kingdom split, and then it fell.
 
-先知耶利米说，神要给大卫兴起一个公义的王（耶 23:5）。以色列人盼望的这位王被称为“弥赛亚”，意思是“受膏者”。马太福音第一句就称耶稣为大卫的子孙（太 1:1）。基督徒相信，这个应许在耶稣身上实现了。<br>
-The prophet Jeremiah said that God would raise up a righteous king for David (Jeremiah 23:5). The king whom Israel hoped for was called the “Messiah,” which means “anointed one.” Matthew's Gospel opens by calling Jesus the son of David (Matthew 1:1). Christians believe that this promise was fulfilled in Jesus.
+先知耶利米说，神要给大卫兴起一个公义的王（耶 23:5）。到了主后 1 世纪，有些犹太人根据神给大卫的应许，盼望大卫的后代作“弥赛亚”，意思是“受膏者”。马太福音第一句就称耶稣为大卫的子孙（太 1:1）。基督徒相信，这个应许在耶稣身上实现了。犹太教不认为耶稣是弥赛亚。<br>
+The prophet Jeremiah said that God would raise up a righteous king for David (Jeremiah 23:5). By the first century AD, some Jews, because of God's promise to David, expected a descendant of his to be the “Messiah,” which means “anointed one.” Matthew's Gospel opens by calling Jesus the son of David (Matthew 1:1). Christians believe that this promise was fulfilled in Jesus. Judaism does not hold that Jesus is the Messiah.
 
 ## 大卫的罪 | David's sin
 
-军队出去打仗，大卫留在耶路撒冷。他看见拔示巴，有人告诉他，她是乌利亚的妻子。大卫仍差人把她接来，和她同房。她怀了孕（撒下 11:1-5）。<br>
-The army went to war, and David stayed in Jerusalem. He saw Bathsheba and was told that she was Uriah's wife. David still sent men to bring her, and slept with her. She became pregnant (2 Samuel 11:1-5).
+大卫看见拔示巴，有人告诉他，她是乌利亚的妻子。大卫仍差人把她接来，和她同房。她怀了孕（撒下 11:2-5）。<br>
+David saw Bathsheba and was told that she was Uriah's wife. David still sent men to bring her, and slept with her. She became pregnant (2 Samuel 11:2-5).
 
-大卫把乌利亚从战场召回来，叫他回家，乌利亚没有回去。大卫就写信给约押，使乌利亚在战场上被杀（撒下 11:6-17）。<br>
-David called Uriah back from the war and told him to go home, but Uriah did not go. So David wrote to Joab and had Uriah killed in battle (2 Samuel 11:6-17).
+大卫把乌利亚从战场召回来，叫他回家，乌利亚没有回去。许多读者认为，他想让人以为孩子是乌利亚的，经文没有写明。大卫后来写信给约押，使乌利亚在战场上被杀（撒下 11:6-17）。<br>
+David called Uriah back from the war and told him to go home, but Uriah did not go. Many readers think that David wanted people to believe the child was Uriah's, though the text does not say so. David then wrote to Joab and had Uriah killed in battle (2 Samuel 11:6-17).
 
-神差先知拿单去责备大卫。拿单说，杀乌利亚、娶他妻子的是大卫（撒下 12:9）。他没有责备拔示巴。大卫说：“我得罪耶和华了！”神赦免了他，可是祸患要从他家里兴起（撒下 12:11-13）。<br>
-God sent the prophet Nathan to rebuke David. Nathan said that it was David who had killed Uriah and taken his wife (2 Samuel 12:9). He spoke no word of blame against Bathsheba. David said, “I have sinned against Yahweh.” God forgave him, but trouble would rise up from his own house (2 Samuel 12:11-13).
+神差先知拿单去责备大卫杀了乌利亚、娶了他的妻子（撒下 12:9）。拿单没有责备拔示巴。大卫说：“我得罪耶和华了！”神赦免了他，可是祸患要从他家里兴起（撒下 12:11-13）。<br>
+God sent the prophet Nathan to rebuke David for killing Uriah and taking his wife (2 Samuel 12:9). Nathan spoke no word of blame against Bathsheba. David said, “I have sinned against Yahweh.” God forgave him, but trouble would rise up from his own house (2 Samuel 12:11-13).
 
 ## 诗篇 | The Psalms
 
-《诗篇》一共 150 篇，有 73 篇的标题提到大卫。每一篇是什么时候写的，现在没有可靠的办法确定。诗篇 51 篇的标题说，这首诗是拿单来见大卫以后写的。<br>
-There are 150 psalms, and the titles of 73 of them name David. There is no sure way to date each psalm. The title of Psalm 51 links it to the time when Nathan came to David.
+《诗篇》一共 150 篇，有 73 篇的标题提到大卫。诗篇 51 篇的标题说，这首诗是拿单来见大卫以后写的。<br>
+There are 150 psalms, and the titles of 73 of them name David. The title of Psalm 51 links it to the time when Nathan came to David.
 
 诗篇里有赞美、感谢和认罪。数量最多的一类是哀歌，就是人在难处里向神呼求的诗。耶稣临死前的祷告，“我将我的灵魂交在你手里”（路 23:46），也是诗篇里的话（诗 31:5）。<br>
 The Psalms hold praise, thanks and confession. The largest group is the laments, in which people cry out to God in trouble. Jesus' prayer just before he died, “into your hands I commit my spirit” (Luke 23:46), also echoes a psalm (Psalm 31:5).
