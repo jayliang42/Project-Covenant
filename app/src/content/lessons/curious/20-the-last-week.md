@@ -70,16 +70,16 @@ sources:
 
 ## 骑着驴驹进城 | Into the city on a colt
 
-逾越节快到了，许多人上耶路撒冷过节（约 11:55）。逾越节记念神救以色列人出埃及。耶稣骑着驴驹进城。有人把衣服铺在路上，有人铺上树枝，喊着说：“奉主名来的是应当称颂的！”（可 11:7-9）。<br>
-The Passover was near, and many people went up to Jerusalem for the feast (John 11:55). It remembers how God rescued Israel from Egypt. Jesus rode into the city on a colt. Some people spread their clothes on the road, others spread branches, and they shouted, “Blessed is he who comes in the name of the Lord!” (Mark 11:7-9).
+逾越节快到了，许多人上耶路撒冷过节（约 11:55）。犹太人在逾越节记念神救他们的祖先出埃及。耶稣骑着驴驹进城。有人把衣服铺在路上，有人铺上树枝，喊着说：“奉主名来的是应当称颂的！”（可 11:7-9）。<br>
+The Passover was near, and many people went up to Jerusalem for the feast (John 11:55). At this feast Jewish people remember how God rescued their ancestors from Egypt. Jesus rode into the city on a colt. Some people spread their clothes on the road, others spread branches, and they shouted, “Blessed is he who comes in the name of the Lord!” (Mark 11:7-9).
 
 那天晚上，他和十二个门徒出城，到附近的伯大尼去（可 11:11）。<br>
 That evening he went out to Bethany, a village nearby, with his twelve disciples (Mark 11:11).
 
 ## 在圣殿里的几天 | Days in the temple
 
-第二天，耶稣从圣殿里赶出做买卖的人（可 11:12、15）。他天天在殿里教训人，百姓都喜欢听。祭司长和文士想要杀他，却找不到办法（路 19:47-48）。文士是研究律法、教导人的。<br>
-The next day Jesus drove the traders out of the temple (Mark 11:12, 15). He taught there every day, and the people were eager to hear him. The chief priests and the scribes wanted to kill him, but they could not find a way (Luke 19:47-48). Scribes were men who studied the law and taught it.
+按马可福音，第二天，耶稣从圣殿里赶出做买卖的人（可 11:12、15）。他天天在殿里教训人，百姓都喜欢听。祭司长和文士想要杀他，却找不到办法（路 19:47-48）。文士是研究律法、教导人的。<br>
+In Mark's Gospel, Jesus drove the traders out of the temple the next day (Mark 11:12, 15). He taught there every day, and the people were eager to hear him. The chief priests and the scribes wanted to kill him, but they could not find a way (Luke 19:47-48). Scribes were men who studied the law and taught it.
 
 后来，门徒犹大去见祭司长，要把耶稣交给他们（可 14:10）。<br>
 Later the disciple Judas went to the chief priests to hand Jesus over to them (Mark 14:10).

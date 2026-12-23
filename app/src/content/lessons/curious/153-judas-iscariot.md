@@ -33,7 +33,7 @@ check:
   - q: { zh: "最后的晚餐上，耶稣说有一个门徒要出卖他。按马太福音，门徒怎样反应（太 26:22）？", en: "At the Last Supper Jesus said that one of his disciples would betray him. In Matthew's Gospel, what did the disciples do (Matthew 26:22)?" }
     section: 2
     options:
-      - { zh: "一个一个地问：“是我吗？”", en: "They asked, one after another, if it was he" }
+      - { zh: "一个一个地问：“是我吗？”", en: "Each of them asked if he himself was the one" }
       - { zh: "马上都指着犹大", en: "They all pointed at Judas at once" }
       - { zh: "说耶稣一定弄错了", en: "They said that Jesus must be mistaken" }
     answer: 0

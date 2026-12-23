@@ -39,7 +39,7 @@ check:
     answer: 0
     explain: { zh: "马可写了她投多少钱，也写了耶稣坐在那里看（可 12:41-42）。他没有写她后来怎样。", en: "Mark tells how much she put in, and that Jesus sat and watched (Mark 12:41-42). He does not tell what became of her." }
   - type: order
-    q: { zh: "把耶稣在圣殿里的这些事，按马可福音 12 章末到 13 章初的先后排好。", en: "Put these events in the temple in order, from the end of Mark 12 to the start of Mark 13." }
+    q: { zh: "把这些事按马可福音 12 章末到 13 章初的先后排好。", en: "Put these events in order, from the end of Mark 12 to the start of Mark 13." }
     section: 4
     items:
       - { zh: "耶稣叫人防备一些文士", en: "Jesus warns people about certain scribes" }
@@ -56,7 +56,7 @@ sources:
   - label: { zh: "Adam Kubiś，“穷寡妇的小钱：马可福音 12:41-44”（The Biblical Annals，2013 年）", en: "Adam Kubiś, “The Poor Widow's Mites. A Contextual Reading of Mark 12:41-44” (The Biblical Annals, 2013)" }
     url: "https://bazhum.muzhp.pl/media/texts/the-biblical-annals/2013-tom-3-numer-2/the_biblical_annals-r2013-t3-n2-s339-381.pdf"
     kind: reference
-    supports: { zh: "一个勒普顿值一百二十八分之一个银钱，两个就是六十四分之一（注 31）。两种理解：传统的理解认为耶稣称赞寡妇；1982 年 Wright 等人提出，耶稣是在为她叹息，并且用前后的经文作理由", en: "A lepton was 1/128 of a denarius, so two make 1/64 (note 31). Two readings: the traditional one, that Jesus praises the widow; and the one proposed by Wright in 1982, that he laments what happens to her, argued from the passages before and after" }
+    supports: { zh: "一个勒普顿值一百二十八分之一个银钱，两个就是六十四分之一（注 31）。两种理解：传统的理解认为耶稣称赞寡妇；1982 年 Wright 提出，耶稣是在为她叹息，并且用前后的经文作理由", en: "A lepton was 1/128 of a denarius, so two make 1/64 (note 31). Two readings: the traditional one, that Jesus praises the widow; and the one proposed by Wright in 1982, that he laments what happens to her, argued from the passages before and after" }
 ---
 
 ## 要防备的人 | Whom to beware of

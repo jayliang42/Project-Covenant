@@ -3,8 +3,8 @@ title:
   zh: "耶稣为门徒洗脚：“我给你们作了榜样”"
   en: "Jesus washes his disciples' feet: “I have given you an example”"
 summary:
-  zh: "被捕的那天晚上，耶稣在晚饭的席上拿起手巾和水盆。彼得不肯让他洗脚。约翰福音记下了这顿饭上的事。"
-  en: "On the night of his arrest Jesus takes a towel and a basin during supper. Peter does not want his feet washed. John's Gospel tells what happened at that meal."
+  zh: "被捕的那天晚上，耶稣在晚饭的席上拿起手巾和水盆，洗门徒的脚。约翰福音记下了这顿饭上的事。"
+  en: "On the night of his arrest Jesus takes a towel and a basin during supper and washes his disciples' feet. John's Gospel tells what happened at that meal."
 unit: jesus-cross
 order: 1
 minutes: 6
@@ -65,8 +65,8 @@ sources:
 
 ## 晚饭的时候 | During supper
 
-圣经里有四卷书讲耶稣的生平，叫作福音书，约翰福音是其中一卷。约翰说，逾越节以前，耶稣知道自己离世归父的时候到了（约 13:1）。逾越节是犹太人的节期，记念神救他们的祖先出埃及（出 12:26-27）。<br>
-Four books in the Bible tell the life of Jesus. They are called Gospels, and John's Gospel is one of them. John says that before the Passover Jesus knew that his time had come to leave this world and go to the Father (John 13:1). Passover is a Jewish feast. It remembers how God rescued the people's ancestors from Egypt (Exodus 12:26-27).
+圣经里有四卷书讲耶稣的生平，叫作福音书，约翰福音是其中一卷。约翰说，逾越节以前，耶稣知道自己离世归父的时候到了（约 13:1）。逾越节是犹太人的节期，他们在这时候记念神救他们的祖先出埃及（出 12:26-27）。<br>
+Four books in the Bible tell the life of Jesus. They are called Gospels, and John's Gospel is one of them. John says that before the Passover Jesus knew that his time had come to leave this world and go to the Father (John 13:1). Passover is a Jewish feast. At this feast Jewish people remember how God rescued their ancestors from Egypt (Exodus 12:26-27).
 
 耶稣和门徒一同吃晚饭，后来人们叫它“最后的晚餐”。他站起来，脱了外衣，拿一条手巾束腰，又把水倒在盆里。他洗门徒的脚，用手巾擦干（约 13:4-5）。旧约里也说到，洗脚是仆人做的事（撒上 25:41）。<br>
 Jesus and his disciples were eating the meal that people now call the Last Supper. He got up, took off his outer garment, wrapped a towel around his waist, and poured water into a basin. He washed the disciples' feet and dried them with the towel (John 13:4-5). In the Old Testament, too, washing feet is spoken of as a servant's work (1 Samuel 25:41).

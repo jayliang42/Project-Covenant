@@ -60,7 +60,7 @@ sources:
 ## 一瓶香膏 | A jar of ointment
 
 过两天就是逾越节，犹太人在这个节期记念神救他们的祖先出埃及。祭司长和研究律法的文士想办法捉拿耶稣，要杀他（可 14:1）。耶稣在伯大尼，那是耶路撒冷附近的一个村庄（约 11:1、18）。<br>
-The Passover was two days away, the Jewish feast that remembers how God rescued the people's ancestors from Egypt. The chief priests and the scribes, who studied the law, were looking for a way to seize Jesus and kill him (Mark 14:1). Jesus was in Bethany, a village near Jerusalem (John 11:1, 18).
+The Passover was two days away. At this feast Jewish people remember how God rescued their ancestors from Egypt. The chief priests and the scribes, who studied the law, were looking for a way to seize Jesus and kill him (Mark 14:1). Jesus was in Bethany, a village near Jerusalem (John 11:1, 18).
 
 他在西门家里坐席，人们叫这个西门“长大痲疯的西门”。一个女人带着一玉瓶极贵的香膏进来。她打破玉瓶，把香膏浇在耶稣头上（可 14:3）。<br>
 He was at the table in the house of a man known as Simon the leper. A woman came in with an alabaster jar of very costly ointment. She broke the jar and poured the ointment over Jesus' head (Mark 14:3).
