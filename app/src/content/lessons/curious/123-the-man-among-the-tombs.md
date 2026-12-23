@@ -3,7 +3,7 @@ title:
   zh: "住在坟茔里的人：将主为你所做的告诉他们"
   en: "The man among the tombs: tell them what the Lord has done for you"
 summary:
-  zh: "一个人住在坟墓中间，没有人能制伏他。耶稣渡海到了那里，和他说话。后来三方的人各自向耶稣提出请求。"
+  zh: "一个人住在坟墓中间，没有人能制伏他。耶稣渡海到了那里，和他说话。后来有三方各自向耶稣提出请求。"
   en: "A man lives among the tombs, and no one can control him. Jesus crosses the sea and speaks with him. Afterwards three sides each ask Jesus for something."
 unit: jesus-works
 order: 13
@@ -61,16 +61,16 @@ The Gospel of Matthew speaks of two men (Matthew 8:28). This lesson follows Mark
 
 ## 往下读以前 | Before you read on
 
-马可讲的是这一个人的事。有精神疾病，或者伤害自己，不等于被鬼附着。这个故事也不是治疗的方法，人不可以照着它去捆绑病人，或者叫病人停药。如果你或家人有这样的困扰，请看医生，照医生的话治疗。<br>
-Mark is telling the story of this one man. Having a mental illness, or hurting oneself, is not the same as being possessed. Nor is this story a treatment, and no one may use it to restrain a person who is ill or to tell them to stop their medicine. If you or someone in your family is struggling in this way, please see a doctor and follow the treatment.
+马可讲的是这一个人的事。有精神疾病，听见别人听不见的声音，或者伤害自己，都不等于被鬼附着。这个故事也不是治疗的方法。人不可以照着它去捆绑病人，或者叫病人停药。如果你或家人有这样的困扰，请看医生，照医生的话治疗。<br>
+Mark is telling the story of this one man. Having a mental illness, hearing voices, or hurting oneself is not the same as being possessed. This story is not a treatment either. No one may use it to restrain a person who is ill or to tell them to stop their medicine. If you or someone in your family is struggling in this way, please see a doctor and follow the treatment.
 
 如果你想伤害自己，或者觉得活不下去，请马上拨打当地的急救电话或危机热线，并请一个人留在你身边。如果有这种危险的是你身边的人，请陪着他，并马上打电话求助。<br>
 If you want to hurt yourself, or feel that you cannot go on, call your local emergency number or a crisis line now, and ask someone to stay with you. If someone near you is in this danger, stay with them and call for help right away.
 
 ## “你名叫什么？” | “What is your name?”
 
-那人远远地看见耶稣，就跑过去拜他，又大声求耶稣不要叫他受苦（可 5:6-7）。耶稣吩咐污鬼从他身上出来，又问他：“你名叫什么？”回答是：“我名叫‘群’，因为我们多的缘故”（可 5:8-9）。<br>
-The man saw Jesus from far away, ran and bowed down to him, and cried out to Jesus not to torment him (Mark 5:6-7). Jesus told the unclean spirit to come out of the man, and asked him, “What is your name?” The answer was, “My name is Legion, for we are many” (Mark 5:8-9).
+那人远远地看见耶稣，就跑过去拜他（可 5:6）。耶稣吩咐污鬼从他身上出来，他就大声求耶稣不要叫他受苦（可 5:7-8）。耶稣又问他：“你名叫什么？”回答是：“我名叫‘群’，因为我们多的缘故”（可 5:9）。<br>
+The man saw Jesus from far away, and ran and bowed down to him (Mark 5:6). Jesus told the unclean spirit to come out of him, and he cried out to Jesus not to torment him (Mark 5:7-8). Jesus also asked him, “What is your name?” The answer was, “My name is Legion, for we are many” (Mark 5:9).
 
 山坡上有一大群猪在吃食。污鬼求耶稣准他们进到猪里去，耶稣准了。大约两千头猪闯下山崖，在海里淹死了（可 5:11-13）。经文没有说明，耶稣为什么准了他们。放猪的人就逃跑，去告诉城里和乡下的人（可 5:14）。<br>
 A great herd of pigs was feeding on the mountainside. The unclean spirits begged Jesus to let them enter the pigs, and he allowed it. About two thousand pigs rushed down the steep bank and drowned in the sea (Mark 5:11-13). The text does not explain why Jesus allowed it. The herdsmen ran off and told people in the city and in the country (Mark 5:14).
@@ -78,7 +78,7 @@ A great herd of pigs was feeding on the mountainside. The unclean spirits begged
 ## 坐着，穿上衣服 | Sitting there, clothed
 
 众人来看。从前没有人能制伏的那个人，现在坐着，穿上衣服，心里明白过来（可 5:15）。《路加福音》说，他从前许久不穿衣服，也不住在房子里（路 8:27）。<br>
-People came to see. The man whom no one could control was now sitting there, clothed and in his right mind (Mark 5:15). The Gospel of Luke says that for a long time he had worn no clothes and had not lived in a house (Luke 8:27).
+People came to see. The man whom no one could control was now sitting there, clothed and in his right mind (Mark 5:15). The Gospel of Luke says that he had worn no clothes and had not lived in a house (Luke 8:27).
 
 众人就害怕（可 5:15）。看见这事的人，把那人和猪群的事都告诉了他们。他们就央求耶稣离开（可 5:16-17）。马可没有写有谁为那个人高兴。<br>
 The people were afraid (Mark 5:15). Those who had seen it told them about the man and about the pigs. Then they begged Jesus to leave (Mark 5:16-17). Mark does not say that anyone was glad for the man.

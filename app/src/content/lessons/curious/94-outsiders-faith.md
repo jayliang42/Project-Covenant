@@ -4,7 +4,7 @@ title:
   en: "The faith of two outsiders: the centurion and the Canaanite woman"
 summary:
   zh: "一个军官为仆人求耶稣，一个母亲为女儿求耶稣。两个人都不是以色列人。耶稣对那个母亲说了一句很难听的话。"
-  en: "An officer asks Jesus to help his servant, and a mother asks him to help her daughter. Neither is an Israelite. To the mother Jesus says something very hard to hear."
+  en: "An officer asks Jesus to help his servant, and a mother asks him to help her daughter. Neither is an Israelite. To the mother Jesus says something that sounds harsh."
 unit: jesus-works
 order: 14
 minutes: 5
@@ -69,7 +69,7 @@ sources:
   - label: { zh: "小狗和贬低的话：耶稣侮辱了叙利非尼基妇人吗？（《新约研究》，剑桥大学出版社，2024 年，摘要）", en: "Puppies and Pejoratives: Did Jesus Insult the Syrophoenician Woman (Mark 7.24-30)? (New Testament Studies, Cambridge University Press, 2024, abstract)" }
     url: "https://www.cambridge.org/core/product/5B14CABF535C8077FB1DB5E6A2EB763D/core-reader"
     kind: reference
-    supports: { zh: "讲马可福音里同一件事：有人认为这句话是侮辱；作者认为是指小狗，讲的是先后次序", en: "On Mark's account of the same event: some see the saying as abusive; the author argues it means puppies and concerns the order of events" }
+    supports: { zh: "讲马可福音里同一件事：有人认为这句话是侮辱；作者认为是指小狗，讲的是先后次序；人常把“儿女”和“狗”理解为犹太人和外邦人，作者怀疑这种读法", en: "On Mark's account of the same event: some see the saying as abusive; the author argues it means puppies and concerns the order of events; the children and dogs are often read as Jews and Gentiles, a reading the author doubts" }
 ---
 
 ## 为仆人求的军官 | An officer asks for his servant
@@ -109,8 +109,8 @@ In both stories the sick person got well. Today some people pray earnestly and a
 
 ## “狗”那句话 | The saying about the dogs
 
-这句话很难听，许多读者问过它是什么意思。有人觉得，这句话侮辱了她。有人认为，耶稣可能在试验她。也有人认为，这里指家里养的小狗，意思是以色列人先得，外族人后得。《马可福音》多一句话：“让儿女们先吃饱”（可 7:27）。<br>
-This saying is hard to hear, and many readers have asked what it means. Some feel that it insults her. Some think that Jesus may have been testing her. Others think that it means small dogs kept in the home, and that Israel receives first and other peoples after. The Gospel of Mark has a few more words: “Let the children be filled first” (Mark 7:27).
+这句话很难听，许多读者问过它是什么意思。人常这样理解：“儿女”指以色列人，“狗”指像她这样的外族人。有人觉得，这句话侮辱了她。有人认为，耶稣可能在试验她。也有人认为，这里指家里养的小狗，意思是以色列人先得，外族人后得。《马可福音》多一句话：“让儿女们先吃饱”（可 7:27）。<br>
+This saying sounds harsh, and many readers have asked what it means. It is often read this way: “the children” are Israel, and “the dogs” are people of other nations, like her. Some feel that it insults her. Some think that Jesus may have been testing her. Others think that it means small dogs kept in the home, and that Israel receives first and other peoples after. The Gospel of Mark has a few more words: “Let the children be filled first” (Mark 7:27).
 
 故事的结尾是，耶稣称赞这个妇人，她的女儿也好了。所以，没有人可以用这个故事轻看外族人或妇女。在《马太福音》的末尾，复活的耶稣差门徒到万民那里去（太 28:19）。<br>
 The story ends with Jesus praising the woman, and her daughter is well. So no one may use it to look down on foreigners or on women. At the end of Matthew's Gospel, the risen Jesus sends his disciples to all nations (Matthew 28:19).

@@ -43,11 +43,11 @@ check:
   - q: { zh: "吃饱的第二天，众人又找到耶稣。耶稣说，他们为什么找他（约 6:26）？", en: "The day after they had eaten, the crowd found Jesus again. Why were they looking for him, according to Jesus (John 6:26)?" }
     section: 4
     options:
-      - { zh: "因为他们看明白了神迹", en: "Because they had seen the signs" }
+      - { zh: "因为他们看见了神迹", en: "Because they had seen the signs" }
       - { zh: "因为他们吃饼吃饱了", en: "Because they had eaten the bread and were filled" }
       - { zh: "因为他们要请他医病", en: "Because they wanted him to heal the sick" }
     answer: 1
-    explain: { zh: "耶稣说，他们找他是因为吃饼得饱。他叫他们为存到永生的食物劳力（约 6:26-27）。", en: "Jesus said that they were looking for him because they had eaten and were filled. He told them to work for the food that lasts to eternal life (John 6:26-27)." }
+    explain: { zh: "耶稣说，他们来找他，并不是因为见了神迹。他们吃饼得饱，所以来找他。他叫他们为存到永生的食物劳力（约 6:26-27）。", en: "Jesus said that the signs were not the reason they came. They were looking for him because they had eaten and were filled. He told them to work for the food that lasts to eternal life (John 6:26-27)." }
   - type: order
     q: { zh: "按约翰福音 6 章，把耶稣让五千多人吃饱的经过排好。", en: "Put the feeding of the five thousand in order, as John 6 tells it." }
     section: 5
@@ -88,7 +88,7 @@ In the Gospel of Mark, the disciples speak first. They ask Jesus to send the peo
 Jesus had the people sit down on the grass. They sat in groups, by hundreds and by fifties (Mark 6:39-40). There were about five thousand men, and the women and children were not counted in that number (Matthew 14:21).
 
 耶稣拿起饼来，祝谢了，就分给众人，鱼也是这样（约 6:11）。马可说，饼是由门徒递给众人的（可 6:41）。<br>
-Jesus took the loaves, gave thanks, and had them given out to the people, and he did the same with the fish (John 6:11). Mark says that the disciples passed the bread to them (Mark 6:41).
+Jesus took the loaves, gave thanks, and had them given out to the people, and he did the same with the fish (John 6:11). The disciples passed the bread to them (John 6:11; Mark 6:41).
 
 他们吃饱以后，耶稣叫门徒把剩下的零碎收拾起来，免得糟蹋。门徒装满了十二个篮子（约 6:12-13）。<br>
 When they were filled, Jesus told the disciples to gather up the pieces that were left, so that nothing would be lost. The disciples filled twelve baskets (John 6:12-13).

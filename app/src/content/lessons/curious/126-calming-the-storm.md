@@ -25,7 +25,7 @@ scripture:
       en: "Wake up! Why do you sleep, Lord? Arise! Don’t reject us forever."
 reflect:
   - { zh: "门徒问：“你不顾吗？”你有没有在困难中觉得神好像在“睡觉”？你怎样向他说出来？", en: "The disciples asked, “Don’t you care?” Have you felt in hard times as if God were asleep? How did you tell him so?" }
-  - { zh: "风浪平静以后，门徒反而更怕了，因为他们开始问“这到底是谁”。你会怎样回答这个问题？", en: "After the calm, the disciples were more afraid than before, because they began to ask “Who then is this?” How would you answer that question?" }
+  - { zh: "风浪平静以后，门徒大大地惧怕，彼此问“这到底是谁”。你会怎样回答这个问题？", en: "After the calm, the disciples were very afraid and asked one another, “Who then is this?” How would you answer that question?" }
 check:
   - q: { zh: "船在暴风里灌了水，门徒叫醒耶稣，问他顾不顾他们。照马可福音，耶稣醒了以后先做什么（可 4:39）？", en: "The boat was filling with water in a storm. The disciples woke Jesus and asked whether he cared. In Mark's Gospel, what did Jesus do first (Mark 4:39)?" }
     section: 2
@@ -83,7 +83,7 @@ Jesus asked the disciples, “Why are you so afraid? How is it that you have no 
 门徒大大地惧怕，彼此说：“这到底是谁，连风和海也听从他了”（可 4:41）。<br>
 The disciples were very afraid and said to one another, “Who then is this, that even the wind and the sea obey him?” (Mark 4:41).
 
-诗篇里有一首，说到坐船的人在风浪里哀求耶和华，就是以色列的神。耶和华“使狂风止息，波浪就平静”（诗 107:28-29）。现在他们看见耶稣对风和海说话，风和海就静了。马可在这里没有替他们回答，读者要自己往下读。<br>
+诗篇里有一首，说到坐船的人在风浪里哀求耶和华，就是以色列的神。耶和华“使狂风止息，波浪就平静”（诗 107:28-29）。现在门徒看见耶稣对风和海说话，风和海就静了。马可在这里没有替门徒回答，读者要自己往下读。<br>
 One of the psalms speaks of people in ships who cry in a storm to Yahweh, the God of Israel. Yahweh “makes the storm a calm, so that its waves are still” (Psalm 107:28-29). Now the disciples had seen Jesus speak to the wind and the sea, and they became still. Mark does not answer their question here, so the reader has to read on.
 
 ## 在风浪里的人 | People in a storm

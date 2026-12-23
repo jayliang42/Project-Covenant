@@ -57,8 +57,8 @@ check:
 
 ## 逆风 | A headwind
 
-《马太福音》是新约里讲耶稣生平的一卷书。它说，耶稣让五千多人吃饱以后，催门徒上船，先渡到海的那边去（太 14:21-22）。门徒是跟随他学习的人。众人散了，他独自上山去祷告（太 14:23）。<br>
-The Gospel of Matthew is one of the books of the New Testament that tell the life of Jesus. It says that after Jesus had fed more than five thousand people, he made his disciples get into the boat and cross the sea ahead of him (Matthew 14:21-22). The disciples were people who followed him and learned from him. When the crowd had gone, he went up the mountain alone to pray (Matthew 14:23).
+《马太福音》是新约里讲耶稣生平的一卷书。它说，耶稣让五千多人吃饱了。然后他催门徒上船，先渡到海的那边去（太 14:21-22）。门徒是跟随他学习的人。众人散了，他独自上山去祷告（太 14:23）。<br>
+The Gospel of Matthew is one of the books of the New Testament that tell the life of Jesus. It says that Jesus fed more than five thousand people. Then he made his disciples get into the boat and cross the sea ahead of him (Matthew 14:21-22). The disciples were people who followed him and learned from him. When the crowd had gone, he went up the mountain alone to pray (Matthew 14:23).
 
 船在海中，风不顺，浪也大（太 14:24）。《马可福音》说，耶稣看见门徒摇橹很辛苦（可 6:48）。<br>
 The boat was out on the sea, with the wind against it and high waves (Matthew 14:24). The Gospel of Mark says that Jesus saw the disciples straining at the oars (Mark 6:48).

@@ -37,7 +37,7 @@ check:
       - { zh: "说他为众人不信难过", en: "Yes, he was sad that the crowd did not believe" }
       - { zh: "说他走了远路很疲倦", en: "Yes, he was tired after a long journey" }
     answer: 0
-    explain: { zh: "马可只记下他望天叹息。许多读者认为，他为人的痛苦难过。这是读者的理解，经文没有说明。", en: "Mark records only that he looked up and sighed. Many readers think that he grieved over human suffering. That is how they understand it, and the text does not say so." }
+    explain: { zh: "马可只记下他望天叹息。有些读者认为，他为人的痛苦难过。这是读者的理解，经文没有说明。", en: "Mark records only that he looked up and sighed. Some readers think that he grieved over human suffering. That is how they understand it, and the text does not say so." }
   - type: order
     q: { zh: "按马可福音 7 章，把耶稣医治听不见的人的经过排好。", en: "Put the healing of the deaf man in order, as Mark 7 tells it." }
     section: 4
@@ -63,8 +63,8 @@ Some people brought a man to Jesus. He was deaf, and his speech was not clear. T
 耶稣领他离开众人，到一边去（可 7:33）。马可没有说明原因。这样，至少没有许多人围着看他。<br>
 Jesus took him aside, away from the crowd (Mark 7:33). Mark does not give the reason. At least the man did not have a crowd staring at him.
 
-耶稣用指头探他的耳朵，又吐唾沫抹他的舌头（可 7:33）。这个人听不见耶稣的话，却能看见他的动作，也能感觉到他的手。许多读者认为，耶稣用这些动作告诉他，自己要为他的耳朵和舌头做什么。<br>
-Jesus put his fingers into the man's ears, and he spat and touched his tongue (Mark 7:33). The man was unable to hear what Jesus said, yet he could see what Jesus did and feel his hands. Many readers think that Jesus was showing him in this way what he was going to do for his ears and his tongue.
+耶稣用指头探他的耳朵，又吐唾沫抹他的舌头（可 7:33）。这个人听不见耶稣的话，却能看见他的动作，也能感觉到他的手。有些读者认为，耶稣用这些动作告诉他，自己要为他的耳朵和舌头做什么。<br>
+Jesus put his fingers into the man's ears, and he spat and touched his tongue (Mark 7:33). The man was unable to hear what Jesus said, yet he could see what Jesus did and feel his hands. Some readers think that Jesus was showing him in this way what he was going to do for his ears and his tongue.
 
 ## “以法大！” | “Ephphatha!”
 
@@ -79,13 +79,13 @@ The man's ears were opened, and he spoke clearly (Mark 7:35).
 耶稣嘱咐众人不要告诉人。他越嘱咐，他们越发传开了（可 7:36）。他们非常希奇，说：“他所做的事都好，他连聋子也叫他们听见，哑巴也叫他们说话”（可 7:37）。“聋子”“哑巴”是旧译本的用词，今天我们说聋人和不能说话的人。<br>
 Jesus told the people not to tell anyone. The more he told them, the more they spread the news (Mark 7:36). They were amazed and said, “He has done all things well. He makes even the deaf hear, and the mute speak!” (Mark 7:37). “The mute” is the wording of the translation, and today we say people who cannot speak.
 
-以赛亚书说到神来拯救他的百姓。那时聋人的耳朵必开通，不能说话的人必歌唱（赛 35:4-6）。许多基督徒读到众人的话，就想起以赛亚书的这一段。<br>
-The book of Isaiah speaks of God coming to save his people. Then the ears of the deaf will be opened, and those who cannot speak will sing (Isaiah 35:4-6). What the crowd said reminds many Christians of this passage.
+以赛亚书说到神来拯救他的百姓。那时聋人的耳朵必开通，不能说话的人必歌唱（赛 35:4-6）。有些基督徒读到众人的话，就想起以赛亚书的这一段。<br>
+The book of Isaiah speaks of God coming to save his people. Then the ears of the deaf will be opened, and those who cannot speak will sing (Isaiah 35:4-6). What the crowd said reminds some Christians of this passage.
 
 ## 今天听不见的人 | Deaf people today
 
 这个故事没有说，这个人听不见是因为犯了罪，或者信心不够。耶稣论到一个生来看不见的人，说那不是因为他或他父母犯了罪（约 9:3）。今天许多人祷告了，仍然听不见，这也不表示他们的信心太小。<br>
 This story does not say that the man was deaf because he had sinned or had too little faith. Jesus said of a man born blind that it was not because he or his parents had sinned (John 9:3). Today many people have prayed and are still deaf, and this does not mean that their faith is too small.
 
-耶稣用这个人能明白的方式待他。教会也可以用手语、文字和手势，让听不见的人和大家一同敬拜。<br>
-Jesus treated this man in a way that he could understand. Churches too can use sign language, writing and gestures, so that deaf people can worship together with everyone else.
+耶稣用手触摸这个人，这是他看得见、也感觉得到的。教会也可以用手语、文字和手势，让听不见的人和大家一同敬拜。<br>
+Jesus touched this man, and the man could see and feel it. Churches too can use sign language, writing and gestures, so that deaf people can worship together with everyone else.

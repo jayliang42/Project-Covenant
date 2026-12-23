@@ -3,8 +3,8 @@ title:
   zh: "拿因城的寡妇：主看见她，就怜悯她"
   en: "The widow of Nain: when the Lord saw her, he had compassion"
 summary:
-  zh: "在拿因城门口，耶稣遇见一个寡妇为独生的儿子送殡。他走上前去，对她说话，也对她的儿子说话。"
-  en: "At the gate of Nain, Jesus meets a widow who is burying her only son. He goes up and speaks to her, and then to her son."
+  zh: "在拿因城门口，耶稣遇见一个寡妇为独生的儿子送殡。他先对她说话，然后走上前去，对她的儿子说话。"
+  en: "At the gate of Nain, Jesus meets a widow who is burying her only son. He speaks to her, and then he goes up and speaks to her son."
 unit: jesus-works
 order: 16
 minutes: 4
@@ -79,16 +79,16 @@ The dead man sat up and began to speak. Jesus gave him to his mother (Luke 7:15)
 众人都惊奇，说：“有大先知在我们中间兴起来了！”又说：“神眷顾了他的百姓！”（路 7:16）。<br>
 Everyone was filled with awe. They said, “A great prophet has arisen among us!” and, “God has visited his people!” (Luke 7:16).
 
-以色列人知道先知以利亚的故事。撒勒法一个寡妇的儿子死了，以利亚求神使他活过来，然后把他交给他母亲（王上 17:21-23）。在拿因城，路加没有写耶稣先祷告。他写的是，耶稣直接吩咐那少年人起来。<br>
-Israel knew the story of the prophet Elijah. When a widow's son died at Zarephath, Elijah asked God to give him life again, and then gave him to his mother (1 Kings 17:21-23). At Nain, Luke does not say that Jesus prayed first. He writes that Jesus spoke directly to the young man and told him to get up.
+以色列人知道先知以利亚的故事。撒勒法一个寡妇的儿子死了，以利亚求神使他活过来，孩子就活了，以利亚把他交给他母亲（王上 17:21-23）。在拿因城，路加没有写耶稣先祷告。他写的是，耶稣直接吩咐那少年人起来。<br>
+Israel knew the story of the prophet Elijah. When a widow's son died at Zarephath, Elijah asked God to give him life again, the child came back to life, and Elijah gave him to his mother (1 Kings 17:21-23). At Nain, Luke does not say that Jesus prayed first. He writes that Jesus spoke directly to the young man and told him to get up.
 
 这件事传遍了犹太和周围的地方（路 7:17）。<br>
 The news went out through all Judea and the region around it (Luke 7:17).
 
 ## 如果你正在哀伤 | If you are grieving
 
-有人失去了丈夫、妻子或孩子，也祷告过，他们却没有活过来。这不表示你的信心太小，也不是神在惩罚你。这个故事没有说明，为什么有的人活了，有的人没有。<br>
-Some people have lost a husband, a wife or a child, and they prayed, but the one they loved did not come back to life. This does not mean that your faith was too small, or that God is punishing you. The story does not explain why one person lived and another did not.
+有人失去了丈夫、妻子或孩子，也祷告过，亲人却没有活过来。如果你也是这样，这不表示你的信心太小，也不是神在惩罚你。这个故事没有说明，为什么有的人活了，有的人没有。<br>
+Some people have lost a husband, a wife or a child, and they prayed, but the one they loved did not come back to life. If this has happened to you, it does not mean that your faith was too small, or that God is punishing you. The story does not explain why one person lived and another did not.
 
 你可以哭，也可以请信任的人陪着你。如果悲伤重得难以承受，请找医生或辅导者。如果你觉得活不下去，请马上拨打当地的急救电话或危机热线，并请一个人留在你身边。<br>
 You may cry, and you can ask someone you trust to be with you. If the grief is too heavy to bear, please see a doctor or a counselor. If you feel that you cannot go on, call your local emergency number or a crisis line now, and ask someone to stay with you.
