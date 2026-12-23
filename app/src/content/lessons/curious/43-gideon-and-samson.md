@@ -7,84 +7,121 @@ summary:
   en: "Deborah, Gideon and Samson: God raises imperfect judges to rescue Israel. How God uses weak people, and why Judges grows darker as it goes."
 unit: story-land
 order: 6
-minutes: 8
+minutes: 7
 status: published
 review: checked
 art: jericho-walls
+steps: true
+figures:
+  - { id: judges-cycle, section: 1 }
 scripture:
   - ref: 士师记 2:16
     refEn: Judges 2:16
     text:
       zh: "耶和华兴起士师，士师就拯救他们脱离抢夺他们人的手。"
       en: "Yahweh raised up judges, who saved them out of the hand of those who plundered them."
-  - ref: 士师记 7:2
-    refEn: Judges 7:2
-    text:
-      zh: "耶和华对基甸说：“跟随你的人过多，我不能将米甸人交在他们手中，免得以色列人向我夸大，说：‘是我们自己的手救了我们。’"
-      en: "Yahweh said to Gideon, “The people who are with you are too many for me to give the Midianites into their hand, lest Israel brag against me, saying, ‘My own hand has saved me.’"
 reflect:
   - { zh: "基甸说“我在我父家是至微小的”，神却称他为“大能的勇士”。神怎样看你，和你怎样看自己，有什么不同？", en: "Gideon said, “I am the least in my father's house,” yet God called him “mighty man of valor.” How does God's view of you differ from your own?" }
   - { zh: "参孙有很大的恩赐，却管不住自己的欲望。你有什么恩赐需要用品格来守护？", en: "Samson had great gifts but could not control his desires. Which of your gifts need character to protect them?" }
 check:
-  - q: { zh: "神为什么叫基甸减少跟随他的人？", en: "Why did God tell Gideon to reduce his army?" }
+  - q: { zh: "底波拉对巴拉说，敌军的将军西西拉要交在一个妇人手里（士 4:9）。后来这个妇人是谁（士 4:17-22）？", en: "Deborah told Barak that Sisera, the enemy commander, would be given into a woman's hand (Judges 4:9). Who did the woman turn out to be (Judges 4:17-22)?" }
+    section: 2
     options:
-      - { zh: "因为米甸人的军队很少，用不着那么多人", en: "Because the Midianite army was small and so many were not needed" }
-      - { zh: "免得以色列人夸口是自己救了自己", en: "So Israel could not boast that they saved themselves" }
-      - { zh: "因为军中的粮食不够这么多人吃", en: "Because there was not enough food for so many soldiers" }
+      - { zh: "底波拉自己", en: "Deborah herself" }
+      - { zh: "巴拉的妻子", en: "Barak's wife" }
+      - { zh: "希百的妻子雅亿", en: "Jael, the wife of Heber" }
+    answer: 2
+    explain: { zh: "西西拉步行逃到雅亿的帐棚，睡着了，雅亿就杀了他（士 4:17-21）。读到底波拉那句话，人很容易以为她说的是自己。", en: "Sisera fled on foot to Jael's tent and fell asleep there, and Jael killed him (Judges 4:17-21). On first hearing, Deborah might seem to mean herself." }
+  - q: { zh: "基甸不肯管理以色列人，却用百姓给的金子做了一个以弗得。后来怎样（士 8:27）？", en: "Gideon refused to rule over Israel, but he made an ephod from gold the people gave him. What came of it (Judges 8:27)?" }
+    section: 3
+    options:
+      - { zh: "以色列人都去拜它", en: "All Israel worshiped it" }
+      - { zh: "米甸人回来把它抢走", en: "The Midianites came back and stole it" }
+      - { zh: "祭司把它带到示罗", en: "The priests took it to Shiloh" }
+    answer: 0
+    explain: { zh: "以色列人拜那个以弗得，它就成了基甸和他全家的网罗（士 8:27）。基甸刚说过，管理他们的是耶和华（士 8:23）。", en: "Israel worshiped the ephod, and it became a snare to Gideon and his household (Judges 8:27). Gideon had just said that Yahweh would rule over them (Judges 8:23)." }
+  - q: { zh: "参孙被非利士人剜了眼睛。他求神再赐他一次力量，说要用这力量做什么（士 16:28）？", en: "The Philistines had put out Samson's eyes. He asked God for strength once more. What did he say he wanted it for (Judges 16:28)?" }
+    section: 4
+    options:
+      - { zh: "救以色列人脱离欺压", en: "To free Israel from oppression" }
+      - { zh: "为自己的双眼报仇", en: "To take revenge for his two eyes" }
+      - { zh: "逃出监牢，回到家里", en: "To escape from prison and go home" }
     answer: 1
-    explain: { zh: "耶和华说跟随基甸的人过多，“免得以色列人向我夸大，说‘是我们自己的手救了我们’”（士 7:2）。三万二千人最后只剩三百人，米甸人却“如同蝗虫那样多”（士 7:12）。", en: "Yahweh said Gideon had too many men, “lest Israel brag against me, saying, ‘My own hand has saved me’” (Judges 7:2). Thirty-two thousand were reduced to three hundred, while the Midianites were as many as locusts (Judges 7:12)." }
-  - q: { zh: "士师记最后一句话是什么？", en: "What is the last sentence of Judges?" }
-    options:
-      - { zh: "“那时，以色列中没有王，各人任意而行”", en: "“In those days there was no king in Israel. Everyone did that which was right in his own eyes.”" }
-      - { zh: "“以色列人从此永远敬畏神，不再行恶”", en: "“From then on Israel feared God forever and did evil no more”" }
-      - { zh: "“参孙在以色列作王四十年，国中太平”", en: "“Samson reigned over Israel forty years, and the land had rest”" }
-    answer: 0
-    explain: { zh: "见士师记 21:25。这句话为后来的撒母耳和君王时代做了铺垫。", en: "See Judges 21:25. It sets the stage for Samuel and the era of the kings." }
-  - q: { zh: "神的使者向基甸显现的时候，基甸在做什么？", en: "What was Gideon doing when the angel of the LORD appeared to him?" }
-    options:
-      - { zh: "在酒醡里偷偷打麦子", en: "Threshing wheat in secret in a winepress" }
-      - { zh: "在城门口大声讲道", en: "Preaching loudly at the city gate" }
-      - { zh: "在军营里操练兵丁", en: "Training soldiers in camp" }
-    answer: 0
-    explain: { zh: "神的使者向在酒醡里偷偷打麦子的基甸显现，说：“大能的勇士啊，耶和华与你同在！”（士 6:12）。这一课说，圣经没有掩饰士师们的软弱，神却仍然使用他们。", en: "The angel of the LORD appeared to Gideon as he was threshing wheat in secret in a winepress and said, The LORD is with you, mighty warrior (Judges 6:12). The lesson says the Bible does not hide the judges' weaknesses, yet God still used them." }
+    explain: { zh: "参孙求力量，是要报非利士人剜他双眼的仇（士 16:28）。这次祷告没有提到拯救以色列人。", en: "Samson asked for strength to take revenge on the Philistines for his two eyes (Judges 16:28). This prayer does not mention saving Israel." }
+  - type: match
+    q: { zh: "士师记里的这几个人，谁做了哪件事？", en: "In the book of Judges, who did what?" }
+    section: 5
+    pairs:
+      - { left: { zh: "底波拉", en: "Deborah" }, right: { zh: "在棕树下听人诉讼，作判断", en: "Judged Israel under a palm tree" } }
+      - { left: { zh: "巴拉", en: "Barak" }, right: { zh: "有女先知同去，才肯去打仗", en: "Would go to war only if a prophetess came too" } }
+      - { left: { zh: "基甸", en: "Gideon" }, right: { zh: "两次用羊毛求记号", en: "Asked twice for a sign with a fleece" } }
+      - { left: { zh: "参孙", en: "Samson" }, right: { zh: "说出了自己头发的秘密", en: "Gave away the secret of his hair" } }
+    explain: { zh: "见士师记 4:5、4:8、6:36-40 和 16:17。巴拉、基甸和参孙的名字也在希伯来书 11:32 里。", en: "See Judges 4:5, 4:8, 6:36-40 and 16:17. Barak, Gideon and Samson are also named in Hebrews 11:32." }
 ---
 
 ## 一再重复的循环 | A repeating cycle
 
-约书亚死后，以色列人离开神，去拜迦南人的神。神让外族欺压他们，他们就哀求神。“耶和华兴起士师，士师就拯救他们脱离抢夺他们人的手”（士 2:16）。可是，“及至士师死后，他们就转去行恶，比他们列祖更甚”（士 2:19）。士师记一次又一次重复这个循环：离开神，受欺压，呼求，被拯救，然后又离开。<br>
-After Joshua died, Israel turned from God to worship the gods of Canaan. God let other peoples oppress them, and they cried out to him. “Yahweh raised up judges, who saved them out of the hand of those who plundered them” (Judges 2:16). Yet “when the judge was dead, they turned back, and dealt more corruptly than their fathers” (Judges 2:19). Judges repeats this cycle again and again: turning away, oppression, crying out, rescue, and turning away again.
+约书亚那一代人死了以后，新的一代不认识耶和华。他们离弃他，去拜四围列国的神（士 2:10-12）。耶和华向他们发怒，把他们交在仇敌手里（士 2:14）。<br>
+After Joshua's generation died, a new generation did not know Yahweh. They abandoned him and worshiped the gods of the peoples around them (Judges 2:10-12). Yahweh was angry with them and handed them over to their enemies (Judges 2:14).
+
+他们受欺压，哀声叹气。耶和华就为他们兴起士师，救他们脱离仇敌的手（士 2:18）。可是士师一死，他们又去拜别的神，比他们的列祖更坏（士 2:19）。这个循环一次又一次重复。<br>
+They groaned under those who oppressed them. So Yahweh raised up judges for them and saved them from their enemies (Judges 2:18). But when a judge died, they turned to other gods again and did worse than their fathers (Judges 2:19). This cycle repeats again and again.
 
 “士师”在这里主要指神兴起来带领和拯救百姓的人。<br>
 “Judges” here mainly means leaders God raised up to lead and rescue the people.
 
 ## 底波拉 | Deborah
 
-“有一位女先知名叫底波拉，是拉比多的妻，当时作以色列的士师”（士 4:4）。她坐在棕树下为百姓断案。她召巴拉带兵抵抗迦南王的军队，巴拉说她若不同去，他就不去。底波拉就和他一同去，神使以色列得胜。士师记第 5 章是底波拉和巴拉的得胜之歌。<br>
-“Now Deborah, a prophetess, the wife of Lappidoth, judged Israel at that time” (Judges 4:4). She sat under a palm tree settling disputes for the people. She summoned Barak to lead an army against a Canaanite king's forces; Barak said he would go only if she went with him. Deborah went, and God gave Israel the victory. Judges 5 is the victory song of Deborah and Barak.
+底波拉是女先知，也作以色列的士师。她住在一棵棕树下，以色列人到那里找她听判断（士 4:4-5）。<br>
+Deborah was a prophetess who judged Israel. She lived under a palm tree, and the people came to her there for judgment (Judges 4:4-5).
+
+迦南王耶宾欺压以色列人二十年，他有九百辆铁车（士 4:3）。底波拉把巴拉召来，说耶和华吩咐他带一万人上山，耶和华要把耶宾的将军西西拉交在他手里（士 4:6-7）。<br>
+Jabin, the king of Canaan, had nine hundred iron chariots and oppressed Israel for twenty years (Judges 4:3). Deborah sent for Barak. She said that Yahweh commanded him to lead ten thousand men up a mountain, and that Yahweh would give Jabin's commander Sisera into his hand (Judges 4:6-7).
+
+巴拉说，底波拉若不同去，他就不去（士 4:8）。她答应同去，又说巴拉得不着荣耀，因为耶和华要把西西拉交在一个妇人手里（士 4:9）。<br>
+Barak said that he would not go unless Deborah went with him (Judges 4:8). She agreed, but said that the honor would not be his, because Yahweh would give Sisera into a woman's hand (Judges 4:9).
+
+耶和华使西西拉的军队溃乱，西西拉下车步行逃跑（士 4:15）。<br>
+Yahweh threw Sisera's army into confusion, and Sisera left his chariot and fled on foot (Judges 4:15).
 
 ## 基甸：胆小的勇士 | Gideon: the fearful warrior
 
-米甸人每年来抢夺以色列人的出产。神的使者向在酒醡里偷偷打麦子的基甸显现，说：“大能的勇士啊，耶和华与你同在！”（士 6:12）。基甸说：“主啊，我有何能拯救以色列人呢？我家在玛拿西支派中是至贫穷的。我在我父家是至微小的”（士 6:15）。他还两次用羊毛求记号，才敢出去（士 6:36-40）。<br>
-The Midianites raided Israel's crops every year. The angel of Yahweh appeared to Gideon, who was threshing wheat in secret in a winepress, and said, “Yahweh is with you, you mighty man of valor!” (Judges 6:12). Gideon replied, “O Lord, how shall I save Israel? Behold, my family is the poorest in Manasseh, and I am the least in my father's house” (Judges 6:15). He even asked twice for a sign with a fleece before he dared to go (Judges 6:36-40).
+以色列人每逢撒了种，米甸人就来毁坏庄稼（士 6:3-4）。基甸在酒醡里打麦子，免得米甸人看见。耶和华的使者对他说：“大能的勇士啊，耶和华与你同在！”（士 6:11-12）。<br>
+Whenever Israel had sown, the Midianites came and destroyed the crops (Judges 6:3-4). Gideon was threshing wheat in a winepress to hide it from them. The angel of Yahweh said to him, “Yahweh is with you, you mighty man of valor!” (Judges 6:11-12).
 
-基甸召集了三万二千人，神却说：“跟随你的人过多……免得以色列人向我夸大，说：是我们自己的手救了我们”（士 7:2）。最后只剩下三百人。他们在夜里吹角、打破瓶子、举起火把，喊着：“耶和华和基甸的刀！”（士 7:20），米甸的军队就溃散了。<br>
-Gideon gathered thirty-two thousand men, but God said, “The people who are with you are too many ... lest Israel brag against me, saying, ‘My own hand has saved me’” (Judges 7:2). In the end only three hundred remained. At night they blew trumpets, broke their jars, raised torches, and shouted, “The sword of Yahweh and of Gideon!” (Judges 7:20), and the Midianite army fled in confusion.
+基甸说他家最贫穷，他在家里又最小（士 6:15）。他两次用羊毛求记号（士 6:36-40）。<br>
+Gideon said that his family was the poorest and that he was the least in it (Judges 6:15). He asked twice for a sign with a fleece (Judges 6:36-40).
 
-得胜以后，百姓要基甸作王。他说：“惟有耶和华管理你们”（士 8:23）。可是他用百姓献上的金子做了一个以弗得，“后来以色列人拜那以弗得行了邪淫；这就作了基甸和他全家的网罗”（士 8:27）。<br>
-After the victory the people wanted Gideon as king. He said, “Yahweh shall rule over you” (Judges 8:23). Yet he made an ephod from the gold the people gave him, and “all Israel played the prostitute with it there; and it became a snare to Gideon and to his house” (Judges 8:27).
+有三万二千人跟随他。耶和华说人太多，怕以色列人夸口说是自己救了自己，就只留下三百人（士 7:2-7）。这三百人夜里吹角，打破瓶子，举起火把，耶和华使米甸全营自相击杀（士 7:19-22）。<br>
+Thirty-two thousand men followed him. Yahweh said they were too many, for Israel might boast that they had saved themselves, and he kept only three hundred (Judges 7:2-7). At night the three hundred blew trumpets, broke their jars and held up torches, and Yahweh set the men of the Midianite camp against each other (Judges 7:19-22).
+
+得胜以后，以色列人请基甸管理他们。他不肯，说：“惟有耶和华管理你们”（士 8:23）。可是他向百姓要了夺来的金耳环，用来做了一个以弗得（士 8:24-27）。律法书里的以弗得是祭司穿的圣衣（出 28:4）。<br>
+After the victory Israel asked Gideon to rule over them. He refused and said, “Yahweh shall rule over you” (Judges 8:23). But he asked the people for the gold earrings they had taken and made an ephod from them (Judges 8:24-27). In the law, an ephod is a holy garment worn by a priest (Exodus 28:4).
 
 ## 参孙：力大却管不住自己 | Samson: strong but undisciplined
 
-参孙出生以前，天使对他的母亲说，这孩子“一出胎就归神作拿细耳人。他必起首拯救以色列人脱离非利士人的手”（士 13:5）。神赐他极大的力气。可是他常常任性，被自己的欲望牵着走。最后他把力气的秘密告诉了大利拉：“若剃了我的头发，我的力气就离开我”（士 16:17）。他被非利士人抓住，弄瞎了眼睛。<br>
-Before Samson was born, an angel told his mother that the child “shall be a Nazirite to God from the womb. He shall begin to save Israel out of the hand of the Philistines” (Judges 13:5). God gave him great strength. Yet he was often headstrong, led by his own desires. At last he told Delilah the secret of his strength: “If I am shaved, then my strength will go from me” (Judges 16:17). The Philistines captured him and put out his eyes.
+参孙出生以前，耶和华的使者对他母亲说，这孩子一出胎就归神作拿细耳人，不可剃他的头。他要“起首拯救以色列人脱离非利士人的手”（士 13:5）。拿细耳人是分别出来归给耶和华的人（民 6:2）。<br>
+Before Samson was born, the angel of Yahweh told his mother that the child would be a Nazirite to God from the womb, and that no razor was to touch his head. He would “begin to save Israel out of the hand of the Philistines” (Judges 13:5). A Nazirite is a person set apart for Yahweh (Numbers 6:2).
 
-在生命的最后，他向神祷告：“主耶和华啊，求你眷念我。神啊，求你赐我这一次的力量”（士 16:28）。他求这力量，是要为自己的双眼向非利士人报仇。他推倒了非利士人的神庙，里面的许多人和他自己都死了（士 16:30）。<br>
-At the end of his life he prayed, “Lord Yahweh, remember me, please, and strengthen me, please, only this once” (Judges 16:28). He asked for this strength to take revenge on the Philistines for his two eyes. He brought down their temple, and many people inside died along with him (Judges 16:30).
+参孙力气很大，却常常被自己的欲望牵着走。他爱上了大利拉。非利士人的首领答应给大利拉银子，叫她问出他力气的秘密（士 16:4-5）。她天天催逼他，他终于说：“若剃了我的头发，我的力气就离开我”（士 16:16-17）。<br>
+Samson was very strong, but he was often led by his own desires. He loved Delilah. The Philistine lords promised her silver if she found out the secret of his strength (Judges 16:4-5). She pressed him day after day, until he said, “If I am shaved, then my strength will go from me” (Judges 16:16-17).
+
+大利拉趁他睡着，叫人剃了他的头发。非利士人剜了他的眼睛，叫他在监里推磨（士 16:19-21）。<br>
+While he slept, Delilah had a man shave his hair. The Philistines put out his eyes and made him grind at the mill in prison (Judges 16:19-21).
+
+后来非利士人向他们的神大衮献祭，把参孙带出来取乐（士 16:23-25）。参孙摸着房子的柱子祷告：“神啊，求你赐我这一次的力量”（士 16:28）。<br>
+Later the Philistines held a sacrifice to their god Dagon and brought Samson out to entertain them (Judges 16:23-25). With his hands on the pillars of the building he prayed, “strengthen me, please, only this once” (Judges 16:28).
 
 ## 神使用不完美的人 | God uses imperfect people
 
-希伯来书列出信心的榜样时，也提到“基甸、巴拉、参孙、耶弗他”，说他们“软弱变为刚强”（来 11:32-34）。圣经没有掩饰他们的软弱，神却仍然使用他们。<br>
-When Hebrews lists examples of faith, it names “Gideon, Barak, Samson, Jephthah,” who “from weakness were made strong” (Hebrews 11:32-34). Scripture does not hide their weaknesses, yet God still used them.
+参孙抱住柱子用力，房子就倒塌了。里面的许多人和他自己都死了（士 16:29-30）。<br>
+Samson took hold of the pillars and pushed with all his might, and the building fell. Many people inside died, and so did he (Judges 16:29-30).
 
-士师记越往后越黑暗，最后一句说：“那时，以色列中没有王，各人任意而行”（士 21:25）。一个又一个暂时的拯救者，解决不了以色列的问题。“撒母耳和扫罗：以色列要一个王”一课接着讲下去。士师记里的战争和暴力也让很多读者困惑，“旧约里的战争和审判：神为什么下这样的命令？”一课讨论这个问题。<br>
-Judges grows darker as it goes, ending with, “In those days there was no king in Israel. Everyone did that which was right in his own eyes” (Judges 21:25). One temporary rescuer after another could not solve Israel's problem. The lesson on Samuel and Saul continues the story. The wars and violence in Judges also trouble many readers; the lesson on the wars of the Old Testament discusses this.
+希伯来书列出信心的榜样，也提到“基甸、巴拉、参孙、耶弗他”（来 11:32）。圣经没有掩饰他们的软弱，神却仍然使用他们。<br>
+When Hebrews lists examples of faith, it names “Gideon, Barak, Samson, Jephthah” (Hebrews 11:32). Scripture does not hide their weaknesses, yet God still used them.
+
+士师记越往后越黑暗，最后一句说：“那时，以色列中没有王，各人任意而行”（士 21:25）。“撒母耳和扫罗：以色列要一个王”一课接着讲下去。<br>
+Judges grows darker as it goes. It ends, “In those days there was no king in Israel. Everyone did that which was right in his own eyes” (Judges 21:25). The lesson on Samuel and Saul continues the story.
+
+士师记里的战争和暴力让很多读者困惑，“旧约里的战争和审判：神为什么下这样的命令？”一课讨论这个问题。<br>
+The wars and violence in Judges trouble many readers, and the lesson on the wars of the Old Testament discusses this.
