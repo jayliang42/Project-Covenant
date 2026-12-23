@@ -2193,10 +2193,6 @@
    "You shall eat and be full, and you shall bless Yahweh your God for the good land which he has given you.",
    "你吃得饱足，就要称颂耶和华─你的神，因他将那美地赐给你了。」"
   ],
-  "Deuteronomy 8:11": [
-   "Beware lest you forget Yahweh your God, in not keeping his commandments, his ordinances, and his statutes, which I command you today;",
-   "「你要谨慎，免得忘记耶和华─你的神，不守他的诫命、典章、律例，就是我今日所吩咐你的；"
-  ],
   "Deuteronomy 8:12": [
    "lest, when you have eaten and are full, and have built fine houses and lived in them;",
    "恐怕你吃得饱足，建造美好的房屋居住，"
@@ -6225,6 +6221,10 @@
    "He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young.",
    "他必像牧人牧养自己的羊群，用膀臂聚集羊羔抱在怀中，慢慢引导那乳养小羊的。"
   ],
+  "Isaiah 40:18": [
+   "To whom then will you liken God? Or what likeness will you compare to him?",
+   "你们究竟将谁比神，用什么形像与神比较呢？"
+  ],
   "Isaiah 40:26": [
    "Lift up your eyes on high, and see who has created these, who brings out their army by number. He calls them all by name. by the greatness of his might, and because he is strong in power, not one is lacking.",
    "你们向上举目，看谁创造这万象，按数目领出，他一一称其名；因他的权能，又因他的大能大力，连一个都不缺。"
@@ -6488,6 +6488,18 @@
   "Isaiah 56:5": [
    "I will give them in my house and within my walls a memorial and a name better than of sons and of daughters. I will give them an everlasting name that will not be cut off.",
    "我必使他们在我殿中，在我墙内，有记念，有名号，比有儿女的更美。我必赐他们永远的名，不能剪除。"
+  ],
+  "Isaiah 58:3": [
+   "‘Why have we fasted,’ they say, ‘and you don’t see? Why have we afflicted our soul, and you don’t notice?’ “Behold, in the day of your fast you find pleasure, and oppress all your laborers.",
+   "他们说：我们禁食，你为何不看见呢？我们刻苦己心，你为何不理会呢？看哪，你们禁食的日子仍求利益，勒逼人为你们做苦工。"
+  ],
+  "Isaiah 58:4": [
+   "Behold, you fast for strife and contention, and to strike with the fist of wickedness. You don’t fast today so as to make your voice to be heard on high.",
+   "你们禁食，却互相争竞，以凶恶的拳头打人。你们今日禁食，不得使你们的声音听闻于上。"
+  ],
+  "Isaiah 58:5": [
+   "Is this the fast that I have chosen? A day for a man to humble his soul? Is it to bow down his head like a reed, and to spread sackcloth and ashes under himself? Will you call this a fast, and an acceptable day to Yahweh?",
+   "这样禁食岂是我所拣选、使人刻苦己心的日子吗？岂是叫人垂头像苇子，用麻布和炉灰铺在他以下吗？你这可称为禁食、为耶和华所悦纳的日子吗？"
   ],
   "Isaiah 58:6": [
    "“Isn’t this the fast that I have chosen: to release the bonds of wickedness, to undo the straps of the yoke, to let the oppressed go free, and that you break every yoke?",
@@ -7905,33 +7917,9 @@
    "But he answered, “It is written, ‘Man shall not live by bread alone, but by every word that proceeds out of God’s mouth.’ ”",
    "耶稣却回答说：「经上记着说：人活着，不是单靠食物，乃是靠神口里所出的一切话。」"
   ],
-  "Matthew 4:5": [
-   "Then the devil took him into the holy city. He set him on the pinnacle of the temple,",
-   "魔鬼就带他进了圣城，叫他站在殿顶（顶：原文是翅）上，"
-  ],
-  "Matthew 4:6": [
-   "and said to him, “If you are the Son of God, throw yourself down, for it is written, ‘He will command his angels concerning you,’ and, ‘On their hands they will bear you up, so that you don’t dash your foot against a stone.’ ”",
-   "对他说：「你若是神的儿子，可以跳下去，因为经上记着说：主要为你吩咐他的使者用手托着你，免得你的脚碰在石头上。」"
-  ],
   "Matthew 4:7": [
    "Jesus said to him, “Again, it is written, ‘You shall not test the Lord, your God.’ ”",
    "耶稣对他说：「经上又记着说：『不可试探主─你的神。』」"
-  ],
-  "Matthew 4:8": [
-   "Again, the devil took him to an exceedingly high mountain, and showed him all the kingdoms of the world, and their glory.",
-   "魔鬼又带他上了一座最高的山，将世上的万国与万国的荣华都指给他看，"
-  ],
-  "Matthew 4:9": [
-   "He said to him, “I will give you all of these things, if you will fall down and worship me.”",
-   "对他说：「你若俯伏拜我，我就把这一切都赐给你。」"
-  ],
-  "Matthew 4:10": [
-   "Then Jesus said to him, “Get behind me, Satan! For it is written, ‘You shall worship the Lord your God, and you shall serve him only.’ ”",
-   "耶稣说：「撒但（就是抵挡的意思，乃魔鬼的别名），退去吧！因为经上记着说：当拜主－你的神，单要事奉他。」"
-  ],
-  "Matthew 4:11": [
-   "Then the devil left him, and behold, angels came and served him.",
-   "于是，魔鬼离了耶稣，有天使来伺候他。"
   ],
   "Matthew 4:13": [
    "Leaving Nazareth, he came and lived in Capernaum, which is by the sea, in the region of Zebulun and Naphtali,",
@@ -8301,6 +8289,10 @@
    "But you go and learn what this means: ‘I desire mercy, and not sacrifice,’ for I came not to call the righteous, but sinners to repentance.”",
    "经上说：『我喜爱怜恤，不喜爱祭祀。』这句话的意思，你们且去揣摩。我来本不是召义人，乃是召罪人。」"
   ],
+  "Matthew 9:14": [
+   "Then John’s disciples came to him, saying, “Why do we and the Pharisees fast often, but your disciples don’t fast?”",
+   "那时，约翰的门徒来见耶稣，说：「我们和法利赛人常常禁食，你的门徒倒不禁食，这是为什么呢？」"
+  ],
   "Matthew 9:15": [
    "Jesus said to them, “Can the friends of the bridegroom mourn, as long as the bridegroom is with them? But the days will come when the bridegroom will be taken away from them, and then they will fast.",
    "耶稣对他们说：「新郎和陪伴之人同在的时候，陪伴之人岂能哀恸呢？但日子将到，新郎要离开他们，那时候他们就要禁食。"
@@ -8556,10 +8548,6 @@
   "Matthew 14:16": [
    "But Jesus said to them, “They don’t need to go away. You give them something to eat.”",
    "耶稣说：「不用他们去，你们给他们吃吧！」"
-  ],
-  "Matthew 14:19": [
-   "He commanded the multitudes to sit down on the grass; and he took the five loaves and the two fish, and looking up to heaven, he blessed, broke and gave the loaves to the disciples, and the disciples gave to the multitudes.",
-   "于是吩咐众人坐在草地上，就拿着这五个饼，两条鱼，望着天祝福，擘开饼，递给门徒，门徒又递给众人。"
   ],
   "Matthew 14:23": [
    "After he had sent the multitudes away, he went up into the mountain by himself to pray. When evening had come, he was there alone.",
@@ -9841,6 +9829,10 @@
    "When they had sung a hymn, they went out to the Mount of Olives.",
    "他们唱了诗，就出来，往橄榄山去。"
   ],
+  "Mark 14:33": [
+   "He took with him Peter, James, and John, and began to be greatly troubled and distressed.",
+   "于是带着彼得、雅各、约翰同去，就惊恐起来，极其难过，"
+  ],
   "Mark 14:36": [
    "He said, “Abba, Father, all things are possible to you. Please remove this cup from me. However, not what I desire, but what you desire.”",
    "他说：「阿爸！父啊！在你凡事都能；求你将这杯撤去。然而，不要从我的意思，只要从你的意思。」"
@@ -10533,6 +10525,10 @@
    "When he finished praying in a certain place, one of his disciples said to him, “Lord, teach us to pray, just as John also taught his disciples.”",
    "耶稣在一个地方祷告；祷告完了，有个门徒对他说：「求主教导我们祷告，像约翰教导他的门徒。」"
   ],
+  "Luke 11:4": [
+   "Forgive us our sins, for we ourselves also forgive everyone who is indebted to us. Bring us not into temptation, but deliver us from the evil one.’ ”",
+   "赦免我们的罪，因为我们也赦免凡亏欠我们的人。不叫我们遇见试探；救我们脱离凶恶（有古卷没有末句）。」"
+  ],
   "Luke 11:7": [
    "and he from within will answer and say, ‘Don’t bother me. The door is now shut, and my children are with me in bed. I can’t get up and give it to you’?",
    "那人在里面回答说：『不要搅扰我，门已经关闭，孩子们也同我在床上了，我不能起来给你。』"
@@ -10788,10 +10784,6 @@
   "Luke 17:14": [
    "When he saw them, he said to them, “Go and show yourselves to the priests.” As they went, they were cleansed.",
    "耶稣看见，就对他们说：「你们去把身体给祭司察看。」他们去的时候就洁净了。"
-  ],
-  "Luke 17:15": [
-   "One of them, when he saw that he was healed, turned back, glorifying God with a loud voice.",
-   "内中有一个见自己已经好了，就回来大声归荣耀与神，"
   ],
   "Luke 17:16": [
    "He fell on his face at Jesus’ feet, giving him thanks; and he was a Samaritan.",
@@ -11357,10 +11349,6 @@
    "But Jesus answered them, “My Father is still working, so I am working, too.”",
    "耶稣就对他们说：「我父做事直到如今，我也做事。」"
   ],
-  "John 5:22": [
-   "For the Father judges no one, but he has given all judgment to the Son,",
-   "父不审判什么人，乃将审判的事全交与子，"
-  ],
   "John 5:24": [
    "“Most certainly I tell you, he who hears my word and believes him who sent me has eternal life, and doesn’t come into judgment, but has passed out of death into life.",
    "我实实在在地告诉你们，那听我话、又信差我来者的，就有永生；不至于定罪，是已经出死入生了。"
@@ -11809,10 +11797,6 @@
    "In my Father’s house are many homes. If it weren’t so, I would have told you. I am going to prepare a place for you.",
    "在我父的家里有许多住处；若是没有，我就早已告诉你们了。我去原是为你们预备地方去。"
   ],
-  "John 14:3": [
-   "If I go and prepare a place for you, I will come again, and will receive you to myself; that where I am, you may be there also.",
-   "我若去为你们预备了地方，就必再来接你们到我那里去，我在哪里，叫你们也在那里。"
-  ],
   "John 14:6": [
    "Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through me.",
    "耶稣说：「我就是道路、真理、生命；若不借着我，没有人能到父那里去。"
@@ -11832,6 +11816,10 @@
   "John 14:17": [
    "the Spirit of truth, whom the world can’t receive; for it doesn’t see him and doesn’t know him. You know him, for he lives with you, and will be in you.",
    "就是真理的圣灵，乃世人不能接受的；因为不见他，也不认识他。你们却认识他，因他常与你们同在，也要在你们里面。"
+  ],
+  "John 14:18": [
+   "I will not leave you orphans. I will come to you.",
+   "我不撇下你们为孤儿，我必到你们这里来。"
   ],
   "John 14:26": [
    "But the Counselor, the Holy Spirit, whom the Father will send in my name, will teach you all things, and will remind you of all that I said to you.",
@@ -12192,6 +12180,10 @@
   "Acts 1:4": [
    "Being assembled together with them, he commanded them, “Don’t depart from Jerusalem, but wait for the promise of the Father, which you heard from me.",
    "耶稣和他们聚集的时候，嘱咐他们说：「不要离开耶路撒冷，要等候父所应许的，就是你们听见我说过的。"
+  ],
+  "Acts 1:7": [
+   "He said to them, “It isn’t for you to know times or seasons which the Father has set within his own authority.",
+   "耶稣对他们说：「父凭着自己的权柄所定的时候、日期，不是你们可以知道的。"
   ],
   "Acts 1:8": [
    "But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.”",
@@ -14705,6 +14697,10 @@
    "Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.",
    "若有人在基督里，他就是新造的人，旧事已过，都变成新的了。"
   ],
+  "II Corinthians 5:18": [
+   "But all things are of God, who reconciled us to himself through Jesus Christ, and gave to us the ministry of reconciliation;",
+   "一切都是出于神；他借着基督使我们与他和好，又将劝人与他和好的职分赐给我们。"
+  ],
   "II Corinthians 5:19": [
    "namely, that God was in Christ reconciling the world to himself, not reckoning to them their trespasses, and having committed to us the word of reconciliation.",
    "这就是神在基督里，叫世人与自己和好，不将他们的过犯归到他们身上，并且将这和好的道理托付了我们。"
@@ -14736,6 +14732,10 @@
   "II Corinthians 7:6": [
    "Nevertheless, he who comforts the lowly, God, comforted us by the coming of Titus,",
    "但那安慰丧气之人的神借着提多来安慰了我们；"
+  ],
+  "II Corinthians 7:9": [
+   "I now rejoice, not that you were grieved, but that you were grieved to repentance. For you were grieved in a godly way, that you might suffer loss by us in nothing.",
+   "如今我欢喜，不是因你们忧愁，是因你们从忧愁中生出懊悔来。你们依着神的意思忧愁，凡事就不至于因我们受亏损了。"
   ],
   "II Corinthians 7:10": [
    "For godly sorrow produces repentance to salvation, which brings no regret. But the sorrow of the world produces death.",
@@ -16384,10 +16384,6 @@
   "II Timothy 3:17": [
    "that each person who belongs to God may be complete, thoroughly equipped for every good work.",
    "叫属神的人得以完全，预备行各样的善事。"
-  ],
-  "II Timothy 4:1": [
-   "I command you therefore before God and the Lord Jesus Christ, who will judge the living and the dead at his appearing and his Kingdom:",
-   "我在神面前，并在将来审判活人死人的基督耶稣面前，凭着他的显现和他的国度嘱咐你："
   ],
   "II Timothy 4:2": [
    "preach the word; be urgent in season and out of season; reprove, rebuke, and exhort with all patience and teaching.",
