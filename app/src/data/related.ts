@@ -2535,7 +2535,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   'curious/103-jairus-and-the-woman': [
     { id: 'new/72-when-you-are-ill', reason: { zh: '相关一课 · 生病的时候：祷告，也看医生', en: "Related lesson · When you are ill: pray, and see a doctor" } },
     { id: 'new/50-grief', reason: { zh: '相关一课 · 失去亲人的时候', en: "Related lesson · When someone you love dies" } },
-    { id: 'curious/119-the-paralysed-man', reason: { zh: '接着读 · 从房顶缒下来的瘫子：朋友的信心和赦罪的权柄', en: "Next · The paralysed man let down through the roof: friends' faith and the authority to forgive" } },
+    { id: 'curious/119-the-paralysed-man', reason: { zh: '接着读 · 从房顶缒下来的瘫痪的人：“他们的信心”和赦罪的权柄', en: "Next · Let down through the roof: “their faith” and the authority to forgive" } },
   ],
   'curious/104-walking-on-the-water': [
     { id: 'new/78-short-prayers', reason: { zh: '动手做 · 简短的祷告：“主啊，救我！”', en: "Try it · Short prayers: “Lord, save me!”" } },
@@ -3280,7 +3280,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'deeper/244-weddings-in-the-bible', reason: { zh: '背景 · 圣经里的婚礼：许配、七日筵席和半夜迎接新郎', en: "Background · Weddings in the Bible: betrothal, seven-day feasts, and meeting the bridegroom at midnight" } },
     { id: 'deeper/172-the-vine-thread', reason: { zh: '读深一点 · 葡萄树的主线：从“葡萄园之歌”到“我是真葡萄树”', en: "Going deeper · The vine thread: from “the song of the vineyard” to “I am the true vine”" } },
     { id: 'deeper/26-guide-john', reason: { zh: '读深一点 · 逐卷导读：约翰福音', en: "Going deeper · Book guide: John" } },
-    { id: 'curious/124-cleansing-the-temple', reason: { zh: '接着读 · 耶稣洁净圣殿：不要将我父的殿当作买卖的地方', en: "Next · Jesus clears the temple: don't make my Father's house a marketplace" } },
+    { id: 'curious/124-cleansing-the-temple', reason: { zh: '接着读 · 耶稣清理圣殿：不要将我父的殿当作买卖的地方', en: "Next · Jesus clears the temple: don't make my Father's house a marketplace" } },
   ],
   'curious/119-the-paralysed-man': [
     { id: 'deeper/192-houses-in-the-bible', reason: { zh: '背景 · 圣经里的房子：房顶、楼房和院子', en: "Background · Houses in the Bible: roofs, upper rooms, and courtyards" } },
@@ -5268,7 +5268,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/517-luke-5': [
     { id: 'curious/27-peter', reason: { zh: '相关一课 · 彼得：跌倒又被挽回的门徒', en: "Related lesson · Peter: the disciple who fell and was restored" } },
-    { id: 'curious/119-the-paralysed-man', reason: { zh: '相关一课 · 从房顶缒下来的瘫子：朋友的信心和赦罪的权柄', en: "Related lesson · The paralysed man let down through the roof: friends' faith and the authority to forgive" } },
+    { id: 'curious/119-the-paralysed-man', reason: { zh: '相关一课 · 从房顶缒下来的瘫痪的人：“他们的信心”和赦罪的权柄', en: "Related lesson · Let down through the roof: “their faith” and the authority to forgive" } },
     { id: 'deeper/245-tax-collectors', reason: { zh: '背景 · 税吏：被看作罪人的同胞', en: "Background · Tax collectors: neighbours counted as sinners" } },
     { id: 'deeper/532-luke-7', reason: { zh: '接着读 · 读路加福音 7 章：百夫长的信心，拿因城的寡妇，用眼泪湿脚的女人', en: "Next · Reading Luke 7: the centurion's faith, the widow of Nain, the woman who wet his feet with tears" } },
   ],

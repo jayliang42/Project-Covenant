@@ -3,103 +3,112 @@ title:
   zh: "登山宝训：一段一段读马太福音 5–7 章"
   en: "The Sermon on the Mount: reading Matthew 5–7 section by section"
 summary:
-  zh: "一段一段读马太福音 5–7 章的登山宝训：八福、盐和光、爱仇敌、不要忧虑、两种盖房子的人。也介绍历史上的几种读法。"
-  en: "A section-by-section reading of the Sermon on the Mount in Matthew 5–7: the Beatitudes, salt and light, loving enemies, not worrying, and two builders. Also surveys historic readings."
+  zh: "登山宝训是耶稣在山上的一大段教导，记在马太福音 5–7 章。这一课按先后读其中几段：谁有福，怎样待人，怎样祷告。"
+  en: "The Sermon on the Mount is a long teaching of Jesus in Matthew 5–7. This lesson reads parts of it in order: who is blessed, how to treat people, and how to pray."
 unit: jesus-works
 order: 2
-minutes: 9
+minutes: 7
 status: published
 review: checked
 art: mount-teaching
+steps: true
+figures: [{ id: sermon-parts, section: 1 }]
 scripture:
-  - ref: 马太福音 5:3
-    refEn: Matthew 5:3
+  - ref: 马太福音 5:1-2
+    refEn: Matthew 5:1-2
     text:
-      zh: "虚心的人有福了！因为天国是他们的。"
-      en: "“Blessed are the poor in spirit, for theirs is the Kingdom of Heaven."
-  - ref: 马太福音 7:24
-    refEn: Matthew 7:24
+      zh: "耶稣看见这许多的人，就上了山，既已坐下，门徒到他跟前来，他就开口教训他们，说："
+      en: "Seeing the multitudes, he went up onto the mountain. When he had sat down, his disciples came to him. He opened his mouth and taught them, saying,"
+  - ref: 马太福音 5:17
+    refEn: Matthew 5:17
     text:
-      zh: "“所以，凡听见我这话就去行的，好比一个聪明人，把房子盖在磐石上；"
-      en: "“Everyone therefore who hears these words of mine, and does them, I will liken him to a wise man, who built his house on a rock."
+      zh: "莫想我来要废掉律法和先知。我来不是要废掉，乃是要成全。"
+      en: "Don’t think that I came to destroy the law or the prophets. I didn’t come to destroy, but to fulfill."
 reflect:
-  - { zh: "八福里哪一句最让你意外？为什么？", en: "Which of the Beatitudes surprises you most, and why?" }
+  - { zh: "耶稣说有福的那些人里，哪一种最让你意外？为什么？", en: "Of the people Jesus called blessed, who surprises you most, and why?" }
   - { zh: "耶稣说“你的财宝在哪里，你的心也在那里”。你的时间和金钱大多花在哪里？", en: "Jesus said, “Where your treasure is, there your heart will be also.” Where do most of your time and money go?" }
 check:
-  - q: { zh: "耶稣怎样说他和旧约律法的关系？", en: "How did Jesus describe his relationship to the Old Testament law?" }
+  - type: match
+    q: { zh: "登山宝训一开头，耶稣说几种人有福，每一种都有一个应许。请把人和应许配起来（太 5:4-9）。", en: "At the start of the Sermon on the Mount, Jesus calls several kinds of people blessed and gives each a promise. Match the people with the promise (Matthew 5:4-9)." }
+    section: 1
+    pairs:
+      - { left: { zh: "哀恸的人", en: "Those who mourn" }, right: { zh: "必得安慰", en: "will be comforted" } }
+      - { left: { zh: "饥渴慕义的人", en: "Those who hunger and thirst for righteousness" }, right: { zh: "必得饱足", en: "will be filled" } }
+      - { left: { zh: "怜恤人的人", en: "The merciful" }, right: { zh: "必蒙怜恤", en: "will obtain mercy" } }
+      - { left: { zh: "使人和睦的人", en: "The peacemakers" }, right: { zh: "必称为神的儿子", en: "will be called children of God" } }
+    explain: { zh: "见马太福音 5:4、5:6、5:7 和 5:9。有几个应许正好回应这些人的处境：哀恸的得安慰，饥渴的得饱足。", en: "See Matthew 5:4, 5:6, 5:7 and 5:9. Several promises answer the need itself: those who mourn are comforted, and those who hunger are filled." }
+  - q: { zh: "耶稣在登山宝训里说，有人在祭坛前献礼物，忽然想起弟兄向他怀怨。这个人应该先做什么（太 5:23-24）？", en: "In the Sermon on the Mount, Jesus speaks of someone who is offering a gift at the altar and remembers that a brother has something against him. What should he do first (Matthew 5:23-24)?" }
+    section: 2
     options:
-      - { zh: "他来是要废掉律法", en: "He came to destroy the law" }
-      - { zh: "他来是要成全律法", en: "He came to fulfill the law" }
-      - { zh: "律法只在圣殿时代有效", en: "The law was valid only while the temple stood" }
+      - { zh: "先把礼物献完，再去找弟兄", en: "Finish the offering, then go to the brother" }
+      - { zh: "先去同弟兄和好，再来献礼物", en: "Be reconciled first, then offer the gift" }
+      - { zh: "多献一份礼物，算作给弟兄的", en: "Offer a second gift on the brother's behalf" }
     answer: 1
-    explain: { zh: "见马太福音 5:17。接着他用“你们听见有话说……只是我告诉你们”的方式，把诫命读进人的心里。", en: "See Matthew 5:17. He then used the pattern “You have heard that it was said ... But I tell you” to take the commandments into the heart." }
-  - q: { zh: "登山宝训结尾的比喻，强调的是什么？", en: "What does the parable at the end of the Sermon emphasize?" }
+    explain: { zh: "耶稣说，把礼物留在坛前，“先去同弟兄和好，然后来献礼物”（太 5:24）。他没有叫人不献礼物，只说了哪一件先做。这话没有叫受伤害的人去找伤害自己的人。", en: "Jesus said to leave the gift at the altar: “First be reconciled to your brother, and then come and offer your gift” (Matthew 5:24). He did not tell the person to give up the offering; he said which comes first. This does not tell a person who is being harmed to go to the one who harms them." }
+  - q: { zh: "登山宝训最后讲两座房子。大雨和大水来了，一座站住了，一座倒塌了。耶稣说，谁好比那个房子没有倒的人（太 7:24-25）？", en: "The Sermon on the Mount ends with two houses. Rain and floods come; one house stands and one falls. Who, says Jesus, is like the man whose house did not fall (Matthew 7:24-25)?" }
+    section: 4
     options:
-      - { zh: "要多读经、多听道", en: "Reading and hearing much" }
-      - { zh: "要谨慎选择老师", en: "Choosing teachers carefully" }
-      - { zh: "听了还要去行", en: "Hearing and also doing" }
-    answer: 2
-    explain: { zh: "见马太福音 7:24-27。听了不去行的人，好比把房子盖在沙土上。", en: "See Matthew 7:24-27. Someone who hears but does not act is like a man who built on sand." }
-  - q: { zh: "耶稣在登山宝训里说门徒是世上的什么？", en: "In the Sermon on the Mount, what did Jesus call his disciples?" }
-    options:
-      - { zh: "盐和光", en: "Salt and light" }
-      - { zh: "王和祭司", en: "Kings and priests" }
-      - { zh: "金和银", en: "Gold and silver" }
+      - { zh: "听了他的话就去行的人", en: "Someone who hears his words and does them" }
+      - { zh: "把他的话都背下来的人", en: "Someone who learns all his words by heart" }
+      - { zh: "从来没有遇到风雨的人", en: "Someone who has never met with a storm" }
     answer: 0
-    explain: { zh: "耶稣说：“你们是世上的盐……你们是世上的光。城造在山上是不能隐藏的”（太 5:13-14）。这一课说，门徒要让别人看见他们的好行为，便将荣耀归给天父。", en: "Jesus said, You are the salt of the earth; you are the light of the world. A city set on a hill cannot be hidden (Matthew 5:13-14). The lesson says disciples are to let others see their good works and give glory to the Father." }
+    explain: { zh: "耶稣说，听见他的话就去行的，好比把房子盖在磐石上的人（太 7:24）。两座房子都遇到了风雨，听的人也都听见了同样的话。", en: "Jesus said that whoever hears his words and does them is like a man who built on rock (Matthew 7:24). The storm came to both houses, and both men had heard the same words." }
 sources:
   - label: { zh: "《施莱特海姆信条》1527（英译，anabaptists.org）", en: "Schleitheim Confession, 1527 (English translation, anabaptists.org)" }
     url: "https://anabaptists.org/history/schleith.html"
     kind: primary
-    supports: { zh: "第 7 条按马太福音 5 章禁止起誓，是照字面遵行登山宝训的一例", en: "Article 7 forbids oaths on the basis of Matthew 5, an example of following the sermon literally" }
+    supports: { zh: "第 7 条说，基督禁止跟从他的人起任何誓", en: "Article 7 says that Christ prohibits all swearing to his followers" }
   - label: { zh: "登山宝训（维基百科）", en: "Sermon on the Mount (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Sermon_on_the_Mount"
+    kind: reference
+    supports: { zh: "重洗派照字面遵行登山宝训；另一种读法认为，耶稣知道这些要求人做不到，要借此叫人悔改、相信福音", en: "Anabaptists apply the sermon literally; another reading holds that Jesus knew its demands were unattainable and meant them to lead to repentance and faith in the gospel" }
 ---
 
-## 在山上的教导 | Teaching on the mountain
+## 坐在山上 | Sitting on the mountain
 
-“耶稣看见这许多的人，就上了山，既已坐下，门徒到他跟前来，他就开口教训他们”（太 5:1-2）。登山宝训占了马太福音 5–7 章，是马太福音里五大段讲论的第一段。路加福音 6 章有一段比较短的相似教导，常被称为“平原宝训”。<br>
-“Seeing the multitudes, he went up onto the mountain. When he had sat down, his disciples came to him. He opened his mouth and taught them” (Matthew 5:1-2). The Sermon on the Mount fills Matthew 5–7 and is the first of the five major discourses in Matthew's Gospel. Luke 6 contains a similar, shorter teaching, often called the Sermon on the Plain.
+马太福音是圣经里讲耶稣一生的四卷书之一。它的第 5 到 7 章是耶稣的一大段教导。耶稣看见许多人，就上了山，坐下来教导门徒（太 5:1-2）。所以这段教导叫“登山宝训”。<br>
+The Gospel of Matthew is one of the four books of the Bible that tell of the life of Jesus. Its chapters 5 to 7 are one long teaching. Jesus saw the crowds, went up a mountain, sat down and taught his disciples (Matthew 5:1-2). That is why it is called the Sermon on the Mount.
 
-## 八福：谁是有福的人 | The Beatitudes: who is blessed
+他先说什么人有福：虚心的、哀恸的、温柔的、饥渴慕义的。他接着说到怜恤人的、清心的、使人和睦的、为义受逼迫的（太 5:3-10）。<br>
+He first said who is blessed: the poor in spirit, those who mourn, the gentle, and those who hunger and thirst for righteousness. He went on to name the merciful, the pure in heart, the peacemakers, and those persecuted for doing right (Matthew 5:3-10).
 
-耶稣一开口，就把人的眼光翻过来：“虚心的人有福了！因为天国是他们的”（太 5:3）；“饥渴慕义的人有福了！因为他们必得饱足”（太 5:6）；“使人和睦的人有福了！因为他们必称为神的儿子”（太 5:9）。耶稣说的有福的人，是知道自己需要神、渴慕义、温柔、怜恤人、为义受逼迫的人。有钱有势并不在这个名单上。<br>
-From his first words Jesus turns expectations upside down: “Blessed are the poor in spirit, for theirs is the Kingdom of Heaven” (Matthew 5:3); “Blessed are those who hunger and thirst after righteousness, for they shall be filled” (Matthew 5:6); “Blessed are the peacemakers, for they shall be called children of God” (Matthew 5:9). The blessed are those who know their need of God, hunger for righteousness, are gentle and merciful, and suffer for doing right; wealth and power do not appear on the list.
+这里的“虚心”是灵里贫穷，知道自己需要神。<br>
+The poor in spirit are people who know that they need God.
 
-## 盐和光 | Salt and light
+## 律法和人的心 | The law and the heart
 
-“你们是世上的盐……你们是世上的光。城造在山上是不能隐藏的”（太 5:13-14）。耶稣的门徒要让别人看见他们的好行为，“便将荣耀归给你们在天上的父”（太 5:16）。<br>
-“You are the salt of the earth ... You are the light of the world. A city located on a hill can't be hidden” (Matthew 5:13-14). Jesus' disciples are meant to be seen; their good works are to be visible so that people “glorify your Father who is in heaven” (Matthew 5:16).
+律法是神借着摩西给以色列人的教导。耶稣说，他来不是要废掉律法（太 5:17）。他接着讲到人的心。<br>
+The law is the teaching that God gave to Israel through Moses. Jesus said that he had not come to destroy the law (Matthew 5:17). He went on to speak about the heart.
 
-## 律法的成全 | The law fulfilled
+律法说：“不可杀人。”耶稣说，向弟兄动怒、骂弟兄的人，也难免受审判（太 5:21-22）。他又教导人怎样对待向自己怀怨的弟兄（太 5:23-24）。律法说：“不可奸淫。”耶稣说，人看见妇女就动淫念，心里就已经犯了奸淫（太 5:27-28）。<br>
+The law says, “You shall not murder.” Jesus said that a person who is angry with a brother or insults him also faces judgment (Matthew 5:21-22). He also taught what to do about a brother who has something against you (Matthew 5:23-24). The law says, “You shall not commit adultery.” Jesus said that a man who looks at a woman with lust has already committed adultery in his heart (Matthew 5:27-28).
 
-“莫想我来要废掉律法和先知。我来不是要废掉，乃是要成全”（太 5:17）。接着耶稣六次说“你们听见有话说……只是我告诉你们”，把诫命读进人的心里：不可杀人，也不可动怒；不可奸淫，也不可动淫念。最难的一句是：“要爱你们的仇敌，为那逼迫你们的祷告”（太 5:44）。<br>
-“Don't think that I came to destroy the law or the prophets. I didn't come to destroy, but to fulfill” (Matthew 5:17). Then six times Jesus says, “You have heard that it was said ... But I tell you,” taking the commandments into the heart: “do not murder” reaches to anger, and “do not commit adultery” reaches to lustful looking. Hardest of all: “Love your enemies ... and pray for those who mistreat you and persecute you” (Matthew 5:44).
+他接着说，“若不是为淫乱的缘故”，丈夫不可休妻（太 5:31-32）。这是一段很难的话，各教会照它去行的方式不一样。它没有说，受伤害的人必须留在伤害自己的人身边。离过婚的人可以和信任的人谈一谈。<br>
+Next he said that a husband must not divorce his wife, “except for the cause of sexual immorality” (Matthew 5:31-32). This is a hard saying, and churches apply it in different ways. It does not say that a person who is being harmed must stay with the one who harms them. If you are divorced, you can talk with someone you trust.
 
-## 在暗中行善 | Doing good in secret
+## 另一边脸和仇敌 | The other cheek and the enemy
 
-“你们要小心，不可将善事行在人的面前，故意叫他们看见”（太 6:1）。施舍、祷告、禁食，都是做给在暗中察看的天父看的。主祷文就在这一段里（太 6:9-13）。<br>
-“Be careful that you don't do your charitable giving before men, to be seen by them” (Matthew 6:1). Giving, prayer, and fasting are done for the Father, who sees in secret, rather than for an audience. The Lord's Prayer appears in this section (Matthew 6:9-13).
+这一课的话没有叫任何人留在危险里。如果家里或别处有人伤害你、控制你或威胁你，这不是你的错。可以告诉信任的人，或打求助热线，一起想一个安全的办法。现在就有危险的话，请马上打报警电话。<br>
+The words in this lesson do not tell anyone to stay in danger. If someone at home or elsewhere is hurting, controlling or threatening you, it is not your fault. Talk with someone you trust, or call a helpline, about a safe way forward. If you are in danger now, call the emergency number at once.
 
-## 财宝和忧虑 | Treasure and worry
+耶稣说：“有人打你的右脸，连左脸也转过来由他打”（太 5:39）。他在讲不以牙还牙（太 5:38）。律法也说，不可报仇（利 19:18）。<br>
+Jesus said, “Whoever strikes you on your right cheek, turn to him the other also” (Matthew 5:39). He was speaking about not taking an eye for an eye (Matthew 5:38). The law, too, says not to take vengeance (Leviticus 19:18).
 
-“不要为自己积攒财宝在地上……因为你的财宝在哪里，你的心也在那里”（太 6:19-21）。耶稣又说，不要为吃什么、穿什么忧虑，天父知道你们需要这一切。“你们要先求他的国和他的义，这些东西都要加给你们了”（太 6:33）。<br>
-“Don't lay up treasures for yourselves on the earth ... for where your treasure is, there your heart will be also” (Matthew 6:19-21). Jesus also said not to worry about what to eat or wear, because the Father knows we need these things. “Seek first God's Kingdom, and his righteousness; and all these things will be given to you as well” (Matthew 6:33).
+他又说，要爱仇敌，为逼迫你们的人祷告（太 5:44）。律法里也有这样的例子：看见仇敌的牛走失了，要牵回去还给他（出 23:4）。<br>
+He also said to love your enemies and pray for those who persecute you (Matthew 5:44). The law has an example of this: if you find your enemy's ox astray, bring it back to him (Exodus 23:4).
 
-## 论断和金律 | Judging and the Golden Rule
+## 在暗中的父 | The Father who is in secret
 
-“你们不要论断人，免得你们被论断”（太 7:1）。耶稣说，先去掉自己眼中的梁木，才能看清楚去掉弟兄眼中的刺。接着是常被称为“金律”的一句：“无论何事，你们愿意人怎样待你们，你们也要怎样待人，因为这就是律法和先知的道理”（太 7:12）。<br>
-“Don't judge, so that you won't be judged” (Matthew 7:1). Jesus said to take the plank out of your own eye first, and then you will see clearly to remove the speck from your brother's eye. Then comes the line often called the Golden Rule: “Whatever you desire for men to do to you, you shall also do to them; for this is the law and the prophets” (Matthew 7:12).
+耶稣说，施舍、祷告、禁食的时候，不要故意叫人看见，因为天父在暗中也看得见（太 6:1-18）。他又教门徒一段祷告，开头是：“我们在天上的父”（太 6:9）。<br>
+Jesus said not to give, pray or fast in order to be seen by people, for the Father sees what is done in secret (Matthew 6:1-18). He also taught his disciples a prayer that begins, “Our Father in heaven” (Matthew 6:9).
 
-## 两种盖房子的人 | Two builders
+他叫门徒不要为吃什么、穿什么忧虑，因为天父知道他们需要这些（太 6:31-32）。焦虑成了病，可以去看医生。这段话没有说不可以。<br>
+He told his disciples not to be anxious about what they would eat or wear, because the Father knows that they need these things (Matthew 6:31-32). If anxiety becomes an illness, you can see a doctor. Nothing in these words forbids it.
 
-最后，耶稣说：“凡听见我这话就去行的，好比一个聪明人，把房子盖在磐石上”（太 7:24）。雨淋、水冲、风吹，房子总不倒塌。听了不去行的，好比把房子盖在沙土上。“耶稣讲完了这些话，众人都希奇他的教训；因为他教训他们，正像有权柄的人，不像他们的文士”（太 7:28-29）。<br>
-Finally Jesus said, “Everyone therefore who hears these words of mine, and does them, I will liken him to a wise man, who built his house on a rock” (Matthew 7:24). Rain, floods, and wind could not bring it down. Someone who hears but does not act is like a man who built on sand. “When Jesus had finished saying these things, the multitudes were astonished at his teaching, for he taught them with authority, and not like the scribes” (Matthew 7:28-29).
+## 两座房子 | Two houses
 
-## 历史上的几种读法 | Ways it has been read
+最后，耶稣讲了两个盖房子的人。听了他的话就去行的，好比把房子盖在磐石上。听了不去行的，好比把房子盖在沙土上（太 7:24-27）。众人都希奇他的教训（太 7:28）。<br>
+At the end Jesus spoke of two builders. Someone who hears his words and does them is like a man who built on rock. Someone who hears and does not do them is like a man who built on sand (Matthew 7:24-27). The crowds were astonished at his teaching (Matthew 7:28).
 
-登山宝训的要求很高，历史上有几种不同的读法。重洗派等传统主张照字面去行。常和路德联系在一起的一种读法认为，这些要求是人做不到的，作用是让人看见自己需要恩典。施韦泽（Albert Schweitzer）提出“过渡时期伦理”的说法，认为耶稣以为世界很快就要结束。另一种读法也和路德的神学有关，认为它只适用于属灵的领域，在世俗的责任上可能需要妥协。托尔斯泰、甘地等不同背景的思想家也很欣赏这段教导。<br>
-Because its demands are so high, the sermon has been read in several ways. Anabaptists and others hold that it should be followed literally. A reading usually linked with Luther sees its demands as impossible to fulfil, serving to show people their need of grace. Albert Schweitzer popularized the idea of an “interim ethic,” suggesting Jesus expected the world to end soon. Another reading, also linked with Luther's theology, applies it only to the spiritual realm, while secular duties may require compromise. Thinkers from very different backgrounds, such as Leo Tolstoy and Mahatma Gandhi, admired its message.
-
-不论哪一种读法，登山宝训都描绘了天国子民的样子。读的时候，可以一次只读一小段，问自己：这一段在我身上会是什么样子？<br>
-Whichever reading one takes, the sermon portrays what citizens of the kingdom look like. Read a short section at a time and ask: what would this look like in my life?
+这些话很难做到，基督徒的读法也不一样。有一派基督徒叫重洗派，照字面去行。比如耶稣说：“什么誓都不可起”（太 5:34）。他们的一份信条写于 1527 年，其中说基督禁止跟从他的人起誓。也有人认为，耶稣知道人做不到，他要借着这些话叫人悔改，相信福音。<br>
+These words are hard to live by, and Christians have read them in different ways. One group of Christians, the Anabaptists, follow them literally. For example, Jesus said, “don't swear at all” (Matthew 5:34). One of their confessions, written in 1527, says that Christ forbids his followers to swear oaths. Others think that Jesus knew people could not do all this, and that he spoke these words to lead them to repent and believe the gospel.
