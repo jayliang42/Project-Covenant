@@ -65,12 +65,21 @@ check:
       - { zh: "立刻请他作他们的首领", en: "They at once make him their leader" }
     answer: 0
     explain: { zh: "他们听说从前逼迫他们的现在传扬真道，就为他的缘故归荣耀给神。", en: "Hearing that their former persecutor now preaches the faith, they glorify God because of him." }
+sources:
+  - label: { zh: "加拉太（Bible Gateway《圣经百科》）", en: "Galatia (Encyclopedia of the Bible, Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Galatia"
+    kind: reference
+    supports: { zh: "加拉太在小亚细亚内陆高原", en: "Galatia on the inner plateau of Asia Minor" }
+  - label: { zh: "加拉太书导论（新美国圣经，梵蒂冈网站）", en: "Introduction to Galatians (New American Bible, Vatican website)" }
+    url: "https://www.vatican.va/archive/ENG0839/__P100.HTM"
+    kind: reference
+    supports: { zh: "收信人是保罗所带领信主的人；对手贬低保罗的权柄，说他没有受过耶稣亲自的教导", en: "The recipients were Paul's converts; his opponents undermined his authority and said he had not been trained by Jesus himself" }
 ---
 
 ## 问安（1–5 节） | Greeting (verses 1–5)
 
-保罗在问安里就把全信的两件大事说了。头一件是他使徒的身份：不是由于人，也不是借着人，乃是借着耶稣基督，与叫他从死里复活的父神（1 节）。加拉太有人说他的使徒职分是二手的，他一开口就先回答了。第二件是福音的内容：基督照父神的旨意，为我们的罪舍己，要救我们脱离这罪恶的世代（4 节）。救人的是基督的舍己，人在这上面加不了什么。罗马书、哥林多前书等信在问安之后有一段为收信人感谢神的话，这封信没有。<br>
-Already in the greeting Paul states the two great matters of the whole letter. The first is his standing as an apostle: it comes through Jesus Christ and God the Father, who raised him from the dead, and neither from men nor through man (verse 1). Some in Galatia say his apostleship is secondhand, and he answers this with his first breath. The second is the content of the gospel: Christ gave himself for our sins, that he might deliver us out of this present evil age, according to the will of our God and Father (verse 4). What saves is Christ's giving of himself, and people can add nothing to it. In Romans, 1 Corinthians and other letters the greeting is followed by thanks to God for the recipients, and this letter has none.
+保罗在问安里就把全信的两件大事说了。头一件是他使徒的身份：不是由于人，也不是借着人，乃是借着耶稣基督，与叫他从死里复活的父神（1 节）。很可能加拉太有人说他的使徒职分是二手的，他一开口就先说明了这一点。第二件是福音的内容：基督照父神的旨意，为我们的罪舍己，要救我们脱离这罪恶的世代（4 节）。救人的是基督的舍己，人在这上面加不了什么。罗马书、哥林多前书等信在问安之后有一段为收信人感谢神的话，这封信没有。<br>
+Already in the greeting Paul states the two great matters of the whole letter. The first is his standing as an apostle: it comes through Jesus Christ and God the Father, who raised him from the dead, and neither from men nor through man (verse 1). Some in Galatia were probably saying that his apostleship was secondhand, and he speaks to this at once. The second is the content of the gospel: Christ gave himself for our sins, that he might deliver us out of this present evil age, according to the will of our God and Father (verse 4). What saves is Christ's giving of himself, and people can add nothing to it. In Romans, 1 Corinthians and other letters the greeting is followed by thanks to God for the recipients, and this letter has none.
 
 ## 没有别的福音（6–10 节） | No other gospel (verses 6–10)
 

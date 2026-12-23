@@ -60,11 +60,11 @@ sources:
   - label: { zh: "腓立比书（《圣经百科全书》，Bible Gateway）", en: "Letter to the Philippians (Encyclopedia of the Bible, Bible Gateway)" }
     url: "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Letter-Philippians"
     kind: reference
-    supports: { zh: "马其顿省的第一间教会；罗马、该撒利亚、以弗所三种看法和年代；三封信合成的看法和反对的理由；2:5-11 可能是早期颂歌", en: "The first church in the province of Macedonia; the Rome, Caesarea and Ephesus views, with dates; the three-letter view and the case against it; 2:5-11 as a possible early hymn" }
+    supports: { zh: "马其顿省的第一间教会；罗马、凯撒利亚、以弗所三种看法和年代；三封信合成的看法和反对的理由；2:5-11 可能是早期颂歌", en: "The first church in the province of Macedonia; the Rome, Caesarea and Ephesus views, with dates; the three-letter view and the case against it; 2:5-11 as a possible early hymn" }
   - label: { zh: "腓立比书（《新天主教百科全书》）", en: "Philippians, Epistle to the (New Catholic Encyclopedia)" }
     url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/philippians-epistle"
     kind: reference
-    supports: { zh: "写信地点有罗马、以弗所、该撒利亚、哥林多几种看法，没有定论；没有抄本显示这封信曾经分开", en: "Rome, Ephesus, Caesarea and Corinth have been proposed, with no settled answer; no manuscript shows the letter in separate parts" }
+    supports: { zh: "写信地点有罗马、以弗所、凯撒利亚、哥林多几种看法，没有定论；没有抄本显示这封信曾经分开", en: "Rome, Ephesus, Caesarea and Corinth have been proposed, with no settled answer; no manuscript shows the letter in separate parts" }
 ---
 
 ## 腓立比城和教会 | The city and the church
@@ -84,7 +84,7 @@ Paul was in prison when he wrote (Philippians 1:13), but he does not say where. 
   **Rome**: the traditional view, in the early 60s AD. The letter mentions “the whole palace guard” (Philippians 1:13) and “those who are of Caesar's household” (Philippians 4:22).
 - **以弗所**：不少学者支持，时间约在主后 54–57 年。以弗所离腓立比比较近，信里提到的几次来回容易安排。<br>
   **Ephesus**: supported by a good number of scholars, about AD 54–57. Ephesus was fairly close to Philippi, which makes the several journeys mentioned in the letter easier to fit.
-- **该撒利亚**：保罗曾被关在那里（徒 23:35），但今天支持的人不多。也有人提出哥林多。<br>
+- **凯撒利亚**：保罗曾被关在那里（徒 23:35），但今天支持的人不多。也有人提出哥林多。<br>
   **Caesarea**: Paul was held there (Acts 23:35), but few support this view today. Some have also suggested Corinth.
 
 也有学者认为现在的腓立比书是由保罗写给腓立比人的三封短信合成的，因为 3:1 和 3:2 之间语气转得很突然。主张全书一体的人认为，保罗可能是在写信中途被打断，或听到了新的消息。现在没有抄本显示这封信曾经分成几封。<br>

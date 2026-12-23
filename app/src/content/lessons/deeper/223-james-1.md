@@ -22,7 +22,7 @@ scripture:
     text:
       zh: "我亲爱的弟兄们，这是你们所知道的。但你们各人要快快地听，慢慢地说，慢慢地动怒，因为人的怒气并不成就神的义。"
       en: "So, then, my beloved brothers, let every man be swift to hear, slow to speak, and slow to anger; for the anger of man doesn’t produce the righteousness of God."
-before: { zh: "雅各书写给“散住十二个支派之人”，很可能是分散各地的犹太信徒。传统认为作者是耶稣的兄弟雅各，耶路撒冷教会的带领者。这封信很像旧约的箴言，一段接一段，讲的多是实际的生活。第 1 章有四段：1–8 节试炼和智慧，9–18 节贫富、试探和神的恩赐，19–25 节听道和行道，26–27 节清洁的虔诚。读的时候留意“完全”这个词。", en: "James writes to “the twelve tribes which are in the Dispersion,” probably Jewish believers scattered abroad. Tradition holds that the author was James the brother of Jesus, leader of the Jerusalem church. The letter resembles Proverbs, moving from topic to topic and dealing mostly with practical life. Chapter 1 has four parts: trials and wisdom in verses 1–8, rich and poor, temptation, and God's gifts in verses 9–18, hearing and doing in verses 19–25, and pure religion in verses 26–27. Watch the word “perfect” or “complete.”" }
+before: { zh: "雅各书写给“散住十二个支派之人”，收信的很可能是分散各地的犹太信徒。教会传统认为作者是主的兄弟雅各，他带领过耶路撒冷的教会；四世纪的优西比乌记下这个说法，也说有人对此有疑问。这封信很像旧约的箴言，一段接一段，讲的多是实际的生活。第 1 章有四段：1–8 节试炼和智慧，9–18 节贫富、试探和神的恩赐，19–25 节听道和行道，26–27 节清洁的虔诚。读的时候留意“成全、完备”（4 节）和“全备”（17、25 节）这几个词。", en: "James writes to “the twelve tribes which are in the Dispersion,” and the readers were probably Jewish believers scattered abroad. Church tradition holds that the author was James the Lord's brother, who led the church in Jerusalem; Eusebius recorded this in the fourth century and added that some doubted it. The letter resembles Proverbs, moving from topic to topic and dealing mostly with practical life. Chapter 1 has four parts: trials and wisdom in verses 1–8, rich and poor, temptation, and God's gifts in verses 9–18, hearing and doing in verses 19–25, and pure religion in verses 26–27. Watch the words “perfect” and “complete” (verses 4, 17, 25)." }
 study:
   observe:
     - { zh: "2–4 节说试炼会带来什么？结果是什么？", en: "What do verses 2–4 say trials produce, and to what end?" }
@@ -36,6 +36,15 @@ study:
 hard:
   q: { zh: "“要以为大喜乐”（2 节）是说遇到苦难要假装高兴吗？", en: "Does “count it all joy” (verse 2) mean pretending to be happy in suffering?" }
   a: { zh: "雅各说“以为”，指的是一种看法和判断，比感觉更深一层。他的理由在后面：试炼生忍耐，忍耐使人成全（3–4 节）。他没有说苦难本身是好的，也没有叫人压住痛苦；同一封信里他说“有受苦的呢，他就该祷告”（5:13）。喜乐在于知道神在试炼中做工。", en: "James says to “count” or consider it joy: a judgment that goes beyond a feeling. His reason follows: testing produces endurance, and endurance makes one complete (verses 3–4). He does not call suffering good in itself or tell people to suppress pain; later in the letter he says, “Is any among you suffering? Let him pray” (5:13). The joy lies in knowing God is at work in the trial." }
+sources:
+  - label: { zh: "优西比乌《教会史》第二卷（New Advent，英译）", en: "Eusebius, Church History, Book II (New Advent, English translation)" }
+    url: "https://www.newadvent.org/fathers/250102.htm"
+    kind: primary
+    supports: { zh: "第 1 章和第 23 章：主的兄弟雅各带领耶路撒冷的教会；相传他是这封书信的作者，但有人对此有疑问", en: "Chapters 1 and 23: James the Lord's brother led the church in Jerusalem; he is said to be the author of this letter, and this was disputed" }
+  - label: { zh: "《圣经百科全书》：雅各书（Bible Gateway，英文）", en: "Encyclopedia of the Bible, Epistle of James (Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Epistle-James"
+    kind: reference
+    supports: { zh: "收信的很可能是分散在罗马帝国各地的犹太信徒", en: "The readers were probably Jewish believers scattered through the Roman empire" }
 check:
   - q: { zh: "雅各说信心经过试验会生出什么（3 节）？", en: "What does James say the testing of faith produces (verse 3)?" }
     options:
