@@ -3,92 +3,124 @@ title:
   zh: "婴孩或年幼的孩子死了，会去哪里？"
   en: "When a baby or young child dies, where do they go?"
 summary:
-  zh: "失去孩子的父母会问：孩子现在在哪里？圣经没有一段经文详细回答，却说神怜恤孩子，耶稣抱小孩子祝福。基督徒的几种看法，以及怎样陪伴哀伤的父母。"
-  en: "Bereaved parents ask where their child is now. No passage answers in detail, but God has compassion on children and Jesus blessed them. Several Christian views, and how to stand with grieving parents."
+  zh: "这一课先写给失去孩子的人，再看圣经说了什么、没有说什么，也看几个教会怎样说。最后一节讲怎样陪伴哀伤的父母。"
+  en: "This lesson is written first for those who have lost a child. Then it looks at what the Bible says and does not say, and at what several churches say. The last section is about being with parents who grieve."
 unit: hard-questions
 order: 24
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: anchor-hope
+steps: true
 scripture:
   - ref: 马可福音 10:14
     refEn: Mark 10:14
     text:
-      zh: "耶稣看见就恼怒，对门徒说：“让小孩子到我这里来，不要禁止他们；因为在神国的，正是这样的人。"
-      en: "But when Jesus saw it, he was moved with indignation, and said to them, “Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these."
-  - ref: 以赛亚书 40:11
-    refEn: Isaiah 40:11
+      zh: "耶稣看见就恼怒，对门徒说：“让小孩子到我这里来，不要禁止他们；因为在神国的，正是这样的人。”"
+      en: "But when Jesus saw it, he was moved with indignation, and said to them, “Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these.”"
+  - ref: 诗篇 34:18
+    refEn: Psalms 34:18
     text:
-      zh: "他必像牧人牧养自己的羊群，用膀臂聚集羊羔抱在怀中，慢慢引导那乳养小羊的。"
-      en: "He will feed his flock like a shepherd. He will gather the lambs in his arm, and carry them in his bosom. He will gently lead those who have their young."
+      zh: "耶和华靠近伤心的人，拯救灵性痛悔的人。"
+      en: "Yahweh is near to those who have a broken heart, and saves those who have a crushed spirit."
 reflect:
-  - { zh: "如果你曾经失去孩子，或陪伴过失去孩子的人，你最需要听到的是什么？", en: "If you have lost a child, or walked with someone who has, what did you most need to hear?" }
-  - { zh: "“审判全地的主岂不行公义吗？”这句话在你面对没有答案的问题时，能带来什么样的安慰？", en: "“Shouldn't the Judge of all the earth do right?” What comfort can this bring when you face questions without full answers?" }
+  - { zh: "有没有一个孩子，是你想记住的？你可以在心里说他的名字。", en: "Is there a child you want to remember? You can say the name in your heart." }
+  - { zh: "你身边有没有失去孩子的人？你可以为他做一件什么小事？", en: "Do you know someone who has lost a child? What small thing could you do for that person?" }
 check:
-  - q: { zh: "大卫的孩子死后，他说了什么？", en: "What did David say after his child died?" }
+  - q: { zh: "有人带小孩子来见耶稣，门徒责备他们，耶稣就恼怒。他后来怎样对这些孩子（可 10:16）？", en: "People brought little children to Jesus, and the disciples rebuked them. Jesus was indignant. What did he then do with the children (Mark 10:16)?" }
+    section: 2
     options:
-      - { zh: "我必往他那里去，他却不能回我这里来", en: "I will go to him; he will not return to me" }
-      - { zh: "我要继续禁食哭泣，好让神叫他回来", en: "I will keep fasting and weeping to bring him back" }
-      - { zh: "我从今以后再也不去想念这个孩子了", en: "From now on I will not think of him again" }
+      - { zh: "先问他们的父母信不信", en: "He first asked if their parents believed" }
+      - { zh: "叫他们长大以后再来", en: "He told them to come back when grown" }
+      - { zh: "抱着他们，为他们祝福", en: "He took them in his arms and blessed them" }
+    answer: 2
+    explain: { zh: "马可写道，耶稣抱着小孩子，给他们按手，为他们祝福（可 10:16）。经文没有提到他向父母要求什么。", en: "Mark writes that Jesus took the children in his arms, laid his hands on them and blessed them (Mark 10:16). The text does not mention that he asked anything of the parents." }
+  - q: { zh: "《威斯敏斯特信条》说，“蒙拣选的婴孩”夭折，靠基督得救。1903 年，美国的一个长老会说明，他们相信这包括哪些孩子？", en: "The Westminster Confession says that “elect infants” who die are saved by Christ. In 1903 a Presbyterian church in the United States explained which children it believed this includes. Which?" }
+    section: 4
+    options:
+      - { zh: "所有夭折的孩子", en: "All children who die in infancy" }
+      - { zh: "父母信主的孩子", en: "Children whose parents believe" }
+      - { zh: "已经受洗的孩子", en: "Children who have been baptized" }
     answer: 0
-    explain: { zh: "大卫的孩子死后，他起来吃饭，说：孩子还活着，我禁食哭泣；现在孩子死了，我何必禁食？我必往他那里去，他却不能回我这里来（撒下 12:22-23）。许多人从这句话得到安慰。失去孩子的痛很深，请让身边的人和教会陪伴你，必要时也寻求哀伤辅导。", en: "After his child died David rose and ate, saying he had fasted while the child lived; now he will go to the child, but the child will not return to him (2 Samuel 12:22-23). Many find comfort here. Losing a child brings deep pain; let others and your church walk with you, and seek grief counseling if needed." }
-  - q: { zh: "耶稣对带小孩子来的人怎样？", en: "How did Jesus respond to those bringing little children?" }
+    explain: { zh: "那份声明说，凡夭折的都在神恩典的拣选之内，靠基督得救。声明没有提到父母信不信，也没有提到洗礼。", en: "The statement says that all dying in infancy are included in the election of grace and are saved by Christ. It does not mention whether the parents believe, or baptism." }
+  - q: { zh: "一位朋友失去了孩子。下面哪一种做法合乎罗马书 12:15？", en: "A friend has lost a child. Which of these fits Romans 12:15?" }
+    section: 5
     options:
-      - { zh: "说孩子太小，听不懂道理", en: "Said they were too young" }
-      - { zh: "让孩子到他那里，抱着祝福", en: "Let the children come, held and blessed them" }
-      - { zh: "叫门徒把孩子们带开", en: "Had disciples take them away" }
+      - { zh: "告诉她神这样做的原因", en: "Tell her why God did this" }
+      - { zh: "陪她坐着，和她一起哭", en: "Sit with her and weep with her" }
+      - { zh: "劝她早一点放下这件事", en: "Urge her to put it behind her soon" }
     answer: 1
-    explain: { zh: "有人带着小孩子来，门徒责备他们。耶稣恼怒，说让小孩子到我这里来，不要禁止他们，因为在神国的正是这样的人；于是抱着小孩子，给他们按手祝福（可 10:13-16）。", en: "People brought children and the disciples rebuked them. Jesus was indignant: let the children come, do not hinder them, for the kingdom belongs to such as these; and he took them in his arms and blessed them (Mark 10:13-16)." }
-  - q: { zh: "马太福音 18:14 说，天上的父怎样看这些小子？", en: "According to Matthew 18:14, how does the Father in heaven regard these little ones?" }
-    options:
-      - { zh: "不愿意这小子里失丧一个", en: "He does not want one of them to be lost" }
-      - { zh: "要等他们长大了才看顾", en: "He cares for them only once they grow up" }
-      - { zh: "只看顾受过洗的孩子", en: "He cares only for baptized children" }
-    answer: 0
-    explain: { zh: "耶稣说：“你们在天上的父也是这样，不愿意这小子里失丧一个”（太 18:14）。这一课说，圣经没有一段经文详细回答夭折的孩子去了哪里，但清楚地说明了神的心意。", en: "Jesus says the Father in heaven does not want one of these little ones to be lost (Matthew 18:14). The lesson says no passage answers in detail where children who die go, but the Bible makes God's heart clear." }
+    explain: { zh: "保罗说：“与哀哭的人要同哭”（罗 12:15）。为什么会发生这样的事，旁人不知道，也不需要解释。", en: "Paul writes, “Weep with those who weep” (Romans 12:15). Other people do not know why this happened, and they do not need to explain it." }
+sources:
+  - label: { zh: "《天主教教理》1261（梵蒂冈）", en: "Catechism of the Catholic Church 1261 (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_1/vi_the_necessity_of_baptism.html"
+    kind: primary
+    supports: { zh: "教会把没有受洗就离世的孩子交托给神的怜悯，并盼望有使他们得救的路", en: "The Church entrusts children who died without baptism to the mercy of God, and hopes that there is a way of salvation for them" }
+  - label: { zh: "《威斯敏斯特信条》第 10 章第 3 条（正统长老会）", en: "Westminster Confession of Faith 10.3 (Orthodox Presbyterian Church)" }
+    url: "https://opc.org/wcf.html"
+    kind: primary
+    supports: { zh: "蒙拣选的婴孩夭折，由基督借着圣灵重生得救", en: "Elect infants, dying in infancy, are regenerated and saved by Christ through the Spirit" }
+  - label: { zh: "美国长老会 1903 年解释性声明（CCEL）", en: "Declaratory Statement of the Presbyterian Church in the U.S.A., 1903 (CCEL)" }
+    url: "https://www.ccel.org/ccel/anonymous/westminster3.i.xxxviii.html"
+    kind: primary
+    supports: { zh: "信条不应理解为有夭折的孩子失丧；凡夭折的都在恩典的拣选之内", en: "The Confession is not to be read as teaching that any who die in infancy are lost; all of them are included in the election of grace" }
+  - label: { zh: "波特纳《改革宗预定论》论婴孩得救（CCEL）", en: "Loraine Boettner, The Reformed Doctrine of Predestination, on infant salvation (CCEL)" }
+    url: "https://www.ccel.org/ccel/boettner/predest.iv.iii.xi.html"
+    kind: reference
+    supports: { zh: "美国的这个长老会在 1903 年通过这份声明", en: "The Presbyterian Church in the U.S.A. adopted this statement in 1903" }
+  - label: { zh: "《小子们的得救》（Mohler 与 Akin，2009）", en: "The Salvation of the “Little Ones” (R. Albert Mohler Jr. and Daniel L. Akin, 2009)" }
+    url: "https://albertmohler.com/2009/07/16/the-salvation-of-the-little-ones-do-infants-who-die-go-to-heaven"
+    kind: primary
+    supports: { zh: "两位美国浸信会神学家：夭折的孩子不知善恶，没有犯过罪，在基督的恩典里平安", en: "Two American Baptist theologians: those who die in infancy know neither good nor evil, have committed no sins, and die secure in the grace of Christ" }
+  - label: { zh: "马太·亨利注释：撒母耳记下 12 章（CCEL）", en: "Matthew Henry's Commentary on 2 Samuel 12 (CCEL)" }
+    url: "https://www.ccel.org/ccel/henry/mhc2.iiSam.xiii.html"
+    kind: primary
+    supports: { zh: "“我必往他那里去”：先指坟墓，再指天上", en: "“I shall go to him”: first to the grave, then to heaven" }
 ---
 
-## 先说给正在哀伤的人 | First, to those who are grieving
+## 先写给你 | First, to you
 
-如果你正在为失去的孩子哭泣，你的痛是真实的。马太福音引用耶利米的话：“是拉结哭她儿女，不肯受安慰，因为他们都不在了。”（太 2:18）。圣经没有要人马上止住眼泪。请让信任的人陪伴你，不要一个人承受；如果哀伤让你长时间无法生活，也请寻求专业的帮助。如果你有伤害自己的念头，请马上联系当地的紧急服务或危机热线。“失去亲人的时候”一课可以陪你走一段路。<br>
-If you are weeping for a child you have lost, your pain is real. Matthew quotes Jeremiah: “Rachel weeping for her children; she wouldn’t be comforted, because they are no more” (Matthew 2:18). Scripture does not ask people to stop their tears at once. Please let people you trust walk with you, and do not carry this alone; if grief keeps you from functioning for a long time, please seek professional help as well. If you have thoughts of harming yourself, contact your local emergency services or a crisis line right away. The lesson on grief can walk with you for a while.
+如果你失去了孩子，不管孩子有没有来得及出生，你的痛都是真实的。圣经写到拉结哭她的儿女，“不肯受安慰”（太 2:18）。经文没有责备她。谁也不能说，这是神在罚你。<br>
+If you have lost a child, whether or not the child lived to be born, your pain is real. The Bible tells of Rachel weeping for her children, and “she wouldn’t be comforted” (Matthew 2:18). The text does not rebuke her. Nobody can say that God is punishing you.
 
-## 圣经告诉我们神是怎样的神 | What Scripture tells us about God
+请让信任的人陪伴你，不要一个人承受；如果哀伤让你长时间无法生活，也请寻求专业的帮助。如果你有伤害自己的念头，请马上联系当地的紧急服务或危机热线。下面几节，可以改天再读。<br>
+Please let people you trust walk with you, and do not carry this alone; if grief keeps you from functioning for a long time, please seek professional help as well. If you have thoughts of harming yourself, contact your local emergency services or a crisis line right away. You can read the sections below another day.
 
-圣经没有一段经文详细回答“夭折的孩子去了哪里”，但它清楚地说明神的心意：<br>
-No passage in Scripture answers in detail where children who die go, yet it shows clearly what God's heart is like:
+## 圣经没有直接回答 | The Bible gives no direct answer
 
-- 耶稣说：“让小孩子到我这里来，不要禁止他们；因为在神国的，正是这样的人。”然后他抱着小孩子，为他们祝福（可 10:14-16）。<br>
-  Jesus said, “Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these,” and then took them in his arms and blessed them (Mark 10:14-16).
-- “你们在天上的父也是这样，不愿意这小子里失丧一个。”（太 18:14）。这里讲的是像迷路的羊那样走失，没有说孩子不会死。许多基督徒从中看见，神看重每一个小的。<br>
-  “Even so it is not the will of your Father who is in heaven that one of these little ones should perish” (Matthew 18:14). This speaks of being lost like the straying sheep. It does not say that no child will die. Many Christians see in it how God values each little one.
-- 神像牧人，“用膀臂聚集羊羔抱在怀中”（赛 40:11）。<br>
-  God is like a shepherd who “will gather the lambs in his arm, and carry them in his bosom” (Isaiah 40:11).
-- 亚伯拉罕说：“审判全地的主岂不行公义吗？”（创 18:25）。<br>
-  Abraham said, “Shouldn’t the Judge of all the earth do right?” (Genesis 18:25).
+孩子去了哪里，圣经没有一段经文直接回答。<br>
+Where the children go, no passage of the Bible answers directly.
 
-## 大卫的话 | David's words
+有人带小孩子来见耶稣，门徒不让。耶稣说：“让小孩子到我这里来，不要禁止他们”（可 10:13-14）。这一段没有讲到死去的孩子。有些父母从中看见，耶稣怎样待小孩子。<br>
+People brought little children to Jesus, and the disciples tried to stop them. Jesus said, “Allow the little children to come to me! Don’t forbid them” (Mark 10:13-14). This passage does not speak of children who have died. Some parents see in it how Jesus treats little children.
 
-大卫的孩子病死以后，他说：“孩子死了，我何必禁食，我岂能使他返回呢？我必往他那里去，他却不能回我这里来。”（撒下 12:23）。许多基督徒从这句话得到安慰，认为大卫相信将来会与孩子再见；也有解经家认为这句话可能只是说他自己将来也会死。这一章把那个孩子的死和大卫的罪连在一起，那是一件特定的事。请不要由此推论，你的孩子是因为你做错了什么才离世的。<br>
-After his child died, David said, “But now he is dead, why should I fast? Can I bring him back again? I will go to him, but he will not return to me” (2 Samuel 12:23). Many Christians find comfort here, reading it as David's hope of seeing his child again; some interpreters think it may simply mean that he too would one day die. That chapter ties this child's death to David's sin in one particular case. Please do not conclude from it that your child died because of something you did.
+## 大卫的孩子 | David's child
 
-## 几种看法 | Several views
+如果你的孩子刚刚离开，这一节可以跳过。<br>
+If your child has just died, you can skip this section.
 
-基督徒对这个问题有不同的表达方式：<br>
-Christians express their understanding in different ways:
+大卫王犯了大罪。撒母耳记下说，神击打他的孩子，孩子病死了，先知把原因告诉了大卫（撒下 12:14-18）。孩子没有做错什么，这一段非常难读。它讲的是大卫一家。谁也不能拿它来说明，别的孩子为什么离开。<br>
+King David had done great wrong. 2 Samuel says that God struck his child, that the child fell ill and died, and that a prophet told David the reason (2 Samuel 12:14-18). The child had done nothing wrong, and this passage is very hard to read. It speaks of David's family. Nobody can use it to explain why other children die.
 
-- 有人认为，年幼的孩子还不能分辨善恶（参申 1:39），神会以怜悯对待他们。<br>
-  Some hold that young children cannot yet tell good from evil (compare Deuteronomy 1:39), and God will treat them with mercy.
-- 有人强调神的拣选和恩典，相信神的救恩不取决于孩子自己能做什么。<br>
-  Some emphasize God's choosing and grace, trusting that God's salvation does not depend on what a child can do.
-- 也有传统说，可以把这些孩子交托给神的慈爱，怀着盼望。<br>
-  Some traditions speak of entrusting these children to God's mercy with hope.
+后来大卫说：“我必往他那里去，他却不能回我这里来”（撒下 12:23）。解经家马太·亨利听出两层意思：大卫自己将来也会死，也会在天上再见到孩子。<br>
+Afterward David said, “I will go to him, but he will not return to me” (2 Samuel 12:23). The commentator Matthew Henry heard two things in this: David too would die one day, and he would see his child again in heaven.
 
-这些看法的理由不同，但许多人都对神的怜悯怀着盼望。“从来没有听过福音的人会怎样？”一课讨论了相关的问题。<br>
-These views rest on different reasons, yet many share a hope in God's mercy. The lesson on those who never heard the gospel discusses a related question.
+## 几个教会怎样说 | What several churches say
 
-## 将来的盼望 | The hope to come
+- 天主教把没有受洗就离世的孩子交托给神的怜悯，盼望有使他们得救的路。<br>
+  The Catholic Church entrusts children who died without baptism to the mercy of God, and hopes that there is a way for them to be saved.
+- 长老会的《威斯敏斯特信条》说，“蒙拣选的婴孩”靠基督得救，没有说是哪些孩子。1903 年，美国的一个长老会说明，他们相信所有夭折的孩子都包括在内。<br>
+  The Westminster Confession, used by Presbyterians, says that “elect infants” are saved by Christ, and does not say which children these are. In 1903 a Presbyterian church in the United States explained that it believed all children who die in infancy are included.
+- 两位美国浸信会神学家说，这么小的孩子不知道善恶，没有犯过罪，基督的恩典保守他们。<br>
+  Two American Baptist theologians say that children so young do not know good from evil and have committed no sins, and that the grace of Christ keeps them safe.
 
-启示录说：“神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛，因为以前的事都过去了。”（启 21:4）。对失去孩子的父母，基督徒能给的，常常是陪伴、祷告，和把孩子交托给那位抱起小孩子的耶稣。<br>
-Revelation says, “He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more. The first things have passed away” (Revelation 21:4). What Christians can most often offer grieving parents is presence, prayer, and entrusting their child to the Jesus who took little children in his arms.
+这些教会给的理由不一样。他们都怀着盼望。<br>
+These churches give different reasons. All of them have hope.
+
+## 怎样陪伴 | How to be with them
+
+保罗说，要与哀哭的人同哭（罗 12:15）。旁人不要替神解释，也不要说“你还可以再生一个”。可以说孩子的名字，过了很久也仍然问候一声。<br>
+Paul says to weep with those who weep (Romans 12:15). Do not explain it for God, and do not say, “You can have another one.” You can say the child's name, and still ask after the parents when a long time has passed.
+
+基督徒盼望，将来神要擦去人一切的眼泪（启 21:4）。有这个盼望的人，现在仍然可以哭。<br>
+Christians hope that one day God will wipe away every tear (Revelation 21:4). People who have this hope may still weep now.
