@@ -81,14 +81,14 @@ Festus asked Paul whether he was willing to be tried in Jerusalem. Paul said, �
 
 ## 保罗讲自己的经历 | Paul tells his own story
 
-保罗先讲从前的自己。他反对耶稣，把许多信徒关进监里；他们被杀，他“也出名定案”（徒 26:9-10）。<br>
+保罗先讲从前的自己。他反对耶稣，把许多信徒关进监里；他们被判死的时候，他也投票赞成（徒 26:9-10）。<br>
 Paul began with the man he had been. He opposed Jesus and shut up many believers in prison, and when they were put to death he voted against them (Acts 26:9-10).
 
-然后他讲去大马士革的路上发生的事。他看见从天上来的光，听见声音说：“我就是你所逼迫的耶稣”（徒 26:12-15）。<br>
-Then he told what happened on the road to Damascus. He saw a light from the sky and heard a voice say, “I am Jesus, whom you are persecuting” (Acts 26:12-15).
+然后他讲去大马士革的路上发生的事。他看见从天上来的光，听见声音说：“我就是你所逼迫的耶稣”（徒 26:12-15）。耶稣当时就差他到外邦人那里，叫他们“从黑暗中归向光明”（徒 26:17-18）。<br>
+Then he told what happened on the road to Damascus. He saw a light from the sky and heard a voice say, “I am Jesus, whom you are persecuting” (Acts 26:12-15). There Jesus sent him to the Gentiles, so that they might “turn from darkness to light” (Acts 26:17-18).
 
-最后他讲后来的事。耶稣差他到外邦人那里，叫他们“从黑暗中归向光明”（徒 26:17-18）。他就到各处去，劝人悔改归向神（徒 26:19-20）。他说，基督必须受害，并且从死里复活（徒 26:23）。<br>
-Last he told what came after. Jesus sent him to the Gentiles, so that they might “turn from darkness to light” (Acts 26:17-18). So he went from place to place and called people to repent and turn to God (Acts 26:19-20). He said that the Christ must suffer and rise from the dead (Acts 26:23).
+最后他讲后来的事。他到各处去，劝人悔改归向神（徒 26:19-20）。他说，基督必须受害，并且从死里复活（徒 26:23）。<br>
+Last he told what came after. He went from place to place and called people to repent and turn to God (Acts 26:19-20). He said that the Christ must suffer and rise from the dead (Acts 26:23).
 
 ## 两个人怎样回答 | How two men answered
 
@@ -102,6 +102,3 @@ Paul asked King Agrippa whether he believed the prophets. Agrippa answered, “W
 
 亚基帕、非斯都和同坐的人退到里面商量，都说保罗没有犯该死该绑的罪（徒 26:30-31）。经文没有说有谁因为这次讲话信了耶稣。<br>
 Agrippa, Festus and those who sat with them withdrew and talked it over. They agreed that Paul had done nothing that deserved death or chains (Acts 26:30-31). The text does not say that anyone came to believe in Jesus through this speech.
-
-彼得前书说，有人问信徒心中盼望的缘由，要以温柔、敬畏的心回答（彼前 3:15）。<br>
-1 Peter says that when people ask believers the reason for their hope, they are to answer with humility and reverence (1 Peter 3:15).

@@ -50,7 +50,7 @@ check:
     items:
       - { zh: "保罗劝众人不要再往前行船", en: "Paul advises the others not to sail on" }
       - { zh: "狂风从岛上扑下来，船被刮走", en: "A stormy wind beats down from the island and drives the ship away" }
-      - { zh: "众人把货物抛在海里", en: "They throw the cargo overboard" }
+      - { zh: "起风的第二天，众人把货物抛在海里", en: "The day after the wind strikes, they begin to throw the cargo overboard" }
       - { zh: "保罗在众人面前拿饼祝谢，擘开吃", en: "Paul takes bread, gives thanks before them all and eats" }
       - { zh: "船搁浅，众人都上了岸", en: "The ship runs aground, and all reach the shore" }
     explain: { zh: "见使徒行传 27:9-10、27:14-15、27:18、27:35 和 27:41-44。从开始漂流到吃饭的那天早晨，已经是第十四天（徒 27:33）。", en: "See Acts 27:9-10, 27:14-15, 27:18, 27:35 and 27:41-44. By the morning of that meal it was the fourteenth day (Acts 27:33)." }
@@ -61,7 +61,7 @@ check:
       - { zh: "写了，凯撒定了他的罪", en: "Yes, Caesar condemned him" }
       - { zh: "没有写，只写到他住了两年", en: "No, it ends with his two years there" }
     answer: 2
-    explain: { zh: "使徒行传最后写的是，保罗住了两年，放胆传讲神国的道，并没有人禁止（徒 28:30-31）。书里没有写审判，也没有写他后来怎样。", en: "The last thing in Acts is that Paul stayed two years and preached God's Kingdom boldly, without hindrance (Acts 28:30-31). The book tells neither of a trial nor of what became of him." }
+    explain: { zh: "使徒行传最后写的是，保罗住了两年，放胆传讲神国的道，并没有人禁止（徒 28:30-31）。书里没有写凯撒怎样审他，也没有写他后来怎样。", en: "The last thing in Acts is that Paul stayed two years and preached God's Kingdom boldly, without hindrance (Acts 28:30-31). The book does not tell of a trial before Caesar, or of what became of him." }
 ---
 
 ## 戴着锁链去罗马 | To Rome in chains
@@ -93,8 +93,8 @@ Paul said that an angel of God had told him that he must stand before Caesar, an
 船搁了浅，船尾被浪打坏。兵丁怕囚犯逃走，想杀他们。百夫长要救保罗，就不准（徒 27:41-43）。船上二百七十六个人都上了岸（徒 27:37、44）。那岛名叫马耳他。岛上的人生火接待他们（徒 28:1-2）。<br>
 The ship ran aground, and the waves broke up the stern. The soldiers wanted to kill the prisoners so that none would escape. The centurion wanted to save Paul and stopped them (Acts 27:41-43). All two hundred and seventy-six people on board reached the shore (Acts 27:37, 44). The island was Malta. The people there lit a fire and took them in (Acts 28:1-2).
 
-这应许是给那条船上的人的。圣经没有说，每个在海上遇险的人都会这样得救。<br>
-This promise was for the people on that ship. The Bible does not say that everyone in danger at sea will be saved like this.
+神应许同船的人都活下来，这应许是给那条船上的人的。圣经没有说，每个在海上遇险的人都会这样得救。<br>
+God's promise that no one would die was for the people on that ship. The Bible does not say that everyone in danger at sea will be saved like this.
 
 ## 在罗马的两年 | Two years in Rome
 

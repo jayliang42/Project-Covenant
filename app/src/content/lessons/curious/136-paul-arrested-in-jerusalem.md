@@ -60,8 +60,8 @@ Paul's companions and the believers there wept and begged him not to go (Acts 21
 
 ## 圣殿里的骚动 | Uproar in the temple
 
-保罗还是去了。他在圣殿里的时候，一些从亚细亚来的犹太人看见他，就煽动众人拿住他（徒 21:27）。他们喊着说，他到处教训人反对律法，又带希腊人进殿，污秽了这圣地（徒 21:28）。<br>
-Paul went on. While he was in the temple, some Jews from Asia saw him, stirred up the crowd and seized him (Acts 21:27). They shouted that he taught people everywhere against the law, and that he had brought Greeks into the temple and so defiled the holy place (Acts 21:28).
+保罗还是去了。他在圣殿里的时候，一些从亚细亚省（在今天的土耳其）来的犹太人看见他，就煽动众人拿住他（徒 21:27）。他们喊着说，他到处教训人反对律法，又带希腊人进殿，污秽了这圣地（徒 21:28）。<br>
+Paul went on. While he was in the temple, some Jews from the province of Asia, in what is now Turkey, saw him, stirred up the crowd and seized him (Acts 21:27). They shouted that he taught people everywhere against the law, and that he had brought Greeks into the temple and so defiled the holy place (Acts 21:28).
 
 众人把保罗拉出殿，想要杀他。罗马的千夫长带兵跑下来，他们才住手（徒 21:30-32）。千夫长拿住保罗，用两条铁链锁上他，叫人带他进营楼（徒 21:33-34）。<br>
 The crowd dragged Paul out of the temple and tried to kill him. They stopped when the Roman commander ran down with soldiers (Acts 21:30-32). The commander arrested Paul, had him bound with two chains and ordered him to be taken into the barracks (Acts 21:33-34).
@@ -74,24 +74,24 @@ It was this crowd that attacked him. Paul himself was a Jew (Acts 22:3), and man
 保罗站在营楼的台阶上，向百姓讲自己怎样遇见耶稣。听到主差他往外邦人那里去，众人又喊着要除掉他（徒 21:40；22:6-8、21-22）。<br>
 Standing on the stairs of the barracks, Paul told the people how he had met Jesus. When they heard that the Lord was sending him to the Gentiles, they shouted again to be rid of him (Acts 21:40; 22:6-8, 21-22).
 
-第二天，保罗站在公会面前，公会就是犹太人的议会。那里有人说：“我们看不出这人有什么恶处”（徒 22:30；23:9）。公会里的人彼此争吵，越吵越大。千夫长怕保罗被扯碎，就叫兵丁把他带回营楼（徒 23:7-10）。<br>
-The next day Paul stood before the council, the governing body of the Jews. Some there said, “We find no evil in this man” (Acts 22:30; 23:9). The members of the council argued with one another, and the argument grew. The commander, afraid that Paul would be torn apart, had soldiers bring him back to the barracks (Acts 23:7-10).
+第二天，保罗站在公会面前，公会就是犹太人的议会（徒 22:30）。保罗说，他受审是因为盼望死人复活。法利赛人信复活，撒都该人不信，两边就争吵起来（徒 23:6-8）。有几个法利赛人的文士说：“我们看不出这人有什么恶处”（徒 23:9）。千夫长怕保罗被扯碎，就叫兵丁把他带回营楼（徒 23:10）。<br>
+The next day Paul stood before the council, the governing body of the Jews (Acts 22:30). Paul said that he was on trial for the hope that the dead will rise. The Pharisees believed in this and the Sadducees did not, and the two sides began to argue (Acts 23:6-8). Some scribes of the Pharisees said, “We find no evil in this man” (Acts 23:9). The commander, afraid that Paul would be torn apart, had soldiers bring him back to the barracks (Acts 23:10).
 
 当夜，主站在保罗旁边，说：“放心吧！你怎样在耶路撒冷为我作见证，也必怎样在罗马为我作见证”（徒 23:11）。<br>
 That night the Lord stood by Paul and said, “Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome” (Acts 23:11).
 
 ## 四十多个人起誓 | More than forty men take an oath
 
-天亮以后，四十多个犹太人起誓，不先杀保罗就不吃不喝（徒 23:12-13）。他们去见祭司长和长老，要公会请千夫长再把保罗带下来，假装要细查他的事。他们预备在路上杀他（徒 23:14-15）。<br>
-When it was day, more than forty Jewish men swore neither to eat nor to drink until they had killed Paul (Acts 23:12-13). They went to the chief priests and the elders. The council was to ask the commander to bring Paul down again, as if to look into his case more closely. The men were ready to kill him on the way (Acts 23:14-15).
+天亮以后，四十多个犹太人起誓，不先杀保罗就不吃不喝（徒 23:12-13）。他们去见祭司长和长老。他们要公会去请千夫长，再把保罗带下来。理由是要细查他的事，这理由是假的。他们预备在路上杀他（徒 23:14-15）。<br>
+When it was day, more than forty Jewish men swore neither to eat nor to drink until they had killed Paul (Acts 23:12-13). They went to the chief priests and the elders. They wanted the council to ask the commander to bring Paul down again. The reason given was to look into his case more closely, and that reason was false. The men were ready to kill him on the way (Acts 23:14-15).
 
 ## 外甥来报信 | The nephew's warning
 
 保罗的外甥听见了这个计划，就到营楼里告诉保罗。保罗请一个百夫长带他去见千夫长（徒 23:16-18）。千夫长拉着他的手，走到一旁，听他把事情说完（徒 23:19-21）。经文没有写这个少年人的名字。<br>
 Paul's nephew heard of the plan, went into the barracks and told Paul. Paul asked a centurion to take him to the commander (Acts 23:16-18). The commander took him by the hand, went aside with him and heard him out (Acts 23:19-21). The text does not give the young man's name.
 
-当夜，千夫长派了四百七十个兵，把保罗送往凯撒利亚，交给巡抚腓力斯（徒 23:23-24、31-33）。<br>
-That night the commander sent Paul off with four hundred and seventy soldiers to Felix, the governor, at Caesarea (Acts 23:23-24, 31-33).
+当夜，千夫长派四百七十个兵护送保罗出城。第二天，其中的马兵继续送他到凯撒利亚，交给巡抚腓力斯（徒 23:23-24、31-33）。<br>
+That night the commander sent Paul out of the city with four hundred and seventy soldiers. The next day the horsemen among them took him on to Felix, the governor, at Caesarea (Acts 23:23-24, 31-33).
 
 保罗愿意冒险，是他自己的决定。这个故事没有叫别人留在危险里。如果有人威胁要伤害你或别人，请先到安全的地方，告诉信任的人。如果报警对你是安全的，就报警；如果不安全，请找律师或独立的援助机构。<br>
 It was Paul's own decision to take the risk. This story does not tell other people to stay in danger. If someone threatens to hurt you or another person, get to safety first and tell someone you trust. If it is safe for you to call the police, call them. If it is not, turn to a lawyer or an independent support organization.

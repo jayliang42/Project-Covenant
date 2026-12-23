@@ -60,7 +60,7 @@ sources:
     supports: { zh: "司可福的读法：信先是写给当时的教会，也对各时代的教会说话，又显示从约主后 96 年到末了教会历史的七个阶段", en: "Scofield's reading: the letters address the churches of that time, speak to churches in every age, and show seven phases of church history from about AD 96 to the end" }
   - label: { zh: "亚细亚的七个教会（维基百科）", en: "Seven churches of Asia (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Seven_churches_of_Asia"
-    supports: { zh: "七个教会都在今天的土耳其境内；有人批评“七个时期”的读法把历史看得过于简单", en: "All seven churches were in what is now Turkey; critics say that the reading as seven periods oversimplifies history" }
+    supports: { zh: "七个教会都在今天的土耳其境内；东正教神父 Dimitri Cozby 批评“七个时期”的读法把历史看得过于简单", en: "All seven churches were in what is now Turkey; the Eastern Orthodox priest Dimitri Cozby says that the reading as seven periods oversimplifies history" }
   - label: { zh: "撒但一会（维基百科）", en: "Synagogue of Satan (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Synagogue_of_Satan"
     supports: { zh: "两种看法：指不信耶稣的犹太人（主流看法），或指偏离信仰的基督徒；后来有人用启示录 2:9 和 3:9 的这句话攻击犹太人", en: "Two views: Jews who did not believe in Jesus (the dominant view), or heretical Christians; the words of Revelation 2:9 and 3:9 were later used against Jews" }
@@ -93,8 +93,8 @@ All four letters speak of repenting, which means turning back (Revelation 2:5, 1
 给士每拿和非拉铁非的信里没有责备。士每拿的信徒受苦、贫穷，有几个人快要被关进监里。耶稣叫他们不用怕（启 2:9-10）。非拉铁非的信徒只有一点力量，却没有弃绝耶稣的名（启 3:8）。<br>
 The letters to Smyrna and Philadelphia contain no rebuke. The believers at Smyrna are suffering and poor, and some of them will soon be put in prison. Jesus tells them not to be afraid (Revelation 2:9-10). The believers at Philadelphia have only a little power, but they have not denied Jesus' name (Revelation 3:8).
 
-这两封信里有“撒但一会”这句话，说的是当时这两座城里某些自称犹太人的人（启 2:9；3:9）。经文说他们其实不是犹太人。他们是谁，学者看法不同：许多人认为是当地不信耶稣的犹太人，也有人认为是偏离信仰的基督徒。<br>
-These two letters use the words “synagogue of Satan” about certain people in those two towns at that time who called themselves Jews (Revelation 2:9; 3:9). The text says that they are not Jews. Scholars differ on who they were: many think of local Jews who did not believe in Jesus, others of Christians who had gone astray.
+这两封信里有“撒但一会”这句话，说的是当时这两座城里某些自称犹太人的人（启 2:9；3:9）。经文说他们其实不是犹太人。他们是谁，学者看法不同。许多人认为是当地不信耶稣的犹太人：他们是犹太人，信里却不承认他们配用这个名称。也有人认为是偏离信仰的基督徒。<br>
+These two letters use the words “synagogue of Satan” about certain people in those two towns at that time who called themselves Jews (Revelation 2:9; 3:9). The text says that they are not Jews. Scholars differ on who they were. Many think of local Jews who did not believe in Jesus. These people were Jews, and the letters deny them the name. Others think of Christians who had gone astray.
 
 后来有人用这句话攻击犹太人，这是误用。这句话没有说到整个犹太民族，也没有说到今天的犹太人。<br>
 Later the words were used to attack Jews. That is a misuse. They do not speak of the Jewish people as a whole, or of Jews today.
@@ -110,7 +110,7 @@ Then he says that he reproves and disciplines those whom he loves, and that they
 ## 信是写给谁的 | Who the letters are for
 
 每封信都给“得胜的”一个应许，又叫凡有耳的都听圣灵“向众教会所说的话”（启 2:7）。<br>
-Each letter holds a promise for the one “who overcomes,” and calls on everyone who has an ear to hear “what the Spirit says to the assemblies” (Revelation 2:7).
+Each letter holds a promise for the one “who overcomes,” and calls on everyone who has an ear to hear what the Spirit says to the churches (Revelation 2:7).
 
-信是写给当时那七个教会的（启 1:4、11），后来各时代的信徒也读这些信。圣经教师司可福（C. I. Scofield）还把七封信看作教会历史的七个阶段。也有人批评，这样读把历史看得太简单。<br>
-The letters were written to those seven churches (Revelation 1:4, 11), and believers in later ages have read them too. The Bible teacher C. I. Scofield also read them as seven phases of church history. Critics say that this reading makes history too simple.
+信是写给当时那七个教会的（启 1:4、11），后来各时代的信徒也读这些信。圣经教师司可福（C. I. Scofield）还把七封信看作教会历史的七个阶段。东正教神父科兹比（Dimitri Cozby）批评说，这样读把历史看得太简单。<br>
+The letters were written to those seven churches (Revelation 1:4, 11), and believers in later ages have read them too. The Bible teacher C. I. Scofield also read them as seven phases of church history. Dimitri Cozby, an Eastern Orthodox priest, says that this way of reading makes history too simple.

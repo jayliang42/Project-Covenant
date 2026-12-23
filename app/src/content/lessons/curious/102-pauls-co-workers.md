@@ -62,8 +62,8 @@ Epaphroditus fell ill and nearly died, “but God had mercy on him” (Philippia
 以巴弗是歌罗西人（西 4:12）。歌罗西人听见的福音，是从他学的（西 1:5-7）。他和保罗在一起的时候，常为他们竭力祈求，愿他们站立得稳（西 4:12）。<br>
 Epaphras was from Colossae (Colossians 4:12). The Colossians had learned the gospel from him (Colossians 1:5-7). While he was with Paul, he was always striving for them in prayer, that they might stand firm (Colossians 4:12).
 
-保罗在提摩太后书里说，亚细亚的人都离弃了他（提后 1:15）。阿尼色弗却屡次使他畅快，不以他的锁链为耻。阿尼色弗到了罗马，就殷勤地找保罗，并且找着了（提后 1:16-17）。他也曾在以弗所多多服事，以弗所就在亚细亚（提后 1:18；启 1:4、11）。<br>
-In 2 Timothy Paul says that all who were in Asia had turned away from him (2 Timothy 1:15). Yet Onesiphorus often refreshed him and was not ashamed of his chain. When Onesiphorus was in Rome, he searched hard for Paul and found him (2 Timothy 1:16-17). He had also served in many ways at Ephesus, which was in Asia (2 Timothy 1:18; Revelation 1:4, 11).
+保罗在提摩太后书里说，亚细亚（一个省，在今天的土耳其）的人都离弃了他（提后 1:15）。阿尼色弗却屡次使他畅快，不以他的锁链为耻。阿尼色弗到了罗马，就殷勤地找保罗，并且找着了（提后 1:16-17）。他也曾在以弗所多多服事，以弗所就在亚细亚（提后 1:18；启 1:4、11）。<br>
+In 2 Timothy Paul says that all who were in Asia, a province in what is now Turkey, had turned away from him (2 Timothy 1:15). Yet Onesiphorus often refreshed him and was not ashamed of his chain. When Onesiphorus was in Rome, he searched hard for Paul and found him (2 Timothy 1:16-17). He had also served in many ways at Ephesus, which was in Asia (2 Timothy 1:18; Revelation 1:4, 11).
 
 ## 半路离开的马可 | Mark, who left partway
 

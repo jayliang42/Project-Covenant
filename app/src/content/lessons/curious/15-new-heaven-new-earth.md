@@ -123,11 +123,8 @@ Both look for the new heavens and new earth of which the text speaks, “in whic
 
 ## 最后的话 | The last words
 
-这两章也说，不是每个人都进这座城，只有名字写在羔羊生命册上的才得进去（启 21:8、27）。经文没有点名说是谁。书的末尾还有邀请：口渴的人都可以来，白白取生命的水喝（启 22:17）。<br>
-These two chapters also say that not everyone enters this city, only those who are written in the Lamb's book of life (Revelation 21:8, 27). The text names no one. Near its end the book also gives an invitation: whoever is thirsty may come and take the water of life freely (Revelation 22:17).
-
-保罗写到将来的复活以后，对信徒说，他们的劳苦在主里面“不是徒然的”（林前 15:58）。<br>
-After writing about the resurrection to come, Paul tells believers that their labor “is not in vain in the Lord” (1 Corinthians 15:58).
+这两章也说，不是每个人都进这座城。只有名字写在羔羊生命册上的才得进去（启 21:8、27）。经文列出了几类人，没有点出哪一个人的名字。书的末尾还有邀请：口渴的人都可以来，白白取生命的水喝（启 22:17）。<br>
+These two chapters also say that not everyone enters this city. Only those who are written in the Lamb's book of life do (Revelation 21:8, 27). The text lists kinds of people, but it does not name any one person. Near its end the book also gives an invitation: whoever is thirsty may come and take the water of life freely (Revelation 22:17).
 
 圣经的最后几句里，耶稣说：“是了，我必快来！”约翰回答：“主耶稣啊，我愿你来！”（启 22:20）。最后一节是祝福，愿主耶稣的恩惠与信徒同在（启 22:21）。<br>
 In the last lines of the Bible Jesus says, “Yes, I come quickly.” John answers, “Yes, come, Lord Jesus” (Revelation 22:20). The last verse is a blessing: may the grace of the Lord Jesus Christ be with the believers (Revelation 22:21).

@@ -101,8 +101,8 @@ In this letter Paul does not say that it is right to own another person, and he 
 1772 年，英国圣公会的传教士托马斯·汤普森（Thomas Thompson）引用保罗送回阿尼西谋的事，为贩卖奴隶辩护。同一时期，反对奴隶制的格兰维尔·夏普（Granville Sharp）也引用这封信，说奴隶制违背圣经。<br>
 In 1772 Thomas Thompson, an Anglican missionary, pointed to Paul's sending Onesimus back in order to defend the slave trade. In the same period Granville Sharp, an opponent of slavery, cited this letter to argue that slavery goes against the Bible.
 
-保罗的信里也有吩咐奴仆听从主人的话（西 3:22）。他又对作奴隶的信徒说：“若能以自由，就求自由更好”（林前 7:21），并把“抢人口”的列为敌挡正道的人（提前 1:10）。<br>
-Paul's letters also tell slaves to obey their masters (Colossians 3:22). He says to believers who are slaves, “if you get an opportunity to become free, use it” (1 Corinthians 7:21), and he lists slave-traders among those who go against sound teaching (1 Timothy 1:10).
+保罗的信里也有吩咐奴仆听从主人的话（西 3:22）。他对作奴隶的信徒说：“若能以自由，就求自由更好”（林前 7:21）。他又把“抢人口”的列为敌挡正道的人（提前 1:10）。<br>
+Paul's letters also tell slaves to obey their masters (Colossians 3:22). He says to believers who are slaves, “if you get an opportunity to become free, use it” (1 Corinthians 7:21). He also lists slave-traders among those who go against sound teaching (1 Timothy 1:10).
 
 ## 后来怎样 | What happened next
 
