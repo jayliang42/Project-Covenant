@@ -104,8 +104,8 @@ While people suffer, they often cannot see what God is doing. Not seeing it does
 
 ## 求医治的时候 | When we ask for healing
 
-很多教会都为病人祷告，也相信神能医治。有些教会教导说，只要信心足够，就有权得到健康。天主教会和神召会不这样教导。<br>
-Many churches pray for the sick and believe that God can heal. Some churches teach that a believer with enough faith has a right to health. The Catholic Church and the Assemblies of God do not teach this.
+很多教会都为病人祷告，也相信神能医治。有些教会教导说，只要信心足够，就有权得到健康。很多教会不这样教导。<br>
+Many churches pray for the sick and believe that God can heal. Some churches teach that a believer with enough faith has a right to health. Many churches do not teach this.
 
 保罗求主挪去他身上的“刺”，主没有挪去，只说自己的恩典够他用（林后 12:7-9）。病没有好的时候，请不要责怪自己。<br>
 Paul asked the Lord to take away the “thorn” in his flesh. The Lord did not take it away, and told him that his grace was sufficient for him (2 Corinthians 12:7-9). When an illness does not go away, please do not blame yourself.
