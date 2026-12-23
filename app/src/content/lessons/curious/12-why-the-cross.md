@@ -88,8 +88,8 @@ The New Testament uses several pictures to say what the death of Jesus means. On
 另一幅是献祭。施洗约翰叫耶稣“神的羔羊”（约 1:29）。希伯来书说，耶稣把自己献为祭，好除掉罪（来 9:26）。<br>
 Another is a sacrifice. John the Baptist called Jesus “the Lamb of God” (John 1:29). Hebrews says that Jesus offered himself as a sacrifice to put away sin (Hebrews 9:26).
 
-保罗说，基督“为我们的罪死了”（林前 15:3）。他写的是“我们”。谁也不能拿耶稣的死去怪罪一个民族。<br>
-Paul says that “Christ died for our sins” (1 Corinthians 15:3). The word he uses is “our.” No one may use the death of Jesus to blame a people.
+保罗说，基督“为我们的罪死了”（林前 15:3）。他说的“我们”，包括他自己和读信的人。谁也不能拿耶稣的死去怪罪一个民族。<br>
+Paul says that “Christ died for our sins” (1 Corinthians 15:3). By “our” he means himself and the people he is writing to. No one may use the death of Jesus to blame a people.
 
 ## 得胜和榜样 | A victory and an example
 
@@ -112,5 +112,5 @@ The Gospels also tell how Jesus himself spoke of his death. He said that no one 
 
 ## 后来的事 | What came next
 
-耶稣说，他的命是他自己舍的，他也有权柄取回来（约 10:18）。保罗说，基督死了，埋葬了，第三天复活了（林前 15:3-4）。新约讲十字架的时候，也讲他复活。<br>
-Jesus said that he lays down his life himself and has power to take it again (John 10:18). Paul says that Christ died, was buried, and was raised on the third day (1 Corinthians 15:3-4). When the New Testament speaks of the cross, it speaks of his resurrection too.
+耶稣说，他的命是他自己舍的，他也有权柄取回来（约 10:18）。保罗说，基督死了，埋葬了，第三天复活了（林前 15:3-4）。新约讲十字架的时候，常常也讲他复活。<br>
+Jesus said that he lays down his life himself and has power to take it again (John 10:18). Paul says that Christ died, was buried, and was raised on the third day (1 Corinthians 15:3-4). When the New Testament speaks of the cross, it often speaks of his resurrection too.

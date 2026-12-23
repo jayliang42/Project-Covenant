@@ -81,7 +81,7 @@ Joseph boldly went in to Pilate and asked for Jesus' body (Mark 15:43). Pilate w
 
 ## 园子里的新坟墓 | A new tomb in a garden
 
-尼哥底母也来了，带着大约一百斤没药和沉香。这些都是香料。两个人照犹太人安葬的规矩，用细麻布和香料把耶稣的身体裹好（约 19:39-40）。<br>
+尼哥底母也来了，带着大约一百罗马磅没药和沉香。这些都是香料。两个人照犹太人安葬的规矩，用细麻布和香料把耶稣的身体裹好（约 19:39-40）。<br>
 Nicodemus came too. He brought myrrh and aloes, which are spices, about a hundred Roman pounds of them. The two men wrapped Jesus' body in linen with the spices, as Jews do when they bury someone (John 19:39-40).
 
 附近的园子里有约瑟自己的新坟墓，是在磐石里凿出来的（约 19:41，太 27:60）。他们把耶稣安放在那里。约瑟滚过一块石头，挡住墓门（可 15:46）。几个跟随耶稣的妇女看见了安放他的地方（路 23:55）。<br>

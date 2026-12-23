@@ -3,8 +3,8 @@ title:
   zh: "第三天的早晨：耶稣复活了"
   en: "The morning of the third day: Jesus is risen"
 summary:
-  zh: "妇女们清早到坟墓去，坟墓空了。使徒起先不相信她们的话。这一课看福音书怎样写这一天，保罗又列出了哪些见证人。"
-  en: "Early in the morning some women go to the tomb and find it empty. At first the apostles do not believe them. How the Gospels tell of this day, and which witnesses Paul lists."
+  zh: "妇女们清早到坟墓去，坟墓空了。她们回去告诉使徒。这一课看福音书怎样写这一天，保罗又列出了哪些见证人。"
+  en: "Early in the morning some women go to the tomb and find it empty. They go back and tell the apostles. How the Gospels tell of this day, and which witnesses Paul lists."
 unit: jesus-cross
 order: 12
 minutes: 6
@@ -64,7 +64,7 @@ further:
 
 ## 谁来滚开石头 | Who will roll away the stone?
 
-耶稣死了，葬在石头凿成的坟墓里。过了安息日，就是休息的日子，几个跟随他的妇女带着香料到坟墓去。抹大拉的马利亚也在里面（可 16:1-2）。<br>
+耶稣死了，葬在石头凿成的坟墓里。过了安息日，就是休息的日子，几个跟随他的妇女带着香料到坟墓去。抹大拉的马利亚是其中一位（可 16:1-2）。<br>
 Jesus had died and been buried in a tomb cut out of rock. When the Sabbath, the day of rest, was over, some women who had followed him went to the tomb with spices. Mary Magdalene was one of them (Mark 16:1-2).
 
 她们在路上问，谁能替她们把墓门的石头滚开。她们抬头一看，石头已经滚开了（可 16:3-4）。她们进去，没有看见耶稣的身体（路 24:3）。有两个衣服放光的人问她们：“为什么在死人中找活人呢？”（路 24:4-5）。她们就回去告诉使徒（路 24:9-10）。使徒是耶稣拣选、差遣的门徒。<br>
@@ -80,8 +80,8 @@ The four Gospels do not agree in every detail. One tells of one angel, another o
 
 ## 哭泣的马利亚 | Mary weeping
 
-约翰福音只写了马利亚一个人的事。她站在坟墓外面哭，以为有人把耶稣的身体挪走了（约 20:11-13）。耶稣叫她的名字，她才认出他（约 20:14-16）。她去告诉门徒：“我已经看见了主”（约 20:18）。经文没有责备她哭。<br>
-John's Gospel follows Mary alone. She stood outside the tomb weeping, because she thought that someone had taken Jesus' body away (John 20:11-13). Jesus called her by name, and then she knew him (John 20:14-16). She went and told the disciples that she had seen the Lord (John 20:18). The text does not blame her for weeping.
+去坟墓的妇女里，约翰福音只提到抹大拉的马利亚。她站在坟墓外面哭，以为有人把耶稣的身体挪走了（约 20:11-13）。耶稣叫她的名字，她才认出他（约 20:14-16）。她去告诉门徒：“我已经看见了主”（约 20:18）。经文没有责备她哭。<br>
+Of the women who went to the tomb, John's Gospel names only Mary Magdalene. She stood outside the tomb weeping, because she thought that someone had taken Jesus' body away (John 20:11-13). Jesus called her by name, and then she knew him (John 20:14-16). She went and told the disciples that she had seen the Lord (John 20:18). The text does not blame her for weeping.
 
 那天晚上，耶稣站在门徒当中，说：“愿你们平安！”门徒很害怕，以为看见的是魂（路 24:36-37）。<br>
 That evening Jesus stood among the disciples and said, “Peace be to you.” They were terrified and thought that they were seeing a spirit (Luke 24:36-37).

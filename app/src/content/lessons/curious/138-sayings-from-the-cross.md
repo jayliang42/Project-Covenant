@@ -64,7 +64,7 @@ sources:
     supports: { zh: "有些早期抄本没有“父啊！赦免他们”这一句", en: "Some early manuscripts do not have the sentence “Father, forgive them”" }
 ---
 
-## 为行刑的人祷告 | A prayer for those who did this
+## 为钉他的人祷告 | A prayer for those who crucified him
 
 兵丁把耶稣带到一个叫髑髅地的地方，把他钉在十字架上。他左右两边还有两个犯人（路 23:33）。四卷福音书一共记下他在那里说的七句话。没有一卷写了全部七句。<br>
 The soldiers took Jesus to a place called The Skull and crucified him there, with a criminal on each side (Luke 23:33). Together the four Gospels record seven things that he said there. No single Gospel has all seven.
