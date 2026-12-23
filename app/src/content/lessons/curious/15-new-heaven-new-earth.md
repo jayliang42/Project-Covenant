@@ -3,20 +3,16 @@ title:
   zh: "故事的结局：新天新地"
   en: "How the story ends: a new heaven and a new earth"
 summary:
-  zh: "圣经最后两章写的是天地更新、神与人同住。本课看圣经怎样描写这个结局，以及它对今天的生活有什么意义。"
-  en: "The Bible's last two chapters describe heaven and earth made new, with God living among people. This lesson looks at how the Bible pictures that ending and what it means for life now."
+  zh: "圣经最后两章写到一个新天新地。本课看经文怎样描写它，也看基督徒对它的两种理解。"
+  en: "The last two chapters of the Bible tell of a new heaven and a new earth. This lesson looks at how the text describes it, and at two ways Christians understand it."
 unit: story-end
 order: 17
 minutes: 6
 status: published
 review: checked
 art: river-of-life
+steps: true
 scripture:
-  - ref: 以赛亚书 65:17
-    refEn: Isaiah 65:17
-    text:
-      zh: "看哪！我造新天新地；从前的事不再被记念，也不再追想。"
-      en: "For, behold, I create new heavens and a new earth; and the former things will not be remembered, nor come into mind."
   - ref: 启示录 21:1-2
     refEn: Revelation 21:1-2
     text:
@@ -29,29 +25,40 @@ scripture:
       en: "He who sits on the throne said, “Behold, I am making all things new.” He said, “Write, for these words of God are faithful and true.”"
 reflect:
   - { zh: "启示录说神要“擦去他们一切的眼泪”。你现在最希望被擦去的是哪一种眼泪？", en: "Revelation says God “will wipe away every tear from their eyes.” Which tears do you most long to have wiped away?" }
-  - { zh: "启示录说神要将一切都更新。那么今天照顾人、照顾环境、做好工作，有什么意义？", en: "Revelation says God will make all things new. What, then, is the point of caring for people, looking after the earth, and doing good work today?" }
+  - { zh: "经文写新天新地，写了城、河、树，也写了没有死亡。哪一样让你想得最多？", en: "The text about the new heaven and new earth tells of a city, a river and a tree, and of no more death. Which of these stays with you most?" }
 check:
-  - q: { zh: "《启示录》21 章里，新耶路撒冷是怎样出现的？", en: "In Revelation 21, how does the New Jerusalem appear?" }
+  - q: { zh: "启示录 21 章里，约翰看见新耶路撒冷从天上降下来，又听见有大声音说话。那声音说了什么（启 21:3）？", en: "In Revelation 21 John sees the New Jerusalem coming down from heaven and hears a loud voice. What does the voice say (Revelation 21:3)?" }
+    section: 1
     options:
-      - { zh: "人一层层把它建造起来", en: "People build it up layer by layer" }
-      - { zh: "它由神那里从天而降", en: "It comes down out of heaven from God" }
-      - { zh: "信徒的灵魂离开地球，飞到那里", en: "Believers' souls leave the earth and fly to it" }
+      - { zh: "人要离开地，升到天上", en: "People are to leave the earth and go up to heaven" }
+      - { zh: "神要与人同住", en: "God will live with people" }
+      - { zh: "人要为神再造一座殿", en: "People are to build God another temple" }
     answer: 1
-    explain: { zh: "约翰看见“圣城新耶路撒冷由神那里从天而降”（启 21:2），接着听见“神的帐幕在人间。他要与人同住”。圣经的结局是神来与人同住。", en: "John saw “the holy city, New Jerusalem, coming down out of heaven from God” (Revelation 21:2), and then heard that “God’s dwelling is with people, and he will dwell with them.” The Bible ends with God coming to live with people." }
-  - q: { zh: "关于耶稣再来的日子，耶稣自己怎么说？", en: "What did Jesus say about the day of his return?" }
+    explain: { zh: "那声音说：“看哪，神的帐幕在人间。他要与人同住”（启 21:3）。约翰在城里没有看见殿，因为神和羔羊就是城的殿（启 21:22）。", en: "The voice says, “Behold, God’s dwelling is with people, and he will dwell with them” (Revelation 21:3). John sees no temple in the city, because God and the Lamb are its temple (Revelation 21:22)." }
+  - q: { zh: "启示录最后一章写到生命树。树上的叶子是做什么用的（启 22:2）？", en: "The last chapter of Revelation tells of the tree of life. What are its leaves for (Revelation 22:2)?" }
+    section: 3
     options:
-      - { zh: "要等福音传遍以后，日期可以推算", en: "Once the gospel reaches all, the date can be calculated" }
-      - { zh: "那日子、那时辰只有父知道", en: "Only the Father knows that day and hour" }
-      - { zh: "门徒在世时就一定会看到", en: "The disciples would surely see it in their lifetime" }
-    answer: 1
-    explain: { zh: "耶稣说：“但那日子，那时辰，没有人知道……惟独父知道”（太 24:36）。所以基督徒对任何推算末日日期的说法都要谨慎。", en: "Jesus said, “No one knows of that day and hour ... but my Father only” (Matthew 24:36). That is why Christians should be wary of anyone who claims to calculate the date of the end." }
-  - q: { zh: "启示录 22 章说，生命树的叶子是做什么的？", en: "According to Revelation 22, what are the leaves of the tree of life for?" }
-    options:
-      - { zh: "为医治万民", en: "For healing the nations" }
-      - { zh: "为装饰圣城", en: "For decorating the city" }
-      - { zh: "为给天使吃", en: "For angels to eat" }
+      - { zh: "医治万民", en: "For healing the nations" }
+      - { zh: "给天使作衣服", en: "For clothing the angels" }
+      - { zh: "遮盖城的街道", en: "For shading the streets of the city" }
     answer: 0
-    explain: { zh: "这一课说，城里有生命水的河，河两边有生命树，“树上的叶子乃为医治万民”（启 22:2）。在《创世记》里，人离开了有生命树的园子；在《启示录》里，生命树又出现了。", en: "The lesson says a river of the water of life runs through the city, with the tree of life on each side, and the leaves of the tree are for the healing of the nations (Revelation 22:2). In Genesis people left the garden with the tree of life; in Revelation the tree appears again." }
+    explain: { zh: "树上的叶子是为医治万民（启 22:2）。下一节说，以后再没有咒诅（启 22:3）。", en: "The leaves of the tree are for the healing of the nations (Revelation 22:2). The next verse says that there will be no curse any more (Revelation 22:3)." }
+  - q: { zh: "常有人推算世界末日的日期。耶稣说，谁知道“那日子，那时辰”（太 24:36）？", en: "People have often tried to work out the date of the end. Who, did Jesus say, knows “that day and hour” (Matthew 24:36)?" }
+    section: 4
+    options:
+      - { zh: "天上的使者", en: "The angels of heaven" }
+      - { zh: "细读预言的人", en: "Those who study the prophecies closely" }
+      - { zh: "只有父", en: "The Father only" }
+    answer: 2
+    explain: { zh: "耶稣说，没有人知道，连天上的使者也不知道，只有父知道（太 24:36）。所以有人说自己算出了日期，读者不用害怕，也不用跟从他。", en: "Jesus said that no one knows, not even the angels of heaven, only the Father (Matthew 24:36). So when someone claims to have worked out the date, you need not be afraid and need not follow them." }
+  - type: match
+    q: { zh: "创世记开头写到的事，在启示录末尾又出现了。哪一件配哪一件？", en: "Things told at the start of Genesis return at the end of Revelation. Which goes with which?" }
+    section: 5
+    pairs:
+      - { left: { zh: "起初，神创造天地", en: "In the beginning God created the heavens and the earth" }, right: { zh: "约翰看见新天新地", en: "John saw a new heaven and a new earth" } }
+      - { left: { zh: "地因人的缘故受咒诅", en: "The ground is cursed because of the man" }, right: { zh: "以后再没有咒诅", en: "There will be no curse any more" } }
+      - { left: { zh: "通往生命树的路被把守", en: "The way to the tree of life is guarded" }, right: { zh: "生命树长在河的两边", en: "The tree of life stands on both sides of the river" } }
+    explain: { zh: "见创世记 1:1、3:17、3:24，和启示录 21:1、22:3、22:2。圣经开头几章写的事，最后两章又写到了。", en: "See Genesis 1:1, 3:17 and 3:24, and Revelation 21:1, 22:3 and 22:2. The last chapters of the Bible take up what its first chapters tell." }
 further:
   - label: { zh: "天堂与基督徒盼望（双语讲道研读笔记）", en: "Heaven and Christian Hope (Bilingual Study)" }
     path: Bilingual_Notes/2025-11-23_Sunday_Heaven_and_Christian_Hope.md
@@ -76,44 +83,48 @@ sources:
 
 ## 圣经怎样结尾 | How the Bible ends
 
-圣经第一章是“起初，神创造天地”。最后两章，约翰看见“一个新天新地；因为先前的天地已经过去了”（启 21:1）。故事从创造开始，到新的创造结束。<br>
-The Bible's first chapter begins, “In the beginning, God created the heavens and the earth.” In the last two chapters John sees “a new heaven and a new earth: for the first heaven and the first earth have passed away” (Revelation 21:1). The story begins with creation and ends with a new creation.
+圣经的第一句说，“起初，神创造天地”（创 1:1）。到了最后两章，约翰看见“一个新天新地”（启 21:1）。以赛亚书早就写到新天新地，那时从前的患难都被忘记（赛 65:16-17）。<br>
+The first sentence of the Bible says, “In the beginning, God created the heavens and the earth” (Genesis 1:1). In the last two chapters John sees “a new heaven and a new earth” (Revelation 21:1). Isaiah had already written of new heavens and a new earth, where the former troubles are forgotten (Isaiah 65:16-17).
 
-很多人想象的天堂，是死后灵魂离开地球，到云上去。《启示录》写的是圣城“由神那里从天而降”，有声音说：“神的帐幕在人间。他要与人同住，他们要作他的子民”（启 21:2-3）。论到死亡，保罗说他“情愿离世与基督同在，因为这是好得无比的”（腓 1:23）。他接着说，自己活着对信徒“更是要紧的”，他知道自己“仍要住在世间”（腓 1:24-25）。如果你有不想活的念头，请现在就告诉一个你信任的人，或者联系当地的紧急服务或危机热线。许多基督徒从保罗的话相信，已经去世的信徒现在与基督同在，等候这个结局。<br>
-Many people picture heaven as souls leaving the earth after death and going up into the clouds. In Revelation the holy city comes “down out of heaven from God,” and a voice says, “God’s dwelling is with people, and he will dwell with them, and they will be his people” (Revelation 21:2–3). About death, Paul speaks of “having the desire to depart and be with Christ, which is far better” (Philippians 1:23). He goes on to say that for him to stay alive is “more needful” for the believers, and that he knows he “will remain” (Philippians 1:24-25). If you have thoughts of not wanting to live, please tell someone you trust now, or contact your local emergency service or a crisis line. From Paul's words, many Christians believe that believers who have died are with Christ now, as they await this ending.
+他又看见一座城，叫新耶路撒冷，从神那里由天上降下来，像新娘打扮好了等候丈夫（启 21:2）。<br>
+He also sees a city, the New Jerusalem, coming down out of heaven from God, like a bride made ready for her husband (Revelation 21:2).
 
-## 那时会是什么样子 | What it will be like
+## 眼泪被擦去 | Tears wiped away
 
-圣经讲的细节不多，下面是它讲到的几件事：<br>
-The Bible gives few details. Here are some things it does say:
+约翰听见，“神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛”（启 21:4）。<br>
+John hears that God “will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more” (Revelation 21:4).
 
-- **没有死亡和眼泪**：“神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛”（启 21:4）。<br>
-  **No death and no tears**: “He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more” (Revelation 21:4).
-- **没有战争**：先知以赛亚讲到“末后的日子”，说“他们要将刀打成犁头，把枪打成镰刀”（赛 2:2-4）。许多基督徒把这幅图画和新天新地连在一起。<br>
-  **No war**: The prophet Isaiah speaks of “the latter days” and says, “They shall beat their swords into plowshares, and their spears into pruning hooks” (Isaiah 2:2-4). Many Christians connect this picture with the new heaven and new earth.
-- **身体复活**：保罗说，耶稣要把“我们这卑贱的身体改变形状，和他自己荣耀的身体相似”（腓 3:21）。基督徒的盼望包括身体。<br>
-  **Bodily resurrection**: Paul says Jesus “will change the body of our humiliation to be conformed to the body of his glory” (Philippians 3:21). Christian hope includes the body.
-- **生命树又出现了**：城里有生命水的河，河两边有生命树，“树上的叶子乃为医治万民”（启 22:2）。在《创世记》里，人离开了有生命树的园子。在《启示录》里，生命树又出现了。<br>
-  **The tree of life again**: In the city flows the river of the water of life, with the tree of life on both banks, and “the leaves of the tree were for the healing of the nations” (Revelation 22:2). In Genesis, people left the garden where the tree of life grew. In Revelation, the tree of life appears again.
+这话说的是将来。今天，失去亲人的人还会哭。拉撒路死了，耶稣看见拉撒路的姐妹马利亚哭，自己也哭了（约 11:32-35）。你若正在哀伤，你的眼泪不表示你信得不够。保罗也说到信徒会忧伤，他盼望他们忧伤的时候有指望（帖前 4:13-14）。<br>
+These words are about what is to come. Today people who have lost someone they love still weep. When Lazarus had died, Jesus saw Lazarus's sister Mary weeping, and he wept too (John 11:32-35). If you are grieving, your tears do not mean that your faith is too small. Paul too speaks of believers who grieve, and he wants them to have hope while they grieve (1 Thessalonians 4:13-14).
 
-## 这对今天有什么意义 | What this means for today
+如果你有不想活的念头，请现在就告诉一个信任的人，或者联系当地的紧急服务或危机热线。<br>
+If you have thoughts of not wanting to live, please tell someone you trust now, or contact your local emergency service or a crisis line.
 
-保罗说：“我想，现在的苦楚若比起将来要显于我们的荣耀就不足介意了”（罗 8:18）。保罗承认现在有苦楚，他也相信苦楚以后有荣耀。<br>
-Paul writes, “I consider that the sufferings of this present time are not worthy to be compared with the glory which will be revealed toward us” (Romans 8:18). Paul admits that suffering is real now, and he believes glory will follow it.
+## 河和树 | The river and the tree
 
-这个世界将来会怎样，基督徒有两种主要的看法：<br>
-Christians hold two main views on what will happen to this world:
+创世记说，人被赶出伊甸园，通往生命树的路有基路伯把守（创 3:24）。基路伯是有翅膀的活物（出 25:20）。<br>
+Genesis says that people were driven out of the garden of Eden, and that cherubim guarded the way to the tree of life (Genesis 3:24). Cherubim are winged creatures (Exodus 25:20).
 
-- **更新**：许多基督徒相信，神会更新现在的世界。保罗说，受造之物“指望脱离败坏的辖制”（罗 8:21）。天主教的教理也说，宇宙本身要被更新。<br>
-  **Renewal**: Many Christians believe that God will renew the present world. Paul says that “the creation itself also will be delivered from the bondage of decay” (Romans 8:21). The Catholic catechism also says that the universe itself will be renewed.
-- **重新创造**：另一些基督徒相信，现在的天地会毁灭，神再造新的。彼得说，“地和其上的物都要烧尽了”（彼后 3:10）。<br>
-  **A new creation in its place**: Other Christians believe that the present heavens and earth will be destroyed and that God will create new ones. Peter says that “the earth and the works that are in it will be burned up” (2 Peter 3:10).
+在启示录末尾，生命树又出现了。一道生命水的河从神和羔羊的宝座流出来，河的两边有生命树，每月都结果子（启 22:1-2）。神的仆人要见他的面（启 22:3-4）。<br>
+At the end of Revelation the tree of life appears again. A river of the water of life flows from the throne of God and of the Lamb. On both sides of the river stands the tree of life, bearing fruit every month (Revelation 22:1-2). God's servants will see his face (Revelation 22:3-4).
 
-保罗对信徒说：“你们的劳苦在主里面不是徒然的”（林前 15:58）。基督徒今天照顾穷人、医治病人、做好手里的工作，可以从这句话得到鼓励。<br>
-Paul tells believers that “your labor is not in vain in the Lord” (1 Corinthians 15:58). Christians can take encouragement from these words as they care for the poor, heal the sick, and do their work well today.
+## 更新，还是重新创造 | Made new, or made again
 
-耶稣什么时候再来，他自己说：“那日子，那时辰，没有人知道……惟独父知道”（太 24:36）。圣经最后一句祷告是：“主耶稣啊，我愿你来！”（启 22:20）。<br>
-As for when Jesus will return, he himself said, “No one knows of that day and hour ... but my Father only” (Matthew 24:36). The Bible's last prayer is, “Yes, come, Lord Jesus” (Revelation 22:20).
+现在这个世界将来会怎样，基督徒有两种看法：<br>
+Christians hold two views on what will become of the present world:
 
-基督徒对末后的事怎样展开，例如“千禧年”指什么，看法并不一致。想深入了解的话，“扎根成长”路径里讲基督再来和千禧年的那一课，把几种看法并排介绍。<br>
-Christians do not all agree on how the last things will unfold, for example what the “millennium” means. If you want to go further, the lesson on the return of Christ and the millennium in the Going deeper path sets out the main views side by side.
+- **更新**：许多基督徒相信，神会更新现在的世界。保罗说，受造之物要“脱离败坏的辖制”（罗 8:21）。天主教的教理也这样教导。<br>
+  **Made new**: many Christians believe that God will renew the present world. Paul says that creation “will be delivered from the bondage of decay” (Romans 8:21). The Catholic catechism teaches this too.
+- **重新创造**：另一些基督徒相信，现在的天地会毁灭，神要另造新的。彼得说，“地和其上的物都要烧尽了”（彼后 3:10）。<br>
+  **Made again**: other Christians believe that the present heavens and earth will be destroyed, and that God will create new ones. Peter says that “the earth and the works that are in it will be burned up” (2 Peter 3:10).
+
+两边都盼望经文所说的新天新地，“有义居在其中”（彼后 3:13）。<br>
+Both look for the new heavens and new earth of which the text speaks, “in which righteousness dwells” (2 Peter 3:13).
+
+## 最后的话 | The last words
+
+这两章也说，不是每个人都进这座城。只有名字写在羔羊生命册上的才得进去（启 21:8、27）。经文列出了几类人，没有点出哪一个人的名字。书的末尾还有邀请：口渴的人都可以来，白白取生命的水喝（启 22:17）。<br>
+These two chapters also say that not everyone enters this city. Only those who are written in the Lamb's book of life do (Revelation 21:8, 27). The text lists kinds of people, but it does not name any one person. Near its end the book also gives an invitation: whoever is thirsty may come and take the water of life freely (Revelation 22:17).
+
+圣经的最后几句里，耶稣说：“是了，我必快来！”约翰回答：“主耶稣啊，我愿你来！”（启 22:20）。最后一节是祝福，愿主耶稣的恩惠与信徒同在（启 22:21）。<br>
+In the last lines of the Bible Jesus says, “Yes, I come quickly.” John answers, “Yes, come, Lord Jesus” (Revelation 22:20). The last verse is a blessing: may the grace of the Lord Jesus Christ be with the believers (Revelation 22:21).
