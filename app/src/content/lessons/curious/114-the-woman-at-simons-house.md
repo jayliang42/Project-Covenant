@@ -37,7 +37,7 @@ check:
       - { zh: "洗他的脚", en: "She washed his feet" }
       - { zh: "为他倒酒", en: "She poured his wine" }
     answer: 1
-    explain: { zh: "耶稣对西门说：“你没有给我水洗脚；但这女人用眼泪湿了我的脚”（路 7:44）。他接着又说到亲嘴和抹油（路 7:45-46）。", en: "Jesus told Simon, “you gave me no water for my feet, but she has wet my feet with her tears” (Luke 7:44). He went on to speak of a kiss and of oil (Luke 7:45-46)." }
+    explain: { zh: "耶稣对西门说：“你没有给我水洗脚；但这女人用眼泪湿了我的脚”（路 7:44）。他接着又说到亲吻和抹油（路 7:45-46）。", en: "Jesus told Simon, “you gave me no water for my feet, but she has wet my feet with her tears” (Luke 7:44). He went on to speak of a kiss and of oil (Luke 7:45-46)." }
   - type: order
     q: { zh: "耶稣在法利赛人西门家里吃饭。把这些事按路加福音 7 章的先后排好。", en: "Jesus was at dinner in the house of Simon the Pharisee. Put these events in the order of Luke 7." }
     section: 4
@@ -68,8 +68,8 @@ sources:
 一个法利赛人请耶稣吃饭，耶稣就去了（路 7:36）。法利赛人是严格守律法的一派犹太人（徒 26:5）。这个人名叫西门（路 7:40）。<br>
 A Pharisee invited Jesus to eat with him, and Jesus went (Luke 7:36). The Pharisees were a group of Jews who kept the law strictly (Acts 26:5). This man's name was Simon (Luke 7:40).
 
-城里有一个女人，被人看作罪人。她听说耶稣在那里，就带着一瓶香膏来（路 7:37）。她站在耶稣背后哭，眼泪湿了他的脚。她用头发擦干，亲他的脚，又抹上香膏（路 7:38）。<br>
-In that city lived a woman who was known as a sinner. She heard that Jesus was there and brought a jar of ointment (Luke 7:37). She stood behind him weeping, and her tears wet his feet. She wiped them with her hair, kissed them, and anointed them with the ointment (Luke 7:38).
+城里有一个女人，被人看作罪人。她听说耶稣在那里，就带着一瓶香膏来（路 7:37）。耶稣斜躺着吃饭，脚伸在后面。她站在他背后，挨着他的脚哭，眼泪湿了他的脚。她用头发擦干，亲他的脚，又抹上香膏（路 7:38）。<br>
+In that city lived a woman who was known as a sinner. She heard that Jesus was there and brought a jar of ointment (Luke 7:37). Jesus was reclining at the meal, with his feet behind him. She stood at his feet weeping, and her tears wet them. She wiped them with her hair, kissed them, and anointed them with the ointment (Luke 7:38).
 
 路加没有写她的名字，也没有说她犯过什么罪。<br>
 Luke does not give her name, and he does not say what her sins were.
@@ -87,7 +87,7 @@ Simon said that he supposed it was the one who was forgiven more. Jesus said tha
 
 ## “你看见这女人吗？” | “Do you see this woman?”
 
-耶稣转过来向着那女人，对西门说：“你看见这女人吗？”（路 7:44）。西门没有给他水洗脚，没有与他亲嘴，也没有用油抹他的头。这个女人用眼泪湿了他的脚，不住地亲他的脚，又用香膏抹他的脚（路 7:44-46）。<br>
+耶稣转过来向着那女人，对西门说：“你看见这女人吗？”（路 7:44）。西门没有给他水洗脚，没有亲他，也没有用油抹他的头。这个女人用眼泪湿了他的脚，不住地亲他的脚，又用香膏抹他的脚（路 7:44-46）。<br>
 Jesus turned to the woman and said to Simon, “Do you see this woman?” (Luke 7:44). Simon had given him no water for his feet, no kiss, and no oil for his head. The woman had wet his feet with her tears, had not stopped kissing them, and had anointed them with ointment (Luke 7:44-46).
 
 耶稣说，她许多的罪都赦免了，因为她的爱多（路 7:47）。从两个欠债的人来看，她爱得多，是因为她得的赦免多。<br>
@@ -103,8 +103,8 @@ Then he told her, “Your faith has saved you. Go in peace” (Luke 7:50).
 
 ## 她是谁 | Who she was
 
-后来有许多人说，在西门家里哭的女人就是抹大拉的马利亚。西方的教会曾经长期这样看。路加没有这样说。他到下一章才提到抹大拉的马利亚，也没有把两个人连起来（路 8:2）。<br>
-Later many people said that the woman who wept in Simon's house was Mary Magdalene. The church in the West long held this view. Luke does not say so. He mentions Mary Magdalene only in the next chapter, and he does not link the two (Luke 8:2).
+后来有许多人说，在西门家里哭的女人就是抹大拉的马利亚。西方的教会曾经长期这样看。路加没有这样说。他到下一章才提到抹大拉的马利亚，也没有把两个人连起来（路 8:2）。约翰福音另外记了一次筵席：伯大尼的马利亚用香膏抹耶稣的脚（约 12:3）。<br>
+Later many people said that the woman who wept in Simon's house was Mary Magdalene. The church in the West long held this view. Luke does not say so. He mentions Mary Magdalene only in the next chapter, and he does not link the two (Luke 8:2). John's Gospel tells of another supper, where Mary of Bethany anointed Jesus' feet (John 12:3).
 
 人常常猜这个女人犯过什么罪。路加记下的是她来到耶稣面前，以及耶稣对她说的话。<br>
 People have often guessed what this woman's sins were. What Luke records is that she came to Jesus, and what Jesus said to her.

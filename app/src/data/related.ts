@@ -564,7 +564,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'deeper/14-early-church-and-creeds', reason: { zh: '背景 · 早期教会怎样用信经说明耶稣是谁', en: "Background · How the early creeds stated who Jesus is" } },
     { id: 'seeking/45-did-early-christians-worship-jesus', reason: { zh: '想查证 · 耶稣是神，是后来才有的说法吗？', en: "Checking the evidence · Was Jesus' divinity a later idea?" } },
     { id: 'seeking/51-isaiah-53', reason: { zh: '接着想 · 以赛亚书 53 章说的是谁？', en: "Thinking further · Who is Isaiah 53 about?" } },
-    { id: 'curious/145-who-do-you-say-i-am', reason: { zh: '相关一课 · “你们说我是谁？”彼得的认信和背起十字架', en: "Related lesson · “Who do you say that I am?” Peter's confession and taking up the cross" } },
+    { id: 'curious/145-who-do-you-say-i-am', reason: { zh: '相关一课 · “你们说我是谁？”彼得的回答和背起十字架', en: "Related lesson · “Who do you say that I am?” Peter's answer and taking up the cross" } },
   ],
   'new/25-growing-in-character': [
     { id: 'deeper/17-justification-and-sanctification', reason: { zh: '读深一点 · 各传统怎样理解成圣', en: "Going deeper · How the traditions understand sanctification" } },
@@ -1217,7 +1217,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
     { id: 'curious/40-women-who-followed-jesus', reason: { zh: '相关一课 · 跟随耶稣的妇女：从加利利到空坟墓', en: "Related lesson · The women who followed Jesus: from Galilee to the empty tomb" } },
     { id: 'curious/50-the-transfiguration', reason: { zh: '接着读 · 登山变像：三个门徒看见的荣耀', en: "Next · The transfiguration: the glory three disciples saw" } },
     { id: 'curious/27-peter', reason: { zh: '接着读 · 彼得：跌倒又被挽回的门徒', en: "Next · Peter: the disciple who fell and was restored" } },
-    { id: 'curious/145-who-do-you-say-i-am', reason: { zh: '相关一课 · “你们说我是谁？”彼得的认信和背起十字架', en: "Related lesson · “Who do you say that I am?” Peter's confession and taking up the cross" } },
+    { id: 'curious/145-who-do-you-say-i-am', reason: { zh: '相关一课 · “你们说我是谁？”彼得的回答和背起十字架', en: "Related lesson · “Who do you say that I am?” Peter's answer and taking up the cross" } },
   ],
   'new/42-rest-and-sabbath': [
     { id: 'new/18-work-and-study', reason: { zh: '相关一课 · 工作和学业也是事奉', en: "Related lesson · Work and study are service too" } },
@@ -3940,7 +3940,7 @@ export const RELATED_BRIDGES: Record<string, { id: string; reason: { zh: string;
   ],
   'deeper/341-the-stone-thread': [
     { id: 'deeper/122-the-water-thread', reason: { zh: '相关一课 · 水的主线：从“神的灵运行在水面上”到“生命水的河”', en: "Related lesson · The water thread: from “the Spirit hovering over the waters” to “a river of water of life”" } },
-    { id: 'curious/145-who-do-you-say-i-am', reason: { zh: '相关一课 · “你们说我是谁？”彼得的认信和背起十字架', en: "Related lesson · “Who do you say that I am?” Peter's confession and taking up the cross" } },
+    { id: 'curious/145-who-do-you-say-i-am', reason: { zh: '相关一课 · “你们说我是谁？”彼得的回答和背起十字架', en: "Related lesson · “Who do you say that I am?” Peter's answer and taking up the cross" } },
     { id: 'deeper/354-the-wilderness-thread', reason: { zh: '接着读 · 旷野的主线：从夏甲的水泉到“在旷野预备耶和华的路”', en: "Next · The wilderness thread: from Hagar's spring to “Prepare the way of Yahweh in the wilderness”" } },
   ],
   'new/120-changing-churches': [

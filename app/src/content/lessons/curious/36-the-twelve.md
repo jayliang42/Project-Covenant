@@ -73,21 +73,24 @@ sources:
 耶稣上山祷告，整夜没有停（路 6:12）。天亮了，他叫门徒来，从他们中间挑选十二个人，称他们为使徒（路 6:13）。使徒就是被差出去的人。<br>
 Jesus went up a mountain to pray, and he prayed all night (Luke 6:12). When day came, he called his disciples, chose twelve of them, and named them apostles (Luke 6:13). An apostle is someone who is sent out.
 
-马可说，耶稣要他们“常和自己同在”，也要差他们去传道（可 3:14）。十二这个数目让人想到以色列的十二个支派。耶稣自己也把两者放在一起说过（太 19:28）。<br>
-Mark says that Jesus appointed them “that they might be with him” and that he might send them out to preach (Mark 3:14). The number twelve recalls the twelve tribes of Israel. Jesus himself once spoke of the two together (Matthew 19:28).
+马可说，耶稣要他们“常和自己同在”，也要差他们去传道（可 3:14）。十二这个数目让人想到以色列的十二个支派（太 19:28）。<br>
+Mark says that Jesus appointed them “that they might be with him” and that he might send them out to preach (Mark 3:14). The number twelve recalls the twelve tribes of Israel (Matthew 19:28).
 
 ## 打鱼的和收税的 | Fishermen and a tax collector
 
-彼得和安得烈是兄弟，在加利利海打鱼。耶稣叫他们，他们就舍了网，跟从了他（可 1:16-18）。雅各和约翰也是兄弟，当时在船上补网，耶稣也叫了他们（可 1:19-20）。<br>
-Peter and Andrew were brothers who fished on the Sea of Galilee. Jesus called them, and they left their nets and followed him (Mark 1:16-18). James and John were also brothers. They were mending nets in a boat when Jesus called them too (Mark 1:19-20).
+彼得和安得烈是兄弟，在加利利海打鱼。耶稣叫他们，他们就舍了网，跟从了他（可 1:16-18）。雅各和约翰也是兄弟，耶稣也叫了他们（可 1:19-20）。<br>
+Peter and Andrew were brothers who fished on the Sea of Galilee. Jesus called them, and they left their nets and followed him (Mark 1:16-18). James and John were also brothers, and Jesus called them too (Mark 1:19-20).
 
 马太坐在税关上。耶稣对他说：“你跟从我来。”他就起来跟从了耶稣（太 9:9）。那时收税的犹太人，常被同胞看作投靠罗马的人。许多税吏来和耶稣一同吃饭，有法利赛人就问门徒，耶稣为什么这样做（太 9:10-11）。法利赛人是严格守律法的一派犹太人（徒 26:5）。<br>
 Matthew was sitting at the tax office. Jesus said to him, “Follow me.” He got up and followed (Matthew 9:9). In those days other Jews often saw a Jewish tax collector as someone who had gone over to Rome. Many tax collectors came to eat with Jesus, and some Pharisees asked the disciples why he did this (Matthew 9:10-11). The Pharisees were a group of Jews who kept the law strictly (Acts 26:5).
 
 ## 四份名单 | Four lists
 
-新约有四处写了他们的名字：马太福音 10 章、马可福音 3 章、路加福音 6 章和使徒行传 1 章。每一份都从彼得开始。有一个名字不同：马太和马可写达太，路加和使徒行传写雅各的儿子犹大。这个犹大不是出卖耶稣的那个加略人犹大（路 6:16）。<br>
-The New Testament gives their names in four places: Matthew 10, Mark 3, Luke 6 and Acts 1. Each list begins with Peter. One name differs: Matthew and Mark have Thaddaeus, while Luke and Acts have Judas the son of James. This Judas is a different man from Judas Iscariot, who betrayed Jesus (Luke 6:16).
+新约有四处写了他们的名字：马太福音 10 章、马可福音 3 章、路加福音 6 章和使徒行传 1 章。每一份都从彼得开始。<br>
+The New Testament gives their names in four places: Matthew 10, Mark 3, Luke 6 and Acts 1. Each list begins with Peter.
+
+有一个名字不同：马太和马可写达太，路加和使徒行传写雅各的儿子犹大。他和出卖耶稣的加略人犹大是两个人（路 6:16）。使徒行传只有十一个名字，因为加略人犹大那时已经死了（徒 1:13、18）。<br>
+One name differs: Matthew and Mark have Thaddaeus, while Luke and Acts have Judas the son of James. He and Judas Iscariot, who betrayed Jesus, are two different men (Luke 6:16). The list in Acts has only eleven names, because Judas Iscariot had died by then (Acts 1:13, 18).
 
 名单上还有奋锐党的西门。“奋锐党”可以指热心的人，也可以指反对罗马的一群人。如果西门从前反对罗马，他现在就和收过税的马太走在一起了。<br>
 The lists also name Simon the Zealot. “Zealot” can mean a zealous person, or a member of a movement against Rome. If Simon had once been against Rome, he now walked beside Matthew, who had collected taxes.
@@ -97,16 +100,16 @@ The lists also name Simon the Zealot. “Zealot” can mean a zealous person, or
 耶稣在屋里问他们，路上议论的是什么。他们不作声（可 9:33-34）。耶稣坐下，叫他们作众人的用人。他又抱起一个小孩子，说，凡为他的名接待这样一个小孩子的，就是接待他（可 9:35-37）。<br>
 In the house Jesus asked the twelve what they had been arguing about on the way. They were silent (Mark 9:33-34). Jesus sat down and told them to be servants of all. He took a little child in his arms and said that whoever receives one such child in his name receives him (Mark 9:35-37).
 
-后来雅各和约翰求耶稣，让他们在他的荣耀里坐在他左右（可 10:37）。其余十个人就恼怒他们（可 10:41）。耶稣说，他来是要服事人，并且要舍命（可 10:45）。<br>
-Later James and John asked Jesus to let them sit at his right and left in his glory (Mark 10:37). The other ten were indignant with them (Mark 10:41). Jesus said that he had come to serve and to give his life (Mark 10:45).
+后来雅各和约翰求耶稣，让他们在他的荣耀里坐在他左右（可 10:37）。耶稣说，他来是要服事人，并且要舍命（可 10:45）。<br>
+Later James and John asked Jesus to let them sit at his right and left in his glory (Mark 10:37). Jesus said that he had come to serve and to give his life (Mark 10:45).
 
 ## 逃走以后 | After they fled
 
 耶稣被捕的那一夜，十二个人中的加略人犹大领人来捉拿他（可 14:43）。其余的门徒都逃走了（可 14:50）。彼得三次说不认识他（可 14:66-72）。<br>
 On the night Jesus was arrested, Judas Iscariot, one of the twelve, led the men who came to seize him (Mark 14:43). The other disciples all fled (Mark 14:50). Peter said three times that he did not know him (Mark 14:66-72).
 
-耶稣复活以后，向使徒显现了四十天（徒 1:3）。犹大已经死了，门徒祷告、摇签，由马提亚补上他的位置（徒 1:24-26）。使徒开始传道以后，希律用刀杀了约翰的哥哥雅各（徒 12:2）。<br>
-After Jesus rose, he appeared to the apostles over forty days (Acts 1:3). Judas had died. The disciples prayed and cast lots, and Matthias took his place (Acts 1:24-26). After the apostles began to preach, Herod killed James, the brother of John, with the sword (Acts 12:2).
+耶稣被钉十字架，死了，后来复活。他向使徒显现了四十天（徒 1:3）。门徒祷告、摇签，由马提亚补上犹大的位置（徒 1:24-26）。使徒开始传道以后，希律用刀杀了约翰的哥哥雅各（徒 12:2）。<br>
+Jesus was crucified and died, and he rose. He appeared to the apostles over forty days (Acts 1:3). The disciples prayed and cast lots, and Matthias took the place of Judas (Acts 1:24-26). After the apostles began to preach, Herod killed James, the brother of John, with the sword (Acts 12:2).
 
 其余的人后来怎样，新约写得很少。后世有许多关于他们的故事，有些互相矛盾。<br>
 The New Testament says little about what became of the others. Many later stories tell of them, and some of these contradict each other.

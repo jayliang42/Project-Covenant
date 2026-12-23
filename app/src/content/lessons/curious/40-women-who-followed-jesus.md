@@ -16,7 +16,7 @@ scripture:
   - ref: 路加福音 8:1-3
     refEn: Luke 8:1-3
     text:
-      zh: "过了不多日，耶稣周游各城各乡传道，宣讲神国的福音。和他同去的有十二个门徒，还有被恶鬼所附、被疾病所累、已经治好的几个妇女，内中有称为抹大拉的马利亚，又有希律的家宰苦撒的妻子约亚拿，并苏撒拿，和好些别的妇女，都是用自己的财物供给耶稣和门徒。"
+      zh: "过了不多日，耶稣周游各城各乡传道，宣讲神国的福音。和他同去的有十二个门徒，还有被恶鬼所附、被疾病所累、已经治好的几个妇女，内中有称为抹大拉的马利亚（曾有七个鬼从她身上赶出来），又有希律的家宰苦撒的妻子约亚拿，并苏撒拿，和好些别的妇女，都是用自己的财物供给耶稣和门徒。"
       en: "Soon afterwards, he went about through cities and villages, preaching and bringing the good news of God’s Kingdom. With him were the twelve, and certain women who had been healed of evil spirits and infirmities: Mary who was called Magdalene, from whom seven demons had gone out; and Joanna, the wife of Chuzas, Herod’s steward; Susanna; and many others; who served them from their possessions."
 reflect:
   - { zh: "这些妇女说了真话，使徒起初不相信。你有没有说了真话，却没有人信？", en: "These women told the truth, and the apostles did not believe them at first. Have you ever told the truth and not been believed?" }
@@ -80,7 +80,7 @@ sources:
 耶稣在加利利的各城各乡传道。和他同去的，有十二个门徒，还有许多妇女（路 8:1-3）。她们用自己的财物供给耶稣和门徒（路 8:3）。<br>
 Jesus was preaching in the towns and villages of Galilee. With him went the twelve disciples and many women (Luke 8:1-3). The women supported them from what they owned (Luke 8:3).
 
-路加写了三个人的名字：抹大拉的马利亚，曾有七个鬼从她身上赶出来；约亚拿，她的丈夫是希律王的管家；还有苏撒拿。其中有几个人是耶稣医治好的（路 8:2-3）。<br>
+路加写了三个人的名字：抹大拉的马利亚，曾有七个鬼从她身上赶出来；约亚拿，她的丈夫是希律王的管家；还有苏撒拿。这些妇女里，有几个人是耶稣医治好的（路 8:2-3）。<br>
 Luke gives three names: Mary Magdalene, from whom seven demons had gone out; Joanna, whose husband was Herod's steward; and Susanna. Some of the women had been healed (Luke 8:2-3).
 
 今天有人生病，或者心里很困扰，请不要当作“被鬼附”，先陪他去看医生。<br>
@@ -88,11 +88,14 @@ Today, when someone is ill or in great distress of mind, please do not treat it 
 
 ## 从十字架到坟墓 | From the cross to the tomb
 
-耶稣被捕的时候，门徒都逃走了（可 14:50）。他被钉十字架的时候，这些从加利利来的妇女远远地看着（可 15:40-41）。<br>
-When Jesus was arrested, the disciples all fled (Mark 14:50). When he was crucified, these women from Galilee were watching from a distance (Mark 15:40-41).
+马可说，耶稣被捕的时候，门徒都逃走了（可 14:50）。他被钉十字架的时候，这些从加利利来的妇女远远地看着（可 15:40-41）。约翰说，抹大拉的马利亚和耶稣的母亲站在十字架旁边（约 19:25）。<br>
+Mark says that when Jesus was arrested, the disciples all fled (Mark 14:50). When he was crucified, these women from Galilee were watching from a distance (Mark 15:40-41). John says that Mary Magdalene and the mother of Jesus stood by the cross (John 19:25).
 
-她们看见耶稣的身体安放在哪个坟墓里，就回去预备香料。安息日是犹太人每周休息的日子，她们守了安息日（路 23:55-56）。第二天清早，她们带着香料去，发现石头已经滚开，身体不见了（路 24:1-3）。两个衣服放光的人告诉她们，耶稣复活了（路 24:4-6）。她们就回去告诉使徒（路 24:9）。<br>
-They saw the tomb where Jesus' body was laid, and they went back to prepare spices. The Sabbath is the weekly day of rest of the Jews, and they kept it (Luke 23:55-56). Early the next day they brought the spices and found the stone rolled away and the body gone (Luke 24:1-3). Two men in shining clothes told them that Jesus had risen (Luke 24:4-6). They went back and told the apostles (Luke 24:9).
+她们看见耶稣的身体安放在哪个坟墓里，就回去预备香料。安息日是犹太人每周休息的日子，她们守了安息日（路 23:55-56）。<br>
+They saw the tomb where Jesus' body was laid, and they went back to prepare spices. The Sabbath is the weekly day of rest of the Jews, and they kept it (Luke 23:55-56).
+
+第二天清早，这些妇女带着香料去，发现石头已经滚开，身体不见了（路 24:1-3）。两个衣服放光的人告诉她们，耶稣复活了（路 24:4-6）。她们就回去告诉使徒（路 24:9）。<br>
+Early the next day the women brought the spices and found the stone rolled away and the body gone (Luke 24:1-3). Two men in shining clothes told them that Jesus had risen (Luke 24:4-6). They went back and told the apostles (Luke 24:9).
 
 ## 园子里的马利亚 | Mary in the garden
 
@@ -112,8 +115,11 @@ Mary Magdalene went and told the disciples that she had seen the Lord (John 20:1
 
 ## 一个流传很久的误会 | A long misunderstanding
 
-许多人听说，抹大拉的马利亚从前是妓女。圣经没有这样说。591 年，教宗格列高利一世在讲道里，把她、路加福音 7 章那个没有名字的女人和伯大尼的马利亚看作同一个人。这种看法在西方流传了很久。<br>
-Many people have heard that Mary Magdalene had been a prostitute. The Bible does not say so. In a sermon in 591, Pope Gregory I took her, the unnamed woman of Luke 7, and Mary of Bethany to be one person. This view was held in the West for a long time.
+许多人听说，抹大拉的马利亚从前是妓女。圣经没有这样说。<br>
+Many people have heard that Mary Magdalene had been a prostitute. The Bible does not say so.
+
+591 年，教宗格列高利一世在讲道里说到三个女人：抹大拉的马利亚、伯大尼的马利亚，还有路加福音 7 章那个被称为罪人的无名女人。他把她们看作同一个人。这种看法在西方流传了很久。<br>
+In a sermon in 591, Pope Gregory I spoke of three women: Mary Magdalene, Mary of Bethany, and the unnamed woman of Luke 7, who is called a sinner. He took them to be one person. This view was held in the West for a long time.
 
 讲希腊语的早期教会作者，大多把她们看作三个人。1969 年，天主教会修订礼仪年历，也不再把她们看作同一个人。<br>
 Most early church writers who wrote in Greek took them to be three women. In 1969 the Catholic Church revised its calendar and no longer treated them as one person.

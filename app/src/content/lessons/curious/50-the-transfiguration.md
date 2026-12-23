@@ -60,8 +60,8 @@ Luke says that Jesus went up to pray (Luke 9:28). There he was changed in front 
 
 ## 摩西和以利亚 | Moses and Elijah
 
-摩西和以利亚活在很久以前。神在西奈山上把律法赐给摩西（出 24:12）。以利亚是先知，就是替神说话的人（王上 18:36）。两个人都在何烈山遇见过神，何烈山就是神的山（出 3:1-6；王上 19:8-13）。玛拉基书的末了把这两个名字写在一起（玛 4:4-5）。<br>
-Moses and Elijah had lived long before. God gave Moses the law on Mount Sinai (Exodus 24:12). Elijah was a prophet, someone who speaks for God (1 Kings 18:36). Both had met God at Horeb, the mountain of God (Exodus 3:1-6; 1 Kings 19:8-13). The book of Malachi names the two together near its end (Malachi 4:4-5).
+摩西和以利亚活在很久以前。神在西奈山上把律法赐给摩西（出 24:12）。以利亚是先知，就是替神说话的人（王上 18:36）。两个人都在何烈山遇见过神，圣经也叫它西奈山（出 3:1-6；王上 19:8-13）。玛拉基书的末了把这两个名字写在一起（玛 4:4-5）。<br>
+Moses and Elijah had lived long before. God gave Moses the law on Mount Sinai (Exodus 24:12). Elijah was a prophet, someone who speaks for God (1 Kings 18:36). Both had met God at Horeb, which the Bible also calls Sinai (Exodus 3:1-6; 1 Kings 19:8-13). The book of Malachi names the two together near its end (Malachi 4:4-5).
 
 路加也记了这件事。他说，两个人和耶稣谈的，是耶稣在耶路撒冷将要成的事，就是他去世的事（路 9:31）。<br>
 Luke also tells of this event. He says that the two spoke with Jesus about his departure from this life, which would take place in Jerusalem (Luke 9:31).
@@ -71,8 +71,8 @@ After Peter spoke of the tents, a cloud came and covered them (Mark 9:5-7). When
 
 ## 只见耶稣 | Only Jesus
 
-云彩里的声音说，耶稣是神的爱子，要听他（可 9:7）。三个门徒向周围一看，不再见别人，只见耶稣同他们在那里（可 9:8）。马太说，他们俯伏在地，很害怕。耶稣摸他们，说：“起来，不要害怕！”（太 17:6-7）。<br>
-The voice from the cloud said that Jesus is God's beloved Son and that they should listen to him (Mark 9:7). The three disciples looked around and saw no one with them except Jesus (Mark 9:8). Matthew says that they had fallen on their faces in fear. Jesus touched them and said, “Get up, and don’t be afraid” (Matthew 17:6-7).
+云彩里的声音说，耶稣是神的爱子，要听他（可 9:7）。马太说，三个门徒一听见那声音，就俯伏在地，很害怕。耶稣摸他们，说：“起来，不要害怕！”（太 17:6-7）。他们向周围一看，不再见别人，只见耶稣（可 9:8）。<br>
+The voice from the cloud said that Jesus is God's beloved Son and that they should listen to him (Mark 9:7). Matthew says that when the three disciples heard the voice, they fell on their faces in fear. Jesus touched them and said, “Get up, and don’t be afraid” (Matthew 17:6-7). They looked around and saw no one with them except Jesus (Mark 9:8).
 
 许多基督徒这样读：摩西和以利亚让人想到律法和先知，他们都指向耶稣。福音书在这里没有解释。<br>
 Many Christians read it this way: Moses and Elijah call to mind the law and the prophets, and both point to Jesus. The Gospels give no explanation here.

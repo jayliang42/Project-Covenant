@@ -1,7 +1,7 @@
 ---
 title:
-  zh: "“你们说我是谁？”彼得的认信和背起十字架"
-  en: "“Who do you say that I am?” Peter's confession and taking up the cross"
+  zh: "“你们说我是谁？”彼得的回答和背起十字架"
+  en: "“Who do you say that I am?” Peter's answer and taking up the cross"
 summary:
   zh: "彼得说耶稣是基督。耶稣接着讲的事，彼得不能接受。耶稣又告诉众人，跟从他要付什么代价。"
   en: "Peter says that Jesus is the Christ. What Jesus says next, Peter cannot accept. Then Jesus tells the crowd what it costs to follow him."
@@ -39,7 +39,7 @@ check:
     answer: 2
     explain: { zh: "耶稣说：“因为你不体贴神的意思，只体贴人的意思”（可 8:33）。彼得刚说对了耶稣是谁，却要拦阻他走这条路。", en: "Jesus said, “For you have in mind not the things of God, but the things of men” (Mark 8:33). Peter had just been right about who Jesus is, and now he tried to hold him back from this road." }
   - type: order
-    q: { zh: "彼得说耶稣是基督，那天发生了这些事。请按马可福音 8 章的先后排好。", en: "Peter said that Jesus is the Christ. Put the events around it in the order of Mark 8." }
+    q: { zh: "彼得说耶稣是基督，前后发生了这些事。请按马可福音 8 章的先后排好。", en: "Peter said that Jesus is the Christ. Put the events around it in the order of Mark 8." }
     section: 5
     items:
       - { zh: "耶稣问，人说他是谁", en: "Jesus asks who people say he is" }
@@ -64,13 +64,16 @@ sources:
 耶稣和门徒往凯撒利亚·腓立比的村庄去。他在路上先问别人怎样说他，再问门徒怎样说他。彼得回答：“你是基督”（可 8:27-29）。<br>
 Jesus and his disciples were going to the villages around Caesarea Philippi. On the way he asked first what other people said about him, and then what the disciples said. Peter answered, “You are the Christ” (Mark 8:27-29).
 
-“基督”的意思是受膏者，就是神所立的王。那时有些犹太人祷告，求神兴起大卫的子孙作王，使耶路撒冷脱离外族人。耶稣嘱咐门徒，先不要告诉人（可 8:30）。<br>
-“Christ” means the anointed one, the king whom God sets up. Some Jews of that time prayed that God would raise up a son of David as king and free Jerusalem from foreign nations. Jesus told the disciples to tell no one yet (Mark 8:30).
+“基督”的意思是受膏者，就是神所立的王。有一首古时的犹太祷告诗，求神兴起大卫的子孙作王，使耶路撒冷脱离外族人。耶稣嘱咐门徒，先不要告诉人（可 8:30）。<br>
+“Christ” means the anointed one, the king whom God sets up. An old Jewish prayer asks God to raise up a son of David as king and free Jerusalem from foreign nations. Jesus told the disciples to tell no one yet (Mark 8:30).
+
+马太还记着，耶稣说彼得是有福的，又说要把教会建造在这磐石上（太 16:17-18）。各教会对这句话的理解不同。<br>
+Matthew adds that Jesus called Peter blessed and spoke of building his church on this rock (Matthew 16:17-18). Churches understand these words in different ways.
 
 ## 彼得拉着他 | Peter takes him aside
 
-耶稣明明地说，他必须受许多的苦，被长老、祭司长和文士弃绝，并且被杀，过三天复活（可 8:31-32）。长老、祭司长和文士是当时犹太人的领袖。<br>
-Jesus said openly that he must suffer many things, be rejected by the elders, the chief priests and the scribes, be killed, and after three days rise again (Mark 8:31-32). These were leaders of the Jews at that time.
+耶稣明明地说，他必须受许多的苦。长老、祭司长和文士要弃绝他，他们是当时犹太人的领袖。他要被杀，过三天复活（可 8:31-32）。<br>
+Jesus said openly that he must suffer many things. The elders, the chief priests and the scribes would reject him; they were leaders of the Jews at that time. He would be killed, and after three days he would rise again (Mark 8:31-32).
 
 彼得拉着他，劝他（可 8:32）。马太写下了彼得的话：“主啊，万不可如此！这事必不临到你身上”（太 16:22）。<br>
 Peter took him aside and began to rebuke him (Mark 8:32). Matthew gives Peter's words: “Far be it from you, Lord! This will never be done to you” (Matthew 16:22).
@@ -88,13 +91,16 @@ Jesus did not send Peter away. Six days later he took Peter, James and John up a
 耶稣叫众人和门徒来，说：“若有人要跟从我，就当舍己，背起他的十字架来跟从我”（可 8:34）。当时，要被钉十字架的人自己背着十字架走。那是走向死亡的路。<br>
 Jesus called the crowd and his disciples and said, “Whoever wants to come after me, let him deny himself, and take up his cross, and follow me” (Mark 8:34). In those days a man who was to be crucified carried his own cross. It was the road to death.
 
-耶稣讲的是为他和福音付代价（可 8:35）。这些话没有叫人忍受虐待，也没有叫人伤害自己。如果有人伤害你或威胁你，请先到安全的地方，告诉信任的人，并且报警或求助。<br>
-Jesus was speaking of a cost that people bear for him and for the Good News (Mark 8:35). These words do not tell anyone to put up with abuse, or to harm themselves. If someone hurts you or threatens you, go first to a safe place, tell someone you trust, and call the police or ask for help.
+耶稣讲的是为他和福音付代价（可 8:35）。这些话没有叫人忍受虐待，也没有叫人伤害自己。<br>
+Jesus was speaking of a cost that people bear for him and for the Good News (Mark 8:35). These words do not tell anyone to put up with abuse, or to harm themselves.
+
+如果有人伤害你或威胁你，请先到安全的地方，告诉信任的人，并且报警或求助。如果你想伤害自己，请现在就告诉信任的人，并联系医生、危机热线或当地的急救电话。<br>
+If someone hurts you or threatens you, go first to a safe place, tell someone you trust, and call the police or ask for help. If you feel like hurting yourself, tell someone you trust now, and contact a doctor, a crisis line or your local emergency number.
 
 ## 失去和得着 | Losing and saving
 
 耶稣说，凡要救自己生命的，必丧掉生命；凡为他和福音丧掉生命的，必救了生命（可 8:35）。他又问：“人就是赚得全世界，赔上自己的生命，有什么益处呢？”（可 8:36）。<br>
 Jesus said that whoever wants to save his life will lose it, and whoever loses his life for him and for the Good News will save it (Mark 8:35). He also asked, “For what does it profit a man, to gain the whole world, and forfeit his life?” (Mark 8:36).
 
-后来，耶稣上耶路撒冷去，走在众人前头（可 10:32）。彼得在那里三次说不认识他（可 14:72）。耶稣复活以后，坟墓里那个穿白袍的少年人却特别提到彼得，要人把消息告诉他（可 16:5-7）。<br>
-Later Jesus went up to Jerusalem, walking ahead of the others (Mark 10:32). There Peter said three times that he did not know him (Mark 14:72). Yet after Jesus rose, the young man in white at the tomb mentioned Peter by name and wanted the news to reach him (Mark 16:5-7).
+后来，耶稣上耶路撒冷去，走在众人前头（可 10:32）。彼得在那里三次说不认识他（可 14:72）。耶稣被钉十字架，死了，后来复活。坟墓里一个穿白袍的少年人特别提到彼得，要人把消息告诉他（可 16:5-7）。<br>
+Later Jesus went up to Jerusalem, walking ahead of the others (Mark 10:32). There Peter said three times that he did not know him (Mark 14:72). Jesus was crucified and died, and he rose. At the tomb a young man in white mentioned Peter by name and wanted the news to reach him (Mark 16:5-7).

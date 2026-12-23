@@ -25,7 +25,7 @@ check:
   - q: { zh: "撒马利亚妇人在井边和耶稣谈话以后，留下水罐子，回到城里。她对众人说了什么（约 4:29）？", en: "After talking with Jesus at the well, the Samaritan woman left her water jar and went back to the town. What did she tell the people (John 4:29)?" }
     section: 2
     options:
-      - { zh: "快把城门关上，外面来了犹太人", en: "Shut the gate, for Jews have come" }
+      - { zh: "快去打水，井里的水已经不多了", en: "Go and draw water, for the well is low" }
       - { zh: "快来看一个人，他说出我所做的事", en: "Come and see a man who told me what I did" }
       - { zh: "快送水和食物，有人走路走累了", en: "Bring water and food, for a man is tired" }
     answer: 1
@@ -45,7 +45,7 @@ check:
       - { left: { zh: "尼哥底母", en: "Nicodemus" }, right: { zh: "你们必须重生", en: "You must be born anew" } }
       - { left: { zh: "撒马利亚妇人", en: "The Samaritan woman" }, right: { zh: "请你给我水喝", en: "Give me a drink" } }
       - { left: { zh: "撒该", en: "Zacchaeus" }, right: { zh: "今天我必住在你家里", en: "Today I must stay at your house" } }
-    explain: { zh: "耶稣对三个人开口说的话都不一样。见约翰福音 3:7、4:7 和路加福音 19:5。", en: "Jesus spoke to each of the three in a different way. See John 3:7, John 4:7 and Luke 19:5." }
+    explain: { zh: "耶稣对三个人说的话都不一样。见约翰福音 3:7、4:7 和路加福音 19:5。", en: "Jesus said something different to each of the three. See John 3:7, John 4:7 and Luke 19:5." }
 sources:
   - label: { zh: "“税”条目（《国际标准圣经百科》1915，Bible Study Tools）", en: "“Tax; Taxing” (International Standard Bible Encyclopedia, 1915, Bible Study Tools)" }
     url: "https://www.biblestudytools.com/dictionary/tax-taxing/"
@@ -65,8 +65,8 @@ further:
 尼哥底母是法利赛人，法利赛人是严格守律法的一派犹太人（徒 26:5）。他也是犹太人的官（约 3:1）。他夜里来见耶稣，称耶稣是从神那里来的老师（约 3:2）。<br>
 Nicodemus was a Pharisee, one of a group of Jews who kept the law strictly (Acts 26:5). He was also a ruler of the Jews (John 3:1). He came to Jesus by night and called him a teacher come from God (John 3:2).
 
-耶稣说，人若不重生，就不能见神的国（约 3:3）。尼哥底母问：“人已经老了，如何能重生呢？”（约 3:4）。耶稣说的是从圣灵来的新生命，不是再从母腹出生（约 3:5-6）。和这次谈话记在一起的，还有许多人都会背的一节：神爱世人（约 3:16）。<br>
-Jesus said that no one can see God's Kingdom without being born anew (John 3:3). Nicodemus asked, “How can a man be born when he is old?” (John 3:4). Jesus meant new life from the Spirit, and not a second birth from a mother's womb (John 3:5-6). Beside this conversation stands a verse that many people know by heart: God so loved the world (John 3:16).
+耶稣说，人若不重生，就不能见神的国（约 3:3）。尼哥底母问：“人已经老了，如何能重生呢？”（约 3:4）。耶稣说，人要从水和圣灵生。他说的是新的生命，和从母腹出生不同（约 3:5-6）。同一章里，还有许多人都会背的一节：“神爱世人”（约 3:16）。<br>
+Jesus said that no one can see God's Kingdom without being born anew (John 3:3). Nicodemus asked, “How can a man be born when he is old?” (John 3:4). Jesus said that a person must be born of water and Spirit. He meant a new life, different from birth from a mother's womb (John 3:5-6). In the same chapter is a verse that many people know by heart: “For God so loved the world” (John 3:16).
 
 ## 井边的妇人 | The woman at the well
 
@@ -97,8 +97,11 @@ Zacchaeus wanted to see Jesus, but the crowd was large and he was short, so he r
 
 ## 耶稣怎样说撒该 | What Jesus said about Zacchaeus
 
-撒该说了要怎样分他的财物（路 19:8）。耶稣说，今天救恩到了这家，“因为他也是亚伯拉罕的子孙”（路 19:9）。亚伯拉罕是犹太人的祖宗。众人叫撒该罪人，耶稣说他也属于亚伯拉罕的家。耶稣又说：“人子来，为要寻找、拯救失丧的人”（路 19:10）。“人子”是他对自己的称呼。<br>
-Zacchaeus said what he would do with his goods (Luke 19:8). Jesus said that salvation had come to this house that day, “because he also is a son of Abraham” (Luke 19:9). Abraham was the forefather of the Jews. The people called Zacchaeus a sinner, and Jesus said that he, too, belonged to Abraham's family. Jesus also said, “For the Son of Man came to seek and to save that which was lost” (Luke 19:10). “The Son of Man” is his name for himself.
+撒该说了要怎样分他的财物（路 19:8）。耶稣说，今天救恩到了这家，“因为他也是亚伯拉罕的子孙”（路 19:9）。亚伯拉罕是犹太人的祖宗。<br>
+Zacchaeus said what he would do with his goods (Luke 19:8). Jesus said that salvation had come to this house that day, “because he also is a son of Abraham” (Luke 19:9). Abraham was the forefather of the Jews.
+
+众人叫撒该罪人，耶稣说他也属于亚伯拉罕的家。耶稣又说：“人子来，为要寻找、拯救失丧的人”（路 19:10）。“人子”是他对自己的称呼。<br>
+The people called Zacchaeus a sinner, and Jesus said that he, too, belonged to Abraham's family. Jesus also said, “For the Son of Man came to seek and to save that which was lost” (Luke 19:10). “The Son of Man” is his name for himself.
 
 尼哥底母后来也来了。耶稣死后，他带着没药和沉香来，帮忙安葬耶稣（约 19:39-40）。<br>
 Nicodemus came again later. After Jesus died, he brought myrrh and aloes and helped to bury him (John 19:39-40).

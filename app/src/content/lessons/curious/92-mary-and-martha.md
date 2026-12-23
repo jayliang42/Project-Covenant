@@ -68,16 +68,16 @@ Jesus did not say that serving is a small thing. Later he told his disciples, �
 
 ## 兄弟死了 | Their brother dies
 
-约翰福音说，她们住在伯大尼，还有一个兄弟，名叫拉撒路。拉撒路病了，两姊妹就打发人去告诉耶稣（约 11:1-3）。耶稣到的时候，拉撒路已经葬了四天（约 11:17）。许多犹太人来安慰她们（约 11:19）。<br>
-John's Gospel says that they lived in Bethany and had a brother named Lazarus. He fell ill, and the sisters sent word to Jesus (John 11:1-3). When Jesus came, Lazarus had been in the tomb for four days (John 11:17). Many of the Jews had come to comfort the sisters (John 11:19).
+约翰福音说，她们住在伯大尼，还有一个兄弟，名叫拉撒路。拉撒路病了，两姊妹就打发人去告诉耶稣（约 11:1-3）。耶稣到的时候，拉撒路已经葬了四天（约 11:17）。许多犹太同胞来安慰她们（约 11:19）。<br>
+John's Gospel says that they lived in Bethany and had a brother named Lazarus. He fell ill, and the sisters sent word to Jesus (John 11:1-3). When Jesus came, Lazarus had been in the tomb for four days (John 11:17). Many of their fellow Jews had come to comfort the sisters (John 11:19).
 
 马大出去迎接耶稣，马利亚仍然坐在家里（约 11:20）。马大说：“主啊，你若早在这里，我兄弟必不死”（约 11:21）。耶稣说，复活在他，生命也在他。他问马大：“你信这话吗？”（约 11:25-26）。<br>
 Martha went out to meet Jesus, and Mary stayed in the house (John 11:20). Martha said, “Lord, if you would have been here, my brother wouldn’t have died” (John 11:21). Jesus said that he is the resurrection and the life. He asked Martha, “Do you believe this?” (John 11:25-26).
 
 ## 两姊妹都来到他面前 | Both sisters come to him
 
-马大说她信，就回去悄悄告诉妹妹：“夫子来了，叫你”（约 11:28）。马利亚急忙出去，俯伏在耶稣脚前，说了和姐姐一样的话（约 11:29、32）。约翰没有写耶稣责备她们。他看见马利亚哭，自己也哭了（约 11:33-35）。<br>
-Martha said that she believed, and she went back and told her sister quietly, “The Teacher is here and is calling you” (John 11:28). Mary hurried out, fell at Jesus' feet, and said the same words as her sister (John 11:29, 32). John records no rebuke for either of them. When Jesus saw Mary weeping, he wept too (John 11:33-35).
+马大说她信，就回去悄悄告诉妹妹：“夫子来了，叫你”（约 11:28）。马利亚急忙出去，俯伏在耶稣脚前，说了和姐姐一样的话（约 11:29、32）。约翰没有写耶稣为这句话责备她们。耶稣看见马利亚哭，自己也哭了（约 11:33-35）。<br>
+Martha said that she believed, and she went back and told her sister quietly, “The Teacher is here and is calling you” (John 11:28). Mary hurried out, fell at Jesus' feet, and said the same words as her sister (John 11:29, 32). John records no rebuke from Jesus for these words. When Jesus saw Mary weeping, he wept too (John 11:33-35).
 
 接着，耶稣叫拉撒路从坟墓里出来，他就出来了（约 11:43-44）。<br>
 Then Jesus called Lazarus out of the tomb, and he came out (John 11:43-44).
@@ -87,8 +87,8 @@ Then Jesus called Lazarus out of the tomb, and he came out (John 11:43-44).
 后来，有人在伯大尼为耶稣预备筵席。马大又在伺候，拉撒路和耶稣一同坐席（约 12:1-2）。马利亚拿极贵的香膏抹耶稣的脚，用自己的头发去擦（约 12:3）。<br>
 Later a supper was made for Jesus in Bethany. Martha was serving again, and Lazarus sat at the table with him (John 12:1-2). Mary took very precious ointment, anointed Jesus' feet and wiped them with her hair (John 12:3).
 
-门徒犹大说，香膏应该卖了，把钱给穷人（约 12:4-5）。耶稣说：“由她吧！她是为我安葬之日存留的”（约 12:7）。几天以后，耶稣就被钉十字架。<br>
-The disciple Judas said that the ointment should have been sold and the money given to the poor (John 12:4-5). Jesus said, “Leave her alone. She has kept this for the day of my burial” (John 12:7). A few days later he was crucified.
+门徒犹大说，香膏应该卖了，把钱给穷人（约 12:4-5）。约翰说，犹大并不挂念穷人，他常偷钱囊里的钱（约 12:6）。耶稣说：“由她吧！她是为我安葬之日存留的”（约 12:7）。几天以后，耶稣就被钉十字架。<br>
+The disciple Judas said that the ointment should have been sold and the money given to the poor (John 12:4-5). John says that Judas did not care for the poor and used to steal from the money box (John 12:6). Jesus said, “Leave her alone. She has kept this for the day of my burial” (John 12:7). A few days later he was crucified.
 
 约翰说：“耶稣素来爱马大和她妹子并拉撒路”（约 11:5）。他先写了马大的名字。<br>
 John says, “Now Jesus loved Martha, and her sister, and Lazarus” (John 11:5). He puts Martha's name first.
