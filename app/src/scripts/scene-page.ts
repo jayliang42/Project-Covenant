@@ -46,11 +46,14 @@ function cut(change: () => void) {
   }, 320);
 }
 
+/** Height that the note of the view from above takes at the foot of the screen. */
+const noteRoom = () => Math.max(100, Math.ceil(innerHeight - $('.above-note').getBoundingClientRect().top) + 8);
+
 function inset() {
   if (!scene) return;
   const on = body.dataset.view === 'stop';
   const wide = innerWidth >= 760;
-  scene.setInset({ left: on && wide ? 390 : 0, bottom: on && !wide ? Math.round(innerHeight * 0.46) : above ? 100 : 0 });
+  scene.setInset({ left: on && wide ? 390 : 0, bottom: on && !wide ? Math.round(innerHeight * 0.46) : above ? noteRoom() : 0 });
 }
 
 function show(view: 'open' | 'stop' | 'above') {
@@ -116,7 +119,7 @@ function place() {
       edge = n.at + n.size + 8;
     }
     // Share the push between both ends of the row, inside the screen.
-    const limit = wide ? innerWidth - 8 : innerHeight - 120;
+    const limit = wide ? innerWidth - 8 : innerHeight - Math.max(120, noteRoom());
     const back = Math.max(edge - limit, Math.min(moved / (row.length || 1), (row[0]?.at ?? 0) - (wide ? 8 : 64)));
     for (const n of row) {
       const at = n.at - back;

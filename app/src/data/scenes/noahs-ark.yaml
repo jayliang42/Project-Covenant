@@ -16,16 +16,16 @@ above:
     zh: 洪水全年
     en: Flood year
   note:
-    zh: 从“造方舟”那一头看起，水先涨上来，又退下去。中间一段是洪水的那一年，从挪亚六百岁的二月十七日，到第二年的二月二十七日。水的高低和各站的距离只是大概。点名字可以过去。
-    en: Start at the end named "Building the ark" and follow the water as it rises and falls. The middle of this strip is the year of the flood, from the 17th day of the second month, when Noah was 600, to the 27th day of the second month a year later. The heights and distances here are rough. Tap a name to go there.
+    zh: 水在一年里涨上来，又退下去。7:11 这样的数字是《创世记》的章节。高低和距离只是大概。点名字可以过去。
+    en: The water rises and falls over one year. Numbers such as 7:11 are verses in Genesis. The heights and distances are rough. Tap a name to go there.
 stations:
 - id: building
   name: { zh: "造方舟", en: "Building the ark" }
   size: { zh: "长 300 肘，宽 50 肘，高 30 肘，约 135 × 22.5 × 13.5 米", en: "300 × 50 × 30 cubits, about 135 × 22.5 × 13.5 m" }
   verses: [Genesis 6:14, Genesis 6:15, Genesis 6:22]
   about:
-    zh: 地上满了强暴。神告诉挪亚，洪水要来，凡地上有气息的活物都要死。神吩咐他造方舟，又说要与他立约。这里的米数按 1 肘约 45 厘米换算。这里引用的英文译本把方舟叫作“船”（ship）。
-    en: The earth is full of violence. God tells Noah that a flood is coming and that everything on the earth that breathes will die. He tells Noah to build an ark and says he will make a covenant with him. The metres here take a cubit as about 45 cm. The translation quoted here calls the ark a ship.
+    zh: 地上满了强暴，神因为造了人，心中忧伤（6:6、6:11）。神告诉挪亚，他要使洪水临到地上，凡地上有气息的活物都要死（6:17）。神吩咐他造方舟，又说要与他立约。这里的米数按 1 肘约 45 厘米换算。这里引用的英文译本把方舟叫作“船”（ship）。
+    en: The earth is full of violence, and God is grieved that he made people (6:6, 6:11). He tells Noah that he will bring a flood, and that everything on the earth that breathes will die (6:17). He tells Noah to build an ark and says he will make a covenant with him. The metres here take a cubit as about 45 cm. The translation quoted here calls the ark a ship.
   stated: { zh: "木料叫歌斐木，里面有一间一间的房间，里外抹松香，还有长、宽、高", en: "Gopher wood, rooms inside, pitch inside and out, and the length, width and height" }
   guess: { zh: "方舟的形状和垫在下面的木墩，脚手架和梯子，木料堆，煮松香的锅。造到了哪一步也是推测。经文没有说谁动手造，这里画的是挪亚一家人。经文也没有说造了多久", en: "The shape of the ark and the blocks under it, the scaffold and ladders, the stacks of timber, the pot for the pitch, and how far the work has come. The text does not say who did the building; the scene shows Noah's family. It also does not say how long it took" }
   history:
@@ -73,7 +73,7 @@ stations:
     zh: 方舟里隔成一间一间，人和活物的食物都存在里面。6:16 开头，译本不一样：和合本是“透光处”，这里引用的英文译本是“屋顶”。
     en: The ark is divided into rooms, and food for people and animals is stored inside. Translations differ at the start of 6:16. The one quoted here has a roof, and the Chinese Union Version has a place for light.
   stated: { zh: "三层，一间一间的房间（6:14），存起来的各样食物", en: "Three decks, rooms (6:14), and a store of all kinds of food" }
-  guess: { zh: "房间的大小和排法，中间留空的过道，梯子和灯，装食物的袋子、坛子和草堆，哪种动物住在哪一层。亮光从檐下一肘高的缝里进来，这是照“透光处”画的", en: "The size and order of the rooms, the open space down the middle, the ladders and lamps, the sacks, jars and hay, and which animals are on which deck. Daylight comes in through a gap one cubit high under the roof, which follows the wording \"a place for light\"" }
+  guess: { zh: "房间的大小和排法，中间留空的过道，梯子和灯，装食物的袋子、坛子和草堆，哪种动物住在哪一层。檐下一肘高的缝要从外面才看得见，这是照“透光处”画的", en: "The size and order of the rooms, the open space down the middle, the ladders and lamps, the sacks, jars and hay, and which animals are on which deck. The gap one cubit high under the roof, which can be seen from outside, follows the wording \"a place for light\"" }
   history:
   - text: { zh: "6:16里和合本译作“透光处”，英文译本（WEB）译作“屋顶”，两者译的是同一个希伯来词 tsohar。这个词的单数在圣经里只出现这一次。有的学者解作窗或透光口，有的解作屋顶。", en: "At 6:16 the Chinese Union Version has \"a place for light\" and the World English Bible has \"a roof\". Both translate one Hebrew word, tsohar, which occurs in the singular only here. Some scholars take it as a window or opening for light, others as a roof." }
     source: { label: { zh: "《剑桥圣经》注释，BibleHub", en: "Cambridge Bible, BibleHub" }, url: "https://biblehub.com/commentaries/genesis/6-16.htm" }
@@ -131,7 +131,7 @@ stations:
     source: { label: { zh: "Livius.org", en: "Livius.org" }, url: "https://www.livius.org/articles/misc/great-flood/flood5/" }
   - text: { zh: "这些泥层的年代不同，乌尔的比另外两处的早，所以它们不都是同一场洪水留下的。", en: "The layers differ in age. The one at Ur is older than those at the other two, so they do not all come from one flood." }
     source: { label: { zh: "克雷默，《Expedition》，1967 年", en: "Kramer, Expedition, 1967" }, url: "https://www.penn.museum/sites/expedition/reflections-on-the-mesopotamian-flood/" }
-  - text: { zh: "奥古斯丁、阿奎那和加尔文都相信洪水淹没了全世界。地质学家蒙哥马利写道，在19世纪，地质学家已经看出没有全球洪水的证据。", en: "Augustine, Aquinas and Calvin all believed that the flood covered the whole world. The geologist David Montgomery writes that in the 19th century geologists came to see that there was no geological evidence of a global flood." }
+  - text: { zh: "奥古斯丁、阿奎那和加尔文都相信洪水淹没了全世界。地质学家蒙哥马利写道，19世纪的地质学家得出结论：没有全球洪水的地质证据。", en: "Augustine, Aquinas and Calvin all believed that the flood covered the whole world. The geologist David Montgomery writes that in the 19th century geologists concluded that there was no geological evidence of a global flood." }
     source: { label: { zh: "蒙哥马利，《GSA Today》，2012 年", en: "Montgomery, GSA Today, 2012" }, url: "https://rock.geosociety.org/net/gsatoday/archive/22/11/article/i1052-5173-22-11-4.htm" }
   - text: { zh: "今天的基督徒看法不同。“创世记答案”（Answers in Genesis）主张洪水淹没了整个地球。", en: "Christians today differ. Answers in Genesis teaches that the flood covered the entire earth." }
     source: { label: { zh: "创世记答案", en: "Answers in Genesis" }, url: "https://answersingenesis.org/the-flood/global/was-noahs-flood-just-local-event/" }
@@ -180,7 +180,7 @@ stations:
   size: { zh: "过了四十天，挪亚开了窗户（8:6）", en: "After forty days Noah opened the window (8:6)" }
   verses: [Genesis 8:9, Genesis 8:10, Genesis 8:11]
   about:
-    zh: 挪亚先放出一只乌鸦，又放出一只鸽子，要看看水退了没有。鸽子前后放了三次，每次隔七天。第三次，鸽子没有再回来（8:12）。
+    zh: 挪亚先放出一只乌鸦。他又放出一只鸽子，要看看水退了没有。鸽子前后放了三次，每次隔七天。第三次，鸽子没有再回来（8:12）。
     en: Noah first sends out a raven. Then he sends out a dove to see whether the water has gone down. The dove goes out three times, seven days apart. The third time she does not come back (8:12).
   stated: { zh: "窗户（8:6），乌鸦（8:7），鸽子，晚上带回来的橄榄叶子", en: "The window (8:6), the raven (8:7), the dove, and the olive leaf in the evening" }
   guess: { zh: "窗户的样子、位置和往上推的窗板，窗外的山和水。几次放鸟的事画在了一起，远处还能看见乌鸦", en: "The look and place of the window and its sliding shutter, and the mountains and water outside. The flights of the birds are shown together, with the raven in the distance" }
@@ -208,7 +208,7 @@ stations:
     zh: 挪亚撤去方舟的盖，看见地面上干了。这一天是正月初一日。到了二月二十七日，地都干了。神叫他们出去，全家和一切活物就都出来了。
     en: Noah removes the covering of the ark and sees that the surface of the ground is dry. It is the first day of the first month. On the 27th day of the second month the earth is dry. God tells them to go out, and the whole family and all the animals leave the ark.
   stated: { zh: "撤去的盖，干了的地（8:13）；人和一切活物都出来（8:18-19）", en: "The covering taken off and the dry ground (8:13), and people and animals all coming out (8:18-19)" }
-  guess: { zh: "盖的样子，撤开了多少，坡道，地上的草和树，大家出来的次序。挪亚站在方舟顶上往外看，他在画面里很小。这件事和大家出方舟本来不在同一天，这里画在了一起", en: "The look of the covering and how much of it is off, the ramp, the grass and trees, and the order in which they came out. Noah stands on top of the ark and looks out; he is very small in the picture. That and the going out happened on different days; here they are shown together" }
+  guess: { zh: "盖的样子，撤开了多少，坡道，地上的草和树，大家出来的次序。挪亚站在方舟顶上往外看，他在画面里很小。这件事和大家出方舟本来不在同一天，这里画在了一起。方舟后面的高山也是画面加的，“停在山上”那一站没有画出来", en: "The look of the covering and how much of it is off, the ramp, the grass and trees, and the order in which they came out. Noah stands on top of the ark and looks out; he is very small in the picture. That and the going out happened on different days; here they are shown together. The high mountain behind the ark is an addition; the picture of the ark at rest does not show it" }
   history:
   - text: { zh: "照7:11和8:14，从洪水开始到地干，是一年零十天。死海古卷里有一篇《创世记》注释（4Q252），写着地在二月十七日干了，挪亚当天出方舟，刚好满一年，共364天。", en: "By 7:11 and 8:14 the time from the start of the flood to dry ground is one year and ten days. A commentary on Genesis among the Dead Sea Scrolls (4Q252) says that the earth was dry on the 17th day of the second month. It says that Noah left the ark that day, at the end of a complete year of 364 days." }
     source: { label: { zh: "雅各布斯，《哈佛神学评论》，2025 年", en: "Jacobus, Harvard Theological Review, 2025" }, url: "https://www.cambridge.org/core/journals/harvard-theological-review/article/response-to-the-alleged-fallacy-of-jauberts-hypothesis-the-question-of-biblical-calendars-and-the-364day-year-qumran-flood-calendar-4q252/E7AA74AE07D786212D8C6CCE3A283D65" }
@@ -229,7 +229,7 @@ stations:
     zh: 挪亚出来以后，为耶和华筑了一座坛，献上燔祭。神与挪亚、他的后裔和一切活物立约。神应许，不再用洪水灭绝一切活物，毁坏全地（9:11）。这里没有说，以后各地不会再有水灾。
     en: After Noah comes out, he builds an altar to Yahweh and offers burnt offerings. God makes a covenant with Noah, his offspring and every living creature. He promises that a flood will never again cut off all living things and destroy the earth (9:11). This does not say that there will be no more floods in any place.
   stated: { zh: "祭坛，洁净的牲畜和飞鸟献的燔祭，云彩中的虹", en: "The altar, burnt offerings of clean animals and birds, and the rainbow in the cloud" }
-  guess: { zh: "祭坛的大小、石头和木柴，大家的姿势，旁边的动物，虹的宽窄和位置。祭坛上只画了柴和火，没有画祭牲。外面那道淡的虹也是画面加的。经文先写祭坛，后写虹，没有说两样同时看得见，这里画在了一起", en: "The size, stones and firewood of the altar, how the people stand or kneel, the animals nearby, and the width and place of the rainbow. Only wood and fire are drawn on the altar, not the offerings. The faint second rainbow is an addition too. The text tells of the altar first and the rainbow later. It does not say they were seen together, as they are here" }
+  guess: { zh: "祭坛的大小、石头和木柴，大家的姿势，旁边的动物，虹的宽窄和位置。祭坛上只画了柴和火，没有画祭牲。外面那道淡的虹也是画面加的。经文先写祭坛，后写虹，没有说两样同时看得见，这里画在了一起。方舟后面的高山也是画面加的，“停在山上”那一站没有画出来", en: "The size, stones and firewood of the altar, how the people stand or kneel, the animals nearby, and the width and place of the rainbow. Only wood and fire are drawn on the altar, not the offerings. The faint second rainbow is an addition too. The text tells of the altar first and the rainbow later. It does not say they were seen together, as they are here. The high mountain behind the ark is an addition; the picture of the ark at rest does not show it" }
   history:
   - text: { zh: "希伯来文里，9:13的“虹”和射箭用的“弓”是同一个词。", en: "In Hebrew the word for the rainbow at 9:13 is the ordinary word for an archer's bow." }
     source: { label: { zh: "斯特朗希伯来文词典，BibleHub", en: "Strong's Hebrew, BibleHub" }, url: "https://biblehub.com/hebrew/7198.htm" }

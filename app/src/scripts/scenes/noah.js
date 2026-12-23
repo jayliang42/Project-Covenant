@@ -553,7 +553,7 @@ function floodYear(own, U, fine) {
   dates.forEach((x, i) => {
     const g = new T.PlaneGeometry(6, 3.75), uv = g.attributes.uv; for (let q = 0; q < 4; q++) uv.setX(q, (uv.getX(q) + i) / 5); const m = new T.MeshBasicMaterial({ map: plate }), a = new T.Mesh(g, m), b = new T.Mesh(g, m); plates.push(a, b);
     const y = Math.max(flood(x), relief(x, DEEP)), far = Math.max(flood(x), relief(x, -DEEP)) + 0.5; a.position.set(x, low + 1.6, DEEP + 3.4); b.position.set(x, far + 0.5, -DEEP - 6);
-    const ta = new T.Mesh(new T.BoxGeometry(0.14, y - low + 0.5, 0.14), thread), tb = new T.Mesh(new T.BoxGeometry(0.14, 0.14, 6), thread); ta.position.set(x, (y + low + 0.5) / 2, DEEP + 0.16); tb.position.set(x, far, -DEEP - 2); front.add(a, ta); rear.add(b, tb);
+    const ta = new T.Mesh(new T.BoxGeometry(0.14, y - low + 0.5, 0.14), thread), tb = new T.Mesh(new T.BoxGeometry(0.14, 0.14, 4), thread); ta.position.set(x, (y + low + 0.5) / 2, DEEP + 0.16); tb.position.set(x, far, -DEEP - 1); front.add(a, ta); rear.add(b, tb);
   });
   add(mergeGeometries([...stand, ...list].map((q) => (q.index ? q.toNonIndexed() : q))), solid); o.add(signs); o.userData.marks = marks; o.userData.turn = (q, tall) => { front.visible = !tall; rear.visible = tall; for (const m of plates) m.quaternion.copy(q); }; return o;
 }
