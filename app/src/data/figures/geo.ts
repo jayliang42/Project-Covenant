@@ -65,6 +65,29 @@ export const PLACE = {
   jezreel: [35.327953, 32.557853] as P, // Tel Jezreel
   // For the way home from the exile. In both lists.
   babylon: [44.422222, 32.543333] as P,
+  // For Paul's way through Macedonia and Greece, his voyage to Rome, and the seven letters. OpenBible.info's current data;
+  // the coordinates in the Wikipedia article on each place agree. Malta is the island, not the landing place.
+  troas: [26.158611, 39.751944] as P,
+  philippi: [24.284576, 41.012072] as P,
+  thessalonica: [22.945767, 40.637771] as P,
+  berea: [22.2, 40.518333] as P,
+  athens: [23.726738, 37.971851] as P,
+  corinth: [22.878741, 37.905785] as P,
+  caesarea: [34.891667, 32.5] as P,
+  myra: [29.985278, 36.259167] as P,
+  fairHavens: [24.800306, 34.929694] as P,
+  malta: [14.411732, 35.933464] as P,
+  rhegium: [15.64412, 38.1088] as P, // Reggio Calabria
+  puteoli: [14.120556, 40.826111] as P,
+  rome: [12.4852, 41.8922] as P,
+  patmos: [26.541667, 37.325] as P,
+  ephesus: [27.3407, 37.939125] as P,
+  smyrna: [27.137778, 38.418889] as P,
+  pergamum: [27.18421, 39.13216] as P,
+  thyatira: [27.83655, 38.92021] as P,
+  sardis: [28.040278, 38.488333] as P,
+  philadelphia: [28.516667, 38.35] as P,
+  laodicea: [29.1075, 37.835833] as P,
 };
 
 /** Modern courses of the rivers, drawn by eye through a few towns that stand on them. */
@@ -116,7 +139,7 @@ const thin = (pts: P[], gap: number) => pts.filter(((last: P | undefined) => (p:
 })(undefined));
 
 /** Sea, land, lakes and rivers inside a sheet, with the ruled water lines of an old engraved map. */
-export function ground(id: string, s: Sheet, { detail = false, rivers = [] as string[], gap = 2.2 } = {}): string {
+export function ground(id: string, s: Sheet, { detail = false, rivers = [] as string[], gap = 2.2, lakes: drawn = true } = {}): string {
   const data = detail ? fine : wide;
   const shapes = (list: Polygons) => list
     .map((poly) => thin(clip(poly[0], s, 0.12).map(s.to), gap))
@@ -125,7 +148,7 @@ export function ground(id: string, s: Sheet, { detail = false, rivers = [] as st
     .join('');
   const land = shapes(data.land);
   // Only the two old lakes of the Jordan valley; the others on the base map are modern reservoirs.
-  const lakes = shapes(data.lakes.filter(([[[lon, lat]]]) => lon > 35.3 && lon < 35.7 && lat > 31 && lat < 33));
+  const lakes = shapes(data.lakes.filter(([[[lon, lat]]]) => drawn && lon > 35.3 && lon < 35.7 && lat > 31 && lat < 33));
   const [x, y, X, Y] = [s.x, s.y, s.x + s.w, s.y + s.h];
   // Four strokes for the edge of the sheet, each running a little past the corner.
   const frame = [ink([[x - 3, y], [x + s.w / 2, y - 0.7], [X + 4, y + 0.4]], 1.5), ink([[X, y - 4], [X + 0.6, y + s.h / 2], [X - 0.3, Y + 3]], 1.5), ink([[X + 3, Y], [x + s.w / 2, Y + 0.7], [x - 4, Y - 0.3]], 1.5), ink([[x, Y + 4], [x - 0.5, y + s.h / 2], [x + 0.3, y - 3]], 1.5)].join('');
