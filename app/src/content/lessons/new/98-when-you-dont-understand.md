@@ -3,14 +3,15 @@ title:
   zh: "读经遇到看不懂的地方，怎么办？"
   en: "What to do when you don't understand a passage"
 summary:
-  zh: "读经总会遇到看不懂的地方，连彼得也说保罗的信有难明白的。几个实际做法：祷告，看上下文，抓住明白的部分，请教别人，把一些问题暂时放下。"
-  en: "Every reader meets passages they don't understand; even Peter found Paul hard in places. Practical steps: pray, read the context, hold to what is clear, ask others, and set some questions aside for now."
+  zh: "读圣经总会遇到看不懂的地方。这一课讲可以先问哪几个问题，读到暴力的经文怎么办，可以请教谁，也讲有些问题可以先留着。"
+  en: "Everyone who reads the Bible meets passages that are hard to understand. This lesson gives questions to begin with, and speaks about texts of violence, whom to ask, and questions that can stay open for now."
 unit: daily-practice
 order: 15
 minutes: 6
 status: published
 review: checked
 art: lamp-light
+steps: true
 scripture:
   - ref: 诗篇 119:18
     refEn: Psalm 119:18
@@ -23,64 +24,83 @@ scripture:
       zh: "腓利就跑到太监那里，听见他念先知以赛亚的书，便问他说：“你所念的，你明白吗？”他说：“没有人指教我，怎能明白呢？”于是请腓利上车，与他同坐。"
       en: "Philip ran to him, and heard him reading Isaiah the prophet, and said, “Do you understand what you are reading?” He said, “How can I, unless someone explains it to me?” He begged Philip to come up and sit with him."
 reflect:
-  - { zh: "最近读经时，有哪一段让你看不懂？试着照本课的步骤走一遍。", en: "Which passage has puzzled you lately? Try walking through the steps in this lesson." }
-  - { zh: "你身边有没有一个可以一起读经、一起提问的人？", en: "Is there someone near you with whom you can read and ask questions?" }
+  - { zh: "最近读圣经，有没有哪一处让你看不懂，或者让你难受？", en: "Has any passage in the Bible puzzled you lately, or troubled you?" }
+  - { zh: "你身边有没有人，听到你的问题不会怪你？", en: "Is there someone near you who will not blame you for your questions?" }
 check:
-  - q: { zh: "衣索匹亚的太监读以赛亚书时，对腓利说了什么？", en: "What did the Ethiopian official say to Philip while reading Isaiah?" }
+  - q: { zh: "小张病了，有人发给她一句经文：“无辜的人有谁灭亡？”（伯 4:7）。小张想知道，这是不是说她犯了罪。她可以先查什么？", en: "Zhang is ill, and someone sends her a verse: “whoever perished, being innocent?” (Job 4:7). She wonders whether it means that she has sinned. What could she look up first?" }
+    section: 2
     options:
-      - { zh: "“没有人指教我，怎能明白呢？”", en: "“How can I, unless someone explains it to me?”" }
-      - { zh: "“先知这些话我全都明白了。”", en: "“I understand all of the prophet's words.”" }
-      - { zh: "“这卷书我看不值得再读下去。”", en: "“This scroll is not worth reading any further.”" }
+      - { zh: "这句话是谁说的，后来神怎样说到他", en: "Who said this, and what God later said about him" }
+      - { zh: "这一节有几个字，在原文里怎样念", en: "How many words the verse has, and how it sounds in Hebrew" }
+      - { zh: "自己最近做错了什么，才会得这个病", en: "What she did wrong lately to bring this illness on herself" }
     answer: 0
-    explain: { zh: "见使徒行传 8:31。他请腓利上车，与他同坐。", en: "See Acts 8:31. He invited Philip to sit with him." }
-  - q: { zh: "申命记 29:29 说，哪一类的事是属我们的？", en: "According to Deuteronomy 29:29, which things belong to us?" }
+    explain: { zh: "这话是约伯的朋友以利法说的（伯 4:1）。后来神对以利法说，他和两个朋友议论神，说得不对（伯 42:7）。圣经如实记下人说的话，那句话不一定说得对。小张的病不说明她犯了罪。", en: "The words are those of Job's friend Eliphaz (Job 4:1). Later God told Eliphaz that he and his two friends had not spoken rightly about him (Job 42:7). The Bible records what people said, and what they said may be wrong. Zhang's illness does not show that she has sinned." }
+  - q: { zh: "士师记 19 章写了一件残暴的事。有人说：“圣经既然写下来，神就是赞成的。”怎样回答比较合适？", en: "Judges 19 tells of a cruel deed. Someone says, “It is written in the Bible, so God approves of it.” What is a fitting answer?" }
+    section: 3
     options:
-      - { zh: "所有的事，没有分别", en: "Everything alike" }
-      - { zh: "明显的事，好叫我们遵行", en: "Revealed things, so we may obey" }
-      - { zh: "隐秘的事，好叫我们明白", en: "Secret things, so we may understand" }
+      - { zh: "“圣经里的人做的事，我们都可以照着做”", en: "“We may do whatever people in the Bible did”" }
+      - { zh: "“书里记下这件事，没有说这样做是对的”", en: "“The book records the deed and does not say that it was right”" }
+      - { zh: "“这一章和神没有关系，可以从圣经里拿掉”", en: "“This chapter has nothing to do with God and can be taken out”" }
     answer: 1
-    explain: { zh: "“隐秘的事是属耶和华─我们神的；惟有明显的事是永远属我们和我们子孙的。”", en: "“The secret things belong to Yahweh our God; but the things that are revealed belong to us and to our children forever.”" }
-  - q: { zh: "下面哪一项是这一课建议遇到难懂经文时的做法？", en: "Which of these does this lesson suggest when a passage is hard to understand?" }
+    explain: { zh: "看见的人都说，从来没有见过这样的事，大家应当商议怎样办（士 19:30）。书里也写了大卫的罪，先知拿单就责备他（撒下 12:7-9）。", en: "Those who saw it said that nothing like it had ever been seen, and that they should consider what to do (Judges 19:30). The Bible also tells of David's sin, and there the prophet Nathan rebukes him (2 Samuel 12:7-9)." }
+  - q: { zh: "一个小组的带领者说：“这段经文只有我讲得对。你去问别人，就是不信神。”组员可以怎样做？", en: "The leader of a group says, “I alone explain this passage rightly. If you ask others, you do not believe God.” What could a member do?" }
+    section: 4
     options:
-      - { zh: "读上下文的前后几节", en: "Read the verses around it" }
-      - { zh: "跳过这卷书，以后不再读", en: "Skip the book and never read it again" }
-      - { zh: "认定那一段经文写错了", en: "Decide the passage is a mistake" }
-    answer: 0
-    explain: { zh: "这一课建议看上下文：把前后几节、整章读一遍，很多难处在上下文里就清楚了。也可以先祷告，用经文解释经文，请教别人，把问题记下来。", en: "The lesson suggests reading the context: read the verses around it and the whole chapter, and many difficulties become clear. You can also pray first, let Scripture explain Scripture, ask others, and write down your questions." }
+      - { zh: "不再问了，因为带领者读圣经的时间比较长", en: "Stop asking, because the leader has read the Bible longer" }
+      - { zh: "不再读圣经了，因为每个人讲的都不一样", en: "Stop reading the Bible, because everyone explains it differently" }
+      - { zh: "自己看那段经文，再问别的教会里可靠的人", en: "Read the passage, and ask someone reliable in another church" }
+    answer: 2
+    explain: { zh: "庇哩亚人听了保罗讲道，还去查考圣经，看他说的对不对，路加称赞了他们（徒 17:11）。如果带领者因此吓唬人，或者不许人离开，可以找外面的人帮助。", en: "When the people of Beroea had heard Paul, they still examined the Scriptures to see whether he was right, and Luke praises them (Acts 17:11). If a leader threatens people for this, or does not let them leave, they can seek help from outside." }
 ---
 
-## 看不懂是正常的 | Not understanding is normal
+## 看不懂的人不少 | You are not the only one
 
-圣经是很久以前、在不同的文化里写成的，有许多不同的文体。读的时候遇到难处，并不表示你读错了，也不表示你信心不够。连使徒彼得也说，保罗的信里“有些难明白的”（彼后 3:16）。<br>
-The Bible was written long ago, in other cultures, and in many kinds of writing. Meeting difficulties as you read does not mean you are reading wrongly or that your faith is weak. Even the apostle Peter said that in Paul's letters “there are some things that are hard to understand” (2 Peter 3:16).
+彼得说，保罗的信里“有些难明白的”，也有人把它们强解了（彼后 3:16）。彼得自己这样说，所以你看不懂，不说明你信心小。<br>
+Peter says that in Paul's letters “there are some things that are hard to understand”, and that some people twist them (2 Peter 3:16). Peter himself says this, so when you do not understand, it does not show that your faith is small.
 
-衣索匹亚的太监在车上读以赛亚书，腓利问他：“你所念的，你明白吗？”他说：“没有人指教我，怎能明白呢？”（徒 8:30-31）。他没有因为看不懂就放下书。他请腓利上车，一起读。<br>
-The Ethiopian official was reading Isaiah in his chariot when Philip asked him, “Do you understand what you are reading?” He said, “How can I, unless someone explains it to me?” (Acts 8:30-31). He did not put the book down; he invited Philip to sit with him and read together.
+一位衣索匹亚的官员在车上念以赛亚书。腓利问他明白不明白，他说：“没有人指教我，怎能明白呢？”（徒 8:31）。他就请腓利上车，一起看。<br>
+An official from Ethiopia was reading Isaiah in his chariot. Philip asked him whether he understood it. He said, “How can I, unless someone explains it to me?” (Acts 8:31). He invited Philip into the chariot, and they looked at it together.
 
-## 几个实际的做法 | Some practical steps
+## 先问几个问题 | A few questions first
 
-- **先祷告**：诗人求神：“求你开我的眼睛，使我看出你律法中的奇妙”（诗 119:18）。复活的耶稣也曾“开他们的心窍，使他们能明白圣经”（路 24:45）。<br>
-  **Pray first**: the psalmist asks, “Open my eyes, that I may see wondrous things out of your law” (Psalm 119:18). The risen Jesus also “opened their minds, that they might understand the Scriptures” (Luke 24:45).
-- **看上下文**：把前后几节、整章读一遍。很多难处，在上下文里就清楚了。<br>
-  **Read the context**: read the verses before and after, and the whole chapter. Many difficulties clear up in context.
-- **问几个简单的问题**：这是谁写的？写给谁？这一段是故事、诗歌、律法、书信还是预言？<br>
-  **Ask a few simple questions**: who wrote this, and to whom? Is this passage a story, a poem, law, a letter, or prophecy?
-- **先抓住明白的部分**：“隐秘的事是属耶和华─我们神的；惟有明显的事是永远属我们和我们子孙的，好叫我们遵行这律法上的一切话”（申 29:29）。先照着已经明白的去行。<br>
-  **Hold on to what is clear**: “The secret things belong to Yahweh our God; but the things that are revealed belong to us and to our children forever, that we may do all the words of this law” (Deuteronomy 29:29). Start by living out what you already understand.
-- **用经文解释经文**：看看圣经别处有没有讲同一件事。书页边上的串珠（交叉引用）可以帮忙。<br>
-  **Let Scripture explain Scripture**: see whether other passages speak of the same thing. Cross-references in the margin can help.
-- **请教别人**：问牧者、小组里的弟兄姊妹，或查一本可靠的注释书、研读本圣经。<br>
-  **Ask others**: ask a pastor or people in your small group, or consult a reliable commentary or study Bible.
-- **记下来，暂时放下**：把问题写在笔记本上。有些问题读得多了自然明白；有些要很久以后才明白；也有些在今生都不会完全明白。<br>
-  **Write it down and set it aside for now**: note the question in a notebook. Some questions answer themselves as you read more; some take a long time; and some will not be fully answered in this life.
+诗人求神说：“求你开我的眼睛”（诗 119:18）。你也可以先这样祷告，再问：<br>
+A psalmist asked God, “Open my eyes” (Psalm 119:18). You can begin with this prayer too, and then ask:
 
-## 今生知道得有限 | We know in part
+- 这话是谁说的？对谁说？<br>
+  Who says this? To whom?
+- 前后几节在讲什么？<br>
+  What do the verses before and after say?
+- 这是故事、诗歌、律法，还是书信？<br>
+  Is it a story, a poem, a law or a letter?
+- 哪一部分是我已经明白的？<br>
+  Which part do I understand already?
 
-保罗说：“我们如今仿佛对着镜子观看，模糊不清……到那时就要面对面了”（林前 13:12）。我们不需要先弄懂每一节，才能信靠神。箴言说：“将事隐秘乃神的荣耀；将事察清乃君王的荣耀”（箴 25:2）。慢慢查考，本身就是一件好事。<br>
-Paul says, “For now we see in a mirror, dimly, but then face to face” (1 Corinthians 13:12). We do not need to understand every verse before we can trust God. Proverbs says, “It is the glory of God to conceal a thing, but the glory of kings is to search out a matter” (Proverbs 25:2). Searching patiently is itself a good thing.
+那位官员也问了一个好问题：先知说的是自己，还是别人？（徒 8:34）。腓利就从那段经文讲起，对他讲耶稣。<br>
+The official asked a good question too: is the prophet speaking about himself, or about someone else? (Acts 8:34). Beginning from that passage, Philip told him about Jesus.
 
-诗篇也应许：“你的言语一解开就发出亮光，使愚人通达”（诗 119:130）。<br>
-The psalm also promises, “The entrance of your words gives light. It gives understanding to the simple” (Psalm 119:130).
+## 讲到暴力的经文 | Texts about violence
 
-“怎样开始每天读一点圣经（观察 · 解释 · 应用）”一课介绍基本的读经方法，“读上下文：几节容易被单独拿出来读的经文”一课讲怎样看上下文，“读经觉得枯燥的时候”一课讲读经没有感觉的时候怎么办。<br>
-The lesson on starting to read a little every day introduces a basic method, the lesson on reading in context shows how to look at context, and the lesson on when reading feels dry deals with times when reading seems flat.
+如果你受过暴力，可以先跳过这一节。<br>
+If you have suffered violence, you can skip this section for now.
+
+圣经写了一些残暴的事，没有称赞做的人。士师记最后说，那时候“各人任意而行”（士 21:25）。更难读的是另一些经文，那里说是神吩咐以色列人杀尽某些城里的人（申 20:16-17）。基督徒的读法不同，你不用急着找到答案。“旧约里的战争和审判：神为什么下这样的命令？”一课讲了几种读法。<br>
+The Bible records some cruel deeds and does not praise those who did them. At its end Judges says that in those days “everyone did that which was right in his own eyes” (Judges 21:25). Other texts are harder. They say that God told Israel to kill all the people in certain cities (Deuteronomy 20:16-17). Christians read them in different ways, and you do not have to hurry to an answer. The lesson “War and judgment in the Old Testament: why would God command this?” describes several readings.
+
+亚伯拉罕也曾问神：“审判全地的主岂不行公义吗？”（创 18:25）。这样的问题可以对神说。<br>
+Abraham once asked God, “Shouldn’t the Judge of all the earth do right?” (Genesis 18:25). You can bring such a question to God.
+
+## 可以问谁 | Whom to ask
+
+你可以问牧者，问一起读经的人，也可以看研读本圣经的注释。最好多问一两个人。有些经文，各教会的读法不同，你可以问：“你们为什么这样读？别的教会怎样说？”<br>
+You can ask a pastor or the people you read with, or look at the notes in a study Bible. It is good to ask more than one person. Churches read some texts differently. You can ask, “Why do you read it this way? What do other churches say?”
+
+如果有人不许你问别人，就要小心。<br>
+Be careful if someone forbids you to ask others.
+
+## 先留着 | Leave it open for now
+
+保罗说：“我如今所知道的有限”（林前 13:12）。有些问题，以后读到别处才明白。也有些问题，我们今生不会完全明白。<br>
+Paul says, “Now I know in part” (1 Corinthians 13:12). Some questions become clear later, when you read another part of the Bible. Others we will not fully understand in this life.
+
+现在你可以想一处看不懂的经文，记下章节，写一句：“我想知道的是……”今天不用找到答案。你也可以先把它放下，读一段容易明白的。<br>
+Now you can think of one passage you do not understand. Note the chapter and verse, and write, “What I would like to know is ...” You do not need to find the answer today. You can also put it aside and read something easier.
