@@ -24,7 +24,7 @@ scripture:
       en: "Didn’t he who made me in the womb make him? Didn’t one fashion us in the womb?"
 reflect:
   - { zh: "读到旧约里关于奴仆的经文，你有什么感受？你会怎样把这个问题带到神面前？", en: "How do you feel reading the Old Testament passages about servants? How might you bring this question to God?" }
-  - { zh: "保罗请腓利门接待阿尼西母为“亲爱的兄弟”。在你的生活中，谁是你需要用新的眼光看待的人？", en: "Paul asked Philemon to receive Onesimus as “a beloved brother.” Whom in your life do you need to see with new eyes?" }
+  - { zh: "保罗请腓利门接待阿尼西谋为“亲爱的兄弟”。在你的生活中，谁是你需要用新的眼光看待的人？", en: "Paul asked Philemon to receive Onesimus as “a beloved brother.” Whom in your life do you need to see with new eyes?" }
 check:
   - q: { zh: "摩西律法怎样处理拐带人口贩卖的人？", en: "How did the law of Moses treat those who kidnapped and sold people?" }
     options:
@@ -67,7 +67,7 @@ Two other rules are harder still. If a master beat a servant with a rod and the 
 律法也有保护的规定。“拐带人口，或是把人卖了，或是留在他手下，必要把他治死”（出 21:16）。逃跑的奴仆，“你不可将他交付他的主人。他必在你那里与你同住……你不可欺负他”（申 23:15-16）。<br>
 The law also had protections. “Anyone who kidnaps someone and sells him, or if he is found in his hand, he shall surely be put to death” (Exodus 21:16). An escaped servant was not to be handed back: “He shall dwell with you ... You shall not oppress him” (Deuteronomy 23:15-16).
 
-新约时代，罗马帝国到处都有奴隶。保罗吩咐作仆人的顺服主人，也吩咐作主人的“不要威吓他们。因为知道，他们和你们同有一位主在天上；他并不偏待人”（弗 6:9）。他对作奴隶的信徒说：“若能以自由，就求自由更好”（林前 7:21）。他把“抢人口的”列为违背正道的人（提前 1:10）。奴仆阿尼西母离开了主人腓利门，信里没有明说他是不是逃走的。保罗请腓利门接待他，“不再是奴仆，乃是高过奴仆，是亲爱的兄弟”（门 15-16），但没有明说要腓利门释放他。<br>
+新约时代，罗马帝国到处都有奴隶。保罗吩咐作仆人的顺服主人，也吩咐作主人的“不要威吓他们。因为知道，他们和你们同有一位主在天上；他并不偏待人”（弗 6:9）。他对作奴隶的信徒说：“若能以自由，就求自由更好”（林前 7:21）。他把“抢人口的”列为违背正道的人（提前 1:10）。奴仆阿尼西谋离开了主人腓利门，信里没有明说他是不是逃走的。保罗请腓利门接待他，“不再是奴仆，乃是高过奴仆，是亲爱的兄弟”（门 15-16），但没有明说要腓利门释放他。<br>
 In New Testament times slavery was everywhere in the Roman Empire. Paul told slaves to obey their masters, and told masters to “give up threatening, knowing that he who is both their Master and yours is in heaven, and there is no partiality with him” (Ephesians 6:9). He told enslaved believers, “If you get an opportunity to become free, use it” (1 Corinthians 7:21). He listed “slave-traders” among those opposed to sound doctrine (1 Timothy 1:10). The slave Onesimus had been separated from his master Philemon; the letter does not say outright whether he ran away. Paul asked Philemon to receive him “no longer as a slave, but more than a slave, a beloved brother” (Philemon 15-16), though he did not explicitly ask for his release.
 
 这些经文读起来让人不安。这种不安值得认真面对。<br>
