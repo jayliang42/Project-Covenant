@@ -1,4 +1,4 @@
-// The opening pictures of the path for new believers (new), unit "living": lessons on money, work, rest, choices and living with others. The rules are at the top of openings.ts.
+// The opening pictures of the path for new believers (new), unit "living": sixteen lessons on money, work, rest, choices and living with others. The rules are at the top of openings.ts.
 // Some readers have no work or little money, are ill, or have been hurt by others: the pictures are calm, and nobody here stands over anyone else.
 // God and Jesus are not drawn, and no picture answers a question of its lesson.
 import { curve, type P } from './pen.ts';
@@ -251,6 +251,29 @@ const theTwoTablets = (): Opening => {
   };
 };
 
+// ---------- Philippians 4:8, "whatever things are lovely": a wide window shows an almond tree in blossom and the hills, and on the table a phone lies face down beside a cup, with its cable pulled out; the thread is the cable ----------
+const phoneFaceDown = (): Opening => {
+  const BACK: P[] = [[-56, -14], [-53, -22], [-45, -25], [0, -25], [45, -25], [53, -22], [56, -14], [56, 14], [53, 22], [45, 25], [0, 25], [-45, 25], [-53, 22], [-56, 14]];
+  const draw = (f: Form, edge: number, win: Frame, light: Spot, bough: P[], twigs: [P[], number][], bird: Spot, phone: Spot, cup: Spot, cable: P[], w: number) => { const { X, end, k } = f; const [x, y, a, b] = win; const p = thing(phone, -5); const q = Math.sqrt(phone[2]); const c = thing(cup); const s = thing(bird); const inside = ([u, v]: P) => u > x + 7 * k && u < x + a - 7 * k && v > y - b + 7 * k && v < y - 6 * k;
+    const spots = twigs.flatMap(([o]) => curve(o, false, 25 * k).slice(1)).concat(curve(bough, false, 46 * k)).filter(inside).filter(([u, v]) => Math.hypot(u - bird[0], v - bird[1] + 10 * k) > 30 * k);
+    const blossom = ([u, v]: P, i: number) => lit(Array.from({ length: 5 }, (_, j) => { const t = (j / 5) * Math.PI * 2 + rnd(i) * 2; return disc('paper', u + Math.cos(t) * 4.6 * k, v + Math.sin(t) * 4.6 * k, 4 * k, 1.2); }).join('') + disc('ochre', u, v, 1.9 * k, 1));
+    const [px, py] = cable[cable.length - 1];
+    return [flat('glow', ...X, -140, edge + 6),
+      flat('day', x, x + a, y - b, y), sun(...light), shape('wash water', [...curve([[x, y - b * 0.3], [x + a * 0.3, y - b * 0.42], [x + a * 0.62, y - b * 0.26], [x + a, y - b * 0.4]], false, 7), [x + a, y], [x, y]], false), ink([[x, y - b * 0.3], [x + a * 0.3, y - b * 0.42], [x + a * 0.62, y - b * 0.26], [x + a, y - b * 0.4]], 1.6), shape('wash deep', [...curve([[x, y - b * 0.14], [x + a * 0.5, y - b * 0.2], [x + a, y - b * 0.12]], false, 7), [x + a, y], [x, y]], false), ink([[x, y - b * 0.14], [x + a * 0.5, y - b * 0.2], [x + a, y - b * 0.12]], 1.4),
+      limb(bough, 9 * k, 4 * k, 'shade', 1.7), ...twigs.map(([o, z]) => limb(o, z * k, 1.6 * k, 'shade', 1.4)), ...spots.map(blossom), soft(s([[-20, 2], [-32, 8], [-34, 4], [-18, -6], [-6, -15], [4, -17], [8, -23], [16, -22], [19, -17], ...corner(25, -15), [18, -12], [14, -3], [4, 3], [-8, 4]]), 'deeper', 1.7, 4), blot(s(ring(14, -18, 1.3, 1.3, 6))),
+      line([...box(...win), [x, y]], 3 * k), slab(box(x - 9 * k, y + 10 * k, a + 18 * k, 10 * k), 'paper', 2), level('ochre', X, edge, end), folds([[[X[0], edge + 58 * k], [150 * k, edge + 61 * k], [X[1], edge + 59 * k]]], 1.2),
+      // The cup, with a handle.
+      ink(c([[17, -26], [28, -24], [27, -11], [15, -8]]), 3.6 * cup[2]), soft(c([...corner(-18, -34), [-17, -12], [-11, 0], [11, 0], [17, -12], ...corner(18, -34)]), 'water', 2, 4), soft(c(ring(0, -34, 18, 4.6, 14)), 'roast', 1.8, 4),
+      // The phone from behind: a rounded back and the lenses.
+...[5, 0].map((d) => soft(p(BACK.map(([u, v]): P => [u - v * 0.35, v * 0.8 + d])), d ? 'shade' : 'night', 2 * q, 9)), blot(p(ring(-34, -11, 4, 3.4, 9))),
+      thread(cable, { w, taper: 0 }), slab(move([[-2, -5], [15, -5], [15, 5], [-2, 5]], px, py, k), 'paper', 1.7), blot(move([[15, -3], [22, -3], [22, 3], [15, 3]], px, py, k), false)].join(''); };
+  return {
+    ref: 'Philippians 4:8',
+    wide: draw(W, 190, [98, 160, 262, 140], [312, 58, 17], [[356, 128], [310, 108], [254, 96], [196, 72], [140, 62]], [[[[300, 104], [276, 76], [240, 54]], 5], [[[236, 90], [214, 114], [176, 122]], 5], [[[200, 74], [184, 48], [160, 36]], 4], [[[326, 114], [338, 86], [344, 62]], 4]], [262, 91, 0.86], [134, 242, 1], [44, 214, 1.2], [[388, 214], [330, 210], [282, 220], [268, 240], [292, 254], [318, 244], [300, 230], [262, 234], [214, 262]], 5),
+    tall: draw(T, 456, [58, 400, 336, 290], [330, 176, 28], [[390, 330], [330, 296], [250, 276], [170, 228], [92, 206]], [[[[318, 292], [286, 234], [226, 190]], 5], [[[226, 268], [196, 312], [130, 326]], 5], [[[176, 230], [152, 180], [116, 154]], 4], [[[352, 306], [372, 250], [378, 206]], 4]], [262, 276, 1.4], [158, 566, 1.6], [76, 494, 1.7], [[460, 500], [380, 490], [316, 512], [310, 552], [356, 566], [386, 542], [352, 524], [306, 540], [286, 600], [330, 642]], 7),
+  };
+};
+
 // ---------- Matthew 5:23-24: a basket with a gift stands before an altar of rough stones, and the man who brought it has gone out at the gate and walks away, seen from behind, to the houses where his brother lives; the thread is the cord round the basket ----------
 const theGiftWaits = (): Opening => {
   const draw = (f: Form, wall: number, floor: number, gate: Frame, homes: [number, number, number, number, string][], trail: [P[], P[]], lane: [P[], P[]], yard: number, altar: Spot, gift: Spot, man: At, w: number) => { const { X, end, k } = f; const [x, y, a, b] = gate; const t = thing(altar); const q = Math.sqrt(altar[2]); const g = thing(gift); const m = on(man);
@@ -310,6 +333,21 @@ const theShortLeg = (): Opening => {
   };
 };
 
+// ---------- 1 Samuel 16:7, 11: Samuel has come with his horn of oil, and seven brothers stand about before the house, one of them very tall; he turns to look at the path, where the youngest comes in from the field, and the sheep graze on behind him; the thread is the strap of the horn ----------
+const theYoungestComes = (): Opening => {
+  const sheep = ([x, y, s]: Spot, dir: Side) => { const put = thing([x, y, s], 0, dir); return strokes([-11, -5, 6, 11].map((a) => put([[a, -8], [a, 0]])), 2.8 * s) + lit(soft(put([[-17, -9], [-20, -16], [-14, -23], [-6, -24], [2, -26], [11, -23], [16, -17], [13, -9], [3, -7], [-8, -7]]), 'paper', 1.7, 5) + strokes([put([[-10, -17], [-6, -15], [-3, -18]]), put([[2, -14], [6, -12], [9, -15]])], 1.2)) + blot(put([[11, -24], [17, -29], [25, -23], [26, -18], [20, -16], [14, -17]])); };
+  const draw = (f: Form, up: number, down: number, light: Spot, home: Frame, trail: [P[], P[]], boy: At, flock: [Spot, Side][], sons: [At, string, string][], samuel: At, grass: Pair[], w: number) => { const { k } = f; const s = on(samuel); const d = on(boy, -1);
+    return [country(f, up, down, light, ['day', 'water', 'glow'], [2, 8, 4, 12, 24, 40, 30]), path('paper', ...trail), ...flock.map((o) => sheep(...o)), strokes([d([[6.4, -21], [6, 0.6]])], 2.2 * k), strides(boy, -1, 'ochre', 0.8), wound(boy, 'paper', -0.9), reach(boy, -1, [[2.4, -14.2], [4.6, -12], [6.4, -13.4]], 2.1), house(...home, 'glow'), slab(box(home[0] + home[2] * 0.36, home[1], home[2] * 0.2, home[3] * 0.62), 'deeper', 1.9), tufts(grass, k),
+      ...sons.map(([a, robe, cloth], i) => `<g data-c="son">${stands(a, robe, 0.2)}</g>` + (cloth ? wound(a, cloth, 0.4) : '') + (i === 1 || i === 4 ? folded(a) : i === 3 ? reach(a, 1, [[2.8, -14.2], [4.6, -11], [2, -10]], 2.1) : '')),
+      stands(samuel, 'paper', 0.4), soft(s([[-4.9, -0.6], [-4.4, -9], [-3.4, -15.4], [-1.2, -17.8], [1, -17.4], [-0.6, -11], [-1.2, -0.4]]), 'deeper', 1.9, 6), wound(samuel, 'ochre', 0.8), lit(soft(s([[-0.6, -19.8], [1.6, -18.8], [4, -20], [4.4, -17.4], [3, -14.8], [1.2, -14.8], [-0.4, -17.2]]), 'shade', 1.6, 4)),
+      thread(s([[-1, -17.2], [0.6, -13.6], [3.2, -10.6]]), { w, taper: 0 }), soft(s([[1.6, -10.2], [4.6, -11.6], [6.4, -10], [6.4, -6.6], [4.6, -3.4], [3.2, -2.6], [3.8, -5.4], [3, -8]]), 'ochre', 1.9, 4), soft(s([[1.4, -10.4], [3, -12], [5, -12], [4.8, -10.8], [3, -9.6]]), 'shade', 1.6, 4), hand(samuel, 1, [[2.8, -14.4], [5.4, -11.8], [8.2, -12.4]], 0), strokes([s([[-6.4, -17], [-6.8, 0.6]])], 3.4 * k), reach(samuel, -1, [[2.8, -14.2], [5, -12.2], [6.5, -13]], 2.1)].join(''); };
+  return {
+    ref: '1 Samuel 16:7',
+    wide: draw(W, 104, 160, [226, 36, 15], [-60, 214, 210, 138], [[[200, 300], [270, 262], [300, 232], [350, 206], [520, 186]], [[300, 330], [350, 280], [376, 246], [420, 226], [520, 210]]], [348, 226, 76], [[[298, 178, 0.54], 1], [[318, 148, 0.46], -1], [[374, 146, 0.44], -1]], [[[22, 236, 88], 'shade', 'paper'], [[48, 240, 92], 'ochre', ''], [[76, 236, 86], 'water', 'glow'], [[108, 266, 112], 'paper', 'water'], [[140, 270, 108], 'deeper', ''], [[166, 238, 88], 'glow', 'ochre'], [[190, 254, 128], 'water', '']], [240, 280, 142], [[208, 200], [310, 280]], 4),
+    tall: draw(T, 262, 380, [330, 120, 28], [-40, 470, 300, 230], [[[250, 740], [330, 640], [340, 540], [370, 484], [600, 430]], [[400, 740], [430, 640], [410, 550], [440, 512], [600, 470]]], [390, 484, 116], [[[300, 398, 0.9], 1], [[352, 372, 0.8], -1], [[414, 360, 0.76], 1]], [[[32, 536, 136], 'shade', 'paper'], [[72, 542, 142], 'ochre', ''], [[112, 536, 132], 'water', 'glow'], [[66, 650, 186], 'paper', 'water'], [[126, 656, 180], 'deeper', ''], [[182, 556, 140], 'glow', 'ochre'], [[226, 596, 206], 'water', '']], [318, 666, 230], [[270, 440], [420, 660]], 5.8),
+  };
+};
+
 const DRAWN: Record<string, () => Opening> = {
   'new/37-the-ten-commandments': theTwoTablets,
   'new/16-forgiving-others': oneLineThroughAll,
@@ -324,6 +362,8 @@ const DRAWN: Record<string, () => Opening> = {
   'new/106-when-plans-fail': gettingUp,
   'new/70-using-time': antsWithGrain,
   'new/42-rest-and-sabbath': theBeastsRest,
+  'new/121-caring-for-the-body': theYoungestComes,
+  'new/53-phones-and-screens': phoneFaceDown,
   'new/19-making-decisions': threeAtTheFork,
 };
 /** The pictures of the unit "living" for new believers, by lesson id. */

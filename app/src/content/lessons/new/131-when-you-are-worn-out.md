@@ -1,16 +1,17 @@
 ---
 title:
   zh: "累垮了的时候：罗腾树下的以利亚"
-  en: "When you are worn out: Elijah under the broom tree"
+  en: "When you are worn out: Elijah under the juniper tree"
 summary:
-  zh: "以利亚经历大胜利后逃到旷野求死，神没有责备他，先让他睡觉吃饭，再对他说话。累垮的时候，神怎样照顾人。"
-  en: "After a great victory Elijah fled and asked to die; without scolding him, God let him sleep and eat, then spoke. How God cares for us when we are worn out."
+  zh: "以利亚累垮了，在旷野求死。经文没有写神责备他。神先让他睡觉吃饭，再听他说话。这一课也讲怎样休息，什么时候看医生。"
+  en: "Elijah was worn out and asked to die in the wilderness. The text does not say that God rebuked him. God let him sleep and eat, and then listened to him. This lesson also speaks of rest and of when to see a doctor."
 unit: living-heart
 order: 10
 minutes: 7
 status: published
 review: checked
 art: wilderness-camp
+steps: true
 scripture:
   - ref: 列王纪上 19:5-7
     refEn: 1 Kings 19:5-7
@@ -23,59 +24,77 @@ scripture:
       zh: "凡劳苦担重担的人可以到我这里来，我就使你们得安息。"
       en: "“Come to me, all you who labor and are heavily burdened, and I will give you rest."
 reflect:
-  - { zh: "你最近有没有觉得累到撑不下去？身体、心里还是灵里？", en: "Have you lately felt so tired you could not go on? In body, in mind, or in spirit?" }
-  - { zh: "神先让以利亚睡觉吃饭。这个星期，你可以怎样照顾自己的身体？可以向谁求助？", en: "God first let Elijah sleep and eat. This week, how could you look after your body? Whom could you ask for help?" }
+  - { zh: "神问以利亚：“你在这里做什么？”如果神今天问你，你想怎样回答？", en: "God asked Elijah, “What are you doing here?” If he asked you today, what would you like to say?" }
+  - { zh: "这个星期，有没有一件事可以先放下，或者请别人做？", en: "This week, is there one thing that you could put down for now, or ask someone else to do?" }
 check:
-  - q: { zh: "以利亚在罗腾树下求死以后，神先做了什么？", en: "After Elijah asked to die under the broom tree, what did God do first?" }
+  - q: { zh: "小周累垮了，想先睡一天。朋友说：“你先读经祷告，睡觉以后再说。”从列王纪上 19:5-9 看，可以怎样回答？", en: "Zhou is worn out and wants to sleep for a day first. A friend says, “Read the Bible and pray first. Sleep can wait.” What could one answer from 1 Kings 19:5-9?" }
+    section: 2
     options:
-      - { zh: "让他睡觉，派天使给他饼和水", en: "Let him sleep and sent an angel with food" }
-      - { zh: "严厉地责备他信心小、胆子小", en: "Sternly rebuked his small faith and fear" }
-      - { zh: "叫他立刻起来回去工作", en: "Told him to get up and go back to work at once" }
+      - { zh: "神让以利亚先睡了吃了，后来才问他话", en: "God let Elijah sleep and eat first, and asked him his question later" }
+      - { zh: "以利亚先祷告了一夜，神才给他饼和水", en: "Elijah prayed all night first, and then God gave him bread and water" }
+      - { zh: "以利亚睡着了，所以错过了神要说的话", en: "Elijah fell asleep, and so he missed what God wanted to say" }
     answer: 0
-    explain: { zh: "以利亚在罗腾树下求死，然后睡着了。天使拍醒他，他看见有炭火烧的饼和一瓶水，吃了又睡；天使第二次叫他起来吃（王上 19:5-7）。神先照顾他的身体。若你也累到不想活，请马上和可信任的人或当地危机热线联系。", en: "Elijah asked to die and slept. An angel woke him to find bread and water; he ate and slept again, and the angel fed him a second time (1 Kings 19:5-7). God cared for his body first. If you are so worn out you do not want to live, please contact someone you trust or a local crisis line right away." }
-  - q: { zh: "耶稣对忙得连吃饭都没有工夫的门徒说什么？", en: "What did Jesus say to the disciples who had no time even to eat?" }
+    explain: { zh: "诗篇 127:2 也把睡眠当作神给人的礼物：“耶和华所亲爱的，必叫他安然睡觉。”小周睡醒以后，还可以祷告。", en: "Psalm 127:2 also speaks of sleep as God's gift: “he gives sleep to his loved ones.” Zhou can still pray when he wakes up." }
+  - q: { zh: "小宋照顾母亲很累，常常对朋友说同样的话。从神怎样待以利亚看，朋友可以怎样做？", en: "Song is worn out from caring for his mother, and he often tells his friend the same things. Going by how God treated Elijah, what could the friend do?" }
+    section: 3
     options:
-      - { zh: "趁着人多，我们再多做一点工", en: "Let us work more while the crowds come" }
-      - { zh: "你们以后不要再来找我", en: "Don't come looking for me again" }
-      - { zh: "你们来，同我到旷野去歇一歇", en: "Come away and rest awhile" }
+      - { zh: "提醒他这些话上次说过，叫他往前看", en: "Remind him that he has said this before, and tell him to look ahead" }
+      - { zh: "给他讲一个更苦的人，让他想开一点", en: "Tell him of someone who has it harder, to cheer him up" }
+      - { zh: "再听他说一遍，也问可以替他做什么", en: "Listen to him once more, and ask what he can do for him" }
     answer: 2
-    explain: { zh: "门徒回来，来往的人多，他们连吃饭也没有工夫。耶稣说：你们来，同我暗暗地到旷野地方去歇一歇（可 6:31）。耶稣看重门徒的休息。", en: "With so many coming and going, the disciples had no time to eat. Jesus said, “You come apart into a deserted place, and rest awhile” (Mark 6:31). Jesus valued their rest." }
-  - q: { zh: "以利亚在何烈山经历了烈风、地震和火，后来有什么？", en: "At Horeb Elijah saw a strong wind, an earthquake and a fire. What came after?" }
+    explain: { zh: "以利亚说了两遍，神都听了，也给了他同伴。后来以利沙跟随以利亚，服事他（王上 19:21）。", en: "Elijah said it twice, God heard him both times, and God gave him a companion. Later Elisha followed Elijah and served him (1 Kings 19:21)." }
+  - q: { zh: "阿芳打两份工，每星期还有三个晚上在教会帮忙。她说自己几个月都很累，睡不好。小组的人怎样做，对她最有帮助？", en: "Fang has two jobs and also helps at church three evenings a week. She says that she has been tired for months and sleeps badly. What could her small group do that would help her most?" }
+    section: 4
     options:
-      - { zh: "微小的声音", en: "A still small voice" }
-      - { zh: "更大的地震", en: "A greater earthquake" }
-      - { zh: "天上的大雷", en: "Loud thunder from heaven" }
-    answer: 0
-    explain: { zh: "这一课读到，以利亚到了何烈山，有烈风、地震、火，耶和华都不在其中；“火后有微小的声音。”（王上 19:11-12）。神在安静中向以利亚说话。", en: "The lesson reads that at Horeb there was a strong wind, an earthquake and a fire, and the LORD was not in any of them. After the fire came a still small voice (1 Kings 19:11-12). God spoke to Elijah in the quiet." }
+      - { zh: "称赞她的忠心，请她做完这一年再休息", en: "Praise her faithfulness, and ask her to finish the year before resting" }
+      - { zh: "接过她在教会的事，也劝她去看医生", en: "Take over her tasks at church, and encourage her to see a doctor" }
+      - { zh: "请她再多祷告，求神给她更大的力气", en: "Ask her to pray more, so that God will give her greater strength" }
+    answer: 1
+    explain: { zh: "保罗说：“你们各人的重担要互相担当”（加 6:2）。阿芳停下教会的事，不表示她不爱神。", en: "Paul says, “Bear one another’s burdens” (Galatians 6:2). If Fang stops helping at church, it does not mean that she does not love God." }
 ---
 
-## 大胜利以后的崩溃 | Collapse after a great victory
+## 以利亚说“罢了” | Elijah says, “It is enough”
 
-以利亚在迦密山上看见神降火，可是王后耶洗别一威胁要杀他，他就逃命，独自走进旷野，来到一棵罗腾树下，“就坐在那里求死”，说：“耶和华啊，罢了！求你取我的性命，因为我不胜于我的列祖。”（王上 19:4）。疲惫常常在忙碌和压力过后出现，连先知也会累垮。如果你有不想活下去的念头，哪怕只有一次，请马上告诉信任的人，或者联系当地的心理危机热线或医疗机构；你的生命很宝贵。“以利亚：迦密山上的火和微小的声音”一课讲了以利亚的故事。<br>
-Elijah had seen God send fire on Mount Carmel, yet when Queen Jezebel threatened to kill him, he fled for his life, went alone into the wilderness, and sat down under a juniper tree. “Then he requested for himself that he might die,” and said, “It is enough. Now, O Yahweh, take away my life; for I am not better than my fathers” (1 Kings 19:4). Exhaustion often comes after busyness and pressure, and even a prophet can collapse. If you have thoughts of not wanting to live, even once, please tell someone you trust right away, or contact a local crisis line or medical service; your life is precious. The lesson on Elijah tells his story.
+以利亚在迦密山上看见神降火（王上 18:38）。后来王后要杀他，他就逃命，一个人走进旷野。他坐在一棵罗腾树下，求神取去他的性命，说：“罢了！”（王上 19:2-4）。<br>
+On Mount Carmel Elijah had seen God send fire (1 Kings 18:38). Then the queen wanted to kill him. He ran for his life and went alone into the wilderness. He sat down under a juniper tree, asked God to take his life, and said, “It is enough” (1 Kings 19:2-4).
 
-## 神先让他睡觉吃饭 | God first let him sleep and eat
+如果你也不想活下去，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+If you too do not want to go on living, tell someone you trust now, and contact your local emergency services or a crisis line right away.
 
-神没有责备以利亚，也没有马上给他新的任务。“他就躺在罗腾树下，睡着了。”有一个天使拍他，说：“起来吃吧！”以利亚吃了喝了，又躺下睡。天使第二次来，说：“起来吃吧！因为你当走的路甚远。”（王上 19:5-7）。神照顾的是整个人：身体需要睡眠和食物，心也需要安慰。诗篇说：“惟有耶和华所亲爱的，必叫他安然睡觉。”（诗 127:2）。“停下来：安息、休息和睡觉”一课讲了休息。<br>
-God did not rebuke Elijah or immediately give him a new task. “He lay down and slept under a juniper tree.” An angel touched him and said, “Arise and eat!” Elijah ate and drank and lay down again. The angel came a second time and said, “Arise and eat, because the journey is too great for you” (1 Kings 19:5-7). God cared for the whole person: the body needs sleep and food, and the heart needs comfort. The psalm says, “he gives sleep to his loved ones” (Psalm 127:2). The lesson on rest and sleep discusses rest.
+## 先睡，先吃 | Sleep and food first
 
-## 微小的声音 | A still small voice
+以利亚躺下睡着了。天使拍他，说：“起来吃吧！”他吃了饼，喝了水，又躺下。天使第二次来，叫他再吃，因为他要走的路很远（王上 19:5-7）。<br>
+Elijah lay down and slept. An angel touched him and said, “Arise and eat!” He ate bread, drank water and lay down again. The angel came a second time and told him to eat once more, because he had a long way to go (1 Kings 19:5-7).
 
-以利亚到了何烈山，神叫他站在山上。有烈风、地震、火，“耶和华却不在风中”，“耶和华却不在其中”，“耶和华也不在火中”；“火后有微小的声音。”（王上 19:11-12）。神没有用惊天动地的方式，他在安静中向以利亚说话，问他：“以利亚啊，你在这里做什么？”（王上 19:13）。神让以利亚说出心里的话，又告诉他：他并不孤单，以色列中还有七千人没有向巴力屈膝（王上 19:18），并且叫他膏以利沙接续他作先知（王上 19:16）。“安静和独处：在神面前静下来”一课讲了在安静中亲近神。<br>
-At Mount Horeb, God told Elijah to stand on the mountain. There was a strong wind, an earthquake, and a fire, “but Yahweh was not in the wind,” nor in the earthquake, nor in the fire; “After the fire, there was a still small voice” (1 Kings 19:11-12). God did not speak in a spectacular way; he spoke to Elijah in quiet and asked him, “What are you doing here, Elijah?” (1 Kings 19:13). God let Elijah pour out his heart, then told him he was not alone: seven thousand in Israel had not bowed to Baal (1 Kings 19:18), and told him to anoint Elisha to follow him as prophet (1 Kings 19:16). The lesson on silence and solitude discusses drawing near to God in quiet.
+经文没有写神责备他。你累了，睡一觉，吃一顿饭，不用觉得对不起神。<br>
+The text does not say that God rebuked him. When you are tired, sleep and have a meal. You need not feel that you are letting God down.
 
-## 耶稣请累的人来 | Jesus invites the weary
+## 神听他说了两遍 | God heard him twice
 
-耶稣说：“凡劳苦担重担的人可以到我这里来，我就使你们得安息。”（太 11:28）。门徒忙得“连吃饭也没有工夫”的时候，耶稣对他们说：“你们来，同我暗暗地到旷野地方去歇一歇。”（可 6:31）。以赛亚书说：“疲乏的，他赐能力；软弱的，他加力量。”“那等候耶和华的必重新得力。”（赛 40:29, 31）。<br>
-Jesus says, “Come to me, all you who labor and are heavily burdened, and I will give you rest” (Matthew 11:28). When the disciples “had no leisure so much as to eat,” Jesus said to them, “You come apart into a deserted place, and rest awhile” (Mark 6:31). Isaiah says, “He gives power to the weak. He increases the strength of him who has no might,” and “those who wait for Yahweh will renew their strength” (Isaiah 40:29, 31).
+以利亚到了何烈山，住在洞里。神问他在这里做什么。他说，只剩下他一个人了（王上 19:9-10）。<br>
+Elijah came to Mount Horeb and stayed in a cave. God asked him what he was doing there. He said that he was the only one left (1 Kings 19:9-10).
 
-## 可以怎样做 | What you can do
+烈风、地震和火过去以后，有微小的声音（王上 19:11-12）。神又问了一次，以利亚把同样的话再说了一遍（王上 19:13-14）。<br>
+After a strong wind, an earthquake and a fire there was a still small voice (1 Kings 19:11-12). God asked again, and Elijah said the same words once more (1 Kings 19:13-14).
 
-- 先照顾身体：睡够、吃好、走动走动。这不是不属灵，神也这样照顾以利亚。<br>
-  Care for your body first: get enough sleep, eat well, move around. This is not unspiritual; God cared for Elijah this way.
-- 把心里的话告诉神：像以利亚一样，诚实地说出来。“用诗篇祷告”一课介绍了怎样用诗篇向神倾诉。<br>
-  Tell God what is in your heart: like Elijah, say it plainly. The lesson on praying the Psalms shows how to pour out your heart with the Psalms.
-- 让别人分担：保罗说：“你们各人的重担要互相担当”（加 6:2）。可以把一部分工作交出去，也可以请人为你祷告。<br>
-  Let others share the load: Paul says, “Bear one another’s burdens” (Galatians 6:2). You can hand over some work and ask others to pray for you.
-- 寻求专业的帮助：如果疲惫和低落持续很久，影响到睡眠、饮食和工作，请看医生或心理咨询师。“心情低落的时候”和“生病的时候：祷告，也看医生”两课讲了这些。<br>
-  Seek professional help: if exhaustion and low mood last a long time and affect your sleep, eating, and work, please see a doctor or counsellor. The lessons on feeling down and on illness discuss this.
+神叫他回去，也叫他膏以利沙接续他。神说，以色列还有七千人没有拜巴力（王上 19:15-18）。<br>
+God sent him back, and told him to anoint Elisha to follow him. God said that there were still seven thousand in Israel who had not worshipped Baal (1 Kings 19:15-18).
+
+## 耶稣叫门徒歇一歇 | Jesus tells his disciples to rest
+
+门徒忙得连吃饭也没有工夫。耶稣叫他们到安静的地方去“歇一歇”（可 6:31）。可是众人先赶到了那里（可 6:33）。<br>
+The disciples were so busy that they had no time even to eat. Jesus told them to come to a quiet place and “rest awhile” (Mark 6:31). But the crowd got there first (Mark 6:33).
+
+你要照顾孩子、病人，或者打两份工，也常常歇不成。这不是你的错。你可以请人替你一个小时，也可以推掉一件事。<br>
+If you care for children or a sick person, or have two jobs, you often cannot rest either. This is not your fault. You can ask someone to take over for an hour, and you can say no to one thing.
+
+耶稣说：“凡劳苦担重担的人可以到我这里来”（太 11:28）。<br>
+Jesus says, “Come to me, all you who labor and are heavily burdened” (Matthew 11:28).
+
+## 今天早一点睡 | An early night
+
+今天可以少做一件事，早一点睡。祷告可以只有一句：“神啊，我累了。”<br>
+Today you can do one thing less and go to bed earlier. A prayer can be one sentence: “God, I am tired.”
+
+如果累了很久，休息以后也不好，或者一直睡不好、吃不下，请去看医生，让医生找原因。“心情低落的时候”一课讲得更多。<br>
+If you have been tired for a long time and rest does not help, or you keep sleeping and eating badly, please see a doctor, who can look for the cause. The lesson “When you feel low” says more.

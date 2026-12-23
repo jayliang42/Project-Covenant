@@ -3,14 +3,15 @@ title:
   zh: "孤单的时候"
   en: "When you feel lonely"
 summary:
-  zh: "搬到新城市、在外地读书工作、家人不理解信仰，都会让人孤单。诗人、以利亚、耶稣和保罗都经历过孤单。神怎样同在，怎样走出孤单。"
-  en: "A new city, studying or working far away, or family who don't understand your faith can leave you lonely. The psalmists, Elijah, Jesus and Paul knew loneliness too. God's presence, and steps out of it."
+  zh: "信徒也会孤单。这一课读诗人、以利亚和保罗的话，讲怎样请人来陪你，哪些网上的群要小心，什么时候要看医生。"
+  en: "Believers can be lonely too. This lesson reads a psalmist, Elijah and Paul, and tells how to ask for company, which online groups to be careful of, and when to see a doctor."
 unit: living-people
 order: 12
 minutes: 6
 status: published
 review: checked
 art: wanderer-home
+steps: true
 scripture:
   - ref: 诗篇 68:6
     refEn: Psalm 68:6
@@ -23,76 +24,71 @@ scripture:
       zh: "凡我所吩咐你们的，都教训他们遵守，我就常与你们同在，直到世界的末了。”"
       en: "teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age.” Amen."
 reflect:
-  - { zh: "你最孤单的时候是什么时候？那时你最需要什么？", en: "When have you felt loneliest? What did you most need then?" }
-  - { zh: "这个星期，你可以主动联系哪一个人？", en: "Whom could you reach out to this week?" }
+  - { zh: "你什么时候觉得最孤单？那时你最需要什么？", en: "When do you feel loneliest? What do you most need then?" }
+  - { zh: "这个星期，你可以给谁发一条短信息？", en: "To whom could you send a short message this week?" }
 check:
-  - q: { zh: "以利亚说“只剩下我一个人”，神怎样回答他？", en: "When Elijah said “I, even I only, am left,” how did God answer?" }
+  - q: { zh: "小杰信主以后还是常常觉得孤单。有人说：“你和神的关系好，就不会孤单。”从创世记 2:18 看，可以怎样回答？", en: "Jie believes in Jesus and still often feels lonely. Someone says, “If your relationship with God were good, you would not be lonely.” What could one answer from Genesis 2:18?" }
+    section: 1
     options:
-      - { zh: "他在以色列中留下了七千人", en: "He had kept seven thousand in Israel" }
-      - { zh: "他确实只剩下一个人了", en: "He was the only one left" }
-      - { zh: "要他自己回去找同伴", en: "Go find companions himself" }
-    answer: 0
-    explain: { zh: "以利亚觉得只剩下他一个人。神告诉他，在以色列中留下七千人，是未曾向巴力屈膝的（王上 19:18），又给他以利沙作同伴（19:19-21）。孤单的感觉是真的，但不一定是全部的事实。", en: "Elijah felt he alone was left. God told him seven thousand in Israel had not bowed to Baal (1 Kings 19:18) and gave him Elisha as a companion (19:19-21). Loneliness is real but may not be the whole picture." }
-  - q: { zh: "保罗初次申诉时没有人帮助他，他说谁站在他旁边？", en: "When no one stood with Paul at his first defence, who did he say stood by him?" }
-    options:
-      - { zh: "路加和提摩太", en: "Luke and Timothy" }
-      - { zh: "主", en: "The Lord" }
-      - { zh: "罗马的官员", en: "A Roman official" }
+      - { zh: "他祷告的时间还不够长，再多祷告就不会孤单", en: "He has not prayed long enough, and with more prayer it will pass" }
+      - { zh: "神自己说人独居不好，孤单不说明他信心小", en: "God himself said that being alone is not good. It does not show that Jie's faith is small" }
+      - { zh: "他心里一定有没认的罪，所以才会觉得孤单", en: "He must have a sin that he has not confessed, and so he feels lonely" }
     answer: 1
-    explain: { zh: "保罗说，他初次申诉的时候，没有人前来帮助，竟都离弃他，惟有主站在他旁边，加给他力量（提后 4:16-17）。人离开的时候，主仍然同在。", en: "Paul wrote that at his first defense no one came to support him and all deserted him, but the Lord stood by him and strengthened him (2 Timothy 4:16-17). When people leave, the Lord remains." }
-  - q: { zh: "神在创造的时候说，那人独居怎样？", en: "At creation, what did God say about the man being alone?" }
+    explain: { zh: "诗篇 142 篇的诗人觉得没有人理他，下一节他就对神说：“你是我的避难所”（诗 142:5）。一个人可以倚靠神，同时觉得孤单。", en: "The writer of Psalm 142 felt that nobody cared for him, and in the next verse he told God, “You are my refuge” (Psalm 142:5). A person can trust God and feel lonely at the same time." }
+  - q: { zh: "保罗说主站在他旁边（提后 4:17）。同一封信里，他为什么还请提摩太快一点来？", en: "Paul says that the Lord stood by him (2 Timothy 4:17). Why does he still ask Timothy in the same letter to come soon?" }
+    section: 3
     options:
-      - { zh: "独居不好", en: "It is not good" }
-      - { zh: "独居最好", en: "It is best" }
-      - { zh: "独居清静", en: "It is peaceful" }
+      - { zh: "他有主的帮助，也盼望朋友来到他身边", en: "He had the Lord's help, and he also longed for a friend at his side" }
+      - { zh: "他后来觉得，主不会再像从前那样帮他", en: "He had come to feel that the Lord would not help him as before" }
+      - { zh: "他要提摩太来，好替他在法庭上受审问", en: "He wanted Timothy to come and stand trial in his place" }
     answer: 0
-    explain: { zh: "神在创造的时候说：“那人独居不好”（创 2:18）。这一课说，人被造成需要和别人在一起，觉得孤单并不代表你信心不够。", en: "At creation God said it is not good for the man to be alone (Genesis 2:18). The lesson says people are made to need one another, and feeling lonely does not mean your faith is lacking." }
+    explain: { zh: "保罗没有因为想要人陪就觉得丢脸。他还说得很具体：带马可来，带外衣来，冬天以前来。你请人的时候，也可以说得具体一点。", en: "Paul was not ashamed of wanting company. He was also quite specific: bring Mark, bring the cloak, come before winter. When you ask someone, you can be specific too." }
+  - q: { zh: "阿芬在网上认识一群信徒，他们天天问候她。现在他们要她把存款转过去，还叫她不要告诉女儿。她怎样做比较好？", en: "Fen has met a group of believers online who greet her every day. Now they want her to transfer her savings, and tell her not to mention it to her daughter. What would be a good thing for her to do?" }
+    section: 5
+    options:
+      - { zh: "先转一点过去，因为他们一直对她很好", en: "Transfer a little first, because they have always been kind to her" }
+      - { zh: "在群里问问大家，把钱转过去安不安全", en: "Ask the people in the group whether it is safe to transfer the money" }
+      - { zh: "一分钱也不转，把这件事告诉她的女儿", en: "Transfer nothing at all, and tell her daughter about it" }
+    answer: 2
+    explain: { zh: "叫她瞒着家人，就是一个危险的信号。如果她已经转了钱，那也不是她笨。她可以马上联系银行，也可以报警。", en: "That they want it hidden from her family is a sign of danger. If she has already sent money, it does not mean that she is foolish. She can contact her bank at once, and she can go to the police." }
 ---
 
-## 孤单不是罪 | Loneliness is not sin
+## 人需要别人 | People need one another
 
-神在创造的时候说：“那人独居不好”（创 2:18）。人被造成需要和别人在一起。觉得孤单，并不代表你信心不够。<br>
-At creation God said, “It is not good for the man to be alone” (Genesis 2:18). People are made to need one another. Feeling lonely does not mean your faith is weak.
+神造了第一个人，就说：“那人独居不好”（创 2:18）。神说这话的时候，人还没有犯罪。<br>
+When God had made the first man, he said, “It is not good for the man to be alone” (Genesis 2:18). When God said this, people had not yet sinned.
 
-诗人向神说：“求你转向我，怜恤我，因为我是孤独困苦”（诗 25:16）。他也说：“求你向我右边观看，因为没有人认识我；我无处避难，也没有人眷顾我”（诗 142:4）。可以像诗人一样，把孤单直接告诉神。<br>
-The psalmist told God, “Turn to me, and have mercy on me, for I am desolate and afflicted” (Psalm 25:16). He also said, “Look on my right, and see; for there is no one who is concerned for me ... No one cares for my soul” (Psalm 142:4). Like the psalmist, you can tell God plainly that you are lonely.
+有一位诗人对神说：“没有人认识我……也没有人眷顾我”（诗 142:4）。你孤单的时候，也可以这样告诉神。耶稣对门徒说：“我就常与你们同在”（太 28:20）。你感觉不到他，也可以照样对他说话。<br>
+A psalmist told God, “there is no one who is concerned for me ... No one cares for my soul” (Psalm 142:4). When you are lonely, you can tell God in the same way. Jesus told his disciples, “I am with you always” (Matthew 28:20). Even when you do not feel that he is there, you can still speak to him.
 
-## 圣经里孤单的人 | Lonely people in the Bible
+## 以利亚得了一个同伴 | Elijah is given a companion
 
-以利亚逃到旷野，神给他饮食，让他休息。他到了何烈山，对神说：“只剩下我一个人，他们还要寻索我的命”（王上 19:10）。神在微小的声音里对他说话，又告诉他：“我在以色列人中为自己留下七千人”（王上 19:18）。他并不像自己以为的那样孤单。<br>
-Elijah fled into the wilderness, and God gave him food and rest. At Mount Horeb he told God, “I, even I only, am left; and they seek my life” (1 Kings 19:10). God spoke to him in a still small voice and told him, “I reserved seven thousand in Israel” (1 Kings 19:18). He was less alone than he thought.
+先知以利亚逃命的时候，对神说：“只剩下我一个人”（王上 19:10）。神告诉他，以色列还有七千人没有拜假神巴力（王上 19:18）。<br>
+The prophet Elijah was running for his life. He told God, “I, even I only, am left” (1 Kings 19:10). God told him that there were still seven thousand people in Israel who had not worshiped the false god Baal (1 Kings 19:18).
 
-耶稣在客西马尼园对门徒说：“我心里甚是忧伤，几乎要死；你们在这里等候，和我一同警醒。”回来却看见他们睡着了：“你们不能同我警醒片时吗？”（太 26:38-40）。耶稣自己知道孤单是什么滋味。<br>
-In Gethsemane Jesus told his disciples, “My soul is exceedingly sorrowful, even to death. Stay here, and watch with me.” He came back to find them asleep: “couldn't you watch with me for one hour?” (Matthew 26:38-40). Jesus himself knows what loneliness feels like.
+神也叫他去找一个人，名叫以利沙。以利沙离开家，跟随他，服事他（王上 19:16、19-21）。<br>
+God also sent him to a man named Elisha. Elisha left home, followed him and served him (1 Kings 19:16, 19-21).
 
-保罗在监狱里写道：“底马贪爱现今的世界，就离弃我……独有路加在我这里”（提后 4:10-11）。“我初次申诉，没有人前来帮助，竟都离弃我……惟有主站在我旁边，加给我力量”（提后 4:16-17）。他也请提摩太“赶紧地到我这里来”（提后 4:9）。<br>
-From prison Paul wrote, “Demas left me, having loved this present world ... Only Luke is with me” (2 Timothy 4:10-11). “At my first defense, no one came to help me, but all left me ... But the Lord stood by me and strengthened me” (2 Timothy 4:16-17). He also asked Timothy, “Be diligent to come to me soon” (2 Timothy 4:9).
+## 保罗说“你来” | Paul says, “Come”
 
-## 神的同在 | God's presence
+保罗在监里写信给提摩太，说底马离弃了他，另外几个人去了别处，身边只有路加（提后 4:10-11）。他说，主站在他旁边，加给他力量（提后 4:17）。<br>
+Paul wrote to Timothy from prison. Demas had deserted him, others had gone elsewhere, and Luke alone was with him (2 Timothy 4:10-11). He says that the Lord stood by him and strengthened him (2 Timothy 4:17).
 
-“我往哪里去躲避你的灵？……就是在那里，你的手必引导我；你的右手也必扶持我”（诗 139:7-10）。“我父母离弃我，耶和华必收留我”（诗 27:10）。主曾说：“我总不撇下你，也不丢弃你”（来 13:5）。耶稣应许：“我就常与你们同在，直到世界的末了”（太 28:20）。<br>
-“Where could I go from your Spirit? ... even there your hand will lead me, and your right hand will hold me” (Psalm 139:7-10). “When my father and my mother forsake me, then Yahweh will take me up” (Psalm 27:10). The Lord has said, “I will in no way leave you, neither will I in any way forsake you” (Hebrews 13:5). Jesus promised, “I am with you always, even to the end of the age” (Matthew 28:20).
+他又写道：“你要赶紧地到我这里来”（提后 4:9）。他请提摩太带马可来，把他的外衣也带来，还要在冬天以前到（提后 4:11-13、21）。<br>
+He also writes, “Be diligent to come to me soon” (2 Timothy 4:9). He asks Timothy to bring Mark, to bring his cloak, and to come before winter (2 Timothy 4:11-13, 21).
 
-## 神叫孤独的有家 | God sets the lonely in families
+## 从一个人开始 | Beginning with one person
 
-“神叫孤独的有家”（诗 68:6）。神常常借着教会的弟兄姊妹做这件事。早期的信徒“在家中擘饼，存着欢喜、诚实的心用饭”（徒 2:46）。“两个人总比一个人好……若是孤身跌倒，没有别人扶起他来，这人就有祸了”（传 4:9-10）。<br>
-“God sets the lonely in families” (Psalm 68:6). He often does this through brothers and sisters in the church. The early believers were “breaking bread at home, they took their food with gladness” (Acts 2:46). “Two are better than one ... woe to him who is alone when he falls, and doesn't have another to lift him up” (Ecclesiastes 4:9-10).
+你可以问一个人：“星期六中午一起吃面，好吗？”他没有空，可以换一天，也可以问别人。<br>
+You can ask one person, “Shall we have noodles together on Saturday at noon?” If he has no time, you can try another day, or ask someone else.
 
-## 一步一步走出来 | Taking steps out
+诗篇说：“神叫孤独的有家”（诗 68:6）。对许多人来说，这件事是慢慢来的。每个星期去同一个小组或者同一个班，人们就会渐渐认识你。<br>
+A psalm says, “God sets the lonely in families” (Psalm 68:6). For many people this comes slowly. If you go to the same small group or the same class each week, people will get to know you little by little.
 
-- **把孤单告诉神**：可以用诗篇 25 篇或 142 篇祷告。<br>
-  **Tell God**: pray with Psalm 25 or Psalm 142.
-- **参加一个小组**：主日聚会人多，小组里更容易被认识。<br>
-  **Join a small group**: a Sunday service is large, and it is easier to be known in a small group.
-- **主动联系一个人**：发一条消息，约一个人吃饭或散步。别人可能也在等有人先开口。<br>
-  **Reach out to one person**: send a message, or invite someone for a meal or a walk. They may also be waiting for someone to go first.
-- **服事别人**：帮助有需要的人，常常会让人和别人连在一起。<br>
-  **Serve others**: helping people in need often connects you with others.
-- **给自己时间**：在新的地方建立关系需要时间，不要因为一开始很难就放弃。<br>
-  **Give it time**: building relationships in a new place takes time, so don't give up because it is hard at first.
+## 要小心的群，要看的医生 | Groups to be careful of, and a doctor to see
 
-如果孤单让你长期低落、睡不好、不想见人，请告诉一个信任的人，并寻求专业的帮助。如果你有伤害自己的念头，请现在就告诉身边的人，或者马上联系当地的紧急服务或危机热线。身边没有人可以说，也可以直接联系他们。<br>
-If loneliness leaves you persistently low, unable to sleep, or withdrawing from people, please tell someone you trust and seek professional help. If you have thoughts of harming yourself, tell someone near you now, or contact your local emergency services or a crisis line right away. You can contact them directly even if you have no one near you to tell.
+网上的朋友也可以是真朋友。可是有的群要你和家人断了来往，要你的钱或者照片，不许你告诉别人。这样的群，你可以马上离开。<br>
+Friends you meet online can be real friends. But some groups want you to break with your family, or ask for your money or photos, and forbid you to tell anyone. You can leave such a group at once.
 
-“朋友：圣经怎样讲友谊”和“小组和团契”两课提供更多建议，“家人不理解怎么办？”一课讲到家人不理解时的孤单。<br>
-The lessons on friendship and on small groups offer more suggestions, and the lesson on when family does not understand your faith discusses the loneliness that can bring.
+如果你长时间低落，睡不好，不想见人，这可能是抑郁症，请去看医生。如果你有伤害自己的念头，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。没有人可以说，也可以直接联系他们。<br>
+If you have been low for a long time, sleep badly and do not want to see anyone, this may be depression. Please see a doctor. If you have thoughts of harming yourself, tell someone you trust now, and contact your local emergency services or a crisis line right away. If there is no one you can tell, you can contact them directly.
