@@ -91,8 +91,8 @@ Today, when someone is ill or in great distress of mind, please do not treat it 
 马可说，耶稣被捕的时候，门徒都逃走了（可 14:50）。他被钉十字架的时候，这些从加利利来的妇女远远地看着（可 15:40-41）。约翰说，抹大拉的马利亚和耶稣的母亲站在十字架旁边（约 19:25）。<br>
 Mark says that when Jesus was arrested, the disciples all fled (Mark 14:50). When he was crucified, these women from Galilee were watching from a distance (Mark 15:40-41). John says that Mary Magdalene and the mother of Jesus stood by the cross (John 19:25).
 
-她们看见耶稣的身体安放在哪个坟墓里，就回去预备香料。安息日是犹太人每周休息的日子，她们守了安息日（路 23:55-56）。<br>
-They saw the tomb where Jesus' body was laid, and they went back to prepare spices. The Sabbath is the weekly day of rest of the Jews, and they kept it (Luke 23:55-56).
+路加说，从加利利来的妇女看见耶稣的身体安放在哪个坟墓里，就回去预备香料。安息日是犹太人每周休息的日子，她们守了安息日（路 23:55-56）。<br>
+Luke says that the women from Galilee saw the tomb where Jesus' body was laid, and they went back to prepare spices. The Sabbath is the weekly day of rest of the Jews, and they kept it (Luke 23:55-56).
 
 第二天清早，这些妇女带着香料去，发现石头已经滚开，身体不见了（路 24:1-3）。两个衣服放光的人告诉她们，耶稣复活了（路 24:4-6）。她们就回去告诉使徒（路 24:9）。<br>
 Early the next day the women brought the spices and found the stone rolled away and the body gone (Luke 24:1-3). Two men in shining clothes told them that Jesus had risen (Luke 24:4-6). They went back and told the apostles (Luke 24:9).
@@ -118,8 +118,8 @@ Mary Magdalene went and told the disciples that she had seen the Lord (John 20:1
 许多人听说，抹大拉的马利亚从前是妓女。圣经没有这样说。<br>
 Many people have heard that Mary Magdalene had been a prostitute. The Bible does not say so.
 
-591 年，教宗格列高利一世在讲道里说到三个女人：抹大拉的马利亚、伯大尼的马利亚，还有路加福音 7 章那个被称为罪人的无名女人。他把她们看作同一个人。这种看法在西方流传了很久。<br>
-In a sermon in 591, Pope Gregory I spoke of three women: Mary Magdalene, Mary of Bethany, and the unnamed woman of Luke 7, who is called a sinner. He took them to be one person. This view was held in the West for a long time.
+591 年，教宗格列高利一世在讲道里说到三个女人：抹大拉的马利亚、伯大尼的马利亚，还有路加福音 7 章那个被称为罪人的无名女人。他把她们看作同一个人。人们又把那个罪人当作妓女，这个说法就落到了抹大拉的马利亚身上。路加没有说那个女人是妓女。这种看法在西方流传了很久。<br>
+In a sermon in 591, Pope Gregory I spoke of three women: Mary Magdalene, Mary of Bethany, and the unnamed woman of Luke 7, who is called a sinner. He took them to be one person. People also took the sinner of Luke 7 to be a prostitute, and so this came to be said of Mary Magdalene. Luke does not say that the woman was a prostitute. This view was held in the West for a long time.
 
 讲希腊语的早期教会作者，大多把她们看作三个人。1969 年，天主教会修订礼仪年历，也不再把她们看作同一个人。<br>
 Most early church writers who wrote in Greek took them to be three women. In 1969 the Catholic Church revised its calendar and no longer treated them as one person.

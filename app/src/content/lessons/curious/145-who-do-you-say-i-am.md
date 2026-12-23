@@ -99,8 +99,8 @@ If someone hurts you or threatens you, go first to a safe place, tell someone yo
 
 ## 失去和得着 | Losing and saving
 
-耶稣说，凡要救自己生命的，必丧掉生命；凡为他和福音丧掉生命的，必救了生命（可 8:35）。他又问：“人就是赚得全世界，赔上自己的生命，有什么益处呢？”（可 8:36）。<br>
-Jesus said that whoever wants to save his life will lose it, and whoever loses his life for him and for the Good News will save it (Mark 8:35). He also asked, “For what does it profit a man, to gain the whole world, and forfeit his life?” (Mark 8:36).
+耶稣说，凡要救自己生命的，必丧掉生命；凡为他和福音丧掉生命的，必救了生命（可 8:35）。这句话没有叫人结束自己的生命。他又问：“人就是赚得全世界，赔上自己的生命，有什么益处呢？”（可 8:36）。<br>
+Jesus said that whoever wants to save his life will lose it, and whoever loses his life for him and for the Good News will save it (Mark 8:35). This does not tell anyone to end their own life. He also asked, “For what does it profit a man, to gain the whole world, and forfeit his life?” (Mark 8:36).
 
 后来，耶稣上耶路撒冷去，走在众人前头（可 10:32）。彼得在那里三次说不认识他（可 14:72）。耶稣被钉十字架，死了，后来复活。坟墓里一个穿白袍的少年人特别提到彼得，要人把消息告诉他（可 16:5-7）。<br>
 Later Jesus went up to Jerusalem, walking ahead of the others (Mark 10:32). There Peter said three times that he did not know him (Mark 14:72). Jesus was crucified and died, and he rose. At the tomb a young man in white mentioned Peter by name and wanted the news to reach him (Mark 16:5-7).

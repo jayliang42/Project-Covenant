@@ -30,7 +30,7 @@ check:
       - { zh: "应该请她坐下来一同吃饭", en: "She should be asked to sit down and eat with us" }
     answer: 0
     explain: { zh: "西门心里说，耶稣若是先知，必知道摸他的是个罪人（路 7:39）。他没有说出口，耶稣却回答了他（路 7:40）。", en: "Simon said to himself that if Jesus were a prophet, he would know that the woman touching him was a sinner (Luke 7:39). He did not say it aloud, yet Jesus answered him (Luke 7:40)." }
-  - q: { zh: "法利赛人西门请耶稣吃饭，一个女人进来在耶稣脚边哭。耶稣说，女人做的哪一件事，是西门没有为他预备的（路 7:44）？", en: "Simon the Pharisee invited Jesus to dinner, and a woman came in and wept at Jesus' feet. What did Jesus say she had done that Simon had not provided for (Luke 7:44)?" }
+  - q: { zh: "法利赛人西门请耶稣吃饭，一个女人进来在耶稣脚边哭。耶稣说，哪一件事西门没有做，这个女人却做了（路 7:44）？", en: "Simon the Pharisee invited Jesus to dinner, and a woman came in and wept at Jesus' feet. What did Jesus say the woman had done for him that Simon had not (Luke 7:44)?" }
     section: 2
     options:
       - { zh: "为他唱诗", en: "She sang for him" }
@@ -55,7 +55,7 @@ check:
       - { zh: "她从前靠卖身过日子", en: "She had lived by selling her body" }
       - { zh: "她带来一瓶香膏", en: "She brought a jar of ointment" }
     answer: 2
-    explain: { zh: "路加说，她是那城里的人，被称为罪人，带着盛香膏的玉瓶来（路 7:37）。她的名字和她犯过什么罪，路加都没有写。", en: "Luke says that she lived in that city, was called a sinner, and brought an alabaster jar of ointment (Luke 7:37). He gives neither her name nor what her sins were." }
+    explain: { zh: "路加说，她是那城里的人，是个罪人，带着盛香膏的玉瓶来（路 7:37）。她的名字和她犯过什么罪，路加都没有写。", en: "Luke says that she lived in that city, was a sinner, and brought an alabaster jar of ointment (Luke 7:37). He gives neither her name nor what her sins were." }
 sources:
   - label: { zh: "《抹大拉的马利亚，使徒的使徒》（梵蒂冈新闻公报，2016 年）", en: "“Mary Magdalene, apostle of the apostles” (Vatican press bulletin, 2016)" }
     url: "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2016/06/10/160610c.html"

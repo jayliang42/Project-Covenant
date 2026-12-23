@@ -76,8 +76,8 @@ Jesus was passing through Samaria. Tired from the road, he sat down by a well at
 她问，他是犹太人，怎么向她要水喝？因为犹太人和撒马利亚人没有来往（约 4:9）。撒马利亚人也称雅各为祖宗，但是他们在另一座山上敬拜神，不去耶路撒冷（约 4:12、20）。<br>
 She asked how he, a Jew, could ask her for a drink. Jews had no dealings with Samaritans (John 4:9). The Samaritans, too, called Jacob their father, but they worshiped God on another mountain and not in Jerusalem (John 4:12, 20).
 
-耶稣说，喝他所赐的水的人，永远不渴（约 4:14）。他也知道她的事：她有过五个丈夫，现在的那一个不是她的丈夫（约 4:18）。约翰没有说原因，也没有写耶稣责备她。<br>
-Jesus said that whoever drinks the water he gives will never thirst (John 4:14). He also knew about her life: she had had five husbands, and the man she now had was not her husband (John 4:18). John does not say why, and he records no rebuke from Jesus.
+耶稣说，喝他所赐的水的人，永远不渴（约 4:14）。他说的是永生。他也知道她的事：她有过五个丈夫，现在的那一个不是她的丈夫（约 4:18）。约翰没有说原因，也没有写耶稣责备她。<br>
+Jesus said that whoever drinks the water he gives will never thirst (John 4:14). He was speaking of eternal life. He also knew about her life: she had had five husbands, and the man she now had was not her husband (John 4:18). John does not say why, and he records no rebuke from Jesus.
 
 ## 众人出城来 | The people come out
 

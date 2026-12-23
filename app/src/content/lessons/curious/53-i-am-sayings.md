@@ -88,7 +88,7 @@ He also said, “I am the good shepherd. The good shepherd lays down his life fo
 
 ## 回答马大和多马 | Answers to Martha and Thomas
 
-耶稣快到伯大尼村时，马大出来迎接他（约 11:20、30）。她的兄弟拉撒路已经死了。耶稣对她说：“复活在我，生命也在我。信我的人虽然死了，也必复活”（约 11:25）。这句话直译是“我是复活，我是生命”。<br>
+耶稣快到伯大尼村时，马大出来迎接他（约 11:20、30）。她的兄弟拉撒路已经死了。耶稣对她说：“复活在我，生命也在我。信我的人虽然死了，也必复活”（约 11:25）。这句话原文的开头也是“我是”，直译是“我是复活和生命”。<br>
 When Jesus was near the village of Bethany, Martha came out to meet him (John 11:20, 30). Her brother Lazarus was already dead. Jesus told her, “I am the resurrection and the life. He who believes in me will still live, even if he dies” (John 11:25). In the original, this too begins with “I am.”
 
 后来，在被捕的那个晚上，耶稣告诉门徒，他要去为他们预备地方（约 14:2）。门徒多马说，他们不知道他往哪里去，怎么知道那条路呢（约 14:5）？耶稣说：“我就是道路、真理、生命；若不借着我，没有人能到父那里去”（约 14:6）。<br>
