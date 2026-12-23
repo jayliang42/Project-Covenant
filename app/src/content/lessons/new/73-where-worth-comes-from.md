@@ -3,14 +3,15 @@ title:
   zh: "我的价值从哪里来？"
   en: "Where does my worth come from?"
 summary:
-  zh: "我们常用成绩、收入、外表和别人的评价衡量自己。圣经说人照神的形像被造，基督在我们还作罪人时为我们死。信徒的价值从哪里来。"
-  en: "We measure ourselves by grades, income, looks and others' opinions. Scripture says we bear God's image and Christ died for us while we were sinners. Where a believer's worth comes from."
+  zh: "人常用成绩、收入、外表、婚姻和健康来衡量自己。这一课从创世记、耶稣讲麻雀的话和罗马书 5 章看，人的价值从哪里来。"
+  en: "People often measure themselves by grades, income, looks, marriage and health. This lesson asks where our worth comes from, and reads Genesis, what Jesus said about sparrows, and Romans 5."
 unit: living-heart
 order: 4
 minutes: 6
 status: published
 review: checked
 art: open-hands
+steps: true
 scripture:
   - ref: 以赛亚书 43:4
     refEn: Isaiah 43:4
@@ -26,57 +27,68 @@ reflect:
   - { zh: "你最常用什么来衡量自己的价值？", en: "What do you most often use to measure your own worth?" }
   - { zh: "如果别人的价值也来自神的形像，你会怎样对待一个你平时看不起的人？", en: "If others' worth also comes from God's image, how would you treat someone you usually look down on?" }
 check:
-  - q: { zh: "撒母耳记上 16:7 说耶和华看什么？", en: "According to 1 Samuel 16:7, what does Yahweh look at?" }
+  - q: { zh: "小美没有孩子。亲戚说：“女人没有孩子，就没有用。”从创世记 1:27 看，可以怎样回答？", en: "Mei has no children. A relative says, “A woman without children is of no use.” What could one answer from Genesis 1:27?" }
+    section: 2
     options:
-      - { zh: "外貌", en: "Appearance" }
-      - { zh: "才干", en: "Ability" }
-      - { zh: "内心", en: "The heart" }
+      - { zh: "她照顾好家里的老人，就能补上", en: "She can make up for it by caring well for the old people at home" }
+      - { zh: "她照着神的形像被造，本来就贵重", en: "She is made in God's image, and she is precious as she is" }
+      - { zh: "她多祷告，神会给她孩子和价值", en: "If she prays more, God will give her children and worth" }
+    answer: 1
+    explain: { zh: "“生养众多”是下一节的祝福（创 1:28）。在那以前，经文已经说，男人和女人都照着神的形像被造。有没有孩子，不改变这件事。", en: "“Be fruitful, multiply” is a blessing in the next verse (Genesis 1:28). Before it, the text has already said that man and woman are made in God's image. Having children or not does not change this." }
+  - q: { zh: "路加福音 12:4-7 里，耶稣讲麻雀以前，先讲到有人会杀他们。他叫门徒“不要惧怕”，理由是什么？", en: "In Luke 12:4-7 before he speaks of sparrows, Jesus speaks of people who might kill them. What reason does he give the disciples not to be afraid?" }
+    section: 3
+    options:
+      - { zh: "他们比麻雀贵重，所以不会受到伤害", en: "They are worth more than sparrows, so they will not be harmed" }
+      - { zh: "他们先不害怕，神以后就会记得他们", en: "If they stop being afraid first, God will remember them later" }
+      - { zh: "他们会遇到危险，神也没有忘记他们", en: "They will meet danger, and God has not forgotten them" }
     answer: 2
-    explain: { zh: "撒母耳记上 16:7 说，人是看外貌，耶和华是看内心。人的价值不由外表、身材或成绩决定。", en: "1 Samuel 16:7: people look at the outward appearance, but Yahweh looks at the heart. Our worth is not set by looks, stature or achievement." }
-  - q: { zh: "雅各说，用舌头咒诅人有什么问题？", en: "According to James, what is wrong with cursing people?" }
+    explain: { zh: "耶稣没有答应门徒不会受苦。他说，神连他们的头发都数过。人在受苦的时候，在神眼中仍然贵重。", en: "Jesus does not promise the disciples that they will not suffer. He says that God has counted even their hairs. A person who suffers is still precious in God's eyes." }
+  - q: { zh: "小周考试没有通过，工作也丢了。他说：“神一定看不起我。”从罗马书 5:8 看，可以怎样回答？", en: "Zhou failed an exam and also lost his job. He says, “God must look down on me.” What could one answer from Romans 5:8?" }
+    section: 4
     options:
-      - { zh: "这样会让自己更累", en: "It tires us out" }
-      - { zh: "这样会得罪有权势的人", en: "It angers officials" }
-      - { zh: "人是照着神形像被造的", en: "People are made in God's likeness" }
-    answer: 2
-    explain: { zh: "雅各书 3:9 说，我们用舌头颂赞那为主为父的，又用舌头咒诅那照着神形像被造的人。每个人都带着神的形像，所以不可轻贱任何人，也不必轻贱自己。", en: "James 3:9: with the tongue we bless our Lord and Father, and with it we curse people made in God's likeness. Everyone bears God's image, so no one, including ourselves, should be despised." }
-  - q: { zh: "耶稣用什么说明我们在神面前贵重？", en: "What did Jesus use to show that we are precious to God?" }
-    options:
-      - { zh: "麻雀和被数过的头发", en: "Sparrows and hairs that are numbered" }
-      - { zh: "田里的庄稼和葡萄", en: "Crops and grapes in the field" }
-      - { zh: "海里的鱼和天上的星", en: "Fish in the sea and stars in the sky" }
+      - { zh: "神爱人，没有等人先做得好", en: "God did not wait for people to do well before he loved them" }
+      - { zh: "他找到好工作，神就会看重他", en: "God will value him when he has found a good job" }
+      - { zh: "神用这两件事罚他，叫他反省", en: "God is punishing him with these two things to make him think" }
     answer: 0
-    explain: { zh: "耶稣说：“五个麻雀不是卖二分银子吗？但在神面前，一个也不忘记；就是你们的头发，也都被数过了。不要惧怕，你们比许多麻雀还贵重！”（路 12:6-7）", en: "Jesus said that five sparrows are sold for two small coins, yet God does not forget one of them; even the hairs of your head are numbered. Do not be afraid; you are worth more than many sparrows (Luke 12:6-7)." }
+    explain: { zh: "这一节说到人最糟的时候，基督就在那时为他们死。经文没有说，考试失败或者失业是神的惩罚。小周可以难过，也可以请人帮他找工作。", en: "The verse speaks of people at their worst, and it was then that Christ died for them. It does not say that a failed exam or a lost job is a punishment from God. Zhou may be sad, and he can also ask others to help him look for work." }
 ---
 
 ## 我们常用的尺子 | The rulers we use
 
-成绩、学校、工作、收入、外表、粉丝和点赞，都很容易变成衡量自己的尺子。表现好的时候，我们觉得自己有价值；表现不好的时候，就觉得自己什么都不是。保罗问：“我岂是讨人的喜欢吗？若仍旧讨人的喜欢，我就不是基督的仆人了”（加 1:10）。<br>
-Grades, schools, jobs, income, appearance, followers, and likes easily become rulers we measure ourselves by. When we perform well we feel valuable; when we don't, we feel we are nothing. Paul asks, “Or am I striving to please men? For if I were still pleasing men, I wouldn't be a servant of Christ” (Galatians 1:10).
+成绩、工资、外表、点赞、结婚没有、有没有孩子、身体好不好，都可以变成尺子。量得好，就觉得自己有价值；量得不好，就觉得自己什么都不是。<br>
+Grades, wages, looks, likes, marriage, children and health can all become rulers. When we measure well, we feel that we are worth something. When we do not, we feel that we are nothing.
 
-神看人的方式不一样。“耶和华不像人看人：人是看外貌；耶和华是看内心”（撒上 16:7）。<br>
-God sees people differently. “I don't see as man sees. For man looks at the outward appearance, but Yahweh looks at the heart” (1 Samuel 16:7).
+撒母耳去找神要立的王。他看见以利押高大，以为就是他。神说：“人是看外貌；耶和华是看内心”（撒上 16:6-7）。<br>
+Samuel went to find the king whom God had chosen. He saw that Eliab was tall and thought that he was the one. God said, “man looks at the outward appearance, but Yahweh looks at the heart” (1 Samuel 16:6-7).
 
-## 照着神的形像 | Made in God's image
+## 照着神的形像 | In God's image
 
-“神就照着自己的形像造人，乃是照着他的形像造男造女”（创 1:27）。诗人惊叹：“人算什么，你竟顾念他？……并赐他荣耀尊贵为冠冕”（诗 8:4-5）。“我受造，奇妙可畏”（诗 139:14）。人的价值来自造他的神，在做任何事以前就有了。<br>
-“God created man in his own image. In God's image he created him; male and female he created them” (Genesis 1:27). The psalmist marvels, “what is man, that you think of him? ... and crowned him with glory and honor” (Psalm 8:4-5). “I am fearfully and wonderfully made” (Psalm 139:14). A person's worth comes from the God who made them, before they have done anything.
+“神就照着自己的形像造人”（创 1:27）。人还没有做什么事，经文就这样说了。人犯罪以后，神仍然用这个理由禁止杀人（创 9:6）。<br>
+“God created man in his own image” (Genesis 1:27). The text says this before people had done anything. After people had sinned, God still gave this reason when he forbade killing (Genesis 9:6).
 
-耶稣说：“五个麻雀不是卖二分银子吗？但在神面前，一个也不忘记；就是你们的头发，也都被数过了。不要惧怕，你们比许多麻雀还贵重！”（路 12:6-7）。<br>
-Jesus said, “Aren't five sparrows sold for two assaria coins? Not one of them is forgotten by God. But the very hairs of your head are all counted. Therefore don't be afraid. You are of more value than many sparrows” (Luke 12:6-7).
+所以病人、老人、有残疾的人、挣钱少的人，都一样贵重。雅各说，不应当用舌头咒诅照着神形像被造的人（雅 3:9-10）。你也不用这样骂自己。<br>
+So people who are ill, old, disabled or poorly paid are all equally precious. James says that we ought not to curse people who are made in the image of God (James 3:9-10). You do not have to speak to yourself like that either.
 
-## 在我们最糟的时候 | At our worst
+## 麻雀和头发 | Sparrows and hairs
 
-神爱我们，不是因为我们够好。“惟有基督在我们还作罪人的时候为我们死，神的爱就在此向我们显明了”（罗 5:8）。“你看父赐给我们是何等的慈爱，使我们得称为神的儿女”（约壹 3:1）。神对以色列说：“我看你为宝为尊；又因我爱你”（赛 43:4）。信徒也从这句话认识神怎样爱属他的人。<br>
-God's love does not depend on our being good enough. “But God commends his own love toward us, in that while we were yet sinners, Christ died for us” (Romans 5:8). “See how great a love the Father has given to us, that we should be called children of God!” (1 John 3:1). God says to Israel, “you have been precious and honored in my sight, and I have loved you” (Isaiah 43:4). Believers also learn from these words how God loves his people.
+耶稣对门徒说，五个麻雀才卖二分银子，“但在神面前，一个也不忘记”。他们的头发也都被数过了。他们比许多麻雀还贵重（路 12:6-7）。<br>
+Jesus told his disciples that five sparrows cost only two small coins, and “Not one of them is forgotten by God.” The hairs of their heads are all counted, and they are worth more than many sparrows (Luke 12:6-7).
 
-所以失败、被拒绝、考得不好，都不能改变你在神眼中的价值。我们仍然可以努力，因为“我们原是他的工作，在基督耶稣里造成的，为要叫我们行善”（弗 2:10）。努力是回应神的爱，不必为了证明自己。<br>
-So failure, rejection, or a poor exam result cannot change your worth in God's eyes. We can still work hard, because “we are his workmanship, created in Christ Jesus for good works” (Ephesians 2:10). Hard work becomes a response to God's love, with no need to prove ourselves.
+市场上的价钱很低，神却记得每一只。神也对以色列说：“我看你为宝为尊”（赛 43:4）。信徒从这句话认识神怎样爱属他的人。<br>
+The price in the market is low, and God remembers every one. God also said to Israel, “you have been precious and honored in my sight” (Isaiah 43:4). From these words believers learn how God loves his people.
 
-## 看别人也一样 | Seeing others the same way
+## 在人最糟的时候 | When people were at their worst
 
-别人也是照着神的形像造的。雅各说，我们“用舌头颂赞那为主、为父的，又用舌头咒诅那照着神形像被造的人”，这是不应当的（雅 3:9-10）。保罗说，身上看起来软弱的肢体“更是不可少的”（林前 12:22）。不论是成绩差的同学、年老的人、有残疾的人，还是做低薪工作的人，都有同样的尊严。<br>
-Others are also made in God's image. James says that with the tongue “we bless our God and Father, and with it we curse men who are made in the image of God,” and this ought not to be (James 3:9-10). Paul says the parts of the body that seem weaker “are necessary” (1 Corinthians 12:22). Whether a struggling classmate, an elderly person, someone with a disability, or someone in a low-paid job, each has the same dignity.
+保罗说：“基督在我们还作罪人的时候为我们死”（罗 5:8）。约翰说，父称信徒为他的儿女，这是何等的慈爱（约壹 3:1）。<br>
+Paul says, “while we were yet sinners, Christ died for us” (Romans 5:8). John writes how great the Father's love is, that he calls believers his children (1 John 3:1).
 
-如果你常常觉得自己一文不值，“羞耻感：神怎样遮盖和医治”和“心情低落的时候”两课也许对你有帮助。如果这种感觉持续很久，请告诉信任的人，也可以看医生或心理辅导。“形像主线：从‘照着神的形像’到‘变成主的形状’”一课从整本圣经讲这个主题。<br>
-If you often feel worthless, the lessons on shame and on feeling low may help. If this feeling lasts, tell someone you trust, and consider seeing a doctor or counsellor. The image thread lesson traces this theme through the whole Bible.
+你可以努力读书、工作，也可以失败。保罗说，神造信徒是为了叫他们行善（弗 2:10）；行善以前，他们已经蒙了恩（弗 2:8-9）。<br>
+You can study and work hard, and you can fail. Paul says that God made believers for good works (Ephesians 2:10). Before any good works they had already received grace (Ephesians 2:8-9).
+
+## 觉得自己没有价值的时候 | When you feel worthless
+
+读了这些话，你心里可能还是觉得自己没有价值。这不说明你没有信心。可以把这种感觉告诉神，也告诉一个信得过的人。如果很久都是这样，请去看医生或者心理咨询师。<br>
+You may read these words and still feel worthless. This does not show that you have no faith. You can tell God about the feeling, and also someone you trust. If it lasts for a long time, please see a doctor or a counselor.
+
+如果你不想活下去，请现在就告诉一个你信任的人，并马上联系当地的紧急服务或危机热线。<br>
+If you do not want to go on living, tell someone you trust now, and contact your local emergency services or a crisis line right away.

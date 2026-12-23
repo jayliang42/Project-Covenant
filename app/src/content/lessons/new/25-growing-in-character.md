@@ -3,14 +3,15 @@ title:
   zh: "品格的成长：圣灵所结的果子"
   en: "Growing in character: the fruit of the Spirit"
 summary:
-  zh: "信耶稣以后人会慢慢改变，这是圣灵结果子，也要自己操练。加拉太书 5 章所列果子的九样品格，以及成长为什么慢。"
-  en: "After coming to faith people change slowly: the Spirit bears fruit, and we also train. The nine qualities of the fruit in Galatians 5, and why growth is slow."
+  zh: "信耶稣以后，人会慢慢改变。这一课读加拉太书 5 章的九样品格，讲神的工作和人的操练，也讲又跌倒的时候怎么办。"
+  en: "After coming to faith people change slowly. This lesson reads the nine qualities in Galatians 5, tells of God's work and our training, and says what to do when you fall again."
 unit: living-heart
 order: 1
 minutes: 7
 status: published
 review: checked
 art: seasons-tree
+steps: true
 scripture:
   - ref: 加拉太书 5:22-23
     refEn: Galatians 5:22-23
@@ -28,30 +29,33 @@ scripture:
       zh: "我们众人既然敞着脸得以看见主的荣光，好像从镜子里返照，就变成主的形状，荣上加荣，如同从主的灵变成的。"
       en: "But we all, with unveiled face seeing the glory of the Lord as in a mirror, are transformed into the same image from glory to glory, even as from the Lord, the Spirit."
 reflect:
-  - { zh: "这九样品格里，哪一样是你现在最缺的？在哪些具体的场合最明显？", en: "Of these nine qualities, which do you most lack right now? In what specific situations does it show most?" }
-  - { zh: "回头看信主以来的日子，你在哪些地方已经有了改变？", en: "Looking back since you came to faith, where have you already changed?" }
+  - { zh: "这九样品格里，你现在最想在哪一样上长进？平常在什么时候最需要它？", en: "Of these nine qualities, in which would you most like to grow now? When do you need it most?" }
+  - { zh: "回头看信主以来的日子，有没有什么已经慢慢变了？", en: "Looking back since you came to faith, has anything slowly changed already?" }
 check:
-  - q: { zh: "腓立比书 2:12-13 怎样描述人的努力和神的工作？", en: "How does Philippians 2:12-13 describe human effort and God's work?" }
+  - q: { zh: "小孙说：“我天生快乐，忍耐就留给别人吧。”从加拉太书 5:22-23 看，可以怎样回答？", en: "Sun says, “I am cheerful by nature. Let others be patient.” What could one answer from Galatians 5:22-23?" }
+    section: 1
     options:
-      - { zh: "人要做成得救的工夫，因为是神在人心里运行", en: "Work out salvation, for God works in you" }
-      - { zh: "人什么都不用做，神会把一切全部替人做好", en: "People need do nothing; God does it all for them" }
-      - { zh: "人靠自己不断的努力，可以赚得救恩", en: "People earn salvation by constant effort" }
-    answer: 0
-    explain: { zh: "保罗把两样放在一起：人要认真操练，而这份愿意和能力是神给的。", en: "Paul puts the two together: people are to train in earnest, and the will and power to do so come from God." }
-  - q: { zh: "加拉太书 5 章说“果子”，没有说“果子们”。这提醒我们什么？", en: "Galatians 5 says “fruit,” not “fruits.” What does this remind us of?" }
+      - { zh: "有了喜乐，别的品格就不那么要紧", en: "Someone who has joy needs the other qualities less" }
+      - { zh: "忍耐是一种恩赐，有的人没有得到", en: "Patience is a gift that some people have not received" }
+      - { zh: "忍耐和喜乐都是圣灵结的，他也可以学", en: "Patience and joy both come from the Spirit, and he can learn patience too" }
+    answer: 2
+    explain: { zh: "保罗说恩赐各有分别（林前 12:4），列出果子的时候却没有把九样分给不同的人。小孙可以求圣灵也在忍耐上帮助他。", en: "Paul says that gifts differ (1 Corinthians 12:4). When he lists the fruit, he does not hand out the nine qualities to different people. Sun can ask the Spirit to help him with patience too." }
+  - q: { zh: "小陈说话刻薄，想改。怎样做和腓立比书 2:12-13 比较相合？", en: "Chen speaks harshly to people and wants to change. What would fit Philippians 2:12-13?" }
+    section: 3
     options:
-      - { zh: "九样品格是一个整体，都从同一位圣灵来", en: "The nine form one whole from one Spirit" }
-      - { zh: "每个信徒只需要有其中一样就够了", en: "Each person needs only one of them" }
-      - { zh: "这些品格只有传道人和长老才需要", en: "Only preachers and elders need these traits" }
+      - { zh: "求神帮助他，也练习先想一想再开口", en: "Ask God for help, and practice thinking before he speaks" }
+      - { zh: "只求神改变他，自己不用做什么", en: "Ask God to change him, and do nothing himself" }
+      - { zh: "先靠自己改好，然后再向神祷告", en: "Change by himself first, and pray to God afterwards" }
     answer: 0
-    explain: { zh: "原文“果子”是单数。这和林前 12 章的“恩赐”不同：恩赐各人不同，果子是每个信徒都要结的。", en: "The original word for “fruit” is singular. This differs from the “gifts” of 1 Corinthians 12: gifts vary from person to person, while every believer is to bear the fruit." }
-  - q: { zh: "这一课说，信徒的品格怎样长出来？", en: "According to this lesson, how does a believer's character grow?" }
+    explain: { zh: "这两节里既有“恐惧战兢”，也有安慰：神在人心里运行。小陈想改，这个心愿也是神给他的。", en: "These verses speak of “fear and trembling,” and they also comfort: God works in people. That Chen wants to change is also God's work in him." }
+  - q: { zh: "小高信主两年，昨天又对家人大发脾气。有人说：“可见你没有真信。”从加拉太书看，可以怎样回答？", en: "Gao has believed for two years. Yesterday he lost his temper with his family again. Someone says, “So your faith is not real.” What could one answer from Galatians?" }
+    section: 4
     options:
-      - { zh: "像树结果子一样，慢慢长出来", en: "Slowly, like fruit on a tree" }
-      - { zh: "信主的那一天就全部长好", en: "All at once on the day of faith" }
-      - { zh: "只要下定决心，一夜就改变", en: "Overnight, once we decide firmly" }
-    answer: 0
-    explain: { zh: "这一课说，果子是慢慢长出来的。一棵树不会一夜之间结果，信徒的品格也是这样。保罗说，信徒“就变成主的形状，荣上加荣”（林后 3:18）。", en: "The lesson says fruit grows slowly. A tree does not bear fruit overnight, and a believer's character is the same. Paul says believers are being changed into the Lord's image from glory to glory (2 Corinthians 3:18)." }
+      - { zh: "信徒发脾气不算错，小高不用放在心上", en: "It is not wrong for believers to lose their temper, so he can forget it" }
+      - { zh: "保罗写给信徒，也说他们里面有争战", en: "Paul writes to believers, and he says that there is a struggle in them too" }
+      - { zh: "两年还太短，满了五年就不会再发火", en: "Two years is too short, and after five years he will not lose his temper" }
+    answer: 1
+    explain: { zh: "保罗把恼怒列在情欲的事里（加 5:20），所以小高做错了。他可以认罪，也去向家人道歉。跌倒的人，保罗叫别的信徒温柔地扶他起来（加 6:1）。", en: "Paul lists outbursts of anger among the deeds of the flesh (Galatians 5:20), so Gao did wrong. He can confess it and apologize to his family. Paul tells other believers to restore gently a person who has fallen (Galatians 6:1)." }
 sources:
   - label: { zh: "《威斯敏斯德信条》第 13 章：论成圣", en: "Westminster Confession of Faith, Chapter 13: Of Sanctification" }
     url: "https://bpc.org/wcf-ch-13"
@@ -67,7 +71,7 @@ sources:
     supports: { zh: "天主教：属灵的长进是逐步的（第 2015 条）", en: "Catholic: spiritual progress is gradual (paragraph 2015)" }
   - label: { zh: "在基督里的救恩：东正教的看法（Harry Pappas 神父）", en: "Salvation in Christ: Perspectives of the Orthodox Church (Fr. Harry Pappas)" }
     url: "https://rsc.byu.edu/salvation-christ-comparative-christian-views/salvation-christ-perspectives-orthodox-church"
-    supports: { zh: "东正教：神和人同工，得救是一生的事，“神化”是分享神的生命", en: "Orthodox: God and people work together, salvation is a lifelong task, and theosis is sharing in God's life" }
+    supports: { zh: "东正教：神和人同工，“神化”是分享神的生命", en: "Orthodox: God and people work together, and theosis is sharing in God's life" }
 ---
 
 ## 圣灵所结的果子 | The fruit of the Spirit
@@ -75,45 +79,43 @@ sources:
 保罗写道：“圣灵所结的果子，就是仁爱、喜乐、和平、忍耐、恩慈、良善、信实、温柔、节制”（加 5:22-23）。<br>
 Paul writes, “the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control” (Galatians 5:22-23).
 
-这里的“果子”在原文是单数。九样品格是一个整体，都从同一位圣灵来。这和林前 12 章讲的“恩赐”不同。恩赐各人不同，有人会教导，有人会帮助人；果子却是每个信徒都要结的。<br>
-The word “fruit” here is singular in the original. The nine qualities belong together and come from the same Spirit. This differs from the “gifts” in 1 Corinthians 12. Gifts differ from person to person: one person teaches, another helps. The fruit is for every believer to bear.
+保罗把九样写在一起，都说是圣灵所结的果子。恩赐各人不同，有人教导，有人帮助人（林前 12:28）。这个果子，圣灵要在每个信徒身上结出来。<br>
+Paul puts all nine together and calls them the fruit of the Spirit. Gifts differ: some teach, and some help others (1 Corinthians 12:28). This fruit the Spirit wants to grow in every believer.
 
-果子是慢慢长出来的。一棵树不会一夜之间结果，信徒的品格也是这样。保罗说，信徒“就变成主的形状，荣上加荣”（林后 3:18），这是一个持续的过程。<br>
-Fruit grows slowly. A tree does not bear fruit overnight, and a believer's character is the same. Paul says believers “are transformed into the same image from glory to glory” (2 Corinthians 3:18). It is an ongoing process.
+## 慢慢长出来 | It grows slowly
 
-## 神的工作和人的操练 | God's work and our training
+一棵树不会一夜之间结果。耶稣说，枝子要连在葡萄树上，才能结果子（约 15:4）。<br>
+A tree does not bear fruit overnight. Jesus says that a branch can bear fruit when it stays on the vine (John 15:4).
 
-成长靠谁？圣经把两样放在一起。保罗说：“就当恐惧战兢做成你们得救的工夫。因为你们立志行事都是神在你们心里运行”（腓 2:12-13）。<br>
-Who does the growing? The Bible puts two things together. Paul says, “work out your own salvation with fear and trembling. For it is God who works in you both to will and to work” (Philippians 2:12-13).
+保罗说，信徒变成主的形状，“荣上加荣”（林后 3:18），这是一步一步的。他也告诉腓立比的信徒，在他们心里动了善工的神，必完成这工（腓 1:6）。你觉得自己长得慢，神也没有停下来。<br>
+Paul says that believers are changed into the Lord's image “from glory to glory” (2 Corinthians 3:18), step by step. He also tells the believers in Philippi that God, who began a good work in them, will complete it (Philippians 1:6). When you feel that you grow slowly, God has not stopped.
 
-“做成得救的工夫”，意思不是靠行为得救。这节经文写给已经信主的人，讲的是把已经得着的救恩活出来。<br>
-“Work out your own salvation” does not mean being saved by works. The verse is written to people who already believe. It is about living out a salvation they have already received.
+## 神动工，人操练 | God works, and people train
 
-所以圣经也要人操练。保罗对提摩太说：“在敬虔上操练自己”（提前 4:7）。彼得列了一串要“加上”的品格：德行、知识、节制、忍耐、虔敬、爱弟兄的心、爱众人的心（彼后 1:5-7）。<br>
-So the Bible also calls people to train. Paul tells Timothy, “Exercise yourself toward godliness” (1 Timothy 4:7). Peter lists qualities to “add”: moral excellence, knowledge, self-control, perseverance, godliness, brotherly affection, and love (2 Peter 1:5-7).
+保罗叫腓立比的信徒“做成你们得救的工夫”，接着说，是神在他们心里运行（腓 2:12-13）。他们已经信了主。很多信徒这样理解这句话：把得着的救恩活出来。<br>
+Paul tells the believers in Philippi to “work out your own salvation,” and then says that it is God who works in them (Philippians 2:12-13). They already believed. Many believers understand the words in this way: live out the salvation you have received.
 
-## 几个实际的做法 | Some practical steps
+你可以这个月只留意一样，例如忍耐：看看自己什么时候最急，为这件事祷告，也请信得过的朋友提醒你。不用给自己记分。<br>
+This month you can pay attention to one quality, such as patience. Notice when you are most impatient, pray about it, and ask a friend you trust to remind you. You do not have to keep a score.
 
-- **每次只看一样**。比如这个月特别留意“忍耐”，记下自己在什么时候最不耐烦，为这件事祷告。<br>
-  **Focus on one at a time.** For example, this month pay attention to patience. Note when you are most impatient, and pray about it.
-- **让读经改变想法**。保罗说要“心意更新而变化”（罗 12:2）。行为的改变常常从想法的改变开始。前面“怎样开始每天读一点圣经”一课讲了怎样开始。<br>
-  **Let Bible reading change your thinking.** Paul speaks of being “transformed by the renewing of your mind” (Romans 12:2). Changed behaviour often begins with changed thinking. The earlier lesson on starting to read the Bible each day explains how to start.
-- **请一位信得过的弟兄姊妹帮你**。别人常常比我们自己更看得清我们的样子。<br>
-  **Ask a fellow believer you trust to help you.** Others often see us more clearly than we see ourselves.
-- **失败了就回来**。成长的路上会跌倒。“信主以后又犯错了，怎么办？”一课讲了怎样回到神面前。<br>
-  **When you fail, come back.** There will be falls along the way. The lesson on failing after coming to faith explains how to return to God.
+## 又跌倒的时候 | When you fall again
 
-## 今生能成长到什么地步 | How far can we grow in this life
+保罗对信徒说，情欲和圣灵相争（加 5:17）。这里的“情欲”，指人里面抗拒神的倾向。信主以后，这样的争战还在。<br>
+Paul tells believers that the flesh and the Spirit are against each other (Galatians 5:17). Here “the flesh” means the part of us that resists God. After people come to faith, this struggle is still there.
 
-各传统都认为信徒应当成长，但对成长怎样发生、今生能成长到什么地步，说法不同。<br>
-Every tradition holds that believers should grow, but they differ in how they describe that growth and how far it can go in this life.
+保罗也警告说，一直行这些恶事的人不能承受神的国（加 5:21）。跌倒了又回转的人，和他们不一样。你跌倒了，可以向神认罪，他必赦免（约壹 1:9）。然后去向受了伤害的人道歉，再开始。如果你总怕神不要你了，怕得停不下来，请找信得过的信徒谈，也可以看医生。<br>
+Paul also warns that those who go on practicing such evil will not inherit God's Kingdom (Galatians 5:21). A person who falls and turns back is not like them. When you fall, you can confess it to God, and he will forgive (1 John 1:9). Then apologize to the person you hurt, and begin again. If you keep fearing that God has rejected you and the fear does not stop, please talk with a believer you trust. You can also see a doctor.
 
-- **改革宗**：《威斯敏斯德信条》说，成圣遍及整个人，“但在今生是不完全的”，信徒里面一直有肉体和圣灵的相争（参加 5:17），直到离世。<br>
-  **Reformed**: The Westminster Confession says sanctification reaches the whole person, “yet imperfect in this life.” There remains a struggle between the flesh and the Spirit within believers (compare Galatians 5:17) until death.
-- **卫斯理宗和圣洁运动**：例如拿撒勒人会相信“完全成圣”，认为这是神在人重生以后的一次工作，使人全心爱神，有完全的爱。<br>
-  **Wesleyan and Holiness**: The Church of the Nazarene, for example, believes in “entire sanctification,” an act of God after regeneration that brings a person into wholehearted love for God and perfect love.
-- **天主教和东正教**：两者都说，人要和神的恩典合作。《天主教教理》讲到人在成圣中和恩典合作，也讲到属灵的长进是逐步的。东正教神父帕帕斯（Harry Pappas）说，得救是一生的事。东正教用“神化”来描述人分享神的生命。<br>
-  **Catholic and Orthodox**: Both speak of people cooperating with God's grace. The Catechism of the Catholic Church speaks of our cooperating with grace in sanctification and of gradual spiritual progress. The Orthodox priest Harry Pappas calls salvation a lifelong task. Orthodox tradition uses “theosis” to describe sharing in God's life.
+## 今生能长到哪里 | How far we can grow in this life
 
-想进一步了解，可以读“扎根成长”路径里“称义和成圣”一课。<br>
-To learn more, read the lesson on justification and sanctification in the Going Deeper path.
+下面的教会都说信徒会成长，对成长的说法有些不同。<br>
+The churches below all say that believers grow. They describe this growth in different ways.
+
+- **改革宗**：《威斯敏斯德信条》说，人在今生变得圣洁，但是还不完全。<br>
+  **Reformed**: The Westminster Confession says that people become holy in this life, but not yet completely.
+- **圣洁运动**：拿撒勒人会的信仰条款里有“完全成圣”一条，讲神使信徒全心爱他。<br>
+  **Holiness movement**: The Articles of Faith of the Church of the Nazarene include one on “entire sanctification,” about God bringing believers to love him with the whole heart.
+- **天主教**：《天主教教理》说，人和神的恩典合作，一步一步长进。<br>
+  **Catholic**: The Catechism of the Catholic Church says that people cooperate with God's grace and make progress step by step.
+- **东正教**：东正教神父帕帕斯说，神和人同工，人分享神的生命。<br>
+  **Orthodox**: The Orthodox priest Harry Pappas says that God and people work together, and that people share in God's life.
