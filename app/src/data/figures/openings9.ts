@@ -86,7 +86,8 @@ const entry = (): Opening => {
   };
 };
 
-// ---------- Mark 12: people come to him from three sides; two lines are twisted, and one is straight ----------
+// ---------- Mark 12: people come to him from three sides; one line is twisted, one has a bend, and one is straight ----------
+// Mark speaks of a trap only for the Pharisees and Herodians (12:13), so only their line is twisted.
 const questions = (): Opening => {
   /** A line from a to b that turns over itself n times on the way. */
   const twisted = (a: P, b: P, n: number, r: number): P[] => Array.from({ length: n * 12 + 1 }, (_, i): P => { const t = i / (n * 12); const e = Math.min(1, t * 5, (1 - t) * 5); const q = t * n * Math.PI * 2; return [a[0] + (b[0] - a[0]) * t + Math.sin(q) * r * e * Math.sign(b[0] - a[0]), a[1] + (b[1] - a[1]) * t - (1 - Math.cos(q)) * r * 0.62 * e]; });
@@ -94,7 +95,7 @@ const questions = (): Opening => {
     const [x, y, h] = man; const cx = (L + R) / 2;
     const paving = [...Array.from({ length: 13 }, (_, i): P[] => { const u = (i - 6) / 6; return [[cx + u * (R - L) * 0.36, floor + 3], [cx + u * (R - L) * 0.95, bottom - 4]]; }), ...[0.12, 0.3, 0.56].map((v): P[] => [[L, floor + (bottom - floor) * v], [R, floor + (bottom - floor) * v]])];
     return [flat('shade', L, R, top, floor + 3), ...cols.map((c) => solid([[c - cw / 2, floor], [c - cw / 2, top], [c + cw / 2, top], [c + cw / 2, floor]], 'paper', 1.9) + strokes([[[c - cw * 0.18, top], [c - cw * 0.18, floor - 8]], [[c + cw * 0.18, top], [c + cw * 0.18, floor - 8]]], 1.1) + solid([[c - cw * 0.72, floor + 1], [c - cw * 0.72, floor - cw * 0.3], [c + cw * 0.72, floor - cw * 0.3], [c + cw * 0.72, floor + 1]], 'paper', 1.7)), far, land('glow', L, R, floor, bottom), strokes(paving, 1, 'wash ochre'),
-      thread(twisted(a, [x - h * 0.17, y - 1], loops[0], loops[1]), { w, taper: 0.3 }), thread(twisted(b, [x + h * 0.17, y - 1], loops[0], loops[1]), { w, taper: 0.3 }), thread([[one[0] - one[2] * 0.17, one[1] - 2], [x + h * 0.05, y + 2]], { w, taper: 0.3 }),
+      thread(twisted(a, [x - h * 0.17, y - 1], loops[0], loops[1]), { w, taper: 0.3 }), thread([b, [b[0] - (b[0] - x) * 0.3, b[1] + h * 0.1], [b[0] - (b[0] - x) * 0.62, y + (b[1] - y) * 0.3], [x + h * 0.17, y - 1]], { w, taper: 0.3 }), thread([[one[0] - one[2] * 0.17, one[1] - 2], [x + h * 0.05, y + 2]], { w, taper: 0.3 }),
       person(x, y, h), arm(x, y, h, [[2.4, -14.4], [5.4, -12], [7.4, -13.4]], 2), ...left.map(([p, q, r]) => person(p, q, r, 0.3)), ...right.map(([p, q, r]) => person(p, q, r, -0.3)), person(...one, -0.3)].join('');
   };
   return {
@@ -152,8 +153,8 @@ const garden = (): Opening => {
   };
 };
 
-/** A Roman soldier: a helmet with a crest, a shield and a spear. */
-const soldier = (x: number, y: number, h: number, dir: 1 | -1) => { const s = h / 24; const put = (pts: P[]) => move(pts, x, y, dir * s, s); return ink(put([[7, 0], [6.8, -28]]), { w: 0.6 * s, taper: 0 }) + blot(put([[6.1, -27.6], [6.8, -31.6], [7.5, -27.6]]), false) + person(x, y, h) + ink(put([[2.6, -14.4], [5, -12], [7, -13.6]]), { w: 1.4 * s, taper: 0.3 }) + blot(put([[-0.8, -23], [-0.9, -26.2], [0, -27.2], [0.9, -26.2], [0.8, -23]])) + solid(put([[-3.4, -17.6], [-3.9, -20.6], [-3, -23.6], [0, -24.8], [3, -23.6], [3.9, -20.6], [3.4, -17.6], [0, -17]]), 'shade', 1.7, true) + ink(put([[-3.8, -20.4], [0, -19.8], [3.8, -20.4]]), 1.5) + solid(put([[-6.4, -13.6], [-3.4, -14.6], [-0.4, -13.6], [-0.4, -5], [-3.4, -3.6], [-6.4, -5]]), 'deep', 1.7, true) + solid(ring(x - dir * 3.4 * s, y - 9.2 * s, 1 * s, 1.2 * s, 8), 'shade', 1.2, true); };
+/** A Roman soldier: a plain helmet with cheek pieces, a shield and a spear. */
+const soldier = (x: number, y: number, h: number, dir: 1 | -1) => { const s = h / 24; const put = (pts: P[]) => move(pts, x, y, dir * s, s); return ink(put([[7, 0], [6.8, -28]]), { w: 0.6 * s, taper: 0 }) + blot(put([[6.1, -27.6], [6.8, -31.6], [7.5, -27.6]]), false) + person(x, y, h) + ink(put([[2.6, -14.4], [5, -12], [7, -13.6]]), { w: 1.4 * s, taper: 0.3 }) + solid(put([[-3.4, -17.6], [-2, -18], [-1.9, -20.7], [1.9, -20.7], [2, -18], [3.4, -17.6], [3.9, -21], [2.9, -23.8], [1.4, -24.9], [-1.4, -24.9], [-2.9, -23.8], [-3.9, -21]]), 'shade', 1.6) + ink(put([[-3.8, -21.6], [0, -22], [3.8, -21.6]]), 1.4) + solid(put([[-6.4, -13.6], [-3.4, -14.6], [-0.4, -13.6], [-0.4, -5], [-3.4, -3.6], [-6.4, -5]]), 'deep', 1.7, true) + solid(ring(x - dir * 3.4 * s, y - 9.2 * s, 1 * s, 1.2 * s, 8), 'shade', 1.2, true); };
 
 // ---------- John 19: the governor sits on the judgment seat, and the thread is the order that goes out from his hand ----------
 const order = (): Opening => {
@@ -172,17 +173,19 @@ const order = (): Opening => {
 };
 
 // ---------- Luke 23: a dark noon, the hill far off, the people who stay, and a voice that comes to them seven times ----------
+// The crosses are bare on purpose. The lesson tells of the death soberly, and a reader in despair may open it, so
+// the picture shows no body. The thread is his voice, and it ends among the people who stay.
 const sayings = (): Opening => {
   const cross = (x: number, y: number, h: number) => ink([[x, y + 3], [x + 0.6, y - h]], { w: h * 0.075, taper: 0 }) + ink([[x - h * 0.27, y - h * 0.74], [x + h * 0.28, y - h * 0.75]], { w: h * 0.07, taper: 0 });
-  const draw = (L: number, R: number, top: number, hills: P[], hill: P[], near: P[], bottom: number, three: [number, number, number][], from: P, to: P, r: number, people: string, w: number) => {
-    const u: P = [to[0] - from[0], to[1] - from[1]];
-    const voice = Array.from({ length: 43 }, (_, i): P => { const t = i / 42; return [from[0] + u[0] * t, from[1] + u[1] * t ** 1.5 - Math.abs(Math.sin(t * Math.PI * 7)) * r * (0.75 + t * 0.6)]; });
+  const draw = (L: number, R: number, top: number, hills: P[], hill: P[], near: P[], bottom: number, three: [number, number, number][], from: P, bend: P, to: P, r: number, people: string, w: number) => {
+    // Seven waves along a bow that leaves the middle cross, passes over the others and comes down to the people.
+    const voice = Array.from({ length: 57 }, (_, i): P => { const v = i / 56; const q = 1 - v; const on = (k: 0 | 1) => q * q * from[k] + 2 * q * v * bend[k] + v * v * to[k]; const go = (k: 0 | 1) => 2 * q * (bend[k] - from[k]) + 2 * v * (to[k] - bend[k]); const l = Math.hypot(go(0), go(1)); const up = Math.abs(Math.sin(v * Math.PI * 7)) * r * (1.1 - v * 0.6); return [on(0) - (go(1) / l) * up, on(1) + (go(0) / l) * up]; });
     return [flat('deeper', L, R, top, hills[0][1] + 60), field('deep', hills, bottom, 5), ink(hills, 1.4), field('shade', hill, bottom, 5), ink(hill, 1.8), ...three.map((c) => cross(...c)), field('ochre', near, bottom, 5), ink(near, 1.7), thread(voice, { w, taper: 0.3 }), people].join('');
   };
   return {
     ref: 'Luke 23:33, 49',
-    wide: draw(-130, 520, -60, [[-130, 150], [-20, 130], [90, 144], [200, 132], [400, 140], [520, 124]], [[-130, 214], [60, 206], [150, 178], [220, 128], [280, 104], [330, 110], [380, 140], [440, 176], [520, 194]], [[-130, 236], [60, 230], [220, 238], [380, 230], [520, 236]], 289, [[246, 118, 48], [292, 106, 58], [340, 116, 48]], [282, 46], [70, 142], 15, veiled(16, 288, 122) + veiled(60, 292, 130) + person(106, 290, 126) + veiled(150, 288, 118) + veiled(-34, 290, 120), 4),
-    tall: draw(-150, 600, -130, [[-150, 380], [-20, 350], [110, 372], [240, 350], [460, 366], [600, 340]], [[-150, 500], [40, 484], [140, 420], [220, 336], [290, 304], [350, 316], [420, 370], [500, 430], [600, 456]], [[-150, 560], [60, 546], [240, 560], [420, 546], [600, 558]], 689, [[224, 340, 88], [296, 308, 108], [368, 336, 88]], [280, 192], [66, 402], 26, veiled(44, 676, 196) + veiled(116, 690, 208) + person(194, 684, 202) + veiled(268, 676, 192), 5.4),
+    wide: draw(-130, 520, -60, [[-130, 150], [-20, 130], [90, 144], [200, 132], [400, 140], [520, 124]], [[-130, 214], [60, 206], [150, 178], [220, 128], [280, 104], [330, 110], [380, 140], [440, 176], [520, 194]], [[-130, 236], [60, 230], [220, 238], [380, 230], [520, 236]], 289, [[246, 118, 48], [292, 106, 58], [340, 116, 48]], [280, 54], [92, 46], [84, 192], 13, veiled(16, 288, 122) + veiled(60, 292, 130) + person(106, 290, 126) + veiled(150, 288, 118) + veiled(-34, 290, 120), 4),
+    tall: draw(-150, 600, -130, [[-150, 380], [-20, 350], [110, 372], [240, 350], [460, 366], [600, 340]], [[-150, 500], [40, 484], [140, 420], [220, 336], [290, 304], [350, 316], [420, 370], [500, 430], [600, 456]], [[-150, 560], [60, 546], [240, 560], [420, 546], [600, 558]], 689, [[224, 340, 88], [296, 308, 108], [368, 336, 88]], [280, 206], [130, 190], [160, 528], 21, veiled(44, 676, 196) + veiled(116, 690, 208) + person(194, 684, 202) + veiled(268, 676, 192), 5.4),
   };
 };
 
@@ -228,13 +231,15 @@ const burial = (): Opening => {
 };
 
 // ---------- Luke 24: early in the morning the stone is aside, and the news leaves the tomb with the women ----------
+// Luke 24:10 names three women "and the other women with them", so there are more than three on the road.
 const morning = (): Opening => {
   const draw = (L: number, R: number, hills: P[], sun: string, city: string, ground: P[], bottom: number, road: P[], roadLow: P[], tomb: string, linen: string, women: string, way: P[], grass: string, w: number) => [flat('glow', L, R, -140, hills[0][1] + 30), sun, field('paper', hills, bottom, 5), field('shade', hills, bottom, 5), ink(hills, 1.5), city, field('glow', ground, bottom, 5), ink(ground, 1.7), path('ochre', road, roadLow), tomb, linen, thread(way, { w, taper: 0.3 }), women, grass].join('');
+  const goes = (x: number, y: number, h: number, lean: number) => `<g data-c="woman">${veiled(x, y, h, lean)}</g>`;
   const cloths = (x: number, y: number, s: number) => solid(move([[-16, 0], [-17, -4], [-6, -6], [4, -5], [15, -6], [17, -1], [6, 1], [-6, 2]], x, y, s), 'paper', 1.6, true) + strokes([move([[-11, -2], [0, -1.6], [11, -3]], x, y, s)], 1.2);
   return {
     ref: 'Luke 24:1-10',
-    wide: draw(-130, 520, [[-130, 96], [0, 84], [120, 92], [230, 78], [330, 70], [420, 78], [520, 66]], lowSun(196, 84, 28), town(330, 74, 1), [[-130, 142], [60, 136], [200, 140], [360, 132], [520, 140]], 289, [[170, 256], [226, 250], [268, 230], [282, 204], [290, 176], [312, 152], [324, 133]], [[180, 292], [262, 284], [314, 256], [324, 214], [318, 184], [328, 156], [334, 133]], rock([[-150, 300], [-150, 90], [-60, 74], [30, 88], [104, 120], [150, 178], [178, 250], [190, 300]], [36, 270, 66, 104], [142, 236, 42], [[[-6, 122], [16, 112]], [[64, 130], [84, 144]], [[4, 190], [12, 214]]]), cloths(68, 262, 1), veiled(224, 276, 84, 0.5) + veiled(268, 260, 78, 0.5) + veiled(302, 234, 70, 0.4), [[62, 254], [84, 266], [130, 286], [200, 282], [262, 268], [304, 238], [306, 204], [306, 176], [322, 150], [329, 132], [334, 104], [330, 76]], tufts([[210, 200], [370, 210], [360, 270], [230, 170], [430, 180]], 0.9), 4),
-    tall: draw(-150, 600, [[-150, 206], [0, 184], [120, 200], [240, 172], [340, 156], [440, 172], [600, 150]], lowSun(150, 186, 44), town(326, 166, 1.5), [[-150, 290], [60, 280], [220, 288], [380, 274], [600, 286]], 689, [[200, 630], [280, 606], [322, 550], [320, 480], [296, 410], [304, 340], [318, 277]], [[210, 694], [340, 668], [406, 580], [388, 480], [344, 410], [334, 340], [334, 277]], rock([[-170, 710], [-170, 380], [-60, 350], [60, 368], [150, 420], [206, 510], [232, 620], [240, 710]], [34, 646, 104, 172], [190, 594, 62], [[[0, 420], [36, 404]], [[110, 440], [136, 466]], [[-4, 530], [8, 566]]]), cloths(86, 634, 1.6), veiled(290, 656, 142, 0.4) + veiled(362, 604, 126, 0.2) + veiled(346, 500, 104, -0.2), [[78, 624], [116, 644], [170, 672], [260, 660], [340, 622], [366, 552], [352, 480], [318, 410], [320, 340], [326, 276], [334, 220], [326, 170]], tufts([[236, 400], [410, 420], [70, 330], [410, 670], [180, 350]], 1.5), 5.4),
+    wide: draw(-130, 520, [[-130, 96], [0, 84], [120, 92], [230, 78], [330, 70], [420, 78], [520, 66]], lowSun(196, 84, 28), town(330, 74, 1), [[-130, 142], [60, 136], [200, 140], [360, 132], [520, 140]], 289, [[170, 256], [226, 250], [268, 230], [282, 204], [290, 176], [312, 152], [324, 133]], [[180, 292], [262, 284], [314, 256], [324, 214], [318, 184], [328, 156], [334, 133]], rock([[-150, 300], [-150, 90], [-60, 74], [30, 88], [104, 120], [150, 178], [178, 250], [190, 300]], [36, 270, 66, 104], [142, 236, 42], [[[-6, 122], [16, 112]], [[64, 130], [84, 144]], [[4, 190], [12, 214]]]), cloths(68, 262, 1), goes(319, 157, 38, 0.2) + goes(308, 221, 56, 0.2) + goes(286, 250, 68, 0.4) + goes(250, 268, 78, 0.5) + goes(210, 280, 84, 0.5), [[62, 254], [84, 266], [130, 286], [200, 282], [262, 268], [304, 238], [306, 204], [306, 176], [322, 150], [329, 132], [334, 104], [330, 76]], tufts([[240, 176], [370, 210], [360, 270], [230, 170], [430, 180]], 0.9), 4),
+    tall: draw(-150, 600, [[-150, 206], [0, 184], [120, 200], [240, 172], [340, 156], [440, 172], [600, 150]], lowSun(150, 186, 44), town(326, 166, 1.5), [[-150, 290], [60, 280], [220, 288], [380, 274], [600, 286]], 689, [[200, 630], [280, 606], [322, 550], [320, 480], [296, 410], [304, 340], [318, 277]], [[210, 694], [340, 668], [406, 580], [388, 480], [344, 410], [334, 340], [334, 277]], rock([[-170, 710], [-170, 380], [-60, 350], [60, 368], [150, 420], [206, 510], [232, 620], [240, 710]], [34, 646, 104, 172], [190, 594, 62], [[[0, 420], [36, 404]], [[110, 440], [136, 466]], [[-4, 530], [8, 566]]]), cloths(86, 634, 1.6), goes(318, 368, 70, 0.1) + goes(350, 462, 90, -0.2) + goes(378, 562, 110, -0.2) + goes(330, 630, 128, 0.2) + goes(270, 668, 142, 0.4), [[78, 624], [116, 644], [170, 672], [260, 660], [340, 622], [366, 552], [352, 480], [318, 410], [320, 340], [326, 276], [334, 220], [326, 170]], tufts([[236, 400], [410, 420], [70, 330], [410, 670], [180, 350]], 1.5), 5.4),
   };
 };
 

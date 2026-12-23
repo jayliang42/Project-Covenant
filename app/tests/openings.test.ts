@@ -76,6 +76,7 @@ test('the counts in the pictures on the life of Jesus agree with the text', () =
     ['53-i-am-sayings', /data-c="saying"/g, 7], // John 6:35; 8:12; 10:9, 11; 11:25; 14:6; 15:5
     ['113-jesus-washes-feet', /data-c="guest"/g, 12], // Mark 14:17
     ['153-judas-iscariot', /data-c="guest"/g, 12],
+    ['13-the-empty-tomb', /data-c="woman"/g, 5], // Luke 24:10: three names and "the other women"
     ['169-the-widows-offering', /data-c="coin"/g, 2], // Mark 12:42
   ];
   for (const [name, what, n] of counts) {
