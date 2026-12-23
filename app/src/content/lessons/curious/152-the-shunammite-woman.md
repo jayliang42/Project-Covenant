@@ -11,6 +11,7 @@ minutes: 6
 status: published
 review: checked
 art: table-fellowship
+steps: true
 scripture:
   - ref: 列王纪下 4:9-10
     refEn: 2 Kings 4:9-10
@@ -26,50 +27,76 @@ reflect:
   - { zh: "书念的妇人为以利沙预备了一间小楼。你的家可以怎样成为别人歇脚的地方？", en: "The woman of Shunem prepared a room for Elisha. How could your home become a place of rest for others?" }
   - { zh: "她在极大的痛苦中仍然去找神人，抱住他的脚。你在难处中，会怎样把自己的痛苦带到神面前？", en: "In terrible pain she still went to the man of God and caught hold of his feet. In hard times, how do you bring your pain before God?" }
 check:
-  - q: { zh: "以利沙问书念的妇人有什么需要，她怎样回答？", en: "When Elisha asked what the woman of Shunem needed, how did she answer?" }
+  - q: { zh: "以利沙应许书念的妇人，明年这时候她必抱一个儿子。她怎样回答（王下 4:16）？", en: "Elisha promised the woman of Shunem that at that season the next year she would hold a son. How did she answer (2 Kings 4:16)?" }
+    section: 2
     options:
-      - { zh: "求你为我丈夫祷告", en: "Pray for my husband" }
-      - { zh: "我在我本乡安居无事", en: "I live among my own people" }
-      - { zh: "请为我向王求一块地", en: "Ask the king for land for me" }
+      - { zh: "说她早已求神给她儿子", en: "She said that she had long asked God for a son" }
+      - { zh: "求他不要这样欺哄自己", en: "She asked him not to lie to her" }
+      - { zh: "请他先去告诉她丈夫", en: "She asked him to tell her husband first" }
     answer: 1
-    explain: { zh: "以利沙要报答她的接待，问可不可以替她向王或元帅求什么。她说：“我在我本乡安居无事”（王下 4:13）。她接待神人不图回报。后来以利沙应许她明年要抱一个儿子。", en: "Elisha wanted to repay her hospitality and asked if he could speak for her to the king or commander. She said, “I dwell among my own people” (2 Kings 4:13). She sought nothing in return. Later Elisha promised she would have a son." }
-  - q: { zh: "孩子死了以后，书念的妇人做了什么？", en: "After her son died, what did the woman of Shunem do?" }
+    explain: { zh: "她说：“神人，我主啊，不要那样欺哄婢女。”（王下 4:16）。她没有向以利沙求过儿子（王下 4:28）。第二年她生了一个儿子（王下 4:17）。", en: "She said, “No, my lord, you man of God, do not lie to your servant” (2 Kings 4:16). She had not asked Elisha for a son (2 Kings 4:28). The next year she did bear one (2 Kings 4:17)." }
+  - q: { zh: "书念的妇人失去了儿子，来抱住以利沙的脚。仆人基哈西要推开她，以利沙怎样说（王下 4:27）？", en: "The woman of Shunem had lost her son, and she came and held Elisha's feet. His servant Gehazi wanted to push her away. What did Elisha say (2 Kings 4:27)?" }
+    section: 3
     options:
-      - { zh: "请村里的祭司来为孩子献祭祷告", en: "Asked the village priest to come and offer sacrifice" }
-      - { zh: "马上派仆人骑驴去城里请医生", en: "Sent a servant on a donkey to fetch a physician" }
-      - { zh: "把孩子放在神人床上，去找以利沙", en: "Laid him on the prophet's bed and went to Elisha" }
-    answer: 2
-    explain: { zh: "孩子死在母亲怀里，她把他放在神人的床上，关上门，骑驴到迦密山找以利沙。仆人问她平安不平安，她只说“平安”，直到见了以利沙才抱住他的脚（王下 4:20-27）。", en: "The child died on his mother's lap; she laid him on the prophet's bed, shut the door, and rode to Mount Carmel to find Elisha. Asked if all was well, she said only, “It is well,” until she reached Elisha and clung to his feet (2 Kings 4:20-27)." }
-  - q: { zh: "书念的妇人为以利沙做了什么？", en: "What did the Shunammite woman do for Elisha?" }
-    options:
-      - { zh: "在墙上盖了一间小楼", en: "Built a small room on the roof" }
-      - { zh: "为他挖了一口水井", en: "Dug a well for him" }
-      - { zh: "为他立了一座祭坛", en: "Built an altar for him" }
+      - { zh: "由她吧，因为她心里愁苦", en: "Leave her alone, for her soul is troubled" }
+      - { zh: "叫她先回家去，安静等候", en: "Send her home to wait quietly" }
+      - { zh: "问她为什么没有更大的信心", en: "Ask her why she did not have more faith" }
     answer: 0
-    explain: { zh: "她对丈夫说：“我看出那常从我们这里经过的是圣洁的神人。我们可以为他在墙上盖一间小楼，在其中安放床榻、桌子、椅子、灯台”（王下 4:9-10）。这一课说，这是很实际的接待。", en: "She told her husband she could see that the man who often passed by was a holy man of God, and they could build him a small room on the roof with a bed, a table, a chair and a lamp (2 Kings 4:9-10). The lesson calls this a very practical kind of hospitality." }
+    explain: { zh: "以利沙说：“由她吧！因为她心里愁苦”，又说耶和华没有把这事指示他（王下 4:27）。经文没有记他责备她。", en: "Elisha said, “Leave her alone; for her soul is troubled within her,” and added that Yahweh had not told him about it (2 Kings 4:27). The text records no rebuke from him." }
+  - type: order
+    q: { zh: "把以利沙和书念妇人的故事按先后排好。", en: "Put the story of Elisha and the woman of Shunem in order." }
+    section: 4
+    items:
+      - { zh: "妇人为以利沙预备一间小楼", en: "The woman prepares a room for Elisha" }
+      - { zh: "妇人生了一个儿子", en: "The woman bears a son" }
+      - { zh: "孩子在母亲膝上死了", en: "The boy dies on his mother's knees" }
+      - { zh: "妇人骑驴去迦密山", en: "The woman rides to Mount Carmel" }
+      - { zh: "以利沙在屋里祷告", en: "Elisha prays in the room" }
+    explain: { zh: "见列王纪下 4:10、4:17、4:20、4:24-25 和 4:33。孩子死后，母亲把他放在以利沙的床上，然后去找他。", en: "See 2 Kings 4:10, 4:17, 4:20, 4:24-25 and 4:33. After the boy died, his mother laid him on Elisha's bed and then went to find him." }
 ---
 
 ## 墙上的小楼 | A room on the roof
 
-以利沙常经过书念，“在那里有一个大户的妇人强留他吃饭”。后来她对丈夫说：“我看出那常从我们这里经过的是圣洁的神人。我们可以为他在墙上盖一间小楼，在其中安放床榻、桌子、椅子、灯台”（王下 4:8-10）。一张床、一张桌子、一把椅子、一盏灯，是很实际的接待。“接待：打开家门和饭桌”一课讲了接待。<br>
-Elisha often passed through Shunem, “where there was a prominent woman; and she persuaded him to eat bread.” Later she said to her husband, “See now, I perceive that this is a holy man of God who passes by us continually. Please let’s make a little room on the roof. Let’s set a bed, a table, a chair, and a lamp stand for him there” (2 Kings 4:8-10). A bed, a table, a chair, and a lamp: practical hospitality. The lesson on hospitality discusses this.
+先知以利沙有一天走到书念，那里有一个大户的妇人留他吃饭。以后他每次经过，就进去吃饭（王下 4:8）。<br>
+One day the prophet Elisha came to Shunem, and a prominent woman there persuaded him to stay for a meal. After that he ate there whenever he passed by (2 Kings 4:8).
 
-## 我在我本乡安居无事 | I dwell among my own people
+妇人看出他是圣洁的神人，就对丈夫说，可以为他盖一间小楼，在里面放床、桌子、椅子和灯台（王下 4:9-10）。<br>
+The woman saw that he was a holy man of God. She suggested to her husband that they make a small room for him, with a bed, a table, a chair and a lamp stand (2 Kings 4:9-10).
 
-以利沙想报答她，问她要不要向王或元帅求什么。她回答：“我在我本乡安居无事。”（王下 4:13）。她接待人，并不是为了得回报。仆人基哈西说，她没有儿子，丈夫也老了；以利沙就对她说：“明年到这时候，你必抱一个儿子。”她不敢相信：“神人，我主啊，不要那样欺哄婢女。”第二年她果然生了一个儿子（王下 4:14-17）。<br>
-Elisha wanted to repay her and asked whether she wanted anything from the king or the army commander. She answered, “I dwell among my own people” (2 Kings 4:13). She had not welcomed him to gain a reward. His servant Gehazi said she had no son and her husband was old; so Elisha told her, “At this season, when the time comes around, you will embrace a son.” She could hardly believe it: “No, my lord, you man of God, do not lie to your servant.” A year later she bore a son (2 Kings 4:14-17).
+## 她没有开口求什么 | She asked for nothing
+
+以利沙想报答她，问她要不要向王或元帅求什么。她说：“我在我本乡安居无事”（王下 4:13）。<br>
+Elisha wanted to repay her, and asked whether she wanted anything from the king or the army commander. She said, “I dwell among my own people” (2 Kings 4:13).
+
+仆人基哈西说，她没有儿子，丈夫也老了。以利沙就叫她来，对她说：“明年到这时候，你必抱一个儿子”（王下 4:14-16）。<br>
+His servant Gehazi said that she had no son and that her husband was old. Elisha called her and said, “At this season, when the time comes around, you will embrace a son” (2 Kings 4:14-16).
+
+下一节讲到孩子死了。如果你也失去过孩子，可以先停一停。这一课的最后一节是写给你的。<br>
+In the next section the boy dies. If you have lost a child too, you can pause before you go on. The last section of this lesson is written for you.
 
 ## 孩子死了 | The boy dies
 
-孩子长大以后，有一天在田里对父亲说：“我的头啊，我的头啊！”被抱回母亲那里，坐在母亲的膝上，到晌午就死了（王下 4:18-20）。她把孩子放在神人的床上，关上门，骑驴赶去迦密山找以利沙。以利沙的仆人问她：“你平安吗？你丈夫平安吗？孩子平安吗？”她只说：“平安。”（王下 4:26）。到了神人面前，她抱住他的脚，说：“我何尝向我主求过儿子呢？我岂没有说过，不要欺哄我吗？”以利沙说：“由她吧！因为她心里愁苦”（王下 4:27-28）。神的仆人没有责怪她的痛苦和直言。<br>
-When the boy had grown, he said to his father in the field one day, “My head! My head!” He was carried to his mother, sat on her knees until noon, and died (2 Kings 4:18-20). She laid him on the man of God's bed, shut the door, and rode to Mount Carmel to find Elisha. Elisha's servant asked her, “Is it well with you? Is it well with your husband? Is it well with your child?” She answered only, “It is well” (2 Kings 4:26). Reaching the man of God, she caught hold of his feet and said, “Did I ask you for a son, my lord? Didn’t I say, ‘Do not deceive me’?” Elisha said, “Leave her alone; for her soul is troubled within her” (2 Kings 4:27-28). God's servant did not rebuke her grief or her plain words.
+妇人果然生了一个儿子。孩子渐渐长大，有一天在田里对父亲说：“我的头啊，我的头啊！”仆人把他抱到母亲那里。他坐在母亲的膝上，到晌午就死了（王下 4:17-20）。<br>
+The woman did bear a son. One day, when he had grown, he said to his father in the field, “My head! My head!” A servant carried him to his mother. He sat on her knees until noon, and then he died (2 Kings 4:17-20).
+
+她把孩子放在以利沙的床上，骑驴赶到迦密山。基哈西来迎接她，问孩子平安吗，她只说：“平安”（王下 4:21-26）。经文没有说她为什么这样回答。到了以利沙面前，她就抱住他的脚。基哈西前来要推开她（王下 4:27）。<br>
+She laid him on Elisha's bed and rode quickly to Mount Carmel. Gehazi came to meet her and asked whether the child was well. She said only, “It is well” (2 Kings 4:21-26). The text does not say why she answered this way. When she reached Elisha, she caught hold of his feet, and Gehazi came to push her away (2 Kings 4:27).
 
 ## 孩子活了 | The boy lives
 
-以利沙来到，关上门，“他便祈祷耶和华”，伏在孩子身上；孩子的身体渐渐温和，打了七个喷嚏，睁开了眼睛。以利沙对她说：“将你儿子抱起来。”（王下 4:33-36）。希伯来书说，信心的人中，“有妇人得自己的死人复活”（来 11:35）。多年以后，她因饥荒离开本地，回来时向王哀告要回房屋田地，王听了以利沙救活她儿子的事，就把她的一切都还给她（王下 8:1-6）。<br>
-Elisha came, shut the door, “and prayed to Yahweh,” and stretched himself on the boy; the child's body grew warm, he sneezed seven times, and opened his eyes. Elisha said to her, “Take up your son” (2 Kings 4:33-36). Hebrews says that among people of faith, “Women received their dead by resurrection” (Hebrews 11:35). Years later, after a famine took her away from her land, she returned and appealed to the king for her house and fields; hearing how Elisha had restored her son, the king gave back all that was hers (2 Kings 8:1-6).
+以利沙说，由她吧，因为她心里愁苦（王下 4:27）。她说：“我何尝向我主求过儿子呢？我岂没有说过，不要欺哄我吗？”（王下 4:28）。以利沙就跟她回去（王下 4:30）。<br>
+Elisha said to leave her alone, for her soul was troubled (2 Kings 4:27). She said, “Did I ask you for a son, my lord? Didn’t I say, ‘Do not deceive me’?” (2 Kings 4:28). Elisha went back with her (2 Kings 4:30).
+
+孩子死了，躺在以利沙的床上。以利沙关上门，祈祷耶和华，又伏在孩子身上。孩子的身体渐渐温和，后来睁开了眼睛（王下 4:32-35）。以利沙叫她来抱起儿子。她俯伏在地，然后抱着儿子出去了（王下 4:36-37）。<br>
+The boy was dead, lying on Elisha's bed. Elisha shut the door, prayed to Yahweh and stretched himself on the boy. The boy's body grew warm, and later he opened his eyes (2 Kings 4:32-35). Elisha told her to pick up her son. She bowed to the ground, then picked him up and went out (2 Kings 4:36-37).
 
 ## 给失去孩子的人 | For those who have lost a child
 
-这个孩子活过来了，可是今天许多失去孩子的父母，没有经历这样的神迹。这不是因为他们的信心不够。书念的妇人可以抱着神人的脚说出自己的痛苦，失去孩子的人也可以向神倾诉。耶稣自己也曾在拉撒路的坟前哭了（约 11:35）。如果你正在经历这样的失去，请让身边可信的人陪伴你。“婴孩或年幼的孩子死了，会去哪里？”一课和“失去亲人的时候”一课也许能给你一些安慰。<br>
-This boy came back to life, yet many parents who lose a child today do not see such a miracle. That is not because their faith was lacking. The woman of Shunem could hold the prophet's feet and pour out her pain, and those who lose a child can pour out their hearts to God too. Jesus himself wept at Lazarus' tomb (John 11:35). If you are going through such a loss, please let people you trust walk with you. The lessons on where young children go when they die and on losing a loved one may offer some comfort.
+经文没有说孩子为什么死，也没有说谁犯了罪。<br>
+The text does not say why the boy died, and it does not say that anyone had sinned.
+
+这个孩子活过来了，可是今天许多失去孩子的父母，没有经历这样的神迹。这不是因为他们的信心不够。书念的妇人可以抱着神人的脚说出自己的痛苦，失去孩子的人也可以向神倾诉。耶稣的朋友拉撒路死了，耶稣自己也哭了（约 11:35）。<br>
+This boy came back to life, yet many parents who lose a child today do not see such a miracle. That is not because their faith was lacking. The woman of Shunem could hold the prophet's feet and pour out her pain, and those who lose a child can pour out their hearts to God too. When his friend Lazarus had died, Jesus himself wept (John 11:35).
+
+如果你正在经历这样的失去，请让身边可信的人陪伴你。“婴孩或年幼的孩子死了，会去哪里？”一课和“失去亲人的时候”一课也许能给你一些安慰。<br>
+If you are going through such a loss, please let people you trust walk with you. The lessons “When a baby or young child dies, where do they go?” and “When someone you love dies” may offer some comfort.
