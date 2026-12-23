@@ -3,55 +3,62 @@ title:
   zh: "祷告有用吗？"
   en: "Does prayer work?"
 summary:
-  zh: "有人祷告后病好了，也有人祷告后病没有好。本课看一项大型医学研究的结果，圣经怎样讲祷告，以及基督徒怎样理解没有蒙应允的祷告。"
-  en: "Some people pray and recover, and others pray and do not. This lesson looks at the result of a large medical study, at how the Bible speaks of prayer, and at how Christians understand prayers that are not granted."
+  zh: "祷告有用吗？这一课看一项关于祷告的研究，看圣经里两次没有照所求的得着的祷告，也看反对的意见。"
+  en: "Does prayer do anything? This lesson looks at a study of prayer, at two prayers in the Bible that were not granted as asked, and at an objection."
 unit: big-questions
 order: 11
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: incense-rising
+steps: true
 scripture:
-  - ref: 马太福音 7:7-8
-    refEn: Matthew 7:7-8
-    text:
-      zh: "你们祈求，就给你们；寻找，就寻见；叩门，就给你们开门。因为凡祈求的，就得着；寻找的，就寻见；叩门的，就给他开门。"
-      en: "Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened for you. For everyone who asks receives. He who seeks finds. To him who knocks it will be opened."
   - ref: 马太福音 6:7-8
     refEn: Matthew 6:7-8
     text:
       zh: "你们祷告，不可像外邦人，用许多重复话，他们以为话多了必蒙垂听。你们不可效法他们；因为你们没有祈求以先，你们所需用的，你们的父早已知道了。"
       en: "In praying, don’t use vain repetitions, as the Gentiles do; for they think that they will be heard for their much speaking. Therefore don’t be like them, for your Father knows what things you need, before you ask him."
-  - ref: 腓立比书 4:6-7
-    refEn: Philippians 4:6-7
+  - ref: 马可福音 14:36
+    refEn: Mark 14:36
     text:
-      zh: "应当一无挂虑，只要凡事借着祷告、祈求，和感谢，将你们所要的告诉神。神所赐、出人意外的平安必在基督耶稣里保守你们的心怀意念。"
-      en: "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus."
+      zh: "他说：“阿爸！父啊！在你凡事都能；求你将这杯撤去。然而，不要从我的意思，只要从你的意思。”"
+      en: "He said, “Abba, Father, all things are possible to you. Please remove this cup from me. However, not what I desire, but what you desire.”"
 reflect:
-  - { zh: "你有没有在紧急的时候向“老天爷”或某位神求过？那时你心里期待的是什么？", en: "Have you ever, in an emergency, called out to heaven or to some god? What were you hoping for?" }
-  - { zh: "如果祷告是和一位有位格的神说话，那么“有用”应该怎样衡量？", en: "If prayer is speaking with a personal God, how should “working” be measured?" }
+  - { zh: "你祷告过吗，或者在心里求过什么？后来你怎样看那件事？", en: "Have you ever prayed, or asked for something in your heart? How do you see it now?" }
+  - { zh: "关于祷告，你觉得哪一点最难相信？想不出来也可以。", en: "What do you find hardest to believe about prayer? It is fine if nothing comes to mind." }
 check:
-  - q: { zh: "2006 年发表的 STEP 研究发现了什么？", en: "What did the STEP study published in 2006 find?" }
+  - q: { zh: "2006 年的心脏手术研究把病人分成三组。研究者请人为甲组代祷，没有为乙组请人，这两组病人都不确定有没有人为自己祷告。研究者也请人为丙组代祷，病人知道这件事。要看代祷本身有没有带来不同，应该比较哪两组？", en: "The 2006 heart surgery study had three groups. The researchers asked people to pray for group A and not for group B, and the patients in both were unsure whether anyone was praying for them. They also asked people to pray for group C, and those patients knew it. Which two groups should you compare to see whether the prayer itself made a difference?" }
+    section: 1
     options:
-      - { zh: "陌生人按规定代祷，并发症没有减少", en: "Prayer by strangers under set rules did not reduce complications" }
-      - { zh: "代祷使接受手术的病人并发症减少了一半", en: "Prayer halved complications among surgery patients" }
-      - { zh: "被代祷的病人都比别人活得更久", en: "Prayed-for patients all lived longer than the others" }
-    answer: 0
-    explain: { zh: "不确定有没有人代祷的两组病人，总的并发症比例差不多。研究者自己说明，这项研究只测试了一种标准化的代祷，没有回答神是否垂听祷告的问题。", en: "The two groups of patients who were unsure whether anyone was praying for them had about the same rate of complications overall. The researchers themselves stated that the study tested one standardised kind of intercession and did not address whether God answers prayer." }
-  - q: { zh: "耶稣在马太福音 6:7-8 怎样讲祷告？", en: "What does Jesus say about prayer in Matthew 6:7-8?" }
+      - { zh: "甲组和丙组", en: "Group A and group C" }
+      - { zh: "乙组和丙组", en: "Group B and group C" }
+      - { zh: "甲组和乙组", en: "Group A and group B" }
+    answer: 2
+    explain: { zh: "甲组和乙组只差一样，就是有没有请人代祷。结果是 52% 和 51%，相差很小。丙组还多了一样：病人自己知道。", en: "Groups A and B differ in one thing only: whether people were asked to pray for them. The results were 52% and 51%, which is a very small difference. Group C differs in one more thing: the patients knew." }
+  - q: { zh: "有人说：“我不会说话，祷告只说得出一句。”照马太福音 6:7-8，可以怎样回答？", en: "Someone says, “I am not good with words, and I can only pray one sentence.” Going by Matthew 6:7-8, what could you answer?" }
+    section: 2
     options:
-      - { zh: "不可用许多重复话，父早已知道你们所需", en: "Do not babble; the Father knows your needs" }
-      - { zh: "话说得越多越长，越容易蒙垂听", en: "The more and longer the words, the better they are heard" }
-      - { zh: "只有祭司才可以在圣殿里替人祷告", en: "Only priests may pray for others, in the temple" }
+      - { zh: "一句也可以，神不看话多话少", en: "One sentence is enough; God does not count words" }
+      - { zh: "同一句话多说几遍，神才会听", en: "Say it many times, or God will not listen to you" }
+      - { zh: "先跟别人学会说得好听再祷告", en: "First learn from others how to say it beautifully" }
     answer: 0
-    explain: { zh: "耶稣把祷告讲成孩子对父亲说话，不是念咒语，也不是靠次数打动神。", en: "Jesus describes prayer as a child speaking to a father. It is no spell, and God is not moved by the number of repetitions." }
-  - q: { zh: "这一课说圣经也记下了没有照所求成就的祷告。下面哪一个是这一课举的例子？", en: "This lesson says the Bible records prayers that were not granted as asked. Which of these is one of its examples?" }
+    explain: { zh: "耶稣说，不要以为话多了神才会听（太 6:7）。人还没有开口，天父已经知道他需要什么（太 6:8）。", en: "Jesus says not to think that God will hear us because we say a lot (Matthew 6:7). Before a person speaks, the Father already knows what he needs (Matthew 6:8)." }
+  - q: { zh: "耶稣求神撤去将要来的苦难（可 14:36）。保罗求主叫一根刺离开他（林后 12:8）。这两次祷告后来有什么相同？", en: "Jesus asks God to take away the suffering that is coming (Mark 14:36). Paul begs the Lord to take a thorn away from him (2 Corinthians 12:8). What do these two prayers have in common?" }
+    section: 3
     options:
-      - { zh: "保罗三次求主挪去身上的刺", en: "Paul asking three times for his thorn to be removed" }
-      - { zh: "所罗门求智慧，神没有赐给他", en: "Solomon asking for wisdom and not receiving it" }
-      - { zh: "哈拿求儿子，一直没有得着", en: "Hannah asking for a son and never having one" }
-    answer: 0
-    explain: { zh: "这一课举了两个例子：耶稣在客西马尼园求父把苦杯撤去，然后说“不要照我的意思，只要照你的意思”；保罗三次求主挪去他身上的刺，主说“我的恩典够你用的”。", en: "The lesson gives two examples: in Gethsemane Jesus asked the Father to take the cup away and then prayed for the Father's will to be done; Paul asked three times for his thorn to be removed, and the Lord said his grace was enough." }
+      - { zh: "神责备了祷告的人", en: "God rebuked the one who prayed" }
+      - { zh: "所求的那件事没有得到", en: "The thing asked for was not given" }
+      - { zh: "祷告的人从此不再祷告", en: "The one who prayed never prayed again" }
+    answer: 1
+    explain: { zh: "耶稣后来仍然被钉死在十字架上。保罗得到的回答是“我的恩典够你用的”（林后 12:9），经文没有说那根刺离开了他。", en: "Jesus was still put to death on the cross. The answer Paul received was, “My grace is sufficient for you” (2 Corinthians 12:9), and the text does not say that the thorn left him." }
+  - q: { zh: "一位病人祷告了很久，病没有好。下面哪一种说法合乎这一课说的？", en: "A patient has prayed for a long time and is still ill. Which of these fits what this lesson says?" }
+    section: 5
+    options:
+      - { zh: "他应该停药，单单祷告", en: "He should stop his medicine and only pray" }
+      - { zh: "他没有好，是因为信心太小", en: "He is still ill because his faith is too small" }
+      - { zh: "他可以祷告，也继续治疗", en: "He can pray, and go on with his treatment" }
+    answer: 2
+    explain: { zh: "耶稣和保罗祷告以后，也没有得到所求的（可 14:36；林后 12:8-9）。所以病没有好，不能证明病人信心小。治疗不要停。", en: "Jesus and Paul prayed and did not receive what they asked for either (Mark 14:36; 2 Corinthians 12:8-9). So being ill still is no proof that a patient has little faith. He should not stop his treatment." }
 further:
   - label: { zh: "主祷文逐句读", en: "The Lord’s Prayer, Phrase by Phrase" }
     path: Bible_Timeline/Lords_Prayer_Bilingual.md
@@ -60,67 +67,70 @@ further:
     path: Bible_Timeline/Prayers_in_the_Bible_Bilingual.md
     why: { zh: "读圣经里记下来的祷告，包括没有照所求成就的祷告。", en: "Read prayers recorded in the Bible, including ones that were not granted as asked." }
 sources:
-  - label: { zh: "代祷对心脏手术病人没有帮助（Harvard Gazette，2006 年）", en: "Prayers don't help heart surgery patients (Harvard Gazette, 2006)" }
+  - label: { zh: "祷告没有帮助心脏手术病人（哈佛公报，2006 年）", en: "Prayers don't help heart surgery patients (Harvard Gazette, 2006)" }
     url: "https://news.harvard.edu/gazette/story/2006/04/prayers-dont-help-heart-surgery-patients/"
+    kind: reference
+    supports: { zh: "六家医院、1,802 名病人；陌生人的代祷没有减少并发症；知道有人代祷的病人并发症较多，研究者说不清原因；研究者没有打算回答神是否应允代祷", en: "Six hospitals and 1,802 patients; prayers by strangers did not reduce complications; patients who knew of the prayers had more, with no clear explanation; the investigators did not try to address whether God answers such prayers" }
   - label: { zh: "STEP 研究摘要（美国心脏病学会）", en: "STEP trial summary (American College of Cardiology)" }
     url: "https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2010/02/23/19/21/STEP"
     kind: reference
-  - label: { zh: "我们对神医治的信仰（神召会《Influence》杂志，2025）", en: "What We Believe About Divine Healing (Influence, Assemblies of God, 2025)" }
+    supports: { zh: "三组的并发症比例：52%、51% 和 58.6%", en: "Complication rates in the three groups: 52%, 51% and 58.6%" }
+  - label: { zh: "我们怎样看神的医治（神召会 Influence 杂志）", en: "What We Believe About Divine Healing (Influence, Assemblies of God)" }
     url: "https://influencemagazine.com/en/Practice/What-We-Believe-About-Divine-Healing"
+    kind: reference
+    supports: { zh: "神的医治属于每个跟随基督的人；可以寻求医疗帮助；不能因为一个人没有得医治，就说他做错了什么", en: "Divine healing belongs to every Christ follower; people may seek medical help; never suggest that a person is doing something wrong because he or she has not been healed" }
+  - label: { zh: "《威斯敏斯特信条》（正统长老会）", en: "Westminster Confession of Faith (Orthodox Presbyterian Church)" }
+    url: "https://opc.org/wcf.html"
     kind: primary
-    supports: { zh: "神召会对求医治和看医生的教导", en: "Assemblies of God teaching on prayer for healing and on medical help" }
-  - label: { zh: "神迹的恩赐与停止论（Thomas Schreiner，福音联盟）", en: "The Miraculous Gifts and the Question of Cessationism (Thomas Schreiner, The Gospel Coalition)" }
-    url: "https://www.thegospelcoalition.org/essay/miraculous-gifts-question-cessationism/"
-    supports: { zh: "五旬节派和灵恩派的看法，以及认为恩赐已经停止的人怎样看今天的神迹", en: "The Pentecostal and charismatic view, and how someone who thinks the gifts have ceased sees miracles today" }
-  - label: { zh: "停止论还是延续论：有些恩赐停止了吗？（Logos）", en: "Cessationist or Continuationist: Have Some Gifts Ceased? (Logos)" }
-    url: "https://www.logos.com/grow/hall-cessationist-or-continuationist/"
-    supports: { zh: "认为医治的恩赐已经停止的人，仍然相信神会医治", en: "Those who think the gift of healing has ceased still believe that God heals" }
-  - label: { zh: "《威斯敏斯特信条》第 5 章：护理（Bible Presbyterian Church）", en: "Westminster Confession of Faith, chapter 5: Providence (Bible Presbyterian Church)" }
-    url: "https://bpc.org/wcf-ch-5"
-    kind: primary
-    supports: { zh: "第 3 条：神平常使用各种途径，也可以不用", en: "Section 3: God ordinarily uses means and is free to work without them" }
+    supports: { zh: "第 5 章第 3 条：神平常使用各样方法，也可以不用这些方法", en: "Chapter 5.3: God ordinarily makes use of means, yet is free to work without them" }
 ---
 
-## 一项研究 | One study
+## 一项研究 | A study
 
-2006 年，《美国心脏杂志》发表了一项研究，简称 STEP，由哈佛医学院的赫伯特·本森主持。研究在六家医院进行，对象是 1802 位做冠状动脉搭桥手术的病人。病人分成三组：第一组有人代祷，但病人不确定；第二组没有人代祷，病人也不确定；第三组有人代祷，病人自己也知道。代祷的人是陌生人，祷告十四天，祷告里要包含一句规定的话。<br>
-In 2006 the American Heart Journal published a study known as STEP, led by Herbert Benson of Harvard Medical School. It was carried out in six hospitals with 1,802 patients undergoing coronary bypass surgery. The patients were divided into three groups. The first was prayed for without being sure of it. The second was not prayed for and was likewise unsure. The third was prayed for and knew it. Those who prayed were strangers. They prayed for fourteen days, and their prayers had to include one set phrase.
+2006 年，美国发表了一项研究。六家医院有 1,802 名做心脏手术的病人，研究的人请陌生人为其中一部分人祷告。手术后出现并发症的比例是：<br>
+In 2006 a study was published in the United States. It followed 1,802 heart surgery patients in six hospitals, and strangers were asked to pray for some of them. These are the shares of patients who had complications after surgery:
 
-结果是：前两组总的并发症比例没有明显差别（有人代祷的 52%，没有人代祷的 51%）。但严重的并发症，有人代祷的那一组反而多一些（18% 比 13%）。知道有人为自己代祷的那一组，并发症反而更多（59%），这个差别在统计上是显著的。研究者说，他们对此没有明确的解释，也说明这项研究没有回答神是否垂听祷告。<br>
-The result: the first two groups showed no significant difference in complications overall (52 percent with prayer, 51 percent without). But major complications were somewhat more frequent in the prayed-for group (18 percent against 13). The group that knew it was being prayed for had more complications (59 percent), a statistically significant difference. The researchers said they had no clear explanation for this, and they stated that the study did not address whether God answers prayer.
+- 请人代祷，病人不确定：52%<br>
+  People were asked to pray; the patients were unsure: 52%
+- 没有请人代祷，病人不确定：51%<br>
+  Nobody was asked to pray; the patients were unsure: 51%
+- 请人代祷，病人也知道：59%<br>
+  People were asked to pray; the patients knew: 59%
 
-这项研究值得诚实地面对。它测试的这种代祷，由陌生人按规定来做，没有像药那样产生可以统计的效果。它没有测试家人和朋友的祷告。<br>
-The study deserves to be faced squarely. The kind of prayer it tested, offered by strangers under set rules, did not act like a drug with a measurable effect. It did not test prayer by family or friends.
+请陌生人代祷，没有减少并发症。知道有人代祷的病人，并发症反而多一些，研究的人说不清原因。他们也说，没有打算回答神听不听祷告。<br>
+Prayer by strangers did not reduce complications. Patients who knew that people were praying had more of them, and the researchers had no clear explanation for this. They also said that they were not trying to answer whether God hears prayer.
 
-## 圣经讲的祷告是什么 | What the Bible means by prayer
+## 基督徒说祷告是什么 | What Christians mean by prayer
 
-圣经本来也没有把祷告讲成一种技术。耶稣说：“你们祷告，不可像外邦人，用许多重复话，他们以为话多了必蒙垂听……你们没有祈求以先，你们所需用的，你们的父早已知道了”（太 6:7-8）。<br>
-The Bible never presents prayer as a technique. Jesus says, “In praying, don’t use vain repetitions, as the Gentiles do; for they think that they will be heard for their much speaking... your Father knows what things you need, before you ask him” (Matthew 6:7-8).
+基督徒说，祷告就是跟神说话。人可以感谢神，向他诉苦，也可以求他帮助。<br>
+Christians say that prayer is talking with God. People can thank him, tell him their troubles and ask him for help.
 
-按耶稣的讲法，祷告是孩子对父亲说话。孩子可以求任何东西，父亲听见了，然后照他认为好的去做。所以祷告的结果不由祷告的人控制。一个人如果能用祷告操纵神，那位“神”就成了他的工具。<br>
-On Jesus' account prayer is a child speaking to a father. The child may ask for anything. The father hears and then does what he judges good. So the outcome of prayer is not under the control of the one who prays. If a person could steer God by praying, that “god” would be the person's tool.
+有人以为话说得多，神才会听。耶稣说：“你们没有祈求以先，你们所需用的，你们的父早已知道了”（太 6:8）。“父”指的是神。<br>
+Some people think that God listens only if they say a lot. Jesus said, “your Father knows what things you need, before you ask him” (Matthew 6:8). “Father” here means God.
 
-耶稣也鼓励人大胆地求：“你们祈求，就给你们；寻找，就寻见；叩门，就给你们开门”（太 7:7）。约翰补充了一个条件：“我们若照他的旨意求什么，他就听我们”（约壹 5:14）。<br>
-Jesus also urges people to ask boldly: “Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened for you” (Matthew 7:7). John adds a condition: “if we ask anything according to his will, he listens to us” (1 John 5:14).
+## 没有照所求的得着 | When the answer was not what they asked
 
-## 没有蒙应允的祷告 | Prayers that are not granted
+耶稣被捉拿的那天夜里祷告说：“求你将这杯撤去。然而，不要从我的意思，只要从你的意思”（可 14:36）。“这杯”指的是他将要受的苦。第二天，他被钉死在十字架上。<br>
+On the night of his arrest Jesus prayed, “Please remove this cup from me. However, not what I desire, but what you desire” (Mark 14:36). “This cup” means the suffering that was coming. The next day he was put to death on a cross.
 
-圣经自己记下了没有照所求成就的祷告。耶稣在客西马尼园求父把苦杯撤去，然后说“不要照我的意思，只要照你的意思”，他还是上了十字架。保罗三次求主挪去他身上的“刺”，主没有挪去，却对他说：“我的恩典够你用的，因为我的能力是在人的软弱上显得完全”（林后 12:8-9）。<br>
-The Bible itself records prayers that were not granted as asked. In Gethsemane Jesus asked the Father to take the cup away and then said, “not what I desire, but what you desire,” and he still went to the cross. Paul asked the Lord three times to remove the “thorn” in his flesh. The Lord did not remove it, and said to him, “My grace is sufficient for you, for my power is made perfect in weakness” (2 Corinthians 12:8-9).
+保罗说自己身上有一根刺，没有说明那是什么。他三次求主拿走，主对他说：“我的恩典够你用的”（林后 12:7-9）。这是保罗自己的经历，不能拿来说明别人为什么受苦。<br>
+Paul wrote that he had a thorn in his flesh, and he did not say what it was. Three times he begged the Lord to take it away, and the Lord said to him, “My grace is sufficient for you” (2 Corinthians 12:7-9). This is Paul's own experience. It cannot be used to explain why others suffer.
 
-基督徒对此有几种理解，它们可以同时成立：神的回答有时是“可以”，有时是“不”，有时是“等一等”。神看到的比人多。祷告也会改变祷告的人。保罗说，把所要的告诉神，“神所赐、出人意外的平安必在基督耶稣里保守你们的心怀意念”（腓 4:6-7）。他应许的是平安，没有应许每件事都照人的意思成就。<br>
-Christians understand this in several ways, which can all be true at once. God's answer is sometimes yes, sometimes no, and sometimes wait. God sees more than people do. Prayer also changes the person who prays. Paul says that when you make your requests known to God, “the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus” (Philippians 4:6-7). What he promises is peace. He does not promise that everything will turn out as we wish.
+## 反对的意见 | An objection
 
-## 信的人和不信的人怎样看 | How believers and sceptics see it
+有人说：求到了，你们说神听了；没有求到，你们说神另有安排。那么，什么结果才算祷告没有用呢？<br>
+Some people say: when you get what you asked for, you say that God heard you; when you do not, you say that God has another plan. What result, then, would count as prayer not working?
 
-不信的人会说：祷告成了就归功于神，不成就说是神的旨意，这样的说法没法检验。这个批评有它的道理。基督徒相信祷告，根据的主要是耶稣的教导和他的复活。祷告的“成功率”没法统计，也不是他们相信的理由。<br>
-A sceptic will say that when prayer succeeds God gets the credit, and when it fails it is called God's will, so the claim cannot be tested. The criticism has some force. Christians trust prayer mainly on the ground of Jesus' teaching and his resurrection. The success rate of prayer cannot be counted, and it is not their reason for believing.
+这个问题很公道。有些基督徒回答，他们相信神，主要是因为耶稣，祷告的结果证明不了什么。提问的人也许仍然不满意。<br>
+It is a fair question. Some Christians answer that they believe in God mainly because of Jesus, and that the results of prayer do not prove anything. The person who asked may still not be satisfied.
 
-耶稣和保罗所求的，也有没照着成就的。所以病没有好，不能说明祷告的人信心不够。生病的时候，祷告，也要照样看医生。<br>
-Jesus and Paul also asked for things that were not given. So an illness that does not heal is no proof that someone lacked faith. When you are ill, pray, and keep seeing your doctor.
+耶稣也说过：“你们祈求，就给你们”（太 7:7）。有人求了很久，没有得到，就问这句话是什么意思。基督徒没有一个能让人人满意的回答。<br>
+Jesus also said, “Ask, and it will be given you” (Matthew 7:7). Some people have asked for a long time and not received, and they ask what these words mean. Christians have no answer that satisfies everyone.
 
-基督徒当中，对神今天多常用神迹回应祷告，也有不同的看法。五旬节派和灵恩派相信，医治这类神迹的恩赐今天仍然有。五旬节派的神召会教导，基督的救赎里也包含了医治，每个信徒都可以求神医治，并且相信神会医治；神要医治谁，由神决定；人也可以看医生。另一些基督徒认为，行神迹的恩赐已经停止了，但他们通常仍然相信，神今天也会行神迹医治人。《威斯敏斯特信条》说，神平常借着各种途径作工，也可以照他的意思不用这些途径。<br>
-Among Christians there are also different views on how often God now answers prayer by miracle. Pentecostals and charismatics believe that miraculous gifts such as healing continue today. The Assemblies of God, a Pentecostal church, teaches that healing is provided for in Christ's atonement, that every believer may pray for healing and trust God to heal, that God decides whom he heals, and that people may also use medical help. Other Christians think the miraculous gifts have ceased, but they commonly still believe that God heals by miracle today. The Westminster Confession says that God ordinarily works through means, and that he is free to work without them as he pleases.
+## 生病的时候 | In times of illness
 
-如果你还不确定有没有神，也可以试着祷告。可以这样说：“神啊，如果你在，请让我认识你。”圣经记着神的应许：专心寻求他的人必寻见（耶 29:13）。<br>
-If you are not yet sure there is a God, you can still try praying. You might say, “God, if you are there, let me come to know you.” The Bible records God's promise that those who seek him with all their heart will find him (Jeremiah 29:13).
+基督徒对医治的看法不同。例如，神召会相信，神的医治是给所有信徒的。《威斯敏斯特信条》说，神平常借着各样方法做事，也可以不用这些方法。<br>
+Christians differ about healing. The Assemblies of God, for example, believe that healing from God is for all believers. The Westminster Confession says that God ordinarily works through means, and is free to work without them.
+
+病没有好，不能证明病人信心小。祷告的时候，也请照医生的话治疗，不要停药。<br>
+Being ill still does not prove that a person has little faith. If you pray, please also follow your doctor's treatment, and do not stop your medicine.
