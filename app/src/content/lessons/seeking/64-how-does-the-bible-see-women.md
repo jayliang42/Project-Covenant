@@ -3,95 +3,119 @@ title:
   zh: "圣经轻看女性吗？"
   en: "Does the Bible look down on women?"
 summary:
-  zh: "有人觉得圣经轻看女性，也有人注意到男女都照神的形像被造，耶稣打破许多成见。看圣经里关于女性的几方面经文，以及基督徒之间的不同看法。"
-  en: "Some think the Bible belittles women; others note both sexes bear God's image and Jesus broke many prejudices. Several kinds of passages about women, and where Christians disagree."
+  zh: "圣经里有些话让女性难受，也有许多女性的故事。这一课看难读的经文、耶稣和女性来往的故事，以及基督徒之间不同的看法。"
+  en: "Some words in the Bible hurt women, and it also tells many stories of women. This lesson looks at hard passages, at stories of Jesus and women, and at the different views that Christians hold."
 unit: hard-questions
 order: 5
-minutes: 8
+minutes: 6
 status: published
 review: checked
 art: voices-together
+steps: true
 scripture:
   - ref: 创世记 1:27
     refEn: Genesis 1:27
     text:
       zh: "神就照着自己的形像造人，乃是照着他的形像造男造女。"
       en: "God created man in his own image. In God’s image he created him; male and female he created them."
-  - ref: 加拉太书 3:28
-    refEn: Galatians 3:28
+  - ref: 提摩太前书 2:12
+    refEn: 1 Timothy 2:12
     text:
-      zh: "并不分犹太人、希腊人，自主的、为奴的，或男或女，因为你们在基督耶稣里都成为一了。"
-      en: "There is neither Jew nor Greek, there is neither slave nor free man, there is neither male nor female; for you are all one in Christ Jesus."
+      zh: "我不许女人讲道，也不许她辖管男人，只要沉静。"
+      en: "But I don’t permit a woman to teach, nor to exercise authority over a man, but to be in quietness."
 reflect:
-  - { zh: "读到耶稣怎样对待女性的故事，哪一个最让你意外？", en: "Of the stories about how Jesus treated women, which surprises you most?" }
-  - { zh: "对于圣经里难懂的经文，你通常怎样处理？是直接放弃，还是愿意多读上下文、多听几种看法？", en: "How do you usually handle difficult passages in Scripture: give up on them, or read more of the context and listen to several views?" }
+  - { zh: "这几处经文里，哪一处让你最难受，或者最意外？", en: "Which of these passages troubles you most, or surprises you most?" }
+  - { zh: "你见过别人用圣经或传统贬低女性吗？不想说也可以。", en: "Have you seen people use the Bible or tradition to belittle women? You need not say." }
 check:
-  - q: { zh: "创世记 1:27 说神照着自己的形像造了谁？", en: "According to Genesis 1:27, whom did God create in his image?" }
+  - q: { zh: "西罗非哈死了，没有儿子。他的五个女儿求摩西把父亲的产业分给她们。神怎样回答摩西（民 27:7）？", en: "Zelophehad died without a son. His five daughters asked Moses for a share of their father's land. How did God answer Moses (Numbers 27:7)?" }
+    section: 2
     options:
-      - { zh: "只有男人", en: "Only men" }
-      - { zh: "只有君王", en: "Only kings" }
-      - { zh: "男和女", en: "Male and female" }
+      - { zh: "产业要归她们父亲的弟兄", en: "The land must go to their father's brothers" }
+      - { zh: "她们嫁了人才能得到产业", en: "They may have the land only once they marry" }
+      - { zh: "她们说得有理，要分给她们", en: "They are right, and the land must be given to them" }
     answer: 2
-    explain: { zh: "创世记 1:27 说，神就照着自己的形像造人，乃是照着他的形像造男造女。男女同样带着神的形像。", en: "Genesis 1:27: God created man in his own image; male and female he created them. Men and women equally bear God's image." }
-  - q: { zh: "耶稣复活以后，最先被差去告诉门徒的是谁？", en: "After the resurrection, who was first sent to tell the disciples?" }
+    explain: { zh: "神说：“西罗非哈的女儿说得有理”，要把地分给她们（民 27:7）。不过，这条律法只在没有儿子的时候，才把产业归给女儿（民 27:8）。", en: "God says, “The daughters of Zelophehad speak right”, and has the land given to them (Numbers 27:7). Still, this law gives land to daughters only when there is no son (Numbers 27:8)." }
+  - q: { zh: "几个妇女从耶稣的坟墓回来，把听见的事告诉使徒。使徒怎样反应（路 24:11）？", en: "Some women came back from the tomb of Jesus and told the apostles what they had heard. How did the apostles respond (Luke 24:11)?" }
+    section: 3
     options:
-      - { zh: "抹大拉的马利亚", en: "Mary Magdalene" }
-      - { zh: "彼得和约翰", en: "Peter and John" }
-      - { zh: "耶稣的母亲", en: "Jesus' mother" }
+      - { zh: "以为是胡言，不相信", en: "They took it for nonsense and did not believe" }
+      - { zh: "立刻相信，感谢了神", en: "They believed at once and gave thanks to God" }
+      - { zh: "叫她们不可告诉别人", en: "They told the women not to tell anyone" }
     answer: 0
-    explain: { zh: "复活的耶稣先向抹大拉的马利亚显现，差她去告诉门徒；她就去告诉门徒说：我已经看见了主（约 20:17-18）。约翰福音记下她是第一个被差去报信的人。", en: "The risen Jesus appeared first to Mary Magdalene and sent her to tell the disciples; she went and said, I have seen the Lord (John 20:17-18). John's Gospel records her as the first person sent with the news." }
-  - q: { zh: "士师记 4:4 说底波拉是什么人？", en: "According to Judges 4:4, who was Deborah?" }
-    options:
-      - { zh: "女先知，当时作以色列的士师", en: "A prophetess who was judging Israel at the time" }
-      - { zh: "以色列王的妻子，住在王宫里", en: "The wife of Israel's king, living in the palace" }
-      - { zh: "外邦女子，后来归信以色列的神", en: "A foreign woman who later turned to Israel's God" }
-    answer: 0
-    explain: { zh: "这一课说，底波拉是女先知，“当时作以色列的士师”（士 4:4）。旧约里还有路得、哈拿、亚比该、以斯帖等重要的女性。", en: "The lesson says Deborah was a prophetess who was judging Israel at that time (Judges 4:4). The Old Testament has other important women too, such as Ruth, Hannah, Abigail and Esther." }
+    explain: { zh: "路加福音说，使徒以为她们的话是胡言，就不相信（路 24:11）。照后来的故事，她们说的是对的。福音书没有隐藏男门徒看错了这几个妇女。", en: "Luke says that the apostles thought their words were nonsense and did not believe them (Luke 24:11). As the story goes on, the women turn out to be right. The Gospel does not hide that the men misjudged them." }
+  - type: match
+    q: { zh: "圣经怎样看女性在教会里的位置？这几种看法分别是谁的？", en: "What place does the Bible give to women in the church? Whose view is each of these?" }
+    section: 4
+    pairs:
+      - left: { zh: "《丹弗斯声明》", en: "The Danvers Statement" }
+        right: { zh: "同样尊贵，职分有别", en: "Equal worth, different roles" }
+      - left: { zh: "圣经平等协会", en: "CBE International" }
+        right: { zh: "男女同等地带领", en: "Men and women lead alike" }
+      - left: { zh: "斯坦顿", en: "Elizabeth Cady Stanton" }
+        right: { zh: "圣经把女性放在低处", en: "The Bible ranks women lower" }
+    explain: { zh: "前两种看法的人都接受圣经，也都说男女有同样的尊严，却对职分有不同的读法。斯坦顿认为，问题就在经文本身。", en: "Those who hold the first two views both accept the Bible and say that men and women have equal dignity, but they read the texts on roles differently. Stanton thought that the trouble lies in the texts themselves." }
+sources:
+  - label: { zh: "申命记 22:28 的注释（Ellicott、Poole、Gill 等，Bible Hub）", en: "Commentaries on Deuteronomy 22:28 (Ellicott, Poole, Gill and others; Bible Hub)" }
+    url: "https://biblehub.com/commentaries/deuteronomy/22-28.htm"
+    kind: reference
+    supports: { zh: "有的解释者读作引诱，有的读作强迫", en: "Some commentators read it as seduction, others as force" }
+  - label: { zh: "斯坦顿《妇女的圣经》（1895，古登堡计划）", en: "Elizabeth Cady Stanton, The Woman's Bible (1895, Project Gutenberg)" }
+    url: "https://www.gutenberg.org/ebooks/9880"
+    kind: primary
+    supports: { zh: "圣经被用来把女性留在所谓神定的位置上；她认为经文自己就是这样说的", en: "The Bible has been used to hold woman in her “divinely ordained sphere”; in her view the texts speak for themselves" }
+  - label: { zh: "《丹弗斯声明》（CBMW）", en: "The Danvers Statement (CBMW)" }
+    url: "https://cbmw.org/about/the-danvers-statement/"
+    kind: primary
+    supports: { zh: "男女在神面前同等；丈夫带领；教会里有些治理和教导的职分只给男人；理由包括创造的次序", en: "Men and women are equal before God; the husband leads; some governing and teaching roles in the church are restricted to men; the order of creation is among the reasons" }
+  - label: { zh: "圣经里的性别平等：概要（CBE International）", en: "Biblical Gender Equality: A Summary (CBE International)" }
+    url: "https://www.cbeinternational.org/resource/biblical-gender-equality-summary/"
+    kind: primary
+    supports: { zh: "男女在家庭、教会和世界里同等地带领；提摩太前书 2:12 针对以弗所的假教导", en: "Men and women share authority equally in the home, church and world; 1 Timothy 2:12 answers false teaching in Ephesus" }
+  - label: { zh: "《当我求助的时候》（美国天主教主教团）", en: "When I Call for Help (United States Conference of Catholic Bishops)" }
+    url: "https://www.usccb.org/topics/marriage-and-family-life-ministries/when-i-call-help-pastoral-response-domestic-violence"
+    kind: primary
+    supports: { zh: "对妇女的暴力永远没有理由；没有人必须留在受虐待的婚姻里；施暴的人断章取义地引用以弗所书 5:22", en: "Violence against women is never justified; no person is expected to stay in an abusive marriage; men who abuse take Ephesians 5:22 out of context" }
 ---
 
-## 这个问题从哪里来 | Where the question comes from
+## 几处难读的经文 | Some hard passages
 
-圣经是在古代近东和罗马世界里写成的，那时的社会大多以男性为中心。旧约里有一夫多妻，有些律法和故事读起来令人难过。圣经的故事如实记下了人做的事，但记下来不等于赞成；“旧约里的一夫多妻：圣经赞成吗？”一课讨论了这一点。<br>
-The Bible was written in the ancient Near East and the Roman world, societies that were largely centred on men. The Old Testament includes polygamy, and some laws and stories are painful to read. The Bible's stories record plainly what people did, and recording something is different from approving it; the lesson on polygamy in the Old Testament discusses this.
+下面这一段提到性侵犯，你可以跳过。<br>
+The next paragraph mentions sexual assault, and you may skip it.
 
-律法和故事不同，因为律法是神借摩西颁布的，不能只说圣经把它们记了下来。例如，律法提到丈夫可以写休书打发妻子离开（申 24:1）。耶稣说，摩西许他们休妻，是“因为你们的心硬”，“但起初并不是这样”（太 19:8）。还有一些律法今天读来仍然很难，基督徒对它们有不同的解释。<br>
-Laws are different from stories: they were given by God through Moses, so it is not enough to say that the Bible only records them. For example, the law speaks of a husband writing a certificate of divorce and sending his wife away (Deuteronomy 24:1). Jesus said Moses allowed divorce “because of the hardness of your hearts,” “but from the beginning it has not been so” (Matthew 19:8). Other laws are still hard to read today, and Christians explain them in different ways.
+旧约有一条律法说，男子抓住一个没有许配人的女子，与她同寝，就要付银子给她父亲，娶她为妻，终身不可休她（申 22:28-29）。有的解释者说这是引诱，有的说这是强迫。经文没有提到女子自己愿不愿意。<br>
+One Old Testament law speaks of a man who seizes a woman not promised to anyone and lies with her. He must pay her father silver and marry her, and may never divorce her (Deuteronomy 22:28-29). Some commentators say that this is seduction, and others say that it is force. The text does not mention what the woman herself wants.
 
-所以读圣经关于女性的经文，要看整本圣经的大方向，也要看每段经文的背景。<br>
-So when reading passages about women, we need to look at the direction of Scripture as a whole, and at the setting of each passage.
+新约有一封信说：“我不许女人讲道，也不许她辖管男人”（提前 2:12）。美国作家斯坦顿在 1895 年说，人用圣经把女性留在低一等的位置。她认为，圣经自己就是这样教的。<br>
+One New Testament letter says, “I don’t permit a woman to teach, nor to exercise authority over a man” (1 Timothy 2:12). In 1895 the American writer Elizabeth Cady Stanton said that people had used the Bible to keep women in a lower place. She thought that the Bible itself teaches this.
 
-## 起初：男女都有神的形像 | In the beginning: both bear God's image
+## 旧约里别的声音 | Other voices in the Old Testament
 
-圣经第一章就说：“神就照着自己的形像造人，乃是照着他的形像造男造女”（创 1:27）。神给他们的使命，也是一起领受的（创 1:28）。神说“那人独居不好，我要为他造一个配偶帮助他”（创 2:18）；旧约也用“帮助”来说神自己：“我的帮助从造天地的耶和华而来”（诗 121:2）。“神是男性吗？”一课也谈到男女都反映神的形像。<br>
-The Bible's first chapter says, “God created man in his own image. In God’s image he created him; male and female he created them” (Genesis 1:27). The commission God gave was given to both together (Genesis 1:28). God said, “It is not good for the man to be alone. I will make him a helper comparable to him” (Genesis 2:18); the Old Testament also speaks of God himself as our help: “My help comes from Yahweh, who made heaven and earth” (Psalm 121:2). The lesson “Is God male?” also discusses how male and female both reflect God's image.
+《创世记》第一章说，神照着自己的形像“造男造女”（创 1:27）。底波拉是先知，又治理以色列，百姓都到她那里去听判断（士 4:4-5）。<br>
+The first chapter of Genesis says that God made people in his own image, “male and female” (Genesis 1:27). Deborah was a prophet and led Israel, and the people came to her for judgment (Judges 4:4-5).
 
-## 旧约里的女性 | Women in the Old Testament
+西罗非哈死了，没有儿子。他的五个女儿站在摩西和众首领面前，要求分得父亲的产业（民 27:1-4）。<br>
+Zelophehad died, and he had no son. His five daughters stood before Moses and all the leaders and asked for a share of their father's land (Numbers 27:1-4).
 
-旧约里有许多重要的女性：底波拉是女先知，“当时作以色列的士师”（士 4:4）；路得、哈拿、亚比该、以斯帖都在神的作为中有重要的位置。箴言最后一章称赞“才德的妇人”，“她的价值远胜过珍珠”（箴 31:10）。<br>
-The Old Testament includes many significant women: Deborah was a prophetess who “judged Israel at that time” (Judges 4:4); Ruth, Hannah, Abigail, and Esther all have important places in God's work. The last chapter of Proverbs praises “a worthy woman,” whose “price is far above rubies” (Proverbs 31:10).
+## 耶稣和女性 | Jesus and women
 
-## 耶稣怎样对待女性 | How Jesus treated women
+马利亚坐在耶稣脚前听他讲道，耶稣说，她选的是好的，谁也不能夺去（路 10:39-42）。耶稣在井边和一个撒马利亚妇人谈话，门徒看见就觉得希奇（约 4:27）。<br>
+Mary sat at Jesus' feet and listened to him, and Jesus said that she had chosen what is good, and that nobody could take it from her (Luke 10:39-42). At a well Jesus talked with a Samaritan woman, and his disciples were surprised to see it (John 4:27).
 
-耶稣在井旁和撒马利亚妇人谈话，门徒回来，“就希奇耶稣和一个妇人说话”（约 4:27），可见这在当时并不常见。马利亚“在耶稣脚前坐着听他的道”（路 10:39）；保罗也说他从前“在迦玛列门下”受教（徒 22:3），坐在老师脚前，是学生的位置。有好些妇女跟随耶稣，“用自己的财物供给耶稣和门徒”（路 8:1-3）。<br>
-Jesus talked with a Samaritan woman at a well, and when the disciples returned, “They marveled that he was speaking with a woman” (John 4:27), which shows this was unusual at the time. Mary “sat at Jesus’ feet, and heard his word” (Luke 10:39); Paul likewise says he was brought up “at the feet of Gamaliel” (Acts 22:3). Sitting at a teacher's feet was the place of a student. Many women followed Jesus and “served them from their possessions” (Luke 8:1-3).
+《路加福音》说，耶稣死后第三天，几个妇女去看坟墓，坟墓是空的。有两个人告诉她们，耶稣复活了。她们回去告诉了使徒（路 24:1-10）。<br>
+The Gospel of Luke says that on the third day after Jesus died, some women went to his tomb and found it empty. Two men told them that Jesus had risen. They went back and told the apostles (Luke 24:1-10).
 
-耶稣称一个被病捆绑十八年的女人为“亚伯拉罕的后裔”（路 13:16），称患血漏的女人为“女儿”（可 5:34）。他复活以后，最先差去告诉门徒的是抹大拉的马利亚（约 20:17-18）。“跟随耶稣的妇女：从加利利到空坟墓”一课讲了这些妇女。<br>
-Jesus called a woman bound by illness for eighteen years “a daughter of Abraham” (Luke 13:16), and called the woman with the flow of blood “Daughter” (Mark 5:34). After his resurrection, the first person he sent to tell the disciples was Mary Magdalene (John 20:17-18). The lesson on the women who followed Jesus tells their stories.
+## 基督徒的两种看法 | Two views among Christians
 
-## 早期教会里的女性 | Women in the early church
+《丹弗斯声明》说，男女在神面前同等，职分却不同：在家里由丈夫带领，在教会里有些治理和教导的职分只给男人。持这种看法的人说，保罗的理由是创造的先后（提前 2:13）。下一节还说，被引诱的是女人，不是亚当（提前 2:14）。这一节也很难读。<br>
+The Danvers Statement says that men and women are equal before God but have different roles: the husband leads at home, and some governing and teaching roles in the church are only for men. Those who hold this view say that Paul's reason is the order of creation (1 Timothy 2:13). The next verse also says that the woman was deceived, and Adam was not (1 Timothy 2:14). That verse is hard to read too.
 
-五旬节那天，彼得引约珥书说：“你们的儿女要说预言……在那些日子，我要将我的灵浇灌我的仆人和使女”（徒 2:17-18）。百基拉和丈夫一起把神的道给亚波罗“讲解更加详细”（徒 18:26）。保罗举荐“我们的姊妹非比”，和合本称她为“女执事”（罗 16:1），有的译本译作“仆人”。保罗也写道：“或男或女，因为你们在基督耶稣里都成为一了”（加 3:28）。<br>
-At Pentecost Peter quoted Joel: “Your sons and your daughters will prophesy ... on my servants and on my handmaidens in those days, I will pour out my Spirit” (Acts 2:17-18). Priscilla, together with her husband, “explained to him the way of God more accurately” to Apollos (Acts 18:26). Paul commended “Phoebe, our sister,” whom the WEB calls “a servant of the assembly” (Romans 16:1); some versions translate the word as “deacon.” Paul also wrote, “there is neither male nor female; for you are all one in Christ Jesus” (Galatians 3:28).
+另一个团体叫圣经平等协会（CBE）。它说，圣经叫男女在家庭和教会里同等地带领和服事。照它的解释，保罗那句话针对的是当时一个城里的假教导。<br>
+Another group is called CBE International. It says that the Bible calls men and women to lead and serve equally in the home and the church. As it explains the text, Paul was answering false teaching in one city at that time.
 
-## 基督徒有不同理解的地方 | Where Christians differ
+## 圣经不能用来困住人 | The Bible must not be used to trap anyone
 
-新约里也有几段经文讲到婚姻中的角色，以及女性在教会聚会中的服事，例如以弗所书 5 章、哥林多前书 14 章和提摩太前书 2 章。对这些经文，基督徒有不同的理解：有人认为男女同样尊贵，但在家庭和教会里有不同的职分；也有人认为这些限制和当时的处境有关，今天男女可以担任同样的职分。“女性在教会中的服事：几种看法”一课详细介绍了这些看法。<br>
-The New Testament also has passages about roles in marriage and about women's ministry in church gatherings, such as Ephesians 5, 1 Corinthians 14, and 1 Timothy 2. Christians understand these differently: some hold that men and women are equal in dignity but have different roles in the family and the church; others hold that these limits were tied to their original setting and that men and women may serve in the same roles today. The lesson on women in church ministry presents these views in detail.
+有一句经文说，妻子当顺服丈夫（弗 5:22）。美国的天主教主教们说，虐待妻子的人常常歪曲这句话。他们写道，对妇女的暴力永远没有理由，谁也不必留在受虐待的婚姻里。<br>
+One verse tells wives to be subject to their husbands (Ephesians 5:22). The Catholic bishops of the United States say that men who abuse their wives often twist this verse. They wrote that violence against women is never justified, and that nobody is expected to stay in an abusive marriage.
 
-不管哪一种看法，圣经都吩咐丈夫“要爱你们的妻子，正如基督爱教会，为教会舍己”（弗 5:25），并且要“敬重”妻子，因为她们“与你一同承受生命之恩”（彼前 3:7）。<br>
-Whatever the view, Scripture tells husbands to “love your wives, even as Christ also loved the assembly, and gave himself up for it” (Ephesians 5:25), and to give honour to their wives as “joint heirs of the grace of life” (1 Peter 3:7).
-
-## 一个提醒 | A note
-
-任何人用圣经为控制、贬低或伤害女性辩护，都是误用了圣经。如果你在家庭或教会里受到这样的对待，请向可信任的人、专业辅导者或当地的求助机构寻求帮助；如果有危险，请联系紧急服务。<br>
-Anyone who uses the Bible to justify controlling, belittling, or harming women is misusing Scripture. If you are treated this way at home or in church, please seek help from someone you trust, a professional counsellor, or a local support service; if you are in danger, contact emergency services.
+如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。离开伤害你的人，那段时间可能更危险。如果情况不紧急，先和救助机构悄悄商量好怎样离开。<br>
+If someone at home or anywhere else hurts you or threatens you, it is not your fault. Go to a safe place first, tell someone you trust, and call the police or ask the authorities for help. The time of leaving someone who hurts you can be more dangerous. If it is not an emergency, first plan quietly with an aid organization how to leave.

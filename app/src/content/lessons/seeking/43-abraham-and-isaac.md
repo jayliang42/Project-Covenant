@@ -3,91 +3,111 @@ title:
   zh: "神为什么叫亚伯拉罕献以撒？"
   en: "Why did God tell Abraham to offer Isaac?"
 summary:
-  zh: "神叫亚伯拉罕献以撒，最后一刻又阻止，这是圣经里最让人不安的故事之一。正面看经文本身，犹太和基督教传统的几种理解，以及圣经怎样禁止献人祭。"
-  en: "God told Abraham to offer Isaac, then stopped him: one of Scripture's most unsettling stories. The text itself, Jewish and Christian readings, and how the Bible forbids human sacrifice."
+  zh: "《创世记》说，神叫亚伯拉罕把儿子献为祭，后来又拦住他。这一课看故事本身，看犹太人和基督徒怎样读，也看反对的人怎样说。"
+  en: "Genesis says that God told Abraham to offer his son as a sacrifice, and then stopped him. This lesson looks at the story itself, at how Jews and Christians read it, and at what those who object say."
 unit: hard-questions
 order: 7
-minutes: 8
+minutes: 6
 status: published
 review: checked
 art: abraham-stars
+steps: true
 scripture:
-  - ref: 创世记 22:8
-    refEn: Genesis 22:8
+  - ref: 创世记 22:12
+    refEn: Genesis 22:12
     text:
-      zh: "亚伯拉罕说：“我儿，神必自己预备作燔祭的羊羔。”于是二人同行。"
-      en: "Abraham said, “God will provide himself the lamb for a burnt offering, my son.” So they both went together."
-  - ref: 耶利米书 7:31
-    refEn: Jeremiah 7:31
+      zh: "天使说：“你不可在这童子身上下手。一点不可害他！现在我知道你是敬畏神的了；因为你没有将你的儿子，就是你独生的儿子，留下不给我。”"
+      en: "He said, “Don’t lay your hand on the boy or do anything to him. For now I know that you fear God, since you have not withheld your son, your only son, from me.”"
+  - ref: 申命记 12:31
+    refEn: Deuteronomy 12:31
     text:
-      zh: "他们在欣嫩子谷建筑陀斐特的邱坛，好在火中焚烧自己的儿女。这并不是我所吩咐的，也不是我心所起的意。”"
-      en: "They have built the high places of Topheth, which is in the valley of the son of Hinnom, to burn their sons and their daughters in the fire; which I didn’t command, nor did it come into my mind."
+      zh: "你不可向耶和华─你的神这样行，因为他们向他们的神行了耶和华所憎嫌所恨恶的一切事，甚至将自己的儿女用火焚烧，献与他们的神。"
+      en: "You shall not do so to Yahweh your God; for every abomination to Yahweh, which he hates, they have done to their gods; for they even burn their sons and their daughters in the fire to their gods."
 reflect:
-  - { zh: "读这个故事时，你心里最大的问题是什么？你会怎样把这个问题带到神面前？", en: "What is your biggest question as you read this story? How might you bring it to God?" }
-  - { zh: "“耶和华以勒”的意思是“耶和华必预备”。你在什么事上需要相信神会预备？", en: "“Yahweh Will Provide” is what Abraham named the place. In what do you need to trust that God will provide?" }
+  - { zh: "读这个故事的时候，你最想问谁一个问题：神、亚伯拉罕，还是以撒？", en: "As you read this story, whom would you most like to ask a question: God, Abraham or Isaac?" }
+  - { zh: "你觉得以撒后来会怎样看他的父亲？不知道也可以。", en: "How do you think Isaac saw his father afterward? It is fine not to know." }
 check:
-  - q: { zh: "创世记 22:1 一开始怎样告诉读者这件事的性质？", en: "How does Genesis 22:1 tell the reader what this event is?" }
+  - type: order
+    q: { zh: "亚伯拉罕带以撒往摩利亚地去（创 22:3-13）。请把这几件事按先后排好。", en: "Abraham took Isaac to the land of Moriah (Genesis 22:3-13). Put these events in order." }
+    section: 2
+    items:
+      - { zh: "亚伯拉罕清早备驴，劈好柴", en: "Abraham saddles his donkey early and splits wood" }
+      - { zh: "两个仆人和驴留在远处等候", en: "Two servants wait at a distance with the donkey" }
+      - { zh: "以撒问父亲，羊羔在哪里", en: "Isaac asks his father where the lamb is" }
+      - { zh: "亚伯拉罕看见树丛里的公羊", en: "Abraham sees a ram caught in a thicket" }
+    explain: { zh: "以撒问羊羔在哪里，父亲说神必自己预备（创 22:7-8）。后来亚伯拉罕看见公羊，就献上公羊，代替他的儿子（创 22:13）。", en: "Isaac asks where the lamb is, and his father says that God will provide it (Genesis 22:7-8). Later Abraham sees the ram and offers it instead of his son (Genesis 22:13)." }
+  - q: { zh: "希伯来书也讲到亚伯拉罕献以撒。照这封信说，亚伯拉罕当时相信什么（来 11:19）？", en: "The letter to the Hebrews also tells of Abraham offering Isaac. According to this letter, what did Abraham believe at the time (Hebrews 11:19)?" }
+    section: 4
     options:
-      - { zh: "“神要试验亚伯拉罕”", en: "“God tested Abraham”" }
-      - { zh: "神要惩罚亚伯拉罕", en: "God punished Abraham" }
-      - { zh: "神喜欢人献儿女", en: "God likes child sacrifice" }
-    answer: 0
-    explain: { zh: "见创世记 22:1。读者从一开始就知道这是一次试验。", en: "See Genesis 22:1. The reader knows from the start that this is a test." }
-  - q: { zh: "耶利米书 7:31 怎样说焚烧儿女的事？", en: "What does Jeremiah 7:31 say about burning children?" }
+      - { zh: "神会在最后一刻拦住他", en: "That God would stop him at the last moment" }
+      - { zh: "神能叫死了的人复活", en: "That God is able to raise the dead" }
+      - { zh: "神会另外赐他一个儿子", en: "That God would give him another son" }
+    answer: 1
+    explain: { zh: "希伯来书 11:19 说，亚伯拉罕认为神能叫人从死里复活。创世记没有写出他心里怎样想，这是新约作者的解释。", en: "Hebrews 11:19 says that Abraham concluded that God can raise people from the dead. Genesis does not say what he was thinking, so this is how a New Testament writer explains it." }
+  - q: { zh: "神要毁灭所多玛城，亚伯拉罕替城里的人求情。他问了神什么（创 18:25）？", en: "God was about to destroy the city of Sodom, and Abraham pleaded for its people. What did he ask God (Genesis 18:25)?" }
+    section: 5
     options:
-      - { zh: "神说这是他所吩咐的", en: "God says he commanded it" }
-      - { zh: "神没有提到这件事", en: "God does not mention it" }
-      - { zh: "神说这不是他所吩咐的", en: "God says he never commanded it" }
+      - { zh: "你为什么不早一点告诉我？", en: "Why did you not tell me this sooner?" }
+      - { zh: "你可以让我去劝他们悔改吗？", en: "May I go and tell them to repent?" }
+      - { zh: "审判全地的主不该行公义吗？", en: "Should the Judge of all not do right?" }
     answer: 2
-    explain: { zh: "耶利米书 7:31 里神说这不是他所吩咐的，也不是他心所起的意。利未记 18:21 也禁止把儿女献给摩洛。", en: "In Jeremiah 7:31 God says he did not command it, nor did it come into his mind. Leviticus 18:21 also forbids giving children to Molech." }
-  - q: { zh: "希伯来书说，亚伯拉罕献以撒的时候心里怎样想？", en: "According to Hebrews, what did Abraham reason as he offered Isaac?" }
-    options:
-      - { zh: "以为神还能叫人从死里复活", en: "That God could raise the dead" }
-      - { zh: "以为以撒并不是应许之子", en: "That Isaac was not the promised son" }
-      - { zh: "以为献了以撒就能得到更多儿子", en: "That offering Isaac would earn him more sons" }
-    answer: 0
-    explain: { zh: "神曾经应许“从以撒生的，才要称为你的后裔”（创 21:12）。希伯来书说，亚伯拉罕“以为神还能叫人从死里复活”（来 11:19）。", en: "God had promised that Abraham's offspring would be named through Isaac (Genesis 21:12). Hebrews says Abraham reasoned that God could raise the dead (Hebrews 11:19)." }
+    explain: { zh: "亚伯拉罕说，把义人和恶人一同杀掉，断不是神所行的（创 18:25）。圣经把这句质问记了下来，神也回答了他。所以，读圣经的人也可以向神提出难题。", en: "Abraham says that to kill the righteous with the wicked would be far from God (Genesis 18:25). The Bible records this challenge, and God answers him. So readers of the Bible may bring hard questions to God too." }
 sources:
-  - label: { zh: "迈蒙尼德《迷途指津》第三部第 24 章（Friedländer 英译，sacred-texts）", en: "Maimonides, Guide for the Perplexed III.24 (Friedländer translation, sacred-texts)" }
-    url: "https://sacred-texts.com/jud/gfp/gfp160.htm"
+  - label: { zh: "巴比伦《塔木德》Taanit 4a（Sefaria）", en: "Babylonian Talmud, Taanit 4a (Sefaria)" }
+    url: "https://www.sefaria.org/Taanit.4a"
     kind: primary
-    supports: { zh: "亚伯拉罕献以撒的记载显明敬畏神的程度和极限", en: "The account of Abraham and Isaac shows the extent and limit of the fear of God" }
+    supports: { zh: "塔木德说，耶利米书 19:5 的“也不是我心所起的意”指以撒；英文版的注释说，神没有打算让他真的死", en: "The Talmud says that “nor did it come into My heart” in Jeremiah 19:5 refers to Isaac; the note in the English edition says that God did not intend it actually to happen" }
+  - label: { zh: "亚伯拉罕究竟知道什么？（美国犹太神学院）", en: "What Did Abraham Actually Know? (Jewish Theological Seminary)" }
+    url: "https://www.jtsa.edu/torah/what-did-abraham-actually-know/"
+    supports: { zh: "康德认为亚伯拉罕听从是错的：人知道杀人不对，却不能确定自己听懂了神的话", en: "Kant held that Abraham was wrong to obey: we know that murder is wrong, but cannot be sure that we have understood God's words" }
   - label: { zh: "捆绑以撒（维基百科）", en: "Binding of Isaac (Wikipedia)" }
     url: "https://en.wikipedia.org/wiki/Binding_of_Isaac"
+    kind: reference
+    supports: { zh: "犹太人在犹太新年第二天读这个故事；早期基督徒把以撒看作基督的预表", en: "Jews read the story on the second day of the Jewish New Year; early Christians saw Isaac as prefiguring Christ" }
 ---
 
-## 先承认这个故事让人不安 | First, admit the story is unsettling
+## 读之前 | Before you read
 
-“神要试验亚伯拉罕……神说：你带着你的儿子，就是你独生的儿子，你所爱的以撒，往摩利亚地去，在我所要指示你的山上，把他献为燔祭”（创 22:1-2）。很多读者第一次读到这里都会震惊、难过，甚至生气。这种反应值得认真面对。<br>
-“God tested Abraham ... He said, ‘Now take your son, your only son, Isaac, whom you love, and go into the land of Moriah. Offer him there as a burnt offering on one of the mountains which I will tell you of’” (Genesis 22:1-2). Many readers are shocked, grieved, or even angry when they first read this. That reaction deserves to be taken seriously.
+这个故事里，一位父亲几乎杀了自己的孩子。如果你小时候受过伤害，你可以跳过这一课，也可以和信任的人一起读。<br>
+In this story a father nearly kills his own child. If you were hurt as a child, you can skip this lesson, or read it with someone you trust.
 
-## 经文本身说了什么 | What the text itself says
+谁也不可以伤害孩子，就算他认为是神叫他这样做。如果有人这样说，请马上让孩子到安全的地方，并且报警。如果你自己有这样的念头，说出来求助是对的，医生可以帮助你；危急的时候，请打急救电话，并请别人照看孩子。如果家里有人伤害你，这不是你的错，请告诉信任的人，并且报警。<br>
+Nobody may harm a child, even if he thinks that God told him to. If someone talks like this, get the child to a safe place at once and call the police. If you have such thoughts yourself, it is right to say so and ask for help, and a doctor can help you; in an emergency, call emergency services and have someone else look after the child. If someone at home hurts you, it is not your fault. Tell someone you trust, and call the police.
 
-- 第一句就说“神要试验亚伯拉罕”。读者一开始就知道这是一次试验，亚伯拉罕却不知道。<br>
-  The first line says “God tested Abraham.” The reader knows from the start that this is a test; Abraham does not.
-- 以撒问：“燔祭的羊羔在哪里呢？”亚伯拉罕说：“我儿，神必自己预备作燔祭的羊羔”（创 22:7-8）。<br>
-  Isaac asked, “where is the lamb for a burnt offering?” Abraham said, “God will provide himself the lamb for a burnt offering, my son” (Genesis 22:7-8).
-- 最后一刻，天使说：“你不可在这童子身上下手。一点不可害他！”（创 22:12）。亚伯拉罕看见一只公羊，“献为燔祭，代替他的儿子”，给那地方起名叫“耶和华以勒”（创 22:13-14）。<br>
-  At the last moment the angel said, “Don't lay your hand on the boy or do anything to him” (Genesis 22:12). Abraham saw a ram and “offered him up for a burnt offering instead of his son,” naming the place “Yahweh Will Provide” (Genesis 22:13-14).
+## 故事怎样说 | What the story says
 
-神曾经应许：“从以撒生的，才要称为你的后裔”（创 21:12）。希伯来书说，亚伯拉罕“以为神还能叫人从死里复活；他也仿佛从死中得回他的儿子来”（来 11:19）。<br>
-God had promised, “your offspring will be named through Isaac” (Genesis 21:12). Hebrews says Abraham concluded “that God is able to raise up even from the dead. Figuratively speaking, he also did receive him back from the dead” (Hebrews 11:19).
+亚伯拉罕和撒拉老年才得了以撒。《创世记》说，神要试验亚伯拉罕，叫他把以撒带到一座山上，“献为燔祭”（创 22:1-2）。燔祭要在坛上全部烧掉。<br>
+Abraham and Sarah were old when Isaac was born. Genesis says that God tested Abraham and told him to take Isaac to a mountain and offer him there “as a burnt offering” (Genesis 22:1-2). A burnt offering is one that is burned whole on the altar.
 
-## 圣经明确禁止献儿女为祭 | Scripture expressly forbids child sacrifice
+亚伯拉罕捆绑以撒，放在坛上，伸手拿刀。这时天使从天上呼叫，叫他一点不可害这孩子（创 22:9-12）。后来神说，因为他听从了，就要赐福给他（创 22:16-18）。<br>
+Abraham bound Isaac, laid him on the altar, and took the knife. Then an angel called from the sky and told him not to do anything to the boy (Genesis 22:9-12). Afterward God said that he would bless him because he had obeyed (Genesis 22:16-18).
 
-律法说：“不可使你的儿女经火归与摩洛”（利 18:21）。神借耶利米谴责在欣嫩子谷焚烧儿女的人：“这并不是我所吩咐的，也不是我心所起的意”（耶 7:31）。<br>
-The law says, “You shall not give any of your children as a sacrifice to Molech” (Leviticus 18:21). Through Jeremiah God condemned those who burned their children in the valley of Hinnom: “which I didn't command, nor did it come into my mind” (Jeremiah 7:31).
+经文没有说，以撒被捆绑的时候有什么感受。<br>
+The text does not say what Isaac felt when he was bound.
 
-## 几种理解 | Several readings
+## 圣经别处怎样说 | What the Bible says elsewhere
 
-- **信心的试验**：希伯来书说亚伯拉罕“因着信，被试验的时候，就把以撒献上”（来 11:17）。雅各书说他“又得称为神的朋友”（雅 2:23）。中世纪的犹太学者迈蒙尼德认为这件事显出人爱神、敬畏神能达到的极限。<br>
-  **A test of faith**: Hebrews says “By faith, Abraham, being tested, offered up Isaac” (Hebrews 11:17). James says “he was called the friend of God” (James 2:23). The medieval Jewish scholar Maimonides saw it as showing the limit of human capacity to love and fear God.
-- **反对献人祭**：近代犹太拉比库克认为，这个故事的高潮是要终结献儿女的祭礼，显出神完全憎恶这种做法；也有犹太学者把它读成禁止用人祭来敬拜神。<br>
-  **Against human sacrifice**: the modern Jewish rabbi Kook argued that the story's climax aims to put an end to child sacrifice and shows God's total aversion to it; other Jewish scholars likewise read it as forbidding the worship of God through human sacrifice.
-- **信心和伦理的张力**：19 世纪的克尔凯郭尔在《恐惧与战栗》里讨论这个故事，认为亚伯拉罕的信心处在一种超越伦理的位置上（“伦理的目的论悬置”）。<br>
-  **Faith and ethics in tension**: in the nineteenth century Kierkegaard discussed the story in Fear and Trembling, describing Abraham's faith as a “teleological suspension of the ethical.”
-- **指向基督**：一些早期基督徒把以撒看作基督的预表：以撒背着柴上山，是父亲“独生的儿子”。历代志说所罗门在“摩利亚山上”建造圣殿（代下 3:1）。“神爱世人，甚至将他的独生子赐给他们”（约 3:16）；“神既不爱惜自己的儿子，为我们众人舍了”（罗 8:32）。<br>
-  **Pointing to Christ**: some early Christians saw Isaac as a type of Christ: he carried the wood up the mountain and was his father's “only son.” Chronicles says Solomon built the temple “on Mount Moriah” (2 Chronicles 3:1). “God so loved the world, that he gave his one and only Son” (John 3:16); “He who didn't spare his own Son, but delivered him up for us all” (Romans 8:32).
+古时有些民族把儿女烧了献给他们的神。摩西说，这是神所恨恶的（申 12:31）。后来有些以色列人也这样做。神借着先知耶利米说，这“不是我所吩咐的”（耶 19:5）。<br>
+Some ancient peoples burned their children as offerings to their gods. Moses said that God hates this (Deuteronomy 12:31). Later some people in Israel did it too. Through the prophet Jeremiah God said of it, “which I didn’t command” (Jeremiah 19:5).
 
-犹太会堂传统上在犹太新年的第二天诵读这段经文。“亚伯拉罕：一个家族和一个应许”一课讲到亚伯拉罕的故事，“旧约为什么要杀动物献祭？”一课讨论献祭。<br>
-The passage is traditionally read in the synagogue on the second day of Rosh Hashanah. The lesson on Abraham tells his story, and the lesson on why the Old Testament required animal sacrifices discusses sacrifice.
+可是在亚伯拉罕的故事里，吩咐他的正是神。<br>
+Yet in the story of Abraham it is God who gives the command.
+
+## 信的人怎样读 | How believers read it
+
+犹太人每年在犹太新年读这个故事。古代的拉比在《塔木德》里说，耶利米的话“也不是我心所起的意”（耶 19:5）讲的是以撒。有一种注释说，这表示神没有打算让他真的死。<br>
+Jews read this story every year at the Jewish New Year. In the Talmud, the ancient rabbis say that Jeremiah's words “which didn’t even enter into my mind” (Jeremiah 19:5) speak of Isaac. One explanation says that this means God did not intend him really to die.
+
+许多基督徒读到这里，会想到耶稣。保罗写道，神“不爱惜自己的儿子，为我们众人舍了”（罗 8:32）。<br>
+Many Christians think of Jesus when they read it. Paul wrote that God “didn’t spare his own Son, but delivered him up for us all” (Romans 8:32).
+
+反对的人说，就算是试验，父亲和孩子也受了惊吓。神若知道一切，为什么还要这样试验人？<br>
+Those who object say that even a test put the father and the child through terror. If God knows everything, why would he test anyone in this way?
+
+## 还没有答案的 | What stays open
+
+哲学家康德说，亚伯拉罕不应当听从。人清楚知道杀人是错的，却不能确定自己听见的是神的话。许多信徒回答说，这件事只有一次，神也拦住了他，谁也不可以照着做。<br>
+The philosopher Kant said that Abraham should not have obeyed. People know clearly that killing is wrong, but they cannot be sure that what they hear is from God. Many believers answer that this happened once, that God stopped it, and that nobody may do the same.
+
+亚伯拉罕替所多玛城求过情，在这里经文却没有记他说一句反对的话。神为什么要这样试验他，信徒的回答到今天也不一样。<br>
+Abraham had pleaded for the city of Sodom, yet here the text records no word of protest from him. Why God tested him in this way, believers still answer differently.
