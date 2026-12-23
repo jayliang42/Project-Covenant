@@ -21,6 +21,19 @@ const { slug } = Astro.props;
   <path fill="#2f6b74" d="M0 142c34-24 66-26 100-6s58 16 92-4 86-22 128 2v46H0z" /><path fill="none" stroke="#dcefe6" stroke-width="3" stroke-linecap="round" d="M52 126c20-3 34 4 50 12M196 132c22-12 44-16 68-12" />
   <path fill="#123643" d="M0 164c50-18 90-10 140 0s110 6 180-10v26H0z" />
 </svg>
+) : slug === 'temple' ? (
+<svg class="scene-poster" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="st-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f6f93" /><stop offset=".7" stop-color="#e9c79a" /><stop offset="1" stop-color="#f3dcb6" /></linearGradient>
+    <linearGradient id="st-br" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6d3a1c" /><stop offset=".4" stop-color="#e09a52" /><stop offset="1" stop-color="#5a2d18" /></linearGradient>
+  </defs>
+  <path fill="url(#st-sky)" d="M0 0h320v180H0z" /><path fill="#b98f6b" d="M0 118l70-22 60 14 74-18 116 24v64H0z" />
+  <path fill="#e8d3ad" d="M96 34h128v112H96z" /><path fill="#cfb488" d="M96 34h128v8H96zM224 34l18 10v102h-18z" />
+  <path stroke="#bfa277" d="M96 62h128M96 82h128M96 102h128M96 122h128" />
+  <path fill="#2b1712" d="M134 58h52v88h-52z" /><path fill="#f0b54e" d="M142 66h36v80h-36z" /><path stroke="#a86a22" stroke-width="2" d="M160 66v80" />
+  <path fill="url(#st-br)" d="M112 66h16v80h-16zM192 66h16v80h-16z" /><path fill="#c98342" d="M108 50h24l-4 16h-16zM188 50h24l-4 16h-16z" />
+  <path fill="#d9bf93" d="M0 146h320v34H0z" /><path fill="#8a4a25" d="M20 122h60c-2 16-12 22-30 22s-28-6-30-22z" /><path fill="#7fb0b4" d="M22 122c12-5 44-5 56 0-12 4-44 4-56 0z" /><path fill="#6b3519" d="M26 146h12v14H26zM44 146h12v14H44zM62 146h12v14H62z" />
+</svg>
 ) : (
 <svg class="scene-poster" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
   <defs>
