@@ -3,98 +3,101 @@ title:
   zh: "耶稣说“我是……”：约翰福音里的七句话"
   en: "Jesus said “I am ...”: seven sayings in John's Gospel"
 summary:
-  zh: "约翰福音里耶稣用粮、光、门、牧人、复活和生命、道路、葡萄树七个画面介绍自己。他怎样说自己是谁，又请人怎样回应。"
-  en: "In John, Jesus describes himself with seven pictures: bread, light, gate, shepherd, resurrection and life, way, vine. Who he says he is, and how he invites a response."
+  zh: "在约翰福音里，耶稣用粮、光、门、牧人、复活和生命、道路、葡萄树介绍自己。这一课看他对谁说了这些话。"
+  en: "In John's Gospel, Jesus speaks of himself as bread, light, door, shepherd, resurrection and life, way, and vine. This lesson looks at whom he said it to."
 unit: jesus-people
 order: 1
 minutes: 7
 status: published
 review: checked
 art: lamp-light
+steps: true
+figures: [{ id: seven-i-am, section: 5 }]
 scripture:
-  - ref: 约翰福音 6:35
-    refEn: John 6:35
-    text:
-      zh: "耶稣说：“我就是生命的粮。到我这里来的，必定不饿；信我的，永远不渴。"
-      en: "Jesus said to them, “I am the bread of life. Whoever comes to me will not be hungry, and whoever believes in me will never be thirsty."
   - ref: 约翰福音 20:31
     refEn: John 20:31
     text:
       zh: "但记这些事要叫你们信耶稣是基督，是神的儿子，并且叫你们信了他，就可以因他的名得生命。"
       en: "but these are written, that you may believe that Jesus is the Christ, the Son of God, and that believing you may have life in his name."
 reflect:
-  - { zh: "这七个画面里，哪一个最打动你？为什么？", en: "Which of these seven pictures speaks to you most? Why?" }
+  - { zh: "粮、光、门、牧人、道路、葡萄树，哪一个画面你最容易明白？为什么？", en: "Bread, light, door, shepherd, way, vine: which picture is easiest for you to understand? Why?" }
   - { zh: "耶稣问马大：“你信这话吗？”如果他这样问你，你会怎样回答？", en: "Jesus asked Martha, “Do you believe this?” If he asked you, how would you answer?" }
 check:
-  - q: { zh: "耶稣在哪一件事以后说“我就是生命的粮”？", en: "After which event did Jesus say “I am the bread of life”?" }
+  - q: { zh: "耶稣用五个饼、两条鱼喂饱了约五千人。第二天，众人坐船来找他。他说，他们为什么来（约 6:26）？", en: "Jesus fed about five thousand people with five loaves and two fish. The next day the people came by boat to look for him. Why did he say they had come (John 6:26)?" }
+    section: 1
     options:
-      - { zh: "在最后的晚餐上", en: "At the Last Supper" }
-      - { zh: "喂饱五千人以后", en: "After feeding the five thousand" }
-      - { zh: "在迦拿的婚宴以后", en: "After the wedding at Cana" }
+      - { zh: "因为他们看懂了那个神迹", en: "Because they had understood the sign" }
+      - { zh: "因为他们吃了饼，吃饱了", en: "Because they had eaten and were filled" }
+      - { zh: "因为他们想请他医治病人", en: "Because they wanted him to heal the sick" }
     answer: 1
-    explain: { zh: "见约翰福音 6 章。耶稣喂饱众人以后，第二天在迦百农讲到生命的粮（约 6:24-35）。", en: "See John 6. After feeding the crowd, Jesus spoke the next day in Capernaum about the bread of life (John 6:24-35)." }
-  - q: { zh: "约翰说他写这本福音书的目的是什么？", en: "What purpose does John give for writing his Gospel?" }
+    explain: { zh: "耶稣说，他们来找他，是因为吃饼得饱，并不是因为见了神迹（约 6:26）。他接着请他们寻求存到永生的食物（约 6:27）。", en: "Jesus said that they came because they had eaten the loaves and were filled, and not because they had seen signs (John 6:26). He then asked them to seek the food that remains to eternal life (John 6:27)." }
+  - q: { zh: "马大的兄弟拉撒路死了，已经葬了四天。马大对耶稣说，她知道兄弟在末日必复活。耶稣怎样回答她（约 11:25）？", en: "Martha's brother Lazarus had died and had been in the tomb four days. Martha told Jesus she knew that her brother would rise at the last day. How did Jesus answer her (John 11:25)?" }
+    section: 3
     options:
-      - { zh: "为耶稣受审留下一份完整的法庭记录", en: "To leave a complete court record of Jesus' trial" }
-      - { zh: "叫人信耶稣是基督，因他的名得生命", en: "That people may believe Jesus is the Christ and have life in his name" }
-      - { zh: "补充其他三卷福音书没写的神迹", en: "To add miracles the other three Gospels left out" }
-    answer: 1
-    explain: { zh: "见约翰福音 20:30-31。约翰也说耶稣行的神迹很多，“没有记在这书上”。", en: "See John 20:30-31. John also says Jesus did many other signs “which are not written in this book.”" }
-  - q: { zh: "耶稣说“我是葡萄树，你们是枝子”，离了他会怎样？", en: "Jesus said, I am the vine; you are the branches. What happens apart from him?" }
-    options:
-      - { zh: "就不能做什么", en: "We can do nothing" }
-      - { zh: "就做得更好", en: "We do better" }
-      - { zh: "就更加自由", en: "We are freer" }
+      - { zh: "他说：复活在我，生命也在我", en: "He said that he is the resurrection and the life" }
+      - { zh: "他说：末日的事，谁也不知道", en: "He said that no one knows about the last day" }
+      - { zh: "他说：你不要哭，要忘记背后", en: "He told her not to weep and to forget the past" }
     answer: 0
-    explain: { zh: "耶稣说：“我是葡萄树，你们是枝子。常在我里面的，我也常在他里面，这人就多结果子；因为离了我，你们就不能做什么”（约 15:5）。", en: "Jesus said, I am the vine; you are the branches. Whoever abides in me and I in him bears much fruit, for apart from me you can do nothing (John 15:5)." }
+    explain: { zh: "耶稣说：“复活在我，生命也在我”（约 11:25）。马大说的是末日的事，耶稣说的是他自己。他又问她信不信这话（约 11:26）。", en: "Jesus said, “I am the resurrection and the life” (John 11:25). Martha spoke of the last day, and Jesus spoke of himself. Then he asked her whether she believed this (John 11:26)." }
+  - type: match
+    q: { zh: "在约翰福音里，耶稣对谁说了哪一句话？", en: "In John's Gospel, whom did Jesus tell what?" }
+    section: 4
+    pairs:
+      - { left: { zh: "吃过饼又来找他的众人", en: "The people who ate and came back" }, right: { zh: "我就是生命的粮", en: "I am the bread of life" } }
+      - { left: { zh: "兄弟死了的马大", en: "Martha, whose brother had died" }, right: { zh: "复活在我，生命也在我", en: "I am the resurrection and the life" } }
+      - { left: { zh: "不知道他往哪里去的多马", en: "Thomas, who did not know where he was going" }, right: { zh: "我就是道路、真理、生命", en: "I am the way, the truth, and the life" } }
+    explain: { zh: "见约翰福音 6:35、11:25 和 14:5-6。耶稣说这些话，都是在回答来到他面前的人。", en: "See John 6:35, 11:25 and 14:5-6. Each time Jesus was answering someone who had come to him with a need or a question." }
+  - q: { zh: "耶稣被捕的那个晚上，对门徒讲了葡萄树和枝子。他说，以后不再称他们为仆人。他称他们为什么（约 15:15）？", en: "On the night of his arrest, Jesus spoke to his disciples of the vine and the branches. He said that he would no longer call them servants. What did he call them (John 15:15)?" }
+    section: 5
+    options:
+      - { zh: "朋友", en: "Friends" }
+      - { zh: "客人", en: "Guests" }
+      - { zh: "兵丁", en: "Soldiers" }
+    answer: 0
+    explain: { zh: "仆人不知道主人所做的事。耶稣说，他从父听见的，已经都告诉他们了，所以称他们为朋友（约 15:15）。", en: "A servant does not know what his master does. Jesus said that he had told them everything he heard from his Father, and so he called them friends (John 15:15)." }
 sources:
   - label: { zh: "IVP 新约注释：约翰福音 8:31–59（Bible Gateway）", en: "IVP New Testament Commentary, John 8:31–59 (Bible Gateway)" }
     url: "https://www.biblegateway.com/resources/ivp-nt/Jesus-Clearly-Reveals-Both"
     kind: reference
-    supports: { zh: "8:58 的“我是”是明确用了神的名号，呼应以赛亚书的用法；对方要拿石头打他，罪名大概是僭妄", en: "In 8:58 Jesus uses the divine “I am” unambiguously, echoing Isaiah; his hearers try to stone him, likely for blasphemy" }
-  - label: { zh: "“我是”（圣经用语）（维基百科）", en: "I am (biblical term) (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/I_am_(biblical_term)"
+    supports: { zh: "约翰福音 8:58 的“我是”用了神向摩西显明的名", en: "In John 8:58 Jesus uses the divine “I am,” the name of God revealed to Moses" }
 ---
 
-## 七个画面 | Seven pictures
+## 第二天又来的人 | The people who came back
 
-约翰福音记载耶稣七次用“我是”加上一个画面来介绍自己。这些画面大多是当时的人常见的东西：饼、灯光、羊圈的门、牧羊人、葡萄树。约翰说他写这本书，是“要叫你们信耶稣是基督，是神的儿子，并且叫你们信了他，就可以因他的名得生命”（约 20:31）。<br>
-John's Gospel records seven times that Jesus introduced himself with “I am” plus a picture. Most of the pictures were things people of the time often saw: bread, light, a sheepfold door, a shepherd, a vine. John says he wrote “that you may believe that Jesus is the Christ, the Son of God, and that believing you may have life in his name” (John 20:31).
+约翰福音是圣经里讲耶稣生平的四卷书之一。约翰写这卷书，是要人信耶稣是基督，是神的儿子，因他得生命（约 20:31）。“基督”的意思是受膏者，就是神所立的王（诗 2:2、6）。<br>
+The Gospel of John is one of the four books of the Bible that tell of the life of Jesus. John wrote it so that people may believe that Jesus is the Christ, the Son of God, and have life in him (John 20:31). “Christ” means the anointed one, the king whom God has set up (Psalm 2:2, 6).
 
-## 生命的粮 | The bread of life
+在这卷书里，耶稣有七次说“我是……”，再用一个画面讲他自己。头一次是在一顿饭以后。他用五个饼、两条鱼喂饱了约五千人（约 6:9-11）。第二天，众人坐船来找他（约 6:24）。<br>
+Seven times in this book Jesus says “I am ...” and uses a picture to speak of himself. The first time came after a meal. He fed about five thousand people with five loaves and two fish (John 6:9-11). The next day the people came by boat to look for him (John 6:24).
 
-耶稣用五个饼两条鱼喂饱了五千人（约 6:1-14）。第二天，人又来找他，他说：“我就是生命的粮。到我这里来的，必定不饿；信我的，永远不渴”（约 6:35）。前一天的饼只能吃饱一顿，耶稣说他自己能满足人心里更深的饥渴。<br>
-Jesus fed five thousand people with five loaves and two fish (John 6:1-14). The next day, when people came looking for him, he said, “I am the bread of life. Whoever comes to me will not be hungry, and whoever believes in me will never be thirsty” (John 6:35). The bread of the day before satisfied for one meal; Jesus said that he himself satisfies the hunger of the heart.
+## 粮和光 | Bread and light
 
-## 世界的光 | The light of the world
+众人找到了耶稣。他请他们寻求存到永生的食物（约 6:27）。他说：“我就是生命的粮。到我这里来的，必定不饿；信我的，永远不渴”（约 6:35）。<br>
+The people found Jesus. He asked them to seek the food that remains to eternal life (John 6:27). He said, “I am the bread of life. Whoever comes to me will not be hungry, and whoever believes in me will never be thirsty” (John 6:35).
 
-“我是世界的光。跟从我的，就不在黑暗里走，必要得着生命的光”（约 8:12）。接下来，耶稣医治了一个生来瞎眼的人，又说：“我在世上的时候，是世上的光”（约 9:5）。<br>
-“I am the light of the world. He who follows me will not walk in the darkness, but will have the light of life” (John 8:12). Shortly afterwards Jesus healed a man born blind, saying, “While I am in the world, I am the light of the world” (John 9:5).
+后来他在耶路撒冷的圣殿里教训人（约 8:20）。他说：“我是世界的光。跟从我的，就不在黑暗里走”（约 8:12）。这里的光是比方，说的不是人的视力。<br>
+Later he was teaching in the temple in Jerusalem (John 8:20). He said, “I am the light of the world. He who follows me will not walk in the darkness” (John 8:12). Light is a picture here. It says nothing about a person's eyesight.
 
-## 羊的门和好牧人 | The door and the good shepherd
+## 门和牧人 | The door and the shepherd
 
-“我就是门；凡从我进来的，必然得救，并且出入得草吃”（约 10:9）。“我来了，是要叫羊得生命，并且得的更丰盛”（约 10:10）。“我是好牧人；好牧人为羊舍命”（约 10:11）。门保护羊，牧人认识自己的羊，甚至愿意为羊舍命。<br>
-“I am the door. If anyone enters in by me, he will be saved, and will go in and go out, and will find pasture” (John 10:9). “I came that they may have life, and may have it abundantly” (John 10:10). “I am the good shepherd. The good shepherd lays down his life for the sheep” (John 10:11). A door protects the sheep; a shepherd knows his own sheep and will even lay down his life for them.
+耶稣又讲到羊和羊圈。他说：“我就是门；凡从我进来的，必然得救”（约 10:9）。<br>
+Jesus also spoke of sheep and a sheepfold. He said, “I am the door. If anyone enters in by me, he will be saved” (John 10:9).
 
-## 复活和生命 | The resurrection and the life
+他又说：“我是好牧人；好牧人为羊舍命”（约 10:11）。雇来的人看见狼，就撇下羊逃走（约 10:12）。好牧人认识自己的羊（约 10:14）。耶稣说，没有人夺他的命去，是他自己舍的，他也要取回来（约 10:18）。<br>
+He also said, “I am the good shepherd. The good shepherd lays down his life for the sheep” (John 10:11). A hired man sees the wolf, leaves the sheep and runs away (John 10:12). The good shepherd knows his own sheep (John 10:14). Jesus said that no one takes his life from him. He lays it down himself, and he will take it again (John 10:18).
 
-拉撒路死了四天，耶稣对他的姐姐马大说：“复活在我，生命也在我。信我的人虽然死了，也必复活；凡活着信我的人必永远不死。你信这话吗？”（约 11:25-26）。然后他叫拉撒路从坟墓里出来（约 11:43-44）。<br>
-When Lazarus had been dead four days, Jesus told his sister Martha, “I am the resurrection and the life. He who believes in me will still live, even if he dies. Whoever lives and believes in me will never die. Do you believe this?” (John 11:25-26). Then he called Lazarus out of the tomb (John 11:43-44).
+## 回答马大和多马 | Answers to Martha and Thomas
 
-## 道路、真理、生命 | The way, the truth, and the life
+耶稣到了马大的村子，她的兄弟拉撒路已经死了。耶稣对她说：“复活在我，生命也在我。信我的人虽然死了，也必复活”（约 11:25）。<br>
+When Jesus came to Martha's village, her brother Lazarus was already dead. Jesus told her, “I am the resurrection and the life. He who believes in me will still live, even if he dies” (John 11:25).
 
-最后的晚餐上，门徒多马说他们不知道耶稣要往哪里去。耶稣说：“我就是道路、真理、生命；若不借着我，没有人能到父那里去”（约 14:6）。“所有宗教不都差不多吗？”一课讨论这句话引起的问题。<br>
-At the Last Supper, the disciple Thomas said they did not know where Jesus was going. Jesus said, “I am the way, the truth, and the life. No one comes to the Father, except through me” (John 14:6). The lesson on whether all religions are the same discusses the questions this saying raises.
+后来，在被捕的那个晚上，耶稣告诉门徒，他要去为他们预备地方（约 14:2）。门徒多马说，他们不知道他往哪里去，怎么知道那条路呢（约 14:5）？耶稣说：“我就是道路、真理、生命；若不借着我，没有人能到父那里去”（约 14:6）。<br>
+Later, on the night of his arrest, Jesus told his disciples that he was going to prepare a place for them (John 14:2). The disciple Thomas said that they did not know where he was going, so how could they know the way (John 14:5)? Jesus said, “I am the way, the truth, and the life. No one comes to the Father, except through me” (John 14:6).
 
-## 真葡萄树 | The true vine
+## 葡萄树和枝子 | The vine and the branches
 
-“我是葡萄树，你们是枝子。常在我里面的，我也常在他里面，这人就多结果子；因为离了我，你们就不能做什么”（约 15:5）。枝子靠着葡萄树才活得下去，也才结得出果子。<br>
-“I am the vine. You are the branches. He who remains in me and I in him bears much fruit, for apart from me you can do nothing” (John 15:5). A branch lives and bears fruit only by staying joined to the vine.
+同一个晚上，耶稣对门徒说：“我是葡萄树，你们是枝子”（约 15:5）。枝子要连着葡萄树，才能结果子（约 15:4）。他要门徒彼此相爱，像他爱他们一样（约 15:12）。<br>
+That same night Jesus told his disciples, “I am the vine. You are the branches” (John 15:5). A branch must stay joined to the vine to bear fruit (John 15:4). He told them to love one another as he had loved them (John 15:12).
 
-## “还没有亚伯拉罕就有了我” | “Before Abraham came into existence, I AM”
-
-除了这七句，耶稣还说过：“我实实在在地告诉你们，还没有亚伯拉罕就有了我。”听的人“于是他们拿石头要打他”（约 8:58-59）。神在燃烧的荆棘中对摩西说：“我是自有永有的”（出 3:14）。很多读者把耶稣的“我是”和神在出埃及记里启示的名字连在一起读。<br>
-Besides these seven, Jesus also said, “Most certainly, I tell you, before Abraham came into existence, I AM.” His hearers “took up stones to throw at him” (John 8:58-59). From the burning bush God told Moses, “I AM WHO I AM” (Exodus 3:14). Many readers link Jesus' “I am” with the name God revealed in Exodus.
-
-“耶稣是谁”一课讨论这个问题，“扎根成长”路径里的约翰福音导读讲到约翰福音的结构。<br>
-The lesson “Who is Jesus?” discusses this question, and the guide to John's Gospel in the Going deeper path covers the book's structure.
+约翰还记了一句没有画面的“我是”。耶稣说：“还没有亚伯拉罕就有了我”（约 8:58）。原文的结尾是“我是”。亚伯拉罕是以色列人古时的祖宗。神曾经对摩西说：“我是自有永有的”（出 3:14）。许多基督徒认为，耶稣在这里用了神的名。<br>
+John also records an “I am” without a picture. Jesus said, “before Abraham came into existence, I AM” (John 8:58). Abraham was the forefather of Israel long ago. God had once told Moses, “I AM WHO I AM” (Exodus 3:14). Many Christians hold that Jesus used the name of God here.

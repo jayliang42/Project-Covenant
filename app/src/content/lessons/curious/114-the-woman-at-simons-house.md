@@ -3,110 +3,108 @@ title:
   zh: "法利赛人家里的女人：赦免多的，爱也多"
   en: "The woman in the Pharisee's house: forgiven much, she loved much"
 summary:
-  zh: "在法利赛人家里，一个被看作罪人的女人用眼泪洗耶稣的脚。耶稣用两人欠债的比喻说明：被赦免多的，爱也多。"
-  en: "In a Pharisee's house a woman known as a sinner washes Jesus' feet with her tears. Through a parable of two debtors Jesus shows that those forgiven much love much."
+  zh: "耶稣在法利赛人西门家里吃饭。一个被人看作罪人的女人进来，在他脚边哭。主人和耶稣对她的看法很不一样。"
+  en: "Jesus is at dinner in the house of Simon, a Pharisee. A woman known as a sinner comes in and weeps at his feet. The host and Jesus see her quite differently."
 unit: jesus-people
 order: 7
 minutes: 6
 status: published
 review: checked
 art: well-cup
+steps: true
+scripture:
+  - ref: 路加福音 7:36-37
+    refEn: Luke 7:36-37
+    text:
+      zh: "有一个法利赛人请耶稣和他吃饭；耶稣就到法利赛人家里去坐席。那城里有一个女人，是个罪人，知道耶稣在法利赛人家里坐席，就拿着盛香膏的玉瓶，"
+      en: "One of the Pharisees invited him to eat with him. He entered into the Pharisee’s house, and sat at the table. Behold, a woman in the city who was a sinner, when she knew that he was reclining in the Pharisee’s house, brought an alabaster jar of ointment."
+reflect:
+  - { zh: "你比较像故事里的西门，还是像那个女人？为什么？", en: "Are you more like Simon in the story, or like the woman? Why?" }
+  - { zh: "耶稣问西门：“你看见这女人吗？”你身边有没有一个人，大家只记得他做错的事？", en: "Jesus asked Simon, “Do you see this woman?” Is there someone near you whom people remember only for what they did wrong?" }
+check:
+  - q: { zh: "在法利赛人西门家里，一个女人用眼泪湿了耶稣的脚，用头发擦干。西门看见了，心里怎样想（路 7:39）？", en: "In the house of Simon the Pharisee, a woman wet Jesus' feet with her tears and wiped them with her hair. What did Simon think when he saw it (Luke 7:39)?" }
+    section: 1
+    options:
+      - { zh: "先知应该知道她是怎样的人", en: "A prophet would know what kind of woman she is" }
+      - { zh: "这个女人比我更会接待客人", en: "This woman welcomes a guest better than I do" }
+      - { zh: "应该请她坐下来一同吃饭", en: "She should be asked to sit down and eat with us" }
+    answer: 0
+    explain: { zh: "西门心里说，耶稣若是先知，必知道摸他的是个罪人（路 7:39）。他没有说出口，耶稣却回答了他（路 7:40）。", en: "Simon said to himself that if Jesus were a prophet, he would know that the woman touching him was a sinner (Luke 7:39). He did not say it aloud, yet Jesus answered him (Luke 7:40)." }
+  - q: { zh: "法利赛人西门请耶稣吃饭，一个女人进来在耶稣脚边哭。耶稣说，女人做的哪一件事，是西门没有为他预备的（路 7:44）？", en: "Simon the Pharisee invited Jesus to dinner, and a woman came in and wept at Jesus' feet. What did Jesus say she had done that Simon had not provided for (Luke 7:44)?" }
+    section: 2
+    options:
+      - { zh: "为他唱诗", en: "She sang for him" }
+      - { zh: "洗他的脚", en: "She washed his feet" }
+      - { zh: "为他倒酒", en: "She poured his wine" }
+    answer: 1
+    explain: { zh: "耶稣对西门说：“你没有给我水洗脚；但这女人用眼泪湿了我的脚”（路 7:44）。他接着又说到亲嘴和抹油（路 7:45-46）。", en: "Jesus told Simon, “you gave me no water for my feet, but she has wet my feet with her tears” (Luke 7:44). He went on to speak of a kiss and of oil (Luke 7:45-46)." }
+  - type: order
+    q: { zh: "耶稣在法利赛人西门家里吃饭。把这些事按路加福音 7 章的先后排好。", en: "Jesus was at dinner in the house of Simon the Pharisee. Put these events in the order of Luke 7." }
+    section: 4
+    items:
+      - { zh: "女人在耶稣脚边哭", en: "The woman weeps at Jesus' feet" }
+      - { zh: "西门心里说她是个罪人", en: "Simon says to himself that she is a sinner" }
+      - { zh: "耶稣讲两个欠债的人", en: "Jesus tells of two debtors" }
+      - { zh: "耶稣问西门：你看见这女人吗", en: "Jesus asks Simon, “Do you see this woman?”" }
+      - { zh: "耶稣叫女人平安回去", en: "Jesus tells the woman to go in peace" }
+    explain: { zh: "见路加福音 7:38、7:39、7:41-42、7:44 和 7:50。耶稣先对西门说话，然后才对女人说话。", en: "See Luke 7:38, 7:39, 7:41-42, 7:44 and 7:50. Jesus spoke first to Simon and then to the woman." }
+  - q: { zh: "在法利赛人西门家里用眼泪湿了耶稣的脚的女人，路加告诉我们她的什么事（路 7:37-38）？", en: "What does Luke tell us about the woman who wet Jesus' feet with her tears in the house of Simon the Pharisee (Luke 7:37-38)?" }
+    section: 4
+    options:
+      - { zh: "她就是抹大拉的马利亚", en: "She was Mary Magdalene" }
+      - { zh: "她从前靠卖身过日子", en: "She had lived by selling her body" }
+      - { zh: "她带来一瓶香膏", en: "She brought a jar of ointment" }
+    answer: 2
+    explain: { zh: "路加说，她是那城里的人，被称为罪人，带着盛香膏的玉瓶来（路 7:37）。她的名字和她犯过什么罪，路加都没有写。", en: "Luke says that she lived in that city, was called a sinner, and brought an alabaster jar of ointment (Luke 7:37). He gives neither her name nor what her sins were." }
 sources:
   - label: { zh: "《抹大拉的马利亚，使徒的使徒》（梵蒂冈新闻公报，2016 年）", en: "“Mary Magdalene, apostle of the apostles” (Vatican press bulletin, 2016)" }
     url: "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2016/06/10/160610c.html"
     kind: reference
-    supports: { zh: "西方传统把这几位女子当成同一个人，在格列高利一世以后尤其如此；这种看法影响了西方的著作、艺术和礼仪", en: "Western tradition, especially after Gregory the Great, took these women as one person, and this influenced Western writers, art and liturgy" }
-  - label: { zh: "“抹大拉的马利亚”（《天主教百科全书》，New Advent）", en: "“St. Mary Magdalen” (Catholic Encyclopedia, New Advent)" }
-    url: "https://www.newadvent.org/cathen/09761a.htm"
-    kind: reference
-    supports: { zh: "希腊教父总体上把她们看作三个人", en: "The Greek Fathers, as a whole, distinguish three persons" }
-  - label: { zh: "抹大拉的马利亚（History.com）", en: "Mary Magdalene (History.com)" }
-    url: "https://www.history.com/articles/mary-magdalene-jesus-wife-prostitute-saint"
-    kind: reference
-    supports: { zh: "591 年，格列高利一世在讲道里把这三位女子当成同一个人", en: "In a sermon in 591 Gregory I took the three women to be one person" }
-  - label: { zh: "抹大拉的马利亚（维基百科）", en: "Mary Magdalene (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Mary_Magdalene"
-    kind: reference
-    supports: { zh: "1969 年修订的罗马礼仪年历不再把她和另外两位女子当成同一个人", en: "The 1969 revision of the Roman calendar no longer identified her with the other two women" }
-scripture:
-  - ref: 路加福音 7:47-48
-    refEn: Luke 7:47-48
-    text:
-      zh: "所以我告诉你，她许多的罪都赦免了，因为她的爱多；但那赦免少的，他的爱就少。”于是对那女人说：“你的罪赦免了。”"
-      en: "Therefore I tell you, her sins, which are many, are forgiven, for she loved much. But one to whom little is forgiven, loves little.” He said to her, “Your sins are forgiven.”"
-  - ref: 路加福音 7:50
-    refEn: Luke 7:50
-    text:
-      zh: "耶稣对那女人说：“你的信救了你；平平安安回去吧！”"
-      en: "He said to the woman, “Your faith has saved you. Go in peace.”"
-reflect:
-  - { zh: "你比较像故事里的西门，还是像那个女人？为什么？", en: "Are you more like Simon in the story, or like the woman? Why?" }
-  - { zh: "想一想神赦免了你什么。这会怎样影响你对神、对别人的爱？", en: "Think about what God has forgiven you. How does that shape your love for God and for others?" }
-check:
-  - q: { zh: "耶稣讲的比喻里，两个欠债的人，哪一个会更爱债主？", en: "In Jesus' parable of two debtors, which one would love the lender more?" }
-    options:
-      - { zh: "多得恩免的那一个", en: "The one forgiven more" }
-      - { zh: "欠得少的那一个", en: "The one who owed less" }
-      - { zh: "两个一样", en: "Both equally" }
-    answer: 0
-    explain: { zh: "西门回答：“我想是那多得恩免的人。”耶稣说：“你断的不错。”", en: "Simon answered, “He, I suppose, to whom he forgave the most.” Jesus said, “You have judged correctly.”" }
-  - q: { zh: "路加福音有没有说这个女人就是抹大拉的马利亚？", en: "Does Luke say this woman was Mary Magdalene?" }
-    options:
-      - { zh: "没有，经文没有说出她的名字", en: "No; the text does not give her name" }
-      - { zh: "有，路加明说她就是抹大拉的马利亚", en: "Yes, Luke says plainly she was Mary Magdalene" }
-      - { zh: "有，她就是马大", en: "Yes, she was Martha" }
-    answer: 0
-    explain: { zh: "后来有人把她和抹大拉的马利亚当成同一个人，但圣经没有这样说。", en: "Later some identified her with Mary Magdalene, but Scripture does not say so." }
-  - q: { zh: "这个女人离开以前，耶稣对她说什么？", en: "Before the woman left, what did Jesus say to her?" }
-    options:
-      - { zh: "你的信救了你，平平安安回去", en: "Your faith has saved you; go in peace" }
-      - { zh: "你以后不要再进西门的家门", en: "Never come into Simon's house again" }
-      - { zh: "你要先去圣殿献祭再说", en: "Go and offer a sacrifice at the temple first" }
-    answer: 0
-    explain: { zh: "耶稣又对她说：“你的信救了你；平平安安回去吧！”（路 7:50）。这一课说，她进门的时候被人看作“罪人”，出门的时候带着耶稣给她的平安。", en: "Jesus said to her, Your faith has saved you; go in peace (Luke 7:50). The lesson says she came in seen as a sinner and left with the peace Jesus gave her." }
+    supports: { zh: "西方的基督教传统曾把在西门家里抹香膏的女人和抹大拉的马利亚看作同一个人", en: "Christian tradition in the West took the woman with the perfume in Simon's house to be the same person as Mary Magdalene" }
 ---
 
-## 一顿饭和一个不速之客 | A meal and an uninvited guest
+## 走进来的女人 | The woman who came in
 
-“有一个法利赛人请耶稣和他吃饭；耶稣就到法利赛人家里去坐席”（路 7:36）。这时，“那城里有一个女人，是个罪人”，她听说耶稣在那里，就拿着盛香膏的玉瓶进来，“站在耶稣背后，挨着他的脚哭，眼泪湿了耶稣的脚，就用自己的头发擦干，又用嘴连连亲他的脚，把香膏抹上”（路 7:37-38）。<br>
-“One of the Pharisees invited him to eat with him. He entered into the Pharisee’s house, and sat at the table” (Luke 7:36). Then “a woman in the city who was a sinner,” hearing that Jesus was there, came in with an alabaster jar of ointment. “Standing behind at his feet weeping, she began to wet his feet with her tears, and she wiped them with the hair of her head, kissed his feet, and anointed them with the ointment” (Luke 7:37-38).
+一个法利赛人请耶稣吃饭，耶稣就去了（路 7:36）。法利赛人是严格守律法的一派犹太人（徒 26:5）。这个人名叫西门（路 7:40）。<br>
+A Pharisee invited Jesus to eat with him, and Jesus went (Luke 7:36). The Pharisees were a group of Jews who kept the law strictly (Acts 26:5). This man's name was Simon (Luke 7:40).
 
-路加没有说她犯了什么罪，也没有说出她的名字。<br>
-Luke does not say what her sins were, and does not give her name.
+城里有一个女人，被人看作罪人。她听说耶稣在那里，就带着一瓶香膏来（路 7:37）。她站在耶稣背后哭，眼泪湿了他的脚。她用头发擦干，亲他的脚，又抹上香膏（路 7:38）。<br>
+In that city lived a woman who was known as a sinner. She heard that Jesus was there and brought a jar of ointment (Luke 7:37). She stood behind him weeping, and her tears wet his feet. She wiped them with her hair, kissed them, and anointed them with the ointment (Luke 7:38).
 
-## 主人心里的话 | What the host thought
-
-主人西门看见了，心里说：“这人若是先知，必知道摸他的是谁，是个怎样的女人；乃是个罪人”（路 7:39）。他没有说出口，耶稣却回应了他心里的话。<br>
-Simon, the host, saw it and said to himself, “This man, if he were a prophet, would have perceived who and what kind of woman this is who touches him, that she is a sinner” (Luke 7:39). He did not say it aloud, yet Jesus answered what was in his heart.
+路加没有写她的名字，也没有说她犯过什么罪。<br>
+Luke does not give her name, and he does not say what her sins were.
 
 ## 两个欠债的人 | Two debtors
 
-耶稣说：“一个债主有两个人欠他的债；一个欠五十两银子，一个欠五两银子；因为他们无力偿还，债主就开恩免了他们两个人的债。这两个人哪一个更爱他呢？”西门回答：“我想是那多得恩免的人。”耶稣说：“你断的不错”（路 7:41-43）。<br>
-Jesus said, “A certain lender had two debtors. The one owed five hundred denarii, and the other fifty. When they couldn’t pay, he forgave them both. Which of them therefore will love him most?” Simon answered, “He, I suppose, to whom he forgave the most.” Jesus said, “You have judged correctly” (Luke 7:41-43).
+西门心里不以为然。耶稣说：“西门！我有句话要对你说”（路 7:40）。<br>
+In his heart Simon did not approve. Jesus said to him, “Simon, I have something to tell you” (Luke 7:40).
 
-两个人都还不起。欠得多的和欠得少的，都需要债主开恩。<br>
-Neither could pay. The one who owed much and the one who owed little both needed the lender's mercy.
+耶稣讲了两个人，他们欠同一个债主的钱。一个欠的是另一个的十倍。两个人都还不起，债主就把两个人的债都免了。耶稣问，哪一个会更爱他（路 7:41-42）？<br>
+Jesus told of two people who owed money to the same lender. One owed ten times as much as the other. Neither could pay, and the lender forgave them both. Jesus asked which of them would love him more (Luke 7:41-42).
+
+西门说，他想是得免多的那一个。耶稣说他答得对（路 7:43）。<br>
+Simon said that he supposed it was the one who was forgiven more. Jesus said that he had judged correctly (Luke 7:43).
 
 ## “你看见这女人吗？” | “Do you see this woman?”
 
-耶稣转过来向着那女人，对西门说：“你看见这女人吗？”（路 7:44）。西门只看见“一个罪人”。耶稣把她做的和西门没有做的一一对比：西门没有给他水洗脚，没有与他亲嘴，没有用油抹他的头；这女人却用眼泪洗他的脚，不住地亲他的脚，用香膏抹他的脚（路 7:44-46）。<br>
-Jesus turned toward the woman and said to Simon, “Do you see this woman?” (Luke 7:44). Simon saw only “a sinner.” Jesus set what she had done beside what Simon had left undone: Simon gave him no water for his feet, no kiss, and no oil for his head, while the woman washed his feet with her tears, kept kissing his feet, and anointed them with ointment (Luke 7:44-46).
+耶稣转过来向着那女人，对西门说：“你看见这女人吗？”（路 7:44）。西门没有给他水洗脚，没有与他亲嘴，也没有用油抹他的头。这个女人用眼泪湿了他的脚，不住地亲他的脚，又用香膏抹他的脚（路 7:44-46）。<br>
+Jesus turned to the woman and said to Simon, “Do you see this woman?” (Luke 7:44). Simon had given him no water for his feet, no kiss, and no oil for his head. The woman had wet his feet with her tears, had not stopped kissing them, and had anointed them with ointment (Luke 7:44-46).
 
-然后耶稣说：“所以我告诉你，她许多的罪都赦免了，因为她的爱多；但那赦免少的，他的爱就少”（路 7:47）。按照前面的比喻，她的爱是她得了赦免的结果，就像多得恩免的人更爱债主。<br>
-Then Jesus said, “Therefore I tell you, her sins, which are many, are forgiven, for she loved much. But one to whom little is forgiven, loves little” (Luke 7:47). In light of the parable just told, her love is the fruit of her forgiveness, just as the debtor forgiven more loves the lender more.
+耶稣说，她许多的罪都赦免了，因为她的爱多（路 7:47）。从两个欠债的人来看，她爱得多，是因为她得的赦免多。<br>
+Jesus said that her many sins were forgiven, for she loved much (Luke 7:47). Read with the story of the two debtors, she loved much because she had been forgiven much.
 
-## “你的信救了你” | “Your faith has saved you”
+## 平安回去 | Go in peace
 
-耶稣对她说：“你的罪赦免了。”同席的人心里说：“这是什么人，竟赦免人的罪呢？”（路 7:48-49）。耶稣又对她说：“你的信救了你；平平安安回去吧！”（路 7:50）。<br>
-Jesus said to her, “Your sins are forgiven.” Those at the table said to themselves, “Who is this who even forgives sins?” (Luke 7:48-49). And he said to the woman, “Your faith has saved you. Go in peace” (Luke 7:50).
+耶稣对那女人说：“你的罪赦免了”（路 7:48）。同席的人心里问，这是什么人，竟赦免人的罪（路 7:49）？<br>
+Jesus said to the woman, “Your sins are forgiven” (Luke 7:48). The others at the table asked themselves who this was, who even forgives sins (Luke 7:49).
 
-她进门的时候被人看作“罪人”，出门的时候带着耶稣给她的平安。<br>
-She came in known as “a sinner,” and went out with the peace Jesus gave her.
+耶稣又对她说：“你的信救了你；平平安安回去吧！”（路 7:50）。<br>
+Then he told her, “Your faith has saved you. Go in peace” (Luke 7:50).
 
-## 她是谁？ | Who was she?
+## 她是谁 | Who she was
 
-很多人以为这个女人就是抹大拉的马利亚，路加却没有这样说。591 年，教宗格列高利一世在一篇讲道里，把路加福音 7 章这位女人、抹大拉的马利亚和伯大尼的马利亚当成同一个人。在他以后，这种看法对西方教会影响很大。讲希腊语的早期教会作者大多把她们看作三个人。1969 年，天主教修订礼仪年历，不再把她们当成同一个人。路加在下一章才第一次提到抹大拉的马利亚（路 8:2）。<br>
-Many assume this woman was Mary Magdalene, but Luke does not say so. In a sermon in 591, Pope Gregory I took the woman of Luke 7, Mary Magdalene, and Mary of Bethany to be one person. After him this view had a wide influence in the Western church. Most of the early Greek church writers treated them as three different women. In 1969 the Catholic Church revised its calendar and no longer treated them as one person. Luke first mentions Mary Magdalene in the next chapter (Luke 8:2).
+后来有许多人说，在西门家里哭的女人就是抹大拉的马利亚。西方的教会曾经长期这样看。路加没有这样说。他到下一章才提到抹大拉的马利亚，也没有把两个人连起来（路 8:2）。<br>
+Later many people said that the woman who wept in Simon's house was Mary Magdalene. The church in the West long held this view. Luke does not say so. He mentions Mary Magdalene only in the next chapter, and he does not link the two (Luke 8:2).
 
-“跟随耶稣的妇女：从加利利到空坟墓”一课讲抹大拉的马利亚和其他跟随耶稣的妇女，“葡萄园的工人和不饶恕人的仆人：两个讲恩典的比喻”一课讲另一个关于欠债和饶恕的比喻，“羞耻感：神怎样遮盖和医治”一课讲神怎样对待人的羞耻。<br>
-The lesson on the women who followed Jesus tells of Mary Magdalene and others, the lesson on two parables of grace tells another parable about debt and forgiveness, and the lesson on shame discusses how God deals with human shame.
+人常常猜这个女人犯过什么罪。路加记下的是她来到耶稣面前，以及耶稣对她说的话。<br>
+People have often guessed what this woman's sins were. What Luke records is that she came to Jesus, and what Jesus said to her.
