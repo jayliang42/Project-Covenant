@@ -7,6 +7,13 @@ export function stopBefore(current: number, leftOut: ReadonlySet<number>): numbe
   return i;
 }
 
+/** The stop that “Go on” opens. It passes over a stop that the reader has left out, too. */
+export function stopAfter(current: number, leftOut: ReadonlySet<number>): number {
+  let i = current + 1;
+  while (leftOut.has(i)) i += 1;
+  return i;
+}
+
 export type Box = { x: number; y: number; w: number; h: number };
 export type Spot = { x: number; y: number; r: number };
 

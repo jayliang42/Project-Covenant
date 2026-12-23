@@ -1,7 +1,7 @@
 // Steps between the stops of a scene, and the names in the view from above.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { covers, spread, stopBefore } from '../src/scripts/scene-steps.ts';
+import { covers, spread, stopAfter, stopBefore } from '../src/scripts/scene-steps.ts';
 
 test('back passes over a stop that the reader has left out', () => {
   assert.equal(stopBefore(6, new Set([5])), 4);
@@ -9,6 +9,13 @@ test('back passes over a stop that the reader has left out', () => {
   assert.equal(stopBefore(5, new Set([5])), 4);
   assert.equal(stopBefore(1, new Set([0])), -1);
   assert.equal(stopBefore(0, new Set()), -1);
+});
+
+test('go on passes over a stop that the reader has left out', () => {
+  assert.equal(stopAfter(4, new Set([5])), 6);
+  assert.equal(stopAfter(4, new Set()), 5);
+  assert.equal(stopAfter(5, new Set([5])), 6);
+  assert.equal(stopAfter(3, new Set([4, 5])), 6);
 });
 
 test('names that are clear stay where they are', () => {

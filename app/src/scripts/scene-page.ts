@@ -1,6 +1,6 @@
 // The page around a walk-through scene: stops, quiz, text version. The 3D itself is in ./scenes/.
 import type { SceneOptions } from './scenes/tabernacle.js';
-import { spread, stopBefore } from './scene-steps';
+import { spread, stopAfter, stopBefore } from './scene-steps';
 
 /** What every engine gives the page; each engine has its own stop names. Some scenes have a slider at some stops. */
 type SceneController = Omit<import('./scenes/tabernacle.js').SceneController, 'project'> & { project(name: string): { x: number; y: number; visible: boolean; r?: number }; setDial?(value: number): void };
@@ -27,6 +27,8 @@ let above = false;
 /** Stops that the reader passed with the button of a note, and notes that have been on the screen. */
 const leftOut = new Set<number>();
 const seen = new Set<number>();
+/** Until when “Go on” waits, because a note has just come on the screen. */
+let pause = 0;
 
 for (const ask of all<HTMLElement>('.ask')) {
   const right = Number(ask.dataset.answer);
@@ -97,24 +99,34 @@ function go(to: number) {
   else move();
 }
 
-/** The note at the end of the open card, when it has not been on the screen yet. */
+/** The note at the end of the open card, as long as its button has not been on the screen. */
 function unseenNote() {
   const note = all('.care-next').find((n) => !n.hidden);
   if (!note || seen.has(current)) return;
   const box = $('.stops').getBoundingClientRect();
-  const at = note.getBoundingClientRect();
-  if (at.top > box.bottom - Math.min(at.height, box.height) * 0.7) return note;
+  const button = (note.querySelector('.skip') ?? note).getBoundingClientRect();
+  if (button.top < box.top - 1 || button.bottom > box.bottom + 1) return note;
   seen.add(current);
 }
 
-/** Goes to the next stop. When a note stands before it, the first press shows the note and the second goes on. */
+/**
+ * Goes to the next stop. When a note stands before it, a press shows the note first, from its beginning,
+ * and on a low screen the next press shows the button that leaves the stop out. Only then it goes on.
+ */
 function forward() {
+  if (performance.now() < pause) return; // the second half of a double tap
   const note = unseenNote();
-  if (!note) return go(current + 1);
-  seen.add(current);
+  if (!note) return go(stopAfter(current, leftOut));
   const list = $('.stops');
-  list.scrollTo({ top: list.scrollTop + note.getBoundingClientRect().top - list.getBoundingClientRect().top - 10, behavior: calm ? 'auto' : 'smooth' });
+  const box = list.getBoundingClientRect();
+  const at = note.getBoundingClientRect();
+  const button = (note.querySelector('.skip') ?? note).getBoundingClientRect();
+  const begun = at.top < box.top + Math.min(40, box.height * 0.3);
+  const top = Math.min(list.scrollHeight - list.clientHeight, list.scrollTop + (begun ? button.bottom - box.bottom + 10 : at.top - box.top - 10));
+  if (Math.abs(top - list.scrollTop) < 2) seen.add(current); // it cannot come nearer
+  list.scrollTo({ top, behavior: calm ? 'auto' : 'smooth' });
   note.focus({ preventScroll: true });
+  pause = performance.now() + 700;
 }
 const back = () => go(stopBefore(current, leftOut));
 /** Leaves out the stop with the note, and goes on to the one after it. */

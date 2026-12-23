@@ -397,7 +397,7 @@ const atRiver = () => {
   const c = RIVER_AT(8.4, 0), at = (f, r, pose, look, o = {}) => { const [x, z] = RIVER_AT(f, r); return P(pose, look, x, z, o.to ?? c, o); }, purple = '#7d2f5e';
   const l = [at(9.3, 1.9, 'sitTalk', 'man', { ...PAUL, twist: 0, nod: 0 }), at(10.2, 0.75, 'sit', 'man', { ...SILAS, twist: 0.1 }), at(8.0, 3.0, 'hug', 'plain', { robe: '#7a7c50', hair: '#2b1f18' }),
     at(9.0, -1.75, 'side', 'woman', { robe: '#e6dac2', cloak: purple, twist: 0, nod: 0.1, to: RIVER_AT(9.3, 1.9) }), at(7.4, -2.5, 'sit', 'woman', { robe: '#4a6580', cloak: '#dccdaa', to: RIVER_AT(9.2, 1.4) }), at(10.4, -0.7, 'hug', 'woman', { robe: '#a24a34', cloak: '#d8b98a' }), at(10.6, -2.5, 'side', 'maid', { robe: '#5d7a68', hair: '#2b1f18', to: RIVER_AT(9.2, 1.4) }), at(9.6, -3.9, 'sit', 'woman', { robe: '#c58b3c', cloak: '#6f828a', to: RIVER_AT(9.2, 1.4) }), at(8.9, -2.75, 'sit', 'child', { robe: '#dccdaa', to: RIVER_AT(9.2, 1.4), s: 0.7 }),
-    at(12.0, 1.5, 'arms', 'woman', { robe: '#94795a', cloak: '#b06e62' }), at(12.4, 0.65, 'hold', 'maid', { robe: '#d8b98a' })];
+    at(12.0, 1.5, 'arms', 'woman', { robe: '#94795a', cloak: '#b06e62' }), at(12.4, 0.65, 'hold', 'woman', { robe: '#d8b98a', cloak: '#6f828a' })];
   return l.map((p) => ({ ...p, y: onLand(p.x, p.z) - 0.02 }));
 };
 function riverPlace(g, M, r, clock) {

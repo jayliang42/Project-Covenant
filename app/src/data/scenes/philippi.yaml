@@ -150,7 +150,7 @@ stations:
   verses: [Acts 16:33, Acts 16:34]
   about: { zh: "当夜，禁卒洗了两个人的伤，他和属乎他的人都受了洗。然后他领他们上自己家里去，给他们摆上饭。从院子往上走：水盆放在哪里，饭又摆在哪里？", en: "That same night the jailer washed the wounds of the two men, and he and all his household were baptized. Then he brought them up into his house and set food before them. Go up from the yard: where is the basin, and where is the food?" }
   stated: { zh: "先洗伤，再受洗，然后上到家里吃饭。他和全家因为信了神，都很喜乐。经文没有写家里有哪些人", en: "First came the washing, then the baptism, and then the meal up in the house. He and all his household rejoiced because they had believed in God. Acts does not say who belonged to the household" }
-  guess: { zh: "院子，水盆和水罐，楼梯，楼上的屋子，家里有多少人，桌上有什么。受洗的那一刻没有画", en: "The yard, the basin and the jar, the stairs, the upper room, how many people are in the family, and what is on the table. The baptism is not shown" }
+  guess: { zh: "院子，水盆和水罐，楼梯，楼上的屋子，家里有多少人，桌上有什么。院子和楼上是前后两个时刻，滑块停在中间时会同时看见，所以同样的人出现两次。受洗的那一刻没有画", en: "The yard, the basin and the jar, the stairs, the upper room, how many people are in the family, and what is on the table. The yard and the upper room are two moments, one after the other. With the slider halfway you see both, so the same people appear twice. The baptism is not shown" }
   dial: { zh: "从院子上到饭桌", en: "From the yard up to the table" }
   history:
   - text: { zh: "哈佛艺术博物馆有一盏那个时代的罗马陶灯，来自北非的迦太基，长约9厘米。", en: "The Harvard Art Museums have a Roman clay lamp of that period from Carthage in North Africa. It is about 9 cm long." }
