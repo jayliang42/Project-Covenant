@@ -3,14 +3,15 @@ title:
   zh: "约阿施：在圣殿里长大的王"
   en: "Joash: the king who grew up in the temple"
 summary:
-  zh: "约阿施在圣殿里长大，祭司耶何耶大在世时行正事，耶何耶大死后却离弃了神。靠别人信仰的人，扶持他的人一走就容易跌倒。"
-  en: "Joash grew up in the temple and did right while the priest Jehoiada lived, then turned away after his death. Faith that leans on someone else can fall when that support is gone."
+  zh: "约阿施还是婴孩的时候，有人把他藏在圣殿里，救了他的命。祭司耶何耶大在世的时候，他行正事，也修理圣殿。耶何耶大死后，他听从了别人。"
+  en: "When Joash was a baby, he was hidden in the temple, and his life was saved. While the priest Jehoiada lived, he did right and repaired the temple. After Jehoiada died, he listened to others."
 unit: story-divided
 order: 10
 minutes: 6
 status: published
 review: checked
 art: temple-courts
+steps: true
 scripture:
   - ref: 历代志下 24:2
     refEn: 2 Chronicles 24:2
@@ -26,57 +27,78 @@ reflect:
   - { zh: "约阿施的信仰好像是借来的，耶何耶大一死就不见了。你的信仰有多少是靠着别人，有多少是你自己和神的关系？", en: "Joash's faith seems to have been borrowed, and it vanished when Jehoiada died. How much of your faith rests on others, and how much is your own relationship with God?" }
   - { zh: "约示巴冒险藏起婴孩约阿施，耶何耶大教导他多年。你可以怎样保护和教导身边的下一代？", en: "Jehosheba risked her life to hide the infant Joash, and Jehoiada taught him for years. How could you protect and teach the next generation around you?" }
 check:
-  - q: { zh: "约阿施在耶和华的殿里藏了多少年？", en: "For how many years was Joash hidden in the house of the Lord?" }
+  - q: { zh: "亚她利雅篡了犹大的王位，约阿施藏在圣殿里。第七年，祭司耶何耶大先做了什么（王下 11:4）？", en: "Athaliah had seized the throne of Judah, and the boy Joash was hidden in the temple. In the seventh year, what did the priest Jehoiada do first (2 Kings 11:4)?" }
+    section: 1
     options:
-      - { zh: "十二年", en: "Twelve years" }
-      - { zh: "六年", en: "Six years" }
-      - { zh: "七年", en: "Seven years" }
+      - { zh: "请邻国的王派兵来帮助", en: "He asked a neighbouring king to send troops" }
+      - { zh: "把约阿施送到别的城去", en: "He sent Joash away to another city" }
+      - { zh: "和护卫的百夫长立约", en: "He made a covenant with the captains of the guard" }
+    answer: 2
+    explain: { zh: "耶何耶大叫护卫的百夫长进圣殿，与他们立约，叫他们起誓，然后把王的儿子指给他们看。", en: "Jehoiada brought the captains into the temple, made a covenant with them and put them under oath. Then he showed them the king's son." }
+  - q: { zh: "约阿施王吩咐祭司用奉献的银子修理圣殿，可是他们多年没有动工。王怎样做（王下 12:7）？", en: "King Joash told the priests to repair the temple with the money people brought, but for years they did not do it. What did the king do (2 Kings 12:7)?" }
+    section: 2
+    options:
+      - { zh: "召他们来，问为什么不修", en: "He called them and asked why they had not repaired it" }
+      - { zh: "放下这件事，不再修理", en: "He gave up the plan and left the temple as it was" }
+      - { zh: "叫百姓再多奉献一倍", en: "He told the people to bring twice as much" }
+    answer: 0
+    explain: { zh: "王召了耶何耶大和众祭司来，问他们为什么不修理。这一次，王催促了从前教训他的祭司。", en: "The king called Jehoiada and the other priests and asked why they had not repaired it. This time the king urged on the priest who had taught him." }
+  - q: { zh: "约阿施王离弃神以后，耶何耶大的儿子撒迦利亚当众责备百姓。约阿施怎样待他（代下 24:21）？", en: "After King Joash turned from God, Jehoiada's son Zechariah rebuked the people in public. How did Joash treat him (2 Chronicles 24:21)?" }
+    section: 4
+    options:
+      - { zh: "听了他的话，撕裂衣服", en: "He listened to him and tore his clothes" }
+      - { zh: "吩咐人把他打死", en: "He ordered that he be killed" }
+      - { zh: "叫他离开耶路撒冷", en: "He made him leave Jerusalem" }
     answer: 1
-    explain: { zh: "亚他利雅剿灭王室，约示巴把婴孩约阿施藏起来，“约阿施和他的乳母藏在耶和华的殿里六年”（王下 11:3）。第七年祭司耶何耶大立他作王，那时他七岁（11:21）。", en: "When Athaliah destroyed the royal family, Jehosheba hid the infant Joash, and he was hidden with his nurse in Yahweh's house six years (2 Kings 11:3). In the seventh year the priest Jehoiada made him king, at age seven (11:21)." }
-  - q: { zh: "耶何耶大死后，约阿施做了什么？", en: "What did Joash do after Jehoiada died?" }
-    options:
-      - { zh: "听从众首领，离弃耶和华的殿", en: "Listened to the officials and abandoned Yahweh's house" }
-      - { zh: "把王位让给别人，回圣殿居住", en: "Gave up the throne and went back to live in the temple" }
-      - { zh: "听从耶何耶大之子撒迦利亚的劝诫", en: "Listened to the warning of Jehoiada's son Zechariah" }
-    answer: 0
-    explain: { zh: "耶何耶大在世时，约阿施行耶和华看为正的事，还重修圣殿。耶何耶大死后，他听从犹大的首领，离弃耶和华的殿，事奉偶像（代下 24:17-18），后来竟把劝诫他的耶何耶大之子撒迦利亚用石头打死（24:20-22）。", en: "While Jehoiada lived, Joash did right and repaired the temple. After Jehoiada died, he listened to Judah's officials, abandoned Yahweh's house and served idols (2 Chronicles 24:17-18), and even had Jehoiada's son Zechariah stoned for rebuking him (24:20-22)." }
-  - q: { zh: "这一课说，约阿施的故事提醒我们什么？", en: "According to this lesson, what does Joash's story remind us of?" }
-    options:
-      - { zh: "信仰要成为自己和神的关系", en: "Faith must become our own relationship with God" }
-      - { zh: "只要有好老师就一定不会跌倒", en: "A good teacher means we will never fall" }
-      - { zh: "修好圣殿就是最好的信仰", en: "Repairing the temple is the best faith" }
-    answer: 0
-    explain: { zh: "这一课说，经文两次说，约阿施行正的事是在耶何耶大“在世的时候”“教训他的时候”。老师一死，他就听从了别人。信仰可以从别人那里学来，却要成为自己和神的关系，才能在扶持的人离开以后站立得住。", en: "The lesson notes that the text twice says Joash did right while Jehoiada was alive and teaching him. When his teacher died, he listened to others. Faith can be learned from others, and it has to become our own relationship with God to stand after those who supported us are gone." }
+    explain: { zh: "众人同心谋害撒迦利亚，照王的吩咐用石头打死他。撒迦利亚的父亲耶何耶大，就是当年保护约阿施、立他作王的人。", en: "The people conspired against Zechariah and stoned him at the king's command. His father Jehoiada was the man who had protected Joash and made him king." }
+  - type: order
+    q: { zh: "犹大王约阿施一生的几件事，请按先后排好。", en: "Put these events from the life of Joash, king of Judah, in order." }
+    section: 5
+    items:
+      - { zh: "约示巴把他藏起来", en: "Jehosheba hides him" }
+      - { zh: "他七岁时被膏作王", en: "He is anointed king at seven" }
+      - { zh: "圣殿修好了", en: "The temple is repaired" }
+      - { zh: "耶何耶大去世", en: "Jehoiada dies" }
+      - { zh: "撒迦利亚被打死", en: "Zechariah is killed" }
+    explain: { zh: "见列王纪下 11:2、11:12 和 11:21，历代志下 24:13、24:15 和 24:21。撒迦利亚是耶何耶大的儿子，他劝百姓归向神的时候，他的父亲已经去世。", en: "See 2 Kings 11:2, 11:12 and 11:21, and 2 Chronicles 24:13, 24:15 and 24:21. Zechariah was Jehoiada's son, and his father was already dead when he called the people back to God." }
 ---
 
-## 藏在殿里的王子 | The prince hidden in the temple
+## 藏在殿里的孩子 | The child hidden in the temple
 
-“亚哈谢的母亲亚她利雅见她儿子死了，就起来剿灭王室。”可是王的妹妹约示巴“将亚哈谢的儿子约阿施从那被杀的王子中偷出来，把他和他的乳母都藏在卧房里……约阿施和他的乳母藏在耶和华的殿里六年”（王下 11:1-3）。一个勇敢的妇人冒险救下了大卫家仅存的后裔。<br>
-“Now when Athaliah the mother of Ahaziah saw that her son was dead, she arose and destroyed all the royal offspring.” But the king's sister Jehosheba “took Joash the son of Ahaziah, and stole him away from among the king's sons who were slain, even him and his nurse ... He was with her hidden in Yahweh's house six years” (2 Kings 11:1-3). A brave woman risked her life to save the surviving heir of David's line.
+犹大王亚哈谢死了，他的母亲亚她利雅就起来剿灭王室，篡了王位。亚哈谢的妹妹约示巴救出他的一个儿子，就是婴孩约阿施。她把约阿施和乳母藏在耶和华的殿里，藏了六年（王下 11:1-3）。约示巴的丈夫是祭司耶何耶大（代下 22:11）。<br>
+Ahaziah king of Judah was dead, and his mother Athaliah killed the royal family and took the throne. Ahaziah's sister Jehosheba rescued one of his sons, the baby Joash. She hid Joash and his nurse in Yahweh's house for six years (2 Kings 11:1-3). Jehosheba's husband was the priest Jehoiada (2 Chronicles 22:11).
 
-第七年，祭司耶何耶大召集护卫，“领王子出来，给他戴上冠冕，将律法书交给他，膏他作王”，众人就拍掌欢呼（王下 11:12）。约阿施那年七岁（王下 11:21）。<br>
-In the seventh year the priest Jehoiada gathered the guards, “brought out the king's son, and put the crown on him, and gave him the covenant; and they made him king, and anointed him,” and the people clapped and cheered (2 Kings 11:12). Joash was seven years old (2 Kings 11:21).
+约示巴先把孩子带到安全的地方。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
+Jehosheba first took the child to a safe place. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help.
 
-## 耶何耶大在世的时候 | While Jehoiada lived
+## 七岁的王 | A king at seven
 
-“约阿施在祭司耶何耶大教训他的时候，就行耶和华眼中看为正的事”（王下 12:2）。他“有意重修耶和华的殿”（代下 24:4）。耶何耶大在坛旁放了一个柜子，在柜盖上钻了一个窟窿，百姓把奉献的银子投进去，用来付给修殿的木匠和工人（王下 12:9-11）。<br>
-“Jehoash did that which was right in Yahweh's eyes all his days in which Jehoiada the priest instructed him” (2 Kings 12:2). “Joash intended to restore Yahweh's house” (2 Chronicles 24:4). Jehoiada set a chest beside the altar with a hole bored in its lid; the people's offerings were put into it and used to pay the carpenters and builders who repaired the temple (2 Kings 12:9-11).
+耶何耶大和护卫的百夫长立约，把王的儿子指给他们看。他给约阿施戴上冠冕，把律法书交给他，膏他作王（王下 11:4、12）。约阿施那年七岁（王下 11:21）。<br>
+Jehoiada made a covenant with the captains of the guard and showed them the king's son. He put the crown on Joash, gave him the covenant, and anointed him king (2 Kings 11:4, 12). Joash was seven years old (2 Kings 11:21).
 
-## 扶持他的人走了以后 | After his support was gone
+士兵杀了亚她利雅，百姓拆了巴力的庙，也杀了那里的祭司（王下 11:16-18）。经文记下这些事，并没有叫今天的人照样做。我们不可毁坏别人敬拜的地方，也不可伤害那里的人。<br>
+The soldiers killed Athaliah, and the people tore down the house of Baal and killed its priest (2 Kings 11:16-18). The text records these events, and it does not tell people today to do the same. We must not destroy other people's places of worship or hurt the people there.
 
-耶何耶大活到一百三十岁，“葬在大卫城列王的坟墓里；因为他在以色列人中行善，又事奉神，修理神的殿”（代下 24:16）。接着，经文说：“耶何耶大死后，犹大的众首领来朝拜王；王就听从他们。他们离弃耶和华─他们列祖神的殿，去事奉亚舍拉和偶像”（代下 24:17-18）。<br>
-Jehoiada lived to a hundred and thirty, and “They buried him in David's city among the kings, because he had done good in Israel, and toward God and his house” (2 Chronicles 24:16). Then the text says, “Now after the death of Jehoiada, the princes of Judah came, and bowed down to the king. Then the king listened to them. They abandoned the house of Yahweh, the God of their fathers, and served the Asherah poles and the idols” (2 Chronicles 24:17-18).
+## 修理圣殿 | Repairing the temple
 
-耶何耶大的儿子撒迦利亚起来劝诫百姓，说：“你们为何干犯耶和华的诫命，以致不得亨通呢？”“众民同心谋害撒迦利亚，就照王的吩咐，在耶和华殿的院内用石头打死他。这样，约阿施王不想念撒迦利亚的父亲耶何耶大向自己所施的恩，杀了他的儿子”（代下 24:20-22）。<br>
-Jehoiada's son Zechariah rose to warn the people: “Why do you disobey Yahweh's commandments, so that you can't prosper?” “They conspired against him, and stoned him with stones at the commandment of the king in the court of Yahweh's house. Thus Joash the king didn't remember the kindness which Jehoiada his father had done to him” (2 Chronicles 24:20-22).
+耶何耶大教训约阿施的时候，约阿施行耶和华眼中看为正的事（王下 12:2）。他要修理圣殿，祭司却多年没有修。他就召了耶何耶大和众祭司来，问他们为什么不修（王下 12:4-7）。<br>
+While Jehoiada taught him, Joash did what was right in Yahweh's eyes (2 Kings 12:2). He wanted the temple repaired, but for years the priests did not do it. He called Jehoiada and the other priests and asked them why (2 Kings 12:4-7).
 
-## 借来的信仰 | A borrowed faith
+后来，坛旁放了一个柜子，用来收奉献的银子。银子付给木匠和工人（王下 12:9-11），圣殿就修好了（代下 24:13）。<br>
+Then a chest was set beside the altar for the money people brought. The money was paid to the carpenters and builders (2 Kings 12:9-11), and the temple was repaired (2 Chronicles 24:13).
 
-约阿施在殿里长大，有一位敬虔的老师，也做过修殿的好事。可是经文两次说，他行正的事是在耶何耶大“在世的时候”“教训他的时候”。老师一死，他就听从了别人。信仰可以从别人那里学来，却要成为自己和神的关系，才能在扶持的人离开以后站立得住。<br>
-Joash grew up in the temple, had a godly teacher, and even did the good work of repairing the temple. Yet the text says twice that he did right “all the days of Jehoiada” and while Jehoiada “instructed him.” When his teacher died, he listened to others. Faith can be learned from others, but it must become our own relationship with God if it is to stand when those who support us are gone.
+## 耶何耶大死后 | After Jehoiada died
 
-诗篇说：“我们不将这些事向他们的子孙隐瞒，要将耶和华的美德和他的能力，并他奇妙的作为，述说给后代听”（诗 78:4）。约示巴和耶何耶大的故事也提醒我们，保护和教导下一代是一件值得冒险、值得长久付出的事。<br>
-A psalm says, “We will not hide them from their children, telling to the generation to come the praises of Yahweh, his strength, and his wondrous deeds that he has done” (Psalm 78:4). The story of Jehosheba and Jehoiada also reminds us that protecting and teaching the next generation is worth great risk and long effort.
+耶何耶大年老去世，葬在列王的坟墓里，因为他行善，又事奉神（代下 24:15-16）。后来犹大的首领来朝拜王，王就听从他们。他们离弃耶和华的殿，去事奉偶像（代下 24:17-18）。<br>
+Jehoiada died at a great age and was buried among the kings, because he had done good and served God (2 Chronicles 24:15-16). Then the princes of Judah came and bowed down to the king, and the king listened to them. They abandoned Yahweh's house and served idols (2 Chronicles 24:17-18).
 
-“乌西雅：强盛以后心高气傲的王”一课讲约阿施的孙子，“以利：教导撒母耳听神声音的老祭司”一课讲另一位教导下一代的祭司。<br>
-The lesson on Uzziah tells of Joash's grandson, and the lesson on Eli tells of another priest who taught the next generation.
+神差遣先知劝他们回来，他们不肯听（代下 24:19）。耶何耶大的儿子撒迦利亚也对百姓说：“你们为何干犯耶和华的诫命，以致不得亨通呢？”（代下 24:20）。<br>
+God sent prophets to bring them back, but they would not listen (2 Chronicles 24:19). Jehoiada's son Zechariah also said to the people, “Why do you disobey Yahweh’s commandments, so that you can’t prosper?” (2 Chronicles 24:20).
+
+## 忘记了恩情 | Kindness forgotten
+
+撒迦利亚被人照王的吩咐用石头打死。历代志说，约阿施不想念耶何耶大向他所施的恩，杀了他的儿子（代下 24:21-22）。后来约阿施的臣仆为这事背叛他，把他杀了（代下 24:25）。<br>
+At the king's command Zechariah was stoned to death. Chronicles says that Joash forgot the kindness Jehoiada had shown him and killed his son (2 Chronicles 24:21-22). Later Joash's own servants conspired against him because of this and killed him (2 Chronicles 24:25).
+
+历代志说，约阿施行正事，是在耶何耶大在世的时候（代下 24:2）。经文没有说他心里怎样想。家人和老师可以教我们认识神，我们自己也要学习听神的话。<br>
+Chronicles says that Joash did right during the days of Jehoiada (2 Chronicles 24:2). The text does not say what went on in his heart. Family and teachers can teach us about God, and we also need to learn to listen to God ourselves.

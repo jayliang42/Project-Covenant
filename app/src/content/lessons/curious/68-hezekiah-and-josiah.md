@@ -3,14 +3,17 @@ title:
   zh: "希西家和约西亚：两位归向神的王"
   en: "Hezekiah and Josiah: two kings who turned to God"
 summary:
-  zh: "犹大列王中少有的好王：希西家在亚述围城时祷告，约西亚听见律法书就带领全国悔改。也看他们的软弱和局限。"
-  en: "Two rare good kings of Judah: Hezekiah prays when Assyria besieges Jerusalem, and Josiah leads a national return to God on hearing the law. Also their weaknesses and limits."
+  zh: "犹大王希西家除掉偶像，在亚述王来攻击的时候向神祷告。他的曾孙约西亚听见律法书，就带领百姓立约。这一课也讲两次改革以后还剩下什么问题。"
+  en: "Hezekiah, king of Judah, removed the idols and prayed when the king of Assyria attacked. His great-grandson Josiah heard the book of the law and led the people in a covenant. The lesson also asks what remained unsolved after the two reforms."
 unit: story-divided
 order: 13
 minutes: 7
 status: published
 review: checked
 art: found-scroll
+steps: true
+figures:
+  - { id: two-reforms, section: 4 }
 scripture:
   - ref: 列王纪下 19:19
     refEn: 2 Kings 19:19
@@ -26,27 +29,40 @@ reflect:
   - { zh: "希西家把那封信“在耶和华面前展开”。你有什么让你害怕的事，可以这样摆在神面前？", en: "Hezekiah “spread it before Yahweh.” What frightening thing in your life could you lay before God like this?" }
   - { zh: "约西亚听见神的话就回应了。最近有哪一段经文让你想要改变？", en: "Josiah responded when he heard God's word. What passage has recently made you want to change?" }
 check:
-  - q: { zh: "希西家收到亚述王的恐吓信以后做了什么？", en: "What did Hezekiah do after receiving the Assyrian king's threatening letter?" }
+  - q: { zh: "摩西在旷野造过一条铜蛇，被蛇咬的人望它就活了。犹大王希西家为什么把它打碎（王下 18:4）？", en: "In the wilderness Moses made a bronze serpent, and people bitten by snakes looked at it and lived. Why did Hezekiah, king of Judah, break it in pieces (2 Kings 18:4)?" }
+    section: 1
     options:
-      - { zh: "把信展开在耶和华面前祷告", en: "Spread the letter before Yahweh and prayed" }
-      - { zh: "派使者到埃及求救兵", en: "Sent envoys to Egypt for help" }
-      - { zh: "把信烧掉，不让百姓知道", en: "Burned the letter and hid it from the people" }
-    answer: 0
-    explain: { zh: "希西家接过亚述王的恐吓信，“就上耶和华的殿，将书信在耶和华面前展开”，求神拯救，好叫天下万国都知道惟有耶和华是神（王下 19:14-19）。他早先确实曾把金银送给亚述王（王下 18:15-16），这次却转向祷告。", en: "Hezekiah received the threatening letter, “went up to Yahweh’s house, and spread it before Yahweh,” praying for deliverance so all kingdoms would know Yahweh alone is God (2 Kings 19:14-19). Earlier he had sent silver and gold to Assyria (2 Kings 18:15-16); this time he turned to prayer." }
-  - q: { zh: "约西亚听见殿里找到的律法书上的话，有什么反应？", en: "How did Josiah respond when he heard the book of the law found in the temple?" }
+      - { zh: "他要用铜付钱给亚述王", en: "He needed the bronze to pay the king of Assyria" }
+      - { zh: "它坏了，没有人再看重它", en: "It was damaged, and no one cared for it any more" }
+      - { zh: "百姓一直向它烧香", en: "The people were burning incense to it" }
+    answer: 2
+    explain: { zh: "铜蛇本来是照神的吩咐造的（民 21:8-9）。到希西家的时候，百姓向它烧香，他就把它打碎了。", en: "The serpent had been made at God's command (Numbers 21:8-9). By Hezekiah's time the people burned incense to it, so he broke it in pieces." }
+  - type: order
+    q: { zh: "亚述王西拿基立来攻击希西家。把这几件事按先后排好。", en: "Sennacherib, king of Assyria, attacked Hezekiah. Put these events in order." }
+    section: 2
+    items:
+      - { zh: "亚述攻取犹大的坚固城", en: "Assyria takes the fortified cities of Judah" }
+      - { zh: "希西家把银子和金子送去", en: "Hezekiah sends silver and gold" }
+      - { zh: "亚述王写信恐吓希西家", en: "The Assyrian king sends a threatening letter" }
+      - { zh: "希西家在圣殿里祷告", en: "Hezekiah prays in the temple" }
+      - { zh: "西拿基立回尼尼微去", en: "Sennacherib goes back to Nineveh" }
+    explain: { zh: "见列王纪下 18:13、18:14-16、19:9-14、19:15-19 和 19:36。希西家送了金银，亚述军仍来到耶路撒冷。", en: "See 2 Kings 18:13, 18:14-16, 19:9-14, 19:15-19 and 19:36. Hezekiah had sent silver and gold, and the Assyrian army still came to Jerusalem." }
+  - q: { zh: "犹大王约西亚听见律法书上的话，就撕裂衣服。他接着吩咐臣仆做什么（王下 22:12-13）？", en: "Josiah, king of Judah, heard the words of the book of the law and tore his clothes. What did he then tell his servants to do (2 Kings 22:12-13)?" }
+    section: 3
     options:
-      - { zh: "把书送去给先知以赛亚查验", en: "Sent it to the prophet Isaiah to verify" }
-      - { zh: "撕裂衣服，自卑哭泣，带领百姓立约", en: "Tore his clothes, wept humbly, and led the people in covenant" }
-      - { zh: "命令祭司把书抄写一份存档", en: "Ordered the priests to copy and file it" }
+      - { zh: "把书放回原来的地方", en: "Put the book back where it had been" }
+      - { zh: "去求问耶和华", en: "Go and inquire of Yahweh" }
+      - { zh: "把书再抄写一份", en: "Make a second copy of the book" }
     answer: 1
-    explain: { zh: "约西亚听见律法书上的话，就撕裂衣服（王下 22:11）。他派人去问女先知户勒大，神说因为他心里敬服、自卑哭泣，必蒙垂听（22:19）。随后他召集百姓，在耶和华面前立约遵行（23:2-3）。以赛亚在约西亚之前的时代就已经去世。", en: "On hearing the words of the law, Josiah tore his clothes (2 Kings 22:11). He sent to inquire of the prophetess Huldah, and God said that because his heart was tender and he humbled himself and wept, he was heard (22:19). Then he gathered the people to make a covenant before Yahweh (23:2-3). Isaiah had lived in an earlier generation." }
-  - q: { zh: "希西家为什么打碎摩西所造的铜蛇？", en: "Why did Hezekiah break the bronze serpent Moses had made?" }
+    explain: { zh: "约西亚叫他们为他自己、为百姓、为犹大众人去求问耶和华。他们就去见女先知户勒大（王下 22:14）。", en: "Josiah told them to inquire of Yahweh for him, for the people and for all Judah. They went to the prophetess Huldah (2 Kings 22:14)." }
+  - q: { zh: "约西亚尽心归向神，又带领犹大除掉偶像。列王纪说，耶和华向犹大的怒气怎样了（王下 23:26）？", en: "Josiah turned to God with all his heart and led Judah to remove its idols. What does Kings say about Yahweh's anger against Judah (2 Kings 23:26)?" }
+    section: 4
     options:
-      - { zh: "以色列人向铜蛇烧香", en: "Israel was burning incense to it" }
-      - { zh: "铜蛇已经生锈坏了", en: "It had rusted and broken" }
-      - { zh: "亚述人要来抢铜蛇", en: "The Assyrians wanted to seize it" }
+      - { zh: "没有止息，因为玛拿西所做的事", en: "It did not turn away, because of what Manasseh had done" }
+      - { zh: "止息了，犹大从此平安", en: "It turned away, and Judah had peace from then on" }
+      - { zh: "没有止息，因为约西亚停了改革", en: "It did not turn away, because Josiah gave up his reform" }
     answer: 0
-    explain: { zh: "希西家“打碎摩西所造的铜蛇，因为到那时以色列人仍向铜蛇烧香”（王下 18:4）。这一课说，那条铜蛇本来是神在旷野用来医治百姓的（民 21:8-9），后来却成了人拜的对象。", en: "Hezekiah broke the bronze serpent Moses had made, because the Israelites had been burning incense to it (2 Kings 18:4). The lesson says God had once used it to heal the people in the wilderness (Numbers 21:8-9), and later it became an object of worship." }
+    explain: { zh: "列王纪称赞约西亚尽心、尽性、尽力归向神（王下 23:25）。下一节说，因为先前的王玛拿西惹动神，怒气仍不止息。", en: "Kings says that Josiah turned to God with all his heart, soul and might (2 Kings 23:25). The next verse says that the anger remained because the earlier king Manasseh had provoked God." }
 sources:
   - label: { zh: "“希西家的失败：西拿基立年鉴”（Center for Online Judaic Studies）", en: "“Hezekiah's Defeat: The Annals of Sennacherib” (Center for Online Judaic Studies)" }
     url: "https://cojs.org/hezekiah-s_defeat-_the_annals_of_sennacherib_on_the_taylor-_jerusalem-_and_oriental_institute_prisms-_700_bce/"
@@ -56,33 +72,48 @@ sources:
     url: "https://en.wikipedia.org/wiki/Sennacherib%27s_Annals"
 ---
 
-## 希西家：倚靠耶和华 | Hezekiah: trusting Yahweh
+## 希西家除掉偶像 | Hezekiah removes the idols
 
-“希西家行耶和华眼中看为正的事……他废去邱坛，毁坏柱像，砍下木偶，打碎摩西所造的铜蛇，因为到那时以色列人仍向铜蛇烧香。”那条铜蛇本来是神在旷野用来医治百姓的（民 21:8-9），后来却成了人拜的对象。“希西家倚靠耶和华以色列的神，在他前后的犹大列王中没有一个及他的”（王下 18:3-5）。<br>
-“He did that which was right in Yahweh's eyes ... He removed the high places, and broke the pillars, and cut down the Asherah. He also broke in pieces the bronze serpent that Moses had made, because in those days the children of Israel burned incense to it.” That bronze serpent had once been God's means of healing in the wilderness (Numbers 21:8-9), but it later became an object of worship. “He trusted in Yahweh, the God of Israel; so that after him was no one like him among all the kings of Judah, nor among them that were before him” (2 Kings 18:3-5).
+希西家作犹大王，倚靠耶和华。他废去邱坛，毁坏柱像，砍下木偶（王下 18:3-5）。邱坛是人在圣殿以外献祭烧香的地方（王下 14:4；18:22）。<br>
+Hezekiah was king of Judah, and he trusted Yahweh. He removed the high places, broke the pillars and cut down the Asherah (2 Kings 18:3-5). The high places were sites away from the temple where people sacrificed and burned incense (2 Kings 14:4; 18:22).
 
-## 展开在耶和华面前的信 | A letter spread before Yahweh
+他还打碎了一条铜蛇。那是摩西在旷野照神的吩咐造的，被蛇咬的人望它就活了（民 21:8-9）。<br>
+He also broke a bronze serpent in pieces. Moses had made it in the wilderness at God's command, and people bitten by snakes looked at it and lived (Numbers 21:8-9).
 
-“希西家王十四年，亚述王西拿基立上来攻击犹大的一切坚固城，将城攻取”（王下 18:13）。希西家先求和，把殿里和王宫里的银子都给了亚述王，又刮下殿门上的金子送去（王下 18:14-16）。后来亚述王又写信恐吓他。“希西家从使者手里接过书信来，看完了，就上耶和华的殿，将书信在耶和华面前展开。”他祷告说：“耶和华我们的神啊，现在求你救我们脱离亚述王的手，使天下万国都知道惟独你耶和华是神！”（王下 19:14-19）。先知以赛亚带来神的回答（赛 37:21）。列王纪说，耶和华的使者击杀了亚述营中的人，西拿基立就回到尼尼微（王下 19:35-36）。<br>
-“Now in the fourteenth year of king Hezekiah, Sennacherib king of Assyria came up against all the fortified cities of Judah, and took them” (2 Kings 18:13). Hezekiah first asked for peace. He gave the Assyrian king all the silver in the temple and the palace, and he cut the gold from the temple doors and sent it too (2 Kings 18:14-16). Later the Assyrian king sent a letter to intimidate him. “Hezekiah received the letter from the hand of the messengers and read it. Then Hezekiah went up to Yahweh's house, and spread it before Yahweh.” He prayed, “Now therefore, Yahweh our God, save us, I beg you, out of his hand, that all the kingdoms of the earth may know that you, Yahweh, are God alone” (2 Kings 19:14-19). The prophet Isaiah brought God's answer (Isaiah 37:21). Kings records that Yahweh's angel struck the Assyrian camp, and Sennacherib returned to Nineveh (2 Kings 19:35-36).
+## 亚述王来了 | The king of Assyria comes
 
-亚述这一边也留下了记录。西拿基立的年鉴刻在几个泥制的棱柱上，现藏于大英博物馆、芝加哥和耶路撒冷的以色列博物馆。年鉴说他攻取了希西家的 46 座坚固城，把希西家困在耶路撒冷，“像笼中的鸟”，希西家后来向他进贡。年鉴没有说他攻下了耶路撒冷。“历史与考古能说明什么、不能说明什么”一课谈到怎样看待这类证据。<br>
-The Assyrian side also left a record. Sennacherib's annals are inscribed on several clay prisms now held in the British Museum, in Chicago, and in the Israel Museum in Jerusalem. They say he took 46 of Hezekiah's fortified cities and shut Hezekiah up in Jerusalem “like a caged bird,” and that Hezekiah later paid him tribute. The annals do not claim that he captured Jerusalem. The lesson on what history and archaeology can and cannot show discusses how to weigh such evidence.
+亚述王西拿基立攻取了犹大的坚固城。希西家把圣殿和王宫的银子都给他，还送去殿门上的金子（王下 18:13-16）。亚述王仍派大军到耶路撒冷，后来又写信恐吓希西家。希西家上圣殿，“将书信在耶和华面前展开”，求神拯救（王下 18:17；19:14-19）。<br>
+Sennacherib king of Assyria took the fortified cities of Judah. Hezekiah gave him all the silver in the temple and the palace, and he cut the gold from the temple doors and sent it too (2 Kings 18:13-16). The king of Assyria still sent a great army to Jerusalem, and later a threatening letter. Hezekiah went up to the temple with the letter, “spread it before Yahweh,” and asked God to save them (2 Kings 18:17; 19:14-19).
 
-## 希西家的软弱 | Hezekiah's weakness
+列王纪说，耶和华的使者当夜击杀亚述营中的人，西拿基立就回尼尼微去了（王下 19:35-36）。<br>
+Kings says that Yahweh's angel struck the Assyrian camp that night, and Sennacherib went back to Nineveh (2 Kings 19:35-36).
 
-希西家生病的时候，向神哭泣祷告，神说：“我听见了你的祷告，看见了你的眼泪，我必医治你”（王下 20:5）。后来巴比伦的使者来，希西家“没有一样不给他们看的”（王下 20:13）。以赛亚警告他，将来这一切都要被掳到巴比伦去（王下 20:17）。即使是好王，也会骄傲和短视。<br>
-When Hezekiah was ill, he prayed to God with tears, and God said, “I have heard your prayer. I have seen your tears. Behold, I will heal you” (2 Kings 20:5). Later, when envoys came from Babylon, “There was nothing in his house, or in all his dominion, that Hezekiah didn't show them” (2 Kings 20:13). Isaiah warned that all of it would one day be carried off to Babylon (2 Kings 20:17). Even a good king could be proud and short-sighted.
+西拿基立自己的年鉴说，他攻取了希西家 46 座坚固城。年鉴没有说他攻下了耶路撒冷。<br>
+Sennacherib's own annals say that he took 46 of Hezekiah's fortified cities. They do not say that he took Jerusalem.
 
-## 约西亚：找到的律法书 | Josiah: the book that was found
+## 找到一卷书 | A book is found
 
-“约西亚登基的时候年八岁，在耶路撒冷作王三十一年……行耶和华眼中看为正的事，行他祖大卫一切所行的，不偏左右”（王下 22:1-2）。修殿的时候，大祭司说：“我在耶和华殿里得了律法书”（王下 22:8）。“王听见律法书上的话，便撕裂衣服”（王下 22:11）。神对他说：“你便心里敬服，在我面前自卑，撕裂衣服，向我哭泣，因此我应允了你”（王下 22:19）。<br>
-“Josiah was eight years old when he began to reign, and he reigned thirty-one years in Jerusalem ... He did that which was right in Yahweh's eyes, and walked in all the way of David his father, and didn't turn away to the right hand or to the left” (2 Kings 22:1-2). During the temple repairs the high priest said, “I have found the book of the law in Yahweh's house” (2 Kings 22:8). “When the king had heard the words of the book of the law, he tore his clothes” (2 Kings 22:11). God told him, “because your heart was tender, and you humbled yourself before Yahweh ... and have torn your clothes, and wept before me; I also have heard you” (2 Kings 22:19).
+希西家的曾孙约西亚八岁作王（王下 22:1）。他作王第十八年，叫人修理圣殿。大祭司希勒家说，他在殿里得了律法书（王下 22:3-8）。<br>
+Hezekiah's great-grandson Josiah became king at eight (2 Kings 22:1). In his eighteenth year he had the temple repaired. The high priest Hilkiah said that he had found the book of the law in it (2 Kings 22:3-8).
 
-约西亚召集全国的人，“把耶和华殿里所得的约书念给他们听”，在耶和华面前立约，“要尽心尽性地顺从耶和华”（王下 23:2-3）。经文讲到他守的逾越节，说：“自从士师治理以色列人……直到如今，实在没有守过这样的逾越节”（王下 23:22）。<br>
-Josiah gathered the whole nation “and he read in their hearing all the words of the book of the covenant which was found in Yahweh's house,” and made a covenant before Yahweh “to walk after Yahweh ... with all his heart, and all his soul” (2 Kings 23:2-3). The Passover he kept had not been kept like that “from the days of the judges who judged Israel” (2 Kings 23:22).
+书记沙番在王面前读这书。约西亚听见书上的话，就撕裂衣服（王下 22:10-11）。<br>
+Shaphan the scribe read the book to the king. When Josiah heard its words, he tore his clothes (2 Kings 22:10-11).
 
-## 改革的局限 | The limits of reform
+## 约西亚带领百姓 | Josiah leads the people
 
-即使约西亚这样归向神，列王纪说：“然而，耶和华向犹大所发猛烈的怒气仍不止息，是因玛拿西诸事惹动他”（王下 23:26）。约西亚以后，犹大继续走向被掳。好王能带来一时的复兴，人心却需要更深的改变。耶利米后来传讲神要立的新约，要把律法“写在他们心上”（耶 31:33）。“耶利米：流泪的先知和新约的应许”一课接着讲这个应许。<br>
-Even after Josiah turned to God like this, Kings says, “Notwithstanding, Yahweh didn't turn from the fierceness of his great wrath, with which his anger burned against Judah, because of all the provocation with which Manasseh had provoked him” (2 Kings 23:26). After Josiah, Judah continued toward exile. Good kings could bring a season of renewal, yet human hearts needed a deeper change. Jeremiah later spoke of a new covenant in which God would write his law “in their heart” (Jeremiah 31:33). The lesson on Jeremiah continues with this promise.
+约西亚叫人去求问耶和华，他们就去见女先知户勒大（王下 22:12-14）。神借她说，约西亚在神面前自卑，神已经应允他（王下 22:18-19）。约西亚把约书念给百姓听，和他们一同立约（王下 23:2-3）。<br>
+Josiah sent men to inquire of Yahweh, and they went to the prophetess Huldah (2 Kings 22:12-14). Through her God said that Josiah had humbled himself and that God had heard him (2 Kings 22:18-19). Josiah read the book of the covenant to the people, and they joined in the covenant (2 Kings 23:2-3).
+
+他除掉殿里为别神所造的东西，拆了各处的坛，也杀了撒马利亚各城邱坛的祭司（王下 23:4-20）。然后他吩咐百姓守逾越节（王下 23:21）。<br>
+He removed the things made for other gods from the temple, tore down altars in many places, and also killed the priests of the high places in the cities of Samaria (2 Kings 23:4-20). Then he told the people to keep the Passover (2 Kings 23:21).
+
+经文记下这些事，并没有叫今天的人照样做。我们不可毁坏别人敬拜的地方，也不可伤害那里的人。<br>
+The text records these events, and it does not tell people today to do the same. We must not destroy other people's places of worship or hurt the people there.
+
+## 改革以后 | After the reforms
+
+列王纪说，约西亚尽心归向神，可是耶和华向犹大的怒气仍不止息，因为玛拿西惹动了他（王下 23:25-26）。玛拿西是约西亚的祖父。他引诱百姓行恶，又流了许多无辜人的血（王下 21:9、16）。<br>
+Kings says that Josiah turned to God with all his heart, yet Yahweh's anger against Judah did not turn away, because Manasseh had provoked him (2 Kings 23:25-26). Manasseh was Josiah's grandfather. He had led the people into evil and shed much innocent blood (2 Kings 21:9, 16).
+
+王可以拆掉偶像，百姓的心也需要改变。先知耶利米传神的话说，神要立新约，把律法写在百姓心上（耶 31:33）。<br>
+A king could pull down idols, and the people's hearts also needed to change. Through the prophet Jeremiah, God said that he would make a new covenant and write his law on their hearts (Jeremiah 31:33).

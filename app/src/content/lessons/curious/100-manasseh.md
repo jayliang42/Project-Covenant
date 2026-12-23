@@ -3,14 +3,15 @@ title:
   zh: "玛拿西：最坏的王也能悔改吗？"
   en: "Manasseh: can even the worst king repent?"
 summary:
-  zh: "犹大最坏的王玛拿西被掳到巴比伦，在急难中自卑祷告，神垂听了他。他的故事显出神怜悯的广大，也显出罪留下的后果。"
-  en: "Manasseh, Judah's worst king, was taken captive, humbled himself and prayed, and God heard him. His story shows the reach of God's mercy and the lasting consequences of sin."
+  zh: "犹大王玛拿西行了许多恶事。他被掳到巴比伦，在急难中自卑祷告，神垂听了他。这一课也讲他造成的伤害。"
+  en: "Manasseh, king of Judah, did much evil. He was taken to Babylon, where he humbled himself in his distress and prayed, and God heard him. The lesson also speaks of the harm he had done."
 unit: story-divided
 order: 14
 minutes: 6
 status: published
 review: checked
 art: wanderer-home
+steps: true
 scripture:
   - ref: 历代志下 33:13
     refEn: 2 Chronicles 33:13
@@ -26,62 +27,78 @@ reflect:
   - { zh: "你有没有觉得自己或某个人“坏到没救了”？玛拿西的故事怎样改变这个想法？", en: "Have you ever thought that you or someone else was beyond saving? How does Manasseh's story challenge that thought?" }
   - { zh: "玛拿西回转以后，拆毁了自己立的偶像。你觉得真心的回转为什么常常带来看得见的行动？", en: "After turning back, Manasseh tore down the idols he had set up. Why do you think a real change of heart so often shows in visible action?" }
 check:
-  - q: { zh: "哪一卷书记载了玛拿西在巴比伦的祷告和悔改？", en: "Which book records Manasseh's prayer and repentance in Babylon?" }
+  - q: { zh: "犹大王玛拿西立偶像，又流许多无辜人的血。他被亚述人捉拿以前，神先做了什么（代下 33:10）？", en: "Manasseh, king of Judah, set up idols and shed much innocent blood. Before the Assyrians seized him, what did God do first (2 Chronicles 33:10)?" }
+    section: 1
     options:
-      - { zh: "历代志下", en: "2 Chronicles" }
-      - { zh: "列王纪下", en: "2 Kings" }
-      - { zh: "以斯拉记", en: "Ezra" }
-    answer: 0
-    explain: { zh: "见历代志下 33:10-13。列王纪下 21 章没有记他的悔改。", en: "See 2 Chronicles 33:10-13. 2 Kings 21 does not record his repentance." }
-  - q: { zh: "玛拿西回到耶路撒冷以后做了什么？", en: "What did Manasseh do after returning to Jerusalem?" }
+      - { zh: "另外立了一个王代替他", en: "He put another king in his place" }
+      - { zh: "警戒他和百姓", en: "He spoke to him and to the people" }
+      - { zh: "没有对他说过一句话", en: "He never said a word to him" }
+    answer: 1
+    explain: { zh: "神先警戒玛拿西和他的百姓，他们却不听。列王纪也说，神借先知说过话（王下 21:10）。", en: "God first spoke to Manasseh and his people, but they did not listen. Kings also says that God spoke through his prophets (2 Kings 21:10)." }
+  - q: { zh: "玛拿西从巴比伦回到耶路撒冷。他怎样处理自己从前立的偶像和坛（代下 33:15）？", en: "Manasseh came back from Babylon to Jerusalem. What did he do with the idol and the altars he had once set up (2 Chronicles 33:15)?" }
+    section: 2
     options:
-      - { zh: "除掉偶像，重修耶和华的坛", en: "Removed the idols and repaired Yahweh's altar" }
-      - { zh: "把王位让给儿子亚们", en: "Handed the throne to his son Amon" }
-      - { zh: "和亚述王立约纳贡", en: "Made a tribute treaty with Assyria" }
+      - { zh: "拆除了，抛在城外", en: "He removed them and threw them out of the city" }
+      - { zh: "留在殿里，不再去拜", en: "He left them in the temple but stopped worshipping there" }
+      - { zh: "搬到城外的邱坛上", en: "He moved them to the high places outside the city" }
     answer: 0
-    explain: { zh: "玛拿西被掳到巴比伦，在急难中恳求耶和华，在神面前自卑，神就使他归回耶路撒冷（代下 33:12-13）。回来以后他除掉外邦的神像，重修耶和华的坛，吩咐犹大人事奉耶和华（33:15-16）。", en: "Taken captive to Babylon, Manasseh in distress sought Yahweh and humbled himself, and God brought him back to Jerusalem (2 Chronicles 33:12-13). He then removed the foreign gods, repaired Yahweh's altar and told Judah to serve Yahweh (33:15-16)." }
-  - q: { zh: "这一课说，把列王纪和历代志对玛拿西的记载放在一起读，可以看见什么？", en: "According to this lesson, what do we see when we read the Kings and Chronicles accounts of Manasseh together?" }
+    explain: { zh: "他除掉殿里的偶像，拆毁自己筑的各坛，都抛在城外。他又重修耶和华的坛（代下 33:16）。", en: "He took the idol out of the temple, and he threw the altars he had built out of the city. He also repaired Yahweh's altar (2 Chronicles 33:16)." }
+  - q: { zh: "列王纪下 21:1-18 和历代志下 33 章都讲玛拿西。哪一件事只记在历代志里？", en: "Both 2 Kings 21:1-18 and 2 Chronicles 33 tell of Manasseh. Which of these is told in Chronicles but not in 2 Kings 21?" }
+    section: 3
     options:
-      - { zh: "怜悯临到恶人，罪也留下伤害", en: "Mercy reaches the worst, and sin leaves lasting harm" }
-      - { zh: "两卷书说法矛盾，只能信其中一卷", en: "The books contradict, so trust only one" }
-      - { zh: "悔改以后，罪就没有任何后果了", en: "After repentance sin has no consequences" }
-    answer: 0
-    explain: { zh: "这一课说，列王纪下 21 章只记了玛拿西的恶行，历代志下 33 章还记了他的悔改。两卷书放在一起读，可以看见两件事：神的怜悯可以临到最坏的人；罪也会留下长久的伤害，需要别人用很长的时间去修补。", en: "The lesson says 2 Kings 21 records only Manasseh's evil, while 2 Chronicles 33 also records his repentance. Read together, they show two things: God's mercy can reach the worst of people, and sin leaves lasting harm that others take a long time to repair." }
+      - { zh: "他流了许多无辜人的血", en: "He shed much innocent blood" }
+      - { zh: "他重建父亲拆毁的邱坛", en: "He rebuilt the high places his father had torn down" }
+      - { zh: "他在急难中自卑祷告", en: "He humbled himself in distress and prayed" }
+    answer: 2
+    explain: { zh: "玛拿西的祷告记在历代志下 33:12-13，列王纪下 21 章没有提到。另外两件事，列王纪下 21:3 和 21:16 都写到了。", en: "Manasseh's prayer is in 2 Chronicles 33:12-13, and 2 Kings 21 does not mention it. The other two are in 2 Kings 21:3 and 21:16." }
+  - type: order
+    q: { zh: "犹大王玛拿西一生的几件事，请按先后排好。", en: "Put these events from the life of Manasseh, king of Judah, in order." }
+    section: 5
+    items:
+      - { zh: "在圣殿里立偶像", en: "He sets up an idol in the temple" }
+      - { zh: "不听神的警戒", en: "He does not listen to God's warning" }
+      - { zh: "被锁住带到巴比伦", en: "He is taken in chains to Babylon" }
+      - { zh: "在神面前自卑祷告", en: "He humbles himself and prays" }
+      - { zh: "重修耶和华的坛", en: "He repairs Yahweh's altar" }
+    explain: { zh: "见历代志下 33:7、33:10、33:11、33:12-13 和 33:16。神先警戒他，他不听，然后亚述人才来。", en: "See 2 Chronicles 33:7, 33:10, 33:11, 33:12-13 and 33:16. God warned him first, and the Assyrians came after he did not listen." }
 ---
 
-## 好父亲的坏儿子 | A good father's wicked son
+## 希西家的儿子 | Hezekiah's son
 
-希西家是一位倚靠神的王。他的儿子玛拿西却走了相反的路。“玛拿西登基的时候年十二岁，在耶路撒冷作王五十五年……玛拿西行耶和华眼中看为恶的事，效法耶和华在以色列人面前赶出的外邦人所行可憎的事”（王下 21:1-2）。<br>
-Hezekiah was a king who trusted God. His son Manasseh went the opposite way. “Manasseh was twelve years old when he began to reign, and he reigned fifty-five years in Jerusalem ... He did that which was evil in Yahweh's sight, after the abominations of the nations whom Yahweh cast out before the children of Israel” (2 Kings 21:1-2).
+犹大王希西家倚靠神，他的儿子玛拿西却行耶和华眼中看为恶的事。他在耶路撒冷作王五十五年（王下 21:1-2）。他重建父亲拆毁的邱坛，又在圣殿里立偶像（王下 21:3-7）。<br>
+Hezekiah, king of Judah, trusted God, but his son Manasseh did what was evil in Yahweh's eyes. He reigned in Jerusalem for fifty-five years (2 Kings 21:1-2). He rebuilt the high places his father had torn down, and he set up idols in the temple (2 Kings 21:3-7).
 
-他重建了父亲拆毁的邱坛，在圣殿里立偶像，“使他的儿子经火，又观兆，用法术，立交鬼的和行巫术的”（王下 21:6）。他“又流许多无辜人的血，充满了耶路撒冷，从这边直到那边”（王下 21:16）。历代志说，他引诱百姓，“以致他们行恶比耶和华在以色列人面前所灭的列国更甚”（代下 33:9）。<br>
-He rebuilt the high places his father had torn down and set up idols in the temple. “He made his son to pass through the fire, practiced sorcery, used enchantments, and dealt with those who had familiar spirits, and with wizards” (2 Kings 21:6). He “shed innocent blood very much, until he had filled Jerusalem from one end to another” (2 Kings 21:16). Chronicles says he led the people astray, “so that they did more evil than did the nations whom Yahweh destroyed before the children of Israel” (2 Chronicles 33:9).
+他在欣嫩子谷使自己的儿女经火，先知耶利米说，神从来没有吩咐人在那里焚烧儿女（代下 33:6；耶 7:31）。他又流了许多无辜人的血（王下 21:16）。<br>
+In the valley of Hinnom he made his own children pass through the fire, and the prophet Jeremiah says that God had never commanded anyone to burn children there (2 Chronicles 33:6; Jeremiah 7:31). He also shed much innocent blood (2 Kings 21:16).
+
+圣经说这些事是恶。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
+The Bible calls these things evil. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help.
 
 ## 铜炼和祷告 | Chains and prayer
 
-“耶和华警戒玛拿西和他的百姓，他们却是不听。所以耶和华使亚述王的将帅来攻击他们，用铙钩钩住玛拿西，用铜炼锁住他，带到巴比伦去”（代下 33:10-11）。<br>
-“Yahweh spoke to Manasseh, and to his people; but they didn't listen. Therefore Yahweh brought on them the captains of the army of the king of Assyria, who took Manasseh in chains, bound him with fetters, and carried him to Babylon” (2 Chronicles 33:10-11).
+神警戒玛拿西和百姓，他们不听。历代志说，神就使亚述王的将帅来攻击他们，用铜炼锁住玛拿西，把他带到巴比伦（代下 33:10-11）。<br>
+God warned Manasseh and the people, but they did not listen. Chronicles says that God then brought the captains of the king of Assyria against them, and they bound Manasseh in chains and took him to Babylon (2 Chronicles 33:10-11).
 
-在那里，这个做尽恶事的王终于低下头来。“他在急难的时候，就恳求耶和华─他的神，且在他列祖的神面前……自卑。他祈祷耶和华，耶和华就允准他的祈求，垂听他的祷告，使他归回耶路撒冷，仍坐国位。玛拿西这才知道惟独耶和华是神”（代下 33:12-13）。<br>
-There, this king who had done so much evil finally bowed down. “When he was in distress, he begged Yahweh his God, and humbled himself greatly before the God of his fathers. He prayed to him; and he was entreated by him, and heard his supplication, and brought him again to Jerusalem into his kingdom. Then Manasseh knew that Yahweh was God” (2 Chronicles 33:12-13).
+玛拿西在急难中恳求耶和华，在神面前自卑。神垂听他的祷告，使他归回耶路撒冷，仍坐国位。“玛拿西这才知道惟独耶和华是神”（代下 33:12-13）。<br>
+In his distress Manasseh begged Yahweh for help and humbled himself before God. God heard his prayer and brought him back to Jerusalem, to his kingdom. “Then Manasseh knew that Yahweh was God” (2 Chronicles 33:12-13).
 
-## 悔改以后 | After repentance
+## 回到耶路撒冷 | Back in Jerusalem
 
-回到耶路撒冷以后，玛拿西“除掉外邦人的神像与耶和华殿中的偶像……重修耶和华的祭坛，在坛上献平安祭、感谢祭，吩咐犹大人事奉耶和华─以色列的神”（代下 33:15-16）。他的悔改表现在行动上。<br>
-Back in Jerusalem, Manasseh “took away the foreign gods, and the idol out of Yahweh's house ... He built up Yahweh's altar, and offered sacrifices of peace offerings and of thanksgiving on it, and commanded Judah to serve Yahweh, the God of Israel” (2 Chronicles 33:15-16). His repentance showed in what he did.
+玛拿西除掉外邦人的神像和殿里的偶像，又把自己筑的坛拆了，抛在城外。他重修耶和华的坛，吩咐犹大人事奉耶和华（代下 33:15-16）。他拆掉的，是他自己从前立的东西。<br>
+Manasseh took away the foreign gods and the idol in the temple, and he threw the altars he had built out of the city. He repaired Yahweh's altar and told Judah to serve Yahweh (2 Chronicles 33:15-16). What he tore down was what he himself had set up.
 
-## 后果仍然存在 | The consequences remained
+## 两卷书怎样说 | What the two books say
 
-列王纪下 21 章只记了玛拿西的恶行，没有记他的悔改。后来他的孙子约西亚全心归向神，列王纪仍然说：“然而，耶和华向犹大所发猛烈的怒气仍不止息，是因玛拿西诸事惹动他”（王下 23:26）。列王纪还说，犹大后来受祸，也是因为玛拿西流了无辜人的血，“耶和华决不肯赦免”（王下 24:3-4）。神垂听了玛拿西的祷告，可是他多年带给国家的败坏没有一下子消失。<br>
-2 Kings 21 records only Manasseh's evil, not his repentance. Later, even after his grandson Josiah turned to God with all his heart, Kings still says, “Yahweh didn't turn from the fierceness of his great wrath, with which his anger burned against Judah, because of all the provocation with which Manasseh had provoked him” (2 Kings 23:26). Kings also says that disaster later came on Judah because of the innocent blood Manasseh had shed, “and Yahweh would not pardon” (2 Kings 24:3-4). God heard Manasseh's prayer, yet the corruption he had spread through the nation for years did not vanish at once.
+列王纪没有记玛拿西的祷告。列王纪说，犹大后来受祸，是因为他的罪和他所流无辜人的血（王下 24:3-4）。历代志记下他的祷告，也记下神垂听了他。<br>
+Kings does not record Manasseh's prayer. It says that disaster came on Judah later because of his sins and the innocent blood he had shed (2 Kings 24:3-4). Chronicles records his prayer, and that God heard him.
 
-两卷书放在一起读，可以看见两件事：神的怜悯可以临到最坏的人；罪也会留下长久的伤害，需要别人用很长的时间去修补。<br>
-Read together, the two books show two things: God's mercy can reach the worst of people, and sin can leave lasting damage that others must spend a long time repairing.
+神听了玛拿西，被他害死的人却没有活过来。今天，伤害过你的人说自己悔改了，你也不必因此回到危险里。<br>
+God heard Manasseh, but the people he had killed did not come back to life. Today, if someone who hurt you says that he has repented, you do not have to go back into danger because of it.
 
-## 没有人太远 | No one is too far
+## 神喜悦人回头 | God is glad when people turn back
 
-神借以西结说：“恶人死亡，岂是我喜悦的吗？不是喜悦他回头离开所行的道存活吗？”（结 18:23）。以赛亚书说：“你们的罪虽像朱红，必变成雪白”（赛 1:18）。保罗也称自己“在罪人中我是个罪魁”，却说“基督耶稣降世，为要拯救罪人”（提前 1:15）。<br>
-Through Ezekiel God said, “Have I any pleasure in the death of the wicked?” says the Lord Yahweh; “and not rather that he should return from his way, and live?” (Ezekiel 18:23). Isaiah says, “Though your sins are as scarlet, they shall be as white as snow” (Isaiah 1:18). Paul called himself the chief of sinners, yet said that “Christ Jesus came into the world to save sinners” (1 Timothy 1:15).
+神借先知以西结说，他不喜悦恶人死亡，他喜悦恶人回头离开所行的道存活（结 18:23）。以赛亚书也说：“你们的罪虽像朱红，必变成雪白”（赛 1:18）。<br>
+Through the prophet Ezekiel God said that he has no pleasure in the death of the wicked; he wants them to turn from their way and live (Ezekiel 18:23). Isaiah also says, “Though your sins are as scarlet, they shall be as white as snow” (Isaiah 1:18).
 
-“希西家和约西亚：两位归向神的王”一课讲玛拿西的父亲和孙子，““悔改”是什么意思？”一课讲悔改，“我得罪了别人：认错、道歉和弥补”一课讲悔改以后怎样弥补。<br>
-The lesson on Hezekiah and Josiah tells of Manasseh's father and grandson, the lesson on repentance explains what repentance means, and the lesson on making amends discusses how to repair harm after repenting.
+做过许多恶事的玛拿西向神祷告，神听了他。一个人觉得自己坏到没有盼望的时候，也可以这样来到神面前。<br>
+Manasseh had done much evil, and when he prayed, God heard him. A person who feels too bad to have any hope can come to God in the same way.

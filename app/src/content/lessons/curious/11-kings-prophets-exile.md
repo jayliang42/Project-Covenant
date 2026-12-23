@@ -3,14 +3,17 @@ title:
   zh: "君王、先知和被掳：以色列在等什么？"
   en: "Kings, prophets, and exile: what was Israel waiting for?"
 summary:
-  zh: "以色列有了王，又分裂成两国，先后被亚述和巴比伦灭亡。先知们一边责备百姓，一边应许将来有一位君王。"
-  en: "Israel gained kings, split into two kingdoms, and fell to Assyria and then Babylon. The prophets rebuked the people and also promised a coming king."
+  zh: "以色列有了王，后来分成两国，先后被亚述和巴比伦所灭。先知责备百姓，也应许大卫的后裔中会有一位王。"
+  en: "Israel gained kings, split into two kingdoms, and fell to Assyria and then to Babylon. The prophets rebuked the people and also promised a king from David's line."
 unit: story-divided
 order: 9
 minutes: 7
 status: published
 review: checked
 art: exile-road
+steps: true
+figures:
+  - { id: kings-line, section: 4 }
 scripture:
   - ref: 撒母耳记下 7:12-13
     refEn: 2 Samuel 7:12-13
@@ -31,27 +34,40 @@ reflect:
   - { zh: "以色列人求王，是想“像列国一样”。你在什么地方也希望自己“像别人一样”？", en: "Israel asked for a king so they could be “like all the nations.” Where do you find yourself wanting to be like everyone else?" }
   - { zh: "先知弥迦把神的要求总结成三件事：行公义、好怜悯、存谦卑的心与神同行。这三件事里，你觉得哪一件最难？", en: "The prophet Micah summed up what God asks in three things: act justly, love mercy, and walk humbly with God. Which of the three seems hardest to you?" }
 check:
-  - q: { zh: "所罗门死后，以色列发生了什么？", en: "What happened to Israel after Solomon died?" }
+  - q: { zh: "以色列的长老求撒母耳立一个王，撒母耳不喜悦。神对他说，百姓厌弃的是谁（撒上 8:7）？", en: "The elders of Israel asked Samuel for a king, and Samuel was displeased. Whom did God say the people had rejected (1 Samuel 8:7)?" }
+    section: 1
     options:
-      - { zh: "以色列人回到埃及", en: "The Israelites returned to Egypt" }
-      - { zh: "国家分裂成以色列和犹大", en: "The kingdom split into Israel and Judah" }
-      - { zh: "以色列被巴比伦灭亡", en: "Israel was destroyed by Babylon" }
+      - { zh: "撒母耳，因为他年老了", en: "Samuel, because he was old" }
+      - { zh: "神自己，不要他作王", en: "God himself, as their king" }
+      - { zh: "祭司，因为他们不公正", en: "The priests, because they were unjust" }
     answer: 1
-    explain: { zh: "所罗门的儿子罗波安即位后，北方十个支派另立耶罗波安为王，国家分为北国以色列和南国犹大（王上 12 章）。北国在主前 722 年被亚述所灭，南国在主前 586 年被巴比伦攻陷。", en: "After Solomon's son Rehoboam took the throne, the ten northern tribes made Jeroboam king, splitting the nation into Israel in the north and Judah in the south (1 Kings 12). Assyria destroyed the north in 722 BC; Babylon took the south in 586 BC." }
-  - q: { zh: "神借先知拿单对大卫应许了什么？", en: "What did God promise David through the prophet Nathan?" }
+    explain: { zh: "神对撒母耳说，他们不是厌弃你。他们是厌弃神，不要神作他们的王。神仍叫撒母耳依从百姓的话。", en: "God told Samuel that the people had not rejected him. They had rejected God as king over them. Even so, God told Samuel to do as the people asked." }
+  - q: { zh: "北国以色列后来被亚述所灭。列王纪说，这事以前神怎样待他们，他们又怎样回应（王下 17:13-14）？", en: "The northern kingdom of Israel later fell to Assyria. What does Kings say God had done before that, and how had the people responded (2 Kings 17:13-14)?" }
+    section: 3
     options:
-      - { zh: "要坚定他后裔的国位直到永远", en: "To establish his descendant's throne forever" }
-      - { zh: "让大卫亲自建造圣殿", en: "That David himself would build the temple" }
-      - { zh: "以色列永远不会被外国打败", en: "That Israel would never be defeated" }
+      - { zh: "神借先知劝他们回头，他们不听", en: "God urged them through prophets to turn back, and they did not listen" }
+      - { zh: "神没有警告他们，他们也不知道", en: "God gave them no warning, and they did not know" }
+      - { zh: "神叫他们搬到南国，他们不肯", en: "God told them to move to the south, and they refused" }
     answer: 0
-    explain: { zh: "拿单转达神的话：建造圣殿的会是大卫的儿子，神要坚定他后裔的国位直到永远（撒下 7:12-16）。大卫自己没有建圣殿；以色列后来也被外国打败。新约说耶稣就是这位“大卫的子孙”。", en: "Nathan relayed God's word: David's son would build the temple, and God would establish his descendant's throne forever (2 Samuel 7:12-16). David did not build the temple himself, and Israel was later defeated by foreign powers. The New Testament presents Jesus as this “Son of David.”" }
-  - q: { zh: "这一课说，旧约结束的时候，百姓还在等什么？", en: "According to this lesson, what were the people still waiting for at the end of the Old Testament?" }
+    explain: { zh: "列王纪说，神借众先知劝他们离开恶行，他们却不听从，还去拜别的神（王下 17:13-16）。同一处也说，神这样劝戒过犹大人。", en: "Kings says that God urged them through his prophets to turn from their evil ways, but they would not listen and worshipped other gods (2 Kings 17:13-16). The same passage says that God warned Judah too." }
+  - q: { zh: "犹大人从巴比伦回到故乡，重建了圣殿和城墙。后来他们祷告的时候，怎样说自己在这地上的处境（尼 9:36-37）？", en: "The people of Judah came home from Babylon and rebuilt the temple and the city walls. In a later prayer, how did they describe their life in the land (Nehemiah 9:36-37)?" }
+    section: 4
     options:
-      - { zh: "先知应许的那位君王", en: "The king the prophets promised" }
-      - { zh: "更多的金银财宝", en: "More gold and silver" }
-      - { zh: "回到埃及去的机会", en: "A chance to return to Egypt" }
-    answer: 0
-    explain: { zh: "这一课说，旧约结束时，百姓回到了家乡，可是先知应许的那位君王还没有来，他们仍然在外国的统治之下。", en: "The lesson says that at the end of the Old Testament the people were back home, yet the king the prophets promised had not come, and they were still under foreign rule." }
+      - { zh: "大卫的后裔又作了他们的王", en: "A descendant of David was their king again" }
+      - { zh: "他们在这地上不受任何王管辖", en: "No king had power over them there" }
+      - { zh: "他们在自己的地上作了奴仆", en: "They were servants in their own land" }
+    answer: 2
+    explain: { zh: "他们说，这地的许多出产归了辖制他们的列王。他们回了家，可是仍在外国的王手下。", en: "They said that much of what the land produced went to the kings set over them. They were home, and foreign kings still ruled them." }
+  - type: order
+    q: { zh: "从以色列人求王，到被掳的人回乡，这几件事按先后怎样排？", en: "From Israel asking for a king to the return from exile: put these events in order." }
+    section: 5
+    items:
+      - { zh: "长老求撒母耳立一个王", en: "The elders ask Samuel for a king" }
+      - { zh: "神应许坚定大卫后裔的国位", en: "God promises to establish the throne of David's line" }
+      - { zh: "所罗门开工建造圣殿", en: "Solomon begins to build the temple" }
+      - { zh: "巴比伦人烧毁圣殿", en: "The Babylonians burn the temple" }
+      - { zh: "塞鲁士准许百姓回去重建", en: "Cyrus lets the people go back and rebuild" }
+    explain: { zh: "见撒母耳记上 8:5，撒母耳记下 7:13，列王纪上 6:1，列王纪下 25:9 和以斯拉记 1:3。", en: "See 1 Samuel 8:5, 2 Samuel 7:13, 1 Kings 6:1, 2 Kings 25:9 and Ezra 1:3." }
 sources:
   - label: { zh: "耶路撒冷作犹大国的首都，主前 930–722 年（Michael Zank，波士顿大学）", en: "Jerusalem as the Capital of the Judahite Kingdom, 930–722 (Michael Zank, Boston University)" }
     url: "https://www.bu.edu/mzank/Jerusalem/p/period2-2-1.htm"
@@ -76,32 +92,40 @@ further:
 
 ## 以色列要一个王 | Israel wants a king
 
-以色列人进入迦南以后，很长一段时间没有王，由“士师”带领。《士师记》反复说：“那时，以色列中没有王，各人任意而行”（士 21:25）。后来百姓对先知撒母耳说：“求你为我们立一个王治理我们，像列国一样”（撒上 8:5）。<br>
-After Israel entered Canaan, for a long time they had no king and were led by “judges.” The book of Judges keeps saying, “In those days there was no king in Israel. Everyone did that which was right in his own eyes” (Judges 21:25). Later the people said to the prophet Samuel, “Make us a king to judge us like all the nations” (1 Samuel 8:5).
+以色列人进入迦南以后，很长一段时间没有王，由“士师”带领。后来长老对先知撒母耳说：“求你为我们立一个王治理我们，像列国一样”（撒上 8:5）。<br>
+After Israel entered Canaan, for a long time they had no king and were led by “judges.” Later the elders said to the prophet Samuel, “Make us a king to judge us like all the nations” (1 Samuel 8:5).
 
-第一个王是扫罗，他后来离弃了神的话。第二个王是大卫。大卫定都耶路撒冷，神借先知拿单应许他：他的后裔中会有一位，神要“坚定他的国位，直到永远”（撒下 7:13）。大卫也犯了大罪，他夺了别人的妻子，又害死了她的丈夫。圣经把这件事和他的悔改都写了下来（撒下 11–12 章，诗 51 篇）。<br>
-The first king was Saul, who later turned away from God's word. The second was David. David made Jerusalem his capital, and through the prophet Nathan God promised that one of his descendants would reign and God would “establish the throne of his kingdom forever” (2 Samuel 7:13). David also sinned gravely. He took another man's wife and had her husband killed. The Bible records this and his repentance (2 Samuel 11–12; Psalm 51).
+第一个王是扫罗，第二个王是大卫。神借先知拿单应许大卫，要坚定他后裔的国位，直到永远（撒下 7:12-13）。<br>
+The first king was Saul, and the second was David. Through the prophet Nathan, God promised David to establish the throne of his offspring forever (2 Samuel 7:12-13).
 
-大卫的儿子所罗门在耶路撒冷建了圣殿。可是他晚年拜别的神，他死后国家就分裂了：北方十个支派成为“以色列”，南方成为“犹大”（王上 12 章）。这大约发生在主前 930 年。<br>
-David's son Solomon built the temple in Jerusalem. But in his later years he worshipped other gods, and after his death the nation split. The ten northern tribes became “Israel,” and the south became “Judah” (1 Kings 12). This happened around 930 BC.
+## 一国分成两国 | One kingdom becomes two
 
-## 先知在说什么 | What the prophets said
+大卫的儿子所罗门在耶路撒冷建造圣殿。他年老的时候随从别神，神说，要从他儿子手中把国夺回（王上 11:4-12）。<br>
+David's son Solomon built the temple in Jerusalem. When he was old he went after other gods, and God said that he would tear the kingdom out of his son's hand (1 Kings 11:4-12).
 
-两个国家的王，大多数没有跟随神。神不断差遣先知去对他们说话，例如以利亚、阿摩司、何西阿、以赛亚、耶利米。<br>
-Most of the kings of both nations did not follow God. God kept sending prophets to speak to them, such as Elijah, Amos, Hosea, Isaiah, and Jeremiah.
+所罗门死后，他的儿子罗波安不肯减轻百姓的重担。北方的支派就离开他，另外立了王，国名叫以色列。南方的犹大仍由大卫家作王（王上 12:4、13-20）。这大约发生在主前 930 年。<br>
+After Solomon died, his son Rehoboam refused to lighten the people's burden. The northern tribes then left him and made another king, and their kingdom was called Israel. In the south, Judah kept the kings of David's house (1 Kings 12:4, 13-20). This happened around 930 BC.
 
-先知的话大多有两部分。一部分是责备：百姓拜偶像，富人欺压穷人，法庭不公正。弥迦说：“他向你所要的是什么呢？只要你行公义，好怜悯，存谦卑的心，与你的神同行”（弥 6:8）。另一部分是应许：神要兴起一位大卫的后裔作王（赛 9:6-7），还要与百姓另立新约，把律法写在他们心上（耶 31:33）。<br>
-Most of what the prophets said had two parts. One part was rebuke: the people worshipped idols, the rich oppressed the poor, and the courts were unjust. Micah said, “What does Yahweh require of you, but to act justly, to love mercy, and to walk humbly with your God?” (Micah 6:8). The other part was promise: God would raise up a descendant of David as king (Isaiah 9:6–7), and he would make a new covenant with his people and write his law on their hearts (Jeremiah 31:33).
+## 先知说了什么 | What the prophets said
 
-## 被掳和归回 | Exile and return
+两国都有王离弃神。神差遣先知去对王和百姓说话，例如以利亚、阿摩司、以赛亚和耶利米。先知责备百姓拜偶像，也责备富人欺压穷人。弥迦说，神所要的是“行公义，好怜悯，存谦卑的心，与你的神同行”（弥 6:8）。<br>
+Both kingdoms had kings who turned away from God. God sent prophets to speak to kings and people, such as Elijah, Amos, Isaiah and Jeremiah. The prophets rebuked the people for worshipping idols, and they rebuked the rich for oppressing the poor. Micah said that God requires people “to act justly, to love mercy, and to walk humbly with your God” (Micah 6:8).
 
-主前 722 年，亚述灭了北国以色列。主前 586 年，巴比伦攻陷耶路撒冷，烧毁圣殿，把许多犹大人带到巴比伦。《诗篇》137 篇写的就是这时候的心情：“我们曾在巴比伦的河边坐下，一追想锡安就哭了。”<br>
-In 722 BC Assyria destroyed the northern kingdom of Israel. In 586 BC Babylon captured Jerusalem, burned the temple, and took many people of Judah to Babylon. Psalm 137 captures how they felt: “By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion.”
+先知也传讲神的应许。耶利米说，神要给大卫兴起一个公义的苗裔，他必作王掌权（耶 23:5）。神还要另立新约，把律法写在百姓心上（耶 31:31-33）。<br>
+The prophets also passed on God's promises. Jeremiah said that God would raise up a righteous Branch for David, who would reign as king (Jeremiah 23:5). God would also make a new covenant and write his law on the people's hearts (Jeremiah 31:31-33).
 
-波斯灭了巴比伦以后，波斯王塞鲁士（Cyrus）大约在主前 538 年准许犹太人回乡（拉 1:1-4）。他们重建了圣殿，后来尼希米又带领百姓修好了耶路撒冷的城墙。<br>
-After Persia conquered Babylon, the Persian king Cyrus allowed the Jews to go home around 538 BC (Ezra 1:1–4). They rebuilt the temple, and later Nehemiah led the people in rebuilding the walls of Jerusalem.
+## 两国先后灭亡 | Both kingdoms fall
 
-## 旧约结束时 | Where the Old Testament ends
+大约主前 722 年，亚述攻取撒马利亚，灭了北国以色列，把百姓掳走（王下 17:6）。<br>
+About 722 BC Assyria took Samaria, ended the northern kingdom of Israel, and carried its people away (2 Kings 17:6).
 
-百姓回到了家乡，可是先知应许的那位君王还没有来，他们仍然在外国的统治之下。旧约最后一卷《玛拉基书》说，主要差遣使者在他前面预备道路（玛 3:1）。新约先讲耶稣的家谱和出生（太 1 章）。然后施洗约翰出来预备道路，耶稣开始传道（太 3–4 章）。基督徒相信，耶稣就是先知应许的那位君王。犹太教不这样认为。<br>
-The people were back in their land, but the king the prophets had promised had not yet come, and they were still ruled by foreign powers. Malachi, the last book of the Old Testament, says the Lord will send his messenger to prepare the way before him (Malachi 3:1). The New Testament begins with the family line and birth of Jesus (Matthew 1). Then John the Baptist prepares the way, and Jesus begins to preach (Matthew 3–4). Christians believe that Jesus is the king the prophets promised. Judaism does not hold this belief.
+大约主前 586 年，巴比伦人烧毁耶路撒冷和圣殿，把许多犹大人掳走（王下 25:8-11）。诗篇 137 篇写到他们的哀伤：“我们曾在巴比伦的河边坐下，一追想锡安就哭了”（诗 137:1）。<br>
+About 586 BC the Babylonians burned Jerusalem and the temple and carried away many people of Judah (2 Kings 25:8-11). Psalm 137 tells of their grief: “By the rivers of Babylon, there we sat down. Yes, we wept, when we remembered Zion” (Psalm 137:1).
+
+## 回乡以后 | After the return
+
+后来波斯灭了巴比伦。大约主前 538 年，波斯王塞鲁士准许犹太人回去重建圣殿（拉 1:1-4）。尼希米又带领百姓修完了耶路撒冷的城墙（尼 6:15）。<br>
+Later Persia conquered Babylon. About 538 BC the Persian king Cyrus let the Jews go back and rebuild the temple (Ezra 1:1-4). Nehemiah then led the people until the wall of Jerusalem was finished (Nehemiah 6:15).
+
+百姓回了家，可是先知应许的那位王还没有来。基督徒相信，耶稣就是这位王。犹太教不这样认为。<br>
+The people were home, but the king whom the prophets had promised had not yet come. Christians believe that Jesus is this king. Judaism does not hold this belief.
