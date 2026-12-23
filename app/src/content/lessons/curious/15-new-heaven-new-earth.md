@@ -13,11 +13,6 @@ review: checked
 art: river-of-life
 steps: true
 scripture:
-  - ref: 以赛亚书 65:17
-    refEn: Isaiah 65:17
-    text:
-      zh: "看哪！我造新天新地；从前的事不再被记念，也不再追想。"
-      en: "For, behold, I create new heavens and a new earth; and the former things will not be remembered, nor come into mind."
   - ref: 启示录 21:1-2
     refEn: Revelation 21:1-2
     text:
@@ -88,8 +83,8 @@ sources:
 
 ## 圣经怎样结尾 | How the Bible ends
 
-圣经的第一句说，“起初，神创造天地”（创 1:1）。到了最后两章，约翰看见“一个新天新地”（启 21:1）。<br>
-The first sentence of the Bible says, “In the beginning, God created the heavens and the earth” (Genesis 1:1). In the last two chapters John sees “a new heaven and a new earth” (Revelation 21:1).
+圣经的第一句说，“起初，神创造天地”（创 1:1）。到了最后两章，约翰看见“一个新天新地”（启 21:1）。以赛亚书早就写到新天新地，那时从前的患难都被忘记（赛 65:16-17）。<br>
+The first sentence of the Bible says, “In the beginning, God created the heavens and the earth” (Genesis 1:1). In the last two chapters John sees “a new heaven and a new earth” (Revelation 21:1). Isaiah had already written of new heavens and a new earth, where the former troubles are forgotten (Isaiah 65:16-17).
 
 他又看见一座城，叫新耶路撒冷，从神那里由天上降下来，像新娘打扮好了等候丈夫（启 21:2）。<br>
 He also sees a city, the New Jerusalem, coming down out of heaven from God, like a bride made ready for her husband (Revelation 21:2).
@@ -99,16 +94,16 @@ He also sees a city, the New Jerusalem, coming down out of heaven from God, like
 约翰听见，“神要擦去他们一切的眼泪；不再有死亡，也不再有悲哀、哭号、疼痛”（启 21:4）。<br>
 John hears that God “will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more” (Revelation 21:4).
 
-这话说的是将来。今天，失去亲人的人还会哭。拉撒路死了，耶稣看见他的姐妹马利亚哭，自己也哭了（约 11:32-35）。你若正在哀伤，你的眼泪不表示你信得不够。保罗也说到信徒会忧伤，他盼望他们忧伤的时候有指望（帖前 4:13-14）。<br>
-These words are about what is to come. Today people who have lost someone they love still weep. When Lazarus had died, Jesus saw his sister Mary weeping, and he wept too (John 11:32-35). If you are grieving, your tears do not mean that your faith is too small. Paul too speaks of believers who grieve, and he wants them to have hope as they do (1 Thessalonians 4:13-14).
+这话说的是将来。今天，失去亲人的人还会哭。拉撒路死了，耶稣看见拉撒路的姐妹马利亚哭，自己也哭了（约 11:32-35）。你若正在哀伤，你的眼泪不表示你信得不够。保罗也说到信徒会忧伤，他盼望他们忧伤的时候有指望（帖前 4:13-14）。<br>
+These words are about what is to come. Today people who have lost someone they love still weep. When Lazarus had died, Jesus saw Lazarus's sister Mary weeping, and he wept too (John 11:32-35). If you are grieving, your tears do not mean that your faith is too small. Paul too speaks of believers who grieve, and he wants them to have hope while they grieve (1 Thessalonians 4:13-14).
 
 如果你有不想活的念头，请现在就告诉一个信任的人，或者联系当地的紧急服务或危机热线。<br>
 If you have thoughts of not wanting to live, please tell someone you trust now, or contact your local emergency service or a crisis line.
 
 ## 河和树 | The river and the tree
 
-创世记说，人被赶出伊甸园，通往生命树的路有基路伯把守，基路伯是有翅膀的活物（创 3:24；出 25:20）。<br>
-Genesis says that people were driven out of the garden of Eden, and that cherubim, winged creatures, guarded the way to the tree of life (Genesis 3:24; Exodus 25:20).
+创世记说，人被赶出伊甸园，通往生命树的路有基路伯把守（创 3:24）。基路伯是有翅膀的活物（出 25:20）。<br>
+Genesis says that people were driven out of the garden of Eden, and that cherubim guarded the way to the tree of life (Genesis 3:24). Cherubim are winged creatures (Exodus 25:20).
 
 在启示录末尾，生命树又出现了。一道生命水的河从神和羔羊的宝座流出来，河的两边有生命树，每月都结果子（启 22:1-2）。神的仆人要见他的面（启 22:3-4）。<br>
 At the end of Revelation the tree of life appears again. A river of the water of life flows from the throne of God and of the Lamb. On both sides of the river stands the tree of life, bearing fruit every month (Revelation 22:1-2). God's servants will see his face (Revelation 22:3-4).
@@ -127,6 +122,9 @@ Christians hold two views on what will become of the present world:
 Both look for the new heavens and new earth of which the text speaks, “in which righteousness dwells” (2 Peter 3:13).
 
 ## 最后的话 | The last words
+
+这两章也说，不是每个人都进这座城，只有名字写在羔羊生命册上的才得进去（启 21:8、27）。经文没有点名说是谁。书的末尾还有邀请：口渴的人都可以来，白白取生命的水喝（启 22:17）。<br>
+These two chapters also say that not everyone enters this city, only those who are written in the Lamb's book of life (Revelation 21:8, 27). The text names no one. Near its end the book also gives an invitation: whoever is thirsty may come and take the water of life freely (Revelation 22:17).
 
 保罗写到将来的复活以后，对信徒说，他们的劳苦在主里面“不是徒然的”（林前 15:58）。<br>
 After writing about the resurrection to come, Paul tells believers that their labor “is not in vain in the Lord” (1 Corinthians 15:58).

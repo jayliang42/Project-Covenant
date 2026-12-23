@@ -79,11 +79,11 @@ If people in your family or among your ancestors were enslaved, this letter may 
 阿尼西谋离开过腓利门，信里没有说原因（门 1:15）。他在保罗那里信了主，保罗称他为自己的儿子，说他是“我心上的人”（门 1:10、12）。<br>
 Onesimus had been parted from Philemon, and the letter does not say why (Philemon 1:15). He came to faith while with Paul, who calls him his child and “my own heart” (Philemon 1:10, 12).
 
-保罗很想留他在身边，可是没有得到腓利门的同意，就不愿意这样做。他送阿尼西谋回去（门 1:12-14）。<br>
-Paul would have liked to keep him, but he did not want to do so without Philemon's consent. He sent Onesimus back (Philemon 1:12-14).
+保罗很想留他在身边，替腓利门伺候自己，可是没有得到腓利门的同意，就不愿意这样做。他送阿尼西谋回去（门 1:12-14）。信里没有写阿尼西谋自己愿意怎样。<br>
+Paul would have liked to keep him, to serve him in Philemon's place, but he did not want to do so without Philemon's consent. He sent Onesimus back (Philemon 1:12-14). The letter does not say what Onesimus himself wanted.
 
-如果今天有人扣留你、强迫你做工，或者不让你离开，这不是你的错。这封信没有叫你留在那里，也没有叫你回去。能安全联系别人的时候，请告诉信任的人，并且报警。如果不敢找警察，请找律师或独立的援助机构。<br>
-If someone today is holding you, forcing you to work or not letting you leave, it is not your fault. This letter does not tell you to stay there or to go back. When you can reach someone safely, tell a person you trust and call the police. If you are afraid to go to the police, turn to a lawyer or an independent support organization.
+如果今天有人扣留你、强迫你做工，或者不让你离开，这不是你的错。这封信没有叫你留在那里，也没有叫你回去。能安全联系别人的时候，请告诉信任的人。如果报警对你是安全的，就报警；如果不安全，请找律师或独立的援助机构。<br>
+If someone today is holding you, forcing you to work or not letting you leave, it is not your fault. This letter does not tell you to stay there or to go back. When you can reach someone safely, tell a person you trust. If it is safe for you to call the police, call them. If it is not, turn to a lawyer or an independent support organization.
 
 ## 保罗求什么 | What Paul asks
 
@@ -95,11 +95,11 @@ If Onesimus has wronged Philemon or owes him anything, it is to be put to Paul's
 
 ## 信里没有说的 | What the letter does not say
 
-保罗没有在信里说，拥有别人是对的。他也没有直接谈整个奴隶制。<br>
-Paul does not say in this letter that it is right to own another person. Nor does he speak directly about slavery as a whole.
+保罗在信里没有说拥有别人是对的，也没有说这是错的。他没有直接谈整个奴隶制。<br>
+In this letter Paul does not say that it is right to own another person, and he does not say that it is wrong. He does not speak directly about slavery as a whole.
 
-18 世纪，有人引用保罗送回阿尼西谋的事，为贩卖奴隶辩护。同一时期，反对奴隶制的格兰维尔·夏普（Granville Sharp）也引用这封信，说奴隶制违背圣经。<br>
-In the 18th century some people pointed to Paul's sending Onesimus back in order to defend the slave trade. In the same period Granville Sharp, an opponent of slavery, cited this letter to argue that slavery goes against the Bible.
+1772 年，英国圣公会的传教士托马斯·汤普森（Thomas Thompson）引用保罗送回阿尼西谋的事，为贩卖奴隶辩护。同一时期，反对奴隶制的格兰维尔·夏普（Granville Sharp）也引用这封信，说奴隶制违背圣经。<br>
+In 1772 Thomas Thompson, an Anglican missionary, pointed to Paul's sending Onesimus back in order to defend the slave trade. In the same period Granville Sharp, an opponent of slavery, cited this letter to argue that slavery goes against the Bible.
 
 保罗的信里也有吩咐奴仆听从主人的话（西 3:22）。他又对作奴隶的信徒说：“若能以自由，就求自由更好”（林前 7:21），并把“抢人口”的列为敌挡正道的人（提前 1:10）。<br>
 Paul's letters also tell slaves to obey their masters (Colossians 3:22). He says to believers who are slaves, “if you get an opportunity to become free, use it” (1 Corinthians 7:21), and he lists slave-traders among those who go against sound teaching (1 Timothy 1:10).

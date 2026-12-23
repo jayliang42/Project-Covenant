@@ -22,7 +22,7 @@ reflect:
   - { zh: "这几个人做的事，有送东西、祷告、探望囚犯。哪一件你觉得最难做？", en: "These people carried a gift, prayed, and visited a prisoner. Which of these do you think is hardest to do?" }
   - { zh: "马可曾经半路离开，后来保罗又请他来。你有没有得到过这样的第二次机会？", en: "Mark once left partway, and later Paul asked for him again. Have you ever been given a second chance like this?" }
 check:
-  - q: { zh: "以巴弗提在保罗那里病得几乎要死。保罗说，他为什么很难过（腓 2:26）？", en: "Epaphroditus nearly died of an illness while he was with Paul. Why, according to Paul, was he very troubled (Philippians 2:26)?" }
+  - q: { zh: "以巴弗提给保罗送供给，病得几乎要死。保罗说，他为什么很难过（腓 2:26）？", en: "Epaphroditus brought Paul a gift and nearly died of an illness. Why, according to Paul, was he very troubled (Philippians 2:26)?" }
     section: 1
     options:
       - { zh: "腓立比人不肯再送供给来", en: "The Philippians would send no more gifts" }
@@ -54,16 +54,16 @@ check:
 保罗为基督受捆锁的时候，腓立比的教会差以巴弗提把供给带给他（腓 1:13；4:18）。保罗称以巴弗提为兄弟，说他与自己一同做工，一同当兵（腓 2:25）。<br>
 While Paul was in chains for Christ, the church at Philippi sent Epaphroditus to bring him a gift (Philippians 1:13; 4:18). Paul calls Epaphroditus his brother, fellow worker and fellow soldier (Philippians 2:25).
 
-以巴弗提在那里病了，几乎要死，“然而神怜恤他”（腓 2:27）。保罗说，他为做基督的工夫不顾性命，所以请腓立比人欢喜地接待他，尊重这样的人（腓 2:29-30）。<br>
-There Epaphroditus fell ill and nearly died, “but God had mercy on him” (Philippians 2:27). Paul says that he risked his life for the work of Christ, and asks the Philippians to welcome him with joy and to honor such people (Philippians 2:29-30).
+以巴弗提病了，几乎要死，“然而神怜恤他”（腓 2:27）。保罗说，他为做基督的工夫不顾性命，所以请腓立比人欢喜地接待他，尊重这样的人（腓 2:29-30）。<br>
+Epaphroditus fell ill and nearly died, “but God had mercy on him” (Philippians 2:27). Paul says that he risked his life for the work of Christ, and asks the Philippians to welcome him with joy and to honor such people (Philippians 2:29-30).
 
 ## 祷告的和探监的 | One who prayed and one who visited
 
 以巴弗是歌罗西人（西 4:12）。歌罗西人听见的福音，是从他学的（西 1:5-7）。他和保罗在一起的时候，常为他们竭力祈求，愿他们站立得稳（西 4:12）。<br>
 Epaphras was from Colossae (Colossians 4:12). The Colossians had learned the gospel from him (Colossians 1:5-7). While he was with Paul, he was always striving for them in prayer, that they might stand firm (Colossians 4:12).
 
-保罗在提摩太后书里说，亚细亚的人都离弃了他（提后 1:15）。阿尼色弗却屡次使他畅快，不以他的锁链为耻。阿尼色弗到了罗马，就殷勤地找保罗，并且找着了（提后 1:16-17）。以弗所就在亚细亚（启 1:4、11）。<br>
-In 2 Timothy Paul says that all who were in Asia had turned away from him (2 Timothy 1:15). Yet Onesiphorus often refreshed him and was not ashamed of his chain. When Onesiphorus was in Rome, he searched hard for Paul and found him (2 Timothy 1:16-17). Ephesus was in Asia (Revelation 1:4, 11).
+保罗在提摩太后书里说，亚细亚的人都离弃了他（提后 1:15）。阿尼色弗却屡次使他畅快，不以他的锁链为耻。阿尼色弗到了罗马，就殷勤地找保罗，并且找着了（提后 1:16-17）。他也曾在以弗所多多服事，以弗所就在亚细亚（提后 1:18；启 1:4、11）。<br>
+In 2 Timothy Paul says that all who were in Asia had turned away from him (2 Timothy 1:15). Yet Onesiphorus often refreshed him and was not ashamed of his chain. When Onesiphorus was in Rome, he searched hard for Paul and found him (2 Timothy 1:16-17). He had also served in many ways at Ephesus, which was in Asia (2 Timothy 1:18; Revelation 1:4, 11).
 
 ## 半路离开的马可 | Mark, who left partway
 

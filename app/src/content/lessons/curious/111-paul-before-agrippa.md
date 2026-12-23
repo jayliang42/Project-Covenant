@@ -3,8 +3,8 @@ title:
   zh: "保罗在亚基帕王面前：讲自己遇见基督的经过"
   en: "Paul before King Agrippa: telling how he met Christ"
 summary:
-  zh: "保罗被囚在凯撒利亚，在巡抚非斯都和亚基帕王面前讲自己遇见基督的经过。可以从中学习怎样讲自己的见证。"
-  en: "Imprisoned in Caesarea, Paul tells the governor Festus and King Agrippa how he met the risen Christ. A model for telling your own story of faith."
+  zh: "保罗被囚在凯撒利亚，在巡抚非斯都和亚基帕王面前讲自己遇见基督的经过。本课看他讲了什么，听的人怎样回答。"
+  en: "Imprisoned in Caesarea, Paul tells the governor Festus and King Agrippa how he met the risen Christ. This lesson looks at what he said and how his hearers answered."
 unit: story-end
 order: 12
 minutes: 6
@@ -34,7 +34,7 @@ check:
       - { zh: "保罗在他面前行神迹", en: "That Paul would work a miracle before him" }
       - { zh: "保罗送他银钱", en: "That Paul would give him money" }
     answer: 2
-    explain: { zh: "腓力斯指望保罗送他银钱，所以屡次叫他来（徒 24:26）。保罗没有送，过了两年还在监里（徒 24:27）。", en: "Felix hoped that Paul would give him money, and so he sent for him often (Acts 24:26). Two years later Paul was still in prison (Acts 24:27)." }
+    explain: { zh: "腓力斯指望保罗送他银钱，所以屡次叫他来（徒 24:26）。过了两年，保罗还在监里（徒 24:27）。", en: "Felix hoped that Paul would give him money, and so he sent for him often (Acts 24:26). Two years later Paul was still in prison (Acts 24:27)." }
   - q: { zh: "保罗已经上告于凯撒。巡抚非斯都为什么还要他在亚基帕王面前说话（徒 25:26-27）？", en: "Paul had already appealed to Caesar. Why did the governor Festus still have him speak before King Agrippa (Acts 25:26-27)?" }
     section: 2
     options:
@@ -73,8 +73,8 @@ Paul spoke about righteousness, self-control and the judgment to come. Felix was
 
 ## 上告于凯撒 | An appeal to Caesar
 
-过了两年，非斯都接了腓力斯的任，保罗还在监里（徒 24:27）。祭司长和一些首领控告他，请非斯都把他提到耶路撒冷，打算在路上杀他（徒 25:2-3）。他们告他的事都不能证实（徒 25:7）。<br>
-Two years later Festus took over from Felix, and Paul was still in prison (Acts 24:27). The high priest and some of the leaders accused him and asked Festus to bring him to Jerusalem, planning to kill him on the way (Acts 25:2-3). They could not prove their charges (Acts 25:7).
+过了两年，非斯都接了腓力斯的任，保罗还在监里（徒 24:27）。祭司长和一些首领控告他，请非斯都把他提到耶路撒冷。他们打算在路上杀他（徒 25:2-3）。他们告他的事都不能证实（徒 25:7）。<br>
+Two years later Festus took over from Felix, and Paul was still in prison (Acts 24:27). The high priest and some of the leaders accused him and asked Festus to bring him to Jerusalem. They planned to kill him on the way (Acts 25:2-3). They could not prove their charges (Acts 25:7).
 
 非斯都问保罗愿不愿意去耶路撒冷受审。保罗说：“我要上告于凯撒”（徒 25:9-11）。凯撒就是罗马的皇帝。后来亚基帕王来访，说自己也愿意听保罗说话（徒 25:13、22）。<br>
 Festus asked Paul whether he was willing to be tried in Jerusalem. Paul said, “I appeal to Caesar!” (Acts 25:9-11). Caesar was the Roman emperor. Later King Agrippa came to visit and said that he too would like to hear Paul (Acts 25:13, 22).
@@ -104,4 +104,4 @@ Paul asked King Agrippa whether he believed the prophets. Agrippa answered, “W
 Agrippa, Festus and those who sat with them withdrew and talked it over. They agreed that Paul had done nothing that deserved death or chains (Acts 26:30-31). The text does not say that anyone came to believe in Jesus through this speech.
 
 彼得前书说，有人问信徒心中盼望的缘由，要以温柔、敬畏的心回答（彼前 3:15）。<br>
-1 Peter says that when people ask believers the reason for their hope, they are to answer with humility and fear (1 Peter 3:15).
+1 Peter says that when people ask believers the reason for their hope, they are to answer with humility and reverence (1 Peter 3:15).

@@ -52,30 +52,30 @@ check:
 
 ## 亚迦布的腰带 | Agabus and the belt
 
-保罗往耶路撒冷去，路上住在凯撒利亚（徒 21:8）。先知亚迦布来了，用保罗的腰带捆上自己的手脚，说圣灵说，这腰带的主人要在耶路撒冷这样被捆绑，交在外邦人手里（徒 21:10-11）。<br>
-Paul was on his way to Jerusalem and stayed at Caesarea (Acts 21:8). The prophet Agabus came, took Paul's belt and tied his own feet and hands. He said that the Holy Spirit had told him that the owner of this belt would be bound like this in Jerusalem and handed over to the Gentiles (Acts 21:10-11).
+保罗往耶路撒冷去，路上住在凯撒利亚（徒 21:8）。先知亚迦布来了，用保罗的腰带捆上自己的手脚。他说，这是圣灵说的：这腰带的主人会在耶路撒冷这样被捆绑，交在外邦人手里（徒 21:10-11）。<br>
+Paul was on his way to Jerusalem and stayed at Caesarea (Acts 21:8). The prophet Agabus came, took Paul's belt and tied his own feet and hands. He said that this was a message from the Holy Spirit. The owner of the belt would be bound like this in Jerusalem and handed over to the Gentiles (Acts 21:10-11).
 
 同行的人和当地的信徒都哭着劝保罗不要去（徒 21:12-13）。<br>
 Paul's companions and the believers there wept and begged him not to go (Acts 21:12-13).
 
 ## 圣殿里的骚动 | Uproar in the temple
 
-保罗还是去了。他在圣殿里的时候，一些从亚细亚来的犹太人看见他，就煽动众人拿住他（徒 21:27）。他们喊着说，他到处教训人反对律法，又带希腊人进殿（徒 21:28）。<br>
-Paul went on. While he was in the temple, some Jews from Asia saw him, stirred up the crowd and seized him (Acts 21:27). They shouted that he taught people everywhere against the law, and that he had brought Greeks into the temple (Acts 21:28).
+保罗还是去了。他在圣殿里的时候，一些从亚细亚来的犹太人看见他，就煽动众人拿住他（徒 21:27）。他们喊着说，他到处教训人反对律法，又带希腊人进殿，污秽了这圣地（徒 21:28）。<br>
+Paul went on. While he was in the temple, some Jews from Asia saw him, stirred up the crowd and seized him (Acts 21:27). They shouted that he taught people everywhere against the law, and that he had brought Greeks into the temple and so defiled the holy place (Acts 21:28).
 
-众人把保罗拉出殿，想要杀他。罗马的千夫长带兵跑下来，他们才住手（徒 21:30-32）。<br>
-The crowd dragged Paul out of the temple and tried to kill him. They stopped when the Roman commander ran down with soldiers (Acts 21:30-32).
+众人把保罗拉出殿，想要杀他。罗马的千夫长带兵跑下来，他们才住手（徒 21:30-32）。千夫长拿住保罗，用两条铁链锁上他，叫人带他进营楼（徒 21:33-34）。<br>
+The crowd dragged Paul out of the temple and tried to kill him. They stopped when the Roman commander ran down with soldiers (Acts 21:30-32). The commander arrested Paul, had him bound with two chains and ordered him to be taken into the barracks (Acts 21:33-34).
 
 动手的是这一群人。保罗自己也是犹太人（徒 22:3），犹太人里信耶稣的也有许多（徒 21:20）。<br>
 It was this crowd that attacked him. Paul himself was a Jew (Acts 22:3), and many Jews believed in Jesus (Acts 21:20).
 
 ## 营楼里的一夜 | A night in the barracks
 
-保罗站在台阶上，向百姓讲自己怎样遇见耶稣。听到主差他往外邦人那里去，众人又喊着要除掉他（徒 21:40；22:6-8、21-22）。<br>
-Standing on the stairs, Paul told the people how he had met Jesus. When they heard that the Lord was sending him to the Gentiles, they shouted again to be rid of him (Acts 21:40; 22:6-8, 21-22).
+保罗站在营楼的台阶上，向百姓讲自己怎样遇见耶稣。听到主差他往外邦人那里去，众人又喊着要除掉他（徒 21:40；22:6-8、21-22）。<br>
+Standing on the stairs of the barracks, Paul told the people how he had met Jesus. When they heard that the Lord was sending him to the Gentiles, they shouted again to be rid of him (Acts 21:40; 22:6-8, 21-22).
 
-第二天，保罗站在公会面前，公会就是犹太人的议会。那里有人说：“我们看不出这人有什么恶处”（徒 22:30；23:9）。争吵越来越大，千夫长怕保罗被扯碎，就叫兵丁把他带回营楼（徒 23:10）。<br>
-The next day Paul stood before the council, the governing body of the Jews. Some there said, “We find no evil in this man” (Acts 22:30; 23:9). The argument grew, and the commander, afraid that Paul would be torn apart, had soldiers bring him back to the barracks (Acts 23:10).
+第二天，保罗站在公会面前，公会就是犹太人的议会。那里有人说：“我们看不出这人有什么恶处”（徒 22:30；23:9）。公会里的人彼此争吵，越吵越大。千夫长怕保罗被扯碎，就叫兵丁把他带回营楼（徒 23:7-10）。<br>
+The next day Paul stood before the council, the governing body of the Jews. Some there said, “We find no evil in this man” (Acts 22:30; 23:9). The members of the council argued with one another, and the argument grew. The commander, afraid that Paul would be torn apart, had soldiers bring him back to the barracks (Acts 23:7-10).
 
 当夜，主站在保罗旁边，说：“放心吧！你怎样在耶路撒冷为我作见证，也必怎样在罗马为我作见证”（徒 23:11）。<br>
 That night the Lord stood by Paul and said, “Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome” (Acts 23:11).
@@ -93,5 +93,5 @@ Paul's nephew heard of the plan, went into the barracks and told Paul. Paul aske
 当夜，千夫长派了四百七十个兵，把保罗送往凯撒利亚，交给巡抚腓力斯（徒 23:23-24、31-33）。<br>
 That night the commander sent Paul off with four hundred and seventy soldiers to Felix, the governor, at Caesarea (Acts 23:23-24, 31-33).
 
-保罗愿意冒险，是他自己的决定。这个故事没有叫别人留在危险里。如果有人威胁要伤害你或别人，请先到安全的地方，告诉信任的人，并且报警。如果不敢找警察，请找律师或独立的援助机构。<br>
-It was Paul's own decision to take the risk. This story does not tell other people to stay in danger. If someone threatens to hurt you or another person, get to safety first, tell someone you trust, and call the police. If you are afraid to go to the police, turn to a lawyer or an independent support organization.
+保罗愿意冒险，是他自己的决定。这个故事没有叫别人留在危险里。如果有人威胁要伤害你或别人，请先到安全的地方，告诉信任的人。如果报警对你是安全的，就报警；如果不安全，请找律师或独立的援助机构。<br>
+It was Paul's own decision to take the risk. This story does not tell other people to stay in danger. If someone threatens to hurt you or another person, get to safety first and tell someone you trust. If it is safe for you to call the police, call them. If it is not, turn to a lawyer or an independent support organization.

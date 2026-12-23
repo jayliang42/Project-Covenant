@@ -25,8 +25,8 @@ scripture:
       zh: "保罗在自己所租的房子里住了足足两年。凡来见他的人，他全都接待，放胆传讲神国的道，将主耶稣基督的事教导人，并没有人禁止。"
       en: "Paul stayed two whole years in his own rented house and received all who were coming to him, preaching God’s Kingdom, and teaching the things concerning the Lord Jesus Christ with all boldness, without hindrance."
 reflect:
-  - { zh: "保罗想去罗马，最后却是戴着锁链去的。你有没有经历过，神用意想不到的方式成就一件事？", en: "Paul wanted to go to Rome, and he went in chains. Have you seen God fulfil something in an unexpected way?" }
-  - { zh: "在风暴中，保罗对船上的人说“可以放心”。在你的“风暴”里，哪一句神的话能让你放心？", en: "In the storm, Paul told those on board to “cheer up.” In your own storm, what word of God helps you take heart?" }
+  - { zh: "你有没有盼望过一件事，后来它以意想不到的方式成了？", en: "Have you ever hoped for something that then came about in an unexpected way?" }
+  - { zh: "你害怕的时候，谁的话或哪句话让你放心过？", en: "When you were afraid, whose words, or which words, helped you take heart?" }
 check:
   - q: { zh: "保罗警告大家，这时候开船会伤到船，也会伤到人。百夫长为什么没有听他的话（徒 27:11）？", en: "Paul warned that sailing on would bring damage and loss of life. Why did the centurion not listen to him (Acts 27:11)?" }
     section: 2
@@ -87,8 +87,8 @@ By then they had gone a long time without food. Paul stood up among them and spo
 
 ## 众人都上了岸 | All reach the shore
 
-保罗说，神的使者告诉他，他必定站在凯撒面前（徒 27:23-24）。到了第十四天，他劝众人吃饭，自己先拿着饼感谢神，擘开吃。众人就放下心，也吃了（徒 27:33-36）。<br>
-Paul said that an angel of God had told him that he must stand before Caesar (Acts 27:23-24). On the fourteenth day he urged them all to eat. He took bread, gave thanks to God, broke it and ate. Then they took heart and ate too (Acts 27:33-36).
+保罗说，神的使者告诉他，他必定站在凯撒面前，同船的人也都会保全性命（徒 27:22-24）。到了第十四天，他劝众人吃饭，自己先拿着饼感谢神，擘开吃。众人就放下心，也吃了（徒 27:33-36）。<br>
+Paul said that an angel of God had told him that he must stand before Caesar, and that no one on the ship would die (Acts 27:22-24). On the fourteenth day he urged them all to eat. He took bread, gave thanks to God, broke it and ate. Then they took heart and ate too (Acts 27:33-36).
 
 船搁了浅，船尾被浪打坏。兵丁怕囚犯逃走，想杀他们。百夫长要救保罗，就不准（徒 27:41-43）。船上二百七十六个人都上了岸（徒 27:37、44）。那岛名叫马耳他。岛上的人生火接待他们（徒 28:1-2）。<br>
 The ship ran aground, and the waves broke up the stern. The soldiers wanted to kill the prisoners so that none would escape. The centurion wanted to save Paul and stopped them (Acts 27:41-43). All two hundred and seventy-six people on board reached the shore (Acts 27:37, 44). The island was Malta. The people there lit a fire and took them in (Acts 28:1-2).

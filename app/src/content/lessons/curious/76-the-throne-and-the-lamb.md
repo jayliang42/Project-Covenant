@@ -76,8 +76,8 @@ Each time the creatures give this praise, the twenty-four elders fall down in wo
 
 ## 没有人能展开的书卷 | A scroll no one can open
 
-坐宝座的右手里有一卷书，用七个印封着（启 5:1）。一位天使大声问，谁配揭开这些印（启 5:2）。天上、地上、地底下，没有一个能展开（启 5:3）。约翰就大哭（启 5:4）。<br>
-In the right hand of the one on the throne is a scroll, sealed with seven seals (Revelation 5:1). An angel asks with a loud voice who is worthy to break the seals (Revelation 5:2). No one in heaven, on the earth or under the earth can open it (Revelation 5:3). John weeps much (Revelation 5:4).
+坐宝座的右手里有一卷书，用七个印封着。书卷里外都写着字，可是启示录 4 至 5 章没有说写的是什么（启 5:1）。一位天使大声问，谁配揭开这些印（启 5:2）。天上、地上、地底下，没有一个能展开（启 5:3）。约翰就大哭（启 5:4）。<br>
+In the right hand of the one on the throne is a scroll, sealed with seven seals. It is written on inside and outside, but Revelation 4 and 5 do not say what is written there (Revelation 5:1). An angel asks with a loud voice who is worthy to break the seals (Revelation 5:2). No one in heaven, on the earth or under the earth can open it (Revelation 5:3). John weeps much (Revelation 5:4).
 
 ## 听见狮子，看见羔羊 | He hears of a Lion and sees a Lamb
 

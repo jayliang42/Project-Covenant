@@ -38,7 +38,7 @@ check:
       - { zh: "请腓利上车，和他同坐", en: "He asked Philip to come up and sit with him" }
     answer: 2
     explain: { zh: "他说，没有人指教，怎能明白呢？就请腓利上车同坐（徒 8:31）。腓利从那段经文讲起，对他传讲耶稣（徒 8:35）。", en: "He said that he could not understand unless someone explained it, and asked Philip to come up and sit with him (Acts 8:31). Beginning from that passage, Philip told him about Jesus (Acts 8:35)." }
-  - q: { zh: "保罗到庇哩亚传道。那里的人很乐意听，听了以后又做什么（徒 17:11）？", en: "Paul preached at Berea. The people there were eager to listen. What else did they do (Acts 17:11)?" }
+  - q: { zh: "保罗到庇哩亚的犹太会堂传道。会堂里的人很乐意听，听了以后又做什么（徒 17:10-11）？", en: "Paul preached in the Jewish synagogue at Berea. The people there were eager to listen. What else did they do (Acts 17:10-11)?" }
     section: 4
     options:
       - { zh: "天天查考圣经，看是不是这样", en: "They examined the Scriptures daily to see whether it was so" }
@@ -66,8 +66,8 @@ further:
 
 ## 从哪一卷开始 | Which book to begin with
 
-圣经不一定要从第一页读到最后一页。可以先读一卷福音书，就是讲耶稣一生的四卷书里的一卷。马可福音最短，有 16 章。路加说，他要“按着次序”写（路 1:3）。<br>
-You do not have to read the Bible from the first page to the last. You could begin with a Gospel, one of the four books about the life of Jesus. Mark is the shortest, with 16 chapters. Luke says that he set out to write “in order” (Luke 1:3).
+圣经不一定要从第一页读到最后一页。可以先读一卷福音书，就是讲耶稣一生的四卷书里的一卷。马可福音最短，有 16 章。也可以先读路加福音，路加说他要“按着次序”写（路 1:3）。<br>
+You do not have to read the Bible from the first page to the last. You could begin with a Gospel, one of the four books about the life of Jesus. Mark is the shortest, with 16 chapters. You could also begin with Luke, who says that he set out to write “in order” (Luke 1:3).
 
 读完以后，可以接着读使徒行传，再回到创世记。诗篇可以一次读一篇，放在哪一天都行。<br>
 After that you could read Acts and then go back to Genesis. Psalms can be read one at a time, on any day you like.
@@ -93,7 +93,7 @@ If you stop for some days or months, that is all right. You can go on from where
 It is quite normal not to understand. Peter too says that in Paul's letters “there are some things that are hard to understand” (2 Peter 3:16). You can write your question down and read on.
 
 有时候是译文难懂。和合本是一百多年前的中文，可以拿新译本或和合本修订版对照。<br>
-Sometimes it is the translation that is hard. The Chinese Union Version is more than a hundred years old; you can compare it with a newer version. In English too you can put two translations side by side.
+Sometimes it is the translation that is hard. The Chinese Union Version is more than a hundred years old; you can compare it with a newer one, such as the Chinese New Version or the Revised Chinese Union Version. In English too you can put two translations side by side.
 
 这个 app 的“资料库”里，有各卷书、人物和地点的资料。<br>
 The Library in this app has material on the books, people and places of the Bible.
