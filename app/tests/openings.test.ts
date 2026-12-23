@@ -10,7 +10,7 @@ const both = arts.flatMap((a) => [{ id: `${a.id} wide`, art: a.wide, box: WIDE }
 const count = (art: string, what: RegExp) => [...art.matchAll(what)].length;
 
 test('the opening pictures belong to lessons that exist', () => {
-  assert.equal(OPENING_IDS.length, 154);
+  assert.equal(OPENING_IDS.length, 171);
   for (const id of OPENING_IDS) assert.ok(existsSync(new URL(`../src/content/lessons/${id}.md`, import.meta.url)), id);
   assert.ok(hasOpening('curious/52-hagar'));
   for (const id of ['curious/no-such-lesson', '52-hagar', 'toString', '']) assert.equal(hasOpening(id), false, id);
@@ -47,7 +47,7 @@ test('the counts agree with Genesis 18:24-32 and 24:10', () => {
 
 test('the pictures from Joseph on are smaller, and their counts agree with the text', () => {
   const later = arts.slice(arts.findIndex((a) => a.id === 'curious/29-joseph'));
-  assert.equal(later.length, 144);
+  assert.equal(later.length, 161);
   for (const a of later) assert.ok(a.wide.length + a.tall.length < 100_000, `${a.id}: ${a.wide.length + a.tall.length}`);
   // Joshua 4:3: twelve stones.
   for (const { id, art } of both) if (id.includes('159-joshua')) assert.equal(count(art, /data-c="stone"/g), 12, id);
@@ -64,6 +64,10 @@ test('the pictures from Joseph on are smaller, and their counts agree with the t
     if (id.includes('83-matthew-25')) assert.equal(count(art, /data-c="waiting"/g), 10, id);
     // Acts 27:29: four anchors from the stern.
     if (id.includes('58-paul-to-rome')) assert.equal(count(art, /data-c="anchor"/g), 4, id);
+    // Acts 11:12: six brothers go with Peter to the house of Cornelius.
+    if (id.includes('95-peter-and-cornelius')) assert.equal(count(art, /data-c="brother"/g), 6, id);
+    // The lesson explains ten words: one stone for each.
+    if (id.includes('23-common-words')) assert.equal(count(art, /data-c="stone"/g), 10, id);
   }
 });
 
