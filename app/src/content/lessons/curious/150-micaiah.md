@@ -64,7 +64,7 @@ sources:
   - label: { zh: "列王纪上 22 章注释（Jamieson、Fausset 与 Brown，Bible Study Tools）", en: "Commentary on 1 Kings 22 (Jamieson, Fausset and Brown, Bible Study Tools)" }
     url: "https://www.biblestudytools.com/commentaries/jamieson-fausset-brown/1-kings/1-kings-22.html"
     kind: reference
-    supports: { zh: "异象借用地上君王朝廷的画面，不该照字面解释；神的吩咐只是容许说谎的灵", en: "The vision borrows the picture of an earthly king's court and is not literal; the command is only a permission to the lying spirit" }
+    supports: { zh: "异象借用地上君王朝廷的画面，不该照字面解释；神的吩咐只是容许说谎的灵；米该雅的头一句回答是反话", en: "The vision borrows the picture of an earthly king's court and is not literal; the command is only a permission to the lying spirit; Micaiah's first answer was ironic" }
   - label: { zh: "Richard L. Mayhue，“假先知和迷惑人的灵”（《The Master's Seminary Journal》4/2，1993）", en: "Richard L. Mayhue, “False Prophets and the Deceiving Spirit” (The Master's Seminary Journal 4/2, 1993)" }
     url: "https://tms.edu/wp-content/uploads/2021/09/tmsj4e.pdf"
     kind: reference
@@ -89,8 +89,8 @@ The messenger told Micaiah that the prophets were all promising the king good, a
 
 ## 没有牧人的羊 | Sheep with no shepherd
 
-亚哈问他可不可以去，米该雅先说了和众先知一样的话。亚哈不信，要他说实话（王上 22:15-16）。<br>
-Ahab asked him whether to go, and Micaiah first said the same as the other prophets. Ahab did not believe him and told him to speak the truth (1 Kings 22:15-16).
+亚哈问他可不可以去，米该雅先说了和众先知一样的话。经文没有说他为什么先这样说，有解经的人认为他是在说反话。亚哈不信，要他说实话（王上 22:15-16）。<br>
+Ahab asked him whether to go, and Micaiah first said the same as the other prophets. The text does not say why he first said this. Some interpreters think that he was being ironic. Ahab did not believe him and told him to speak the truth (1 Kings 22:15-16).
 
 米该雅就说：“我看见以色列众民散在山上，如同没有牧人的羊群一般”（王上 22:17）。亚哈对约沙法说，他早就说过，这人单说凶言（王上 22:18）。<br>
 Then Micaiah said, “I saw all Israel scattered on the mountains, as sheep that have no shepherd” (1 Kings 22:17). Ahab said to Jehoshaphat that he had told him so: this man spoke only evil about him (1 Kings 22:18).
@@ -108,5 +108,5 @@ This vision is hard to understand, and interpreters differ. Some think that it b
 先知西底家打了米该雅的脸。亚哈下令把米该雅关在监里，不让他吃饱喝足（王上 22:24-27）。亚哈改装上阵，“有一人随便开弓”，射中了他，他当天晚上就死了（王上 22:30-35）。<br>
 The prophet Zedekiah struck Micaiah in the face. Ahab had Micaiah put in prison on scant bread and water (1 Kings 22:24-27). Ahab went into battle in disguise, but “A certain man drew his bow at random” and hit him, and he died that evening (1 Kings 22:30-35).
 
-经文没有说米该雅后来怎样了。他说了实话，却挨打、坐监。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
-The text does not say what became of Micaiah. He told the truth, and he was struck and put in prison. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help.
+经文没有说米该雅后来怎样了。他说了实话，却挨打、坐监。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。如果伤害你的就是这些部门里的人，可以找律师或独立的援助机构。<br>
+The text does not say what became of Micaiah. He told the truth, and he was struck and put in prison. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help. If the people harming you are in those offices, look for a lawyer or an independent support organization.

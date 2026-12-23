@@ -76,15 +76,15 @@ His servant Gehazi said that she had no son and that her husband was old. Elisha
 妇人果然生了一个儿子。孩子渐渐长大，有一天在田里对父亲说：“我的头啊，我的头啊！”仆人把他抱到母亲那里。他坐在母亲的膝上，到晌午就死了（王下 4:17-20）。<br>
 The woman did bear a son. One day, when he had grown, he said to his father in the field, “My head! My head!” A servant carried him to his mother. He sat on her knees until noon, and then he died (2 Kings 4:17-20).
 
-她把孩子放在以利沙的床上，骑驴赶到迦密山。基哈西来迎接她，问孩子平安吗，她只说：“平安”（王下 4:21-26）。到了以利沙面前，她就抱住他的脚。基哈西前来要推开她（王下 4:27）。<br>
-She laid him on Elisha's bed and rode quickly to Mount Carmel. Gehazi came to meet her and asked whether the child was well. She said only, “It is well” (2 Kings 4:21-26). When she reached Elisha, she caught hold of his feet, and Gehazi came to push her away (2 Kings 4:27).
+她把孩子放在以利沙的床上，骑驴赶到迦密山。基哈西来迎接她，问孩子平安吗，她只说：“平安”（王下 4:21-26）。经文没有说她为什么这样回答。到了以利沙面前，她就抱住他的脚。基哈西前来要推开她（王下 4:27）。如果你也失去过孩子，读到这里可以停一停。这一课的最后一节是写给你的。<br>
+She laid him on Elisha's bed and rode quickly to Mount Carmel. Gehazi came to meet her and asked whether the child was well. She said only, “It is well” (2 Kings 4:21-26). The text does not say why she answered this way. When she reached Elisha, she caught hold of his feet, and Gehazi came to push her away (2 Kings 4:27). If you have lost a child too, you can pause here. The last section of this lesson is written for you.
 
 ## 孩子活了 | The boy lives
 
 以利沙说，由她吧，因为她心里愁苦（王下 4:27）。她说：“我何尝向我主求过儿子呢？我岂没有说过，不要欺哄我吗？”（王下 4:28）。以利沙就跟她回去（王下 4:30）。<br>
 Elisha said to leave her alone, for her soul was troubled (2 Kings 4:27). She said, “Did I ask you for a son, my lord? Didn’t I say, ‘Do not deceive me’?” (2 Kings 4:28). Elisha went back with her (2 Kings 4:30).
 
-孩子死了，躺在他的床上。以利沙关上门，祈祷耶和华，又伏在孩子身上。孩子的身体渐渐温和，后来睁开了眼睛（王下 4:32-35）。以利沙叫她来抱起儿子。她俯伏在地，然后抱着儿子出去了（王下 4:36-37）。<br>
+孩子死了，躺在以利沙的床上。以利沙关上门，祈祷耶和华，又伏在孩子身上。孩子的身体渐渐温和，后来睁开了眼睛（王下 4:32-35）。以利沙叫她来抱起儿子。她俯伏在地，然后抱着儿子出去了（王下 4:36-37）。<br>
 The boy was dead, lying on Elisha's bed. Elisha shut the door, prayed to Yahweh and stretched himself on the boy. The boy's body grew warm, and later he opened his eyes (2 Kings 4:32-35). Elisha told her to pick up her son. She bowed to the ground, then picked him up and went out (2 Kings 4:36-37).
 
 ## 给失去孩子的人 | For those who have lost a child
@@ -96,4 +96,4 @@ The text does not say why the boy died, and it does not say that anyone had sinn
 This boy came back to life, yet many parents who lose a child today do not see such a miracle. That is not because their faith was lacking. The woman of Shunem could hold the prophet's feet and pour out her pain, and those who lose a child can pour out their hearts to God too. When Lazarus had died, Jesus himself wept (John 11:35).
 
 如果你正在经历这样的失去，请让身边可信的人陪伴你。“婴孩或年幼的孩子死了，会去哪里？”一课和“失去亲人的时候”一课也许能给你一些安慰。<br>
-If you are going through such a loss, please let people you trust walk with you. The lessons on where young children go when they die and on losing a loved one may offer some comfort.
+If you are going through such a loss, please let people you trust walk with you. The lessons “When a baby or young child dies, where do they go?” and “When someone you love dies” may offer some comfort.

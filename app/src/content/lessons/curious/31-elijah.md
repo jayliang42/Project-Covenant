@@ -96,14 +96,14 @@ Elijah had the prophets of Baal seized and killed them by the brook Kishon (1 Ki
 
 ## 罗腾树下 | Under the juniper tree
 
-耶洗别听说这事，就扬言要杀以利亚。他起来逃命，到了别是巴，又独自走进旷野（王上 19:1-4）。他坐在一棵罗腾树下求死，说：“耶和华啊，罢了！求你取我的性命”（王上 19:4）。<br>
-When Jezebel heard of this, she threatened to kill Elijah. He ran for his life to Beersheba, and then went alone into the wilderness (1 Kings 19:1-4). He sat down under a juniper tree and asked to die. “It is enough. Now, O Yahweh, take away my life,” he said (1 Kings 19:4).
+那天下了大雨（王上 18:45）。耶洗别听说巴力的先知被杀，就扬言要杀以利亚。他起来逃命，到了别是巴，又独自走进旷野（王上 19:1-4）。他坐在一棵罗腾树下求死，说：“耶和华啊，罢了！求你取我的性命”（王上 19:4）。<br>
+Heavy rain fell that day (1 Kings 18:45). When Jezebel heard that the prophets of Baal had been killed, she threatened to kill Elijah. He ran for his life to Beersheba, and then went alone into the wilderness (1 Kings 19:1-4). He sat down under a juniper tree and asked to die. “It is enough. Now, O Yahweh, take away my life,” he said (1 Kings 19:4).
 
 以利亚睡着了。有一个天使拍他，叫他起来吃，他头旁有饼和水。他吃了喝了，又躺下（王上 19:5-6）。<br>
 Elijah fell asleep. An angel touched him and told him to get up and eat, and there was bread and water by his head. He ate and drank, and lay down again (1 Kings 19:5-6).
 
-如果你或你身边的人也有过不想活下去的念头，请不要一个人承担。可以告诉信任的人，联系当地的心理援助热线或紧急服务。<br>
-If you or someone near you has had thoughts of not wanting to live, please do not carry it alone. Tell someone you trust, and contact a local crisis line or emergency services.
+如果你或你身边的人也有过不想活下去的念头，请不要一个人承担。请告诉你信任的人，并联系当地的心理援助热线。如果你现在有危险，请马上联系紧急服务。<br>
+If you or someone near you has had thoughts of not wanting to live, please do not carry it alone. Tell someone you trust, and contact a local crisis line. If you are in danger now, call emergency services at once.
 
 ## 微小的声音 | A still small voice
 

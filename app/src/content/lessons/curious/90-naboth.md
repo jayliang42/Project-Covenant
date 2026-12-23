@@ -3,8 +3,8 @@ title:
   zh: "拿伯的葡萄园：贪心、假见证和神的公义"
   en: "Naboth's vineyard: greed, false witness, and God's justice"
 summary:
-  zh: "亚哈王想要拿伯的葡萄园，耶洗别用假见证害死了拿伯，神差以利亚去责备亚哈。贪心怎样变成罪，神怎样为无力自辩的人伸冤。"
-  en: "King Ahab covets Naboth's vineyard; Jezebel has Naboth killed by false witnesses, and God sends Elijah to confront Ahab. How greed turns into crime, and how God defends the defenseless."
+  zh: "亚哈王想要拿伯的葡萄园，耶洗别用假见证害死了拿伯，神差以利亚去责备亚哈。贪心怎样引出杀人的罪，神怎样责问害死他的王。"
+  en: "King Ahab covets Naboth's vineyard; Jezebel has Naboth killed by false witnesses, and God sends Elijah to confront Ahab. How greed turns into crime, and how God confronts the king who wronged him."
 unit: story-divided
 order: 3
 minutes: 6
@@ -97,11 +97,11 @@ When Ahab heard this, he tore his clothes, fasted and put on sackcloth (1 Kings 
 
 ## 拿伯没有做错 | Naboth had done no wrong
 
-神说，亚哈既然自卑，他在世的时候不降这祸，到他儿子的时候才降（王上 21:29）。经文没有说亚哈把葡萄园还给拿伯家里的人。<br>
-God said that because Ahab had humbled himself, the disaster would wait until his son's day (1 Kings 21:29). The text does not say that Ahab gave the vineyard back to Naboth's family.
+神说，亚哈既然自卑，他在世的时候不降这祸，到他儿子的时候才降（王上 21:29）。经文没有说亚哈交还了葡萄园。<br>
+God said that because Ahab had humbled himself, the disaster would wait until his son's day (1 Kings 21:29). The text does not say that Ahab gave up the vineyard.
 
 拿伯没有犯罪，却被有权的人害死。箴言叫人替不能自辩的人开口，为困苦和穷乏的人辨屈（箴 31:8-9）。<br>
 Naboth was innocent, and people in power had him killed. Proverbs tells us to speak for those who cannot speak for themselves, and to see justice done for the poor and needy (Proverbs 31:8-9).
 
-今天也有人被更有权势的人伤害。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。<br>
-People today are also harmed by those with more power. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help.
+今天也有人被更有权势的人伤害。如果家里或别处有人伤害你或威胁你，这不是你的错。请先到安全的地方，告诉信任的人，并且报警或向有关部门求助。如果伤害你的就是这些部门里的人，可以找律师或独立的援助机构。<br>
+People today are also harmed by those with more power. If someone at home or elsewhere is hurting or threatening you, it is not your fault. Get to a safe place first, tell someone you trust, and go to the police or the proper authorities for help. If the people harming you are in those offices, look for a lawyer or an independent support organization.

@@ -50,7 +50,7 @@ check:
       - { zh: "大水冲走了他们的车马", en: "A flood swept their chariots away" }
       - { zh: "他们彼此攻击，自相残杀", en: "They turned on one another and killed each other" }
     answer: 2
-    explain: { zh: "亚扪人和摩押人先攻击西珥山的人，后来又彼此击杀（代下 20:23）。犹大人到了那里，只看见遍地的尸首（代下 20:24）。", en: "The Ammonites and Moabites first attacked the people of Mount Seir and then destroyed each other (2 Chronicles 20:23). When Judah arrived, they saw only dead bodies on the ground (2 Chronicles 20:24)." }
+    explain: { zh: "经文先说耶和华派伏兵（代下 20:22），接着说亚扪人和摩押人攻击西珥山的人，后来又彼此击杀（代下 20:23）。犹大人到了那里，只看见遍地的尸首（代下 20:24）。", en: "The text first says that Yahweh set ambushes (2 Chronicles 20:22). It goes on to say that the Ammonites and Moabites attacked the people of Mount Seir and then destroyed each other (2 Chronicles 20:23). When Judah arrived, they saw only dead bodies on the ground (2 Chronicles 20:24)." }
   - type: order
     q: { zh: "把犹大王约沙法的几件事按先后排好。", en: "Put these events from the life of Jehoshaphat, king of Judah, in order." }
     section: 5
@@ -100,5 +100,5 @@ After talking with the people, Jehoshaphat had singers go ahead of the army and 
 第四天，众人聚集在比拉迦谷称颂耶和华（代下 20:26）。约沙法的国从此太平（代下 20:30）。经文没有说，唱歌是打胜仗的方法，也没有说每个祷告的人都会这样得救。<br>
 On the fourth day the people gathered in Beracah Valley and blessed Yahweh (2 Chronicles 20:26). After that Jehoshaphat's kingdom had peace (2 Chronicles 20:30). The text does not say that singing is a way to win battles, or that everyone who prays will be rescued like this.
 
-后来约沙法又和亚哈的儿子合伙造船，再一次受了责备，船也破坏了（代下 20:35-37）。他一生寻求神，也不止一次做错。遇到不知道怎样行的事，我们可以像他那样照实告诉神，也和别人商量。<br>
+后来约沙法又和亚哈的儿子合伙造船，再一次受了责备，船也破坏了（代下 20:35-37）。他寻求神，也不止一次做错。遇到不知道怎样行的事，我们可以像他那样照实告诉神，也和别人商量。<br>
 Later Jehoshaphat joined Ahab's son in building ships. He was rebuked again, and the ships were wrecked (2 Chronicles 20:35-37). He sought God, and he went wrong more than once. When we do not know what to do, we can tell God so plainly, as he did, and talk it over with others.
