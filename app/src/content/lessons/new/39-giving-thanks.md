@@ -50,7 +50,7 @@ check:
       - { zh: "提醒她，世上还有人比她更苦", en: "Remind her that others in the world suffer more" }
       - { zh: "请她说出三件可以感谢的事情", en: "Ask her to name three things to be thankful for" }
     answer: 0
-    explain: { zh: "拉撒路死了，耶稣看见他的姐姐马利亚哭，自己也哭了（约 11:33-35）。那时他已经说过，要去叫醒拉撒路（约 11:11）。有盼望的人也可以哭。", en: "When Lazarus had died and Jesus saw his sister Mary weeping, he wept too (John 11:33-35). By then he had already said that he was going to wake Lazarus (John 11:11). People who have hope may weep as well." }
+    explain: { zh: "拉撒路死了，耶稣看见马利亚为她的兄弟哭，自己也哭了（约 11:33-35）。那时他已经说过，要去叫醒拉撒路（约 11:11）。有盼望的人也可以哭。", en: "When Lazarus had died and Jesus saw his sister Mary weeping, he wept too (John 11:33-35). By then he had already said that he was going to wake Lazarus (John 11:11). People who have hope may weep as well." }
 sources:
   - label: { zh: "帖撒罗尼迦前书 5:18 希腊文逐字对照（Bible Hub）", en: "1 Thessalonians 5:18, Greek interlinear (Bible Hub)" }
     url: "https://biblehub.com/interlinear/1_thessalonians/5-18.htm"
@@ -91,8 +91,8 @@ There are also many believers who fall ill and do not get well. That does not me
 保罗写道：“凡事谢恩”（帖前 5:18）。原文是说，在一切事里都感谢。收信的人受过同乡的苦害（帖前 2:14）。<br>
 Paul writes, “In everything give thanks” (1 Thessalonians 5:18). The Greek too says “in,” whatever the situation may be. The people who received this letter had suffered at the hands of their own countrymen (1 Thessalonians 2:14).
 
-以弗所书 5:20 却说，要“为”一切事感谢。古代的讲道者金口约翰认为，疾病和贫穷也包括在内。一部近代的注释认为，照上下文，这里指神所赐的一切福气。<br>
-Ephesians 5:20, however, speaks of giving thanks “for” all things. John Chrysostom, a preacher of the ancient church, held that illness and poverty are included. A more recent commentary holds that, in its context, the verse means all the blessings God gives.
+以弗所书 5:20 的中文也译作“凡事”，原文却是“为”一切事感谢。古代的讲道者金口约翰认为，疾病和贫穷也包括在内。一部近代的注释认为，照上下文，这里指神所赐的一切福气。<br>
+In Ephesians 5:20, however, the Greek speaks of giving thanks “for” all things. John Chrysostom, a preacher of the ancient church, held that illness and poverty are included. A more recent commentary holds that, in its context, the verse means all the blessings God gives.
 
 保罗也说：“恶，要厌恶”（罗 12:9）。有人伤害你，你不必说那是好事。<br>
 Paul also says, “Abhor that which is evil” (Romans 12:9). If someone harms you, you do not have to call it good.

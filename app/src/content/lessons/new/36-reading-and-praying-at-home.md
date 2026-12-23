@@ -43,7 +43,7 @@ check:
   - q: { zh: "一位妻子信主三个月，丈夫不信。她很想和他一起读经。哪种做法让他可以自由地决定？", en: "A wife came to faith three months ago, and her husband does not believe. She would love to read the Bible with him. Which way leaves him free to decide?" }
     section: 4
     options:
-      - { zh: "问他想不想听，他说不想，就自己读", en: "Ask whether he would like to listen, and read alone if he says no" }
+      - { zh: "对他说：“我晚上读一会儿，你来不来都好”", en: "Tell him, “I read for a while in the evening. Come or not, as you like”" }
       - { zh: "趁他吃饭走不开，每天念一段给他听", en: "Read to him every day at dinner, when he cannot get away" }
       - { zh: "不告诉他，在他的枕头底下放一本圣经", en: "Tell him nothing, and put a Bible under his pillow" }
     answer: 0
@@ -115,8 +115,8 @@ In Corinth some believers had a husband or wife who did not believe. Paul said n
 一个人住，或者住宿舍，可以和一位朋友约好，每星期在电话里读几节，互相祷告。<br>
 If you live alone or in a dormitory, you can agree with a friend to read a few verses by phone each week and to pray for each other.
 
-有人因为你信主就打你、威胁你，你不必在他面前读经祷告。离开这样的人，有时候会更危险。请悄悄告诉可靠、不会传话的人，或者帮助受害者的机构，一起作计划。情况紧急，就先到安全的地方，再报警。报警也有危险，就先找这样的机构。<br>
-If someone beats or threatens you because you believe, you do not have to read or pray in front of that person. Leaving such a person can sometimes raise the danger. Quietly tell a reliable person who will not pass it on, or an organization that helps victims, and make a plan together. In an emergency, get to a safe place and then call the police. If calling the police is dangerous too, turn first to such an organization.
+家里有人打你、威胁你，不管是不是因为你信主，都不是你的错。你不必在他面前读经祷告。离开这样的人，有时候会更危险。请悄悄告诉可靠、不会传话的人，或者帮助受害者的机构，一起作计划。不要用他能查看的手机或电脑来联系，可以借朋友的。情况紧急，就先到安全的地方，再报警。报警也有危险，就先找这样的机构。<br>
+If someone at home beats or threatens you, because you believe or for any other reason, it is not your fault. You do not have to read or pray in front of that person. Leaving such a person can sometimes raise the danger. Quietly tell a reliable person who will not pass it on, or an organization that helps victims, and make a plan together. Do not use a phone or computer that he or she can check. You could borrow a friend's. In an emergency, get to a safe place and then call the police. If calling the police is dangerous too, turn first to such an organization.
 
 这个星期，你可以请一个人和你一起读几节。不做也可以。<br>
 This week you can ask one person to read a few verses with you. You can also leave it.

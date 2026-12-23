@@ -36,7 +36,7 @@ check:
     section: 2
     options:
       - { zh: "小林静静坐着，让心里什么也不想", en: "Lin sits quietly and lets her mind become empty" }
-      - { zh: "老陈小声念一节，想今天怎样照着做", en: "Chen says a verse softly and thinks how to live by it today" }
+      - { zh: "老陈一面洗碗一面念一节，想今天怎样待同事", en: "Chen repeats a verse while he washes up, and thinks how to treat a colleague today" }
       - { zh: "阿芳一天读十章，盼望早点读完全书", en: "Fang reads ten chapters a day and hopes to finish soon" }
     answer: 1
     explain: { zh: "静静坐一会儿可以帮助人休息，多读几章也很好，这两样和约书亚记 1:8 说的不同。神做过的事也可以默想：诗篇 77 篇的诗人在患难里，就默念神的作为（诗 77:12）。", en: "Sitting quietly can give rest, and reading many chapters is good too, but Joshua 1:8 describes something else. One can also meditate on what God has done, as the writer of Psalm 77 does in his trouble (Psalm 77:12)." }
@@ -98,7 +98,7 @@ Today the word “meditation” is used for other practices as well. This lesson
 ## 慢慢想一小段 | Slowly, a short passage
 
 十二世纪的修士圭戈二世说，读经像一架四级的梯子：读，默想，祷告，然后安静地享受神的甘甜。过去教人这样读的多半是天主教作者，现在也有一些新教徒这样读。<br>
-Guigo II, a monk of the twelfth century, compared this to a ladder with four rungs: reading, meditation, prayer, and then quietly tasting God's sweetness. In the past it was mostly Catholic writers who taught this way of reading. Now some Protestants use it too.
+Guigo II, a monk of the twelfth century, compared the reading of Scripture to a ladder with four rungs: reading, meditation, prayer, and then quietly tasting God's sweetness. In the past it was mostly Catholic writers who taught this way of reading. Now some Protestants use it too.
 
 你可以用诗篇 23:1-3 试一试：<br>
 You can try it with Psalm 23:1-3:
@@ -123,7 +123,7 @@ You can start with a short one, such as Psalm 23:1. Learn where it stands, and l
 有人背不下来。把经文贴在桌边，或者听录音，也很好。神对锡安说，就算母亲忘记自己的孩子，“我却不忘记你”（赛 49:15）。<br>
 Some people cannot learn by heart. A verse on a note by the table, or a recording, is good too. God said to Zion that even if a mother forgets her child, “yet I will not forget you” (Isaiah 49:15).
 
-有人心里有可怕的念头，自己并不想要，就一遍一遍地念经文，念到觉得“对”了才敢停。这可能是强迫症的表现，可以医治。这不说明你不爱神。你可以先放下背经文，去找医生或心理专业人员。<br>
+有人心里有可怕的念头，自己并不想要，就一遍一遍地念经文，念到觉得“对”了才敢停。这可能是强迫症的表现，有治疗的方法。这不说明你不爱神。你可以先放下背经文，去找医生或心理专业人员。<br>
 Some people have frightening thoughts that they do not want. They repeat a verse again and again, and dare not stop until it feels “right.” This may be a sign of obsessive-compulsive disorder, which can be treated. It does not mean that you do not love God. You can leave memorizing aside for now and see a doctor or a mental health professional.
 
 这个星期，你可以选一节经文，慢慢念两遍。不做也可以。<br>

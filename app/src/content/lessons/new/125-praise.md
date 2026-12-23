@@ -34,7 +34,7 @@ check:
       - { zh: "“神啊，求你帮助我明天好好考试”", en: "“God, please help me with my exam tomorrow”" }
       - { zh: "“神啊，谢谢你让我今天平安到家”", en: "“God, thank you that I got home safely today”" }
     answer: 0
-    explain: { zh: "三句都是好的祷告：第一句是赞美，第二句是祈求，第三句是感谢。诗篇里赞美和感谢也常在一起，诗篇 150:2 就为神大能的作为赞美他。", en: "All three are good prayers. The first is praise, the second a request, the third thanks. In the Psalms praise and thanks often stand together, and Psalm 150:2 praises God for his mighty acts." }
+    explain: { zh: "三句都是好的祷告。说神良善的是赞美，求神帮助考试的是祈求，谢谢神让人平安到家的是感谢。诗篇里赞美和感谢也常在一起，诗篇 150:2 就为神大能的作为赞美他。", en: "All three are good prayers. To say that God is good is praise, to ask for help with an exam is a request, and to thank God for getting home safely is thanks. In the Psalms praise and thanks often stand together, and Psalm 150:2 praises God for his mighty acts." }
   - q: { zh: "一个信徒的上司扣了她的工资。朋友说：“你只管赞美神，不要去投诉。”从保罗在腓立比的做法（徒 16:25、37）看，可以怎样回答？", en: "A believer's employer has withheld her wages. A friend says, “Just praise God, and do not report it.” What could one answer from what Paul did in Philippi (Acts 16:25, 37)?" }
     section: 3
     options:
@@ -74,8 +74,8 @@ He says two things: God is great, and God cares for people. You can praise God i
 在腓立比，保罗和西拉挨了棍打，下在监里，两脚上了木狗。约在半夜，他们“祷告，唱诗赞美神”，别的囚犯也听着（徒 16:22-25）。<br>
 In Philippi Paul and Silas were beaten with rods and thrown into prison, with their feet in the stocks. About midnight they were “praying and singing hymns to God,” and the other prisoners listened (Acts 16:22-25).
 
-后来地震，监门开了。经文没有说，唱诗的人都会这样得释放。天亮以后，官长想悄悄放他们走。保罗说，没有定罪就当众打他们，这是不行的（徒 16:37）。<br>
-Later there was an earthquake, and the doors opened. The text does not say that everyone who sings will be set free like this. In the morning the magistrates wanted to let them go quietly. Paul objected that they had been beaten in public without a trial (Acts 16:37).
+后来地震，监门开了。经文没有说，唱诗的人都会这样得释放。天亮以后，官长想悄悄放他们走。保罗说，他们是罗马人，没有定罪就当众挨了打，官长应当自己来领他们出去（徒 16:37）。<br>
+Later there was an earthquake, and the doors opened. The text does not say that everyone who sings will be set free like this. In the morning the magistrates wanted to let them go quietly. Paul said that they were Romans and had been beaten in public without a trial, and that the magistrates should come themselves and lead them out (Acts 16:37).
 
 ## 唱不出来的时候 | When you cannot sing
 

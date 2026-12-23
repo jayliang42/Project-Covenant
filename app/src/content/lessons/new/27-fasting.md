@@ -52,7 +52,7 @@ check:
     section: 4
     options:
       - { zh: "求工作是小事，不应当为它禁食祷告", en: "A job is a small thing, and one should not fast and pray for it" }
-      - { zh: "他应当先问，自己有什么罪拦阻了神", en: "The friend should first ask which sin is standing in God's way" }
+      - { zh: "朋友应当先问他，有什么罪拦阻了神", en: "The friend should first ask which sin is standing in God's way" }
       - { zh: "它把禁食当作代价，好像神收了就要给", en: "It treats fasting as a price, as if God then had to give the job" }
     answer: 2
     explain: { zh: "保罗三次求主把他身上的“刺”拿走。主没有拿走，对他说：“我的恩典够你用的”（林后 12:7-9）。求的事没有得到，不说明你禁食得不够。", en: "Paul begged the Lord three times to take away his “thorn.” It stayed, and the Lord told him, “My grace is sufficient for you” (2 Corinthians 12:7-9). If you do not receive what you asked for, that does not mean that you fasted too little." }
@@ -116,9 +116,11 @@ Going without food can harm the body, and sometimes it can endanger life. These 
   anyone who is pregnant or breastfeeding
 - 体重过轻的人和老年人<br>
   anyone who is underweight, and older people
+- 每天吃的药必须随饭吃的人<br>
+  anyone who takes daily medicine that must be taken with food
 
-有糖尿病或别的病，或者正在吃药，要先问医生。<br>
-If you have diabetes or another illness, or take medicine, ask a doctor first.
+有糖尿病或别的病，或者正在吃别的药，要先问医生。有饮食失调或者从前有过的人，也不要自己为了禁食戒掉某些食物，先问医生。<br>
+If you have diabetes or another illness, or take other medicine, ask a doctor first. If you have or have had an eating disorder, do not give up certain foods for a fast on your own either. Ask a doctor first.
 
 照常吃饭，不说明你的信心小。如果你想用挨饿来惩罚自己，请告诉医生或信得过的人。<br>
 If you eat as usual, that does not mean that your faith is weak. If you want to go hungry to punish yourself, please tell a doctor or someone you trust.
@@ -139,15 +141,15 @@ The people in Isaiah ask God, “Why have we fasted ... and you don’t see?” 
 耶稣叫门徒禁食的时候梳头洗脸，不叫人看出来（太 6:16-18）。他说父会报答，没有说报答是什么。所以，不要用禁食来量自己或别人的信心。<br>
 Jesus tells his disciples to wash their faces and tend their hair when they fast, so that nobody notices (Matthew 6:16-18). He says that the Father will reward them, and he does not say what the reward is. So do not use fasting to measure your own faith or anyone else's.
 
-如果你身体健康，也想试一试，可以少吃一顿，照常喝水。头晕或者不舒服，就马上吃东西。<br>
-If you are healthy and would like to try, you can leave out one meal and drink water as usual. If you feel dizzy or unwell, eat at once.
+如果你身体健康，前面说的那几种情况你都没有，也想试一试，可以少吃一顿，照常喝水。头晕或者不舒服，就马上吃东西。<br>
+If you are healthy, belong to none of the groups listed earlier, and would like to try, you can leave out one meal and drink water as usual. If you feel dizzy or unwell, eat at once.
 
 ## 各教会的做法 | What the churches do
 
 - **东正教**：多数星期三、星期五和四个斋期，不吃肉、蛋、奶等食物。<br>
   **Orthodox**: on most Wednesdays and Fridays, and in four fasting seasons, they leave out meat, eggs, dairy products and other foods.
-- **天主教**：圣灰星期三和耶稣受难日禁食。在美国，可以吃一顿正餐、两顿小餐。<br>
-  **Catholic**: they fast on Ash Wednesday and Good Friday. In the United States one full meal and two smaller ones may be eaten.
+- **天主教**：圣灰星期三和耶稣受难日禁食，也不吃肉。在美国，这两天可以吃一顿正餐、两顿小餐；四旬期的星期五也不吃肉。<br>
+  **Catholic**: on Ash Wednesday and Good Friday they fast and eat no meat. In the United States one full meal and two smaller ones may be eaten on these days, and no meat is eaten on the Fridays of Lent either.
 - **信义宗**：《奥格斯堡信条》不反对禁食，反对强制规定日子。<br>
   **Lutheran**: the Augsburg Confession does not object to fasting. It objects to treating prescribed days as something that has to be kept.
 - **改革宗和浸信会**：十七世纪的信条说，遇到特别的事，可以禁食。<br>

@@ -90,8 +90,8 @@ Nobody finishes learning. Apollos was very good at explaining the Scriptures, an
 以后你也会想帮助别人。“恩赐和服事：每个人都有用处”和“怎样和别人谈自己的信仰”可以帮助你。<br>
 In time you may want to help others as well. “Gifts and serving: everyone has a part” and “How to talk with others about your faith” can help you.
 
-中途停下来也不要紧。马可跟保罗出门，走到半路就回去了（徒 13:13）。后来保罗在信里请人把马可带来，说马可对他有益处（提后 4:11）。<br>
-It is all right if you stop on the way. Mark set out with Paul and went home halfway (Acts 13:13). Later Paul asked in a letter for Mark to be brought to him, and said that Mark was useful to him (2 Timothy 4:11).
+中途停下来，以后还可以再走。马可跟保罗出门，走到半路就回去了（徒 13:13）。保罗有一段时间不肯再带他（徒 15:38）。后来保罗在信里请人把马可带来，说马可对他有益处（提后 4:11）。<br>
+If you stop on the way, you can walk on later. Mark set out with Paul and went home halfway (Acts 13:13). For a time Paul would not take him along again (Acts 15:38). Later Paul asked in a letter for Mark to be brought to him, and said that Mark was useful to him (2 Timothy 4:11).
 
 这个星期，你可以从上面选一课来看。不看也可以。<br>
 This week you can choose one of the lessons above and read it. You can also leave it.
