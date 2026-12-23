@@ -35,7 +35,7 @@ study:
     - { zh: "第 26 节说，我们不晓得怎样祷告的时候，圣灵帮助我们。你最近有没有不知道怎样祷告的事？", en: "Verse 26 says the Spirit helps when we do not know how to pray. Is there something lately you have not known how to pray about?" }
 hard:
   q: { zh: "“万事都互相效力，叫爱神的人得益处”，是说坏事其实是好事吗？", en: "Does “all things work together for good” mean that bad things are really good?" }
-  a: { zh: "保罗没有这样说。同一章里，他把苦难叫作苦楚，把受造之物的光景叫作叹息和劳苦。他说的是：神在万事之中作工，使它们一同成就一个益处，就是第 29 节说的“效法他儿子的模样”。有些古抄本在这一节多了“神”字，读作“神使万事互相效力”，意思更清楚。这句话是给人信靠的，不宜用来对正在受苦的人解释他的苦。", en: "Paul does not say that. In the same chapter he calls suffering suffering and speaks of creation groaning in pain. His claim is that God is at work in all things, bringing them together toward one good, which verse 29 names: being conformed to the image of his Son. Some early manuscripts add “God” as the subject, “God works all things together,” which makes the sense plainer. The sentence is given to be trusted; it is not well used to explain a sufferer's pain to them." }
+  a: { zh: "保罗没有这样说。同一章里，他把苦难叫作苦楚，把受造之物的光景叫作叹息和劳苦。他说的是：神在万事之中作工，使它们一同成就一个益处，就是第 29 节说的“效法他儿子的模样”。这句话是给人信靠的，不宜用来对正在受苦的人解释他的苦。", en: "Paul does not say that. In the same chapter he calls suffering suffering and speaks of creation groaning in pain. His claim is that God is at work in all things, bringing them together toward one good, which verse 29 names: being conformed to the image of his Son. The sentence is given to be trusted; it is not well used to explain a sufferer's pain to them." }
 check:
   - q: { zh: "罗马书 8 章的开头和结尾各说了什么？", en: "How does Romans 8 begin, and how does it end?" }
     options:
@@ -89,8 +89,8 @@ Paul does not say that there is no suffering now. He says that present suffering
 
 ## 万事互相效力（28–30 节） | All things work together (verses 28–30)
 
-第 28 节说，万事互相效力，叫爱神的人得益处。第 29 节说明了这“益处”是什么：效法他儿子的模样。这句话说的是神在一切事上的作为，没有说每一件事本身都是好的。第 30 节用五个动词把神的作为连成一串：预先知道，预先定下，召来，称为义，得荣耀。最后一样还在将来，保罗却把它和前面几样说成一样确定。<br>
-Verse 28 says that all things work together for good for those who love God. Verse 29 says what this “good” is: to be conformed to the image of his Son. The sentence speaks of what God does in all things; it does not say that each thing is good in itself. Verse 30 links God's acts in a chain of five verbs: he foreknew, he predestined, he called, he justified, he glorified. The last still lies in the future, yet Paul states it as surely as the others.
+第 28 节说，万事互相效力，叫爱神的人得益处。第 29 节说明了这“益处”是什么：效法他儿子的模样。这句话说的是神在一切事上的作为，没有说每一件事本身都是好的。第 29 到 30 节用五个动词把神的作为连成一串：预先知道，预先定下，召来，称为义，得荣耀。最后一样还在将来，保罗却把它和前面几样说成一样确定。<br>
+Verse 28 says that all things work together for good for those who love God. Verse 29 says what this “good” is: to be conformed to the image of his Son. The sentence speaks of what God does in all things; it does not say that each thing is good in itself. Verses 29 and 30 link God's acts in a chain of five verbs: he foreknew, he predestined, he called, he justified, he glorified. The last still lies in the future, yet Paul states it as surely as the others.
 
 这节经文可以给人很大的安慰，可是对刚经历失去或痛苦的人，太快地引用它，有时会让人觉得自己的痛苦被轻看。陪伴受苦的人时，先听，先陪着流泪（罗 12:15），再慢慢分享盼望。<br>
 This verse can bring great comfort, yet when it is quoted too quickly to someone who has just suffered loss or pain, it can make that person feel the pain is being brushed aside. When walking with those who suffer, listen first and weep with them first (Romans 12:15), and share hope slowly afterwards.

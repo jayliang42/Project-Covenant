@@ -22,14 +22,14 @@ scripture:
     text:
       zh: "为这缘故，我也受这些苦难。然而我不以为耻；因为知道我所信的是谁，也深信他能保全我所交付他的（或译：他所交托我的），直到那日。"
       en: "For this cause I also suffer these things. Yet I am not ashamed, for I know him whom I have believed, and I am persuaded that he is able to guard that which I have committed to him against that day."
-before: { zh: "提摩太后书很可能是保罗最后的一封信，写于他第二次在罗马被囚、知道自己快要殉道的时候（4:6）。许多人离开了他（1:15）。这封信像一位父亲对儿子的嘱咐。第 1 章有三段：1–7 节回忆和挑旺恩赐，8–14 节不要以福音为耻，15–18 节离弃他的人和阿尼色弗。读的时候留意“羞耻”这个词出现了几次。", en: "2 Timothy is probably Paul's last letter, written during his second Roman imprisonment when he knew his death was near (4:6). Many had deserted him (1:15). The letter reads like a father's charge to his son. Chapter 1 has three parts: remembrance and rekindling the gift in verses 1–7, not being ashamed of the gospel in verses 8–14, and those who deserted him and Onesiphorus in verses 15–18. Count how often “ashamed” appears." }
+before: { zh: "保罗写提摩太后书的时候在捆锁中（1:8、16），知道自己离世的时候到了（4:6）。四世纪的教会史家优西比乌记载，这是保罗第二次到罗马、在那里被囚的时候写的。许多人离开了他（1:15）。这封信像一位父亲对儿子的嘱咐。第 1 章有三段：1–7 节回忆和挑旺恩赐，8–14 节不要以福音为耻，15–18 节离弃他的人和阿尼色弗。读的时候留意“为耻”出现在哪几节。", en: "When Paul wrote 2 Timothy he was in chains (1:8, 16) and knew that the time of his departure had come (4:6). Eusebius, a church historian of the fourth century, reports that Paul wrote it while imprisoned during a second stay in Rome. Many had deserted him (1:15). The letter reads like a father's charge to his son. Chapter 1 has three parts: remembrance and rekindling the gift in verses 1–7, not being ashamed of the gospel in verses 8–14, and those who deserted him and Onesiphorus in verses 15–18. Notice which verses speak of being “ashamed.”" }
 study:
   observe:
     - { zh: "3–5 节保罗想起了提摩太的哪些事？", en: "What does Paul remember about Timothy in verses 3–5?" }
     - { zh: "15–18 节里，谁离弃了保罗？谁没有？那人做了什么？", en: "In verses 15–18, who deserted Paul, who did not, and what did that person do?" }
   interpret:
     - { zh: "第 7 节说神赐的“不是胆怯的心，乃是刚强、仁爱、谨守的心”。这三样各在什么处境里需要？", en: "Verse 7 says God gave a spirit of power, love, and self-control, not of fear. In what situations is each needed?" }
-    - { zh: "第 12 节说“他能保全我所交付他的”。保罗交付给神的是什么？", en: "Verse 12 says God is able to guard what Paul has committed to him. What has Paul entrusted to God?" }
+    - { zh: "第 12 节说“他能保全我所交付他的”。保罗交付给神的可能是什么？如果照小字译作“他所交托我的”，意思有什么不同？", en: "Verse 12 says God is able to guard what Paul has committed to him. What might Paul have entrusted to God? How does the sense change if it is translated “what he has entrusted to me”?" }
   apply:
     - { zh: "谁把信仰传给了你？你可以怎样感谢他们，或者把信仰传给下一个人？", en: "Who passed faith on to you? How could you thank them, or pass it on to someone else?" }
     - { zh: "在什么场合，你最容易以信仰为耻？", en: "In what settings are you most apt to be ashamed of your faith?" }
@@ -65,6 +65,11 @@ check:
       - { zh: "劝保罗不要再为福音受这些苦难", en: "Urged Paul to stop suffering for the gospel" }
     answer: 0
     explain: { zh: "他屡次使保罗畅快，不以保罗的锁链为耻，在罗马的时候殷勤地找他，并且找着了。", en: "He often refreshed Paul, was not ashamed of his chain, and in Rome sought him diligently and found him." }
+sources:
+  - label: { zh: "优西比乌：《教会史》第 2 卷第 22 章（New Advent，英译）", en: "Eusebius, Church History, Book II, chapter 22 (New Advent, English translation)" }
+    url: "https://www.newadvent.org/fathers/250102.htm"
+    kind: primary
+    supports: { zh: "据说保罗第二次到罗马，在那里被囚的时候写了提摩太后书", en: "It is said that Paul came to Rome a second time and wrote 2 Timothy during that imprisonment" }
 ---
 
 ## 想念和感谢（1–5 节） | Remembrance and thanks (verses 1–5)
@@ -79,10 +84,10 @@ Because this faith is real, Paul reminds Timothy to stir up the gift of God whic
 
 ## 不以福音为耻（8–14 节） | Not ashamed of the gospel (verses 8–14)
 
-“耻”这个字在这一章出现三次。保罗叫提摩太不要以给主作见证为耻，也不要以他这被囚的人为耻，总要按神的能力，与他为福音同受苦难（8 节）。他接着说明这福音为什么值得受苦。神救了我们，以圣召召我们，是按他的旨意和恩典，不是按我们的行为（9 节）。这恩典在万古之先就在基督耶稣里赐下了，如今借着救主基督耶稣的显现才表明出来。他已经把死废去，借着福音将不能坏的生命彰显出来（10 节）。保罗写这话的时候是面对死亡的人，4:6 说他离世的时候到了。死既已废去，他就可以不以为耻。第 12 节是他自己的见证：我知道我所信的是谁，也深信他能保全我所交付他的，直到那日。他的把握放在一位他认识的主身上。然后是对提摩太的两句嘱咐：从保罗所听的纯正话语的规模要常常守着，所交托的善道要靠着住在我们里面的圣灵牢牢地守着（13–14 节）。保罗把自己交付给主，主把善道交托给人，两边用的是相近的说法。<br>
-The word “ashamed” appears three times in this chapter. Paul tells Timothy not to be ashamed of the testimony of our Lord, nor of Paul his prisoner, and to endure hardship for the gospel according to the power of God (verse 8). He then explains why this gospel is worth suffering for. God saved us and called us with a holy calling, according to his own purpose and grace and not according to our works (verse 9). This grace was given in Christ Jesus before times eternal and has now been revealed by the appearing of our Savior Christ Jesus. He abolished death and brought life and immortality to light through the gospel (verse 10). Paul writes this as a man facing death; 4:6 says the time of his departure has come. Since death has been abolished, he need not be ashamed. Verse 12 is his own testimony: I know him whom I have believed, and I am persuaded that he is able to guard that which I have committed to him against that day. His assurance rests on a Lord he knows. Then come two instructions to Timothy: hold the pattern of sound words heard from Paul, and guard the good thing committed to him through the Holy Spirit who dwells in us (verses 13–14). Paul commits himself to the Lord, and the Lord commits the good deposit to people; similar language is used for both.
+“为耻”这个说法出现在这一章的三节里（8、12、16 节）。保罗叫提摩太不要以给主作见证为耻，也不要以他这被囚的人为耻，总要按神的能力，与他为福音同受苦难（8 节）。他接着说明这福音为什么值得受苦。神救了我们，以圣召召我们，是按他的旨意和恩典，不是按我们的行为（9 节）。这恩典在万古之先就在基督耶稣里赐下了，如今借着救主基督耶稣的显现才表明出来。他已经把死废去，借着福音将不能坏的生命彰显出来（10 节）。保罗写这话的时候是面对死亡的人，4:6 说他离世的时候到了。死既已废去，他就可以不以为耻。第 12 节是他自己的见证：我知道我所信的是谁，也深信他能保全我所交付他的，直到那日。他的把握放在一位他认识的主身上。然后是对提摩太的两句嘱咐：从保罗所听的纯正话语的规模要常常守着，所交托的善道要靠着住在我们里面的圣灵牢牢地守着（13–14 节）。第 12 节没有说明保罗交付的是什么，和合本的小字也给出另一种译法：“他所交托我的”。照前一种译法，保罗把所交付的放在主手里；照后一种译法，主保全他交托给保罗的。第 14 节的善道是交托给提摩太的。<br>
+The word “ashamed” appears in three verses of this chapter (8, 12, 16). Paul tells Timothy not to be ashamed of the testimony of our Lord, nor of Paul his prisoner, and to endure hardship for the gospel according to the power of God (verse 8). He then explains why this gospel is worth suffering for. God saved us and called us with a holy calling, according to his own purpose and grace and not according to our works (verse 9). This grace was given in Christ Jesus before times eternal and has now been revealed by the appearing of our Savior Christ Jesus. He abolished death and brought life and immortality to light through the gospel (verse 10). Paul writes this as a man facing death; 4:6 says the time of his departure has come. Since death has been abolished, he need not be ashamed. Verse 12 is his own testimony: I know him whom I have believed, and I am persuaded that he is able to guard that which I have committed to him against that day. His assurance rests on a Lord he knows. Then come two instructions to Timothy: hold the pattern of sound words heard from Paul, and guard the good thing committed to him through the Holy Spirit who dwells in us (verses 13–14). Verse 12 does not say what Paul has committed, and the Chinese Union Version notes another translation, “what he has entrusted to me.” On the first translation, Paul leaves what he has committed in the Lord's hands; on the second, the Lord guards what he entrusted to Paul. The good thing in verse 14 is what was committed to Timothy.
 
 ## 离弃的和不以为耻的（15–18 节） | Those who turned away and one unashamed (verses 15–18)
 
-末了保罗举了正反两面的例子。凡在亚细亚的人都离弃了他，其中有腓吉路和黑摩其尼（15 节）。阿尼色弗却不同，他屡次使保罗畅快，不以保罗的锁链为耻，在罗马的时候殷勤地找他，并且找着了（16–17 节）。这是“耻”字第三次出现。保罗两次求主怜悯他和他一家的人。提摩太要走哪一条路，已经有人走在前面。<br>
-At the end Paul gives examples on both sides. All who are in Asia turned away from him, among them Phygelus and Hermogenes (verse 15). Onesiphorus was different: he often refreshed Paul, was not ashamed of his chain, and when he was in Rome sought him diligently and found him (verses 16–17). This is the third appearance of the word “ashamed.” Twice Paul asks the Lord's mercy for him and his household. Whichever way Timothy is to take, someone has already walked it before him.
+末了保罗举了正反两面的例子。凡在亚细亚的人都离弃了他，其中有腓吉路和黑摩其尼（15 节）。阿尼色弗却不同，他屡次使保罗畅快，不以保罗的锁链为耻，在罗马的时候殷勤地找他，并且找着了（16–17 节）。这是第三处说到“为耻”。保罗两次求主怜悯他和他一家的人。提摩太要走哪一条路，已经有人走在前面。<br>
+At the end Paul gives examples on both sides. All who are in Asia turned away from him, among them Phygelus and Hermogenes (verse 15). Onesiphorus was different: he often refreshed Paul, was not ashamed of his chain, and when he was in Rome sought him diligently and found him (verses 16–17). This is the third place that speaks of being “ashamed.” Twice Paul asks the Lord's mercy for him and his household. Whichever way Timothy is to take, someone has already walked it before him.

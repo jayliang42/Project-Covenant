@@ -28,11 +28,11 @@ reflect:
 check:
   - q: { zh: "洪水以后，挪亚做了什么？", en: "What did Noah do after the flood?" }
     options:
-      - { zh: "在地上种了葡萄园", en: "Planted a vineyard" }
+      - { zh: "在方舟里住到去世", en: "Lived in the ark until he died" }
       - { zh: "为耶和华筑了一座坛", en: "Built an altar to Yahweh" }
       - { zh: "在山下建了一座城", en: "Built a city below the mountain" }
     answer: 1
-    explain: { zh: "出方舟以后，“挪亚为耶和华筑了一座坛”，拿洁净的牲畜飞鸟献为燔祭（创 8:20）。耶和华就说，他不再因人的缘故咒诅地（8:21）。种葡萄园是后来的事（9:20）。", en: "After leaving the ark, Noah built an altar to Yahweh and offered clean animals and birds (Genesis 8:20), and Yahweh said he would not curse the ground again because of man (8:21). The vineyard came later (9:20)." }
+    explain: { zh: "出方舟以后，“挪亚为耶和华筑了一座坛”，拿洁净的牲畜飞鸟献为燔祭（创 8:20）。耶和华就说，他不再因人的缘故咒诅地（8:21）。挪亚没有留在方舟里，他和家人都出来了（8:18）。", en: "After leaving the ark, Noah built an altar to Yahweh and offered clean animals and birds (Genesis 8:20), and Yahweh said he would not curse the ground again because of man (8:21). Noah did not stay in the ark; he and his family came out (8:18)." }
   - q: { zh: "以赛亚看见撒拉弗用什么沾他的嘴？", en: "What did the seraph touch Isaiah's lips with?" }
     options:
       - { zh: "从坛上取下来的红炭", en: "A live coal from the altar" }
@@ -44,8 +44,8 @@ check:
 
 ## 挪亚和亚伯拉罕的坛 | The altars of Noah and Abraham
 
-洪水退去，挪亚出了方舟，第一件事是敬拜：“挪亚为耶和华筑了一座坛，拿各类洁净的牲畜、飞鸟献在坛上为燔祭。”（创 8:20）。亚伯兰进入迦南，“耶和华向亚伯兰显现……亚伯兰就在那里为向他显现的耶和华筑了一座坛。”（创 12:7）。他走到哪里，常常在哪里筑坛求告耶和华的名。雅各后来也在伯特利筑坛，因为“他逃避他哥哥的时候，神在那里向他显现”（创 35:7）。早期的坛，常常是记念神显现和应许的地方。“读创世记 12 章：你要离开本地，地上的万族都要因你得福”一课讲了亚伯兰蒙召。<br>
-When the flood waters receded and Noah came out of the ark, his first act was worship: “Noah built an altar to Yahweh, and took of every clean animal, and of every clean bird, and offered burnt offerings on the altar” (Genesis 8:20). When Abram entered Canaan, “Yahweh appeared to Abram ... He built an altar there to Yahweh, who had appeared to him” (Genesis 12:7). Wherever he went, he often built an altar and called on Yahweh's name. Jacob later built an altar at Bethel too, “because there God was revealed to him, when he fled from the face of his brother” (Genesis 35:7). The early altars were often places that marked God's appearing and his promises. The lesson on Genesis 12 tells of Abram's call.
+洪水退去，挪亚出了方舟，经文接着就讲到他敬拜神：“挪亚为耶和华筑了一座坛，拿各类洁净的牲畜、飞鸟献在坛上为燔祭。”（创 8:20）。亚伯兰进入迦南，“耶和华向亚伯兰显现……亚伯兰就在那里为向他显现的耶和华筑了一座坛。”（创 12:7）。他走到哪里，常常在哪里筑坛求告耶和华的名。雅各后来也在伯特利筑坛，因为“他逃避他哥哥的时候，神在那里向他显现”（创 35:7）。早期的坛，常常是记念神显现和应许的地方。“读创世记 12 章：你要离开本地，地上的万族都要因你得福”一课讲了亚伯兰蒙召。<br>
+When the flood waters receded and Noah came out of the ark, the text goes straight on to his worship: “Noah built an altar to Yahweh, and took of every clean animal, and of every clean bird, and offered burnt offerings on the altar” (Genesis 8:20). When Abram entered Canaan, “Yahweh appeared to Abram ... He built an altar there to Yahweh, who had appeared to him” (Genesis 12:7). Wherever he went, he often built an altar and called on Yahweh's name. Jacob later built an altar at Bethel too, “because there God was revealed to him, when he fled from the face of his brother” (Genesis 35:7). The early altars were often places that marked God's appearing and his promises. The lesson on Genesis 12 tells of Abram's call.
 
 ## 摩利亚山上的坛 | The altar on Mount Moriah
 

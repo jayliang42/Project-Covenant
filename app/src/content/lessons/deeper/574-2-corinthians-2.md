@@ -28,14 +28,14 @@ study:
     - { zh: "第 4 节里，保罗说他写那封信的目的是什么？不是什么？", en: "In verse 4, what does Paul say was the purpose of that letter, and what was not?" }
     - { zh: "6–8 节里，保罗劝教会对那个人做哪几件事？", en: "In verses 6–8, what does Paul urge the church to do for that person?" }
   interpret:
-    - { zh: "第 11 节说不赦免会让“撒但趁着机会胜过我们”。不肯赦免怎样给撒但留了地步？", en: "Verse 11 says failing to forgive would let Satan gain an advantage. How does refusing to forgive give Satan room?" }
+    - { zh: "第 11 节说不赦免会让“撒但趁着机会胜过我们”。这个人已经受了责罚，教会若仍不肯赦免他，撒但怎样会趁机得便宜？", en: "Verse 11 says failing to forgive would let Satan gain an advantage. The man has already been punished. If the church still refuses to forgive him, how might Satan gain from it?" }
     - { zh: "同一个香气，在有的人是“死的香气”，在有的人是“活的香气”（16 节）。这是什么意思？", en: "The same aroma is “from death to death” for some and “from life to life” for others (verse 16). What does that mean?" }
   apply:
-    - { zh: "有没有一个人已经认错，你却还在“责罚”他？", en: "Is there someone who has owned their wrong whom you are still punishing?" }
+    - { zh: "你的教会里有没有一个人已经受了管教，也认错悔改了，却还没有人安慰他？教会可以怎样做，同时顾到受害的人的安全？", en: "Is there someone in your church who has been disciplined and has repented, yet has not been comforted? What could the church do, while keeping those who were harmed safe?" }
     - { zh: "保罗在开了门的地方心里不安，就离开了（12–13 节）。你怎样看待自己在服事中的软弱和情绪？", en: "Paul left a place where a door had opened because his spirit was troubled (verses 12–13). How do you regard your own weakness and feelings in serving?" }
 hard:
   q: { zh: "第 5–11 节说的那个人是谁？是哥林多前书 5 章那个犯淫乱的人吗？", en: "Who is the person in verses 5–11? Is he the man guilty of immorality in 1 Corinthians 5?" }
-  a: { zh: "历来有两种看法。早期和许多传统的解经者认为就是哥林多前书 5 章那个人，他受了责罚以后悔改了。现在许多学者认为另有其人：可能是在保罗那次“使人忧愁”的探访中公开顶撞保罗的人；保罗说“若有叫人忧愁的，他不但叫我忧愁……”（5 节），口气像是个人受了冒犯；第 7 章 12 节也提到“那亏负人的”和“那受人亏负的”。无论是谁，保罗的教导很清楚：责罚的目的是挽回，一个人悔改了，教会就要赦免、安慰，并且向他确认爱。", en: "There have been two views. Early interpreters and many in the traditions identify him with the man of 1 Corinthians 5, who repented after discipline. Many scholars today think of someone else: perhaps a person who openly opposed Paul during his painful visit; Paul's wording in verse 5 sounds like a personal offence, and 7:12 mentions “him who did the wrong” and “him who suffered the wrong.” Whoever he was, Paul's teaching is clear: discipline aims at restoration, and when a person repents, the church is to forgive, comfort, and confirm its love to him." }
+  a: { zh: "主要有两种看法。传统上认为就是哥林多前书 5 章那个人，今天也还有人这样看。现在许多人对此有疑问，认为另有其人：可能是在保罗那次“使人忧愁”的探访中公开顶撞保罗的人；保罗说“若有叫人忧愁的，他不但叫我忧愁……”（5 节），第 10 节又说他也赦免，口气像是个人受了冒犯；第 7 章 12 节也提到“那亏负人的”和“那受人亏负的”。无论是谁，保罗的教导很清楚：责罚的目的是挽回，一个人悔改了，教会就要赦免、安慰，并且向他确认爱。", en: "There are two main views. The traditional view identifies him with the man of 1 Corinthians 5, and some still hold it. Many today question this and think of someone else: perhaps a person who openly opposed Paul during his painful visit; Paul plays down his own hurt in verse 5 and says in verse 10 that he too forgives, which sounds like a personal offence, and 7:12 mentions “him who did the wrong” and “him who suffered the wrong.” Whoever he was, Paul's teaching is clear: discipline aims at restoration, and when a person repents, the church is to forgive, comfort, and confirm its love to him." }
 check:
   - q: { zh: "保罗流泪写那封信，目的是什么（4 节）？", en: "What was Paul's purpose in the letter written with tears (verse 4)?" }
     options:
@@ -65,6 +65,15 @@ check:
       - { zh: "照着听的人所喜欢的去讲", en: "According to what hearers like" }
     answer: 0
     explain: { zh: "他不像那许多人为利混乱神的道。他由于诚实，由于神，在神面前凭着基督讲道。", en: "He is not like the many who peddle the word of God. He speaks in sincerity, as from God, in the sight of God, in Christ." }
+sources:
+  - label: { zh: "John Mark Hicks：哥林多后书 2:5-11，赦免", en: "John Mark Hicks, “2 Corinthians 2:5-11 – Forgiveness”" }
+    url: "https://johnmarkhicks.com/2021/10/09/2-corinthians-25-11-forgiveness/"
+    kind: reference
+    supports: { zh: "传统上认为是哥林多前书 5 章那个人，有人仍这样看，现代读者多半有疑问", en: "The traditional identification with the man of 1 Corinthians 5; some still hold it, and most modern readers question it" }
+  - label: { zh: "普卢默《哥林多后书注释》（ICC），2 章（BibleHub）", en: "Plummer, 2 Corinthians (ICC), chapter 2 (BibleHub)" }
+    url: "https://biblehub.com/commentaries/icc/2_corinthians/2.htm"
+    kind: reference
+    supports: { zh: "认为这人不是哥林多前书 5 章那个人，是得罪了保罗自己的另一个人", en: "Argues that he is not the man of 1 Corinthians 5 but someone who had wronged Paul himself" }
 ---
 
 ## 流泪写的信（1–4 节） | A letter written in tears (verses 1–4)
@@ -74,8 +83,11 @@ Paul goes on explaining why he did not come. He determined that he would not com
 
 ## 赦免那受了责罚的人（5–11 节） | Forgive the one who was punished (verses 5–11)
 
-教会里有一个人叫众人忧愁，这人是谁，本课的“难点”有讨论。保罗说得很克制，没有提名字，也没有重述他做了什么。教会多数人已经责罚了他，保罗说这也就够了（6 节）。现在该做另一件事：赦免他，安慰他，免得他忧愁太过，甚至沉沦了（7 节）。又劝他们向他显出坚定不移的爱心来（8 节）。管教的目的是挽回人，达到了目的就该停。只会责罚、不会接纳回来的教会，和从不管教的教会一样有危险。保罗说他也赦免了，是在基督面前为他们赦免的。最后一句点出背后还有一个对手：免得撒但趁着机会胜过我们，因我们并非不晓得他的诡计（11 节）。撒但可以利用教会对罪的纵容，也可以利用教会的不肯饶恕。<br>
-Someone in the church has caused sorrow to all, and the hard spot in this lesson discusses who he is. Paul speaks with restraint, giving no name and not repeating what the man did. The majority of the church has punished him, and Paul says this is sufficient (verse 6). Now something else is called for: forgive him and comfort him, so that he is not swallowed up by excessive sorrow (verse 7). He also urges them to confirm their love toward him (verse 8). The aim of discipline is to win a person back, and once the aim is reached it should stop. A church that can only punish and cannot receive back is in as much danger as a church that never disciplines. Paul says he too has forgiven, for their sakes in the presence of Christ. The last sentence points to another adversary behind the scene: that no advantage may be gained over us by Satan, for we are not ignorant of his schemes (verse 11). Satan can use a church's tolerance of sin, and he can use its refusal to forgive.
+教会里有一个人叫众人忧愁，这人是谁，本课的“难点”有讨论。保罗说得很克制，没有提名字，也没有重述他做了什么。教会多数人已经责罚了他，保罗说这也就够了（6 节）。现在该做另一件事：赦免他，安慰他，免得他忧愁太过，甚至沉沦了（7 节）。又劝他们向他显出坚定不移的爱心来（8 节）。管教的目的是挽回人，达到了目的就该停。只会责罚、不会接纳回来的教会，和从不管教的教会一样有危险。保罗说他也赦免了，是在基督面前为他们赦免的。最后一句点出背后还有一个对手：免得撒但趁着机会胜过我们，因我们并非不晓得他的诡计（11 节）。这里讲的是教会怎样对待一个已经受了责罚、忧愁很深的人。这段话没有叫受害的人放下保护。<br>
+Someone in the church has caused sorrow to all, and the hard spot in this lesson discusses who he is. Paul speaks with restraint, giving no name and not repeating what the man did. The majority of the church has punished him, and Paul says this is sufficient (verse 6). Now something else is called for: forgive him and comfort him, so that he is not swallowed up by excessive sorrow (verse 7). He also urges them to confirm their love toward him (verse 8). The aim of discipline is to win a person back, and once the aim is reached it should stop. A church that can only punish and cannot receive back is in as much danger as a church that never disciplines. Paul says he too has forgiven, for their sakes in the presence of Christ. The last sentence points to another adversary behind the scene: that no advantage may be gained over us by Satan, for we are not ignorant of his schemes (verse 11). This is about how a church treats a man who has already been punished and is in deep sorrow. It does not tell anyone who was harmed to give up protection.
+
+赦免一个人，不等于马上恢复信任，也不取消保护措施和法律上的后果（参罗 13:4），也不要求受害的人重新和他来往。保持距离、报警、求助，都不是“不肯饶恕”。如果有人正在伤害你，请先到安全的地方，告诉你信任的人，或者联系求助热线；有立即的危险就联系紧急服务。<br>
+Forgiving a person does not mean restoring trust at once. It does not remove safety measures or legal consequences (compare Romans 13:4), and it does not require the one who was harmed to renew contact. Keeping a distance, going to the police and asking for help are not a refusal to forgive. If someone is harming you, get to a safe place first and tell someone you trust or contact a helpline; in immediate danger, contact the emergency services.
 
 ## 特罗亚和提多（12–13 节） | Troas and Titus (verses 12–13)
 

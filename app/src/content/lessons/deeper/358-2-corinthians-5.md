@@ -31,11 +31,11 @@ study:
     - { zh: "第 17 节说“旧事已过，都变成新的了”。在一个信徒身上，什么已经新了，什么还在变新？", en: "Verse 17 says old things have passed away and all things have become new. In a believer, what is already new and what is still being renewed?" }
     - { zh: "第 21 节说神使那无罪的替我们成为罪。这句话说明了十字架的什么意义？", en: "Verse 21 says God made him who knew no sin to be sin for us. What does this show about the cross?" }
   apply:
-    - { zh: "你和谁之间需要和好？神叫我们与他和好，对你有什么推动？", en: "With whom do you need to be reconciled? How does God's reconciling you to himself move you?" }
+    - { zh: "神叫我们与他和好，这怎样影响你对待别人？你和谁之间需要和好？（如果对方伤害过你，这个问题不是叫你回到危险里。请先顾到安全，找信任的人或求助热线帮助；有立即的危险就联系紧急服务。）", en: "How does God's reconciling you to himself affect the way you treat others? With whom do you need to be reconciled? (If the person has harmed you, this question does not ask you to return to danger. Put safety first and seek help from someone you trust or a helpline; in immediate danger, contact the emergency services.)" }
     - { zh: "“基督的爱激励我们”（14 节）：现在推动你生活的主要是什么？", en: "“the love of Christ constrains us” (verse 14): what mainly drives your life now?" }
 hard:
   q: { zh: "第 10 节说“我们众人必要在基督台前显露出来，叫各人按着本身所行的……受报”。信徒得救是因着恩典，为什么还要按行为受审判？", en: "Verse 10 says we must all appear before the judgment seat of Christ to receive according to what we have done. If believers are saved by grace, why are they judged by deeds?" }
-  a: { zh: "各传统的说明不同，但多数认为这里讲的审判不决定信徒是否得救，那是因着恩典、借着信（弗 2:8-9）；这审判显明各人一生的忠心，并有相应的赏赐或亏损（参林前 3:12-15）。也有传统把它理解为最后的审判，行为显明信心的真实。各传统都同意：恩典不取消人生的分量，信徒怎样生活是要紧的；保罗正是因此“立了志向，……要得主的喜悦”（9 节）。", en: "Traditions explain it differently, and most hold that this judgment does not decide whether believers are saved, which is by grace through faith (Ephesians 2:8-9); it reveals each one's faithfulness, with corresponding reward or loss (compare 1 Corinthians 3:12-15). Some traditions read it as the final judgment, in which deeds show the reality of faith. All agree that grace does not cancel the weight of life: how believers live matters, which is why Paul made it his aim to please the Lord (verse 9)." }
+  a: { zh: "各传统的说明不同。有些新教徒认为，这里讲的审判只关乎信徒，不决定他们是否得救，因为得救是因着恩典、借着信（弗 2:8-9）；这审判查看各人的忠心，有赏赐，也有亏损（参林前 3:12-15）。另一些新教徒、天主教徒和东正教徒讲的是所有的人都要面对的最后审判。《威斯敏斯特信条》说，世人都要在基督台前交账，照自己所行的受报；它也说，人称义单单借着信，而这信总带着爱心的行为。天主教教导，各人死后立刻照自己的行为和信心受报；到最后审判的时候，人怎样待邻舍，会显出他接受还是拒绝神的恩典。这几种看法都认为，信徒怎样生活是要紧的；保罗正是因此“立了志向，……要得主的喜悦”（9 节）。", en: "Traditions explain it differently. Some Protestants hold that this judgment concerns believers only and does not decide whether they are saved, because that is by grace through faith (Ephesians 2:8-9); it examines each one's faithfulness, with reward or loss (compare 1 Corinthians 3:12-15). Other Protestants, Catholics and Orthodox speak of a final judgment that everyone will face. The Westminster Confession says that all will give account before Christ and receive according to what they have done; it also says that people are justified through faith alone, and that this faith is always accompanied by works of love. Catholic teaching says that each is rewarded right after death according to works and faith, and that at the last judgment how people treated their neighbour will show whether they accepted or refused God's grace. All these views agree that how believers live matters, which is why Paul made it his aim to please the Lord (verse 9)." }
 check:
   - q: { zh: "保罗把现在的身体和将来的身体各比作什么（1 节）？", en: "To what does Paul compare the present body and the future one (verse 1)?" }
     options:
@@ -65,12 +65,37 @@ check:
       - { zh: "使徒凭着口才", en: "The apostles, by eloquence" }
     answer: 0
     explain: { zh: "一切都是出于神。神借着基督使我们与他和好，不将过犯归到人身上，又把劝人和好的职分托付使徒。", en: "All things are of God. He reconciled us to himself through Christ, not counting trespasses, and entrusted the ministry of reconciliation to the apostles." }
+sources:
+  - label: { zh: "《威斯敏斯特信条》（美国正统长老会）", en: "Westminster Confession of Faith (Orthodox Presbyterian Church)" }
+    url: "https://www.opc.org/wcf.html"
+    kind: primary
+    supports: { zh: "第 11 章：基督的顺服和补赎归算给信徒，称义单单借着信；第 33 章：人人都要在基督台前交账，照所行的受报", en: "Chapter 11: Christ's obedience and satisfaction are imputed to believers, and faith alone is the instrument of justification; chapter 33: all give account before Christ and receive according to what they have done" }
+  - label: { zh: "《天主教教理》1987–1995 条：称义（梵蒂冈）", en: "Catechism of the Catholic Church, 1987–1995: Justification (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_2/i_justification.html"
+    kind: primary
+    supports: { zh: "称义洁净人的罪，并把神的义传给人", en: "Justification cleanses from sin and communicates God's righteousness" }
+  - label: { zh: "《天主教教理》1021–1022 条：个别审判（梵蒂冈）", en: "Catechism of the Catholic Church, 1021–1022: The Particular Judgment (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/i_the_particular_judgment.html"
+    kind: primary
+    supports: { zh: "各人照自己的行为和信心受报", en: "Each is rewarded in accordance with works and faith" }
+  - label: { zh: "《天主教教理》678–679 条：审判活人死人（梵蒂冈）", en: "Catechism of the Catholic Church, 678–679: To Judge the Living and the Dead (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/article_7/ii_to_judge_the_living_and_the_dead.html"
+    kind: primary
+    supports: { zh: "末日的审判；人对邻舍的态度显出他接受还是拒绝恩典", en: "Judgment on the last day; attitude to neighbour discloses acceptance or refusal of grace" }
+  - label: { zh: "审判（美国东正教会，信经讲解）", en: "Judgment (Orthodox Church in America, on the Creed)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/doctrine-scripture/the-symbol-of-faith/judgment"
+    kind: primary
+    supports: { zh: "东正教讲基督再来时世人都要受审判", en: "Orthodox teaching on the final judgment of all people when Christ comes" }
+  - label: { zh: "薛弗尔（Lewis Sperry Chafer）：信徒的工作受审判（SermonIndex）", en: "Lewis Sperry Chafer, “Judgement of the Believer's Works” (SermonIndex)" }
+    url: "https://sermonindex.net/books/writings-of-lewis-sperry-chafer/94"
+    kind: reference
+    supports: { zh: "有些新教徒的看法：这审判只关乎信徒，不决定得救，只论赏赐或亏损", en: "The view of some Protestants: it concerns believers, does not determine salvation, and brings reward or loss" }
 ---
 
 ## 地上的帐棚和天上的房屋（1–5 节） | The earthly tent and the heavenly house (verses 1–5)
 
-上一章末了说要顾念所不见的，这里讲的就是那所不见的。现在的身体像一顶帐棚，是暂时的，会被拆毁。信徒有神所造的房屋，在天上永存（1 节）。保罗承认在这帐棚里是叹息劳苦的。他愿意的并不是脱下身体，乃是穿上那新的，好叫这必死的被生命吞灭了（4 节）。基督徒的盼望是 15 章所说的复活的身体，不是没有身体的灵魂。神为这事预备了我们，又赐圣灵作凭据（5 节）。凭据就是定金，先付的这一份保证后面的全数。<br>
-The previous chapter ended with looking to what is unseen, and this passage describes it. The present body is like a tent, temporary and liable to be taken down. Believers have a building from God, eternal in the heavens (verse 1). Paul admits that in this tent we groan and are burdened. What he wants is to be clothed with the new, which is more than putting off the body, so that what is mortal may be swallowed up by life (verse 4). The Christian hope is the resurrection body of 1 Corinthians 15 and no bodiless soul. God has prepared us for this and has given the Spirit as a pledge (verse 5). A pledge is a down payment, a first installment that guarantees the rest.
+上一章末了说要顾念所不见的，这里讲的就是那所不见的。现在的身体像一顶帐棚，是暂时的，会被拆毁。信徒有神所造的房屋，在天上永存（1 节）。保罗承认在这帐棚里是叹息劳苦的。他愿意的并不是脱下身体，乃是穿上那新的，好叫这必死的被生命吞灭了（4 节）。基督徒的盼望是哥林多前书 15 章所说的复活的身体，不是没有身体的灵魂。神为这事预备了我们，又赐圣灵作凭据（5 节）。凭据就是定金，先付的这一份保证后面的全数。<br>
+The previous chapter ended with looking to what is unseen, and this passage describes it. The present body is like a tent, temporary and liable to be taken down. Believers have a building from God, eternal in the heavens (verse 1). Paul admits that in this tent we groan and are burdened. He does not want to be without a body. He wants to be clothed with the new one, so that what is mortal may be swallowed up by life (verse 4). The Christian hope is the resurrection body of 1 Corinthians 15 and no bodiless soul. God has prepared us for this and has given the Spirit as a pledge (verse 5). A pledge is a down payment, a first installment that guarantees the rest.
 
 ## 凭信心，立志讨主喜悦（6–10 节） | By faith, aiming to please the Lord (verses 6–10)
 
@@ -84,5 +109,5 @@ Two forces drive Paul's ministry. One is knowing the fear of the Lord, and so he
 
 ## 新造的人，和好的职分（16–21 节） | A new creation and the ministry of reconciliation (verses 16–21)
 
-这就改变了看人的眼光：从今以后不凭着外貌认人（16 节）。保罗从前也是凭外貌认基督的，现在不再这样了。第 17 节说，若有人在基督里，他就是新造的人，旧事已过，都变成新的了。这新造是从哪里来的？一切都是出于神（18 节）。接下来几节里，“和好”这个词出现了好几次。主动的是神：他借着基督使我们与他和好，不将人的过犯归到他们身上（18–19 节）。需要和好，是因为人的过犯使人与神为敌；神自己除去了这障碍。他又把劝人与他和好的职分和道理托付了使徒。所以保罗说自己是基督的使者，替基督求人：与神和好吧（20 节）。使者说的是差他来的那一位的话，神借着人的口在劝人。最后一节说明和好是怎样成就的：神使那无罪的替我们成为罪，好叫我们在他里面成为神的义（21 节）。我们的罪归在他身上，他的义归在我们身上。<br>
-This changes how people are regarded: from now on we know no one after the flesh (verse 16). Paul once regarded Christ by outward appearance too, and does so no longer. Verse 17 says that if anyone is in Christ, he is a new creation; the old things have passed away, and all things have become new. Where does this new creation come from? All things are of God (verse 18). In the verses that follow the word “reconcile” occurs several times. The one who acts is God: he reconciled us to himself through Jesus Christ, not counting people's trespasses against them (verses 18–19). Reconciliation is needed because human trespasses made people God's enemies, and God himself has removed the barrier. He has also committed to the apostles the ministry and the word of reconciliation. So Paul says he is an ambassador on behalf of Christ and begs people on Christ's behalf: be reconciled to God (verse 20). An ambassador speaks the words of the one who sent him, and God makes his appeal through a human mouth. The last verse says how reconciliation was accomplished: him who knew no sin he made to be sin on our behalf, so that in him we might become the righteousness of God (verse 21). Our sin is laid on him, and his righteousness is reckoned to us.
+这就改变了看人的眼光：从今以后不凭着外貌认人（16 节）。保罗从前也是凭外貌认基督的，现在不再这样了。第 17 节说，若有人在基督里，他就是新造的人，旧事已过，都变成新的了。这新造是从哪里来的？一切都是出于神（18 节）。接下来几节里，“和好”这个词出现了好几次。主动的是神：他借着基督使我们与他和好，不将人的过犯归到他们身上（18–19 节）。需要和好，是因为人的过犯使人与神为敌；神自己除去了这障碍。他又把劝人与他和好的职分和道理托付了使徒。所以保罗说自己是基督的使者，替基督求人：与神和好吧（20 节）。使者说的是差他来的那一位的话，神借着人的口在劝人。最后一节说明和好是怎样成就的：神使那无罪的替我们成为罪，好叫我们在他里面成为神的义（21 节）。许多新教徒这样理解这一节：我们的罪归在他身上，他的义归在我们身上。天主教的教导则强调，称义也使人里面得洁净，得以成为义。<br>
+This changes how people are regarded: from now on we know no one after the flesh (verse 16). Paul once regarded Christ by outward appearance too, and does so no longer. Verse 17 says that if anyone is in Christ, he is a new creation; the old things have passed away, and all things have become new. Where does this new creation come from? All things are of God (verse 18). In the verses that follow the word “reconcile” occurs several times. The one who acts is God: he reconciled us to himself through Jesus Christ, not counting people's trespasses against them (verses 18–19). Reconciliation is needed because human trespasses made people God's enemies, and God himself has removed the barrier. He has also committed to the apostles the ministry and the word of reconciliation. So Paul says he is an ambassador on behalf of Christ and begs people on Christ's behalf: be reconciled to God (verse 20). An ambassador speaks the words of the one who sent him, and God makes his appeal through a human mouth. The last verse says how reconciliation was accomplished: him who knew no sin he made to be sin on our behalf, so that in him we might become the righteousness of God (verse 21). Many Protestants understand the verse this way: our sin is laid on him, and his righteousness is reckoned to us. Catholic teaching stresses that justification also cleanses people within and makes them righteous.

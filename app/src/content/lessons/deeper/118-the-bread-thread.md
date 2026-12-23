@@ -23,7 +23,7 @@ scripture:
       zh: "耶稣说：“我就是生命的粮。到我这里来的，必定不饿；信我的，永远不渴。"
       en: "Jesus said to them, “I am the bread of life. Whoever comes to me will not be hungry, and whoever believes in me will never be thirsty."
 reflect:
-  - { zh: "以色列人每天只能收当天的吗哪。你在什么事上需要学习“每天倚靠”？", en: "The Israelites could gather only one day's manna at a time. Where do you need to learn to depend on God day by day?" }
+  - { zh: "除了第六天以外，以色列人每天只能收当天的吗哪。你在什么事上需要学习“每天倚靠”？", en: "Except on the sixth day, the Israelites could gather only one day's manna at a time. Where do you need to learn to depend on God day by day?" }
   - { zh: "以马忤斯的门徒在“擘饼的时候”认出耶稣。你在什么时候最容易感到耶稣的同在？", en: "The disciples at Emmaus recognized Jesus “in the breaking of the bread.” When are you most aware of Jesus' presence?" }
 check:
   - q: { zh: "“吗哪”这个名字的来历是什么？", en: "Where does the name “manna” come from?" }
@@ -53,8 +53,8 @@ sources:
 
 ## 先看一个翻译的问题 | First, a note on translation
 
-希伯来文和希腊文的“饼”，在古代既指面饼，也常泛指食物。和合本按上下文，有时译作“饼”，有时译作“食物”“粮食”或“饮食”。例如主祷文里“我们日用的饮食”（太 6:11），英文是“daily bread”。所以中英对照读的时候，会更容易看出这条“饼”的主线。<br>
-The Hebrew and Greek words for bread meant both loaves and, often, food in general. Depending on context, the Chinese Union Version renders them as bread, food, grain, or provisions. In the Lord's Prayer, for example, the Chinese has “our daily food,” where the English reads “daily bread” (Matthew 6:11). Reading the two side by side makes this thread of bread easier to see.
+英文圣经译作“bread”的地方，和合本按上下文，有时译作“饼”，有时译作“食物”“粮食”或“饮食”。例如主祷文里“我们日用的饮食”（太 6:11），英文是“daily bread”。所以中英对照读的时候，会更容易看出这条“饼”的主线。<br>
+Where the English Bible has “bread,” the Chinese Union Version uses different words, depending on context: bread, food, grain, or provisions. In the Lord's Prayer, for example, the Chinese has “our daily food,” where the English reads “daily bread” (Matthew 6:11). Reading the two side by side makes this thread of bread easier to see.
 
 ## 汗流满面才得糊口 | By the sweat of your face
 
@@ -92,5 +92,5 @@ The earliest church “continued steadfastly in the apostles' teaching and fello
 
 ## 隐藏的吗哪 | The hidden manna
 
-启示录里，基督应许得胜的人：“我必将那隐藏的吗哪赐给他”（启 2:17）。旷野的吗哪每天降下，生命的粮已经来到，最后神要亲自喂养他的子民。“洗礼和圣餐：各传统的理解”一课介绍了教会怎样理解圣餐。<br>
-In Revelation Christ promises the one who overcomes, “I will give of the hidden manna” (Revelation 2:17). The manna fell daily in the wilderness, the bread of life has come, and in the end God himself will feed his people. The lesson on baptism and the Lord's Supper across the traditions explains how the church has understood the Supper.
+启示录里，基督应许得胜的人：“我必将那隐藏的吗哪赐给他”（启 2:17）。旷野的吗哪每周降下六天，安息日没有（出 16:26）。生命的粮已经来到，最后神要亲自喂养他的子民。“洗礼和圣餐：各传统的理解”一课介绍了教会怎样理解圣餐。<br>
+In Revelation Christ promises the one who overcomes, “I will give of the hidden manna” (Revelation 2:17). The manna fell six days a week in the wilderness, with none on the Sabbath (Exodus 16:26). The bread of life has come, and in the end God himself will feed his people. The lesson on baptism and the Lord's Supper across the traditions explains how the church has understood the Supper.

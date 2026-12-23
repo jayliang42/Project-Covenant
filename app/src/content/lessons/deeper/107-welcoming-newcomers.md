@@ -70,7 +70,7 @@ After his conversion Saul came to Jerusalem and “tried to join himself to the 
 
 ## 解释教会用语 | Explaining church language
 
-教会里有很多外人听不懂的话，例如“团契”“主日”“擘饼”“灵修”“见证”。保罗提醒哥林多教会，在座的人如果听不懂，就没法一同说“阿们”（林前 14:16）。带领的人可以顺口解释一句，例如：“擘饼，就是我们说的圣餐。”这条路径的“十个常听到的词”一课也可以推荐给新朋友。<br>
+教会里有很多外人听不懂的话，例如“团契”“主日”“擘饼”“灵修”“见证”。保罗提醒哥林多教会，在座的人如果听不懂，就没法一同说“阿们”（林前 14:16）。带领的人可以顺口解释一句，例如：“擘饼，就是我们说的圣餐。”“对圣经好奇”路径的“十个常听到的词”一课也可以推荐给新朋友。<br>
 Churches use many words outsiders do not understand, such as “fellowship,” “the Lord's Day,” “breaking bread,” “quiet time,” and “testimony.” Paul reminded the Corinthians that if those present cannot understand, they cannot join in saying “Amen” (1 Corinthians 14:16). Leaders can add a quick explanation, for example: “Breaking bread is what we call communion.” The lesson on ten common words in the Curious path is also good to recommend to newcomers.
 
 ## 一视同仁 | No favouritism

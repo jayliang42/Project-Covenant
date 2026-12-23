@@ -53,10 +53,10 @@ further:
     path: Maps/Bible_Places_Bilingual.md
     why: { zh: "查这些城市的位置和相关经文。", en: "Find the location of these cities and the passages that mention them." }
 sources:
-  - label: { zh: "苏埃托尼乌斯《克劳狄传》25.4（Rolfe 英译，芝加哥大学 LacusCurtius）", en: "Suetonius, Life of Claudius 25.4 (Rolfe translation, LacusCurtius, University of Chicago)" }
-    url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Claudius*.html"
+  - label: { zh: "苏埃托尼乌斯《克劳狄传》25 章（Thomson 英译，塔夫茨大学 Perseus）", en: "Suetonius, Life of Claudius, chapter 25 (Thomson translation, Perseus, Tufts University)" }
+    url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.02.0132%3Alife%3Dcl.%3Achapter%3D25"
     kind: primary
-    supports: { zh: "革老丢因犹太人在 Chrestus 煽动下不断滋事，把他们赶出罗马", en: "Claudius expelled the Jews from Rome for disturbances “at the instigation of Chrestus”" }
+    supports: { zh: "革老丢因犹太人在 Chrestus 煽动下不断滋事，把他们赶出罗马", en: "Claudius expelled the Jews from Rome for disturbances “at the instigation of one Chrestus”" }
   - label: { zh: "迦流铭文（Holy Land Photos）", en: "Gallio Inscription (Holy Land Photos)" }
     url: "https://holylandphotos.org/photos/GCTCDLAR14"
   - label: { zh: "地方官（politarch，维基百科）", en: "Politarch (Wikipedia)" }
@@ -82,7 +82,7 @@ Paul's journeys mostly followed Roman roads and sea routes from one city to the 
 **Corinth**: Destroyed by Rome in 146 BC, it was refounded as a Roman colony by Julius Caesar in 44 BC. It controlled two harbours, had busy trade, and drew people from everywhere. An inscription found at Delphi mentions Gallio as proconsul of Achaia, and scholars use it to date his term to about AD 51–52. Acts 18:12 says this is when Paul was brought before Gallio.
 
 保罗在哥林多遇见了亚居拉和百基拉，他们是因为“革老丢命犹太人都离开罗马”才来的（徒 18:2）。罗马史家苏埃托尼乌斯也记载，克劳狄（即革老丢）因为犹太人在一个叫“克雷斯图”（Chrestus）的人煽动下不断骚乱，把他们赶出罗马。多数学者把这件事定在主后 49–50 年左右。“克雷斯图”是不是指基督，学者看法不一；有人认为骚乱和基督信仰传到罗马有关，也有人认为这只是一个同名的人。<br>
-At Corinth Paul met Aquila and Priscilla, who had come “because Claudius had commanded all the Jews to depart from Rome” (Acts 18:2). The Roman historian Suetonius also records that Claudius expelled the Jews from Rome because they kept causing disturbances “at the instigation of Chrestus.” Most scholars date this to about AD 49–50. Scholars disagree about whether “Chrestus” means Christ. Some think the disturbances came from Christianity reaching Rome; others think Chrestus was simply someone else with that common name.
+At Corinth Paul met Aquila and Priscilla, who had come “because Claudius had commanded all the Jews to depart from Rome” (Acts 18:2). The Roman historian Suetonius also records that Claudius expelled the Jews from Rome because they kept causing disturbances “at the instigation of one Chrestus.” Most scholars date this to about AD 49–50. Scholars disagree about whether “Chrestus” means Christ. Some think the disturbances came from Christianity reaching Rome; others think Chrestus was simply someone else with that common name.
 
 **以弗所**：亚细亚省的大城，有著名的亚底米（Artemis）神庙，是古代世界七大奇观之一。做亚底米神龛的银匠担心生意受损，煽动群众涌进剧场，喊着“大哉，以弗所人的亚底米啊！”（徒 19:28-29）。这座剧场的遗址今天还在。<br>
 **Ephesus**: A great city of the province of Asia, home to the famous temple of Artemis, one of the seven wonders of the ancient world. Silversmiths who made shrines of Artemis feared for their business and stirred up a crowd that rushed into the theatre shouting, “Great is Artemis of the Ephesians!” (Acts 19:28–29). The remains of that theatre can still be seen today.
@@ -98,7 +98,7 @@ At Corinth Paul lived and worked with Aquila and Priscilla, “for by trade they
   **House churches**: The early church met in believers' homes (Romans 16:5). The host was usually better off, while slaves and the poor were in the same room.
 - **阶层的张力**：哥林多教会吃主的晚餐时，有钱的人先吃，穷人挨饿。保罗责备说：“还是藐视神的教会，叫那没有的羞愧呢？”（林前 11:22）。<br>
   **Class tensions**: When the Corinthian church ate the Lord's Supper, the wealthy ate first and the poor went hungry. Paul rebuked them: “Or do you despise God’s assembly and put them to shame who don’t have enough?” (1 Corinthians 11:22).
-- **新的身份**：在一个重视身份、等级的社会里，保罗说：“并不分犹太人、希腊人，自主的、为奴的，或男或女，因为你们在基督耶稣里都成为一了”（加 3:28）。他请腓利门接纳奴隶阿尼西母（一般认为他是从腓利门家逃走的），“不再是奴仆，乃是高过奴仆，是亲爱的兄弟”（门 1:16）。<br>
+- **新的身份**：在一个重视身份、等级的社会里，保罗说：“并不分犹太人、希腊人，自主的、为奴的，或男或女，因为你们在基督耶稣里都成为一了”（加 3:28）。他请腓利门接纳奴隶阿尼西谋（一般认为他是从腓利门家逃走的），“不再是奴仆，乃是高过奴仆，是亲爱的兄弟”（门 1:16）。<br>
   **A new identity**: In a society that cared a great deal about status and rank, Paul wrote, “There is neither Jew nor Greek, there is neither slave nor free man, there is neither male nor female; for you are all one in Christ Jesus” (Galatians 3:28). He asked Philemon to receive the slave Onesimus (usually thought to have run away from Philemon's household) “no longer as a slave, but more than a slave, a beloved brother” (Philemon 1:16).
 - **偶像和市场**：市场上卖的肉，有些可能先献过偶像（林前 10:25-28）。哥林多信徒问能不能吃，保罗在《哥林多前书》8–10 章回答这个问题。<br>
   **Idols and the market**: Some of the meat sold in the market may first have been offered to idols (1 Corinthians 10:25-28). The Corinthians asked whether they could eat it, and Paul answers in 1 Corinthians 8–10.

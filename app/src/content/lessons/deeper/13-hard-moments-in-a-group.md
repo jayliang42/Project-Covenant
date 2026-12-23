@@ -42,9 +42,9 @@ check:
     options:
       - { zh: "答应完全保密，等他自己决定要不要求助", en: "Promise full secrecy and wait for him to seek help" }
       - { zh: "请全组在下次聚会时一起为这件事祷告讨论", en: "Have the whole group pray and discuss it next time" }
-      - { zh: "认真对待，先顾安全，请负责同工和专业人士帮助", en: "Take it seriously, put safety first, involve leaders and professionals" }
+      - { zh: "认真对待，先顾安全，告诉能保护他的人", en: "Take it seriously, put safety first, tell those who can protect them" }
     answer: 2
-    explain: { zh: "保密有限度。遇到有人可能伤害自己、伤害别人，或者正在受虐待，要先顾安全，及时联系当地的紧急服务和专业人士。", en: "Confidentiality has limits. When someone may harm themselves or others, or is being abused, safety comes first: contact local emergency services and professionals promptly." }
+    explain: { zh: "保密有限度。遇到有人可能伤害自己、伤害别人，或者正在受虐待，要先顾安全。有立即的危险时联系紧急服务；怀疑孩子或弱势的成年人受虐待时，向警方或保护机构报告。", en: "Confidentiality has limits. When someone may harm themselves or others, or is being abused, safety comes first. Call emergency services if the danger is immediate, and report suspected abuse of a child or vulnerable adult to the police or protection service." }
 further:
   - label: { zh: "愤怒与和好（双语讲道研读笔记）", en: "Anger and Reconciliation (Bilingual Study)" }
     path: Bilingual_Notes/2026-04-12_Sunday_Anger_and_Reconciliation.md
@@ -52,6 +52,39 @@ further:
   - label: { zh: "情绪与神的同在（双语讲道研读笔记）", en: "Emotions and God's Presence (Bilingual Study)" }
     path: Bilingual_Notes/2026-08-02_Sunday_Emotions_and_Gods_Presence.md
     why: { zh: "讲怎样把各种情绪带到神面前。", en: "Explains how to bring all kinds of emotions before God." }
+sources:
+  - label: { zh: "世界卫生组织：你认识的人可能在考虑自杀吗？（英文 PDF）", en: "World Health Organization: Do you know someone who may be considering suicide? (PDF)" }
+    url: "https://cdn.who.int/media/docs/default-source/campaigns-and-initiatives/world-mental-health-day/2021/4_suicide_for_friend_family_members_2021.pdf"
+    kind: reference
+    supports: { zh: "可以直接问；有立即的危险时不让他一个人待着，联系紧急服务或危机热线", en: "Asking is safe; in immediate danger do not leave the person alone, and contact emergency services or a crisis line" }
+  - label: { zh: "美国国家心理健康研究所：帮助有自杀念头的人的五个步骤（英文）", en: "National Institute of Mental Health: 5 action steps to help someone having thoughts of suicide" }
+    url: "https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide"
+    kind: reference
+    supports: { zh: "直接问对方是否想自杀，听他说；问他有没有计划，让危险的东西不容易拿到；帮助他联系危机热线", en: "Ask directly about suicide and listen; ask about a plan and make lethal means less available; help the person connect with a crisis line" }
+  - label: { zh: "NSPCC（英国防止虐待儿童协会）：识别和回应虐待（英文）", en: "NSPCC Learning: Recognising and responding to abuse" }
+    url: "https://learning.nspcc.org.uk/child-abuse-and-neglect/recognising-and-responding-to-abuse"
+    kind: reference
+    supports: { zh: "孩子有立即的危险时报警；向警方或儿童保护机构报告；不把孩子说的话告诉被指的人", en: "Call the police when a child is in immediate danger; report to the police or child protection services; do not tell the person accused" }
+  - label: { zh: "thirtyone:eight（基督教安全保护机构）：怎样回应虐待的指控（英文）", en: "thirtyone:eight (Christian safeguarding charity): How to respond to an allegation of abuse" }
+    url: "https://thirtyoneeight.org/help-and-resources/help-guides/how-to-respond-to-an-allegation-of-abuse"
+    kind: reference
+    supports: { zh: "不答应保密，说明可能要让别人知道；过早告诉别人，可能惊动被指的人", en: "Do not promise secrecy; explain that others may need to know; telling others too early may alert the alleged abuser" }
+  - label: { zh: "英格兰教会欧洲教区：有疑虑时怎么做（英文）", en: "Church of England Diocese in Europe: What to do if you have concerns" }
+    url: "https://www.europe.anglican.org/resources/72-what-do-if-you-have-concerns"
+    kind: reference
+    supports: { zh: "不要联系被指的人；负责人自己被指时，不向他报告", en: "Do not contact the person accused; do not report to a leader who is the one accused" }
+  - label: { zh: "英国国民保健署：被强奸或性侵以后的帮助（英文）", en: "NHS: Help after rape and sexual assault" }
+    url: "https://www.nhs.uk/live-well/sexual-health/help-after-rape-and-sexual-assault/"
+    kind: reference
+    supports: { zh: "是否报警由受害的成年人决定，身边的人尊重他的决定；担心孩子时要告诉专业人员", en: "The person harmed decides whether to report to the police, and others respect that; tell a professional if you are worried about a child" }
+  - label: { zh: "英国社会照护卓越研究所：保护成年人时怎样分享信息（英文）", en: "Social Care Institute for Excellence: Sharing information when safeguarding adults" }
+    url: "https://www.scie.org.uk/safeguarding/adults/practice/sharing-information/"
+    kind: reference
+    supports: { zh: "在哪些情况下，成年人不同意也可以告诉有关部门：例如情况紧急、孩子或别人也有危险、他没有能力作决定", en: "When information may be shared without an adult's consent: for example an emergency, risk to children or others, or lack of capacity to decide" }
+  - label: { zh: "富勒青年研究所：年轻人说出受虐待时（英文）", en: "Fuller Youth Institute: When a young person discloses abuse" }
+    url: "https://fulleryouthinstitute.org/blog/when-a-young-person-discloses-abuse"
+    kind: reference
+    supports: { zh: "带领者的责任是报告，调查和判断由有关部门去做", en: "A leader's duty is to report; the authorities investigate and judge" }
 ---
 
 ## 先听 | Listen first
@@ -107,12 +140,34 @@ If a member says they are thinking of harming themselves, or that they or a chil
 
 1. **认真对待**，不要轻描淡写。<br>
    **Take it seriously.** Do not brush it aside.
-2. **先顾安全**：如果有立即的危险，联系当地的紧急服务。<br>
-   **Put safety first**: If there is immediate danger, contact local emergency services.
-3. **请合适的人帮助**：告诉教会负责的牧者或同工，并帮助当事人联系专业的辅导或社会服务。<br>
-   **Bring in the right people**: Tell the responsible pastor or church leaders, and help the person connect with professional counselling or social services.
-4. **说明保密的限度**：小组里的事一般要保密，但涉及人身安全时，需要让能帮助的人知道。<br>
-   **Explain the limits of confidentiality**: What is shared in the group is normally kept private, but when someone's safety is at risk, the people who can help need to know.
+2. **先顾安全**：如果有立即的危险，马上联系当地的紧急服务。<br>
+   **Put safety first**: If there is immediate danger, call local emergency services at once.
+3. **说明保密的限度**：不要答应替他保守秘密。小组里的事一般要保密，但涉及人身安全时，要让能保护他的人知道。把你会找谁告诉向你倾诉的人或者受伤害的人，绝不要事先惊动可能伤害人的一方，即使他就是向你倾诉的人。<br>
+   **Explain the limits of confidentiality**: Do not promise to keep it secret. What is shared in the group is normally kept private, but when someone's safety is at risk, the people who can protect them need to know. Tell the one who confided in you or who is being harmed whom you will contact, and never warn the one who may be doing the harm, even if that is the person who confided in you.
+
+如果有人想伤害自己：<br>
+If someone is thinking of harming themselves:
+
+- 直接问他：“你是不是想结束自己的生命？”世界卫生组织说，这样问不会使人去做这件事。<br>
+  Ask directly: “Are you thinking about suicide?” The World Health Organization says that asking does not make a person act on such thoughts.
+- 听他说，陪着他，不要让他一个人待着。<br>
+  Listen, stay with them, and do not leave them alone.
+- 问他有没有打算怎样做。在安全的情况下，把他可能用来伤害自己的东西放到他拿不到的地方。<br>
+  Ask whether they have a plan. If it is safe to do so, put anything they might use to harm themselves out of reach.
+- 和他一起联系当地的危机热线或紧急服务，再帮助他找到专业的帮助。<br>
+  Contact a local crisis line or emergency services together, and then help them find professional care.
+
+如果有人说出虐待，或者你怀疑有虐待：<br>
+If someone tells you about abuse, or you suspect it:
+
+- 受害的是孩子或弱势的成年人时，向警方或当地的保护机构报告，只告诉教会是不够的。各地法律不同，请遵守你所在地的法律。<br>
+  When a child or vulnerable adult is being harmed, report it to the police or the local protection service. Telling the church alone is not enough. Laws differ, so follow the law where you live.
+- 受害的是其他成年人时，先顾他的安全，陪他联系专门的机构。是否报警由他决定，你要支持他。如果有立即的危险，马上联系紧急服务；如果孩子或弱势的成年人也有危险，就要报告，并且告诉他你会这样做。<br>
+  When another adult is being harmed, put their safety first and support them in contacting a specialist service. Whether to go to the police is their decision, and your part is to support them. If the danger is immediate, call emergency services at once. If a child or vulnerable adult is also at risk, report it, and tell them that you will do so.
+- 也要告诉教会负责安全保护的同工。如果被指的人就是牧者或同工，不要向他报告，要越过他，照上面两条，到教会以外去报告或求助。<br>
+  Tell the person responsible for safeguarding in your church as well. If the one accused is a pastor or leader, do not report to that person. Go past them, and report or seek help outside the church, following the two points above.
+- 不要自己调查，也不要找被指的人对质。记下你听到的话，妥善保管。需要报告时，交给有关部门。<br>
+  Do not investigate, and do not confront the person accused. Write down what you heard and keep it safe. When a report is made, give it to the authorities.
 
 带小组的人不需要什么都懂、什么都能解决。知道什么时候请别人帮忙，也是带领的一部分。<br>
 A group leader does not need to know everything or fix everything. Knowing when to ask for help is part of leading.

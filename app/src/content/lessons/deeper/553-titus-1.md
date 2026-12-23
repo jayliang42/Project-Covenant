@@ -35,7 +35,7 @@ study:
     - { zh: "你选择听谁的教导时，看重的是口才，还是这里所列的品格？", en: "When you choose whose teaching to hear, do you weigh eloquence or the character listed here?" }
 hard:
   q: { zh: "第 12 节引用“克里特人常说谎话”，保罗还说“这个见证是真的”。这是在贬低一个民族吗？", en: "Verse 12 quotes “Cretans are always liars,” and Paul adds, “This testimony is true.” Is this a slur on a people?" }
-  a: { zh: "这句话出自克里特人自己的一位诗人，传统上认为是埃庇米尼得斯。保罗引用的是当地人对自己社会风气的评语，针对的是第 10–11 节那些为钱财教导人、败坏人全家的人。许多解经者提醒，这句话不能读成对每一个克里特人的判断：保罗写信的对象正是克里特的教会，他期望从克里特人中间设立无可指责的长老。今天引用这节经文时也要小心，不可拿它来给任何民族贴标签。", en: "The line comes from a Cretan poet, traditionally identified as Epimenides. Paul cites a local verdict on the island's social habits, and aims it at the people of verses 10–11 who teach for money and upset whole households. Many interpreters caution against reading it as a judgment on every Cretan: Paul is writing to the churches of Crete and expects blameless elders to be found among Cretans. The verse calls for care today as well; it gives no warrant for labelling any people." }
+  a: { zh: "保罗说，这句话出自克里特人自己的一位先知。教父亚历山大的革利免说，这人是埃庇米尼得斯。保罗把这句话用在第 10–11 节那些为钱财教导人、败坏人全家的人身上。它不能读成对每一个克里特人的判断：保罗写信的对象正是克里特的教会，他期望从克里特人中间设立无可指责的长老。今天引用这节经文时也要小心，不可拿它来给任何民族贴标签。", en: "Paul says the line comes from one of the Cretans' own prophets. The church father Clement of Alexandria says this man was Epimenides. Paul applies it to the people of verses 10–11 who teach for money and upset whole households. It cannot be read as a judgment on every Cretan: Paul is writing to the churches of Crete and expects blameless elders to be found among Cretans. The verse calls for care today as well; it gives no warrant for labelling any people." }
 check:
   - q: { zh: "保罗留提多在克里特做什么（5 节）？", en: "What did Paul leave Titus in Crete to do (verse 5)?" }
     options:
@@ -65,17 +65,34 @@ check:
       - { zh: "认识神，在各样善事上都热心", en: "They know God and are zealous for good" }
     answer: 0
     explain: { zh: "他们说是认识神，行事却和他相背，在各样善事上是可废弃的。", en: "They profess that they know God, and by their deeds they deny him, being unfit for any good work." }
+sources:
+  - label: { zh: "亚历山大的革利免：《杂记》第 1 卷第 14 章（New Advent，英译）", en: "Clement of Alexandria, The Stromata, Book I, chapter 14 (New Advent, English translation)" }
+    url: "https://www.newadvent.org/fathers/02101.htm"
+    kind: primary
+    supports: { zh: "提多书 1:12 引用的人是克里特人埃庇米尼得斯", en: "The man quoted in Titus 1:12 is Epimenides the Cretan" }
+  - label: { zh: "耶柔米：第 146 封信（New Advent，英译）", en: "Jerome, Letter 146 (New Advent, English translation)" }
+    url: "https://www.newadvent.org/fathers/3001146.htm"
+    kind: primary
+    supports: { zh: "根据提多书 1:5–7 说长老和监督是同一等人", en: "Argues from Titus 1:5–7 that presbyter and bishop are the same" }
+  - label: { zh: "《天主教教理》1554–1555 条：圣秩的三级（梵蒂冈，英文）", en: "Catechism of the Catholic Church 1554–1555: the three degrees of Holy Orders (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_6/iii_the_three_degrees_of_the_sacrament_of_holy_orders.html"
+    kind: primary
+    supports: { zh: "天主教有主教、司铎和执事", en: "The Catholic Church has bishops, priests and deacons" }
+  - label: { zh: "《浸信会信仰与信息》第 6 条（美南浸信会）", en: "The Baptist Faith and Message, Article VI (Southern Baptist Convention)" }
+    url: "https://bfm.sbc.net/bfm2000/"
+    kind: primary
+    supports: { zh: "教会的两种职分：牧师／长老／监督，和执事", en: "Two offices in the church: pastor/elder/overseer, and deacon" }
 ---
 
 ## 问安（1–4 节） | Greeting (verses 1–4)
 
-这段问安比别的信长。保罗说自己作使徒，是为着神选民的信心和敬虔真理的知识（1 节）。“敬虔”和“真理”连在一起，这是全信的主题：真的道理带出敬虔的生活。这一切建立在永生的盼望上，是那无谎言的神在万古之先所应许的（2 节）。“无谎言的神”这个说法，和下面第 12 节引的那句话遥遥相对。提多是保罗照着共信之道的“真儿子”（4 节）。<br>
-This greeting is longer than in other letters. Paul says his apostleship serves the faith of God's chosen ones and the knowledge of the truth which is according to godliness (verse 1). “Truth” and “godliness” are joined, and this is the theme of the whole letter: true teaching issues in godly living. All of it rests on the hope of eternal life, which God, who cannot lie, promised before time began (verse 2). The phrase “God, who cannot lie” stands over against the saying quoted in verse 12 below. Titus is Paul's “true child” according to a common faith (verse 4).
+这段问安比保罗多数的信长。保罗说自己作使徒，是为着神选民的信心和敬虔真理的知识（1 节）。“敬虔”和“真理”连在一起，这是全信的主题：真的道理带出敬虔的生活。这一切建立在永生的盼望上，是那无谎言的神在万古之先所应许的（2 节）。“无谎言的神”这个说法，和下面第 12 节引的那句话遥遥相对。提多是保罗照着共信之道的“真儿子”（4 节）。<br>
+This greeting is longer than in most of Paul's letters. Paul says his apostleship serves the faith of God's chosen ones and the knowledge of the truth which is according to godliness (verse 1). “Truth” and “godliness” are joined, and this is the theme of the whole letter: true teaching issues in godly living. All of it rests on the hope of eternal life, which God, who cannot lie, promised before time began (verse 2). The phrase “God, who cannot lie” stands over against the saying quoted in verse 12 below. Titus is Paul's “true child” according to a common faith (verse 4).
 
 ## 在各城设立长老（5–9 节） | Elders in every city (verses 5–9)
 
-保罗留提多在克里特有两件事：把没有办完的事办整齐，在各城设立长老（5 节）。教会建立起来以后需要有人带领。条件和提摩太前书 3 章相近，“无可指责”说了两次（6、7 节）。先看他的家：只作一个妇人的丈夫，儿女也是信主的，没有人告他们放荡不服约束（6 节）。这里“长老”和“监督”交替使用，说的是同一等人。监督是神的管家，管的是别人的家业。然后是五样“不”：不任性，不暴躁，不因酒滋事，不打人，不贪无义之财（7 节）。再是六样正面的：乐意接待远人，好善，庄重，公平，圣洁，自持（8 节）。最后一条关乎道理：坚守所教真实的道理，这样才能做两件事，用纯正的教训劝化人，又把争辩的人驳倒（9 节）。带领的人要能建立，也要能防守。<br>
-Paul left Titus in Crete for two things: to set in order what was lacking, and to appoint elders in every city (verse 5). Once churches are founded they need people to lead them. The requirements are close to those in 1 Timothy 3, and “blameless” is said twice (verses 6, 7). His household comes first: the husband of one wife, having children who believe, who are not accused of loose or unruly behavior (verse 6). “Elder” and “overseer” are used interchangeably here for the same people. The overseer is God's steward, managing what belongs to another. Then come five negatives: not self-pleasing, not easily angered, not given to wine, not violent, not greedy for dishonest gain (verse 7). Then six positives: given to hospitality, a lover of good, sober minded, fair, holy, self-controlled (verse 8). The last requirement concerns doctrine: holding to the faithful word as taught, so that he can do two things, exhort in sound doctrine and convict those who contradict (verse 9). A leader must be able to build up and to defend.
+保罗留提多在克里特有两件事：把没有办完的事办整齐，在各城设立长老（5 节）。教会建立起来以后需要有人带领。条件和提摩太前书 3 章相近，“无可指责”说了两次（6、7 节）。先看他的家：只作一个妇人的丈夫，儿女也是信主的，没有人告他们放荡不服约束（6 节）。各教会对“一个妇人的丈夫”这句话的理解不同，“读提摩太前书 3 章：监督、执事和敬虔的奥秘”一课介绍了几种看法。从“长老”（5 节）到“监督”（7 节），许多人认为说的是同一等人，教父耶柔米也这样读。今天各教会的安排不同：天主教有主教、司铎、执事三级，也有教会只设长老和执事。监督是神的管家，管的是别人的家业。然后是五样“不”：不任性，不暴躁，不因酒滋事，不打人，不贪无义之财（7 节）。再是六样正面的：乐意接待远人，好善，庄重，公平，圣洁，自持（8 节）。最后一条关乎道理：坚守所教真实的道理，这样才能做两件事，用纯正的教训劝化人，又把争辩的人驳倒（9 节）。带领的人要能建立，也要能防守。<br>
+Paul left Titus in Crete for two things: to set in order what was lacking, and to appoint elders in every city (verse 5). Once churches are founded they need people to lead them. The requirements are close to those in 1 Timothy 3, and “blameless” is said twice (verses 6, 7). His household comes first: the husband of one wife, having children who believe, who are not accused of loose or unruly behavior (verse 6). Churches understand “the husband of one wife” in different ways, and the lesson on 1 Timothy 3 sets out some of the views. The passage moves from “elders” (verse 5) to “the overseer” (verse 7), and many think the same people are meant; Jerome read it this way. Churches today order these offices differently: the Catholic Church has bishops, priests and deacons, and some churches have only elders and deacons. The overseer is God's steward, managing what belongs to another. Then come five negatives: not self-pleasing, not easily angered, not given to wine, not violent, not greedy for dishonest gain (verse 7). Then six positives: given to hospitality, a lover of good, sober minded, fair, holy, self-controlled (verse 8). The last requirement concerns doctrine: holding to the faithful word as taught, so that he can do two things, exhort in sound doctrine and convict those who contradict (verse 9). A leader must be able to build up and to defend.
 
 ## 要堵住的口（10–16 节） | Mouths to be stopped (verses 10–16)
 

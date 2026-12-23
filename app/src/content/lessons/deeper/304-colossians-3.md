@@ -3,14 +3,31 @@ title:
   zh: "读歌罗西书 3 章：思念上面的事，脱去旧人，穿上新人"
   en: "Reading Colossians 3: set your mind on things above; put off the old, put on the new"
 summary:
-  zh: "信徒与基督一同复活，就当思念上面的事，治死地上的肢体，脱去旧人，穿上新人，存怜悯、谦虚、忍耐和爱心。这新生活也要活在家庭和工作里。"
-  en: "Raised with Christ, believers are to set their minds on things above, put to death what is earthly in them, put off the old man and put on the new, with compassion, humility, patience and love. This new life is to be lived in the household and at work as well."
+  zh: "信徒与基督一同复活，就当思念上面的事，治死地上的肢体，脱去旧人，穿上新人，存怜悯、谦虚、忍耐和爱心。这新生活也要活在家里的各种关系中。"
+  en: "Raised with Christ, believers are to set their minds on things above, put to death what is earthly in them, put off the old man and put on the new, with compassion, humility, patience and love. This new life is to be lived in the relationships of the household as well."
 unit: read-prison
 order: 18
 minutes: 7
 status: published
 review: checked
 art: branching-tree
+sources:
+  - label: { zh: "亚里士多德《政治学》第 1 卷第 3、12 章（MIT 古典文库）", en: "Aristotle, Politics, book 1, parts III and XII (MIT Internet Classics Archive)" }
+    url: "https://classics.mit.edu/Aristotle/politics.1.one.html"
+    kind: primary
+    supports: { zh: "家庭有主仆、夫妻、父子三种关系；主人管辖奴隶，丈夫和父亲管辖妻子和儿女", en: "The household has three relations, master and slave, husband and wife, father and children; the master rules slaves, and the husband and father rules wife and children" }
+  - label: { zh: "《但弗斯宣言》（1988，Carolina University 转载）", en: "The Danvers Statement (1988; reproduced by Carolina University)" }
+    url: "https://divinity.carolinau.edu/danvers-statement"
+    kind: primary
+    supports: { zh: "引歌罗西书 3:18–19，主张丈夫带领、妻子甘心顺服，并对女权主义的平等观表示担忧", en: "Cites Colossians 3:18–19 for the husband's leadership and the wife's willing submission, and voices concern about “feminist egalitarianism”" }
+  - label: { zh: "《男人、女人与圣经平等》第 11 条（CBE International，PDF）", en: "Men, Women, and Biblical Equality, point 11 (CBE International, PDF)" }
+    url: "https://www.cbeinternational.org/wp-content/uploads/2025/01/DefiningBiblicalGenderEquality.pdf"
+    kind: primary
+    supports: { zh: "丈夫和妻子彼此顺服、彼此负责；丈夫作“头”是舍己的爱和服事（引歌罗西书 3:19）", en: "Husband and wife are bound in mutual submission and responsibility; the husband's function as “head” is self-giving love and service (citing Colossians 3:19)" }
+  - label: { zh: "Thornton Stringfellow，《支持奴隶制的圣经与统计论述》（1856，北卡罗来纳大学 DocSouth）", en: "Thornton Stringfellow, Scriptural and Statistical Views in Favor of Slavery (1856; DocSouth, University of North Carolina)" }
+    url: "https://docsouth.unc.edu/church/string/string.html"
+    kind: primary
+    supports: { zh: "历史证据：作者引歌罗西书这段话为奴隶制辩护；本课不认同他的看法", en: "Evidence of the misuse: the author cites this passage of Colossians to defend slavery; this lesson rejects his view" }
 scripture:
   - ref: 歌罗西书 3:1-3
     refEn: Colossians 3:1-3
@@ -29,13 +46,13 @@ study:
     - { zh: "12–14 节列出了哪些要“穿上”的？最外面的一件是什么？", en: "Which things in verses 12–14 are to be put on? What is the outermost garment?" }
   interpret:
     - { zh: "“思念上面的事”（2 节）是不是说不要关心地上的事？从这一章后面的内容找答案。", en: "Does setting the mind on things above (verse 2) mean ignoring earthly matters? Look at the rest of the chapter for the answer." }
-    - { zh: "第 11 节说“并不分希利尼人、犹太人……惟有基督是包括一切，又住在各人之内”。这和脱去旧人有什么关系？", en: "Verse 11 says there is no Greek or Jew … but Christ is all and in all. How does that relate to putting off the old self?" }
+    - { zh: "第 11 节说“并不分希腊人、犹太人……惟有基督是包括一切，又住在各人之内”。这和脱去旧人有什么关系？", en: "Verse 11 says there is no Greek or Jew … but Christ is all and in all. How does that relate to putting off the old self?" }
   apply:
     - { zh: "12 节列出的品格里，哪一样你最需要穿上？", en: "Of the qualities in verse 12, which do you most need to put on?" }
-    - { zh: "“彼此包容，彼此饶恕”（13 节）：有没有一个人，你需要饶恕他？", en: "“Bearing with one another and forgiving each other” (verse 13): is there someone you need to forgive?" }
+    - { zh: "“彼此包容，彼此饶恕”（13 节）：有没有一个人，你需要饶恕他？（饶恕不等于隐瞒伤害，也不等于回到会受伤害的处境里。）", en: "“Bearing with one another and forgiving each other” (verse 13): is there someone you need to forgive? (Forgiving does not mean hiding the harm or going back to where you would be hurt.)" }
 hard:
   q: { zh: "18–25 节讲妻子、丈夫、儿女、父亲、仆人、主人。今天应当怎样读这段家庭规范？", en: "Verses 18–25 address wives, husbands, children, fathers, servants, and masters. How should this household code be read today?" }
-  a: { zh: "当时的社会也有类似的“家庭规范”，通常只要求妻子、儿女、奴仆服从。保罗的写法有几处不同：他直接对妻子、儿女、仆人说话，把他们当作有道德责任的人；他也对有权的一方提出要求：丈夫要爱妻子，不可苦待她，父亲不要惹儿女的气，主人要公平待仆人（4:1）；每一句都放在“在主里”的关系下。关于夫妻关系的具体次序，各传统有不同的理解。今天的教会普遍拒绝奴隶制；读这段经文时，许多解经者着重它对有权者的约束。任何人都不能用这段经文为伤害或虐待辩护。", en: "The society of the time had similar household codes, usually demanding obedience from wives, children, and slaves. Paul's version differs in several ways: he speaks directly to wives, children, and servants, treating them as morally responsible people; he lays duties on those with power as well: husbands are to love their wives and not be harsh, fathers are not to provoke their children, masters are to treat servants justly (4:1); and every line is set within the relationship “in the Lord.” The traditions understand the order of husband and wife differently. Churches today reject slavery, and many interpreters stress the passage's limits on those who hold power. No one may use this passage to justify harm or abuse." }
+  a: { zh: "古代早有人谈论家里的这几种关系。亚里士多德在《政治学》里说，主人管辖奴隶，丈夫和父亲管辖妻子和儿女。保罗也谈这几种关系。他直接对妻子、儿女、仆人说话。他也对有权的一方提出要求：丈夫要爱妻子，不可苦待她，父亲不要惹儿女的气，主人要公平待仆人（4:1）。他几次提到主，把这些关系放在主面前（18、20、22–24 节）。关于夫妻，有些基督徒从这里读出丈夫带领、妻子顺服的次序，主张男女平等的基督徒认为，丈夫和妻子要彼此顺服，丈夫作头的意思是舍己地爱和服事妻子。这里的仆人是奴隶。奴役人是严重的罪恶，曾有人引用这段话为奴隶制辩护，他们用错了经文。任何人都不能用这段经文为伤害或虐待辩护，也没有人必须忍受虐待。如果家里有人伤害你，请先保护自己的安全，告诉一位你信任的人，或者联系求助热线；孩子可以告诉老师或医生。有危险的时候，请马上联系当地的急救或报警电话。", en: "Ancient writers had already discussed these household relationships. Aristotle says in his Politics that the master rules slaves, and the husband and father rules wife and children. Paul takes up the same relationships. He speaks directly to wives, children, and servants. He also lays duties on those with power: husbands are to love their wives and not be bitter against them, fathers are not to provoke their children, and masters are to treat servants justly (4:1). He refers to the Lord several times and sets these relationships before him (verses 18, 20, 23–24). On marriage, some Christians find here an order in which the husband leads and the wife submits, while egalitarian Christians hold that husband and wife submit to each other, and that the husband's part as head is self-giving love and service. The servants here were slaves. Slavery is a grave wrong; some once cited this passage to defend it, and that was a wrong use of Scripture. No one may use this passage to justify harm or abuse, and no one has to accept abuse. If someone at home is hurting you, get to safety first, and tell a person you trust or contact a helpline; a child can tell a teacher or a doctor. If you are in danger, contact your local emergency services at once." }
 check:
   - q: { zh: "保罗劝信徒思念上面的事，根据是什么（1–3 节）？", en: "On what ground does Paul urge believers to set their minds on things above (verses 1–3)?" }
     options:
@@ -79,10 +96,10 @@ The end of the previous chapter said that human rules cannot govern desire, and 
 
 ## 穿上（12–17 节） | Put on (verses 12–17)
 
-脱去之后要穿上。吩咐的前面先说他们是谁：神的选民，圣洁蒙爱的人（12 节）。要存怜悯、恩慈、谦虚、温柔、忍耐的心。彼此有嫌隙的时候，总要彼此包容，彼此饶恕，主怎样饶恕了你们，你们也要怎样饶恕人（13 节）。在这一切之外，要存着爱心，爱心就是联络全德的（14 节）。接着是三件与聚会生活有关的事。叫基督的平安在心里作主（15 节）。把基督的道理丰丰富富地存在心里，用诗章、颂词、灵歌彼此教导，心被恩感歌颂神（16 节）。无论做什么，或说话或行事，都要奉主耶稣的名，借着他感谢父神（17 节）。15 到 17 节里三次提到感谢。<br>
-After putting off comes putting on. Before the command he says who they are: God's chosen ones, holy and beloved (verse 12). They are to put on a heart of compassion, kindness, lowliness, humility and perseverance. When one has a complaint against another, they are to bear with one another and forgive each other; as Christ forgave you, so you also do (verse 13). Above all these things, walk in love, which is the bond of perfection (verse 14). Three things follow that bear on their life together. Let the peace of Christ rule in your hearts (verse 15). Let the word of Christ dwell in you richly, teaching and admonishing one another with psalms, hymns and spiritual songs, singing with grace in your heart to the Lord (verse 16). Whatever you do, in word or in deed, do all in the name of the Lord Jesus, giving thanks to God the Father through him (verse 17). Thanksgiving is mentioned three times in verses 15 to 17.
+脱去之后要穿上。吩咐的前面先说他们是谁：神的选民，圣洁蒙爱的人（12 节）。要存怜悯、恩慈、谦虚、温柔、忍耐的心。彼此有嫌隙的时候，总要彼此包容，彼此饶恕，主怎样饶恕了你们，你们也要怎样饶恕人（13 节）。在这一切之外，要存着爱心，爱心就是联络全德的（14 节）。接着是三件与他们共同生活有关的事。叫基督的平安在心里作主（15 节）。把基督的道理丰丰富富地存在心里，用诗章、颂词、灵歌彼此教导，心被恩感歌颂神（16 节）。无论做什么，或说话或行事，都要奉主耶稣的名，借着他感谢父神（17 节）。第 15 节和第 17 节都提到感谢。<br>
+After putting off comes putting on. Before the command he says who they are: God's chosen ones, holy and beloved (verse 12). They are to put on a heart of compassion, kindness, lowliness, humility and perseverance. When one has a complaint against another, they are to bear with one another and forgive each other; as Christ forgave you, so you also do (verse 13). Above all these things, walk in love, which is the bond of perfection (verse 14). Three things follow that bear on their life together. Let the peace of God rule in your hearts (verse 15). Let the word of Christ dwell in you richly, teaching and admonishing one another with psalms, hymns and spiritual songs, singing with grace in your heart to the Lord (verse 16). Whatever you do, in word or in deed, do all in the name of the Lord Jesus, giving thanks to God the Father through him (verse 17). Verses 15 and 17 both mention giving thanks.
 
-## 家庭和工作（18–25 节） | Household and work (verses 18–25)
+## 家里的关系（18–25 节） | Household relationships (verses 18–25)
 
-新生活要落在最平常的关系里。保罗依次对妻子和丈夫、儿女和父亲、仆人和主人说话（主人的一句在 4:1）。每一对里，两边都有本分。妻子当顺服丈夫，丈夫要爱妻子，不可苦待她们（18–19 节）。儿女要凡事听从父母，父亲不要惹儿女的气，恐怕他们失了志气（20–21 节）。对仆人的话最长：不要只在眼前事奉，像是讨人喜欢的，总要存心诚实敬畏主；无论做什么，都要从心里做，像是给主做的，不是给人做的，因为他们事奉的乃是主基督（22–24 节）。这段话里“主”字出现了许多次，每一种关系都放在主的面前。这些经文在今天怎样读，尤其是关于仆人的话，本课的“难点”有说明。<br>
-The new life has to land in the most ordinary relationships. Paul speaks in turn to wives and husbands, children and fathers, servants and masters (the sentence to masters is in 4:1). In each pair both sides have a duty. Wives are to be in subjection to their husbands, and husbands are to love their wives and not be bitter against them (verses 18–19). Children are to obey their parents in all things, and fathers are not to provoke their children, so that they will not be discouraged (verses 20–21). The words to servants are the longest: they are to serve in singleness of heart, fearing God, and to avoid working only while watched, as men pleasers do; whatever you do, work heartily, as for the Lord and not for men, for you serve the Lord Christ (verses 22–24). The word “Lord” occurs many times in this passage, and each relationship is set before the Lord. The hard spot in this lesson explains how these verses are read today, the words about servants especially.
+新生活要落在最平常的关系里。保罗依次对妻子和丈夫、儿女和父亲、仆人和主人说话（主人的一句在 4:1）。每一对里，两边都有本分。妻子当顺服丈夫，丈夫要爱妻子，不可苦待她们（18–19 节）。儿女要凡事听从父母，父亲不要惹儿女的气，恐怕他们失了志气（20–21 节）。这些话没有要求妻子或儿女忍受虐待。对仆人的话最长，他们当时是奴隶：不要只在眼前事奉，像是讨人喜欢的，总要存心诚实敬畏主；无论做什么，都要从心里做，像是给主做的，不是给人做的，因为他们事奉的乃是主基督（22–24 节）。第 25 节说，行不义的必受不义的报应，主并不偏待人。这段话里“主”字出现了许多次。这些经文在今天怎样读，本课的“难点”有说明。<br>
+The new life has to land in the most ordinary relationships. Paul speaks in turn to wives and husbands, children and fathers, servants and masters (the sentence to masters is in 4:1). In each pair both sides have a duty. Wives are to be in subjection to their husbands, and husbands are to love their wives and not be bitter against them (verses 18–19). Children are to obey their parents in all things, and fathers are not to provoke their children, so that they will not be discouraged (verses 20–21). These words do not require a wife or a child to accept abuse. The words to servants, who were slaves, are the longest: they are to serve in singleness of heart, fearing God, and to avoid working only while watched, as men pleasers do; whatever you do, work heartily, as for the Lord and not for men, for you serve the Lord Christ (verses 22–24). Verse 25 says that the one who does wrong will receive again for that wrong, and there is no partiality. The word “Lord” occurs many times in this passage. The hard spot in this lesson discusses how these verses are read today.

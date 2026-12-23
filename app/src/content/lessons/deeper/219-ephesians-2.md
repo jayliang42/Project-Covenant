@@ -12,10 +12,22 @@ status: published
 review: checked
 art: bridge-reconcile
 sources:
-  - label: { zh: "圣殿警告碑：希腊文原文和英译（A. vander Nat，芝加哥洛约拉大学）", en: "The Temple Warning Inscription: Greek text and translation (A. vander Nat, Loyola University Chicago)" }
-    url: "https://avande1.sites.luc.edu/jerusalem/sources/temple-warning.htm"
+  - label: { zh: "约瑟夫《犹太战记》5.193–194（Lexundria）", en: "Josephus, The Jewish War 5.193–194 (Lexundria)" }
+    url: "https://lexundria.com/j_bj/5.193-5.194/wst"
     kind: primary
-    supports: { zh: "1871 年发现的警告碑：外人不可进入栏杆以内，违者自负死罪", en: "The stone found in 1871 warning foreigners not to enter the barrier, on pain of death" }
+    supports: { zh: "圣殿里有石头的隔栏，上面的牌子写着外邦人不可进入", en: "A stone partition in the temple, with notices that no foreigner should go inside" }
+  - label: { zh: "禁止进入圣殿山的碑文（大卫城）", en: "Inscription Prohibiting Entry to the Temple Mount (City of David)" }
+    url: "https://timeline.cityofdavid.org.il/event/inscription-prohibiting-entry-to-the-temple-mount"
+    kind: reference
+    supports: { zh: "碑文的英译：外人不可进入栏杆以内，被捉的人要为随之而来的死亡自己负责", en: "The inscription in translation: no foreigner may enter within the balustrade, and whoever is caught bears the blame for his own death" }
+  - label: { zh: "Klyne Snodgrass，以弗所书 2:8–10 注释（NIV 应用注释选页，Bible Gateway）", en: "Klyne Snodgrass on Ephesians 2:8–10 (NIV Application Commentary sample, Bible Gateway)" }
+    url: "https://www.biblegateway.com/resources/nivac-sample/Eph.2.8-Eph.2.10"
+    kind: reference
+    supports: { zh: "希腊文的“这”是中性，“信心”是阴性，所以“这”很可能指神施恩救人的整件事", en: "“This” is neuter and “faith” is feminine, so “this” most likely refers to the whole of God's saving by grace" }
+  - label: { zh: "Matthew Olliffe，《信心是神的恩赐吗？》（TGC 澳大利亚）", en: "Matthew Olliffe, Is ‘Faith’ the ‘Gift of God’? (The Gospel Coalition Australia)" }
+    url: "https://au.thegospelcoalition.org/article/is-faith-the-gift-of-god-reading-ephesians-28-10-with-the-ancients/"
+    kind: reference
+    supports: { zh: "许多古代解经者认为“这”指信心；多数现代解经者认为指因信蒙恩得救这件事", en: "Many ancient interpreters took “this” as faith; most modern ones take it as salvation by grace through faith" }
   - label: { zh: "维基百科：圣殿警告碑文（英文）", en: "Wikipedia: Temple Warning inscription" }
     url: "https://en.wikipedia.org/wiki/Temple_Warning_inscription"
 scripture:
@@ -42,7 +54,7 @@ study:
     - { zh: "你所在的教会里，哪两群人之间还有“墙”？你可以做哪一件小事？", en: "In your church, between which two groups does a wall still stand? What one small thing could you do?" }
 hard:
   q: { zh: "“这并不是出于自己，乃是神所赐的”，“这”指什么？", en: "“that not of yourselves; it is the gift of God”: what is “that”?" }
-  a: { zh: "有人认为“这”指信心，意思是连信心也是神赐的。也有许多解经者根据希腊文的词性指出，“这”更可能指前面整件事，就是本乎恩、因着信得救这件事。两种读法都同意保罗的结论：没有人可以自夸。", en: "Some take “that” to be faith, so that faith itself is God's gift. Many interpreters point out from the Greek gender that “that” more likely refers to the whole matter just stated, salvation by grace through faith. Both readings agree with Paul's conclusion: no one can boast." }
+  a: { zh: "有人认为“这”指信心，意思是连信心也是神赐的，许多古代解经者这样读。也有许多解经者指出，希腊文的“这”是中性，“信心”是阴性，所以“这”更可能指前面整件事，就是本乎恩、因着信得救这件事。两种读法都同意保罗的结论：没有人可以自夸。", en: "Some take “that” to be faith, so that faith itself is God's gift, and many ancient interpreters read it this way. Many others point out that in Greek “that” is neuter and “faith” is feminine, so “that” more likely refers to the whole matter just stated, salvation by grace through faith. Both readings agree with Paul's conclusion: no one can boast." }
 check:
   - q: { zh: "按第 8–10 节，善行和得救是什么关系？", en: "According to verses 8–10, how are good works related to salvation?" }
     options:

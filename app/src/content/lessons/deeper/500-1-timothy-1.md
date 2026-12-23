@@ -35,7 +35,7 @@ study:
     - { zh: "你最近的讨论或学习，是在“生出辩论”，还是在生出爱心？", en: "Have your recent discussions or studies produced arguments, or love?" }
 hard:
   q: { zh: "保罗说他“在罪人中我是个罪魁”。他真的这样看自己吗，还是谦虚的说法？", en: "Paul calls himself the chief of sinners. Does he mean it, or is it modesty?" }
-  a: { zh: "保罗用的是现在时“我是”。他想到自己曾经逼迫教会（13 节；参徒 8:3），这在他看来是最严重的罪，因为他逼迫的是基督本身（徒 9:4）。解经者多认为这是他真诚的自我认识。正因为他看见自己需要怜悯有多深，才更清楚恩典有多大（14 节）。", en: "Paul uses the present tense: “I am.” He has in mind his persecution of the church (verse 13; compare Acts 8:3), which he saw as the gravest sin because he was persecuting Christ himself (Acts 9:4). Most interpreters take it as his sincere self-understanding. Seeing how much he needed mercy, he saw more clearly how great grace is (verse 14)." }
+  a: { zh: "保罗用的是现在时“我是”。他想到自己曾经逼迫人（13 节；参徒 8:3）。他在别处也说，因为逼迫过神的教会，自己不配称为使徒（林前 15:9）。所以这很可能是他真诚的看法。他看见自己多么需要怜悯，也就更清楚恩典有多大（14 节）。", en: "Paul uses the present tense: “I am.” He has in mind that he was once a persecutor (verse 13; compare Acts 8:3). Elsewhere he says he is not worthy to be called an apostle because he persecuted God's church (1 Corinthians 15:9). So this is probably his sincere view of himself. Seeing how much he needed mercy, he saw more clearly how great grace is (verse 14)." }
 check:
   - q: { zh: "保罗说命令的总归是什么（5 节）？", en: "What does Paul say is the goal of the charge (verse 5)?" }
     options:
@@ -44,11 +44,11 @@ check:
       - { zh: "知识，叫人人都能作教法师", en: "Knowledge, so that all become teachers of the law" }
     answer: 0
     explain: { zh: "命令的总归就是爱，这爱是从清洁的心、无亏的良心、无伪的信心生出来的。好的教导带出爱。", en: "The goal of the command is love, out of a pure heart, a good conscience and sincere faith. Good teaching issues in love." }
-  - q: { zh: "照 8–10 节，律法合宜的用处是什么？", en: "According to verses 8–10, what is the proper use of the law?" }
+  - q: { zh: "照 8–10 节，律法是为哪些人设立的？", en: "According to verses 8–10, for whom is the law made?" }
     options:
-      - { zh: "指出不法之人的罪", en: "To expose the sin of the lawless" }
-      - { zh: "叫义人靠它得称义", en: "To justify the righteous" }
-      - { zh: "供人作无穷的辩论", en: "To supply endless debate" }
+      - { zh: "不法和不服的人", en: "The lawless and insubordinate" }
+      - { zh: "行事公义的好人", en: "Righteous people" }
+      - { zh: "想要作教法师的", en: "Would-be teachers of the law" }
     answer: 0
     explain: { zh: "律法原是好的，只要人用得合宜。它不是为义人设立的，是为不法和不服的人设立的。", en: "The law is good if used lawfully. It is not made for a righteous person and is for the lawless and insubordinate." }
   - q: { zh: "“可信的话”说基督耶稣降世是为了什么（15 节）？", en: "According to the “faithful saying,” why did Christ Jesus come into the world (verse 15)?" }
@@ -65,6 +65,15 @@ check:
       - { zh: "说明只有使徒才能蒙这怜悯", en: "Proof that only apostles receive such mercy" }
     answer: 0
     explain: { zh: "耶稣基督在他这罪魁身上显明一切的忍耐，给后来信他得永生的人作榜样。", en: "In him as chief Jesus Christ displayed all his patience, as an example for those who would believe in him for eternal life." }
+sources:
+  - label: { zh: "Mark Ward：新修订标准版更新版对三处经文的改动（The Gospel Coalition）", en: "Mark Ward, NRSV Updated Edition Removes 3 Condemnations of Homosexuality (The Gospel Coalition)" }
+    url: "https://www.thegospelcoalition.org/article/nrsv-compromise-homosexuality/"
+    kind: reference
+    supports: { zh: "传统看法：这个希腊词指男子之间的同性性行为", en: "The traditional view: the Greek word refers to sexual acts between men" }
+  - label: { zh: "David Gushee：两个少见的小词（Baptist News Global，2014）", en: "David Gushee, Two odd little words (Baptist News Global, 2014)" }
+    url: "https://baptistnews.com/article/two-odd-little-words-the-lgbt-issue-part-11-revised/"
+    kind: reference
+    supports: { zh: "另一种看法：这个词的意思不确定，译作性剥削者也说得通，“homosexual”的译法太肯定", en: "The other view: the meaning is uncertain, “sexual exploiters” is a plausible translation, and “homosexual” is overly confident" }
 ---
 
 ## 留在以弗所的任务（1–7 节） | The task in Ephesus (verses 1–7)
@@ -74,8 +83,11 @@ Paul calls Timothy “my true child in faith” (verse 2). When he went into Mac
 
 ## 律法的用处（8–11 节） | The use of the law (verses 8–11)
 
-那些人谈论律法，保罗就说明律法的正当用处。律法原是好的，只要人用得合宜（8 节）。它不是为义人设立的，是为不法和不服的人设立的（9 节）。他列出的名单大致照着十诫的次序，从不虔诚、亵慢神，到弑父母、杀人、行淫、抢人口、说谎话、起假誓（9–10 节）。律法的用处是指出罪来，这样用就合宜。这样看律法，是照着可称颂之神交托他荣耀福音说的（11 节）。律法和福音不相矛盾，律法指出人需要什么，福音把它赐下来。<br>
-Those men talk about the law, and so Paul states its proper use. The law is good if a person uses it lawfully (verse 8). It is not made for a righteous person; it is for the lawless and insubordinate (verse 9). His list roughly follows the order of the Ten Commandments, from the ungodly and profane to murderers of fathers and mothers, manslayers, the sexually immoral, slave traders, liars and perjurers (verses 9–10). The use of the law is to point out sin, and used in that way it is used lawfully. This view of the law is according to the Good News of the glory of the blessed God, which was committed to his trust (verse 11). Law and gospel do not conflict: the law shows what people need, and the gospel supplies it.
+那些人谈论律法，保罗就说明律法的正当用处。律法原是好的，只要人用得合宜（8 节）。它不是为义人设立的，是为不法和不服的人设立的（9 节）。他列出一张名单，从不虔诚、恋世俗，到弑父母、杀人、行淫、抢人口、说谎话、起假誓（9–10 节）。照这几节，律法是对着不法的人说的，叫罪显出来（参罗 3:20）。律法对信徒还有什么用处，这里没有谈。这样看律法，是照着可称颂之神交托他荣耀福音说的（11 节）。律法和福音不相矛盾，律法指出人需要什么，福音把它赐下来。<br>
+Those men talk about the law, and so Paul states its proper use. The law is good if a person uses it lawfully (verse 8). It is not made for a righteous person; it is for the lawless and insubordinate (verse 9). His list runs from the ungodly and profane to murderers of fathers and mothers, manslayers, the sexually immoral, slave traders, liars and perjurers (verses 9–10). In these verses the law addresses the lawless and shows sin for what it is (compare Romans 3:20). They do not discuss what further use the law has for believers. This view of the law is according to the Good News of the glory of the blessed God, which was committed to his trust (verse 11). Law and gospel do not conflict: the law shows what people need, and the gospel supplies it.
+
+第 10 节的名单里还有一个词，和合本译作“亲男色的”，WEB 译作“homosexuals”。有些基督徒认为，这个希腊词指男子之间的同性性行为，这样的教导今天仍然适用。也有些基督徒认为，这个词的意思并不确定，可能指性剥削，不应当用来定今天所有同性恋者的罪。无论持哪种看法，每个人都是照神的形像造的（创 1:27），都应当受到尊重。保罗列完名单，接着就说自己是罪魁（15 节）。<br>
+The list in verse 10 also has a word that the Chinese Union Version translates “亲男色的” and the WEB translates “homosexuals.” Some Christians hold that the Greek word refers to sexual acts between men and that this teaching still applies today. Others hold that its meaning is uncertain, that it may refer to sexual exploitation, and that it should not be used to condemn all gay people today. Whichever view one holds, every person is made in God's image (Genesis 1:27) and is to be treated with dignity. After the list Paul goes on to call himself the chief of sinners (verse 15).
 
 ## 罪人中的罪魁（12–17 节） | The chief of sinners (verses 12–17)
 
@@ -84,5 +96,5 @@ At the mention of the gospel Paul breaks into thanks. He thanks Christ Jesus our
 
 ## 打那美好的仗（18–20 节） | Wage the good warfare (verses 18–20)
 
-保罗把这命令交托提摩太，叫他打那美好的仗，常存信心和无亏的良心（18–19 节）。有人丢弃良心，就在真道上如同船破坏了一般。良心和信仰连在一起，良心丢了，所信的也保不住。保罗提了两个人的名字，许米乃和亚历山大，说已经把他们交给撒但，使他们受责罚，就不再谤渎了（20 节）。这样的处置是要叫人学到教训。<br>
-Paul commits this charge to Timothy, that he may wage the good warfare, holding faith and a good conscience (verses 18–19). Some have thrust conscience away and made a shipwreck concerning the faith. Conscience and faith are tied together, and when conscience is thrown away what is believed does not hold. Paul names two men, Hymenaeus and Alexander, whom he has delivered to Satan so that they may be taught not to blaspheme (verse 20). The measure is meant to teach a lesson.
+保罗把这命令交托提摩太，叫他打那美好的仗，常存信心和无亏的良心（18–19 节）。有人丢弃良心，就在真道上如同船破坏了一般。良心和信仰连在一起，良心丢了，所信的也保不住。保罗提了两个人的名字，许米乃和亚历山大，说已经把他们交给撒但，使他们受责罚，就不再谤渎了（20 节）。“交给撒但”是什么意思，这里没有细说。哥林多前书 5:5 也有这样的话，那里讲的是把犯罪的人赶出教会，一种理解是这里也指停止他在教会里的团契。目的是叫他们回头。这句话不可以用来吓唬人，也不可以用来逼受害的人闭口。<br>
+Paul commits this charge to Timothy, that he may wage the good warfare, holding faith and a good conscience (verses 18–19). Some have thrust conscience away and made a shipwreck concerning the faith. Conscience and faith are tied together, and when conscience is thrown away what is believed does not hold. Paul names two men, Hymenaeus and Alexander, whom he has delivered to Satan so that they may be taught not to blaspheme (verse 20). The text does not spell out what “delivered to Satan” means. 1 Corinthians 5:5 uses similar words about removing a man who sinned from the church, and one reading takes this verse in the same way, as putting someone out of fellowship. The aim is that they turn back. These words must not be used to frighten people or to silence someone who has been harmed.

@@ -55,12 +55,12 @@ God told Israel, “When you have come into the land which I give to you, and sh
 ## 留下田角 | Leaving the edges
 
 “在你们的地收割庄稼，不可割尽田角，也不可拾取所遗落的……要留给穷人和寄居的”（利 19:9-10）。路得就是在波阿斯的田里拾取麦穗，养活自己和婆婆的（得 2）。收割也是慷慨待人的时候。<br>
-“When you reap the harvest of your land ... You shall leave them for the poor and for the foreigner” (Leviticus 19:9-10). Ruth gleaned in Boaz's field to support herself and her mother-in-law (Ruth 2). Harvest was also a time for generosity.
+“When you reap the harvest of your land, you shall not wholly reap the corners of your field, neither shall you gather the gleanings of your harvest ... You shall leave them for the poor and for the foreigner” (Leviticus 19:9-10). Ruth gleaned in Boaz's field to support herself and her mother-in-law (Ruth 2). Harvest was also a time for generosity.
 
 ## 流泪撒种，欢呼收割 | Sowing in tears, reaping with joy
 
-被掳归回的诗人唱：“流泪撒种的，必欢呼收割！那带种流泪出去的，必要欢欢乐乐地带禾捆回来！”（诗 126:5-6）。保罗也说：“人种的是什么，收的也是什么……我们行善，不可丧志；若不灰心，到了时候就要收成”（加 6:7-9）。<br>
-A psalmist of the return sang, “Those who sow in tears will reap in joy. He who goes out weeping, carrying seed for sowing, will certainly come again with joy, carrying his sheaves” (Psalm 126:5-6). Paul says, “whatever a man sows, that he will also reap ... Let's not be weary in doing good, for we will reap in due season, if we don't give up” (Galatians 6:7-9).
+被掳归回的诗人唱：“流泪撒种的，必欢呼收割！那带种流泪出去的，必要欢欢乐乐地带禾捆回来！”（诗 126:5-6）。保罗也用收成鼓励信徒：“我们行善，不可丧志；若不灰心，到了时候就要收成”（加 6:9）。<br>
+A psalmist of the return sang, “Those who sow in tears will reap in joy. He who goes out weeping, carrying seed for sowing, will certainly come again with joy, carrying his sheaves” (Psalm 126:5-6). Paul also uses the harvest to encourage believers: “Let's not be weary in doing good, for we will reap in due season, if we don't give up” (Galatians 6:9).
 
 ## 庄稼已经熟了 | The fields are ripe
 
@@ -74,8 +74,11 @@ Paul writes, “But now Christ has been raised from the dead. He became the firs
 
 ## 最后的收割 | The final harvest
 
-耶稣在麦子和稗子的比喻里说：“容这两样一齐长，等着收割”（太 13:30）。启示录里，天使喊着说：“伸出你的镰刀来收割；因为收割的时候已经到了，地上的庄稼已经熟透了”（启 14:15）。先知耶利米也曾哀叹：“麦秋已过，夏令已完，我们还未得救！”（耶 8:20）。收割提醒我们，神有他定的时候。<br>
-In the parable of the wheat and the weeds Jesus said, “Let both grow together until the harvest” (Matthew 13:30). In Revelation an angel cries, “Send your sickle, and reap; for the hour to reap has come; for the harvest of the earth is ripe!” (Revelation 14:15). Jeremiah once lamented, “The harvest is past. The summer has ended, and we are not saved” (Jeremiah 8:20). The harvest reminds us that God has his appointed time.
+耶稣在麦子和稗子的比喻里说：“容这两样一齐长，等着收割”（太 13:30）。启示录里，天使喊着说：“伸出你的镰刀来收割；因为收割的时候已经到了，地上的庄稼已经熟透了”（启 14:15）。收割提醒我们，神有他定的时候。<br>
+In the parable of the wheat and the weeds Jesus said, “Let both grow together until the harvest” (Matthew 13:30). In Revelation an angel cries, “Send your sickle, and reap; for the hour to reap has come; for the harvest of the earth is ripe!” (Revelation 14:15). The harvest reminds us that God has his appointed time.
+
+耶利米书也有一句讲到收割的话：“麦秋已过，夏令已完，我们还未得救！”（耶 8:20）。这是百姓在当时的国难中发出的哀声（耶 8:19），这里没有讲到末后的审判。<br>
+Jeremiah also has a line about the harvest: “The harvest is past. The summer has ended, and we are not saved” (Jeremiah 8:20). This is the cry of the people in the national disaster of their own time (Jeremiah 8:19). It is not about the final judgment.
 
 “农夫的一年：圣经里的耕种和收割”一课讲圣经时代的农事，“路得：外族寡妇和大卫的家谱”一课讲在田里拾穗的路得，“身体的复活：读哥林多前书 15 章”一课讲“初熟的果子”。<br>
 The lesson on the farming year describes farming in biblical times, the lesson on Ruth tells of gleaning in the fields, and the lesson on the resurrection of the body explains the “first fruits.”

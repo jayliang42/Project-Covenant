@@ -3,8 +3,8 @@ title:
   zh: "歌的主线：从“我要向耶和华歌唱”到“唱新歌”"
   en: "The song thread: from “I will sing to Yahweh” to “a new song”"
 summary:
-  zh: "摩西和米利暗在海边唱歌，底波拉、哈拿、马利亚都唱过，保罗和西拉在监里唱诗，启示录里有新歌。歌的主线。"
-  en: "Moses and Miriam sang by the sea; Deborah, Hannah and Mary sang; Paul and Silas sang in prison; Revelation has a new song. The song thread."
+  zh: "摩西和米利暗在海边唱歌，底波拉唱过歌，哈拿和马利亚的话也像诗歌，保罗和西拉在监里唱诗，启示录里有新歌。歌的主线。"
+  en: "Moses and Miriam sang by the sea; Deborah sang, and the words of Hannah and Mary read like songs; Paul and Silas sang in prison; Revelation has a new song. The song thread."
 unit: images-4
 order: 1
 minutes: 7
@@ -32,14 +32,14 @@ check:
       - { zh: "向耶和华唱歌", en: "Sang to Yahweh" }
       - { zh: "在海边筑坛献祭", en: "Built an altar and sacrificed" }
     answer: 1
-    explain: { zh: "过了红海，“摩西和以色列人向耶和华唱歌”（出 15:1），米利暗拿着鼓带领妇女应声唱和（15:20-21）。这是圣经里最早的诗歌之一。", en: "After the crossing, “Moses and the children of Israel sang this song to Yahweh” (Exodus 15:1), and Miriam led the women with tambourines (15:20-21). It is among the oldest songs in Scripture." }
+    explain: { zh: "过了红海，“摩西和以色列人向耶和华唱歌”（出 15:1），米利暗拿着鼓带领妇女应声唱和（15:20-21）。", en: "After the crossing, “Moses and the children of Israel sang this song to Yahweh” (Exodus 15:1), and Miriam led the women with tambourines (15:20-21)." }
   - q: { zh: "启示录 15 章里，得胜的人唱什么歌？", en: "In Revelation 15, what song do the victors sing?" }
     options:
       - { zh: "大卫的歌和锡安的歌", en: "The song of David and the song of Zion" }
       - { zh: "天使的歌和长老的歌", en: "The song of angels and of elders" }
       - { zh: "摩西的歌和羔羊的歌", en: "The song of Moses and the song of the Lamb" }
     answer: 2
-    explain: { zh: "启示录 15:3 说，胜了兽的人站在玻璃海上，“唱神仆人摩西的歌和羔羊的歌”。出埃及的拯救和羔羊的救赎放在一起，同一位神施行两次拯救。", en: "Revelation 15:3: those victorious over the beast stand by the sea of glass singing the song of Moses and the song of the Lamb. The Exodus and the Lamb's redemption are joined as the work of one saving God." }
+    explain: { zh: "启示录 15:3 说，胜了兽的人站在玻璃海上，“唱神仆人摩西的歌和羔羊的歌”。许多读者认为，摩西的歌让人想起出埃及记 15 章海边的那首歌；经文没有说明是哪一首。", en: "Revelation 15:3: those victorious over the beast stand by the sea of glass singing the song of Moses and the song of the Lamb. Many readers think the song of Moses recalls the song by the sea in Exodus 15; the text does not say which song it is." }
 ---
 
 ## 海边的歌 | The song by the sea
@@ -47,8 +47,8 @@ check:
 以色列人过了红海，“那时，摩西和以色列人向耶和华唱歌说：我要向耶和华歌唱，因他大大战胜，将马和骑马的投在海中”（出 15:1）。他们唱：“耶和华是我的力量，我的诗歌，也成了我的拯救”（出 15:2）。米利暗拿着鼓，带着众妇女跳舞歌唱（出 15:20-21）。“米利暗：河边的姊姊、海边的歌者”一课讲了她。<br>
 After Israel crossed the Red Sea, “Then Moses and the children of Israel sang this song to Yahweh, and said,” “I will sing to Yahweh, for he has triumphed gloriously” (Exodus 15:1). They sang, “Yah is my strength and song. He has become my salvation” (Exodus 15:2). Miriam took a tambourine and led the women in dancing and singing (Exodus 15:20-21). The lesson on Miriam tells her story.
 
-从这里开始，神拯救了百姓，百姓就常用歌来回应：底波拉和巴拉在胜仗以后唱“我要向耶和华歌唱”（士 5:3）；哈拿得了撒母耳，就祷告说：“我的心因耶和华快乐”（撒上 2:1）。“哈拿：在耶和华面前倾心吐意”一课读了她的祷告。<br>
-From here on, when God saved his people, they often answered him in song. Deborah and Barak sang after their victory, “I will sing to Yahweh” (Judges 5:3); when Hannah received Samuel, she prayed, “My heart exults in Yahweh!” (1 Samuel 2:1). The lesson on Hannah reads her prayer.
+从这里开始，神拯救了百姓，百姓就常用歌来回应：底波拉和巴拉在胜仗以后唱“我要向耶和华歌唱”（士 5:3）；哈拿把撒母耳带到示罗献给耶和华的时候，祷告说：“我的心因耶和华快乐”（撒上 1:24-28；2:1），她的祷告也像一首诗歌。“哈拿：在耶和华面前倾心吐意”一课读了她的祷告。<br>
+From here on, when God saved his people, they often answered him in song. Deborah and Barak sang after their victory, “I will sing to Yahweh” (Judges 5:3); when Hannah brought Samuel to Shiloh and gave him to Yahweh, she prayed, “My heart exults in Yahweh!” (1 Samuel 1:24-28; 2:1), and her prayer reads like a song. The lesson on Hannah reads her prayer.
 
 ## 走在军前的歌 | Singers ahead of the army
 
@@ -67,8 +67,8 @@ The Psalms call again and again for a new song: “Sing to Yahweh a new song! Si
 
 ## 福音书里的歌 | Songs in the Gospels
 
-马利亚说：“我心尊主为大；我灵以神我的救主为乐”（路 1:46-47）。耶稣降生的夜里，“有一大队天兵同那天使赞美神”（路 2:13）。最后的晚餐以后，耶稣和门徒“唱了诗，就出来往橄榄山去”（太 26:30）。“客西马尼园：“愿你的意旨成全””一课接着讲那一夜。<br>
-Mary said, “My soul magnifies the Lord. My spirit has rejoiced in God my Savior” (Luke 1:46-47). On the night Jesus was born, “there was with the angel a multitude of the heavenly army praising God” (Luke 2:13). After the Last Supper, “When they had sung a hymn, they went out to the Mount of Olives” (Matthew 26:30). The lesson on Gethsemane continues the story of that night.
+马利亚说：“我心尊主为大；我灵以神我的救主为乐”（路 1:46-47）。这段话读起来像一首诗歌。耶稣降生的夜里，“有一大队天兵同那天使赞美神”（路 2:13）。最后的晚餐以后，耶稣和门徒“唱了诗，就出来往橄榄山去”（太 26:30）。“客西马尼园：“愿你的意旨成全””一课接着讲那一夜。<br>
+Mary said, “My soul magnifies the Lord. My spirit has rejoiced in God my Savior” (Luke 1:46-47). Her words read like a song. On the night Jesus was born, “there was with the angel a multitude of the heavenly army praising God” (Luke 2:13). After the Last Supper, “When they had sung a hymn, they went out to the Mount of Olives” (Matthew 26:30). The lesson on Gethsemane continues the story of that night.
 
 ## 监牢里的诗，教会里的歌 | Hymns in prison, songs in the church
 
@@ -77,8 +77,8 @@ Beaten and thrown into prison, “about midnight Paul and Silas were praying and
 
 ## 宝座前的新歌 | The new song before the throne
 
-启示录里，众人在羔羊面前“唱新歌，说：你配拿书卷，配揭开七印；因为你曾被杀，用自己的血从各族、各方、各民、各国中买了人来”（启 5:9）。得胜的人“唱神仆人摩西的歌和羔羊的歌”（启 15:3）。圣经开头的海边之歌，到最后成了摩西的歌和羔羊的歌。“宝座和羔羊：启示录 4–5 章”一课读了这段经文。<br>
-In Revelation the multitude before the Lamb “sang a new song, saying,” “You are worthy to take the book and to open its seals: for you were killed, and bought us for God with your blood out of every tribe, language, people, and nation” (Revelation 5:9). The victors “sang the song of Moses, the servant of God, and the song of the Lamb” (Revelation 15:3). The song by the sea near the start of the Bible becomes, at the end, the song of Moses and the song of the Lamb. The lesson on the throne and the Lamb reads this passage.
+启示录里，四活物和二十四位长老在羔羊面前“唱新歌，说：你配拿书卷，配揭开七印；因为你曾被杀，用自己的血从各族、各方、各民、各国中买了人来”（启 5:9）。得胜的人“唱神仆人摩西的歌和羔羊的歌”（启 15:3）。启示录没有说明这是摩西的哪一首歌，许多读者认为，这里让人想起海边的那首歌。“宝座和羔羊：启示录 4–5 章”一课读了这段经文。<br>
+In Revelation the four living creatures and the twenty-four elders before the Lamb “sang a new song, saying,” “You are worthy to take the book and to open its seals: for you were killed, and bought us for God with your blood out of every tribe, language, people, and nation” (Revelation 5:9). The victors “sang the song of Moses, the servant of God, and the song of the Lamb” (Revelation 15:3). Revelation does not say which song of Moses this is; many readers think it recalls the song by the sea. The lesson on the throne and the Lamb reads this passage.
 
 ## 神也歌唱 | God sings too
 

@@ -24,9 +24,9 @@ scripture:
       en: "Blessed are the pure in heart, for they shall see God."
 reflect:
   - { zh: "“耶和华是看内心。”如果神今天看你的心，他会看见什么？", en: "“Yahweh looks at the heart.” If God looked at your heart today, what would he see?" }
-  - { zh: "神应许赐人“新心”。你在自己身上看到过神改变你的心吗？在哪些方面你还在等候他改变？", en: "God promises a “new heart.” Have you seen him change your heart? In what ways are you still waiting for change?" }
+  - { zh: "神应许赐给以色列家“新心”，基督徒相信自己也在这应许里有份。你在自己身上看到过神改变你的心吗？在哪些方面你还在等候他改变？", en: "God promised the house of Israel a “new heart,” and Christians believe they share in that promise. Have you seen him change your heart? In what ways are you still waiting for change?" }
 check:
-  - q: { zh: "神拣选大卫的时候，对撒母耳说了什么？", en: "When God chose David, what did he tell Samuel?" }
+  - q: { zh: "撒母耳看见以利押的时候，神对他说了什么？", en: "When Samuel saw Eliab, what did God tell him?" }
     options:
       - { zh: "要等耶西的儿子都来齐", en: "Wait until all Jesse's sons arrive" }
       - { zh: "人是看外貌，耶和华是看内心", en: "Man looks at appearance; Yahweh at the heart" }
@@ -65,11 +65,11 @@ Outward rules alone cannot change the heart within. The law was carved on tablet
 
 ## 神应许新心 | God promises a new heart
 
-在旧约里，神已经应许要亲自改变人的心。摩西说：“耶和华─你神必将你心里和你后裔心里的污秽除掉，好叫你尽心尽性爱耶和华─你的神”（申 30:6）。英文 WEB 译本在这里作神要给人的心“行割礼”。<br>
-Already in the Old Testament, God promised to change human hearts himself. Moses said, “Yahweh your God will circumcise your heart, and the heart of your offspring, to love Yahweh your God with all your heart and with all your soul” (Deuteronomy 30:6). The Chinese Union Version renders “circumcise” here as removing the uncleanness of the heart.
+在旧约里，神已经向以色列人应许，要亲自改变他们的心。摩西对他们说：“耶和华─你神必将你心里和你后裔心里的污秽除掉，好叫你尽心尽性爱耶和华─你的神”（申 30:6）。英文 WEB 译本在这里作神要给人的心“行割礼”。<br>
+Already in the Old Testament, God promised Israel that he himself would change their hearts. Moses told them, “Yahweh your God will circumcise your heart, and the heart of your offspring, to love Yahweh your God with all your heart and with all your soul” (Deuteronomy 30:6). The Chinese Union Version renders “circumcise” here as removing the uncleanness of the heart.
 
-耶利米传达神的应许：“我要将我的律法放在他们里面，写在他们心上。我要作他们的神，他们要作我的子民”（耶 31:33）。以西结也说：“我也要赐给你们一个新心，将新灵放在你们里面，又从你们的肉体中除掉石心，赐给你们肉心”（结 36:26）。石头一样的心，要换成活的心。<br>
-Jeremiah passed on God's promise: “I will put my law in their inward parts, and I will write it in their heart. I will be their God, and they shall be my people” (Jeremiah 31:33). Ezekiel too: “I will also give you a new heart, and I will put a new spirit within you. I will take away the stony heart out of your flesh, and I will give you a heart of flesh” (Ezekiel 36:26). A heart like stone is to be replaced with a living heart.
+耶利米向以色列家传达神的应许：“我要将我的律法放在他们里面，写在他们心上。我要作他们的神，他们要作我的子民”（耶 31:33）。以西结也对以色列家说：“我也要赐给你们一个新心，将新灵放在你们里面，又从你们的肉体中除掉石心，赐给你们肉心”（结 36:26）。石头一样的心，要换成活的心。<br>
+Jeremiah passed on God's promise to the house of Israel: “I will put my law in their inward parts, and I will write it in their heart. I will be their God, and they shall be my people” (Jeremiah 31:33). Ezekiel also told the house of Israel: “I will also give you a new heart, and I will put a new spirit within you. I will take away the stony heart out of your flesh, and I will give you a heart of flesh” (Ezekiel 36:26). A heart like stone is to be replaced with a living heart.
 
 大卫犯罪以后，也这样祷告：“神啊，求你为我造清洁的心”（诗 51:10），他还说：“神啊，忧伤痛悔的心，你必不轻看”（诗 51:17）。<br>
 After his sin, David prayed in the same direction: “Create in me a clean heart, O God” (Psalm 51:10), and he said, “O God, you will not despise a broken and contrite heart” (Psalm 51:17).
@@ -79,8 +79,8 @@ After his sin, David prayed in the same direction: “Create in me a clean heart
 耶稣在登山宝训里说：“清心的人有福了！因为他们必得见神”（太 5:8）。<br>
 In the Sermon on the Mount Jesus said, “Blessed are the pure in heart, for they shall see God” (Matthew 5:8).
 
-新约说，神的应许在基督里成就了。保罗对哥林多的信徒说，他们是“基督的信”，是用永生神的灵写在“心版上”的（林后 3:3）。他也为以弗所的信徒祷告，“使基督因你们的信，住在你们心里”（弗 3:17）。神的灵在人心里做工，把旧约应许的新心带进信徒的生命里。<br>
-The New Testament says that God's promises are fulfilled in Christ. Paul tells the Corinthian believers that they are “a letter of Christ,” written with the Spirit of the living God on “tablets that are hearts of flesh” (2 Corinthians 3:3). He prays for the Ephesian believers “that Christ may dwell in your hearts through faith” (Ephesians 3:17). God's Spirit works within, bringing the new heart promised in the Old Testament into believers' lives.
+新约说，神的应许在基督里成就了。保罗对哥林多的信徒说，他们是“基督的信”，是用永生神的灵写在“心版上”的（林后 3:3）。他也为以弗所的信徒祷告，“使基督因你们的信，住在你们心里”（弗 3:17）。新心的应许起初是给以色列家的；基督徒相信，信基督的人借着神的灵也在这应许里有份。<br>
+The New Testament says that God's promises are fulfilled in Christ. Paul tells the Corinthian believers that they are “a letter of Christ,” written with the Spirit of the living God on “tablets that are hearts of flesh” (2 Corinthians 3:3). He prays for the Ephesian believers “that Christ may dwell in your hearts through faith” (Ephesians 3:17). The promise of a new heart was first made to the house of Israel; Christians believe that, through God's Spirit, those who trust in Christ share in it too.
 
 这个更新还没有完成。信徒仍然要每天保守自己的心，也要像大卫一样求神“造清洁的心”。<br>
 This renewal is not yet complete. Believers still need to guard their hearts each day and, like David, ask God to “create a clean heart.”

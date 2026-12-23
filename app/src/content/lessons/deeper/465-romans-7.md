@@ -11,6 +11,19 @@ minutes: 7
 status: published
 review: checked
 art: open-cage
+sources:
+  - label: { zh: "奥古斯丁《驳伯拉纠派两封书信》第 1 卷（英译文，New Advent）", en: "Augustine, Against Two Letters of the Pelagians, Book 1 (English translation, New Advent)" }
+    url: "https://www.newadvent.org/fathers/15091.htm"
+    kind: primary
+    supports: { zh: "奥古斯丁先前认为这段话讲律法之下的人，后来认为保罗讲的是他自己和别的在恩典之下的人", en: "Augustine once took the passage to describe a man under the law, and later took it to speak of Paul himself and others under grace" }
+  - label: { zh: "路德《罗马书序言》（英译文，CCEL）", en: "Martin Luther, Preface to Romans (English translation, CCEL)" }
+    url: "https://www.ccel.org/l/luther/romans/pref_romans.html"
+    kind: primary
+    supports: { zh: "路德说，保罗用自己作例子，讲灵和肉体在一个人里面争战，这争战一生都在", en: "Luther says that Paul gives himself as an example of spirit and flesh struggling in one person, a struggle that lasts as long as we live" }
+  - label: { zh: "加尔文《罗马书注释》7:14–17（英译文，CCEL）", en: "John Calvin, Commentary on Romans 7:14–17 (English translation, CCEL)" }
+    url: "https://ccel.org/ccel/calvin/calcom38/calcom38.xi.vi.html"
+    kind: primary
+    supports: { zh: "加尔文认为保罗在这里讲的是信徒", en: "Calvin holds that Paul speaks here of believers" }
 scripture:
   - ref: 罗马书 7:18-19
     refEn: Romans 7:18-19
@@ -29,13 +42,13 @@ study:
     - { zh: "第 12 节和第 14 节怎样形容律法？", en: "How do verses 12 and 14 describe the law?" }
   interpret:
     - { zh: "如果律法是圣洁的，为什么第 9–11 节说诫命反倒叫人死？", en: "If the law is holy, why do verses 9–11 say the commandment brought death?" }
-    - { zh: "第 25 节先感谢神，接着又说“我以内心顺服神的律，我肉体却顺服罪的律”。为什么感谢之后还有这句话？", en: "Verse 25 first thanks God, then says, “with the mind I myself serve God’s law, but with the flesh, the sin’s law.” Why does this follow the thanksgiving?" }
+    - { zh: "第 25 节先感谢神，接着又说“我以内心顺服神的律，我肉体却顺服罪的律”。为什么感谢之后还有这句话？", en: "Verse 25 first thanks God, then says, “with the mind, I myself serve God’s law, but with the flesh, sin’s law.” Why does this follow the thanksgiving?" }
   apply:
     - { zh: "你有没有一个一再想改、却一再跌倒的地方？", en: "Is there an area where you keep wanting to change and keep falling?" }
     - { zh: "第 24–25 节从“谁能救我”转到“感谢神”。你可以怎样把这个转向带进你的挣扎？", en: "Verses 24–25 move from “Who will deliver me?” to “I thank God.” How could you bring that turn into your own struggle?" }
 hard:
   q: { zh: "14–25 节里挣扎的“我”是谁？是信主以前的保罗，还是信主以后的保罗？", en: "Who is the struggling “I” of verses 14–25: Paul before faith, or Paul as a believer?" }
-  a: { zh: "这是罗马书里争论很久的问题。奥古斯丁晚年、路德和加尔文认为是信主以后的保罗，说明信徒一生都在和罪挣扎；他们指出这里用的是现在时，又说“我以内心顺服神的律”。另一些解经者认为是没有圣灵、只靠律法的人的光景（可能是保罗回顾，或代表以色列），因为第 8 章立刻说“如今，那些在基督耶稣里的就不定罪了”，第 6 章又说信徒已经脱离了罪的辖制。还有人认为两者都有。各种读法都同意：靠自己的力量守律法是做不到的，答案在基督和圣灵里（7:25；8:1-4）。", en: "This has long been debated. The later Augustine, Luther, and Calvin held it to be Paul as a believer, showing that Christians struggle with sin all their lives; they note the present tense and that he says he serves God's law with his mind. Other interpreters see the condition of someone without the Spirit relying on the law (perhaps Paul looking back, or Paul speaking for Israel), since chapter 8 at once says there is no condemnation in Christ Jesus and chapter 6 said believers are freed from sin's rule. Others think both are in view. All readings agree that keeping the law by one's own strength fails, and that the answer is found in Christ and the Spirit (7:25; 8:1-4)." }
+  a: { zh: "这是罗马书里争论很久的问题。奥古斯丁后来的看法和加尔文的看法，是信主以后的保罗。路德也说，保罗用自己作例子，讲灵和肉体在一个人里面争战，这争战一生都在。这种读法指出这里用的是现在时，又说“我以内心顺服神的律”。另一些解经者认为是没有圣灵、只靠律法的人的光景，因为第 8 章立刻说“如今，那些在基督耶稣里的就不定罪了”，第 6 章又说信徒已经脱离了罪的辖制。这两种读法都同意：靠自己的力量守律法是做不到的，答案在基督和圣灵里（7:25；8:1-4）。", en: "This has long been debated. Augustine in his later view, and Calvin, held it to be Paul as a believer. Luther likewise says that Paul gives himself as an example of spirit and flesh struggling in one person, a struggle that lasts all one's life. This reading points to the present tense and to his saying that he serves God's law with his mind. Other interpreters see the condition of someone without the Spirit relying on the law, since chapter 8 at once says there is no condemnation in Christ Jesus and chapter 6 said believers are freed from sin's rule. Both readings agree that keeping the law by one's own strength fails, and that the answer is found in Christ and the Spirit (7:25; 8:1-4)." }
 check:
   - q: { zh: "保罗用婚姻的比方说明什么（1–4 节）？", en: "What does Paul show by the comparison with marriage (verses 1–4)?" }
     options:
@@ -69,8 +82,8 @@ check:
 
 ## 在律法上死了（1–6 节） | Dead to the law (verses 1–6)
 
-上一章说信徒向罪死了，这一章说信徒向律法也死了。保罗用婚姻作比方：女人被律法约束，是在丈夫活着的时候；丈夫死了，她就脱离了这律法，可以归于别人（2–3 节）。律法管人只管到死为止。信徒借着基督的身体，在律法上也是死了，叫他们归于那从死里复活的，为的是结果子给神（4 节）。从前在肉体里的时候，恶欲借着律法在肢体中发动，结的是死亡的果子。现在脱离了律法，就按着心灵的新样服事主，不按着仪文的旧样（6 节）。<br>
-The previous chapter said believers died to sin, and this one says they have died to the law as well. Paul uses marriage as a comparison: a woman is bound by law to her husband while he lives, and if he dies she is discharged from that law and may be joined to another (verses 2–3). The law has authority over a person only until death. Believers were made dead to the law through the body of Christ, so as to be joined to him who was raised from the dead and to bear fruit to God (verse 4). Formerly, in the flesh, sinful passions worked through the law in their members and bore fruit for death. Now, discharged from the law, they serve in newness of the spirit and not in oldness of the letter (verse 6).
+上一章说信徒向罪死了，这一章说信徒向律法也死了。保罗用婚姻作比方：女人被律法约束，是在丈夫活着的时候；丈夫死了，她就脱离了这律法，可以归于别人（2–3 节）。律法管人只管到死为止。信徒借着基督的身体，在律法上也是死了，叫他们归于那从死里复活的，为的是结果子给神（4 节）。保罗在这里只是打比方，没有讨论离婚，也没有叫人留在受伤害的婚姻里。如果你在家里受到伤害，可以先到安全的地方，并向信得过的人、警察或当地的家庭暴力求助机构求助。从前在肉体里的时候，恶欲借着律法在肢体中发动，结的是死亡的果子。现在脱离了律法，就按着心灵的新样服事主，不按着仪文的旧样（6 节）。<br>
+The previous chapter said believers died to sin, and this one says they have died to the law as well. Paul uses marriage as a comparison: a woman is bound by law to her husband while he lives, and if he dies she is discharged from that law and may be joined to another (verses 2–3). The law has authority over a person only until death. Believers were made dead to the law through the body of Christ, so as to be joined to him who was raised from the dead and to bear fruit to God (verse 4). Paul uses marriage only as an illustration here; he is not discussing divorce, and he does not tell anyone to stay in a marriage where they are being harmed. If you are being hurt at home, you can go somewhere safe and ask for help from someone you trust, the police or a local domestic violence service. Formerly, in the flesh, sinful passions worked through the law in their members and bore fruit for death. Now, discharged from the law, they serve in newness of the spirit and not in oldness of the letter (verse 6).
 
 ## 律法是罪吗（7–13 节） | Is the law sin (verses 7–13)
 
@@ -84,5 +97,5 @@ Who the “I” of this passage is, a person before coming to faith or after, is
 
 ## 谁能救我（24–25 节） | Who will deliver me (verses 24–25)
 
-挣扎到了头，是一声喊叫：我真是苦啊，谁能救我脱离这取死的身体呢（24 节）？他问的是“谁”，没有问“什么办法”。他需要的是一位拯救者。回答紧接着来：感谢神，靠着我们的主耶稣基督就能脱离了（25 节）。这一章到这里结束。下一章头一句就说，那些在基督耶稣里的就不定罪了，又讲到圣灵成就了律法做不到的事（8:1–4）。7 章和 8 章要连着读。<br>
-The struggle ends in a cry: what a wretched man I am! Who will deliver me out of the body of this death (verse 24)? He asks “who” and does not ask “by what method.” What he needs is a deliverer. The answer follows at once: I thank God through Jesus Christ our Lord (verse 25). The chapter ends here. The next chapter opens by saying there is now no condemnation for those who are in Christ Jesus, and goes on to tell how the Spirit accomplishes what the law could not (8:1–4). Chapters 7 and 8 are to be read together.
+挣扎到了头，是一声喊叫：我真是苦啊，谁能救我脱离这取死的身体呢（24 节）？他问的是“谁”，没有问“什么办法”。他需要的是一位拯救者。回答紧接着来：感谢神，靠着我们的主耶稣基督就能脱离了（25 节）。感谢之后还有一句总结：他以内心顺服神的律，肉体却顺服罪的律（25 节）。这一章到这里结束。下一章头一句就说，那些在基督耶稣里的就不定罪了，又讲到律法做不到的，神差遣自己的儿子做成了，使人可以随从圣灵而活（8:1–4）。7 章和 8 章要连着读。<br>
+The struggle ends in a cry: what a wretched man I am! Who will deliver me out of the body of this death (verse 24)? He asks “who” and does not ask “by what method.” What he needs is a deliverer. The answer follows at once: I thank God through Jesus Christ our Lord (verse 25). After the thanksgiving comes one summing-up line: with the mind he serves God's law, and with the flesh the law of sin (verse 25). There the chapter ends. The next chapter opens by saying there is now no condemnation for those who are in Christ Jesus, and goes on to tell how God did what the law could not by sending his own Son, so that people may walk according to the Spirit (8:1–4). Chapters 7 and 8 are to be read together.

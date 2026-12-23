@@ -77,10 +77,13 @@ Paul writes, “I ask then, did God reject his people? May it never be!” and p
 余民存留不是靠自己的功劳。保罗强调，这是出于恩典。<br>
 The remnant did not survive by its own merit; Paul stresses that it rests on grace.
 
+保罗没有说神对其余的以色列人就此放手。他在同一章写道，“以色列全家都要得救”（罗 11:26），又说“就着拣选说，他们为列祖的缘故是蒙爱的。因为神的恩赐和选召是没有后悔的”（罗 11:28-29）。<br>
+Paul does not say that God has let go of the rest of Israel. In the same chapter he writes that “all Israel will be saved” (Romans 11:26), and that “concerning the election, they are beloved for the fathers’ sake. For the gifts and the calling of God are irrevocable” (Romans 11:28-29).
+
 ## 余民和万国 | The remnant and the nations
 
-阿摩司预言，神要“建立大卫倒塌的帐幕”，使“所有称为我名下的国”也归给他（摩 9:11-12）。在耶路撒冷会议上，雅各引用了这段话，说明外邦人也要寻求主：“叫余剩的人，就是凡称为我名下的外邦人，都寻求主”（徒 15:16-17）。<br>
-Amos foretold that God would “raise up the tent of David who is fallen,” so that “all the nations who are called by my name” would belong to him (Amos 9:11-12). At the Jerusalem council James quoted this passage to show that Gentiles too would seek the Lord: “that the rest of men may seek after the Lord; all the Gentiles who are called by my name” (Acts 15:16-17).
+阿摩司预言，神要“建立大卫倒塌的帐幕”，使以色列人得“以东所余剩的和所有称为我名下的国”（摩 9:11-12）。在耶路撒冷会议上，雅各引用了这段话，说明外邦人也要寻求主：“叫余剩的人，就是凡称为我名下的外邦人，都寻求主”（徒 15:16-17）。雅各引用的字句和《阿摩司书》这里不同。<br>
+Amos foretold that God would “raise up the tent of David who is fallen,” so that Israel would possess “the remnant of Edom, and all the nations who are called by my name” (Amos 9:11-12). At the Jerusalem council James quoted this passage to show that Gentiles too would seek the Lord: “that the rest of men may seek after the Lord; all the Gentiles who are called by my name” (Acts 15:16-17). The wording James quotes differs from Amos here.
 
 从挪亚到使徒，神一再从少数人开始，把他的应许带下去，最后临到万国。<br>
 From Noah to the apostles, God again and again begins with a few and carries his promise forward until it reaches the nations.
