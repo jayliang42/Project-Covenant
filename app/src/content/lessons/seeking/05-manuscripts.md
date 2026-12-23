@@ -46,11 +46,11 @@ check:
   - q: { zh: "今天的人怎么会知道，马可福音 16:9-20 可能是后来加上的？", en: "How do people today know that Mark 16:9-20 may have been added later?" }
     section: 4
     options:
-      - { zh: "因为有许多份抄本可以比较", en: "Because there are many copies to compare" }
+      - { zh: "因为两部老抄本里没有这段", en: "Because two very old copies do not have it" }
       - { zh: "因为后来找到了马可的原稿", en: "Because Mark’s own original was found later" }
       - { zh: "因为抄写的人签名承认加过", en: "Because the copyists signed a confession" }
     answer: 0
-    explain: { zh: "抄本多，差别的总数就多。也因为抄本多，后来加上的话才看得出来。叶尔曼的数字和这一点都是真的，两样要一起看。", en: "More copies means more differences in total. It is also because there are many copies that later additions can be noticed. Ehrman’s number and this point are both true, and they belong together." }
+    explain: { zh: "两部四世纪的抄本没有这一段，《NET 圣经》的注释也说，文笔不像马可。后来的多数抄本都有这一段，所以单看数目看不出来，还要看年代。叶尔曼说抄本之间差别很多，这是真的；有古老的抄本可以比较，也是真的。", en: "Two copies from the fourth century lack these verses, and the notes of the NET Bible say that the style is unlike Mark’s. Most later copies have them, so the number of copies alone would not show it. Their age matters too. Ehrman is right that the copies differ in many places, and it is also true that there are old copies to compare." }
   - type: match
     q: { zh: "这三个问题，抄本能不能回答？请配对。", en: "Can manuscripts answer these questions? Match them." }
     section: 5
@@ -58,7 +58,7 @@ check:
       - left: { zh: "今天的某一节，古老的抄本里有没有？", en: "Is a verse in today’s Bible also in old copies?" }
         right: { zh: "能，翻开抄本就可以查", en: "Yes, open the copies and look" }
       - left: { zh: "最初的稿子，每个字是怎样写的？", en: "What was every word of the first text?" }
-        right: { zh: "多半可以推断，有几处不能确定", en: "Mostly it can be worked out, but some places stay uncertain" }
+        right: { zh: "只能比较抄本来推断，有些地方不能确定", en: "It can only be inferred by comparing copies, and some places stay uncertain" }
       - left: { zh: "书里写的事，是不是真的发生过？", en: "Did the things in the book really happen?" }
         right: { zh: "不能，要用别的方法来查", en: "No, that needs other methods" }
     explain: { zh: "一本书可以抄得很准，写的事却不真；也可以抄得有出入，写的事却是真的。抄得准不准，写得真不真，是两个问题。", en: "A book can be copied exactly and still tell something untrue, and a book can be copied with slips and still tell the truth. Whether it was copied well and whether it is true are two questions." }
@@ -79,6 +79,10 @@ sources:
     url: "https://web.archive.org/web/20241229112325/http://dss.collections.imj.org.il/isaiah"
     kind: primary
     supports: { zh: "约主前 125 年抄成，六十六章都在，比从前所知最老的希伯来文圣经抄本早约一千年；两千六百多处不同；没有 2:9 后半和 2:10", en: "Copied about 125 BC, with all 66 chapters, some thousand years older than the oldest Hebrew Bible manuscripts known before; well over 2,600 variants; lacks the second half of 2:9 and all of 2:10" }
+  - label: { zh: "《以赛亚大卷》的照片（以色列博物馆，谷歌艺术与文化）", en: "The Great Isaiah Scroll, image (The Israel Museum, on Google Arts & Culture)" }
+    url: "https://artsandculture.google.com/asset/the-great-isaiah-scroll-ms-a-1qisa-1st-century-bce-unknown/egE3f_wDueWd4A"
+    kind: primary
+    supports: { zh: "同一家博物馆在这里说，古卷抄于主前约 100 年", en: "Here the same museum dates the scroll to about 100 BC" }
   - label: { zh: "新约的文本与抄本（Encyclopedia of the Bible，Bible Gateway）", en: "Text and Manuscripts of the New Testament (Encyclopedia of the Bible, Bible Gateway)" }
     url: "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Text-Manuscripts-New-Testament"
     kind: reference
@@ -112,8 +116,8 @@ A fragment of John 18, called P52, is often dated to about AD 125. That date is 
 
 ## 以赛亚书大卷 | The Great Isaiah Scroll
 
-死海附近找到的以赛亚书大卷，抄于主前 125 年左右，比从前所知最老的希伯来文圣经抄本大约早一千年。以色列博物馆说，它和犹太人传下来的标准经文大体一致，也有两千六百多处不同，小到一个字母，大到整节经文。<br>
-The Great Isaiah Scroll, found near the Dead Sea, was copied in about 125 BC. That is about a thousand years before the oldest Hebrew Bible manuscripts known until then. The Israel Museum says that it generally agrees with the standard text handed down by the Jewish people. It also differs in more than 2,600 places, from a single letter to whole verses.
+死海附近找到的以赛亚书大卷，抄于主前约 125 年到 100 年之间，比从前所知最老的希伯来文圣经抄本大约早一千年。以色列博物馆说，它和犹太人传下来的标准经文大体一致，也有两千六百多处不同，小到一个字母，大到整节经文。<br>
+The Great Isaiah Scroll, found near the Dead Sea, was copied between about 125 and 100 BC. That is about a thousand years before the oldest Hebrew Bible manuscripts known until then. The Israel Museum says that it generally agrees with the standard text handed down by the Jewish people. It also differs in more than 2,600 places, from a single letter to whole verses.
 
 你可以在博物馆的网站上翻看这一卷。<br>
 You can look through the scroll on the museum’s website.

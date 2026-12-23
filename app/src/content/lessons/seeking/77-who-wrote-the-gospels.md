@@ -135,8 +135,8 @@ Trent Horn, a Catholic writer, defends the tradition. He says that wherever manu
 
 ## 怎样估计年代 | How the dates are estimated
 
-70 年，罗马军队毁了耶路撒冷的圣殿。马可福音里，耶稣说圣殿将被拆毁（可 13:2）。路加福音说得更具体，提到城“被兵围困”（路 21:20）。耶鲁的马丁由此推想，路加写书的时候，已经知道圣殿毁了。<br>
-In 70 the Roman army destroyed the temple in Jerusalem. In Mark, Jesus says that the temple will be torn down (Mark 13:2). Luke is more specific, and speaks of the city “surrounded by armies” (Luke 21:20). From this Dale Martin of Yale infers that when Luke wrote, he already knew that the temple had been destroyed.
+70 年，罗马军队毁了耶路撒冷的圣殿。马可福音里，耶稣说圣殿将被拆毁（可 13:2）。路加福音说得更具体，提到城“被兵围困”（路 21:20）。耶鲁的马丁比较了两本书。他认为，路加用了马可的这段话，又加上圣殿被毁的事，因为他写书时已经知道；马可那时还不知道。<br>
+In 70 the Roman army destroyed the temple in Jerusalem. In Mark, Jesus says that the temple will be torn down (Mark 13:2). Luke is more specific, and speaks of the city “surrounded by armies” (Luke 21:20). Dale Martin of Yale compares the two books. He thinks that Luke used this passage from Mark and added the destruction of the temple, because he already knew of it when he wrote. Mark, he says, did not yet know.
 
 常见的估计是，马可约在 70 年，马太和路加约在 80 到 85 年，约翰再晚十年左右。传统说法把马可定在 70 年以前不久。<br>
 A common estimate puts Mark at about 70, Matthew and Luke at about 80 to 85, and John some ten years later. The traditional view puts Mark shortly before 70.

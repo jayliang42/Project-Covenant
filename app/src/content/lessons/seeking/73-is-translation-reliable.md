@@ -40,9 +40,9 @@ check:
     options:
       - { zh: "它照英文本译，没有查对希腊文", en: "It was made from an English version, and the Greek was not consulted" }
       - { zh: "它照原文译，没有参考英文译本", en: "It was made from the originals, and no English version was used" }
-      - { zh: "它依据原文，也参考了别的译本", en: "It followed the originals, and other versions were used as well" }
+      - { zh: "它以原文为准，起稿多靠别的译本", en: "The originals were its standard, and its drafts leaned on other versions" }
     answer: 2
-    explain: { zh: "大会定下了依据的原文；当时也有建议，要在起稿时看重英文《修订本》对原文的理解。另有委员会讨论希腊文。实际起稿又多用北京官话译本。两种极端的说法都和记录不合。", en: "The conference settled which original text to follow. It was also recommended that weight be given to the English Revised Version as a guide to its meaning. A committee dealt with the Greek text. In practice the drafts also leaned on the Peking Version. Neither extreme fits the records." }
+    explain: { zh: "大会定下了依据的原文；当时也有建议，要在起稿时看重英文《修订本》对原文的理解。另有委员会讨论希腊文。实际上，主要的底本是北京官话译本。两种极端的说法都和记录不合。", en: "The conference settled which original text to follow. It was also recommended that weight be given to the English Revised Version as a guide to its meaning. A committee dealt with the Greek text. In practice the main basis was the Peking Version. Neither extreme fits the records." }
   - type: order
     q: { zh: "《钦定本》约翰一书 5:7 讲“父、道、圣灵”的那句话是怎样来的？请按先后排好。", en: "How did the words about “the Father, the Word, and the Holy Ghost” come into 1 John 5:7 in the King James Version? Put the steps in order." }
     section: 3
