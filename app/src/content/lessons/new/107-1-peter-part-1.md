@@ -39,10 +39,10 @@ check:
     section: 3
     options:
       - { zh: "到了那天，当众说明祖先的做法全是虚妄", en: "On the day, tell everyone that all the ancestors did was useless" }
-      - { zh: "先私下告诉父母他信什么，也照常孝敬他们", en: "Tell his parents privately what he believes, and go on caring for them" }
+      - { zh: "先私下告诉父母他信什么，也照常关心他们", en: "Tell his parents privately what he believes, and go on caring for them" }
       - { zh: "从现在起搬出去住，不再和家里人来往", en: "Move out from now on and have no more to do with the family" }
     answer: 1
-    explain: { zh: "1:18 说的是从前那种没有神的生活，4:3 举了一些例子。它没有叫人看轻父母和先人。如果说出信仰会使你受伤害，可以先等一等，和信得过的人商量。", en: "1:18 speaks of the old way of life without God. 4:3 gives some examples. It does not tell anyone to think little of parents and ancestors. If speaking of your faith would bring you harm, you can wait and first talk it over with someone you trust." }
+    explain: { zh: "1:18 说的是从前那种没有神的生活，4:3 举了一些例子，也提到拜偶像。这几节没有叫人看轻父母和先人。祭祖的时候哪些事可以做，要另外想清楚，“清明、春节和祭祖：信徒怎样尊敬祖先”一课讲到这个问题。如果说出信仰会使你受伤害，可以先等一等，和信得过的人商量。", en: "1:18 speaks of the old way of life without God. 4:3 gives some examples and also names idolatry. These verses do not tell anyone to think little of parents and ancestors. Which parts of the rites he can join is a separate question to think through, and the lesson on ancestral rites speaks of it. If speaking of your faith would bring you harm, you can wait and first talk it over with someone you trust." }
   - type: match
     q: { zh: "彼得在 1:1–2:10 用了几幅图画。每一幅说的是什么？", en: "Peter uses several pictures in 1:1–2:10. Of what does each one speak?" }
     section: 4

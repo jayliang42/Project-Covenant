@@ -93,5 +93,5 @@ He often calls his readers “little children”. In 2:12 he tells them, “your
 “他们从我们中间出去”（约壹 2:19）。请看 2:22，这些人不认的是什么。一个人搬家、换教会，或者离开一个伤害他的教会，不是约翰在这里说的事。<br>
 “They went out from us” (1 John 2:19). Look at 2:22 to see what these people denied. John is not speaking here of someone who moves house, changes church, or leaves a church that harmed him or her.
 
-2:27 说，他们不用人教训。上一节讲的是引诱他们的人（约壹 2:26），所以约翰是说，他们不用向那些人学。约翰自己正在写信教导他们。“怎样分辨异端和有害的团体”一课可以接着读。<br>
-2:27 says that they do not need anyone to teach them. The verse before speaks of people who would lead them astray (1 John 2:26), so John means that they need not learn from those people. He is teaching them himself in this letter. You can go on to the lesson on recognizing false teaching and harmful groups.
+2:27 说，他们不用人教训。约翰的理由是，从主所受的恩膏常存在他们心里，教训他们。耶稣也说过，圣灵要教导门徒（约 14:26）。2:26 讲的是引诱他们的人，所以约翰是说，他们不用向那些人学。约翰自己正在写信教导他们。“怎样分辨异端和有害的团体”一课可以接着读。<br>
+2:27 says that they do not need anyone to teach them. John's reason is that the anointing they received from the Lord remains in them and teaches them. Jesus too said that the Holy Spirit would teach his disciples (John 14:26). 2:26 speaks of people who would lead them astray, so John means that they need not learn from those people. He is teaching them himself in this letter. You can go on to the lesson on recognizing false teaching and harmful groups.

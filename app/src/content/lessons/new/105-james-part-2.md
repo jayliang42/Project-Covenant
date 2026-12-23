@@ -77,6 +77,14 @@ sources:
     url: "https://www.bcponline.org/PastoralOffices/ministration_to_the_sick.html"
     kind: primary
     supports: { zh: "圣公会为病人抹油祷告，抹油以前可以读雅 5:14-16", en: "The Episcopal Church anoints and prays for the sick; James 5:14-16 is a reading before the anointing" }
+  - label: { zh: "《天主教教理》1455–1458：告明（梵蒂冈）", en: "Catechism of the Catholic Church 1455–1458: The confession of sins (Vatican)" }
+    url: "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/vii_the_acts_of_the_penitent.html"
+    kind: primary
+    supports: { zh: "信徒在省察以后，要把意识到的大罪向神父告明", en: "After examining themselves, the faithful confess to a priest the mortal sins they are conscious of" }
+  - label: { zh: "《告解圣事》（美国东正教会）", en: "Penance (Orthodox Church in America)" }
+    url: "https://www.oca.org/orthodoxy/the-orthodox-faith/worship/the-sacraments/penance"
+    kind: reference
+    supports: { zh: "在神父面前认罪、赦罪的祷文，以及只有神能赦罪", en: "Confession in the presence of a priest, the prayer of absolution, and that only God can forgive sins" }
 ---
 
 ## 第 3 章：舌头和智慧 | Chapter 3: The tongue and wisdom
@@ -103,18 +111,21 @@ In 4:13-16 people plan to go to another city and trade. Notice what is missing f
 雅各先责备富足人，因为他们欠工人的工钱（雅 5:4）。然后他劝受苦的信徒忍耐，像农夫等候雨水。<br>
 James first rebukes rich people because they kept back the wages of their workers (James 5:4). Then he tells believers who suffer to be patient, as a farmer waits for rain.
 
-他也提到约伯的忍耐（雅 5:11）。约伯在苦难里说过：“我不禁止我口”（伯 7:11）。所以忍耐的人也可以诉苦，也可以说出不公平的事。<br>
-He also mentions the endurance of Job (James 5:11). In his suffering Job said, “Therefore I will not keep silent” (Job 7:11). So patient people may complain too, and they may speak of what is unjust.
+他也提到约伯的忍耐（雅 5:11）。约伯在苦难里对神说过：“我不禁止我口”（伯 7:11）。所以忍耐的人也可以向神诉苦，也可以说出不公平的事。5:9 说的是另一件事：信徒不要彼此埋怨。<br>
+He also mentions the endurance of Job (James 5:11). In his suffering Job told God, “Therefore I will not keep silent” (Job 7:11). So patient people may also complain to God, and they may speak of what is unjust. 5:9 is about something else: believers are not to grumble against one another.
 
 ## 5:13-20：为病人祷告 | 5:13-20: Prayer for the sick
 
-雅各叫病人请教会的长老来，抹油，祷告。5:15 说“主必叫他起来”。信徒照这话祷告，有的人好了，有的人没有好。<br>
-James tells the sick to call the elders of the church, who anoint and pray. 5:15 says, “the Lord will raise him up”. Believers pray as this says. Some of the sick get well, and some do not.
+雅各叫病人请教会的长老来，抹油，祷告。5:15 说：“出于信心的祈祷要救那病人，主必叫他起来。”信徒照这话祷告，有的人好了，有的人没有好。天主教和东正教把这样的抹油看作圣事；圣公会等一些教会也有为病人抹油的礼文。<br>
+James tells the sick to call the elders of the church, who anoint and pray. 5:15 says that “the prayer of faith will heal him who is sick, and the Lord will raise him up.” Believers pray as this says. Some of the sick get well, and some do not. Catholics and Orthodox count this anointing as a sacrament. Some other churches, such as the Episcopal Church, also have a rite for it.
+
+5:16 叫信徒彼此认罪。天主教和东正教也有向神父认罪的圣事，“认罪：各传统怎样做”一课讲到这一点。在小组里，没有人可以逼你说。向谁说、说多少，你可以自己决定。<br>
+5:16 tells believers to confess to one another. Catholics and Orthodox also have a sacrament of confession to a priest. The lesson on confession in the different traditions speaks of this. In a group nobody may force you to speak. You may decide whom you tell, and how much.
 
 ## 病没有好的时候 | When someone does not get well
 
-《天主教教理》说，最恳切的祷告也不总是使病得医治。美国正教会说，身体得医治并不总是神的旨意。天主教和东正教把这样的抹油看作圣事；圣公会等一些教会也有为病人抹油的礼文。<br>
-The Catechism of the Catholic Church says that even the most earnest prayers do not always bring healing. The Orthodox Church in America says that bodily healing is not always God's will. Catholics and Orthodox count this anointing as a sacrament. Some other churches, such as the Episcopal Church, also have a rite for it.
+《天主教教理》说，最恳切的祷告也不总是使病得医治。美国正教会说，身体得医治并不总是神的旨意。<br>
+The Catechism of the Catholic Church says that even the most earnest prayers do not always bring healing. The Orthodox Church in America says that bodily healing is not always God's will.
 
-雅各写的是“他若犯了罪”。所以生病不证明一个人犯了罪，病没有好也不证明他信心小。请继续看医生、吃药，“生病的时候：祷告，也看医生”一课讲到这一点。5:16 叫信徒彼此认罪。向谁说、说多少，你可以自己决定。<br>
-James writes, “If he has committed sins”. So illness does not prove that someone has sinned, and if it stays, this does not prove that the person's faith is small. Please go on seeing the doctor and taking your medicine. The lesson on being ill speaks of this. 5:16 tells believers to confess to one another. You may decide whom you tell, and how much.
+雅各写的是“他若犯了罪”。所以生病不证明一个人犯了罪。5:15 讲的是长老出于信心的祷告。雅各没有说，病不好是因为谁的信心小。请继续看医生、吃药，“生病的时候：祷告，也看医生”一课讲到这一点。<br>
+James writes, “If he has committed sins”. So illness does not prove that someone has sinned. In 5:15 the prayer of faith is the prayer of the elders. James does not say that an illness stays because anyone's faith is small. Please go on seeing the doctor and taking your medicine. The lesson on being ill speaks of this.

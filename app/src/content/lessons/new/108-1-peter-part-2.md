@@ -42,7 +42,7 @@ check:
       - { zh: "先叫他为刚才的笑话道歉，再说原因", en: "First have him apologize for the joke, then give your reason" }
       - { zh: "请他去问牧师，因为你自己懂得太少", en: "Send him to a pastor, because you know too little yourself" }
     answer: 0
-    explain: { zh: "彼得说“以温柔、敬畏的心回答”。你不用懂得很多，说你自己心里盼望的缘由就可以。如果说出来会给你带来危险，也可以不说，这没有违背彼得的话。", en: "Peter says to answer “with humility and fear”. You do not need to know much. The reason for your own hope is enough. If speaking would put you in danger, you may keep silent, and this does not go against Peter's words." }
+    explain: { zh: "彼得说“以温柔、敬畏的心回答”。你不用懂得很多，说你自己心里盼望的缘由就可以。如果说出来会给你带来危险，可以先不说，等安全的时候再说。彼得叫人常作准备，没有说每次都要马上回答。", en: "Peter says to answer “with humility and fear”. You do not need to know much. The reason for your own hope is enough. If speaking would put you in danger, you may keep silent until it is safe. Peter tells people to be ready. He does not say that they must answer at once every time." }
   - q: { zh: "教会里一个成年人伤害了孩子。有人说：“爱能遮掩许多的罪，不要讲出去。”照 4:8 和 2:14，怎样做才对？", en: "An adult in a church has harmed a child. Someone says, “Love covers a multitude of sins. Do not tell anyone.” Going by 4:8 and 2:14, what is right?" }
     section: 5
     options:
@@ -64,6 +64,10 @@ sources:
     url: "https://womenshealth.gov/relationships-and-safety/partner-violence/leaving-abusive-relationship"
     kind: reference
     supports: { zh: "许多施暴的人在对方离开以后更加暴力；对方知道你想离开，可能不安全；安全计划可以帮助人", en: "Many abusers get more violent after the victim leaves; it may be unsafe if the abuser learns of the plan; a safety plan can help" }
+  - label: { zh: "为什么有人留在受虐待的关系里（美国全国家庭暴力热线）", en: "Why People Stay (National Domestic Violence Hotline, United States)" }
+    url: "https://www.thehotline.org/support-others/why-people-stay-in-an-abusive-relationship/"
+    kind: reference
+    supports: { zh: "离开施暴的人，常常是最危险的时候", en: "Leaving is often the most dangerous time for survivors of abuse" }
 ---
 
 ## 2:11-17：在不信的人中间 | 2:11-17: Among people who do not believe
@@ -76,27 +80,27 @@ People speak against the believers. See with what Peter tells them to answer (1 
 
 ## 2:18–3:7：对谁说的？ | 2:18–3:7: To whom is this said?
 
-2:18 对仆人说话。这个词常指家里的奴隶。奴隶是主人的财产，常常挨打。彼得称他们受的苦是冤屈的（彼前 2:19）。保罗对奴隶说：“若能以自由，就求自由更好”（林前 7:21）。<br>
-2:18 speaks to servants. The word often means slaves in a household. Slaves were the property of their masters and were often beaten. Peter says that they are “suffering unjustly” (1 Peter 2:19). Paul tells slaves, “if you get an opportunity to become free, use it” (1 Corinthians 7:21).
+2:18 对仆人说话。这个词常指家里的奴隶。奴隶是主人的财产，很难离开，也常常挨打。2:18-20 叫他们顺服，主人乖僻也一样。彼得称他们受的苦是冤屈的，又说行善受苦而能忍耐，“在神看是可喜爱的”（彼前 2:20）。保罗对奴隶说：“若能以自由，就求自由更好”（林前 7:21）。<br>
+2:18 speaks to servants. The word often means slaves in a household. Slaves were the property of their masters. They could hardly leave, and they were often beaten. 2:18-20 tells them to submit to their masters, even to wicked ones. Peter says that they are “suffering unjustly” (1 Peter 2:19). He also says that when they do well and patiently endure suffering, “this is commendable with God” (1 Peter 2:20). Paul tells slaves, “if you get an opportunity to become free, use it” (1 Corinthians 7:21).
 
 3:1-6 对妻子说话，特别是丈夫不信的妻子。3:7 对丈夫说话，叫他们敬重妻子。夫妻今天怎样活出这几节，教会的看法不同。“圣经轻看女性吗？”一课讲到这个题目。<br>
 3:1-6 speaks to wives, above all to those whose husbands do not believe. 3:7 speaks to husbands and tells them to honor their wives. Churches differ on how couples are to live by these verses today. The lesson on whether the Bible looks down on women speaks of this.
 
 ## 如果有人打你 | If someone beats you
 
-这几节没有给任何人打人的权利，也没有叫你留在打你的人身边。被打不是你的错。<br>
-These verses give nobody the right to beat another person, and they do not tell you to stay with someone who beats you. Being beaten is not your fault.
+被打不是你的错。这几节没有给任何人打人的权利。2:20 说到受责打，是写给当时的奴隶的，没有命令你忍受殴打，也没有叫你留在打你的人身边。你可以离开。<br>
+Being beaten is not your fault. These verses give nobody the right to beat another person. 2:20 speaks of beating, and it was written to slaves of that time. It does not command you to bear beatings, and it does not tell you to stay with someone who beats you. You may leave.
 
 请悄悄告诉一个信得过的人，或者援助受害者的机构，和他们一起计划。不要让对方知道你想离开，因为有的人在这时候会更加凶暴。情况紧急，就报警。<br>
 Please quietly tell a person you trust, or an organization that helps victims, and plan together with them. Do not let the other person know that you want to leave, because some become more violent then. In an emergency, call the police.
 
 ## 2:21–3:22：跟随基督 | 2:21–3:22: Following Christ
 
-信徒受了冤屈，彼得请他们看基督。读 2:22-24，留意基督没有做什么，又把自己交托给谁。3:15 讲到有人来问你的时候。看看彼得说要预备什么，用什么态度。不报复的人，也可以说出自己的冤屈。“受了冤屈的时候：交托、不报复，也可以说话”一课讲到这一点。<br>
-Peter tells believers who are wronged to look at Christ. Read 2:22-24, and notice what Christ did not do and to whom he entrusted himself. 3:15 speaks of the time when someone asks you. See what Peter says to prepare, and in what manner to speak. People who do not take revenge may still say that they were wronged. The lesson on being treated unjustly speaks of this.
+信徒受了冤屈，彼得请他们看基督。读 2:22-24，留意基督没有做什么，又把自己交托给谁。3:15 讲到有人来问你的时候。看看彼得说要预备什么，用什么态度。不报复的人，也可以说出自己的冤屈，也可以离开伤害他的人。“受了冤屈的时候：交托、不报复，也可以说话”一课讲到这一点。<br>
+Peter tells believers who are wronged to look at Christ. Read 2:22-24, and notice what Christ did not do and to whom he entrusted himself. 3:15 speaks of the time when someone asks you. See what Peter says to prepare, and in what manner to speak. People who do not take revenge may still say that they were wronged, and they may leave someone who harms them. The lesson on being treated unjustly speaks of this.
 
-3:19-21 很难懂，解释的人看法不同。第一次读，可以先跳过去。“读彼得前书 3 章：常作准备，回答心中盼望的缘由”一课介绍了几种看法。<br>
-3:19-21 is hard to understand, and interpreters differ. On a first reading you can pass over it. The lesson on 1 Peter 3 presents several views.
+3:19-21 很难懂，第一次读，可以先跳过去。“读彼得前书 3 章：常作准备，回答心中盼望的缘由”一课介绍了几种看法。<br>
+3:19-21 is hard to understand. On a first reading you can pass over it. The lesson on 1 Peter 3 presents several views.
 
 ## 4:1–5:14：受苦的时候 | 4:1–5:14: In suffering
 

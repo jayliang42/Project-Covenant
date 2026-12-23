@@ -95,8 +95,8 @@ If you have sinned and are sorry, please read 1:9 and 2:1-2. These verses are wr
 约翰说，我们从主为我们舍命，知道什么是爱（约壹 3:16）。看看下一节，他举了哪个平常的例子。3:15 讲到恨。为了安全，远离伤害过你的人，和恨他是两回事。<br>
 John says that we know love because the Lord laid down his life for us (1 John 3:16). See what everyday example he gives in the next verse. 3:15 speaks of hatred. Keeping away from someone who has harmed you, for your safety, is a different thing from hating that person.
 
-如果你读完了还是责备自己，请停在 3:20：“神比我们的心大，一切事没有不知道的。”如果你一遍一遍查验自己，停不下来，可以告诉信得过的牧者，也可以看医生。“已经认罪了，心里还是不安的时候”一课讲到这种情形。<br>
-If you still blame yourself after reading, stop at 3:20: “God is greater than our heart, and knows all things.” If you examine yourself again and again and cannot stop, you can tell a pastor you trust, and you can see a doctor. The lesson on guilt that stays after confession speaks of this.
+如果你读完了还是责备自己，请把 3:19 和 3:20 连起来读。约翰讲到我们的心怎样在神面前安稳，就说：“神比我们的心大，一切事没有不知道的。”如果你一遍一遍查验自己，停不下来，可以告诉信得过的牧者，也可以看医生。“已经认罪了，心里还是不安的时候”一课讲到这种情形。<br>
+If you still blame yourself after reading, read 3:19 and 3:20 together. John is speaking of how our hearts come to rest before God, and he says, “God is greater than our heart, and knows all things.” If you examine yourself again and again and cannot stop, you can tell a pastor you trust, and you can see a doctor. The lesson on guilt that stays after confession speaks of this.
 
 ## 4:1-21：神就是爱 | 4:1-21: God is love
 
