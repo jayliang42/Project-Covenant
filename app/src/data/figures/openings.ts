@@ -12,6 +12,7 @@ import { corner, field, move, n1, person, rnd, rough, shape, strokes, type Openi
 import { MORE } from './openings2.ts';
 import { KINGS } from './openings3.ts';
 import { DIVIDED } from './openings4.ts';
+import { EXILE } from './openings5.ts';
 
 export { TALL, WIDE, type Opening } from './openings-kit.ts';
 
@@ -337,6 +338,7 @@ const DRAWINGS: Record<string, () => Opening> = {
   ...MORE,
   ...KINGS,
   ...DIVIDED,
+  ...EXILE,
 };
 export const OPENING_IDS = Object.keys(DRAWINGS);
 
