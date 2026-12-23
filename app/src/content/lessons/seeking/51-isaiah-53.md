@@ -3,95 +3,115 @@ title:
   zh: "以赛亚书 53 章说的是谁？"
   en: "Who is Isaiah 53 about?"
 summary:
-  zh: "以赛亚书 53 章讲一位受苦的仆人，新约认为就是耶稣，中世纪以来多数犹太解经家认为指以色列，现代学者也有不同看法。几种读法的介绍。"
-  en: "Isaiah 53 describes a suffering servant; the New Testament sees Jesus, most Jewish interpreters since the Middle Ages see Israel, and modern scholars vary. An introduction to the readings."
+  zh: "以赛亚书 53 章讲一位受苦的仆人。这一课先听犹太人怎样读，再听基督徒怎样读，然后看历史研究能说明什么。"
+  en: "Isaiah 53 tells of a servant who suffers. This lesson first listens to how Jews read it, then to how Christians read it, and then looks at what historical study can show."
 unit: history
 order: 14
-minutes: 8
+minutes: 6
 status: published
 review: checked
 art: lamb-altar
+steps: true
 scripture:
-  - ref: 以赛亚书 53:5
-    refEn: Isaiah 53:5
+  - ref: 以赛亚书 53:4-5
+    refEn: Isaiah 53:4-5
     text:
-      zh: "哪知他为我们的过犯受害，为我们的罪孽压伤。因他受的刑罚，我们得平安；因他受的鞭伤，我们得医治。"
-      en: "But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed."
-  - ref: 使徒行传 8:34-35
-    refEn: Acts 8:34-35
-    text:
-      zh: "太监对腓利说：“请问，先知说这话是指着谁？是指着自己呢？是指着别人呢？”腓利就开口从这经上起，对他传讲耶稣。"
-      en: "The eunuch answered Philip, “Who is the prophet talking about? About himself, or about someone else?” Philip opened his mouth, and beginning from this Scripture, preached to him about Jesus."
+      zh: "他诚然担当我们的忧患，背负我们的痛苦；我们却以为他受责罚，被神击打苦待了。哪知他为我们的过犯受害，为我们的罪孽压伤。因他受的刑罚，我们得平安；因他受的鞭伤，我们得医治。"
+      en: "Surely he has borne our sickness and carried our suffering; yet we considered him plagued, struck by God, and afflicted. But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed."
 reflect:
-  - { zh: "读以赛亚书 53 章，哪一句最让你想到耶稣？为什么？", en: "Reading Isaiah 53, which line most reminds you of Jesus, and why?" }
-  - { zh: "衣索匹亚的太监问：“先知说这话是指着谁？”你会怎样回答一位有同样疑问的朋友？", en: "The Ethiopian official asked, “Who is the prophet talking about?” How would you answer a friend with the same question?" }
+  - { zh: "把以赛亚书 52:13 到 53:12 自己读一遍。你有什么问题？", en: "Read Isaiah 52:13 to 53:12 for yourself. What questions do you have?" }
+  - { zh: "别人读同一段文字，读出不同的意思，你会怎样和他谈？", en: "When someone reads the same text and finds a different meaning, how would you talk with them?" }
 check:
-  - q: { zh: "在路加福音 22 章，耶稣说以赛亚书 53 章的哪一句必应验在他身上？", en: "In Luke 22, which line from Isaiah 53 did Jesus say must be fulfilled in him?" }
+  - q: { zh: "以赛亚书 53:5 说：“哪知他为我们的过犯受害。”照犹太解经家拉什的读法，“他”和“我们”是谁？", en: "Isaiah 53:5 says, “he was pierced for our transgressions.” As the Jewish interpreter Rashi reads it, who are “he” and “we”?" }
+    section: 2
     options:
-      - { zh: "他被列在罪犯之中", en: "He was counted with transgressors" }
-      - { zh: "他必被高举上升", en: "He will be lifted up" }
-      - { zh: "他与强盛的均分掳物", en: "He divides spoil with the strong" }
+      - { zh: "“他”是以色列，“我们”是万国", en: "“He” is Israel, “we” are the nations" }
+      - { zh: "“他”是先知，“我们”是以色列", en: "“He” is the prophet, “we” are Israel" }
+      - { zh: "“他”是万国，“我们”是以色列", en: "“He” is the nations, “we” are Israel" }
     answer: 0
-    explain: { zh: "耶稣在最后的晚餐后说：经上写着说，“他被列在罪犯之中”，这话必应验在我身上（路 22:37）。他引用的是以赛亚书 53:12。不久他就和两个犯人一同被钉十字架。", en: "After the Last Supper Jesus said that the Scripture, “He was counted with transgressors,” must be fulfilled in him (Luke 22:37), quoting Isaiah 53:12. Soon he was crucified between two criminals." }
-  - q: { zh: "中世纪以来，多数犹太解经家认为以赛亚书 53 章的仆人是谁？", en: "Since the Middle Ages, whom have most Jewish interpreters taken the servant of Isaiah 53 to be?" }
+    explain: { zh: "拉什说，先知把以色列说成一个人，说话的是万国。他们从前以为神恨以色列，后来才明白，以色列是为万国受了苦。", en: "Rashi says that the prophet speaks of Israel as one man, and that the nations are speaking. They used to think that God hated Israel, and later they understand that Israel suffered for the nations." }
+  - q: { zh: "以赛亚书 49:3 称以色列为神的仆人。同一章 49:5-6 又说，这仆人要使以色列归向神。这对哪一种读法是一个难题？", en: "Isaiah 49:3 calls Israel God's servant. In the same chapter, 49:5-6 says that the servant is to bring Israel back to God. For which reading is this a difficulty?" }
+    section: 4
     options:
-      - { zh: "以色列民族", en: "The people of Israel" }
-      - { zh: "以赛亚自己", en: "Isaiah himself" }
-      - { zh: "巴比伦王", en: "The king of Babylon" }
-    answer: 0
-    explain: { zh: "这是中世纪以后犹太解经的主流看法，拉什的注释就是一个例子。", en: "This became the majority Jewish view from the medieval period on; Rashi's commentary is one example." }
-  - q: { zh: "衣索匹亚的太监读以赛亚书这一段，问腓利什么？", en: "When the Ethiopian official read this passage, what did he ask Philip?" }
+      - { zh: "说仆人是一位先知的读法", en: "The reading that the servant is a prophet" }
+      - { zh: "说仆人是将来的王的读法", en: "The reading that he is a king to come" }
+      - { zh: "说仆人是全体以色列的读法", en: "The reading that he is all of Israel" }
+    answer: 2
+    explain: { zh: "全体以色列怎样使以色列归向神？有人回答说，仆人是以色列中敬畏神的那一部分人。每一种读法都有要回答的问题：读作耶稣的人，也要说明为什么 49:3 直接叫出以色列的名字。", en: "How can all of Israel bring Israel back? Some answer that the servant is the part of Israel that is faithful to God. Every reading has questions to answer: those who see Jesus here also have to explain why 49:3 names Israel." }
+  - q: { zh: "《以赛亚大卷》抄于耶稣降生以前一百年左右或更早，里面有以赛亚书 53 章。这能说明什么？", en: "The Great Isaiah Scroll was copied about a hundred years or more before Jesus was born, and it contains Isaiah 53. What does this show?" }
+    section: 5
     options:
-      - { zh: "先知说的是自己，还是别人", en: "Whether the prophet meant himself or someone else" }
-      - { zh: "这卷书是什么时候写成的", en: "When the book was written" }
-      - { zh: "怎样才能到耶路撒冷去敬拜", en: "How he could go to Jerusalem to worship" }
-    answer: 0
-    explain: { zh: "太监问腓利：“先知说这话是指着谁？是指着自己呢？是指着别人呢？”腓利“就开口从这经上起，对他传讲耶稣”（徒 8:34-35）。", en: "The official asked Philip whether the prophet was speaking about himself or someone else, and Philip began with this scripture and told him about Jesus (Acts 8:34-35)." }
+      - { zh: "先知写的时候，心里想的就是耶稣", en: "The prophet had Jesus in mind as he wrote" }
+      - { zh: "这一章不是耶稣死后才写出来的", en: "The chapter was not written after Jesus died" }
+      - { zh: "那时的犹太人都在等受苦的救主", en: "All Jews then awaited a savior who would suffer" }
+    answer: 1
+    explain: { zh: "古卷能说明这段文字有多早。它不能说明文字里的仆人是谁。两种读法用的是同一段古老的经文。", en: "The scroll shows how old the text is. It cannot show who the servant in the text is. Both readings rest on the same ancient words." }
 sources:
-  - label: { zh: "游斯丁《与特来弗的对话》第 10–30 章（New Advent）", en: "Justin Martyr, Dialogue with Trypho, chapters 10–30 (New Advent)" }
-    url: "https://newadvent.org/fathers/01282.htm"
+  - label: { zh: "《以赛亚大卷》的照片（以色列博物馆，谷歌艺术与文化）", en: "The Great Isaiah Scroll, image (The Israel Museum, on Google Arts & Culture)" }
+    url: "https://artsandculture.google.com/asset/the-great-isaiah-scroll-ms-a-1qisa-1st-century-bce-unknown/egE3f_wDueWd4A"
     kind: primary
-    supports: { zh: "第 13 章大段引用以赛亚书 52–54 章，包括“他为我们的过犯受害”", en: "Chapter 13 quotes Isaiah 52–54 at length, including “He was wounded for our transgressions”" }
-  - label: { zh: "以赛亚书 53 章（维基百科）", en: "Isaiah 53 (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Isaiah_53"
+    supports: { zh: "古卷 1947 年在昆兰发现，抄于主前约 100 年，有以赛亚书全部 66 章", en: "The scroll was found at Qumran in 1947, dates from about 100 BC and contains all 66 chapters of Isaiah" }
+  - label: { zh: "《以赛亚大卷》（以色列博物馆，死海古卷数字版，网页存档）", en: "The Great Isaiah Scroll (The Israel Museum, Digital Dead Sea Scrolls, archived page)" }
+    url: "https://web.archive.org/web/20241229112325/http://dss.collections.imj.org.il/isaiah"
+    kind: primary
+    supports: { zh: "古卷抄于主前约 125 年，54 栏里有全部 66 章", en: "The scroll dates from about 125 BC; its 54 columns contain all 66 chapters" }
+  - label: { zh: "以赛亚书导言（美国天主教主教团）", en: "Introduction to Isaiah (United States Conference of Catholic Bishops)" }
+    url: "https://bible.usccb.org/bible/isaiah/0"
+    kind: reference
+    supports: { zh: "40 到 55 章一般归给一位不知名的诗人，他在被掳到巴比伦的末期说预言；仆人之歌在这一部分", en: "Chapters 40 to 55 are generally attributed to an anonymous poet who prophesied toward the end of the Babylonian exile; the Servant Songs belong to this part" }
+  - label: { zh: "拉什对以赛亚书 53:3 的注释（Sefaria，可以翻到其他各节）", en: "Rashi on Isaiah 53:3 (Sefaria; the other verses can be opened from there)" }
+    url: "https://www.sefaria.org/Rashi_on_Isaiah.53.3"
+    kind: primary
+    supports: { zh: "53:3：先知把全以色列说成一个人；53:4：万国以为神恨他，其实他受苦是为了使万国得赎；53:8：这灾祸临到他们中间的义人；52:13：仆人是雅各中的义人", en: "On 53:3: the prophet mentions all Israel as one man; on 53:4: the nations thought God hated him, but he suffered so that all nations be atoned for; on 53:8: the plague came to the righteous among them; on 52:13: the servant is the righteous of Jacob" }
+  - label: { zh: "伊本·以斯拉对以赛亚书 52:13 的注释（弗里德伦德尔英译，1873 年，Sefaria）", en: "Ibn Ezra on Isaiah 52:13 (translated by M. Friedländer, 1873, Sefaria)" }
+    url: "https://www.sefaria.org/Ibn_Ezra_on_Isaiah.52.13"
+    kind: primary
+    supports: { zh: "前后的话都是对以色列说的；仆人是被掳的以色列人；53:10 的后裔和延长年日不合于耶稣；许多人认为指弥赛亚；萨阿迪亚认为指耶利米", en: "The passages before and after are addressed to Israel; the servant is the Israelites in exile; the offspring and long life of 53:10 do not fit Jesus; many think of the Messiah; Saadia thinks of Jeremiah" }
+  - label: { zh: "亚兰文译本《约拿单塔古姆》以赛亚书 52:13（Sefaria，可以翻到 53 章）", en: "Targum Jonathan on Isaiah 52:13, in Aramaic with English (Sefaria; chapter 53 can be opened from there)" }
+    url: "https://www.sefaria.org/Targum_Jonathan_on_Isaiah.52.13"
+    kind: primary
+    supports: { zh: "译本在“我的仆人”后面加上“弥赛亚”；53:3-8 说受藐视、受击打的是“我们”，被毁的是圣殿，像羊羔被交出去的是万国的勇士", en: "The translation reads “my servant the messiah”; in 53:3-8 it is “we” who are despised and struck, the sanctuary that is given over, and the mighty of the nations who are delivered like a lamb" }
+  - label: { zh: "俄利根《驳塞尔苏斯》第 1 卷第 55 章（New Advent）", en: "Origen, Against Celsus, book 1, chapter 55 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/04161.htm"
+    kind: primary
+    supports: { zh: "犹太学者对俄利根说，这预言讲的是整个民族，好像一个人，分散在各国受苦；俄利根用“因我百姓的罪过”来反问", en: "Jewish scholars told Origen that the prophecy speaks of the whole people as one individual, scattered and suffering; Origen answers with the words “because of the iniquities of my people”" }
+  - label: { zh: "“神的仆人”（《犹太百科全书》，1901–1906 年）", en: "“Servant of God” (The Jewish Encyclopedia, 1901–1906)" }
+    url: "https://www.jewishencyclopedia.com/articles/13444-servant-of-god"
+    kind: reference
+    supports: { zh: "近代学者的不同答案：以色列，或其中敬虔的一部分；耶利米、所罗巴伯等个人", en: "The different answers of modern scholars: Israel, or its faithful part; or individuals such as Jeremiah or Zerubbabel" }
+  - label: { zh: "“拉什”（《犹太百科全书》）", en: "“Rashi” (The Jewish Encyclopedia)" }
+    url: "https://www.jewishencyclopedia.com/articles/12585-rashi-solomon-bar-isaac"
+    kind: reference
+    supports: { zh: "拉什生于 1040 年，死于 1105 年；第一次十字军开始时的屠杀中，他失去了亲友", en: "Rashi lived from 1040 to 1105; in the massacres at the outset of the First Crusade he lost relatives and friends" }
 ---
 
-## 受苦的仆人 | The suffering servant
+## 一段很早的诗 | An early poem
 
-以赛亚书 52:13 到 53:12 讲“我的仆人”。他“必被高举上升，且成为至高”（赛 52:13），却又“被藐视，被人厌弃；多受痛苦，常经忧患”（赛 53:3）。“他诚然担当我们的忧患，背负我们的痛苦……哪知他为我们的过犯受害，为我们的罪孽压伤。因他受的刑罚，我们得平安；因他受的鞭伤，我们得医治”（赛 53:4-5）。<br>
-Isaiah 52:13 to 53:12 speaks of “my servant.” He “will be exalted and lifted up, and will be very high” (Isaiah 52:13), yet “He was despised and rejected by men, a man of suffering and acquainted with disease” (Isaiah 53:3). “Surely he has borne our sickness and carried our suffering ... But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed” (Isaiah 53:4-5).
+以赛亚书 52:13 到 53:12 讲神的一位仆人。人藐视他，他受苦，被剪除，担当了别人的罪；后来神使他升高。诗里没有写他的名字。死海边发现的《以赛亚大卷》抄于主前约 125 年到 100 年之间，里面就有这一段。你可以在网上看古卷的照片。<br>
+Isaiah 52:13 to 53:12 tells of a servant of God. People despise him, he suffers, he is cut off, and he bears the sins of others; afterward God raises him high. The poem does not give his name. The Great Isaiah Scroll, found by the Dead Sea and copied between about 125 and 100 BC, contains this passage. You can look at a photograph of the scroll online.
 
-“他像羊羔被牵到宰杀之地，又像羊在剪毛的人手下无声，他也是这样不开口”（赛 53:7）。“他将命倾倒，以致于死；他也被列在罪犯之中。他却担当多人的罪，又为罪犯代求”（赛 53:12）。<br>
-“As a lamb that is led to the slaughter, and as a sheep that before its shearers is silent, so he didn't open his mouth” (Isaiah 53:7). “he poured out his soul to death and was counted with the transgressors; yet he bore the sins of many and made intercession for the transgressors” (Isaiah 53:12).
+## 许多犹太人怎样读 | How many Jews read it
 
-## 新约怎样读 | How the New Testament reads it
+同一卷书好几次称以色列为神的仆人，例如“你是我的仆人以色列”（赛 49:3）。十一世纪的犹太解经家拉什说，先知把全以色列说成一个人，说话的是万国。万国从前以为神恨他，后来才明白，他受苦是为了使万国得赎。早在三世纪，就有犹太学者告诉基督徒俄利根，诗里说的是整个民族。<br>
+Several times the same book calls Israel God's servant, for example “You are my servant, Israel” (Isaiah 49:3). Rashi, a Jewish interpreter of the eleventh century, says that the prophet speaks of all Israel as one man, and that the nations are speaking. The nations used to think that God hated him, and later they understand that he suffered so that they might be atoned for. As early as the third century, Jewish scholars told the Christian Origen that the poem is about the whole people.
 
-新约一致把这位仆人看作耶稣。耶稣在被捉拿以前引用经上的话“他被列在罪犯之中”，又说：“这话必应验在我身上”（路 22:37）。马太说耶稣医病，“这是要应验先知以赛亚的话，说：他代替我们的软弱，担当我们的疾病”（太 8:17）。彼得写道，基督“并没有犯罪，口里也没有诡诈”，“因他受的鞭伤，你们便得了医治”（彼前 2:22、24）。<br>
-The New Testament consistently identifies this servant as Jesus. Before his arrest Jesus said, “this which is written must still be fulfilled in me,” quoting “He was counted with transgressors” (Luke 22:37). Matthew says Jesus' healing took place “that it might be fulfilled which was spoken through Isaiah the prophet”: “He took our infirmities, and bore our diseases” (Matthew 8:17). Peter writes that Christ “didn't sin,” that “neither was deceit found in his mouth,” and “You were healed by his wounds” (1 Peter 2:22, 24).
+## 理由和别的读法 | Reasons and other readings
 
-衣索匹亚的太监读这段经文，问腓利：“先知说这话是指着谁？是指着自己呢？是指着别人呢？”腓利“就开口从这经上起，对他传讲耶稣”（徒 8:34-35）。2 世纪中叶，游斯丁在和犹太人特来弗的对话里，也大量引用这一章。<br>
-The Ethiopian official read this passage and asked Philip, “Who is the prophet talking about? About himself, or about someone else?” Philip, “beginning from this Scripture, preached to him about Jesus” (Acts 8:34-35). Around AD 155 Justin Martyr also made extensive use of the chapter in his Dialogue with Trypho, a Jew.
+十二世纪的伊本·以斯拉也读作以色列。他说，最好的证据是，这段诗前后的话都是对以色列说的。他又说，仆人会“看见后裔，并且延长年日”（赛 53:10），这和耶稣不合。犹太人也有别的读法：古代的亚兰文译本说仆人是弥赛亚，但是把大部分的苦难说成是以色列、圣殿和万国的；萨阿迪亚说仆人是先知耶利米。<br>
+In the twelfth century Ibn Ezra also read the servant as Israel. He said that the best proof is that the words before and after the poem are spoken to Israel. He also said that the servant “will see his offspring” and “prolong his days” (Isaiah 53:10), which does not fit Jesus. There are other Jewish readings too: the ancient Aramaic translation says that the servant is the Messiah, but it gives most of the suffering to Israel, the temple and the nations; Saadia took the servant to be the prophet Jeremiah.
 
-## 犹太解经的看法 | Jewish interpretations
+## 基督徒怎样读 | How Christians read it
 
-以赛亚书别处也称以色列为神的仆人：“你是我的仆人以色列；我必因你得荣耀”（赛 49:3）。中世纪以来，多数犹太解经家认为 53 章的仆人指以色列民族，例如拉什的注释。更早的时候，俄利根就记载过一位犹太辩论者说，这段预言是指整个民族，“被看作一个人”。<br>
-Elsewhere Isaiah also calls Israel God's servant: “You are my servant, Israel, in whom I will be glorified” (Isaiah 49:3). From the medieval period onward, most Jewish interpreters have taken the servant of chapter 53 to be the people of Israel, as in Rashi's commentary. Earlier still, Origen recorded a Jewish opponent who argued that the prophecy referred to the whole nation, “regarded as one individual.”
+最早的基督徒也是犹太人。路加写道，耶稣把诗里的话“他被列在罪犯之中”用在自己身上（路 22:37）。后来，衣索匹亚的一位官员读到这段诗，问先知说的是自己还是别人，腓利就从这里对他讲耶稣（徒 8:34-35）。<br>
+The first Christians were Jews too. Luke writes that Jesus applied words of this poem to himself: “He was counted with transgressors” (Luke 22:37). Later an official from Ethiopia was reading the poem and asked whether the prophet meant himself or someone else, and Philip began there and told him about Jesus (Acts 8:34-35).
 
-另一方面，一些古代犹太文献，例如亚兰文意译本《约拿单译本》和《塔木德》里的一些段落，曾把这一章的部分经文和弥赛亚连在一起。<br>
-On the other hand, some ancient Jewish sources, such as the Aramaic Targum Jonathan and passages in the Talmud, linked parts of the chapter with the Messiah.
+俄利根这样问犹太学者：仆人是因“我百姓的罪过”受罚（赛 53:8），他怎么会就是这百姓呢？八百多年以后，拉什这样读这一句：受苦的是百姓中间的义人。<br>
+Origen asked the Jewish scholars: the servant is struck “for the disobedience of my people” (Isaiah 53:8), so how can he be that same people? More than eight hundred years later Rashi read this line in this way: those who suffered were the righteous among the people.
 
-## 现代学者的看法 | Modern scholarly views
+## 今天的学者怎样看 | What scholars say today
 
-许多现代学者认为以赛亚书 40–55 章写于被掳巴比伦时期，52:13–53:12 是四首“仆人之歌”中的第四首。关于仆人是谁，学者的看法不同：有人认为在原来的上下文里，仆人是犹太民族；有人认为是一位个人，例如先知同时代的某个被掳的人。死海古卷里的《以赛亚书大卷》在 52:14 有一个字读作“我膏了”，有学者认为这显示在主前 2 世纪，已经有人从弥赛亚的角度读这段经文。<br>
-Many modern scholars date Isaiah 40-55 to the Babylonian exile and call 52:13-53:12 the fourth of the “Servant Songs.” They differ on the servant's identity: some argue that in its original context the servant is the Jewish people; others argue for an individual, such as one of the prophet's fellow exiles. In 52:14 the Great Isaiah Scroll from the Dead Sea Scrolls reads “I have anointed,” which some scholars take as evidence of a messianic reading in the second century BC.
+现代学者多认为，这段诗写在以色列人被掳到巴比伦的末期。仆人是谁，他们看法不一：有人说是以色列，或其中敬畏神的人；有人说是某一个人。神有没有让这段诗也指向耶稣，历史不能回答。基督徒这样相信，犹太人不这样相信。<br>
+Most modern scholars think that the poem was written toward the end of Israel's exile in Babylon. On who the servant is they do not agree: some say Israel, or those in Israel who were faithful to God; others say one particular person. Whether God also meant this poem to point to Jesus, history cannot answer. Christians believe this, and Jews do not.
 
-有些基督徒学者用“更丰满的意思”来说明：神在经文里放了比人间作者当时所明白的更丰富的意思，后来在基督身上显明出来。<br>
-Some Christian scholars use the idea of a “fuller sense” (sensus plenior): God intended a fuller meaning in the text than the human author grasped at the time, a meaning later revealed in Christ.
-
-## 自己读一读 | Read it for yourself
-
-复活的耶稣“从摩西和众先知起，凡经上所指着自己的话都给他们讲解明白了”（路 24:27）。庇哩亚的人“天天考查圣经，要晓得这道是与不是”（徒 17:11）。可以自己把以赛亚书 52:13–53:12 慢慢读一遍，再读福音书里耶稣受难的记载，看看你怎样回答太监的问题。<br>
-The risen Jesus, “Beginning from Moses and from all the prophets, he explained to them in all the Scriptures the things concerning himself” (Luke 24:27). The Bereans were “examining the Scriptures daily to see whether these things were so” (Acts 17:11). Read Isaiah 52:13-53:12 slowly for yourself, then read the Gospel accounts of Jesus' death, and see how you would answer the official's question.
-
-“耶稣为什么死在十字架上？”一课讲耶稣的死，“羔羊主线：从亚伯的献祭到启示录的羔羊”一课讲羔羊的图画，“怎样读先知书”一课讲怎样读先知书。<br>
-The lesson on why Jesus died on the cross covers his death, the lesson on the lamb thread follows the image of the lamb, and the lesson on reading the prophets explains how to read the prophetic books.
+拉什晚年，十字军屠杀犹太人，他失去了亲友。十字军是基督徒，他们这样做是错的。谁也不可以因为读法不同，就轻看或者伤害犹太人。<br>
+In Rashi's last years crusaders massacred Jews, and he lost relatives and friends. The crusaders were Christians, and what they did was wrong. Nobody may look down on Jewish people or harm them because they read this text differently.

@@ -3,153 +3,124 @@ title:
   zh: 历史与考古能说明什么、不能说明什么
   en: What history and archaeology can and cannot show
 summary:
-  zh: 碑文、抄本和遗址可以帮我们核实圣经的历史背景。它们能证明的范围有限，不应夸大。
-  en: Inscriptions, manuscripts, and ruins help us check the Bible's historical background. What they can prove is limited and should not be overstated.
+  zh: "这一课看一块古代的石碑和一次人口登记。两样都和圣经有关，也都有对不上的地方。最后问，哪些事不能靠挖掘来回答。"
+  en: "This lesson looks at an ancient stone and a census. Both have to do with the Bible, and in both something does not fit. It ends by asking what digging cannot answer."
 unit: history
 order: 1
-minutes: 10
+minutes: 6
 status: published
 review: checked
 art: weighing-evidence
+steps: true
 scripture:
   - ref: 路加福音 2:1-2
     refEn: Luke 2:1-2
     text:
       zh: "当那些日子，凯撒奥古斯都有旨意下来，叫天下人民都报名上册。这是居里扭作叙利亚巡抚的时候，头一次行报名上册的事。"
       en: "Now in those days, a decree went out from Caesar Augustus that all the world should be enrolled. This was the first enrollment made when Quirinius was governor of Syria."
-  - ref: 哥林多前书 15:3-8
-    refEn: 1 Corinthians 15:3-8
+  - ref: 哥林多前书 15:3-4
+    refEn: 1 Corinthians 15:3-4
     text:
-      zh: "我当日所领受又传给你们的：第一，就是基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了，并且显给矶法看，然后显给十二使徒看；后来一时显给五百多弟兄看，其中一大半到如今还在，却也有已经睡了的。以后显给雅各看，再显给众使徒看，末了也显给我看；我如同未到产期而生的人一般。"
-      en: "For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures, and that he appeared to Cephas, then to the twelve. Then he appeared to over five hundred brothers at once, most of whom remain until now, but some have also fallen asleep. Then he appeared to James, then to all the apostles, and last of all, as to the child born at the wrong time, he appeared to me also."
+      zh: "我当日所领受又传给你们的：第一，就是基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了，"
+      en: "For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures,"
 reflect:
-  - zh: 为什么圣经作者总是把事件放在具体的皇帝、省长、城池年代里来写？
-    en: Why do biblical writers repeatedly anchor events in the reigns of named emperors, governors, and cities?
-  - zh: 当有人把某项考古发现吹成“百分百证明了整本圣经”时，你觉得这种说法有什么问题？
-    en: When someone claims an archaeological find "100% proves the entire Bible," what is wrong with that claim?
+  - { zh: "如果一件文物和圣经的记载对不上，你会先怀疑哪一边？为什么？", en: "If an ancient object did not fit what the Bible says, which side would you doubt first, and why?" }
+  - { zh: "有没有一件你相信的事，是历史证据回答不了的？", en: "Is there something you believe that historical evidence cannot settle?" }
 check:
-  - q: { zh: "1993 年出土的“但丘碑文”（Tel Dan Stele）提到“大卫家”，这类考古证据能直接说明什么？", en: "The Tel Dan Stele (found in 1993) mentions the \"House of David.\" What does a find like this directly establish?" }
+  - q: { zh: "主前九世纪的但丘石碑提到“大卫家”的王。从这一点可以推出什么？", en: "The Tel Dan stone, from the ninth century BC, speaks of a king of “the house of David”. What follows from this?" }
+    section: 2
     options:
-      - { zh: "什么都说明不了，大卫只是后人的传说", en: "It shows nothing; David is a later legend" }
-      - { zh: "主前 9 世纪的外邦铭文已提到大卫的王朝", en: "A 9th-century BC foreign inscription already named David's dynasty" }
-      - { zh: "直接证明圣经所记大卫做过的每一件事", en: "It proves everything the Bible says David did" }
+      - { zh: "撒母耳记讲大卫的事都有了实证", en: "The stories about David in Samuel have all been confirmed" }
+      - { zh: "那时有一个王室以大卫的名字相称", en: "A royal house was known by David’s name at that time" }
+      - { zh: "大卫还在世的时候就有人立了碑", en: "Someone set up this stone while David was still alive" }
     answer: 1
-    explain: { zh: "铭文能说明这个王朝在历史上存在。它的神学意义要从圣经文本去理解。这两件事要分开说。", en: "The inscription shows that the dynasty existed in history. Its theological meaning has to be drawn from the biblical text. The two should be kept separate." }
-  - q: { zh: "考古材料和圣经记载对不上的时候（例如耶利哥），这一课建议怎样说？", en: "When archaeology and the biblical account do not line up (Jericho, for example), what does this lesson suggest saying?" }
+    explain: { zh: "碑文说明，邻国的王用大卫的名字称呼犹大的王室。大卫自己做过什么，碑文没有讲。", en: "The stone shows that a neighbouring king called the royal house of Judah by David’s name. It says nothing about what David himself did." }
+  - q: { zh: "有人说：“哈薛的石碑和事情同时代，所以一定比列王纪可靠。”这个推理漏了什么？", en: "Someone says, “Hazael’s stone comes from the time of the events, so it must be more reliable than Kings.” What does this overlook?" }
+    section: 3
     options:
-      - { zh: "说清楚哪些是发掘出来的、哪些是推测、哪些还不知道", en: "Say clearly what was excavated, what is inference, and what is not yet known" }
-      - { zh: "认定考古学家一定挖错了地方，这些结果不必理会", en: "Assume the archaeologists dug in the wrong place and ignore the results" }
-      - { zh: "认定圣经的这段记载因此不可信，整卷书都不必读", en: "Conclude the account is unreliable and the whole book need not be read" }
+      - { zh: "立碑的王也可能夸大自己的战功", en: "A king who sets up a stone may exaggerate his victories" }
+      - { zh: "石头上的字比纸上的字更难保存", en: "Words cut in stone are harder to preserve than words on paper" }
+      - { zh: "今天已经没有人能读懂亚兰文了", en: "Nobody today is able to read the Aramaic language any more" }
     answer: 0
-    explain: { zh: "这一课说，遇到对不上或证据不足的地方，要分清发掘出来的事实、推测和目前还不知道的部分。背景相符不等于神迹已被证明，对不上也不等于已被推翻。", en: "The lesson says that where the evidence does not line up or is too thin, one should separate what was excavated, what is inference, and what is still unknown. A matching background does not prove a miracle, and a mismatch does not settle the question either." }
-  - q: { zh: "按这一课所引的塔西佗，基督是在谁统治时、被谁处死的？", en: "According to Tacitus as quoted in this lesson, under whose reign and by whom was Christ executed?" }
+    explain: { zh: "时间近是一个优点，可是立碑的人想让人称赞他。列王纪的作者也有自己要讲的道理。对两边都要问：写的人是谁，他为什么写？", en: "Being close in time is an advantage, but the man who set up the stone wanted praise. The writer of Kings had his own points to make too. Of both we should ask who wrote, and why." }
+  - q: { zh: "路加写的登记和约瑟夫写的差了大约十年。哪一句话没有超出现有的证据？", en: "The census in Luke and the one in Josephus are about ten years apart. Which statement stays within the evidence we have?" }
+    section: 4
     options:
-      - { zh: "提比略统治时，被巡抚本丢·彼拉多处死", en: "Under Tiberius, by the governor Pontius Pilate" }
-      - { zh: "尼禄统治时，被罗马城的官长处死", en: "Under Nero, by the officials of Rome" }
-      - { zh: "奥古斯都统治时，被希律王处死", en: "Under Augustus, by King Herod" }
-    answer: 0
-    explain: { zh: "这一课引塔西佗的《编年史》说，基督“在提比略统治时，被巡抚本丢·彼拉多处以极刑”。多数学者认为这段是塔西佗原文，是独立于基督教的罗马资料。", en: "The lesson cites the Annals of Tacitus: Christ was executed by the governor Pontius Pilate in the reign of Tiberius. Most scholars regard the passage as genuine, an independent Roman source." }
-further:
-  - label: { zh: "史料与考古旁证索引", en: "Historical & Archaeological Evidence Index" }
-    path: Bible_Timeline/史料与考古旁证索引.md
-    why: { zh: "逐项列出黑方尖碑、居鲁士铭筒、彼拉多石碑和塔西佗的记载，并标明每一项能支持什么、不能支持什么。", en: "Lists inscriptions and outside records one by one, stating what each supports and what it does not." }
-  - label: { zh: "复活与早期见证：文本史与历史研究边界", en: "Resurrection & Early Witness: Historical Boundaries" }
-    path: Bible_Timeline/复活与早期见证_文本史与历史研究边界.md
-    why: { zh: "查考哥林多前书 15 章的早期信经、空坟墓和门徒转变的历史证据，并说明历史研究能做到哪一步。", en: "Examines the early creed in 1 Corinthians 15, the empty tomb, and the change in the disciples, and explains how far historical method can go." }
-  - label: { zh: "《铁证待判》版本辨析与研读指南", en: "Evidence That Demands a Verdict Study Guide" }
-    path: Book_Studies/铁证待判_版本辨析与全书研读指南.md
-    why: { zh: "整理这本护教书的主要论据，并核查哪些数据今天仍然站得住、哪些旧数字应当停用。", en: "Reviews the book's main arguments and checks which figures still hold up in current scholarship and which older numbers should be dropped." }
+      - { zh: "路加福音里别的记载也都不可信", en: "Nothing else in the Gospel of Luke can be trusted either" }
+      - { zh: "更早的那次登记并没有发生过", en: "An earlier census in Judea did not take place" }
+      - { zh: "这是一个难处，解释还没有证实", en: "This is a difficulty, and no explanation is confirmed" }
+    answer: 2
+    explain: { zh: "说路加写错了，理由很实在。说有一次更早的登记，目前缺少别的证据，可是没有找到证据也不等于没有发生。一处有难处，别处还要一处一处地查。", en: "There are solid reasons for saying that Luke made a mistake. An earlier census has no other evidence so far, though a lack of evidence does not show that it never happened. One difficulty does not settle the rest of the book, which has to be checked place by place." }
+  - type: match
+    q: { zh: "下面三件事，各用什么方法来查？请配对。", en: "How can each of these be examined? Match them." }
+    section: 5
+    pairs:
+      - left: { zh: "一位亚兰王立碑夸耀战功", en: "A king of Aram boasted of his victories on a stone" }
+        right: { zh: "有实物，可以去博物馆看", en: "The object exists and can be seen in a museum" }
+      - left: { zh: "居里扭在叙利亚办过登记", en: "Quirinius held a census in Syria" }
+        right: { zh: "要比较古人留下的几种记载", en: "Ancient writings have to be compared" }
+      - left: { zh: "基督为我们的罪死了", en: "Christ died for our sins" }
+        right: { zh: "历史的方法不能判断", en: "The methods of history cannot decide" }
+    explain: { zh: "三句话讲的事不同，查的方法也不同。第三句讲的是耶稣的死在神面前有什么意义，这不是历史学能量度的。", en: "The three statements are of different kinds, so they are examined in different ways. The third is about what the death of Jesus means before God, and history has no way to measure that." }
 sources:
-  - label: { zh: "约瑟夫《犹太古史》20.200（Whiston 英译）", en: "Josephus, Antiquities 20.200 (Whiston translation)" }
-    url: "https://lexundria.com/j_aj/20.200-20.203/wst"
+  - label: { zh: "“大卫家”石碑（以色列博物馆，Google 艺术与文化）", en: "The “House of David” stele (Israel Museum, Google Arts & Culture)" }
+    url: "https://artsandculture.google.com/asset/house-of-david-inscribed-on-a-victory-stele-unknown/YAGtlBR_7SLNYg?hl=en"
+    kind: reference
+    supports: { zh: "主前九世纪的亚兰文碑文；圣经以外最早提到大卫王朝；王夸口杀了约兰和亚哈谢；碑文与列王纪的记载矛盾", en: "A ninth-century BC Aramaic inscription; the earliest reference to the Davidic dynasty outside the Bible; the king boasts of killing Joram and Ahaziah; the text contradicts the account in Kings" }
+  - label: { zh: "但丘石碑展览说明（纽约犹太博物馆，PDF）", en: "The Tel Dan Stele, exhibition text (Jewish Museum, New York, PDF)" }
+    url: "https://thejewishmuseum.org/wp-content/uploads/2025/07/JM_Collection_Tel_Dan_Section_Text_FINAL-2.pdf"
+    kind: reference
+    supports: { zh: "三块碎片在 1993 年和 1994 年找到；碑上没有哈薛的名字，学者认为是他立的；碑文与列王纪下 9 章不一致", en: "Three fragments were found in 1993 and 1994; Hazael’s name is not in the text, but scholars believe he is its author; the text is not consistent with 2 Kings 9" }
+  - label: { zh: "耶利哥的青铜时代城墙（Kennedy，Religions 期刊，2023）", en: "The Bronze Age Destruction of Jericho, Archaeology, and the Book of Joshua (Kennedy, Religions, 2023)" }
+    url: "https://www.mdpi.com/2077-1444/14/6/796"
+    kind: reference
+    supports: { zh: "现代考古学者中流行的看法是，约书亚记的记载与耶利哥的发掘不合；凯尼恩把城的毁灭定在主前 1550 年左右；作者本人反对，定在主前 1400 年左右", en: "The prevailing view among modern archaeologists is that the account in Joshua contradicts the finds at Jericho; Kenyon dated the destruction to around 1550 BC; the author himself argues for about 1400 BC" }
+  - label: { zh: "约瑟夫《犹太古史》18.1-5（Whiston 英译）", en: "Josephus, Antiquities 18.1-5 (Whiston translation)" }
+    url: "https://lexundria.com/j_aj/18.1-18.5/wst"
     kind: primary
-    supports: { zh: "约瑟夫提到“那称为基督的耶稣的兄弟，名叫雅各”", en: "Josephus mentions “the brother of Jesus, who was called Christ, whose name was James”" }
-  - label: { zh: "塔西佗《编年史》15.44 英译（Livius.org）", en: "Tacitus, Annals 15.44 in English (Livius.org)" }
-    url: "https://livius.org/sources/content/tacitus/tacitus-on-the-christians"
-    kind: primary
-    supports: { zh: "塔西佗说基督在提比略在位时，被巡抚本丢·彼拉多处死", en: "Tacitus says Christus was executed under Tiberius by the procurator Pontius Pilate" }
-  - label: { zh: "塔西佗论耶稣（维基百科）", en: "Tacitus on Jesus (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Tacitus_on_Jesus"
-  - label: { zh: "约瑟夫论耶稣（维基百科）", en: "Josephus on Jesus (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Josephus_on_Jesus"
-  - label: { zh: "但丘碑文：“大卫家”（圣经考古学会）", en: "The Tel Dan Inscription: “House of David” (Biblical Archaeology Society)" }
-    url: "https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-tel-dan-inscription-the-first-historical-evidence-of-the-king-david-bible-story/"
+    supports: { zh: "亚基老被废以后，居里扭到叙利亚和犹太登记财产", en: "After Archelaus was removed, Quirinius came to Syria and Judea to register property" }
+  - label: { zh: "路加把人口登记写错了吗？（丁道尔研究所，剑桥）", en: "Was Luke wrong about the census? (Tyndale House, Cambridge)" }
+    url: "https://tyndalehouse.com/2022/12/21/was-luke-wrong-about-the-census/"
     kind: reference
-    supports: { zh: "1993 年在以色列北部出土的亚兰文残碑提到“大卫家”", en: "The broken Aramaic inscription found in northern Israel in 1993 names the “House of David”" }
-  - label: { zh: "西罗亚铭文（Livius.org）", en: "The Siloam Inscription (Livius.org)" }
-    url: "https://www.livius.org/sources/content/anet/321-the-siloam-inscription/"
-    kind: reference
-    supports: { zh: "铭文出自希西家的隧道，按字体定在主前 8 世纪末或 7 世纪", en: "The inscription comes from Hezekiah's tunnel; its script is dated to the late eighth or seventh century BC" }
-  - label: { zh: "新约里的政治人物：证据（Lawrence Mykytiuk，圣经考古学会）", en: "New Testament Political Figures: The Evidence (Lawrence Mykytiuk, Biblical Archaeology Society)" }
-    url: "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/new-testament-political-figures-the-evidence/"
-    kind: reference
-    supports: { zh: "1961 年在凯撒利亚发现的石碑刻有彼拉多的名字和“犹太巡抚”的头衔", en: "The stone found at Caesarea in 1961 bears Pilate's name and the title prefect of Judea" }
-  - label: { zh: "迦百农（犹太虚拟图书馆）", en: "Capernaum (Jewish Virtual Library)" }
-    url: "https://jewishvirtuallibrary.org/history-wing/ancient-jewish-history/miscellaneous/capernaum"
-    kind: reference
-    supports: { zh: "白色会堂年代的两种看法；发掘者认为下面的玄武岩建筑是第一世纪的会堂", en: "The two datings of the white synagogue; the excavators' view that the basalt building beneath it was a first-century synagogue" }
-  - label: { zh: "迦百农有第一世纪的会堂吗？（Wally V. Cirafesi，Judaïsme Ancien，2021，摘要）", en: "A First-Century Synagogue in Capernaum? (Wally V. Cirafesi, Judaïsme Ancien, 2021, abstract)" }
-    url: "https://portal.research.lu.se/en/publications/a-first-century-synagogue-in-capernaum-issues-of-historical-metho/"
-    kind: reference
-    supports: { zh: "石灰石会堂下面是否有第一世纪的会堂，学者仍在讨论", en: "Whether a first-century synagogue stood beneath the limestone one is still under discussion" }
-  - label: { zh: "耶利哥青铜时代的毁灭、考古与约书亚记（Titus Kennedy，Religions，2023）", en: "The Bronze Age Destruction of Jericho, Archaeology, and the Book of Joshua (Titus Kennedy, Religions, 2023)" }
-    url: "https://www.mdpi.com/2077-1444/14/6/796/html"
-    kind: reference
-    supports: { zh: "凯尼恩把城的毁灭定在主前 1550 年左右；作者自己主张主前 1400 年左右，并说明现代考古学家的主流看法是考古发现与《约书亚记》不符", en: "Kenyon dated the city's destruction to about 1550 BC; the author himself argues for about 1400 BC and reports that the prevailing view among modern archaeologists is that the finds do not fit Joshua" }
-  - label: { zh: "耶利哥中期青铜时代末的碳十四测定（Bruins 与 van der Plicht，Radiocarbon，1995）", en: "Tell es-Sultan (Jericho): Radiocarbon Results from the End of the Middle Bronze Age (Bruins and van der Plicht, Radiocarbon, 1995)" }
-    url: "https://repository.arizona.edu/handle/10150/653465"
-    kind: reference
-    supports: { zh: "测定把城的毁灭定在主前 17 世纪末到 16 世纪", en: "The results place the city's destruction in the late 17th or 16th century BC" }
-  - label: { zh: "耶利哥的陷落（国家地理）", en: "The fall of Jericho (National Geographic)" }
-    url: "https://www.nationalgeographic.com/history/article/fall-of-jericho-oldest-city-bible-archeology"
-    kind: reference
-    supports: { zh: "凯尼恩 1952–1958 年的发掘，以及后来的碳十四测定", en: "Kenyon's excavation of 1952–1958 and the later radiocarbon dating" }
+    supports: { zh: "希律一般认为死于主前 4 年左右，居里扭的登记在主后 6 年；许多人认为路加写错了；有人译作“居里扭以前”，有人认为勉强；没有别的证据提到更早的登记", en: "Herod is most commonly thought to have died around 4 BC, and the census of Quirinius was in AD 6; many conclude that Luke was mistaken; some translate “before Quirinius”, which others find strained; no other evidence of an earlier census" }
 ---
 
-## 圣经写的是有年代、有地点的事 | The Bible records events with dates and places
+## 三个问题 | Three questions
 
-有些宗教经典讲的故事没有具体的时间和地点。圣经的写法不同，它不断提到当时的统治者：埃及法老、亚述王、巴比伦王、波斯王古列、罗马皇帝奥古斯都、犹太巡抚本丢·彼拉多。<br>
-Some religious texts tell stories with no particular time or place. The Bible is written differently. It keeps naming the rulers of the day: Egyptian pharaohs, kings of Assyria and Babylon, Cyrus of Persia, the Roman emperor Augustus, and Pontius Pilate, prefect of Judea.
+看到一件古代留下的东西，可以先问三个问题。它是什么，是谁、在什么时候留下的？研究的人大多得出什么结论，有多大把握？还有什么是它说明不了的？<br>
+When you meet something that has come down from the ancient world, you can ask three questions. What is it, and who left it, and when? What do most of those who study it conclude, and how sure are they? And what can it not show?
 
-这样写，后人就可以拿其他历史资料来核对它的时代背景。<br>
-Because it is written this way, later readers can check its historical setting against other sources.
+下面用这三个问题来看一块石碑和一次人口登记。<br>
+Here we put these questions to a stone and to a census.
 
-## 考古能做什么：三个例子 | What archaeology can do: three examples
+## 一块破碎的石碑 | A broken stone
 
-1. **但丘碑文（Tel Dan Stele，主前 9 世纪）**：曾有学者怀疑大卫王只是后人编出来的传说人物。1993 年，以色列北部出土了一块亚兰文残碑，上面有“大卫家”（*bytdwd*）字样。这说明当时的邻国已经知道有一个大卫王朝。<br>
-   **Tel Dan Stele (9th century BC)**: Some scholars once doubted that King David was a historical figure. In 1993 a broken Aramaic inscription was found in northern Israel bearing the words "House of David" (*bytdwd*). It shows that neighboring kingdoms of the time knew of a dynasty of David.
-2. **希西家水道与西罗亚铭文（约主前 8 世纪末）**：《列王纪下》20:20 记载犹大王希西家挖水道引水入城；《历代志下》32:2-4、30 说，亚述王来攻的时候，他塞住城外的水源，又把基训的水引到大卫城。这条凿穿岩石的隧道今天还在耶路撒冷地下，里面发现过一段古希伯来文铭文。<br>
-   **Hezekiah's Tunnel and the Siloam Inscription (about the late 8th century BC)**: 2 Kings 20:20 records that King Hezekiah of Judah made a conduit to bring water into the city. 2 Chronicles 32:2-4, 30 says that when the king of Assyria came, he stopped the springs outside the city, and that he brought the waters of Gihon to David's city. The rock-cut tunnel still runs beneath Jerusalem, and an inscription in ancient Hebrew was found inside it.
-3. **彼拉多石碑与迦百农**：1961 年在凯撒利亚发现的一块石碑刻有本丢·彼拉多的名字和“犹太巡抚”的头衔。迦百农现存的白色会堂，发掘者定在主后 4–5 世纪，不少学者把这类会堂定得更早（2–3 世纪）。会堂下面压着更早的黑色玄武岩地基，发掘者认为属于第一世纪的会堂，学者对此还在讨论。新约提到的罗马长官、加利利城镇、税吏和公会制度，与第一世纪罗马和犹太的历史资料大体相符。<br>
-   **The Pilate Stone and Capernaum**: A stone found at Caesarea in 1961 bears the name of Pontius Pilate and the title “prefect of Judea.” The excavators date the white synagogue now standing at Capernaum to the 4th–5th century AD, while many scholars date synagogues of this type earlier, to the 2nd–3rd century. It stands over older black basalt foundations, which the excavators assign to a first-century synagogue; scholars are still discussing this. The Roman officials, Galilean towns, tax collectors, and council system mentioned in the New Testament broadly agree with what is known of first-century Roman and Jewish history.
+1993 年和 1994 年，考古的人在以色列北部的但丘找到一块石碑的三块碎片。碑文用亚兰文写成，刻于主前九世纪。立碑的是亚兰的一位王，亚兰在今天的叙利亚一带。碎片上没有他的名字，学者认为他是哈薛。<br>
+In 1993 and 1994, archaeologists at Tel Dan in northern Israel found three pieces of a stone. The writing on it is in Aramaic and was cut in the ninth century BC. A king of Aram, a land in the region of today’s Syria, set it up. The pieces do not give his name; scholars think that he was Hazael.
 
-## 圣经以外的古代作者怎样提到耶稣 | Ancient writers outside the Bible who mention Jesus
+他夸口说，他杀了以色列王，也杀了“大卫家”的一位王。收藏石碑的以色列博物馆说，这是圣经以外最早提到大卫王朝的文字。<br>
+He boasts that he killed the king of Israel, and also a king of “the house of David”. The Israel Museum, which keeps the stone, calls this the earliest mention of David’s dynasty outside the Bible.
 
-除了新约，还有一些 1–2 世纪的非基督徒作者提到耶稣。<br>
-Besides the New Testament, some non-Christian writers of the first and second centuries mention Jesus.
+## 对不上的地方 | Where things do not fit
 
-- **塔西佗**：罗马史家，约主后 115–116 年写《编年史》。他讲到尼禄把罗马大火归罪于基督徒，说这个名称来自“基督”，他“在提比略统治时，被巡抚本丢·彼拉多处以极刑”。多数学者认为这段话是塔西佗原文，是独立于基督教的罗马资料。<br>
-  **Tacitus**: a Roman historian who wrote his Annals around AD 115–116. Describing how Nero blamed the Christians for the great fire of Rome, he says the name came from “Christus,” who “suffered the extreme penalty during the reign of Tiberius” at the hands of the procurator Pontius Pilate. Most scholars regard the passage as genuine, an independent Roman source.
-- **约瑟夫**：犹太史家，约主后 93–94 年写成《犹太古史》。书中有一段讲耶稣在彼拉多手下被钉十字架，学者一般认为这段话部分是原文，部分是后来基督徒加上去的，例如“他是基督”一句。另一处讲到公会处死“那称为基督的耶稣的兄弟，名叫雅各”，学者几乎一致认为是原文。<br>
-  **Josephus**: a Jewish historian who completed his Jewish Antiquities around AD 93–94. One passage describes Jesus' crucifixion under Pilate; scholars generally consider it partly authentic, with later Christian additions such as the line “He was the Christ.” Another passage tells of the council putting to death “the brother of Jesus, who was called Christ, whose name was James”; scholars almost universally accept it as authentic.
+博物馆也说，碑文和列王纪的记载互相矛盾。列王纪下说，以色列的将领耶户射死了约兰王，他的人又击伤犹大王亚哈谢，亚哈谢后来死了（王下 9:14-27）。两位王是谁杀的，两边说得不一样。<br>
+The museum also says that the stone contradicts the account in Kings. 2 Kings says that Jehu, a commander of Israel, shot King Joram, and that his men struck Ahaziah, king of Judah, who died later (2 Kings 9:14-27). The two accounts disagree about who killed the two kings.
 
-这些记载很简短，也不是站在信徒的立场写的。它们能说明，耶稣是 1 世纪真实存在、在彼拉多手下被处死的人。<br>
-These references are brief and were not written from a believer's point of view. They show that Jesus was a real first-century person who was executed under Pilate.
+现代考古学者多半认为，耶利哥的发现也和约书亚记不合。凯尼恩发掘以后说，那座城在主前 1550 年左右就毁了，比约书亚的时候早。来源里列出的那篇文章反对这个看法。<br>
+The prevailing view among modern archaeologists is that the finds at Jericho do not agree with the book of Joshua either. Kathleen Kenyon, who dug there, said that the city was destroyed in about 1550 BC, before the time of Joshua. The article listed in the sources argues against this view.
 
-## 考古也会留下难题 | Archaeology also leaves open questions
+## 路加写的登记 | The census in Luke
 
-考古材料并不都和圣经的记载对得上，或者还不足以下结论。耶利哥是一个例子。考古学家凯尼恩（Kathleen Kenyon）在 1952–1958 年发掘耶利哥，发现这座城毁于大火，她把年代定在主前 1550 年左右。照这个年代，约书亚的时候城早已毁了。1995 年发表的碳十四测定把毁灭定在主前 17 世纪末到 16 世纪，和她的年代大致相合。也有学者不同意，例如肯尼迪（Titus Kennedy）根据陶器等证据主张主前 1400 年左右，认为和《约书亚记》相符。今天多数考古学家认为，考古发现和《约书亚记》关于耶利哥的记载对不上。学者对以色列进入迦南的年代和方式至今看法不一。<br>
-Archaeological material does not always line up with the biblical account, or it is not yet enough to settle the question. Jericho is one example. Archaeologist Kathleen Kenyon excavated Jericho from 1952 to 1958. She found that the city had been destroyed by fire and dated this to about 1550 BC. On that date the city was already in ruins long before Joshua's time. Radiocarbon results published in 1995 place the destruction in the late 17th or 16th century BC, which broadly agrees with her date. Some scholars disagree: Titus Kennedy, for example, argues from pottery and other evidence for about 1400 BC, which he thinks fits the book of Joshua. Most archaeologists today hold that the finds do not match Joshua's account of Jericho. Scholars still disagree about when and how Israel entered Canaan.
+路加福音说，耶稣出生的时候有一次人口登记，那时居里扭作叙利亚巡抚（路 2:1-7）。马太福音说，耶稣生在希律王的时候（太 2:1）；路加的故事也从希律的时候讲起（路 1:5）。<br>
+The Gospel of Luke says that there was a census when Jesus was born, while Quirinius was governor of Syria (Luke 2:1-7). The Gospel of Matthew says that Jesus was born in the days of King Herod (Matthew 2:1), and Luke’s own story also begins in Herod’s time (Luke 1:5).
 
-遇到这样的地方，诚实的做法是说清楚：哪些是发掘出来的，哪些是推测，哪些目前还不知道。<br>
-In cases like this, the fair approach is to say clearly what has been excavated, what is conjecture, and what is not yet known.
+一般认为，希律大约死在主前 4 年。犹太史家约瑟夫写到的居里扭登记，在主后 6 年左右。许多人的结论是路加写错了。<br>
+Herod is commonly thought to have died around 4 BC. The census under Quirinius that the Jewish historian Josephus describes was in about AD 6. Many people conclude that Luke made a mistake.
 
-## 证据不能做什么 | What evidence cannot do
+有些学者说，路加那句希腊文可以译成居里扭作巡抚“以前”的登记。另一些学者觉得这样读很勉强。<br>
+Some scholars say that Luke’s Greek can mean a census “before” Quirinius was governor. Others find this reading strained.
 
-这个项目有一条原则：**背景相符，不等于神迹已被证明，不能把前者说成后者**。<br>
-This project keeps one rule: **agreement in background is not proof of a miracle, and the first must never be presented as the second.**
+## 挖不出来的事 | What no one can dig up
 
-- 考古可以确认第一世纪的耶路撒冷有钉十字架的刑罚，也可以确认彼拉多确有其人。<strong>“耶稣为世人的罪而死”</strong>是使徒的见证和神学宣告，考古发掘证明不了。<br>
-  Archaeology can confirm that crucifixion was practiced in first-century Jerusalem and that Pilate was a real person. **That Jesus died for the sins of the world** is the apostles' testimony and a theological claim, which excavation cannot prove.
-- 历史研究可以说明：耶稣被钉十字架后短短几年内，门徒就坚信自己见到了复活的主，并愿意为此受苦（见《哥林多前书》15:3-7 保存的早期信经，和 15:8 保罗自己的见证）。至于你要不要信靠这位复活的主，需要你自己作出信心的回应。<br>
-  Historical study can show that within a few years of the crucifixion, the disciples were convinced they had seen the risen Lord and were willing to suffer for it (see the early creed preserved in 1 Corinthians 15:3–7, and Paul's own testimony in 15:8). Whether you will trust this risen Lord is a response of faith that you must make yourself.
+保罗写道：“基督照圣经所说，为我们的罪死了”（林前 15:3）。耶稣有没有死在十字架上，可以用历史的方法来查。他的死是不是“为我们的罪”，没有一件文物能告诉你。<br>
+Paul wrote, “Christ died for our sins according to the Scriptures” (1 Corinthians 15:3). Whether Jesus died on a cross can be examined by the methods of history. Whether he died “for our sins” is something no ancient object can tell you.

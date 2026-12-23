@@ -3,89 +3,116 @@ title:
   zh: "基督教是保罗发明的吗？"
   en: "Did Paul invent Christianity?"
 summary:
-  zh: "有人说是保罗把耶稣变成神、创立了基督教。保罗却说他传的是所领受的，也见过彼得和雅各。这个说法的来历，以及学者的讨论。"
-  en: "Some say Paul turned Jesus into a god and founded Christianity. Yet Paul says he passed on what he received and met Peter and James. Where the claim came from, and the scholarly debate."
+  zh: "有人说，耶稣传的是神的国，是保罗把耶稣变成了信仰的中心。这一课先听这种说法，再看保罗自己的书信能证实什么，又有什么证实不了。"
+  en: "Some say that Jesus preached God's kingdom, and that Paul made Jesus himself the center of a faith. This lesson first hears that view, and then looks at what Paul's own letters can confirm and what they cannot."
 unit: history
 order: 16
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: letter
+steps: true
 scripture:
-  - ref: 哥林多前书 15:3-5
-    refEn: 1 Corinthians 15:3-5
+  - ref: 加拉太书 1:22-23
+    refEn: Galatians 1:22-23
     text:
-      zh: "我当日所领受又传给你们的：第一，就是基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了，并且显给矶法看，然后显给十二使徒看；"
-      en: "For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures, and that he appeared to Cephas, then to the twelve."
-  - ref: 加拉太书 2:9
-    refEn: Galatians 2:9
-    text:
-      zh: "又知道所赐给我的恩典，那称为教会柱石的雅各、矶法、约翰，就向我和巴拿巴用右手行相交之礼，叫我们往外邦人那里去，他们往受割礼的人那里去。"
-      en: "and when they perceived the grace that was given to me, James and Cephas and John, those who were reputed to be pillars, gave to Barnabas and me the right hand of fellowship, that we should go to the Gentiles, and they to the circumcision."
+      zh: "那时，犹太信基督的各教会都没有见过我的面。不过听说那从前逼迫我们的，现在传扬他原先所残害的真道。"
+      en: "I was still unknown by face to the assemblies of Judea which were in Christ, but they only heard: “He who once persecuted us now preaches the faith that he once tried to destroy.”"
 reflect:
-  - { zh: "保罗说他把“所领受的”传给别人。你所相信的，又是从谁那里“领受”的？", en: "Paul says he passed on what he had “received.” From whom did you “receive” what you believe?" }
-  - { zh: "保罗说：“不拘是我，是众使徒，我们如此传。”这对你判断各种关于耶稣的说法有什么帮助？", en: "Paul says, “Whether then it is I or they, so we preach.” How does that help you weigh different claims about Jesus?" }
+  - { zh: "你听过“耶稣传的是一回事，保罗传的是另一回事”吗？你怎样看？", en: "Have you heard it said that Jesus preached one thing and Paul another? What do you make of it?" }
+  - { zh: "你相信的事里，有哪些是从别人那里领受的？你后来自己查过吗？", en: "Which of the things you believe did you receive from others? Have you looked into them yourself since?" }
 check:
-  - q: { zh: "哥林多前书 15:3-5 常被学者看作什么？", en: "How do scholars often regard 1 Corinthians 15:3-5?" }
+  - q: { zh: "犹太各教会听说，从前逼迫他们的保罗“现在传扬他原先所残害的真道”（加 1:23）。这句话说明什么？", en: "The churches of Judea heard that Paul, who had persecuted them, “now preaches the faith that he once tried to destroy” (Galatians 1:23). What does this show?" }
+    section: 2
     options:
-      - { zh: "比这封信更早、可能来自耶路撒冷的信条", en: "A creed older than Paul's letter, likely from Jerusalem" }
-      - { zh: "到了二世纪才被抄写的人加进去的经文", en: "A passage copyists inserted in the second century" }
-      - { zh: "保罗晚年在罗马自己写的一首诗歌", en: "A hymn Paul wrote himself late in life in Rome" }
-    answer: 0
-    explain: { zh: "维基百科说，这段信条很可能来自耶路撒冷的使徒群体，许多学者注意到它很古老。", en: "Wikipedia says the creed probably originated from the Jerusalem apostolic community, and many scholars have noted its antiquity." }
-  - q: { zh: "加拉太书 2:9 里，哪几位“柱石”向保罗行相交之礼？", en: "In Galatians 2:9, which “pillars” gave Paul the right hand of fellowship?" }
-    options:
-      - { zh: "迦玛列、尼哥底母、亚波罗", en: "Gamaliel, Nicodemus and Apollos" }
-      - { zh: "雅各、矶法、约翰", en: "James, Cephas and John" }
-      - { zh: "提摩太、提多、路加", en: "Timothy, Titus and Luke" }
+      - { zh: "保罗到处传的，每一句都是彼得教他的", en: "Peter had taught Paul every word that he preached" }
+      - { zh: "保罗信以前，已经有别人信这个信仰", en: "Others held this faith before Paul came to believe" }
+      - { zh: "保罗信了以后，教会里再没有过争论", en: "Once Paul believed, the churches never argued again" }
     answer: 1
-    explain: { zh: "加拉太书 2:9 说，那称为教会柱石的雅各、矶法、约翰，知道所赐给保罗的恩典，就向他和巴拿巴用右手行相交之礼。耶路撒冷的使徒承认了保罗传的福音。", en: "Galatians 2:9: James, Cephas and John, reputed to be pillars, recognized the grace given to Paul and gave him and Barnabas the right hand of fellowship. The Jerusalem apostles affirmed Paul's gospel." }
-  - q: { zh: "保罗说他第一次上耶路撒冷见了谁？", en: "Whom does Paul say he saw on his first visit to Jerusalem?" }
+    explain: { zh: "他从前要残害的，就是他现在传的。所以这个信仰在他以前就有了。至于他后来有没有加上自己的理解，这一句没有讲。", en: "What he preaches now is what he had tried to destroy, so it was there before him. Whether he later added an understanding of his own, this verse does not say." }
+  - q: { zh: "有学者认为，林前 15:3-5 的几句话在保罗以前就有了。如果是这样，可以得出什么？", en: "Some scholars hold that the words in 1 Corinthians 15:3-5 are older than Paul. If so, what follows?" }
+    section: 3
     options:
-      - { zh: "彼得和主的兄弟雅各", en: "Peter and James the Lord's brother" }
-      - { zh: "大祭司和公会的人", en: "The high priest and the council" }
-      - { zh: "迦玛列和他的门生", en: "Gamaliel and his students" }
+      - { zh: "耶稣复活这件事，历史已经证明了", en: "History has shown that Jesus rose from the dead" }
+      - { zh: "写下这几句话的人，一定就是彼得", en: "The person who first put them into words was Peter" }
+      - { zh: "很早就有人说，耶稣死了又复活了", en: "People said very early that Jesus died and rose" }
+    answer: 2
+    explain: { zh: "年代早，能说明人们很早就这样相信、这样传。他们信的事有没有发生，要另外看证据，各人的判断也不同。", en: "An early date shows that people believed and passed this on early. Whether what they believed took place is a further question of evidence, and people judge it differently." }
+  - q: { zh: "保罗说，他在安提阿当面抵挡彼得，因为彼得不再和外邦信徒一同吃饭（加 2:11-14）。从这段话可以知道什么？", en: "Paul says that at Antioch he opposed Peter to his face, because Peter had stopped eating with gentile believers (Galatians 2:11-14). What can we learn from this?" }
+    section: 4
+    options:
+      - { zh: "他们为怎样对待外邦信徒有过争执", en: "They disagreed over how to treat gentile believers" }
+      - { zh: "他们为耶稣有没有复活也有过争执", en: "They disagreed over whether Jesus had risen" }
+      - { zh: "他们从此以后再也没有一起传道了", en: "They never preached together again after it" }
     answer: 0
-    explain: { zh: "保罗说，过了三年他上耶路撒冷去见彼得，和他同住了十五天，也见了主的兄弟雅各（加 1:18-19）。这一课用它说明，保罗认识亲眼见过耶稣的人。", en: "Paul says that three years later he went up to Jerusalem to visit Peter, stayed with him fifteen days, and also saw James the Lord's brother (Galatians 1:18-19). The lesson uses this to show that Paul knew people who had seen Jesus." }
+    explain: { zh: "从雅各那里来的人到了，彼得因为怕奉割礼的人就退开了。有人用这件事说明雅各和保罗不合；雅各自己怎样看，这里没有说。保罗也没有说，他和彼得为耶稣的死和复活争论过。", en: "Peter drew back when people came from James, because he feared those who were circumcised. Some use this to show that James and Paul were at odds; what James himself thought is not said here. Nor does Paul say that he and Peter argued about the death and resurrection of Jesus." }
 sources:
-  - label: { zh: "尼采《敌基督》第 42 节（英译）", en: "Nietzsche, The Antichrist, §42 (English translation)" }
-    url: "https://monadnock.net/nietzsche/antichrist-42.html"
+  - label: { zh: "爱任纽《驳异端》第 1 卷第 26 章（New Advent）", en: "Irenaeus, Against Heresies 1.26 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/0103126.htm"
     kind: primary
-    supports: { zh: "尼采称保罗“编造了他自己的基督教起源史”", en: "Nietzsche says Paul “invented his own history of Christian beginnings”" }
-  - label: { zh: "保罗派基督教（维基百科）", en: "Pauline Christianity (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Paulanism"
+    supports: { zh: "以便尼派不接受使徒保罗，说他背弃了律法", en: "The Ebionites repudiate the apostle Paul and call him an apostate from the law" }
+  - label: { zh: "“大数的扫罗”（Kaufmann Kohler，《犹太百科全书》，1901–1906）", en: "“Saul of Tarsus” (Kaufmann Kohler, Jewish Encyclopedia, 1901-1906)" }
+    url: "https://www.jewishencyclopedia.com/articles/13232-saul-of-tarsus"
+    kind: primary
+    supports: { zh: "第一句称保罗是和犹太教相对的基督教会实际的创立者", en: "The first sentence calls Paul “the actual founder of the Christian Church as opposed to Judaism”" }
+  - label: { zh: "泰伯《保罗与耶稣》书评（James D. G. Dunn，圣经考古学会，2013）", en: "Review of James D. Tabor, Paul and Jesus (James D. G. Dunn, Biblical Archaeology Society, 2013)" }
+    url: "https://www.biblicalarchaeology.org/reviews/paul-and-jesus/"
+    kind: reference
+    supports: { zh: "泰伯的主张；邓雅各的反驳：保罗说自己和别的使徒传的一样，从基督直接得来的多半是向外邦人传道的使命", en: "Tabor's thesis; Dunn's reply that Paul says he shared his gospel with the other apostles, and that what came directly from Christ was probably the commission to the gentiles" }
+  - label: { zh: "圣经文学：新约（Dale C. Allison Jr.，《宗教百科全书》，2005 年）", en: "Biblical Literature: New Testament (Dale C. Allison Jr., Encyclopedia of Religion, 2005)" }
+    url: "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/biblical-literature-new-testament"
+    kind: reference
+    supports: { zh: "七封无争议的保罗书信（含加拉太书、哥林多前书、罗马书），写于约 50 年以后；罗马教会不是保罗建立的", en: "Seven undisputed letters, among them Galatians, 1 Corinthians and Romans, from about 50 on; Paul did not found the church in Rome" }
+  - label: { zh: "林前 15:3-5 这段保罗以前的话（James Ware，《新约研究》第 60 卷，2014，提要）", en: "The Resurrection of Jesus in the Pre-Pauline Formula of 1 Cor 15.3-5 (James Ware, New Testament Studies 60, 2014, abstract)" }
+    url: "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/resurrection-of-jesus-in-the-prepauline-formula-of-1-cor-1535/B98A7CB0EDE64897CAFEE83263BE6289"
+    kind: reference
+    supports: { zh: "把这几节称为保罗以前就有的固定说法", en: "Treats these verses as a formula older than Paul" }
+  - label: { zh: "Richard Carrier 谈林前 15 章（作者的网站）", en: "Richard Carrier on 1 Corinthians 15 (the author's site)" }
+    url: "https://www.richardcarrier.info/archives/11069"
+    kind: primary
+    supports: { zh: "不信复活的作者也说，这几句几乎肯定比保罗早，写成于耶稣死后几年内；他认为这不能证明复活", en: "An author who does not believe in the resurrection says that the lines are almost certainly older than Paul and from within a few years of the death; he holds that they do not show a resurrection" }
+  - label: { zh: "保罗和犹太教（Paula Fredriksen，圣经文学学会 Bible Odyssey）", en: "Paul and Judaism (Paula Fredriksen, Bible Odyssey, Society of Biblical Literature)" }
+    url: "https://bibleodyssey.org/people/related-articles/paul-and-judaism"
+    kind: reference
+    supports: { zh: "保罗讲“不靠律法称义”是对外邦人说的；他那一代，跟随耶稣的运动仍是犹太教的一支", en: "Paul speaks of justification apart from the law to and for gentiles; in his generation the Jesus movement was one more variety of Judaism" }
 ---
 
-## 这个说法 | The claim
+## 这种说法很早就有 | An old claim
 
-维基百科介绍，有些作者认为保罗“扭曲了原本的教导”，或者认为“基督教大部分是他发明的”。尼采和罗素都表达过这类看法。19 世纪的学者鲍尔认为，保罗和其他门徒对立，后来的大公教会是把保罗和耶路撒冷教会的观点合在一起。不过维基百科也说，自从哈纳克以后，鲍尔的这个立场已经大体被放弃了。<br>
-According to Wikipedia, some writers argue that Paul “distorted the original and true doctrine,” or that “Christianity is largely his invention.” Friedrich Nietzsche and Bertrand Russell expressed views of this kind. The nineteenth-century scholar Ferdinand Christian Baur held that Paul was opposed to the other disciples and that later Catholic Christianity combined Paul's views with those of the Jerusalem church. Yet Wikipedia also notes that this Tübingen position “has been generally abandoned” since Adolf von Harnack.
+二世纪时，有一群守犹太律法的基督徒，叫以便尼派。他们不接受保罗，说他背弃了律法。二十世纪初，犹太学者科勒（Kaufmann Kohler）称保罗是基督教会“实际的创立者”。<br>
+In the second century there were Christians called Ebionites, who kept the Jewish law. They rejected Paul and said that he had turned away from the law. In the early twentieth century the Jewish scholar Kaufmann Kohler called Paul “the actual founder” of the Christian Church.
 
-## 比保罗书信更早的信条 | A creed older than Paul's letters
+今天的学者泰伯（James Tabor）也这样看。他说，耶稣是神降生为人，他的死为人赎罪，这些主要的教导都出于保罗，不出于耶稣。<br>
+The scholar James Tabor holds a similar view today. He says that the main doctrines, that Jesus is God born as a man and that his death atones for sin, go back to Paul and not to Jesus.
 
-保罗写道：“我当日所领受又传给你们的：第一，就是基督照圣经所说，为我们的罪死了，而且埋葬了；又照圣经所说，第三天复活了，并且显给矶法看，然后显给十二使徒看”（林前 15:3-5）。维基百科说，这段信条“很可能来自耶路撒冷的使徒群体”，许多学者注意到它很古老。保罗说，他传的这些话是他先领受的；这节经文没有说是从谁领受的。<br>
-Paul wrote, “For I delivered to you first of all that which I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures, and that he appeared to Cephas, then to the twelve” (1 Corinthians 15:3-5). Wikipedia says this creed was “probably originating from the Jerusalem apostolic community,” and many scholars have noted its antiquity. Paul says he had first received the words he passed on; the verse does not say from whom.
+## 保罗以前的教会 | Churches before Paul
 
-讲到圣餐，保罗也说：“我当日传给你们的，原是从主领受的，就是主耶稣被卖的那一夜，拿起饼来”（林前 11:23）。<br>
-On the Lord's Supper, too, Paul says, “For I received from the Lord that which also I delivered to you, that the Lord Jesus on the night in which he was betrayed took bread” (1 Corinthians 11:23).
+学者公认《加拉太书》是保罗写的，大约写于公元 50 年或更晚。保罗在里面说，他从前极力逼迫教会（加 1:13）。那时已经有比他先作使徒的人（加 1:17），犹太也有几处教会，那里的人没有见过他（加 1:22）。<br>
+Scholars agree that Paul wrote Galatians, around AD 50 or later. In it he says that he had once persecuted the church (Galatians 1:13). There were already apostles before him (Galatians 1:17), and churches in Judea where nobody had seen his face (Galatians 1:22).
 
-## 保罗和耶路撒冷的使徒 | Paul and the Jerusalem apostles
+罗马的教会也不是保罗建立的。他写信的时候，还没有去过那里（罗 1:13）。<br>
+The church in Rome was not founded by Paul either. When he wrote to them, he had not yet been there (Romans 1:13).
 
-保罗讲到他的福音时说：“我不是从人领受的，也不是人教导我的，乃是从耶稣基督启示来的”（加 1:12）。同时，他也去耶路撒冷见彼得，和他同住了十五天，还见了主的兄弟雅各（加 1:18-19）。后来他又上耶路撒冷，把所传的福音向有名望的人陈说，“那称为教会柱石的雅各、矶法、约翰，就向我和巴拿巴用右手行相交之礼”（加 2:2, 9）。<br>
-Paul says of his gospel, “I didn’t receive it from man, nor was I taught it, but it came to me through revelation of Jesus Christ” (Galatians 1:12). At the same time, he went to Jerusalem to visit Peter and stayed with him fifteen days, and he also saw James the Lord's brother (Galatians 1:18-19). Later he went up again and laid his gospel before the leaders, and “James and Cephas and John, those who were reputed to be pillars, gave to Barnabas and me the right hand of fellowship” (Galatians 2:2, 9).
+## 他领受的话 | Words he received
 
-维基百科引用学者赫塔多的看法：保罗认为自己对基督的理解和耶路撒冷教会基本一致，这不利于“保罗和早期的犹太地耶稣运动截然不同”的说法。保罗自己也说：“不拘是我，是众使徒，我们如此传，你们也如此信了”（林前 15:11）。<br>
-Wikipedia cites the scholar Larry Hurtado: Paul regarded his views of Christ and those of the Jerusalem church as essentially similar, which works against claims of a sharp break from the Judean “Jesus movements.” Paul himself says, “Whether then it is I or they, so we preach, and so you believed” (1 Corinthians 15:11).
+保罗说，他把自己“所领受”的传给人：基督为我们的罪死了，埋葬了，第三天复活了，又显给彼得和十二使徒看（林前 15:3-5）。学者韦尔（James Ware）认为，这几句话在保罗以前就有了。卡里尔（Richard Carrier）不信耶稣复活，他也这样认为。<br>
+Paul says that he passed on what he himself had received: Christ died for our sins, was buried, was raised on the third day, and appeared to Peter and the twelve (1 Corinthians 15:3-5). The scholar James Ware holds that these words are older than Paul. Richard Carrier, who does not believe that Jesus rose, thinks so too.
 
-## 一位犹太人保罗 | Paul the Jew
+可是保罗又说，他的福音不是从人领受的，是从耶稣基督启示来的（加 1:12）。泰伯认为这两句话不容易放在一起。邓雅各（James Dunn）回答，保罗直接从基督得到的，多半是向外邦人传道的使命。<br>
+But Paul also says that he did not receive his gospel from man, and that it came through revelation of Jesus Christ (Galatians 1:12). Tabor finds the two statements in tension. James Dunn answers that what Paul had directly from Christ was probably the task of preaching to the gentiles, the peoples who are not Jews.
 
-保罗说：“我第八天受割礼；我是以色列族、便雅悯支派的人，是希伯来人所生的希伯来人。就律法说，我是法利赛人”（腓 3:5）。他为自己的同胞忧愁，说“那儿子的名分、荣耀、诸约、律法、礼仪、应许都是他们的”（罗 9:4）。维基百科说，越来越多的学者把保罗看作“一位根本上是犹太人的人物”，和耶路撒冷的门徒一脉相承。<br>
-Paul says he was “circumcised the eighth day, of the stock of Israel, of the tribe of Benjamin, a Hebrew of Hebrews; concerning the law, a Pharisee” (Philippians 3:5). He grieved for his people, “whose is the adoption, the glory, the covenants, the giving of the law, the service, and the promises” (Romans 9:4). Wikipedia reports increasing acceptance of Paul as “a fundamentally Jewish figure,” in line with the Jerusalem disciples.
+## 说的一样吗 | Did they say the same?
 
-## 小结 | Summary
+耶稣多讲神的国（可 1:15），保罗多讲耶稣的死和复活，很少引用耶稣的话。《雅各书》说：“人称义是因着行为，不是单因着信”（雅 2:24）。保罗说：“人称义是因着信，不在乎遵行律法”（罗 3:28）。学者弗雷德里克森（Paula Fredriksen）说，保罗这样讲，是对外邦人说的。<br>
+Jesus speaks much of God's kingdom (Mark 1:15). Paul speaks much of the death and resurrection of Jesus, and seldom quotes his words. James says that “by works, a man is justified, and not only by faith” (James 2:24). Paul says that “a man is justified by faith apart from the works of the law” (Romans 3:28). The scholar Paula Fredriksen says that Paul meant this for gentiles.
 
-保罗对基督教的影响很大，这一点没有人否认。可是保罗在书信里说，他传的主要内容（基督的死、埋葬、复活和显现）和其他使徒所传的一致，耶路撒冷的使徒也承认他。许多学者注意到，他引用的信条很古老，很可能在他写信以前就有了。各大基督教传统都认为保罗的书信是对福音的正当解释。读者可以自己读保罗的书信和福音书，比较看看。<br>
-No one denies that Paul's influence on Christianity was great. But in his letters Paul says that what he preached at the centre (Christ's death, burial, resurrection, and appearances) was what the other apostles preached too, and that the Jerusalem apostles accepted him. Many scholars have noted that the creed he quotes is very old, and it probably existed before he wrote. The major Christian traditions hold Paul's writings to be a legitimate interpretation of the gospel. Readers can read Paul's letters and the Gospels for themselves and compare.
+保罗也记下，雅各、彼得、约翰和他握手，认可他向外邦人传道（加 2:9）。后来在安提阿，彼得本来和外邦人一同吃饭。从雅各那里来的人到了，他就退开，保罗当面抵挡他（加 2:11-12）。这些都是保罗的话，彼得怎样说，没有留下来。<br>
+Paul also records that James, Peter and John gave him their right hand and accepted his work among gentiles (Galatians 2:9). Later, at Antioch, Peter was eating with gentiles. When some people came from James he drew back, and Paul opposed him to his face (Galatians 2:11-12). All this is Paul's side. What Peter said has not been preserved.
 
-“耶稣是神，是后来才有的说法吗？”一课讨论早期信徒怎样敬拜耶稣，“保罗：从逼迫教会的人到使徒”一课讲保罗的生平。<br>
-The lesson on whether Jesus' divinity was a later idea discusses how early believers worshipped Jesus, and the lesson on Paul tells his life story.
+## 历史能说到哪里 | How far history can go
+
+说保罗从头发明了基督教，和他自己的书信对不上：信耶稣死而复活的人，在他以前就有。说他只是照样转述，也不够。他影响了许多外邦人，也用自己的话解释耶稣。<br>
+That Paul invented Christianity from nothing does not fit his own letters: before him there were people who believed that Jesus had died and risen. That he only repeated others is not enough either. He reached many gentiles, and he explained Jesus in his own words.
+
+他解释得对不对，历史回答不了。你可以先读《马可福音》，再读《加拉太书》，比一比。<br>
+Whether he understood Jesus rightly is something history cannot answer. You can read the Gospel of Mark and then Galatians, and compare them for yourself.

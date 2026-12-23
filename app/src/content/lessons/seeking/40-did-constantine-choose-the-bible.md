@@ -3,116 +3,129 @@ title:
   zh: "新约的书卷是君士坦丁定的吗？"
   en: "Did Constantine decide which books are in the New Testament?"
 summary:
-  zh: "君士坦丁在尼西亚会议上挑选了圣经书卷吗？现存史料怎样说，尼西亚会议讨论了什么，新约书卷怎样被接受，以及这个说法的来源。"
-  en: "Did Constantine choose the Bible's books at Nicaea? What the surviving sources say, what the council discussed, how New Testament books were received, and where the claim came from."
+  zh: "很多人听说，君士坦丁皇帝在尼西亚会议上挑选了圣经的书卷。这一课看会议留下的文件、这个说法的来历，和会议前后的书单。"
+  en: "Many people have heard that Emperor Constantine chose the books of the Bible at the council of Nicaea. This lesson looks at the papers the council left, where the claim comes from, and lists of books made before and after."
 unit: history
 order: 11
-minutes: 7
+minutes: 6
 status: published
 review: checked
 art: papyrus-codex
+steps: true
 scripture:
-  - ref: 路加福音 1:3-4
-    refEn: Luke 1:3-4
+  - ref: 歌罗西书 4:16
+    refEn: Colossians 4:16
     text:
-      zh: "这些事我既从起头都详细考察了，就定意要按着次序写给你，使你知道所学之道都是确实的。"
-      en: "it seemed good to me also, having traced the course of all things accurately from the first, to write to you in order, most excellent Theophilus; that you might know the certainty concerning the things in which you were instructed."
-  - ref: 彼得后书 3:15-16
-    refEn: 2 Peter 3:15-16
-    text:
-      zh: "并且要以我主长久忍耐为得救的因由，就如我们所亲爱的兄弟保罗，照着所赐给他的智慧写了信给你们。他一切的信上也都是讲论这事。信中有些难明白的，那无学问、不坚固的人强解，如强解别的经书一样，就自取沉沦。"
-      en: "Regard the patience of our Lord as salvation; even as our beloved brother Paul also, according to the wisdom given to him, wrote to you, as also in all of his letters, speaking in them of these things. In those, there are some things that are hard to understand, which the ignorant and unsettled twist, as they also do to the other Scriptures, to their own destruction."
+      zh: "你们念了这书信，便交给老底嘉的教会，叫他们也念；你们也要念从老底嘉来的书信。"
+      en: "When this letter has been read among you, cause it to be read also in the assembly of the Laodiceans, and that you also read the letter from Laodicea."
 reflect:
-  - { zh: "你以前听过“君士坦丁决定了圣经”的说法吗？读完这一课，你会怎样回应？", en: "Had you heard that “Constantine decided the Bible”? After this lesson, how would you respond?" }
-  - { zh: "遇到一个听起来很有说服力的历史说法，你可以怎样查证？", en: "When you meet a persuasive-sounding historical claim, how can you check it?" }
+  - { zh: "你以前听过“君士坦丁决定了圣经”吗？这一课里，哪一件事是你没有想到的？", en: "Had you heard that “Constantine decided the Bible”? What in this lesson did you not expect?" }
+  - { zh: "一个有权力的人支持一方，这一方的看法就一定错吗？一定对吗？", en: "When someone in power supports one side, does that make the side wrong? Does it make it right?" }
 check:
-  - q: { zh: "尼西亚会议主要讨论了什么？", en: "What did the Council of Nicaea mainly discuss?" }
+  - q: { zh: "约 407 年，哲罗姆写道，据说 325 年的尼西亚会议把《犹滴传》算在圣经里。单凭这句话，能知道什么？", en: "Around 407 Jerome wrote that the council of Nicaea, held in 325, was said to have counted Judith as Scripture. What can we know from this statement alone?" }
+    section: 1
     options:
-      - { zh: "决定新约里应该有哪些书卷", en: "Which books belong in the New Testament" }
-      - { zh: "把全本圣经翻译成拉丁文", en: "Translating the Bible into Latin" }
-      - { zh: "基督的神性，以及复活节的日期", en: "Christ's divinity and the date of Easter" }
+      - { zh: "会议投票决定了整本圣经的书目", en: "The council voted on the whole list of the Bible" }
+      - { zh: "八十年后，有人说会议看重这卷书", en: "Some eighty years later people said it valued this book" }
+      - { zh: "君士坦丁自己喜欢读《犹滴传》", en: "Constantine himself liked to read the book of Judith" }
+    answer: 1
+    explain: { zh: "会议过了八十多年哲罗姆才写这句话，讲的也只是一卷书。会议有没有讨论过它，现在查不到了。", en: "Jerome wrote this more than eighty years after the council, and about one book only. Whether the council discussed it can no longer be checked." }
+  - q: { zh: "四世纪初，优西比乌把基督徒读的书分成几类。从他的分法可以看出什么？", en: "In the early fourth century Eusebius sorted the books that Christians read into groups. What do his groups show?" }
+    section: 3
+    options:
+      - { zh: "新约的 27 卷，那时都已经没有争议", en: "All 27 books of the New Testament were beyond dispute" }
+      - { zh: "哪些书算圣经，那时还没有人谈起过", en: "Nobody had yet talked about which books were Scripture" }
+      - { zh: "多数书卷已被公认，有几卷还在讨论", en: "Most of the books were settled, and a few were in debate" }
     answer: 2
-    explain: { zh: "主后 325 年的尼西亚会议主要回应阿里乌（又译阿里乌）关于基督不是永恒的神的说法，也讨论了统一复活节日期等事。会议没有讨论新约正典有哪些书卷；正典是在几个世纪里逐渐被教会公认的。", en: "The Council of Nicaea in 325 mainly answered Arius' teaching that Christ was not eternally God, and also dealt with a common date for Easter. It did not decide the New Testament canon, which churches recognized gradually over centuries." }
-  - q: { zh: "现存最早恰好列出今天新约 27 卷的书目，是谁写的？", en: "Who wrote the earliest known list naming exactly the 27 books of today's New Testament?" }
+    explain: { zh: "四福音、使徒行传、保罗书信等，他说是公认的；雅各书、犹大书等几卷，他说还有人怀疑。", en: "He says that the four Gospels, Acts, Paul's letters and some others were accepted, and that some people still doubted James, Jude and a few more." }
+  - q: { zh: "君士坦丁写信订制五十部圣经。只看这封信，还有哪件事不知道？", en: "Constantine wrote a letter ordering fifty Bibles. What does this letter leave unknown?" }
+    section: 4
     options:
-      - { zh: "亚他那修，在 367 年的复活节书信里", en: "Athanasius, in his Easter letter of 367" }
-      - { zh: "君士坦丁皇帝，在 325 年的会议上", en: "Emperor Constantine, at the council of 325" }
-      - { zh: "马丁·路德，在 16 世纪的时候", en: "Martin Luther, during the sixteenth century" }
+      - { zh: "这些圣经里收了哪些书卷", en: "Which books these Bibles contained" }
+      - { zh: "这些圣经是给什么人用的", en: "Who was meant to use these Bibles" }
+      - { zh: "这件事交给了哪一个人办", en: "Who was given the work to do" }
     answer: 0
-    explain: { zh: "亚他那修的书信在尼西亚会议之后四十多年，也不是皇帝的命令。", en: "Athanasius's letter came more than forty years after Nicaea, and it was not an imperial decree." }
-  - q: { zh: "“尼西亚会议定下正典”这个说法，主要来源似乎是谁？", en: "Who seems to be the main source of the claim that the council of Nicaea fixed the canon?" }
-    options:
-      - { zh: "18 世纪的伏尔泰", en: "Voltaire in the 18th century" }
-      - { zh: "4 世纪的亚他那修", en: "Athanasius in the 4th century" }
-      - { zh: "16 世纪的路德", en: "Luther in the 16th century" }
-    answer: 0
-    explain: { zh: "这一课说，这个说法的主要来源似乎是 18 世纪的伏尔泰。他引用的故事出自一部叫作 Synodicon Vetus 的晚期文献，学者称之为虚构的轶事。现存资料里没有尼西亚会议讨论正典的记录。", en: "The lesson says the claim seems to come mainly from Voltaire in the eighteenth century, who drew on a story in a late document called the Synodicon Vetus that scholars regard as fictional. No surviving record shows the council of Nicaea discussing the canon." }
+    explain: { zh: "信里写明交给优西比乌办，给京城的教会用，还讲到羊皮纸和抄写的人，却没有列出书卷。有人用这五十部圣经证明皇帝定了书目，这封信支持不了这个结论。", en: "The letter gives the work to Eusebius, says that the churches of the capital will use the books, and speaks of parchment and scribes, but it does not list the contents. Some use these fifty Bibles to show that the emperor fixed the list; the letter cannot carry that conclusion." }
 sources:
-  - label: { zh: "亚他那修第 39 封复活节书信（367，New Advent）", en: "Athanasius, Festal Letter 39 (367, New Advent)" }
-    url: "https://www.newadvent.org/fathers/2806039.htm"
+  - label: { zh: "尼西亚会议的信经、规定和信件（New Advent）", en: "First Council of Nicaea: creed, canons and synodal letter (New Advent)" }
+    url: "https://www.newadvent.org/fathers/3801.htm"
     kind: primary
-    supports: { zh: "367 年这封信列出的新约书卷，合计正是今天的 27 卷", en: "The New Testament books this 367 letter lists, which add up to today's 27" }
-  - label: { zh: "优西比乌《君士坦丁传》4.36（New Advent）", en: "Eusebius, Life of Constantine 4.36 (New Advent)" }
-    url: "https://www.newadvent.org/fathers/25024.htm"
+    supports: { zh: "信经末尾反对“神的儿子曾有不存在的时候”；二十条规定；写给亚历山大教会的信讲到阿里乌和复活节", en: "The end of the creed rejects the saying that there was a time when the Son of God was not; twenty canons; the letter to Alexandria on Arius and Easter" }
+  - label: { zh: "哲罗姆《犹滴传》序（约 407 年，Kevin Edgecomb 英译，Fourth Century Christianity）", en: "Jerome, Preface to Judith (c. 407, translated by Kevin Edgecomb, Fourth Century Christianity)" }
+    url: "https://www.fourthcentury.com/jeromes-preface-to-the-book-of-judith-c-a-d-407/"
     kind: primary
-    supports: { zh: "君士坦丁写信请优西比乌为君士坦丁堡的教会预备五十部圣经", en: "Constantine writes asking Eusebius for fifty copies of the Scriptures for the church in Constantinople" }
+    supports: { zh: "哲罗姆的话；译注说会议的记录已经失传，留下的规定没有提到圣经书目", en: "Jerome's words; the translator's note says that the acts are lost and that none of the surviving canons mentions the biblical canon" }
+  - label: { zh: "尼西亚真的造出了圣经吗？（John D. Meade，Text & Canon Institute，2021）", en: "Did Nicaea Really Create the Bible? (John D. Meade, Text & Canon Institute, 2021)" }
+    url: "https://textandcanon.org/?p=34"
+    kind: reference
+    supports: { zh: "圣桌故事出自九世纪末的希腊文书 Synodicon Vetus，后来传到伏尔泰；哲罗姆的原文是“据读到的”（legitur）；会议的早期记录都没有讲到定书目", en: "The story of the table comes from the late ninth-century Greek Synodicon Vetus and later reached Voltaire; Jerome's word is legitur, “is read”; no early record of the council mentions a decision on the canon" }
+  - label: { zh: "伏尔泰《哲学辞典》第 3 卷“会议”（古腾堡计划）", en: "Voltaire, A Philosophical Dictionary, vol. 3, “Councils” (Project Gutenberg)" }
+    url: "https://www.gutenberg.org/cache/epub/35623/pg35623-images.html"
+    kind: primary
+    supports: { zh: "他把书放在祭坛上、假的掉在地上的故事讲了不止一次，并带着嘲笑", en: "He tells more than once, and with mockery, how the books were laid on the altar and the false ones fell to the ground" }
+  - label: { zh: "优西比乌《教会史》第 3 卷第 25 章（New Advent）", en: "Eusebius, Church History 3.25 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/250103.htm"
+    kind: primary
+    supports: { zh: "公认的、有争议的和不接受的书", en: "The accepted, the disputed and the rejected writings" }
   - label: { zh: "爱任纽《驳异端》第 3 卷第 11 章（New Advent）", en: "Irenaeus, Against Heresies 3.11 (New Advent)" }
     url: "https://www.newadvent.org/fathers/0103311.htm"
     kind: primary
     supports: { zh: "第 8 节说福音书不能多于四卷，也不能少于四卷", en: "Section 8 says there can be neither more nor fewer than four Gospels" }
-  - label: { zh: "新约与正典（Arthur G. Patzia，The Bible and Interpretation，2011）", en: "The New Testament and Canon (Arthur G. Patzia, The Bible and Interpretation, 2011)" }
-    url: "https://bibleinterp.arizona.edu/articles/pat358005"
-    kind: reference
-    supports: { zh: "四福音作为一组到 2 世纪末已被接受；保罗书信到 3 世纪中叶有相当一致的看法", en: "The four Gospels were accepted as a set by the end of the second century; views on Paul's letters were fairly uniform by the middle of the third" }
-  - label: { zh: "圣经文学：新约（Dale C. Allison Jr.，《宗教百科全书》，2005 年）", en: "Biblical Literature: New Testament (Dale C. Allison Jr., Encyclopedia of Religion, 2005)" }
-    url: "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/biblical-literature-new-testament"
-    kind: reference
-    supports: { zh: "四福音和保罗书信在 2 世纪末得到许多教会承认；穆拉多利残篇的年代", en: "Recognition of the four Gospels and Paul's letters in many churches in the late second century; the date of the Muratorian Fragment" }
-  - label: { zh: "为什么是四卷福音书？（Charles E. Hill，牛津大学出版社博客）", en: "Why four Gospels? (Charles E. Hill, Oxford University Press blog)" }
-    url: "https://blog.oup.com/?p=12819"
-    supports: { zh: "介绍一种常见看法：四福音到 4 世纪才最后确定；作者自己不同意", en: "Reports a common view that the four were settled only in the fourth century; the author disagrees" }
   - label: { zh: "新约的正典化（Daniel Becerra，杨百翰大学宗教研究中心）", en: "The Canonization of the New Testament (Daniel Becerra, BYU Religious Studies Center)" }
     url: "https://rsc.byu.edu/new-testament-history-culture-society/canonization-new-testament"
     kind: reference
-    supports: { zh: "保罗书信的合集到 2 世纪末已很常见；四福音作为一组到 3 世纪中叶被广泛接受", en: "Collections of Paul's letters were common by the end of the second century; the four Gospels were widely accepted as a set by the middle of the third" }
-  - label: { zh: "第一次尼西亚会议（维基百科）", en: "First Council of Nicaea (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/First_Council_of_Nicaea"
-  - label: { zh: "新约正典的发展（维基百科）", en: "Development of the New Testament canon (Wikipedia)" }
-    url: "https://en.wikipedia.org/wiki/Development_of_the_New_Testament_canon"
+    supports: { zh: "优西比乌的书单写于四世纪初；亚他那修 367 年的信是第一份恰好列出 27 卷的书单", en: "Eusebius's list was written in the early fourth century; the letter of Athanasius in 367 is the first list to name the 27 books" }
+  - label: { zh: "优西比乌《君士坦丁传》第 4 卷第 36 章（New Advent）", en: "Eusebius, Life of Constantine 4.36 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/25024.htm"
+    kind: primary
+    supports: { zh: "君士坦丁订制五十部圣经的信", en: "Constantine's letter ordering fifty copies of the Scriptures" }
+  - label: { zh: "亚他那修第 39 封复活节书信（367 年，New Advent）", en: "Athanasius, Festal Letter 39 (367, New Advent)" }
+    url: "https://www.newadvent.org/fathers/2806039.htm"
+    kind: primary
+    supports: { zh: "信里列出的新约书卷，合计正是今天的 27 卷", en: "The New Testament books in the letter add up to today's 27" }
+  - label: { zh: "邓根《君士坦丁的圣经》书评（Preston Sprinkle，Themelios）", en: "Review of David L. Dungan, Constantine's Bible (Preston Sprinkle, Themelios)" }
+    url: "https://www.thegospelcoalition.org/themelios/review/constantines-bible-politics-and-the-making-of-the-new-testament/"
+    kind: reference
+    supports: { zh: "引用原书第 120–121 页：皇帝介入以后，讨论被放进国家的法律里", en: "Quotes pages 120-21: the emperor's intrusion moved the debate into the legal framework of the state" }
+  - label: { zh: "优西比乌《君士坦丁传》第 3 卷第 64–66 章（New Advent）", en: "Eusebius, Life of Constantine 3.64-66 (New Advent)" }
+    url: "https://www.newadvent.org/fathers/25023.htm"
+    kind: primary
+    supports: { zh: "君士坦丁禁止几个团体聚会，并下令搜查他们的书", en: "Constantine forbids several groups to meet and orders a search for their books" }
 ---
 
-## 尼西亚会议讨论了什么 | What Nicaea discussed
+## 325 年的尼西亚会议 | Nicaea in 325
 
-325 年 5 月到 7 月，君士坦丁皇帝召集各地的主教在尼西亚开会。会议主要处理的是基督的神性问题，也就是关于阿里乌（又译阿里乌）的争论；会议还定下统一庆祝复活节的日期，并写成了尼西亚信经的第一部分。<br>
-From May to July 325 the emperor Constantine summoned bishops to a council at Nicaea. It dealt mainly with the deity of Christ, the controversy over Arius; it also set a uniform date for celebrating Easter and produced the first part of the Nicene Creed.
+325 年，君士坦丁皇帝请许多主教到尼西亚开会，那里在今天的土耳其。会议的信经、二十条规定和一封信留到了今天。它们讲到阿里乌，他说神的儿子曾经有不存在的时候；又讲到大家在同一天守复活节。规定多半讲教会怎样管理。这些文件没有讲圣经该有哪些书。<br>
+In 325 Emperor Constantine called many bishops to a meeting at Nicaea, in what is now Turkey. The creed of the council, twenty rules and a letter still exist. They deal with Arius, who said that there was a time when the Son of God did not exist, and with keeping Easter on the same day. The rules are mostly about how churches are run. These papers say nothing about which books belong in the Bible.
 
-现存的资料里，没有会议讨论圣经正典的记录。君士坦丁也没有在会上下令抄写圣经。331 年，他才为君士坦丁堡的教会订制了五十部圣经。他写给优西比乌的信里，没有列出里面有哪些书卷。<br>
-The surviving sources contain no record of any discussion of the biblical canon at the council. Nor did Constantine commission any Bibles at the council. In 331 he did order fifty Bibles for the church in Constantinople. His letter to Eusebius about them does not list which books they contained.
+不过，约 407 年，翻译圣经的哲罗姆写道，据说这次会议把《犹滴传》算在圣经里。这卷书在天主教的旧约里。会议的详细记录已经失传，这句话没有办法查证。<br>
+Around 407, however, Jerome, who translated the Bible, wrote that this council was said to have counted Judith as Scripture. This book is in the Catholic Old Testament. The full record of the council is lost, so his statement cannot be checked.
 
-## 在尼西亚以前 | Before Nicaea
+## 圣桌上的故事 | The story of the table
 
-到 2 世纪末，四福音和保罗书信已经在许多教会里使用。什么时候算是普遍接受，学者的判断不同。对四福音，有人认为在 2 世纪末，有人认为在 3 世纪中叶，也有人认为到 4 世纪才最后确定。约在 180 年，爱任纽坚持福音书有四卷。“穆拉多利残篇”通常认为写于 2 世纪末（也有学者定在 4 世纪）。按较早的年代，它是现存最早的大致列出新约书卷的清单，其中包括四福音。<br>
-By the end of the second century the four Gospels and Paul's letters were in use in many churches. Scholars differ on when they were generally accepted. For the four Gospels, some say by the end of the second century, some by the middle of the third, and some not finally until the fourth. Around 180 Irenaeus insisted on four Gospels. The Muratorian fragment is usually dated to the late second century (some scholars place it in the fourth). On the earlier date it is the earliest known list of mostly New Testament books, and it includes four Gospels.
+九世纪末的一本希腊文书说，主教们把书放在圣桌旁边，祷告以后，真的书到了桌上，假的留在下面。更早的资料里没有这件事。18 世纪，法国作家伏尔泰讲过这个故事，还嘲笑它。<br>
+A Greek book from the late ninth century says that the bishops put the books beside the holy table and prayed, and then the true books were on the table and the false ones under it. No earlier source tells this. In the 18th century the French writer Voltaire told the story and made fun of it.
 
-新约本身也显出这个过程的开始。彼得把保罗的信和“别的经书”相提并论（彼后 3:15-16）。保罗吩咐他的信要在各教会之间传读（西 4:16）。提摩太前书 5:18 说“经上说”，接着引了两句话；第二句“工人得工价是应当的”和耶稣在路加福音 10:7 说的话相同。<br>
-The New Testament itself shows the beginning of this process. Peter places Paul's letters alongside “the other Scriptures” (2 Peter 3:15-16). Paul directed that his letters be read from church to church (Colossians 4:16). 1 Timothy 5:18 says “the Scripture says” and quotes two lines; the second, “The laborer is worthy of his wages,” matches Jesus' words in Luke 10:7.
+## 会议以前的书单 | Lists from before
 
-## 有争议的书卷 | Disputed books
+书信很早就在教会之间传着念。《歌罗西书》叫收信的教会和老底嘉的教会交换书信（西 4:16）。约 180 年，主教爱任纽已经说福音书有四卷，不多也不少。<br>
+Letters were passed from church to church early on. Colossians tells the church that receives it to exchange letters with the church in Laodicea (Colossians 4:16). Around 180 a bishop named Irenaeus already said that there are four Gospels, no more and no fewer.
 
-有几卷书曾经有过较长时间的讨论：希伯来书、雅各书、彼得后书、约翰二书、约翰三书、犹大书和启示录。教会对这些书卷的讨论在尼西亚以后还继续了一段时间。<br>
-Several books were discussed for a long time: Hebrews, James, 2 Peter, 2 John, 3 John, Jude, and Revelation. The church's discussion of these books continued for some time after Nicaea.
+四世纪初，优西比乌把基督徒读的书分成几类。四福音、使徒行传、保罗书信、约翰一书和彼得前书，他说是公认的。雅各书、犹大书、彼得后书、约翰二书和三书，许多人接受，也有人怀疑。启示录放在哪一类，他说各人看法不同。<br>
+In the early fourth century Eusebius sorted the books that Christians read. The four Gospels, Acts, Paul's letters, 1 John and 1 Peter he calls accepted. James, Jude, 2 Peter and 2 and 3 John were recognized by many and doubted by some. About Revelation, he says, opinions differed.
 
-## 在尼西亚以后 | After Nicaea
+## 会议以后 | After the council
 
-367 年，亚历山大的主教亚他那修在一封复活节书信里，列出了今天新约的 27 卷书。这是现存最早恰好列出这 27 卷的书目。393 年的希坡会议可能是第一个接受现在这份新约目录的会议，后来 397 年和 419 年的迦太基会议也接受了它。这些都是教会内部的讨论，并不是皇帝的命令。<br>
-In 367 Athanasius, bishop of Alexandria, listed the twenty-seven books of today's New Testament in an Easter letter. It is the earliest known list naming exactly these books. The Synod of Hippo in 393 may have been the first council to accept the present New Testament list, and the Councils of Carthage in 397 and 419 accepted it as well. These were discussions within the church, not imperial decrees.
+君士坦丁后来写信，请优西比乌为京城的教会预备五十部圣经。这五十部没有一部能确定留到了今天。<br>
+Constantine later wrote to Eusebius and asked him to prepare fifty Bibles for the churches of his capital. No surviving copy is known for certain to be one of them.
 
-## 这个说法从哪里来 | Where the claim came from
+367 年，君士坦丁已经去世三十年，主教亚他那修在信里列出 27 卷，和今天的新约一样。这是现在知道的第一份这样的书单。<br>
+In 367, thirty years after Constantine died, a bishop named Athanasius listed 27 books in a letter, the same as in the New Testament today. It is the first such list that we know of.
 
-“尼西亚会议定下正典”这个说法，主要来源似乎是 18 世纪的伏尔泰。他引用的故事出自一部叫作 Synodicon Vetus 的晚期文献，被学者称为“虚构的轶事”。<br>
-The idea that the canon was created at Nicaea seems to come mainly from Voltaire in the eighteenth century. The story he drew on comes from a late document called the Synodicon Vetus, which scholars describe as a “fictitious anecdote.”
+## 皇帝有没有影响 | Did the emperor matter?
 
-## 怎样查证 | How to check
+学者邓根（David Dungan）认为有。皇帝介入以后，讨论的结果可以由官府强制执行。他问：还有哪个“非正统的基督徒”敢公开用不被接受的书呢？优西比乌也记着，君士坦丁不准几个团体聚会，又下令搜查他们的书。<br>
+The scholar David Dungan thinks that he did. Once the emperor stepped in, the state could enforce the outcome of the debate. What “nonorthodox Christian”, he asks, would dare to use a book in public that was not accepted? Eusebius, too, records that Constantine forbade several groups to meet and ordered a search for their books.
 
-遇到听起来很有把握的历史说法，可以问：最早的出处是什么？那个时代的人自己怎么说？“其他的‘福音书’呢？”一课讲到教会怎样看待其他福音书，“圣经的默示、权威和正典”一课从不同传统的角度谈正典。<br>
-When you meet a confident-sounding historical claim, ask: what is the earliest source? What did people of that time say themselves? The lesson on the other gospels discusses how the church regarded them, and the lesson on inspiration, authority, and canon looks at the canon from the perspective of different traditions.
+所以，没有早期的资料说君士坦丁挑选了书卷，可是他用权力帮助了一方。教会认定的书是不是对的，历史回答不了。<br>
+So no early source says that Constantine chose the books, but he did use his power to help one side. Whether the church recognized the right books is something history cannot answer.
