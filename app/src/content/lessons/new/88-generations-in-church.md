@@ -90,5 +90,5 @@ So both sides need to listen, and both can give way.
 保罗叫提摩太待年轻的姊妹如同姊妹，“总要清清洁洁的”（提前 5:2）。<br>
 Paul tells Timothy to treat the younger women as sisters, “in all purity” (1 Timothy 5:2).
 
-尊敬年长的人，没有叫你样样听从。有人碰你的身体，使你不舒服，或者叫你做不对的事，你可以拒绝，可以走开，也可以告诉别人。教会里有孩子的活动，最好有两个以上可靠的大人在场。<br>
-To honor older people does not mean to obey them in everything. If someone touches you in a way that troubles you, or tells you to do something wrong, you can refuse, walk away, and tell others. When a church holds activities for children, it is best to have at least two reliable adults present.
+尊敬年长的人，没有叫你样样听从。有人碰你的身体，使你不舒服，或者叫你做不对的事，你可以拒绝，可以走开，也可以告诉别人。当时没能拒绝，也不是你的错。“在教会里受了伤怎么办？”一课讲可以找谁帮助。教会里有孩子的活动，最好有两个以上可靠的大人在场。<br>
+To honor older people does not mean to obey them in everything. If someone touches you in a way that troubles you, or tells you to do something wrong, you can refuse, walk away, and tell others. If you could not refuse at the time, it is not your fault. The lesson “What if you have been hurt in church?” tells who can help. When a church holds activities for children, it is best to have at least two reliable adults present.

@@ -137,11 +137,14 @@ This can happen in any denomination.
 
 ## 已经在里面了 | If you are already inside
 
-被骗不是羞耻的事，聪明的人也会被骗。你可以离开，不用先告诉他们。如果现在有危险，或者证件被拿走了，就先到安全的地方，证件以后再想办法。<br>
-It is no shame to have been deceived, and clever people are deceived too. You can leave, and you need not tell them beforehand. If you are in danger now, or they have taken your papers, get to a safe place first and see about the papers later.
+被骗不是羞耻的事，聪明的人也会被骗。你可以离开，不用先告诉他们。<br>
+It is no shame to have been deceived, and clever people are deceived too. You can leave, and you need not tell them beforehand.
 
-如果没有马上的危险，可以悄悄收好证件和钱，告诉外面一个你信任的人。有人打你、关住你，就报警。如果报警或离开会使你更危险，先找帮助受害者的机构一起计划。<br>
-If there is no immediate danger, you can quietly put your papers and some money in a safe place, and tell someone outside whom you trust. If someone beats you or locks you in, call the police. If calling the police or leaving could put you in more danger, plan first with an organization that helps victims.
+如果现在有危险，或者有人打你、关住你，就报警；能走，就先到安全的地方。证件被拿走了，也可以先走，以后再补。如果报警或离开会使你更危险，先找帮助受害者的机构一起计划。<br>
+If you are in danger now, or someone beats you or locks you in, call the police, and if you can leave, get to a safe place first. If they have taken your papers, you can still go first and replace the papers later. If calling the police or leaving could put you in more danger, plan first with an organization that helps victims.
 
-离开以后，也许你还会怕遭灾。怕得停不下来，可以找医生谈。<br>
+没有马上的危险，可以悄悄收好证件和钱，告诉外面一个你信任的人。<br>
+If there is no immediate danger, you can quietly put your papers and some money in a safe place, and tell someone outside whom you trust.
+
+离开以后，你也许还怕遭灾。怕得停不下来，可以找医生谈。<br>
 After you have left, you may still fear disaster. If the fear does not stop, you can talk to a doctor.

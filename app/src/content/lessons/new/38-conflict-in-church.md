@@ -34,7 +34,7 @@ check:
       - { zh: "不去见他，告诉可靠的人，并且报警", en: "Not meet him, tell someone reliable, and call the police" }
       - { zh: "先告诉教会，等教会查完再决定报不报警", en: "Tell the church first, and decide about the police when it has finished" }
     answer: 1
-    explain: { zh: "侵犯人是犯罪。马太福音 18:15 讲的是弟兄之间的过犯，没有叫受害的人去见伤害他的人。在同一章里，耶稣严厉地警告使小子跌倒的人（太 18:6）。", en: "To molest someone is a crime. Matthew 18:15 speaks of a wrong between brothers. It does not send a victim to the person who did the harm. In the same chapter Jesus sternly warns anyone who makes a little one stumble (Matthew 18:6)." }
+    explain: { zh: "侵犯人是犯罪，小雅不用等教会查完。如果报警会使她更危险，先找帮助受害者的机构。马太福音 18:15 讲的是弟兄之间的过犯，没有叫受害的人去见伤害他的人。在同一章里，耶稣严厉地警告使小子跌倒的人（太 18:6）。", en: "To molest someone is a crime, and Ya need not wait for the church to finish. If calling the police could put her in more danger, she can turn first to an organization that helps victims. Matthew 18:15 speaks of a wrong between brothers. It does not send a victim to the person who did the harm. In the same chapter Jesus sternly warns anyone who makes a little one stumble (Matthew 18:6)." }
   - q: { zh: "开会的时候，老李三次打断小陈的话，小陈很难受。照马太福音 18:15，小陈可以先怎样做？", en: "In a meeting Li cut Chen short three times, and Chen was hurt. Going by Matthew 18:15, what could Chen do first?" }
     section: 3
     options:
@@ -84,8 +84,8 @@ Speak of one definite thing, and of how you felt: “What you said that day hurt
 
 ## 谈不拢的时候 | When talking does not help
 
-他若不听，耶稣说，就另外带一两个人同去（太 18:16）。可以请两边都信任的人，他们也会听他的理由，也可能指出你的错。还是不行，就告诉教会（太 18:17）。这一节后半句讲到连教会也不听的人。那要由教会一起处理，你不用一个人决定。<br>
-If he does not listen, Jesus says, take one or two others with you (Matthew 18:16). Ask people whom both of you trust. They will hear his reasons too, and they may point out a fault of yours. If that does not help either, tell the church (Matthew 18:17). The rest of the verse speaks of someone who will not listen even to the church. That is for the church to deal with together, and you need not decide it alone.
+他若不听，耶稣说，就另外带一两个人同去（太 18:16）。可以请两边都信任的人，他们也会听他的理由，也可能指出你的错。还是不行，就告诉教会（太 18:17）。这一节后半句说，他若是连教会也不听，“就看他像外邦人和税吏一样”。怎样照这句话做，你不用一个人决定，可以和教会商量。<br>
+If he does not listen, Jesus says, take one or two others with you (Matthew 18:16). Ask people whom both of you trust. They will hear his reasons too, and they may point out a fault of yours. If that does not help either, tell the church (Matthew 18:17). The rest of the verse says that if he will not listen even to the church, “let him be to you as a Gentile or a tax collector.” You need not decide alone how to act on these words. You can talk it over with the church.
 
 有时候，问题出在安排上。使徒行传 6:1-6 就记了一件这样的事，你可以读一读。<br>
 Sometimes the trouble lies in how things are arranged. Acts 6:1-6 tells of such a case, and you can read it.

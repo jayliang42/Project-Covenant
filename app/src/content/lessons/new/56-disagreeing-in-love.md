@@ -88,8 +88,8 @@ This does not mean that the strictest person decides everything. If someone simp
 
 ## 哪些事不在里面 | What does not belong here
 
-保罗没有把所有的事都当作次要的。基督为我们的罪死了，又复活了，这是他传的福音（林前 15:3-4）。打人、骗钱、看不起穷人，也不能说成“看法不同”。<br>
-Paul does not treat everything as secondary. That Christ died for our sins and was raised is the Good News that he preached (1 Corinthians 15:3-4). Nor can beating people, cheating them or despising the poor be called “a difference of opinion.”
+保罗没有把所有的事都当作次要的。基督为我们的罪死了，又复活了，这是他传的福音（林前 15:3-4）。打人、骗钱、看不起穷人，也不能说成“看法不同”。有人这样伤害你，你不用去和他谈。“在教会里受了伤怎么办？”一课讲可以找谁帮助。<br>
+Paul does not treat everything as secondary. That Christ died for our sins and was raised is the Good News that he preached (1 Corinthians 15:3-4). Nor can beating people, cheating them or despising the poor be called “a difference of opinion.” If someone harms you in this way, you do not have to talk with him. The lesson “What if you have been hurt in church?” tells who can help.
 
 有的事，各教会看得轻重不同。例如，信义宗给婴孩施洗，浸信会不给，两边都很看重自己的理由。你可以问教会怎样想。<br>
 On some matters churches differ about how much weight they carry. Lutherans baptize infants and Baptists do not, for example, and both sides take their reasons seriously. You can ask your church what it thinks.

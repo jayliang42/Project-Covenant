@@ -42,7 +42,7 @@ check:
       - { zh: "我走了就没有神，所以只好忍耐下去", en: "Without them I have no God, so I must go on bearing it" }
       - { zh: "带领人也会作恶，我走了，神仍看顾我", en: "Leaders can do evil too. When I go, God still cares for me" }
     answer: 2
-    explain: { zh: "丢特腓也在教会里带头，约翰却说他所行的是错的。阿良可以走，不用得到谁的同意。工资和自由的事，可以找警察，或者找帮助工人的机构。", en: "Diotrephes too took the lead in a church, and John says that what he did was wrong. Liang can go, and he needs nobody’s permission. About his wages and his freedom he can turn to the police, or to an organization that helps workers." }
+    explain: { zh: "丢特腓也在教会里带头，约翰却说他所行的是错的。阿良可以走，不用得到谁的同意。如果离开会使他更危险，可以先找帮助受害者的机构一起计划。工资和自由的事，可以找警察，或者找帮助工人的机构。", en: "Diotrephes too took the lead in a church, and John says that what he did was wrong. Liang can go, and he needs nobody’s permission. If leaving could put him in more danger, he can plan first with an organization that helps victims. About his wages and his freedom he can turn to the police, or to an organization that helps workers." }
   - q: { zh: "小梅搬了家，路太远，就换了教会。从前的教会对她很好。有人问她：“那间教会是不是有问题？”哪一个回答最真实？", en: "Mei moved, the way was too long, and she changed churches. Her former church had been good to her. Someone asks, “Was something wrong with that church?” Which answer is the most truthful?" }
     section: 4
     options:
@@ -104,5 +104,5 @@ When people ask, tell the truth. You can also say, “I would rather not say mor
 你可以慢慢来，受了伤的人更不用急。可以先坐在后面，听一段时间。从前教会里的朋友，仍然可以是你的朋友。<br>
 You can take your time, and if you were hurt there is no hurry at all. You can sit at the back and listen for a while. Your friends from the former church can still be your friends.
 
-保罗写信给罗马的信徒，请他们接待非比（罗 16:1-2）。你也可以请从前的教会写一封介绍信；没有信，也可以去。“怎样找一间教会，并在那里扎根”一课讲怎样找教会。<br>
-Paul wrote to the believers in Rome and asked them to welcome Phoebe (Romans 16:1-2). You too can ask your former church for a letter of introduction, and you can go without one. The lesson “How to find a church and put down roots” tells how to look for a church.
+保罗写信给罗马的信徒，请他们接待非比（罗 16:1-2）。如果从前的教会没有人伤害你，你也可以请他们写一封介绍信；没有信，也可以去。如果那里有人伤害过你，就不用联系他们，最好也不要让他们知道你去了哪里。“怎样找一间教会，并在那里扎根”一课讲怎样找教会。<br>
+Paul wrote to the believers in Rome and asked them to welcome Phoebe (Romans 16:1-2). If nobody in your former church harmed you, you too can ask it for a letter of introduction, and you can go without one. If someone there harmed you, you need not contact that church, and it is safer not to let them know where you have gone. The lesson “How to find a church and put down roots” tells how to look for a church.
